@@ -1,4 +1,4 @@
-import three_flat.ram.OrdinalOpLoop
+import ThreeFlat.RAM.OrdinalOpLoop
 
 namespace OAI
 /-! # Native fixed-length row of the first-passage compiler -/

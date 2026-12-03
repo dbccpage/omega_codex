@@ -1,7 +1,7 @@
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Fintype.Powerset
-import combinatorics.balanced_ryser.deletion.DeletionProbability
-import combinatorics.balanced_ryser.incidence.AffineUniformCoordinates
+import Combinatorics.BalancedRyser.Deletion.DeletionProbability
+import Combinatorics.BalancedRyser.Incidence.AffineUniformCoordinates
 
 namespace OAI
 

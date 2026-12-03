@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.fourier.PeriodicAveragingSmooth
-import analysis.conductivity.walls.SmoothCutoffSmallMargin
-import analysis.conductivity.variational.MatrixOperator
+import Analysis.Conductivity.Fourier.PeriodicAveragingSmooth
+import Analysis.Conductivity.Walls.SmoothCutoffSmallMargin
+import Analysis.Conductivity.Variational.MatrixOperator
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.coordinate.ContractionTransport
-import algebraic_geometry.divisor_class.chern.CoordinatePolydiscDolbeaultPoincare
-import algebraic_geometry.comparison.betti.ContractionCauchyPrimitive
+import AlgebraicGeometry.Comparison.Betti.Coordinate.ContractionTransport
+import AlgebraicGeometry.DivisorClass.Chern.CoordinatePolydiscDolbeaultPoincare
+import AlgebraicGeometry.Comparison.Betti.ContractionCauchyPrimitive
 
 /-! # Product Coordinate Form Return -/
 

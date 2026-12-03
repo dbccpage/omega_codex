@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.packets.RawMasterNewton
-import analysis.coulomb_radii.form_domain.RetainedPotentialMean
+import Analysis.CoulombRadii.Packets.RawMasterNewton
+import Analysis.CoulombRadii.FormDomain.RetainedPotentialMean
 
 namespace OAI
 

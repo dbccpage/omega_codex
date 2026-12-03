@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.de_rham.IntegerComposition
-import algebraic_geometry.comparison.betti.derived.CompositeMap
-import algebraic_geometry.comparison.betti.derived.SingleComposition
-import algebraic_geometry.comparison.betti.ShiftedHomSquare
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.IntegerComposition
+import AlgebraicGeometry.Comparison.Betti.Derived.CompositeMap
+import AlgebraicGeometry.Comparison.Betti.Derived.SingleComposition
+import AlgebraicGeometry.Comparison.Betti.ShiftedHomSquare
 
 /-! # Composition -/
 

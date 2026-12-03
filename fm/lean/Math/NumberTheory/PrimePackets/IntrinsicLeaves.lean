@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.LeafTransitions
+import NumberTheory.PrimePackets.LeafTransitions
 
 namespace OAI
 

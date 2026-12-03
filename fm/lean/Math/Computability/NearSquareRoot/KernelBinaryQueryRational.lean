@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelBinaryQueryLift
-import computability.near_square_root.KernelPassRational
+import Computability.NearSquareRoot.KernelBinaryQueryLift
+import Computability.NearSquareRoot.KernelPassRational
 
 /-! # Rational query action on the full compiled frequency row -/
 

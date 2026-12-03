@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.SuspensionPotentials
-import mathematical_physics.navier_stokes.forced_computation.flow.UnitSpatialClock
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.SuspensionPotentials
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.UnitSpatialClock
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.SampleDeletion
+import Geometry.HeilbronnTriangle.SampleDeletion
 
 namespace OAI
 

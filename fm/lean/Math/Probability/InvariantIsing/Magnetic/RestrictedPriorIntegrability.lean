@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedSpinPrior
-import probability.invariant_ising.fields.FieldEnergyCoordinates
+import Probability.InvariantIsing.Magnetic.RestrictedSpinPrior
+import Probability.InvariantIsing.Fields.FieldEnergyCoordinates
 
 namespace OAI
 

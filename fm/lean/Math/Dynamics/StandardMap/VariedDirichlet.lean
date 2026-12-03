@@ -1,4 +1,4 @@
-import dynamics.standard_map.WeightedStability
+import Dynamics.StandardMap.WeightedStability
 
 namespace OAI
 

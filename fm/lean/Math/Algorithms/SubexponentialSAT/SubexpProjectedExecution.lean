@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpProjectedInterpreter
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpProjectedInterpreter
 
 namespace OAI.Algorithms
 

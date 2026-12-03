@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.HaarFunctionalCalculus
+import Analysis.KadisonKastler.HaarFunctionalCalculus
 import Mathlib.Analysis.CStarAlgebra.Spectrum
 import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 

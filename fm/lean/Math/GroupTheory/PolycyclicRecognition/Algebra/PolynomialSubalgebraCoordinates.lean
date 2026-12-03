@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialSubalgebraGroup
-import group_theory.polycyclic_recognition.algebra.NilpotentIntrinsicIntegration
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialSubalgebraGroup
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentIntrinsicIntegration
 import Mathlib.Algebra.Group.Ext
 
 namespace OAI

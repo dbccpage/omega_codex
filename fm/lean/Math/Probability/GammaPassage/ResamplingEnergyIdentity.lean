@@ -1,4 +1,4 @@
-import probability.lattice_passage.ResamplingSymmetry
+import Probability.LatticePassage.ResamplingSymmetry
 
 namespace OAI
 

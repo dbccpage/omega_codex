@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.algebraic.FormRestriction
-import algebraic_geometry.comparison.betti.affine.ExteriorAcyclicity
-import algebraic_geometry.comparison.betti.StandardSmoothBasis
+import AlgebraicGeometry.Comparison.Betti.Algebraic.FormRestriction
+import AlgebraicGeometry.Comparison.Betti.Affine.ExteriorAcyclicity
+import AlgebraicGeometry.Comparison.Betti.StandardSmoothBasis
 
 /-! # Local Form Acyclicity -/
 

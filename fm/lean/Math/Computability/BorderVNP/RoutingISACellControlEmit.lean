@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISACellControlGather
-import computability.border_vnp.RoutingISACellControlMemory
-import computability.border_vnp.RoutingISATypedTaskStep
+import Computability.BorderVNP.RoutingISACellControlGather
+import Computability.BorderVNP.RoutingISACellControlMemory
+import Computability.BorderVNP.RoutingISATypedTaskStep
 
 /-! # Emitting both sparse control tables in one ownership branch -/
 

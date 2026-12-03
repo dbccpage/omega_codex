@@ -1,7 +1,7 @@
-import representation_theory.hecke.radial_dilation.IndexedPrimeChart
-import representation_theory.hecke.radial_dilation.IndexedPhaseFunctions
-import representation_theory.hecke.radial_dilation.PositionReindex
-import representation_theory.hecke.radial_dilation.PrimeMatrixAction
+import RepresentationTheory.Hecke.RadialDilation.IndexedPrimeChart
+import RepresentationTheory.Hecke.RadialDilation.IndexedPhaseFunctions
+import RepresentationTheory.Hecke.RadialDilation.PositionReindex
+import RepresentationTheory.Hecke.RadialDilation.PrimeMatrixAction
 
 /-! # Indexed Prime Phase Action -/
 

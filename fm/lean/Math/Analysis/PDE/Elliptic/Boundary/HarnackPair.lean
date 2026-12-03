@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.HarnackSource
-import analysis.pde.elliptic.evans.MomentPoint
+import Analysis.PDE.Elliptic.HarnackSource
+import Analysis.PDE.Elliptic.Evans.MomentPoint
 
 /-! A quantitative two-function alternative for boundary slope iteration,
 deduced from the proved weak Harnack estimate, not assumed Harnack data. -/

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialJordanState
+import MathematicalPhysics.DefocusingNLS.Profile.RadialJordanState
 
 namespace OAI
 

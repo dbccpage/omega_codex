@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryBandInputs
-import combinatorics.edit_approximation.geometry.OnlineLinearBits
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryBandInputs
+import Combinatorics.EditApproximation.Geometry.OnlineLinearBits
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

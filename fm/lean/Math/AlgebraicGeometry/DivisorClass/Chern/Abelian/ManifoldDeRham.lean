@@ -1,8 +1,8 @@
-import algebraic_geometry.divisor_class.chern.abelian.SheafLocalExact
-import analysis.differential_forms.manifold.ManifoldSheaf
-import analysis.differential_forms.manifold.LocallyConstant
-import analysis.differential_forms.manifold.LocalPoincare
-import algebraic_topology.de_rham.comparison.LocallyConstantSheaf
+import AlgebraicGeometry.DivisorClass.Chern.Abelian.SheafLocalExact
+import Analysis.DifferentialForms.Manifold.ManifoldSheaf
+import Analysis.DifferentialForms.Manifold.LocallyConstant
+import Analysis.DifferentialForms.Manifold.LocalPoincare
+import AlgebraicTopology.DeRham.Comparison.LocallyConstantSheaf
 
 /-! # Manifold De Rham -/
 

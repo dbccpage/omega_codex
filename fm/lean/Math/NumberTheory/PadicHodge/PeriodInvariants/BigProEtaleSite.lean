@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.Cohomology
-import number_theory.padic_hodge.integral_comparison.FlatModuleKanExtension
-import number_theory.padic_hodge.integral_comparison.constant.SheafRestriction
-import number_theory.padic_hodge.integral_comparison.ext.Criterion
+import NumberTheory.PadicHodge.IntegralComparison.Cohomology
+import NumberTheory.PadicHodge.IntegralComparison.FlatModuleKanExtension
+import NumberTheory.PadicHodge.IntegralComparison.Constant.SheafRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Ext.Criterion
 
 /-! # Big Pro Etale Site -/
 

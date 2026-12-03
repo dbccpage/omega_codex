@@ -1,5 +1,5 @@
-import geometry.complex_ball.ArithmeticQuotientEquationsData
-import representation_theory.theta.adelic.PrincipalSubgroup
+import Geometry.ComplexBall.ArithmeticQuotientEquationsData
+import RepresentationTheory.Theta.Adelic.PrincipalSubgroup
 
 /-! # Unitary Polynomial Equations -/
 

@@ -1,4 +1,4 @@
-import geometry.unit_distances.Slots
+import Geometry.UnitDistances.Slots
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshResidentMap
-import computability.vpvnp.PairSimulationMapHandlerExact
+import Computability.VPVNP.PairRefreshResidentMap
+import Computability.VPVNP.PairSimulationMapHandlerExact
 
 /-!
 # The chronological trace and upper scratch of a successful refresh map

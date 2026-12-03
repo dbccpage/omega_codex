@@ -1,5 +1,5 @@
-import hierarchy.DescentResetTrunkGather
-import hierarchy.DescentResetStemKeyReindex
+import Hierarchy.DescentResetTrunkGather
+import Hierarchy.DescentResetStemKeyReindex
 
 namespace OAI
 /-! # One packed-row pointer for every compact host and group chunk -/

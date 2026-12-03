@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTRieszPole
+import NumberTheory.TwoPoint.ShortIntervals.MRTRieszPole
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentResetSourceTicketBank
-import hierarchy.DescentResetNativeLocalBefore
-import hierarchy.DescentResetSourceTicketRoster
+import Hierarchy.DescentResetSourceTicketBank
+import Hierarchy.DescentResetNativeLocalBefore
+import Hierarchy.DescentResetSourceTicketRoster
 
 namespace OAI
 /-! # The actual local source ticket with measured compact descriptors -/

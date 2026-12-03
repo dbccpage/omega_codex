@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.MissingCoordinateNiltestApproximation
+import Combinatorics.Progressions.Nilpotent.MissingCoordinateNiltestApproximation
 
 namespace OAI
 

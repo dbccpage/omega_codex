@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.NontrivialityT
-import number_theory.padic_hodge.period_invariants.TateCyclotomic
+import NumberTheory.PadicHodge.PeriodInvariants.NontrivialityT
+import NumberTheory.PadicHodge.PeriodInvariants.TateCyclotomic
 
 /-! # Crystalline Scalars -/
 

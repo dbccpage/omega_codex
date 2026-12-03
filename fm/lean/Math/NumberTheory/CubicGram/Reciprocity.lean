@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.cubic_gram.SquarefreeGauss
-import number_theory.cubic_gram.ReciprocityKernel
+import NumberTheory.CubicGram.SquarefreeGauss
+import NumberTheory.CubicGram.ReciprocityKernel
 
 namespace OAI
 

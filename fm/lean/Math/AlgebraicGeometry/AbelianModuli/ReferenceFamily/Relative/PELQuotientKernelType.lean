@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.PELClassifyingTarget
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.PELClassifyingTarget
 
 /-! # PEL Quotient Kernel Type -/
 

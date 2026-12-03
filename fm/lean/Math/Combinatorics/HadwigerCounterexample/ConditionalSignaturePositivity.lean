@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.CellPositivityScales
+import Combinatorics.HadwigerCounterexample.CellPositivityScales
 
 namespace OAI
 

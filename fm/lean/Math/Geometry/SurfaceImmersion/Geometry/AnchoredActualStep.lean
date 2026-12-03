@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.AnchoredSmoothedIncrement
-import geometry.surface_immersion.correction.ActualSmoothedStep
+import Geometry.SurfaceImmersion.Correction.AnchoredSmoothedIncrement
+import Geometry.SurfaceImmersion.Correction.ActualSmoothedStep
 
 namespace OAI
 

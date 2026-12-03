@@ -1,4 +1,4 @@
-import combinatorics.square_difference.RationalLift
+import Combinatorics.SquareDifference.RationalLift
 
 namespace OAI
 

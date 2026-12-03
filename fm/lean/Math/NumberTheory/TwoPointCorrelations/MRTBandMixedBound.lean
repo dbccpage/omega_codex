@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTBandLogGrowth
+import NumberTheory.TwoPointCorrelations.MRTBandLogGrowth
 
 namespace OAI
 

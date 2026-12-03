@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.ScalarEmpirical
-import probability.sk_gap.gaussian.SquareTail
+import Probability.SKGap.Localization.ScalarEmpirical
+import Probability.SKGap.Gaussian.SquareTail
 
 namespace OAI
 

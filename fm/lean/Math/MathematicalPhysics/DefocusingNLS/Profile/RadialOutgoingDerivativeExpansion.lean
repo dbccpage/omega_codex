@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.profile.RadialExpansionDifferentiation
-import mathematical_physics.defocusing_nls.profile.RadialExteriorAllOrders
-import mathematical_physics.defocusing_nls.profile.RadialODEGrowthBound
-import mathematical_physics.defocusing_nls.profile.RadialODEGrowthRegularity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExpansionDifferentiation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorAllOrders
+import MathematicalPhysics.DefocusingNLS.Profile.RadialODEGrowthBound
+import MathematicalPhysics.DefocusingNLS.Profile.RadialODEGrowthRegularity
 
 namespace OAI
 

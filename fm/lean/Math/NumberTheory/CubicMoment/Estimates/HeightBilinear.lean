@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.HeightWeightedMass
-import number_theory.cubic_moment.estimates.CorrectedBilinearMass
+import NumberTheory.CubicMoment.Estimates.HeightWeightedMass
+import NumberTheory.CubicMoment.Estimates.CorrectedBilinearMass
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.variational.ScalarReduction
+import Probability.SKRatio.Variational.ScalarReduction
 
 namespace OAI
 

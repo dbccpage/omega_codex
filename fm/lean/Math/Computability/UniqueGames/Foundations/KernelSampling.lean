@@ -1,4 +1,4 @@
-import computability.unique_games.foundations.ValueLemmas
+import Computability.UniqueGames.Foundations.ValueLemmas
 
 namespace OAI
 

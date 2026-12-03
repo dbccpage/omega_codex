@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.pi_exponent.jets.NormalBasisRigidity
+import NumberTheory.PiExponent.Jets.NormalBasisRigidity
 
 namespace OAI
 

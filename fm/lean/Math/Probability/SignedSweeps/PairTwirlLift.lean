@@ -1,6 +1,6 @@
-import probability.signed_sweeps.WordBlocks
-import probability.signed_sweeps.KroneckerHull
-import probability.signed_sweeps.MatrixHullLift
+import Probability.SignedSweeps.WordBlocks
+import Probability.SignedSweeps.KroneckerHull
+import Probability.SignedSweeps.MatrixHullLift
 
 namespace OAI
 

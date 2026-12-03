@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.localized.DegreePowerFrames
-import algebraic_geometry.hilbert_scheme.presentations.EventualDegreeFlatness
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.SectionCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Localized.DegreePowerFrames
+import AlgebraicGeometry.HilbertScheme.Presentations.EventualDegreeFlatness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.SectionCoordinates
 
 /-! # Power Frames -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.SmoothDimensionClassification
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.PropertyComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert.FamilySmoothOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.SmoothDimensionClassification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.PropertyComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Hilbert.FamilySmoothOpen
 
 /-! # Family Dimension Open -/
 

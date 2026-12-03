@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MatrixProjectionInterpolation
-import analysis.factor_generation.UniformPartitions
+import Analysis.KadisonKastler.MatrixProjectionInterpolation
+import Analysis.FactorGeneration.UniformPartitions
 import Mathlib.Data.Fintype.Fin
 
 namespace OAI

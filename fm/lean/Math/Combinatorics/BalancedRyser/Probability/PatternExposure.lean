@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.probability.PatternExposureIdentities
+import Combinatorics.BalancedRyser.Probability.PatternExposureIdentities
 
 namespace OAI
 

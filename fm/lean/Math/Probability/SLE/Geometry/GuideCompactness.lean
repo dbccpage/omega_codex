@@ -1,7 +1,7 @@
-import probability.sle.geometry.WaypointDerivativeBounds
-import probability.sle.geometry.LipschitzGuideConfinement
-import probability.sle.geometry.UniformGuideCompactness
-import probability.sle.geometry.PhysicalGuideCompactness
+import Probability.SLE.Geometry.WaypointDerivativeBounds
+import Probability.SLE.Geometry.LipschitzGuideConfinement
+import Probability.SLE.Geometry.UniformGuideCompactness
+import Probability.SLE.Geometry.PhysicalGuideCompactness
 import Mathlib.Analysis.Complex.LocallyUniformLimit
 
 namespace OAI

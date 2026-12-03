@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.cone.Multiplicity
-import algebraic_geometry.intersection_theory.projection_formula.projective.ConeCodimension
-import algebraic_geometry.intersection_theory.projection_formula.CycleSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Cone.Multiplicity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.ConeCodimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CycleSupport
 
 /-! # Support Bound -/
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.Polar
+import Analysis.KadisonKastler.Polar
 import Mathlib.Algebra.Star.StarAlgHom
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute
 

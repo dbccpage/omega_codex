@@ -1,6 +1,6 @@
-import hierarchy.DescentFundedBankAddress
-import hierarchy.DescentStageVenueChange
-import hierarchy.DescentDatedSeedOperands
+import Hierarchy.DescentFundedBankAddress
+import Hierarchy.DescentStageVenueChange
+import Hierarchy.DescentDatedSeedOperands
 
 namespace OAI
 /-! # The same funded bank after a seed, ordinary date, or reset -/

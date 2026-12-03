@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.CertifiedRecipe
+import Combinatorics.VariableWL.CertifiedRecipe
 
 namespace OAI
 

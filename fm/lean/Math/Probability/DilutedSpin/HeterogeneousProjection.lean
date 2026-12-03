@@ -1,5 +1,5 @@
-import probability.diluted_spin.FiniteProjection
-import probability.diluted_spin.ShapeMean
+import Probability.DilutedSpin.FiniteProjection
+import Probability.DilutedSpin.ShapeMean
 
 namespace OAI
 

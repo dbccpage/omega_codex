@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedCatalystHeaders
-import hierarchy.ProtocolRAMCalendarStripTreeBudget
-import hierarchy.ProtocolRAMPaidCatalogueGeometry
+import Hierarchy.ProbeFixedCatalystHeaders
+import Hierarchy.ProtocolRAMCalendarStripTreeBudget
+import Hierarchy.ProtocolRAMPaidCatalogueGeometry
 
 namespace OAI
 /-! # The three retained purchased-row pointers in the fixed public catalogue -/

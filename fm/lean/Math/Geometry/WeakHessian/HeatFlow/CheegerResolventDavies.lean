@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.MinNatTendsto
-import geometry.weak_hessian.sobolev.DaviesGradient
+import Geometry.WeakHessian.LocalBounds.MinNatTendsto
+import Geometry.WeakHessian.Sobolev.DaviesGradient
 
 namespace OAI
 

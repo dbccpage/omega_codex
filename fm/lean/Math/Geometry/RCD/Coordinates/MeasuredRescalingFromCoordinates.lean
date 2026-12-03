@@ -1,4 +1,4 @@
-import geometry.rcd.metric.MeasurablePointedApproximation
+import Geometry.RCD.Metric.MeasurablePointedApproximation
 
 namespace OAI
 

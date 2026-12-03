@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.TensorNecessity
+import Combinatorics.EuclideanRamsey.TensorNecessity
 import Mathlib.Geometry.Euclidean.Sphere.Basic
 
 namespace OAI

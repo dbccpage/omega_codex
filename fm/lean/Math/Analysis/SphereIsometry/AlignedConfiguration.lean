@@ -1,4 +1,4 @@
-import analysis.sphere_isometry.Basic
+import Analysis.SphereIsometry.Basic
 
 namespace OAI
 

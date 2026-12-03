@@ -1,5 +1,5 @@
-import number_theory.two_point.circuits.CircuitBlockCode
-import number_theory.two_point.circuits.CircuitWalkImage
+import NumberTheory.TwoPoint.Circuits.CircuitBlockCode
+import NumberTheory.TwoPoint.Circuits.CircuitWalkImage
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.tensor.BaseTensorBudgets
-import linear_algebra.matrix_multiplication.completion.Labels
+import LinearAlgebra.MatrixMultiplication.Tensor.BaseTensorBudgets
+import LinearAlgebra.MatrixMultiplication.Completion.Labels
 
 namespace OAI
 

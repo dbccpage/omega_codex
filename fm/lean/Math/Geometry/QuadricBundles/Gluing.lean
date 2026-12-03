@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.WeakBaseChange
+import Geometry.QuadricBundles.WeakBaseChange
 
 namespace OAI
 

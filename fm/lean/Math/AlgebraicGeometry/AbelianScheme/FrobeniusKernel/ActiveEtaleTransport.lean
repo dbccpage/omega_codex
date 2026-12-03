@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryEtaleTransport
-import algebraic_geometry.abelian_scheme.frobenius_kernel.EtaleLineTransport
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ChosenOrdinaryKernels
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryEtaleTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.EtaleLineTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ChosenOrdinaryKernels
 
 /-! # Active Etale Transport -/
 

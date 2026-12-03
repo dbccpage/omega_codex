@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.InitialHomSpaceNegative
-import topology.artin_groups.complexes.PureCoefficientCohomology
+import Topology.ArtinGroups.Complexes.InitialHomSpaceNegative
+import Topology.ArtinGroups.Complexes.PureCoefficientCohomology
 
 namespace OAI
 

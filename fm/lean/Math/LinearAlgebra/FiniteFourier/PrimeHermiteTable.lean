@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeHermiteLocal
-import linear_algebra.finite_fourier.PrimeRepairProgram
+import LinearAlgebra.FiniteFourier.PrimeHermiteLocal
+import LinearAlgebra.FiniteFourier.PrimeRepairProgram
 import Mathlib.LinearAlgebra.Pi
 
 /-! # Compiling the spectral repair table

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.DirectedBFSBounds
-import combinatorics.matching_count.complexity.TreePolynomialGrid
+import Combinatorics.ContingencyTables.Transport.DirectedBFSBounds
+import Combinatorics.MatchingCount.Complexity.TreePolynomialGrid
 
 namespace OAI
 

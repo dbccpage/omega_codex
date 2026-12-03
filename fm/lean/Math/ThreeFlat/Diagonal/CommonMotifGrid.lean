@@ -1,6 +1,6 @@
-import three_flat.diagonal.PortGridKernel
-import three_flat.diagonal.FixedMotifTile
-import three_flat.diagonal.MotifHistogram
+import ThreeFlat.Diagonal.PortGridKernel
+import ThreeFlat.Diagonal.FixedMotifTile
+import ThreeFlat.Diagonal.MotifHistogram
 
 namespace OAI
 /-! # One finite list of normalized refresh tile tables

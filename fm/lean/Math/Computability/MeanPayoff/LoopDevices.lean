@@ -1,4 +1,4 @@
-import computability.mean_payoff.VectorDevices
+import Computability.MeanPayoff.VectorDevices
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.progressions.geometry.BoundedDependentCoordinates
-import combinatorics.progressions.lattices.FourAffineRefinement
-import combinatorics.progressions.linear.CommonRealDependentProjection
+import Combinatorics.Progressions.Geometry.BoundedDependentCoordinates
+import Combinatorics.Progressions.Lattices.FourAffineRefinement
+import Combinatorics.Progressions.Linear.CommonRealDependentProjection
 
 namespace OAI
 

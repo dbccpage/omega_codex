@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTLogKernel
-import number_theory.two_point.short_intervals.MRTFiniteWindows
+import NumberTheory.TwoPoint.ShortIntervals.MRTLogKernel
+import NumberTheory.TwoPoint.ShortIntervals.MRTFiniteWindows
 
 namespace OAI
 

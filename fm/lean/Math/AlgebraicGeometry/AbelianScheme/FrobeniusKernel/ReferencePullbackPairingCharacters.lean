@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ReferencePairingCharacters
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ReferenceCartierRepresentation
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ReferencePairingCharacters
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ReferenceCartierRepresentation
 
 /-! # Reference Pullback Pairing Characters -/
 

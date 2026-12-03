@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.NonconjugateBranches
-import geometry.weak_mtw.geodesics.MinimizerCompactness
+import Geometry.WeakMTW.Geodesics.NonconjugateBranches
+import Geometry.WeakMTW.Geodesics.MinimizerCompactness
 
 namespace OAI
 

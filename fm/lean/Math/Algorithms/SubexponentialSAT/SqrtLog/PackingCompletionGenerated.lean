@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.PackingCompletion
-import algorithms.subexponential_sat.subexp.CollisionGenerateRefinement
-import algorithms.subexponential_sat.subexp.CandidateScoreRefinement
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.PackingCompletion
+import Algorithms.SubexponentialSAT.Subexp.CollisionGenerateRefinement
+import Algorithms.SubexponentialSAT.Subexp.CandidateScoreRefinement
 
 namespace OAI.Algorithms
 

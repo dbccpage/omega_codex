@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.MetaplecticGaussianCoefficient
-import representation_theory.theta.adelic.FieldCoverPullback
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.MetaplecticGaussianCoefficient
+import RepresentationTheory.Theta.Adelic.FieldCoverPullback
 
 /-! # Real Field Gaussian -/
 

@@ -1,7 +1,7 @@
 import Mathlib.Logic.Equiv.Sum
-import number_theory.pi_exponent.local_algebra.CoordinateTranscendenceLocalization
-import number_theory.pi_exponent.local_algebra.PrimeResidueAlgebraEquiv
-import number_theory.pi_exponent.polynomials.PolynomialPrimeClosedPointEquiv
+import NumberTheory.PiExponent.LocalAlgebra.CoordinateTranscendenceLocalization
+import NumberTheory.PiExponent.LocalAlgebra.PrimeResidueAlgebraEquiv
+import NumberTheory.PiExponent.Polynomials.PolynomialPrimeClosedPointEquiv
 
 namespace OAI
 

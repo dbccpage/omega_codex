@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.Formulas
+import AlgebraicTopology.Cohomology.Singular.Formulas
 import Mathlib.Algebra.Category.ModuleCat.Colimits
 import Mathlib.LinearAlgebra.Span.Basic
 

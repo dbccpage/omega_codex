@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.ControlPrepareProgram
-import optimization.linear_programming.price_game.MarketInitializeBridge
-import optimization.linear_programming.price_game.ControlPrepareTableSpec
+import Optimization.LinearProgramming.PriceGame.ControlPrepareProgram
+import Optimization.LinearProgramming.PriceGame.MarketInitializeBridge
+import Optimization.LinearProgramming.PriceGame.ControlPrepareTableSpec
 
 /-! Agreement of bounded preparation with the encoded recursive trial. -/
 namespace OAI

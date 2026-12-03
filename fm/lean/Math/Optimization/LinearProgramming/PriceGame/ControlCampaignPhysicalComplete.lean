@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlCampaignSourceRuns
-import optimization.linear_programming.price_game.ControlTrialNativeCorrect
+import Optimization.LinearProgramming.PriceGame.ControlCampaignSourceRuns
+import Optimization.LinearProgramming.PriceGame.ControlTrialNativeCorrect
 
 /-! # Closed arbitrary-reply refinement of the physical campaign program -/
 namespace OAI

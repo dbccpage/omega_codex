@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ActualPrimeMatrix
-import number_theory.two_point.bounds.PrimeBlockDimension
+import NumberTheory.TwoPoint.Bounds.ActualPrimeMatrix
+import NumberTheory.TwoPoint.Bounds.PrimeBlockDimension
 
 namespace OAI
 

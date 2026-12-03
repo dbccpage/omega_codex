@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.ZeroIdealDeformation
-import algebraic_geometry.divisors.line_bundles.deformation.Maps
+import AlgebraicGeometry.Divisors.LineBundles.ZeroIdealDeformation
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.Maps
 
 /-! # Center Polynomial -/
 

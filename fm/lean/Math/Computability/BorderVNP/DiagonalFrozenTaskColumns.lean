@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSignedDeploymentBase
-import computability.border_vnp.DiagonalTimedSiteColumns
-import computability.border_vnp.DiagonalFrozenSignedLiteral
+import Computability.BorderVNP.DiagonalSignedDeploymentBase
+import Computability.BorderVNP.DiagonalTimedSiteColumns
+import Computability.BorderVNP.DiagonalFrozenSignedLiteral
 
 /-! # The signed mode sum on the calibrated physical task and frozen verifier -/
 

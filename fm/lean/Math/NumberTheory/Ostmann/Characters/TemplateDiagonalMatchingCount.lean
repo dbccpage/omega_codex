@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateGraphFibers
+import NumberTheory.Ostmann.Characters.TemplateGraphFibers
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.NoetherianCharts
-import algebraic_geometry.abelian_moduli.hilbert_construction.QuasiProjectiveImmersions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.NoetherianCharts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.QuasiProjectiveImmersions
 
 /-! # Chart Quasi Projectivity -/
 

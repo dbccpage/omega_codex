@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.CurveNormalizationPolarization
-import number_theory.pi_exponent.geometry.CurveModelPlaces
-import number_theory.pi_exponent.geometry.SectionOrderDivisor
+import NumberTheory.PiExponent.Ampleness.CurveNormalizationPolarization
+import NumberTheory.PiExponent.Geometry.CurveModelPlaces
+import NumberTheory.PiExponent.Geometry.SectionOrderDivisor
 
 namespace OAI
 

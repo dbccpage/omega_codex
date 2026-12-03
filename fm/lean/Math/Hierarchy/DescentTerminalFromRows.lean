@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalReached
+import Hierarchy.DescentTerminalReached
 
 namespace OAI
 /-! # A fixed homogeneous host for a common reached graph and its executed native chip -/

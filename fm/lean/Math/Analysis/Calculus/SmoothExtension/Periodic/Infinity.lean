@@ -1,5 +1,5 @@
-import analysis.calculus.smooth_extension.periodic.extension.Sublevel
-import analysis.calculus.smooth_extension.ExtensionInfinityLocal
+import Analysis.Calculus.SmoothExtension.Periodic.Extension.Sublevel
+import Analysis.Calculus.SmoothExtension.ExtensionInfinityLocal
 
 open Set Filter Module
 open scoped Topology ContDiff Manifold

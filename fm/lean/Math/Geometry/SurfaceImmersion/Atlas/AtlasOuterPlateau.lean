@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.PrescribedAtlasPatch
+import Geometry.SurfaceImmersion.Atlas.PrescribedAtlasPatch
 
 namespace OAI
 

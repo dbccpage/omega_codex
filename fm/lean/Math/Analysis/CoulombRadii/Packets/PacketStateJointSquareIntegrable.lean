@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.PacketStateL2Norm
-import analysis.coulomb_radii.field_analysis.FrameDensity
+import Analysis.CoulombRadii.FormDomain.PacketStateL2Norm
+import Analysis.CoulombRadii.FieldAnalysis.FrameDensity
 
 namespace OAI
 

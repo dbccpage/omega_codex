@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.GraphLocalPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.IntrinsicBoundedHomDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.GraphLocalPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.IntrinsicBoundedHomDetection
 
 /-! # Local Hom Field Detection -/
 

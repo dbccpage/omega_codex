@@ -1,5 +1,5 @@
-import probability.invariant_ising.gaussian.GaussianQuadraticLaw
-import probability.invariant_ising.gaussian.GaussianLipschitzIntegrability
+import Probability.InvariantIsing.Gaussian.GaussianQuadraticLaw
+import Probability.InvariantIsing.Gaussian.GaussianLipschitzIntegrability
 
 namespace OAI
 

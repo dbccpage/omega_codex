@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceJournalRows
-import hierarchy.TraceReceiverArchive
+import ThreeFlat.Diagonal.TraceJournalRows
+import Hierarchy.TraceReceiverArchive
 
 namespace OAI
 /-! # Native scanner inputs from the rows of a selected physical archive -/

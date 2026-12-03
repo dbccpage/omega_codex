@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.PositiveCyclicCoordinateProduct
-import combinatorics.progressions.lattices.NativeIntegerHalving
+import Combinatorics.Progressions.Geometry.PositiveCyclicCoordinateProduct
+import Combinatorics.Progressions.Lattices.NativeIntegerHalving
 
 namespace OAI
 

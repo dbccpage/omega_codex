@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalSobolev
-import geometry.prescribed_potential.MetricLocalization
-import geometry.prescribed_ricci.UniformFrozenEstimate
+import Geometry.PrescribedPotential.GlobalSobolev
+import Geometry.PrescribedPotential.MetricLocalization
+import Geometry.PrescribedRicci.UniformFrozenEstimate
 
 namespace OAI
 

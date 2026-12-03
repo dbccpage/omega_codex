@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.SmoothUnitEvaluation
+import Geometry.TamingCompatibility.DifferentialForms.SmoothUnitEvaluation
 
 namespace OAI
 

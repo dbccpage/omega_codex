@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.FactorSystemGauge
-import group_theory.polycyclic_recognition.algebra.FactorExtensionMap
-import group_theory.polycyclic_recognition.algebra.CentralizerExtensionSplitting
-import group_theory.polycyclic_recognition.algebra.FactorExtensionConjugation
+import GroupTheory.PolycyclicRecognition.Algebra.FactorSystemGauge
+import GroupTheory.PolycyclicRecognition.Algebra.FactorExtensionMap
+import GroupTheory.PolycyclicRecognition.Algebra.CentralizerExtensionSplitting
+import GroupTheory.PolycyclicRecognition.Algebra.FactorExtensionConjugation
 
 namespace OAI
 

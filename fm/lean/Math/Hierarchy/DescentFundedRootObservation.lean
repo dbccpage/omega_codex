@@ -1,7 +1,7 @@
-import hierarchy.DescentClosedFallbackPay
-import hierarchy.DescentFundedIssuedValues
-import hierarchy.DescentIssuedFallbackRoot
-import hierarchy.DescentResetStemClosedWindow
+import Hierarchy.DescentClosedFallbackPay
+import Hierarchy.DescentFundedIssuedValues
+import Hierarchy.DescentIssuedFallbackRoot
+import Hierarchy.DescentResetStemClosedWindow
 
 namespace OAI
 /-! # The two directed fallback root registers in the funded atlas -/

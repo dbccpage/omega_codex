@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.global_function.WittFactor
+import NumberTheory.PadicHodge.IntegralComparison.GlobalFunction.WittFactor
 
 /-! # Global Function Scheme -/
 

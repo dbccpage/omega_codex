@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.KernelProducts
+import NumberTheory.Ostmann.Supply.KernelProducts
 
 namespace OAI
 

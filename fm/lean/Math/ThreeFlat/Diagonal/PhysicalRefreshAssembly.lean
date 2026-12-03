@@ -1,8 +1,8 @@
-import three_flat.diagonal.PhysicalRefreshWordPrice
-import three_flat.diagonal.PhysicalRefreshPortMeasurements
-import three_flat.diagonal.PhysicalProgramRecords
-import three_flat.diagonal.PhysicalRefreshWords
-import three_flat.diagonal.PhysicalStageBinary
+import ThreeFlat.Diagonal.PhysicalRefreshWordPrice
+import ThreeFlat.Diagonal.PhysicalRefreshPortMeasurements
+import ThreeFlat.Diagonal.PhysicalProgramRecords
+import ThreeFlat.Diagonal.PhysicalRefreshWords
+import ThreeFlat.Diagonal.PhysicalStageBinary
 
 namespace OAI
 /-! # Assembling the physical refresh with the actual successor half-port order -/

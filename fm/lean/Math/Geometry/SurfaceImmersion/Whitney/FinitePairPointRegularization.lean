@@ -1,9 +1,9 @@
-import geometry.surface_immersion.geometry.FrozenTranslationGerms
-import geometry.surface_immersion.geometry.CompactSurfaceImmersionStability
-import geometry.surface_immersion.whitney.CompactSurfacePairStability
-import geometry.surface_immersion.geometry.FinitePairPatchCover
-import geometry.surface_immersion.whitney.FixedPairPointAvoidance
-import geometry.surface_immersion.geometry.CompactPairAvoidance
+import Geometry.SurfaceImmersion.Geometry.FrozenTranslationGerms
+import Geometry.SurfaceImmersion.Geometry.CompactSurfaceImmersionStability
+import Geometry.SurfaceImmersion.Whitney.CompactSurfacePairStability
+import Geometry.SurfaceImmersion.Geometry.FinitePairPatchCover
+import Geometry.SurfaceImmersion.Whitney.FixedPairPointAvoidance
+import Geometry.SurfaceImmersion.Geometry.CompactPairAvoidance
 
 namespace OAI
 

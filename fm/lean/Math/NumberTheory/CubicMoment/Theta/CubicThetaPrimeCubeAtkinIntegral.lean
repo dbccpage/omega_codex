@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeCoverDomain
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeCoverDomain
 
 namespace OAI
 

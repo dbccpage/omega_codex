@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalRandomDataRequest
-import combinatorics.edit_approximation.refinement.PhysicalGlobalValue
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalRandomDataRequest
+import Combinatorics.EditApproximation.Refinement.PhysicalGlobalValue
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.candidates.DeletedConstituentForcing
+import Combinatorics.BalancedRyser.Candidates.DeletedConstituentForcing
 
 namespace OAI
 

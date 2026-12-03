@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LowShrinkingVariance
-import number_theory.cubic_moment.estimates.ThinCellBilinear
+import NumberTheory.CubicMoment.Estimates.LowShrinkingVariance
+import NumberTheory.CubicMoment.Estimates.ThinCellBilinear
 
 namespace OAI
 noncomputable section

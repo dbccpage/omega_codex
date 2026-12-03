@@ -1,8 +1,8 @@
 import Mathlib.Analysis.Normed.Operator.Compact.Basic
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Topology.Sequences
-import geometry.nodal_sets.charts.SphereEnergyCompactness
-import geometry.nodal_sets.charts.SphereEnergyL2Map
+import Geometry.NodalSets.Charts.SphereEnergyCompactness
+import Geometry.NodalSets.Charts.SphereEnergyL2Map
 
 namespace OAI
 

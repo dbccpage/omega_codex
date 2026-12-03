@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ClosedOneChartDerivatives
-import algebraic_geometry.complex_multiplication.hodge_comparison.AntiholomorphicCodifferential
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ClosedOneChartDerivatives
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.AntiholomorphicCodifferential
 
 /-! # Closed One Codifferential Parts -/
 

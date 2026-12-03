@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.CompactLocalInjectivity
+import Geometry.SurfaceImmersion.Geometry.CompactLocalInjectivity
 import Mathlib.Topology.OpenPartialHomeomorph.Basic
 
 namespace OAI

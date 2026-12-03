@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.dynamics.StepMass
+import Probability.SKRatio.Dynamics.StepMass
 
 namespace OAI
 

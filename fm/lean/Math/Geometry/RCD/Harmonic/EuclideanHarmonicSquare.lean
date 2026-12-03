@@ -1,4 +1,4 @@
-import geometry.rcd.metric.EuclideanGreenIdentity
+import Geometry.RCD.Metric.EuclideanGreenIdentity
 import Mathlib.Analysis.Calculus.FDeriv.Pow
 
 namespace OAI

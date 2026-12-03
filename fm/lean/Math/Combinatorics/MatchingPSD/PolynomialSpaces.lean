@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.EquivariantCompression
+import Combinatorics.MatchingPSD.EquivariantCompression
 
 namespace OAI
 

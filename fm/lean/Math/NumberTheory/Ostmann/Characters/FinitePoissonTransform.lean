@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Fourier.PoissonSummation
-import number_theory.ostmann.characters.PrimitiveGaussFourier
+import NumberTheory.Ostmann.Characters.PrimitiveGaussFourier
 
 namespace OAI
 

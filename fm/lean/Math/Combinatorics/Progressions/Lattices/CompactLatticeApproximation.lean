@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CompactIntervalIntegral
-import combinatorics.progressions.estimates.PartialComplexScaledQuadrature
+import Combinatorics.Progressions.Estimates.CompactIntervalIntegral
+import Combinatorics.Progressions.Estimates.PartialComplexScaledQuadrature
 
 namespace OAI
 

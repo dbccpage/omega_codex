@@ -2,7 +2,7 @@ import Mathlib.Algebra.Algebra.Equiv
 import Mathlib.Algebra.MvPolynomial.Funext
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
-import algebraic_geometry.plane_curves.LineGeometry
+import AlgebraicGeometry.PlaneCurves.LineGeometry
 
 namespace OAI
 

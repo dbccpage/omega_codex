@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.constructed.AdelicCharacter
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.SymplecticLocal
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Constructed.AdelicCharacter
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.SymplecticLocal
 
 /-! # Local Character -/
 

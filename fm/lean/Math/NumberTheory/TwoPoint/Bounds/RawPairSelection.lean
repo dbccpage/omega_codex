@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PrimeDefectPhase
-import number_theory.two_point.walks.SelectedRawLowerBound
+import NumberTheory.TwoPoint.Bounds.PrimeDefectPhase
+import NumberTheory.TwoPoint.Walks.SelectedRawLowerBound
 
 namespace OAI
 

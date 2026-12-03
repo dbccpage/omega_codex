@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.Concentration
-import geometry.hyperbolic_groups.GenericTable
+import Geometry.HyperbolicGroups.Concentration
+import Geometry.HyperbolicGroups.GenericTable
 
 namespace OAI
 

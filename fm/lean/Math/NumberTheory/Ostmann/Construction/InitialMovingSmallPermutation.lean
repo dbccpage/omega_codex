@@ -1,6 +1,6 @@
 import Mathlib.Data.List.FinRange
-import number_theory.ostmann.arithmetic.MovingLeafPermutation
-import number_theory.ostmann.construction.InitialMovingNorm
+import NumberTheory.Ostmann.Arithmetic.MovingLeafPermutation
+import NumberTheory.Ostmann.Construction.InitialMovingNorm
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.support.Fields
-import algebraic_geometry.betti.SmoothDimension
-import algebraic_geometry.foundations.scheme.LocalDomainComponents
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.Fields
+import AlgebraicGeometry.Betti.SmoothDimension
+import AlgebraicGeometry.Foundations.Scheme.LocalDomainComponents
 
 /-! # Grading -/
 

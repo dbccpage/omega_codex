@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.ClearedHistoryPivot
+import NumberTheory.Ostmann.Arithmetic.ClearedHistoryPivot
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.multipoint.MultipointProductDrift
-import probability.sle.multipoint.MultipointProductCalculus
+import Probability.SLE.Multipoint.MultipointProductDrift
+import Probability.SLE.Multipoint.MultipointProductCalculus
 
 namespace OAI
 

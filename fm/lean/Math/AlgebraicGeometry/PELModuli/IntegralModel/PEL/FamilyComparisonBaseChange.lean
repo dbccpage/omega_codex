@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.pel.BaseChange
-import algebraic_geometry.pel_moduli.integral_model.pel.RelativePullback
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.BaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.RelativePullback
 
 /-! # Family Comparison Base Change -/
 

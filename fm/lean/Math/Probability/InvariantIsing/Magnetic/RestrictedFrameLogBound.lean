@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedProjectorLog
-import probability.invariant_ising.cavity.CavityFrameLogBound
+import Probability.InvariantIsing.Magnetic.RestrictedProjectorLog
+import Probability.InvariantIsing.Cavity.CavityFrameLogBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentSparseFirstFit
-import hierarchy.DescentPackSelectionCounters
+import Hierarchy.DescentSparseFirstFit
+import Hierarchy.DescentPackSelectionCounters
 
 namespace OAI
 /-! # Padded native first-fit on the sorted sparse directory -/

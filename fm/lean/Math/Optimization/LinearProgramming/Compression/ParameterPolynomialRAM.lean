@@ -1,6 +1,6 @@
-import optimization.linear_programming.ram.SmallScalarLiterals
-import optimization.linear_programming.ram.Array
-import optimization.linear_programming.ram.RAMPolynomial
+import Optimization.LinearProgramming.RAM.SmallScalarLiterals
+import Optimization.LinearProgramming.RAM.Array
+import Optimization.LinearProgramming.RAM.RAMPolynomial
 import Mathlib.Algebra.Polynomial.Eval.Degree
 import Mathlib.Data.Nat.BitIndices
 

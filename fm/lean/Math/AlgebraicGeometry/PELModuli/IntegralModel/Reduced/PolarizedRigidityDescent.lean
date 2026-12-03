@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.EtaleReduced
-import algebraic_geometry.pel_moduli.integral_model.pel.RelativePullback
-import algebraic_geometry.abelian_moduli.reference_family.pure.AutomorphismDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.EtaleReduced
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.RelativePullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.AutomorphismDescent
 
 /-! # Polarized Rigidity Descent -/
 

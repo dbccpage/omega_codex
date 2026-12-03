@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedOuterBirthCases
-import computability.border_vnp.PackedProgramBoxRoster
+import Computability.BorderVNP.PackedOuterBirthCases
+import Computability.BorderVNP.PackedProgramBoxRoster
 
 /-! # A fixed public box directory throughout the enriched outer history
 

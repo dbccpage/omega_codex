@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteCellPower
+import Computability.BorderVNP.FiniteCellPower
 
 /-! # Exact cell factors from the sparse directory
 

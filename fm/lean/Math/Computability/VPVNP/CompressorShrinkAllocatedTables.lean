@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkSelectedOutput
-import computability.vpvnp.CompressorBlockABSliceRun
-import computability.vpvnp.CompressorScheduledSliceRates
+import Computability.VPVNP.CompressorShrinkSelectedOutput
+import Computability.VPVNP.CompressorBlockABSliceRun
+import Computability.VPVNP.CompressorScheduledSliceRates
 
 /-! # Separate AB, surviving-width and ordered-slot tables in the physical block
 

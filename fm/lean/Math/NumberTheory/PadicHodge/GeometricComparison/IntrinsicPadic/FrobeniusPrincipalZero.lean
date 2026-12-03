@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrobeniusReducedZero
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.PadicPrincipalHodgeComparison
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.PrincipalGlobalLevel
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrobeniusReducedZero
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.PadicPrincipalHodgeComparison
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.PrincipalGlobalLevel
 
 /-! # Frobenius Principal Zero -/
 

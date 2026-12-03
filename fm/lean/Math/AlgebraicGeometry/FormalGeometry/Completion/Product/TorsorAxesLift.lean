@@ -1,7 +1,7 @@
-import algebraic_geometry.formal_geometry.completion.product.TorsorComponentFibers
-import algebraic_geometry.formal_geometry.completion.product.CoverAxisFiber
-import algebraic_geometry.formal_geometry.completion.finite_torsor.SubcoverDegreeOne
-import algebraic_geometry.formal_geometry.completion.finite.EtaleDegreeOne
+import AlgebraicGeometry.FormalGeometry.Completion.Product.TorsorComponentFibers
+import AlgebraicGeometry.FormalGeometry.Completion.Product.CoverAxisFiber
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.SubcoverDegreeOne
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.EtaleDegreeOne
 
 /-! # Torsor Axes Lift -/
 

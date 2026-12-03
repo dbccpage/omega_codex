@@ -1,9 +1,9 @@
-import number_theory.ostmann.characters.CharacterInitialRate
-import number_theory.ostmann.characters.CharacterScheduledInitial
-import number_theory.ostmann.characters.CharacterPoissonCutoff
-import number_theory.ostmann.characters.CharacterWordSupport
-import number_theory.ostmann.characters.CharacterLengthBounds
-import number_theory.ostmann.characters.CharacterAtomIteration
+import NumberTheory.Ostmann.Characters.CharacterInitialRate
+import NumberTheory.Ostmann.Characters.CharacterScheduledInitial
+import NumberTheory.Ostmann.Characters.CharacterPoissonCutoff
+import NumberTheory.Ostmann.Characters.CharacterWordSupport
+import NumberTheory.Ostmann.Characters.CharacterLengthBounds
+import NumberTheory.Ostmann.Characters.CharacterAtomIteration
 
 namespace OAI
 

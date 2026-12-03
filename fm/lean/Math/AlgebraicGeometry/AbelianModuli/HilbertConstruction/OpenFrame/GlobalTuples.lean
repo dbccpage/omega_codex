@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.LocalFreeness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.LocalFreeness
 
 /-! # Global Tuples -/
 

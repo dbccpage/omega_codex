@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.companion.CompanionProfileSaving
-import computability.border_vnp.CrossingNormalization
+import LinearAlgebra.FiniteFourier.Companion.CompanionProfileSaving
+import Computability.BorderVNP.CrossingNormalization
 
 /-! # Transport of the spectral crossing identity to the companion's placed networks -/
 

@@ -1,6 +1,6 @@
-import geometry.rcd.heat.AlmostMonotoneTimeLimit
-import geometry.rcd.sobolev.TimeEnvelopeLipschitz
-import geometry.rcd.sobolev.DenseLipschitzUniformLimit
+import Geometry.RCD.Heat.AlmostMonotoneTimeLimit
+import Geometry.RCD.Sobolev.TimeEnvelopeLipschitz
+import Geometry.RCD.Sobolev.DenseLipschitzUniformLimit
 
 namespace OAI
 

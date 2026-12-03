@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.reference.RelativePicard
-import algebraic_geometry.abelian_moduli.reference_family.reference.IsogenyType
-import algebraic_geometry.abelian_moduli.reference_family.reference.FixedBasis
-import representation_theory.theta.geometric.intrinsic.PositiveDifference
+import RepresentationTheory.Theta.Geometric.Reference.RelativePicard
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.IsogenyType
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.FixedBasis
+import RepresentationTheory.Theta.Geometric.Intrinsic.PositiveDifference
 
 /-! # Polarization Construction -/
 

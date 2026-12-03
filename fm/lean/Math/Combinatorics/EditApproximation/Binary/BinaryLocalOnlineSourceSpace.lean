@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryOnlineSourceSpace
-import combinatorics.edit_approximation.queries.QueryEligibilitySpace
+import Combinatorics.EditApproximation.Binary.BinaryOnlineSourceSpace
+import Combinatorics.EditApproximation.Queries.QueryEligibilitySpace
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.rcd.heat.CompactHeatVelocityHessianData
-import geometry.rcd.heat.CompactHeatVelocityHessianDecomposition
-import geometry.rcd.heat.CompactHeatMixedOsmoticHessian
-import geometry.rcd.heat.CompactHeatCommonHessianLimit
+import Geometry.RCD.Heat.CompactHeatVelocityHessianData
+import Geometry.RCD.Heat.CompactHeatVelocityHessianDecomposition
+import Geometry.RCD.Heat.CompactHeatMixedOsmoticHessian
+import Geometry.RCD.Heat.CompactHeatCommonHessianLimit
 
 namespace OAI
 

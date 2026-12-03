@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.BootstrapParameters
+import MathematicalPhysics.Heisenberg.BootstrapParameters
 
 namespace OAI
 

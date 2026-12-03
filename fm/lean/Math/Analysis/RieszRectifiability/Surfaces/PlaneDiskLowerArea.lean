@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.PlaneDiskHausdorffMeasure
+import Analysis.RieszRectifiability.Flatness.PlaneDiskHausdorffMeasure
 
 namespace OAI
 

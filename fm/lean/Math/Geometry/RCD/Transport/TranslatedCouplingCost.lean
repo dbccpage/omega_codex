@@ -1,4 +1,4 @@
-import geometry.rcd.transport.BoundedCouplingDual
+import Geometry.RCD.Transport.BoundedCouplingDual
 
 namespace OAI
 

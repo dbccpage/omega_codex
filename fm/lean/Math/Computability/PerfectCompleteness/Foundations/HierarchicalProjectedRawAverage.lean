@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.HierarchicalProjectedRawMeeting
-import computability.perfect_completeness.foundations.TupleIndexEmitterLemmas
+import Computability.PerfectCompleteness.Foundations.HierarchicalProjectedRawMeeting
+import Computability.PerfectCompleteness.Foundations.TupleIndexEmitterLemmas
 
 namespace OAI
 

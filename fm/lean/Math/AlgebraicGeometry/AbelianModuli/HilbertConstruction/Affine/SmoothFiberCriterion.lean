@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.spec.SmoothStalkCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.SmoothFiberAlgebra
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Spec.SmoothStalkCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.SmoothFiberAlgebra
 
 /-! # Smooth Fiber Criterion -/
 

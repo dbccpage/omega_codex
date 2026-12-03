@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.SupportCohomologyMayerVietoris
-import algebraic_topology.duality.poincare.SupportMayerVietorisNaturality
+import AlgebraicTopology.Duality.Poincare.SupportCohomologyMayerVietoris
+import AlgebraicTopology.Duality.Poincare.SupportMayerVietorisNaturality
 
 /-! # Cohomology Mayer Vietoris Naturality -/
 

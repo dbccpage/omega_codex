@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.InverseKernelMassBarrier
+import Analysis.CoulombIonization.RadialBounds.InverseKernelMassBarrier
 
 namespace OAI
 

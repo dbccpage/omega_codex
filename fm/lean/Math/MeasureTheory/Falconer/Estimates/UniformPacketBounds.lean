@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.UniformSmallCoverPencils
+import MeasureTheory.Falconer.Incidence.UniformSmallCoverPencils
 
 namespace OAI
 

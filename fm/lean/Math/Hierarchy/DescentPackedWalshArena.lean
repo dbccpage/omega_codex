@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedWalshBasis
+import Hierarchy.DescentPackedWalshBasis
 
 namespace OAI
 /-! # A fixed allocation for the reset spectrum, all depth results and the final GL estimator -/

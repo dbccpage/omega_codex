@@ -1,5 +1,5 @@
-import probability.matroid_prophet.Main
-import probability.matroid_secretary.secretary.Model
+import Probability.MatroidProphet.Main
+import Probability.MatroidSecretary.Secretary.Model
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 namespace OAI

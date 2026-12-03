@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.RealCayleyEnergy
-import representation_theory.weil.unitary_splitting.RealLinearHaarIntegral
+import RepresentationTheory.Weil.UnitarySplitting.RealCayleyEnergy
+import RepresentationTheory.Weil.UnitarySplitting.RealLinearHaarIntegral
 
 /-! # Real Cayley Energy Determinant -/
 

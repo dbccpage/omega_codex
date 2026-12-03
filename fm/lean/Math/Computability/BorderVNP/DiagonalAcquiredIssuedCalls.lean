@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalBeforeIssuedCalls
-import computability.border_vnp.DiagonalIssuedFactFamily
+import Computability.BorderVNP.DiagonalBeforeIssuedCalls
+import Computability.BorderVNP.DiagonalIssuedFactFamily
 
 /-! # All source-indexed receipts issue the supported positive private calls -/
 

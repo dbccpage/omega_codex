@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.ParameterRestriction
-import algebraic_geometry.intersection_theory.projection_formula.integral.StalkImage
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ParameterRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Integral.StalkImage
 
 /-! # At Point -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.functors.SignedPacketPerm
+import Topology.ArtinGroups.Functors.SignedPacketPerm
 
 namespace OAI
 

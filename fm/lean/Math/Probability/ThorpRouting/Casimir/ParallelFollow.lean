@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.casimir.PriorPaths
+import Probability.ThorpRouting.Casimir.PriorPaths
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.VerticalConvolutionPVLimit
+import Analysis.LipschitzHilbert.Fourier.VerticalConvolutionPVLimit
 
 namespace OAI
 

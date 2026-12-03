@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.PolynomialRootCells
+import NumberTheory.Ostmann.Characters.PolynomialRootCells
 
 namespace OAI
 

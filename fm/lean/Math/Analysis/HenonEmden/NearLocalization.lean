@@ -1,4 +1,4 @@
-import analysis.henon_emden.RadialTaylor
+import Analysis.HenonEmden.RadialTaylor
 
 namespace OAI
 

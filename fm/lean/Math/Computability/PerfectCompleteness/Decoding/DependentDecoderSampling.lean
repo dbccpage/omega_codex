@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.TwoResponseCollisionLemmas
-import computability.perfect_completeness.reduction.CompletionSoundness
-import computability.perfect_completeness.sampling.RecursiveSamplerLaws
+import Computability.PerfectCompleteness.Decoding.TwoResponseCollisionLemmas
+import Computability.PerfectCompleteness.Reduction.CompletionSoundness
+import Computability.PerfectCompleteness.Sampling.RecursiveSamplerLaws
 
 namespace OAI
 

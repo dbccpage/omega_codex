@@ -1,9 +1,9 @@
 import Mathlib.Data.Rat.Cast.Order
-import computability.perfect_completeness.reduction.CompletionSoundness
-import computability.perfect_completeness.reduction.TargetGameLemmas
-import computability.perfect_completeness.repetition.CleanConditioning
-import computability.perfect_completeness.sampling.FiniteListSampling
-import computability.unique_games.foundations.SamplingLemmas
+import Computability.PerfectCompleteness.Reduction.CompletionSoundness
+import Computability.PerfectCompleteness.Reduction.TargetGameLemmas
+import Computability.PerfectCompleteness.Repetition.CleanConditioning
+import Computability.PerfectCompleteness.Sampling.FiniteListSampling
+import Computability.UniqueGames.Foundations.SamplingLemmas
 
 namespace OAI
 

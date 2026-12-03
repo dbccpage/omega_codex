@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.ExteriorQuotientDisk
-import mathematical_physics.defocusing_nls.certificates.ExteriorForwardDeterminant
+import MathematicalPhysics.DefocusingNLS.Certificates.ExteriorQuotientDisk
+import MathematicalPhysics.DefocusingNLS.Certificates.ExteriorForwardDeterminant
 
 namespace OAI
 

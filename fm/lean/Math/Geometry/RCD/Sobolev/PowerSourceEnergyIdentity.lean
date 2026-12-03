@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatPowerEnergyBalance
-import geometry.rcd.sobolev.SobolevPowerSourceIntegrable
+import Geometry.RCD.Heat.HeatPowerEnergyBalance
+import Geometry.RCD.Sobolev.SobolevPowerSourceIntegrable
 
 namespace OAI
 

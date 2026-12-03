@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.CompactSupport
-import representation_theory.theta.Intrinsic
+import RepresentationTheory.Theta.Adelic.CompactSupport
+import RepresentationTheory.Theta.Intrinsic
 
 /-! # Intrinsic Schwartz -/
 

@@ -1,4 +1,4 @@
-import probability.lattice_passage.CheapPath
+import Probability.LatticePassage.CheapPath
 
 namespace OAI
 

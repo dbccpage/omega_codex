@@ -1,4 +1,4 @@
-import geometry.translative_covering.PoissonActualBound
+import Geometry.TranslativeCovering.PoissonActualBound
 
 namespace OAI
 

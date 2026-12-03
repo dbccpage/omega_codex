@@ -1,4 +1,4 @@
-import ring_theory.tachikawa.ReverseResolution
+import RingTheory.Tachikawa.ReverseResolution
 
 namespace OAI
 

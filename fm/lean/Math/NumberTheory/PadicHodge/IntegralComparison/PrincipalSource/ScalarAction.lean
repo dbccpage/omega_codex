@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal_source.OpenFixedClass
-import number_theory.padic_hodge.integral_comparison.principal.ClosedAtOne
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.OpenFixedClass
+import NumberTheory.PadicHodge.IntegralComparison.Principal.ClosedAtOne
 
 /-! # Scalar Action -/
 

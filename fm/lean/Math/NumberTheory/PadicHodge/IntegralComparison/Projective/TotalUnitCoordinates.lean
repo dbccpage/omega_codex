@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_ordered.CechTransferCoordinates
-import number_theory.padic_hodge.integral_comparison.projective.TotalUnitMap
-import number_theory.padic_hodge.integral_comparison.projective_refinement.AffineTerms
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicOrdered.CechTransferCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Projective.TotalUnitMap
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveRefinement.AffineTerms
 
 /-! # Total Unit Coordinates -/
 

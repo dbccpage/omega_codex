@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationTaskSpace
-import combinatorics.low_space_subset_sum.word.WordWidthBounds
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationTaskSpace
+import Combinatorics.LowSpaceSubsetSum.Word.WordWidthBounds
 
 namespace OAI
 

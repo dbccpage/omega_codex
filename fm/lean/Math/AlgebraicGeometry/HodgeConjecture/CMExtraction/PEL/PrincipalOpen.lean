@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.CompactPrincipalLevel
-import algebraic_geometry.hodge_conjecture.cm_extraction.LatticeTopology
-import algebraic_geometry.hodge_conjecture.cm_extraction.UnitaryLinear
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CompactPrincipalLevel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LatticeTopology
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.UnitaryLinear
 
 /-! # Principal Open -/
 

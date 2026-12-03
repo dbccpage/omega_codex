@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.compress.Schedule
+import Analysis.FourierLLogL.Compress.Schedule
 /-! # Choice of entropy parameters
 
 Here j tends to infinity, d=2^j. We take h a power of two, comparable with log j. -/

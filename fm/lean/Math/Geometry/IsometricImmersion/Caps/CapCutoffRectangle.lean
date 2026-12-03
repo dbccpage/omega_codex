@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.caps.CapOverlapCosts
+import Geometry.IsometricImmersion.Caps.CapOverlapCosts
 
 namespace OAI
 

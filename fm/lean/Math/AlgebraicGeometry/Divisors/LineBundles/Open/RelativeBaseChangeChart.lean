@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.relative.BaseChangeMap
+import AlgebraicGeometry.Divisors.LineBundles.Relative.BaseChangeMap
 
 /-! # Relative Base Change Chart -/
 

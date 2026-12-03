@@ -1,5 +1,5 @@
 import Lemmata.FockCircuits.Duality
-import computability.vpvnp.ShiftedPairing
+import Computability.VPVNP.ShiftedPairing
 
 /-!
 # Vacuum pairing in the shifted crossing

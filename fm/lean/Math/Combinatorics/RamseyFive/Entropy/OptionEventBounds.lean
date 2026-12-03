@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.LocalNodeLaw
+import Combinatorics.RamseyFive.Entropy.LocalNodeLaw
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cech_coefficient.Total
-import algebraic_geometry.comparison.betti.TotalAdditiveFunctor
+import NumberTheory.PadicHodge.IntegralComparison.CechCoefficient.Total
+import AlgebraicGeometry.Comparison.Betti.TotalAdditiveFunctor
 
 /-! # Naturality -/
 

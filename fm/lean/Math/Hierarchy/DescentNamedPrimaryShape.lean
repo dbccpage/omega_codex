@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisteredPrimaryCoordinates
-import hierarchy.DescentNamedOperandRequests
-import hierarchy.DescentPhysicalOperandMenu
+import Hierarchy.DescentRegisteredPrimaryCoordinates
+import Hierarchy.DescentNamedOperandRequests
+import Hierarchy.DescentPhysicalOperandMenu
 
 namespace OAI
 /-! Coordinates obtained by selecting the previous host and local shape in an attained primary register. -/

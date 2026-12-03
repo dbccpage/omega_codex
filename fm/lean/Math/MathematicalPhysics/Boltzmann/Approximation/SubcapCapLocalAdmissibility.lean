@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.approximation.CapEntropyMoments
-import mathematical_physics.boltzmann.approximation.CapHotTransportBalance
-import mathematical_physics.boltzmann.approximation.CapLocalAdmissibility
-import mathematical_physics.boltzmann.approximation.SubcapMildLimits
+import MathematicalPhysics.Boltzmann.Approximation.CapEntropyMoments
+import MathematicalPhysics.Boltzmann.Approximation.CapHotTransportBalance
+import MathematicalPhysics.Boltzmann.Approximation.CapLocalAdmissibility
+import MathematicalPhysics.Boltzmann.Approximation.SubcapMildLimits
 
 namespace OAI
 

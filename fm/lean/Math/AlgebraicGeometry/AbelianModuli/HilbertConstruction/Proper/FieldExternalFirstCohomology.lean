@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.ExternalFirstCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.Frames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.ExternalFirstCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.Frames
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-! # Field External First Cohomology -/

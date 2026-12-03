@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.HypersurfaceCoefficientTransform
+import AlgebraicGeometry.Resolution.Blowups.HypersurfaceCoefficientTransform
 
 /-! # Controlled Generator Family -/
 

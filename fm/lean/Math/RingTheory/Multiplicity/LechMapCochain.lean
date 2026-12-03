@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.TotalGhostRowHom
+import RingTheory.Multiplicity.TotalGhostRowHom
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.geometry.DimensionalScale
-import combinatorics.ramsey_five.geometry.RowPowerTail
-import combinatorics.ramsey_five.geometry.PlaneAnchor
-import combinatorics.ramsey_five.geometry.ValidationOriginalTailWide
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Geometry.DimensionalScale
+import Combinatorics.RamseyFive.Geometry.RowPowerTail
+import Combinatorics.RamseyFive.Geometry.PlaneAnchor
+import Combinatorics.RamseyFive.Geometry.ValidationOriginalTailWide
 
 namespace OAI
 

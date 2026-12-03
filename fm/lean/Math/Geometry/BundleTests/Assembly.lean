@@ -1,5 +1,5 @@
-import geometry.bundle_tests.Smooth
-import geometry.complex_bundle.CoordinatesMetric
+import Geometry.BundleTests.Smooth
+import Geometry.ComplexBundle.CoordinatesMetric
 
 namespace OAI
 

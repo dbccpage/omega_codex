@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.ProjectiveTarget
-import number_theory.padic_hodge.geometric_comparison.CompletionIntrinsic
-import number_theory.padic_hodge.geometric_comparison.intrinsic.WeilPolynomial
+import NumberTheory.PadicHodge.GeometricComparison.ProjectiveTarget
+import NumberTheory.PadicHodge.GeometricComparison.CompletionIntrinsic
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.WeilPolynomial
 
 /-! # Projective Conditional -/
 

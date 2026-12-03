@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.approximation.PositiveRestrictedChain
-import mathematical_physics.boltzmann.branching.CharacteristicCutoffGeometry
-import mathematical_physics.boltzmann.compactness.EntropyDissipationAverage
+import MathematicalPhysics.Boltzmann.Approximation.PositiveRestrictedChain
+import MathematicalPhysics.Boltzmann.Branching.CharacteristicCutoffGeometry
+import MathematicalPhysics.Boltzmann.Compactness.EntropyDissipationAverage
 
 namespace OAI
 

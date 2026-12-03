@@ -1,4 +1,4 @@
-import combinatorics.progression_coloring.AdaptiveMesh
+import Combinatorics.ProgressionColoring.AdaptiveMesh
 import Mathlib.Data.Finset.Max
 import Mathlib.Data.Int.Interval
 

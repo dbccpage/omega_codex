@@ -1,5 +1,5 @@
-import hierarchy.DescentMatchedPairRecord
-import hierarchy.DescentMatchedPairOrdinal
+import Hierarchy.DescentMatchedPairRecord
+import Hierarchy.DescentMatchedPairOrdinal
 
 namespace OAI
 /-! # Numeric incidence and selector readback for an accepted matched pair -/

@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.MapPrediction
-import dynamics.entropy_counterexample.RegisterEmbedded
+import Dynamics.EntropyCounterexample.MapPrediction
+import Dynamics.EntropyCounterexample.RegisterEmbedded
 
 namespace OAI
 

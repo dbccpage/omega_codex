@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.ForceBatchBound
-import combinatorics.k_median.process.LocalForceScale
+import Combinatorics.KMedian.Process.ForceBatchBound
+import Combinatorics.KMedian.Process.LocalForceScale
 
 namespace OAI
 

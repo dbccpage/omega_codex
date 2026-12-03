@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.MaskedFiniteComparison
+import Combinatorics.Progressions.Estimates.MaskedFiniteComparison
 
 namespace OAI
 

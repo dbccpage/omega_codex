@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.CompactResolventTests
-import probability.invariant_ising.spectral.SpectralClipping
+import Probability.InvariantIsing.Spectral.CompactResolventTests
+import Probability.InvariantIsing.Spectral.SpectralClipping
 
 namespace OAI
 

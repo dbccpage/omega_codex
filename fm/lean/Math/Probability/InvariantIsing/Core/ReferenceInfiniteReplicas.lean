@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.TensorLabeledTerminal
+import Probability.InvariantIsing.Arrays.TensorLabeledTerminal
 
 namespace OAI
 

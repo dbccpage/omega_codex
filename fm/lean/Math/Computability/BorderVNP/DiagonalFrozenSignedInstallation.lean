@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalFrozenSignedLiteral
-import computability.border_vnp.PackedFrozenProfileTable
-import computability.border_vnp.GeometryGateCeiling
+import Computability.BorderVNP.DiagonalFrozenSignedLiteral
+import Computability.BorderVNP.PackedFrozenProfileTable
+import Computability.BorderVNP.GeometryGateCeiling
 
 /-! # The single signed geometry and private-data installation fixed before the input pins -/
 

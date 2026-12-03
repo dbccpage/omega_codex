@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PrimeBandProducts
-import number_theory.totient_fibers.FiniteFiber
+import NumberTheory.TotientAsymptotic.PrimeBandProducts
+import NumberTheory.TotientFibers.FiniteFiber
 
 namespace OAI
 

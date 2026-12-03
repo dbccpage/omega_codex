@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.Realization
-import linear_algebra.matrix_exponent.rounds.Installation
+import LinearAlgebra.MatrixExponent.Realization
+import LinearAlgebra.MatrixExponent.Rounds.Installation
 
 /-! # The square exponent and rectangular rigidity over every field -/
 

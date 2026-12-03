@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.sieve.IntegerResidueVariance
+import NumberTheory.Jacobsthal.Sieve.IntegerResidueVariance
 
 namespace OAI
 

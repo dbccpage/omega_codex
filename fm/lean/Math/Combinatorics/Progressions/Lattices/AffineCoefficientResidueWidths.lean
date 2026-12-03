@@ -1,8 +1,8 @@
-import combinatorics.progressions.dynamics.LayerRemovalBudgets
-import combinatorics.progressions.estimates.ModeShiftLengths
-import combinatorics.progressions.fourier.AffineFrequencyLift
-import combinatorics.progressions.fourier.LayeredFourierCharacter
-import combinatorics.progressions.polynomial.MonomialCoordinateRows
+import Combinatorics.Progressions.Dynamics.LayerRemovalBudgets
+import Combinatorics.Progressions.Estimates.ModeShiftLengths
+import Combinatorics.Progressions.Fourier.AffineFrequencyLift
+import Combinatorics.Progressions.Fourier.LayeredFourierCharacter
+import Combinatorics.Progressions.Polynomial.MonomialCoordinateRows
 
 namespace OAI
 

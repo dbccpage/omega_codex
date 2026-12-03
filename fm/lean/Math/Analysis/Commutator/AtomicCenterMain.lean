@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.AmplifiedProjectionBlocks
-import analysis.commutator.CentralAtoms
-import analysis.commutator.CentralAverage
-import analysis.commutator.CentralBlockEstimate
+import Analysis.Commutator.AmplifiedProjectionBlocks
+import Analysis.Commutator.CentralAtoms
+import Analysis.Commutator.CentralAverage
+import Analysis.Commutator.CentralBlockEstimate
 
 namespace OAI
 

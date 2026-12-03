@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISACubeArenaFields
+import Computability.BorderVNP.RoutingISACubeArenaFields
 
 /-! # Address reservations for sparse external-input transport
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveProgramAdviceRun
-import computability.vpvnp.LiveEvaluatorInputStages
+import Computability.VPVNP.LiveProgramAdviceRun
+import Computability.VPVNP.LiveEvaluatorInputStages
 
 /-!
 # The live program's midpoint tape layout

@@ -1,4 +1,4 @@
-import computability.loop_matching.BitNormalize
+import Computability.LoopMatching.BitNormalize
 
 namespace OAI
 

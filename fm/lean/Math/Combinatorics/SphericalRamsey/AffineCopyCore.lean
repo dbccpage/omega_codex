@@ -1,4 +1,4 @@
-import combinatorics.spherical_ramsey.Model
+import Combinatorics.SphericalRamsey.Model
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Module
 

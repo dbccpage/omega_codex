@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.bar.ModuleBarTensorClass
-import algebra.auslander_reiten.ext.ExtGenerationTransfer
+import Algebra.AuslanderReiten.Bar.ModuleBarTensorClass
+import Algebra.AuslanderReiten.Ext.ExtGenerationTransfer
 
 namespace OAI
 

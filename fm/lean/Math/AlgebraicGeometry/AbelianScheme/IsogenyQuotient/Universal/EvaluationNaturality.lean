@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.RigidifiedNaturality
-import algebraic_geometry.formal_geometry.completion.OverLinePullback
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.RigidifiedNaturality
+import AlgebraicGeometry.FormalGeometry.Completion.OverLinePullback
 
 /-! # Evaluation Naturality -/
 

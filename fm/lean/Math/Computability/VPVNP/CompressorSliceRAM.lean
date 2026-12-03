@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordSlices
-import computability.vpvnp.RAMRecords
-import computability.vpvnp.PrimedStackRAMCode
+import Computability.VPVNP.CompressorRecordSlices
+import Computability.VPVNP.RAMRecords
+import Computability.VPVNP.PrimedStackRAMCode
 
 /-!
 # Burst RAM interval intersection

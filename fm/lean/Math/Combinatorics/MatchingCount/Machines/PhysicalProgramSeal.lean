@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.PhysicalProgram
-import combinatorics.matching_count.tapes.Codec
+import Combinatorics.MatchingCount.Machines.PhysicalProgram
+import Combinatorics.MatchingCount.Tapes.Codec
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairFlagBounds
-import number_theory.ostmann.arithmetic.HistoryPairPolynomialKernel
+import NumberTheory.Ostmann.Arithmetic.HistoryPairFlagBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryPairPolynomialKernel
 
 namespace OAI
 

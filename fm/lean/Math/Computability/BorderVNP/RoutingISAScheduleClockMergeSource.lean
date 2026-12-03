@@ -1,4 +1,4 @@
-import computability.border_vnp.CellSparseExteriorSupplementalSources
+import Computability.BorderVNP.CellSparseExteriorSupplementalSources
 
 /-! # The source sections used before exterior compression
 

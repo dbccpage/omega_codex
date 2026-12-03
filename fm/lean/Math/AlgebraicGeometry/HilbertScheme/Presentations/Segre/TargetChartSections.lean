@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.ProjectiveChartSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.ProjectiveScheme
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.ChartCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.ProjectiveChartSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.ProjectiveScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.ChartCoordinates
 
 /-! # Target Chart Sections -/
 

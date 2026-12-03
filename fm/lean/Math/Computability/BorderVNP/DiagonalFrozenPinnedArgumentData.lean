@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedPinnedArgumentCharge
-import computability.border_vnp.DiagonalPinnedArgumentWindowData
+import Computability.BorderVNP.DiagonalSignedPinnedArgumentCharge
+import Computability.BorderVNP.DiagonalPinnedArgumentWindowData
 
 /-! # The elected argument window at the actual signed publication -/
 

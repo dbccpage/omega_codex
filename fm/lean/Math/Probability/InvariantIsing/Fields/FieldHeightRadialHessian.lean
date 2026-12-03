@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldHeightGradient
-import probability.invariant_ising.fields.FieldRadialCovariance
+import Probability.InvariantIsing.Fields.FieldHeightGradient
+import Probability.InvariantIsing.Fields.FieldRadialCovariance
 
 namespace OAI
 

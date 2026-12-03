@@ -1,5 +1,5 @@
-import hierarchy.DescentStaticTablePages
-import hierarchy.DescentPackedFieldGather
+import Hierarchy.DescentStaticTablePages
+import Hierarchy.DescentPackedFieldGather
 
 namespace OAI
 /-! # Formatting each signed reset window from local endpoint classes and measured ranks -/

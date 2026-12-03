@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.RankCollection
-import geometry.hyperbolic_groups.FanApex
-import geometry.hyperbolic_groups.WeightedRank
+import Geometry.HyperbolicGroups.RankCollection
+import Geometry.HyperbolicGroups.FanApex
+import Geometry.HyperbolicGroups.WeightedRank
 
 namespace OAI
 

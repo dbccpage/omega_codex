@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AllocatedGridNaturalWindow
+import Combinatorics.Progressions.Sampling.AllocatedGridNaturalWindow
 
 namespace OAI
 

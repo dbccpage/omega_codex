@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.GeometricCoefficients
-import algebraic_topology.kunneth.ProjectiveFinitenessLe
+import AlgebraicGeometry.HodgeConjecture.GeometricCoefficients
+import AlgebraicTopology.Kunneth.ProjectiveFinitenessLe
 import Mathlib.RingTheory.Flat.Equalizer
 
 /-! # Geometric Descent -/

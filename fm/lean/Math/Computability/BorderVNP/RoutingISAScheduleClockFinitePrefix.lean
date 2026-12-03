@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeRouteAllDeclarations
-import computability.border_vnp.RoutingISAScheduleClockFiniteIncidence
-import computability.border_vnp.RoutingISAScheduleClockTotal
-import computability.border_vnp.RoutingISASignedPrepPublic
+import Computability.BorderVNP.CubeRouteAllDeclarations
+import Computability.BorderVNP.RoutingISAScheduleClockFiniteIncidence
+import Computability.BorderVNP.RoutingISAScheduleClockTotal
+import Computability.BorderVNP.RoutingISASignedPrepPublic
 
 /-! # The finite field processor's physical clock before the private suffix
 

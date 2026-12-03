@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.SplitCoordinates
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.SplitCoordinates
 
 namespace OAI
 

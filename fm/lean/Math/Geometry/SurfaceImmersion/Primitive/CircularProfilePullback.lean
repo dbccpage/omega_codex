@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.CircularJetProfiles
+import Geometry.SurfaceImmersion.Primitive.CircularJetProfiles
 
 namespace OAI
 

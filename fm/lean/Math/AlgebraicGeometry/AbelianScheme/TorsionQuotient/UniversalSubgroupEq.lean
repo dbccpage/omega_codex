@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.UniversalIncidenceTo
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.UniversalIncidenceTo
 
 /-! # Universal Subgroup Eq -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.HomogenizedModeFactorization
+import Combinatorics.Progressions.Estimates.HomogenizedModeFactorization
 
 namespace OAI
 

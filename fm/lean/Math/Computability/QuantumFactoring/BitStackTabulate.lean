@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.BitStackIteration
-import computability.quantum_factoring.BitStackListOps
-import computability.quantum_factoring.BitStackNaturals
+import Computability.QuantumFactoring.BitStackIteration
+import Computability.QuantumFactoring.BitStackListOps
+import Computability.QuantumFactoring.BitStackNaturals
 
 namespace OAI
 

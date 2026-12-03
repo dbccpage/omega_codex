@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalRecordPadding
-import hierarchy.DescentTerminalVertexPanelRAM
+import Hierarchy.DescentTerminalRecordPadding
+import Hierarchy.DescentTerminalVertexPanelRAM
 
 namespace OAI
 /-! # Clearing inactive private widths and argument slots in the shared panel lookup -/

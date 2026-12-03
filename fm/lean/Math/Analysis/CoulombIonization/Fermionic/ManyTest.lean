@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.Spin
+import Analysis.CoulombIonization.Fermionic.Spin
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.ProjectiveFilteredSections
-import arithmetic_geometry.ordinary_locus.openness.FilteredHilbertDimension
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProjectiveFilteredSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.FilteredHilbertDimension
 
 /-! # Projective Hilbert Dimension -/
 

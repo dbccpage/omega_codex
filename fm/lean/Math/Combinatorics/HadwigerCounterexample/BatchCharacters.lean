@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.CrossPatternCounting
+import Combinatorics.HadwigerCounterexample.CrossPatternCounting
 
 namespace OAI
 

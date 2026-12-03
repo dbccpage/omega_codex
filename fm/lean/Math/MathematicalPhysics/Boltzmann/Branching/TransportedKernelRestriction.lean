@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.CharacteristicCutoffGeometry
+import MathematicalPhysics.Boltzmann.Branching.CharacteristicCutoffGeometry
 import Mathlib.Probability.Kernel.Composition.Comp
 import Mathlib.Probability.Kernel.Composition.WithDensity
 

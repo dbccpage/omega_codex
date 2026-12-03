@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.central_action.TateLattices
-import algebraic_geometry.abelian_scheme.central_action.CentralRepresentatives
+import AlgebraicGeometry.AbelianScheme.CentralAction.TateLattices
+import AlgebraicGeometry.AbelianScheme.CentralAction.CentralRepresentatives
 
 /-! # Scalar Tate Lattice -/
 

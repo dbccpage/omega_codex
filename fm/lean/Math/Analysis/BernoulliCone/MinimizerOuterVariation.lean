@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.MinimizerStationarity
+import Analysis.BernoulliCone.MinimizerStationarity
 
 namespace OAI
 

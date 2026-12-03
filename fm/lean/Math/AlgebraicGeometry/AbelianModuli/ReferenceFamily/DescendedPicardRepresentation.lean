@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.DescendedPicardCoverBijection
-import algebraic_geometry.abelian_moduli.reference_family.SheafBaseCoverDetection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DescendedPicardCoverBijection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SheafBaseCoverDetection
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 import Mathlib.CategoryTheory.Sites.SubcanonicalOver
 

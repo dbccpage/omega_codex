@@ -1,12 +1,12 @@
-import representation_theory.theta.adelic.IntrinsicRegularity
-import representation_theory.theta.adelic.ConstructNormalizedSplittings
-import representation_theory.theta.adelic.Characters
-import representation_theory.theta.adelic.CongruenceLevel
-import representation_theory.theta.adelic.SplitCoordinates
-import representation_theory.theta.adelic.OscillatorComparison
-import representation_theory.theta.adelic.CongruenceDescent
-import representation_theory.weil.adelic_splitting.No
-import group_theory.linear_groups.SpecialLinearPerfect
+import RepresentationTheory.Theta.Adelic.IntrinsicRegularity
+import RepresentationTheory.Theta.Adelic.ConstructNormalizedSplittings
+import RepresentationTheory.Theta.Adelic.Characters
+import RepresentationTheory.Theta.Adelic.CongruenceLevel
+import RepresentationTheory.Theta.Adelic.SplitCoordinates
+import RepresentationTheory.Theta.Adelic.OscillatorComparison
+import RepresentationTheory.Theta.Adelic.CongruenceDescent
+import RepresentationTheory.Weil.AdelicSplitting.No
+import GroupTheory.LinearGroups.SpecialLinearPerfect
 
 /-! # Unitary Theta Congruence -/
 

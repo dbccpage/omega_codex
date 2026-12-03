@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant_scheme.GlobalFunctions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConstantScheme.GlobalFunctions
 
 /-! # Function Coordinates -/
 

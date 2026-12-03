@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.BinaryEvaluationForms
+import Combinatorics.HadwigerCounterexample.BinaryEvaluationForms
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AnisotropicSmoothPairLaw
+import Combinatorics.Progressions.Probability.AnisotropicSmoothPairLaw
 
 namespace OAI
 

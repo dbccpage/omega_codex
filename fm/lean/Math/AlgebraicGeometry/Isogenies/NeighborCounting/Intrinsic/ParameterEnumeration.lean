@@ -1,8 +1,8 @@
-import algebraic_geometry.isogenies.neighbor_counting.lifted.BlockCoordinates
-import algebraic_geometry.isogenies.neighbor_counting.reference.ParameterSubspaces
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ReductionSpecification
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.KernelLabels
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ChoiceFunctor
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifted.BlockCoordinates
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.ParameterSubspaces
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ReductionSpecification
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.KernelLabels
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ChoiceFunctor
 
 /-! # Parameter Enumeration -/
 

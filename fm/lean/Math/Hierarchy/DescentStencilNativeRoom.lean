@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalResetLeft
-import hierarchy.DescentPhysicalResetReceipt
+import Hierarchy.DescentPhysicalResetLeft
+import Hierarchy.DescentPhysicalResetReceipt
 
 namespace OAI
 /-! # Address space for the original rotation and its selected output page -/

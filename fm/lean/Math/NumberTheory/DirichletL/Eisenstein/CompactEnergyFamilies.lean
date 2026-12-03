@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.eisenstein.VariationalLaplacian
-import number_theory.dirichlet_l.cubic_sieve.ReopenedFibers
+import NumberTheory.DirichletL.Eisenstein.VariationalLaplacian
+import NumberTheory.DirichletL.CubicSieve.ReopenedFibers
 
 namespace OAI
 

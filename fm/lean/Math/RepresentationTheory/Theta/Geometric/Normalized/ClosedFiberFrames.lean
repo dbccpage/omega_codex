@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.TrivialSectionFrameReflection
-import representation_theory.theta.geometric.local.BaseFrameExtension
-import algebraic_geometry.formal_geometry.completion.GlobalSectionHomPullback
+import RepresentationTheory.Theta.Geometric.TrivialSectionFrameReflection
+import RepresentationTheory.Theta.Geometric.Local.BaseFrameExtension
+import AlgebraicGeometry.FormalGeometry.Completion.GlobalSectionHomPullback
 
 /-! # Closed Fiber Frames -/
 

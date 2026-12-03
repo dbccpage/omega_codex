@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.BufferFirstFailure
-import probability.ballisticity.estimates.PairUpwardRetention
+import Probability.Ballisticity.Estimates.BufferFirstFailure
+import Probability.Ballisticity.Estimates.PairUpwardRetention
 
 namespace OAI
 

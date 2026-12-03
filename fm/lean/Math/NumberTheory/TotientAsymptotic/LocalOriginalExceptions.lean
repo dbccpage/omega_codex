@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.AmbientResidualExceptions
-import number_theory.totient_asymptotic.LocalResidualExceptionData
+import NumberTheory.TotientAsymptotic.AmbientResidualExceptions
+import NumberTheory.TotientAsymptotic.LocalResidualExceptionData
 
 namespace OAI
 

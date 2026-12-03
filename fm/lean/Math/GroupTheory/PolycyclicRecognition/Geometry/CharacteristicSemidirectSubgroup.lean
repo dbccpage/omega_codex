@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CharacteristicCyclicSubgroup
+import GroupTheory.PolycyclicRecognition.Algebra.CharacteristicCyclicSubgroup
 
 namespace OAI
 

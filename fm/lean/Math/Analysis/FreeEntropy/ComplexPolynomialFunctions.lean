@@ -1,4 +1,4 @@
-import analysis.free_entropy.PolynomialFunctions
+import Analysis.FreeEntropy.PolynomialFunctions
 
 namespace OAI
 

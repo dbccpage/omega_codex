@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairRows
-import number_theory.ostmann.arithmetic.HistoryPatternFlagBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryPairRows
+import NumberTheory.Ostmann.Arithmetic.HistoryPatternFlagBounds
 
 namespace OAI
 

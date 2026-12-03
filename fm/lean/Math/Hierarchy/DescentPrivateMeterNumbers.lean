@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarNumbers
-import hierarchy.DescentGrainCalendar
+import Hierarchy.DescentCalendarNumbers
+import Hierarchy.DescentGrainCalendar
 
 namespace OAI
 /-! # Fixed width charges of the native private-label counter -/

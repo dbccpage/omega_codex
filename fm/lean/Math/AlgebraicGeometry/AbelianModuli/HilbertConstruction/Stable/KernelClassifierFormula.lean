@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.matrix.RankClassifierCoefficients
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.PolynomialMatrixCoefficients
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Matrix.RankClassifierCoefficients
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.PolynomialMatrixCoefficients
 
 /-! # Kernel Classifier Formula -/
 

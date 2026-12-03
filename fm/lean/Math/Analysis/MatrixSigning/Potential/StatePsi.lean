@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.potential.Drift
-import analysis.matrix_signing.potential.StateR
+import Analysis.MatrixSigning.Potential.Drift
+import Analysis.MatrixSigning.Potential.StateR
 
 namespace OAI
 

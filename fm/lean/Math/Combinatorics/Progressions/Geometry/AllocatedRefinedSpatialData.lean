@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedSlicedCoveredComparison
+import Combinatorics.Progressions.Estimates.AllocatedSlicedCoveredComparison
 
 namespace OAI
 

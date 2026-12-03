@@ -1,4 +1,4 @@
-import dynamics.standard_map.ShapeCore
+import Dynamics.StandardMap.ShapeCore
 
 namespace OAI
 

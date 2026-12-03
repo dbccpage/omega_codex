@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.TripleRanks
+import Combinatorics.Sidorenko.TripleRanks
 
 namespace OAI
 

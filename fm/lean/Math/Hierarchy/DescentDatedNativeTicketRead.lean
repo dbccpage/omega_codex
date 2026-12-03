@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOperandTicketValue
-import hierarchy.DescentDatedTicketDigit
+import Hierarchy.DescentDatedOperandTicketValue
+import Hierarchy.DescentDatedTicketDigit
 
 namespace OAI
 /-! # A physical output lane of the native 17-input ticket pipeline -/

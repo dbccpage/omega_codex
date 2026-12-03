@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkFourierFactors
-import number_theory.ostmann.arithmetic.BulkNodeFactors
+import NumberTheory.Ostmann.Arithmetic.BulkFourierFactors
+import NumberTheory.Ostmann.Arithmetic.BulkNodeFactors
 
 namespace OAI
 

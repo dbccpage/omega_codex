@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.clusters.ClusterUpdate
-import probability.critical_percolation.clusters.Earlier
-import probability.critical_percolation.clusters.HitValue
-import probability.critical_percolation.graph_geometry.LastInverseDiagonal
+import Probability.CriticalPercolation.Clusters.ClusterUpdate
+import Probability.CriticalPercolation.Clusters.Earlier
+import Probability.CriticalPercolation.Clusters.HitValue
+import Probability.CriticalPercolation.GraphGeometry.LastInverseDiagonal
 
 namespace OAI
 

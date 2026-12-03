@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.BoundaryPatching
+import Analysis.Crouzeix.BoundaryPatching
 
 namespace OAI
 

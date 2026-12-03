@@ -1,4 +1,4 @@
-import probability.diluted_spin.Polarization
+import Probability.DilutedSpin.Polarization
 
 namespace OAI
 

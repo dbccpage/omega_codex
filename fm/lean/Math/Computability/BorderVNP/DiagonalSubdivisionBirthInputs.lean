@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalNativeBirthInputs
-import computability.border_vnp.DiagonalTrackedSubdivisionRead
-import computability.border_vnp.DiagonalOuterPowerHosts
-import computability.border_vnp.PackedOuterSiteFieldRows
-import computability.border_vnp.PackedHistoryOuterPrivateSites
+import Computability.BorderVNP.DiagonalNativeBirthInputs
+import Computability.BorderVNP.DiagonalTrackedSubdivisionRead
+import Computability.BorderVNP.DiagonalOuterPowerHosts
+import Computability.BorderVNP.PackedOuterSiteFieldRows
+import Computability.BorderVNP.PackedHistoryOuterPrivateSites
 
 /-! # Physical birth words on the installed endpoint subdivision -/
 

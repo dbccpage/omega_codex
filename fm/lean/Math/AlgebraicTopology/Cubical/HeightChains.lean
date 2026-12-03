@@ -1,5 +1,5 @@
-import algebraic_topology.cubical.ArtinChains
-import algebraic_topology.simplicial.Chains
+import AlgebraicTopology.Cubical.ArtinChains
+import AlgebraicTopology.Simplicial.Chains
 
 namespace OAI
 

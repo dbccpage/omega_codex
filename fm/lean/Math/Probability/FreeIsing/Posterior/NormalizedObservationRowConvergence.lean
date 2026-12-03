@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.NormalizedThresholdRowConvergence
-import probability.free_ising.ising.ObservationComparison
+import Probability.FreeIsing.Estimates.NormalizedThresholdRowConvergence
+import Probability.FreeIsing.Ising.ObservationComparison
 
 namespace OAI
 

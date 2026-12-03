@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.FiveProducts
+import NumberTheory.EgyptianFractions.FiveProducts
 
 namespace OAI
 noncomputable section

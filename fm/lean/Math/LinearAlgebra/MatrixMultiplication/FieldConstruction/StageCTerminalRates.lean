@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.coppersmith_winograd.CWStageCProductRates
-import linear_algebra.matrix_multiplication.field_history.Sums
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.CWStageCProductRates
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Sums
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.ram.DescriptorExpr
+import ThreeFlat.RAM.DescriptorExpr
 import Mathlib.Data.ZMod.Defs
 
 namespace OAI

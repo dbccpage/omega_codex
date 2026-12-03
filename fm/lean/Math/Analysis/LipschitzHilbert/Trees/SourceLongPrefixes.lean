@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceTreeSpectrum
-import analysis.lipschitz_hilbert.estimates.StoppingScaleIntervals
+import Analysis.LipschitzHilbert.Trees.SourceTreeSpectrum
+import Analysis.LipschitzHilbert.Estimates.StoppingScaleIntervals
 
 namespace OAI
 

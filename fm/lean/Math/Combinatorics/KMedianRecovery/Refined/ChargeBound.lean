@@ -1,4 +1,4 @@
-import combinatorics.k_median_recovery.refined.Routes
+import Combinatorics.KMedianRecovery.Refined.Routes
 
 namespace OAI
 

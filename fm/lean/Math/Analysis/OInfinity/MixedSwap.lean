@@ -1,5 +1,5 @@
-import analysis.o_infinity.MixedNegative
-import analysis.o_infinity.BufferedTail
+import Analysis.OInfinity.MixedNegative
+import Analysis.OInfinity.BufferedTail
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.AdmissibleCutoffWaveLocalizedDerivatives
+import Geometry.SmoothYau.Smoothness.AdmissibleCutoffWaveLocalizedDerivatives
 
 namespace OAI
 

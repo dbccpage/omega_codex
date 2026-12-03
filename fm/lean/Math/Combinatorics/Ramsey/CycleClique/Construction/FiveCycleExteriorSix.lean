@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.FiveCycleDisjointStructure
+import Combinatorics.Ramsey.CycleClique.Construction.FiveCycleDisjointStructure
 
 namespace OAI
 

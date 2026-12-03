@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.QuadraticCorrection
-import geometry.immersion.closed_surface.ProjectionStability
+import Geometry.Immersion.ClosedSurface.QuadraticCorrection
+import Geometry.Immersion.ClosedSurface.ProjectionStability
 
 namespace OAI
 

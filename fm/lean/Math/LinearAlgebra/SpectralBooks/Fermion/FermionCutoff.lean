@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.fermion.FermionFactor
-import linear_algebra.spectral_books.fermion.WickModes
-import linear_algebra.spectral_books.fermion.Pascal
+import LinearAlgebra.SpectralBooks.Fermion.FermionFactor
+import LinearAlgebra.SpectralBooks.Fermion.WickModes
+import LinearAlgebra.SpectralBooks.Fermion.Pascal
 
 /-!
 # Finite truncations of the fermionic coefficient identity

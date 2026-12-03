@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.MatchedLevelExtraction
-import algebraic_geometry.hodge_conjecture.cm_extraction.SameTestProjector
-import algebra.field_theory.ScalarDescentOf
-import algebra.field_theory.TracePairing
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.MatchedLevelExtraction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SameTestProjector
+import Algebra.FieldTheory.ScalarDescentOf
+import Algebra.FieldTheory.TracePairing
 
 /-! # Established CM Extraction -/
 

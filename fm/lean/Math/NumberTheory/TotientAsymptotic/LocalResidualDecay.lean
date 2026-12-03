@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.LocalPrimeSupport
+import NumberTheory.TotientAsymptotic.LocalPrimeSupport
 
 namespace OAI
 

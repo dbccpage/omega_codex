@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.SpectralBallPartition
+import Probability.InvariantIsing.Spectral.SpectralBallPartition
 
 namespace OAI
 

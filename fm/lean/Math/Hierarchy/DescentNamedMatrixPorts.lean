@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedOriginalHeader
-import hierarchy.DescentPackedMatchChooserFrame
-import hierarchy.DescentResetAtlasRoom
+import Hierarchy.DescentNamedOriginalHeader
+import Hierarchy.DescentPackedMatchChooserFrame
+import Hierarchy.DescentResetAtlasRoom
 
 namespace OAI
 /-! # Original peer and host reads across the chosen stencil's root preparation -/

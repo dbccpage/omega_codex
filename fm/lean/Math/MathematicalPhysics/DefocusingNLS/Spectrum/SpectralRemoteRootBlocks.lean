@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteBlocks
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteBlocks
 
 namespace OAI
 

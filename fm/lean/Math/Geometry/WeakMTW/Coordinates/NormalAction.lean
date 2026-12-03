@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.coordinates.NormalNeighborhood
-import geometry.weak_mtw.geodesics.FlowFirstVariation
+import Geometry.WeakMTW.Coordinates.NormalNeighborhood
+import Geometry.WeakMTW.Geodesics.FlowFirstVariation
 
 namespace OAI
 

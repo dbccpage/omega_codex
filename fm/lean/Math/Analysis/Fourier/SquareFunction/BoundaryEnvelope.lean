@@ -1,7 +1,7 @@
-import analysis.fourier.square_function.amplitude.Profile
-import analysis.fourier.square_function.BoundaryWeights
-import analysis.fourier.square_function.BoundaryPartition
-import analysis.fourier.square_function.Cutoff
+import Analysis.Fourier.SquareFunction.Amplitude.Profile
+import Analysis.Fourier.SquareFunction.BoundaryWeights
+import Analysis.Fourier.SquareFunction.BoundaryPartition
+import Analysis.Fourier.SquareFunction.Cutoff
 
 open OAI.Analysis.Fourier.Wave
 

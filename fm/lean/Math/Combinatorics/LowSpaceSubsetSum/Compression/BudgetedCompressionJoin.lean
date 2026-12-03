@@ -1,9 +1,9 @@
-import combinatorics.low_space_subset_sum.compression.CompressionCallbacks
-import combinatorics.low_space_subset_sum.compression.CompressionReader
-import combinatorics.low_space_subset_sum.search.BudgetedParentRemaining
-import combinatorics.low_space_subset_sum.search.BudgetedParentSpent
-import combinatorics.low_space_subset_sum.separators.BudgetedSeparatorFlow
-import combinatorics.low_space_subset_sum.streams.JoinUserMap
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionCallbacks
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionReader
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedParentRemaining
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedParentSpent
+import Combinatorics.LowSpaceSubsetSum.Separators.BudgetedSeparatorFlow
+import Combinatorics.LowSpaceSubsetSum.Streams.JoinUserMap
 
 namespace OAI
 

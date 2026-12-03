@@ -1,3 +1,3 @@
-import analysis.trace_cone.IdealTransport
-import analysis.trace_cone.NuclearApproximation
-import analysis.trace_cone.SemifiniteWeight
+import Analysis.TraceCone.IdealTransport
+import Analysis.TraceCone.NuclearApproximation
+import Analysis.TraceCone.SemifiniteWeight

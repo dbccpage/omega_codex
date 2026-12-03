@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshSelectedPackets
-import computability.vpvnp.PairVertexRoleDomains
+import Computability.VPVNP.PairRefreshSelectedPackets
+import Computability.VPVNP.PairVertexRoleDomains
 
 /-! # Preparing the refresh reader from a popped vertex packet -/
 

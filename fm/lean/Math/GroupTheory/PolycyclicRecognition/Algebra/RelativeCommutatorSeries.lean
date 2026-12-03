@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CentralFiltrationAction
+import GroupTheory.PolycyclicRecognition.Algebra.CentralFiltrationAction
 
 namespace OAI
 

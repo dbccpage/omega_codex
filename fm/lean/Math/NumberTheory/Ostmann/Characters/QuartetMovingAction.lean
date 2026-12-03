@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.QuartetLocalBounds
-import number_theory.ostmann.characters.TreeTupleProfiles
-import number_theory.ostmann.characters.CycleAction
+import NumberTheory.Ostmann.Characters.QuartetLocalBounds
+import NumberTheory.Ostmann.Characters.TreeTupleProfiles
+import NumberTheory.Ostmann.Characters.CycleAction
 
 namespace OAI
 

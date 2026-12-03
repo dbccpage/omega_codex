@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.CupSurface
-import combinatorics.polynomial_vacuum.algebra.PolynomialSlice
+import Combinatorics.PolynomialVacuum.Algebra.CupSurface
+import Combinatorics.PolynomialVacuum.Algebra.PolynomialSlice
 
 namespace OAI
 

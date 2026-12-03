@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.caps.ActualLowerCutImage
-import geometry.isometric_immersion.caps.UpperCapWords
+import Geometry.IsometricImmersion.Caps.ActualLowerCutImage
+import Geometry.IsometricImmersion.Caps.UpperCapWords
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.LineCommutatorLinearity
-import analysis.lipschitz_hilbert.trees.DyadicLineGrid
+import Analysis.LipschitzHilbert.Fourier.LineCommutatorLinearity
+import Analysis.LipschitzHilbert.Trees.DyadicLineGrid
 
 namespace OAI
 

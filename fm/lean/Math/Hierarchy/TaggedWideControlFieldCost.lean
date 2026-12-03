@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideMountedControlFields
-import hierarchy.TaggedWideApertureWork
+import Hierarchy.TaggedWideMountedControlFields
+import Hierarchy.TaggedWideApertureWork
 
 namespace OAI
 /-! # Constant native text for each width, role, offset and intersection word -/

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.probability.FiniteProcess
-import combinatorics.k_median.probability.BernoulliRealTransfer
+import Combinatorics.KMedian.Probability.FiniteProcess
+import Combinatorics.KMedian.Probability.BernoulliRealTransfer
 
 namespace OAI
 

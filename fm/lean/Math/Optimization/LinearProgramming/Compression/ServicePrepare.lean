@@ -1,8 +1,8 @@
-import optimization.linear_programming.compression.ServicePrepareProgram
-import optimization.linear_programming.compression.ServiceBudget
-import optimization.linear_programming.compression.ServicePosition
-import optimization.linear_programming.compression.ServiceInspected
-import optimization.linear_programming.compression.ServiceMagnitudeView
+import Optimization.LinearProgramming.Compression.ServicePrepareProgram
+import Optimization.LinearProgramming.Compression.ServiceBudget
+import Optimization.LinearProgramming.Compression.ServicePosition
+import Optimization.LinearProgramming.Compression.ServiceInspected
+import Optimization.LinearProgramming.Compression.ServiceMagnitudeView
 
 /-! Assemble the ordinary table representation into an isolated, finite, canonical
 numerical solver input while preserving the stored matrices, old generators and incoming

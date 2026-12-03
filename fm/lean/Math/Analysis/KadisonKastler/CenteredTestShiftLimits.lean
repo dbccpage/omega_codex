@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ModularProductTest
-import analysis.kadison_kastler.IsometryGraphShift
+import Analysis.KadisonKastler.ModularProductTest
+import Analysis.KadisonKastler.IsometryGraphShift
 
 namespace OAI
 

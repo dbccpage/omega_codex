@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.HomogeneousRealSymbolPullback
+import Combinatorics.Progressions.Estimates.HomogeneousRealSymbolPullback
 
 namespace OAI
 

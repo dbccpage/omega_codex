@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.PrincipalIntegralCoordinates
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntegralUnitaryMatrices
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.PrincipalIntegralCoordinates
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntegralUnitaryMatrices
 
 /-! # Principal Local Integrality -/
 

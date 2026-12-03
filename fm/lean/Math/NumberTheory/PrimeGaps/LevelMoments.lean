@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.ProfileVariance
+import NumberTheory.PrimeGaps.ProfileVariance
 
 namespace OAI
 

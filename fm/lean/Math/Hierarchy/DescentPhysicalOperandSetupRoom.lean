@@ -1,8 +1,8 @@
-import hierarchy.DescentPhysicalOperandMenu
-import hierarchy.DescentPreparedOperandPairRead
-import hierarchy.DescentPreparedSavedRegister
-import hierarchy.DescentResetPrefixRoom
-import hierarchy.DescentResetPriorRegisterRoom
+import Hierarchy.DescentPhysicalOperandMenu
+import Hierarchy.DescentPreparedOperandPairRead
+import Hierarchy.DescentPreparedSavedRegister
+import Hierarchy.DescentResetPrefixRoom
+import Hierarchy.DescentResetPriorRegisterRoom
 
 namespace OAI
 /-! # Original reset operands fit at the chronological input of the receiver -/

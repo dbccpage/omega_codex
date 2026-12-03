@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorDemandReader
+import ThreeFlat.Diagonal.CompressorDemandReader
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

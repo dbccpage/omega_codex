@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.signed_program.SignedProgramLookupSpec
-import computability.quantum_factoring.BooleanFold
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramLookupSpec
+import Computability.QuantumFactoring.BooleanFold
 
 /-! # Bounded Boolean networks for transition-table lookup
 

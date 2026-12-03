@@ -1,4 +1,4 @@
-import probability.trace_reconstruction.Shapes
+import Probability.TraceReconstruction.Shapes
 
 namespace OAI
 

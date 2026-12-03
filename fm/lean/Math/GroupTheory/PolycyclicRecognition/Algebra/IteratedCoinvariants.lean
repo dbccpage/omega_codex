@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.QuotientCoinvariantsFiniteness
+import GroupTheory.PolycyclicRecognition.Finiteness.QuotientCoinvariantsFiniteness
 
 namespace OAI
 

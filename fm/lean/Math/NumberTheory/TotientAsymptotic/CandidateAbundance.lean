@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CandidateArithmetic
-import number_theory.totient_asymptotic.CandidateHeadSeparation
+import NumberTheory.TotientAsymptotic.CandidateArithmetic
+import NumberTheory.TotientAsymptotic.CandidateHeadSeparation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.heat.EntropyPowerRateContinuous
+import Geometry.RCD.Heat.EntropyPowerRateContinuous
 
 namespace OAI
 

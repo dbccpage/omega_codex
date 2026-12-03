@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFieldPath
-import probability.invariant_ising.fields.FieldPublishedPairInput
+import Probability.InvariantIsing.Cavity.CavityFieldPath
+import Probability.InvariantIsing.Fields.FieldPublishedPairInput
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.analysis.GaussianCoefficient
-import probability.log_concave.lower_bounds.SpectrumOperator
-import probability.log_concave.analysis.GibbsProportional
+import Probability.LogConcave.Analysis.GaussianCoefficient
+import Probability.LogConcave.LowerBounds.SpectrumOperator
+import Probability.LogConcave.Analysis.GibbsProportional
 
 namespace OAI
 

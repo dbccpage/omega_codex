@@ -1,5 +1,5 @@
-import probability.invariant_ising.haar.HaarExponentialPolynomial
-import probability.invariant_ising.haar.PositiveExponentialSum
+import Probability.InvariantIsing.Haar.HaarExponentialPolynomial
+import Probability.InvariantIsing.Haar.PositiveExponentialSum
 
 namespace OAI
 

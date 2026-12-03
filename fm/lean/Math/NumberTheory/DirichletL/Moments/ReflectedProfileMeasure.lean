@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.ComparisonReflection
-import number_theory.dirichlet_l.moments.HeckeWindowEnergy
-import number_theory.dirichlet_l.hecke.DetectorDyadicBridge
-import number_theory.dirichlet_l.hecke.InverseAmplificationScaleSup
+import NumberTheory.DirichletL.Moments.ComparisonReflection
+import NumberTheory.DirichletL.Moments.HeckeWindowEnergy
+import NumberTheory.DirichletL.Hecke.DetectorDyadicBridge
+import NumberTheory.DirichletL.Hecke.InverseAmplificationScaleSup
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.RadialIdentity
-import analysis.biholder_transport.cost_geometry.BranchCost2
-import analysis.biholder_transport.coordinates.ProperPieces
-import analysis.biholder_transport.coordinates.ExpLocalBounds
+import Analysis.BiholderTransport.Coordinates.RadialIdentity
+import Analysis.BiholderTransport.CostGeometry.BranchCost2
+import Analysis.BiholderTransport.Coordinates.ProperPieces
+import Analysis.BiholderTransport.Coordinates.ExpLocalBounds
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import combinatorics.euclidean_ramsey.CircleRows
-import combinatorics.euclidean_ramsey.CircleSpan
-import combinatorics.euclidean_ramsey.CircleExtension
-import combinatorics.euclidean_ramsey.Quadratic
+import Combinatorics.EuclideanRamsey.CircleRows
+import Combinatorics.EuclideanRamsey.CircleSpan
+import Combinatorics.EuclideanRamsey.CircleExtension
+import Combinatorics.EuclideanRamsey.Quadratic
 
 namespace OAI
 

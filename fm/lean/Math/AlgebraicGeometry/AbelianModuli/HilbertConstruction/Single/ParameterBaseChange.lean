@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.BaseChangeMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.BaseChangeMap
 
 /-! # Parameter Base Change -/
 

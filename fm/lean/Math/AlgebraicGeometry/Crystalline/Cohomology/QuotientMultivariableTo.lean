@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.QuotientMultivariableZero
-import algebraic_geometry.crystalline.cohomology.pd.FormsTensorNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.QuotientMultivariableZero
+import AlgebraicGeometry.Crystalline.Cohomology.PD.FormsTensorNaturality
 
 /-! # Quotient Multivariable To -/
 

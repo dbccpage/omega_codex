@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.LocalCodifferential
-import geometry.taming_compatibility.functional.MetricL2Completion
+import Geometry.TamingCompatibility.Hodge.LocalCodifferential
+import Geometry.TamingCompatibility.Functional.MetricL2Completion
 
 namespace OAI
 

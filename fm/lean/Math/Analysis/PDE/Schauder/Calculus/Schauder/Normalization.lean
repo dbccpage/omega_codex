@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Constant
+import Analysis.PDE.Schauder.Calculus.Schauder.Constant
 
 /-! Positive definite real matrices admit the actual Euclidean linear normalization
 used to freeze a uniformly elliptic operator. -/

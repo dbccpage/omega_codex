@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.amplification.FlexibleAmplifier
-import combinatorics.k_median.amplification.PowerCompleteness
+import Combinatorics.KMedian.Amplification.FlexibleAmplifier
+import Combinatorics.KMedian.Amplification.PowerCompleteness
 
 namespace OAI
 

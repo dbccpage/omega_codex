@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.DirichletSobolevInput
-import geometry.rcd.metric.DyadicDistanceSources
+import Geometry.RCD.Sobolev.DirichletSobolevInput
+import Geometry.RCD.Metric.DyadicDistanceSources
 
 namespace OAI
 

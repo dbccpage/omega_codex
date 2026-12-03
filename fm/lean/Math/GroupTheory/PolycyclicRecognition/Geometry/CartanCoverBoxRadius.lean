@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanCoverRootDistortion
-import group_theory.polycyclic_recognition.geometry.CartanNMetric
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCoverRootDistortion
+import GroupTheory.PolycyclicRecognition.Geometry.CartanNMetric
 
 namespace OAI
 

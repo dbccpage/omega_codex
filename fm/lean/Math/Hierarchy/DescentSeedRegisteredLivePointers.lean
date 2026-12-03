@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedRegisteredOperandRows
-import hierarchy.DescentSeedSignedPlane
+import Hierarchy.DescentSeedRegisteredOperandRows
+import Hierarchy.DescentSeedSignedPlane
 
 namespace OAI
 /-! # The four initial pointer digits at each actual original operand in startup memory -/

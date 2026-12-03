@@ -1,4 +1,4 @@
-import three_flat.ram.GuardedDescriptor
+import ThreeFlat.RAM.GuardedDescriptor
 
 namespace OAI
 /-! # Native word code for pin and guard lookups in an aligned block trace

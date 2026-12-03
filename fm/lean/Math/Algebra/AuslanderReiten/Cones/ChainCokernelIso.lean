@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.homology.LinearCokernelMap
+import Algebra.AuslanderReiten.Homology.LinearCokernelMap
 import Mathlib.Algebra.Homology.HomologicalComplex
 import Mathlib.Algebra.Category.ModuleCat.Basic
 

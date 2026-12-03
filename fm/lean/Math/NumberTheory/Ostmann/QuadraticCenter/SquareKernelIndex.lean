@@ -1,5 +1,5 @@
 import Mathlib.GroupTheory.Coset.Card
-import number_theory.ostmann.arithmetic.SquareCongruence
+import NumberTheory.Ostmann.Arithmetic.SquareCongruence
 
 namespace OAI
 

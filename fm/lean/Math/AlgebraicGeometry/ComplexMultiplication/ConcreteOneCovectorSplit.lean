@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.Bidegree
-import analysis.differential_forms.manifold.ComplexDerivativeParts
+import Analysis.DifferentialForms.Manifold.Bidegree
+import Analysis.DifferentialForms.Manifold.ComplexDerivativeParts
 
 /-! # Concrete One Covector Split -/
 

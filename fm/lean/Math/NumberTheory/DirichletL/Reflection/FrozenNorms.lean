@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.BoundedTemplates
+import NumberTheory.DirichletL.Reflection.BoundedTemplates
 
 namespace OAI
 

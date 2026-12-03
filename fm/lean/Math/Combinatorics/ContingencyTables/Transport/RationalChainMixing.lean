@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.RationalChainCast
-import combinatorics.contingency_tables.transport.FiniteDependentApproximation
+import Combinatorics.ContingencyTables.Transport.RationalChainCast
+import Combinatorics.ContingencyTables.Transport.FiniteDependentApproximation
 
 namespace OAI
 

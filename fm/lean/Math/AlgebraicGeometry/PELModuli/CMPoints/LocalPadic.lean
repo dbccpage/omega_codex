@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.Splitting
-import number_theory.splitting.Integral
-import number_theory.splitting.Polynomial
+import AlgebraicGeometry.PELModuli.CMPoints.Splitting
+import NumberTheory.Splitting.Integral
+import NumberTheory.Splitting.Polynomial
 
 /-! # Local Padic -/
 

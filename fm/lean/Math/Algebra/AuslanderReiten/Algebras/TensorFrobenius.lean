@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.algebras.FrobeniusTrace
-import algebra.auslander_reiten.algebras.TensorStructure
+import Algebra.AuslanderReiten.Algebras.FrobeniusTrace
+import Algebra.AuslanderReiten.Algebras.TensorStructure
 import Mathlib.LinearAlgebra.Contraction
 import Mathlib.RingTheory.TensorProduct.Finite
 

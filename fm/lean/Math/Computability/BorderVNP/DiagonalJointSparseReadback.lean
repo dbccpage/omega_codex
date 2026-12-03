@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalJointSparseWindow
-import computability.border_vnp.CellSparseExteriorUnique
+import Computability.BorderVNP.DiagonalJointSparseWindow
+import Computability.BorderVNP.CellSparseExteriorUnique
 
 /-! # Occupied signed inputs on every joint completion of the same local prefix -/
 

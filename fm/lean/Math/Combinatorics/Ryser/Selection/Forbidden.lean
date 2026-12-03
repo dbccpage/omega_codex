@@ -1,6 +1,6 @@
-import combinatorics.ryser.selection.Definitions
-import combinatorics.ryser.geometry.Cardinality
-import combinatorics.ryser.probability.Finite
+import Combinatorics.Ryser.Selection.Definitions
+import Combinatorics.Ryser.Geometry.Cardinality
+import Combinatorics.Ryser.Probability.Finite
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
 

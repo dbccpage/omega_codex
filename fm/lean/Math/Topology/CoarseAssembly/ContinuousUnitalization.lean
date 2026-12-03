@@ -1,6 +1,6 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.UnitalRepresentative
-import topology.coarse_assembly.BoundedCycleTransform
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.UnitalRepresentative
+import Topology.CoarseAssembly.BoundedCycleTransform
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.heat.GaussianBochnerShell
-import geometry.rcd.heat.SummableShellTail
+import Geometry.RCD.Heat.GaussianBochnerShell
+import Geometry.RCD.Heat.SummableShellTail
 
 namespace OAI
 

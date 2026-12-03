@@ -1,4 +1,4 @@
-import analysis.finite_factor.orbit_sampling.DiagonalContribution
+import Analysis.FiniteFactor.OrbitSampling.DiagonalContribution
 import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
 
 namespace OAI

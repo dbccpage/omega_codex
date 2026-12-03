@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.GraphIsometryTransport
-import analysis.kadison_kastler.ConjugateRightAlgebra
+import Analysis.KadisonKastler.GraphIsometryTransport
+import Analysis.KadisonKastler.ConjugateRightAlgebra
 
 namespace OAI
 

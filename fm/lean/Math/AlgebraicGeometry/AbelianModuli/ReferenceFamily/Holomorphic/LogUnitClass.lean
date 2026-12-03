@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.LogIntegralBoundary
-import algebraic_geometry.divisor_class.chern.cech.ClassRefinement
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.LogIntegralBoundary
+import AlgebraicGeometry.DivisorClass.Chern.Cech.ClassRefinement
 
 /-! # Log Unit Class -/
 

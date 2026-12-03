@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.AllSupportFamilies
+import SetTheory.PartitionPrinciple.Forcing.AllSupportFamilies
 
 namespace OAI
 

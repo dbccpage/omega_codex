@@ -1,6 +1,6 @@
-import computability.perfect_completeness.algebra.BilinearGramCompressionLemmas
-import computability.perfect_completeness.construction.DescendantSpacesLemmas
-import computability.perfect_completeness.foundations.OddListExtraction
+import Computability.PerfectCompleteness.Algebra.BilinearGramCompressionLemmas
+import Computability.PerfectCompleteness.Construction.DescendantSpacesLemmas
+import Computability.PerfectCompleteness.Foundations.OddListExtraction
 
 namespace OAI
 

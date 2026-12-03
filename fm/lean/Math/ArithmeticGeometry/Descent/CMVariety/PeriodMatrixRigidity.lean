@@ -1,7 +1,7 @@
-import arithmetic_geometry.descent.cm_variety.Canonical
-import arithmetic_geometry.descent.cm_variety.MarkedActions
-import arithmetic_geometry.descent.cm_variety.EquivariantRigidity
-import arithmetic_geometry.descent.cm_variety.IntegralMarkedMaps
+import ArithmeticGeometry.Descent.CMVariety.Canonical
+import ArithmeticGeometry.Descent.CMVariety.MarkedActions
+import ArithmeticGeometry.Descent.CMVariety.EquivariantRigidity
+import ArithmeticGeometry.Descent.CMVariety.IntegralMarkedMaps
 
 /-! # Period Matrix Rigidity -/
 

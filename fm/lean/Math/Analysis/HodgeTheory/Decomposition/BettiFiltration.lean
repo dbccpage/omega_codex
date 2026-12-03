@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.ComponentHarmonicClasses
-import analysis.hodge_theory.decomposition.HarmonicFiltration
+import Analysis.HodgeTheory.Decomposition.ComponentHarmonicClasses
+import Analysis.HodgeTheory.Decomposition.HarmonicFiltration
 
 /-! # Betti Filtration -/
 

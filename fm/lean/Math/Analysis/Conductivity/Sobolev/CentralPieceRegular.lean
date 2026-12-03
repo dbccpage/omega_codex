@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sobolev.CentralPairRegularity
-import analysis.conductivity.variational.CentralEuclideanJets
+import Analysis.Conductivity.Sobolev.CentralPairRegularity
+import Analysis.Conductivity.Variational.CentralEuclideanJets
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import computability.border_vnp.PackedInheritedWorkRound
-import computability.border_vnp.PackedInheritedWorkDirectory
-import computability.border_vnp.PackedInheritedWorkParallel
-import computability.border_vnp.PackedInheritedWorkHistogram
-import computability.border_vnp.PackedTerminalEndpointFields
-import computability.border_vnp.PackedInheritedDenseOrder
+import Computability.BorderVNP.PackedInheritedWorkRound
+import Computability.BorderVNP.PackedInheritedWorkDirectory
+import Computability.BorderVNP.PackedInheritedWorkParallel
+import Computability.BorderVNP.PackedInheritedWorkHistogram
+import Computability.BorderVNP.PackedTerminalEndpointFields
+import Computability.BorderVNP.PackedInheritedDenseOrder
 
 /-! # Permanent work/extent output of the actual named crossing node
 

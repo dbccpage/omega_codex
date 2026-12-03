@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedInputRAMFlow
+import Computability.VPVNP.PrimedInputRAMFlow
 
 /-!
 # Execution of a linked structured burst program

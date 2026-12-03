@@ -1,6 +1,6 @@
 import Mathlib.Data.Finset.Preimage
 import Mathlib.Order.Hom.WithTopBot
-import algebraic_geometry.hilbert_scheme.presentations.cech.VariableEmbedding
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.VariableEmbedding
 
 /-! # Added Coordinate Finsets -/
 

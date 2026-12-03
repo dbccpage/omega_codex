@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.PrincipalOpens
-import number_theory.padic_hodge.integral_comparison.crystalline.LocalizationLift
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalOpens
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.LocalizationLift
 
 /-! # Functor -/
 

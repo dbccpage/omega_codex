@@ -1,4 +1,4 @@
-import algebraic_geometry.foundations.scheme.ProjectiveSpace
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveSpace
 import Mathlib.RingTheory.MvPolynomial.Ideal
 
 /-! # Projective Coordinate Cover -/

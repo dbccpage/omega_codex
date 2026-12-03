@@ -1,6 +1,6 @@
-import algebraic_topology.duality.poincare.CompactSupportCochainMeaning
-import algebraic_topology.duality.poincare.CompactSupportColimit
-import algebraic_topology.duality.poincare.ImmersionLocalPurity
+import AlgebraicTopology.Duality.Poincare.CompactSupportCochainMeaning
+import AlgebraicTopology.Duality.Poincare.CompactSupportColimit
+import AlgebraicTopology.Duality.Poincare.ImmersionLocalPurity
 import Mathlib.CategoryTheory.Category.Preorder
 import Mathlib.CategoryTheory.Limits.Final
 

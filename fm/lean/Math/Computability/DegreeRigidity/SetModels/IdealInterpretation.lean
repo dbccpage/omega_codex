@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.BoundedDecoding
+import Computability.DegreeRigidity.Syntax.BoundedDecoding
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.logspace.Deterministic
+import Computability.Logspace.Deterministic
 
 namespace OAI
 

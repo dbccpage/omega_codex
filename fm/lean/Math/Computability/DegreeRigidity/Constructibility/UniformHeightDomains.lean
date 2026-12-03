@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.GroundSeedOrdinalHeight
-import computability.degree_rigidity.constructibility.ConstructionHeightDomains
+import Computability.DegreeRigidity.Representation.GroundSeedOrdinalHeight
+import Computability.DegreeRigidity.Constructibility.ConstructionHeightDomains
 
 namespace OAI
 

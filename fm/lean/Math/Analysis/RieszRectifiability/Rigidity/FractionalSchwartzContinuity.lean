@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.FractionalSchwartzBounds
-import analysis.riesz_rectifiability.kernel.MeanZeroSchwartzApproximation
+import Analysis.RieszRectifiability.Rigidity.FractionalSchwartzBounds
+import Analysis.RieszRectifiability.Kernel.MeanZeroSchwartzApproximation
 
 namespace OAI
 

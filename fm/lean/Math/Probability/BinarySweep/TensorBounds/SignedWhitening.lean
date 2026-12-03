@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.representations.MatrixIsotypicWhitening
-import probability.binary_sweep.representations.IsotypicDensity
+import Probability.BinarySweep.Representations.MatrixIsotypicWhitening
+import Probability.BinarySweep.Representations.IsotypicDensity
 
 namespace OAI
 

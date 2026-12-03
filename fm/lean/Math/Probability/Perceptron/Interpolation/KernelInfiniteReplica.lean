@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.ContactGGRate
+import Probability.Perceptron.Variational.ContactGGRate
 
 namespace OAI
 

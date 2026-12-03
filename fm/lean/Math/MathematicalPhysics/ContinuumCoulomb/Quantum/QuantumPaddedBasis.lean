@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumGridCircuit
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGridCircuit
 
 namespace OAI
 

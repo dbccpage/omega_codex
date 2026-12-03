@@ -1,4 +1,4 @@
-import computability.degree_rigidity.cohen_forcing.InternalCohenPartition
+import Computability.DegreeRigidity.CohenForcing.InternalCohenPartition
 
 namespace OAI
 

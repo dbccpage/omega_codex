@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarBunchBudget
-import measure_theory.falconer.geometry.ScalarBunchProjection
+import MeasureTheory.Falconer.Estimates.ScalarBunchBudget
+import MeasureTheory.Falconer.Geometry.ScalarBunchProjection
 
 namespace OAI
 

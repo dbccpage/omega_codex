@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverProductSamples
-import computability.border_vnp.CoverDeckTower
+import Computability.BorderVNP.CoverProductSamples
+import Computability.BorderVNP.CoverDeckTower
 
 /-!
 # Rational pack samples with uniform permutation and post-translation of deck labels

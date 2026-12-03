@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.Moment
+import Optimization.LinearProgramming.PriceGame.Moment
 
 /-! Rational replay of the weights and the market-to-moment interface. -/
 namespace OAI

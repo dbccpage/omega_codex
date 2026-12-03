@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.TrivialBundleSectionSurjectivity
+import ArithmeticGeometry.OrdinaryLocus.Openness.TrivialBundleSectionSurjectivity
 
 /-! # Trivial Bundle Section Bijectivity -/
 

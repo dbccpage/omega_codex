@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.poincare.TransverseFrames
-import algebraic_geometry.picard.poincare_bundle.symmetric.TransverseFrames
-import algebraic_geometry.picard.poincare_bundle.isotropic.BiextensionLineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.TransverseFrames
+import AlgebraicGeometry.Picard.PoincareBundle.Symmetric.TransverseFrames
+import AlgebraicGeometry.Picard.PoincareBundle.Isotropic.BiextensionLineDescent
 
 /-! # Line Descent -/
 

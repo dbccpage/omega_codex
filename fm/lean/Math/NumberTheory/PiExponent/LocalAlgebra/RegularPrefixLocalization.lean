@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.Localization.LocalizationLocalization
-import number_theory.pi_exponent.local_algebra.LocalIntersectionLength
-import number_theory.pi_exponent.polynomials.PolynomialAssociatedLocalization
+import NumberTheory.PiExponent.LocalAlgebra.LocalIntersectionLength
+import NumberTheory.PiExponent.Polynomials.PolynomialAssociatedLocalization
 
 namespace OAI
 

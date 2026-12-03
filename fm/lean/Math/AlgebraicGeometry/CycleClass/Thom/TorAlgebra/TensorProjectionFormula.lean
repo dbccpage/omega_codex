@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.TensorModel
-import algebraic_geometry.cycle_class.thom.tor_algebra.RestrictionProjectives
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.TensorModel
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.RestrictionProjectives
 
 /-! # Tensor Projection Formula -/
 

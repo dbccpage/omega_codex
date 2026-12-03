@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.ProjectedSubsetRegularity
-import measure_theory.falconer.geometry.FiniteWeightedProjectionSample
-import measure_theory.falconer.incidence.FiniteBallBounds
+import MeasureTheory.Falconer.Estimates.ProjectedSubsetRegularity
+import MeasureTheory.Falconer.Geometry.FiniteWeightedProjectionSample
+import MeasureTheory.Falconer.Incidence.FiniteBallBounds
 
 namespace OAI
 

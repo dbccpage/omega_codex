@@ -1,8 +1,8 @@
-import category_theory.thomason.chains.SimplexBasisHeight
-import category_theory.thomason.gray.OrderedAtomGrouping
-import category_theory.thomason.gray.PastingGlobeCylinderPath
-import category_theory.thomason.gray.RightCylinderPrism
-import category_theory.thomason.strict.StrictIsomorphisms
+import CategoryTheory.Thomason.Chains.SimplexBasisHeight
+import CategoryTheory.Thomason.Gray.OrderedAtomGrouping
+import CategoryTheory.Thomason.Gray.PastingGlobeCylinderPath
+import CategoryTheory.Thomason.Gray.RightCylinderPrism
+import CategoryTheory.Thomason.Strict.StrictIsomorphisms
 import Mathlib.GroupTheory.FreeAbelianGroup
 import Mathlib.GroupTheory.QuotientGroup.Basic
 

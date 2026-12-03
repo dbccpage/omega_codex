@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.UniversalFamilyCharts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.UniversalFamilyCharts
 
 /-! # Universal Finite Presentation -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.BranchPoleMinor
-import computability.vpvnp.EffectiveNullstellensatz
-import computability.vpvnp.MacaulayReduction
+import Computability.BorderVNP.BranchPoleMinor
+import Computability.VPVNP.EffectiveNullstellensatz
+import Computability.VPVNP.MacaulayReduction
 
 /-! # Bounded equations for the values on a generic finite fiber
 

@@ -1,6 +1,6 @@
-import algebraic_topology.duality.poincare.CompactOpenIndex
-import algebraic_topology.duality.poincare.CompactSupportInsideMaps
-import algebraic_topology.duality.poincare.CompactSupportExcision
+import AlgebraicTopology.Duality.Poincare.CompactOpenIndex
+import AlgebraicTopology.Duality.Poincare.CompactSupportInsideMaps
+import AlgebraicTopology.Duality.Poincare.CompactSupportExcision
 
 /-! # Compact Support Open -/
 

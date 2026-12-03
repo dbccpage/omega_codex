@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszRootScale
+import NumberTheory.TwoPoint.Halasz.HalaszRootScale
 
 namespace OAI
 

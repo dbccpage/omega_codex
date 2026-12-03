@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.LocalQuadratic
+import AlgebraicGeometry.Seshadri.Geometry.LocalQuadratic
 
 namespace OAI
 

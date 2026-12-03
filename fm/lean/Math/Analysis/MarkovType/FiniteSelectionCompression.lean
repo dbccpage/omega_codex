@@ -1,5 +1,5 @@
-import analysis.markov_type.FinitePredictableSelection
-import analysis.markov_type.FiniteSelectionCounter
+import Analysis.MarkovType.FinitePredictableSelection
+import Analysis.MarkovType.FiniteSelectionCounter
 
 namespace OAI
 

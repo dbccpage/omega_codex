@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorPerturbationCost
-import probability.invariant_ising.spectral.SpectralDiagonalPerturbation
+import Probability.InvariantIsing.Arrays.TensorPerturbationCost
+import Probability.InvariantIsing.Spectral.SpectralDiagonalPerturbation
 
 namespace OAI
 

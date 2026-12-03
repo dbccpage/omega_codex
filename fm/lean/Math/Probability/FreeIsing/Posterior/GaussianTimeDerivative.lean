@@ -1,5 +1,5 @@
-import probability.free_ising.posterior.DerivativeBounds
-import probability.free_ising.posterior.SqrtObservationDerivative
+import Probability.FreeIsing.Posterior.DerivativeBounds
+import Probability.FreeIsing.Posterior.SqrtObservationDerivative
 
 namespace OAI
 

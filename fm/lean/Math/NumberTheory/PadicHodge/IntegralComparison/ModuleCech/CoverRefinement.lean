@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.cech.CoverRefinementCohomology
-import number_theory.padic_hodge.integral_comparison.module_cech.Cover
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
+import NumberTheory.PadicHodge.IntegralComparison.Cech.CoverRefinementCohomology
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.Cover
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
 
 /-! # Cover Refinement -/
 

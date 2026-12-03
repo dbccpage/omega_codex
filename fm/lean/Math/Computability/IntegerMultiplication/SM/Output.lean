@@ -1,4 +1,4 @@
-import computability.integer_multiplication.sm.Stack
+import Computability.IntegerMultiplication.SM.Stack
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Data.Fintype.Option
 import Mathlib.Basic.Finite.Sum

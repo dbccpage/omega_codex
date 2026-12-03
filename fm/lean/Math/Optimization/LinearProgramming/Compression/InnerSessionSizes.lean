@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.InnerControl
-import optimization.linear_programming.compression.InnerSessionTransport
+import Optimization.LinearProgramming.Compression.InnerControl
+import Optimization.LinearProgramming.Compression.InnerSessionTransport
 
 /-! The outer continuation stores one short mode tag followed by its public inputs or
 committed rationals and the subroutine continuation. No stage duplicates its prior trace. -/

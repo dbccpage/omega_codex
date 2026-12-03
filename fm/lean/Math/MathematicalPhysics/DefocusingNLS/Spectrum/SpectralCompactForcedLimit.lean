@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralSimpleKernelEstimate
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralSimpleKernelEstimate
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.local.IsomorphismGermOrder
-import algebraic_geometry.intersection_theory.projection_formula.stalk.ParameterGerm
-import algebraic_geometry.intersection_theory.projection_formula.affine.PrincipalBaseChange
-import algebraic_geometry.intersection_theory.projection_formula.GeometricSupportLocalization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.IsomorphismGermOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.ParameterGerm
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.PrincipalBaseChange
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GeometricSupportLocalization
 
 /-! # Intrinsic Parameter Length -/
 

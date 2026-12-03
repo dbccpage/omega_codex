@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeSampleModelFamily
+import Combinatorics.Progressions.Estimates.NativeSampleModelFamily
 
 namespace OAI
 

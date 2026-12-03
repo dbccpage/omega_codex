@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalScalarCodeBits
-import combinatorics.edit_approximation.refinement.PhysicalScalarFamily
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalScalarCodeBits
+import Combinatorics.EditApproximation.Refinement.PhysicalScalarFamily
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

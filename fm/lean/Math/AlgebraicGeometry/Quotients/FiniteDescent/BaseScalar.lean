@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.cech.SchemeModuleBaseBasic
+import AlgebraicGeometry.SheafCohomology.Cech.SchemeModuleBaseBasic
 
 /-! # Base Scalar -/
 

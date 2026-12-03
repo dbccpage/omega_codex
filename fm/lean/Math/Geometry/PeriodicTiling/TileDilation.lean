@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.FiniteMasks
+import Geometry.PeriodicTiling.FiniteMasks
 import Mathlib.FieldTheory.Finite.Basic
 import Mathlib.Data.Nat.Factorization.Induction
 import Mathlib.Data.Nat.Factorial.Basic

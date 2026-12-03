@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPencilRobin
-import mathematical_physics.defocusing_nls.profile.RadialMatchedFluxSmoothness
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPencilRobin
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedFluxSmoothness
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.OrientedPivotTree
-import combinatorics.ramsey_five.trees.TreeOriginalTrims
-import combinatorics.ramsey_five.entropy.Swap
-import combinatorics.ramsey_five.trees.TreeDecoder
+import Combinatorics.RamseyFive.Geometry.OrientedPivotTree
+import Combinatorics.RamseyFive.Trees.TreeOriginalTrims
+import Combinatorics.RamseyFive.Entropy.Swap
+import Combinatorics.RamseyFive.Trees.TreeDecoder
 
 namespace OAI
 

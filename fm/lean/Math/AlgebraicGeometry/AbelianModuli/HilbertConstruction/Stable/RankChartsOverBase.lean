@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.OverPullbackReflection
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.RankIntersectionMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.MapOverBase
+import AlgebraicGeometry.HilbertScheme.Presentations.OverPullbackReflection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.RankIntersectionMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.MapOverBase
 
 /-! # Rank Charts Over Base -/
 

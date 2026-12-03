@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.relative.Coordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.Coordinates
 
 /-! # Quotient Rank Base Change -/
 

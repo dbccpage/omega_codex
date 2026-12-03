@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.polarized.AutomorphismRestriction
-import algebraic_geometry.pel_moduli.integral_model.relative.EndomorphismEquationLocus
-import algebraic_geometry.pel_moduli.integral_model.OverOpenCoverGluing
-import algebraic_geometry.pel_moduli.integral_model.open.BaseGroupReflection
+import AlgebraicGeometry.PELModuli.IntegralModel.Polarized.AutomorphismRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.EndomorphismEquationLocus
+import AlgebraicGeometry.PELModuli.IntegralModel.OverOpenCoverGluing
+import AlgebraicGeometry.PELModuli.IntegralModel.Open.BaseGroupReflection
 
 /-! # Automorphism Open Cover Rigidity -/
 

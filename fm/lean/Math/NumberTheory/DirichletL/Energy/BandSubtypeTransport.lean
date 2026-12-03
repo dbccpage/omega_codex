@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.Bands
-import number_theory.dirichlet_l.energy.Reindex
+import NumberTheory.DirichletL.Energy.Bands
+import NumberTheory.DirichletL.Energy.Reindex
 
 namespace OAI
 

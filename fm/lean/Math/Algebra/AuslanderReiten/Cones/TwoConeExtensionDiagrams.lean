@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.cones.TwoConeConnectingMaps
-import algebra.auslander_reiten.cones.TwoConeModuleTriangles
+import Algebra.AuslanderReiten.Cones.TwoConeConnectingMaps
+import Algebra.AuslanderReiten.Cones.TwoConeModuleTriangles
 
 namespace OAI
 

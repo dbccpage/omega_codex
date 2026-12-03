@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralOutgoingFluxCoercivity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralOutgoingFluxCoercivity
 
 namespace OAI
 

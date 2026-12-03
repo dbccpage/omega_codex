@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.heat.Boundary
+import Probability.SphericalField.Heat.Boundary
 
 namespace OAI
 

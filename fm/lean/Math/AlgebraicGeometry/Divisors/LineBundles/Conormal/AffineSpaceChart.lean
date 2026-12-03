@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.conormal.SupportPullback
-import algebraic_geometry.divisors.line_bundles.symmetric.AffineSchemeIso
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.SupportPullback
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.AffineSchemeIso
 
 /-! # Affine Space Chart -/
 

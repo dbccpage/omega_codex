@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.LargeCoreMellinIntegral
-import number_theory.cubic_moment.estimates.LowCoreMonotone
-import number_theory.cubic_moment.estimates.HeightMassPartition
+import NumberTheory.CubicMoment.Estimates.LargeCoreMellinIntegral
+import NumberTheory.CubicMoment.Estimates.LowCoreMonotone
+import NumberTheory.CubicMoment.Estimates.HeightMassPartition
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalStageBinary
-import three_flat.diagonal.PhysicalRefreshCopies
-import three_flat.diagonal.PhysicalIncidentWidth
+import ThreeFlat.Diagonal.PhysicalStageBinary
+import ThreeFlat.Diagonal.PhysicalRefreshCopies
+import ThreeFlat.Diagonal.PhysicalIncidentWidth
 
 namespace OAI
 /-! # Local native work on the successors of the binary refresh move -/

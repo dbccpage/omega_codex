@@ -1,8 +1,8 @@
-import computability.vpvnp.PairSimulationRecordedMapCalls
-import computability.vpvnp.PairNodeArguments
-import computability.vpvnp.CompressorRecordRefresh
-import computability.vpvnp.PairSimulationMapRowLoop
-import computability.vpvnp.PairSimulationMapResidentAgreement
+import Computability.VPVNP.PairSimulationRecordedMapCalls
+import Computability.VPVNP.PairNodeArguments
+import Computability.VPVNP.CompressorRecordRefresh
+import Computability.VPVNP.PairSimulationMapRowLoop
+import Computability.VPVNP.PairSimulationMapResidentAgreement
 
 /-!
 # Operand slices of the degree-refresh map

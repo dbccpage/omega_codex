@@ -1,6 +1,6 @@
-import optimization.linear_programming.bit_ram.Heap
-import optimization.linear_programming.ram.ArrayFill
-import optimization.linear_programming.ram.RAMCount
+import Optimization.LinearProgramming.BitRAM.Heap
+import Optimization.LinearProgramming.RAM.ArrayFill
+import Optimization.LinearProgramming.RAM.RAMCount
 
 /-! The exact contiguous scalar packet shared by the two binary RAM conversions. -/
 namespace OAI

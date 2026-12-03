@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.HaarFunctionalCalculus
-import analysis.kadison_kastler.SpectralRecovery
+import Analysis.KadisonKastler.HaarFunctionalCalculus
+import Analysis.KadisonKastler.SpectralRecovery
 
 namespace OAI
 

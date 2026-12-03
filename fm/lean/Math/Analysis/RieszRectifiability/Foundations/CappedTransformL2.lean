@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.CappedTransform
+import Analysis.RieszRectifiability.Foundations.CappedTransform
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.control_prefix.ComparisonHeads
-import algebraic_geometry.resolution.blowups.CarrierBlowupPullbackData
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.ComparisonHeads
+import AlgebraicGeometry.Resolution.Blowups.CarrierBlowupPullbackData
 
 /-! # Carrier Pullback Base -/
 

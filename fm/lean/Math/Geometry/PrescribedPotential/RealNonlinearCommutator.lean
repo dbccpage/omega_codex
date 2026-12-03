@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalNonlinearCommutator
-import geometry.prescribed_potential.PatchCutoffs
-import geometry.prescribed_potential.RealNonlinearDerivative
-import geometry.prescribed_potential.RealSobolev
-import geometry.prescribed_potential.RegularityCutoffs
+import Geometry.PrescribedPotential.GlobalNonlinearCommutator
+import Geometry.PrescribedPotential.PatchCutoffs
+import Geometry.PrescribedPotential.RealNonlinearDerivative
+import Geometry.PrescribedPotential.RealSobolev
+import Geometry.PrescribedPotential.RegularityCutoffs
 
 namespace OAI
 

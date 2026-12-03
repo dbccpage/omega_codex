@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.LaurentGradedFibers
-import combinatorics.chromatic.witness.GraphDecoratedHistories
-import combinatorics.chromatic.histories.AnchorEmptyMask
+import Combinatorics.Chromatic.Walls.LaurentGradedFibers
+import Combinatorics.Chromatic.Witness.GraphDecoratedHistories
+import Combinatorics.Chromatic.Histories.AnchorEmptyMask
 
 namespace OAI
 

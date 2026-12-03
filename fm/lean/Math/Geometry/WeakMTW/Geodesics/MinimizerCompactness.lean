@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.FibreNonfocal
-import geometry.weak_mtw.geodesics.HopfRinow
-import geometry.weak_mtw.geodesics.InjectivityUniqueness
+import Geometry.WeakMTW.Geodesics.FibreNonfocal
+import Geometry.WeakMTW.Geodesics.HopfRinow
+import Geometry.WeakMTW.Geodesics.InjectivityUniqueness
 
 namespace OAI
 

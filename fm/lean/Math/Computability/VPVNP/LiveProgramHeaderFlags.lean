@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveProgramHandoffs
-import computability.vpvnp.LiveHeaderComplete
+import Computability.VPVNP.LiveProgramHandoffs
+import Computability.VPVNP.LiveHeaderComplete
 
 /-! # Reading the physical header flags used by the outer routers -/
 

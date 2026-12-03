@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialProduct
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialProduct
 import Mathlib.Topology.Maps.Basic
 
 namespace OAI

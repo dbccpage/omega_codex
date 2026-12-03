@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalSignedGrainWord
+import Hierarchy.DescentTerminalSignedGrainWord
 
 namespace OAI
 /-! # Counting a physical neighbor's live grains in the two signed port panels -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.OpenSectionGeometricPullback
-import number_theory.padic_hodge.geometric_comparison.affine.OpenProducts
-import algebraic_geometry.crystalline.cohomology.affine.MorphismPairs
+import AlgebraicGeometry.Crystalline.Cohomology.OpenSectionGeometricPullback
+import NumberTheory.PadicHodge.GeometricComparison.Affine.OpenProducts
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.MorphismPairs
 
 /-! # Algebra Pullback -/
 

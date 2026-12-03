@@ -1,10 +1,10 @@
-import hierarchy.DescentNamedCutPrimitivePublished
-import hierarchy.DescentNamedCutNewbornToken
-import hierarchy.DescentEmittedOrdinaryArchiveRole
-import hierarchy.DescentCutStoredRole
-import hierarchy.DescentCutAcquiredOrigin
-import hierarchy.DescentPrimitiveStockChart
-import hierarchy.DescentRegisteredRoleHalo
+import Hierarchy.DescentNamedCutPrimitivePublished
+import Hierarchy.DescentNamedCutNewbornToken
+import Hierarchy.DescentEmittedOrdinaryArchiveRole
+import Hierarchy.DescentCutStoredRole
+import Hierarchy.DescentCutAcquiredOrigin
+import Hierarchy.DescentPrimitiveStockChart
+import Hierarchy.DescentRegisteredRoleHalo
 
 namespace OAI
 /-! The entire returned ordinary role register at a chosen physical cut. -/

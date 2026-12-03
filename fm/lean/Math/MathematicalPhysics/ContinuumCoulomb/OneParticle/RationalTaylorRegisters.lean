@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.RationalExponential
-import mathematical_physics.continuum_coulomb.programs.AmplificationProgram
-import computability.quantum_factoring.BitStackRationals
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RationalExponential
+import MathematicalPhysics.ContinuumCoulomb.Programs.AmplificationProgram
+import Computability.QuantumFactoring.BitStackRationals
 
 namespace OAI
 

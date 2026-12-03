@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.LogTangent
+import NumberTheory.Quaternion.Arithmetic.LogTangent
 import Mathlib.Analysis.Calculus.FDeriv.RestrictScalars
 
 /-! # Span Local -/

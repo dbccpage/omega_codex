@@ -1,4 +1,4 @@
-import group_theory.universal_group.FiniteEnvelopes
+import GroupTheory.UniversalGroup.FiniteEnvelopes
 
 namespace OAI
 

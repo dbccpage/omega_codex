@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.open.CycleIntrinsicClass
-import algebraic_geometry.abelian_moduli.reference_family.RectangleClassDetection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.CycleIntrinsicClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RectangleClassDetection
 
 /-! # Rectangle Detector -/
 

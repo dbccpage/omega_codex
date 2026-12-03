@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_line.AntiForms
-import algebraic_geometry.divisor_class.chern.holomorphic_section.Data
-import algebraic_geometry.divisor_class.chern.SmoothScalarForm
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.AntiForms
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSection.Data
+import AlgebraicGeometry.DivisorClass.Chern.SmoothScalarForm
 
 /-! # Frames -/
 

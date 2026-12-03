@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorSparsePatchedCells
-import computability.border_vnp.FragmentRowsSparsePatch
+import Computability.BorderVNP.FiniteEvaluatorSparsePatchedCells
+import Computability.BorderVNP.FragmentRowsSparsePatch
 
 /-! # Compressed field-cell operands in the actual signed task windows
 

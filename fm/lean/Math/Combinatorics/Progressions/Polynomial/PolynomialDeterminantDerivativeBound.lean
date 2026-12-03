@@ -2,10 +2,10 @@ import Mathlib.Algebra.MvPolynomial.Degrees
 import Mathlib.Algebra.MvPolynomial.PDeriv
 import Mathlib.Data.Fintype.Perm
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-import combinatorics.progressions.estimates.BooleanCubeModeWitness
-import combinatorics.progressions.estimates.PaddedBooleanFeatures
-import combinatorics.progressions.geometry.OperatorCoordinateBound
-import combinatorics.progressions.polynomial.PolynomialAnalyticDerivative
+import Combinatorics.Progressions.Estimates.BooleanCubeModeWitness
+import Combinatorics.Progressions.Estimates.PaddedBooleanFeatures
+import Combinatorics.Progressions.Geometry.OperatorCoordinateBound
+import Combinatorics.Progressions.Polynomial.PolynomialAnalyticDerivative
 
 namespace OAI
 

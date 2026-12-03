@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingOddCommutator
-import mathematical_physics.defocusing_nls.linear.SchwartzPolynomialMoment
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingOddCommutator
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzPolynomialMoment
 
 namespace OAI
 

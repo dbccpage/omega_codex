@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.PermissibleLevels
-import combinatorics.ramsey_five.entropy.BlockReveal
+import Combinatorics.RamseyFive.Entropy.PermissibleLevels
+import Combinatorics.RamseyFive.Entropy.BlockReveal
 
 namespace OAI
 

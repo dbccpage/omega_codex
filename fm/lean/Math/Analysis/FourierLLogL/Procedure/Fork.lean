@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.procedure.Tree
+import Analysis.FourierLLogL.Procedure.Tree
 
 open Function Set Filter
 open scoped Topology BigOperators ComplexConjugate

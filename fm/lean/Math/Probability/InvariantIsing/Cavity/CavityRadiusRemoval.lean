@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavitySoftCutoff
-import probability.invariant_ising.cavity.CavityFrameTails
+import Probability.InvariantIsing.Cavity.CavitySoftCutoff
+import Probability.InvariantIsing.Cavity.CavityFrameTails
 
 namespace OAI
 

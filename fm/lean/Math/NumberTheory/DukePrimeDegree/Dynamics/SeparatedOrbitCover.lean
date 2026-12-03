@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.CountableOrbitSection
+import NumberTheory.DukePrimeDegree.Dynamics.CountableOrbitSection
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 import Mathlib.Topology.Compactness.Lindelof
 import Mathlib.Topology.Homeomorph.Defs

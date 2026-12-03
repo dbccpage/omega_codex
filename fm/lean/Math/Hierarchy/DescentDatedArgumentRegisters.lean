@@ -1,7 +1,7 @@
-import hierarchy.DescentOrdinaryDatedEntry
-import hierarchy.DescentPreviousOperandLimit
-import hierarchy.DescentPriorArchiveLimits
-import hierarchy.DescentResetTerminalRegisterLayout
+import Hierarchy.DescentOrdinaryDatedEntry
+import Hierarchy.DescentPreviousOperandLimit
+import Hierarchy.DescentPriorArchiveLimits
+import Hierarchy.DescentResetTerminalRegisterLayout
 
 namespace OAI
 /-! The end of the actual seven-field rectangle carried by each predecessor date. -/

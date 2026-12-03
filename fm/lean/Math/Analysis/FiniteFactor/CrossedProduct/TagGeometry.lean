@@ -1,7 +1,7 @@
-import analysis.finite_factor.crossed_product.PhaseFirst
-import analysis.finite_factor.biased_pairs.RealIdentity
-import analysis.finite_factor.crossed_product.Attenuation
-import analysis.finite_factor.coupling.BadEvents
+import Analysis.FiniteFactor.CrossedProduct.PhaseFirst
+import Analysis.FiniteFactor.BiasedPairs.RealIdentity
+import Analysis.FiniteFactor.CrossedProduct.Attenuation
+import Analysis.FiniteFactor.Coupling.BadEvents
 
 namespace OAI
 

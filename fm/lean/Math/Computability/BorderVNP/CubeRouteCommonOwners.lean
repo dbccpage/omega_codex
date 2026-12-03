@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeRoutePinnedEntry
-import computability.border_vnp.CubeTeamOwnedGroupImage
+import Computability.BorderVNP.CubeRoutePinnedEntry
+import Computability.BorderVNP.CubeTeamOwnedGroupImage
 
 /-! # A common team assignment from the actual public data, labels and declaration -/
 

@@ -1,4 +1,4 @@
-import algebraic_topology.products.CompactSupportCap
+import AlgebraicTopology.Products.CompactSupportCap
 
 /-! # Locally Finite Cap Truncation -/
 

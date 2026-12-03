@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterTransmissionPayload
-import computability.border_vnp.TransmissionDataMaterialized
+import Computability.BorderVNP.CubeScatterTransmissionPayload
+import Computability.BorderVNP.TransmissionDataMaterialized
 
 /-! # The common routing table produced by the data and shared-row writers
 

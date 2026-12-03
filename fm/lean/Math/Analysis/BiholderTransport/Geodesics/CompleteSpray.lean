@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.biholder_transport.regularity.CompactDisk
-import analysis.biholder_transport.local_flow.CompactFlow
-import analysis.biholder_transport.geodesics.SprayEnergy
-import analysis.biholder_transport.regularity.BundleSeparation
-import analysis.biholder_transport.calculus.RiemannianContinuous
+import Analysis.BiholderTransport.Regularity.CompactDisk
+import Analysis.BiholderTransport.LocalFlow.CompactFlow
+import Analysis.BiholderTransport.Geodesics.SprayEnergy
+import Analysis.BiholderTransport.Regularity.BundleSeparation
+import Analysis.BiholderTransport.Calculus.RiemannianContinuous
 
 namespace OAI
 

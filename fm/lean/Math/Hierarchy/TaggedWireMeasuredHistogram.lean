@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireBranchRead
-import hierarchy.ProtocolRAMCalendarPricedFields
+import Hierarchy.TaggedWireBranchRead
+import Hierarchy.ProtocolRAMCalendarPricedFields
 
 namespace OAI
 /-! # Reading an elected strip histogram across the pricing preamble -/

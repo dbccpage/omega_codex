@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.PolynomialOverhead
-import linear_algebra.spectral_books.PowerSpanDimension
-import linear_algebra.spectral_books.SpanValue
+import LinearAlgebra.SpectralBooks.PolynomialOverhead
+import LinearAlgebra.SpectralBooks.PowerSpanDimension
+import LinearAlgebra.SpectralBooks.SpanValue
 
 /-! # Zariski closed sublevels of finite-site spectral values
 

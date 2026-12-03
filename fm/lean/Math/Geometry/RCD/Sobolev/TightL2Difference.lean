@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.BoundedL2Difference
+import Geometry.RCD.Sobolev.BoundedL2Difference
 
 namespace OAI
 

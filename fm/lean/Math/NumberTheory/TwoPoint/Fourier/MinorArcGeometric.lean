@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ShortSumSampling
+import NumberTheory.TwoPoint.Bounds.ShortSumSampling
 import Mathlib.Algebra.Field.GeomSum
 
 namespace OAI

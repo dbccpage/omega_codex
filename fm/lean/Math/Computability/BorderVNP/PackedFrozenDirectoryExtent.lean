@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedFrozenPacketDirectories
+import Computability.BorderVNP.PackedFrozenPacketDirectories
 
 /-! # Extent of the five directory fields in the signed geometry output -/
 

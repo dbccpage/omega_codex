@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.ChartHopfLocalization
-import analysis.biholder_transport.regularity.KernelBounds
-import analysis.biholder_transport.convexity.StrongEnvelope
-import analysis.biholder_transport.convexity.FamilySemiconvex
+import Analysis.BiholderTransport.Coordinates.ChartHopfLocalization
+import Analysis.BiholderTransport.Regularity.KernelBounds
+import Analysis.BiholderTransport.Convexity.StrongEnvelope
+import Analysis.BiholderTransport.Convexity.FamilySemiconvex
 
 namespace OAI
 

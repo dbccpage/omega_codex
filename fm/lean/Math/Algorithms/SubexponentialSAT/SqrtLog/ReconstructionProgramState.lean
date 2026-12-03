@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.ReconstructionProgramLoaded
-import algorithms.subexponential_sat.sqrt_log.ReconstructionProgramEntry
-import algorithms.subexponential_sat.sqrt_log.CRTLocalProgramExecution
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.ReconstructionProgramLoaded
+import Algorithms.SubexponentialSAT.SqrtLog.ReconstructionProgramEntry
+import Algorithms.SubexponentialSAT.SqrtLog.CRTLocalProgramExecution
 
 namespace OAI.Algorithms
 

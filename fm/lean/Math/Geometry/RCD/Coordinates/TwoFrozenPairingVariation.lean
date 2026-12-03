@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.InnerProductVariation
+import Geometry.RCD.Sobolev.InnerProductVariation
 
 namespace OAI
 

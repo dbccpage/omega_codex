@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.darboux.QFiniteActual
-import geometry.isometric_immersion.taylor.TaylorCauchyData
+import Geometry.IsometricImmersion.Darboux.QFiniteActual
+import Geometry.IsometricImmersion.Taylor.TaylorCauchyData
 
 namespace OAI
 

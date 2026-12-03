@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseSelectorRefinement
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseDFSInvariantSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseSelectorRefinement
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseDFSInvariantSpace
 
 /-! One complete native DFS visit. The leaf callback below is an intermediate
 implementation contract for a fixed finite command, not a final theorem premise.

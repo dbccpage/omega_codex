@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.TracialDoubleCompression
-import analysis.commutator.PartialUnitaryHom
+import Analysis.Commutator.TracialDoubleCompression
+import Analysis.Commutator.PartialUnitaryHom
 
 namespace OAI
 

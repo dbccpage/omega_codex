@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.NativeRankBudget
-import combinatorics.progressions.nilpotent.NiltestComplement
+import Combinatorics.Progressions.Linear.NativeRankBudget
+import Combinatorics.Progressions.Nilpotent.NiltestComplement
 
 namespace OAI
 

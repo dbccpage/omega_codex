@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.UnfoldedInclusionRange
+import Topology.ArtinGroups.Harmonic.UnfoldedInclusionRange
 
 namespace OAI
 

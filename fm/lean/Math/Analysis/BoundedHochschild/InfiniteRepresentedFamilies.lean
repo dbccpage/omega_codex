@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.CompressedAveragingNorms
-import analysis.bounded_hochschild.InfiniteRepresentedAverages
+import Analysis.BoundedHochschild.CompressedAveragingNorms
+import Analysis.BoundedHochschild.InfiniteRepresentedAverages
 
 namespace OAI
 

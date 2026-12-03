@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.paths.Index
+import Analysis.HardSphere.Paths.Index
 
 namespace OAI
 

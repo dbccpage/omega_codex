@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.ActualRadial
-import analysis.biholder_transport.coordinates.SplitLogInjective
-import analysis.biholder_transport.calculus.SecondDerivativeSlice
+import Analysis.BiholderTransport.LinearAlgebra.ActualRadial
+import Analysis.BiholderTransport.Coordinates.SplitLogInjective
+import Analysis.BiholderTransport.Calculus.SecondDerivativeSlice
 
 namespace OAI
 

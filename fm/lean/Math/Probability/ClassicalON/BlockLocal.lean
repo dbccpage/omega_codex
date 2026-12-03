@@ -1,4 +1,4 @@
-import probability.classical_on.SpinReindex
+import Probability.ClassicalON.SpinReindex
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import three_flat.ram.PhysicalProcedure
-import three_flat.ram.PhysicalInputCopy
-import three_flat.ram.PhysicalScanLink
-import three_flat.ram.PackWordBlock
+import ThreeFlat.RAM.PhysicalProcedure
+import ThreeFlat.RAM.PhysicalInputCopy
+import ThreeFlat.RAM.PhysicalScanLink
+import ThreeFlat.RAM.PackWordBlock
 
 namespace OAI
 /-! # Executable copy, pack and word-generation phases with exact public operands -/

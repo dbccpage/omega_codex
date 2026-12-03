@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.coupling.OrderedWeightMono
-import combinatorics.triangle_removal.probability.RootPairVisitProbability
+import Combinatorics.TriangleRemoval.Coupling.OrderedWeightMono
+import Combinatorics.TriangleRemoval.Probability.RootPairVisitProbability
 
 namespace OAI
 

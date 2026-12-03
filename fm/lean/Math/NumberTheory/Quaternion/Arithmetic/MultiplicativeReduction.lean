@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.FiniteNormValues
-import number_theory.quaternion.arithmetic.FiniteKernelRepresentatives
+import NumberTheory.Quaternion.Arithmetic.FiniteNormValues
+import NumberTheory.Quaternion.Arithmetic.FiniteKernelRepresentatives
 
 /-! # Multiplicative Reduction -/
 

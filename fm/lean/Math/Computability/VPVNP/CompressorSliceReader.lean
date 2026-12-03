@@ -1,9 +1,9 @@
-import computability.vpvnp.CompressorBaseAdvice
-import computability.vpvnp.CompressorCoordinateBudgets
-import computability.vpvnp.CompressorEvaluatorInput
-import computability.vpvnp.CompressorMatrixReader
-import computability.vpvnp.CompressorReaderTypes
-import computability.vpvnp.RankCoordinateCanonicalReader
+import Computability.VPVNP.CompressorBaseAdvice
+import Computability.VPVNP.CompressorCoordinateBudgets
+import Computability.VPVNP.CompressorEvaluatorInput
+import Computability.VPVNP.CompressorMatrixReader
+import Computability.VPVNP.CompressorReaderTypes
+import Computability.VPVNP.RankCoordinateCanonicalReader
 
 /-! # The two advised physical readers for the actual compressor algebra
 

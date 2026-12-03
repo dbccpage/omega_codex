@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.TruncatedMajorRegion
-import number_theory.joint_dickman.amplification.MajorArcFiniteSum
+import NumberTheory.JointDickman.Amplification.TruncatedMajorRegion
+import NumberTheory.JointDickman.Amplification.MajorArcFiniteSum
 
 namespace OAI
 

@@ -1,10 +1,10 @@
 import Mathlib
-import combinatorics.triangle_removal.embeddings.TriangleGrowth2
-import combinatorics.triangle_removal.process.TriangleHypergraph
-import combinatorics.triangle_removal.process.Parent
-import combinatorics.triangle_removal.process.PathSuffix
-import combinatorics.triangle_removal.process.SuffixProjection
-import combinatorics.triangle_removal.queries.Address
+import Combinatorics.TriangleRemoval.Embeddings.TriangleGrowth2
+import Combinatorics.TriangleRemoval.Process.TriangleHypergraph
+import Combinatorics.TriangleRemoval.Process.Parent
+import Combinatorics.TriangleRemoval.Process.PathSuffix
+import Combinatorics.TriangleRemoval.Process.SuffixProjection
+import Combinatorics.TriangleRemoval.Queries.Address
 
 namespace OAI
 

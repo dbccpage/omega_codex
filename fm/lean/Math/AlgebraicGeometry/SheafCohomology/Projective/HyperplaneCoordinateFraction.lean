@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.CoordinateExtensions
-import algebraic_geometry.divisors.line_bundles.projective.CoordinateSectionMap
+import AlgebraicGeometry.SheafCohomology.Projective.CoordinateExtensions
+import AlgebraicGeometry.Divisors.LineBundles.Projective.CoordinateSectionMap
 
 /-! # Hyperplane Coordinate Fraction -/
 

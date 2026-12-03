@@ -1,4 +1,4 @@
-import probability.free_ising.posterior.Limit
+import Probability.FreeIsing.Posterior.Limit
 
 namespace OAI
 

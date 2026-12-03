@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.analysis.MidpointGridTail
+import Computability.VertexCover.Analysis.MidpointGridTail
 
 namespace OAI
 

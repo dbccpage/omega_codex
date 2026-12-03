@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BipartiteHaar
-import number_theory.ostmann.conclusion.OverlapComponents
+import NumberTheory.Ostmann.Arithmetic.BipartiteHaar
+import NumberTheory.Ostmann.Conclusion.OverlapComponents
 
 namespace OAI
 

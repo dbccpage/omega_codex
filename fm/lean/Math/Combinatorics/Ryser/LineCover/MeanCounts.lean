@@ -1,6 +1,6 @@
-import combinatorics.ryser.line_cover.Process
-import combinatorics.ryser.line_cover.Deletion
-import combinatorics.ryser.geometry.Cardinality
+import Combinatorics.Ryser.LineCover.Process
+import Combinatorics.Ryser.LineCover.Deletion
+import Combinatorics.Ryser.Geometry.Cardinality
 
 namespace OAI
 

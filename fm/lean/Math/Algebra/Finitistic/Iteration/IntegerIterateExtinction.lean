@@ -1,5 +1,5 @@
-import algebra.finitistic.iteration.IntegerIterateAmplitude
-import algebra.finitistic.bar.BarAdditive
+import Algebra.Finitistic.Iteration.IntegerIterateAmplitude
+import Algebra.Finitistic.Bar.BarAdditive
 
 namespace OAI
 noncomputable section

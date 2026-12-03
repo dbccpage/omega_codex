@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.projective_line.ConnectionMatrix
-import algebraic_geometry.divisor_class.chern.projective_line.SobolevCoefficient
-import algebraic_geometry.divisor_class.chern.ConnectionMatrixSmooth
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveLine.ConnectionMatrix
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveLine.SobolevCoefficient
+import AlgebraicGeometry.DivisorClass.Chern.ConnectionMatrixSmooth
 
 /-! # Connection Energy Blocks -/
 

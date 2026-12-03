@@ -1,8 +1,8 @@
-import hierarchy.DescentOrdinaryMarkFromVenue
-import hierarchy.DescentDatedOrdinaryAny
-import hierarchy.DescentDatedBeforeSignedMaterial
-import hierarchy.DescentDatedPriorHeaderHeld
-import hierarchy.DescentOrdinaryVenueMachine
+import Hierarchy.DescentOrdinaryMarkFromVenue
+import Hierarchy.DescentDatedOrdinaryAny
+import Hierarchy.DescentDatedBeforeSignedMaterial
+import Hierarchy.DescentDatedPriorHeaderHeld
+import Hierarchy.DescentOrdinaryVenueMachine
 
 namespace OAI
 /-! The selected prior mark after the actual material, host roster and mark programs. -/

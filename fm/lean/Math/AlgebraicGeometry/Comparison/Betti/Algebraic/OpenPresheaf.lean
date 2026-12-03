@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.OpenForms
-import algebraic_geometry.comparison.betti.open.Image
+import AlgebraicGeometry.Comparison.Betti.OpenForms
+import AlgebraicGeometry.Comparison.Betti.Open.Image
 
 /-! # Open Presheaf -/
 

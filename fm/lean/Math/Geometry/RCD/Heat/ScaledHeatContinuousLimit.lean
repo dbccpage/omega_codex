@@ -1,5 +1,5 @@
-import geometry.rcd.heat.ScaledHeatContinuousCylinder
-import geometry.rcd.sobolev.ContinuousTimeCylinders
+import Geometry.RCD.Heat.ScaledHeatContinuousCylinder
+import Geometry.RCD.Sobolev.ContinuousTimeCylinders
 
 namespace OAI
 

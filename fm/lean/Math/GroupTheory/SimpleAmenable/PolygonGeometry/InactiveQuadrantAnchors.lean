@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.LocalChartDecisions
+import GroupTheory.SimpleAmenable.PolygonGeometry.LocalChartDecisions
 
 namespace OAI
 

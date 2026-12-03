@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.Coarea
+import Combinatorics.ThinTrees.Coarea
 
 namespace OAI
 

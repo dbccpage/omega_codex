@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.lattices.IntegralBilinearLattice
+import GroupTheory.PolycyclicRecognition.Lattices.IntegralBilinearLattice
 
 namespace OAI
 

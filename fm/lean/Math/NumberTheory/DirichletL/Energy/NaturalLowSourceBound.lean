@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.energy.LowFixedRadialEntry
-import number_theory.dirichlet_l.energy.OriginalProfileControl
-import number_theory.dirichlet_l.energy.InputParentCapacity
+import NumberTheory.DirichletL.Energy.LowFixedRadialEntry
+import NumberTheory.DirichletL.Energy.OriginalProfileControl
+import NumberTheory.DirichletL.Energy.InputParentCapacity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.FiniteEncodedHistory
+import Combinatorics.ContingencyTables.Machines.FiniteEncodedHistory
 
 namespace OAI
 

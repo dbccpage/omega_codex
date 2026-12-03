@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.CharacterBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.CharacterBasis
 
 /-! # Tame Characters -/
 

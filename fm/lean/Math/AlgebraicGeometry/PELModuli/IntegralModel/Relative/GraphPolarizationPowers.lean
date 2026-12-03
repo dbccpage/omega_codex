@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.presentations.GraphPolarizationPowers
-import algebraic_geometry.pel_moduli.integral_model.EndomorphismHom
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.GraphPolarizationPowers
+import AlgebraicGeometry.PELModuli.IntegralModel.EndomorphismHom
 
 /-! # Graph Polarization Powers -/
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CompleteWeakLimits
-import analysis.kadison_kastler.Haagerup
+import Analysis.KadisonKastler.CompleteWeakLimits
+import Analysis.KadisonKastler.Haagerup
 
 namespace OAI
 

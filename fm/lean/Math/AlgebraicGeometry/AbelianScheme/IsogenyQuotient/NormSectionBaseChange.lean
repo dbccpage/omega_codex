@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FramedNormSection
-import algebraic_geometry.abelian_scheme.isogeny_quotient.NormBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PullbackSectionSquares
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.SectionBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FramedNormSection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.NormBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PullbackSectionSquares
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.SectionBaseChange
 
 /-! # Norm Section Base Change -/
 

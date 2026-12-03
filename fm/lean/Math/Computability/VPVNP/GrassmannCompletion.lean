@@ -1,5 +1,5 @@
-import computability.vpvnp.IndependentCompletion
-import computability.vpvnp.GrassmannTypes
+import Computability.VPVNP.IndependentCompletion
+import Computability.VPVNP.GrassmannTypes
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.Algebra.CharP.Two
 

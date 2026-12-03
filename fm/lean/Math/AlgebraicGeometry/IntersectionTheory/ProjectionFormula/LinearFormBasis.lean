@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.HomogeneousCoordinateMap
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.HomogeneousCoordinateMap
 import Mathlib.RingTheory.MvPolynomial.Basic
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 

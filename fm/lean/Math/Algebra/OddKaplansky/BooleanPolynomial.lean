@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.SourceGluing
+import Algebra.OddKaplansky.SourceGluing
 
 namespace OAI
 

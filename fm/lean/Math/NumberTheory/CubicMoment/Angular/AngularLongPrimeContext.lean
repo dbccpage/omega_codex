@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularLongPrimeSaving
-import number_theory.cubic_moment.angular.AngularKummerAlgebra
-import number_theory.cubic_moment.estimates.LargestPrimeCancellation
+import NumberTheory.CubicMoment.Angular.AngularLongPrimeSaving
+import NumberTheory.CubicMoment.Angular.AngularKummerAlgebra
+import NumberTheory.CubicMoment.Estimates.LargestPrimeCancellation
 
 namespace OAI
 

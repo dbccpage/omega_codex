@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.KaehlerPointDetection
-import algebraic_geometry.abelian_moduli.reference_family.regular.IntrinsicAffineTangent
-import algebraic_geometry.comparison.betti.KaehlerEquivalence
-import algebraic_geometry.comparison.betti.smooth.FormRealization
-import analysis.differential_forms.manifold.Holomorphic
+import AlgebraicGeometry.AbelianScheme.TateComparison.KaehlerPointDetection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.IntrinsicAffineTangent
+import AlgebraicGeometry.Comparison.Betti.KaehlerEquivalence
+import AlgebraicGeometry.Comparison.Betti.Smooth.FormRealization
+import Analysis.DifferentialForms.Manifold.Holomorphic
 
 /-! # Affine Form Faithfulness -/
 

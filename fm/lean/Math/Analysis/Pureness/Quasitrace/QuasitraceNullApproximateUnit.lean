@@ -1,4 +1,4 @@
-import analysis.pureness.quasitrace.QuasitraceQuotientNorm
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientNorm
 import Mathlib.Analysis.CStarAlgebra.ApproximateUnit
 
 namespace OAI

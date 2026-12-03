@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.FactorizationPointCondition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FactorizationPointCondition
 
 /-! # Isomorphic Factorization Transport -/
 

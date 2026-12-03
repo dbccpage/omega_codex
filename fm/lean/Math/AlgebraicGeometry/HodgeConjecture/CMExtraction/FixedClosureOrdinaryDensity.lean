@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.FixedClosureOrdinaryPrime
-import algebraic_geometry.pel_moduli.cm_points.OrdinaryReduction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.FixedClosureOrdinaryPrime
+import AlgebraicGeometry.PELModuli.CMPoints.OrdinaryReduction
 
 /-! # Fixed Closure Ordinary Density -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSymmetrizedMaskedIntegral
-import number_theory.ostmann.arithmetic.MovingTemplateExternalMultiplier
+import NumberTheory.Ostmann.Arithmetic.MovingSymmetrizedMaskedIntegral
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateExternalMultiplier
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.diluted_spin.IntegratedFiniteUpper
-import probability.diluted_spin.RealEncoding
+import Probability.DilutedSpin.IntegratedFiniteUpper
+import Probability.DilutedSpin.RealEncoding
 
 namespace OAI
 

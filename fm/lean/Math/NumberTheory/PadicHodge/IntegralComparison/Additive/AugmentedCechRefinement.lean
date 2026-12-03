@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechRefinementTotal
-import number_theory.padic_hodge.integral_comparison.additive.TotalQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechRefinementTotal
+import NumberTheory.PadicHodge.IntegralComparison.Additive.TotalQuasiIso
 
 /-! # Augmented Cech Refinement -/
 

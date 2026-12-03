@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordGreedyInit
-import computability.vpvnp.CompressorRecordGreedyWalk
+import Computability.VPVNP.CompressorRecordGreedyInit
+import Computability.VPVNP.CompressorRecordGreedyWalk
 
 /-!
 # Preparing a greedy vertex record in a fresh burst call

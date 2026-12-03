@@ -1,5 +1,5 @@
-import algebraic_geometry.stable_coordinate.FrameScaling
-import algebraic_geometry.stable_coordinate.CoactionLND
+import AlgebraicGeometry.StableCoordinate.FrameScaling
+import AlgebraicGeometry.StableCoordinate.CoactionLND
 
 namespace OAI
 

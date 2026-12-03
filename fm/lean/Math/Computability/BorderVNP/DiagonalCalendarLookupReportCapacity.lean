@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarLookupReportTests
-import computability.border_vnp.DiagonalCalendarReportCapacityTerm
+import Computability.BorderVNP.DiagonalCalendarLookupReportTests
+import Computability.BorderVNP.DiagonalCalendarReportCapacityTerm
 
 /-! # Capacity of the report processor reached by the calendar's selected lookup -/
 

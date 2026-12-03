@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialLocalSeparation
-import group_theory.polycyclic_recognition.geometry.TriangularExponentialKernel
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialLocalSeparation
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularExponentialKernel
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Topology.Algebra.Algebra
 

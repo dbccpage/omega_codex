@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.FlatCotangentBaseChange
+import AlgebraicGeometry.Resolution.Blowups.FlatCotangentBaseChange
 import Mathlib.RingTheory.Localization.BaseChange
 import Mathlib.RingTheory.Flat.Localization
 

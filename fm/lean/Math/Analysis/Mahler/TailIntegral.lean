@@ -1,4 +1,4 @@
-import analysis.mahler.PlanarEstimates
+import Analysis.Mahler.PlanarEstimates
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 namespace OAI

@@ -1,10 +1,10 @@
 import Mathlib
-import probability.sk_barriers.replicas.TripleScaleStats
-import probability.sk_barriers.scalar.SuffixPartitionSusceptibility
-import probability.sk_barriers.replicas.TripleDecoupling
-import probability.sk_barriers.replicas.TripleTimeBlocks
-import probability.sk_barriers.hierarchy.WeightedBlockFactors
-import probability.sk_barriers.hierarchy.TimeChainOnAnalytic
+import Probability.SKBarriers.Replicas.TripleScaleStats
+import Probability.SKBarriers.Scalar.SuffixPartitionSusceptibility
+import Probability.SKBarriers.Replicas.TripleDecoupling
+import Probability.SKBarriers.Replicas.TripleTimeBlocks
+import Probability.SKBarriers.Hierarchy.WeightedBlockFactors
+import Probability.SKBarriers.Hierarchy.TimeChainOnAnalytic
 
 namespace OAI
 

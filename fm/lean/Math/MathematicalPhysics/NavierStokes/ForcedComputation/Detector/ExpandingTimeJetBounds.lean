@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingCenterBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingCenterBounds
 
 namespace OAI
 

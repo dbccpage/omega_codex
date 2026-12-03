@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.cook_levin.TableauDirectories
-import combinatorics.k_median.machines.LocalCompiler
+import Combinatorics.KMedian.CookLevin.TableauDirectories
+import Combinatorics.KMedian.Machines.LocalCompiler
 
 namespace OAI
 

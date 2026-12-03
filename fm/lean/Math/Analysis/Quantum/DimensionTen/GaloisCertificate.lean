@@ -1,5 +1,5 @@
-import analysis.quantum.dimension_ten.Mod41Result
-import analysis.quantum.dimension_ten.ModularPermutations
+import Analysis.Quantum.DimensionTen.Mod41Result
+import Analysis.Quantum.DimensionTen.ModularPermutations
 
 namespace OAI
 

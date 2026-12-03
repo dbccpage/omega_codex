@@ -1,1 +1,1 @@
-import computability.mean_payoff.Model
+import Computability.MeanPayoff.Model

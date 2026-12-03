@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CopiedLayerSpace
+import Combinatorics.Progressions.Estimates.CopiedLayerSpace
 
 namespace OAI
 

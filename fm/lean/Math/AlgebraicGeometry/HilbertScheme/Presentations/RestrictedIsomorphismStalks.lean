@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.StalkIsomorphismFromRestriction
+import AlgebraicGeometry.HilbertScheme.Presentations.StalkIsomorphismFromRestriction
 
 /-! # Restricted Isomorphism Stalks -/
 

@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.scalar.Universal
+import Geometry.Convex.GeneralMahler.Scalar.Universal
 
 namespace OAI
 /-! Finite-area bound and infinite tail for K. -/

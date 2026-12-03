@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealIntervalDerivativeControl
+import Geometry.NodalSets.Elliptic.RealIntervalDerivativeControl
 
 namespace OAI
 

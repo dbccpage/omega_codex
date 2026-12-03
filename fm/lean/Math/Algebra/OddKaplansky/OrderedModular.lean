@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.ModularSource
+import Algebra.OddKaplansky.ModularSource
 
 namespace OAI
 

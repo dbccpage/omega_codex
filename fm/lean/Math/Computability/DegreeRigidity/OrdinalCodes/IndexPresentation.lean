@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.OrderMatrixRecursive
-import computability.degree_rigidity.ordinal_codes.IndexJoin
+import Computability.DegreeRigidity.Effective.OrderMatrixRecursive
+import Computability.DegreeRigidity.OrdinalCodes.IndexJoin
 
 namespace OAI
 

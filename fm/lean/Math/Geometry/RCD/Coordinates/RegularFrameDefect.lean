@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularCoreFrameDefect
-import geometry.rcd.coordinates.RegularTestAlgebra
+import Geometry.RCD.Coordinates.RegularCoreFrameDefect
+import Geometry.RCD.Coordinates.RegularTestAlgebra
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorBlockHeaderPlan
-import computability.vpvnp.CompressorSourceWalk
+import Computability.VPVNP.CompressorBlockHeaderPlan
+import Computability.VPVNP.CompressorSourceWalk
 
 /-!
 # Chronological publication of selected compressor level headers

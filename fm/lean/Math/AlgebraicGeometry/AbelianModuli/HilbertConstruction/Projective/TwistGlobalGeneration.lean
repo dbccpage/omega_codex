@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.CoverGlobalGeneration
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_coordinate.Nonvanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_twisting.TensorPowers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.CoverGlobalGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveCoordinate.Nonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveTwisting.TensorPowers
 
 /-! # Twist Global Generation -/
 

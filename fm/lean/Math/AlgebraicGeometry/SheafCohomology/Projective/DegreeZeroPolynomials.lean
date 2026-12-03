@@ -1,8 +1,8 @@
-import algebraic_geometry.sheaf_cohomology.projective.NonnegativeLaurentPolynomials
-import algebraic_geometry.sheaf_cohomology.projective.CochainZeroKernel
-import algebraic_geometry.sheaf_cohomology.projective.TwistCechWeights
-import algebraic_geometry.sheaf_cohomology.projective.BaseZeroSections
-import algebraic_geometry.sheaf_cohomology.projective.PolynomialSections
+import AlgebraicGeometry.SheafCohomology.Projective.NonnegativeLaurentPolynomials
+import AlgebraicGeometry.SheafCohomology.Projective.CochainZeroKernel
+import AlgebraicGeometry.SheafCohomology.Projective.TwistCechWeights
+import AlgebraicGeometry.SheafCohomology.Projective.BaseZeroSections
+import AlgebraicGeometry.SheafCohomology.Projective.PolynomialSections
 
 /-! # Degree Zero Polynomials -/
 

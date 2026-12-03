@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.FirstColumns
+import NumberTheory.DirichletL.Moments.FirstColumns
 
 namespace OAI
 

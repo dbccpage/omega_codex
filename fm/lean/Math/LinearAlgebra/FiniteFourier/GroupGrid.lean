@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.Cyclic
-import linear_algebra.finite_fourier.GridFactor
-import linear_algebra.finite_fourier.InverseComplexity
-import linear_algebra.finite_fourier.LayerSynchronization
+import LinearAlgebra.FiniteFourier.Cyclic
+import LinearAlgebra.FiniteFourier.GridFactor
+import LinearAlgebra.FiniteFourier.InverseComplexity
+import LinearAlgebra.FiniteFourier.LayerSynchronization
 
 /-! # The character transform is a product of geometric grids
 

@@ -1,4 +1,4 @@
-import analysis.littlewood.BlockSampling
+import Analysis.Littlewood.BlockSampling
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.TensorDifferential
-import mathematical_physics.continuum_coulomb.one_particle.CorrectedResidualPairing
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.TensorDifferential
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CorrectedResidualPairing
 
 namespace OAI
 

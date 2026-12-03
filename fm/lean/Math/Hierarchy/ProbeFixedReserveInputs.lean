@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedStockOperands
+import Hierarchy.ProbeFixedStockOperands
 
 namespace OAI
 /-! # Decision and reserve operands of the actual chronological stock pass -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.InvariantBasisOf
+import AlgebraicGeometry.Quotients.FiniteDescent.InvariantBasisOf
 import Mathlib.LinearAlgebra.Charpoly.Basic
 import Mathlib.LinearAlgebra.Charpoly.ToMatrix
 import Mathlib.RingTheory.Norm.Basic

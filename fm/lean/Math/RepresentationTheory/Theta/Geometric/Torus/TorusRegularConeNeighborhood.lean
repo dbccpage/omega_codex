@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.torus.TorusCone
-import geometry.complex_torus.riemann_projectivity.GraphRegular
-import representation_theory.theta.geometric.torus.TorusRegularConeEquations
+import RepresentationTheory.Theta.Geometric.Torus.TorusCone
+import Geometry.ComplexTorus.RiemannProjectivity.GraphRegular
+import RepresentationTheory.Theta.Geometric.Torus.TorusRegularConeEquations
 
 /-! # Torus Regular Cone Neighborhood -/
 

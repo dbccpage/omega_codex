@@ -1,7 +1,7 @@
 import Mathlib
-import number_theory.pi_exponent.geometry.CurveContactSum
-import number_theory.pi_exponent.geometry.PlaceCenteredBranch
-import number_theory.pi_exponent.jets.OrdinaryAuxiliaryJet
+import NumberTheory.PiExponent.Geometry.CurveContactSum
+import NumberTheory.PiExponent.Geometry.PlaceCenteredBranch
+import NumberTheory.PiExponent.Jets.OrdinaryAuxiliaryJet
 
 namespace OAI
 

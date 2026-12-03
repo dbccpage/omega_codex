@@ -1,7 +1,7 @@
 import Mathlib
-import probability.binary_sweep.tensor_bounds.SignedBlock
-import probability.binary_sweep.tensor_bounds.SignedWhitening
-import probability.binary_sweep.representations.IsotypicCentrality
+import Probability.BinarySweep.TensorBounds.SignedBlock
+import Probability.BinarySweep.TensorBounds.SignedWhitening
+import Probability.BinarySweep.Representations.IsotypicCentrality
 
 namespace OAI
 

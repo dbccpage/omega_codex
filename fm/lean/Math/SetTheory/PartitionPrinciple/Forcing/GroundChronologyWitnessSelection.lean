@@ -1,5 +1,5 @@
-import set_theory.partition_principle.models.GroundOrdinalPartitionInjectionAssembly
-import set_theory.partition_principle.transfinite.GroundChronologyLayerRelation
+import SetTheory.PartitionPrinciple.Models.GroundOrdinalPartitionInjectionAssembly
+import SetTheory.PartitionPrinciple.Transfinite.GroundChronologyLayerRelation
 
 namespace OAI
 

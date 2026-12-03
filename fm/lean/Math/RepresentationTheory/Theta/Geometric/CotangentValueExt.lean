@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.PointCotangent
+import RepresentationTheory.Theta.Geometric.PointCotangent
 
 /-! # Cotangent Value Ext -/
 

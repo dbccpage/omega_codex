@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.sphere.general.Ballot
-import linear_algebra.matrix_exponent.sphere.panel.Terminal
-import linear_algebra.matrix_exponent.sphere.geometry.Exterior
-import linear_algebra.matrix_exponent.sphere.panel.Shapes
-import linear_algebra.matrix_exponent.sphere.waves.Price
-import linear_algebra.matrix_exponent.sphere.general.Scales
-import linear_algebra.matrix_exponent.sphere.waves.Scenario
-import linear_algebra.matrix_exponent.rounds.contraction.Access
+import LinearAlgebra.MatrixExponent.Sphere.General.Ballot
+import LinearAlgebra.MatrixExponent.Sphere.Panel.Terminal
+import LinearAlgebra.MatrixExponent.Sphere.Geometry.Exterior
+import LinearAlgebra.MatrixExponent.Sphere.Panel.Shapes
+import LinearAlgebra.MatrixExponent.Sphere.Waves.Price
+import LinearAlgebra.MatrixExponent.Sphere.General.Scales
+import LinearAlgebra.MatrixExponent.Sphere.Waves.Scenario
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
 
 /-! # Occupied-cell indices for printed profiles -/
 

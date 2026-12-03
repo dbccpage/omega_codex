@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.CountableCompactDomains
-import geometry.rcd.metric.PointedFunctionTransfer
+import Geometry.RCD.Sobolev.CountableCompactDomains
+import Geometry.RCD.Metric.PointedFunctionTransfer
 
 namespace OAI
 

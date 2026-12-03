@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PrimeBinomialDivisibility
-import algebraic_geometry.abelian_moduli.hilbert_construction.RingIntegerBinomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PrimeBinomialDivisibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RingIntegerBinomial
 import Mathlib.Algebra.BigOperators.Intervals
 
 /-! # Prime Power Binomial Linearization -/

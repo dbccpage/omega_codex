@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.UniformReflectionProfile
-import number_theory.dirichlet_l.moments.OneReflectionScaleEnergy
+import NumberTheory.DirichletL.Moments.UniformReflectionProfile
+import NumberTheory.DirichletL.Moments.OneReflectionScaleEnergy
 
 namespace OAI
 

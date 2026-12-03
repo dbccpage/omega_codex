@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.control_prefix.CanonicalLabels
-import algebraic_geometry.resolution.blowups.control_prefix.EtaleNaturality
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.CanonicalLabels
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.EtaleNaturality
 
 /-! # Canonical Boundary Naturality -/
 

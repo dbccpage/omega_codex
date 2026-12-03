@@ -1,5 +1,5 @@
-import analysis.weak_infiniteness.WordTensorDensity
-import analysis.weak_infiniteness.CrossUniverseTensorMap
+import Analysis.WeakInfiniteness.WordTensorDensity
+import Analysis.WeakInfiniteness.CrossUniverseTensorMap
 
 namespace OAI
 

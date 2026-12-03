@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_sieve.SignedSquarefreeRange
+import NumberTheory.Ostmann.QuadraticSieve.SignedSquarefreeRange
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import representation_theory.theta.geometric.torus.TorusCone
-import representation_theory.theta.geometric.torus.TorusSmoothChartEmbedding
-import representation_theory.theta.geometric.torus.TorusProjectiveIrreducibility
-import geometry.complex_torus.riemann_projectivity.ClosureChartIff
-import geometry.complex_torus.riemann_projectivity.ClosureChartF
-import representation_theory.theta.geometric.torus.ProjectiveModel
+import RepresentationTheory.Theta.Geometric.Torus.TorusCone
+import RepresentationTheory.Theta.Geometric.Torus.TorusSmoothChartEmbedding
+import RepresentationTheory.Theta.Geometric.Torus.TorusProjectiveIrreducibility
+import Geometry.ComplexTorus.RiemannProjectivity.ClosureChartIff
+import Geometry.ComplexTorus.RiemannProjectivity.ClosureChartF
+import RepresentationTheory.Theta.Geometric.Torus.ProjectiveModel
 
 /-! # Smooth Projective Model -/
 

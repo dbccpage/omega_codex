@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.neighbor.Counting
-import algebraic_geometry.isogenies.neighbor_counting.Construction
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Construction
-import algebraic_geometry.pel_moduli.cm_points.Primes
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Neighbor.Counting
+import AlgebraicGeometry.Isogenies.NeighborCounting.Construction
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Construction
+import AlgebraicGeometry.PELModuli.CMPoints.Primes
 
 /-! # Established Ordinary -/
 

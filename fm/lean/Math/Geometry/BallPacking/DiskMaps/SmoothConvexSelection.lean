@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.disk_maps.CubicAreaExhaustion
+import Geometry.BallPacking.DiskMaps.CubicAreaExhaustion
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.transport.DerivEventuallyUpperRight
-import geometry.weak_hessian.transport.BoundedHopfMapNorm
-import geometry.weak_hessian.heat_flow.CheegerHeatBoundedPairing
+import Geometry.WeakHessian.Transport.DerivEventuallyUpperRight
+import Geometry.WeakHessian.Transport.BoundedHopfMapNorm
+import Geometry.WeakHessian.HeatFlow.CheegerHeatBoundedPairing
 
 namespace OAI
 

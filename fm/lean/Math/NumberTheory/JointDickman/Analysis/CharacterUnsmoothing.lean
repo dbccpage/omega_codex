@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.CharacterUnsmoothingBounds
-import number_theory.joint_dickman.amplification.UnsmoothingPowerBound
+import NumberTheory.JointDickman.Analysis.CharacterUnsmoothingBounds
+import NumberTheory.JointDickman.Amplification.UnsmoothingPowerBound
 
 namespace OAI
 

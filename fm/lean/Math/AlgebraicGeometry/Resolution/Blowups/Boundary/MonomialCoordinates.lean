@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.LabelledBoundaryMonomialTransform
-import algebraic_geometry.resolution.blowups.boundary_model.LogarithmicCoordinates
+import AlgebraicGeometry.Resolution.Blowups.LabelledBoundaryMonomialTransform
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.LogarithmicCoordinates
 
 /-! # Monomial Coordinates -/
 

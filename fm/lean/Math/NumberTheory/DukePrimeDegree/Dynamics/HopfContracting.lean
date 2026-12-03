@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.HopfPairs
-import number_theory.duke_prime_degree.geometry.CompactAction
+import NumberTheory.DukePrimeDegree.Dynamics.HopfPairs
+import NumberTheory.DukePrimeDegree.Geometry.CompactAction
 
 namespace OAI
 

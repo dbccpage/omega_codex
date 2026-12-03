@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.approximation.CapCoveredDamping
-import mathematical_physics.boltzmann.branching.EndpointHistoryMass
+import MathematicalPhysics.Boltzmann.Approximation.CapCoveredDamping
+import MathematicalPhysics.Boltzmann.Branching.EndpointHistoryMass
 
 namespace OAI
 

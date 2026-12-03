@@ -1,7 +1,7 @@
-import three_flat.diagonal.NativeWarmSources
-import hierarchy.TraceReceiverOriginalOperands
-import hierarchy.TraceReceiverSeedOffset
-import three_flat.diagonal.PhysicalTypedAdmission
+import ThreeFlat.Diagonal.NativeWarmSources
+import Hierarchy.TraceReceiverOriginalOperands
+import Hierarchy.TraceReceiverSeedOffset
+import ThreeFlat.Diagonal.PhysicalTypedAdmission
 
 namespace OAI
 /-! # Original seed operands recovered from the emitted interval and chronological rows -/

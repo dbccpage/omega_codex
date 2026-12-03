@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.JointBooleanGoodWeight
-import combinatorics.progressions.estimates.SigmaWeightDerivative
+import Combinatorics.Progressions.Estimates.JointBooleanGoodWeight
+import Combinatorics.Progressions.Estimates.SigmaWeightDerivative
 
 namespace OAI
 

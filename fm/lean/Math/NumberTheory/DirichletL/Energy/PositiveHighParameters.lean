@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.PositiveHighSource
-import number_theory.dirichlet_l.energy.OriginalProfileControl
+import NumberTheory.DirichletL.Energy.PositiveHighSource
+import NumberTheory.DirichletL.Energy.OriginalProfileControl
 
 namespace OAI
 

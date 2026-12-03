@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairPattern
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportSources
+import NumberTheory.Ostmann.Arithmetic.HistoryPairPattern
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportSources
 
 namespace OAI
 

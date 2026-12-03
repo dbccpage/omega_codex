@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
-import number_theory.jacobsthal.estimates.PairedDeficitPositivity
-import number_theory.jacobsthal.sieve.BuchstabBridge
+import NumberTheory.Jacobsthal.Estimates.PairedDeficitPositivity
+import NumberTheory.Jacobsthal.Sieve.BuchstabBridge
 
 namespace OAI
 

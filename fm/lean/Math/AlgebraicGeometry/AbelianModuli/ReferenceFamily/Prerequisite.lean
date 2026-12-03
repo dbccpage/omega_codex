@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.HilbertConstructionInterface
-import algebraic_geometry.picard.theta_construction.DefinitionsIntegral
-import geometry.complex_ball.ArithmeticQuotientEquationsData
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HilbertConstructionInterface
+import AlgebraicGeometry.Picard.ThetaConstruction.DefinitionsIntegral
+import Geometry.ComplexBall.ArithmeticQuotientEquationsData
 
 /-! # Prerequisite -/
 

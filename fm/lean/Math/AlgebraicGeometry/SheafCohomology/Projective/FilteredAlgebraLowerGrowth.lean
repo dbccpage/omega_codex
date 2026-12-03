@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.PolynomialFilteredAlgebra
-import algebraic_geometry.sheaf_cohomology.projective.NoetherNormalizationDimension
+import AlgebraicGeometry.SheafCohomology.Projective.PolynomialFilteredAlgebra
+import AlgebraicGeometry.SheafCohomology.Projective.NoetherNormalizationDimension
 
 /-! # Filtered Algebra Lower Growth -/
 

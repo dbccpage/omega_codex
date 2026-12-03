@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.EuclideanHarmonicCompactExtension
+import Geometry.RCD.Harmonic.EuclideanHarmonicCompactExtension
 import Mathlib.Analysis.InnerProductSpace.Calculus
 
 namespace OAI

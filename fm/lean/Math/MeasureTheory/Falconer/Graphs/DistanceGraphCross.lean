@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.SelectedDistanceAssembly
-import measure_theory.falconer.graphs.GraphOriginalNonedgePower
+import MeasureTheory.Falconer.Estimates.SelectedDistanceAssembly
+import MeasureTheory.Falconer.Graphs.GraphOriginalNonedgePower
 
 namespace OAI
 

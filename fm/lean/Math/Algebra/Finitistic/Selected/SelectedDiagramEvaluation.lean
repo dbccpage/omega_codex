@@ -1,6 +1,6 @@
-import algebra.finitistic.selected.SelectedFixedDiagram
-import algebra.finitistic.localization.SourceOddDoubleEvaluation
-import algebra.finitistic.localization.DiagramEvaluationSquares
+import Algebra.Finitistic.Selected.SelectedFixedDiagram
+import Algebra.Finitistic.Localization.SourceOddDoubleEvaluation
+import Algebra.Finitistic.Localization.DiagramEvaluationSquares
 
 namespace OAI
 noncomputable section

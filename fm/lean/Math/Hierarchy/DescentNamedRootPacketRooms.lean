@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedCalendarRootPacket
-import hierarchy.DescentNamedPrivatePageRooms
-import hierarchy.DescentPhysicalRootHeaderHeads
+import Hierarchy.DescentNamedCalendarRootPacket
+import Hierarchy.DescentNamedPrivatePageRooms
+import Hierarchy.DescentPhysicalRootHeaderHeads
 
 namespace OAI
 /-! # The projected count, original source depths and private apertures at the same reached root -/

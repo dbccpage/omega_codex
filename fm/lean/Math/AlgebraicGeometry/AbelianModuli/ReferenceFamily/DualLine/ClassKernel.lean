@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.ClassZeroCriterion
-import algebraic_geometry.quotients.finite_descent.LineBundleDual
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.ClassMonoid
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.ClassZeroCriterion
+import AlgebraicGeometry.Quotients.FiniteDescent.LineBundleDual
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.ClassMonoid
 
 /-! # Class Kernel -/
 

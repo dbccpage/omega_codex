@@ -1,4 +1,4 @@
-import computability.vpvnp.GrammarLabels
+import Computability.VPVNP.GrammarLabels
 import Mathlib.Combinatorics.Enumerative.Catalan.Basic
 
 /-! # Size bounds for the ordered circuit grammar

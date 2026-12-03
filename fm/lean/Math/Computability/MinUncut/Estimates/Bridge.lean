@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.search.SampleEnumeration
-import computability.min_uncut.graphs.GraphOutput
-import computability.min_uncut.pcp.Hastad
+import Computability.MinUncut.Search.SampleEnumeration
+import Computability.MinUncut.Graphs.GraphOutput
+import Computability.MinUncut.PCP.Hastad
 
 namespace OAI
 

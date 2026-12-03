@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.AnnularL2Resolution
-import analysis.lipschitz_hilbert.packets.VerticalFrameBound
-import analysis.lipschitz_hilbert.estimates.FiniteEnergySchur
+import Analysis.LipschitzHilbert.Fourier.AnnularL2Resolution
+import Analysis.LipschitzHilbert.Packets.VerticalFrameBound
+import Analysis.LipschitzHilbert.Estimates.FiniteEnergySchur
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.Oscillator
-import representation_theory.weil.unitary_splitting.TestSpaceAnalysis
+import RepresentationTheory.Weil.UnitarySplitting.Oscillator
+import RepresentationTheory.Weil.UnitarySplitting.TestSpaceAnalysis
 
 /-! # Weak -/
 

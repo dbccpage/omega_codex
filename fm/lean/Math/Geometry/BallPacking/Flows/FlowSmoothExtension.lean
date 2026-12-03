@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.flows.ManifoldFormTransport
+import Geometry.BallPacking.Flows.ManifoldFormTransport
 
 namespace OAI
 

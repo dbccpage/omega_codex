@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.ScaleSums
+import Analysis.Fourier.SquareFunction.ScaleSums
 
 /-! Sharp dyadic summation for Fourier transforms of endpoint power singularities.
 The two positive exponents describe the low-frequency size and the excess

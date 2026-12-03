@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.relative.PoincareOperators
-import algebraic_geometry.abelian_moduli.reference_family.relative.DualPoincare
-import algebraic_geometry.pel_moduli.integral_model.finite.Actions
-import algebraic_geometry.abelian_moduli.reference_family.relative.DualGroupMorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Relative.PoincareOperators
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Relative.DualPoincare
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.Actions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Relative.DualGroupMorphism
 
 /-! # Dual Endomorphism Additivity -/
 

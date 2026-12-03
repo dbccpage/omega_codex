@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMRowChoiceWork
-import hierarchy.ProtocolRAMBoughtCatalogue
-import hierarchy.ProtocolRAMCatalogueRowBounds
+import Hierarchy.ProtocolRAMRowChoiceWork
+import Hierarchy.ProtocolRAMBoughtCatalogue
+import Hierarchy.ProtocolRAMCatalogueRowBounds
 
 namespace OAI
 /-! # Input-size independent cost of the acquired endpoint expressions -/

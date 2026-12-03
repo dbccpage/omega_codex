@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.CallableInvoke
-import optimization.linear_programming.compression.SignWireTagProgram
+import Optimization.LinearProgramming.RAM.CallableInvoke
+import Optimization.LinearProgramming.Compression.SignWireTagProgram
 
 /-! Isolate an entire numerical comparison in the outer even RAM bank. The
 odd caller frame can contain the actual linked BitRAM heap and need not encode

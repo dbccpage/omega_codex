@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.PublicComposition
-import combinatorics.ramsey_five.entropy.IndependentLaw
-import combinatorics.ramsey_five.trees.PivotTree
+import Combinatorics.RamseyFive.Entropy.PublicComposition
+import Combinatorics.RamseyFive.Entropy.IndependentLaw
+import Combinatorics.RamseyFive.Trees.PivotTree
 
 namespace OAI
 

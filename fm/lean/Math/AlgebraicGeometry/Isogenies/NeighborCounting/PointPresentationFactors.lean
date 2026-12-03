@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.kernel.FactorSquares
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.FactorSquares
 
 /-! # Point Presentation Factors -/
 

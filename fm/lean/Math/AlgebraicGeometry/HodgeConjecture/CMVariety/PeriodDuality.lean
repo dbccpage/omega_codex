@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.ProjectiveTorusData
+import AlgebraicGeometry.HodgeConjecture.CMVariety.ProjectiveTorusData
 
 /-! # Period Duality -/
 

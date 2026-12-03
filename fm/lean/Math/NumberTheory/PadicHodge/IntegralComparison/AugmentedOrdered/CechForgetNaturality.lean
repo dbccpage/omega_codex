@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechForget
-import number_theory.padic_hodge.integral_comparison.TotalProjectionNaturality
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechForget
+import NumberTheory.PadicHodge.IntegralComparison.TotalProjectionNaturality
 import Mathlib.Algebra.Homology.ShortComplex.Abelian
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex

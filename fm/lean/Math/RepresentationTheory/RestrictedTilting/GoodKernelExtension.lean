@@ -1,5 +1,5 @@
-import representation_theory.restricted_tilting.GoodKernel
-import representation_theory.restricted_tilting.RepProducts
+import RepresentationTheory.RestrictedTilting.GoodKernel
+import RepresentationTheory.RestrictedTilting.RepProducts
 
 namespace OAI
 

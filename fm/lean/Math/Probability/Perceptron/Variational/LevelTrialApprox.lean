@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.UpperContact
+import Probability.Perceptron.Variational.UpperContact
 
 namespace OAI
 

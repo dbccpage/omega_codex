@@ -1,6 +1,6 @@
-import probability.gamma_passage.Environment
-import probability.gamma_passage.FirstMoment
-import probability.gamma_passage.SurvivalQuantile
+import Probability.GammaPassage.Environment
+import Probability.GammaPassage.FirstMoment
+import Probability.GammaPassage.SurvivalQuantile
 import Mathlib.MeasureTheory.Function.Floor
 import Mathlib.Probability.Independence.Basic
 import Lean.Elab.Tactic.Omega

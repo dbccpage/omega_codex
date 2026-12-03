@@ -1,4 +1,4 @@
-import group_theory.kervaire.SpectralMeasures
+import GroupTheory.Kervaire.SpectralMeasures
 
 namespace OAI
 

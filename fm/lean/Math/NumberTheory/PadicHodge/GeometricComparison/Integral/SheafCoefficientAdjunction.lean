@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.ExtAdjunction
-import number_theory.padic_hodge.integral_comparison.module.SheafUniverses
+import AlgebraicGeometry.SheafCohomology.ExtAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.Module.SheafUniverses
 import Mathlib
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 import Mathlib.RingTheory.Flat.TorsionFree

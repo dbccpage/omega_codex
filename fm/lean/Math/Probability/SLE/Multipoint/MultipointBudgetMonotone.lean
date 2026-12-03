@@ -1,5 +1,5 @@
-import probability.sle.multipoint.MultipointGlobalDiscount
-import probability.sle.multipoint.MultipointInitialParameters
+import Probability.SLE.Multipoint.MultipointGlobalDiscount
+import Probability.SLE.Multipoint.MultipointInitialParameters
 
 namespace OAI
 

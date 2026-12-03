@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.RawPathSystem
-import combinatorics.ramsey.cycle_clique.construction.RepresentativeOutside
+import Combinatorics.Ramsey.CycleClique.Construction.RawPathSystem
+import Combinatorics.Ramsey.CycleClique.Construction.RepresentativeOutside
 
 namespace OAI
 

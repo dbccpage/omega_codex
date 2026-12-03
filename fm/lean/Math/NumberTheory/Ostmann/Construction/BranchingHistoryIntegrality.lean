@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.BranchingHistoryReplay
-import number_theory.ostmann.arithmetic.ReconstructionIntegrality
+import NumberTheory.Ostmann.Construction.BranchingHistoryReplay
+import NumberTheory.Ostmann.Arithmetic.ReconstructionIntegrality
 
 namespace OAI
 

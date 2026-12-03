@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.ball_packing.fredholm.CompactFredholmAlternative
-import geometry.ball_packing.necessity.C1Energy
-import geometry.ball_packing.necessity.NonlinearCR
+import Geometry.BallPacking.Fredholm.CompactFredholmAlternative
+import Geometry.BallPacking.Necessity.C1Energy
+import Geometry.BallPacking.Necessity.NonlinearCR
 
 namespace OAI
 

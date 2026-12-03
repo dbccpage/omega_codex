@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.coarse.CoarseInputGuard
+import Combinatorics.EditApproximation.Coarse.CoarseInputGuard
 
 namespace OAI
 

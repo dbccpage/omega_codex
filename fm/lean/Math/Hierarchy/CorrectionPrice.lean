@@ -1,5 +1,5 @@
-import hierarchy.CorrectionProducts
-import hierarchy.SparseCorrection
+import Hierarchy.CorrectionProducts
+import Hierarchy.SparseCorrection
 
 namespace OAI
 /-! # Price discount for the discarded part of a sparse tensor expansion -/

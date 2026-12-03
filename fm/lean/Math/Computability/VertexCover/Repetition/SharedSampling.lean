@@ -1,8 +1,8 @@
 import Mathlib
-import computability.vertex_cover.games.Stochastic
-import computability.vertex_cover.information.GamesAdapter
-import computability.vertex_cover.sampling.SharedProfiles
-import computability.vertex_cover.repetition.Overlap
+import Computability.VertexCover.Games.Stochastic
+import Computability.VertexCover.Information.GamesAdapter
+import Computability.VertexCover.Sampling.SharedProfiles
+import Computability.VertexCover.Repetition.Overlap
 
 namespace OAI
 

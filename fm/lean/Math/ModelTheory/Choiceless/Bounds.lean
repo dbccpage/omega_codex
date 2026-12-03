@@ -1,4 +1,4 @@
-import model_theory.choiceless.Reachability
+import ModelTheory.Choiceless.Reachability
 
 namespace OAI
 

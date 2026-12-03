@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.HitEventUpperSet
-import probability.critical_percolation.product_measure.MeasurableSetRestrict
-import probability.critical_percolation.product_measure.FiniteInterpolationMeasure
+import Probability.CriticalPercolation.GraphGeometry.HitEventUpperSet
+import Probability.CriticalPercolation.ProductMeasure.MeasurableSetRestrict
+import Probability.CriticalPercolation.ProductMeasure.FiniteInterpolationMeasure
 
 namespace OAI
 

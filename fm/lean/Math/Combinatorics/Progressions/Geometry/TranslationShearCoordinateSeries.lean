@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.TranslationShearExponentialOver
-import combinatorics.progressions.estimates.WeightedTranslationShearExponential
+import Combinatorics.Progressions.Estimates.TranslationShearExponentialOver
+import Combinatorics.Progressions.Estimates.WeightedTranslationShearExponential
 
 namespace OAI
 

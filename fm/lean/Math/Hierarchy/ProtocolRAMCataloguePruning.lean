@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCatalogueRows
-import hierarchy.ProbeReportedGeometry
+import Hierarchy.ProtocolRAMCatalogueRows
+import Hierarchy.ProbeReportedGeometry
 
 namespace OAI
 /-! # Genuine paid catalogue rows realize the global physical board for pruning -/

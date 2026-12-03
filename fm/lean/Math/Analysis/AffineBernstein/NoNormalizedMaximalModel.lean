@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ActualLogCells
-import analysis.affine_bernstein.ModelPositiveLogMass
+import Analysis.AffineBernstein.ActualLogCells
+import Analysis.AffineBernstein.ModelPositiveLogMass
 
 namespace OAI
 

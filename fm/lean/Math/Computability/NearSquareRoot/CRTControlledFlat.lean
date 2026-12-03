@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTControlledWordSlots
-import computability.near_square_root.CRTControlledResidues
-import computability.integer_multiplication.curtain.Scanner
+import Computability.NearSquareRoot.CRTControlledWordSlots
+import Computability.NearSquareRoot.CRTControlledResidues
+import Computability.IntegerMultiplication.Curtain.Scanner
 
 /-! # Controlled XOR on contiguous slices of a single binary address -/
 

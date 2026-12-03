@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.principal.CartierChow
-import algebraic_geometry.divisors.line_bundles.principal.FiberSpecialization
-import algebraic_geometry.divisors.line_bundles.open.RelationLifting
+import AlgebraicGeometry.Divisors.LineBundles.Principal.CartierChow
+import AlgebraicGeometry.Divisors.LineBundles.Principal.FiberSpecialization
+import AlgebraicGeometry.Divisors.LineBundles.Open.RelationLifting
 
 /-! # Fiber Chow Specialization -/
 

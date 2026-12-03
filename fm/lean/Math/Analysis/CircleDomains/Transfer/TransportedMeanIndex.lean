@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.MeanIndexIntersections
-import analysis.circle_domains.topology.PathImageCountMap
+import Analysis.CircleDomains.Selection.MeanIndexIntersections
+import Analysis.CircleDomains.Topology.PathImageCountMap
 
 namespace OAI
 

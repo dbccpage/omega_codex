@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.CoreCouniversality
+import CategoryTheory.Thomason.CoreCouniversality
 
 namespace OAI
 

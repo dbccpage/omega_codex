@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.Campaign
+import Optimization.LinearProgramming.PriceGame.Campaign
 
 /-! Arithmetic bounds on the rational weights stored in the growing outer population. -/
 namespace OAI

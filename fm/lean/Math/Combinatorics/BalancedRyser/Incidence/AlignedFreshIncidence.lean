@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.incidence.UnusedOffsetIncidence
-import combinatorics.balanced_ryser.local.AlignedPointExposure
-import combinatorics.balanced_ryser.local.LocalFiberBounds
+import Combinatorics.BalancedRyser.Incidence.UnusedOffsetIncidence
+import Combinatorics.BalancedRyser.Local.AlignedPointExposure
+import Combinatorics.BalancedRyser.Local.LocalFiberBounds
 
 namespace OAI
 

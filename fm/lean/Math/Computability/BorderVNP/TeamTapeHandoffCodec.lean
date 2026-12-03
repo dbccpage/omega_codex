@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamTapeHandoffFrame
-import computability.vpvnp.RAMTapeSuccessorFields
-import computability.vpvnp.RAMTapeSuccessorRecord
+import Computability.BorderVNP.TeamTapeHandoffFrame
+import Computability.VPVNP.RAMTapeSuccessorFields
+import Computability.VPVNP.RAMTapeSuccessorRecord
 
 /-!
 # Physical decoding and serialization of a team successor frame

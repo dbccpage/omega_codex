@@ -1,8 +1,8 @@
-import analysis.circle_domains.rigidity.CodeRealFreeTrace
-import analysis.circle_domains.selection.RealDomainIntersections
-import analysis.circle_domains.selection.FiniteFlagIntersections
-import analysis.circle_domains.probability.BandMeasure
-import analysis.circle_domains.selection.MeanLevelAssembly
+import Analysis.CircleDomains.Rigidity.CodeRealFreeTrace
+import Analysis.CircleDomains.Selection.RealDomainIntersections
+import Analysis.CircleDomains.Selection.FiniteFlagIntersections
+import Analysis.CircleDomains.Probability.BandMeasure
+import Analysis.CircleDomains.Selection.MeanLevelAssembly
 
 namespace OAI
 

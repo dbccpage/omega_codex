@@ -1,5 +1,5 @@
-import computability.border_vnp.FragmentBucketLayout
-import computability.border_vnp.FragmentBucketOrder
+import Computability.BorderVNP.FragmentBucketLayout
+import Computability.BorderVNP.FragmentBucketOrder
 
 /-! # Native histogram and prefix-scan instructions for sparse interval rows -/
 

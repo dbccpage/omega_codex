@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.dimension_drop.DimensionDropFiberSections
-import analysis.jiang_su.tensor_products.TensorCStarWeights
-import analysis.jiang_su.c_star_algebras.EndpointPartition
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.DimensionDrop.DimensionDropFiberSections
+import Analysis.JiangSu.TensorProducts.TensorCStarWeights
+import Analysis.JiangSu.CStarAlgebras.EndpointPartition
 
 namespace OAI
 

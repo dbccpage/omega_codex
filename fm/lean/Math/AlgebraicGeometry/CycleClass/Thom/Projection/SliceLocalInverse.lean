@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.projection.SliceEquations
-import algebraic_geometry.cycle_class.thom.AnalyticLocalInverseAt
+import AlgebraicGeometry.CycleClass.Thom.Projection.SliceEquations
+import AlgebraicGeometry.CycleClass.Thom.AnalyticLocalInverseAt
 
 /-! # Slice Local Inverse -/
 

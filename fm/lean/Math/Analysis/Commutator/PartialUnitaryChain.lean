@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.commutator.PartialUnitaryOrder
-import analysis.commutator.PartialIsometryMaximal
-import analysis.commutator.NormalGNS
-import analysis.commutator.ProjectionChains
-import analysis.commutator.VonNeumannCStar
+import Analysis.Commutator.PartialUnitaryOrder
+import Analysis.Commutator.PartialIsometryMaximal
+import Analysis.Commutator.NormalGNS
+import Analysis.Commutator.ProjectionChains
+import Analysis.Commutator.VonNeumannCStar
 
 namespace OAI
 

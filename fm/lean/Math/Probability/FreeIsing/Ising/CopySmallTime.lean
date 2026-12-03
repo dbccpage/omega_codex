@@ -1,6 +1,6 @@
-import probability.free_ising.gaussian.SiteInformation
-import probability.free_ising.ising.CopyInformationBound
-import probability.free_ising.ising.ObservationComparison
+import Probability.FreeIsing.Gaussian.SiteInformation
+import Probability.FreeIsing.Ising.CopyInformationBound
+import Probability.FreeIsing.Ising.ObservationComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanDependentProfileCompactness
-import group_theory.polycyclic_recognition.geometry.CartanProfileAnchors
+import GroupTheory.PolycyclicRecognition.Geometry.CartanDependentProfileCompactness
+import GroupTheory.PolycyclicRecognition.Geometry.CartanProfileAnchors
 
 namespace OAI
 

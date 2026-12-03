@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedPrintedOperands
-import hierarchy.ProtocolRAMCatalystDateHeader
-import hierarchy.ProtocolRAMCatalystStripOwners
+import Hierarchy.ProbeFixedPrintedOperands
+import Hierarchy.ProtocolRAMCatalystDateHeader
+import Hierarchy.ProtocolRAMCatalystStripOwners
 
 namespace OAI
 /-! # Physical column and edge prices for one live payload or acquired repair row -/

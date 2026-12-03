@@ -1,15 +1,15 @@
-import category_theory.thomason.simplicial.ExhaustionWeakEquivalence
-import category_theory.thomason.simplicial.FinitePosetCoordinates
-import category_theory.thomason.simplicial.HornWeakEquivalences
-import category_theory.thomason.simplicial.RealizationCellClosure
-import category_theory.thomason.simplicial.SingularCounitSurjectivity
-import category_theory.thomason.simplicial.SingularKanComplex
-import category_theory.thomason.simplicial.SingularPathSpaceAdjunction
-import category_theory.thomason.simplicial.TerminalConeUniversal
-import category_theory.thomason.simplicial.TruncationQuotientComposition
-import category_theory.thomason.simplicial.WeakPathSurjectivity
-import category_theory.thomason.strict.UnderlyingCategory
-import category_theory.thomason.transfer.StrictPushoutGeneration
+import CategoryTheory.Thomason.Simplicial.ExhaustionWeakEquivalence
+import CategoryTheory.Thomason.Simplicial.FinitePosetCoordinates
+import CategoryTheory.Thomason.Simplicial.HornWeakEquivalences
+import CategoryTheory.Thomason.Simplicial.RealizationCellClosure
+import CategoryTheory.Thomason.Simplicial.SingularCounitSurjectivity
+import CategoryTheory.Thomason.Simplicial.SingularKanComplex
+import CategoryTheory.Thomason.Simplicial.SingularPathSpaceAdjunction
+import CategoryTheory.Thomason.Simplicial.TerminalConeUniversal
+import CategoryTheory.Thomason.Simplicial.TruncationQuotientComposition
+import CategoryTheory.Thomason.Simplicial.WeakPathSurjectivity
+import CategoryTheory.Thomason.Strict.UnderlyingCategory
+import CategoryTheory.Thomason.Transfer.StrictPushoutGeneration
 import Mathlib.CategoryTheory.Adjunction.Limits
 import Mathlib.Data.Fin.Rev
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.ParametricVectorCauchy
+import AlgebraicGeometry.Comparison.Betti.ParametricVectorCauchy
 
 /-! # Vector Cauchy Cutoff -/
 

@@ -1,5 +1,5 @@
 import Mathlib.Algebra.BigOperators.Fin
-import analysis.laughlin.polynomial.LaughlinDegree
+import Analysis.Laughlin.Polynomial.LaughlinDegree
 
 namespace OAI
 

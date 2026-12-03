@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.exterior.KoszulComplex
+import NumberTheory.PadicHodge.IntegralComparison.Exterior.KoszulComplex
 import Mathlib.Tactic.Abel
 
 /-! # Coordinate Split -/

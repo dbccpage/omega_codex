@@ -1,8 +1,8 @@
 import Mathlib.RingTheory.Congruence.Hom
-import analysis.pureness.quasitrace.QuasitraceUltralimitPositive
-import analysis.pureness.states.QuotientGenuineQuasitrace
-import analysis.pureness.states.QuotientAWStar
-import analysis.pureness.quasitrace.QuasitraceQuotientFinite
+import Analysis.Pureness.Quasitrace.QuasitraceUltralimitPositive
+import Analysis.Pureness.States.QuotientGenuineQuasitrace
+import Analysis.Pureness.States.QuotientAWStar
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientFinite
 
 namespace OAI
 noncomputable section

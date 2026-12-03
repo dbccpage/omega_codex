@@ -1,5 +1,5 @@
-import computability.unique_games.pcp.AlphabetGraphLemmas
-import computability.unique_games.pcp.FinalConstantsLemmas
+import Computability.UniqueGames.PCP.AlphabetGraphLemmas
+import Computability.UniqueGames.PCP.FinalConstantsLemmas
 
 namespace OAI
 

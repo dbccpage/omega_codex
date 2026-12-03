@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionLargeScaleCharts
-import analysis.riesz_rectifiability.flatness.PlaneDiskHausdorffMeasure
+import Analysis.RieszRectifiability.Restart.ActiveRegionLargeScaleCharts
+import Analysis.RieszRectifiability.Flatness.PlaneDiskHausdorffMeasure
 
 namespace OAI
 

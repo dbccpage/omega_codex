@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.CoulombLipschitzDuality
-import analysis.coulomb_ionization.variational.LocalWidthKernel
+import Analysis.CoulombIonization.ThomasFermi.CoulombLipschitzDuality
+import Analysis.CoulombIonization.Variational.LocalWidthKernel
 
 namespace OAI
 

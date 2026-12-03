@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.AngularTransform
-import measure_theory.falconer.fourier.AnchorSymbolDropping
+import MeasureTheory.Falconer.Angular.AngularTransform
+import MeasureTheory.Falconer.Fourier.AnchorSymbolDropping
 
 namespace OAI
 

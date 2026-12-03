@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.cech_cone.RestrictedFactorization
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.RestrictedFactorization
 
 /-! # Restricted -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.reduction.SeparatorContinuousSumOdd
+import Computability.VertexCover.Reduction.SeparatorContinuousSumOdd
 
 namespace OAI
 

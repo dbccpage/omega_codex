@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactor
-import algorithms.subexponential_sat.sqrt_log.IdempotentApplyProgramBoundsCapacity
-import algorithms.subexponential_sat.sqrt_log.MomentsAssemblyProgramRelModel
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactor
+import Algorithms.SubexponentialSAT.SqrtLog.IdempotentApplyProgramBoundsCapacity
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsAssemblyProgramRelModel
 
 namespace OAI.Algorithms
 

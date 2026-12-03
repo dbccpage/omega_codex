@@ -1,5 +1,5 @@
-import hierarchy.DescentResetContactHaloWord
-import hierarchy.DescentResetSignedHaloOther
+import Hierarchy.DescentResetContactHaloWord
+import Hierarchy.DescentResetSignedHaloOther
 
 namespace OAI
 /-! # The positive halo cargo on the two previous signed grain rows -/

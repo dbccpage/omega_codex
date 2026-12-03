@@ -1,4 +1,4 @@
-import hierarchy.TaggedData
+import Hierarchy.TaggedData
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

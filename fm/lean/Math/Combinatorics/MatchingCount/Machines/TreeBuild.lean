@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeMatrix
-import combinatorics.matching_count.machines.TreeEnumeration
-import combinatorics.matching_count.machines.TreeClosureReindex
+import Combinatorics.MatchingCount.Machines.TreeMatrix
+import Combinatorics.MatchingCount.Machines.TreeEnumeration
+import Combinatorics.MatchingCount.Machines.TreeClosureReindex
 
 namespace OAI
 

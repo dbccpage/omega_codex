@@ -1,4 +1,4 @@
-import information_theory.entanglement.Coherence
+import InformationTheory.Entanglement.Coherence
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityCanonicalLogCoefficients
-import probability.invariant_ising.cavity.CavityCompressionFactorBound
-import probability.invariant_ising.cavity.CavityActualErrorRates
+import Probability.InvariantIsing.Cavity.CavityCanonicalLogCoefficients
+import Probability.InvariantIsing.Cavity.CavityCompressionFactorBound
+import Probability.InvariantIsing.Cavity.CavityActualErrorRates
 
 namespace OAI
 

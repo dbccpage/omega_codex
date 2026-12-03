@@ -1,5 +1,5 @@
-import algebra.depth_five.OperatorMonomials
-import algebra.depth_five.OperatorRank
+import Algebra.DepthFive.OperatorMonomials
+import Algebra.DepthFive.OperatorRank
 
 namespace OAI
 

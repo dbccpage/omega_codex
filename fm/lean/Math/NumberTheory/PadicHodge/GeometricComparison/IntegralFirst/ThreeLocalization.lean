@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.integral.TwoFormsEtale
+import NumberTheory.PadicHodge.GeometricComparison.Integral.TwoFormsEtale
 
 /-! # Three Localization -/
 

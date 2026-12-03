@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.ZeroFreeBounds
+import NumberTheory.JointDickman.Amplification.ZeroFreeBounds
 
 namespace OAI
 

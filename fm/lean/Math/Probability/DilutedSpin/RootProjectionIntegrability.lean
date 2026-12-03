@@ -1,6 +1,6 @@
-import probability.diluted_spin.MeasurableProjectionError
-import probability.diluted_spin.ParameterRate
-import probability.diluted_spin.ShapeMatrix
+import Probability.DilutedSpin.MeasurableProjectionError
+import Probability.DilutedSpin.ParameterRate
+import Probability.DilutedSpin.ShapeMatrix
 
 namespace OAI
 

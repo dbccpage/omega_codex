@@ -1,4 +1,4 @@
-import three_flat.diagonal.ShrinkSupplySend
+import ThreeFlat.Diagonal.ShrinkSupplySend
 
 namespace OAI
 /-! # The three values carried by a crossing supply request -/

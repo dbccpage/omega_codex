@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.profiles.SectionExtentBounds
+import Geometry.CubicTorus.Profiles.SectionExtentBounds
 
 namespace OAI
 

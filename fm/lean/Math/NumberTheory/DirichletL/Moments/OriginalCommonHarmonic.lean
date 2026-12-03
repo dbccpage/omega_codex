@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.CommonRadialData
-import number_theory.dirichlet_l.moments.SourceZeroEnergy
-import number_theory.dirichlet_l.moments.CommonHarmonicMass
-import number_theory.dirichlet_l.moments.SecondActiveCount
+import NumberTheory.DirichletL.Moments.CommonRadialData
+import NumberTheory.DirichletL.Moments.SourceZeroEnergy
+import NumberTheory.DirichletL.Moments.CommonHarmonicMass
+import NumberTheory.DirichletL.Moments.SecondActiveCount
 
 namespace OAI
 

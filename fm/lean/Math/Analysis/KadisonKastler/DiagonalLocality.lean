@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FrequencyNest
+import Analysis.KadisonKastler.FrequencyNest
 import Mathlib.MeasureTheory.Function.AEEqOfIntegral
 
 namespace OAI

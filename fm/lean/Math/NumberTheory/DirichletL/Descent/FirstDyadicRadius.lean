@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.inversion.FirstGlobalCaps
-import number_theory.dirichlet_l.descent.FirstLiveNorms
-import number_theory.dirichlet_l.descent.FirstFullRapidTail
+import NumberTheory.DirichletL.Inversion.FirstGlobalCaps
+import NumberTheory.DirichletL.Descent.FirstLiveNorms
+import NumberTheory.DirichletL.Descent.FirstFullRapidTail
 
 namespace OAI
 

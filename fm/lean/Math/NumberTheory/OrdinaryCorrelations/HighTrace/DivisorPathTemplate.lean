@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.GoodGapTemplate
-import number_theory.ordinary_correlations.high_trace.DivisorPath
-import number_theory.ordinary_correlations.high_trace.PrimeIndex
+import NumberTheory.OrdinaryCorrelations.HighTrace.GoodGapTemplate
+import NumberTheory.OrdinaryCorrelations.HighTrace.DivisorPath
+import NumberTheory.OrdinaryCorrelations.HighTrace.PrimeIndex
 
 namespace OAI
 

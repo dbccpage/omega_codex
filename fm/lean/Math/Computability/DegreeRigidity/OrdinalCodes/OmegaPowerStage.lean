@@ -1,5 +1,5 @@
-import computability.degree_rigidity.ordinal_codes.OrdinalProductReplacement
-import computability.degree_rigidity.constructibility.HierarchySyntax
+import Computability.DegreeRigidity.OrdinalCodes.OrdinalProductReplacement
+import Computability.DegreeRigidity.Constructibility.HierarchySyntax
 
 namespace OAI
 

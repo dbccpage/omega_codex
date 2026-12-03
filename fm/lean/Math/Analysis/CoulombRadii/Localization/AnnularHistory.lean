@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.screening.UniformCountConsequences
+import Analysis.CoulombRadii.Screening.UniformCountConsequences
 
 namespace OAI
 

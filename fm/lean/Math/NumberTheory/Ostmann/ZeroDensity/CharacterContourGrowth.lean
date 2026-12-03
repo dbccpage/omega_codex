@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.CharacterLeftGrowth
+import NumberTheory.Ostmann.Characters.CharacterLeftGrowth
 
 namespace OAI
 

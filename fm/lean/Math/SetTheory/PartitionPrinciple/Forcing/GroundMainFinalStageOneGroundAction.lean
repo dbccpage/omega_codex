@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundStageOneNameLiftFamilies
-import set_theory.partition_principle.transfinite.GroundMainFinalStageOneClosure
+import SetTheory.PartitionPrinciple.Forcing.GroundStageOneNameLiftFamilies
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainFinalStageOneClosure
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.DualFrameJacobi
-import representation_theory.theta.adelic.GeometricAutomorphy
-import representation_theory.theta.adelic.GeometricGaussians
+import RepresentationTheory.Theta.Adelic.DualFrameJacobi
+import RepresentationTheory.Theta.Adelic.GeometricAutomorphy
+import RepresentationTheory.Theta.Adelic.GeometricGaussians
 
 /-! # Geometric Tensor Covariance -/
 

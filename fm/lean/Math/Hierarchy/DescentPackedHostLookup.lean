@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedZip
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentPackedZip
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Packed lookup in a measured, host-dependent short neighbor directory -/

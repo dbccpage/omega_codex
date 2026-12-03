@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.NativeCache
-import optimization.linear_programming.compression.InnerWire
-import optimization.linear_programming.lattice.BitProjectorProcedures
+import Optimization.LinearProgramming.Compression.NativeCache
+import Optimization.LinearProgramming.Compression.InnerWire
+import Optimization.LinearProgramming.Lattice.BitProjectorProcedures
 
 /-! Exact list arithmetic inside the finite minor-service machine, once a physical rounding
 session returns its integral homogeneous row. -/

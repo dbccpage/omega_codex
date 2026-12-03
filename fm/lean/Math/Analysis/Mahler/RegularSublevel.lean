@@ -1,4 +1,4 @@
-import analysis.mahler.RegularLevelCharts
+import Analysis.Mahler.RegularLevelCharts
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 import Mathlib.Topology.Order.OrderClosed
 

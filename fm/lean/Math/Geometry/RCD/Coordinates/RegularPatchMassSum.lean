@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularPatchMassEnvelope
+import Geometry.RCD.Coordinates.RegularPatchMassEnvelope
 
 namespace OAI
 

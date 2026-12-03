@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionCellContraction
-import analysis.riesz_rectifiability.restart.ActiveRequestedScaleSelection
+import Analysis.RieszRectifiability.Restart.ActiveRegionCellContraction
+import Analysis.RieszRectifiability.Restart.ActiveRequestedScaleSelection
 
 namespace OAI
 

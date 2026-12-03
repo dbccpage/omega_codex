@@ -1,6 +1,6 @@
-import analysis.bounded_hochschild.PositiveDecomposition
-import analysis.kadison_kastler.HermitianLinearExtension
-import analysis.naimark.States
+import Analysis.BoundedHochschild.PositiveDecomposition
+import Analysis.KadisonKastler.HermitianLinearExtension
+import Analysis.Naimark.States
 
 namespace OAI
 

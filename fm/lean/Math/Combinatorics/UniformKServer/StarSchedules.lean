@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.uniform_k_server.FlexEstimates
-import combinatorics.uniform_k_server.StarRanks
-import combinatorics.uniform_k_server.ParentBeta
-import combinatorics.uniform_k_server.CausalSchedules
+import Combinatorics.UniformKServer.FlexEstimates
+import Combinatorics.UniformKServer.StarRanks
+import Combinatorics.UniformKServer.ParentBeta
+import Combinatorics.UniformKServer.CausalSchedules
 
 namespace OAI
 

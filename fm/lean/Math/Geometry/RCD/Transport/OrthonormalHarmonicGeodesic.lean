@@ -1,5 +1,5 @@
-import geometry.rcd.transport.ExactAffineGeodesic
-import geometry.rcd.sobolev.OrthonormalHarmonicLipschitz
+import Geometry.RCD.Transport.ExactAffineGeodesic
+import Geometry.RCD.Sobolev.OrthonormalHarmonicLipschitz
 import Mathlib.Analysis.Normed.Affine.AddTorsor
 
 namespace OAI

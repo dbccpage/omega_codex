@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.multiplication.StructureBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.StructureRepresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.ContravariantIsoIntertwining
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Multiplication.StructureBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.StructureRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ContravariantIsoIntertwining
 
 /-! # Torsor Structure Comparison -/
 

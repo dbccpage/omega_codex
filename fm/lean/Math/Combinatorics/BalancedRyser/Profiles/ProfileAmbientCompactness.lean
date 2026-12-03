@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.profiles.Profile
-import combinatorics.balanced_ryser.profiles.ProfileWeakCompactness
+import Combinatorics.BalancedRyser.Profiles.Profile
+import Combinatorics.BalancedRyser.Profiles.ProfileWeakCompactness
 
 namespace OAI
 

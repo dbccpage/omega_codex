@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleRegisterTagCodedArithmetic
-import computability.near_square_root.ScheduleRegisterTableEffective
+import Computability.NearSquareRoot.ScheduleRegisterTagCodedArithmetic
+import Computability.NearSquareRoot.ScheduleRegisterTableEffective
 import Batteries.Tactic.OpenPrivate
 
 /-! # The numeric finite transition table for the scale selector -/

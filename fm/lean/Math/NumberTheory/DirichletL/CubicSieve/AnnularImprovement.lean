@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.cubic_sieve.CostGrowth
-import number_theory.dirichlet_l.cubic_sieve.ColumnShells
+import NumberTheory.DirichletL.CubicSieve.CostGrowth
+import NumberTheory.DirichletL.CubicSieve.ColumnShells
 
 namespace OAI
 

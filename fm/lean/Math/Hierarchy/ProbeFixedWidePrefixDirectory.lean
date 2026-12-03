@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideReserveOrigin
-import hierarchy.ProtocolRAMPrefixNativeDirectory
-import hierarchy.ProtocolRAMCatalystTerminalLower
+import Hierarchy.ProbeFixedWideReserveOrigin
+import Hierarchy.ProtocolRAMPrefixNativeDirectory
+import Hierarchy.ProtocolRAMCatalystTerminalLower
 
 namespace OAI
 /-! # The original fixed two-level debit addresses in the real paid terminal output -/

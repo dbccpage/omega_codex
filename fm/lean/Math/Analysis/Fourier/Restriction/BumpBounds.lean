@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.Bumps
-import measure_theory.kakeya.Maximal
+import Analysis.Fourier.Restriction.Bumps
+import MeasureTheory.Kakeya.Maximal
 
 open OAI.Analysis.Fourier.Wave
 

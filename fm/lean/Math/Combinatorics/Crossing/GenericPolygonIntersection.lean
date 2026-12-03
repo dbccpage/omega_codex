@@ -1,5 +1,5 @@
-import combinatorics.crossing.FiniteConePoint
-import combinatorics.crossing.ConeIntersection
+import Combinatorics.Crossing.FiniteConePoint
+import Combinatorics.Crossing.ConeIntersection
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import number_theory.egyptian_fractions.DescentDepth
-import number_theory.egyptian_fractions.DescentDecay
-import number_theory.egyptian_fractions.DescentHolder
-import number_theory.egyptian_fractions.BadPredecessorCount
-import number_theory.egyptian_fractions.BackwardExpansions
-import number_theory.egyptian_fractions.GoodNumeratorSets
-import number_theory.egyptian_fractions.DensityLoss
+import NumberTheory.EgyptianFractions.DescentDepth
+import NumberTheory.EgyptianFractions.DescentDecay
+import NumberTheory.EgyptianFractions.DescentHolder
+import NumberTheory.EgyptianFractions.BadPredecessorCount
+import NumberTheory.EgyptianFractions.BackwardExpansions
+import NumberTheory.EgyptianFractions.GoodNumeratorSets
+import NumberTheory.EgyptianFractions.DensityLoss
 
 namespace OAI
 noncomputable section

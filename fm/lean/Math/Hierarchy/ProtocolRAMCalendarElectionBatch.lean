@@ -1,7 +1,7 @@
-import hierarchy.ProbeStripElection
-import hierarchy.ProbeStripInputEnd
-import hierarchy.ProtocolRAMBelow
-import hierarchy.ProtocolRAMPortPadding
+import Hierarchy.ProbeStripElection
+import Hierarchy.ProbeStripInputEnd
+import Hierarchy.ProtocolRAMBelow
+import Hierarchy.ProtocolRAMPortPadding
 
 namespace OAI
 /-! # The whole padded local menu election uses only earlier geometry and the new failed word -/

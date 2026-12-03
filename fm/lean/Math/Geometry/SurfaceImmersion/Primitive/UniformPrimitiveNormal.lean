@@ -1,8 +1,8 @@
-import geometry.surface_immersion.primitive.UniformLongitudinalProfile
-import geometry.surface_immersion.primitive.UniformTransverseProfiles
-import geometry.surface_immersion.primitive.LoopCompactNormalMargin
-import geometry.surface_immersion.primitive.LocalAnsatzProfiles
-import geometry.surface_immersion.primitive.SurfaceVelocityIdentities
+import Geometry.SurfaceImmersion.Primitive.UniformLongitudinalProfile
+import Geometry.SurfaceImmersion.Primitive.UniformTransverseProfiles
+import Geometry.SurfaceImmersion.Primitive.LoopCompactNormalMargin
+import Geometry.SurfaceImmersion.Primitive.LocalAnsatzProfiles
+import Geometry.SurfaceImmersion.Primitive.SurfaceVelocityIdentities
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousContourDecomposition
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousContourDecomposition
 
 namespace OAI
 

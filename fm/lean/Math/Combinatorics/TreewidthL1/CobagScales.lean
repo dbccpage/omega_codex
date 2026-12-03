@@ -1,4 +1,4 @@
-import combinatorics.treewidth_l1.CobagNoise
+import Combinatorics.TreewidthL1.CobagNoise
 
 namespace OAI
 

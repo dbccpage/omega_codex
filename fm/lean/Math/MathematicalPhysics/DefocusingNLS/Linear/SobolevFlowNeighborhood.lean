@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SobolevRestartExtension
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevRestartExtension
 
 namespace OAI
 

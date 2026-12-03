@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.TranslationOf
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HolomorphicIsoClass
-import algebraic_geometry.abelian_moduli.reference_family.reference.TranslationSub
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.TranslationOf
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HolomorphicIsoClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.TranslationSub
 
 /-! # Translation Class Comparison -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.negative_twist.ChartSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.NegativeFrameChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NegativeTwist.ChartSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.NegativeFrameChange
 
 /-! # Chart Naturality -/
 

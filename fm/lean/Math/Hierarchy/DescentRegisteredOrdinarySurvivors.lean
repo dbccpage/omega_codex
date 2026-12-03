@@ -1,8 +1,8 @@
-import hierarchy.DescentRegisteredOrdinaryGeometry
-import hierarchy.DescentNamedSignedCalibrated
-import hierarchy.DescentNamedOrdinaryMarkRoom
-import hierarchy.DescentIssuedMaterialExtentRoom
-import hierarchy.DescentOrdinaryVenueExtent
+import Hierarchy.DescentRegisteredOrdinaryGeometry
+import Hierarchy.DescentNamedSignedCalibrated
+import Hierarchy.DescentNamedOrdinaryMarkRoom
+import Hierarchy.DescentIssuedMaterialExtentRoom
+import Hierarchy.DescentOrdinaryVenueExtent
 
 namespace OAI
 /-! # Native material, current hosts, marks and signed ordinals preceding the vector read -/

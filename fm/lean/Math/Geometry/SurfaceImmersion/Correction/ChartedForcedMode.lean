@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.ChartDisplacement
-import geometry.surface_immersion.atlas.PhaseChartBounds
-import geometry.surface_immersion.geometry.PerturbedForcedSize
+import Geometry.SurfaceImmersion.Atlas.ChartDisplacement
+import Geometry.SurfaceImmersion.Atlas.PhaseChartBounds
+import Geometry.SurfaceImmersion.Geometry.PerturbedForcedSize
 
 namespace OAI
 

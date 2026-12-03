@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.NatDivRealError
-import number_theory.ordinary_correlations.absolute_defect.PowersetFirstMoment
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.NatDivRealError
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PowersetFirstMoment
 
 namespace OAI
 

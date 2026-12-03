@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.intrinsic.ChartLatticeAction
+import RepresentationTheory.Theta.Geometric.Intrinsic.ChartLatticeAction
 
 /-! # Chart Endomorphism Exponential -/
 

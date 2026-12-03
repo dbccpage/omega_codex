@@ -1,4 +1,4 @@
-import hierarchy.DescentInstalledNames
+import Hierarchy.DescentInstalledNames
 
 namespace OAI
 /-! # Layer count of the configured circuit at an installed good site -/

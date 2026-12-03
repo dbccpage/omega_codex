@@ -1,8 +1,8 @@
-import three_flat.diagonal.TraceBitPhysical
-import three_flat.ram.TraceRawOverlay
-import three_flat.ram.FixedTraceImage
-import three_flat.diagonal.TraceBitRecordWord
-import three_flat.diagonal.TickWorkspace
+import ThreeFlat.Diagonal.TraceBitPhysical
+import ThreeFlat.RAM.TraceRawOverlay
+import ThreeFlat.RAM.FixedTraceImage
+import ThreeFlat.Diagonal.TraceBitRecordWord
+import ThreeFlat.Diagonal.TickWorkspace
 
 namespace OAI
 /-! # One native word of the virtual H trace from its two finite tables -/

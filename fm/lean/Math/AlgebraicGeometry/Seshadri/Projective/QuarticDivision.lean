@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.GlobalQuartic
-import algebraic_geometry.seshadri.sheaves.TensorDivision
+import AlgebraicGeometry.Seshadri.Projective.GlobalQuartic
+import AlgebraicGeometry.Seshadri.Sheaves.TensorDivision
 
 namespace OAI
 

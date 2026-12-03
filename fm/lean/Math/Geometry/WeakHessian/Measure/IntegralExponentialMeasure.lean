@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.CompContDiff2
+import Geometry.WeakHessian.Sobolev.CompContDiff2
 
 namespace OAI
 

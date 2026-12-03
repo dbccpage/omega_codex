@@ -1,6 +1,6 @@
-import number_theory.two_point.short_intervals.MRTypicalWorkingMean
-import number_theory.two_point.short_intervals.MRTWorkingDensity
-import number_theory.two_point.fourier.MinorArcTypicalRemoval
+import NumberTheory.TwoPoint.ShortIntervals.MRTypicalWorkingMean
+import NumberTheory.TwoPoint.ShortIntervals.MRTWorkingDensity
+import NumberTheory.TwoPoint.Fourier.MinorArcTypicalRemoval
 
 namespace OAI
 

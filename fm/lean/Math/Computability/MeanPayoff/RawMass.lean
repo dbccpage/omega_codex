@@ -1,4 +1,4 @@
-import computability.mean_payoff.CallBounds
+import Computability.MeanPayoff.CallBounds
 
 namespace OAI
 

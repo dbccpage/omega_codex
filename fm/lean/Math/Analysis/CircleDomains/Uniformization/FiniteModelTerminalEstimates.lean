@@ -1,4 +1,4 @@
-import analysis.circle_domains.transfer.TransportedTerminalBranches
+import Analysis.CircleDomains.Transfer.TransportedTerminalBranches
 
 namespace OAI
 

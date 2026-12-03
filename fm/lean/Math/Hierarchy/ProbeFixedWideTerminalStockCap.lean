@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedNativeStockRun
-import hierarchy.ProbeFixedTerminalStock
+import Hierarchy.ProbeFixedNativeStockRun
+import Hierarchy.ProbeFixedTerminalStock
 
 namespace OAI
 /-! # The last real stock publication at the signed checkout -/

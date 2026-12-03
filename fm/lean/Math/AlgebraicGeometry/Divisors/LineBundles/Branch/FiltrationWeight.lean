@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.branch.AuxiliaryParameter
-import algebraic_geometry.divisors.line_bundles.SurfaceFiltrationExpansion
+import AlgebraicGeometry.Divisors.LineBundles.Branch.AuxiliaryParameter
+import AlgebraicGeometry.Divisors.LineBundles.SurfaceFiltrationExpansion
 
 /-! # Filtration Weight -/
 

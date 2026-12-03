@@ -1,5 +1,5 @@
-import geometry.einstein_four.MatrixGeodesicAverage
-import geometry.einstein_four.JacobiMatrixLoss
+import Geometry.EinsteinFour.MatrixGeodesicAverage
+import Geometry.EinsteinFour.JacobiMatrixLoss
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 namespace OAI

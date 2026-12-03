@@ -1,4 +1,4 @@
-import analysis.free_group_factor.Reducing
+import Analysis.FreeGroupFactor.Reducing
 
 namespace OAI
 

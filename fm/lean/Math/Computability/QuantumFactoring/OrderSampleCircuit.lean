@@ -1,9 +1,9 @@
 import Mathlib
-import computability.quantum_factoring.ModularPower
-import computability.quantum_factoring.HornerEncoding
-import computability.quantum_factoring.CoherentSampling
-import computability.quantum_factoring.AppendRegister
-import computability.quantum_factoring.TriangularPreparation
+import Computability.QuantumFactoring.ModularPower
+import Computability.QuantumFactoring.HornerEncoding
+import Computability.QuantumFactoring.CoherentSampling
+import Computability.QuantumFactoring.AppendRegister
+import Computability.QuantumFactoring.TriangularPreparation
 
 namespace OAI
 

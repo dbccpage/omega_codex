@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.AwayTopology
-import algebraic_geometry.hodge_conjecture.cm_extraction.RationalUnitaryFaithful
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.AwayTopology
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.RationalUnitaryFaithful
 
 /-! # Away Faithful -/
 

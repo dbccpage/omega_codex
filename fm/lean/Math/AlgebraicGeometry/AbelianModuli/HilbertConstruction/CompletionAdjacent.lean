@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ShortComplexComm
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ShortComplexComm
 
 /-! # Completion Adjacent -/
 

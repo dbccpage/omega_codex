@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CountableBandNeighborhoods
-import analysis.circle_domains.rigidity.BoundaryTrace
+import Analysis.CircleDomains.Topology.CountableBandNeighborhoods
+import Analysis.CircleDomains.Rigidity.BoundaryTrace
 import Mathlib.Topology.Separation.Regular
 
 namespace OAI

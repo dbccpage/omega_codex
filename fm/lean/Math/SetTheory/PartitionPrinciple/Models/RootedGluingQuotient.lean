@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.TileTreeGluing
+import SetTheory.PartitionPrinciple.Geometry.TileTreeGluing
 
 namespace OAI
 

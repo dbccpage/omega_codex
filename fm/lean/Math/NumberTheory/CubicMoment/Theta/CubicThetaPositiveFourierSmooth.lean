@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPositiveFourierProfile
-import number_theory.cubic_moment.theta.CubicThetaSmoothTests
-import number_theory.cubic_moment.theta.CubicThetaMobiusSmooth
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveFourierProfile
+import NumberTheory.CubicMoment.Theta.CubicThetaSmoothTests
+import NumberTheory.CubicMoment.Theta.CubicThetaMobiusSmooth
 
 namespace OAI
 

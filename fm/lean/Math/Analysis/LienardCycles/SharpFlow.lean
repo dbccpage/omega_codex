@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.ClosedCutoff
+import Analysis.LienardCycles.ClosedCutoff
 
 namespace OAI
 

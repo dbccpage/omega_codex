@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.ArithmeticComplexDiagrams
-import algebraic_geometry.pel_moduli.cm_points.ScalarFactorBaseChange
+import AlgebraicGeometry.PELModuli.CMPoints.ArithmeticComplexDiagrams
+import AlgebraicGeometry.PELModuli.CMPoints.ScalarFactorBaseChange
 
 /-! # Scalar Factor Pair -/
 

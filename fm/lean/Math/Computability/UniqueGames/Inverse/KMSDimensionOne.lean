@@ -1,6 +1,6 @@
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
-import computability.unique_games.inverse.KMSFoundationLemmas
+import Computability.UniqueGames.Inverse.KMSFoundationLemmas
 
 namespace OAI
 

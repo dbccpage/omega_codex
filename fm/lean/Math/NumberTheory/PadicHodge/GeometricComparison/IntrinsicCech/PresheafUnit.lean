@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.Functor
-import number_theory.padic_hodge.geometric_comparison.cech.TermsAreSheaves
-import number_theory.padic_hodge.geometric_comparison.SheafificationComplex
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.Functor
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TermsAreSheaves
+import NumberTheory.PadicHodge.GeometricComparison.SheafificationComplex
 
 /-! # Presheaf Unit -/
 

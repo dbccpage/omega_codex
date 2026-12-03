@@ -1,4 +1,4 @@
-import number_theory.siegel_zeros.local_algebra.GaussMinimalPolynomial
+import NumberTheory.SiegelZeros.LocalAlgebra.GaussMinimalPolynomial
 
 namespace OAI
 

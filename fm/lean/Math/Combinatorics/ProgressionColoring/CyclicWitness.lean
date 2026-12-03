@@ -1,6 +1,6 @@
-import combinatorics.progression_coloring.CyclicColoring
-import combinatorics.progression_coloring.ConstructionSignatureBudget
-import combinatorics.progression_coloring.OuterDichotomy
+import Combinatorics.ProgressionColoring.CyclicColoring
+import Combinatorics.ProgressionColoring.ConstructionSignatureBudget
+import Combinatorics.ProgressionColoring.OuterDichotomy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.ModuleZeroSharp
+import RepresentationTheory.VertexAlgebra.ModuleZeroSharp
 
 namespace OAI
 

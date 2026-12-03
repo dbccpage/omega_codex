@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
-import number_theory.ostmann.quadratic.QuadraticDampingLimit
+import NumberTheory.Ostmann.Quadratic.QuadraticDampingLimit
 
 namespace OAI
 

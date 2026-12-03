@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.FlowPointwise
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.FlowPointwise
 import Mathlib.Analysis.Calculus.ContDiff.Comp
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Topology.UniformSpace.HeineCantor

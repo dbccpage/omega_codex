@@ -1,7 +1,7 @@
-import geometry.nikodym.ManifoldMaximalBound
-import geometry.nikodym.riemannian.EndpointMaximal
-import geometry.nikodym.EndpointLengthContinuity
-import geometry.nikodym.abstract.FiniteVolume
+import Geometry.Nikodym.ManifoldMaximalBound
+import Geometry.Nikodym.Riemannian.EndpointMaximal
+import Geometry.Nikodym.EndpointLengthContinuity
+import Geometry.Nikodym.Abstract.FiniteVolume
 
 open OAI.Analysis.Fourier.Wave
 

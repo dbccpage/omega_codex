@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveMellinDecay
+import NumberTheory.Ostmann.QuadraticSieveMellinDecay
 
 namespace OAI
 

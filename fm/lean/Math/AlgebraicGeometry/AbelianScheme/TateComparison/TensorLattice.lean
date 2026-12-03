@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Isogeny
-import algebraic_geometry.abelian_scheme.tate_comparison.Local
+import AlgebraicGeometry.AbelianScheme.TateComparison.Isogeny
+import AlgebraicGeometry.AbelianScheme.TateComparison.Local
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 
 /-! # Tensor Lattice -/

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanUniformGeneration
-import group_theory.polycyclic_recognition.algebra.RescaledWordPrefixes
+import GroupTheory.PolycyclicRecognition.Geometry.CartanUniformGeneration
+import GroupTheory.PolycyclicRecognition.Algebra.RescaledWordPrefixes
 
 namespace OAI
 

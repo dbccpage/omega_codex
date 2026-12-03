@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.finite_tensor.KoszulForms
-import algebra.finite_tensor.TensorCoordinates
+import Algebra.FiniteTensor.KoszulForms
+import Algebra.FiniteTensor.TensorCoordinates
 
 namespace OAI
 

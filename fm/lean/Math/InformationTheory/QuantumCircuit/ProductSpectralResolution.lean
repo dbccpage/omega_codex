@@ -1,4 +1,4 @@
-import information_theory.quantum_circuit.Pruning
+import InformationTheory.QuantumCircuit.Pruning
 
 namespace OAI
 

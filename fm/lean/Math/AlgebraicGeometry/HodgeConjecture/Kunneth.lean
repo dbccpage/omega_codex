@@ -1,7 +1,7 @@
-import algebraic_topology.kunneth.Add
-import algebraic_geometry.hodge_conjecture.TensorContraction
-import algebraic_geometry.hodge_conjecture.SurfaceConstructionQ
-import algebraic_topology.kunneth.ProjectiveFinitenessLe
+import AlgebraicTopology.Kunneth.Add
+import AlgebraicGeometry.HodgeConjecture.TensorContraction
+import AlgebraicGeometry.HodgeConjecture.SurfaceConstructionQ
+import AlgebraicTopology.Kunneth.ProjectiveFinitenessLe
 
 /-! # Kunneth -/
 

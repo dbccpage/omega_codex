@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.SingleCocycleFunctor
+import AlgebraicGeometry.Comparison.Betti.SingleCocycleFunctor
 
 /-! # Cocycle Functor -/
 

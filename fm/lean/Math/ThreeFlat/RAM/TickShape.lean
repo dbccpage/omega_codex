@@ -1,4 +1,4 @@
-import three_flat.BlankNetwork
+import ThreeFlat.BlankNetwork
 
 namespace OAI
 namespace ThreeFlat.RAM.TickWeightedBank

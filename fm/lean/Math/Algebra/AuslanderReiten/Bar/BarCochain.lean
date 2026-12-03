@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.bar.BarResolution
+import Algebra.AuslanderReiten.Bar.BarResolution
 import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
 import Mathlib.CategoryTheory.Abelian.Projective.Ext
 

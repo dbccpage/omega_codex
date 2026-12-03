@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.BoundedWeightedSliceAxis
+import Combinatorics.Progressions.Estimates.BoundedWeightedSliceAxis
 
 namespace OAI
 

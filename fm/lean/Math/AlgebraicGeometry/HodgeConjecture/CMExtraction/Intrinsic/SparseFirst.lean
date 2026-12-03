@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.Sparse
-import representation_theory.theta.geometric.LinearTheta
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.Sparse
+import RepresentationTheory.Theta.Geometric.LinearTheta
 
 /-! # Sparse First -/
 

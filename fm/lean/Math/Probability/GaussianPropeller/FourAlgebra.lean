@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.CapCertificates
+import Probability.GaussianPropeller.CapCertificates
 
 namespace OAI
 

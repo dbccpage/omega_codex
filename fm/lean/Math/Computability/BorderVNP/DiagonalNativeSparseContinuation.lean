@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeTypedRows
-import computability.border_vnp.CellSparseExteriorDriver
+import Computability.BorderVNP.DiagonalNativeTypedRows
+import Computability.BorderVNP.CellSparseExteriorDriver
 
 /-! # The positive native continuation with physical sparse exterior packets -/
 

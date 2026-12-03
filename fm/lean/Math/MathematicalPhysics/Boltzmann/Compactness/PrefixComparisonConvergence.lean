@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.MarginalUniformIntegrability
-import mathematical_physics.boltzmann.compactness.UniformIntegrability
+import MathematicalPhysics.Boltzmann.Branching.MarginalUniformIntegrability
+import MathematicalPhysics.Boltzmann.Compactness.UniformIntegrability
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 namespace OAI

@@ -1,6 +1,6 @@
-import probability.signed_sweeps.EvenDensity
-import probability.signed_sweeps.WordGrouping
-import probability.signed_sweeps.PiTensorHull
+import Probability.SignedSweeps.EvenDensity
+import Probability.SignedSweeps.WordGrouping
+import Probability.SignedSweeps.PiTensorHull
 
 namespace OAI
 

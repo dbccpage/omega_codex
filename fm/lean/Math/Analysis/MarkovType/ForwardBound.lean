@@ -1,7 +1,7 @@
-import analysis.markov_type.FiniteWalkCoordinates
-import analysis.markov_type.FiniteWalkMoment
-import analysis.markov_type.MarkedMoments
-import analysis.markov_type.OrderedMarkovTransfer
+import Analysis.MarkovType.FiniteWalkCoordinates
+import Analysis.MarkovType.FiniteWalkMoment
+import Analysis.MarkovType.MarkedMoments
+import Analysis.MarkovType.OrderedMarkovTransfer
 
 namespace OAI
 

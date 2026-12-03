@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalSheafValue
-import number_theory.padic_hodge.integral_comparison.truncated_model.ModelPrincipalFraction
-import number_theory.padic_hodge.integral_comparison.truncated_model.OrdinaryFractionLift
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalSheafValue
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.ModelPrincipalFraction
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.OrdinaryFractionLift
 
 /-! # Model Principal Sheaf -/
 

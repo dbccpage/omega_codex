@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedInputRAMOnce
-import computability.vpvnp.PrimedInputRAMFlowComplete
-import computability.vpvnp.RAMRecords
+import Computability.VPVNP.PrimedInputRAMOnce
+import Computability.VPVNP.PrimedInputRAMFlowComplete
+import Computability.VPVNP.RAMRecords
 import Mathlib.Data.ZMod.Defs
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.FinCases

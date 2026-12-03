@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.affine.ResidueBranchSum
-import algebraic_geometry.divisors.line_bundles.branch.EulerBalance
-import algebraic_geometry.divisors.line_bundles.FactorialRationalReciprocity
+import AlgebraicGeometry.Divisors.LineBundles.Affine.ResidueBranchSum
+import AlgebraicGeometry.Divisors.LineBundles.Branch.EulerBalance
+import AlgebraicGeometry.Divisors.LineBundles.FactorialRationalReciprocity
 
 /-! # Normal Reciprocity -/
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.StructureBound
-import algebraic_geometry.abelian_moduli.reference_family.reference.DualModel
-import representation_theory.theta.geometric.picard.FiniteTypeUniversality
-import representation_theory.theta.geometric.picard.ComparisonParameter
-import algebraic_geometry.quotients.finite_descent.AbelianGeometric
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.StructureBound
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.DualModel
+import RepresentationTheory.Theta.Geometric.Picard.FiniteTypeUniversality
+import RepresentationTheory.Theta.Geometric.Picard.ComparisonParameter
+import AlgebraicGeometry.Quotients.FiniteDescent.AbelianGeometric
 
 /-! # Finite Type Picard Universality -/
 

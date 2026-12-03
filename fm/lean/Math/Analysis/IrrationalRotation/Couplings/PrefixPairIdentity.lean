@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.ProductPairIdentity
-import analysis.irrational_rotation.sampling.PrefixCompactTransfer
+import Analysis.IrrationalRotation.Model.ProductPairIdentity
+import Analysis.IrrationalRotation.Sampling.PrefixCompactTransfer
 
 namespace OAI
 

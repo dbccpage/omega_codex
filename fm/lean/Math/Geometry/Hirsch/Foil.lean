@@ -1,4 +1,4 @@
-import geometry.hirsch.Fresh
+import Geometry.Hirsch.Fresh
 
 noncomputable section
 

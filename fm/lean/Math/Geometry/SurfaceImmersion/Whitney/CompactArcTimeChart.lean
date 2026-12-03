@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.JoinTimeCharts
-import geometry.surface_immersion.whitney.ArcTimeGermPartition
+import Geometry.SurfaceImmersion.Atlas.JoinTimeCharts
+import Geometry.SurfaceImmersion.Whitney.ArcTimeGermPartition
 
 namespace OAI
 

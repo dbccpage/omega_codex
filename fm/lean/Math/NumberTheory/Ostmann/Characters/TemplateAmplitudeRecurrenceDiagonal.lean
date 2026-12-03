@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceRows
-import number_theory.ostmann.construction.RowDiagonal
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceRows
+import NumberTheory.Ostmann.Construction.RowDiagonal
 
 namespace OAI
 

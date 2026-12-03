@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.CollisionGrid
+import NumberTheory.TotientAsymptotic.CollisionGrid
 
 namespace OAI
 

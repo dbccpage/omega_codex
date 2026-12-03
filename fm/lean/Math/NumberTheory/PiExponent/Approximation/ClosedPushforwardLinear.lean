@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.ClosedImmersionSerreTransfer
-import number_theory.pi_exponent.cohomology.EulerExact
+import NumberTheory.PiExponent.Approximation.ClosedImmersionSerreTransfer
+import NumberTheory.PiExponent.Cohomology.EulerExact
 
 namespace OAI
 

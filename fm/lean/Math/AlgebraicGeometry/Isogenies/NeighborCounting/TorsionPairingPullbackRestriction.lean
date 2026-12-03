@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.PairingPullbackRestriction
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.TorsionPairingBaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.PairingPullbackRestriction
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.TorsionPairingBaseChange
 
 /-! # Torsion Pairing Pullback Restriction -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.RestrictionB
-import combinatorics.chromatic.graded_algebra.Product
+import Combinatorics.Chromatic.Shuffle.RestrictionB
+import Combinatorics.Chromatic.GradedAlgebra.Product
 
 namespace OAI
 

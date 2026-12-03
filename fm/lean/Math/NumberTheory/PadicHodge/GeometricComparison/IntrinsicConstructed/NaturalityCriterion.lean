@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_constructed.CrystallinePullback
-import number_theory.padic_hodge.geometric_comparison.intrinsic_integral.GenericFiberNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicConstructed.CrystallinePullback
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicIntegral.GenericFiberNaturality
 
 /-! # Naturality Criterion -/
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.picard.poincare_bundle.neutral.FiberProducts
-import algebraic_geometry.picard.poincare_bundle.MultiplicationCoordinates
-import algebraic_geometry.picard.poincare_bundle.kernel.FramesFromNeutral
-import algebraic_geometry.picard.poincare_bundle.poincare.TorsionKernelFrame
-import algebraic_geometry.picard.poincare_bundle.kernel.Splitting
+import AlgebraicGeometry.Picard.PoincareBundle.Neutral.FiberProducts
+import AlgebraicGeometry.Picard.PoincareBundle.MultiplicationCoordinates
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.FramesFromNeutral
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.TorsionKernelFrame
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Splitting
 
 /-! # Kernel Frames -/
 

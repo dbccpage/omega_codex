@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.ReciprocalPhaseUniform
-import number_theory.egyptian_fractions.ReciprocalTerminalSum
+import NumberTheory.EgyptianFractions.ReciprocalPhaseUniform
+import NumberTheory.EgyptianFractions.ReciprocalTerminalSum
 
 namespace OAI
 noncomputable section

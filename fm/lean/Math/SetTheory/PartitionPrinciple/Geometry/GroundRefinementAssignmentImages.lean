@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundStageOneAssignmentImages
+import SetTheory.PartitionPrinciple.Transfinite.GroundStageOneAssignmentImages
 
 namespace OAI
 

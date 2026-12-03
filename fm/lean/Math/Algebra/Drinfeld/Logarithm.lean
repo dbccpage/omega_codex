@@ -1,4 +1,4 @@
-import algebra.drinfeld.KZTransport
+import Algebra.Drinfeld.KZTransport
 
 namespace OAI
 

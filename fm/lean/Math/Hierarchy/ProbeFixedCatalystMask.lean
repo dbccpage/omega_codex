@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedFailureWords
-import hierarchy.ProtocolRAMCatalystDateLive
-import hierarchy.ProtocolRAMPurchaseMarketBelow
+import Hierarchy.ProbeFixedFailureWords
+import Hierarchy.ProtocolRAMCatalystDateLive
+import Hierarchy.ProtocolRAMPurchaseMarketBelow
 
 namespace OAI
 /-! # The real fixed-slab tests, failure mask and label ranges at an outer or purchased date -/

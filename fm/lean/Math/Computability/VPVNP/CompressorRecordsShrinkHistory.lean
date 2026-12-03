@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsShrinkPreimages
-import computability.vpvnp.ShrinkFieldBounds
+import Computability.VPVNP.CompressorRecordsShrinkPreimages
+import Computability.VPVNP.ShrinkFieldBounds
 
 /-!
 # Ordered resident hidden fields and maps of a shrinking history node

@@ -1,6 +1,6 @@
-import category_theory.thomason.strict.StrictIsomorphisms
-import category_theory.thomason.strict.UnderlyingCategory
-import category_theory.thomason.transfer.StrictPushoutGeneration
+import CategoryTheory.Thomason.Strict.StrictIsomorphisms
+import CategoryTheory.Thomason.Strict.UnderlyingCategory
+import CategoryTheory.Thomason.Transfer.StrictPushoutGeneration
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.CategoryTheory.Adjunction.Limits
 import Mathlib.CategoryTheory.Limits.Types.Colimits

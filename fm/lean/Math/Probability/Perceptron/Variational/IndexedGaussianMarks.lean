@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.cascade.IndexedVertices
-import probability.perceptron.brownian.CountableGaussianField
-import probability.perceptron.variational.GaussianMarkRecursion
+import Probability.Perceptron.Cascade.IndexedVertices
+import Probability.Perceptron.Brownian.CountableGaussianField
+import Probability.Perceptron.Variational.GaussianMarkRecursion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Tactic.FinCases
-import number_theory.catalan.finite_matrices.FixedLiteralBaseRelationsRows0To1
+import NumberTheory.Catalan.FiniteMatrices.FixedLiteralBaseRelationsRows0To1
 
 namespace OAI
 

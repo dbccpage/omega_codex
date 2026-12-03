@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.row_completion.DensityTransfer
-import number_theory.dirichlet_l.eisenstein.SeedHeight
+import NumberTheory.DirichletL.RowCompletion.DensityTransfer
+import NumberTheory.DirichletL.Eisenstein.SeedHeight
 
 namespace OAI
 

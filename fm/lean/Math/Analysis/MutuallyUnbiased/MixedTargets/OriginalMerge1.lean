@@ -1,20 +1,20 @@
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock19
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock20
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock21
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock22
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock23
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock24
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock25
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock26
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock27
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock28
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock29
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock30
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock31
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock32
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock34
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock35
-import analysis.mutually_unbiased.mixed_targets.OriginalMerge0
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock19
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock20
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock21
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock22
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock23
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock24
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock25
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock26
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock27
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock28
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock29
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock30
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock31
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock32
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock34
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock35
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalMerge0
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.LieSubalgebraRepresentativeBudget
-import combinatorics.progressions.linear.RationalTagConstraintChartBasis
+import Combinatorics.Progressions.Dynamics.LieSubalgebraRepresentativeBudget
+import Combinatorics.Progressions.Linear.RationalTagConstraintChartBasis
 
 namespace OAI
 

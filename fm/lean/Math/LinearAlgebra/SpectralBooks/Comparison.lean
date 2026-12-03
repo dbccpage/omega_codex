@@ -1,4 +1,4 @@
-import geometry.hyperbolic_groups.IndexedFillingValue
+import Geometry.HyperbolicGroups.IndexedFillingValue
 
 /-! # The squared midpoint comparison from tangent sectors
 

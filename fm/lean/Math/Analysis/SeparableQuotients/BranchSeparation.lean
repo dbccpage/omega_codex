@@ -1,4 +1,4 @@
-import analysis.separable_quotients.BlockApproximation
+import Analysis.SeparableQuotients.BlockApproximation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.ConnectedSetPolygonalApproximation
+import Analysis.CircleDomains.Topology.ConnectedSetPolygonalApproximation
 
 namespace OAI
 

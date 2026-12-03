@@ -1,22 +1,22 @@
-import hierarchy.DescentNormalizedLastLookup
-import hierarchy.DescentOriginalHostPurchase
-import hierarchy.DescentFixedHostPlacement
-import hierarchy.DescentFundedRegisteredInstructions
-import hierarchy.DescentNamedSeedCompleteInvoice
-import hierarchy.DescentNormalizedCalendarPurchase
-import hierarchy.DescentOriginalStageFeeAxes
-import hierarchy.DescentNamedWideFoldTariff
-import hierarchy.DescentEarnedBootAndDates
-import hierarchy.DescentNamedWideEarnedStageHost
-import hierarchy.DescentOriginalMountedRegistered
-import hierarchy.DescentOriginalRoleMount
-import hierarchy.DescentFromSplitStageHosts
-import hierarchy.DescentOriginalRoleTableRoom
-import hierarchy.DescentOriginalMachineRatio
-import hierarchy.DescentFromDyadicStageHosts
+import Hierarchy.DescentNormalizedLastLookup
+import Hierarchy.DescentOriginalHostPurchase
+import Hierarchy.DescentFixedHostPlacement
+import Hierarchy.DescentFundedRegisteredInstructions
+import Hierarchy.DescentNamedSeedCompleteInvoice
+import Hierarchy.DescentNormalizedCalendarPurchase
+import Hierarchy.DescentOriginalStageFeeAxes
+import Hierarchy.DescentNamedWideFoldTariff
+import Hierarchy.DescentEarnedBootAndDates
+import Hierarchy.DescentNamedWideEarnedStageHost
+import Hierarchy.DescentOriginalMountedRegistered
+import Hierarchy.DescentOriginalRoleMount
+import Hierarchy.DescentFromSplitStageHosts
+import Hierarchy.DescentOriginalRoleTableRoom
+import Hierarchy.DescentOriginalMachineRatio
+import Hierarchy.DescentFromDyadicStageHosts
 
-import hierarchy.DescentOriginalFundedDenseHeader
-import hierarchy.DescentNamedSelectorCapture
+import Hierarchy.DescentOriginalFundedDenseHeader
+import Hierarchy.DescentNamedSelectorCapture
 
 namespace OAI
 /-! # The original finite host on the fixed public epoch calibration -/

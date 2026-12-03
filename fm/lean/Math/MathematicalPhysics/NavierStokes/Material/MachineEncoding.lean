@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.material.Machines
-import mathematical_physics.navier_stokes.material.Decoder
-import mathematical_physics.navier_stokes.material.Signal
+import MathematicalPhysics.NavierStokes.Material.Machines
+import MathematicalPhysics.NavierStokes.Material.Decoder
+import MathematicalPhysics.NavierStokes.Material.Signal
 
 namespace OAI
 

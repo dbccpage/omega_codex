@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.reduced.OpenRepresentations
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.OpenRepresentations
 import Mathlib.AlgebraicGeometry.Morphisms.IsIso
 
 /-! # Open Representation Lifts -/

@@ -1,4 +1,4 @@
-import computability.superstring.Encoding
+import Computability.Superstring.Encoding
 
 namespace OAI
 

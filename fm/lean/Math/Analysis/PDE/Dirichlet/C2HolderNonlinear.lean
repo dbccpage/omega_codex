@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.C2HolderQuaternion
-import analysis.normed.function.holder.MooreDerivative
+import Analysis.PDE.Dirichlet.C2HolderQuaternion
+import Analysis.Normed.Function.Holder.MooreDerivative
 
 open Set
 open scoped Matrix.Norms.Elementwise ContDiff

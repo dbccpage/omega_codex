@@ -1,5 +1,5 @@
-import probability.diluted_spin.PoissonReplacement
-import probability.diluted_spin.UpperCountLocal
+import Probability.DilutedSpin.PoissonReplacement
+import Probability.DilutedSpin.UpperCountLocal
 
 namespace OAI
 

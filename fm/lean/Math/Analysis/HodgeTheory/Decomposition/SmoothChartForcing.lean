@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.ChartTestAbsorption
-import analysis.hodge_theory.decomposition.ChartTestDifferentials
-import analysis.hodge_theory.decomposition.CompatibleRealInner
+import Analysis.HodgeTheory.Decomposition.ChartTestAbsorption
+import Analysis.HodgeTheory.Decomposition.ChartTestDifferentials
+import Analysis.HodgeTheory.Decomposition.CompatibleRealInner
 
 /-! # Smooth Chart Forcing -/
 

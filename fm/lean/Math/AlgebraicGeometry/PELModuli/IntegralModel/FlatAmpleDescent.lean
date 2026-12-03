@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.FlatSectionGenerationDescent
-import algebraic_geometry.pel_moduli.integral_model.cartesian.SectionAmpleness
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.FiniteMorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.PowerBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.FlatSectionGenerationDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Cartesian.SectionAmpleness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.FiniteMorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.PowerBaseChange
 
 /-! # Flat Ample Descent -/
 

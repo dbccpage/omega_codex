@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSourceReceivedRows
+import Computability.BorderVNP.DiagonalSourceReceivedRows
 
 /-! # The report proposal on a routed selection and all its receiving teams -/
 

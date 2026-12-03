@@ -1,5 +1,5 @@
-import geometry.nikodym.beltrami.Segment
-import geometry.nikodym.beltrami.Length
+import Geometry.Nikodym.Beltrami.Segment
+import Geometry.Nikodym.Beltrami.Length
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 
 noncomputable section

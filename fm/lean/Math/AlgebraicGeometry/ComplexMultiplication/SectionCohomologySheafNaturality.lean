@@ -1,4 +1,4 @@
-import algebraic_topology.sheaf.CohomologySection
+import AlgebraicTopology.Sheaf.CohomologySection
 import Mathlib.CategoryTheory.Sites.Abelian
 import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 

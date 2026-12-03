@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.UniformShort
-import analysis.biholder_transport.geodesics.ShortGradient
+import Analysis.BiholderTransport.Coordinates.UniformShort
+import Analysis.BiholderTransport.Geodesics.ShortGradient
 
 namespace OAI
 

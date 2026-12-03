@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hypersurface_germs.RootPages
+import Geometry.HypersurfaceGerms.RootPages
 
 namespace OAI
 

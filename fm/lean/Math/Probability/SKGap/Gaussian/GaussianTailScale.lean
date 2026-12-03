@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.PartitionLogLipschitz
+import Probability.SKGap.Localization.PartitionLogLipschitz
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.unit_distances.Predictions
+import Geometry.UnitDistances.Predictions
 
 namespace OAI
 

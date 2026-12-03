@@ -1,5 +1,5 @@
 import Mathlib.Analysis.MeanInequalitiesPow
-import number_theory.ostmann.construction.WeightedRepeatRemoval
+import NumberTheory.Ostmann.Construction.WeightedRepeatRemoval
 
 namespace OAI
 

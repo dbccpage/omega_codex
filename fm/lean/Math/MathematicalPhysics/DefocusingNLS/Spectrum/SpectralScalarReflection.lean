@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarLocalExistence
-import mathematical_physics.defocusing_nls.spectrum.SpectralShellNorm
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarLocalExistence
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralShellNorm
 import Mathlib.Analysis.Calculus.Deriv.Prod
 
 namespace OAI

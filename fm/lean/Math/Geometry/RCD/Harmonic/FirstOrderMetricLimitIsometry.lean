@@ -1,5 +1,5 @@
-import geometry.rcd.metric.FiniteMetricValues
-import geometry.rcd.transport.FirstOrderUniformDistortion
+import Geometry.RCD.Metric.FiniteMetricValues
+import Geometry.RCD.Transport.FirstOrderUniformDistortion
 
 namespace OAI
 

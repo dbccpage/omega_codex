@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.FramedTensorMap
-import algebraic_geometry.sheaf_cohomology.projective.TensorFrameSections
+import AlgebraicGeometry.SheafCohomology.Projective.FramedTensorMap
+import AlgebraicGeometry.SheafCohomology.Projective.TensorFrameSections
 
 /-! # Framed Global Tensor Product -/
 

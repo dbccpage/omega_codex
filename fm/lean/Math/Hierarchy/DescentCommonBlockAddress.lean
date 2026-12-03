@@ -1,4 +1,4 @@
-import hierarchy.DescentCommonHostSize
+import Hierarchy.DescentCommonHostSize
 
 namespace OAI
 /-! # Recovery of the actual site from its common host name and surviving block -/

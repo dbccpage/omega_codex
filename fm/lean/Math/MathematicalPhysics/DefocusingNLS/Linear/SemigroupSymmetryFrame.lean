@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.ProjectionCoordinates
-import mathematical_physics.defocusing_nls.nonlinear.FiniteSymmetryBackward
+import MathematicalPhysics.DefocusingNLS.Nonlinear.ProjectionCoordinates
+import MathematicalPhysics.DefocusingNLS.Nonlinear.FiniteSymmetryBackward
 
 namespace OAI
 

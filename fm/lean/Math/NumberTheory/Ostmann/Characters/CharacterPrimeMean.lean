@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.SmoothPrimePowerRemoval
-import number_theory.ostmann.zero_density.PrimitiveCharacterCard
+import NumberTheory.Ostmann.ZeroDensity.SmoothPrimePowerRemoval
+import NumberTheory.Ostmann.ZeroDensity.PrimitiveCharacterCard
 
 namespace OAI
 

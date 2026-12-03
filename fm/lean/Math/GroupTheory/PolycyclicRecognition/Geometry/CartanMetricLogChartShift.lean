@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanMetricChartShift
-import group_theory.polycyclic_recognition.analysis.WordChartLogBound
+import GroupTheory.PolycyclicRecognition.Geometry.CartanMetricChartShift
+import GroupTheory.PolycyclicRecognition.Analysis.WordChartLogBound
 
 namespace OAI
 

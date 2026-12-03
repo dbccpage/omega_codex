@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingAmplitudeTerms
-import number_theory.ostmann.arithmetic.MovingTemplateSupportedHarmonic
+import NumberTheory.Ostmann.Arithmetic.MovingAmplitudeTerms
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateSupportedHarmonic
 
 namespace OAI
 

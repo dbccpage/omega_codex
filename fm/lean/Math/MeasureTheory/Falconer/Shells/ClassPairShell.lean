@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.ClassPairDistance
-import measure_theory.falconer.shells.FilteredClassShell
+import MeasureTheory.Falconer.Shells.ClassPairDistance
+import MeasureTheory.Falconer.Shells.FilteredClassShell
 
 namespace OAI
 

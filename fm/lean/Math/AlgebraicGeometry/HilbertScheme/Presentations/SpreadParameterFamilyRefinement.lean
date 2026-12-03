@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.LocalizationFamilyEqualityNeighborhood
-import algebraic_geometry.hilbert_scheme.presentations.principal.RefinementPoint
+import AlgebraicGeometry.HilbertScheme.Presentations.LocalizationFamilyEqualityNeighborhood
+import AlgebraicGeometry.HilbertScheme.Presentations.Principal.RefinementPoint
 
 /-! # Spread Parameter Family Refinement -/
 

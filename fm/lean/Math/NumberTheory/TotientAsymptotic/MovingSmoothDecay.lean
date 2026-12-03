@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.MovingSmoothCutoff
+import NumberTheory.TotientAsymptotic.MovingSmoothCutoff
 
 namespace OAI
 

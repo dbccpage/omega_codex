@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.SingularPresheafBridge
-import algebraic_topology.cohomology.singular.Augmentation
-import algebraic_topology.de_rham.comparison.ConstantLocallyConstant
+import AlgebraicGeometry.ComplexMultiplication.SingularPresheafBridge
+import AlgebraicTopology.Cohomology.Singular.Augmentation
+import AlgebraicTopology.DeRham.Comparison.ConstantLocallyConstant
 
 /-! # Singular Presheaf Constants -/
 

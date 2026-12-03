@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.MixedResidueCharacters
-import number_theory.cubic_gram.CommonFactors
-import number_theory.cubic_moment.estimates.ShortMoebiusPolynomials
+import NumberTheory.CubicMoment.Estimates.MixedResidueCharacters
+import NumberTheory.CubicGram.CommonFactors
+import NumberTheory.CubicMoment.Estimates.ShortMoebiusPolynomials
 
 namespace OAI
 

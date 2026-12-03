@@ -1,5 +1,5 @@
-import computability.unique_games.machines.MachineSubroutineLemmas
-import computability.unique_games.machines.MachineTransducerCopy
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
+import Computability.UniqueGames.Machines.MachineTransducerCopy
 
 namespace OAI
 

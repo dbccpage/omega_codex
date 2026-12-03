@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.PointCellChains
-import analysis.riesz_rectifiability.projections.ProjectionPieceParameterization
+import Analysis.RieszRectifiability.Nets.PointCellChains
+import Analysis.RieszRectifiability.Projections.ProjectionPieceParameterization
 
 namespace OAI
 

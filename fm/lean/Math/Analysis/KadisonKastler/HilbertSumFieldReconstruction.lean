@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FieldReconstruction
-import analysis.kadison_kastler.HilbertSumFieldAction
+import Analysis.KadisonKastler.FieldReconstruction
+import Analysis.KadisonKastler.HilbertSumFieldAction
 
 namespace OAI
 

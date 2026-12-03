@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedPorts
-import hierarchy.DescentResetTrunkCompactRows
-import hierarchy.DescentResetTrunkCompactPointer
+import Hierarchy.DescentPackedPorts
+import Hierarchy.DescentResetTrunkCompactRows
+import Hierarchy.DescentResetTrunkCompactPointer
 
 namespace OAI
 /-! # Sharing a single measured relay pointer across every compact incoming stem -/

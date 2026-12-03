@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.SieveGoldbachTruncation
-import number_theory.two_point.bounds.SieveEulerLower
+import NumberTheory.TwoPoint.Bounds.SieveGoldbachTruncation
+import NumberTheory.TwoPoint.Bounds.SieveEulerLower
 
 namespace OAI
 

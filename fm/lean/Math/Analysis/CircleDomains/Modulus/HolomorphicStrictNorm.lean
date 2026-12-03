@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.HolomorphicInjOnDerivative
+import Analysis.CircleDomains.Sobolev.HolomorphicInjOnDerivative
 import Mathlib.Analysis.Complex.AbsMax
 
 namespace OAI

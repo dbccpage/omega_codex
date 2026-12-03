@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.DimensionThreePublic
-import combinatorics.ramsey_five.geometry.BasePublicFamily
-import combinatorics.ramsey_five.entropy.BaseAlphabetCost
+import Combinatorics.RamseyFive.Geometry.DimensionThreePublic
+import Combinatorics.RamseyFive.Geometry.BasePublicFamily
+import Combinatorics.RamseyFive.Entropy.BaseAlphabetCost
 
 namespace OAI
 

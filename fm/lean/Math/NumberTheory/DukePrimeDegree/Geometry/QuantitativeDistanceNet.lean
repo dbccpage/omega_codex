@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.QuantitativeQuotientCover
-import number_theory.duke_prime_degree.geometry.SmallMatrixLength
+import NumberTheory.DukePrimeDegree.Geometry.QuantitativeQuotientCover
+import NumberTheory.DukePrimeDegree.Geometry.SmallMatrixLength
 
 namespace OAI
 

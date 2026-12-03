@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.FunctionalEquation
+import NumberTheory.PrimePackets.FunctionalEquation
 
 namespace OAI
 

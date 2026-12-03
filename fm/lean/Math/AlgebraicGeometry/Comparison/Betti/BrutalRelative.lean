@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.BrutalComplexMap
-import algebraic_geometry.comparison.betti.complex.MonoLift
+import AlgebraicGeometry.Comparison.Betti.BrutalComplexMap
+import AlgebraicGeometry.Comparison.Betti.Complex.MonoLift
 
 /-! # Brutal Relative -/
 

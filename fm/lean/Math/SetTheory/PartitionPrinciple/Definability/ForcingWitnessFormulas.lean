@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundDefinableSelections
+import SetTheory.PartitionPrinciple.Geometry.GroundDefinableSelections
 
 namespace OAI
 

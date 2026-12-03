@@ -1,5 +1,5 @@
-import geometry.hirsch.Normalization
-import geometry.hirsch.Completion
+import Geometry.Hirsch.Normalization
+import Geometry.Hirsch.Completion
 
 noncomputable section
 

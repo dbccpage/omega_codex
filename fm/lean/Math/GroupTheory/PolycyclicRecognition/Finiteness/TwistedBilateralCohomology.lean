@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.TwistedBilateralRepresentation
-import group_theory.polycyclic_recognition.finiteness.InfiniteCyclicDuality
+import GroupTheory.PolycyclicRecognition.Algebra.TwistedBilateralRepresentation
+import GroupTheory.PolycyclicRecognition.Finiteness.InfiniteCyclicDuality
 
 namespace OAI
 

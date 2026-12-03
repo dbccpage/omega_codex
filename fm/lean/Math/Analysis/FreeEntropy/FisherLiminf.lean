@@ -1,4 +1,4 @@
-import analysis.free_entropy.FisherTestLimit
+import Analysis.FreeEntropy.FisherTestLimit
 
 namespace OAI
 

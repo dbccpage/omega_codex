@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceWeightedEnvelopeKernel
+import Analysis.LipschitzHilbert.Trees.SourceWeightedEnvelopeKernel
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.FieldPairingPathError
-import probability.invariant_ising.magnetic.MagneticGroupPath
-import probability.invariant_ising.fields.FieldBounds
+import Probability.InvariantIsing.Fields.FieldPairingPathError
+import Probability.InvariantIsing.Magnetic.MagneticGroupPath
+import Probability.InvariantIsing.Fields.FieldBounds
 
 namespace OAI
 

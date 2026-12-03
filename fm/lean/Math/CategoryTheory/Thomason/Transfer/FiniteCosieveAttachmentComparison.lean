@@ -1,7 +1,7 @@
-import category_theory.thomason.chains.FiniteChainMesh
-import category_theory.thomason.transfer.FiniteCosieveAttachmentCover
-import category_theory.thomason.transfer.FiniteStreetSievePushouts
-import category_theory.thomason.transfer.SimplicialRangeGluing
+import CategoryTheory.Thomason.Chains.FiniteChainMesh
+import CategoryTheory.Thomason.Transfer.FiniteCosieveAttachmentCover
+import CategoryTheory.Thomason.Transfer.FiniteStreetSievePushouts
+import CategoryTheory.Thomason.Transfer.SimplicialRangeGluing
 
 namespace OAI
 

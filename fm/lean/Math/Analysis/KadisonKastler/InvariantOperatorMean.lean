@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.WeakCPLimits
-import analysis.kadison_kastler.BoundaryBoundedTransport
+import Analysis.KadisonKastler.WeakCPLimits
+import Analysis.KadisonKastler.BoundaryBoundedTransport
 import Mathlib.Analysis.InnerProductSpace.Dual
 import Mathlib.Topology.ContinuousMap.Bounded.Star
 import Mathlib.Algebra.Star.UnitaryStarAlgAut

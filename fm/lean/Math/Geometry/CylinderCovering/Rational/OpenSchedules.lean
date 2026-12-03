@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.rational.OpenSchedulesDefinitions
-import geometry.cylinder_covering.rational.Construction
-import geometry.cylinder_covering.convexity.OpenParallelogram
+import Geometry.CylinderCovering.Rational.OpenSchedulesDefinitions
+import Geometry.CylinderCovering.Rational.Construction
+import Geometry.CylinderCovering.Convexity.OpenParallelogram
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.WeightedFreeMapMatrix
-import algebraic_geometry.sheaf_cohomology.projective.CoproductMatrixConstruction
-import algebraic_geometry.sheaf_cohomology.projective.NegativeTwistSectionCoordinates
+import AlgebraicGeometry.SheafCohomology.Projective.WeightedFreeMapMatrix
+import AlgebraicGeometry.SheafCohomology.Projective.CoproductMatrixConstruction
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeTwistSectionCoordinates
 
 /-! # Graded Polynomial Map -/
 

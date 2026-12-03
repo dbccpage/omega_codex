@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.NonunitalCentralization
+import Analysis.WeakInfiniteness.NonunitalCentralization
 
 namespace OAI
 

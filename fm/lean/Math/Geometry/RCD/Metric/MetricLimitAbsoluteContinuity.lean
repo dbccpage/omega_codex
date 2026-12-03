@@ -1,4 +1,4 @@
-import geometry.rcd.metric.LocalContractionAbsoluteContinuity
+import Geometry.RCD.Metric.LocalContractionAbsoluteContinuity
 
 namespace OAI
 

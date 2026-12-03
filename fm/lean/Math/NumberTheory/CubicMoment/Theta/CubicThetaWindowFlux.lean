@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaWindowProfile
+import NumberTheory.CubicMoment.Theta.CubicThetaWindowProfile
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 namespace OAI

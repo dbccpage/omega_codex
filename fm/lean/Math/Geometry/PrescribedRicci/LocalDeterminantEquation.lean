@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_ricci.CofactorBilin
-import geometry.prescribed_ricci.DeterminantJet
-import geometry.prescribed_ricci.SchwartzHessianWords
+import Geometry.PrescribedRicci.CofactorBilin
+import Geometry.PrescribedRicci.DeterminantJet
+import Geometry.PrescribedRicci.SchwartzHessianWords
 
 namespace OAI
 

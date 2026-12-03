@@ -1,5 +1,5 @@
-import probability.free_ising.gibbs.CovarianceNativeRowCauchy
-import probability.free_ising.ising.CovarianceTotalEnergy
+import Probability.FreeIsing.Gibbs.CovarianceNativeRowCauchy
+import Probability.FreeIsing.Ising.CovarianceTotalEnergy
 
 namespace OAI
 

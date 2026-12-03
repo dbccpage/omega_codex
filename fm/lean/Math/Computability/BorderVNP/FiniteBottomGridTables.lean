@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBottomScalarWiring
-import computability.border_vnp.PackedBankInheritedValue
+import Computability.BorderVNP.PackedBottomScalarWiring
+import Computability.BorderVNP.PackedBankInheritedValue
 
 /-! # Reindexing an actual finite grid cell's supplied inputs
 

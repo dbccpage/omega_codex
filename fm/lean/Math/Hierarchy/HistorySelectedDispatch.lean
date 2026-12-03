@@ -1,6 +1,6 @@
-import hierarchy.HistorySelectedChildren
-import hierarchy.HistorySelectedLeafPacket
-import three_flat.diagonal.HistorySelectedStageArm
+import Hierarchy.HistorySelectedChildren
+import Hierarchy.HistorySelectedLeafPacket
+import ThreeFlat.Diagonal.HistorySelectedStageArm
 
 namespace OAI
 /-! # Dispatch each elected S44 ordinal to its actual original producer -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.BundleIsoOpenDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.ZeroNormalizedBundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.GraphPowerOpenCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.BundleIsoOpenDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.ZeroNormalizedBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.GraphPowerOpenCover
 
 /-! # Parameter Iso Descent -/
 

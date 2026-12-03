@@ -1,9 +1,9 @@
-import algebraic_geometry.divisor_class.chern.ReferenceStratification
-import algebraic_geometry.divisor_class.chern.open.ImmersionPurity
-import algebraic_geometry.divisor_class.chern.open.SupportFiltration
-import algebraic_geometry.cycle_class.geometric.ComplexThom
-import algebraic_topology.cohomology.singular.SupportedStalk
-import algebraic_geometry.betti.ProjectivePresentationCohomology
+import AlgebraicGeometry.DivisorClass.Chern.ReferenceStratification
+import AlgebraicGeometry.DivisorClass.Chern.Open.ImmersionPurity
+import AlgebraicGeometry.DivisorClass.Chern.Open.SupportFiltration
+import AlgebraicGeometry.CycleClass.Geometric.ComplexThom
+import AlgebraicTopology.Cohomology.Singular.SupportedStalk
+import AlgebraicGeometry.Betti.ProjectivePresentationCohomology
 
 /-! # Reference Purity -/
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.projective.SubsetCone
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ProjectiveSubscheme
+import RepresentationTheory.Theta.Geometric.Projective.SubsetCone
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ProjectiveSubscheme
 import Mathlib.Topology.Connected.Clopen
 
 /-! # Analytic Connected -/

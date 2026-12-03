@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.LocallyFiniteCoefficients
-import algebraic_topology.duality.poincare.IntegralHomologyCoefficients
+import AlgebraicTopology.Duality.Poincare.LocallyFiniteCoefficients
+import AlgebraicTopology.Duality.Poincare.IntegralHomologyCoefficients
 
 /-! # Locally Finite Coefficient Homology -/
 

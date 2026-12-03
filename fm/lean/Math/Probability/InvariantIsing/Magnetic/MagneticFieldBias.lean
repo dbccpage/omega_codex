@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldHeightChart
-import probability.invariant_ising.fields.FieldScalarDerivative
+import Probability.InvariantIsing.Fields.FieldHeightChart
+import Probability.InvariantIsing.Fields.FieldScalarDerivative
 
 namespace OAI
 

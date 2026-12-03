@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.RealCoordinateDeviation
-import number_theory.totient_asymptotic.DyadicLogGeometry
+import NumberTheory.TotientAsymptotic.RealCoordinateDeviation
+import NumberTheory.TotientAsymptotic.DyadicLogGeometry
 
 namespace OAI
 

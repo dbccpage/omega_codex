@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.BicommutantOrbit
-import analysis.commutator.OrthogonalLinkSums
+import Analysis.Commutator.BicommutantOrbit
+import Analysis.Commutator.OrthogonalLinkSums
 
 namespace OAI
 

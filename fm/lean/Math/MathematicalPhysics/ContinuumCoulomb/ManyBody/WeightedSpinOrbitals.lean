@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.RealSpinOrbitals
-import mathematical_physics.continuum_coulomb.one_particle.FullSpinTensorCoefficients
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RealSpinOrbitals
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.FullSpinTensorCoefficients
 
 namespace OAI
 

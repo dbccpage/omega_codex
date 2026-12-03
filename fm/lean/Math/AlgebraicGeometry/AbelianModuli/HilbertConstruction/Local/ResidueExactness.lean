@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.MinimalShortComplex
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.BaseChangeComplex
-import algebraic_geometry.abelian_moduli.hilbert_construction.FiberFlatCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.MinimalShortComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.BaseChangeComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiberFlatCriterion
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 
 /-! # Residue Exactness -/

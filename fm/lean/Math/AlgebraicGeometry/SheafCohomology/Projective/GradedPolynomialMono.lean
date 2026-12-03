@@ -1,7 +1,7 @@
-import algebraic_geometry.sheaf_cohomology.projective.GradedPolynomialMapSections
-import algebraic_geometry.sheaf_cohomology.projective.TwistedSectionsDetectMono
-import algebraic_geometry.sheaf_cohomology.projective.TwoStagePresentation
-import algebraic_geometry.sheaf_cohomology.projective.ModuleHomAppEvaluation
+import AlgebraicGeometry.SheafCohomology.Projective.GradedPolynomialMapSections
+import AlgebraicGeometry.SheafCohomology.Projective.TwistedSectionsDetectMono
+import AlgebraicGeometry.SheafCohomology.Projective.TwoStagePresentation
+import AlgebraicGeometry.SheafCohomology.Projective.ModuleHomAppEvaluation
 
 /-! # Graded Polynomial Mono -/
 

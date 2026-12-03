@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedCanonicalInitializedRelativeSourceConclusion
+import Combinatorics.Progressions.Estimates.PreparedCanonicalInitializedRelativeSourceConclusion
 
 namespace OAI
 

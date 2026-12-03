@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.SourceSamplePopulation
+import NumberTheory.Jacobsthal.Estimates.SourceSamplePopulation
 
 namespace OAI
 

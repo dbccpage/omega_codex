@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.ConeFrozenTarget
+import Geometry.HyperbolicGroups.ConeFrozenTarget
 
 namespace OAI
 

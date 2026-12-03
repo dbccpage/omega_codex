@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.ZeroTrace
+import Analysis.BernoulliCone.ZeroTrace
 
 namespace OAI
 

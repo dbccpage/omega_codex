@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.PureIrreducible
+import Analysis.WeakInfiniteness.PureIrreducible
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundInitialPreservedMainPrefix
+import SetTheory.PartitionPrinciple.Transfinite.GroundInitialPreservedMainPrefix
 
 namespace OAI
 

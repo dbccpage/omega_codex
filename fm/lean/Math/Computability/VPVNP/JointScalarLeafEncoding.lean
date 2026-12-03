@@ -1,5 +1,5 @@
-import computability.vpvnp.JointScalarCore
-import computability.vpvnp.JointScalarRowPrefix
+import Computability.VPVNP.JointScalarCore
+import Computability.VPVNP.JointScalarRowPrefix
 
 /-! # Packing the exponent coordinates of a signed original-row query -/
 

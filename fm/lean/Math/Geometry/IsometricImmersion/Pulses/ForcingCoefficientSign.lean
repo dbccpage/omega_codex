@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.pulses.ActualForcingCoefficient
-import geometry.isometric_immersion.energy.MultiplierIntegral
+import Geometry.IsometricImmersion.Pulses.ActualForcingCoefficient
+import Geometry.IsometricImmersion.Energy.MultiplierIntegral
 import Mathlib.Analysis.Convex.Topology
 
 namespace OAI

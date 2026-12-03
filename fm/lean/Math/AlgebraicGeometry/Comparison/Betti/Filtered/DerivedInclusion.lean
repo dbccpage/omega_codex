@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.filtered.DerivedRepresentatives
-import algebraic_geometry.comparison.betti.NonnegativeCocycleNaturality
+import AlgebraicGeometry.Comparison.Betti.Filtered.DerivedRepresentatives
+import AlgebraicGeometry.Comparison.Betti.NonnegativeCocycleNaturality
 
 /-! # Derived Inclusion -/
 

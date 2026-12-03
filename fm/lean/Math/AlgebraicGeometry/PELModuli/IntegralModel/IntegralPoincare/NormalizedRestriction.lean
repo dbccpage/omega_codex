@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.NormalizedIso
-import algebraic_geometry.pel_moduli.integral_model.line_bundle.NormalizedRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.NormalizedIso
+import AlgebraicGeometry.PELModuli.IntegralModel.LineBundle.NormalizedRestriction
 
 /-! # Normalized Restriction -/
 

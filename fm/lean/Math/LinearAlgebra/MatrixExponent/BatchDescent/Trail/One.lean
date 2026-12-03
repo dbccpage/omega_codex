@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.assembly.Neighborhood
-import linear_algebra.matrix_exponent.batch_descent.trail.Hop
+import LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+import LinearAlgebra.MatrixExponent.BatchDescent.Trail.Hop
 
 /-!
 # Receiving origin labels from neighboring hosts

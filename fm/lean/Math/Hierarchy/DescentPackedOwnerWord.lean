@@ -1,6 +1,6 @@
-import hierarchy.DescentDonorWidths
-import hierarchy.DescentDonorShape
-import hierarchy.DescentPackedMatchShape
+import Hierarchy.DescentDonorWidths
+import Hierarchy.DescentDonorShape
+import Hierarchy.DescentPackedMatchShape
 
 namespace OAI
 /-! # Local numerical decoding of the matching board and old actor registers -/

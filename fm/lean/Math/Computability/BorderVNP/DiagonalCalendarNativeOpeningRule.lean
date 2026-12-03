@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCanonicalCandidateReplay
-import computability.border_vnp.DiagonalCalendarLookupReportTests
+import Computability.BorderVNP.DiagonalCanonicalCandidateReplay
+import Computability.BorderVNP.DiagonalCalendarLookupReportTests
 
 /-! # The native report-opening rule on a returned calendar lookup
 

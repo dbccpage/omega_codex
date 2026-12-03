@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.hecke.PrimeDyadicContour
-import number_theory.dirichlet_l.hecke.DyadicJoins
-import number_theory.dirichlet_l.hecke.DyadicPointwise
+import NumberTheory.DirichletL.Hecke.PrimeDyadicContour
+import NumberTheory.DirichletL.Hecke.DyadicJoins
+import NumberTheory.DirichletL.Hecke.DyadicPointwise
 
 namespace OAI
 

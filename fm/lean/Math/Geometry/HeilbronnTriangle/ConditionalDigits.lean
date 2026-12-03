@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.DigitUniqueness
-import geometry.heilbronn_triangle.DivisorMoment
+import Geometry.HeilbronnTriangle.DigitUniqueness
+import Geometry.HeilbronnTriangle.DivisorMoment
 
 namespace OAI
 

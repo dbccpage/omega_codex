@@ -1,5 +1,5 @@
 import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
-import geometry.nodal_sets.elliptic.AmbientDerivativeDistance
+import Geometry.NodalSets.Elliptic.AmbientDerivativeDistance
 
 namespace OAI
 

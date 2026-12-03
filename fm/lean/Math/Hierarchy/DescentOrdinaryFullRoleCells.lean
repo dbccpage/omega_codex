@@ -1,5 +1,5 @@
-import hierarchy.DescentReachedPrimitiveArchive
-import hierarchy.DescentPaddedNodeCells
+import Hierarchy.DescentReachedPrimitiveArchive
+import Hierarchy.DescentPaddedNodeCells
 
 namespace OAI
 /-! Complete immutable ordinary role pages, including zero at vacant nodes and racks. -/

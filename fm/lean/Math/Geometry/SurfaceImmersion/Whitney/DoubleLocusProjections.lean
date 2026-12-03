@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.DoubleLocusSmoothStructure
+import Geometry.SurfaceImmersion.Whitney.DoubleLocusSmoothStructure
 
 namespace OAI
 

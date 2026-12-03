@@ -1,8 +1,8 @@
-import category_theory.thomason.gray.DirectedGlobeUniversal
-import category_theory.thomason.gray.GrayMappingInterchangeEvaluation
-import category_theory.thomason.gray.TripleGlobeAtoms
-import category_theory.thomason.gray.TripleGlobeCylinderSource
-import category_theory.thomason.simplicial.SubdivisionFaceImages
+import CategoryTheory.Thomason.Gray.DirectedGlobeUniversal
+import CategoryTheory.Thomason.Gray.GrayMappingInterchangeEvaluation
+import CategoryTheory.Thomason.Gray.TripleGlobeAtoms
+import CategoryTheory.Thomason.Gray.TripleGlobeCylinderSource
+import CategoryTheory.Thomason.Simplicial.SubdivisionFaceImages
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.matroid_prophet.maximum.Score
+import Probability.MatroidProphet.Maximum.Score
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey.cycle_clique.ColouredPaths
-import combinatorics.ramsey.cycle_clique.Independence
-import combinatorics.ramsey.cycle_clique.LongPaths
+import Combinatorics.Ramsey.CycleClique.ColouredPaths
+import Combinatorics.Ramsey.CycleClique.Independence
+import Combinatorics.Ramsey.CycleClique.LongPaths
 
 namespace OAI
 

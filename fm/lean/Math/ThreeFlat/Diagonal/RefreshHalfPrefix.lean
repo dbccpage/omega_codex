@@ -1,6 +1,6 @@
-import three_flat.diagonal.ShrinkDemandPrefix
-import three_flat.diagonal.PhysicalRefreshAssembly
-import three_flat.diagonal.RefreshPartyNumbering
+import ThreeFlat.Diagonal.ShrinkDemandPrefix
+import ThreeFlat.Diagonal.PhysicalRefreshAssembly
+import ThreeFlat.Diagonal.RefreshPartyNumbering
 
 namespace OAI
 /-! # Prefixes of the refresh predecessor and successor half arrays -/

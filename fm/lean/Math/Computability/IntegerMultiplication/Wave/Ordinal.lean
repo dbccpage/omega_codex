@@ -1,4 +1,4 @@
-import computability.integer_multiplication.atoll.Gramme
+import Computability.IntegerMultiplication.Atoll.Gramme
 
 namespace OAI
 namespace Computability

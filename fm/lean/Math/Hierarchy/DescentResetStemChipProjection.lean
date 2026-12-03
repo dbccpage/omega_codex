@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStemProjectExpr
-import hierarchy.DescentResetStemKeyReindex
+import Hierarchy.DescentResetStemProjectExpr
+import Hierarchy.DescentResetStemKeyReindex
 
 namespace OAI
 /-! # Projecting and relocating every old signed column with one resident parent directory -/

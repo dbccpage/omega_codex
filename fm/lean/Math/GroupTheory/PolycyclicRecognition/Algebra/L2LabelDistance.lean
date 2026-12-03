@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.StationarySlope
+import GroupTheory.PolycyclicRecognition.Analysis.StationarySlope
 import Mathlib.Topology.MetricSpace.HausdorffDistance
 
 namespace OAI

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialSpectralCoercivity
-import mathematical_physics.defocusing_nls.profile.RadialPressureBoundary
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpectralCoercivity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPressureBoundary
 
 namespace OAI
 

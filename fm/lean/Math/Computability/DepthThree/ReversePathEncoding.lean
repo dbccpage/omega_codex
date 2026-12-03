@@ -1,6 +1,6 @@
-import computability.depth_three.RestrictionExpansion
-import computability.depth_three.ReversePathRecurrence
-import computability.depth_three.ReversePathWeights
+import Computability.DepthThree.RestrictionExpansion
+import Computability.DepthThree.ReversePathRecurrence
+import Computability.DepthThree.ReversePathWeights
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset

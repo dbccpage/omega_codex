@@ -1,4 +1,4 @@
-import computability.vpvnp.CursorBranchBudget
+import Computability.VPVNP.CursorBranchBudget
 
 /-!
 # External accesses for the compressed pair

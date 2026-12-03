@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.CStarCorner
-import analysis.kadison_similarity.representation.DyadicPhases
+import Analysis.KadisonSimilarity.Representation.CStarCorner
+import Analysis.KadisonSimilarity.Representation.DyadicPhases
 
 namespace OAI
 

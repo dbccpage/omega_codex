@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ChernPeriod
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ChernPeriod
 import Mathlib.LinearAlgebra.Multilinear.Curry
 
 /-! # Type Eleven Bilinear -/

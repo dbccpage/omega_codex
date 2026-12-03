@@ -1,4 +1,4 @@
-import hierarchy.DescentColonies
+import Hierarchy.DescentColonies
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

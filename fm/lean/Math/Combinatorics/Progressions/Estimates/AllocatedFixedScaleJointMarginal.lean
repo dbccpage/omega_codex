@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.AllocatedFixedScaleJointMarginalTransfer
-import combinatorics.progressions.fourier.AllocatedPositiveFourierData
-import combinatorics.progressions.linear.AllocatedFixedDensityProjection
-import combinatorics.progressions.probability.PreparedModularGeneralCenteredLaw
+import Combinatorics.Progressions.Estimates.AllocatedFixedScaleJointMarginalTransfer
+import Combinatorics.Progressions.Fourier.AllocatedPositiveFourierData
+import Combinatorics.Progressions.Linear.AllocatedFixedDensityProjection
+import Combinatorics.Progressions.Probability.PreparedModularGeneralCenteredLaw
 
 namespace OAI
 

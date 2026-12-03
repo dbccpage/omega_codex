@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.ListedDenseProgramSemantics
-import combinatorics.contingency_tables.dense.DenseReservedWord
+import Combinatorics.ContingencyTables.Transport.ListedDenseProgramSemantics
+import Combinatorics.ContingencyTables.Dense.DenseReservedWord
 
 namespace OAI
 

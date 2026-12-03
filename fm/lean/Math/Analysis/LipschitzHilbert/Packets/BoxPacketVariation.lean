@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.BoxPolynomialWeight
-import analysis.lipschitz_hilbert.estimates.BoxSynthesisEnergy
+import Analysis.LipschitzHilbert.Estimates.BoxPolynomialWeight
+import Analysis.LipschitzHilbert.Estimates.BoxSynthesisEnergy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootMassTransport
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootResidues
-import number_theory.cubic_moment.theta.CubicThetaRadialEnergyNorm
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootMassTransport
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootResidues
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialEnergyNorm
 
 namespace OAI
 

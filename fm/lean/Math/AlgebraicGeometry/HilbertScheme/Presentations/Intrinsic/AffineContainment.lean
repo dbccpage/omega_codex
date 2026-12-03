@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.AffineContainmentIdeal
-import algebraic_geometry.hilbert_scheme.presentations.ideal.ContainmentParameterFunctor
-import algebraic_geometry.hilbert_scheme.presentations.quotient.SpectrumFactorization
-import algebraic_geometry.hilbert_scheme.presentations.ParameterIsoFactorization
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.AffineContainmentIdeal
+import AlgebraicGeometry.HilbertScheme.Presentations.Ideal.ContainmentParameterFunctor
+import AlgebraicGeometry.HilbertScheme.Presentations.Quotient.SpectrumFactorization
+import AlgebraicGeometry.HilbertScheme.Presentations.ParameterIsoFactorization
 
 /-! # Affine Containment -/
 

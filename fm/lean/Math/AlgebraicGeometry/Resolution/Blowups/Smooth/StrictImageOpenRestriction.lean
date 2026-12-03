@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.smooth.StrictImageCriterion
-import algebraic_geometry.resolution.blowups.ClosedOpenIntermediate
+import AlgebraicGeometry.Resolution.Blowups.Smooth.StrictImageCriterion
+import AlgebraicGeometry.Resolution.Blowups.ClosedOpenIntermediate
 
 /-! # Strict Image Open Restriction -/
 

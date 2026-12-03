@@ -1,6 +1,6 @@
-import hierarchy.TaggedWirePacketNeighbor
-import hierarchy.TaggedWideControlOperands
-import hierarchy.TaggedWidePassiveGate
+import Hierarchy.TaggedWirePacketNeighbor
+import Hierarchy.TaggedWideControlOperands
+import Hierarchy.TaggedWidePassiveGate
 
 namespace OAI
 /-! The interval length and both shifts are the actual control RAM words even at

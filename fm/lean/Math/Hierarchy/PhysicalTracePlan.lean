@@ -1,6 +1,6 @@
-import hierarchy.TraceNativeScale
-import three_flat.diagonal.TraceCursorState
-import three_flat.diagonal.PhysicalBlockCharge
+import Hierarchy.TraceNativeScale
+import ThreeFlat.Diagonal.TraceCursorState
+import ThreeFlat.Diagonal.PhysicalBlockCharge
 
 namespace OAI
 /-! # The selected physical compression plan and its native grid instance -/

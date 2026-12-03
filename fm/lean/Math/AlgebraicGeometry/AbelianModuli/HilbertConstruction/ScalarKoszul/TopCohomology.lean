@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar_koszul.DualAugmentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.regular.ParameterKoszulResolution
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.FreeDoubleDualComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ScalarKoszul.DualAugmentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Regular.ParameterKoszulResolution
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.FreeDoubleDualComplex
 
 /-! # Top Cohomology -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.RangedExpandedWordPairBound
-import number_theory.ostmann.arithmetic.UnitRangedWordPairBound
+import NumberTheory.Ostmann.Arithmetic.RangedExpandedWordPairBound
+import NumberTheory.Ostmann.Arithmetic.UnitRangedWordPairBound
 
 namespace OAI
 

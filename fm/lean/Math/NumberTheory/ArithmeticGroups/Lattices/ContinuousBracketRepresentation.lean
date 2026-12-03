@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.bilinear.ChangeRepresentation
+import NumberTheory.ArithmeticGroups.Lattices.Bilinear.ChangeRepresentation
 
 /-! # Continuous Bracket Representation -/
 

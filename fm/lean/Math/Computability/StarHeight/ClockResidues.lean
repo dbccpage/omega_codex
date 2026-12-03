@@ -1,4 +1,4 @@
-import computability.star_height.PeriodicLanguages
+import Computability.StarHeight.PeriodicLanguages
 
 namespace OAI
 

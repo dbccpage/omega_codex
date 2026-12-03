@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.StageRefinement
-import group_theory.simple_amenable.simplicial.StageMonoidal
+import GroupTheory.SimpleAmenable.Configurations.StageRefinement
+import GroupTheory.SimpleAmenable.Simplicial.StageMonoidal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedTerminalLeaf
-import hierarchy.DescentNativeSocketScale
+import Hierarchy.DescentNamedTerminalLeaf
+import Hierarchy.DescentNativeSocketScale
 
 namespace OAI
 /-! # The same public split, socket count and residual bits as the native calibration -/

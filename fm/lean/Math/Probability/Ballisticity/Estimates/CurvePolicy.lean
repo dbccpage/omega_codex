@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.CurveEndpointLaw
-import probability.ballisticity.walk.SelectedFiniteKernel
+import Probability.Ballisticity.Estimates.CurveEndpointLaw
+import Probability.Ballisticity.Walk.SelectedFiniteKernel
 
 namespace OAI
 

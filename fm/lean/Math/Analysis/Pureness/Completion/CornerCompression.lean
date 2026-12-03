@@ -1,5 +1,5 @@
-import analysis.pureness.divisibility.CornerComparison
-import analysis.pureness.divisibility.CornerRanks
+import Analysis.Pureness.Divisibility.CornerComparison
+import Analysis.Pureness.Divisibility.CornerRanks
 
 namespace OAI
 namespace CuntzPureness

@@ -1,9 +1,9 @@
-import algebraic_topology.products.OrdinaryRelativeCapAdjunction
-import algebraic_topology.products.RelativeCupGradedCommutativity
-import algebraic_geometry.cycle_class.geometric.RelativeCupCapAdjunction
-import algebraic_geometry.cycle_class.geometric.RelativeChainD
-import algebraic_topology.duality.poincare.MixedCapHomology
-import algebraic_topology.products.CupGradedCommutativity
+import AlgebraicTopology.Products.OrdinaryRelativeCapAdjunction
+import AlgebraicTopology.Products.RelativeCupGradedCommutativity
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCupCapAdjunction
+import AlgebraicGeometry.CycleClass.Geometric.RelativeChainD
+import AlgebraicTopology.Duality.Poincare.MixedCapHomology
+import AlgebraicTopology.Products.CupGradedCommutativity
 
 /-! # Cap Transpose -/
 

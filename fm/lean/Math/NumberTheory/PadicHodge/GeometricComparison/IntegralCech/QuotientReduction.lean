@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.QuotientProjection
-import number_theory.padic_hodge.geometric_comparison.integral.QuotientCechPullback
-import number_theory.padic_hodge.geometric_comparison.integral_cech.CoordinatePullback
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.QuotientProjection
+import NumberTheory.PadicHodge.GeometricComparison.Integral.QuotientCechPullback
+import NumberTheory.PadicHodge.GeometricComparison.IntegralCech.CoordinatePullback
 
 /-! # Quotient Reduction -/
 

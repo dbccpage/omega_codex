@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.archimedean.LieGap
-import number_theory.arithmetic_groups.lattices.archimedean.LieVolume
-import number_theory.arithmetic_groups.lattices.MahlerFrameNormed
+import NumberTheory.ArithmeticGroups.Lattices.Archimedean.LieGap
+import NumberTheory.ArithmeticGroups.Lattices.Archimedean.LieVolume
+import NumberTheory.ArithmeticGroups.Lattices.MahlerFrameNormed
 
 /-! # Adjoint Mahler Representatives -/
 

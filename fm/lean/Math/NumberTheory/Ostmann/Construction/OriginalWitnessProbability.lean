@@ -1,8 +1,8 @@
-import number_theory.ostmann.construction.OriginalSmallMoment
-import number_theory.ostmann.construction.OriginalLargeMoment
-import number_theory.ostmann.construction.OriginalOffWitnessMoment
-import number_theory.ostmann.construction.OriginalOuterMoment
-import number_theory.ostmann.construction.OriginalMomentBudget
+import NumberTheory.Ostmann.Construction.OriginalSmallMoment
+import NumberTheory.Ostmann.Construction.OriginalLargeMoment
+import NumberTheory.Ostmann.Construction.OriginalOffWitnessMoment
+import NumberTheory.Ostmann.Construction.OriginalOuterMoment
+import NumberTheory.Ostmann.Construction.OriginalMomentBudget
 
 namespace OAI
 

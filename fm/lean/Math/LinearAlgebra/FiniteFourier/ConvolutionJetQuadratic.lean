@@ -1,8 +1,8 @@
 import Mathlib.Algebra.Polynomial.OfFn
 import Mathlib.Algebra.Polynomial.Eval.Coeff
 import Mathlib.Tactic.Ring
-import linear_algebra.finite_fourier.OpenConvolution
-import linear_algebra.finite_fourier.CircuitParallel
+import LinearAlgebra.FiniteFourier.OpenConvolution
+import LinearAlgebra.FiniteFourier.CircuitParallel
 
 /-! # Common quadratic projections for a packed jet product
 

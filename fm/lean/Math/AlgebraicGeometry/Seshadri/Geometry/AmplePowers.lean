@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.PowerExtension
+import AlgebraicGeometry.Seshadri.Sheaves.PowerExtension
 
 namespace OAI
 

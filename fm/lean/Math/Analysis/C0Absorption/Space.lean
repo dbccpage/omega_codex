@@ -1,4 +1,4 @@
-import analysis.c0_absorption.Shift
+import Analysis.C0Absorption.Shift
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionCellCatalogProgram
-import combinatorics.contingency_tables.machines.WeightedArgmaxProgram
-import combinatorics.contingency_tables.transport.NetworkVertexCode
+import Combinatorics.ContingencyTables.Counting.CompanionCellCatalogProgram
+import Combinatorics.ContingencyTables.Machines.WeightedArgmaxProgram
+import Combinatorics.ContingencyTables.Transport.NetworkVertexCode
 
 namespace OAI
 

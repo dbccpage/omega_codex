@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.ConjugationCoordinates
+import Combinatorics.Progressions.Geometry.ConjugationCoordinates
 
 namespace OAI
 

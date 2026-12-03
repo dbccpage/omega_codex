@@ -1,7 +1,7 @@
-import representation_theory.hecke.radial_dilation.ActiveFinitePhase
-import representation_theory.hecke.radial_dilation.DiagonalPowerBounds
-import representation_theory.hecke.radial_dilation.FiniteScalarProjection
-import representation_theory.hecke.radial_dilation.FinitePadicOtherPrime
+import RepresentationTheory.Hecke.RadialDilation.ActiveFinitePhase
+import RepresentationTheory.Hecke.RadialDilation.DiagonalPowerBounds
+import RepresentationTheory.Hecke.RadialDilation.FiniteScalarProjection
+import RepresentationTheory.Hecke.RadialDilation.FinitePadicOtherPrime
 
 /-! # Auxiliary Scalar Matrix -/
 

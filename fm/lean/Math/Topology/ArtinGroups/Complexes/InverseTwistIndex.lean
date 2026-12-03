@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.CoconePlacement
-import topology.artin_groups.quivers.SelfCornerEquiv
-import topology.artin_groups.complexes.Reindex
+import Topology.ArtinGroups.Complexes.CoconePlacement
+import Topology.ArtinGroups.Quivers.SelfCornerEquiv
+import Topology.ArtinGroups.Complexes.Reindex
 
 namespace OAI
 

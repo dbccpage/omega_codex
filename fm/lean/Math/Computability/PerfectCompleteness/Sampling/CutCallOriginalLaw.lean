@@ -1,4 +1,4 @@
-import computability.perfect_completeness.decoding.LowerCutPairLemmas
+import Computability.PerfectCompleteness.Decoding.LowerCutPairLemmas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ModularStripIntegral
-import analysis.kadison_kastler.ModularCyclicPhase
+import Analysis.KadisonKastler.ModularStripIntegral
+import Analysis.KadisonKastler.ModularCyclicPhase
 
 namespace OAI
 

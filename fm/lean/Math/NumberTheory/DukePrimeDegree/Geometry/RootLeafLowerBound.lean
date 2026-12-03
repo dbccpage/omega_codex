@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.RealLeafDensity
+import NumberTheory.DukePrimeDegree.Geometry.RealLeafDensity
 
 namespace OAI
 

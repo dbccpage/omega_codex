@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.algebraic.OpenPresheaf
-import algebraic_geometry.comparison.betti.open.SheafificationComplex
-import algebraic_geometry.comparison.betti.algebraic.PullbackComposition
-import algebraic_geometry.comparison.betti.analytic.De
+import AlgebraicGeometry.Comparison.Betti.Algebraic.OpenPresheaf
+import AlgebraicGeometry.Comparison.Betti.Open.SheafificationComplex
+import AlgebraicGeometry.Comparison.Betti.Algebraic.PullbackComposition
+import AlgebraicGeometry.Comparison.Betti.Analytic.De
 
 /-! # Form Restriction -/
 

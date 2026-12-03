@@ -1,11 +1,11 @@
 import Mathlib
-import combinatorics.ramsey.cycle_clique.Exceptional
-import combinatorics.ramsey.cycle_clique.ExteriorPaths
-import combinatorics.ramsey.cycle_clique.FiniteGraphs
-import combinatorics.ramsey.cycle_clique.Independence
-import combinatorics.ramsey.cycle_clique.OptimalSystems
-import combinatorics.ramsey.cycle_clique.PathSystems
-import combinatorics.ramsey.cycle_clique.SystemInsertion
+import Combinatorics.Ramsey.CycleClique.Exceptional
+import Combinatorics.Ramsey.CycleClique.ExteriorPaths
+import Combinatorics.Ramsey.CycleClique.FiniteGraphs
+import Combinatorics.Ramsey.CycleClique.Independence
+import Combinatorics.Ramsey.CycleClique.OptimalSystems
+import Combinatorics.Ramsey.CycleClique.PathSystems
+import Combinatorics.Ramsey.CycleClique.SystemInsertion
 
 namespace OAI
 

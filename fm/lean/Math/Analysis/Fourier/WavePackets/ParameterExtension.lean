@@ -1,4 +1,4 @@
-import analysis.pde.concentration.VectorExtension
+import Analysis.PDE.Concentration.VectorExtension
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

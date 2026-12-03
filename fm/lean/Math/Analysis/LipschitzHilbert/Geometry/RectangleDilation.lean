@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.LaceyLiGeometry
+import Analysis.LipschitzHilbert.Geometry.LaceyLiGeometry
 
 namespace OAI
 

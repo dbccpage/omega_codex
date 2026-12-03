@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.TransverseCutoff
+import Geometry.SurfaceImmersion.Atlas.TransverseCutoff
 
 namespace OAI
 

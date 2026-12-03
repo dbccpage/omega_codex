@@ -1,6 +1,6 @@
-import probability.diluted_spin.FiniteTowerPi
-import probability.diluted_spin.PhysicalShapeError
-import probability.diluted_spin.RealEncoding
+import Probability.DilutedSpin.FiniteTowerPi
+import Probability.DilutedSpin.PhysicalShapeError
+import Probability.DilutedSpin.RealEncoding
 
 namespace OAI
 

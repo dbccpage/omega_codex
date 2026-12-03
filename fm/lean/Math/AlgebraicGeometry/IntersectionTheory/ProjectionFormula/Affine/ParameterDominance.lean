@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.ParameterRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ParameterRestriction
 import Mathlib.RingTheory.KrullDimension.PID
 
 /-! # Parameter Dominance -/

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.ChainZeroProjection
+import GroupTheory.PolycyclicRecognition.Analysis.ChainZeroProjection
 
 namespace OAI
 

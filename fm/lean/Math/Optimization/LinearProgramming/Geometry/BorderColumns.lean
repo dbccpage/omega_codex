@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.BorderStream
-import optimization.linear_programming.geometry.UniformGramLayout
+import Optimization.LinearProgramming.Geometry.BorderStream
+import Optimization.LinearProgramming.Geometry.UniformGramLayout
 
 /-! The bordered-column selector `J₀,…,Jₖ₋₁,j` is constructed by a fixed RAM block. -/
 namespace OAI

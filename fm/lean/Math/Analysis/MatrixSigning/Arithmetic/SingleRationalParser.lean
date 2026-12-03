@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.RationalCompareProgram
-import analysis.matrix_signing.arithmetic.ArithmeticEncodingSize
+import Analysis.MatrixSigning.Arithmetic.RationalCompareProgram
+import Analysis.MatrixSigning.Arithmetic.ArithmeticEncodingSize
 
 namespace OAI
 

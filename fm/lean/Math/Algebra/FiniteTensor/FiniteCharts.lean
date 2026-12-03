@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finite_tensor.CoordinateEquivalences
+import Algebra.FiniteTensor.CoordinateEquivalences
 
 namespace OAI
 

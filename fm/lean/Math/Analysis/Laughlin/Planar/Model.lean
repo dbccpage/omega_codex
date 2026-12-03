@@ -1,5 +1,5 @@
-import analysis.laughlin.pair.FactorLimit
-import analysis.laughlin.fock.Hamiltonian
+import Analysis.Laughlin.Pair.FactorLimit
+import Analysis.Laughlin.Fock.Hamiltonian
 import Mathlib.Topology.Instances.Matrix
 
 namespace OAI

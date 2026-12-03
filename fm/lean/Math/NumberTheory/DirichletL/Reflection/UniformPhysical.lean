@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.reflection.UniformFiltered
-import number_theory.dirichlet_l.reflection.UniformMeasure
-import number_theory.dirichlet_l.reflection.PhysicalEnergy
-import number_theory.dirichlet_l.reflection.SurvivingEnergy
+import NumberTheory.DirichletL.Reflection.UniformFiltered
+import NumberTheory.DirichletL.Reflection.UniformMeasure
+import NumberTheory.DirichletL.Reflection.PhysicalEnergy
+import NumberTheory.DirichletL.Reflection.SurvivingEnergy
 
 namespace OAI
 

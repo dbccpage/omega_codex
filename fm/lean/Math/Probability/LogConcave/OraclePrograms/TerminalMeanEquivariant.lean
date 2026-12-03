@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.oracle_programs.Expression
+import Probability.LogConcave.OraclePrograms.Expression
 
 namespace OAI
 

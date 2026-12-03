@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.NormalizedFamilyTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.ReferenceTransportCocycle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.NormalizedFamilyTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.ReferenceTransportCocycle
 
 /-! # Level Comparison -/
 

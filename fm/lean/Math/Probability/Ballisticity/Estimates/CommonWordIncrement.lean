@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.CommonWordWidth
+import Probability.Ballisticity.Estimates.CommonWordWidth
 
 namespace OAI
 

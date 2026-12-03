@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.FinitePatchNames
-import number_theory.duke_prime_degree.entropy.WholeFutureEntropyCriterion
+import NumberTheory.DukePrimeDegree.Entropy.FinitePatchNames
+import NumberTheory.DukePrimeDegree.Entropy.WholeFutureEntropyCriterion
 
 namespace OAI
 

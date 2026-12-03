@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.planar_graphs.ConnectedPlanarBounds
-import geometry.cannon.plane_topology.FaceVerticesCardThree
+import Geometry.Cannon.PlanarGraphs.ConnectedPlanarBounds
+import Geometry.Cannon.PlaneTopology.FaceVerticesCardThree
 
 namespace OAI
 

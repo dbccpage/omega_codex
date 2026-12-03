@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.sobolev.LocalizedPoissonRepresentative
-import geometry.rcd.sobolev.PoissonCutoffSource
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Sobolev.LocalizedPoissonRepresentative
+import Geometry.RCD.Sobolev.PoissonCutoffSource
 
 namespace OAI
 

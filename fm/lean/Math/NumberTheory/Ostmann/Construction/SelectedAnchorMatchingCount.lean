@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SelectedBulkCoordinates
-import number_theory.ostmann.construction.ScheduledAnchorMatchingCount
+import NumberTheory.Ostmann.Construction.SelectedBulkCoordinates
+import NumberTheory.Ostmann.Construction.ScheduledAnchorMatchingCount
 
 namespace OAI
 

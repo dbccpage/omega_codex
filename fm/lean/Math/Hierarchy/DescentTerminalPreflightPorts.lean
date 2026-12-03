@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalPreflightEarlier
+import Hierarchy.DescentTerminalPreflightEarlier
 
 namespace OAI
 /-! # The actual terminal scatter controls produced by the reached preflight -/

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.quadratic_sieve.CoprimeBilinearBound
-import number_theory.dirichlet_l.cubic_sieve.RayExpansion
-import number_theory.dirichlet_l.gauss_sum.ReflectionBrackets
+import NumberTheory.DirichletL.QuadraticSieve.CoprimeBilinearBound
+import NumberTheory.DirichletL.CubicSieve.RayExpansion
+import NumberTheory.DirichletL.GaussSum.ReflectionBrackets
 
 namespace OAI
 

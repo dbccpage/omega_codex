@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.TranslationMajorTwistedCorrelationStepDrop
+import Combinatorics.Progressions.Estimates.TranslationMajorTwistedCorrelationStepDrop
 
 namespace OAI
 

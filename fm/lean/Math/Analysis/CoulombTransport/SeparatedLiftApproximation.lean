@@ -1,4 +1,4 @@
-import analysis.coulomb_transport.FirstCoordinateLift
+import Analysis.CoulombTransport.FirstCoordinateLift
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.FiniteIndexHomologyDegree
-import group_theory.polycyclic_recognition.analysis.NaturalOrientationTransport
+import GroupTheory.PolycyclicRecognition.Finiteness.FiniteIndexHomologyDegree
+import GroupTheory.PolycyclicRecognition.Analysis.NaturalOrientationTransport
 
 namespace OAI
 

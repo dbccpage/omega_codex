@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.machines.MachineFieldTemplate
-import computability.max_cut.machines.MachineHorner
-import computability.max_cut.games.CanonicalAddress
+import Computability.MaxCut.Machines.MachineFieldTemplate
+import Computability.MaxCut.Machines.MachineHorner
+import Computability.MaxCut.Games.CanonicalAddress
 
 namespace OAI
 

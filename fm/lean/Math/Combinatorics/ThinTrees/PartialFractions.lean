@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.Stability
+import Combinatorics.ThinTrees.Stability
 
 namespace OAI
 

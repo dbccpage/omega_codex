@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.queries.QueryInitialWarmupPolynomial
+import Combinatorics.EditApproximation.Queries.QueryInitialWarmupPolynomial
 
 namespace OAI
 

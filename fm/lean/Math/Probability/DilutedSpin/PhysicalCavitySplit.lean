@@ -1,5 +1,5 @@
-import probability.diluted_spin.CountBridgeTools
-import probability.diluted_spin.RootIntegralOrder
+import Probability.DilutedSpin.CountBridgeTools
+import Probability.DilutedSpin.RootIntegralOrder
 
 namespace OAI
 

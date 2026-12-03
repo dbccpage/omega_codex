@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.infinitesimal.CechCoordinates
-import algebraic_geometry.formal_geometry.completion.RelativeCechFaces
+import AlgebraicGeometry.FormalGeometry.Completion.Infinitesimal.CechCoordinates
+import AlgebraicGeometry.FormalGeometry.Completion.RelativeCechFaces
 
 /-! # Cech Face Restriction -/
 

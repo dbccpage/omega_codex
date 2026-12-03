@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.CoverSpaces
+import Combinatorics.HadwigerCounterexample.CoverSpaces
 
 namespace OAI
 

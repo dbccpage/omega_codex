@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.PathHitLaws
+import Analysis.CircleDomains.Probability.PathHitLaws
 
 namespace OAI
 

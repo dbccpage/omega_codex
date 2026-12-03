@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.smooth.CoefficientBoundIndependence
-import algebraic_geometry.resolution.blowups.etale.DerivationHom
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CoefficientBoundIndependence
+import AlgebraicGeometry.Resolution.Blowups.Etale.DerivationHom
 
 /-! # Bound Overlap -/
 

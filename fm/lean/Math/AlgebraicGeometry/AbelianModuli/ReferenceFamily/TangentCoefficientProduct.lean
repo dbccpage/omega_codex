@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.BaseTangentTensor
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.BaseTangentTensor
 
 /-! # Tangent Coefficient Product -/
 

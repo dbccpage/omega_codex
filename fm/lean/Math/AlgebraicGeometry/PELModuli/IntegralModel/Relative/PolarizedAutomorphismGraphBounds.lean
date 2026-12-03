@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.CMPolarizationLine
-import algebraic_geometry.pel_moduli.integral_model.relative.FieldSourceTwists
-import algebraic_geometry.pel_moduli.integral_model.relative.FieldGraphTwists
-import algebraic_geometry.pel_moduli.integral_model.relative.ScaledPolynomialBounds
-import algebraic_geometry.pel_moduli.integral_model.PolarizationLineTransport
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.CMPolarizationLine
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.FieldSourceTwists
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.FieldGraphTwists
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.ScaledPolynomialBounds
+import AlgebraicGeometry.PELModuli.IntegralModel.PolarizationLineTransport
 
 /-! # Polarized Automorphism Graph Bounds -/
 

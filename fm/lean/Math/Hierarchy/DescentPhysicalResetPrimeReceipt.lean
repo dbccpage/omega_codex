@@ -1,4 +1,4 @@
-import hierarchy.DescentPhysicalResetReceipt
+import Hierarchy.DescentPhysicalResetReceipt
 
 namespace OAI
 /-! # Reading the recorded graph on the public reset date's actual input banks -/

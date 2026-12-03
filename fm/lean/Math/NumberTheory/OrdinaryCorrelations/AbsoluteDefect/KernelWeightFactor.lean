@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.KernelConstant
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.KernelConstant
 
 namespace OAI
 

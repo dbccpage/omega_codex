@@ -1,6 +1,6 @@
 import Mathlib
-import probability.spherical_field.sphere.RadialBands
-import probability.spherical_field.heat.Entropic
+import Probability.SphericalField.Sphere.RadialBands
+import Probability.SphericalField.Heat.Entropic
 
 namespace OAI
 

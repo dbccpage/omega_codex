@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.EmbeddingRepresentatives
-import number_theory.arithmetic_groups.lattices.MahlerFrameNormed
+import NumberTheory.ArithmeticGroups.Lattices.EmbeddingRepresentatives
+import NumberTheory.ArithmeticGroups.Lattices.MahlerFrameNormed
 
 /-! # Gap Compactness -/
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.AllDimensionalGraphGeometry
-import measure_theory.falconer.estimates.SphericalEnergy
+import MeasureTheory.Falconer.Graphs.AllDimensionalGraphGeometry
+import MeasureTheory.Falconer.Estimates.SphericalEnergy
 import Mathlib.Topology.MetricSpace.ProperSpace
 
 namespace OAI

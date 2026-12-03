@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.constructed.ConormalAddition
-import algebraic_geometry.abelian_moduli.reference_family.regular.GroupConormalNaturality
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.Lie
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Constructed.ConormalAddition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.GroupConormalNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.Lie
 
 /-! # Conormal Integral Action -/
 

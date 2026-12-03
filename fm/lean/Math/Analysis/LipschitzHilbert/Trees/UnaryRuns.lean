@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.UnarySegmentation
+import Analysis.LipschitzHilbert.Trees.UnarySegmentation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.dirichlet.PrimeSeriesDefinitions
-import number_theory.ostmann.preliminaries.PrimeSums
+import NumberTheory.Ostmann.Dirichlet.PrimeSeriesDefinitions
+import NumberTheory.Ostmann.Preliminaries.PrimeSums
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveCompressedPairExecutionCaps
-import computability.vpvnp.LiveCompressedPairTerminalShare
-import computability.vpvnp.PairOnlineLiveBudget
+import Computability.VPVNP.LiveCompressedPairExecutionCaps
+import Computability.VPVNP.LiveCompressedPairTerminalShare
+import Computability.VPVNP.PairOnlineLiveBudget
 
 /-! # Simultaneous native pair bounds at a fixed input length -/
 

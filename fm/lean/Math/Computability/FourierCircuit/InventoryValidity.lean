@@ -1,4 +1,4 @@
-import computability.fourier_circuit.LiveSectors
+import Computability.FourierCircuit.LiveSectors
 
 namespace OAI
 

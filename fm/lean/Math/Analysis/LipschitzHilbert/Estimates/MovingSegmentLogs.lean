@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.phase.AngularSourceWeight
-import analysis.lipschitz_hilbert.phase.AngularMassMotion
-import analysis.lipschitz_hilbert.estimates.SegmentWeights
+import Analysis.LipschitzHilbert.Phase.AngularSourceWeight
+import Analysis.LipschitzHilbert.Phase.AngularMassMotion
+import Analysis.LipschitzHilbert.Estimates.SegmentWeights
 
 namespace OAI
 

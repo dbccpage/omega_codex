@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.caps.PulseReflection
-import geometry.isometric_immersion.taylor.TaylorCauchyData
-import geometry.isometric_immersion.caps.UpperCapWords
+import Geometry.IsometricImmersion.Caps.PulseReflection
+import Geometry.IsometricImmersion.Taylor.TaylorCauchyData
+import Geometry.IsometricImmersion.Caps.UpperCapWords
 
 namespace OAI
 

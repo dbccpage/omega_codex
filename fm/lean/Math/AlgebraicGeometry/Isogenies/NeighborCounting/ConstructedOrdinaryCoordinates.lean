@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.GenericPointCoordinates
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.PointRank
-import algebraic_geometry.isogenies.neighbor_counting.OrdinaryComponentLift
+import AlgebraicGeometry.Isogenies.NeighborCounting.GenericPointCoordinates
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.PointRank
+import AlgebraicGeometry.Isogenies.NeighborCounting.OrdinaryComponentLift
 
 /-! # Constructed Ordinary Coordinates -/
 

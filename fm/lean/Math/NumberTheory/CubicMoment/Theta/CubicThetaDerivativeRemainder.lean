@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRemainderWeights
-import number_theory.cubic_moment.theta.CubicThetaTailTerm
+import NumberTheory.CubicMoment.Theta.CubicThetaRemainderWeights
+import NumberTheory.CubicMoment.Theta.CubicThetaTailTerm
 
 namespace OAI
 

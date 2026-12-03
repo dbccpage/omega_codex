@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedGridWitnessBudget
-import computability.border_vnp.PackedGridWidthBudget
-import computability.border_vnp.DiagonalExternalGridBlockHosts
+import Computability.BorderVNP.PackedGridWitnessBudget
+import Computability.BorderVNP.PackedGridWidthBudget
+import Computability.BorderVNP.DiagonalExternalGridBlockHosts
 
 /-!
 # Actual one-copy resource scales for a private verifier grid

@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeBoundedFinBank
-import computability.near_square_root.InterchangeBQuestRepairGroup
+import Computability.NearSquareRoot.InterchangeBoundedFinBank
+import Computability.NearSquareRoot.InterchangeBQuestRepairGroup
 
 /-!
 # The space-bounded main swap for the native recursive node

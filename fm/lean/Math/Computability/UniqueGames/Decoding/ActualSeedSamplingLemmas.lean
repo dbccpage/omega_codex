@@ -1,7 +1,7 @@
-import computability.unique_games.decoding.ActualAdviceUpperLemmas
-import computability.unique_games.decoding.ActualSeedPointwise
-import computability.unique_games.decoding.TableKeysCompletenessLemmas
-import computability.unique_games.foundations.SamplingLemmas
+import Computability.UniqueGames.Decoding.ActualAdviceUpperLemmas
+import Computability.UniqueGames.Decoding.ActualSeedPointwise
+import Computability.UniqueGames.Decoding.TableKeysCompletenessLemmas
+import Computability.UniqueGames.Foundations.SamplingLemmas
 
 namespace OAI
 

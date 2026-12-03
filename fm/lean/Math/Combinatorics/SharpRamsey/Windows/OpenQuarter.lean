@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.windows.OpenExperiment
-import combinatorics.sharp_ramsey.entropy.InformationScales
+import Combinatorics.SharpRamsey.Windows.OpenExperiment
+import Combinatorics.SharpRamsey.Entropy.InformationScales
 
 namespace OAI
 

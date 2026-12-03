@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.ScalarTransportBounds
-import mathematical_physics.navier_stokes.forced_computation.scalar.TorusScalarInput
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.ScalarTransportBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.TorusScalarInput
 
 namespace OAI
 

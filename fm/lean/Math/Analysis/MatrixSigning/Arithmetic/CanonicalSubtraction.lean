@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.machines.BinaryTrimMachine
-import analysis.matrix_signing.arithmetic.SubtractorSequential
+import Analysis.MatrixSigning.Machines.BinaryTrimMachine
+import Analysis.MatrixSigning.Arithmetic.SubtractorSequential
 
 namespace OAI
 

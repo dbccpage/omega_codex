@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.FirstPaperBinaryParameters
+import Combinatorics.ContingencyTables.Sampling.FirstPaperBinaryParameters
 
 namespace OAI
 

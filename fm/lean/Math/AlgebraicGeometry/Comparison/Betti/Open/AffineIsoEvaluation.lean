@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.RegularFunctions
-import algebraic_geometry.complex_points.analytic.OpenImmersion
+import AlgebraicGeometry.Comparison.Betti.RegularFunctions
+import AlgebraicGeometry.ComplexPoints.Analytic.OpenImmersion
 
 /-! # Affine Iso Evaluation -/
 

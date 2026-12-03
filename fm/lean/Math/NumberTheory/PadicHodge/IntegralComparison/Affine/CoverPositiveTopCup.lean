@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective.PositiveTopCup
-import number_theory.padic_hodge.integral_comparison.rational_de_rham.CoverProductEquiv
+import NumberTheory.PadicHodge.IntegralComparison.Projective.PositiveTopCup
+import NumberTheory.PadicHodge.IntegralComparison.RationalDeRham.CoverProductEquiv
 
 /-! # Cover Positive Top Cup -/
 

@@ -1,6 +1,6 @@
-import probability.diluted_spin.ClippedProxyRate
-import probability.diluted_spin.PhysicalReservoirIncrement
-import probability.diluted_spin.VariationalUpper
+import Probability.DilutedSpin.ClippedProxyRate
+import Probability.DilutedSpin.PhysicalReservoirIncrement
+import Probability.DilutedSpin.VariationalUpper
 
 namespace OAI
 

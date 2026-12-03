@@ -1,4 +1,4 @@
-import analysis.laughlin.four_body.GramCompute
+import Analysis.Laughlin.FourBody.GramCompute
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.RepeatedLocal
+import NumberTheory.Ostmann.Construction.RepeatedLocal
 
 namespace OAI
 

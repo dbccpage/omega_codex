@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedCaptureMeaning
-import hierarchy.DescentPrivateNativeDate
-import hierarchy.DescentTerminalSignedGrainWord
+import Hierarchy.DescentDatedCaptureMeaning
+import Hierarchy.DescentPrivateNativeDate
+import Hierarchy.DescentTerminalSignedGrainWord
 
 namespace OAI
 /-! # Numeric capture flags at the physically issued predecessor donor bank -/

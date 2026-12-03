@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceAssignedBoundaryPrefix
-import analysis.lipschitz_hilbert.trees.SourceOriginalPathRegularity
+import Analysis.LipschitzHilbert.Trees.SourceAssignedBoundaryPrefix
+import Analysis.LipschitzHilbert.Trees.SourceOriginalPathRegularity
 
 namespace OAI
 

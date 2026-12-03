@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.homology.AlternatingH2
-import group_theory.simple_amenable.homology.QuotientRegular
+import GroupTheory.SimpleAmenable.Homology.AlternatingH2
+import GroupTheory.SimpleAmenable.Homology.QuotientRegular
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetPrivateDonors
-import hierarchy.DescentResetLocalNodes
+import Hierarchy.DescentResetPrivateDonors
+import Hierarchy.DescentResetLocalNodes
 
 namespace OAI
 /-! # Every actual primary-reset operand slot comes from its original donor -/

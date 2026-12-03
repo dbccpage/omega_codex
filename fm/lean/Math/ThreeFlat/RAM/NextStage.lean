@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalProcedure
+import ThreeFlat.RAM.PhysicalProcedure
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Data.ZMod.Defs
 import Mathlib.Tactic.FinCases

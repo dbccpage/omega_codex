@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.TroublesomePair
+import MeasureTheory.Falconer.Estimates.TroublesomePair
 import Mathlib.Probability.ConditionalProbability
 
 namespace OAI

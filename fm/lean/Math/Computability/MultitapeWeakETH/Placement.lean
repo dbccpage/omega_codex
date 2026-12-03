@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.Overlay
-import computability.multitape_weak_eth.Cloud
+import Computability.MultitapeWeakETH.Overlay
+import Computability.MultitapeWeakETH.Cloud
 
 /-! # A single placement controlling supply and all scalar tests -/
 

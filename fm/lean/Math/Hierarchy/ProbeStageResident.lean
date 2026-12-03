@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMScan
+import Hierarchy.ProtocolRAMScan
 
 namespace OAI
 /-! # Resident natural-valued word columns -/

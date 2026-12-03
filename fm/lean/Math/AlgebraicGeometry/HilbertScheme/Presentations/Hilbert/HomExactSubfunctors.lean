@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.Loci
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.TupleSubfunctors
+import AlgebraicGeometry.HilbertScheme.Presentations.Loci
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.TupleSubfunctors
 
 /-! # Hom Exact Subfunctors -/
 

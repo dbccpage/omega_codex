@@ -1,4 +1,4 @@
-import geometry.triangular_covering.CylinderFamily
+import Geometry.TriangularCovering.CylinderFamily
 
 namespace OAI
 

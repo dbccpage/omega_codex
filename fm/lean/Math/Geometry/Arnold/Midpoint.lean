@@ -1,4 +1,4 @@
-import geometry.arnold.CompactField
+import Geometry.Arnold.CompactField
 
 namespace OAI
 

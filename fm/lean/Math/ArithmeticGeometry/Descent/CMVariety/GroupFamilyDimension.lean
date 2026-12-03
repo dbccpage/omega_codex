@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.group.FamilyDimension
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.FamilyDimension
 
 /-! # Group Family Dimension -/
 

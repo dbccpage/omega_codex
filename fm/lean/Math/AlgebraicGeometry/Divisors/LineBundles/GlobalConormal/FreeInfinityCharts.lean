@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.free.InfinityChart
-import algebraic_geometry.divisors.line_bundles.global.SectionProjectiveModuleChart
-import algebraic_geometry.divisors.line_bundles.conormal.InfinityChartIdeal
+import AlgebraicGeometry.Divisors.LineBundles.Free.InfinityChart
+import AlgebraicGeometry.Divisors.LineBundles.Global.SectionProjectiveModuleChart
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.InfinityChartIdeal
 
 /-! # Free Infinity Charts -/
 

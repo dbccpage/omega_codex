@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.SquarefreeProgramJoin
-import algorithms.subexponential_sat.sqrt_log.SquarefreeProgramClip
-import algorithms.subexponential_sat.sqrt_log.SquarefreeProgramRead
-import algorithms.subexponential_sat.sqrt_log.SquarefreeProgramPrepend
-import algorithms.subexponential_sat.sqrt_log.SquarefreeProgramScan
-import algorithms.subexponential_sat.ListRegisterProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.SquarefreeProgramJoin
+import Algorithms.SubexponentialSAT.SqrtLog.SquarefreeProgramClip
+import Algorithms.SubexponentialSAT.SqrtLog.SquarefreeProgramRead
+import Algorithms.SubexponentialSAT.SqrtLog.SquarefreeProgramPrepend
+import Algorithms.SubexponentialSAT.SqrtLog.SquarefreeProgramScan
+import Algorithms.SubexponentialSAT.ListRegisterProgram
 
 namespace OAI.Algorithms
 

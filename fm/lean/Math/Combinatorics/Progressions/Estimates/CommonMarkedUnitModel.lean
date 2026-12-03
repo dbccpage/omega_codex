@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.CommonMarkedUnitBudget
-import combinatorics.progressions.lattices.LocalMarkedLatticeCorrection
+import Combinatorics.Progressions.Dynamics.CommonMarkedUnitBudget
+import Combinatorics.Progressions.Lattices.LocalMarkedLatticeCorrection
 
 namespace OAI
 

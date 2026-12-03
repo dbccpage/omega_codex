@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.theta_construction.RelativeMinimalQuotientFrame
-import representation_theory.theta.geometric.NormalizationUnit
-import representation_theory.theta.geometric.affine.TestMonomorphisms
-import algebraic_geometry.formal_geometry.completion.rigidified.FrameMonomorphism
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeMinimalQuotientFrame
+import RepresentationTheory.Theta.Geometric.NormalizationUnit
+import RepresentationTheory.Theta.Geometric.Affine.TestMonomorphisms
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.FrameMonomorphism
 
 /-! # Relative Minimal Frame Quotient -/
 

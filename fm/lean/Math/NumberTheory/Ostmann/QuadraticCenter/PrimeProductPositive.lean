@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.AmplifiedPositive
-import number_theory.ostmann.quadratic_center.PrimeProductMeanLower
+import NumberTheory.Ostmann.QuadraticCenter.AmplifiedPositive
+import NumberTheory.Ostmann.QuadraticCenter.PrimeProductMeanLower
 
 namespace OAI
 

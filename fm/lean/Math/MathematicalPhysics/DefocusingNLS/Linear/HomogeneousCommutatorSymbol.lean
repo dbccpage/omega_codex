@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousOrderedDerivatives
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousOrderedDerivatives
 
 namespace OAI
 

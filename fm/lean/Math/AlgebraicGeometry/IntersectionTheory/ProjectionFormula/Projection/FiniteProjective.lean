@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.LinearCut
-import algebraic_geometry.intersection_theory.projection_formula.HomogeneousCoordinateMap
-import algebraic_geometry.intersection_theory.projection_formula.projective.Finite
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.LinearCut
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.HomogeneousCoordinateMap
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.Finite
 
 /-! # Finite Projective -/
 

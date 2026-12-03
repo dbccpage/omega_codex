@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.valued.Extension
-import linear_algebra.matrix_exponent.valued.Extra
-import linear_algebra.matrix_exponent.prices.Fields
-import linear_algebra.matrix_exponent.prices.motion.ScaleSlope
-import linear_algebra.matrix_exponent.valued.Uniform
-import linear_algebra.matrix_exponent.routing.GeometryComparison
+import LinearAlgebra.MatrixExponent.Valued.Extension
+import LinearAlgebra.MatrixExponent.Valued.Extra
+import LinearAlgebra.MatrixExponent.Prices.Fields
+import LinearAlgebra.MatrixExponent.Prices.Motion.ScaleSlope
+import LinearAlgebra.MatrixExponent.Valued.Uniform
+import LinearAlgebra.MatrixExponent.Routing.GeometryComparison
 import Mathlib.Analysis.MeanInequalities
 
 /-!

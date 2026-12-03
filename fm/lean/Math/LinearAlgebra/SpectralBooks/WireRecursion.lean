@@ -1,8 +1,8 @@
-import linear_algebra.spectral_books.site_tensor.NodeSplit
-import linear_algebra.spectral_books.site_tensor.WireRoot
-import linear_algebra.spectral_books.site_tensor.WireIndependent
-import linear_algebra.spectral_books.endpoint_table.Recursion
-import linear_algebra.spectral_books.spectral_placement_prices.Wire
+import LinearAlgebra.SpectralBooks.SiteTensor.NodeSplit
+import LinearAlgebra.SpectralBooks.SiteTensor.WireRoot
+import LinearAlgebra.SpectralBooks.SiteTensor.WireIndependent
+import LinearAlgebra.SpectralBooks.EndpointTable.Recursion
+import LinearAlgebra.SpectralBooks.SpectralPlacementPrices.Wire
 
 /-! # Coupled wire transport at a spectral point
 

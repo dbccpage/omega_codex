@@ -1,6 +1,6 @@
-import optimization.linear_programming.lattice.Radix
-import optimization.linear_programming.ram.Array
-import optimization.linear_programming.ram.ArrayFill
+import Optimization.LinearProgramming.Lattice.Radix
+import Optimization.LinearProgramming.RAM.Array
+import Optimization.LinearProgramming.RAM.ArrayFill
 
 /-! The fixed scalar-RAM instruction sequence for one signed Horner update. -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.FiberLaw
+import Geometry.HyperbolicGroups.FiberLaw
 
 namespace OAI
 

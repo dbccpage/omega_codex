@@ -1,4 +1,4 @@
-import computability.vpvnp.PaddedQuery
+import Computability.VPVNP.PaddedQuery
 import Mathlib.Data.Nat.Log
 
 /-! # Selecting powers at lengths with a small circuit

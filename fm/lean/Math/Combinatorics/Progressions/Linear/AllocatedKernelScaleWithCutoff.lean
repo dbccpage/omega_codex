@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.CoefficientFrontBudget
-import combinatorics.progressions.estimates.AllocatedEnormousProfiles
-import combinatorics.progressions.lattices.AffineCoefficientReindex
-import combinatorics.progressions.lattices.JointAffineUnitSource
+import Combinatorics.Progressions.Dynamics.CoefficientFrontBudget
+import Combinatorics.Progressions.Estimates.AllocatedEnormousProfiles
+import Combinatorics.Progressions.Lattices.AffineCoefficientReindex
+import Combinatorics.Progressions.Lattices.JointAffineUnitSource
 
 namespace OAI
 

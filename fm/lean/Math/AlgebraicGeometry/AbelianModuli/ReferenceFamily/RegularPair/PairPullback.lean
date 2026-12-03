@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.Closed
-import algebraic_geometry.abelian_moduli.reference_family.StructureCechPullbackData
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.Closed
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.StructureCechPullbackData
 
 /-! # Pair Pullback -/
 

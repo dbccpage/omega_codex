@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.WeightedHessianStability
+import Geometry.NodalSets.Elliptic.WeightedHessianStability
 
 namespace OAI
 

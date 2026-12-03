@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceAveraging
+import Analysis.LipschitzHilbert.Trees.SourceAveraging
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

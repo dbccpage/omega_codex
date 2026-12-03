@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.analysis.OwnMeanPartialAe
-import computability.vertex_cover.analysis.VarianceCoordinateSum
+import Computability.VertexCover.Analysis.OwnMeanPartialAe
+import Computability.VertexCover.Analysis.VarianceCoordinateSum
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentContactSelectedJoint
-import hierarchy.DescentContactSparseSensors
-import hierarchy.DescentContactProgramVisible
-import hierarchy.DescentResetContactRightHalo
+import Hierarchy.DescentContactSelectedJoint
+import Hierarchy.DescentContactSparseSensors
+import Hierarchy.DescentContactProgramVisible
+import Hierarchy.DescentResetContactRightHalo
 
 namespace OAI
 /-! # The four true contact operands carried by the measured reset raster -/

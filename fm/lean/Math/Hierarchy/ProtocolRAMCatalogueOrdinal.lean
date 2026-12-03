@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCatalogueRowFields
-import hierarchy.ProtocolRAMBoughtOrdinal
-import hierarchy.ProbeReportedGeometry
+import Hierarchy.ProtocolRAMCatalogueRowFields
+import Hierarchy.ProtocolRAMBoughtOrdinal
+import Hierarchy.ProbeReportedGeometry
 
 namespace OAI
 /-! # Original ordinals of the physical core and purchased rows -/

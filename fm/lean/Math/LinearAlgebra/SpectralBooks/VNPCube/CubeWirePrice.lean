@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.vnp_cube.CubeShortening
-import linear_algebra.spectral_books.SpectralAxisComparison
-import linear_algebra.spectral_books.GeodesicExtension
-import linear_algebra.spectral_books.Curvature
+import LinearAlgebra.SpectralBooks.VNPCube.CubeShortening
+import LinearAlgebra.SpectralBooks.SpectralAxisComparison
+import LinearAlgebra.SpectralBooks.GeodesicExtension
+import LinearAlgebra.SpectralBooks.Curvature
 
 /-! # The strict price gap between antipodal and coordinate wires -/
 

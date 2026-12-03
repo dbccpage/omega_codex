@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.coupling.OrderLaw
-import combinatorics.triangle_removal.process.Finish
+import Combinatorics.TriangleRemoval.Coupling.OrderLaw
+import Combinatorics.TriangleRemoval.Process.Finish
 
 namespace OAI
 

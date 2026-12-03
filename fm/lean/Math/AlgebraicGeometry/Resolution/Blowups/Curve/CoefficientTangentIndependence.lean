@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.coefficient.ComponentComparison
-import algebraic_geometry.resolution.blowups.coefficient.TangentCurveCenter
-import algebraic_geometry.resolution.blowups.TwoTransverseEquationComparison
-import algebraic_geometry.resolution.blowups.pointed.ComparisonGluing
-import algebraic_geometry.resolution.blowups.etale.RefinementHelpers
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.ComponentComparison
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.TangentCurveCenter
+import AlgebraicGeometry.Resolution.Blowups.TwoTransverseEquationComparison
+import AlgebraicGeometry.Resolution.Blowups.Pointed.ComparisonGluing
+import AlgebraicGeometry.Resolution.Blowups.Etale.RefinementHelpers
 
 /-! # Coefficient Tangent Independence -/
 

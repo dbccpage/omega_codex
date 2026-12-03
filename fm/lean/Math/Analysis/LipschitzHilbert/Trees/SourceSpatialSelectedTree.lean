@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceRecenteredSelectedTree
-import analysis.lipschitz_hilbert.trees.SourceReferenceTreeSize
-import analysis.lipschitz_hilbert.trees.SourceSpatialTreePieces
+import Analysis.LipschitzHilbert.Trees.SourceRecenteredSelectedTree
+import Analysis.LipschitzHilbert.Trees.SourceReferenceTreeSize
+import Analysis.LipschitzHilbert.Trees.SourceSpatialTreePieces
 
 namespace OAI
 

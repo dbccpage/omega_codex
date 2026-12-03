@@ -1,4 +1,4 @@
-import probability.lattice_passage.Environment
+import Probability.LatticePassage.Environment
 import Mathlib.Probability.Independence.Integration
 import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
 

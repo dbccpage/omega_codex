@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedFormatCore
-import hierarchy.ProbeReportedGeometry
-import hierarchy.TaggedWireLinearRoleRoom
-import hierarchy.ProtocolRAMCatalogueActiveBill
+import Hierarchy.ProbeFixedFormatCore
+import Hierarchy.ProbeReportedGeometry
+import Hierarchy.TaggedWireLinearRoleRoom
+import Hierarchy.ProtocolRAMCatalogueActiveBill
 
 namespace OAI
 /-! # Public positive-link stage, minimum price and density for shortening -/

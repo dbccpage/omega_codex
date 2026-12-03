@@ -1,4 +1,4 @@
-import probability.first_passage.SpatialWitnessCounts
+import Probability.FirstPassage.SpatialWitnessCounts
 
 namespace OAI
 

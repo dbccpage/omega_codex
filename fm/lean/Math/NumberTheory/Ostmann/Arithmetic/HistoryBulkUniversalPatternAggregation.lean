@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkUniversalPatternAggregationFamily
-import number_theory.ostmann.arithmetic.HistoryBulkUniversalPatternAggregationNumerical
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkUniversalPatternAggregationFamily
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkUniversalPatternAggregationNumerical
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialShootingInnerEquation
-import mathematical_physics.defocusing_nls.profile.RadialCoupledComplexParameter
+import MathematicalPhysics.DefocusingNLS.Profile.RadialShootingInnerEquation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCoupledComplexParameter
 
 namespace OAI
 

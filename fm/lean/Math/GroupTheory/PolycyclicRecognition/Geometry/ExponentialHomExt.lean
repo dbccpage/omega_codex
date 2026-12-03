@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialBasisGeneration
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialBasisGeneration
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pureness.completion.CompletedRankComparison
-import analysis.pureness.operators.PositiveOrderComparison
+import Analysis.Pureness.Completion.CompletedRankComparison
+import Analysis.Pureness.Operators.PositiveOrderComparison
 
 namespace OAI
 noncomputable section

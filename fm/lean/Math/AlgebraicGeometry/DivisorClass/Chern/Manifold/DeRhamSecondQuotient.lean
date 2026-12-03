@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.abelian.ManifoldDeRham
-import algebraic_geometry.divisor_class.chern.SecondQuotientCocycles
-import algebraic_geometry.divisor_class.chern.sheaf.TwoStepBoundary
+import AlgebraicGeometry.DivisorClass.Chern.Abelian.ManifoldDeRham
+import AlgebraicGeometry.DivisorClass.Chern.SecondQuotientCocycles
+import AlgebraicGeometry.DivisorClass.Chern.Sheaf.TwoStepBoundary
 
 /-! # De Rham Second Quotient -/
 

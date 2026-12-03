@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalIssuedArgumentWindow
-import computability.border_vnp.DiagonalNativeInputAt
+import Computability.BorderVNP.DiagonalIssuedArgumentWindow
+import Computability.BorderVNP.DiagonalNativeInputAt
 
 /-! # Relabelling the report issued on one actual argument prefix -/
 

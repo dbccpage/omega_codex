@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.BilinearCoefficient
-import probability.sk_gap.gaussian.SquaredGaussianFourth
+import Probability.SKGap.Localization.BilinearCoefficient
+import Probability.SKGap.Gaussian.SquaredGaussianFourth
 
 namespace OAI
 

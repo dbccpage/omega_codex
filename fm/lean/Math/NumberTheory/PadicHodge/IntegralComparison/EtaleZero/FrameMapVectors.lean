@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.etale_zero.FrameMapBasis
-import number_theory.padic_hodge.integral_comparison.etale_zero.FrameFreeModule
-import number_theory.padic_hodge.integral_comparison.relative_frame.FormScalars
-import number_theory.padic_hodge.integral_comparison.SemilinearBasisVectors
+import NumberTheory.PadicHodge.IntegralComparison.EtaleZero.FrameMapBasis
+import NumberTheory.PadicHodge.IntegralComparison.EtaleZero.FrameFreeModule
+import NumberTheory.PadicHodge.IntegralComparison.RelativeFrame.FormScalars
+import NumberTheory.PadicHodge.IntegralComparison.SemilinearBasisVectors
 
 /-! # Frame Map Vectors -/
 

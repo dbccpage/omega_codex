@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.Duality
+import Analysis.DirectCrouzeix.Duality
 
 namespace OAI
 

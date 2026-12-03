@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMTurnChart
+import Hierarchy.ProtocolRAMTurnChart
 
 namespace OAI
 /-! # The native segmented walk supplies the visit-site operand to the adjacent-turn publisher -/

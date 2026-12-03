@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.period_invariants.CrystallineTwistRestriction
-import number_theory.padic_hodge.period_invariants.SheafCoefficients
-import number_theory.padic_hodge.period_invariants.SemilinearExt
-import number_theory.padic_hodge.integral_comparison.BigCrystallineCohomology
+import NumberTheory.PadicHodge.PeriodInvariants.CrystallineTwistRestriction
+import NumberTheory.PadicHodge.PeriodInvariants.SheafCoefficients
+import NumberTheory.PadicHodge.PeriodInvariants.SemilinearExt
+import NumberTheory.PadicHodge.IntegralComparison.BigCrystallineCohomology
 
 /-! # Crystalline Twist Cohomology -/
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.NormalizedResolutionSyzygies
+import GroupTheory.PolycyclicRecognition.Finiteness.NormalizedResolutionSyzygies
 
 namespace OAI
 

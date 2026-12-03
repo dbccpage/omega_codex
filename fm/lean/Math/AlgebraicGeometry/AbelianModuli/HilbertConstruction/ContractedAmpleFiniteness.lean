@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReducedComponentFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.ContractedAmplePullbacks
-import algebraic_geometry.abelian_moduli.hilbert_construction.ClosedRationalPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReducedComponentFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ContractedAmplePullbacks
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedRationalPoints
 
 /-! # Contracted Ample Finiteness -/
 

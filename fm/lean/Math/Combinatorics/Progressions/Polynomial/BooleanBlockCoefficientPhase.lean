@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.ProgressionCoordinateResampling
-import combinatorics.progressions.sampling.BooleanProductSampler
+import Combinatorics.Progressions.Geometry.ProgressionCoordinateResampling
+import Combinatorics.Progressions.Sampling.BooleanProductSampler
 
 namespace OAI
 

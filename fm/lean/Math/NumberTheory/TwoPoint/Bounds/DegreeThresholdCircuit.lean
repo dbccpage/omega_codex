@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ActiveStateExpansion
-import number_theory.two_point.circuits.CircuitBooleanOps
+import NumberTheory.TwoPoint.Bounds.ActiveStateExpansion
+import NumberTheory.TwoPoint.Circuits.CircuitBooleanOps
 
 namespace OAI
 

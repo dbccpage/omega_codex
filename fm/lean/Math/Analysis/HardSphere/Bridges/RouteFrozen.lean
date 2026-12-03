@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.conditioning.ReferenceResample
-import analysis.hard_sphere.bridges.SelectedReverse
+import Analysis.HardSphere.Conditioning.ReferenceResample
+import Analysis.HardSphere.Bridges.SelectedReverse
 
 namespace OAI
 

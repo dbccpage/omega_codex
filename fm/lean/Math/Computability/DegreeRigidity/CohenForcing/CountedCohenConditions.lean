@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.InternalCountableProduct
-import computability.degree_rigidity.cohen_forcing.CohenGroundPoset
+import Computability.DegreeRigidity.SetModels.InternalCountableProduct
+import Computability.DegreeRigidity.CohenForcing.CohenGroundPoset
 
 namespace OAI
 

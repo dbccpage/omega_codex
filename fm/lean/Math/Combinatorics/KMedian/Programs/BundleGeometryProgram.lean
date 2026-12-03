@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryAutoExtras
-import combinatorics.k_median.programs.GreedyPackingProgram
-import combinatorics.k_median.geometry.RationalBundleGeometry
+import Combinatorics.KMedian.Binary.BinaryAutoExtras
+import Combinatorics.KMedian.Programs.GreedyPackingProgram
+import Combinatorics.KMedian.Geometry.RationalBundleGeometry
 
 namespace OAI
 

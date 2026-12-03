@@ -1,4 +1,4 @@
-import algebraic_geometry.plane_curves.Factorization
+import AlgebraicGeometry.PlaneCurves.Factorization
 
 namespace OAI
 

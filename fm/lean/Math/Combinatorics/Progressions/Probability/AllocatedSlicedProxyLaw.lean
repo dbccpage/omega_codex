@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.PreparedPerturbativeSeedPowerBudget
-import combinatorics.progressions.estimates.AllocatedSlicedBooleanSite
+import Combinatorics.Progressions.Dynamics.PreparedPerturbativeSeedPowerBudget
+import Combinatorics.Progressions.Estimates.AllocatedSlicedBooleanSite
 
 namespace OAI
 

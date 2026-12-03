@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.multivariable.DividedPowers
+import AlgebraicGeometry.Crystalline.Cohomology.Multivariable.DividedPowers
 
 /-! # Divided Universal -/
 

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.CircleSamplingStage
-import analysis.irrational_rotation.sampling.PrescribedSamplingStage
+import Analysis.IrrationalRotation.Model.CircleSamplingStage
+import Analysis.IrrationalRotation.Sampling.PrescribedSamplingStage
 
 namespace OAI
 

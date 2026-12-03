@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.BackwardRecurrenceStep
+import GroupTheory.PolycyclicRecognition.Algebra.BackwardRecurrenceStep
 
 namespace OAI
 

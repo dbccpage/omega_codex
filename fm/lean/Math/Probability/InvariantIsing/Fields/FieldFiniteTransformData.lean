@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldFiniteCoordinateAverage
+import Probability.InvariantIsing.Fields.FieldFiniteCoordinateAverage
 
 namespace OAI
 

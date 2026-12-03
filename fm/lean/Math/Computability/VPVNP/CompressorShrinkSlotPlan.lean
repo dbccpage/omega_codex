@@ -1,10 +1,10 @@
-import computability.vpvnp.CompressorRecordsBlockPlanner
-import computability.vpvnp.CompressorRecordsLevelFields
-import computability.vpvnp.CompressorSlotOutputRecipe
-import computability.vpvnp.CompressorSlotIncidence
-import computability.vpvnp.CompressorSlotWidthScan
-import computability.vpvnp.CompressorSlotOwnerAux
-import computability.vpvnp.CompressorSlicePreparation
+import Computability.VPVNP.CompressorRecordsBlockPlanner
+import Computability.VPVNP.CompressorRecordsLevelFields
+import Computability.VPVNP.CompressorSlotOutputRecipe
+import Computability.VPVNP.CompressorSlotIncidence
+import Computability.VPVNP.CompressorSlotWidthScan
+import Computability.VPVNP.CompressorSlotOwnerAux
+import Computability.VPVNP.CompressorSlicePreparation
 
 /-!
 # The chronological shrinking slot program

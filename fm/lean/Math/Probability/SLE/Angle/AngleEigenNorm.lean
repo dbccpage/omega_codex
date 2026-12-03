@@ -1,5 +1,5 @@
-import probability.sle.angle.AnglePolynomialInner
-import probability.sle.angle.AngleRecurrenceRemainders
+import Probability.SLE.Angle.AnglePolynomialInner
+import Probability.SLE.Angle.AngleRecurrenceRemainders
 
 namespace OAI
 

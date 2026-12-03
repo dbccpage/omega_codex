@@ -1,5 +1,5 @@
-import probability.free_ising.ising.CoordinateIntegrals
-import probability.free_ising.ising.CovarianceTimeL2
+import Probability.FreeIsing.Ising.CoordinateIntegrals
+import Probability.FreeIsing.Ising.CovarianceTimeL2
 
 namespace OAI
 

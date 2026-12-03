@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.PrimePaddingFactorization
+import NumberTheory.TwoPoint.Bounds.PrimePaddingFactorization
 
 namespace OAI
 

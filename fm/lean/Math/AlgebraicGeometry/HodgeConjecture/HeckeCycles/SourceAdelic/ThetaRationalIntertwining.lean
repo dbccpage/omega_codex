@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaRationalTheta
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaIntrinsicAction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.ThetaThetaFaithfulness
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaRationalTheta
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaIntrinsicAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.ThetaThetaFaithfulness
 
 /-! # Theta Rational Intertwining -/
 

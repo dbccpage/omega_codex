@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.CanonicalRationalPairParser
-import analysis.matrix_signing.arithmetic.MultiplicationDeterministic
+import Analysis.MatrixSigning.Arithmetic.CanonicalRationalPairParser
+import Analysis.MatrixSigning.Arithmetic.MultiplicationDeterministic
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.quotients.finite_descent.SymmetricAffine
-import algebraic_geometry.quotients.finite_descent.FromPowerSections
-import algebraic_geometry.quotients.finite_descent.PicardPowersAdd
-import algebraic_geometry.quotients.finite_descent.CubicalAlgebraPow
+import AlgebraicGeometry.Quotients.FiniteDescent.SymmetricAffine
+import AlgebraicGeometry.Quotients.FiniteDescent.FromPowerSections
+import AlgebraicGeometry.Quotients.FiniteDescent.PicardPowersAdd
+import AlgebraicGeometry.Quotients.FiniteDescent.CubicalAlgebraPow
 
 /-! # Cubical Multiplication Is -/
 

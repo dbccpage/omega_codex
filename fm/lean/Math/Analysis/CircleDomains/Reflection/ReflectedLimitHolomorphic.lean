@@ -1,7 +1,7 @@
-import analysis.circle_domains.reflection.SmoothReflectedApproximation
-import analysis.circle_domains.reflection.ReflectedApproximationLimit
-import analysis.circle_domains.uniformization.ComplexRectangleLocalLimit
-import analysis.circle_domains.sobolev.RectangularL2
+import Analysis.CircleDomains.Reflection.SmoothReflectedApproximation
+import Analysis.CircleDomains.Reflection.ReflectedApproximationLimit
+import Analysis.CircleDomains.Uniformization.ComplexRectangleLocalLimit
+import Analysis.CircleDomains.Sobolev.RectangularL2
 
 namespace OAI
 

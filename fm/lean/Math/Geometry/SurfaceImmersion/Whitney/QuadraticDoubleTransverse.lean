@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.CrosscapDoubleRay
+import Geometry.SurfaceImmersion.Whitney.CrosscapDoubleRay
 
 namespace OAI
 

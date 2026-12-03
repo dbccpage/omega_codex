@@ -1,4 +1,4 @@
-import computability.vpvnp.MotifSelector
+import Computability.VPVNP.MotifSelector
 import Mathlib.Data.Fintype.BigOperators
 
 namespace OAI

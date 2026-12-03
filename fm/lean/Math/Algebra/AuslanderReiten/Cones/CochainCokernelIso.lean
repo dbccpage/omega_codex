@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.homology.ShortExactNaturality
+import Algebra.AuslanderReiten.Homology.ShortExactNaturality
 
 namespace OAI
 

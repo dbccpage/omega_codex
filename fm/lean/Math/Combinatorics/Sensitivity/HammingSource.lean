@@ -1,5 +1,5 @@
-import combinatorics.sensitivity.HammingBase
-import combinatorics.sensitivity.Basic
+import Combinatorics.Sensitivity.HammingBase
+import Combinatorics.Sensitivity.Basic
 
 namespace OAI
 

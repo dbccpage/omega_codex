@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.smooth.LocalPartition
-import algebraic_geometry.comparison.betti.godement.LocallyFinitePatch
-import algebraic_geometry.comparison.betti.sheaf.ExactLocalLift
+import AlgebraicGeometry.Comparison.Betti.Smooth.LocalPartition
+import AlgebraicGeometry.Comparison.Betti.Godement.LocallyFinitePatch
+import AlgebraicGeometry.Comparison.Betti.Sheaf.ExactLocalLift
 
 /-! # Sigma Compact Godement Exactness -/
 

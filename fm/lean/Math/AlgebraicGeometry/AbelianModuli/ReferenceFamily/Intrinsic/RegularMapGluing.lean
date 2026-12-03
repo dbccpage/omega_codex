@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.FramedRegularMapGluing
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.RegularGaugeGluing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FramedRegularMapGluing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.RegularGaugeGluing
 
 /-! # Regular Map Gluing -/
 

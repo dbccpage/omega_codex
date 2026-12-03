@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.PhysicalDeficitMoment
+import Analysis.CoulombRadii.RandomFields.PhysicalDeficitMoment
 
 namespace OAI
 

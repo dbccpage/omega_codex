@@ -1,5 +1,5 @@
-import optimization.linear_programming.primal_dual.Finite
-import optimization.linear_programming.primal_dual.Bits
+import Optimization.LinearProgramming.PrimalDual.Finite
+import Optimization.LinearProgramming.PrimalDual.Bits
 
 /-! Values and bit bounds at the boundaries of the numeric decoder passes. -/
 namespace OAI

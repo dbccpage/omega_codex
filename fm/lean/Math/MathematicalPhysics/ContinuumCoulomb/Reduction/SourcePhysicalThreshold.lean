@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.AffinePhysicalThresholdProgram
-import mathematical_physics.continuum_coulomb.programs.PrefactorSourceContactProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.AffinePhysicalThresholdProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.PrefactorSourceContactProgram
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.green.PencilBoundary
-import analysis.pde.green.localized.Green
+import Analysis.PDE.Green.PencilBoundary
+import Analysis.PDE.Green.Localized.Green
 
 /-! Pointwise boundary cancellation needs zero Dirichlet data only locally.
 This permits compact time tests and an arbitrary extension away from them. -/

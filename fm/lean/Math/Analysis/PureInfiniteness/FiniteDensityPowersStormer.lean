@@ -1,5 +1,5 @@
-import analysis.operator_algebra.FiniteOperatorPredual
-import analysis.nuclear_ultrapower.HilbertSchmidt
+import Analysis.OperatorAlgebra.FiniteOperatorPredual
+import Analysis.NuclearUltrapower.HilbertSchmidt
 
 namespace OAI
 

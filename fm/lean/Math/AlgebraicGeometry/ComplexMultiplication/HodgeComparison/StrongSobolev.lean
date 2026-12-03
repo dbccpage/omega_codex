@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.SobolevDerivativeCoordinates
-import algebraic_geometry.complex_multiplication.hodge_comparison.DifferenceProduct
-import algebraic_geometry.complex_multiplication.hodge_comparison.SobolevInv
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SobolevDerivativeCoordinates
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.DifferenceProduct
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SobolevInv
 
 /-! # Strong Sobolev -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallArithmetic
-import algebraic_geometry.hodge_conjecture.theta_cycle.CMOrthonormalFrames
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallArithmetic
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CMOrthonormalFrames
 
 /-! # Single Line Arithmetic -/
 

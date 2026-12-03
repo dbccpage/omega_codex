@@ -1,5 +1,5 @@
-import linear_algebra.circulant_hadamard.BinaryLocalization
-import linear_algebra.circulant_hadamard.CyclotomicRings
+import LinearAlgebra.CirculantHadamard.BinaryLocalization
+import LinearAlgebra.CirculantHadamard.CyclotomicRings
 import Mathlib.RingTheory.Localization.AsSubring
 
 namespace OAI

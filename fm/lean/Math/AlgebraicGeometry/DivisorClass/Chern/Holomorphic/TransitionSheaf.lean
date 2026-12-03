@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.TransitionIntrinsicResolution
-import algebraic_geometry.divisor_class.chern.holomorphic.CohomologyTransitions
+import AlgebraicGeometry.DivisorClass.Chern.TransitionIntrinsicResolution
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CohomologyTransitions
 
 /-! # Transition Sheaf -/
 

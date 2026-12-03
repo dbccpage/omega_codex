@@ -1,4 +1,4 @@
-import computability.perfect_completeness.construction.OwnBucketBias
+import Computability.PerfectCompleteness.Construction.OwnBucketBias
 
 namespace OAI
 

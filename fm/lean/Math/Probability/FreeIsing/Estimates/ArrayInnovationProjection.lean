@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.ArrayInnovation
-import probability.free_ising.stochastic.PlantedBrownianLinearCombination
+import Probability.FreeIsing.Brownian.ArrayInnovation
+import Probability.FreeIsing.Stochastic.PlantedBrownianLinearCombination
 
 namespace OAI
 

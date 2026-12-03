@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.estimates.Density
-import computability.min_uncut.games.AffineLabels
+import Computability.MinUncut.Estimates.Density
+import Computability.MinUncut.Games.AffineLabels
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.ultrapower.QuasiFinite
-import analysis.kaplansky.ultrapower.Construction
-import analysis.kaplansky.ultrapower.UltraDiagonal
-import analysis.kaplansky.ultrapower.Quotient
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.Ultrapower.QuasiFinite
+import Analysis.Kaplansky.Ultrapower.Construction
+import Analysis.Kaplansky.Ultrapower.UltraDiagonal
+import Analysis.Kaplansky.Ultrapower.Quotient
 
 namespace OAI
 

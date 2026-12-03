@@ -1,5 +1,5 @@
-import optimization.linear_programming.native_price.NatRAM
-import optimization.linear_programming.lattice.QueryWire
+import Optimization.LinearProgramming.NativePrice.NatRAM
+import Optimization.LinearProgramming.Lattice.QueryWire
 
 /-! Reading the canonical signed integer fields used by the lattice sign
 oracle. All bits are ordinary scalar zeroes or ones in consecutive cells. -/

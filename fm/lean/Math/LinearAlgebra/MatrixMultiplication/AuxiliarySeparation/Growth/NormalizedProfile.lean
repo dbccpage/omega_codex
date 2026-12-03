@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.tensor.SixfoldProductBounds
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Tensor.SixfoldProductBounds
 import Mathlib.Tactic.FieldSimp
 
 namespace OAI

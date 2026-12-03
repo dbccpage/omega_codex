@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.FiniteAlgebraGenericSheets
+import Analysis.SymmetricDomains.FiniteAlgebraGenericSheets
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.FixedPowerLogarithms
-import group_theory.polycyclic_recognition.geometry.AnalyticDerivationFlow
+import GroupTheory.PolycyclicRecognition.Algebra.FixedPowerLogarithms
+import GroupTheory.PolycyclicRecognition.Geometry.AnalyticDerivationFlow
 
 namespace OAI
 

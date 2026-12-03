@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.AffinePhysicalRestriction
+import Analysis.CircleDomains.Selection.AffinePhysicalRestriction
 
 namespace OAI
 

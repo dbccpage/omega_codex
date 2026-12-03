@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AllocatedAffineWholeProfileComparison
+import Combinatorics.Progressions.Lattices.AllocatedAffineWholeProfileComparison
 
 namespace OAI
 

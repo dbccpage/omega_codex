@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalOwnedControlReportSetup
-import computability.border_vnp.RoutingISASignedPrepOwnedReports
+import Computability.BorderVNP.DiagonalOwnedControlReportSetup
+import Computability.BorderVNP.RoutingISASignedPrepOwnedReports
 
 /-! # Physical per-team report data on every chronological choice
 

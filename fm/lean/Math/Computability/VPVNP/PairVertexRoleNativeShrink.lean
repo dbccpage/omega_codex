@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkSelectedParent
-import computability.vpvnp.PairShrinkRoleCanonicalReader
+import Computability.VPVNP.PairShrinkSelectedParent
+import Computability.VPVNP.PairShrinkRoleCanonicalReader
 
 /-! # Native shrinking reader on every selected chronological output row -/
 

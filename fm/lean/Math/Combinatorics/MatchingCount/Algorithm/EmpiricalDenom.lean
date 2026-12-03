@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.SortedList
+import Combinatorics.MatchingCount.Algorithm.SortedList
 
 namespace OAI
 

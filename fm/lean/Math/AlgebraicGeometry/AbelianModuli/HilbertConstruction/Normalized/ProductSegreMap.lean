@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.SectionProjections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.SectionProjections
 
 /-! # Product Segre Map -/
 

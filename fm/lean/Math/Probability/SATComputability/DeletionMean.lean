@@ -1,4 +1,4 @@
-import probability.sat_computability.DeletionIncrement
+import Probability.SATComputability.DeletionIncrement
 
 namespace OAI
 

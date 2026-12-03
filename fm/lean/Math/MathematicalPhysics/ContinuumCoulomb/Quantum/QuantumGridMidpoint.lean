@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialReference
-import mathematical_physics.continuum_coulomb.quantum.QuantumRoutingInputProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialReference
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRoutingInputProgram
 
 namespace OAI
 

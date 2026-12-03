@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.signed_program.SignedFrameEncoding
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedFrameEncoding
 
 /-! # Polynomial resource bounds for the full signed verifier clock -/
 

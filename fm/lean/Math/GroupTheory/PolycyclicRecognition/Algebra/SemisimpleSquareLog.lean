@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.SemisimpleExponential
-import group_theory.polycyclic_recognition.algebra.ComplexSquareLogarithm
+import GroupTheory.PolycyclicRecognition.Geometry.SemisimpleExponential
+import GroupTheory.PolycyclicRecognition.Algebra.ComplexSquareLogarithm
 
 namespace OAI
 

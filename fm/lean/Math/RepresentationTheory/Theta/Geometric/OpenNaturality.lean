@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.PointNaturality
-import representation_theory.theta.geometric.JetOpenNaturality
+import RepresentationTheory.Theta.Geometric.PointNaturality
+import RepresentationTheory.Theta.Geometric.JetOpenNaturality
 
 /-! # Open Naturality -/
 

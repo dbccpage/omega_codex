@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.CallMemory
+import Optimization.LinearProgramming.RAM.CallMemory
 
 /-! Recover the caller frame from the odd addresses of a prepared physical register file. -/
 

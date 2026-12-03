@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ProductDifferenceBias
+import Combinatorics.Progressions.Estimates.ProductDifferenceBias
 
 namespace OAI
 

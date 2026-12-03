@@ -1,5 +1,5 @@
-import analysis.matrix_scaling.Bounds
-import analysis.matrix_scaling.Gram
+import Analysis.MatrixScaling.Bounds
+import Analysis.MatrixScaling.Gram
 
 namespace OAI
 

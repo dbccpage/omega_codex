@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.UniformNetErrorsBarrier
-import analysis.coulomb_ionization.variational.ScaledOriginalCap
-import analysis.coulomb_ionization.radial_bounds.ExpandedAnnulusInverse
+import Analysis.CoulombIonization.RadialBounds.UniformNetErrorsBarrier
+import Analysis.CoulombIonization.Variational.ScaledOriginalCap
+import Analysis.CoulombIonization.RadialBounds.ExpandedAnnulusInverse
 
 namespace OAI
 

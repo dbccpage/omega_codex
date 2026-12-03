@@ -1,7 +1,7 @@
-import representation_theory.weil.unitary_splitting.LocalTest
-import representation_theory.weil.unitary_splitting.Weak
-import representation_theory.weil.adelic_splitting.Oscillator
-import representation_theory.weil.adelic_splitting.RestrictedLimits
+import RepresentationTheory.Weil.UnitarySplitting.LocalTest
+import RepresentationTheory.Weil.UnitarySplitting.Weak
+import RepresentationTheory.Weil.AdelicSplitting.Oscillator
+import RepresentationTheory.Weil.AdelicSplitting.RestrictedLimits
 
 /-! # Tensor Projective -/
 

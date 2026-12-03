@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.WeakBallMassBounds
+import Geometry.RCD.Sobolev.WeakBallMassBounds
 
 namespace OAI
 

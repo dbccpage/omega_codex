@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.ProjectiveChartCoefficients
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ProjectiveAdapter
-import algebraic_geometry.abelian_moduli.reference_family.AmpleSectionEmbedding
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ProjectiveChartCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ProjectiveAdapter
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AmpleSectionEmbedding
 
 /-! # Section Morphism -/
 

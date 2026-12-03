@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.PatchPrice
+import LinearAlgebra.SpectralBooks.PatchPrice
 
 /-! # Finite convex hulls inside a patch
 

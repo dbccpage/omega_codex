@@ -1,5 +1,5 @@
-import computability.unique_games.machines.MachineClone100TableLemmas
-import computability.unique_games.machines.MachineClone100Triples
+import Computability.UniqueGames.Machines.MachineClone100TableLemmas
+import Computability.UniqueGames.Machines.MachineClone100Triples
 
 namespace OAI
 

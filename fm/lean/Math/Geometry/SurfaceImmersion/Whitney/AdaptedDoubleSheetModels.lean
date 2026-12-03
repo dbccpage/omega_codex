@@ -1,7 +1,7 @@
-import geometry.surface_immersion.correction.CoordinateSurfaceModels
-import geometry.surface_immersion.primitive.CrossingCoordinateMap
-import geometry.surface_immersion.whitney.SmoothDoubleAtlas
-import geometry.surface_immersion.whitney.DoubleCurveVelocities
+import Geometry.SurfaceImmersion.Correction.CoordinateSurfaceModels
+import Geometry.SurfaceImmersion.Primitive.CrossingCoordinateMap
+import Geometry.SurfaceImmersion.Whitney.SmoothDoubleAtlas
+import Geometry.SurfaceImmersion.Whitney.DoubleCurveVelocities
 
 namespace OAI
 

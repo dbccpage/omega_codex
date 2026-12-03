@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.rigidity.MaskedCoordinateData
-import analysis.circle_domains.transfer.MarkedModelTerminalControl
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Rigidity.MaskedCoordinateData
+import Analysis.CircleDomains.Transfer.MarkedModelTerminalControl
 
 namespace OAI
 

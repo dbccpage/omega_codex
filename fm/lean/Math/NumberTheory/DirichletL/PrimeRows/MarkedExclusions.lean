@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.MarkedProduct
-import number_theory.dirichlet_l.prime_rows.FirstBoundary
+import NumberTheory.DirichletL.PrimeRows.MarkedProduct
+import NumberTheory.DirichletL.PrimeRows.FirstBoundary
 
 namespace OAI
 

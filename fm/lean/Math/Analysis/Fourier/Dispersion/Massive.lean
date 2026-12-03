@@ -1,5 +1,5 @@
-import analysis.fourier.dispersion.Low
-import analysis.fourier.dispersion.Product
+import Analysis.Fourier.Dispersion.Low
+import Analysis.Fourier.Dispersion.Product
 
 open OAI.Analysis.Fourier.Wave
 

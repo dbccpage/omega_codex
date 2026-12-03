@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.homology.FiniteNormalHomology
+import GroupTheory.PeriodicGroups.Homology.FiniteNormalHomology
 
 namespace OAI
 

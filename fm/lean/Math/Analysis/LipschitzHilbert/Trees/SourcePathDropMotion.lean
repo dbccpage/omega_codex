@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourcePathCoefficientMotion
+import Analysis.LipschitzHilbert.Trees.SourcePathCoefficientMotion
 
 namespace OAI
 

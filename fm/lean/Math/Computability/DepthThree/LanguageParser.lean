@@ -1,4 +1,4 @@
-import computability.depth_three.LanguageParameters
+import Computability.DepthThree.LanguageParameters
 import Mathlib.Data.List.GetD
 
 namespace OAI

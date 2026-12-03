@@ -2,9 +2,9 @@ import Mathlib.Computability.TuringMachine.Computable
 import Mathlib.Tactic.DeriveFintype
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import computability.bin_packing.arithmetic.BinaryPowerMachine
-import computability.bin_packing.packing.CapacityScan
-import computability.bin_packing.search.SearchInitialItemsMachine
+import Computability.BinPacking.Arithmetic.BinaryPowerMachine
+import Computability.BinPacking.Packing.CapacityScan
+import Computability.BinPacking.Search.SearchInitialItemsMachine
 
 namespace OAI
 

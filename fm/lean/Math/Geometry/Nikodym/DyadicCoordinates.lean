@@ -1,6 +1,6 @@
-import geometry.nikodym.DyadicGeometry
-import geometry.nikodym.Coordinates
-import measure_theory.kakeya.Geometry
+import Geometry.Nikodym.DyadicGeometry
+import Geometry.Nikodym.Coordinates
+import MeasureTheory.Kakeya.Geometry
 
 open OAI.Analysis.Fourier.Wave
 

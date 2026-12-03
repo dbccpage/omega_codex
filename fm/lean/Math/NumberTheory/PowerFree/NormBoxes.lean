@@ -1,4 +1,4 @@
-import number_theory.power_free.NormComponents
+import NumberTheory.PowerFree.NormComponents
 
 namespace OAI
 

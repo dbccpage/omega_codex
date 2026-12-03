@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalEnrichedNativeRows
-import computability.border_vnp.DiagonalEnrichedReaderBounds
+import Computability.BorderVNP.DiagonalEnrichedNativeRows
+import Computability.BorderVNP.DiagonalEnrichedReaderBounds
 
 /-! # Native tally and multiplicity widths for the actual enriched arithmetic term -/
 

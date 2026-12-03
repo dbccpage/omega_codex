@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.cubical.Families
-import representation_theory.theta.geometric.AutomorphicFamilyProducts
+import RepresentationTheory.Theta.Geometric.Cubical.Families
+import RepresentationTheory.Theta.Geometric.AutomorphicFamilyProducts
 
 /-! # Sections -/
 

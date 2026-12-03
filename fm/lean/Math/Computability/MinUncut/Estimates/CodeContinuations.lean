@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.graphs.GeneratedGraph
+import Computability.MinUncut.Graphs.GeneratedGraph
 
 namespace OAI
 

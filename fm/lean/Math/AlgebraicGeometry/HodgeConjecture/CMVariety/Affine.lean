@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicCone
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicRegularConeNeighborhood
-import geometry.complex_torus.riemann_projectivity.SmoothReferencePoint
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicCone
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicRegularConeNeighborhood
+import Geometry.ComplexTorus.RiemannProjectivity.SmoothReferencePoint
 
 /-! # Affine -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.Average
-import analysis.commutator.CompactAverage
-import analysis.commutator.WeakConvergence
+import Analysis.Commutator.Average
+import Analysis.Commutator.CompactAverage
+import Analysis.Commutator.WeakConvergence
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.perfect_completeness.machines.FixedBinaryGapReduction
-import computability.perfect_completeness.reduction.FixedPreliminarySoundness
-import computability.perfect_completeness.reduction.PreliminaryOutputLemmas
+import Computability.PerfectCompleteness.Machines.FixedBinaryGapReduction
+import Computability.PerfectCompleteness.Reduction.FixedPreliminarySoundness
+import Computability.PerfectCompleteness.Reduction.PreliminaryOutputLemmas
 
 namespace OAI
 

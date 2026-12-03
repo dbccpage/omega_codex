@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.StationaryCylinders
+import CategoryTheory.Thomason.StationaryCylinders
 
 namespace OAI
 

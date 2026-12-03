@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.polarization.Family
+import AlgebraicGeometry.FormalGeometry.Completion.Polarization.Family
 
 /-! # Family Bundle -/
 

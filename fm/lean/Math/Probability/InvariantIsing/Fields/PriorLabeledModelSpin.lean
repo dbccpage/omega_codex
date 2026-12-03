@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityLabeledPriorTransport
-import probability.invariant_ising.fields.PriorLabeledRootPair
-import probability.invariant_ising.cavity.CavityRootedTestMean
+import Probability.InvariantIsing.Cavity.CavityLabeledPriorTransport
+import Probability.InvariantIsing.Fields.PriorLabeledRootPair
+import Probability.InvariantIsing.Cavity.CavityRootedTestMean
 
 namespace OAI
 

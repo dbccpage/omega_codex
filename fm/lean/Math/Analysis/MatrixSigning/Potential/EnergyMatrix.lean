@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.matrices.JordanCLM
-import analysis.matrix_signing.potential.Interaction
+import Analysis.MatrixSigning.Matrices.JordanCLM
+import Analysis.MatrixSigning.Potential.Interaction
 
 namespace OAI
 

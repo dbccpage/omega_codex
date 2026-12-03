@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.SymmetryFibers
-import algebraic_geometry.abelian_scheme.isogeny_quotient.CompositeFiberTransport
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SymmetricFrameDiagonal
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.SymmetryFibers
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CompositeFiberTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SymmetricFrameDiagonal
 
 /-! # Symmetry Frame Formula -/
 

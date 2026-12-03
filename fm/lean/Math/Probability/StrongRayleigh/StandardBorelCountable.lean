@@ -1,5 +1,5 @@
-import probability.strong_rayleigh.CountableProjectiveReindex
-import probability.strong_rayleigh.ProjectiveNatExtension
+import Probability.StrongRayleigh.CountableProjectiveReindex
+import Probability.StrongRayleigh.ProjectiveNatExtension
 
 namespace OAI
 

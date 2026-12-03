@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.port_graph.PlanarPatchRecord
-import linear_algebra.spectral_books.ReplacementConnected
-import linear_algebra.spectral_books.port_graph.CompleteMapLabelsViews
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarPatchRecord
+import LinearAlgebra.SpectralBooks.ReplacementConnected
+import LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsViews
 
 /-! # Expanding local patch records to a certified old map
 

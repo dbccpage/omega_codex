@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PositiveConeOrthogonality
+import Analysis.KadisonKastler.PositiveConeOrthogonality
 import Mathlib.Analysis.InnerProductSpace.Projection.Minimal
 
 namespace OAI

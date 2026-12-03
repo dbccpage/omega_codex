@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.encoding.PreprocessingStageMaps
-import computability.directed_feedback.machines.VertexLabel
+import Computability.DirectedFeedback.Encoding.PreprocessingStageMaps
+import Computability.DirectedFeedback.Machines.VertexLabel
 
 namespace OAI
 

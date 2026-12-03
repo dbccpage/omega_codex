@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.NonlinearParameterJetActual
-import analysis.pde.dirichlet.ComparisonLocal
+import Analysis.PDE.Dirichlet.NonlinearParameterJetActual
+import Analysis.PDE.Dirichlet.ComparisonLocal
 
 /-! Exact reindexing of a parameter-dependent nonlinear equation and its normal symbol. -/
 noncomputable section

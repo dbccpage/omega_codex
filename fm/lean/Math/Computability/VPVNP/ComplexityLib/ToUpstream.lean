@@ -1,5 +1,5 @@
 import Complexity.Computability.Circuit.Arithmetic.VP
-import computability.vpvnp.CircuitSize
+import Computability.VPVNP.CircuitSize
 
 /-! # Simulating exact arithmetic circuits in complexitylib
 

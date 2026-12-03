@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.koszul.SuccessiveHomotopy
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.SuccessiveHomotopy
 
 /-! # Projection Naturality -/
 

@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafSupportInputProgramConvert
-import algorithms.subexponential_sat.sqrt_log.SupportProgramSupports
-import algorithms.subexponential_sat.WorkspaceCleanupProgram
-import algorithms.subexponential_sat.ProgramFrames
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafSupportInputProgramConvert
+import Algorithms.SubexponentialSAT.SqrtLog.SupportProgramSupports
+import Algorithms.SubexponentialSAT.WorkspaceCleanupProgram
+import Algorithms.SubexponentialSAT.ProgramFrames
 
 namespace OAI.Algorithms
 

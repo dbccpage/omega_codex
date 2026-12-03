@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatDetailedBalance
+import Geometry.RCD.Heat.HeatDetailedBalance
 
 namespace OAI
 

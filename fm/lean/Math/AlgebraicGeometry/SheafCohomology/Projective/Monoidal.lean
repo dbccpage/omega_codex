@@ -7,7 +7,7 @@ This file has been modified.
 import Mathlib.AlgebraicGeometry.Modules.Sheaf
 import Mathlib.CategoryTheory.Localization.Monoidal.Braided
 import Mathlib.CategoryTheory.Monoidal.Skeleton
-import algebraic_geometry.sheaf_cohomology.projective.OfModulesMonoidal
+import AlgebraicGeometry.SheafCohomology.Projective.OfModulesMonoidal
 
 /-! # Monoidal -/
 

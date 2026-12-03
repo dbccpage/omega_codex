@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.ProductSampling
+import Analysis.IrrationalRotation.Model.ProductSampling
 import Mathlib.Topology.UniformSpace.HeineCantor
 import Mathlib.Topology.UniformSpace.Pi
 import Mathlib.Topology.UniformSpace.UniformConvergence

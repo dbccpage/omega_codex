@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideParentSiteFrame
-import hierarchy.TaggedWideMaskTariff
+import Hierarchy.TaggedWideParentSiteFrame
+import Hierarchy.TaggedWideMaskTariff
 
 namespace OAI
 /-! # The five installed ordinary site circuits and all dated site factors -/

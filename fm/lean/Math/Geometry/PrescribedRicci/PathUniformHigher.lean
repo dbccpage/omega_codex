@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_ricci.PathLocalGain
-import geometry.prescribed_ricci.PathUniformAtlas
-import geometry.prescribed_ricci.PathUniformForcing
-import geometry.prescribed_potential.RegularityCutoffs
+import Geometry.PrescribedRicci.PathLocalGain
+import Geometry.PrescribedRicci.PathUniformAtlas
+import Geometry.PrescribedRicci.PathUniformForcing
+import Geometry.PrescribedPotential.RegularityCutoffs
 
 namespace OAI
 

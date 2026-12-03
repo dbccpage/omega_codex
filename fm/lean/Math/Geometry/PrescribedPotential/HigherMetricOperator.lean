@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.CompletedResolvent
-import geometry.prescribed_potential.CutoffHigher
-import geometry.prescribed_potential.GlobalParametrix
+import Geometry.PrescribedPotential.CompletedResolvent
+import Geometry.PrescribedPotential.CutoffHigher
+import Geometry.PrescribedPotential.GlobalParametrix
 
 namespace OAI
 

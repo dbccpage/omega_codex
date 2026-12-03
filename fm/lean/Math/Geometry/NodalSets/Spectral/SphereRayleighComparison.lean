@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.SphereIntegratedFormComparison
+import Geometry.NodalSets.Charts.SphereIntegratedFormComparison
 
 namespace OAI
 

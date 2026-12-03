@@ -1,5 +1,5 @@
-import geometry.rcd.transport.RenyiOptimalMidpoint
-import geometry.rcd.transport.RenyiSingularReplacement
+import Geometry.RCD.Transport.RenyiOptimalMidpoint
+import Geometry.RCD.Transport.RenyiSingularReplacement
 
 namespace OAI
 

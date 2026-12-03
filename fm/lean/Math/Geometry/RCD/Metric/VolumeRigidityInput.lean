@@ -1,5 +1,5 @@
-import geometry.rcd.metric.RecenterApproximation
-import geometry.rcd.coordinates.SplittingApproximation
+import Geometry.RCD.Metric.RecenterApproximation
+import Geometry.RCD.Coordinates.SplittingApproximation
 
 namespace OAI
 

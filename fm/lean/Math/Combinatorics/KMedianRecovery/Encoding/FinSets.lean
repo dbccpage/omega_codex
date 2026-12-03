@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.Score
-import combinatorics.k_median_recovery.geometry.MetricParser
-import combinatorics.k_median_recovery.branching.CompletionFillMath
+import Combinatorics.KMedianRecovery.Recovery.Score
+import Combinatorics.KMedianRecovery.Geometry.MetricParser
+import Combinatorics.KMedianRecovery.Branching.CompletionFillMath
 
 namespace OAI
 

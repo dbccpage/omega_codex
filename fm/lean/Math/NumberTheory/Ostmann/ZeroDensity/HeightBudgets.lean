@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.Scales
-import number_theory.ostmann.zero_density.ZeroFreeWeights
+import NumberTheory.Ostmann.ZeroDensity.Scales
+import NumberTheory.Ostmann.ZeroDensity.ZeroFreeWeights
 
 namespace OAI
 

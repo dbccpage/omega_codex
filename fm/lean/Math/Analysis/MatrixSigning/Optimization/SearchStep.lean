@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.optimization.Feasible
+import Analysis.MatrixSigning.Optimization.Feasible
 
 namespace OAI
 

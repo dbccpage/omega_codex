@@ -1,7 +1,7 @@
-import hierarchy.DescentParentLocalRank
-import hierarchy.DescentHaloPairRanks
-import hierarchy.DescentPackedParentIncidence
-import hierarchy.DescentParallelBaseStream
+import Hierarchy.DescentParentLocalRank
+import Hierarchy.DescentHaloPairRanks
+import Hierarchy.DescentPackedParentIncidence
+import Hierarchy.DescentParallelBaseStream
 
 namespace OAI
 /-! # Two-sided packed reception towardOld actual rooted endpoint paths and normalized local slots -/

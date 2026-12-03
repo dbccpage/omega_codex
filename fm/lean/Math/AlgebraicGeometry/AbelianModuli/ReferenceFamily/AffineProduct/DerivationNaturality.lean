@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine_product.CoordinateNaturality
-import algebraic_geometry.abelian_moduli.reference_family.affine_product.TransitionDerivation
-import algebraic_geometry.abelian_moduli.reference_family.dual.TensorCoefficientNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AffineProduct.CoordinateNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AffineProduct.TransitionDerivation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TensorCoefficientNaturality
 
 /-! # Derivation Naturality -/
 

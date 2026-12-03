@@ -1,4 +1,4 @@
-import computability.border_vnp.ParseBatchRecords
+import Computability.BorderVNP.ParseBatchRecords
 
 /-! # Soundness of the preorder encoding for the simultaneous child checks -/
 

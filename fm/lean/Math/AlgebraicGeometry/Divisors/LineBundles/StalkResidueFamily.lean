@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.StalkSupportDivisor
-import algebraic_geometry.divisors.line_bundles.finite.FamilyMap
+import AlgebraicGeometry.Divisors.LineBundles.StalkSupportDivisor
+import AlgebraicGeometry.Divisors.LineBundles.Finite.FamilyMap
 
 /-! # Stalk Residue Family -/
 

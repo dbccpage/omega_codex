@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.SurfaceDirectionJet
+import Geometry.SurfaceImmersion.Geometry.SurfaceDirectionJet
 
 namespace OAI
 

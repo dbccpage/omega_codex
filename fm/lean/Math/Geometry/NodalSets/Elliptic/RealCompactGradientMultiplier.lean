@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealGlobalL2Multiplier
-import geometry.nodal_sets.elliptic.RealTransportDerivatives
+import Geometry.NodalSets.Elliptic.RealGlobalL2Multiplier
+import Geometry.NodalSets.Elliptic.RealTransportDerivatives
 
 namespace OAI
 

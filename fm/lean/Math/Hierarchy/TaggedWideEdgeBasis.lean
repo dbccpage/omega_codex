@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideRows
-import hierarchy.TaggedWideReportGrouping
+import Hierarchy.TaggedWideRows
+import Hierarchy.TaggedWideReportGrouping
 
 namespace OAI
 /-! # Physical bit indices of the positive-stage tensor after all shorter banks close -/

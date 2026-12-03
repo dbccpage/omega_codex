@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.AdicCompletionSemilinear
+import NumberTheory.PadicHodge.PeriodInvariants.AdicCompletionSemilinear
 import Mathlib.RingTheory.AdicCompletion.Completeness
 
 /-! # Completion Density -/

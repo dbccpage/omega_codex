@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.ConnectedCollars
-import analysis.circle_domains.selection.FinitePatching
-import analysis.circle_domains.modulus.FiniteWedgeCosts
+import Analysis.CircleDomains.Topology.ConnectedCollars
+import Analysis.CircleDomains.Selection.FinitePatching
+import Analysis.CircleDomains.Modulus.FiniteWedgeCosts
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.relative.PolarizedHodgeIso
-import representation_theory.theta.geometric.relative.IntrinsicPeriodSquare
-import representation_theory.theta.geometric.intrinsic.AlgebraicTransportComparison
+import RepresentationTheory.Theta.Geometric.Relative.PolarizedHodgeIso
+import RepresentationTheory.Theta.Geometric.Relative.IntrinsicPeriodSquare
+import RepresentationTheory.Theta.Geometric.Intrinsic.AlgebraicTransportComparison
 
 /-! # Hodge Point Map -/
 

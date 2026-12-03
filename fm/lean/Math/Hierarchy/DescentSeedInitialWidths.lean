@@ -1,4 +1,4 @@
-import hierarchy.DescentNativeInput
+import Hierarchy.DescentNativeInput
 
 namespace OAI
 /-! # Width of every physical edge in the initial copy graph -/

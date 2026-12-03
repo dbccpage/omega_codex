@@ -1,4 +1,4 @@
-import analysis.group_determinants.RegularAdjoint
+import Analysis.GroupDeterminants.RegularAdjoint
 
 namespace OAI
 

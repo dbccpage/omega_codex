@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.regular.LineSectionFrames
-import algebraic_geometry.divisor_class.chern.FramesFrame
+import AlgebraicGeometry.DivisorClass.Chern.Regular.LineSectionFrames
+import AlgebraicGeometry.DivisorClass.Chern.FramesFrame
 
 /-! # Line Frame Transition -/
 

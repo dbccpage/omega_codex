@@ -1,6 +1,6 @@
-import measure_theory.falconer.geometry.TwoPointTubeGeometry
-import measure_theory.falconer.estimates.TubeSecondMoment
-import measure_theory.falconer.estimates.Packing
+import MeasureTheory.Falconer.Geometry.TwoPointTubeGeometry
+import MeasureTheory.Falconer.Estimates.TubeSecondMoment
+import MeasureTheory.Falconer.Estimates.Packing
 
 namespace OAI
 

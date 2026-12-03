@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.MarketAugmentSolver
+import Optimization.LinearProgramming.PriceGame.MarketAugmentSolver
 
 /-! Exact optimality of the integer solution against real-valued comparison flows. -/
 

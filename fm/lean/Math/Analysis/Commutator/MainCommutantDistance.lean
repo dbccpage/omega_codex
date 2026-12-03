@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.MainMatrix
+import Analysis.Commutator.MainMatrix
 
 namespace OAI
 

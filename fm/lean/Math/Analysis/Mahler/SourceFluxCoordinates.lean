@@ -1,6 +1,6 @@
-import analysis.mahler.SourceTopCoordinates
-import analysis.mahler.SourceCoordinateForms
-import analysis.mahler.ExactSphereFluxBridge
+import Analysis.Mahler.SourceTopCoordinates
+import Analysis.Mahler.SourceCoordinateForms
+import Analysis.Mahler.ExactSphereFluxBridge
 
 namespace OAI
 

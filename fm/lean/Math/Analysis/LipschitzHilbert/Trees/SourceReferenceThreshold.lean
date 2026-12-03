@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceReferenceTail
-import analysis.lipschitz_hilbert.trees.SourceReferenceTailOrder
+import Analysis.LipschitzHilbert.Trees.SourceReferenceTail
+import Analysis.LipschitzHilbert.Trees.SourceReferenceTailOrder
 
 namespace OAI
 

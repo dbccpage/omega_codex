@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.LatticeShell
-import geometry.heilbronn_triangle.ZeroMomentSum
+import Geometry.HeilbronnTriangle.LatticeShell
+import Geometry.HeilbronnTriangle.ZeroMomentSum
 
 namespace OAI
 

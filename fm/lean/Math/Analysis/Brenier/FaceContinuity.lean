@@ -1,5 +1,5 @@
-import analysis.brenier.Interfaces
-import analysis.brenier.SurfaceMeasure
+import Analysis.Brenier.Interfaces
+import Analysis.Brenier.SurfaceMeasure
 
 namespace OAI
 

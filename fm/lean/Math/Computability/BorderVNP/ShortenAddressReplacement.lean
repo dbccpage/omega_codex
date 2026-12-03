@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenAddressPartition
+import Computability.BorderVNP.ShortenAddressPartition
 
 /-!
 # Exact combining step for all seed addresses

@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AllocatedCommonUniformSampling
+import Combinatorics.Progressions.Sampling.AllocatedCommonUniformSampling
 
 namespace OAI
 

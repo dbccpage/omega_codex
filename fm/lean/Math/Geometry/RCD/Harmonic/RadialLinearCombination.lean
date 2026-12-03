@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.RadialDerivativeError
-import geometry.rcd.harmonic.ColumnRepresentatives
+import Geometry.RCD.Harmonic.RadialDerivativeError
+import Geometry.RCD.Harmonic.ColumnRepresentatives
 
 namespace OAI
 

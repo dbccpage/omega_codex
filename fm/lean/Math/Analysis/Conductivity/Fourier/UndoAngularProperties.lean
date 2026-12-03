@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.fourier.UndoAngularWeakPair
+import Analysis.Conductivity.Fourier.UndoAngularWeakPair
 
 namespace OAI
 

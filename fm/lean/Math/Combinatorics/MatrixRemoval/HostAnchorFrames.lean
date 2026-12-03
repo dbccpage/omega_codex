@@ -1,6 +1,6 @@
-import combinatorics.matrix_removal.Host
-import combinatorics.matrix_removal.AnchorFrames
-import combinatorics.matrix_removal.GuardedFrame
+import Combinatorics.MatrixRemoval.Host
+import Combinatorics.MatrixRemoval.AnchorFrames
+import Combinatorics.MatrixRemoval.GuardedFrame
 
 namespace OAI
 

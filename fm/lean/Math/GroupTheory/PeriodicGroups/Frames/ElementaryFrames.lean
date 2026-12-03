@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.periodic_groups.frames.AcyclicFrameEdge
-import group_theory.periodic_groups.steinberg.DiagonalActions
+import GroupTheory.PeriodicGroups.Frames.AcyclicFrameEdge
+import GroupTheory.PeriodicGroups.Steinberg.DiagonalActions
 
 namespace OAI
 

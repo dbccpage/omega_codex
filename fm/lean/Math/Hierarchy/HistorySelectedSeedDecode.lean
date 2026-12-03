@@ -1,5 +1,5 @@
-import hierarchy.HistorySelectedPublisher
-import hierarchy.TraceReceiverVirtualLeaf
+import Hierarchy.HistorySelectedPublisher
+import Hierarchy.TraceReceiverVirtualLeaf
 
 namespace OAI
 /-! # The authentic virtual verifier and relay drive the selected command stream -/

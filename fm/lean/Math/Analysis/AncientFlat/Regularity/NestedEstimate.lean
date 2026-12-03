@@ -1,5 +1,5 @@
-import analysis.ancient_flat.geometry.WindowEstimate
-import analysis.ancient_flat.evolution.TopSeminorm
+import Analysis.AncientFlat.Geometry.WindowEstimate
+import Analysis.AncientFlat.Evolution.TopSeminorm
 
 namespace OAI
 noncomputable section

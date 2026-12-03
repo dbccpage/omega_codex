@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PhysicalSingleSiteCommonCover
+import Combinatorics.Progressions.Estimates.PhysicalSingleSiteCommonCover
 
 namespace OAI
 

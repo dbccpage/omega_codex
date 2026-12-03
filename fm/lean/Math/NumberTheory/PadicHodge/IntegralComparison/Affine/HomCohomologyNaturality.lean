@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine_principal.Cohomology
-import number_theory.padic_hodge.integral_comparison.affine.LocalDualInvariance
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.Cohomology
+import NumberTheory.PadicHodge.IntegralComparison.Affine.LocalDualInvariance
 
 /-! # Hom Cohomology Naturality -/
 

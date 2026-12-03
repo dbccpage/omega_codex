@@ -1,5 +1,5 @@
-import analysis.laughlin.asymptotics.Bound
-import analysis.laughlin.spin.Highest
+import Analysis.Laughlin.Asymptotics.Bound
+import Analysis.Laughlin.Spin.Highest
 
 namespace OAI
 

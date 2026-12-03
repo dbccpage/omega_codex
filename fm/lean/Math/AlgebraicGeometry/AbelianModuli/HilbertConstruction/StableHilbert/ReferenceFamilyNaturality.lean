@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.ReferenceFamilyTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.FamilyBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.ClassifierNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.ReferenceFamilyTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.FamilyBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.ClassifierNaturality
 
 /-! # Reference Family Naturality -/
 

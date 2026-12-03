@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.SmoothCechDoubleComplex
-import algebraic_topology.de_rham.comparison.DoubleComplexAugmentation
+import AlgebraicTopology.DeRham.Comparison.SmoothCechDoubleComplex
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexAugmentation
 import Mathlib.Algebra.Category.ModuleCat.Colimits
 
 /-! # Smooth Cech Total -/

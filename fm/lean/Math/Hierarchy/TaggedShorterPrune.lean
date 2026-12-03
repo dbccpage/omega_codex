@@ -1,5 +1,5 @@
-import hierarchy.TaggedShorterProfile
-import hierarchy.TaggedPruneBudget
+import Hierarchy.TaggedShorterProfile
+import Hierarchy.TaggedPruneBudget
 
 namespace OAI
 /-! # Active shorter transports in a retained routing summand -/

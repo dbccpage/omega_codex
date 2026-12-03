@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.jets.JetCoreMomentBound
+import MathematicalPhysics.Boltzmann.Jets.JetCoreMomentBound
 
 namespace OAI
 

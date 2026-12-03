@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.SparsePrimeMean
-import number_theory.ostmann.characters.SparseFiniteContraction
+import NumberTheory.Ostmann.Characters.SparsePrimeMean
+import NumberTheory.Ostmann.Characters.SparseFiniteContraction
 
 namespace OAI
 

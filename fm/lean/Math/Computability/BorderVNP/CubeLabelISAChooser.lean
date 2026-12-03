@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeLabelISAFramePass
-import computability.border_vnp.CubeLabelISAProgram
-import computability.border_vnp.RoutingISATableSetup
+import Computability.BorderVNP.CubeLabelISAFramePass
+import Computability.BorderVNP.CubeLabelISAProgram
+import Computability.BorderVNP.RoutingISATableSetup
 
 /-! # Public frame, score, and reference images for the native label chooser -/
 

@@ -1,5 +1,5 @@
-import probability.first_passage.ExponentialTilt
-import probability.first_passage.ProbabilityFoundations
+import Probability.FirstPassage.ExponentialTilt
+import Probability.FirstPassage.ProbabilityFoundations
 import Mathlib.MeasureTheory.Measure.WithDensity
 
 namespace OAI

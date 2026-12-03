@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.OpenD
-import analysis.differential_forms.manifold.Derivative
+import Analysis.DifferentialForms.Manifold.OpenD
+import Analysis.DifferentialForms.Manifold.Derivative
 
 /-! # Open Equivalence -/
 

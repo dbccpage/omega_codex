@@ -1,4 +1,4 @@
-import analysis.lipschitz_free.Model
+import Analysis.LipschitzFree.Model
 
 namespace OAI
 

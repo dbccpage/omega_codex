@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteEvaluatorCubeReadSet
-import computability.border_vnp.TransmissionInverseBit
-import computability.border_vnp.RoutingISACallInversion
-import computability.border_vnp.RoutingISALoops
+import Computability.BorderVNP.FiniteEvaluatorCubeReadSet
+import Computability.BorderVNP.TransmissionInverseBit
+import Computability.BorderVNP.RoutingISACallInversion
+import Computability.BorderVNP.RoutingISALoops
 
 /-! # Post-private-call readback of the cube and sparse tally words -/
 

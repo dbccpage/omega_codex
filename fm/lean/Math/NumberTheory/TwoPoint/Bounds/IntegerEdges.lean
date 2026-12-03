@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.WeightedRows
-import number_theory.two_point.bounds.CenterDegree
+import NumberTheory.TwoPoint.Bounds.WeightedRows
+import NumberTheory.TwoPoint.Bounds.CenterDegree
 
 namespace OAI
 

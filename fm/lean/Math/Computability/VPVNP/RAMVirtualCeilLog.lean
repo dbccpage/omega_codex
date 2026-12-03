@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedInputRAMFlowEval
+import Computability.VPVNP.PrimedInputRAMFlowEval
 import Mathlib.Data.Nat.Log
 
 /-!

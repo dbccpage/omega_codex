@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.taylor.TaylorJetStability
+import Geometry.IsometricImmersion.Taylor.TaylorJetStability
 
 namespace OAI
 

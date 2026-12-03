@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.word.WordSeedConstructors
-import combinatorics.low_space_subset_sum.word.WordPrimeRealization
+import Combinatorics.LowSpaceSubsetSum.Word.WordSeedConstructors
+import Combinatorics.LowSpaceSubsetSum.Word.WordPrimeRealization
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.CNFVolume
-import computability.vpvnp.RAMSerialization
-import computability.near_square_root.CRTControlledBenesRun
+import Computability.MultitapeWeakETH.CNFVolume
+import Computability.VPVNP.RAMSerialization
+import Computability.NearSquareRoot.CRTControlledBenesRun
 import Mathlib.GroupTheory.Perm.ViaEmbedding
 
 /-! # Routing the incidences of a trivalent formula network

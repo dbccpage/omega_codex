@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingCoprimePeriods
-import number_theory.ostmann.arithmetic.MovingFullModulus
+import NumberTheory.Ostmann.Arithmetic.MovingCoprimePeriods
+import NumberTheory.Ostmann.Arithmetic.MovingFullModulus
 
 namespace OAI
 

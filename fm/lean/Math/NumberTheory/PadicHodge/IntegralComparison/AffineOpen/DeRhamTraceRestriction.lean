@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.affine_open.DeRhamTrace
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.SectionRestriction
-import number_theory.padic_hodge.integral_comparison.finite.AffineRestrictionSquare
-import number_theory.padic_hodge.integral_comparison.etale.DeRhamTraceBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.DeRhamTrace
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.SectionRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Finite.AffineRestrictionSquare
+import NumberTheory.PadicHodge.IntegralComparison.Etale.DeRhamTraceBaseChange
 
 /-! # De Rham Trace Restriction -/
 

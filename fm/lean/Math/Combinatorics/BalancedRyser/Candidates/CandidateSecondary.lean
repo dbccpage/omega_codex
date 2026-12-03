@@ -1,5 +1,5 @@
 import Mathlib.Data.Finset.Powerset
-import combinatorics.balanced_ryser.incidence.CandidateIncidence
+import Combinatorics.BalancedRyser.Incidence.CandidateIncidence
 
 namespace OAI
 

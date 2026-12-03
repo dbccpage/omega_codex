@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaL2Cutoff
+import NumberTheory.CubicMoment.Theta.CubicThetaL2Cutoff
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalShrinkPre
-import three_flat.diagonal.CompressorOutputCaps
+import ThreeFlat.Diagonal.PhysicalShrinkPre
+import ThreeFlat.Diagonal.CompressorOutputCaps
 
 namespace OAI
 /-! # The bounds for the graph, key and width rows of a binary shrinking move -/

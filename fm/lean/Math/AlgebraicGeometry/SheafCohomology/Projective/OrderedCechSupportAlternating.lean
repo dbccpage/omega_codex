@@ -5,8 +5,8 @@ Authors: AINTLIB ModularCurves project
 This file has been modified.
 -/
 import Mathlib.Data.Fin.Tuple.Sort
-import algebraic_geometry.sheaf_cohomology.projective.OrderedCechSupportContraction
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseCechAlternating
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedCechSupportContraction
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseCechAlternating
 
 /-! # Ordered Cech Support Alternating -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalResetLeft
-import hierarchy.DescentRecordedResetCalendar
+import Hierarchy.DescentPhysicalResetLeft
+import Hierarchy.DescentRecordedResetCalendar
 
 namespace OAI
 /-! # Branch-independent scalar parameters of the physical reset date -/

@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.partitions.CommonCellSum
-import number_theory.jacobsthal.partitions.FiniteLabelBudget
-import number_theory.jacobsthal.primes.ConditionalPrimeBins
+import NumberTheory.Jacobsthal.Partitions.CommonCellSum
+import NumberTheory.Jacobsthal.Partitions.FiniteLabelBudget
+import NumberTheory.Jacobsthal.Primes.ConditionalPrimeBins
 
 namespace OAI
 

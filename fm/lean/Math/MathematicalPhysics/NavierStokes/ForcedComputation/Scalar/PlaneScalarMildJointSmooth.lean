@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.BoundedSpatialJetJointSmooth
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneScalarMildTimeSmooth
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.BoundedSpatialJetJointSmooth
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneScalarMildTimeSmooth
 
 namespace OAI
 

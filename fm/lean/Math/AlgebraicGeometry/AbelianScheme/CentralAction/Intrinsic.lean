@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.central_action.Interface
-import algebraic_geometry.abelian_scheme.central_action.EstablishedArithmetic
-import algebraic_geometry.abelian_scheme.tate_comparison.Action
+import AlgebraicGeometry.AbelianScheme.CentralAction.Interface
+import AlgebraicGeometry.AbelianScheme.CentralAction.EstablishedArithmetic
+import AlgebraicGeometry.AbelianScheme.TateComparison.Action
 
 /-! # Intrinsic -/
 

@@ -1,4 +1,4 @@
-import topology.coarse_assembly.LocalizationNormContinuity
+import Topology.CoarseAssembly.LocalizationNormContinuity
 
 namespace OAI
 

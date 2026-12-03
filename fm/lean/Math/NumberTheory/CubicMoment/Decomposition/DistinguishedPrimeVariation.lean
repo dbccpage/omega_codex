@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.LongPrimeWeights
+import NumberTheory.CubicMoment.Estimates.LongPrimeWeights
 
 namespace OAI
 

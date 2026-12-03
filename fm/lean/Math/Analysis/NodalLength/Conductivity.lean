@@ -1,4 +1,4 @@
-import analysis.nodal_length.NormalizedCharts
+import Analysis.NodalLength.NormalizedCharts
 
 namespace OAI
 

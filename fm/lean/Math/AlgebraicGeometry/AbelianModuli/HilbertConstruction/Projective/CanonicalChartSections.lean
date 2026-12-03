@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.SectionCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.SectionCoordinates
 
 /-! # Canonical Chart Sections -/
 

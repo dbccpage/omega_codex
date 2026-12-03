@@ -1,5 +1,5 @@
 import Mathlib.Topology.UniformSpace.Dini
-import probability.free_ising.posterior.TimeL2Continuity
+import Probability.FreeIsing.Posterior.TimeL2Continuity
 
 namespace OAI
 

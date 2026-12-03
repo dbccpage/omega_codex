@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.derived.DerivedSheafBetti
-import algebraic_geometry.comparison.betti.TopologicalSheafPullback
+import AlgebraicGeometry.Comparison.Betti.Derived.DerivedSheafBetti
+import AlgebraicGeometry.Comparison.Betti.TopologicalSheafPullback
 
 /-! # Constant Pullback -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.KernelScalarRecovery
+import AlgebraicGeometry.AbelianScheme.CartierDuality.KernelScalarRecovery
 
 /-! # Kernel Translation -/
 

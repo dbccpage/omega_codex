@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingPerturbationEquation
-import mathematical_physics.defocusing_nls.nonlinear.CutoffMildEquation
-import mathematical_physics.defocusing_nls.linear.SchwartzProfileSampling
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPerturbationEquation
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffMildEquation
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzProfileSampling
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

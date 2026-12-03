@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.RelativeMartingaleExits
+import Analysis.LipschitzHilbert.Estimates.RelativeMartingaleExits
 
 namespace OAI
 

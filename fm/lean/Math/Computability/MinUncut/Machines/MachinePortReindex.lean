@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.machines.MachineFixedDivMod
+import Computability.MinUncut.Machines.MachineFixedDivMod
 
 namespace OAI
 

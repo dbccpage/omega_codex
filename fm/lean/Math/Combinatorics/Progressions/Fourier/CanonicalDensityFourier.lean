@@ -1,8 +1,8 @@
-import combinatorics.progressions.estimates.UniformCommutingCircleDecomposition
-import combinatorics.progressions.geometry.AllocatedLayerQuarterSupport
-import combinatorics.progressions.lattices.PositiveIntegerPeriodization
-import combinatorics.progressions.linear.CanonicalAmbientKernel
-import combinatorics.progressions.probability.LocalLayerOneSiteLaw
+import Combinatorics.Progressions.Estimates.UniformCommutingCircleDecomposition
+import Combinatorics.Progressions.Geometry.AllocatedLayerQuarterSupport
+import Combinatorics.Progressions.Lattices.PositiveIntegerPeriodization
+import Combinatorics.Progressions.Linear.CanonicalAmbientKernel
+import Combinatorics.Progressions.Probability.LocalLayerOneSiteLaw
 
 namespace OAI
 

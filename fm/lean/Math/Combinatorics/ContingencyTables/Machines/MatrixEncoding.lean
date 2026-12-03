@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.GreedyPublicProgram
+import Combinatorics.ContingencyTables.Sampling.GreedyPublicProgram
 
 namespace OAI
 

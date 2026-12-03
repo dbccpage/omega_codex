@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationMapRowCode
-import computability.vpvnp.PairSimulationMapRowLoop
-import computability.vpvnp.PairSimulationMapDriverCode
+import Computability.VPVNP.PairSimulationMapRowCode
+import Computability.VPVNP.PairSimulationMapRowLoop
+import Computability.VPVNP.PairSimulationMapDriverCode
 
 /-!
 # Installing the row driver and every selector's matrix in one finite table

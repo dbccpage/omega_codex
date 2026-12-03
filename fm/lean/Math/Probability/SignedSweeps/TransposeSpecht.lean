@@ -1,4 +1,4 @@
-import probability.signed_sweeps.RestrictionSum2
+import Probability.SignedSweeps.RestrictionSum2
 
 namespace OAI
 

@@ -1,14 +1,14 @@
-import hierarchy.DescentScheduledLaneReset
-import hierarchy.DescentPackedResetRotorRoles
-import hierarchy.DescentResetRootWord
-import hierarchy.DescentResetActorCalendar
-import hierarchy.DescentNamedResetSheets
-import hierarchy.DescentResetRetainedCalendar
-import hierarchy.DescentNamedResetVenue
-import hierarchy.DescentPhysicalResetReceipt
-import hierarchy.DescentResetCanvasIngress
-import hierarchy.DescentResetOperandSetupChart
-import hierarchy.DescentDatedReturnMetadata
+import Hierarchy.DescentScheduledLaneReset
+import Hierarchy.DescentPackedResetRotorRoles
+import Hierarchy.DescentResetRootWord
+import Hierarchy.DescentResetActorCalendar
+import Hierarchy.DescentNamedResetSheets
+import Hierarchy.DescentResetRetainedCalendar
+import Hierarchy.DescentNamedResetVenue
+import Hierarchy.DescentPhysicalResetReceipt
+import Hierarchy.DescentResetCanvasIngress
+import Hierarchy.DescentResetOperandSetupChart
+import Hierarchy.DescentDatedReturnMetadata
 
 namespace OAI
 /-! # The issued reset address map at a public date of the original cap calendar -/

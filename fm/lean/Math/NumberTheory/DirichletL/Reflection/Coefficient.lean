@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.reflection.IdealBridge
-import number_theory.dirichlet_l.reflection.Norms
-import number_theory.dirichlet_l.reflection.FrozenSplit
+import NumberTheory.DirichletL.Reflection.IdealBridge
+import NumberTheory.DirichletL.Reflection.Norms
+import NumberTheory.DirichletL.Reflection.FrozenSplit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.SaturatedDisks
-import analysis.circle_domains.selection.DustCover
+import Analysis.CircleDomains.Topology.SaturatedDisks
+import Analysis.CircleDomains.Selection.DustCover
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.mahler.AngularGeometry
+import Analysis.Mahler.AngularGeometry
 
 namespace OAI
 

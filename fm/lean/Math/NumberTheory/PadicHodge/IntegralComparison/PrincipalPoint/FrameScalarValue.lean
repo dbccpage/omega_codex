@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.principal_point.FrameScalar
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalPoint.FrameScalar
 
 /-! # Frame Scalar Value -/
 

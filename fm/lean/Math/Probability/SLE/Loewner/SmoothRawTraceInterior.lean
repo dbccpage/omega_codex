@@ -1,5 +1,5 @@
-import probability.sle.loewner.SmoothRawTraceBounds
-import probability.sle.loewner.ReverseLongContraction
+import Probability.SLE.Loewner.SmoothRawTraceBounds
+import Probability.SLE.Loewner.ReverseLongContraction
 
 namespace OAI
 

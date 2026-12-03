@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_overgroups.EffectiveArrays
-import group_theory.simple_overgroups.EnlargementNames
-import group_theory.simple_overgroups.MatrixEffective
-import group_theory.simple_overgroups.PlanEffective
+import GroupTheory.SimpleOvergroups.EffectiveArrays
+import GroupTheory.SimpleOvergroups.EnlargementNames
+import GroupTheory.SimpleOvergroups.MatrixEffective
+import GroupTheory.SimpleOvergroups.PlanEffective
 
 namespace OAI
 

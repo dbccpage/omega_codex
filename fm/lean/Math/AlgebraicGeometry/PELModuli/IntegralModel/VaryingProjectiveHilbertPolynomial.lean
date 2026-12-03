@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.fixed.ProjectiveHilbertPolynomial
-import algebraic_geometry.pel_moduli.integral_model.presentations.IntrinsicCoordinateIdeal
+import AlgebraicGeometry.PELModuli.IntegralModel.Fixed.ProjectiveHilbertPolynomial
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.IntrinsicCoordinateIdeal
 
 /-! # Varying Projective Hilbert Polynomial -/
 

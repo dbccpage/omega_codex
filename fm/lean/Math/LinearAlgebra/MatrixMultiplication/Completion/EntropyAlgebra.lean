@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.entropy.ComplexEntropyContinuity
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexEntropyContinuity
 import Mathlib.Analysis.SpecialFunctions.Exp
 
 namespace OAI

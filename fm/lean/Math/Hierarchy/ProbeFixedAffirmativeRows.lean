@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedRowPages
-import hierarchy.ProbeCommittedMenuRead
+import Hierarchy.ProbeFixedRowPages
+import Hierarchy.ProbeCommittedMenuRead
 
 namespace OAI
 /-! # An affirmative score reads a genuine positive packet and its histogram arity -/

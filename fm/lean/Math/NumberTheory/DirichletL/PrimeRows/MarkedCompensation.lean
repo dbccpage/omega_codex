@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.MarkedSubset
-import number_theory.dirichlet_l.prime_rows.FiniteNormalization
+import NumberTheory.DirichletL.PrimeRows.MarkedSubset
+import NumberTheory.DirichletL.PrimeRows.FiniteNormalization
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.IndependentOrbitMoments
-import analysis.kadison_kastler.HilbertSignMoments
-import analysis.kadison_kastler.MatrixOrbitSampleLaw
+import Analysis.KadisonKastler.IndependentOrbitMoments
+import Analysis.KadisonKastler.HilbertSignMoments
+import Analysis.KadisonKastler.MatrixOrbitSampleLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentSIMDLookup
+import Hierarchy.DescentSIMDLookup
 
 namespace OAI
 /-! # Numeric indices into the previously reached pointer, chip and cohort registers -/

@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.MarketBitStackInput
-import optimization.linear_programming.price_game.MarketFlowMachineRows
-import optimization.linear_programming.price_game.MarketLCMMachine
-import optimization.linear_programming.price_game.ControlScalarMachine
+import Optimization.LinearProgramming.PriceGame.MarketBitStackInput
+import Optimization.LinearProgramming.PriceGame.MarketFlowMachineRows
+import Optimization.LinearProgramming.PriceGame.MarketLCMMachine
+import Optimization.LinearProgramming.PriceGame.ControlScalarMachine
 
 /-! # Initial transshipment word of a rational market
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.MatrixAverageBasic
-import analysis.free_words.ProjectionRound
+import Analysis.FreeWords.MatrixAverageBasic
+import Analysis.FreeWords.ProjectionRound
 
 namespace OAI
 

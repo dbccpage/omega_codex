@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.open.ParametricCauchyCorrections
-import algebraic_geometry.comparison.betti.CauchyPolynomialDirections
-import algebraic_geometry.comparison.betti.VectorCauchyLocalNaturality
+import AlgebraicGeometry.Comparison.Betti.Open.ParametricCauchyCorrections
+import AlgebraicGeometry.Comparison.Betti.CauchyPolynomialDirections
+import AlgebraicGeometry.Comparison.Betti.VectorCauchyLocalNaturality
 
 /-! # Parametric Correction Kernels -/
 

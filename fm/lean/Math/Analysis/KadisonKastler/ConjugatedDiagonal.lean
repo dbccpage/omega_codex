@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ConjugatedWords
-import analysis.kadison_kastler.PublishedFock
+import Analysis.KadisonKastler.ConjugatedWords
+import Analysis.KadisonKastler.PublishedFock
 
 namespace OAI
 

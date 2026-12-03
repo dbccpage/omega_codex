@@ -1,4 +1,4 @@
-import analysis.laughlin.fock.SpinContinuity
+import Analysis.Laughlin.Fock.SpinContinuity
 
 namespace OAI
 

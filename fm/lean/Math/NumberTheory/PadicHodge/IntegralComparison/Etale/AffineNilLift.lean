@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.etale.NilLifting
+import NumberTheory.PadicHodge.IntegralComparison.Etale.NilLifting
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-! # Affine Nil Lift -/

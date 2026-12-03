@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SquarefreeMomentTransfer
-import number_theory.cubic_moment.estimates.CommonPrimeIndicatorExponents
+import NumberTheory.CubicMoment.Estimates.SquarefreeMomentTransfer
+import NumberTheory.CubicMoment.Estimates.CommonPrimeIndicatorExponents
 
 namespace OAI
 

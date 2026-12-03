@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.RoughMomentBounds
-import number_theory.joint_dickman.arithmetic.RpowTaylor
+import NumberTheory.JointDickman.Arithmetic.RoughMomentBounds
+import NumberTheory.JointDickman.Arithmetic.RpowTaylor
 import Mathlib.Algebra.Order.Floor.Semifield
 
 namespace OAI

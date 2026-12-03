@@ -1,5 +1,5 @@
-import geometry.rcd.heat.LiYauParameterAlgebra
-import geometry.rcd.heat.RiccatiInitialBound
+import Geometry.RCD.Heat.LiYauParameterAlgebra
+import Geometry.RCD.Heat.RiccatiInitialBound
 
 namespace OAI
 

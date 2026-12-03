@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.shooting.SourceFamilyEuler
+import MathematicalPhysics.Transonic.Shooting.SourceFamilyEuler
 
 namespace OAI
 

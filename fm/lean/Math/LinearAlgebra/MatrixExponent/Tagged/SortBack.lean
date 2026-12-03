@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.tagged.Array
-import linear_algebra.matrix_exponent.diagram.Permute
-import linear_algebra.matrix_exponent.Batcher
-import linear_algebra.matrix_exponent.BitonicMerge
-import linear_algebra.matrix_exponent.CompareExchange
-import linear_algebra.matrix_exponent.AdjacentDuplicates
+import LinearAlgebra.MatrixExponent.Tagged.Array
+import LinearAlgebra.MatrixExponent.Diagram.Permute
+import LinearAlgebra.MatrixExponent.Batcher
+import LinearAlgebra.MatrixExponent.BitonicMerge
+import LinearAlgebra.MatrixExponent.CompareExchange
+import LinearAlgebra.MatrixExponent.AdjacentDuplicates
 
 section
 /-! # Verifying a large permutation by sorting both lists -/

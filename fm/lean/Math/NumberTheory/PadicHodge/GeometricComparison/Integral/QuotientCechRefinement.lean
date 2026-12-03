@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.integral_cech.QuotientReduction
-import number_theory.padic_hodge.geometric_comparison.first_three.MappedTotalNaturality
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.RefinementCoefficient
+import NumberTheory.PadicHodge.GeometricComparison.IntegralCech.QuotientReduction
+import NumberTheory.PadicHodge.GeometricComparison.FirstThree.MappedTotalNaturality
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.RefinementCoefficient
 
 /-! # Quotient Cech Refinement -/
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateActualPivotFactors
-import number_theory.ostmann.characters.TemplateBranchPhase
-import number_theory.ostmann.characters.TemplateHistoryUnaryConstituent
+import NumberTheory.Ostmann.Characters.TemplateActualPivotFactors
+import NumberTheory.Ostmann.Characters.TemplateBranchPhase
+import NumberTheory.Ostmann.Characters.TemplateHistoryUnaryConstituent
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.logspace.EstimatorInterfaces
-import computability.logspace.FiniteFieldPrograms
-import computability.logspace.SparseRows
+import Computability.Logspace.EstimatorInterfaces
+import Computability.Logspace.FiniteFieldPrograms
+import Computability.Logspace.SparseRows
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.GaussianFourier
+import MathematicalPhysics.DefocusingNLS.Nonlinear.GaussianFourier
 import Mathlib.Topology.Algebra.Module.Basic
 import Mathlib.MeasureTheory.Group.Arithmetic
 

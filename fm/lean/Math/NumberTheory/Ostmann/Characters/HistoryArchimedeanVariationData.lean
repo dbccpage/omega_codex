@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.HistoryArchimedeanVariationPolynomial
+import NumberTheory.Ostmann.Characters.HistoryArchimedeanVariationPolynomial
 
 namespace OAI
 

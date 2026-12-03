@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.ramsey_five.iteration.PreparedDispatch
-import combinatorics.ramsey_five.marking.ClassPrepared
-import combinatorics.ramsey_five.entropy.MarkingNumerics
-import combinatorics.ramsey_five.iteration.StageCuts
-import combinatorics.ramsey_five.entropy.MarkingBudget
+import Combinatorics.RamseyFive.Iteration.PreparedDispatch
+import Combinatorics.RamseyFive.Marking.ClassPrepared
+import Combinatorics.RamseyFive.Entropy.MarkingNumerics
+import Combinatorics.RamseyFive.Iteration.StageCuts
+import Combinatorics.RamseyFive.Entropy.MarkingBudget
 
 namespace OAI
 

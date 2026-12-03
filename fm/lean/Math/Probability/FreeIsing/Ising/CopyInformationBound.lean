@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.MessageFunction
-import probability.free_ising.ising.ConditionalCopyBounds
+import Probability.FreeIsing.Estimates.MessageFunction
+import Probability.FreeIsing.Ising.ConditionalCopyBounds
 
 namespace OAI
 

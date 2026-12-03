@@ -1,7 +1,7 @@
-import algebraic_geometry.sheaf_cohomology.projective.NormalizedSections
-import arithmetic_geometry.ordinary_locus.openness.PushforwardOpenSections
-import algebraic_geometry.sheaf_cohomology.projective.HomogeneousQuotientFiltration
-import algebraic_geometry.sheaf_cohomology.projective.TwistPowers
+import AlgebraicGeometry.SheafCohomology.Projective.NormalizedSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.PushforwardOpenSections
+import AlgebraicGeometry.SheafCohomology.Projective.HomogeneousQuotientFiltration
+import AlgebraicGeometry.SheafCohomology.Projective.TwistPowers
 
 /-! # Filtered Sections -/
 

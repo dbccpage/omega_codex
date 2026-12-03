@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.UpperSeam
+import Analysis.BernoulliCone.UpperSeam
 
 namespace OAI
 

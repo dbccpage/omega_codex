@@ -1,7 +1,7 @@
-import probability.invariant_ising.magnetic.RestrictedRotationLogMean
-import probability.invariant_ising.cavity.CavityOrientationProbability
-import probability.invariant_ising.cavity.CavityLogCovariance
-import probability.invariant_ising.cavity.CavityHaarSides
+import Probability.InvariantIsing.Magnetic.RestrictedRotationLogMean
+import Probability.InvariantIsing.Cavity.CavityOrientationProbability
+import Probability.InvariantIsing.Cavity.CavityLogCovariance
+import Probability.InvariantIsing.Cavity.CavityHaarSides
 
 namespace OAI
 

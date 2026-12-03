@@ -1,4 +1,4 @@
-import hierarchy.GridPortContraction
+import Hierarchy.GridPortContraction
 
 namespace OAI
 /-! # A local contraction at the origin with arbitrary spectator ports

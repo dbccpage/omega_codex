@@ -1,8 +1,8 @@
 import Mathlib.Data.Fin.Embedding
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Logic.Equiv.Set
-import computability.bin_packing.packing.PackingCoordinates
-import computability.bin_packing.trees.InventoryFromTrees
+import Computability.BinPacking.Packing.PackingCoordinates
+import Computability.BinPacking.Trees.InventoryFromTrees
 
 namespace OAI
 

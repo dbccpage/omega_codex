@@ -1,7 +1,7 @@
-import information_theory.boolean_noise.FiniteNoise
-import information_theory.boolean_noise.Statement
-import information_theory.boolean_noise.EntropyScalars
-import information_theory.boolean_noise.InformationIdentity
+import InformationTheory.BooleanNoise.FiniteNoise
+import InformationTheory.BooleanNoise.Statement
+import InformationTheory.BooleanNoise.EntropyScalars
+import InformationTheory.BooleanNoise.InformationIdentity
 
 namespace OAI
 

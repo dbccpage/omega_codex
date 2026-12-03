@@ -1,4 +1,4 @@
-import three_flat.ram.TerminalWireArchive
+import ThreeFlat.RAM.TerminalWireArchive
 
 namespace OAI
 /-! # Numeric records for the selected terminal roots

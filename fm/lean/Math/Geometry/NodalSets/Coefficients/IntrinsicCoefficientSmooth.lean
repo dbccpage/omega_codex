@@ -1,4 +1,4 @@
-import geometry.nodal_sets.coefficients.IntrinsicCoefficientMetric
+import Geometry.NodalSets.Coefficients.IntrinsicCoefficientMetric
 
 namespace OAI
 

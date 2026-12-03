@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedFailureStock
+import Hierarchy.ProbeFixedFailureStock
 
 namespace OAI
 /-! # The actual paid calendar copies every stock word on an idle attempt -/

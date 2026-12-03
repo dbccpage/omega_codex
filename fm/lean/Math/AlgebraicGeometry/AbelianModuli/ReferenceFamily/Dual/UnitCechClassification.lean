@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.UnitCechClasses
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.UnitCechClasses
 
 /-! # Unit Cech Classification -/
 

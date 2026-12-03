@@ -1,4 +1,4 @@
-import geometry.pinned_distances.Hierarchy
+import Geometry.PinnedDistances.Hierarchy
 
 namespace OAI
 

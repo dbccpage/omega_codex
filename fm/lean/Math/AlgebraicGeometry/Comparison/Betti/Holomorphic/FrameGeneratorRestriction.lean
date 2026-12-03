@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.open.HolomorphicFrameUnit
-import algebraic_geometry.comparison.betti.open.FrameGeneratorRestriction
+import AlgebraicGeometry.Comparison.Betti.Open.HolomorphicFrameUnit
+import AlgebraicGeometry.Comparison.Betti.Open.FrameGeneratorRestriction
 
 /-! # Frame Generator Restriction -/
 

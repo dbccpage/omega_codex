@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.CoherentAnnihilator
+import AlgebraicGeometry.PELModuli.IntegralModel.CoherentAnnihilator
 import Mathlib.AlgebraicGeometry.Noetherian
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiCompact
 

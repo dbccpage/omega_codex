@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.MiddleCountPrefix
-import number_theory.joint_dickman.arithmetic.PrimeAgreementZeroDistance
-import number_theory.joint_dickman.amplification.HalaszArithmetic
+import NumberTheory.JointDickman.Amplification.MiddleCountPrefix
+import NumberTheory.JointDickman.Arithmetic.PrimeAgreementZeroDistance
+import NumberTheory.JointDickman.Amplification.HalaszArithmetic
 
 namespace OAI
 

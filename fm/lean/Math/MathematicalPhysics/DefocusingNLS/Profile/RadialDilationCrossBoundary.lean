@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialUniformVelocityBound
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleWeightedEnergy
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformVelocityBound
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleWeightedEnergy
 
 namespace OAI
 

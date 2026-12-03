@@ -1,5 +1,5 @@
-import combinatorics.edit_distance.LowerBound
-import combinatorics.edit_distance.DistortionMonotonicity
+import Combinatorics.EditDistance.LowerBound
+import Combinatorics.EditDistance.DistortionMonotonicity
 
 namespace OAI
 

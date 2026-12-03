@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanPolarLinkedSource
-import group_theory.polycyclic_recognition.geometry.CartanTiledSourceEndpoints
-import group_theory.polycyclic_recognition.geometry.CartanSourceDilation
-import group_theory.polycyclic_recognition.geometry.LinkedRootProbeFrames
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPolarLinkedSource
+import GroupTheory.PolycyclicRecognition.Geometry.CartanTiledSourceEndpoints
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSourceDilation
+import GroupTheory.PolycyclicRecognition.Geometry.LinkedRootProbeFrames
 
 namespace OAI
 

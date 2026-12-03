@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.MixedIndicator
-import number_theory.ostmann.characters.TemplatePrimeCharacterTransport
-import number_theory.ostmann.characters.TemplateSharedCharacterTransport
+import NumberTheory.Ostmann.Characters.MixedIndicator
+import NumberTheory.Ostmann.Characters.TemplatePrimeCharacterTransport
+import NumberTheory.Ostmann.Characters.TemplateSharedCharacterTransport
 
 namespace OAI
 

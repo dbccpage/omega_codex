@@ -1,4 +1,4 @@
-import analysis.laughlin.four_body.CopyAlgebra
+import Analysis.Laughlin.FourBody.CopyAlgebra
 
 namespace OAI
 

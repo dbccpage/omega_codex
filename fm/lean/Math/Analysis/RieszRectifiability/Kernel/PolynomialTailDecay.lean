@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.ExteriorDilation
-import analysis.riesz_rectifiability.limits.ExteriorTailLimit
-import analysis.riesz_rectifiability.limits.PolynomialLeadingLimit
+import Analysis.RieszRectifiability.Kernel.ExteriorDilation
+import Analysis.RieszRectifiability.Limits.ExteriorTailLimit
+import Analysis.RieszRectifiability.Limits.PolynomialLeadingLimit
 
 namespace OAI
 

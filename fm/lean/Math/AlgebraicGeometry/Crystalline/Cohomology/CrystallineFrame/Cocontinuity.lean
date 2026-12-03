@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.Topology
-import algebraic_geometry.crystalline.cohomology.framed_crystalline.CoverLifting
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.Topology
+import AlgebraicGeometry.Crystalline.Cohomology.FramedCrystalline.CoverLifting
 
 /-! # Cocontinuity -/
 

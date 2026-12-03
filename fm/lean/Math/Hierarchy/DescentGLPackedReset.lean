@@ -1,5 +1,5 @@
-import hierarchy.DescentGLPackedBank
-import hierarchy.DescentGLPackedBlocks
+import Hierarchy.DescentGLPackedBank
+import Hierarchy.DescentGLPackedBlocks
 
 namespace OAI
 /-! # End-to-end CPU control, native inverse row shuffles, and packed post-reset census -/

@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.caps.ActualPulseCapSeparation
+import Geometry.IsometricImmersion.Caps.ActualPulseCapSeparation
 
 namespace OAI
 

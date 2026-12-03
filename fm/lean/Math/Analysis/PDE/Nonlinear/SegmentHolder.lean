@@ -1,6 +1,6 @@
-import analysis.pde.nonlinear.Segment
-import analysis.pde.nonlinear.AverageHolder
-import analysis.pde.nonlinear.AverageSmall
+import Analysis.PDE.Nonlinear.Segment
+import Analysis.PDE.Nonlinear.AverageHolder
+import Analysis.PDE.Nonlinear.AverageSmall
 
 /-! The actual Moore linearization has uniform Hölder bounds on bounded Hessian fields. -/
 

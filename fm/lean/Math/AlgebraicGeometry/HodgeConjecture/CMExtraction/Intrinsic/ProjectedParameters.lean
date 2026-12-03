@@ -1,11 +1,11 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.AuxiliaryClass
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.SphericalCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.ProjectedParameters
-import algebraic_geometry.hodge_conjecture.cm_extraction.ProjectorRestriction
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.CoefficientCharacter
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FixedDilation
-import algebraic_geometry.hodge_conjecture.cm_extraction.Parameters
-import number_theory.padic_hodge.FrobeniusSlopeThetaRoot
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.AuxiliaryClass
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.SphericalCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ProjectedParameters
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ProjectorRestriction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.CoefficientCharacter
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FixedDilation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Parameters
+import NumberTheory.PadicHodge.FrobeniusSlopeThetaRoot
 
 /-! # Projected Parameters -/
 

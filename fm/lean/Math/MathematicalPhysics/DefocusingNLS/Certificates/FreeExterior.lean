@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.ExteriorQuotientBounds
-import mathematical_physics.defocusing_nls.profile.ProfileExistence
+import MathematicalPhysics.DefocusingNLS.Certificates.ExteriorQuotientBounds
+import MathematicalPhysics.DefocusingNLS.Profile.ProfileExistence
 
 namespace OAI
 

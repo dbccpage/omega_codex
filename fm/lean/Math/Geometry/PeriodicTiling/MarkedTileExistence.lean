@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.MarkedTile
-import geometry.periodic_tiling.CyclicQuotient
+import Geometry.PeriodicTiling.MarkedTile
+import Geometry.PeriodicTiling.CyclicQuotient
 
 namespace OAI
 

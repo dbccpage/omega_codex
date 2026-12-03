@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.FiniteInnerProgressionFamily
+import Combinatorics.Progressions.Estimates.FiniteInnerProgressionFamily
 
 namespace OAI
 

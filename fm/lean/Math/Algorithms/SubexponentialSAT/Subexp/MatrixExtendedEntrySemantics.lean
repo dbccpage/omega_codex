@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.MatrixAnchorTypes
-import algorithms.subexponential_sat.subexp.ElementaryMatrix
-import algorithms.subexponential_sat.SubexpAnnihilation
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.MatrixAnchorTypes
+import Algorithms.SubexponentialSAT.Subexp.ElementaryMatrix
+import Algorithms.SubexponentialSAT.SubexpAnnihilation
 
 namespace OAI.Algorithms
 

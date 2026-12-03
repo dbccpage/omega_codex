@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.BicomplexEuler
-import ring_theory.multiplicity.CartierQuotientDevissage
+import RingTheory.Multiplicity.BicomplexEuler
+import RingTheory.Multiplicity.CartierQuotientDevissage
 
 namespace OAI
 

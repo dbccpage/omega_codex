@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_integral.ReductionPresheaf
-import number_theory.padic_hodge.geometric_comparison.PresheafLocal
-import number_theory.padic_hodge.geometric_comparison.smooth.IntegralSheafRegular
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicIntegral.ReductionPresheaf
+import NumberTheory.PadicHodge.GeometricComparison.PresheafLocal
+import NumberTheory.PadicHodge.GeometricComparison.Smooth.IntegralSheafRegular
 
 /-! # Reduction Exact -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeCupHomotopy
-import algebraic_topology.cohomology.singular.RelativeSupportedNaturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeCupHomotopy
+import AlgebraicTopology.Cohomology.Singular.RelativeSupportedNaturality
 
 /-! # Relative Cup Presheaf -/
 

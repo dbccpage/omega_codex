@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedEpochExact
+import Hierarchy.DescentPackedEpochExact
 
 namespace OAI
 /-! # A single pre-exterior physical flag for a reached packed epoch transcript -/

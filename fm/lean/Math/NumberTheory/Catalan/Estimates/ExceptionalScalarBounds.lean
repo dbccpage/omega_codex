@@ -2,7 +2,7 @@ import Mathlib.Algebra.Polynomial.Degree.Support
 import Mathlib.Analysis.Normed.Group.Ultra
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 import Mathlib.NumberTheory.Padics.PadicVal.Basic
-import number_theory.catalan.determinants.TwoAdicSmoothedMinor
+import NumberTheory.Catalan.Determinants.TwoAdicSmoothedMinor
 
 namespace OAI
 

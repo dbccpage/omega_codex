@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalBinaryStep
-import combinatorics.edit_approximation.refinement.PhysicalBinaryMass
+import Combinatorics.EditApproximation.Refinement.PhysicalBinaryStep
+import Combinatorics.EditApproximation.Refinement.PhysicalBinaryMass
 
 namespace OAI
 

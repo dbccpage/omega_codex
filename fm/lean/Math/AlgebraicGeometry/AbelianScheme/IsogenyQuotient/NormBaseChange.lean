@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.SchemeNorm
-import algebraic_geometry.quotients.finite_descent.AffineGroupoidIs
+import AlgebraicGeometry.Quotients.FiniteDescent.SchemeNorm
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineGroupoidIs
 
 /-! # Norm Base Change -/
 

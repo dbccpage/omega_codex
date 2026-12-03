@@ -1,8 +1,8 @@
 import Mathlib.Algebra.Module.ZLattice.Basic
 import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.MeasureTheory.Measure.Haar.Basic
-import combinatorics.progressions.fourier.RectangularGridCharacter
-import combinatorics.progressions.probability.PairedProductDensity
+import Combinatorics.Progressions.Fourier.RectangularGridCharacter
+import Combinatorics.Progressions.Probability.PairedProductDensity
 
 namespace OAI
 

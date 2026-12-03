@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteProfilePinnedHeaders
-import computability.border_vnp.FiniteProfilePublishedLabels
+import Computability.BorderVNP.FiniteProfilePinnedHeaders
+import Computability.BorderVNP.FiniteProfilePublishedLabels
 
 /-! # Slotted writer and chooser returned by the actual finite publication program -/
 

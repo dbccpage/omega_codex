@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.ModuleSectionIdentity
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.Sections
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.Nonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.ModuleSectionIdentity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.Sections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.Nonvanishing
 import Mathlib.AlgebraicGeometry.Noetherian
 import Mathlib.LinearAlgebra.Dimension.Finite
 

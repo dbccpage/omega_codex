@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.rounding.RationalPhysicalDrift
-import combinatorics.k_median.sparse.SparseBoundedDrift
+import Combinatorics.KMedian.Rounding.RationalPhysicalDrift
+import Combinatorics.KMedian.Sparse.SparseBoundedDrift
 
 namespace OAI
 

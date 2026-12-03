@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.Localization.AtPrime.Basic
-import number_theory.pi_exponent.local_algebra.RegularDegreePositivity
+import NumberTheory.PiExponent.LocalAlgebra.RegularDegreePositivity
 
 namespace OAI
 

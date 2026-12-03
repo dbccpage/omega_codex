@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AmbientComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Dimension
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Etale
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AmbientComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Dimension
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Etale
 
 /-! # Relative Quotient -/
 

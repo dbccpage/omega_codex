@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.SignatureHeadPrepare
-import algorithms.subexponential_sat.sqrt_log.ProgramTapeReplayMacros
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureHeadPrepare
+import Algorithms.SubexponentialSAT.SqrtLog.ProgramTapeReplayMacros
 
 /-! The actual key and paid head preparation never inspect or modify the
 pending caller word320 or accumulated count322, including through peeks. -/

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.ShrinkingWeightContinuity
+import Geometry.SurfaceImmersion.Atlas.ShrinkingWeightContinuity
 
 namespace OAI
 

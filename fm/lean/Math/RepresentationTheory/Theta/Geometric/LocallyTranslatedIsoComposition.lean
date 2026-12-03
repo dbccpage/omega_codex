@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.LocallyTranslatedIsoNaturality
-import representation_theory.theta.geometric.TranslatedLineIsoComposition
+import RepresentationTheory.Theta.Geometric.LocallyTranslatedIsoNaturality
+import RepresentationTheory.Theta.Geometric.TranslatedLineIsoComposition
 import Mathlib.Topology.LocallyConstant.Algebra
 
 /-! # Locally Translated Iso Composition -/

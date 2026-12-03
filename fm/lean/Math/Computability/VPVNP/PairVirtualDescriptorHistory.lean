@@ -1,8 +1,8 @@
-import computability.vpvnp.LiveVirtualPairPaperDescriptor
-import computability.vpvnp.PairTerminalCalendarBoundary
-import computability.vpvnp.PairShrinkSiteHistory
-import computability.vpvnp.LiveCompressedPairStartupInputs
-import computability.vpvnp.FixedProgramOperandFits
+import Computability.VPVNP.LiveVirtualPairPaperDescriptor
+import Computability.VPVNP.PairTerminalCalendarBoundary
+import Computability.VPVNP.PairShrinkSiteHistory
+import Computability.VPVNP.LiveCompressedPairStartupInputs
+import Computability.VPVNP.FixedProgramOperandFits
 
 /-! # Recovering the selected parser records from the actual online stage -/
 

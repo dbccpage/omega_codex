@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.multivariable.GeneralPowers
+import AlgebraicGeometry.Crystalline.Cohomology.Multivariable.GeneralPowers
 
 /-! # General Universal -/
 

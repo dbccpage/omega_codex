@@ -1,8 +1,8 @@
-import analysis.pureness.tensor.SpatialRadialTruncation
-import analysis.pureness.tensor.SpatialSubgroupRestriction
-import analysis.pureness.group_algebra.FreeGroupFiniteWordBalls
-import analysis.pureness.tensor.SpatialFourierConvergence
-import analysis.pureness.group_algebra.FreeGroupWordChoice
+import Analysis.Pureness.Tensor.SpatialRadialTruncation
+import Analysis.Pureness.Tensor.SpatialSubgroupRestriction
+import Analysis.Pureness.GroupAlgebra.FreeGroupFiniteWordBalls
+import Analysis.Pureness.Tensor.SpatialFourierConvergence
+import Analysis.Pureness.GroupAlgebra.FreeGroupWordChoice
 
 namespace OAI
 noncomputable section

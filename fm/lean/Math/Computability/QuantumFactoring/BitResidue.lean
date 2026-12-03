@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.PhasePreparationConnection
+import Computability.QuantumFactoring.PhasePreparationConnection
 
 namespace OAI
 

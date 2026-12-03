@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.PartitionGeometry
-import combinatorics.uniform_k_server.PrefixCounts
-import combinatorics.uniform_k_server.TreeAllocationMovement
+import Combinatorics.UniformKServer.PartitionGeometry
+import Combinatorics.UniformKServer.PrefixCounts
+import Combinatorics.UniformKServer.TreeAllocationMovement
 
 namespace OAI
 

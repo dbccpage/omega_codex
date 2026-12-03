@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.FlowLineLabels
-import group_theory.polycyclic_recognition.analysis.AffineProfileLines
+import GroupTheory.PolycyclicRecognition.Geometry.FlowLineLabels
+import GroupTheory.PolycyclicRecognition.Analysis.AffineProfileLines
 
 namespace OAI
 

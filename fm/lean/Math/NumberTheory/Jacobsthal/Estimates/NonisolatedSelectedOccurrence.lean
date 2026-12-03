@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.GeometricRegularWords
+import NumberTheory.Jacobsthal.Paths.GeometricRegularWords
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.RestrictedStrongOperator
+import Analysis.LipschitzHilbert.Estimates.RestrictedStrongOperator
 
 namespace OAI
 

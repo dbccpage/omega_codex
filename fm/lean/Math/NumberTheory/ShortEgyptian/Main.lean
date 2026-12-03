@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.UpperAssembly
+import NumberTheory.ShortEgyptian.UpperAssembly
 
 namespace OAI
 

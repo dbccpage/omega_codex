@@ -1,5 +1,5 @@
-import geometry.einstein_four.FrameFlow
-import geometry.einstein_four.FrameOrientation
+import Geometry.EinsteinFour.FrameFlow
+import Geometry.EinsteinFour.FrameOrientation
 import Mathlib.Topology.Connected.Clopen
 
 namespace OAI

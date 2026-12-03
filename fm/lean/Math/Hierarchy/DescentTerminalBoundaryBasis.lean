@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalGraphVolume
-import hierarchy.DescentBundleHistory
-import hierarchy.DescentBitDescription
+import Hierarchy.DescentTerminalGraphVolume
+import Hierarchy.DescentBundleHistory
+import Hierarchy.DescentBitDescription
 
 namespace OAI
 /-! # Terminal local scalar on one input slot per actual incident bundle

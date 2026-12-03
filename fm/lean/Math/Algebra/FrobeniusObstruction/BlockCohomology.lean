@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.frobenius_obstruction.MixedForms
-import algebra.frobenius_obstruction.Retractions
+import Algebra.FrobeniusObstruction.MixedForms
+import Algebra.FrobeniusObstruction.Retractions
 
 namespace OAI
 

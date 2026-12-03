@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTPositionRowCommandRun
-import computability.near_square_root.CRTPositionEffectiveTable
+import Computability.NearSquareRoot.CRTPositionRowCommandRun
+import Computability.NearSquareRoot.CRTPositionEffectiveTable
 
 /-! # Unrestricted correctness of the generated high-row command
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.PeriodDomain
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.PeriodDomain
 
 /-! # Frame Root -/
 

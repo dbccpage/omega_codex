@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTFrequencyExponents
+import NumberTheory.TwoPointCorrelations.MRTFrequencyExponents
 
 namespace OAI
 

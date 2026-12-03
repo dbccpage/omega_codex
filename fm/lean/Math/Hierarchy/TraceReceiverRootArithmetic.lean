@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverChargePrice
-import hierarchy.TraceReceiverVisitArithmetic
+import Hierarchy.TraceReceiverChargePrice
+import Hierarchy.TraceReceiverVisitArithmetic
 
 namespace OAI
 /-! # Joint pricing of the issued tree, chronological visits, root writer and port maps -/

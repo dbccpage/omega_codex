@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenCubeEnumeration
-import computability.border_vnp.ShortenPreparedLabels
-import computability.border_vnp.ShortenEpochMotionEnergy
+import Computability.BorderVNP.ShortenCubeEnumeration
+import Computability.BorderVNP.ShortenPreparedLabels
+import Computability.BorderVNP.ShortenEpochMotionEnergy
 
 /-!
 # The variance radius of the actual sampled bin counts

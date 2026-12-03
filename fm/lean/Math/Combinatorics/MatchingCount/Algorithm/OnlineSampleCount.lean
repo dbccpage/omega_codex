@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.RationalCounts
-import combinatorics.matching_count.algorithm.SortedList
-import combinatorics.matching_count.machines.TreeSlotWeight
-import combinatorics.matching_count.arithmetic.OnlineFractionParam
+import Combinatorics.MatchingCount.Algorithm.RationalCounts
+import Combinatorics.MatchingCount.Algorithm.SortedList
+import Combinatorics.MatchingCount.Machines.TreeSlotWeight
+import Combinatorics.MatchingCount.Arithmetic.OnlineFractionParam
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentDepotZipGates
+import Hierarchy.DescentDepotZipGates
 
 namespace OAI
 /-! # Genuine installation of the old donor's six-input and rank/width binary lookup tables -/

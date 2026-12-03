@@ -1,7 +1,7 @@
-import geometry.nodal_sets.elliptic.RealBallCubeContainmentLemmas
-import geometry.nodal_sets.elliptic.RealCubeCutoffs
-import geometry.nodal_sets.elliptic.RealLocalWeakJetsSmooth
-import geometry.nodal_sets.spectral.SphereEigenAllFiniteWeakJets
+import Geometry.NodalSets.Elliptic.RealBallCubeContainmentLemmas
+import Geometry.NodalSets.Elliptic.RealCubeCutoffs
+import Geometry.NodalSets.Elliptic.RealLocalWeakJetsSmooth
+import Geometry.NodalSets.Spectral.SphereEigenAllFiniteWeakJets
 
 namespace OAI
 

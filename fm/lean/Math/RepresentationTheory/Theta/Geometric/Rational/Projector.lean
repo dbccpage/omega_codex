@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.OneFormBettiFaithfulness
-import representation_theory.theta.geometric.BallFormsProjector
+import RepresentationTheory.Theta.Geometric.OneFormBettiFaithfulness
+import RepresentationTheory.Theta.Geometric.BallFormsProjector
 
 /-! # Projector -/
 

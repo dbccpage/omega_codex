@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedPrepReportRows
-import computability.border_vnp.RoutingISASignedPrepCoupling
+import Computability.BorderVNP.RoutingISASignedPrepReportRows
+import Computability.BorderVNP.RoutingISASignedPrepCoupling
 
 /-! # Physically prepared report assignments before private cell dispatch -/
 

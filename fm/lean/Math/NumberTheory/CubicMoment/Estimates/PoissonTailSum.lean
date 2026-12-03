@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.CubicDyadicDecay
+import NumberTheory.DirichletL.CubicDyadicDecay
 import Mathlib.Analysis.Normed.Group.InfiniteSum
 
 namespace OAI

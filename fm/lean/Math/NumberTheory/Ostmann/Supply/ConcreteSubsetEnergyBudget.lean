@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.ConcreteExtensionWeights
+import NumberTheory.Ostmann.Supply.ConcreteExtensionWeights
 
 namespace OAI
 

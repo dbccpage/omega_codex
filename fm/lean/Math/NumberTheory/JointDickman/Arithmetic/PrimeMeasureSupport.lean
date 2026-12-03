@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimeLogMeasure
+import NumberTheory.JointDickman.Arithmetic.PrimeLogMeasure
 
 namespace OAI
 

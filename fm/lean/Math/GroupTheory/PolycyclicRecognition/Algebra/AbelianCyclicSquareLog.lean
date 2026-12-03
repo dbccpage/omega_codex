@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.lattices.AbelianCyclicLogarithmLattice
-import group_theory.polycyclic_recognition.algebra.CyclicSquareIndex
+import GroupTheory.PolycyclicRecognition.Lattices.AbelianCyclicLogarithmLattice
+import GroupTheory.PolycyclicRecognition.Algebra.CyclicSquareIndex
 
 namespace OAI
 

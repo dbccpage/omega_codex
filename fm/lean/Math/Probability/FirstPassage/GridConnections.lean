@@ -1,5 +1,5 @@
-import probability.first_passage.GridCounting
-import probability.first_passage.GridTail
+import Probability.FirstPassage.GridCounting
+import Probability.FirstPassage.GridTail
 
 namespace OAI
 

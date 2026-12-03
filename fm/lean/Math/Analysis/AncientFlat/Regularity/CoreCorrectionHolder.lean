@@ -1,4 +1,4 @@
-import analysis.ancient_flat.regularity.CoreHolderJets
+import Analysis.AncientFlat.Regularity.CoreHolderJets
 
 namespace OAI
 noncomputable section

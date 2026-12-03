@@ -1,5 +1,5 @@
-import probability.strong_rayleigh.TiltScaling
-import probability.strong_rayleigh.TiltPartition
+import Probability.StrongRayleigh.TiltScaling
+import Probability.StrongRayleigh.TiltPartition
 
 namespace OAI
 

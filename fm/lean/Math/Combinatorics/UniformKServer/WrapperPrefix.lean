@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.WrapperInterpreter
+import Combinatorics.UniformKServer.WrapperInterpreter
 
 namespace OAI
 

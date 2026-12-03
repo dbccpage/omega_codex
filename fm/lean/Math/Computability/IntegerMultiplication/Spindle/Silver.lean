@@ -1,4 +1,4 @@
-import computability.integer_multiplication.spindle.Power
+import Computability.IntegerMultiplication.Spindle.Power
 
 namespace OAI
 namespace Computability

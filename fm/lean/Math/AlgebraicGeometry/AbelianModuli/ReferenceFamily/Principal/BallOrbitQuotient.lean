@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.principal.BallDiffeomorphisms
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Principal.BallDiffeomorphisms
 import Mathlib.Topology.Algebra.ConstMulAction
 
 /-! # Ball Orbit Quotient -/

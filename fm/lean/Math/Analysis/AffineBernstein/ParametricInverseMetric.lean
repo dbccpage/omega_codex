@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ParametricChangeOfCoordinates
-import analysis.affine_bernstein.MatrixMetric
+import Analysis.AffineBernstein.ParametricChangeOfCoordinates
+import Analysis.AffineBernstein.MatrixMetric
 
 namespace OAI
 

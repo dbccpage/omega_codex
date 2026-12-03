@@ -1,4 +1,4 @@
-import analysis.normed.function.holder.banach.Norm
+import Analysis.Normed.Function.Holder.Banach.Norm
 import Mathlib.Analysis.InnerProductSpace.Projection.Minimal
 
 /-! Norm-preserving Hölder extension from a closed convex half-chart.

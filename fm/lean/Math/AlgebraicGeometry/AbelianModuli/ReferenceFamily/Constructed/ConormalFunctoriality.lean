@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.GroupTangentFunctoriality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.GroupTangentFunctoriality
 
 /-! # Conormal Functoriality -/
 

@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.Equalizer
+import Geometry.QuadricBundles.Equalizer
 
 namespace OAI
 

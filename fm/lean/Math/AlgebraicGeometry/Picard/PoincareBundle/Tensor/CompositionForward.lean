@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.LineIsoCoherence
-import algebraic_geometry.picard.poincare_bundle.tensor.CongrComposition
-import algebraic_geometry.picard.poincare_bundle.TripleTensorFactorSwap
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.LineIsoCoherence
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.CongrComposition
+import AlgebraicGeometry.Picard.PoincareBundle.TripleTensorFactorSwap
 
 /-! # Composition Forward -/
 

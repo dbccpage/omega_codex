@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective.SectionClass
-import number_theory.padic_hodge.integral_comparison.projective.UnitPureClass
-import number_theory.padic_hodge.integral_comparison.smooth.ProjectiveFormTrace
+import NumberTheory.PadicHodge.IntegralComparison.Projective.SectionClass
+import NumberTheory.PadicHodge.IntegralComparison.Projective.UnitPureClass
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ProjectiveFormTrace
 
 /-! # Projective Section Class Data -/
 

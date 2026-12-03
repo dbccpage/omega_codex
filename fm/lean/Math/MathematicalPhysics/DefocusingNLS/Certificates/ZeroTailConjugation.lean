@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.ZeroTailRecurrenceLink
-import mathematical_physics.defocusing_nls.certificates.CenteredPolynomial
+import MathematicalPhysics.DefocusingNLS.Certificates.ZeroTailRecurrenceLink
+import MathematicalPhysics.DefocusingNLS.Certificates.CenteredPolynomial
 
 namespace OAI
 

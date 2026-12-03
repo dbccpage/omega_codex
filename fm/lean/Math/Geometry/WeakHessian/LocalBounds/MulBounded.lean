@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.AeAcRepresentativeMeasurable
+import Geometry.WeakHessian.Sobolev.AeAcRepresentativeMeasurable
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.mass.HalfPlaneHerglotzMass
+import Probability.SLE.Mass.HalfPlaneHerglotzMass
 import Mathlib.Analysis.Complex.OpenMapping
 
 namespace OAI

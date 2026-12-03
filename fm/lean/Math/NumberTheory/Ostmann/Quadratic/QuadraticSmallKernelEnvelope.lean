@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import number_theory.ostmann.quadratic.QuadraticComparisonEnvelope
+import NumberTheory.Ostmann.Quadratic.QuadraticComparisonEnvelope
 
 namespace OAI
 

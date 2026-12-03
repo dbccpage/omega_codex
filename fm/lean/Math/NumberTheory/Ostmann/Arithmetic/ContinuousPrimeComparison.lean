@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.ContinuousIntervalMesh
+import NumberTheory.Ostmann.Arithmetic.ContinuousIntervalMesh
 
 namespace OAI
 

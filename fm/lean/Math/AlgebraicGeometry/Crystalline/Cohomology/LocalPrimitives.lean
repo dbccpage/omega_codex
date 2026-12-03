@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.LocalLifts
+import AlgebraicGeometry.Crystalline.Cohomology.LocalLifts
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 
 /-! # Local Primitives -/

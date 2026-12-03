@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.SupportedModeBounds
-import geometry.surface_immersion.geometry.SupportedTupleOperators
-import geometry.surface_immersion.geometry.PerturbedParametrix
+import Geometry.SurfaceImmersion.Correction.SupportedModeBounds
+import Geometry.SurfaceImmersion.Geometry.SupportedTupleOperators
+import Geometry.SurfaceImmersion.Geometry.PerturbedParametrix
 
 namespace OAI
 

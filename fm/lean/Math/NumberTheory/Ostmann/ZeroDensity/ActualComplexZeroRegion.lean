@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.ActualPageUniqueness
-import number_theory.ostmann.zero_density.ComplexRegionFromPage
+import NumberTheory.Ostmann.ZeroDensity.ActualPageUniqueness
+import NumberTheory.Ostmann.ZeroDensity.ComplexRegionFromPage
 
 namespace OAI
 

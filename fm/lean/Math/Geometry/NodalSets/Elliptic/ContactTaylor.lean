@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.UniformContact
+import Geometry.NodalSets.Elliptic.UniformContact
 
 namespace OAI
 

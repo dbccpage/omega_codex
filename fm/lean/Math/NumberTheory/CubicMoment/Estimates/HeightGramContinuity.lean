@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.HeightMeanSquare
-import number_theory.cubic_moment.estimates.CommonOuterLogSaving
+import NumberTheory.CubicMoment.Estimates.HeightMeanSquare
+import NumberTheory.CubicMoment.Estimates.CommonOuterLogSaving
 
 namespace OAI
 

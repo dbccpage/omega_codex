@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereChartFluxL2
-import geometry.nodal_sets.elliptic.RealBallCubeContainmentLemmas
+import Geometry.NodalSets.Charts.SphereChartFluxL2
+import Geometry.NodalSets.Elliptic.RealBallCubeContainmentLemmas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.LocalizedDerivations
+import Geometry.PrescribedPotential.LocalizedDerivations
 
 namespace OAI
 

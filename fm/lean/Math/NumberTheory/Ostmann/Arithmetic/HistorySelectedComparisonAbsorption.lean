@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySelectedComparisonAbsorptionBasic
-import number_theory.ostmann.construction.LevelZeroFrequencyReserve
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedComparisonAbsorptionBasic
+import NumberTheory.Ostmann.Construction.LevelZeroFrequencyReserve
 
 namespace OAI
 

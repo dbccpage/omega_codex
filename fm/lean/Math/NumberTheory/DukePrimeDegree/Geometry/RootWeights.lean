@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.PublishedEKL
+import NumberTheory.DukePrimeDegree.Dynamics.PublishedEKL
 
 namespace OAI
 

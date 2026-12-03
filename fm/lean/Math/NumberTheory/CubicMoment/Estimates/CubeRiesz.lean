@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.RieszIdentity
-import number_theory.cubic_moment.estimates.RieszConstant
-import number_theory.cubic_moment.estimates.RadialCubing
+import NumberTheory.CubicMoment.Estimates.RieszIdentity
+import NumberTheory.CubicMoment.Estimates.RieszConstant
+import NumberTheory.CubicMoment.Estimates.RadialCubing
 
 namespace OAI
 

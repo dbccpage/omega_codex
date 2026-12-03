@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.GroundMeetGeneratorSteps
-import set_theory.partition_principle.geometry.GroundOrdinarySubmodelReflection
+import SetTheory.PartitionPrinciple.Geometry.GroundMeetGeneratorSteps
+import SetTheory.PartitionPrinciple.Geometry.GroundOrdinarySubmodelReflection
 
 namespace OAI
 

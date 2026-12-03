@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceTestsFrequencyBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceTestsFrequencyBasic
 
 namespace OAI
 

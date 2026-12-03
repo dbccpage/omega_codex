@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective.DifferentialBasis
-import number_theory.padic_hodge.integral_comparison.ExactDifferentialBasis
+import NumberTheory.PadicHodge.IntegralComparison.Projective.DifferentialBasis
+import NumberTheory.PadicHodge.IntegralComparison.ExactDifferentialBasis
 
 /-! # Intrinsic Top Forms -/
 

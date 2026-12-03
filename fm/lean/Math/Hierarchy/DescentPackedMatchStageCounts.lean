@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedMatchStageSeats
-import hierarchy.DescentPackedMatchCensus
-import hierarchy.DescentPackedMatchLiveAmount
+import Hierarchy.DescentPackedMatchStageSeats
+import Hierarchy.DescentPackedMatchCensus
+import Hierarchy.DescentPackedMatchLiveAmount
 
 namespace OAI
 /-! # Measured full packed source histogram for the actual marked graph -/

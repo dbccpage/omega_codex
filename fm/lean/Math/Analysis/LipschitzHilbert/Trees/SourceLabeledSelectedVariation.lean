@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.SourceLabeledPacketRestriction
+import Analysis.LipschitzHilbert.Packets.SourceLabeledPacketRestriction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentMeasuredHeaderScan
-import hierarchy.DescentPackedWalshCube
-import hierarchy.DescentPackedWalshRAM
+import Hierarchy.DescentMeasuredHeaderScan
+import Hierarchy.DescentPackedWalshCube
+import Hierarchy.DescentPackedWalshRAM
 
 namespace OAI
 /-! # Mask and gather whole old site or contact words into Walsh estimator rows -/

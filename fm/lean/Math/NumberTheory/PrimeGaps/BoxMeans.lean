@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.SingularTails
+import NumberTheory.PrimeGaps.SingularTails
 
 namespace OAI
 

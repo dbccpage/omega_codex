@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective_twist.FrameRestriction
-import algebraic_geometry.sheaf_cohomology.projective.OverFrameTransitions
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.FrameRestriction
+import AlgebraicGeometry.SheafCohomology.Projective.OverFrameTransitions
 
 /-! # Suboverlap Transitions -/
 

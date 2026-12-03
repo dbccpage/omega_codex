@@ -8,8 +8,8 @@ import Mathlib.Algebra.Category.ModuleCat.Sheaf.PullbackContinuous
 import Mathlib.Algebra.Category.ModuleCat.Presheaf.Monoidal
 import Mathlib.Algebra.Category.ModuleCat.Presheaf.PushforwardZeroMonoidal
 import Mathlib.Algebra.Category.ModuleCat.Monoidal.Adjunction
-import algebraic_geometry.sheaf_cohomology.projective.OfModulesMonoidal
-import algebraic_geometry.sheaf_cohomology.projective.Invertible
+import AlgebraicGeometry.SheafCohomology.Projective.OfModulesMonoidal
+import AlgebraicGeometry.SheafCohomology.Projective.Invertible
 
 /-! # Pullback Tensor Monoidal -/
 

@@ -1,6 +1,6 @@
-import measure_theory.falconer.geometry.CubeBallPacking
-import measure_theory.falconer.measures.CubeProbability
-import measure_theory.falconer.frostman.Frostman
+import MeasureTheory.Falconer.Geometry.CubeBallPacking
+import MeasureTheory.Falconer.Measures.CubeProbability
+import MeasureTheory.Falconer.Frostman.Frostman
 
 namespace OAI
 

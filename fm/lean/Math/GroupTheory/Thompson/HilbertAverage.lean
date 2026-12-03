@@ -1,4 +1,4 @@
-import group_theory.thompson.UnitBall
+import GroupTheory.Thompson.UnitBall
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import Mathlib.Analysis.Normed.Module.RCLike.Real
 

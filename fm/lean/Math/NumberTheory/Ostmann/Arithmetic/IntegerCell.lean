@@ -1,3 +1,3 @@
-import number_theory.ostmann.arithmetic.IntegerCellTests
+import NumberTheory.Ostmann.Arithmetic.IntegerCellTests
 
 

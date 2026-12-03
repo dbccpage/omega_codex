@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeBQuestPack
+import Computability.NearSquareRoot.InterchangeBQuestPack
 
 /-!
 # Collecting bounded recursive calls into a finite bank

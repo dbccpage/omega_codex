@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.Canonical
-import number_theory.dirichlet_l.descent.SlotProducts
+import NumberTheory.DirichletL.Reflection.Canonical
+import NumberTheory.DirichletL.Descent.SlotProducts
 
 namespace OAI
 

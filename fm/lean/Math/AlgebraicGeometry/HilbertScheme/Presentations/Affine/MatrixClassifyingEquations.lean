@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.NormalizedMatrixPoints
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.NormalizedMatrixPoints
 
 /-! # Matrix Classifying Equations -/
 

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.DenseRational
+import Combinatorics.ContingencyTables.Dense.DenseRational
 import Mathlib.Data.Fintype.Fin
 
 namespace OAI

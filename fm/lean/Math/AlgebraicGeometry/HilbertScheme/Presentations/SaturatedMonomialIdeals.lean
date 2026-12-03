@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.Polynomial
-import algebraic_geometry.hilbert_scheme.presentations.MonomialFinitenessIs
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.Polynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.MonomialFinitenessIs
 import Mathlib.RingTheory.MvPolynomial.Ideal
 import Mathlib.Data.Finsupp.PWO
 

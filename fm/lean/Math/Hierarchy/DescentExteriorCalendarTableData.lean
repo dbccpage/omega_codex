@@ -1,8 +1,8 @@
-import hierarchy.DescentExteriorMatrixDateCore
-import hierarchy.DescentExteriorSpineMatrix
-import hierarchy.DescentResetDigits
-import hierarchy.DescentDatedImage
-import hierarchy.DescentGLConditional
+import Hierarchy.DescentExteriorMatrixDateCore
+import Hierarchy.DescentExteriorSpineMatrix
+import Hierarchy.DescentResetDigits
+import Hierarchy.DescentDatedImage
+import Hierarchy.DescentGLConditional
 
 namespace OAI
 /-! # The two public changes of coordinates and their native product tables -/

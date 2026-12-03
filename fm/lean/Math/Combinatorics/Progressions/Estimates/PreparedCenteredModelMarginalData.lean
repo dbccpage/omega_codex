@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.DetectedCanonicalEarlyRadiusFreeTrimDetection
-import combinatorics.progressions.linear.PreparedCenteredMarginalProjectionBounds
+import Combinatorics.Progressions.Estimates.DetectedCanonicalEarlyRadiusFreeTrimDetection
+import Combinatorics.Progressions.Linear.PreparedCenteredMarginalProjectionBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.hom_complex.FullHomFunctor
-import algebra.auslander_reiten.resolutions.ResolutionProducts
+import Algebra.AuslanderReiten.HomComplex.FullHomFunctor
+import Algebra.AuslanderReiten.Resolutions.ResolutionProducts
 
 namespace OAI
 

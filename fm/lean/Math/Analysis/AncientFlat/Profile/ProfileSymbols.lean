@@ -1,4 +1,4 @@
-import analysis.ancient_flat.profile.ProfileScaleMatch
+import Analysis.AncientFlat.Profile.ProfileScaleMatch
 
 namespace OAI
 noncomputable section

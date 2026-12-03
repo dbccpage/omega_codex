@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.hardness.Coverage
-import combinatorics.k_median.Main
+import Combinatorics.KMedian.Hardness.Coverage
+import Combinatorics.KMedian.Main
 
 namespace OAI
 

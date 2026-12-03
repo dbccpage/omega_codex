@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.OrderedPrefixCoordinates
-import number_theory.totient_asymptotic.UniformPrefactor
+import NumberTheory.TotientAsymptotic.OrderedPrefixCoordinates
+import NumberTheory.TotientAsymptotic.UniformPrefactor
 
 namespace OAI
 

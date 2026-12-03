@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.allocation.PhysicalPairedRoute
-import analysis.hard_sphere.comparison.RouteRN
+import Analysis.HardSphere.Allocation.PhysicalPairedRoute
+import Analysis.HardSphere.Comparison.RouteRN
 
 namespace OAI
 

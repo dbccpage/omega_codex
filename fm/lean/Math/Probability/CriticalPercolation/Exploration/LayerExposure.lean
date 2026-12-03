@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.criticality.BlockIndependence
-import probability.critical_percolation.product_measure.LevelContactMeasurability
-import probability.critical_percolation.criticality.NestedLayerBlock
+import Probability.CriticalPercolation.Criticality.BlockIndependence
+import Probability.CriticalPercolation.ProductMeasure.LevelContactMeasurability
+import Probability.CriticalPercolation.Criticality.NestedLayerBlock
 
 namespace OAI
 

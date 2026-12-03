@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTraversalDirectoryRun
-import computability.vpvnp.PairTraversalLevelDirectories
-import computability.vpvnp.PairTraversalRoleDispatch
+import Computability.VPVNP.PairTraversalDirectoryRun
+import Computability.VPVNP.PairTraversalLevelDirectories
+import Computability.VPVNP.PairTraversalRoleDispatch
 
 /-!
 # Native traversal arena for a selected compressor branch

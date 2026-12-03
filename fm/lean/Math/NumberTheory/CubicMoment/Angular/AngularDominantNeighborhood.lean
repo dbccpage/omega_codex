@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularDominantFirstFactor
-import number_theory.cubic_moment.angular.AngularDominantBalancedFactor
+import NumberTheory.CubicMoment.Angular.AngularDominantFirstFactor
+import NumberTheory.CubicMoment.Angular.AngularDominantBalancedFactor
 
 namespace OAI
 

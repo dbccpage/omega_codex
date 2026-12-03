@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.HyperplaneFrame
-import measure_theory.falconer.geometry.EuclideanLpTrace
+import MeasureTheory.Falconer.Radial.HyperplaneFrame
+import MeasureTheory.Falconer.Geometry.EuclideanLpTrace
 import Mathlib.Analysis.Calculus.ContDiff.Convolution
 
 namespace OAI

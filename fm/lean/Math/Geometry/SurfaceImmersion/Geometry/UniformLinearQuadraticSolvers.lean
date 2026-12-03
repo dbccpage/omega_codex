@@ -1,7 +1,7 @@
-import geometry.surface_immersion.correction.UniformLinearPolynomialSolver
-import geometry.surface_immersion.correction.PolynomialQuadraticFamily
-import geometry.surface_immersion.geometry.SupportedQuadraticFamily
-import geometry.immersion.closed_surface.AtlasPartition
+import Geometry.SurfaceImmersion.Correction.UniformLinearPolynomialSolver
+import Geometry.SurfaceImmersion.Correction.PolynomialQuadraticFamily
+import Geometry.SurfaceImmersion.Geometry.SupportedQuadraticFamily
+import Geometry.Immersion.ClosedSurface.AtlasPartition
 
 namespace OAI
 

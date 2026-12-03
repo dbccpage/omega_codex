@@ -1,7 +1,7 @@
-import computability.near_square_root.ScheduleStagingRaw
-import computability.near_square_root.ScheduleStagingDigit
-import computability.near_square_root.ScheduleStagingLetters
-import computability.near_square_root.ScheduleStagingOuterOutput
+import Computability.NearSquareRoot.ScheduleStagingRaw
+import Computability.NearSquareRoot.ScheduleStagingDigit
+import Computability.NearSquareRoot.ScheduleStagingLetters
+import Computability.NearSquareRoot.ScheduleStagingOuterOutput
 
 /-!
 # Chunked multiplication over one fixed tape alphabet

@@ -1,6 +1,6 @@
-import probability.sle.mass.JointDiskMass
-import probability.sle.mass.CanonicalMassRemaining
-import probability.sle.geometry.CenteredDiskCoefficient
+import Probability.SLE.Mass.JointDiskMass
+import Probability.SLE.Mass.CanonicalMassRemaining
+import Probability.SLE.Geometry.CenteredDiskCoefficient
 
 namespace OAI
 

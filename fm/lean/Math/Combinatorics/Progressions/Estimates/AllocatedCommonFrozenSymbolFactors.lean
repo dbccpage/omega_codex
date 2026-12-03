@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.CertifiedFullChartFrozenTerminal
-import combinatorics.progressions.geometry.CommonRefilteredFactorsSymbolTransport
+import Combinatorics.Progressions.Geometry.CertifiedFullChartFrozenTerminal
+import Combinatorics.Progressions.Geometry.CommonRefilteredFactorsSymbolTransport
 
 namespace OAI
 

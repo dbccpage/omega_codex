@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.spectral.VectorSpectral
-import analysis.irrational_rotation.spectral.DeterminantWeightBridge
-import analysis.irrational_rotation.rotation.Rotation
-import analysis.irrational_rotation.rotation.RotationDiagonalState
+import Analysis.IrrationalRotation.Spectral.VectorSpectral
+import Analysis.IrrationalRotation.Spectral.DeterminantWeightBridge
+import Analysis.IrrationalRotation.Rotation.Rotation
+import Analysis.IrrationalRotation.Rotation.RotationDiagonalState
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.bimodule.BimoduleLeftTotalMap
+import Algebra.Finitistic.Bimodule.BimoduleLeftTotalMap
 
 namespace OAI
 noncomputable section

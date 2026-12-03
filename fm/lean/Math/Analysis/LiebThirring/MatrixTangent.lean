@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.ResolventCalculus
+import Analysis.LiebThirring.ResolventCalculus
 
 namespace OAI
 

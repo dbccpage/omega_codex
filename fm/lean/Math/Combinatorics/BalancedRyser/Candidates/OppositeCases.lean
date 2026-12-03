@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.CandidateOldOppositeOverlap
-import combinatorics.balanced_ryser.candidates.ExposedOppositeSum
+import Combinatorics.BalancedRyser.Candidates.CandidateOldOppositeOverlap
+import Combinatorics.BalancedRyser.Candidates.ExposedOppositeSum
 
 namespace OAI
 

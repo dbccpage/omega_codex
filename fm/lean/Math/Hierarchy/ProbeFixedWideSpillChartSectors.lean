@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideSpillRankDates
-import hierarchy.ProbeFixedWideSpillChartBases
-import hierarchy.TaggedWideOriginalDateFields
+import Hierarchy.ProbeFixedWideSpillRankDates
+import Hierarchy.ProbeFixedWideSpillChartBases
+import Hierarchy.TaggedWideOriginalDateFields
 
 namespace OAI
 /-! # The original and corrected role receipts on the turn publisher's actual sector pages -/

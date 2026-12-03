@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CentralCoordinateHom
+import GroupTheory.PolycyclicRecognition.Algebra.CentralCoordinateHom
 
 namespace OAI
 

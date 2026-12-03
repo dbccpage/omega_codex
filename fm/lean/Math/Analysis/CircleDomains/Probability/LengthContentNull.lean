@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.LengthContent
+import Analysis.CircleDomains.Modulus.LengthContent
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

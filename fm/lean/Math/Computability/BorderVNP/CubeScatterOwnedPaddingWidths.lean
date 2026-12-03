@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteEvaluatorCubeHostRetention
+import Computability.BorderVNP.FiniteEvaluatorCubeHostRetention
 
 /-! # Actual occupied-width pointer and full square array after the owned return -/
 

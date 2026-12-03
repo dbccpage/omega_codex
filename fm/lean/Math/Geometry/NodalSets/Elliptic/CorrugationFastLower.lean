@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.CorrugationLocalHessian
+import Geometry.NodalSets.Elliptic.CorrugationLocalHessian
 
 namespace OAI
 

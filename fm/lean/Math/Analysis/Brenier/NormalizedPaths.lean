@@ -1,6 +1,6 @@
-import analysis.brenier.AtomicPaths
-import analysis.brenier.EndpointEnergy
-import analysis.brenier.MaxLimits
+import Analysis.Brenier.AtomicPaths
+import Analysis.Brenier.EndpointEnergy
+import Analysis.Brenier.MaxLimits
 
 namespace OAI
 

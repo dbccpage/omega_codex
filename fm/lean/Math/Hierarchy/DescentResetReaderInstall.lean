@@ -1,4 +1,4 @@
-import hierarchy.DescentResetReaderTables
+import Hierarchy.DescentResetReaderTables
 
 namespace OAI
 /-! # Installing all finite lookup pages used to read the reset stencil -/

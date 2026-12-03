@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.etale.Derivation
+import AlgebraicGeometry.Resolution.Blowups.Etale.Derivation
 import Mathlib.RingTheory.Localization.AtPrime.Basic
 
 /-! # Differential Local Bound -/

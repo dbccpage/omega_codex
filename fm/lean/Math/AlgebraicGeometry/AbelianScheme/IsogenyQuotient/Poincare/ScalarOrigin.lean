@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.IsoFrameComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.ScalarNaturality
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FiberProductOrigin
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.IsoFrameComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.ScalarNaturality
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FiberProductOrigin
 
 /-! # Scalar Origin -/
 

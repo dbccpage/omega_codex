@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.profiles.SiblingCmcSecant
+import Geometry.CubicTorus.Profiles.SiblingCmcSecant
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pureness.group_algebra.FreeWordTreeDistance
+import Analysis.Pureness.GroupAlgebra.FreeWordTreeDistance
 import Mathlib.Analysis.InnerProductSpace.l2Space
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 

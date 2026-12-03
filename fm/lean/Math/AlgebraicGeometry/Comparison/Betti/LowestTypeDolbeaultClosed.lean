@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.open.PureDifferential
-import algebraic_geometry.comparison.betti.open.FiltrationStep
+import AlgebraicGeometry.Comparison.Betti.Open.PureDifferential
+import AlgebraicGeometry.Comparison.Betti.Open.FiltrationStep
 
 /-! # Lowest Type Dolbeault Closed -/
 

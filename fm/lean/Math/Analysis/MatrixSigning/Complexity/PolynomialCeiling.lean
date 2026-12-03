@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.realization.RatFieldsRealization
-import analysis.matrix_signing.complexity.PolynomialFamilies
+import Analysis.MatrixSigning.Realization.RatFieldsRealization
+import Analysis.MatrixSigning.Complexity.PolynomialFamilies
 
 namespace OAI
 

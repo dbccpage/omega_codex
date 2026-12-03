@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.FieldSubmean
-import analysis.coulomb_radii.field_analysis.RestrictedField
+import Analysis.CoulombRadii.FieldAnalysis.FieldSubmean
+import Analysis.CoulombRadii.FieldAnalysis.RestrictedField
 
 namespace OAI
 

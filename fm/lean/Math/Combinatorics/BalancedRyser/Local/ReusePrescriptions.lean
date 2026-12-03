@@ -1,8 +1,8 @@
 import Mathlib.Data.List.OfFn
-import combinatorics.balanced_ryser.incidence.AffineIncidence
-import combinatorics.balanced_ryser.local.ConfigurationReuse
-import combinatorics.balanced_ryser.local.LocalKernel
-import combinatorics.balanced_ryser.local.ReuseScore
+import Combinatorics.BalancedRyser.Incidence.AffineIncidence
+import Combinatorics.BalancedRyser.Local.ConfigurationReuse
+import Combinatorics.BalancedRyser.Local.LocalKernel
+import Combinatorics.BalancedRyser.Local.ReuseScore
 
 namespace OAI
 

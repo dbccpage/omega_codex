@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTerminalVertexFrame
-import computability.vpvnp.PairSimulationTerminalSplice
-import computability.vpvnp.PairTraversalControllerMemory
+import Computability.VPVNP.PairTerminalVertexFrame
+import Computability.VPVNP.PairSimulationTerminalSplice
+import Computability.VPVNP.PairTraversalControllerMemory
 
 /-!
 # Final-site memory under physical terminal dispatch

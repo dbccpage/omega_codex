@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.BitNormalize
+import Combinatorics.ParityLifts.BitNormalize
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.SignWireCost
-import optimization.linear_programming.compression.AllSmallCacheCall
-import optimization.linear_programming.compression.SymbolicQueryCall
+import Optimization.LinearProgramming.Compression.SignWireCost
+import Optimization.LinearProgramming.Compression.AllSmallCacheCall
+import Optimization.LinearProgramming.Compression.SymbolicQueryCall
 
 /-! A single runtime sign comparator for both kinds of cached logarithm
 proxies. Each branch starts with the same live coefficient row and a dirty

@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.Counting
-import algorithms.subexponential_sat.SubexpGlobalPolynomial
-import algorithms.subexponential_sat.SubexpSeparation
-import algorithms.subexponential_sat.SubexpLayoutSpec
-import algorithms.subexponential_sat.SubexpActualRing
-import algorithms.subexponential_sat.SubexpExplicitLift
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Counting
+import Algorithms.SubexponentialSAT.SubexpGlobalPolynomial
+import Algorithms.SubexponentialSAT.SubexpSeparation
+import Algorithms.SubexponentialSAT.SubexpLayoutSpec
+import Algorithms.SubexponentialSAT.SubexpActualRing
+import Algorithms.SubexponentialSAT.SubexpExplicitLift
 
 namespace OAI.Algorithms
 

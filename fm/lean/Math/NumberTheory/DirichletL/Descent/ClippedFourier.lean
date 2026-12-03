@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.inversion.InitialOverlapFourier
-import number_theory.dirichlet_l.inversion.InitialClippedColumns
-import number_theory.dirichlet_l.inversion.SecondChildWindows
+import NumberTheory.DirichletL.Inversion.InitialOverlapFourier
+import NumberTheory.DirichletL.Inversion.InitialClippedColumns
+import NumberTheory.DirichletL.Inversion.SecondChildWindows
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryStageRunTariff
-import three_flat.ram.HistoryStageResources
+import ThreeFlat.RAM.HistoryStageRunTariff
+import ThreeFlat.RAM.HistoryStageResources
 
 namespace OAI
 /-! # Bounds for the stage tariff, tree scratch space, and initial receiver -/

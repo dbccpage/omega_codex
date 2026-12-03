@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedOperandRequests
-import hierarchy.DescentNamedIssuedRangeAmount
+import Hierarchy.DescentNamedOperandRequests
+import Hierarchy.DescentNamedIssuedRangeAmount
 
 namespace OAI
 /-! # Three range digits from a single measured reset and its original packet -/

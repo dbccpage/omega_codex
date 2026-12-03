@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.primes.KloostermanPrimeBound
+import NumberTheory.Jacobsthal.Primes.KloostermanPrimeBound
 
 namespace OAI
 

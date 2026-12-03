@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.TensorProjective
-import algebraic_geometry.hodge_conjecture.hecke_cycles.UnitaryFormHomeomorph
+import RepresentationTheory.Theta.Adelic.TensorProjective
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.UnitaryFormHomeomorph
 
 /-! # Representation Open Level -/
 

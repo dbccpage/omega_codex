@@ -1,6 +1,6 @@
-import hierarchy.DescentMeasuredFallbackSelection
-import hierarchy.DescentFallbackFlatChild
-import hierarchy.DescentPairedTreeLanes
+import Hierarchy.DescentMeasuredFallbackSelection
+import Hierarchy.DescentFallbackFlatChild
+import Hierarchy.DescentPairedTreeLanes
 
 namespace OAI
 /-! # Every level of the fallback packet read from the issued root -/

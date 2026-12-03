@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisterOriginalCourse
-import hierarchy.DescentProfiledOriginalReadbacks
-import hierarchy.DescentRegisteredReelBounds
-import hierarchy.DescentFundedDateInputs
+import Hierarchy.DescentRegisterOriginalCourse
+import Hierarchy.DescentProfiledOriginalReadbacks
+import Hierarchy.DescentRegisteredReelBounds
+import Hierarchy.DescentFundedDateInputs
 
 namespace OAI
 /-! # All word and date observations of the original funded selector capture -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.compact.IntegralScaling
-import algebraic_geometry.divisor_class.chern.LogRefinementOpen
+import AlgebraicGeometry.DivisorClass.Chern.Compact.IntegralScaling
+import AlgebraicGeometry.DivisorClass.Chern.LogRefinementOpen
 
 /-! # Integral Refinement -/
 

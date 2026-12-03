@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.many_body.MediatorRounding
-import mathematical_physics.continuum_coulomb.programs.DyadicRootProgram
-import mathematical_physics.continuum_coulomb.programs.ChargePrograms
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.MediatorRounding
+import MathematicalPhysics.ContinuumCoulomb.Programs.DyadicRootProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.ChargePrograms
 
 namespace OAI
 

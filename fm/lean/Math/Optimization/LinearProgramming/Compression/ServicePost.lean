@@ -1,8 +1,8 @@
-import optimization.linear_programming.compression.ServiceResources
-import optimization.linear_programming.compression.ServicePrepare
-import optimization.linear_programming.compression.ServiceInvoke
-import optimization.linear_programming.compression.BinaryFramedReturn
-import optimization.linear_programming.compression.PhysicalRestart
+import Optimization.LinearProgramming.Compression.ServiceResources
+import Optimization.LinearProgramming.Compression.ServicePrepare
+import Optimization.LinearProgramming.Compression.ServiceInvoke
+import Optimization.LinearProgramming.Compression.BinaryFramedReturn
+import Optimization.LinearProgramming.Compression.PhysicalRestart
 
 /-! Restore the publicly observable result of the inner numerical ROM and the correct
 persistent generator state. All address-bit positions are obtained from the returned

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.frame_cech.SourceCoordinates
-import number_theory.padic_hodge.integral_comparison.frame_cech.Ext
-import number_theory.padic_hodge.integral_comparison.global.SectionCechEdge
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.SourceCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.Ext
+import NumberTheory.PadicHodge.IntegralComparison.Global.SectionCechEdge
 
 /-! # Source Component -/
 

@@ -1,4 +1,4 @@
-import probability.sle.angle.TargetFlowMeasurability
+import Probability.SLE.Angle.TargetFlowMeasurability
 
 namespace OAI
 

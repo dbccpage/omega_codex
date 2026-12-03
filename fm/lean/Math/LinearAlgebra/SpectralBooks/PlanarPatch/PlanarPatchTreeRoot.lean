@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.planar_patch.PlanarPatchTree
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchTree
 
 /-! # Closing and pruning a planar patch at its distinguished boundary stub
 

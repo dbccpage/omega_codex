@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_module.ObjectDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenModule.ObjectDescent
 
 /-! # Cover Line Object Descent -/
 

@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.PullbackOscillation
-import analysis.pde.elliptic.boundary.BackgroundRemainder
+import Analysis.PDE.Elliptic.Boundary.PullbackOscillation
+import Analysis.PDE.Elliptic.Boundary.BackgroundRemainder
 
 /-! Interior scaled Hessian oscillation for the chart remainder after the
 prescribed smooth background is subtracted. -/

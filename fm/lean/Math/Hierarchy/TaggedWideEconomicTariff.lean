@@ -1,5 +1,5 @@
-import hierarchy.TaggedWidePlacement
-import hierarchy.ProtocolRAMCalendarEconomicSize
+import Hierarchy.TaggedWidePlacement
+import Hierarchy.ProtocolRAMCalendarEconomicSize
 
 namespace OAI
 /-! # Uniform size of the menu, economic archive and reserve prefix -/

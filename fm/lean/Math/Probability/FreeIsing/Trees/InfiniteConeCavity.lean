@@ -1,5 +1,5 @@
-import probability.free_ising.factors.InfiniteCavityNaturality
-import probability.free_ising.trees.PathSideReroot
+import Probability.FreeIsing.Factors.InfiniteCavityNaturality
+import Probability.FreeIsing.Trees.PathSideReroot
 
 namespace OAI
 

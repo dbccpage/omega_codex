@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.HalfListBounds
-import number_theory.ostmann.construction.SelectedCellSources
+import NumberTheory.Ostmann.Construction.HalfListBounds
+import NumberTheory.Ostmann.Construction.SelectedCellSources
 
 namespace OAI
 

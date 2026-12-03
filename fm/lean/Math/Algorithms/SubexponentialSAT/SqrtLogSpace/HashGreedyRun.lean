@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedyExecution
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyExecution
 
 /-! Concrete CNF scores instantiate the actual unary-controlled greedy run.
 The only execution seam is the actual per-mark query. Initial-code distance

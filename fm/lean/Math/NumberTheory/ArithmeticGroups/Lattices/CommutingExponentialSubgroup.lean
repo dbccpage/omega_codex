@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.SpectralOperatorExponential
-import number_theory.arithmetic_groups.lattices.ProperMapNormBound
-import number_theory.arithmetic_groups.lattices.OperatorExponentialUnits
+import NumberTheory.ArithmeticGroups.Lattices.SpectralOperatorExponential
+import NumberTheory.ArithmeticGroups.Lattices.ProperMapNormBound
+import NumberTheory.ArithmeticGroups.Lattices.OperatorExponentialUnits
 
 /-! # Commuting Exponential Subgroup -/
 

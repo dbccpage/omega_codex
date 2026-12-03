@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorShrinkBlockInputs
-import computability.vpvnp.CompressorShrinkInputTerms
-import computability.vpvnp.CompressorShrinkGatherDispatch
-import computability.vpvnp.CompressorTermWorkerFootprint
-import computability.vpvnp.CompressorSourceWalk
+import Computability.VPVNP.CompressorShrinkBlockInputs
+import Computability.VPVNP.CompressorShrinkInputTerms
+import Computability.VPVNP.CompressorShrinkGatherDispatch
+import Computability.VPVNP.CompressorTermWorkerFootprint
+import Computability.VPVNP.CompressorSourceWalk
 
 /-!
 # The two term-selection packets in the shrinking block calendar

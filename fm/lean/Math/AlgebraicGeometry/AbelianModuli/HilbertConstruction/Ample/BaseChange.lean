@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.TensorRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.Nonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.TensorRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.Nonvanishing
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-! # Base Change -/

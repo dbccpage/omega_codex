@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.geometry.CoefficientGradientApply
-import geometry.smooth_yau.geometry.CoordinateGradientPairScalarCorrection
+import Geometry.SmoothYau.Geometry.CoefficientGradientApply
+import Geometry.SmoothYau.Geometry.CoordinateGradientPairScalarCorrection
 
 namespace OAI
 

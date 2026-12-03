@@ -1,6 +1,6 @@
-import analysis.pde.concentration.GaussianPhase
-import analysis.pde.concentration.ScaledSymbol
-import analysis.pde.concentration.SymbolProduct
+import Analysis.PDE.Concentration.GaussianPhase
+import Analysis.PDE.Concentration.ScaledSymbol
+import Analysis.PDE.Concentration.SymbolProduct
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

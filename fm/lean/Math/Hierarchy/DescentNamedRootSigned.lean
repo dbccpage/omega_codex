@@ -1,4 +1,4 @@
-import hierarchy.DescentNamedOriginalHeader
+import Hierarchy.DescentNamedOriginalHeader
 
 namespace OAI
 /-! The named reset's measured root receiver reads the original signed venue and saved rotation. -/

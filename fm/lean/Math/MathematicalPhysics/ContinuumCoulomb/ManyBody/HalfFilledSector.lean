@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.SpinEmbedding
-import mathematical_physics.continuum_coulomb.many_body.HubbardExcitation
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.SpinEmbedding
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.HubbardExcitation
 import Mathlib.Logic.Equiv.Set
 
 namespace OAI

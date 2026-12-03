@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteOutputProduct
-import computability.border_vnp.FinitePrivateReturnTape
-import computability.border_vnp.FiniteTeamContraction
-import computability.border_vnp.TeamSiteProcessor
+import Computability.BorderVNP.FiniteOutputProduct
+import Computability.BorderVNP.FinitePrivateReturnTape
+import Computability.BorderVNP.FiniteTeamContraction
+import Computability.BorderVNP.TeamSiteProcessor
 
 /-! # Finite-field weights on the actual team processor
 

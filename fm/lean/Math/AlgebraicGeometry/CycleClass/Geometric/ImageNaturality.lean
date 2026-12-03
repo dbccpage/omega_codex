@@ -1,7 +1,7 @@
-import algebraic_topology.de_rham.comparison.GeometricCycleClassNaturality
-import algebraic_geometry.betti.GeometricClasses
-import algebraic_topology.de_rham.comparison.ProjectiveHodgeNaturality
-import algebraic_topology.de_rham.comparison.RationalHodgeClasses
+import AlgebraicTopology.DeRham.Comparison.GeometricCycleClassNaturality
+import AlgebraicGeometry.Betti.GeometricClasses
+import AlgebraicTopology.DeRham.Comparison.ProjectiveHodgeNaturality
+import AlgebraicTopology.DeRham.Comparison.RationalHodgeClasses
 
 /-! # Image Naturality -/
 

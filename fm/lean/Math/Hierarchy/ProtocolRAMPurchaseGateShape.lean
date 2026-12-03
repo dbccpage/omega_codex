@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMMarkPaths
+import Hierarchy.ProtocolRAMMarkPaths
 import Mathlib.Data.List.OfFn
 import Mathlib.Logic.Equiv.Fin.Basic
 

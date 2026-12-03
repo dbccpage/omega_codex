@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.AdelicPacketEquality
+import NumberTheory.PrimePackets.AdelicPacketEquality
 
 namespace OAI
 

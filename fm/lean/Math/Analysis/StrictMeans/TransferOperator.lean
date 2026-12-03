@@ -1,4 +1,4 @@
-import analysis.strict_means.Rebasing
+import Analysis.StrictMeans.Rebasing
 
 namespace OAI
 

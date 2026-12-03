@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.SpatialHeat
-import geometry.weak_hessian.local_bounds.WeightedCZero
+import Geometry.WeakHessian.HeatFlow.SpatialHeat
+import Geometry.WeakHessian.LocalBounds.WeightedCZero
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.signed_disk.CommonPrices3
+import Analysis.SignedDisk.CommonPrices3
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FourierModulation
-import analysis.kadison_kastler.RealNestMultiplier
+import Analysis.KadisonKastler.FourierModulation
+import Analysis.KadisonKastler.RealNestMultiplier
 
 namespace OAI
 

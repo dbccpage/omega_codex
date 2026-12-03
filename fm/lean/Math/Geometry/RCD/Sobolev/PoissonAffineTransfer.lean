@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RadialFitCoordinates
-import geometry.rcd.sobolev.CorrectionInteriorEnergy
+import Geometry.RCD.Coordinates.RadialFitCoordinates
+import Geometry.RCD.Sobolev.CorrectionInteriorEnergy
 
 namespace OAI
 

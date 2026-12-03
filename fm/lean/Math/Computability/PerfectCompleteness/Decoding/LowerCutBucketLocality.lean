@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.LowerCutRowsLemmas
-import computability.perfect_completeness.foundations.WholeCutReplayLemmas
-import computability.perfect_completeness.foundations.WholeReplaySubtreeLemmas
+import Computability.PerfectCompleteness.Decoding.LowerCutRowsLemmas
+import Computability.PerfectCompleteness.Foundations.WholeCutReplayLemmas
+import Computability.PerfectCompleteness.Foundations.WholeReplaySubtreeLemmas
 
 namespace OAI
 

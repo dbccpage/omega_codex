@@ -1,6 +1,6 @@
-import three_flat.ram.StableCompactROMEntry
-import three_flat.ram.StableCompactPadProgram
-import three_flat.ram.StableCompactAddress
+import ThreeFlat.RAM.StableCompactROMEntry
+import ThreeFlat.RAM.StableCompactPadProgram
+import ThreeFlat.RAM.StableCompactAddress
 
 namespace OAI
 /-! # The twelve static ROM words attached to one compaction template row -/

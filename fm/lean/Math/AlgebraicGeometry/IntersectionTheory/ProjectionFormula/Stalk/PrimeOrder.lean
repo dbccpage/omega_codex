@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.AdjacentSupportCoheight
-import algebraic_geometry.intersection_theory.projection_formula.stalk.DivisorSupport
-import algebraic_geometry.intersection_theory.projection_formula.OrderQuotientTransport
-import algebraic_geometry.intersection_theory.projection_formula.affine.PrincipalOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.AdjacentSupportCoheight
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.DivisorSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.OrderQuotientTransport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.PrincipalOrder
 
 /-! # Prime Order -/
 

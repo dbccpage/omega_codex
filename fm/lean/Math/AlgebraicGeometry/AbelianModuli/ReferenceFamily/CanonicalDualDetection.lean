@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.CanonicalDualBaseChange
-import algebraic_geometry.picard.homomorphisms.DualPullback
-import algebraic_geometry.abelian_moduli.reference_family.dual.PoincareIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CanonicalDualBaseChange
+import AlgebraicGeometry.Picard.Homomorphisms.DualPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.PoincareIso
 
 /-! # Canonical Dual Detection -/
 

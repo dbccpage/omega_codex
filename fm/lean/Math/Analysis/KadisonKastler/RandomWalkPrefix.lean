@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RandomWalkIdentityBoundary
-import analysis.kadison_kastler.CountableQuasiSelection
+import Analysis.KadisonKastler.RandomWalkIdentityBoundary
+import Analysis.KadisonKastler.CountableQuasiSelection
 
 namespace OAI
 

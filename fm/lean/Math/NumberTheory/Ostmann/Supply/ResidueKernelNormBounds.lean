@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.ResidueProjectionSides
-import number_theory.ostmann.supply.ResidueVectorNorm
+import NumberTheory.Ostmann.Supply.ResidueProjectionSides
+import NumberTheory.Ostmann.Supply.ResidueVectorNorm
 
 namespace OAI
 

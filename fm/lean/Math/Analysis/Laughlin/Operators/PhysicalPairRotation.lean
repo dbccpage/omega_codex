@@ -1,5 +1,5 @@
-import analysis.laughlin.pair.LadderIntertwining
-import analysis.laughlin.spin.LadderGroupIntertwining
+import Analysis.Laughlin.Pair.LadderIntertwining
+import Analysis.Laughlin.Spin.LadderGroupIntertwining
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.NonnegativeLaurentPolynomials
-import algebraic_geometry.sheaf_cohomology.projective.LaurentWeight
+import AlgebraicGeometry.SheafCohomology.Projective.NonnegativeLaurentPolynomials
+import AlgebraicGeometry.SheafCohomology.Projective.LaurentWeight
 import Mathlib.Algebra.MonoidAlgebra.MapDomain
 
 /-! # Polynomial Chart Map -/

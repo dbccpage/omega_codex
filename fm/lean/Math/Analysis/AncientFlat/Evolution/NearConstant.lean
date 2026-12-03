@@ -1,5 +1,5 @@
-import analysis.ancient_flat.regularity.UnitInterpolation
-import analysis.ancient_flat.regularity.ResidualBudget
+import Analysis.AncientFlat.Regularity.UnitInterpolation
+import Analysis.AncientFlat.Regularity.ResidualBudget
 
 namespace OAI
 noncomputable section

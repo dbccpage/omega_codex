@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.IdealVanishingLocus
-import algebraic_geometry.abelian_moduli.hilbert_construction.product.IdealPullbackComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.IdealVanishingLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Product.IdealPullbackComparison
 
 /-! # Ideal Cartesian Locus -/
 

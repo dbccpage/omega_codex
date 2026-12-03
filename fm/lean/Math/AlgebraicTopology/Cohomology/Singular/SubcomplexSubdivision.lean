@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.SmallChainImage
-import algebraic_geometry.cycle_class.geometric.SubdivisionBoundary
-import algebraic_geometry.cycle_class.geometric.SubdivisionNaturality
+import AlgebraicGeometry.CycleClass.Geometric.SmallChainImage
+import AlgebraicGeometry.CycleClass.Geometric.SubdivisionBoundary
+import AlgebraicGeometry.CycleClass.Geometric.SubdivisionNaturality
 
 /-! # Subcomplex Subdivision -/
 

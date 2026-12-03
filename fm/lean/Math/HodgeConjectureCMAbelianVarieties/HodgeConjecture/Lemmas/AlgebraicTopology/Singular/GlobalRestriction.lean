@@ -16,8 +16,8 @@ limitations under the License.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.sheaf.CochainRestriction
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.sheaf.SubdivisionCochain
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Sheaf.CochainRestriction
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Sheaf.SubdivisionCochain
 
 namespace OAI.AlgebraicTopology.Singular.GlobalRestriction
 

@@ -1,4 +1,4 @@
-import probability.first_passage.BoundaryWinding
+import Probability.FirstPassage.BoundaryWinding
 import Mathlib.GroupTheory.Perm.Cycle.Concrete
 
 namespace OAI

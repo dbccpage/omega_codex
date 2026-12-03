@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.potential.Hessian
-import analysis.matrix_signing.matrices.FDerivTightPart
-import analysis.matrix_signing.optimization.Variables
+import Analysis.MatrixSigning.Potential.Hessian
+import Analysis.MatrixSigning.Matrices.FDerivTightPart
+import Analysis.MatrixSigning.Optimization.Variables
 
 namespace OAI
 

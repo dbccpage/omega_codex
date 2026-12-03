@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.CyclicCounterexample
-import geometry.periodic_tiling.ThreeDimensionalTransfer
+import Geometry.PeriodicTiling.CyclicCounterexample
+import Geometry.PeriodicTiling.ThreeDimensionalTransfer
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.conformal.RestrictedSphereAction
-import geometry.cannon.beltrami.GlobalMetricWeakMrmt
-import geometry.cannon.beltrami.Beltrami
+import Geometry.Cannon.Conformal.RestrictedSphereAction
+import Geometry.Cannon.Beltrami.GlobalMetricWeakMrmt
+import Geometry.Cannon.Beltrami.Beltrami
 
 namespace OAI
 

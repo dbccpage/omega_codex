@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.SchmidtGaussianMean
+import Combinatorics.Progressions.Polynomial.SchmidtGaussianMean
 
 namespace OAI
 

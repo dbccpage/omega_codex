@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.ReducedInputsMain
-import topology.artin_groups.parabolic_intersections.RelativeEmbedding
+import Topology.ArtinGroups.ParabolicIntersections.ReducedInputsMain
+import Topology.ArtinGroups.ParabolicIntersections.RelativeEmbedding
 
 namespace OAI
 

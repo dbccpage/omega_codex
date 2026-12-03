@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedChosenLayoutCore
-import hierarchy.DescentSeedNumberRates
+import Hierarchy.DescentSeedChosenLayoutCore
+import Hierarchy.DescentSeedNumberRates
 
 namespace OAI
 /-! # Uniform price of the first donor width computed by the selected startup layout -/

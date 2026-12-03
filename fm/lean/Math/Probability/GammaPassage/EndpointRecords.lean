@@ -1,5 +1,5 @@
-import probability.gamma_passage.EndpointLimit
-import probability.gamma_passage.RecordGridProbability
+import Probability.GammaPassage.EndpointLimit
+import Probability.GammaPassage.RecordGridProbability
 
 namespace OAI
 

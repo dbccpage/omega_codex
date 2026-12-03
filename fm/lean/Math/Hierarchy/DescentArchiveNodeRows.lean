@@ -1,4 +1,4 @@
-import hierarchy.DescentArchiveRegisterFlag
+import Hierarchy.DescentArchiveRegisterFlag
 
 namespace OAI
 /-! # The two reached node fields at their dated register -/

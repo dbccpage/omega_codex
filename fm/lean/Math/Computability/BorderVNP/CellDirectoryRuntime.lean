@@ -1,7 +1,7 @@
-import computability.border_vnp.CellScanCost
-import computability.border_vnp.CellDirectoryInputSize
-import computability.border_vnp.CellDirectoryLiteralLoops
-import computability.border_vnp.CellDirectoryBudget
+import Computability.BorderVNP.CellScanCost
+import Computability.BorderVNP.CellDirectoryInputSize
+import Computability.BorderVNP.CellDirectoryLiteralLoops
+import Computability.BorderVNP.CellDirectoryBudget
 
 /-! # Quantitative cost of the actual generator and interpreter on one cell -/
 

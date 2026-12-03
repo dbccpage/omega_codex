@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ScalarGridThinning
+import MeasureTheory.Falconer.Geometry.ScalarGridThinning
 import Mathlib.Algebra.Order.Archimedean.Basic
 
 namespace OAI

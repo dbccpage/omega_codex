@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.packets.PacketWidthScalar
-import analysis.coulomb_radii.packets.KernelCenterMass
-import analysis.coulomb_radii.form_domain.WindowSquare
+import Analysis.CoulombRadii.Packets.PacketWidthScalar
+import Analysis.CoulombRadii.Packets.KernelCenterMass
+import Analysis.CoulombRadii.FormDomain.WindowSquare
 
 namespace OAI
 

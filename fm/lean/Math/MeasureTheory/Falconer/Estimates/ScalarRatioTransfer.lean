@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarSubsetTransfer
-import measure_theory.falconer.estimates.ScalarDilationBound
+import MeasureTheory.Falconer.Estimates.ScalarSubsetTransfer
+import MeasureTheory.Falconer.Estimates.ScalarDilationBound
 
 namespace OAI
 

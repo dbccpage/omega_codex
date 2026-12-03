@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.plucker.Determinants
+import AlgebraicGeometry.HilbertScheme.Presentations.Plucker.Determinants
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Maps
 

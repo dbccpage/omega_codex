@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.TorsionCharacterNaturality
-import algebraic_geometry.picard.poincare_bundle.canonical.WeilData
+import AlgebraicGeometry.Picard.PoincareBundle.TorsionCharacterNaturality
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.WeilData
 
 /-! # Weil Pairing -/
 

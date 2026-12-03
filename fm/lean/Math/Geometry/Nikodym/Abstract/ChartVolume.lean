@@ -1,6 +1,6 @@
-import geometry.nikodym.abstract.ChartMaps
-import geometry.nikodym.abstract.Volume
-import geometry.nikodym.riemannian.VolumeChart
+import Geometry.Nikodym.Abstract.ChartMaps
+import Geometry.Nikodym.Abstract.Volume
+import Geometry.Nikodym.Riemannian.VolumeChart
 
 noncomputable section
 open Set _root_.MeasureTheory Manifold Bundle

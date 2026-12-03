@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.GreedyColumns
+import Algebra.OddKaplansky.GreedyColumns
 
 namespace OAI
 

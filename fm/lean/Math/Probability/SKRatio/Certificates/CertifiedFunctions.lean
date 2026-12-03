@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_ratio.variational.ScalarCoherent
-import probability.sk_ratio.certificates.CertifiedJet
-import probability.sk_ratio.certificates.CertifiedGaussian
+import Probability.SKRatio.Variational.ScalarCoherent
+import Probability.SKRatio.Certificates.CertifiedJet
+import Probability.SKRatio.Certificates.CertifiedGaussian
 
 namespace OAI
 

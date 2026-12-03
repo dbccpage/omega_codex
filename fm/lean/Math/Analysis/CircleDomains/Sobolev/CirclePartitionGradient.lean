@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.CirclePartitionBands
-import analysis.circle_domains.sobolev.PartitionLocalDerivatives
-import analysis.circle_domains.sobolev.CircleDifferential
+import Analysis.CircleDomains.Topology.CirclePartitionBands
+import Analysis.CircleDomains.Sobolev.PartitionLocalDerivatives
+import Analysis.CircleDomains.Sobolev.CircleDifferential
 
 namespace OAI
 

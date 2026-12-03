@@ -1,5 +1,5 @@
 import Mathlib
-import probability.localization.Cells
+import Probability.Localization.Cells
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Set

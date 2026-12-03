@@ -1,7 +1,7 @@
 import Mathlib
-import set_theory.partition_consistency.construction.BlockTowers
-import set_theory.partition_consistency.models.CodeCardinals
-import set_theory.partition_consistency.models.GermSelectors
+import SetTheory.PartitionConsistency.Construction.BlockTowers
+import SetTheory.PartitionConsistency.Models.CodeCardinals
+import SetTheory.PartitionConsistency.Models.GermSelectors
 
 namespace OAI
 

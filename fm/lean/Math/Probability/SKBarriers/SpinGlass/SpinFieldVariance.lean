@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.spin_glass.SpinMonomials
-import probability.sk_barriers.hierarchy.HierarchyJointLaw
+import Probability.SKBarriers.SpinGlass.SpinMonomials
+import Probability.SKBarriers.Hierarchy.HierarchyJointLaw
 
 namespace OAI
 

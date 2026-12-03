@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.oracle_programs.CircuitParameters
-import probability.log_concave.numerics.CompileDeclaredRootNormalized
+import Probability.LogConcave.OraclePrograms.CircuitParameters
+import Probability.LogConcave.Numerics.CompileDeclaredRootNormalized
 
 namespace OAI
 

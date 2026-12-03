@@ -1,5 +1,5 @@
-import hierarchy.DescentResetRowsAfterSolver
-import hierarchy.DescentExteriorRotationWord
+import Hierarchy.DescentResetRowsAfterSolver
+import Hierarchy.DescentExteriorRotationWord
 
 namespace OAI
 /-! # The measured matrix and field schedule terminates on every previous bit pattern -/

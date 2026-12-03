@@ -1,5 +1,5 @@
-import hierarchy.GraphMonomials
-import computability.vpvnp.PolynomialBounds
+import Hierarchy.GraphMonomials
+import Computability.VPVNP.PolynomialBounds
 import Mathlib.SetTheory.Cardinal.Finite
 
 namespace OAI

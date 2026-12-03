@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.ext.ExternalEvaluationDifferential
-import algebra.auslander_reiten.ext.ExternalCubicInclusion
-import algebra.auslander_reiten.ext.ExternalEvaluationCubicSquare
+import Algebra.AuslanderReiten.Ext.ExternalEvaluationDifferential
+import Algebra.AuslanderReiten.Ext.ExternalCubicInclusion
+import Algebra.AuslanderReiten.Ext.ExternalEvaluationCubicSquare
 
 namespace OAI
 

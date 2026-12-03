@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeHermiteOps
+import LinearAlgebra.FiniteFourier.PrimeHermiteOps
 import Mathlib.LinearAlgebra.Matrix.ToLin
 
 /-! # Pointwise linear circuits on a bank of work rows -/

@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.SmoothAbelianFiber
-import arithmetic_geometry.descent.cm_variety.ComplexParameter
+import ArithmeticGeometry.Descent.CMVariety.SmoothAbelianFiber
+import ArithmeticGeometry.Descent.CMVariety.ComplexParameter
 
 /-! # Abelian Parameter Complex -/
 

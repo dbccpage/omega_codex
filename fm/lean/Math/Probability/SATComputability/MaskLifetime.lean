@@ -1,5 +1,5 @@
-import probability.sat_computability.CandidateMasks
-import probability.sat_computability.DiscreteDelay
+import Probability.SATComputability.CandidateMasks
+import Probability.SATComputability.DiscreteDelay
 
 namespace OAI
 

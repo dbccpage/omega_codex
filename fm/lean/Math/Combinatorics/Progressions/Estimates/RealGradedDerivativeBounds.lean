@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PolynomialDerivativeBounds
+import Combinatorics.Progressions.Polynomial.PolynomialDerivativeBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.fourier.AffineFourierField
-import analysis.conductivity.flux.TorusCrossFluxDecay
+import Analysis.Conductivity.Fourier.AffineFourierField
+import Analysis.Conductivity.Flux.TorusCrossFluxDecay
 
 namespace OAI
 

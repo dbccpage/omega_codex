@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.OriginalLevelLaw
+import Combinatorics.RamseyFive.Entropy.OriginalLevelLaw
 
 namespace OAI
 

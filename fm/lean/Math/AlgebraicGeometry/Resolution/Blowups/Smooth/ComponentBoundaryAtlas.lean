@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ComaximalFactorBoundaryCenter
-import algebraic_geometry.resolution.blowups.smooth.CenterComponents
+import AlgebraicGeometry.Resolution.Blowups.ComaximalFactorBoundaryCenter
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CenterComponents
 
 /-! # Component Boundary Atlas -/
 

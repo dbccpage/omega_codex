@@ -1,4 +1,4 @@
-import analysis.markov_type.IntegerCocycle
+import Analysis.MarkovType.IntegerCocycle
 import Mathlib.Data.List.Chain
 
 namespace OAI

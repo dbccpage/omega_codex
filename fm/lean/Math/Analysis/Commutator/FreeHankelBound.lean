@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.FiniteHankel
-import analysis.commutator.FreeDihedralColumns
-import analysis.commutator.FreeFejerNorm
-import analysis.commutator.FreeHankelEntries
+import Analysis.Commutator.FiniteHankel
+import Analysis.Commutator.FreeDihedralColumns
+import Analysis.Commutator.FreeFejerNorm
+import Analysis.Commutator.FreeHankelEntries
 
 namespace OAI
 

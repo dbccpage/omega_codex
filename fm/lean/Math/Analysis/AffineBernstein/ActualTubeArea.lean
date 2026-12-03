@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.affine_bernstein.ActualBaseCurvature
-import analysis.affine_bernstein.ActualTubeSecond
-import analysis.affine_bernstein.TubeDensity
-import analysis.affine_bernstein.TubeDensityVariation
+import Analysis.AffineBernstein.ActualBaseCurvature
+import Analysis.AffineBernstein.ActualTubeSecond
+import Analysis.AffineBernstein.TubeDensity
+import Analysis.AffineBernstein.TubeDensityVariation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianSliceMean
-import measure_theory.falconer.slicing.GaussianSliceBound
+import MeasureTheory.Falconer.Slicing.GaussianSliceMean
+import MeasureTheory.Falconer.Slicing.GaussianSliceBound
 
 namespace OAI
 

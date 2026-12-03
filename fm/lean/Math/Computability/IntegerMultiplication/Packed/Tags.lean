@@ -1,4 +1,4 @@
-import computability.integer_multiplication.Invalid
+import Computability.IntegerMultiplication.Invalid
 
 namespace OAI
 namespace Computability

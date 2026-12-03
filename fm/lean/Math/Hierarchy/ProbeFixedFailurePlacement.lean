@@ -1,6 +1,6 @@
-import hierarchy.ProbePurchasedBoardEquiv
-import hierarchy.ProbePayloadAccounts
-import hierarchy.ProtocolRAMRepairCommodity
+import Hierarchy.ProbePurchasedBoardEquiv
+import Hierarchy.ProbePayloadAccounts
+import Hierarchy.ProtocolRAMRepairCommodity
 
 namespace OAI
 /-! # Injectivity of the real payload and purchased inventory operands -/

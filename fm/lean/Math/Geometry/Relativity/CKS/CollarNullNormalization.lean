@@ -1,5 +1,5 @@
-import geometry.relativity.cks.CollarMomentumNormalization
-import geometry.relativity.cks.CollarNullMap
+import Geometry.Relativity.CKS.CollarMomentumNormalization
+import Geometry.Relativity.CKS.CollarNullMap
 
 namespace OAI
 

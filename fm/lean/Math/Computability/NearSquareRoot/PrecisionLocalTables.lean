@@ -1,7 +1,7 @@
-import computability.near_square_root.PrecisionChirpSetup
-import computability.near_square_root.PrecisionPreparedPhase
-import computability.near_square_root.PrecisionOuterChirp
-import computability.near_square_root.SynchronizedIdleWalsh
+import Computability.NearSquareRoot.PrecisionChirpSetup
+import Computability.NearSquareRoot.PrecisionPreparedPhase
+import Computability.NearSquareRoot.PrecisionOuterChirp
+import Computability.NearSquareRoot.SynchronizedIdleWalsh
 
 /-! # Prepared coefficients for the restored short Fourier transform -/
 

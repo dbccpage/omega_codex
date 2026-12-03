@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.LocalSobolevClassicalPartials
-import analysis.circle_domains.sobolev.LocalComplexWitness
+import Analysis.CircleDomains.Sobolev.LocalSobolevClassicalPartials
+import Analysis.CircleDomains.Sobolev.LocalComplexWitness
 
 namespace OAI
 

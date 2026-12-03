@@ -1,8 +1,8 @@
-import computability.vpvnp.LiveProgramPairAreas
-import computability.vpvnp.LiveProgramPairInitialize
-import computability.vpvnp.LiveProgramPairCopy
-import computability.vpvnp.LiveHeaderAuxiliaryStored
-import computability.vpvnp.LiveProgramPair
+import Computability.VPVNP.LiveProgramPairAreas
+import Computability.VPVNP.LiveProgramPairInitialize
+import Computability.VPVNP.LiveProgramPairCopy
+import Computability.VPVNP.LiveHeaderAuxiliaryStored
+import Computability.VPVNP.LiveProgramPair
 
 /-!
 # The concrete native preparation of every first-half pair

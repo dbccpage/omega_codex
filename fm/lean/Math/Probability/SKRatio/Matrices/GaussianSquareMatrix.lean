@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_ratio.matrices.RandomMatrixBounded
-import probability.sk_ratio.gaussian.ExponentialBounds
-import probability.sk_ratio.matrices.GaussianSquareTails
+import Probability.SKRatio.Matrices.RandomMatrixBounded
+import Probability.SKRatio.Gaussian.ExponentialBounds
+import Probability.SKRatio.Matrices.GaussianSquareTails
 
 namespace OAI
 

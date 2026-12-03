@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.FourierBump
+import Analysis.Fourier.Restriction.FourierBump
 
 open OAI.Analysis.Fourier.Wave
 

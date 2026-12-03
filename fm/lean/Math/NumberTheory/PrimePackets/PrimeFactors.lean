@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.OrbitProbability
+import NumberTheory.PrimePackets.OrbitProbability
 
 namespace OAI
 

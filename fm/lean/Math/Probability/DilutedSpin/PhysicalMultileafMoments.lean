@@ -1,5 +1,5 @@
-import probability.diluted_spin.PhysicalScheduledMultileaf
-import probability.diluted_spin.RootChildMoment
+import Probability.DilutedSpin.PhysicalScheduledMultileaf
+import Probability.DilutedSpin.RootChildMoment
 
 namespace OAI
 

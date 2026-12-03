@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.CostAssemblyParameterValuesBasic
-import algorithms.subexponential_sat.sqrt_log.LeafParametersProgramCrudeBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.CostAssemblyParameterValuesBasic
+import Algorithms.SubexponentialSAT.SqrtLog.LeafParametersProgramCrudeBounds
 
 namespace OAI.Algorithms
 

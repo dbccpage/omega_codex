@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.SphericalGridDensity
+import Probability.JammingConcavity.SphericalGridDensity
 
 namespace OAI
 

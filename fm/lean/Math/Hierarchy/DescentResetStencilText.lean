@@ -1,5 +1,5 @@
-import hierarchy.DescentResetRepackTariff
-import hierarchy.DescentColonyCandidateHardware
+import Hierarchy.DescentResetRepackTariff
+import Hierarchy.DescentColonyCandidateHardware
 
 namespace OAI
 /-! # Instruction, register and constant-slot counts for the same reset CPU -/

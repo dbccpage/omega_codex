@@ -1,6 +1,6 @@
-import hierarchy.DescentResetLocalRows
-import hierarchy.DescentResetThreshold
-import hierarchy.DescentResetExceptionalBits
+import Hierarchy.DescentResetLocalRows
+import Hierarchy.DescentResetThreshold
+import Hierarchy.DescentResetExceptionalBits
 
 namespace OAI
 /-! # Testing a reset collision with one shared threshold and the measured low cell -/

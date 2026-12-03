@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.MarketBinary
-import optimization.linear_programming.price_game.MarketPotentialsCost
+import Optimization.LinearProgramming.PriceGame.MarketBinary
+import Optimization.LinearProgramming.PriceGame.MarketPotentialsCost
 import Mathlib.Data.Rat.Floor
 
 /-! Integer-grid Bellman witnesses. Numeric decisions in the inner loop use signed bit circuits

@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.PowerTapeEncoder
-import optimization.linear_programming.compression.PowerTapeRAM
-import optimization.linear_programming.compression.PowerTapeBuild
-import optimization.linear_programming.compression.ProxyRelocation
+import Optimization.LinearProgramming.Compression.PowerTapeEncoder
+import Optimization.LinearProgramming.Compression.PowerTapeRAM
+import Optimization.LinearProgramming.Compression.PowerTapeBuild
+import Optimization.LinearProgramming.Compression.ProxyRelocation
 
 /-! One fixed RAM program converts literal signed bits to power instructions, multiplies
 the selected rational powers, and returns an exact comparison with one. -/

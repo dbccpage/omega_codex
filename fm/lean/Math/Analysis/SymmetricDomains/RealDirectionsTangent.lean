@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.ForwardBackwardGerm
+import Analysis.SymmetricDomains.ForwardBackwardGerm
 
 namespace OAI
 

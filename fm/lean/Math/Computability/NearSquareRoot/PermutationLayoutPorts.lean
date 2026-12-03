@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationDirectoryOffsets
-import computability.near_square_root.CRTControlledFlatNumber
+import Computability.NearSquareRoot.SynchronizedPermutationDirectoryOffsets
+import Computability.NearSquareRoot.CRTControlledFlatNumber
 
 /-! # Field-port coordinates in the physical binary address -/
 

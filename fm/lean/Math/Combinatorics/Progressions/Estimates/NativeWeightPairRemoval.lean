@@ -1,9 +1,9 @@
-import combinatorics.progressions.estimates.NativeLocalPivotVerticalPartners
-import combinatorics.progressions.geometry.MixedShiftCoordinate
-import combinatorics.progressions.geometry.NativeCoordinatePairs
-import combinatorics.progressions.geometry.SupportedCorrelationPairs
-import combinatorics.progressions.lattices.MixedTranslationAffineInput
-import combinatorics.progressions.lattices.NativeFrozenAffineExpansion
+import Combinatorics.Progressions.Estimates.NativeLocalPivotVerticalPartners
+import Combinatorics.Progressions.Geometry.MixedShiftCoordinate
+import Combinatorics.Progressions.Geometry.NativeCoordinatePairs
+import Combinatorics.Progressions.Geometry.SupportedCorrelationPairs
+import Combinatorics.Progressions.Lattices.MixedTranslationAffineInput
+import Combinatorics.Progressions.Lattices.NativeFrozenAffineExpansion
 
 namespace OAI
 

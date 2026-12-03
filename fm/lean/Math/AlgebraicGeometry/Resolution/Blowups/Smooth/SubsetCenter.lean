@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.SubsetCoordinateBlowup
+import AlgebraicGeometry.Resolution.Blowups.SubsetCoordinateBlowup
 
 /-! # Subset Center -/
 

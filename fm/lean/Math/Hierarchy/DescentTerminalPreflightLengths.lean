@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalPreflightSpace
+import Hierarchy.DescentTerminalPreflightSpace
 
 namespace OAI
 /-! # Exact address increments and translation along the full purchased terminal preflight -/

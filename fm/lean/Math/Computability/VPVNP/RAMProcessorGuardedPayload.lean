@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMProcessorFlow
+import Computability.VPVNP.RAMProcessorFlow
 
 /-!
 # A deterministic payload after a two-exit processor fragment

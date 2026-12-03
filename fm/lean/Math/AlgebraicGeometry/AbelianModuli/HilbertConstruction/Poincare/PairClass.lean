@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PairBilinearity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PairBilinearity
 
 /-! # Pair Class -/
 

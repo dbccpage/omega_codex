@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.NormalTail
+import LinearAlgebra.SpectralBooks.NormalTail
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 import Mathlib.Tactic
 

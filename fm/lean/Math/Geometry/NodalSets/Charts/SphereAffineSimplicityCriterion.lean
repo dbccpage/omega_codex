@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereAffineFormAnnihilation
-import geometry.nodal_sets.charts.SphereSimplicitySequenceContradiction
-import geometry.nodal_sets.spectral.SphereOrthogonalEigenfunction
+import Geometry.NodalSets.Charts.SphereAffineFormAnnihilation
+import Geometry.NodalSets.Charts.SphereSimplicitySequenceContradiction
+import Geometry.NodalSets.Spectral.SphereOrthogonalEigenfunction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.egyptian_fractions.RationalPhaseHyperbola
-import number_theory.egyptian_fractions.RealPhaseEnvelope
-import number_theory.egyptian_fractions.LogWeightedSums
+import NumberTheory.EgyptianFractions.RationalPhaseHyperbola
+import NumberTheory.EgyptianFractions.RealPhaseEnvelope
+import NumberTheory.EgyptianFractions.LogWeightedSums
 
 namespace OAI
 noncomputable section

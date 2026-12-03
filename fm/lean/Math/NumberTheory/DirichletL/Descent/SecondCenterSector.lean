@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.SecondVariableCutoff
+import NumberTheory.DirichletL.Descent.SecondVariableCutoff
 
 namespace OAI
 

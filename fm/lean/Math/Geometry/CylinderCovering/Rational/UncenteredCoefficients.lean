@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.rational.UncenteredCoefficientsDefinitions
-import geometry.cylinder_covering.rational.CostDictionary
-import geometry.cylinder_covering.rational.EnergyIntegral
-import geometry.cylinder_covering.rational.CeilingIntegral
+import Geometry.CylinderCovering.Rational.UncenteredCoefficientsDefinitions
+import Geometry.CylinderCovering.Rational.CostDictionary
+import Geometry.CylinderCovering.Rational.EnergyIntegral
+import Geometry.CylinderCovering.Rational.CeilingIntegral
 
 namespace OAI
 

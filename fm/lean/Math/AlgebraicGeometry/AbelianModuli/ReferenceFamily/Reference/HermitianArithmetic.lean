@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.complex.FiberHermitian
-import algebraic_geometry.abelian_moduli.reference_family.LieTransport
-import algebraic_geometry.abelian_moduli.reference_family.pel.Classifying
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.FiberHermitian
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LieTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.Classifying
 
 /-! # Hermitian Arithmetic -/
 

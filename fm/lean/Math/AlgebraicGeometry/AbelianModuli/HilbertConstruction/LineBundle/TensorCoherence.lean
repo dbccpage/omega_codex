@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.TensorLocalFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.QuasicoherenceNeighborhoods
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.RestrictionFiniteType
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.TensorLocalFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.QuasicoherenceNeighborhoods
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.RestrictionFiniteType
 
 /-! # Tensor Coherence -/
 

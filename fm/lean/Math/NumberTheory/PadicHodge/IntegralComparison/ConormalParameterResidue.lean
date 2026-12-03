@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.SplitResidueArbitraryLifts
-import number_theory.padic_hodge.integral_comparison.smooth.ConormalRank
-import algebraic_geometry.crystalline.cohomology.DeRhamPresentationTo
+import NumberTheory.PadicHodge.IntegralComparison.SplitResidueArbitraryLifts
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ConormalRank
+import AlgebraicGeometry.Crystalline.Cohomology.DeRhamPresentationTo
 
 /-! # Conormal Parameter Residue -/
 

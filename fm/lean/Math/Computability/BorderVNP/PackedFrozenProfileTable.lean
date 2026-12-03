@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenNativeProjection
-import computability.border_vnp.PackedFrozenSeedInputs
-import computability.border_vnp.PackedHistoryReservedExecute
+import Computability.BorderVNP.PackedFrozenNativeProjection
+import Computability.BorderVNP.PackedFrozenSeedInputs
+import Computability.BorderVNP.PackedHistoryReservedExecute
 
 /-! # Canonical histories and returned words of the fixed-address frozen table -/
 

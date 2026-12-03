@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryDiagonalRemainingRootMatching
-import number_theory.ostmann.arithmetic.HistoryDiagonalRemainingRootMatchingPositionsValues
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalRemainingRootMatching
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalRemainingRootMatchingPositionsValues
 
 namespace OAI
 

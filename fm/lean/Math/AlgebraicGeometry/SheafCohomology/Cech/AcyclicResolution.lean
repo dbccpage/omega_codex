@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.cech.Compat
-import algebraic_geometry.sheaf_cohomology.Exact
+import AlgebraicGeometry.SheafCohomology.Cech.Compat
+import AlgebraicGeometry.SheafCohomology.Exact
 import Mathlib.Algebra.Homology.ShortComplex.Ab
 
 /-! # Acyclic Resolution -/

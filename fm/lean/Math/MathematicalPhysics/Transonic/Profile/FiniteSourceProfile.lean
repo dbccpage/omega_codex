@@ -1,6 +1,6 @@
-import mathematical_physics.transonic.profile.SourceParameters
-import mathematical_physics.transonic.profile.PhysicalProfile
-import mathematical_physics.transonic.shooting.FiniteProfile
+import MathematicalPhysics.Transonic.Profile.SourceParameters
+import MathematicalPhysics.Transonic.Profile.PhysicalProfile
+import MathematicalPhysics.Transonic.Shooting.FiniteProfile
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.WeightedIntegerIntervals
-import number_theory.ostmann.arithmetic.PrimePartitionVariation
+import NumberTheory.Ostmann.Arithmetic.WeightedIntegerIntervals
+import NumberTheory.Ostmann.Arithmetic.PrimePartitionVariation
 
 namespace OAI
 

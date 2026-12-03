@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.ParameterCycle
-import algebraic_geometry.intersection_theory.projection_formula.closed.SupportRestriction
-import algebraic_geometry.intersection_theory.projection_formula.HorizontalFamilyFiber
-import algebraic_geometry.intersection_theory.projection_formula.parameter.CycleTransport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.ParameterCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.SupportRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.HorizontalFamilyFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.CycleTransport
 
 /-! # Horizontal Fiber Closed Restriction -/
 

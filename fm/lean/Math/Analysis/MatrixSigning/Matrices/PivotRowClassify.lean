@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.matrices.PivotRowRead
-import analysis.matrix_signing.arithmetic.RationalSignClassifier
+import Analysis.MatrixSigning.Matrices.PivotRowRead
+import Analysis.MatrixSigning.Arithmetic.RationalSignClassifier
 
 namespace OAI
 

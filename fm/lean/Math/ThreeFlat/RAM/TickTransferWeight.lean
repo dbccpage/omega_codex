@@ -1,6 +1,6 @@
-import three_flat.ram.TickExecutionInputs
-import three_flat.diagonal.TickSlotForest
-import three_flat.diagonal.TickTeamTransfer
+import ThreeFlat.RAM.TickExecutionInputs
+import ThreeFlat.Diagonal.TickSlotForest
+import ThreeFlat.Diagonal.TickTeamTransfer
 
 namespace OAI
 /-! # Team products of the actual native transfer weights -/

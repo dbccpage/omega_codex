@@ -1,6 +1,6 @@
-import probability.sle.geometry.FirstDomainExit
-import probability.sle.geometry.PublishedCrosscutStraightening
-import probability.sle.geometry.PublishedConformalExitLaw
+import Probability.SLE.Geometry.FirstDomainExit
+import Probability.SLE.Geometry.PublishedCrosscutStraightening
+import Probability.SLE.Geometry.PublishedConformalExitLaw
 
 namespace OAI
 

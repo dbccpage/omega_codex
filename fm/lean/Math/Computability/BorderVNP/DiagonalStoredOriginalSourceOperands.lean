@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalFundedReportAddresses
-import computability.border_vnp.PackedRetainedReportUse
+import Computability.BorderVNP.DiagonalFundedReportAddresses
+import Computability.BorderVNP.PackedRetainedReportUse
 
 /-! # Recovering the operands of a report collected at its original site -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.symmetric_domains.StrictModelSupports
-import analysis.symmetric_domains.QuadraticModelDomain
-import analysis.symmetric_domains.Model
+import Analysis.SymmetricDomains.StrictModelSupports
+import Analysis.SymmetricDomains.QuadraticModelDomain
+import Analysis.SymmetricDomains.Model
 
 namespace OAI
 

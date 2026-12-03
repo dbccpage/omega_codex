@@ -1,5 +1,5 @@
-import hierarchy.DescentRetainedSevenLedger
-import hierarchy.DescentRetainedHomeMoverTariff
+import Hierarchy.DescentRetainedSevenLedger
+import Hierarchy.DescentRetainedHomeMoverTariff
 
 namespace OAI
 /-! # Bit price of the measured chronological primitive mover -/

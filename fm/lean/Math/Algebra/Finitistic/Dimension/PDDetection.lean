@@ -1,6 +1,6 @@
-import algebra.finitistic.dimension.PDTor
-import algebra.finitistic.dimension.PDResidueTensor
-import algebra.finitistic.dimension.PDDimension
+import Algebra.Finitistic.Dimension.PDTor
+import Algebra.Finitistic.Dimension.PDResidueTensor
+import Algebra.Finitistic.Dimension.PDDimension
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.complex_arithmetic.Complexity
+import LinearAlgebra.MatrixMultiplication.ComplexArithmetic.Complexity
 import Mathlib.Tactic.Linarith
 import Lean.Elab.Tactic.Omega
 

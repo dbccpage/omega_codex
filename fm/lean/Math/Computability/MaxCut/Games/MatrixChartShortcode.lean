@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.LabelBound
-import computability.max_cut.games.MatrixChartKMSNeighbors
+import Computability.MaxCut.Games.LabelBound
+import Computability.MaxCut.Games.MatrixChartKMSNeighbors
 
 namespace OAI
 

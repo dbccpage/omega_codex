@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.games.RowErasureSliceQuotient
-import computability.directed_feedback.games.Decoder
+import Computability.DirectedFeedback.Games.RowErasureSliceQuotient
+import Computability.DirectedFeedback.Games.Decoder
 
 namespace OAI
 

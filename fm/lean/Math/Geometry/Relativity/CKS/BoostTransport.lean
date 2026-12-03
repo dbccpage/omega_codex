@@ -1,4 +1,4 @@
-import geometry.relativity.cks.BoostDivergence
+import Geometry.Relativity.CKS.BoostDivergence
 
 namespace OAI
 

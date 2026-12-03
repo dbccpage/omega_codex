@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityConditioning
+import Probability.InvariantIsing.Cavity.CavityConditioning
 
 namespace OAI
 

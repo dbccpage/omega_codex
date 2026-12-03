@@ -1,5 +1,5 @@
-import computability.vpvnp.CursorState
-import computability.vpvnp.BitSlotXor
+import Computability.VPVNP.CursorState
+import Computability.VPVNP.BitSlotXor
 
 /-!
 # Numerical coordinates for the initial compressor graph

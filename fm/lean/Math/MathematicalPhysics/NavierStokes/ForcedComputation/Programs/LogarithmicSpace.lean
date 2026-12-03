@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.PeriodicProfiles
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.PeriodicProfiles
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.ParameterCycle
-import algebraic_geometry.intersection_theory.projection_formula.open.PositiveParameterFiber
-import algebraic_geometry.intersection_theory.projection_formula.HorizontalFamilyFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.ParameterCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.PositiveParameterFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.HorizontalFamilyFiber
 
 /-! # Cycle Transport -/
 

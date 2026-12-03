@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.preparation.PreparationStars
-import combinatorics.k_median.preparation.PreparationRescaling
-import combinatorics.k_median.geometry.FilteredMoments
-import combinatorics.k_median.preparation.PreparationNoise
+import Combinatorics.KMedian.Preparation.PreparationStars
+import Combinatorics.KMedian.Preparation.PreparationRescaling
+import Combinatorics.KMedian.Geometry.FilteredMoments
+import Combinatorics.KMedian.Preparation.PreparationNoise
 
 namespace OAI
 

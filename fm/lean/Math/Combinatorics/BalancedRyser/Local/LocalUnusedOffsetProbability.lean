@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.local.LocalPrecoverageTransport
+import Combinatorics.BalancedRyser.Local.LocalPrecoverageTransport
 
 namespace OAI
 

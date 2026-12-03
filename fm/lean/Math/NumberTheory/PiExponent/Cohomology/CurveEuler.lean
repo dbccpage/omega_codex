@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.pi_exponent.cohomology.FiniteCoverCohomology
-import number_theory.pi_exponent.geometry.LineBundleTensor
+import NumberTheory.PiExponent.Cohomology.FiniteCoverCohomology
+import NumberTheory.PiExponent.Geometry.LineBundleTensor
 
 namespace OAI
 

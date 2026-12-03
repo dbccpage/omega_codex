@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.parabolic.AffineEvolution
+import Probability.SKSupport.Parabolic.AffineEvolution
 
 namespace OAI
 

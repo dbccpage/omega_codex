@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Gluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.PowerStability
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Gluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.PowerStability
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 

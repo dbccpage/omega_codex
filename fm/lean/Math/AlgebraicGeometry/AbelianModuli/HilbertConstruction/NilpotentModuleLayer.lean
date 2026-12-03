@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.quotient.ModuleUnitKernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quotient.ModuleUnitKernel
 
 /-! # Nilpotent Module Layer -/
 

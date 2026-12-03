@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorNonlinearUniqueness
-import mathematical_physics.defocusing_nls.profile.RadialExteriorJetLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorNonlinearUniqueness
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorJetLimit
 
 namespace OAI
 

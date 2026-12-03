@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationIntegerParameters
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationIntegerParameters
 
 namespace OAI
 

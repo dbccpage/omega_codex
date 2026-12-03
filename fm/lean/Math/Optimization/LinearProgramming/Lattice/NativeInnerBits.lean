@@ -1,8 +1,8 @@
-import optimization.linear_programming.lattice.NativeColumnValidity
-import optimization.linear_programming.lattice.NativeColumnHeight
-import optimization.linear_programming.lattice.LLLColumnTrace
-import optimization.linear_programming.lattice.NativeStoredBits
-import optimization.linear_programming.lattice.NativePassFrame
+import Optimization.LinearProgramming.Lattice.NativeColumnValidity
+import Optimization.LinearProgramming.Lattice.NativeColumnHeight
+import Optimization.LinearProgramming.Lattice.LLLColumnTrace
+import Optimization.LinearProgramming.Lattice.NativeStoredBits
+import Optimization.LinearProgramming.Lattice.NativePassFrame
 
 /-! Bit heights at every visited column of the native inner loop, including the
 intermediate basis rows before the full pass is reduced. -/

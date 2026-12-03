@@ -1,6 +1,6 @@
-import combinatorics.honeycomb_chords.YangBaxterPolynomialsPositive
-import combinatorics.honeycomb_chords.YangBaxterPolynomialsZero
-import combinatorics.honeycomb_chords.YangBaxterSupport
+import Combinatorics.HoneycombChords.YangBaxterPolynomialsPositive
+import Combinatorics.HoneycombChords.YangBaxterPolynomialsZero
+import Combinatorics.HoneycombChords.YangBaxterSupport
 import Mathlib.Tactic.FinCases
 
 namespace OAI

@@ -1,6 +1,6 @@
-import analysis.mahler.WedgeEven
-import analysis.mahler.WedgeOne
-import analysis.mahler.SphereFluxIntegral
+import Analysis.Mahler.WedgeEven
+import Analysis.Mahler.WedgeOne
+import Analysis.Mahler.SphereFluxIntegral
 
 namespace OAI
 

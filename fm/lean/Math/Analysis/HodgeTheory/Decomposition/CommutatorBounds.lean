@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.ManifoldCommutators
-import analysis.hodge_theory.decomposition.ZeroOrder
-import analysis.hodge_theory.decomposition.CodifferentialSupport
+import Analysis.HodgeTheory.Decomposition.ManifoldCommutators
+import Analysis.HodgeTheory.Decomposition.ZeroOrder
+import Analysis.HodgeTheory.Decomposition.CodifferentialSupport
 
 /-! # Commutator Bounds -/
 

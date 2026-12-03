@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPortScale
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProtocolRAMPortScale
+import Hierarchy.ProtocolRAMCheapCode
 import Mathlib.Data.Nat.Bitwise
 
 namespace OAI

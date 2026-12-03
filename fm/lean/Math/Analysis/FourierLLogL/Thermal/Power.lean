@@ -1,6 +1,6 @@
-import analysis.fourier_l_log_l.thermal.GridFreq
-import analysis.fourier_l_log_l.compress.Phase
-import analysis.fourier_l_log_l.compress.Variational
+import Analysis.FourierLLogL.Thermal.GridFreq
+import Analysis.FourierLLogL.Compress.Phase
+import Analysis.FourierLLogL.Compress.Variational
 
 /-! # Moment calculation on the snapped spectrum -/
 

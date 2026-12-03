@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.MellinPackets
+import NumberTheory.JointDickman.Analysis.MellinPackets
 
 namespace OAI
 

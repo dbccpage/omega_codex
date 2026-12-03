@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.scalar_poincare.Dual
-import algebraic_geometry.pel_moduli.integral_model.line_bundle.ZeroGluingHom
+import AlgebraicGeometry.PELModuli.IntegralModel.ScalarPoincare.Dual
+import AlgebraicGeometry.PELModuli.IntegralModel.LineBundle.ZeroGluingHom
 
 /-! # Dual Zero Gluing -/
 

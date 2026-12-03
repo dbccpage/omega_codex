@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.dynamics.ShiftData
+import Probability.LatticeSurface.Dynamics.ShiftData
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.MacaulayReadFinish
+import Computability.VPVNP.MacaulayReadFinish
 
 /-! # Whole execution of a coefficient or powered-row arm
 

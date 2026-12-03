@@ -1,6 +1,6 @@
 import Mathlib.Data.ZMod.QuotientRing
-import combinatorics.progressions.lattices.BoundedPrimeDepthBudget
-import combinatorics.progressions.lattices.ResidueSliceUpperFailure
+import Combinatorics.Progressions.Lattices.BoundedPrimeDepthBudget
+import Combinatorics.Progressions.Lattices.ResidueSliceUpperFailure
 
 namespace OAI
 

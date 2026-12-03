@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CRTFourier
-import number_theory.ostmann.characters.NormalizedCharacterPoisson
+import NumberTheory.Ostmann.Characters.CRTFourier
+import NumberTheory.Ostmann.Characters.NormalizedCharacterPoisson
 
 namespace OAI
 

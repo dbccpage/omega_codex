@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.smooth.DifferentialIdealSheaf
-import algebraic_geometry.resolution.blowups.coefficient.UnitCriterion
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialIdealSheaf
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.UnitCriterion
 
 /-! # Differential Filtration -/
 

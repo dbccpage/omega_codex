@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective.LogChartLowerBound
-import algebraic_geometry.divisor_class.chern.projective.TwoFormPointCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Projective.LogChartLowerBound
+import AlgebraicGeometry.DivisorClass.Chern.Projective.TwoFormPointCoordinates
 
 /-! # Log Global Lower Bound -/
 

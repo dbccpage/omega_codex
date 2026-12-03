@@ -1,6 +1,6 @@
-import number_theory.two_point.halasz.HalaszMixedGrouped
-import number_theory.two_point.halasz.HalaszMixedDouble
-import number_theory.two_point.halasz.HalaszBandSummation
+import NumberTheory.TwoPoint.Halasz.HalaszMixedGrouped
+import NumberTheory.TwoPoint.Halasz.HalaszMixedDouble
+import NumberTheory.TwoPoint.Halasz.HalaszBandSummation
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.PairShrinkNodeLabelBudget
-import computability.vpvnp.PairTraversalRoles
-import computability.vpvnp.PairSelectedKernelReaders
-import computability.vpvnp.CompressorLevelCounts
+import Computability.VPVNP.PairShrinkNodeLabelBudget
+import Computability.VPVNP.PairTraversalRoles
+import Computability.VPVNP.PairSelectedKernelReaders
+import Computability.VPVNP.CompressorLevelCounts
 
 /-! # Histogram headroom at a selected shrinking level
 

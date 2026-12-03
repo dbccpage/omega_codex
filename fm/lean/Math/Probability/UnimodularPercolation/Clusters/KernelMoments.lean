@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.clusters.Resampling
+import Probability.UnimodularPercolation.Clusters.Resampling
 
 namespace OAI
 

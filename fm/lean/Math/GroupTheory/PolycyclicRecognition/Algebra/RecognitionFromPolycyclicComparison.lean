@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.RecognitionInLieModel
-import group_theory.polycyclic_recognition.finiteness.VirtualPolycyclicDuality
+import GroupTheory.PolycyclicRecognition.Geometry.RecognitionInLieModel
+import GroupTheory.PolycyclicRecognition.Finiteness.VirtualPolycyclicDuality
 
 namespace OAI
 

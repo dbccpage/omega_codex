@@ -1,5 +1,5 @@
-import hierarchy.DescentContactPreROM
-import hierarchy.DescentResetPeerPortfolio
+import Hierarchy.DescentContactPreROM
+import Hierarchy.DescentResetPeerPortfolio
 
 namespace OAI
 /-! # Issued contact operands of the four-family raw reset peer program -/

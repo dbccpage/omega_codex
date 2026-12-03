@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedInheritedWorkMeasuredSeed
-import computability.border_vnp.PackedFrozenBottomSeed
-import computability.border_vnp.PackedFrozenSelectedSchemas
+import Computability.BorderVNP.PackedInheritedWorkMeasuredSeed
+import Computability.BorderVNP.PackedFrozenBottomSeed
+import Computability.BorderVNP.PackedFrozenSelectedSchemas
 
 /-! # Initial frozen-row, geometry and width frame of the actual grouped seed -/
 

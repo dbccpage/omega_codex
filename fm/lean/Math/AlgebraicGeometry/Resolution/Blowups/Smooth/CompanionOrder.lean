@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.smooth.MarkedIntersection
-import algebraic_geometry.resolution.blowups.smooth.ProductOrder
+import AlgebraicGeometry.Resolution.Blowups.Smooth.MarkedIntersection
+import AlgebraicGeometry.Resolution.Blowups.Smooth.ProductOrder
 
 /-! # Companion Order -/
 

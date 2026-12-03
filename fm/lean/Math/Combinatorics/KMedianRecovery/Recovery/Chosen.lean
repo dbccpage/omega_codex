@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.ThresholdTimesPower
+import Combinatorics.KMedianRecovery.Recovery.ThresholdTimesPower
 
 namespace OAI
 

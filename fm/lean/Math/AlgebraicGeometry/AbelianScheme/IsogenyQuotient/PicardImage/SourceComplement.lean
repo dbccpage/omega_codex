@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.SourceKernelTorsion
-import algebraic_geometry.abelian_scheme.isogeny_quotient.finite.KernelTorsionTests
-import algebraic_geometry.abelian_scheme.isogeny_quotient.GroupKernelPowerDescent
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.SourceKernelTorsion
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Finite.KernelTorsionTests
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.GroupKernelPowerDescent
 
 /-! # Source Complement -/
 

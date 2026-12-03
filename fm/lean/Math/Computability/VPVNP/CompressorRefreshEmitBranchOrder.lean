@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorRefreshBeforeMatch
-import computability.vpvnp.CompressorRefreshGroupSplit
-import computability.vpvnp.CompressorPassTimeline
-import computability.vpvnp.CompressorBlockHeadSequence
+import Computability.VPVNP.CompressorRefreshBeforeMatch
+import Computability.VPVNP.CompressorRefreshGroupSplit
+import Computability.VPVNP.CompressorPassTimeline
+import Computability.VPVNP.CompressorBlockHeadSequence
 
 /-! # Ordinal boundaries of an actual selected refresh
 

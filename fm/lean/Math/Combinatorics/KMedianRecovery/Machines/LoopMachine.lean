@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.StepPack
-import combinatorics.k_median_recovery.machines.LoopInvariant
+import Combinatorics.KMedianRecovery.Recovery.StepPack
+import Combinatorics.KMedianRecovery.Machines.LoopInvariant
 
 namespace OAI
 

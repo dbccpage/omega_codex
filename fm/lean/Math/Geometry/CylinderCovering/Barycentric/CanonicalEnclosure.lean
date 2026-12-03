@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.barycentric.EnclosureDefinitions
-import geometry.cylinder_covering.barycentric.SectorFinite
-import geometry.cylinder_covering.barycentric.Cost
+import Geometry.CylinderCovering.Barycentric.EnclosureDefinitions
+import Geometry.CylinderCovering.Barycentric.SectorFinite
+import Geometry.CylinderCovering.Barycentric.Cost
 
 namespace OAI
 

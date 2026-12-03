@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeCellScalarRead
-import computability.border_vnp.DiagonalPositiveCoreReceived
+import Computability.BorderVNP.DiagonalNativeCellScalarRead
+import Computability.BorderVNP.DiagonalPositiveCoreReceived
 
 /-! # The returned scalar ledger at the selected native team and cell ordinal -/
 

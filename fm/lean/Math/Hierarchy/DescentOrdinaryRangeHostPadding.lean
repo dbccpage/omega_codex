@@ -1,6 +1,6 @@
-import hierarchy.DescentSortedRosterPadding
-import hierarchy.DescentPaddedRasterValue
-import hierarchy.DescentScalarBookColumns
+import Hierarchy.DescentSortedRosterPadding
+import Hierarchy.DescentPaddedRasterValue
+import Hierarchy.DescentScalarBookColumns
 
 namespace OAI
 /-! Preservation of every gathered range word under the actual prefix embedding of host names. -/

@@ -1,8 +1,8 @@
-import number_theory.two_point.fourier.MajorArcCorrectedMean
-import number_theory.two_point.fourier.MajorArcCorrectedRate
-import number_theory.two_point.fourier.MajorArcCorrectionGeometry
-import number_theory.two_point.short_intervals.MRTWorkingParameters
-import number_theory.two_point.short_intervals.MRTShortSubdivisionSharp
+import NumberTheory.TwoPoint.Fourier.MajorArcCorrectedMean
+import NumberTheory.TwoPoint.Fourier.MajorArcCorrectedRate
+import NumberTheory.TwoPoint.Fourier.MajorArcCorrectionGeometry
+import NumberTheory.TwoPoint.ShortIntervals.MRTWorkingParameters
+import NumberTheory.TwoPoint.ShortIntervals.MRTShortSubdivisionSharp
 
 namespace OAI
 

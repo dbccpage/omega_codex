@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.AtlasModeGerms
-import geometry.surface_immersion.correction.MixedPolynomialLocality
+import Geometry.SurfaceImmersion.Correction.AtlasModeGerms
+import Geometry.SurfaceImmersion.Correction.MixedPolynomialLocality
 
 namespace OAI
 

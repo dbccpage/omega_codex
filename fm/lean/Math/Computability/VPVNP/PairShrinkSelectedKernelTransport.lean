@@ -1,4 +1,4 @@
-import computability.vpvnp.PairShrinkSelectedWitness
+import Computability.VPVNP.PairShrinkSelectedWitness
 
 /-!
 # Reindexing the shrinking kernel at a selected physical row

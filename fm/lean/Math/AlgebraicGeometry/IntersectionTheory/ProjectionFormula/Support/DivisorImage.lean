@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.NestedSupport
-import algebraic_geometry.divisor_class.chern.SupportCodimension
-import algebraic_geometry.intersection_theory.projection_formula.Grading
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.NestedSupport
+import AlgebraicGeometry.DivisorClass.Chern.SupportCodimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Grading
 
 /-! # Divisor Image -/
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTRieszPrimeGram
+import NumberTheory.TwoPoint.ShortIntervals.MRTRieszPrimeGram
 import Mathlib.NumberTheory.LSeries.Dirichlet
 
 namespace OAI

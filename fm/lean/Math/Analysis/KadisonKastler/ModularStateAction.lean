@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ProductStateCentralizer
+import Analysis.KadisonKastler.ProductStateCentralizer
 import Mathlib.Analysis.Calculus.Deriv.Basic
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 

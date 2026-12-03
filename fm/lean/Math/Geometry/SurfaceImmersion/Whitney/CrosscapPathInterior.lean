@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.CrosscapSourceEmbeddedPath
+import Geometry.SurfaceImmersion.Whitney.CrosscapSourceEmbeddedPath
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.AngularGeometry
+import Analysis.Fourier.WavePackets.AngularGeometry
 
 open OAI.Analysis.Fourier.Wave
 

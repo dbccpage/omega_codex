@@ -1,5 +1,5 @@
-import hierarchy.GridReceiverSpendingSums
-import hierarchy.TraceReceiverRootFrame
+import Hierarchy.GridReceiverSpendingSums
+import Hierarchy.TraceReceiverRootFrame
 
 namespace OAI
 /-! # Cost of traversing the actual selected root spans -/

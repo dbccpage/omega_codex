@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.HashCircuitProgramMeaning
-import algorithms.subexponential_sat.sqrt_log.MomentsProgramValidity
-import algorithms.subexponential_sat.sqrt_log.MomentsProgramProductBounds
-import algorithms.subexponential_sat.sqrt_log.LeafProgramScalarRow
-import algorithms.subexponential_sat.sqrt_log.RingProgramModel
-import algorithms.subexponential_sat.sqrt_log.ResidualEmbeddingSource
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.HashCircuitProgramMeaning
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsProgramValidity
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsProgramProductBounds
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramScalarRow
+import Algorithms.SubexponentialSAT.SqrtLog.RingProgramModel
+import Algorithms.SubexponentialSAT.SqrtLog.ResidualEmbeddingSource
 
 namespace OAI.Algorithms
 

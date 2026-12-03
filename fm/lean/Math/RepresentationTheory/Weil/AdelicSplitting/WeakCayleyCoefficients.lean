@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.ArchimedeanCayleyEnergy
-import representation_theory.weil.unitary_splitting.Weak
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanCayleyEnergy
+import RepresentationTheory.Weil.UnitarySplitting.Weak
 
 /-! # Weak Cayley Coefficients -/
 

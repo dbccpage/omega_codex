@@ -1,5 +1,5 @@
-import computability.near_square_root.CommonAlphabetSweep
-import computability.near_square_root.ScheduleInterpreterReset
+import Computability.NearSquareRoot.CommonAlphabetSweep
+import Computability.NearSquareRoot.ScheduleInterpreterReset
 
 /-! # A two-tape fixed-width decoder
 

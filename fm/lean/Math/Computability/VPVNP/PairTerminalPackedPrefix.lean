@@ -1,9 +1,9 @@
-import computability.vpvnp.PairTerminalCalendarBoundary
-import computability.vpvnp.PairTraversalResidentHandoff
-import computability.vpvnp.PairTerminalSelectedPrefix
-import computability.vpvnp.PairTerminalVertexMemory
-import computability.vpvnp.PairSimulationSharedBitPhase
-import computability.vpvnp.CompressorDetailedResident
+import Computability.VPVNP.PairTerminalCalendarBoundary
+import Computability.VPVNP.PairTraversalResidentHandoff
+import Computability.VPVNP.PairTerminalSelectedPrefix
+import Computability.VPVNP.PairTerminalVertexMemory
+import Computability.VPVNP.PairSimulationSharedBitPhase
+import Computability.VPVNP.CompressorDetailedResident
 
 /-!
 # Selected calendar data at the physical vertex entry

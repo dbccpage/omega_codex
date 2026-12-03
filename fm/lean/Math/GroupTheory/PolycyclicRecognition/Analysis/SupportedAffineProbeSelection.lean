@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.SupportedChainProbeSelection
+import GroupTheory.PolycyclicRecognition.Analysis.SupportedChainProbeSelection
 import Mathlib.Topology.ContinuousMap.Compact
 
 namespace OAI

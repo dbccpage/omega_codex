@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.k_median.rounding.RationalTaperData
-import combinatorics.k_median.sparse.SparseHistories
-import combinatorics.k_median.rounding.RationalRoundEvents
-import combinatorics.k_median.rounding.RationalCopyTransition
-import combinatorics.k_median.sparse.SparseEnumeratedGraph
+import Combinatorics.KMedian.Rounding.RationalTaperData
+import Combinatorics.KMedian.Sparse.SparseHistories
+import Combinatorics.KMedian.Rounding.RationalRoundEvents
+import Combinatorics.KMedian.Rounding.RationalCopyTransition
+import Combinatorics.KMedian.Sparse.SparseEnumeratedGraph
 
 namespace OAI
 

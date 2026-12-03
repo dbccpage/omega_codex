@@ -1,4 +1,4 @@
-import analysis.tree_potential.Inward
+import Analysis.TreePotential.Inward
 
 namespace OAI
 

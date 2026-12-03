@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ScalarGridFibers
+import MeasureTheory.Falconer.Geometry.ScalarGridFibers
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

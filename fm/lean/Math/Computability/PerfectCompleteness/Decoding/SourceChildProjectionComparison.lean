@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.MultiplicationFormInjectiveLemmas
-import computability.perfect_completeness.sampling.CommonProductVariationLemmas
-import computability.perfect_completeness.sampling.SourcePhysicalAssemblyLaw
+import Computability.PerfectCompleteness.Foundations.MultiplicationFormInjectiveLemmas
+import Computability.PerfectCompleteness.Sampling.CommonProductVariationLemmas
+import Computability.PerfectCompleteness.Sampling.SourcePhysicalAssemblyLaw
 
 namespace OAI
 

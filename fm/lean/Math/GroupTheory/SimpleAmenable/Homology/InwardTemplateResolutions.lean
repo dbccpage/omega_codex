@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.CrossingCellActions
-import group_theory.simple_amenable.polygon_geometry.ConcurrentInwardModel
+import GroupTheory.SimpleAmenable.CentralCovers.CrossingCellActions
+import GroupTheory.SimpleAmenable.PolygonGeometry.ConcurrentInwardModel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideDateOverlap
-import hierarchy.TaggedWideControlValues
+import Hierarchy.TaggedWideDateOverlap
+import Hierarchy.TaggedWideControlValues
 
 namespace OAI
 /-! # The five original control operands read from physical chronological role tables -/

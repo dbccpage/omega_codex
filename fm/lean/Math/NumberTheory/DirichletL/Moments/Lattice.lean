@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.Foundation
-import number_theory.dirichlet_l.moments.Basic
+import NumberTheory.DirichletL.Foundation
+import NumberTheory.DirichletL.Moments.Basic
 import Mathlib.Analysis.Normed.Ring.Finite
 
 namespace OAI

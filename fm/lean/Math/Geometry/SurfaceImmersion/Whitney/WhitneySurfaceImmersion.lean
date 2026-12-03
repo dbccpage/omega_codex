@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.FiniteCrosscapCancellation
-import geometry.surface_immersion.geometry.PublishedInputs
+import Geometry.SurfaceImmersion.Whitney.FiniteCrosscapCancellation
+import Geometry.SurfaceImmersion.Geometry.PublishedInputs
 
 namespace OAI
 

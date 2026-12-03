@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ClockRootMarginal
+import Probability.SKFluctuations.ClockRootMarginal
 
 namespace OAI
 

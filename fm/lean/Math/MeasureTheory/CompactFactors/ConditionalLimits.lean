@@ -1,4 +1,4 @@
-import measure_theory.compact_factors.Approximation
+import MeasureTheory.CompactFactors.Approximation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.IdealUniversality
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.GradedRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.IdealUniversality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.GradedRepresentation
 
 /-! # Truncation Reconstruction -/
 

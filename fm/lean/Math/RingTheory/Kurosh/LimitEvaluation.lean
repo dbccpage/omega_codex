@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.kurosh.LimitScalars
-import ring_theory.kurosh.RetainedRelations
+import RingTheory.Kurosh.LimitScalars
+import RingTheory.Kurosh.RetainedRelations
 
 namespace OAI
 

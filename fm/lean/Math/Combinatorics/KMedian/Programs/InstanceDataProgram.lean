@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.optimization.FractionalSelectProgram
-import combinatorics.k_median.programs.UnitGeometryProgram
-import combinatorics.k_median.optimization.FractionalInputProgram
-import combinatorics.k_median.programs.InstanceComputedPseudo
+import Combinatorics.KMedian.Optimization.FractionalSelectProgram
+import Combinatorics.KMedian.Programs.UnitGeometryProgram
+import Combinatorics.KMedian.Optimization.FractionalInputProgram
+import Combinatorics.KMedian.Programs.InstanceComputedPseudo
 
 namespace OAI
 

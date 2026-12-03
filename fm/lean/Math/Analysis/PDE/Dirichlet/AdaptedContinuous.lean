@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.boundary.Tangential
-import analysis.pde.dirichlet.AdaptedField
+import Analysis.PDE.Dirichlet.Boundary.Tangential
+import Analysis.PDE.Dirichlet.AdaptedField
 
 open scoped Topology InnerProductSpace Matrix
 

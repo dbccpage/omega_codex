@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.queries.QueryLocalRefinement
-import combinatorics.edit_approximation.queries.QueryGroupSources
-import combinatorics.edit_approximation.queries.QueryOnlineSources
-import combinatorics.edit_approximation.geometry.LocalRandomSourceQuery
+import Combinatorics.EditApproximation.Queries.QueryLocalRefinement
+import Combinatorics.EditApproximation.Queries.QueryGroupSources
+import Combinatorics.EditApproximation.Queries.QueryOnlineSources
+import Combinatorics.EditApproximation.Geometry.LocalRandomSourceQuery
 
 namespace OAI
 

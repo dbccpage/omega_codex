@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.refinement.PhysicalWarmupStepQuery
-import combinatorics.edit_approximation.geometry.LocalRefinementQuery
-import combinatorics.edit_approximation.geometry.BandEarlierDependence
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalWarmupStepQuery
+import Combinatorics.EditApproximation.Geometry.LocalRefinementQuery
+import Combinatorics.EditApproximation.Geometry.BandEarlierDependence
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorWordEncoding
-import three_flat.diagonal.RefreshArrival
-import three_flat.ram.MotifRows
+import ThreeFlat.Diagonal.CompressorWordEncoding
+import ThreeFlat.Diagonal.RefreshArrival
+import ThreeFlat.RAM.MotifRows
 
 namespace OAI
 /-! # Physical addresses of both families of dense refresh demand rows -/

@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.FastCoefficientDerivativeCoordinates
+import Combinatorics.Progressions.Geometry.FastCoefficientDerivativeCoordinates
 
 namespace OAI
 

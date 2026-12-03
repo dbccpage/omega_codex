@@ -1,4 +1,4 @@
-import probability.trace_reconstruction.LeafOracle
+import Probability.TraceReconstruction.LeafOracle
 
 namespace OAI
 

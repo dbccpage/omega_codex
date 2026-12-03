@@ -1,4 +1,4 @@
-import analysis.separable_quotients.ExactPairs
+import Analysis.SeparableQuotients.ExactPairs
 
 namespace OAI
 

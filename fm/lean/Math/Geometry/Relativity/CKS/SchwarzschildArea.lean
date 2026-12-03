@@ -1,9 +1,9 @@
-import geometry.relativity.cks.CutAreaDefinitions
-import geometry.relativity.cks.SchwarzschildBoundary
-import geometry.relativity.cks.SchwarzschildProjection
-import geometry.relativity.cks.SurfaceImage
-import geometry.relativity.cks.SphereVolume
-import geometry.relativity.cks.SchwarzschildAreaDefinitions
+import Geometry.Relativity.CKS.CutAreaDefinitions
+import Geometry.Relativity.CKS.SchwarzschildBoundary
+import Geometry.Relativity.CKS.SchwarzschildProjection
+import Geometry.Relativity.CKS.SurfaceImage
+import Geometry.Relativity.CKS.SphereVolume
+import Geometry.Relativity.CKS.SchwarzschildAreaDefinitions
 
 namespace OAI
 

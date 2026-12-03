@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.Regret
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.Regret
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.RetainedDivisorMass
-import number_theory.two_point.Basic
+import NumberTheory.TwoPoint.Walks.RetainedDivisorMass
+import NumberTheory.TwoPoint.Basic
 
 namespace OAI
 

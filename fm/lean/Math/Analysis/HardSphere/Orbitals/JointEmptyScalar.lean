@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.orbitals.Joint2
-import analysis.hard_sphere.geometry.FinsetEraseRecursion
+import Analysis.HardSphere.Orbitals.Joint2
+import Analysis.HardSphere.Geometry.FinsetEraseRecursion
 
 namespace OAI
 

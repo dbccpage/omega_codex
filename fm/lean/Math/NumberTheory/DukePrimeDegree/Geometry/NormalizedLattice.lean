@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.EmbeddingMatrix
-import number_theory.duke_prime_degree.geometry.LatticeSpace
+import NumberTheory.DukePrimeDegree.Geometry.EmbeddingMatrix
+import NumberTheory.DukePrimeDegree.Geometry.LatticeSpace
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 namespace OAI

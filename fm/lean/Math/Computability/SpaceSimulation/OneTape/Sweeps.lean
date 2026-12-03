@@ -1,4 +1,4 @@
-import computability.space_simulation.one_tape.Wander
+import Computability.SpaceSimulation.OneTape.Wander
 
 namespace OAI
 

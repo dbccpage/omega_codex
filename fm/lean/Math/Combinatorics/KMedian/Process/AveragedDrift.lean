@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.geometry.GraphComparison
+import Combinatorics.KMedian.Geometry.GraphComparison
 
 namespace OAI
 

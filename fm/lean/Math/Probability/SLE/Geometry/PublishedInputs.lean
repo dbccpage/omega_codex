@@ -1,4 +1,4 @@
-import probability.sle.gauge.LargerGaugeMain
+import Probability.SLE.Gauge.LargerGaugeMain
 
 namespace OAI
 

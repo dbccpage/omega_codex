@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.free_product.FreeConjugateWords
-import analysis.kadison_similarity.tensor.OrthogonalConstantPairing
-import analysis.kadison_similarity.free_product.FreeWordHilbert
+import Analysis.KadisonSimilarity.FreeProduct.FreeConjugateWords
+import Analysis.KadisonSimilarity.Tensor.OrthogonalConstantPairing
+import Analysis.KadisonSimilarity.FreeProduct.FreeWordHilbert
 
 namespace OAI
 

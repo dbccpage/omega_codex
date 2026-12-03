@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaNonzeroSpectralResidue
+import NumberTheory.CubicMoment.Theta.CubicThetaNonzeroSpectralResidue
 
 namespace OAI
 

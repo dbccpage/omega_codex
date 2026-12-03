@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.radial.Assembly
+import Geometry.CylinderCovering.Radial.Assembly
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveWordCapacity
+import Computability.VPVNP.LiveWordCapacity
 
 /-!
 # Powers of two in the live header operand bank

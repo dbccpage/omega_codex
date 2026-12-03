@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.CountableGaussianFullIBP
-import probability.perceptron.variational.UnboundedContact
+import Probability.Perceptron.Variational.CountableGaussianFullIBP
+import Probability.Perceptron.Variational.UnboundedContact
 
 namespace OAI
 

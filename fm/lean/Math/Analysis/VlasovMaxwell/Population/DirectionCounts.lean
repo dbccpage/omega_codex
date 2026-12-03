@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.SelectedDirection
-import analysis.vlasov_maxwell.retarded.ConeForceSplit
+import Analysis.VlasovMaxwell.Population.SelectedDirection
+import Analysis.VlasovMaxwell.Retarded.ConeForceSplit
 
 namespace OAI
 

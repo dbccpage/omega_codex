@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.homology.TorusCoefficientFinite
-import group_theory.simple_amenable.homology.TranslationCoefficients
+import GroupTheory.SimpleAmenable.Homology.TorusCoefficientFinite
+import GroupTheory.SimpleAmenable.Homology.TranslationCoefficients
 
 namespace OAI
 

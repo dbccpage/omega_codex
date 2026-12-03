@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.RigidEquation
-import analysis.pde.dirichlet.LocalBarrier
+import Analysis.PDE.Dirichlet.RigidEquation
+import Analysis.PDE.Dirichlet.LocalBarrier
 
 open Filter Set
 open scoped Topology ComplexOrder Matrix

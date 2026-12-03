@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.clusters.ClusterTail
-import probability.critical_percolation.product_measure.FiniteInterpolationMeasure
-import probability.critical_percolation.criticality.FiniteEdgeInterpolation
+import Probability.CriticalPercolation.Clusters.ClusterTail
+import Probability.CriticalPercolation.ProductMeasure.FiniteInterpolationMeasure
+import Probability.CriticalPercolation.Criticality.FiniteEdgeInterpolation
 
 namespace OAI
 

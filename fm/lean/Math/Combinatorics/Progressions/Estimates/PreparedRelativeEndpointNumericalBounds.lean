@@ -1,5 +1,5 @@
-import combinatorics.progressions.sampling.PreparedRelativeEndpointForecastBudget
-import combinatorics.progressions.sampling.PreparedSlicedForecastScalarEnvelope
+import Combinatorics.Progressions.Sampling.PreparedRelativeEndpointForecastBudget
+import Combinatorics.Progressions.Sampling.PreparedSlicedForecastScalarEnvelope
 
 namespace OAI
 

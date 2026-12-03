@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.CompactGGDensity
+import Probability.Perceptron.Variational.CompactGGDensity
 
 namespace OAI
 

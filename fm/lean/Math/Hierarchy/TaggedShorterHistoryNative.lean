@@ -1,5 +1,5 @@
-import hierarchy.TaggedShorterHistoryAdvance
-import three_flat.diagonal.TraceMass
+import Hierarchy.TaggedShorterHistoryAdvance
+import ThreeFlat.Diagonal.TraceMass
 
 namespace OAI
 /-! # Native descriptor writes read back from the combined physical memory -/

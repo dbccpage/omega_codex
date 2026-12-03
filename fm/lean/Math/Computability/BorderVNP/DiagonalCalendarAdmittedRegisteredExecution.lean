@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarFundedRegisteredExecution
-import computability.border_vnp.DiagonalCalendarRegisteredRunsAtClock
-import computability.border_vnp.DiagonalCalendarRoutedPostClock
+import Computability.BorderVNP.DiagonalCalendarFundedRegisteredExecution
+import Computability.BorderVNP.DiagonalCalendarRegisteredRunsAtClock
+import Computability.BorderVNP.DiagonalCalendarRoutedPostClock
 
 /-! # The original measured registrations and writer charges realize the funded execution -/
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityHaarCascadeMatch
-import probability.invariant_ising.cavity.CavityStrictGaussianLimit
-import probability.invariant_ising.cavity.CavityFiniteExponentLaw
+import Probability.InvariantIsing.Cavity.CavityHaarCascadeMatch
+import Probability.InvariantIsing.Cavity.CavityStrictGaussianLimit
+import Probability.InvariantIsing.Cavity.CavityFiniteExponentLaw
 
 namespace OAI
 

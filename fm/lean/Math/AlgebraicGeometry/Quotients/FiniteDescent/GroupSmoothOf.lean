@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.SchemeSmooth
-import algebraic_geometry.quotients.finite_descent.SchemeFiniteness
+import AlgebraicGeometry.Quotients.FiniteDescent.SchemeSmooth
+import AlgebraicGeometry.Quotients.FiniteDescent.SchemeFiniteness
 import Mathlib.AlgebraicGeometry.Group.Smooth
 import Mathlib.AlgebraicGeometry.Morphisms.SmoothFiber
 

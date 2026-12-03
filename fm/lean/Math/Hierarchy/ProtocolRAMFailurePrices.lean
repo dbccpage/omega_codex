@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMStripFailureWords
-import hierarchy.ProtocolRAMStripTableTypes
-import hierarchy.ProtocolRAMGuardAdvice
-import hierarchy.ProtocolRAMFailureWords
+import Hierarchy.ProtocolRAMStripFailureWords
+import Hierarchy.ProtocolRAMStripTableTypes
+import Hierarchy.ProtocolRAMGuardAdvice
+import Hierarchy.ProtocolRAMFailureWords
 
 namespace OAI
 /-! # The finite price-grid advice read by each live discrepancy test -/

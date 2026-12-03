@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisteredOrdinaryHeaderWriter
-import hierarchy.DescentOrdinarySelectedMotive
-import hierarchy.DescentChronologicalBundle
+import Hierarchy.DescentRegisteredOrdinaryHeaderWriter
+import Hierarchy.DescentOrdinarySelectedMotive
+import Hierarchy.DescentChronologicalBundle
 
 namespace OAI
 /-! The original physical resolver cases are indexed by the true site and its three numerical coordinates. -/

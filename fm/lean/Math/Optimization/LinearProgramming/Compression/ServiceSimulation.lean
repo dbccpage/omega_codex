@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.ServiceHistory
+import Optimization.LinearProgramming.Compression.ServiceHistory
 
 /-! Lifting the machine implementation of a single compression request to arbitrary
 streams while the two mutable register files persist across calls. -/

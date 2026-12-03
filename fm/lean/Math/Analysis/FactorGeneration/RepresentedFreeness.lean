@@ -1,5 +1,5 @@
-import analysis.factor_generation.CoordinateUnitaries
-import analysis.factor_generation.LaurentAlgebra
+import Analysis.FactorGeneration.CoordinateUnitaries
+import Analysis.FactorGeneration.LaurentAlgebra
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisterCutInduction
-import hierarchy.DescentRegisterPrefixClaim
+import Hierarchy.DescentRegisterCutInduction
+import Hierarchy.DescentRegisterPrefixClaim
 
 namespace OAI
 /-! # Carrying the complete native archive on the same memory as its stage register -/

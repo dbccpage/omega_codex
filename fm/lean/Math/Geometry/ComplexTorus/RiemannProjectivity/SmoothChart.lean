@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.ChartPeriodSmoothness
-import geometry.complex_torus.riemann_projectivity.AlgebraicPeriod
+import Geometry.ComplexTorus.RiemannProjectivity.ChartPeriodSmoothness
+import Geometry.ComplexTorus.RiemannProjectivity.AlgebraicPeriod
 
 /-! # Smooth Chart -/
 

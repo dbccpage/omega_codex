@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.SurfacePrimeFactors
+import AlgebraicGeometry.Divisors.LineBundles.SurfacePrimeFactors
 
 /-! # Surface Proper Criterion -/
 

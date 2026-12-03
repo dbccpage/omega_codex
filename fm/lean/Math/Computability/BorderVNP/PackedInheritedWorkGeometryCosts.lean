@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryRealizedSchedule
+import Computability.BorderVNP.PackedHistoryRealizedSchedule
 
 /-! # Geometric cost receipts on the actual selected processor rectangles -/
 

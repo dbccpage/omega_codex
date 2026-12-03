@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrobeniusCechResolution
-import number_theory.padic_hodge.geometric_comparison.ExactInjective
-import number_theory.padic_hodge.geometric_comparison.AugmentedNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrobeniusCechResolution
+import NumberTheory.PadicHodge.GeometricComparison.ExactInjective
+import NumberTheory.PadicHodge.GeometricComparison.AugmentedNaturality
 
 /-! # Frobenius Cech Injective Homotopy -/
 

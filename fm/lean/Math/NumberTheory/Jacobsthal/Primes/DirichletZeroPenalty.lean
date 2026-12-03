@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.analysis.LocalZeroLogDerivative
+import NumberTheory.Jacobsthal.Analysis.LocalZeroLogDerivative
 
 namespace OAI
 

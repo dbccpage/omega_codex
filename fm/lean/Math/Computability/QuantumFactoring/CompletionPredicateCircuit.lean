@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.RetrospectiveLists
-import computability.quantum_factoring.CompletionFilterCircuit
+import Computability.QuantumFactoring.RetrospectiveLists
+import Computability.QuantumFactoring.CompletionFilterCircuit
 
 namespace OAI
 

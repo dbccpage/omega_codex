@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSelectedPreCallSources
-import computability.border_vnp.DiagonalIssuedSupportedReader
+import Computability.BorderVNP.DiagonalSelectedPreCallSources
+import Computability.BorderVNP.DiagonalIssuedSupportedReader
 
 /-! # The reader words on the original routed family of a frozen seed -/
 

@@ -1,8 +1,8 @@
 import Mathlib.Analysis.MellinInversion
-import number_theory.jacobsthal.estimates.RieszTermCalculus
-import number_theory.ostmann.dirichlet.LogDerivativeRight
-import number_theory.ostmann.QuadraticSieveMellin
-import number_theory.ostmann.QuadraticSieveMellinStrip
+import NumberTheory.Jacobsthal.Estimates.RieszTermCalculus
+import NumberTheory.Ostmann.Dirichlet.LogDerivativeRight
+import NumberTheory.Ostmann.QuadraticSieveMellin
+import NumberTheory.Ostmann.QuadraticSieveMellinStrip
 
 namespace OAI
 

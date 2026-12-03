@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.LargeOutput
-import mathematical_physics.boltzmann.branching.SmallFirstGain
-import mathematical_physics.boltzmann.branching.ThreeCollisionTimes
-import mathematical_physics.boltzmann.jets.GeometricPositiveCompact
+import MathematicalPhysics.Boltzmann.Branching.LargeOutput
+import MathematicalPhysics.Boltzmann.Branching.SmallFirstGain
+import MathematicalPhysics.Boltzmann.Branching.ThreeCollisionTimes
+import MathematicalPhysics.Boltzmann.Jets.GeometricPositiveCompact
 
 namespace OAI
 

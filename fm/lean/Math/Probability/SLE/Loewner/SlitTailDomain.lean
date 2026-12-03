@@ -1,6 +1,6 @@
-import probability.sle.loewner.SlitRadialLimits
-import probability.sle.loewner.RawRadialTipBoundary
-import probability.sle.loewner.SmoothRawDomain
+import Probability.SLE.Loewner.SlitRadialLimits
+import Probability.SLE.Loewner.RawRadialTipBoundary
+import Probability.SLE.Loewner.SmoothRawDomain
 
 namespace OAI
 

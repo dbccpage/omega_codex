@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SplitEvaluationCokernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SplitEvaluationCokernel
 
 /-! # Basis Evaluation Retraction -/
 

@@ -1,6 +1,6 @@
-import analysis.markov_type.FiniteWalk
-import analysis.markov_type.ForwardBound
-import analysis.markov_type.PowerGrowth
+import Analysis.MarkovType.FiniteWalk
+import Analysis.MarkovType.ForwardBound
+import Analysis.MarkovType.PowerGrowth
 
 namespace OAI
 

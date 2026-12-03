@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.AmplifiedDistinctLower
-import number_theory.ostmann.quadratic_center.PrimeProductReindex
-import number_theory.ostmann.quadratic_center.PrimeProductTransform
+import NumberTheory.Ostmann.QuadraticCenter.AmplifiedDistinctLower
+import NumberTheory.Ostmann.QuadraticCenter.PrimeProductReindex
+import NumberTheory.Ostmann.QuadraticCenter.PrimeProductTransform
 
 namespace OAI
 

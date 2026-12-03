@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTailLinear
-import mathematical_physics.defocusing_nls.spectrum.SpectralColumnRank
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTailLinear
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralColumnRank
 import Mathlib.Analysis.Analytic.Constructions
 
 namespace OAI

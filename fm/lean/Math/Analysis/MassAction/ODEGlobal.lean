@@ -1,5 +1,5 @@
-import analysis.mass_action.LocalExistence
-import analysis.mass_action.ODEConcatenation
+import Analysis.MassAction.LocalExistence
+import Analysis.MassAction.ODEConcatenation
 
 namespace OAI
 

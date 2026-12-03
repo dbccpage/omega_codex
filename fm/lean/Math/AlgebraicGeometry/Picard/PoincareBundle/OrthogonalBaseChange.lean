@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.TorsionTestPoints
-import algebraic_geometry.picard.poincare_bundle.TestSchemeLift
+import AlgebraicGeometry.Picard.PoincareBundle.TorsionTestPoints
+import AlgebraicGeometry.Picard.PoincareBundle.TestSchemeLift
 
 /-! # Orthogonal Base Change -/
 

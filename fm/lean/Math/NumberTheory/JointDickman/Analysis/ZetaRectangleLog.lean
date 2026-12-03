@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.ZetaContourRegion
+import NumberTheory.JointDickman.Analysis.ZetaContourRegion
 import Mathlib.Analysis.Convex.Contractible
 
 namespace OAI

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.Freeze
-import combinatorics.k_median_recovery.recovery.GetRow
+import Combinatorics.KMedianRecovery.Recovery.Freeze
+import Combinatorics.KMedianRecovery.Recovery.GetRow
 
 namespace OAI
 

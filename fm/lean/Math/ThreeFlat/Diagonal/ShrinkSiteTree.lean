@@ -1,9 +1,9 @@
-import three_flat.diagonal.HistoryMaskOrder
-import three_flat.diagonal.FixedTileCapacity
-import three_flat.diagonal.HistoryOccupiedTrees
-import three_flat.diagonal.ShrinkHistoryWires
-import three_flat.diagonal.ShrinkActiveSites
-import three_flat.diagonal.HistogramPartyBudget
+import ThreeFlat.Diagonal.HistoryMaskOrder
+import ThreeFlat.Diagonal.FixedTileCapacity
+import ThreeFlat.Diagonal.HistoryOccupiedTrees
+import ThreeFlat.Diagonal.ShrinkHistoryWires
+import ThreeFlat.Diagonal.ShrinkActiveSites
+import ThreeFlat.Diagonal.HistogramPartyBudget
 
 namespace OAI
 /-! # Actual compact-site tree for one physical shrink

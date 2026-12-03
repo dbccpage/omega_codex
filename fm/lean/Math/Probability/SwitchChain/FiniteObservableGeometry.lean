@@ -1,5 +1,5 @@
-import probability.switch_chain.FiniteEventVectors
-import probability.switch_chain.PairFibers
+import Probability.SwitchChain.FiniteEventVectors
+import Probability.SwitchChain.PairFibers
 
 namespace OAI
 

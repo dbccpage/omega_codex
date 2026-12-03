@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.AtomicRequirements
+import Computability.DegreeRigidity.Syntax.AtomicRequirements
 
 namespace OAI
 

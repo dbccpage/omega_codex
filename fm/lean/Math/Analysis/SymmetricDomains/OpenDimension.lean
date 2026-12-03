@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.VanishingIdealPrime
+import Analysis.SymmetricDomains.VanishingIdealPrime
 
 namespace OAI
 

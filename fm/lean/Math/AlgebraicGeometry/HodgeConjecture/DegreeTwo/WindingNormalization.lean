@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.WindingComparisonEq
-import algebraic_geometry.hodge_conjecture.degree_two.PeriodEdges
-import algebraic_geometry.hodge_conjecture.degree_two.LoopEvaluationEq
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.WindingComparisonEq
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.PeriodEdges
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LoopEvaluationEq
 
 /-! # Winding Normalization -/
 

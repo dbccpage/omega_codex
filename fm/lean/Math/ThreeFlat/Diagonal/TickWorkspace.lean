@@ -1,5 +1,5 @@
-import three_flat.diagonal.TickScratchRegion
-import three_flat.diagonal.TickGreedyWord
+import ThreeFlat.Diagonal.TickScratchRegion
+import ThreeFlat.Diagonal.TickGreedyWord
 import Mathlib.Tactic.Positivity
 
 namespace OAI

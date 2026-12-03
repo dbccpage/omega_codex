@@ -1,5 +1,5 @@
-import analysis.pde.concentration.AngularCutoff
-import analysis.pde.concentration.GaussianPrefactor
+import Analysis.PDE.Concentration.AngularCutoff
+import Analysis.PDE.Concentration.GaussianPrefactor
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

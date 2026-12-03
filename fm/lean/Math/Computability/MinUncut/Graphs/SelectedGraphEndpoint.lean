@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.machines.MachineTableIteration
-import computability.min_uncut.graphs.GeneratedGraph
-import computability.min_uncut.estimates.SelectedSyntax
+import Computability.MinUncut.Machines.MachineTableIteration
+import Computability.MinUncut.Graphs.GeneratedGraph
+import Computability.MinUncut.Estimates.SelectedSyntax
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalStagedChart
-import computability.border_vnp.DiagonalSpecializedHistory
+import Computability.BorderVNP.DiagonalStagedChart
+import Computability.BorderVNP.DiagonalSpecializedHistory
 
 /-! # The same finite-field scalar advice in a fixed geometric replay -/
 

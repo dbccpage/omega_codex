@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.support.SymmetricRegions
-import representation_theory.universal_square.support.UnionRowChecker
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Support.SymmetricRegions
+import RepresentationTheory.UniversalSquare.Support.UnionRowChecker
 
 namespace OAI
 

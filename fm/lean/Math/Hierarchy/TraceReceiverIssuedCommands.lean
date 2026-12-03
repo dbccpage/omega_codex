@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverCommands
-import hierarchy.TraceReceiverCursor
+import Hierarchy.TraceReceiverCommands
+import Hierarchy.TraceReceiverCursor
 
 namespace OAI
 /-! # The selected numeric tasks after command emission and cursor initialization -/

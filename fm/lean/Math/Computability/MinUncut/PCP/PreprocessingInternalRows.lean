@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.pcp.PreprocessingPaddingOffsets
+import Computability.MinUncut.PCP.PreprocessingPaddingOffsets
 
 namespace OAI
 

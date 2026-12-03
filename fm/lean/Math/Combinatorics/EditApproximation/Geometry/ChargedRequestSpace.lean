@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.ChargedGlobalQuery
-import combinatorics.edit_approximation.refinement.PhysicalRequestBits
-import combinatorics.edit_approximation.binary.BinaryMemoSpace
+import Combinatorics.EditApproximation.Geometry.ChargedGlobalQuery
+import Combinatorics.EditApproximation.Refinement.PhysicalRequestBits
+import Combinatorics.EditApproximation.Binary.BinaryMemoSpace
 
 namespace OAI
 

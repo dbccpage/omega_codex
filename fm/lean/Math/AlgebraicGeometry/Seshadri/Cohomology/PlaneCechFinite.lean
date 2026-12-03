@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.PlaneModules
+import AlgebraicGeometry.Seshadri.Sheaves.PlaneModules
 
 namespace OAI
 

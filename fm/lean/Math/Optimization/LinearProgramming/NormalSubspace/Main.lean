@@ -1,7 +1,7 @@
-import optimization.linear_programming.normal_subspace.Joined
-import optimization.linear_programming.geometry.BorderFixedService
-import optimization.linear_programming.normal_subspace.Spec
-import optimization.linear_programming.primal_dual.InputSize
+import Optimization.LinearProgramming.NormalSubspace.Joined
+import Optimization.LinearProgramming.Geometry.BorderFixedService
+import Optimization.LinearProgramming.NormalSubspace.Spec
+import Optimization.LinearProgramming.PrimalDual.InputSize
 
 /-! The two uniform primitive algorithms yield a fixed marked-subspace program
 on the ordinary scalar encoding. The instruction clock is independent of the

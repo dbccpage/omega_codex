@@ -1,5 +1,5 @@
-import computability.integer_multiplication.bits.Word
-import computability.near_square_root.ShortWordError
+import Computability.IntegerMultiplication.Bits.Word
+import Computability.NearSquareRoot.ShortWordError
 
 /-! # Signed fixed-point record products
 

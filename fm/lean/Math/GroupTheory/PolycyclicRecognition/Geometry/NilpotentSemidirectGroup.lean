@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialDerivationAction
-import group_theory.polycyclic_recognition.algebra.NilpotentPolynomialOperations
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialDerivationAction
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentPolynomialOperations
 import Mathlib.GroupTheory.SemidirectProduct
 
 namespace OAI

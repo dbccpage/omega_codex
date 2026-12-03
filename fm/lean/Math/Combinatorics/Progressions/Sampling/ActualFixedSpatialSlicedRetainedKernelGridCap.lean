@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.ActualFixedSpatialSlicedRetainedKernelComparison
+import Combinatorics.Progressions.Linear.ActualFixedSpatialSlicedRetainedKernelComparison
 
 namespace OAI
 

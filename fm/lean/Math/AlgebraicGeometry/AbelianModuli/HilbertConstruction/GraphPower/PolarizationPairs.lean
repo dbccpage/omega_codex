@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bilinear.DiagonalPowerRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.ClassPairing
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.ClassPowers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bilinear.DiagonalPowerRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.ClassPairing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.ClassPowers
 
 /-! # Polarization Pairs -/
 

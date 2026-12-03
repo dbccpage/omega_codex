@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.ComplexCovectorWedge
-import analysis.circle_domains.sobolev.CircleEnergy
-import analysis.circle_domains.topology.CircleChainRule
+import Analysis.CircleDomains.Sobolev.ComplexCovectorWedge
+import Analysis.CircleDomains.Sobolev.CircleEnergy
+import Analysis.CircleDomains.Topology.CircleChainRule
 import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 

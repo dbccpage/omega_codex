@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.ExpressionPostfix
-import computability.quantum_factoring.BitStackSumInjection
-import computability.quantum_factoring.EmissionFurther
+import Computability.QuantumFactoring.ExpressionPostfix
+import Computability.QuantumFactoring.BitStackSumInjection
+import Computability.QuantumFactoring.EmissionFurther
 
 namespace OAI
 

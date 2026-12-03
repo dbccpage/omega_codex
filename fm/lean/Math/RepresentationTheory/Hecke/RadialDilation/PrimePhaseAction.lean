@@ -1,6 +1,6 @@
-import representation_theory.hecke.radial_dilation.PrimeMatrixAction
-import representation_theory.hecke.radial_dilation.SymplecticSwap
-import representation_theory.hecke.radial_dilation.FunctionSumMap
+import RepresentationTheory.Hecke.RadialDilation.PrimeMatrixAction
+import RepresentationTheory.Hecke.RadialDilation.SymplecticSwap
+import RepresentationTheory.Hecke.RadialDilation.FunctionSumMap
 
 /-! # Prime Phase Action -/
 

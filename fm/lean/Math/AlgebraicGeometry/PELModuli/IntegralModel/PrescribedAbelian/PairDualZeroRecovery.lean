@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairPoincare
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairDualZeroSquare
-import algebraic_geometry.pel_moduli.integral_model.scalar_poincare.DualFrame
-import algebraic_geometry.pel_moduli.integral_model.line.IsoFromDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairPoincare
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairDualZeroSquare
+import AlgebraicGeometry.PELModuli.IntegralModel.ScalarPoincare.DualFrame
+import AlgebraicGeometry.PELModuli.IntegralModel.Line.IsoFromDescent
 
 /-! # Pair Dual Zero Recovery -/
 

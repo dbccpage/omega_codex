@@ -1,7 +1,7 @@
-import computability.perfect_completeness.foundations.HierarchicalFrozenTablesLemmas
-import computability.perfect_completeness.sampling.RationalFiniteLawLemmas
-import computability.perfect_completeness.sampling.WholeArraySampler
-import computability.unique_games.foundations.SamplingLemmas
+import Computability.PerfectCompleteness.Foundations.HierarchicalFrozenTablesLemmas
+import Computability.PerfectCompleteness.Sampling.RationalFiniteLawLemmas
+import Computability.PerfectCompleteness.Sampling.WholeArraySampler
+import Computability.UniqueGames.Foundations.SamplingLemmas
 
 namespace OAI
 

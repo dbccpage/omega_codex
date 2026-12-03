@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.PrimeFiltration
+import AlgebraicGeometry.Divisors.LineBundles.PrimeFiltration
 
 /-! # Subquotient Image -/
 

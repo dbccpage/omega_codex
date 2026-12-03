@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.algebraic.Map
-import algebraic_geometry.comparison.betti.SeparatedPointTopology
-import algebraic_geometry.comparison.betti.smooth.Components
+import AlgebraicGeometry.Comparison.Betti.Algebraic.Map
+import AlgebraicGeometry.Comparison.Betti.SeparatedPointTopology
+import AlgebraicGeometry.Comparison.Betti.Smooth.Components
 
 /-! # Reference Congruence -/
 

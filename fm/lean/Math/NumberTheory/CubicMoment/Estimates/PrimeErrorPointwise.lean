@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.StructuredMeanValue
-import number_theory.cubic_moment.estimates.QuantitativeNoncube
-import number_theory.cubic_moment.estimates.StructuredSupportBounds
+import NumberTheory.CubicMoment.Estimates.StructuredMeanValue
+import NumberTheory.CubicMoment.Estimates.QuantitativeNoncube
+import NumberTheory.CubicMoment.Estimates.StructuredSupportBounds
 
 namespace OAI
 

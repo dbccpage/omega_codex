@@ -1,4 +1,4 @@
-import topology.coarse_assembly.GraphFiberOperators
+import Topology.CoarseAssembly.GraphFiberOperators
 import Mathlib.Combinatorics.SimpleGraph.Metric
 
 namespace OAI

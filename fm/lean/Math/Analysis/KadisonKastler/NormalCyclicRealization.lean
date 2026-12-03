@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.NormalEquivOnto
-import analysis.kadison_kastler.ProductStateCentralizer
+import Analysis.KadisonKastler.NormalEquivOnto
+import Analysis.KadisonKastler.ProductStateCentralizer
 
 namespace OAI
 

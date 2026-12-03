@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ConvexRowAverages
-import analysis.kadison_kastler.RowReplication
+import Analysis.KadisonKastler.ConvexRowAverages
+import Analysis.KadisonKastler.RowReplication
 
 namespace OAI
 

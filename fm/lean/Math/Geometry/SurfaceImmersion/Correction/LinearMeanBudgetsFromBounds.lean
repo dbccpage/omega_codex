@@ -1,8 +1,8 @@
-import geometry.surface_immersion.atlas.LinearPhaseDerivativeBounds
-import geometry.surface_immersion.geometry.TensorPullbackNorm
-import geometry.surface_immersion.correction.LinearPhaseMeanGeometry
-import geometry.immersion.closed_surface.LocalMean
-import geometry.surface_immersion.correction.WeightedPolynomialBounds
+import Geometry.SurfaceImmersion.Atlas.LinearPhaseDerivativeBounds
+import Geometry.SurfaceImmersion.Geometry.TensorPullbackNorm
+import Geometry.SurfaceImmersion.Correction.LinearPhaseMeanGeometry
+import Geometry.Immersion.ClosedSurface.LocalMean
+import Geometry.SurfaceImmersion.Correction.WeightedPolynomialBounds
 
 namespace OAI
 

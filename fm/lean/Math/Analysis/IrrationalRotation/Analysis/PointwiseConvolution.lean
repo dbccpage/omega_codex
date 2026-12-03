@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.ConvolutionRatios
-import analysis.irrational_rotation.analysis.MaskedConvolutionTail
+import Analysis.IrrationalRotation.Analysis.ConvolutionRatios
+import Analysis.IrrationalRotation.Analysis.MaskedConvolutionTail
 
 namespace OAI
 

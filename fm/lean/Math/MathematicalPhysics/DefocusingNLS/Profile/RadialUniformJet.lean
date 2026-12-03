@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialUniformAnnulus
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformAnnulus
 
 namespace OAI
 

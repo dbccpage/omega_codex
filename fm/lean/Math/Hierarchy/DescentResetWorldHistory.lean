@@ -1,8 +1,8 @@
-import hierarchy.DescentBoundedWorldHistory
-import hierarchy.DescentOrderedReentryBasic
-import hierarchy.DescentCanonicalBank
-import hierarchy.DescentTrunkBitHistory
-import hierarchy.DescentReentryGroupStage
+import Hierarchy.DescentBoundedWorldHistory
+import Hierarchy.DescentOrderedReentryBasic
+import Hierarchy.DescentCanonicalBank
+import Hierarchy.DescentTrunkBitHistory
+import Hierarchy.DescentReentryGroupStage
 
 namespace OAI
 /-! # Local bit histories on the actual installed trivalent reset graph -/

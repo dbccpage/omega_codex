@@ -1,4 +1,4 @@
-import probability.continuum_transition.GibbsQuadratic
+import Probability.ContinuumTransition.GibbsQuadratic
 
 namespace OAI
 

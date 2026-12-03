@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.Unfolding
+import Dynamics.TriangleBilliards.Unfolding
 
 namespace OAI
 

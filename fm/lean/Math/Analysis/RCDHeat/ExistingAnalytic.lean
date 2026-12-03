@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.rcd_heat.GeodesicMarginalCompact
-import analysis.rcd_heat.ProbabilityCutoff
+import Analysis.RCDHeat.GeodesicMarginalCompact
+import Analysis.RCDHeat.ProbabilityCutoff
 
 namespace OAI
 

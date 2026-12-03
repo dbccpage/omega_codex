@@ -1,6 +1,6 @@
-import hierarchy.DescentFundedIssuedValues
-import hierarchy.DescentFundedRootObservation
-import hierarchy.DescentFundedMixerReturn
+import Hierarchy.DescentFundedIssuedValues
+import Hierarchy.DescentFundedRootObservation
+import Hierarchy.DescentFundedMixerReturn
 
 namespace OAI
 /-! # The paid output of a real reset occurrence on every stored row -/

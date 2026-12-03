@@ -1,8 +1,8 @@
-import combinatorics.balanced_ryser.profiles.ProfileLimitLaws
-import combinatorics.balanced_ryser.profiles.ProfileMarginalContinuity
-import combinatorics.balanced_ryser.selection.OccupancyRowIntegral
-import combinatorics.balanced_ryser.selection.ProfileOccupancy2
-import combinatorics.balanced_ryser.selection.RobustOccupancyAssembly
+import Combinatorics.BalancedRyser.Profiles.ProfileLimitLaws
+import Combinatorics.BalancedRyser.Profiles.ProfileMarginalContinuity
+import Combinatorics.BalancedRyser.Selection.OccupancyRowIntegral
+import Combinatorics.BalancedRyser.Selection.ProfileOccupancy2
+import Combinatorics.BalancedRyser.Selection.RobustOccupancyAssembly
 
 namespace OAI
 

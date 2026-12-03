@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.module_cech.Pushforward
-import number_theory.padic_hodge.integral_comparison.intrinsic_ordered.CoefficientProjection
-import number_theory.padic_hodge.integral_comparison.ordered_cech.Reindex
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.Pushforward
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicOrdered.CoefficientProjection
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.Reindex
 
 /-! # Pushforward Ordered Coordinates -/
 

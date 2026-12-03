@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.SupportedOpenIdealUniqueness
-import algebraic_geometry.resolution.blowups.smooth.GlobalCoefficientEtalePullback
+import AlgebraicGeometry.Resolution.Blowups.SupportedOpenIdealUniqueness
+import AlgebraicGeometry.Resolution.Blowups.Smooth.GlobalCoefficientEtalePullback
 
 /-! # Order Supported Center Naturality -/
 

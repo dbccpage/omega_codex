@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.jets.GeometricCommonBlock
+import MathematicalPhysics.Boltzmann.Jets.GeometricCommonBlock
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.finite.Frames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Finite.Frames
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 
 /-! # Map -/

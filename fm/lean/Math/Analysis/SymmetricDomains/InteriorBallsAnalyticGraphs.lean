@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.BishopTransverseNoncollapse
+import Analysis.SymmetricDomains.BishopTransverseNoncollapse
 
 namespace OAI
 

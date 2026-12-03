@@ -1,5 +1,5 @@
-import three_flat.ram.PhysicalInputPhases
-import three_flat.diagonal.TickScratchRegion
+import ThreeFlat.RAM.PhysicalInputPhases
+import ThreeFlat.Diagonal.TickScratchRegion
 
 namespace OAI
 /-! # Native receiver-local copy of all eight published fields into S44 -/

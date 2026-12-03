@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.SmoothRankinBounds
-import number_theory.egyptian_fractions.PrimeReciprocalSharp
+import NumberTheory.EgyptianFractions.SmoothRankinBounds
+import NumberTheory.EgyptianFractions.PrimeReciprocalSharp
 
 namespace OAI
 noncomputable section

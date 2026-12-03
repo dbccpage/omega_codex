@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.MatrixFlatten
-import analysis.commutator.BlockDilationBound
+import Analysis.Commutator.MatrixFlatten
+import Analysis.Commutator.BlockDilationBound
 
 namespace OAI
 

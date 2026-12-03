@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.relative.NormalizationFields
-import algebraic_geometry.intersection_theory.projection_formula.normalization.Functor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.NormalizationFields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.Functor
 
 /-! # Birational Factor -/
 

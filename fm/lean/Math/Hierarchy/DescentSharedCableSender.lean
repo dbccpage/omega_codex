@@ -1,4 +1,4 @@
-import hierarchy.DescentSharedCableExchange
+import Hierarchy.DescentSharedCableExchange
 
 namespace OAI
 /-! # Sending a short outgoing ordinal from a true bounded signed panel -/

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTallyOperandRead
-import computability.border_vnp.DiagonalTallyReportGuess
-import computability.border_vnp.PackedReportWriterDecoded
+import Computability.BorderVNP.DiagonalTallyOperandRead
+import Computability.BorderVNP.DiagonalTallyReportGuess
+import Computability.BorderVNP.PackedReportWriterDecoded
 
 /-! # Traversing the actual compact owned cells and their retained bottom bundles -/
 

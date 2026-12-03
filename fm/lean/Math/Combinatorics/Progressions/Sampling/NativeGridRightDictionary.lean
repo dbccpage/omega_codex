@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeRationalRepresentatives
+import Combinatorics.Progressions.Estimates.NativeRationalRepresentatives
 
 namespace OAI
 

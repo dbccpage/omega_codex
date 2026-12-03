@@ -1,7 +1,7 @@
-import measure_theory.falconer.fourier.ParametricJets
-import measure_theory.falconer.estimates.LaplacianIsometry
-import measure_theory.falconer.fourier.StationaryTransport
-import measure_theory.falconer.fourier.StationaryCoefficients
+import MeasureTheory.Falconer.Fourier.ParametricJets
+import MeasureTheory.Falconer.Estimates.LaplacianIsometry
+import MeasureTheory.Falconer.Fourier.StationaryTransport
+import MeasureTheory.Falconer.Fourier.StationaryCoefficients
 
 namespace OAI
 

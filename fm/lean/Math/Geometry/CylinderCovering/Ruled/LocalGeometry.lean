@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.ruled.LocalDefinitions
-import geometry.cylinder_covering.ruled.CellGeometry
-import geometry.cylinder_covering.convexity.CompactC1Remainder
+import Geometry.CylinderCovering.Ruled.LocalDefinitions
+import Geometry.CylinderCovering.Ruled.CellGeometry
+import Geometry.CylinderCovering.Convexity.CompactC1Remainder
 
 namespace OAI
 

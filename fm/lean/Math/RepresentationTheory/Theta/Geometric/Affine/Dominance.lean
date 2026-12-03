@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.AffineChartSectionCoordinates
+import RepresentationTheory.Theta.Geometric.AffineChartSectionCoordinates
 import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 
 /-! # Dominance -/

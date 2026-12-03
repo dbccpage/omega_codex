@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaHeightBandCore
-import number_theory.cubic_moment.theta.CubicThetaIncomingLocalFinite
+import NumberTheory.CubicMoment.Theta.CubicThetaHeightBandCore
+import NumberTheory.CubicMoment.Theta.CubicThetaIncomingLocalFinite
 
 namespace OAI
 

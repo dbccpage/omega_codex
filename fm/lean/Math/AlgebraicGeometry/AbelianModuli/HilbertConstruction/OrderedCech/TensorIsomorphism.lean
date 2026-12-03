@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.TensorComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.TensorComplex
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 

@@ -1,5 +1,5 @@
-import probability.sle.loewner.InitialForwardKernelLimit
-import probability.sle.loewner.CapacityParameterContinuity
+import Probability.SLE.Loewner.InitialForwardKernelLimit
+import Probability.SLE.Loewner.CapacityParameterContinuity
 import Mathlib.Analysis.Calculus.Deriv.Slope
 
 namespace OAI

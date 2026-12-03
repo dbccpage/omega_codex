@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.stationary.ArrayClosed
+import Probability.Ballisticity.Stationary.ArrayClosed
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine_space.SourceChowPointClass
-import algebraic_geometry.divisors.line_bundles.line_bundle.SeparatedChowPower
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.SourceChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.SeparatedChowPower
 
 /-! # Chow Degree Congr -/
 

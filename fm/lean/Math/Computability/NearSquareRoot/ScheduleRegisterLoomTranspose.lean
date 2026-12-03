@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleRegisterLoomSeries
+import Computability.NearSquareRoot.ScheduleRegisterLoomSeries
 
 /-!
 # A three-register compiler for P192's narrow transpose

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningConeError
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningConeError
 
 namespace OAI
 

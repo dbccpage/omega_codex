@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalExternalFreeGroups
-import computability.border_vnp.DiagonalExternalSew
-import computability.border_vnp.DiagonalExternalSewAncestry
-import computability.border_vnp.PackedGridExternal
+import Computability.BorderVNP.DiagonalExternalFreeGroups
+import Computability.BorderVNP.DiagonalExternalSew
+import Computability.BorderVNP.DiagonalExternalSewAncestry
+import Computability.BorderVNP.PackedGridExternal
 
 /-! # The physically sewn pack with one free argument word per team and grid site
 

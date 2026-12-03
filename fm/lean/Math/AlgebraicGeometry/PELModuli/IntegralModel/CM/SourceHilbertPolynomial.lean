@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.cm.EmbeddedGraphPowers
-import algebraic_geometry.pel_moduli.integral_model.SourcePowerHilbertPolynomial
-import algebraic_geometry.pel_moduli.integral_model.SegreSectionPowers
-import algebraic_geometry.pel_moduli.integral_model.presentations.Coefficient
+import AlgebraicGeometry.PELModuli.IntegralModel.CM.EmbeddedGraphPowers
+import AlgebraicGeometry.PELModuli.IntegralModel.SourcePowerHilbertPolynomial
+import AlgebraicGeometry.PELModuli.IntegralModel.SegreSectionPowers
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.Coefficient
 
 /-! # Source Hilbert Polynomial -/
 

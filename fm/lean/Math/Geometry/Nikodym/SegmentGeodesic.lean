@@ -1,8 +1,8 @@
-import geometry.nikodym.beltrami.Reparam
-import geometry.nikodym.abstract.InverseGeodesic
-import geometry.nikodym.SegmentReparamLength
-import geometry.nikodym.PositiveTimeChange
-import geometry.nikodym.SegmentNeighborhood
+import Geometry.Nikodym.Beltrami.Reparam
+import Geometry.Nikodym.Abstract.InverseGeodesic
+import Geometry.Nikodym.SegmentReparamLength
+import Geometry.Nikodym.PositiveTimeChange
+import Geometry.Nikodym.SegmentNeighborhood
 
 noncomputable section
 open Set Bundle Manifold

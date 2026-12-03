@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.SmoothNewton
-import analysis.coulomb_ionization.thomas_fermi.RadialShellPotential
+import Analysis.CoulombIonization.Variational.SmoothNewton
+import Analysis.CoulombIonization.ThomasFermi.RadialShellPotential
 
 namespace OAI
 

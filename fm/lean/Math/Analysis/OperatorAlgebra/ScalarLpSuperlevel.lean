@@ -1,4 +1,4 @@
-import analysis.operator_algebra.ScalarLpContinuousCutoffs
+import Analysis.OperatorAlgebra.ScalarLpContinuousCutoffs
 
 namespace OAI
 

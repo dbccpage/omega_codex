@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.EventualPolynomialIdentity
+import AlgebraicGeometry.SheafCohomology.Projective.EventualPolynomialIdentity
 import Mathlib.Analysis.Polynomial.Basic
 import Mathlib.Analysis.Normed.Group.Rat
 

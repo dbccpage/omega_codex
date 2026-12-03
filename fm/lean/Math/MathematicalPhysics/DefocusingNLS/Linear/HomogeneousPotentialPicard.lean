@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousWeightedDuhamel
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousWeightedDuhamel
 import Mathlib.Topology.Order.ProjIcc
 import Mathlib.Topology.MetricSpace.Contracting
 import Mathlib.Topology.ContinuousMap.Compact

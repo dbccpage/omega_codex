@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.KernelTowerResolution
+import NumberTheory.PadicHodge.IntegralComparison.KernelTowerResolution
 
 /-! # Kernel Tower Map -/
 

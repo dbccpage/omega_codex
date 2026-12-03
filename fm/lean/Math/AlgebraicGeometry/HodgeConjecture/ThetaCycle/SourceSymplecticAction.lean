@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.CoordinateComparison
-import algebraic_geometry.hodge_conjecture.theta_cycle.ComplexTransition
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallActionMatrix
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CoordinateComparison
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ComplexTransition
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallActionMatrix
 
 /-! # Source Symplectic Action -/
 

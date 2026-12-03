@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.cubic.CubicMatching
-import analysis.mutually_unbiased.cubic.FiveCycle
+import Analysis.MutuallyUnbiased.Cubic.CubicMatching
+import Analysis.MutuallyUnbiased.Cubic.FiveCycle
 
 namespace OAI
 

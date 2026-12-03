@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.radial.InducedFieldDefinitions
-import geometry.cylinder_covering.radial.Nilpotent
+import Geometry.CylinderCovering.Radial.InducedFieldDefinitions
+import Geometry.CylinderCovering.Radial.Nilpotent
 
 namespace OAI
 

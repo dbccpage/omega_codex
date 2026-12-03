@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.FieldProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.FieldProjectivity
 
 /-! # Residue Fiber Ampleness -/
 

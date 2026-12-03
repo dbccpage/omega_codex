@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.CheegerResolventDavies
-import geometry.weak_hessian.heat_flow.CheegerHeatDavies
-import geometry.weak_hessian.sobolev.Integral
-import geometry.weak_hessian.heat_flow.CheegerHeatContinuous
-import geometry.weak_hessian.measure.RadialCutoffLp
+import Geometry.WeakHessian.HeatFlow.CheegerResolventDavies
+import Geometry.WeakHessian.HeatFlow.CheegerHeatDavies
+import Geometry.WeakHessian.Sobolev.Integral
+import Geometry.WeakHessian.HeatFlow.CheegerHeatContinuous
+import Geometry.WeakHessian.Measure.RadialCutoffLp
 
 namespace OAI
 

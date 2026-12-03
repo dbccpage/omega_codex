@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.CountSelection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.CountSelection
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring

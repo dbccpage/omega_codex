@@ -1,9 +1,9 @@
 import Mathlib
-import topology.artin_groups.harmonic.FusionQuiverCartan
-import topology.artin_groups.complexes.ComplexPacketLowerBound
-import topology.artin_groups.harmonic.FusionExpandedWordAction
-import topology.artin_groups.harmonic.RowReflectWordReverse
-import topology.artin_groups.complexes.LowerTruncationLayerFloor
+import Topology.ArtinGroups.Harmonic.FusionQuiverCartan
+import Topology.ArtinGroups.Complexes.ComplexPacketLowerBound
+import Topology.ArtinGroups.Harmonic.FusionExpandedWordAction
+import Topology.ArtinGroups.Harmonic.RowReflectWordReverse
+import Topology.ArtinGroups.Complexes.LowerTruncationLayerFloor
 
 namespace OAI
 

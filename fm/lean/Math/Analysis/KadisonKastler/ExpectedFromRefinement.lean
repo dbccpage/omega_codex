@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ExpectedFromCentralTests
-import analysis.kadison_kastler.CentralRefinementSequence
-import analysis.kadison_kastler.MatrixCentralVectorTests
+import Analysis.KadisonKastler.ExpectedFromCentralTests
+import Analysis.KadisonKastler.CentralRefinementSequence
+import Analysis.KadisonKastler.MatrixCentralVectorTests
 
 namespace OAI
 

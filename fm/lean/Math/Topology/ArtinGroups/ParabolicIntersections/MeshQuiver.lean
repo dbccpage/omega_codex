@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.MeshGraphNilpotence
-import topology.artin_groups.parabolic_intersections.MeshNilpotence
+import Topology.ArtinGroups.ParabolicIntersections.MeshGraphNilpotence
+import Topology.ArtinGroups.ParabolicIntersections.MeshNilpotence
 import Mathlib.RingTheory.Congruence.Basic
 
 namespace OAI

@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.incidence.AffineDirectionCounting
-import combinatorics.balanced_ryser.local.InjectionAuxiliaryExposure
-import combinatorics.balanced_ryser.local.InjectionExposure
+import Combinatorics.BalancedRyser.Incidence.AffineDirectionCounting
+import Combinatorics.BalancedRyser.Local.InjectionAuxiliaryExposure
+import Combinatorics.BalancedRyser.Local.InjectionExposure
 
 namespace OAI
 

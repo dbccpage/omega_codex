@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.MachineSimulation
+import Combinatorics.VariableWL.MachineSimulation
 
 namespace OAI
 

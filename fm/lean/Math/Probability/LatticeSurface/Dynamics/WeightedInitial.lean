@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.dynamics.WeightedInitialSupport
+import Probability.LatticeSurface.Dynamics.WeightedInitialSupport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.geometry.NormalizedRiemannUniqueness
+import Probability.SLE.Geometry.NormalizedRiemannUniqueness
 import Mathlib.Analysis.Calculus.Deriv.Star
 
 namespace OAI

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalDeployedIssuedPrefixPost
+import Computability.BorderVNP.DiagonalDeployedIssuedPrefixPost
 
 /-! # Fixed physical operands for each issued post-call proof -/
 

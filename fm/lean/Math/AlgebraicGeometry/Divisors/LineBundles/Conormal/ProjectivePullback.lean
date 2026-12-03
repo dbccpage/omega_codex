@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.augmented.ConormalLocalization
+import AlgebraicGeometry.Divisors.LineBundles.Augmented.ConormalLocalization
 
 /-! # Projective Pullback -/
 

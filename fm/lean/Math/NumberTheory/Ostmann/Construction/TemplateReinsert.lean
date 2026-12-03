@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.Template
+import NumberTheory.Ostmann.Construction.Template
 
 namespace OAI
 

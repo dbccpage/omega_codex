@@ -1,6 +1,6 @@
-import computability.border_vnp.CellPacketGeometryOriginalRoster
-import computability.border_vnp.CellPacketGeometryHistoryCells
-import computability.border_vnp.PackedOriginalDescriptionRows
+import Computability.BorderVNP.CellPacketGeometryOriginalRoster
+import Computability.BorderVNP.CellPacketGeometryHistoryCells
+import Computability.BorderVNP.PackedOriginalDescriptionRows
 
 /-! # Authentic input-entry addresses for the real cells of the history geometry
 

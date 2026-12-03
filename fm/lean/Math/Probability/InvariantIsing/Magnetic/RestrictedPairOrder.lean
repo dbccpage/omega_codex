@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.RestrictedPairRecursion
+import Probability.InvariantIsing.Magnetic.RestrictedPairRecursion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.central_action.UnitContinuation
-import algebraic_geometry.abelian_scheme.central_action.UnitLocalIsos
+import AlgebraicGeometry.AbelianScheme.CentralAction.UnitContinuation
+import AlgebraicGeometry.AbelianScheme.CentralAction.UnitLocalIsos
 
 /-! # Open Line Overlap -/
 

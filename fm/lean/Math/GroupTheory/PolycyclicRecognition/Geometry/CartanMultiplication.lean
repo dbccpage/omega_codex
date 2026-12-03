@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.CompactLifts
+import GroupTheory.PolycyclicRecognition.Analysis.CompactLifts
 import Mathlib.GroupTheory.SemidirectProduct
 import Mathlib.Topology.Algebra.OpenSubgroup
 import Mathlib.Topology.Connected.Clopen

@@ -1,5 +1,5 @@
-import hierarchy.DescentInputTerminals
-import hierarchy.DescentSparseWordOrder
+import Hierarchy.DescentInputTerminals
+import Hierarchy.DescentSparseWordOrder
 import Mathlib.Algebra.Order.Floor.Semifield
 
 namespace OAI

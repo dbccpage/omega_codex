@@ -1,7 +1,7 @@
-import geometry.nodal_sets.elliptic.ShiftedCenterDistance
-import geometry.nodal_sets.waves.LatticeDerivativeTail
-import geometry.nodal_sets.waves.LatticeNonmainDecay
-import geometry.nodal_sets.waves.LatticeVarianceComparison
+import Geometry.NodalSets.Elliptic.ShiftedCenterDistance
+import Geometry.NodalSets.Waves.LatticeDerivativeTail
+import Geometry.NodalSets.Waves.LatticeNonmainDecay
+import Geometry.NodalSets.Waves.LatticeVarianceComparison
 
 namespace OAI
 

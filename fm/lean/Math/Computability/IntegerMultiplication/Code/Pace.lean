@@ -1,6 +1,6 @@
-import computability.integer_multiplication.code.Loop
+import Computability.IntegerMultiplication.Code.Loop
 -- imports for chamber duplication; perhaps factor later
-import computability.integer_multiplication.packed.Mixture
+import Computability.IntegerMultiplication.Packed.Mixture
 
 namespace OAI
 namespace Computability

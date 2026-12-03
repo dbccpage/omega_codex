@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.lattices.NilpotentLatticeDerivationLog
-import group_theory.polycyclic_recognition.geometry.RealSemisimpleLieLogarithm
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentLatticeDerivationLog
+import GroupTheory.PolycyclicRecognition.Geometry.RealSemisimpleLieLogarithm
 
 namespace OAI
 

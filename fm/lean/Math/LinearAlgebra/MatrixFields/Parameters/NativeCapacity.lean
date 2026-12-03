@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.entropy.InitialLeafRates
+import LinearAlgebra.MatrixFields.Entropy.InitialLeafRates
 
 namespace OAI
 

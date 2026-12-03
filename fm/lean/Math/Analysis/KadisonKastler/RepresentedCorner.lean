@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.Algebra
-import analysis.factor_generation.MatrixSequence
+import Analysis.KadisonKastler.Algebra
+import Analysis.FactorGeneration.MatrixSequence
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 namespace OAI

@@ -1,4 +1,4 @@
-import representation_theory.saxl.StripSupport
+import RepresentationTheory.Saxl.StripSupport
 
 namespace OAI
 

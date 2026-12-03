@@ -1,7 +1,7 @@
-import computability.vpvnp.MacaulaySliceBasis
-import computability.vpvnp.RankCoordinateColumn
-import computability.vpvnp.RankCoordinateCramer
-import computability.vpvnp.RankCoordinateReader
+import Computability.VPVNP.MacaulaySliceBasis
+import Computability.VPVNP.RankCoordinateColumn
+import Computability.VPVNP.RankCoordinateCramer
+import Computability.VPVNP.RankCoordinateReader
 
 /-!
 # From suffix coordinates to the evaluator's linear-step matrices

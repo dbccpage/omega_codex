@@ -1,5 +1,5 @@
-import algebra.depth_five.BidegreeAverages
-import algebra.depth_five.FirstOccupationMoment
+import Algebra.DepthFive.BidegreeAverages
+import Algebra.DepthFive.FirstOccupationMoment
 
 namespace OAI
 

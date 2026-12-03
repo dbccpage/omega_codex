@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.WittCech
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.WittCech
 
 /-! # Witt Augmentation -/
 

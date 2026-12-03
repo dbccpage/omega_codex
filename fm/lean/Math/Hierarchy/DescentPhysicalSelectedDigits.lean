@@ -1,4 +1,4 @@
-import hierarchy.DescentResetCarriedOwner
+import Hierarchy.DescentResetCarriedOwner
 
 namespace OAI
 /-! Packed arithmetic of the real carried, rotor, and surface operand columns. -/

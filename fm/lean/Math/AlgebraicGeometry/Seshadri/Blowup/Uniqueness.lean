@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.blowup.PrincipalCharts
+import AlgebraicGeometry.Seshadri.Blowup.PrincipalCharts
 
 namespace OAI
 

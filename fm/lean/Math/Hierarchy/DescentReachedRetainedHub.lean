@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedRetainedTicket
-import hierarchy.DescentPhysicalTrunkRead
+import Hierarchy.DescentDatedRetainedTicket
+import Hierarchy.DescentPhysicalTrunkRead
 
 namespace OAI
 /-! # Retained node hub status on the measured compact reset actor -/

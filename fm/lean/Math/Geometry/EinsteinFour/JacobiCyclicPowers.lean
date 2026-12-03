@@ -1,4 +1,4 @@
-import geometry.einstein_four.JacobiKernelTrace
+import Geometry.EinsteinFour.JacobiKernelTrace
 import Mathlib.LinearAlgebra.Matrix.SchurComplement
 
 namespace OAI

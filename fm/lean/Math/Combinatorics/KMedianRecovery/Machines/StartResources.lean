@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.CoupledInitial
-import combinatorics.k_median_recovery.machines.BisectionMachine
-import combinatorics.k_median_recovery.recovery.CrossCount
-import combinatorics.k_median_recovery.machines.ResolveResources
+import Combinatorics.KMedianRecovery.Recovery.CoupledInitial
+import Combinatorics.KMedianRecovery.Machines.BisectionMachine
+import Combinatorics.KMedianRecovery.Recovery.CrossCount
+import Combinatorics.KMedianRecovery.Machines.ResolveResources
 
 namespace OAI
 

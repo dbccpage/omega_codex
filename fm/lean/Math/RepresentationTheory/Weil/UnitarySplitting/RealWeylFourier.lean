@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.RealWeylCoefficients
-import representation_theory.weil.unitary_splitting.PartialSchwartzFourier
-import representation_theory.weil.unitary_splitting.WeylSynthesisAdd
+import RepresentationTheory.Weil.UnitarySplitting.RealWeylCoefficients
+import RepresentationTheory.Weil.UnitarySplitting.PartialSchwartzFourier
+import RepresentationTheory.Weil.UnitarySplitting.WeylSynthesisAdd
 
 /-! # Real Weyl Fourier -/
 

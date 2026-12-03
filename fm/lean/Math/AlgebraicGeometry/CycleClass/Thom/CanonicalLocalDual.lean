@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.proper_image.RationalCompactFundamental
-import algebraic_topology.duality.poincare.RelativeRationalEvaluationComparison
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.RationalCompactFundamental
+import AlgebraicTopology.Duality.Poincare.RelativeRationalEvaluationComparison
 
 /-! # Canonical Local Dual -/
 

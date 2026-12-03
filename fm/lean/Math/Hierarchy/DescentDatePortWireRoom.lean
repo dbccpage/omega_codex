@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedRegisterState
-import hierarchy.DescentStageVenueWireRoom
-import hierarchy.DescentResetVenueEnd
+import Hierarchy.DescentDatedRegisterState
+import Hierarchy.DescentStageVenueWireRoom
+import Hierarchy.DescentResetVenueEnd
 
 namespace OAI
 /-! # The original signed bank available at each calendar cut -/

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.FirstAmplifiedActiveCapacitySource
+import NumberTheory.DirichletL.Moments.FirstAmplifiedActiveCapacitySource
 
 namespace OAI
 

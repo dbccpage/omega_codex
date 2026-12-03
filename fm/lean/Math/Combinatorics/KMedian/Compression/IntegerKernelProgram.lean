@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.compression.ComputedIntegerKernel
-import combinatorics.k_median.compression.GaussianBinaryProgram
-import combinatorics.k_median.compression.IntegerListProgram
+import Combinatorics.KMedian.Compression.ComputedIntegerKernel
+import Combinatorics.KMedian.Compression.GaussianBinaryProgram
+import Combinatorics.KMedian.Compression.IntegerListProgram
 
 namespace OAI
 

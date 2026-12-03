@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.cavity.CavitySmoothLimit
-import probability.perceptron.variational.CompactEnvelope
-import probability.perceptron.pressure.PressureMonotone
+import Probability.Perceptron.Cavity.CavitySmoothLimit
+import Probability.Perceptron.Variational.CompactEnvelope
+import Probability.Perceptron.Pressure.PressureMonotone
 
 namespace OAI
 

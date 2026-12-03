@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarFrameBound
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarFrameBound
 
 namespace OAI
 

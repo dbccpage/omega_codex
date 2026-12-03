@@ -1,6 +1,6 @@
-import measure_theory.falconer.geometry.FiniteProjectionSublevels
-import measure_theory.falconer.recursion.FiniteCriticalPotential
-import measure_theory.falconer.recursion.FiniteCountingPotential
+import MeasureTheory.Falconer.Geometry.FiniteProjectionSublevels
+import MeasureTheory.Falconer.Recursion.FiniteCriticalPotential
+import MeasureTheory.Falconer.Recursion.FiniteCountingPotential
 
 namespace OAI
 

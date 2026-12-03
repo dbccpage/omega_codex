@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteEvaluatorCubeOpenProfile
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenProfile
 
 /-! # Physical canonical widths after private placement and demand publication -/
 

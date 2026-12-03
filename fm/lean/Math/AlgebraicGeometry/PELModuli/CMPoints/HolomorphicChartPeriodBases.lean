@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.ChartPeriodLattice
-import algebraic_geometry.pel_moduli.cm_points.HolomorphicPeriodBases
+import ArithmeticGeometry.Descent.CMVariety.ChartPeriodLattice
+import AlgebraicGeometry.PELModuli.CMPoints.HolomorphicPeriodBases
 
 /-! # Holomorphic Chart Period Bases -/
 

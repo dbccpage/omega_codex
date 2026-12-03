@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternInitialRate
-import number_theory.ostmann.arithmetic.MovingPatternPrimeObservable
+import NumberTheory.Ostmann.Arithmetic.MovingPatternInitialRate
+import NumberTheory.Ostmann.Arithmetic.MovingPatternPrimeObservable
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.FiniteSplitting
+import Analysis.TracialSplitting.FiniteSplitting
 
 namespace OAI
 

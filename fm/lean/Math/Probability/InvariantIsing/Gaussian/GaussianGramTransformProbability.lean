@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianGramTransformLimit
+import Probability.InvariantIsing.Gaussian.GaussianGramTransformLimit
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 
 namespace OAI

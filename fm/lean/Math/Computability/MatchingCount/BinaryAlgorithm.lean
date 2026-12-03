@@ -1,4 +1,4 @@
-import computability.matching_count.OddMincut
+import Computability.MatchingCount.OddMincut
 
 namespace OAI
 

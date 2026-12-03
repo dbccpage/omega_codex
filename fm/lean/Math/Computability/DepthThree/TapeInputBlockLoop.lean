@@ -1,4 +1,4 @@
-import computability.depth_three.TapeReadPush
+import Computability.DepthThree.TapeReadPush
 import Mathlib.Data.List.Induction
 import Mathlib.Tactic.Ring
 

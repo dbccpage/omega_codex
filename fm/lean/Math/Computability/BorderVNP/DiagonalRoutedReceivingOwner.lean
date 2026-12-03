@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalRoutedSourceReports
-import computability.border_vnp.RoutingISASignedPrepRange
-import computability.border_vnp.FiniteEvaluatorRouteScheduleOwners
-import computability.border_vnp.CubeRouteCanonicalSchedule
+import Computability.BorderVNP.DiagonalRoutedSourceReports
+import Computability.BorderVNP.RoutingISASignedPrepRange
+import Computability.BorderVNP.FiniteEvaluatorRouteScheduleOwners
+import Computability.BorderVNP.CubeRouteCanonicalSchedule
 
 /-! # The signed packet's chosen receiver at the native group RAM
 

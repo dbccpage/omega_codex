@@ -1,5 +1,5 @@
-import hierarchy.TaggedShorterCompaction
-import three_flat.bit_network.UsedHidden
+import Hierarchy.TaggedShorterCompaction
+import ThreeFlat.BitNetwork.UsedHidden
 
 namespace OAI
 /-! # One cut-open oracle for an entire shorter type

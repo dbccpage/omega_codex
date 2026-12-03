@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrobeniusFrameDiagonal
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrobeniusDiagonalInjectiveHomotopy
-import number_theory.padic_hodge.geometric_comparison.HomotopyPrecomposition
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrobeniusFrameDiagonal
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrobeniusDiagonalInjectiveHomotopy
+import NumberTheory.PadicHodge.GeometricComparison.HomotopyPrecomposition
 
 /-! # Frobenius Frame Injective Homotopy -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.Evaluation
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.Frames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.Evaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.Frames
 
 /-! # Projective Charts -/
 

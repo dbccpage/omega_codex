@@ -1,4 +1,4 @@
-import probability.projection_moments.AllRadii
+import Probability.ProjectionMoments.AllRadii
 
 namespace OAI
 

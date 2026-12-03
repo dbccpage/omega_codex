@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ComplexTransition
-import algebraic_geometry.hodge_conjecture.theta_cycle.BlockPeriod
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ComplexTransition
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BlockPeriod
 
 /-! # Total Period Graphs -/
 

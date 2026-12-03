@@ -1,6 +1,6 @@
-import geometry.rcd.transport.LocalBochnerTransport
-import geometry.rcd.heat.DyadicHeatFamily
-import geometry.rcd.heat.RelativeHeatMean
+import Geometry.RCD.Transport.LocalBochnerTransport
+import Geometry.RCD.Heat.DyadicHeatFamily
+import Geometry.RCD.Heat.RelativeHeatMean
 
 namespace OAI
 

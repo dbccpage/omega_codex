@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_prescribed.RigidityBaseChange
-import algebraic_geometry.pel_moduli.integral_model.integral_added.FineBaseChange
-import algebraic_geometry.pel_moduli.integral_model.integral_added.PELId
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.LocalizationMaps
-import algebraic_geometry.pel_moduli.integral_model.GlobalReducedPolarizedRigidity
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPrescribed.RigidityBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.FineBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.PELId
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.LocalizationMaps
+import AlgebraicGeometry.PELModuli.IntegralModel.GlobalReducedPolarizedRigidity
 
 /-! # Rigid Added Fine -/
 

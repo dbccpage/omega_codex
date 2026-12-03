@@ -1,9 +1,9 @@
-import number_theory.dirichlet_l.energy.PositiveHighAssemblyBounded
-import number_theory.dirichlet_l.energy.PositiveHighParameters
-import number_theory.dirichlet_l.energy.BandMonotonicity
-import number_theory.dirichlet_l.energy.OriginalHighReflectionSymmetricBounded
-import number_theory.dirichlet_l.energy.PositiveHighAssembly
-import number_theory.dirichlet_l.energy.PositiveHighSourceBounded
+import NumberTheory.DirichletL.Energy.PositiveHighAssemblyBounded
+import NumberTheory.DirichletL.Energy.PositiveHighParameters
+import NumberTheory.DirichletL.Energy.BandMonotonicity
+import NumberTheory.DirichletL.Energy.OriginalHighReflectionSymmetricBounded
+import NumberTheory.DirichletL.Energy.PositiveHighAssembly
+import NumberTheory.DirichletL.Energy.PositiveHighSourceBounded
 
 namespace OAI
 

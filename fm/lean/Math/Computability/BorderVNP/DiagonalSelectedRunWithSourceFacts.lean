@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSelectedPhysicalRunRequest
+import Computability.BorderVNP.DiagonalSelectedPhysicalRunRequest
 
 /-! # The raw run and source identities on the same prepared route -/
 

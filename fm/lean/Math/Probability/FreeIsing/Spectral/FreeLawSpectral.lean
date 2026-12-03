@@ -1,5 +1,5 @@
-import probability.free_ising.energy.FreeLawLocalCovariance
-import probability.free_ising.trees.LawDecay
+import Probability.FreeIsing.Energy.FreeLawLocalCovariance
+import Probability.FreeIsing.Trees.LawDecay
 
 namespace OAI
 

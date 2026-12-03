@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternTree
-import number_theory.ostmann.arithmetic.MovingRepresentativeLineSystem
+import NumberTheory.Ostmann.Arithmetic.MovingPatternTree
+import NumberTheory.Ostmann.Arithmetic.MovingRepresentativeLineSystem
 
 namespace OAI
 

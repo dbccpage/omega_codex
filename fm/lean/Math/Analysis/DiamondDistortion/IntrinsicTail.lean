@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.FullDual
+import Analysis.DiamondDistortion.FullDual
 
 namespace OAI
 

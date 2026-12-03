@@ -1,4 +1,4 @@
-import probability.sle.geometry.SimpleSlitConnected
+import Probability.SLE.Geometry.SimpleSlitConnected
 import TauCeti.Analysis.Complex.Conformal.SimplyConnected
 
 namespace OAI

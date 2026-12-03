@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PolarizedKernelGroups
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricDivision
+import AlgebraicGeometry.AbelianScheme.TateComparison.PolarizedKernelGroups
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricDivision
 
 /-! # Geometric Kernel -/
 

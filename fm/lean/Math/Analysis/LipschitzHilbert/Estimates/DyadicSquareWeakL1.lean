@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.LaminarWeakL1
-import analysis.lipschitz_hilbert.geometry.SourceThreeGridCover
-import analysis.lipschitz_hilbert.trees.SourceThreeGridMaximal
+import Analysis.LipschitzHilbert.Estimates.LaminarWeakL1
+import Analysis.LipschitzHilbert.Geometry.SourceThreeGridCover
+import Analysis.LipschitzHilbert.Trees.SourceThreeGridMaximal
 
 namespace OAI
 

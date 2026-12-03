@@ -1,9 +1,9 @@
-import hierarchy.DescentNamedReplayCalendar
-import hierarchy.DescentNamedSnapshotPublicHomes
-import hierarchy.DescentTerminalFixedSlices
-import hierarchy.DescentPhysicalSnapshotRanks
-import hierarchy.DescentEarlyRotationReel
-import hierarchy.DescentExteriorSnapshotCalendar
+import Hierarchy.DescentNamedReplayCalendar
+import Hierarchy.DescentNamedSnapshotPublicHomes
+import Hierarchy.DescentTerminalFixedSlices
+import Hierarchy.DescentPhysicalSnapshotRanks
+import Hierarchy.DescentEarlyRotationReel
+import Hierarchy.DescentExteriorSnapshotCalendar
 
 namespace OAI
 /-! The selector's dated ancestry, frozen labels and expanded public packets in the

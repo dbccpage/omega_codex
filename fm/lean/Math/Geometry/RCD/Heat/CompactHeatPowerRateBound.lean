@@ -1,7 +1,7 @@
-import geometry.rcd.heat.CompactHeatGlobalPower
-import geometry.rcd.heat.CompactHeatBackwardSourceFormula
-import geometry.rcd.heat.CompactHeatPowerMomentBound
-import geometry.rcd.heat.PowerRateBound
+import Geometry.RCD.Heat.CompactHeatGlobalPower
+import Geometry.RCD.Heat.CompactHeatBackwardSourceFormula
+import Geometry.RCD.Heat.CompactHeatPowerMomentBound
+import Geometry.RCD.Heat.PowerRateBound
 
 namespace OAI
 

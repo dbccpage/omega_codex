@@ -1,10 +1,10 @@
-import hierarchy.DescentDecodedEmptyPrimary
-import hierarchy.DescentRetainedOriginalDigits
-import hierarchy.DescentPrimaryOriginalRange
-import hierarchy.DescentResetOriginRangeShape
-import hierarchy.DescentScheduledDonorCensus
-import hierarchy.DescentPrimaryTokenCoordinates
-import hierarchy.DescentRecordedStencilCell
+import Hierarchy.DescentDecodedEmptyPrimary
+import Hierarchy.DescentRetainedOriginalDigits
+import Hierarchy.DescentPrimaryOriginalRange
+import Hierarchy.DescentResetOriginRangeShape
+import Hierarchy.DescentScheduledDonorCensus
+import Hierarchy.DescentPrimaryTokenCoordinates
+import Hierarchy.DescentRecordedStencilCell
 
 namespace OAI
 /-! # Retained range fields at the node number of the actual reset origin -/

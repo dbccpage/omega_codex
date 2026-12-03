@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.NonCollapsedSums
+import Probability.Ballisticity.Estimates.NonCollapsedSums
 
 namespace OAI
 

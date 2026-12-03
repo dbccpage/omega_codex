@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryOuterReadout
-import computability.border_vnp.PackedHistoryCapacity
+import Computability.BorderVNP.PackedHistoryOuterReadout
+import Computability.BorderVNP.PackedHistoryCapacity
 
 /-! # All genuine outer histories above a bounded bottom pack -/
 

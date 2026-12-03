@@ -1,8 +1,8 @@
-import number_theory.ostmann.arithmetic.MovingPatternTwoPrimeBulk
-import number_theory.ostmann.arithmetic.MovingPrimePointwiseNorm
-import number_theory.ostmann.arithmetic.MovingPatternKernelNormBound
-import number_theory.ostmann.arithmetic.MovingPatternNormKernel
-import number_theory.ostmann.arithmetic.FrozenSpectatorNorm
+import NumberTheory.Ostmann.Arithmetic.MovingPatternTwoPrimeBulk
+import NumberTheory.Ostmann.Arithmetic.MovingPrimePointwiseNorm
+import NumberTheory.Ostmann.Arithmetic.MovingPatternKernelNormBound
+import NumberTheory.Ostmann.Arithmetic.MovingPatternNormKernel
+import NumberTheory.Ostmann.Arithmetic.FrozenSpectatorNorm
 
 namespace OAI
 

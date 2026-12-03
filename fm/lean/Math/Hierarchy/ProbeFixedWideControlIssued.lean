@@ -1,9 +1,9 @@
-import hierarchy.ProbeFixedWideEarlyBanks
-import hierarchy.ProbeSparseParticipantROM
-import hierarchy.TaggedWideControlResident
-import hierarchy.TaggedWideLocalPageRun
-import hierarchy.TaggedWidePageSweep
-import hierarchy.TaggedWideVacantBallot
+import Hierarchy.ProbeFixedWideEarlyBanks
+import Hierarchy.ProbeSparseParticipantROM
+import Hierarchy.TaggedWideControlResident
+import Hierarchy.TaggedWideLocalPageRun
+import Hierarchy.TaggedWidePageSweep
+import Hierarchy.TaggedWideVacantBallot
 
 namespace OAI
 /-! # The original ballot and dense control work on a single chronological heap -/

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.CorrectedChain
+import Geometry.CubicTorus.Estimates.CorrectedChain
 
 namespace OAI
 

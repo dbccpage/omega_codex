@@ -1,5 +1,5 @@
-import hierarchy.DescentResetSplitUnits
-import hierarchy.DescentResetWindowFields
+import Hierarchy.DescentResetSplitUnits
+import Hierarchy.DescentResetWindowFields
 
 namespace OAI
 /-! # Consecutive signed windows for every actually installed reset parent -/

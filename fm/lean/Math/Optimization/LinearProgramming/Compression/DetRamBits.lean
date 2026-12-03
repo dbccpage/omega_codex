@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.DetCircuitBits
-import optimization.linear_programming.compression.DetRam
-import optimization.linear_programming.compression.CircuitLayersSafe
+import Optimization.LinearProgramming.Compression.DetCircuitBits
+import Optimization.LinearProgramming.Compression.DetRam
+import Optimization.LinearProgramming.Compression.CircuitLayersSafe
 
 /-! The compiled determinant's full rational RAM trace, including the temporary registers. -/
 

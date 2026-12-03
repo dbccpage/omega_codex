@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.FullSmallArcModel
+import NumberTheory.JointDickman.Amplification.FullSmallArcModel
 
 namespace OAI
 

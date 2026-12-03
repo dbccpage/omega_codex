@@ -1,5 +1,5 @@
-import computability.vpvnp.PairTerminalPackedPrefix
-import computability.vpvnp.PairTerminalVertexFramePacked
+import Computability.VPVNP.PairTerminalPackedPrefix
+import Computability.VPVNP.PairTerminalVertexFramePacked
 
 /-!
 # Selected compressor levels at a physical vertex call

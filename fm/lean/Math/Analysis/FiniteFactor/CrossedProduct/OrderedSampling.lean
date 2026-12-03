@@ -1,8 +1,8 @@
-import analysis.finite_factor.orbit_sampling.TrimmedWeak
-import analysis.finite_factor.orbit_sampling.TrimmedMarginals
-import analysis.finite_factor.orbit_sampling.OrbitSupport
-import analysis.finite_factor.orbit_sampling.LambdaMass
-import analysis.finite_factor.orbit_sampling.LambdaMarginals
+import Analysis.FiniteFactor.OrbitSampling.TrimmedWeak
+import Analysis.FiniteFactor.OrbitSampling.TrimmedMarginals
+import Analysis.FiniteFactor.OrbitSampling.OrbitSupport
+import Analysis.FiniteFactor.OrbitSampling.LambdaMass
+import Analysis.FiniteFactor.OrbitSampling.LambdaMarginals
 
 namespace OAI
 

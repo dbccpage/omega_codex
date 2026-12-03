@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.CycleInvariants2
+import Analysis.Commutator.CycleInvariants2
 
 namespace OAI
 

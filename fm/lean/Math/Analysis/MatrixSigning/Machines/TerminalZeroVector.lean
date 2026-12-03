@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.matrix_signing.machines.FixedPortRunSpec
-import analysis.matrix_signing.machines.BinaryToUnary
-import analysis.matrix_signing.machines.BinaryToUnaryDeterministic
-import analysis.matrix_signing.machines.FixedCopyRestore
-import analysis.matrix_signing.encoding.ZeroArrayConstructor
+import Analysis.MatrixSigning.Machines.FixedPortRunSpec
+import Analysis.MatrixSigning.Machines.BinaryToUnary
+import Analysis.MatrixSigning.Machines.BinaryToUnaryDeterministic
+import Analysis.MatrixSigning.Machines.FixedCopyRestore
+import Analysis.MatrixSigning.Encoding.ZeroArrayConstructor
 
 namespace OAI
 

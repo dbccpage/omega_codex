@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.machines.PoweringMachineWord
+import Computability.DirectedFeedback.Machines.PoweringMachineWord
 
 namespace OAI
 

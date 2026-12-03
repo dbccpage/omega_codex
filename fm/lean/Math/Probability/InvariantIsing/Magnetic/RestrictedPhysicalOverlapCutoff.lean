@@ -1,9 +1,9 @@
-import probability.invariant_ising.magnetic.RestrictedHaarFiniteOverlap
-import probability.invariant_ising.cavity.CavityPhysicalOverlapCutoff
-import probability.invariant_ising.magnetic.RestrictedRotationArray
-import probability.invariant_ising.cavity.CavityPhysicalSpinObservable
-import probability.invariant_ising.cavity.CavitySpinSplitOverlap
-import probability.invariant_ising.cavity.CavityRotationVectors
+import Probability.InvariantIsing.Magnetic.RestrictedHaarFiniteOverlap
+import Probability.InvariantIsing.Cavity.CavityPhysicalOverlapCutoff
+import Probability.InvariantIsing.Magnetic.RestrictedRotationArray
+import Probability.InvariantIsing.Cavity.CavityPhysicalSpinObservable
+import Probability.InvariantIsing.Cavity.CavitySpinSplitOverlap
+import Probability.InvariantIsing.Cavity.CavityRotationVectors
 
 namespace OAI
 

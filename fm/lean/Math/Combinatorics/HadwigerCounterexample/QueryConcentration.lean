@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.GroupedQueryIndependence
+import Combinatorics.HadwigerCounterexample.GroupedQueryIndependence
 
 namespace OAI
 

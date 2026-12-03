@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.AlgebraDiagramModel
-import algebraic_geometry.abelian_moduli.hilbert_construction.NestedNoetherianCoefficients
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.AlgebraDiagramModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NestedNoetherianCoefficients
 
 /-! # Model Coefficients -/
 

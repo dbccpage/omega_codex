@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.FiniteAnchorLabels
-import measure_theory.falconer.measures.OriginalCoverRestriction
+import MeasureTheory.Falconer.Estimates.FiniteAnchorLabels
+import MeasureTheory.Falconer.Measures.OriginalCoverRestriction
 
 namespace OAI
 

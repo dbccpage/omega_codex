@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.limits.ExistsCompactSignedEnvelope
+import Geometry.SmoothYau.Limits.ExistsCompactSignedEnvelope
 
 namespace OAI
 

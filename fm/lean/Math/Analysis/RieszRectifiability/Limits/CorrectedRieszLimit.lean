@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.CorrectedLocalLimits
-import analysis.riesz_rectifiability.kernel.LocalTestMoments
-import analysis.riesz_rectifiability.kernel.RegionOscillation
-import analysis.riesz_rectifiability.kernel.RegionTailDecay
-import analysis.riesz_rectifiability.limits.LimitingHeightEquation
+import Analysis.RieszRectifiability.Limits.CorrectedLocalLimits
+import Analysis.RieszRectifiability.Kernel.LocalTestMoments
+import Analysis.RieszRectifiability.Kernel.RegionOscillation
+import Analysis.RieszRectifiability.Kernel.RegionTailDecay
+import Analysis.RieszRectifiability.Limits.LimitingHeightEquation
 
 namespace OAI
 

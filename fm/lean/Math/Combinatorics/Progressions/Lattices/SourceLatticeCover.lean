@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.RationalTaggedSpanProjection
+import Combinatorics.Progressions.Linear.RationalTaggedSpanProjection
 
 namespace OAI
 

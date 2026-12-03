@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.GeometricCube
-import number_theory.totient_asymptotic.PPTNormalizedParameters
+import NumberTheory.TotientAsymptotic.GeometricCube
+import NumberTheory.TotientAsymptotic.PPTNormalizedParameters
 
 namespace OAI
 

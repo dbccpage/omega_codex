@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PPTResidualComparison
-import number_theory.totient_asymptotic.PPTGridCount
+import NumberTheory.TotientAsymptotic.PPTResidualComparison
+import NumberTheory.TotientAsymptotic.PPTGridCount
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingEscapedEnergy
-import mathematical_physics.defocusing_nls.linear.SpacetimeStableObservation
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingEscapedEnergy
+import MathematicalPhysics.DefocusingNLS.Linear.SpacetimeStableObservation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCoreRouteOrder
-import hierarchy.ProtocolRAMRouteSettlement
+import Hierarchy.ProtocolRAMCoreRouteOrder
+import Hierarchy.ProtocolRAMRouteSettlement
 
 namespace OAI
 /-! # Reading the core prefix of the physical route directory -/

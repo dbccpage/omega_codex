@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.OscillationTests
-import analysis.riesz_rectifiability.limits.CompactRieszInteriorLimit
-import analysis.riesz_rectifiability.limits.CompactRieszPairingTail
+import Analysis.RieszRectifiability.Kernel.OscillationTests
+import Analysis.RieszRectifiability.Limits.CompactRieszInteriorLimit
+import Analysis.RieszRectifiability.Limits.CompactRieszPairingTail
 
 namespace OAI
 

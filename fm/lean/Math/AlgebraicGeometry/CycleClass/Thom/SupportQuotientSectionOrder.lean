@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.StalkPrimeQuotient
-import algebraic_geometry.cycle_class.thom.FromStalkSectionOrder
-import algebraic_geometry.cycle_class.thom.affine.FunctionOrderTransport
-import algebraic_geometry.cycle_class.thom.SupportSectionGerm
+import AlgebraicGeometry.CycleClass.Thom.StalkPrimeQuotient
+import AlgebraicGeometry.CycleClass.Thom.FromStalkSectionOrder
+import AlgebraicGeometry.CycleClass.Thom.Affine.FunctionOrderTransport
+import AlgebraicGeometry.CycleClass.Thom.SupportSectionGerm
 
 /-! # Support Quotient Section Order -/
 

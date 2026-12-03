@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.GlobalNaturality
-import algebra.homology.Notation
+import AlgebraicGeometry.ComplexMultiplication.GlobalNaturality
+import Algebra.Homology.Notation
 
 /-! # Global Naturality Compute -/
 

@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.ChildAssemblyProjection
-import computability.perfect_completeness.decoding.CutGroupedProjectionLemmas
-import computability.perfect_completeness.sampling.NumberedUniformCut
+import Computability.PerfectCompleteness.Decoding.ChildAssemblyProjection
+import Computability.PerfectCompleteness.Decoding.CutGroupedProjectionLemmas
+import Computability.PerfectCompleteness.Sampling.NumberedUniformCut
 
 namespace OAI
 

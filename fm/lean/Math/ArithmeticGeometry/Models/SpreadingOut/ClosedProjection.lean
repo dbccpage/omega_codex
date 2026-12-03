@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.Graph
+import ArithmeticGeometry.Models.SpreadingOut.Graph
 
 /-! # Closed Projection -/
 

@@ -1,4 +1,4 @@
-import probability.projection_moments.Stopping
+import Probability.ProjectionMoments.Stopping
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralSecondFluxTesting
-import mathematical_physics.defocusing_nls.spectrum.SpectralHarmonicRepresentative
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialLocalIntegrable
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralSecondFluxTesting
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHarmonicRepresentative
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialLocalIntegrable
 
 namespace OAI
 

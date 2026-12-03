@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.PlaneCurveFrame
+import Geometry.SurfaceImmersion.Geometry.PlaneCurveFrame
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
 
 namespace OAI

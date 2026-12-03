@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.LieCoordinatePolynomials
+import Combinatorics.Progressions.Polynomial.LieCoordinatePolynomials
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedPrepRows
-import computability.border_vnp.DiagonalPositiveExteriorPrepare
+import Computability.BorderVNP.RoutingISASignedPrepRows
+import Computability.BorderVNP.DiagonalPositiveExteriorPrepare
 
 /-! # Joint signed preparations at a fixed public profile and substituted column -/
 

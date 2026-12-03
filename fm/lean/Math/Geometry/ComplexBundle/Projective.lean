@@ -1,5 +1,5 @@
-import geometry.complex_bundle.GrassmannManifold
-import geometry.complex_bundle.Projection
+import Geometry.ComplexBundle.GrassmannManifold
+import Geometry.ComplexBundle.Projection
 import Mathlib.Geometry.Manifold.ContMDiff.Atlas
 import Mathlib.Geometry.Manifold.ContMDiff.Constructions
 

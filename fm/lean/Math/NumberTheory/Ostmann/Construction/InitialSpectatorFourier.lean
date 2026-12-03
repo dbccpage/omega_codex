@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialMovingSlots
-import number_theory.ostmann.arithmetic.ArithmeticSpectatorHistory
+import NumberTheory.Ostmann.Construction.InitialMovingSlots
+import NumberTheory.Ostmann.Arithmetic.ArithmeticSpectatorHistory
 
 namespace OAI
 

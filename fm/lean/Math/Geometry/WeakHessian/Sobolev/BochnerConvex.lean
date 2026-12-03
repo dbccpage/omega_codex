@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.SharpHeatGradient
+import Geometry.WeakHessian.HeatFlow.SharpHeatGradient
 
 namespace OAI
 

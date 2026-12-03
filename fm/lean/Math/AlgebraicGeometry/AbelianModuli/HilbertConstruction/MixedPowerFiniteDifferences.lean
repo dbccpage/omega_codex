@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.DifferencePolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.DifferencePolynomial
 import Mathlib.Algebra.Group.ForwardDiff
 import Mathlib.Algebra.Polynomial.Degree.SmallDegree
 

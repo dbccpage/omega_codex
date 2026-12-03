@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.optimization.LPBinaryStart
-import combinatorics.k_median.geometry.NearestFillingFormula
+import Combinatorics.KMedian.Optimization.LPBinaryStart
+import Combinatorics.KMedian.Geometry.NearestFillingFormula
 
 namespace OAI
 

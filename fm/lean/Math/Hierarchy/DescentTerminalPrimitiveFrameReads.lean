@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalCellFrames
-import hierarchy.DescentTerminalRolePairProgram
-import hierarchy.DescentTerminalRoleChannel
-import hierarchy.DescentTerminalMaskAllocation
-import hierarchy.DescentTerminalPrimitiveReceipts
+import Hierarchy.DescentTerminalCellFrames
+import Hierarchy.DescentTerminalRolePairProgram
+import Hierarchy.DescentTerminalRoleChannel
+import Hierarchy.DescentTerminalMaskAllocation
+import Hierarchy.DescentTerminalPrimitiveReceipts
 
 namespace OAI
 /-! # Carrying the attained terminal primitive fields through subsequent fixed phases -/

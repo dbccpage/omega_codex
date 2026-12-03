@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.PoissonHessianInput
-import geometry.rcd.harmonic.RadialDerivativeError
+import Geometry.RCD.Sobolev.PoissonHessianInput
+import Geometry.RCD.Harmonic.RadialDerivativeError
 
 namespace OAI
 

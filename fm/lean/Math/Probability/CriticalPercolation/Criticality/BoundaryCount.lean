@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.criticality.Weight
-import probability.critical_percolation.graph_geometry.Link2
+import Probability.CriticalPercolation.Criticality.Weight
+import Probability.CriticalPercolation.GraphGeometry.Link2
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.WeightedWordComparison
-import number_theory.two_point.bounds.AffineResidueAverage
+import NumberTheory.TwoPoint.Walks.WeightedWordComparison
+import NumberTheory.TwoPoint.Bounds.AffineResidueAverage
 
 namespace OAI
 

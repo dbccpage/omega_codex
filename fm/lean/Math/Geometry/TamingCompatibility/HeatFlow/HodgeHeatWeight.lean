@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeCandidateEvolution
-import geometry.taming_compatibility.heat_flow.HodgeBoundedWeakHeat
-import geometry.taming_compatibility.hodge.HodgeJointPartition
+import Geometry.TamingCompatibility.Hodge.HodgeCandidateEvolution
+import Geometry.TamingCompatibility.HeatFlow.HodgeBoundedWeakHeat
+import Geometry.TamingCompatibility.Hodge.HodgeJointPartition
 
 namespace OAI
 

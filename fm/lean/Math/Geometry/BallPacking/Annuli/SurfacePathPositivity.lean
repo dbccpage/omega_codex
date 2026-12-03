@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.layers.ConstructedSurfaceLayers
+import Geometry.BallPacking.Layers.ConstructedSurfaceLayers
 
 namespace OAI
 

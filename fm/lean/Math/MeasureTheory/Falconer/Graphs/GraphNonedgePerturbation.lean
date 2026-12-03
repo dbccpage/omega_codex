@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphGlobalPhase
-import measure_theory.falconer.graphs.GraphChartVariation
+import MeasureTheory.Falconer.Graphs.GraphGlobalPhase
+import MeasureTheory.Falconer.Graphs.GraphChartVariation
 
 namespace OAI
 

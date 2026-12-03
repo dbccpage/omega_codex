@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalCompletion
-import geometry.prescribed_potential.GlobalParametrix
-import geometry.prescribed_potential.RealSobolev
-import geometry.prescribed_potential.SchwartzConjugation
+import Geometry.PrescribedPotential.GlobalCompletion
+import Geometry.PrescribedPotential.GlobalParametrix
+import Geometry.PrescribedPotential.RealSobolev
+import Geometry.PrescribedPotential.SchwartzConjugation
 
 namespace OAI
 

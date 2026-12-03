@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.flow.WithinFlow
-import analysis.vlasov_maxwell.retarded.SourceWaveSpatialIbp
+import Analysis.VlasovMaxwell.Flow.WithinFlow
+import Analysis.VlasovMaxwell.Retarded.SourceWaveSpatialIbp
 
 namespace OAI
 

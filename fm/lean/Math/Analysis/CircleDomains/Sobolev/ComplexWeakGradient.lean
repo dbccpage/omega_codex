@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.ComplexLocalScalarWitness
-import analysis.circle_domains.sobolev.SmoothWeakGradient
-import analysis.circle_domains.sobolev.CutoffEnergyAlgebra
+import Analysis.CircleDomains.Sobolev.ComplexLocalScalarWitness
+import Analysis.CircleDomains.Sobolev.SmoothWeakGradient
+import Analysis.CircleDomains.Sobolev.CutoffEnergyAlgebra
 
 namespace OAI
 

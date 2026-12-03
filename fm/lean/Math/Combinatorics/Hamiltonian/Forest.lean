@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.PairPolynomials
+import Combinatorics.Hamiltonian.PairPolynomials
 
 namespace OAI
 

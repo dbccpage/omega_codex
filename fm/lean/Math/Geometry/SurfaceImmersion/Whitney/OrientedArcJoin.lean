@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.SmoothArcJoin
+import Geometry.SurfaceImmersion.Whitney.SmoothArcJoin
 
 namespace OAI
 

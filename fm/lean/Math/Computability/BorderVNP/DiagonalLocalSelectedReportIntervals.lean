@@ -1,10 +1,10 @@
-import computability.border_vnp.DiagonalSelectedReportIntervals
-import computability.border_vnp.DiagonalSelectedReportBounds
-import computability.border_vnp.DiagonalFrozenIntervalBudget
-import computability.border_vnp.DiagonalOneTeamOpenedReports
-import computability.border_vnp.DiagonalSignedProfileReportRows
-import computability.border_vnp.DiagonalSameReportIntervals
-import computability.border_vnp.DiagonalLocalReportAllocation
+import Computability.BorderVNP.DiagonalSelectedReportIntervals
+import Computability.BorderVNP.DiagonalSelectedReportBounds
+import Computability.BorderVNP.DiagonalFrozenIntervalBudget
+import Computability.BorderVNP.DiagonalOneTeamOpenedReports
+import Computability.BorderVNP.DiagonalSignedProfileReportRows
+import Computability.BorderVNP.DiagonalSameReportIntervals
+import Computability.BorderVNP.DiagonalLocalReportAllocation
 
 /-! # Physical report room on one opened selected directory before its first local report -/
 

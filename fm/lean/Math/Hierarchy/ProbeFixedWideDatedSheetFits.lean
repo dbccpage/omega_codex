@@ -1,9 +1,9 @@
-import hierarchy.TaggedWideDatedSocketFits
-import hierarchy.ProbeFixedWideDated
-import hierarchy.ProbeFixedWideDatedCost
-import hierarchy.ProbeFixedWideFunded
-import hierarchy.ProbeFixedWideGeometry
-import hierarchy.TaggedWirePaidFits
+import Hierarchy.TaggedWideDatedSocketFits
+import Hierarchy.ProbeFixedWideDated
+import Hierarchy.ProbeFixedWideDatedCost
+import Hierarchy.ProbeFixedWideFunded
+import Hierarchy.ProbeFixedWideGeometry
+import Hierarchy.TaggedWirePaidFits
 
 namespace OAI
 /-! # The real roles, both charted neighbors and original account ordinals fit every chronological sheet -/

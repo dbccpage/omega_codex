@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.BoundedPlanarDensity
+import Analysis.RieszRectifiability.Foundations.BoundedPlanarDensity
 
 namespace OAI
 

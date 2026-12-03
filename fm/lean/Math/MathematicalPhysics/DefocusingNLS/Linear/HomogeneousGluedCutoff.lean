@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousGluedRegularity
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousGluedRegularity
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 
 namespace OAI

@@ -1,4 +1,4 @@
-import analysis.o_infinity.ZeroCornerRows
+import Analysis.OInfinity.ZeroCornerRows
 
 namespace OAI
 

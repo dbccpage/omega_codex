@@ -1,12 +1,12 @@
 import Mathlib.AlgebraicGeometry.AffineScheme
 import Mathlib.Algebra.Ring.Subring.Basic
-import algebraic_geometry.quotients.finite_descent.InvariantBasisOf
-import algebraic_geometry.quotients.finite_descent.InvariantPolynomialOf
-import algebraic_geometry.quotients.finite_descent.InvariantLocalizationIs
-import algebraic_geometry.quotients.finite_descent.DeterminantCoverEq
-import algebraic_geometry.quotients.finite_descent.LocalBasisAnd
-import algebraic_geometry.quotients.finite_descent.FlatInvariants
-import algebraic_geometry.quotients.finite_descent.InvariantTensorExists
+import AlgebraicGeometry.Quotients.FiniteDescent.InvariantBasisOf
+import AlgebraicGeometry.Quotients.FiniteDescent.InvariantPolynomialOf
+import AlgebraicGeometry.Quotients.FiniteDescent.InvariantLocalizationIs
+import AlgebraicGeometry.Quotients.FiniteDescent.DeterminantCoverEq
+import AlgebraicGeometry.Quotients.FiniteDescent.LocalBasisAnd
+import AlgebraicGeometry.Quotients.FiniteDescent.FlatInvariants
+import AlgebraicGeometry.Quotients.FiniteDescent.InvariantTensorExists
 
 /-! # Affine Ring -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.RepeatedPriorBoundsMass
-import number_theory.ostmann.construction.RepeatedPriorBoundsUnion
+import NumberTheory.Ostmann.Construction.RepeatedPriorBoundsMass
+import NumberTheory.Ostmann.Construction.RepeatedPriorBoundsUnion
 
 namespace OAI
 

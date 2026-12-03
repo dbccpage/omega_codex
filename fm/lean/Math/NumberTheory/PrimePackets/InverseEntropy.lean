@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.prime_packets.IdealNorms
-import number_theory.prime_packets.ShannonEntropy
+import NumberTheory.PrimePackets.IdealNorms
+import NumberTheory.PrimePackets.ShannonEntropy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ProjectiveInverseTransport
-import algebraic_geometry.complex_multiplication.hodge_comparison.TwoFormFluxAlgebra
-import algebraic_geometry.complex_multiplication.hodge_comparison.HolomorphicExteriorTrace
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ProjectiveInverseTransport
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.TwoFormFluxAlgebra
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HolomorphicExteriorTrace
 
 /-! # Antiholomorphic Integration -/
 

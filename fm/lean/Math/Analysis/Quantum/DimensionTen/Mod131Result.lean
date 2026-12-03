@@ -1,4 +1,4 @@
-import analysis.quantum.dimension_ten.Mod131Powers09
+import Analysis.Quantum.DimensionTen.Mod131Powers09
 
 namespace OAI
 

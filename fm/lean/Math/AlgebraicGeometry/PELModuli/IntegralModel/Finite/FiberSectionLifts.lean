@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.proper.FlatSectionBaseChange
-import algebraic_geometry.pel_moduli.integral_model.proper.GlobalSections
-import algebraic_geometry.pel_moduli.integral_model.scalar.SectionGenerators
+import AlgebraicGeometry.PELModuli.IntegralModel.Proper.FlatSectionBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Proper.GlobalSections
+import AlgebraicGeometry.PELModuli.IntegralModel.Scalar.SectionGenerators
 
 /-! # Fiber Section Lifts -/
 

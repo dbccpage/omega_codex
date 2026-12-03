@@ -1,4 +1,4 @@
-import analysis.laughlin.four_body.RetainedInclusions
+import Analysis.Laughlin.FourBody.RetainedInclusions
 
 namespace OAI
 

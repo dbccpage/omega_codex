@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshSwapStage
-import computability.near_square_root.PhysicalWalshSwapPrefix
-import computability.near_square_root.PhysicalWalshSwapSource
-import computability.near_square_root.PhysicalWalshSwapCodec
+import Computability.NearSquareRoot.PhysicalWalshSwapStage
+import Computability.NearSquareRoot.PhysicalWalshSwapPrefix
+import Computability.NearSquareRoot.PhysicalWalshSwapSource
+import Computability.NearSquareRoot.PhysicalWalshSwapCodec
 
 /-! # Actual source ordinals and record volumes of the upper-slot interchange -/
 

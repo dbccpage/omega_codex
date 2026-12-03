@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshCompileFrameHeader
-import computability.near_square_root.PhysicalWalshCompileScan
-import computability.near_square_root.PhysicalWalshCompileEffective
-import computability.near_square_root.PhysicalWalshCompileRegisters
+import Computability.NearSquareRoot.PhysicalWalshCompileFrameHeader
+import Computability.NearSquareRoot.PhysicalWalshCompileScan
+import Computability.NearSquareRoot.PhysicalWalshCompileEffective
+import Computability.NearSquareRoot.PhysicalWalshCompileRegisters
 
 /-! # Linear header-preserving framing around an emitted lane scanner -/
 

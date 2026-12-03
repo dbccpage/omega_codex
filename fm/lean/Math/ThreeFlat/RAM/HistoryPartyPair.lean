@@ -1,4 +1,4 @@
-import three_flat.ram.HistoryBoundedBody
+import ThreeFlat.RAM.HistoryBoundedBody
 
 namespace OAI
 /-! # Joining a real party's admission and payload networks -/

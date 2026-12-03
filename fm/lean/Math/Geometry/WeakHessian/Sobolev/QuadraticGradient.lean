@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.MulBounded
-import geometry.weak_hessian.sobolev.LocalSobolevLipschitz
+import Geometry.WeakHessian.LocalBounds.MulBounded
+import Geometry.WeakHessian.Sobolev.LocalSobolevLipschitz
 
 namespace OAI
 

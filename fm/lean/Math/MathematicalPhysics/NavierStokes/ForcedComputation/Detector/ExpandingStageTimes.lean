@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingDetectorScales
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorBlockSum
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingDetectorScales
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorBlockSum
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.SobolevPointedTestRecovery
-import analysis.rcd_heat.HopfTransport
+import Geometry.RCD.Sobolev.SobolevPointedTestRecovery
+import Analysis.RCDHeat.HopfTransport
 
 namespace OAI
 

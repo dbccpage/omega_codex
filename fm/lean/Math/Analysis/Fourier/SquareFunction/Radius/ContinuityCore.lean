@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.FourierDilation
-import analysis.fourier.square_function.Scaling
+import Analysis.Fourier.SquareFunction.FourierDilation
+import Analysis.Fourier.SquareFunction.Scaling
 
 open OAI.Analysis.Fourier.Wave
 

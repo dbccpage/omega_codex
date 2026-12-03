@@ -1,4 +1,4 @@
-import hierarchy.DescentResetOriginalDonorRead
+import Hierarchy.DescentResetOriginalDonorRead
 
 namespace OAI
 /-! Dense successor label and cargo words read through the earlier, physically mounted inverse. -/

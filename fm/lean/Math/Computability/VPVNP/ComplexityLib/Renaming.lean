@@ -1,4 +1,4 @@
-import computability.vpvnp.CircuitSize
+import Computability.VPVNP.CircuitSize
 import Mathlib.Algebra.MvPolynomial.Rename
 
 /-! # Circuit size under variable renaming -/

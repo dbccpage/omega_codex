@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.PullbackIsomorphismTransport
+import AlgebraicGeometry.HilbertScheme.Presentations.PullbackIsomorphismTransport
 import Mathlib.AlgebraicGeometry.Restrict
 
 /-! # Open Pullback Isomorphism Transport -/

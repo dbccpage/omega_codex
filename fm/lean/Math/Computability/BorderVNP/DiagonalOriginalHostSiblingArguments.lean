@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSelectedLookupSites
+import Computability.BorderVNP.DiagonalSelectedLookupSites
 
 /-! # Apply the signed host reader to an already selected frame -/
 

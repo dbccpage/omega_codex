@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.PermutationSymbols
+import MathematicalPhysics.Heisenberg.PermutationSymbols
 
 namespace OAI
 

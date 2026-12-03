@@ -1,6 +1,6 @@
-import hierarchy.DescentMatchedOccurrences
-import hierarchy.DescentPackingOrdinals
-import hierarchy.DescentThinPacks
+import Hierarchy.DescentMatchedOccurrences
+import Hierarchy.DescentPackingOrdinals
+import Hierarchy.DescentThinPacks
 
 namespace OAI
 /-! # Native ordered slab compilation and the two old endpoints of each pair -/

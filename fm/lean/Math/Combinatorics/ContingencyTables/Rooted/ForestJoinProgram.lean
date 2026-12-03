@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.ForestEdgeChoiceProgram
-import combinatorics.contingency_tables.transport.DirectedBFSCode
+import Combinatorics.ContingencyTables.Rooted.ForestEdgeChoiceProgram
+import Combinatorics.ContingencyTables.Transport.DirectedBFSCode
 
 namespace OAI
 

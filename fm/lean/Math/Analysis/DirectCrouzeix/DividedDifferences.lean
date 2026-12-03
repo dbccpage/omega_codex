@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.CompactIntegrals
+import Analysis.DirectCrouzeix.CompactIntegrals
 
 namespace OAI
 

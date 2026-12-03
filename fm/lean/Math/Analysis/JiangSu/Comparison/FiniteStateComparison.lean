@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.cuntz_semigroup.RationalConeStates
-import analysis.jiang_su.cuntz_semigroup.FiniteCuntzFullness
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.CuntzSemigroup.RationalConeStates
+import Analysis.JiangSu.CuntzSemigroup.FiniteCuntzFullness
 
 namespace OAI
 

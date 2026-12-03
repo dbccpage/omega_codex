@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.PositiveSpectralLabels
-import probability.invariant_ising.spectral.SpectralPartitionLaw
+import Probability.InvariantIsing.Spectral.PositiveSpectralLabels
+import Probability.InvariantIsing.Spectral.SpectralPartitionLaw
 import Mathlib.MeasureTheory.Measure.Support
 
 namespace OAI

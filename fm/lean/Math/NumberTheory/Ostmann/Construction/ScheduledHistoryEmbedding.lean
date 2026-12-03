@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledFrequencyBounds
-import number_theory.ostmann.arithmetic.RecursiveFrequencySupport
+import NumberTheory.Ostmann.Construction.ScheduledFrequencyBounds
+import NumberTheory.Ostmann.Arithmetic.RecursiveFrequencySupport
 
 namespace OAI
 

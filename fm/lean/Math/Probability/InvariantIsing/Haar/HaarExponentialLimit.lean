@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.HaarExponentialGradient
+import Probability.InvariantIsing.Haar.HaarExponentialGradient
 
 namespace OAI
 

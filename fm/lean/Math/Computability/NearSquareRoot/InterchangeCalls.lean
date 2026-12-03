@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeAddress
-import computability.integer_multiplication.loom.Rotor
-import computability.integer_multiplication.loom.Fare
+import Computability.NearSquareRoot.InterchangeAddress
+import Computability.IntegerMultiplication.Loom.Rotor
+import Computability.IntegerMultiplication.Loom.Fare
 
 /-!
 # Charged calls of the address program

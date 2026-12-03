@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.ZetaLogarithmicBound
-import number_theory.joint_dickman.analysis.ZetaLogFrequency
+import NumberTheory.JointDickman.Analysis.ZetaLogarithmicBound
+import NumberTheory.JointDickman.Analysis.ZetaLogFrequency
 
 namespace OAI
 

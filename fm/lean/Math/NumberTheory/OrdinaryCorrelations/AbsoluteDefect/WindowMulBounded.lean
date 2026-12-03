@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.absolute_defect.Product
-import number_theory.ordinary_correlations.absolute_defect.Euler
-import number_theory.ordinary_correlations.absolute_defect.CharBounded
-import number_theory.ordinary_correlations.absolute_defect.WindowSmall
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Product
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Euler
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.CharBounded
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.WindowSmall
 
 namespace OAI
 

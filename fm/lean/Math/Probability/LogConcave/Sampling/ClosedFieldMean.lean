@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.sampling.ProbabilityVelocity
+import Probability.LogConcave.Sampling.ProbabilityVelocity
 
 namespace OAI
 

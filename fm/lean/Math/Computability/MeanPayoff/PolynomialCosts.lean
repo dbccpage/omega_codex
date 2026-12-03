@@ -1,4 +1,4 @@
-import computability.mean_payoff.ArithmeticDevices
+import Computability.MeanPayoff.ArithmeticDevices
 
 namespace OAI
 

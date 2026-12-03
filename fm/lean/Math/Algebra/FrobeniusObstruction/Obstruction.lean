@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.frobenius_obstruction.LiftProducts
+import Algebra.FrobeniusObstruction.LiftProducts
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.sampling.ConditionalSlotEmbedding
-import probability.log_concave.jet_estimates.AllSplitBound
+import Probability.LogConcave.Sampling.ConditionalSlotEmbedding
+import Probability.LogConcave.JetEstimates.AllSplitBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CellGeometry
-import number_theory.cubic_moment.estimates.DispersionAlgebra
+import NumberTheory.CubicMoment.Estimates.CellGeometry
+import NumberTheory.CubicMoment.Estimates.DispersionAlgebra
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.ram.HistorySelectedFrame
-import three_flat.ram.HistoryStageSnapshots
+import ThreeFlat.RAM.HistorySelectedFrame
+import ThreeFlat.RAM.HistoryStageSnapshots
 
 namespace OAI
 /-! # Fixed addresses and prior stream intervals during the selected history join -/

@@ -1,6 +1,6 @@
-import analysis.triangular.certificate.Param
-import analysis.triangular.taylor.Taylor
-import analysis.triangular.auxiliary.PolynomialShift
+import Analysis.Triangular.Certificate.Param
+import Analysis.Triangular.Taylor.Taylor
+import Analysis.Triangular.Auxiliary.PolynomialShift
 
 namespace OAI
 

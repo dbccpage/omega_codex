@@ -1,4 +1,4 @@
-import combinatorics.crossing.TruncatedTrackAvoidance
+import Combinatorics.Crossing.TruncatedTrackAvoidance
 
 namespace OAI
 

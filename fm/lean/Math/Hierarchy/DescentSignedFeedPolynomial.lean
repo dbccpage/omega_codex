@@ -1,4 +1,4 @@
-import hierarchy.DescentSignedFeedTariff
+import Hierarchy.DescentSignedFeedTariff
 
 namespace OAI
 /-! # A uniform polynomial for the signed executor's instructions per packed word -/

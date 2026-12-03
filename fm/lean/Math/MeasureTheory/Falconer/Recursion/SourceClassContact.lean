@@ -1,6 +1,6 @@
-import measure_theory.falconer.recursion.UniformProfileContact
-import measure_theory.falconer.estimates.RegularizationProperties
-import measure_theory.falconer.recursion.UniformFrostmanProfiles
+import MeasureTheory.Falconer.Recursion.UniformProfileContact
+import MeasureTheory.Falconer.Estimates.RegularizationProperties
+import MeasureTheory.Falconer.Recursion.UniformFrostmanProfiles
 
 namespace OAI
 

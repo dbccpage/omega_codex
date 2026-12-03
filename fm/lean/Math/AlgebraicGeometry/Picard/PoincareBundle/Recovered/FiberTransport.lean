@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.kernel.PairDetectsMorphisms
-import algebraic_geometry.picard.poincare_bundle.PullbackFiberComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.PairDetectsMorphisms
+import AlgebraicGeometry.Picard.PoincareBundle.PullbackFiberComposition
 
 /-! # Fiber Transport -/
 

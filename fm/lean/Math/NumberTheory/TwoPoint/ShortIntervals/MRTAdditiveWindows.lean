@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTWindowBounds
+import NumberTheory.TwoPoint.ShortIntervals.MRTWindowBounds
 
 namespace OAI
 

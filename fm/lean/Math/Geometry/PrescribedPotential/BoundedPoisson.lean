@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.ConstantProjection
-import geometry.prescribed_potential.PatchCutoffs
-import geometry.prescribed_potential.NormalizedPoisson
+import Geometry.PrescribedPotential.ConstantProjection
+import Geometry.PrescribedPotential.PatchCutoffs
+import Geometry.PrescribedPotential.NormalizedPoisson
 
 namespace OAI
 

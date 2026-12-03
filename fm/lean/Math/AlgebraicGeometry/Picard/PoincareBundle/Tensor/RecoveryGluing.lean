@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.PullbackGluing
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.PullbackGluing
 
 /-! # Recovery Gluing -/
 

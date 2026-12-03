@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.TopologicalSheafRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TopologicalSheafRestriction
 import Mathlib.Algebra.Homology.ShortComplex.Ab
 
 /-! # Two Open Sections -/

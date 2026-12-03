@@ -1,9 +1,9 @@
-import algebraic_topology.duality.poincare.Property
-import algebraic_topology.duality.poincare.SignedFiveLemma
-import algebraic_topology.duality.poincare.CompactSupportMayerVietoris
-import algebraic_topology.duality.poincare.OpenRational
-import algebraic_topology.duality.poincare.NestedOpenCapNaturality
-import algebraic_topology.duality.poincare.CanonicalCapMayerVietoris
+import AlgebraicTopology.Duality.Poincare.Property
+import AlgebraicTopology.Duality.Poincare.SignedFiveLemma
+import AlgebraicTopology.Duality.Poincare.CompactSupportMayerVietoris
+import AlgebraicTopology.Duality.Poincare.OpenRational
+import AlgebraicTopology.Duality.Poincare.NestedOpenCapNaturality
+import AlgebraicTopology.Duality.Poincare.CanonicalCapMayerVietoris
 
 /-! # Mayer Vietoris -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.NativeCharacterCrossFamily
+import Combinatorics.Progressions.Fourier.NativeCharacterCrossFamily
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentReachedPaidRaster
-import hierarchy.DescentPaidSweepRun
+import Hierarchy.DescentReachedPaidRaster
+import Hierarchy.DescentPaidSweepRun
 
 namespace OAI
 /-! # Both actual old-rack outputs of the native paid and actor sweeps -/

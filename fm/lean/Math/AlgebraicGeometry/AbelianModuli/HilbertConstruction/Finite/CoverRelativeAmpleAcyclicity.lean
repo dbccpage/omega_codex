@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.AmpleRestrictionAcyclicity
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.PushforwardZariskiComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.AmpleRestrictionAcyclicity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.PushforwardZariskiComparison
 
 /-! # Cover Relative Ample Acyclicity -/
 

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinarySampledGroups
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinarySampledGroups
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalResetRoleArity
-import hierarchy.DescentOrdinaryUnfundedArity
+import Hierarchy.DescentTerminalResetRoleArity
+import Hierarchy.DescentOrdinaryUnfundedArity
 
 namespace OAI
 /-! # The funding flag and structural arity at the end of the same reset execution -/

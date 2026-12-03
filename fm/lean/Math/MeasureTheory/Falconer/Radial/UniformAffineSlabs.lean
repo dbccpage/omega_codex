@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.UniformVanishingSlabs
+import MeasureTheory.Falconer.Radial.UniformVanishingSlabs
 
 namespace OAI
 

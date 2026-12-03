@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.IntegralDualIsogenyKernel
-import representation_theory.theta.geometric.dual.LatticeTranslation
-import representation_theory.theta.geometric.TranslationAlgebraization
+import AlgebraicGeometry.Picard.ThetaConstruction.IntegralDualIsogenyKernel
+import RepresentationTheory.Theta.Geometric.Dual.LatticeTranslation
+import RepresentationTheory.Theta.Geometric.TranslationAlgebraization
 
 /-! # Integral Dual Translation -/
 

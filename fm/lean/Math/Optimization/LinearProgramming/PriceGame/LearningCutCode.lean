@@ -1,5 +1,5 @@
-import optimization.linear_programming.oracle_spec.Arithmetic
-import optimization.linear_programming.price_game.LearningConstraints
+import Optimization.LinearProgramming.OracleSpec.Arithmetic
+import Optimization.LinearProgramming.PriceGame.LearningConstraints
 
 /-! Prefix-free binary records for one compact-skeleton comparison. -/
 

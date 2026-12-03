@@ -1,4 +1,4 @@
-import combinatorics.square_difference.IntervalPair
+import Combinatorics.SquareDifference.IntervalPair
 
 namespace OAI
 

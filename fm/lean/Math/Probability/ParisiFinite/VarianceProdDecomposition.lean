@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.Average
+import Probability.ParisiFinite.Average
 
 namespace OAI
 

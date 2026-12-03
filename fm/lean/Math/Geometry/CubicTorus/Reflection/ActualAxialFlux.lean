@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.reflection.AxialAreaMarginal
+import Geometry.CubicTorus.Reflection.AxialAreaMarginal
 
 namespace OAI
 

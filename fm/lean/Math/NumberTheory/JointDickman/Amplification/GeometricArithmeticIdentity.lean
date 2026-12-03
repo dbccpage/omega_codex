@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.GeometricPeriodLaw
-import number_theory.joint_dickman.probability.FiniteKernelOrthogonality
+import NumberTheory.JointDickman.Amplification.GeometricPeriodLaw
+import NumberTheory.JointDickman.Probability.FiniteKernelOrthogonality
 
 namespace OAI
 

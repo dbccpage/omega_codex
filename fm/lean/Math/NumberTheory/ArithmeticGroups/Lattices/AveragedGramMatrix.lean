@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.Realizations
+import NumberTheory.ArithmeticGroups.Lattices.Realizations
 
 /-! # Averaged Gram Matrix -/
 

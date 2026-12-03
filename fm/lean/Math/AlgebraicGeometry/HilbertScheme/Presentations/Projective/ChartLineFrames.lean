@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.LineBundleFrames
-import algebraic_geometry.hilbert_scheme.presentations.projective.ChartPolynomialEquiv
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.LineBundleFrames
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.ChartPolynomialEquiv
 import Mathlib.RingTheory.MvPolynomial.Basic
 import Mathlib.RingTheory.Polynomial.UniqueFactorization
 

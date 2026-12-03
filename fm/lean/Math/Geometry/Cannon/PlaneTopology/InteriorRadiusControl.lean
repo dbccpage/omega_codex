@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cannon.circle_packing.OpenEuclideanFan
-import geometry.cannon.planar_graphs.CutOrder
-import geometry.cannon.circle_packing.PetalAngle
-import geometry.cannon.plane_topology.BoundaryBallCover
+import Geometry.Cannon.CirclePacking.OpenEuclideanFan
+import Geometry.Cannon.PlanarGraphs.CutOrder
+import Geometry.Cannon.CirclePacking.PetalAngle
+import Geometry.Cannon.PlaneTopology.BoundaryBallCover
 
 namespace OAI
 

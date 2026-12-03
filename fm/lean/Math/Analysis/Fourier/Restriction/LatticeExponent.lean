@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.LatticeBound
+import Analysis.Fourier.Restriction.LatticeBound
 
 open _root_.MeasureTheory
 open scoped ENNReal BigOperators

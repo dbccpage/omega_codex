@@ -1,5 +1,5 @@
 import Mathlib.Data.ZMod.Units
-import number_theory.jacobsthal.harmonic.FourierL1
+import NumberTheory.Jacobsthal.Harmonic.FourierL1
 
 namespace OAI
 

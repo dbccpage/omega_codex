@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme_cycle.CompactTrace
-import algebraic_geometry.cycle_class.thom.proper_image.FundamentalDegreeTransport
+import AlgebraicGeometry.Divisors.LineBundles.SchemeCycle.CompactTrace
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.FundamentalDegreeTransport
 
 /-! # Ambient Trace -/
 

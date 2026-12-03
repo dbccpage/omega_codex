@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.charts.HermitianManifoldTrace
+import Geometry.TamingCompatibility.Charts.HermitianManifoldTrace
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentContactCatalog
-import hierarchy.DescentResetStemProjectExprTariff
+import Hierarchy.DescentContactCatalog
+import Hierarchy.DescentResetStemProjectExprTariff
 
 namespace OAI
 /-! # One post-trunk execution from original donor counts to the projected four contact operands -/

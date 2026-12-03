@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.InjectiveChainDual
-import algebraic_topology.cohomology.singular.IntegralCoefficientInjective
+import AlgebraicTopology.Cohomology.Singular.InjectiveChainDual
+import AlgebraicTopology.Cohomology.Singular.IntegralCoefficientInjective
 
 /-! # Integral Cochain Comparison -/
 

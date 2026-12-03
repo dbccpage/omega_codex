@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.HeavyRecordGeometry
-import combinatorics.uniform_k_server.HeavyRadius
-import combinatorics.uniform_k_server.FinitePiLaw
+import Combinatorics.UniformKServer.HeavyRecordGeometry
+import Combinatorics.UniformKServer.HeavyRadius
+import Combinatorics.UniformKServer.FinitePiLaw
 
 namespace OAI
 

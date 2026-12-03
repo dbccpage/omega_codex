@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSparseReportOrdinals
+import Computability.BorderVNP.DiagonalSparseReportOrdinals
 
 /-! # Original cell numbers are independent of every guessed report bit -/
 

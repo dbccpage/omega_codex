@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorCubeBanksAllocation
-import computability.border_vnp.FiniteEvaluatorCubeBanksInputs
-import computability.border_vnp.FiniteEvaluatorCubeTripleNative
+import Computability.BorderVNP.FiniteEvaluatorCubeBanksAllocation
+import Computability.BorderVNP.FiniteEvaluatorCubeBanksInputs
+import Computability.BorderVNP.FiniteEvaluatorCubeTripleNative
 
 /-! # Preparing every routed field visit with the actual owned-group program
 

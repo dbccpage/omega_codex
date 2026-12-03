@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.TailPrimeExpansion
-import number_theory.cubic_moment.estimates.TailPrimeGeometry
-import number_theory.cubic_moment.estimates.ScaleFirstRowCollection
+import NumberTheory.CubicMoment.Estimates.TailPrimeExpansion
+import NumberTheory.CubicMoment.Estimates.TailPrimeGeometry
+import NumberTheory.CubicMoment.Estimates.ScaleFirstRowCollection
 
 namespace OAI
 

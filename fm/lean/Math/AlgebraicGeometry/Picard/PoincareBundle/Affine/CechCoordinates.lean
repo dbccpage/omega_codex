@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.cech.TripleGluing
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.TripleGluing
 import Mathlib.AlgebraicGeometry.Scheme
 
 /-! # Cech Coordinates -/

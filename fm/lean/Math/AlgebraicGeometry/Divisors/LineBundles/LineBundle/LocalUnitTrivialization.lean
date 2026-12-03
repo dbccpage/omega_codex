@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.OpenSectionFrame
-import algebraic_geometry.divisors.line_bundles.SheafLocalBijectivity
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.OpenSectionFrame
+import AlgebraicGeometry.Divisors.LineBundles.SheafLocalBijectivity
 import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
-import algebraic_geometry.divisors.line_bundles.line_bundle.GlobalFrame
-import algebraic_geometry.divisors.line_bundles.line_bundle.OpenRestriction
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.GlobalFrame
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.OpenRestriction
 
 /-! # Local Unit Trivialization -/
 

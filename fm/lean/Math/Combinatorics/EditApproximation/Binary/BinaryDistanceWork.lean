@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.binary.BinaryFiniteLoops
-import combinatorics.edit_approximation.probability.FiniteEnumerationWork
-import combinatorics.edit_approximation.numerics.RationalPrefix
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryFiniteLoops
+import Combinatorics.EditApproximation.Probability.FiniteEnumerationWork
+import Combinatorics.EditApproximation.Numerics.RationalPrefix
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

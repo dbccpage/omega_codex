@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TypeIIIProjectionComparison
-import analysis.kadison_kastler.FiniteInnerComposition
+import Analysis.KadisonKastler.TypeIIIProjectionComparison
+import Analysis.KadisonKastler.FiniteInnerComposition
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanLeafHeight
-import group_theory.polycyclic_recognition.geometry.BoundaryGeneratorActionBounds
-import group_theory.polycyclic_recognition.geometry.CartanBoxExponents
+import GroupTheory.PolycyclicRecognition.Geometry.CartanLeafHeight
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryGeneratorActionBounds
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoxExponents
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.PaletteSampling
+import Combinatorics.ListHadwiger.PaletteSampling
 
 namespace OAI
 

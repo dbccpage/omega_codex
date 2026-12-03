@@ -1,5 +1,5 @@
-import hierarchy.DescentResetRecordedPrimary
-import hierarchy.DescentPublicRelayPacket
+import Hierarchy.DescentResetRecordedPrimary
+import Hierarchy.DescentPublicRelayPacket
 
 namespace OAI
 /-! # Actual public scalar and donor-coordinate ports of the exceptional gate table -/

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.PrefixEpsilon
-import combinatorics.triangle_removal.tracking.RootedTemplateEncoding
-import combinatorics.triangle_removal.tracking.PolynomialExponentialPrefixEnvelope
+import Combinatorics.TriangleRemoval.Tracking.PrefixEpsilon
+import Combinatorics.TriangleRemoval.Tracking.RootedTemplateEncoding
+import Combinatorics.TriangleRemoval.Tracking.PolynomialExponentialPrefixEnvelope
 
 namespace OAI
 

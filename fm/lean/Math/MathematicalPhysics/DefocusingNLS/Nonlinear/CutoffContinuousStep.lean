@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingStepMapContinuity
-import mathematical_physics.defocusing_nls.nonlinear.CutoffPathContinuity
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingStepMapContinuity
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffPathContinuity
 
 namespace OAI
 

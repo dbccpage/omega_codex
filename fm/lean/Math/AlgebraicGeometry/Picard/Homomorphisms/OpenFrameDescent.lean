@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.ModuleHomBaseChange
-import algebraic_geometry.picard.homomorphisms.FramedModuleHomDescent
+import AlgebraicGeometry.Picard.Homomorphisms.ModuleHomBaseChange
+import AlgebraicGeometry.Picard.Homomorphisms.FramedModuleHomDescent
 
 /-! # Open Frame Descent -/
 

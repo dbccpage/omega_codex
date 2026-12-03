@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeISAOwnedStrictSide
-import computability.border_vnp.CubeISALocalRowSpace
-import computability.border_vnp.CubeISALocalRowRole
-import computability.border_vnp.CubeTeamRowCoverage
+import Computability.BorderVNP.CubeISAOwnedStrictSide
+import Computability.BorderVNP.CubeISALocalRowSpace
+import Computability.BorderVNP.CubeISALocalRowRole
+import Computability.BorderVNP.CubeTeamRowCoverage
 
 /-! # Actual selector and declared words read after an owned scatter -/
 

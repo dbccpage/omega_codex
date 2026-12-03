@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.Elimination
+import Probability.GaussianPropeller.Elimination
 
 namespace OAI
 

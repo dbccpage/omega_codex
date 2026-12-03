@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.ConstraintGraph
-import combinatorics.independent_sets.pcp.NameCompaction
+import Combinatorics.IndependentSets.PCP.ConstraintGraph
+import Combinatorics.IndependentSets.PCP.NameCompaction
 
 namespace OAI
 

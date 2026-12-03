@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.RelativeHeight
-import topology.artin_groups.geometry.SphericalCartanPos2
+import Topology.ArtinGroups.ParabolicIntersections.RelativeHeight
+import Topology.ArtinGroups.Geometry.SphericalCartanPos2
 
 namespace OAI
 

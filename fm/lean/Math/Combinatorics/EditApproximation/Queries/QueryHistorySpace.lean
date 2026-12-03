@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.queries.QueryInitialSpace
-import combinatorics.edit_approximation.queries.QueryLocalRepresentativeSpace
-import combinatorics.edit_approximation.queries.QueryHistoryInputs
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryInitialSpace
+import Combinatorics.EditApproximation.Queries.QueryLocalRepresentativeSpace
+import Combinatorics.EditApproximation.Queries.QueryHistoryInputs
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

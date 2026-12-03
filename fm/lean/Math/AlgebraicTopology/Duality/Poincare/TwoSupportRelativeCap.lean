@@ -1,6 +1,6 @@
-import algebraic_topology.duality.poincare.SupportRelativeCap
-import algebraic_geometry.cycle_class.geometric.HomologyWithSupports
-import algebraic_geometry.cycle_class.geometric.RelativeScalarChains
+import AlgebraicTopology.Duality.Poincare.SupportRelativeCap
+import AlgebraicGeometry.CycleClass.Geometric.HomologyWithSupports
+import AlgebraicGeometry.CycleClass.Geometric.RelativeScalarChains
 
 /-! # Two Support Relative Cap -/
 

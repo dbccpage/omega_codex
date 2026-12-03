@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedActiveContainedTupleMap
-import combinatorics.progressions.lattices.AllocatedAffineFixedPathRationalReference
-import combinatorics.progressions.linear.KernelPrincipalFiberSliceLaw
+import Combinatorics.Progressions.Estimates.AllocatedActiveContainedTupleMap
+import Combinatorics.Progressions.Lattices.AllocatedAffineFixedPathRationalReference
+import Combinatorics.Progressions.Linear.KernelPrincipalFiberSliceLaw
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cech_prism.Components
-import number_theory.padic_hodge.integral_comparison.cech.LocalTupleEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.Components
+import NumberTheory.PadicHodge.IntegralComparison.Cech.LocalTupleEvaluation
 
 /-! # Evaluation -/
 

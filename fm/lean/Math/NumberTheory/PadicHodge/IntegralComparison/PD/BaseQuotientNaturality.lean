@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.pd.FormsBaseQuotientSymbols
-import algebraic_geometry.crystalline.cohomology.pd.DeRhamGlobal
+import NumberTheory.PadicHodge.IntegralComparison.PD.FormsBaseQuotientSymbols
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRhamGlobal
 
 /-! # Base Quotient Naturality -/
 

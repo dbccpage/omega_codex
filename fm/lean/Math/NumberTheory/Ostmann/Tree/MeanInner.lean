@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.AffineHilbertSchmidt
-import number_theory.ostmann.tree.Parseval
+import NumberTheory.Ostmann.Tree.AffineHilbertSchmidt
+import NumberTheory.Ostmann.Tree.Parseval
 
 namespace OAI
 

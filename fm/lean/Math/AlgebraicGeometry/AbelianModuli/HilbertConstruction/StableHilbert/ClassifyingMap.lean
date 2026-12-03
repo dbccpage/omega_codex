@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.Classification
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.NoetherianCharts
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.PolynomialEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.Classification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.NoetherianCharts
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.PolynomialEquivalence
 
 /-! # Classifying Map -/
 

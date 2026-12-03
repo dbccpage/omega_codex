@@ -1,4 +1,4 @@
-import probability.switch_chain.CrossToggleCells
+import Probability.SwitchChain.CrossToggleCells
 
 namespace OAI
 

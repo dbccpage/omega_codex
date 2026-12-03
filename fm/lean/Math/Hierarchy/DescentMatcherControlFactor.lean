@@ -1,4 +1,4 @@
-import hierarchy.DescentMatcherRatePolynomials
+import Hierarchy.DescentMatcherRatePolynomials
 
 namespace OAI
 /-! # Physical control names in the publicly scheduled ordinary matcher -/

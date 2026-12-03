@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.PrimitiveFrameBounds
-import geometry.surface_immersion.primitive.FinitePrimitiveOperatorTolerance
-import geometry.surface_immersion.primitive.PrimitiveOperatorMask
+import Geometry.SurfaceImmersion.Primitive.PrimitiveFrameBounds
+import Geometry.SurfaceImmersion.Primitive.FinitePrimitiveOperatorTolerance
+import Geometry.SurfaceImmersion.Primitive.PrimitiveOperatorMask
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRetainedRoutes
-import mathematical_physics.continuum_coulomb.quantum.QuantumPatchEdgeCover
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingPatchChart
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRetainedRoutes
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPatchEdgeCover
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingPatchChart
 
 namespace OAI
 

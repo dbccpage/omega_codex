@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatBoundedContinuousTest
+import Geometry.RCD.Heat.HeatBoundedContinuousTest
 import Mathlib.Probability.Kernel.Defs
 import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BlockLieEquiv
-import algebraic_geometry.hodge_conjecture.hecke_cycles.LieRankUniqueness
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BlockFactorHeights
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BlockLieEquiv
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.LieRankUniqueness
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BlockFactorHeights
 
 /-! # Block Signature -/
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.SliceArithmeticCallPorts
-import computability.vpvnp.SliceArithmeticMultiplyReverse
+import Computability.VPVNP.SliceArithmeticCallPorts
+import Computability.VPVNP.SliceArithmeticMultiplyReverse
 
 /-! # Installing the digit-order conversion in a reusable multiplication call -/
 

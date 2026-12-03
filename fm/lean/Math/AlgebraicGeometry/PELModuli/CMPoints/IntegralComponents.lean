@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.Models
-import algebraic_geometry.pel_moduli.cm_points.RankSpecialization
+import AlgebraicGeometry.PELModuli.CMPoints.Models
+import AlgebraicGeometry.PELModuli.CMPoints.RankSpecialization
 
 /-! # Integral Components -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.ClosedFamilies
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert.AffineParameterEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.ClosedFamilies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Hilbert.AffineParameterEquivalence
 
 /-! # Closed Parameter Equivalence -/
 

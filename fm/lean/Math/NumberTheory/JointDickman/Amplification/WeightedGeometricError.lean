@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.GeometricRetainedError
-import number_theory.joint_dickman.amplification.RetainedErrorSum
+import NumberTheory.JointDickman.Amplification.GeometricRetainedError
+import NumberTheory.JointDickman.Amplification.RetainedErrorSum
 
 namespace OAI
 

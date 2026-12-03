@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.affine_principal.PrincipalComplex
-import number_theory.padic_hodge.integral_comparison.affine.ModuleHomology
-import number_theory.padic_hodge.integral_comparison.HomologyPreservationCompose
-import number_theory.padic_hodge.integral_comparison.MapHomologyIsoCompose
-import algebraic_geometry.crystalline.cohomology.IntrinsicScalarExtensionExact
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.PrincipalComplex
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ModuleHomology
+import NumberTheory.PadicHodge.IntegralComparison.HomologyPreservationCompose
+import NumberTheory.PadicHodge.IntegralComparison.MapHomologyIsoCompose
+import AlgebraicGeometry.Crystalline.Cohomology.IntrinsicScalarExtensionExact
 import Mathlib.RingTheory.Flat.Localization
 
 /-! # Homology -/

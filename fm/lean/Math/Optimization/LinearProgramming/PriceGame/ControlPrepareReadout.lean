@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.ControlAssemblyLoops
-import optimization.linear_programming.price_game.ControlListMedian
-import optimization.linear_programming.price_game.MarketContextMap
-import optimization.linear_programming.price_game.ControlScalarMachine
+import Optimization.LinearProgramming.PriceGame.ControlAssemblyLoops
+import Optimization.LinearProgramming.PriceGame.ControlListMedian
+import Optimization.LinearProgramming.PriceGame.MarketContextMap
+import Optimization.LinearProgramming.PriceGame.ControlScalarMachine
 
 /-! Input-independent bit-stack programs for the two possible outputs of a trial
 preparation: coordinate medians and the dense allocation row readout. -/

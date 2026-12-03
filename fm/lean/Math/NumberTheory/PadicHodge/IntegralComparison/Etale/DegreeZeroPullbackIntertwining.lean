@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.etale.DegreeZeroGeneralPullback
+import NumberTheory.PadicHodge.IntegralComparison.Etale.DegreeZeroGeneralPullback
 
 /-! # Degree Zero Pullback Intertwining -/
 

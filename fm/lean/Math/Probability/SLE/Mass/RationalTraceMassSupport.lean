@@ -1,6 +1,6 @@
-import probability.sle.mass.RationalTraceMassLocal
-import probability.sle.mass.RadonTestLimitProperties
-import probability.sle.mass.LocallyFiniteMeasureSubtract
+import Probability.SLE.Mass.RationalTraceMassLocal
+import Probability.SLE.Mass.RadonTestLimitProperties
+import Probability.SLE.Mass.LocallyFiniteMeasureSubtract
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.SelectedCounterpartWindows
+import NumberTheory.Ostmann.Construction.SelectedCounterpartWindows
 
 namespace OAI
 

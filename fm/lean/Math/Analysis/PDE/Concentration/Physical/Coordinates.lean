@@ -1,5 +1,5 @@
-import analysis.pde.concentration.physical.Current
-import analysis.pde.green.physical.FullProjection
+import Analysis.PDE.Concentration.Physical.Current
+import Analysis.PDE.Green.Physical.FullProjection
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

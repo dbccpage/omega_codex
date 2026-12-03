@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.LaplaceBinShort
-import number_theory.joint_dickman.counting.PrescribedShortDischarge
+import NumberTheory.JointDickman.Analysis.LaplaceBinShort
+import NumberTheory.JointDickman.Counting.PrescribedShortDischarge
 
 namespace OAI
 

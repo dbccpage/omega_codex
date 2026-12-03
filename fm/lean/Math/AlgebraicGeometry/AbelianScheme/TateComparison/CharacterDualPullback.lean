@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.ParameterFamilyMaps
-import algebraic_geometry.abelian_scheme.tate_comparison.CharacterCoverRefinement
-import algebraic_geometry.picard.homomorphisms.UnbundledDualPullback
+import AlgebraicGeometry.AbelianScheme.TateComparison.ParameterFamilyMaps
+import AlgebraicGeometry.AbelianScheme.TateComparison.CharacterCoverRefinement
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualPullback
 
 /-! # Character Dual Pullback -/
 

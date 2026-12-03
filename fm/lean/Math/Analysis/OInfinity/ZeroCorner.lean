@@ -1,4 +1,4 @@
-import analysis.o_infinity.CentralIsometries
+import Analysis.OInfinity.CentralIsometries
 
 namespace OAI
 

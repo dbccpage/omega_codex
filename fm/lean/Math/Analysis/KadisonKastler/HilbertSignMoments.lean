@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FiniteSignFourthMoment
+import Analysis.KadisonKastler.FiniteSignFourthMoment
 
 namespace OAI
 

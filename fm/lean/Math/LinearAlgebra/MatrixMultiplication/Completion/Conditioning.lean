@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.completion.Laws
+import LinearAlgebra.MatrixMultiplication.Completion.Laws
 
 namespace OAI
 

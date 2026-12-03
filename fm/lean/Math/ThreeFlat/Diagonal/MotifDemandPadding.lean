@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.PortWiring
+import LinearAlgebra.SpectralBooks.PortWiring
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fin.Embedding
 

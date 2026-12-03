@@ -1,4 +1,4 @@
-import probability.continuum_transition.CompactHulls
+import Probability.ContinuumTransition.CompactHulls
 
 namespace OAI
 

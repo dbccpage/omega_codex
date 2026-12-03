@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.NonfloorArithmetic
-import number_theory.dirichlet_l.detector.FinalAssemblyClass
+import NumberTheory.DirichletL.PrimeRows.NonfloorArithmetic
+import NumberTheory.DirichletL.Detector.FinalAssemblyClass
 
 namespace OAI
 

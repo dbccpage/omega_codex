@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryTableCorrectness
-import mathematical_physics.continuum_coulomb.quantum.QuantumPaddedLabelTable
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryTableCorrectness
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPaddedLabelTable
 
 namespace OAI
 

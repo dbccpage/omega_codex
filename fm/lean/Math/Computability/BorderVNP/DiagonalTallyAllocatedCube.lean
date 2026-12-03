@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTallyReportAllocation
-import computability.border_vnp.DiagonalTallyPacketResult
-import computability.border_vnp.DiagonalTallyCubeSuffixRead
+import Computability.BorderVNP.DiagonalTallyReportAllocation
+import Computability.BorderVNP.DiagonalTallyPacketResult
+import Computability.BorderVNP.DiagonalTallyCubeSuffixRead
 
 /-! # Using the ordered global reservations for the native lookup and cube suffix -/
 

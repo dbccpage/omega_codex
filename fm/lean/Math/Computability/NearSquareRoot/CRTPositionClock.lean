@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTPositionProgramTableRate
-import computability.near_square_root.CRTControlledSizes
+import Computability.NearSquareRoot.CRTPositionProgramTableRate
+import Computability.NearSquareRoot.CRTControlledSizes
 
 /-! # Time and high-prefix capacity of a compiled position sweep -/
 

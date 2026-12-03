@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedFrozenTaggedTwistStepDrop
-import combinatorics.progressions.polynomial.PolynomialSymbolBasisIndependence
+import Combinatorics.Progressions.Estimates.AllocatedFrozenTaggedTwistStepDrop
+import Combinatorics.Progressions.Polynomial.PolynomialSymbolBasisIndependence
 
 namespace OAI
 

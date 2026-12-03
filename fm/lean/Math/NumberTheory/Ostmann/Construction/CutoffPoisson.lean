@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScaledPeriodicPoisson
-import number_theory.ostmann.SchwartzCutoff
+import NumberTheory.Ostmann.Construction.ScaledPeriodicPoisson
+import NumberTheory.Ostmann.SchwartzCutoff
 
 namespace OAI
 

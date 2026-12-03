@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.EquivariantGlobalProduct
-import algebraic_geometry.picard.poincare_bundle.recovered.ProductObject
+import AlgebraicGeometry.Picard.PoincareBundle.EquivariantGlobalProduct
+import AlgebraicGeometry.Picard.PoincareBundle.Recovered.ProductObject
 
 /-! # Equivariant Global Product Recovery -/
 

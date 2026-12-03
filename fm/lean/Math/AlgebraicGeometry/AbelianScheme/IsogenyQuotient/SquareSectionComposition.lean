@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PullbackSquareComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.SectionTransitions
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PullbackSquareComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.SectionTransitions
 
 /-! # Square Section Composition -/
 

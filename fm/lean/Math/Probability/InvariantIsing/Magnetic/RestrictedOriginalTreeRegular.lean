@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedTreeCutoffMeasurability
-import probability.invariant_ising.magnetic.RestrictedOriginalRadialCutoff
+import Probability.InvariantIsing.Magnetic.RestrictedTreeCutoffMeasurability
+import Probability.InvariantIsing.Magnetic.RestrictedOriginalRadialCutoff
 
 namespace OAI
 

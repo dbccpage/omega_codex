@@ -1,7 +1,7 @@
-import hierarchy.DescentResetSheetsReturnInvoice
-import hierarchy.DescentResetOperandBookInvoice
-import hierarchy.DescentPhysicalPublicOperandWork
-import hierarchy.DescentNamedResetTailSizes
+import Hierarchy.DescentResetSheetsReturnInvoice
+import Hierarchy.DescentResetOperandBookInvoice
+import Hierarchy.DescentPhysicalPublicOperandWork
+import Hierarchy.DescentNamedResetTailSizes
 
 namespace OAI
 /-! An invoice for the ranked sheets and successor operands, including the compiled selectors. -/

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimaryConvolutionMass
+import NumberTheory.CubicMoment.Estimates.PrimaryConvolutionMass
 
 namespace OAI
 

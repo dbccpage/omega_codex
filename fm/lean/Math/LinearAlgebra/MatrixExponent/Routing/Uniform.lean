@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.routing.uniform.Group
-import linear_algebra.matrix_exponent.routing.algorithm.Hop
-import linear_algebra.matrix_exponent.routing.uniform.Blueprint
-import linear_algebra.matrix_exponent.routing.uniform.Spec
-import linear_algebra.matrix_exponent.routing.algorithm.Sorting
+import LinearAlgebra.MatrixExponent.Routing.Uniform.Group
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Hop
+import LinearAlgebra.MatrixExponent.Routing.Uniform.Blueprint
+import LinearAlgebra.MatrixExponent.Routing.Uniform.Spec
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Sorting
 import Batteries.Tactic.OpenPrivate
-import linear_algebra.matrix_exponent.routing.uniform.Meter
-import linear_algebra.matrix_exponent.valued.Shared
+import LinearAlgebra.MatrixExponent.Routing.Uniform.Meter
+import LinearAlgebra.MatrixExponent.Valued.Shared
 
 section
 /-! # The protocol with a statically specified port partition -/

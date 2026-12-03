@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicParameterLinear
-import representation_theory.theta.kernel.IntrinsicGraphCalculus
+import RepresentationTheory.Theta.Kernel.IntrinsicParameterLinear
+import RepresentationTheory.Theta.Kernel.IntrinsicGraphCalculus
 
 /-! # Intrinsic Parameter Graph -/
 

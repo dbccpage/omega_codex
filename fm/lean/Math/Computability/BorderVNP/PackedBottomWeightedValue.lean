@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedBottomDynamicGuess
-import computability.border_vnp.PackedBottomSelectedReports
-import computability.border_vnp.PackedBottomBoxCharges
-import computability.border_vnp.FiniteBottomGridModel
+import Computability.BorderVNP.PackedBottomDynamicGuess
+import Computability.BorderVNP.PackedBottomSelectedReports
+import Computability.BorderVNP.PackedBottomBoxCharges
+import Computability.BorderVNP.FiniteBottomGridModel
 
 /-! # Ordinary guard value of the weighted original site
 

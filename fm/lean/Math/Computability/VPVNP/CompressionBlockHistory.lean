@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressionBlock
-import computability.vpvnp.CompressionProcedureHistory
+import Computability.VPVNP.CompressionBlock
+import Computability.VPVNP.CompressionProcedureHistory
 
 /-!
 # Local records for one compression block

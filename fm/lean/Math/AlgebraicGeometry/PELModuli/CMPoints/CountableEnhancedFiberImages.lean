@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.EnhancementTransportCodes
-import algebraic_geometry.pel_moduli.cm_points.CountableFiberImages
-import arithmetic_geometry.descent.cm_variety.CountableEncodings
+import AlgebraicGeometry.PELModuli.CMPoints.EnhancementTransportCodes
+import AlgebraicGeometry.PELModuli.CMPoints.CountableFiberImages
+import ArithmeticGeometry.Descent.CMVariety.CountableEncodings
 
 /-! # Countable Enhanced Fiber Images -/
 

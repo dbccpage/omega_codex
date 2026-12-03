@@ -1,8 +1,8 @@
-import linear_algebra.spectral_books.site_tensor.StretchClassSum
-import linear_algebra.spectral_books.StretchEstimate
-import linear_algebra.spectral_books.StretchClassPrice
-import linear_algebra.spectral_books.permutation_stretch.StretchTargetClass
-import linear_algebra.spectral_books.DoublingSelection
+import LinearAlgebra.SpectralBooks.SiteTensor.StretchClassSum
+import LinearAlgebra.SpectralBooks.StretchEstimate
+import LinearAlgebra.SpectralBooks.StretchClassPrice
+import LinearAlgebra.SpectralBooks.PermutationStretch.StretchTargetClass
+import LinearAlgebra.SpectralBooks.DoublingSelection
 
 /-! # The permutation-stretch estimate for spectral prices over a field
 

@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.recovery.InheritedMaskConcentration
-import linear_algebra.matrix_multiplication.recovery.InheritedMasks
-import linear_algebra.matrix_multiplication.recovery.InheritedStatisticWindows
+import LinearAlgebra.MatrixMultiplication.Recovery.InheritedMaskConcentration
+import LinearAlgebra.MatrixMultiplication.Recovery.InheritedMasks
+import LinearAlgebra.MatrixMultiplication.Recovery.InheritedStatisticWindows
 
 namespace OAI
 

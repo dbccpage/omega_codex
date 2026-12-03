@@ -1,6 +1,6 @@
-import combinatorics.k_median_recovery.recovery.Ball
-import combinatorics.k_median_recovery.recovery.NearMass
-import combinatorics.k_median_recovery.recovery.Destination
+import Combinatorics.KMedianRecovery.Recovery.Ball
+import Combinatorics.KMedianRecovery.Recovery.NearMass
+import Combinatorics.KMedianRecovery.Recovery.Destination
 
 namespace OAI
 

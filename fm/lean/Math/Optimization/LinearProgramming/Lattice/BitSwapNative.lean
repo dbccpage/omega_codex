@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitSwapNuPacked
-import optimization.linear_programming.lattice.BitArithmeticBridge
+import Optimization.LinearProgramming.Lattice.BitSwapNuPacked
+import Optimization.LinearProgramming.Lattice.BitArithmeticBridge
 
 /-! Equivalence of all three tables before and after an adjacent LLL swap. -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.HeightFieldBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ActionDataHeightTransport
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointsPointSourceComparison
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.HeightFieldBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ActionDataHeightTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointsPointSourceComparison
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPoints
 
 /-! # CM Points Point Heights -/
 

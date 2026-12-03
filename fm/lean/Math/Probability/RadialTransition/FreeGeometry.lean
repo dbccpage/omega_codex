@@ -1,4 +1,4 @@
-import probability.radial_transition.ClusterEmbedding
+import Probability.RadialTransition.ClusterEmbedding
 
 namespace OAI
 

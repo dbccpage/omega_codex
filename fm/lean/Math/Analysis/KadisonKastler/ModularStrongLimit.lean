@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ModularPhaseFunctionalCalculus
-import analysis.kadison_kastler.StrongContractionLimits
+import Analysis.KadisonKastler.ModularPhaseFunctionalCalculus
+import Analysis.KadisonKastler.StrongContractionLimits
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CellPacketFinishSuffix
-import computability.border_vnp.RoutingISARegisterFrame
-import computability.border_vnp.RoutingISACompactWriteBurst
+import Computability.BorderVNP.CellPacketFinishSuffix
+import Computability.BorderVNP.RoutingISARegisterFrame
+import Computability.BorderVNP.RoutingISACompactWriteBurst
 
 /-! # Packing the completed sparse envelope on the physical RAM -/
 

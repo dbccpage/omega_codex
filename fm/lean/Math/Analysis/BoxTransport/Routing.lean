@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.box_transport.Motion
-import analysis.box_transport.Expressions
+import Analysis.BoxTransport.Motion
+import Analysis.BoxTransport.Expressions
 
 namespace OAI
 

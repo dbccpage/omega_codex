@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.ProjectiveO1ChartMap
-import number_theory.pi_exponent.geometry.ProjectiveO1Sections
+import NumberTheory.PiExponent.Geometry.ProjectiveO1ChartMap
+import NumberTheory.PiExponent.Geometry.ProjectiveO1Sections
 
 namespace OAI
 

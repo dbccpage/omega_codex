@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.CompositeBadDensity
-import number_theory.egyptian_fractions.RoughModulusBlocks
+import NumberTheory.EgyptianFractions.CompositeBadDensity
+import NumberTheory.EgyptianFractions.RoughModulusBlocks
 
 namespace OAI
 noncomputable section

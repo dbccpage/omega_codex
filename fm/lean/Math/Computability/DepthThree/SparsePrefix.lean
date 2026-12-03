@@ -1,4 +1,4 @@
-import computability.depth_three.SparseBranch
+import Computability.DepthThree.SparseBranch
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Algebra.Order.BigOperators.Group.Finset

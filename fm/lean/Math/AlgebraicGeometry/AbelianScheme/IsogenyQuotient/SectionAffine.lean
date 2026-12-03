@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.InvariantAffine
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.NonvanishingBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.InvariantAffine
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.NonvanishingBaseChange
 
 /-! # Section Affine -/
 

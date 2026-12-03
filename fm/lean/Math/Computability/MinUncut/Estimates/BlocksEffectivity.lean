@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.estimates.ExpressionEffectivity
-import computability.min_uncut.estimates.ReversePrefixProgram
+import Computability.MinUncut.Estimates.ExpressionEffectivity
+import Computability.MinUncut.Estimates.ReversePrefixProgram
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalBSquareReferencePattern
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConverseSelectedInputs
-import number_theory.ostmann.arithmetic.HistoryRepresentativeIntegerAdmissible
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalBSquareReferencePattern
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConverseSelectedInputs
+import NumberTheory.Ostmann.Arithmetic.HistoryRepresentativeIntegerAdmissible
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
-import geometry.nodal_sets.charts.SphereChartTransition
-import geometry.nodal_sets.coefficients.RoundSupportedCorrection
+import Geometry.NodalSets.Charts.SphereChartTransition
+import Geometry.NodalSets.Coefficients.RoundSupportedCorrection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticTwoJetSpatial
+import Probability.InvariantIsing.Magnetic.MagneticTwoJetSpatial
 
 namespace OAI
 

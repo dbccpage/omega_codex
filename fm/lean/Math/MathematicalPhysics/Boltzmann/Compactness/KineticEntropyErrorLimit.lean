@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.approximation.RegularizedLogBounds
-import mathematical_physics.boltzmann.compactness.EntropyDissipationAverage
+import MathematicalPhysics.Boltzmann.Approximation.RegularizedLogBounds
+import MathematicalPhysics.Boltzmann.Compactness.EntropyDissipationAverage
 
 namespace OAI
 

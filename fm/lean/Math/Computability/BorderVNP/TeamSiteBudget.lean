@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteRun
+import Computability.BorderVNP.TeamSiteRun
 
 /-! # Elementary clock for an entire signed processor instruction segment
 

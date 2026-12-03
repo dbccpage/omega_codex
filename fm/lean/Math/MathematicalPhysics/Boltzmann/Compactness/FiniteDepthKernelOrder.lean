@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.collision.KernelInvariantOrder
-import mathematical_physics.boltzmann.compactness.EntropyIntegralBalance
+import MathematicalPhysics.Boltzmann.Collision.KernelInvariantOrder
+import MathematicalPhysics.Boltzmann.Compactness.EntropyIntegralBalance
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

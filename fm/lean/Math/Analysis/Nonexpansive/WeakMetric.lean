@@ -1,4 +1,4 @@
-import analysis.nonexpansive.WeakCompactness
+import Analysis.Nonexpansive.WeakCompactness
 import Mathlib.Analysis.Normed.Module.HahnBanach
 import Mathlib.Topology.Metrizable.Uniformity
 import Mathlib.Topology.UniformSpace.Pi

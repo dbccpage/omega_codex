@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SmallEndpointBudget
-import number_theory.ostmann.preliminaries.LargeSummandTails
+import NumberTheory.Ostmann.Construction.SmallEndpointBudget
+import NumberTheory.Ostmann.Preliminaries.LargeSummandTails
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.CircleCoordinates
-import algebraic_geometry.cycle_class.geometric.ComplexLocalTopHomology
+import AlgebraicGeometry.DivisorClass.Chern.CircleCoordinates
+import AlgebraicGeometry.CycleClass.Geometric.ComplexLocalTopHomology
 
 /-! # Point Generator -/
 

@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.ProjectionCentralData
-import analysis.kadison_similarity.representation.SupportedFieldRecovery
+import Analysis.KadisonSimilarity.Representation.ProjectionCentralData
+import Analysis.KadisonSimilarity.Representation.SupportedFieldRecovery
 
 namespace OAI
 

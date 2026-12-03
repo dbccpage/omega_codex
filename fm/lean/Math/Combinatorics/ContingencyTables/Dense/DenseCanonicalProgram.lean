@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.DenseNormalizeSemantics
-import combinatorics.contingency_tables.sampling.GreedyTableComplexity
+import Combinatorics.ContingencyTables.Dense.DenseNormalizeSemantics
+import Combinatorics.ContingencyTables.Sampling.GreedyTableComplexity
 
 namespace OAI
 

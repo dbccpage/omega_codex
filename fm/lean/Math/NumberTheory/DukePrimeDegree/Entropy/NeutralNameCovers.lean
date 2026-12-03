@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.CentralOrbitCover
-import number_theory.duke_prime_degree.entropy.NameErrorEntropy
+import NumberTheory.DukePrimeDegree.Dynamics.CentralOrbitCover
+import NumberTheory.DukePrimeDegree.Entropy.NameErrorEntropy
 
 namespace OAI
 

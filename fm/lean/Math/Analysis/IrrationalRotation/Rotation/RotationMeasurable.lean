@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.RotationMeasurable
-import analysis.irrational_rotation.rotation.RotationAlgebra
-import analysis.irrational_rotation.analysis.BoundedLusinApproximation
-import analysis.irrational_rotation.rotation.FieldDiagonalConvergence
+import Analysis.IrrationalRotation.Model.RotationMeasurable
+import Analysis.IrrationalRotation.Rotation.RotationAlgebra
+import Analysis.IrrationalRotation.Analysis.BoundedLusinApproximation
+import Analysis.IrrationalRotation.Rotation.FieldDiagonalConvergence
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 
 namespace OAI

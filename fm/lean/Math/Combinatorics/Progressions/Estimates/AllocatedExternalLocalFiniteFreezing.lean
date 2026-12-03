@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedExternalCandidateOptionJointConclusion
-import combinatorics.progressions.lattices.UniformExternalMarkedAffineSliceFreezingDictionary
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateOptionJointConclusion
+import Combinatorics.Progressions.Lattices.UniformExternalMarkedAffineSliceFreezingDictionary
 
 namespace OAI
 

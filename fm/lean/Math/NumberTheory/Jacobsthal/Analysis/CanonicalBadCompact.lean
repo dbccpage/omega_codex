@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.CompletedMarkEvents
+import NumberTheory.Jacobsthal.Probability.CompletedMarkEvents
 
 namespace OAI
 

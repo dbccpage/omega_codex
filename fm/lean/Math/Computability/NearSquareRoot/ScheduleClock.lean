@@ -1,5 +1,5 @@
-import computability.near_square_root.ShortWordSpace
-import computability.near_square_root.Specification
+import Computability.NearSquareRoot.ShortWordSpace
+import Computability.NearSquareRoot.Specification
 import Mathlib.Data.Finset.Prod
 import Mathlib.Data.Fintype.Basic
 

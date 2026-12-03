@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.TwistEquivalence
-import algebraic_geometry.crystalline.cohomology.big_crystalline.TwistPresheafSource
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrameSheafResolution
-import algebraic_geometry.crystalline.cohomology.ChangedCoefficient
+import AlgebraicGeometry.Crystalline.Cohomology.TwistEquivalence
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.TwistPresheafSource
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrameSheafResolution
+import AlgebraicGeometry.Crystalline.Cohomology.ChangedCoefficient
 
 /-! # Twist Sheaf Transport -/
 

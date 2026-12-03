@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.AnalyzedGlobalNeighborhood
-import analysis.lipschitz_hilbert.estimates.TopWeightedPair
-import analysis.lipschitz_hilbert.packets.PlanarPacketScaling
+import Analysis.LipschitzHilbert.Packets.AnalyzedGlobalNeighborhood
+import Analysis.LipschitzHilbert.Estimates.TopWeightedPair
+import Analysis.LipschitzHilbert.Packets.PlanarPacketScaling
 
 namespace OAI
 

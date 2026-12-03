@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkGiantCorrectedBoundsDefs
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceMaskPeriodic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantCorrectedBoundsDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceMaskPeriodic
 
 namespace OAI
 

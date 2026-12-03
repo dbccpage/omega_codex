@@ -1,5 +1,5 @@
-import geometry.conjugate_points.Metric
-import geometry.conjugate_points.Neck
+import Geometry.ConjugatePoints.Metric
+import Geometry.ConjugatePoints.Neck
 
 namespace OAI
 

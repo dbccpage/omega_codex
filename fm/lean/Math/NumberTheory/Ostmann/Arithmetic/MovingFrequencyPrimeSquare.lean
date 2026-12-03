@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingFrequencyCoefficient
-import number_theory.ostmann.arithmetic.MovingOriginalPrimeExpansion
+import NumberTheory.Ostmann.Arithmetic.MovingFrequencyCoefficient
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalPrimeExpansion
 
 namespace OAI
 

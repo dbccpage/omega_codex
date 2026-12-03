@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.FlasqueCechTransportedGlobal
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.ConeRefinementComponents
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.ConeComponentCongr
-import number_theory.padic_hodge.integral_comparison.bounded_open.FlasqueComplex
+import NumberTheory.PadicHodge.GeometricComparison.FlasqueCechTransportedGlobal
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.ConeRefinementComponents
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.ConeComponentCongr
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.FlasqueComplex
 
 /-! # Section Cone Refinement -/
 

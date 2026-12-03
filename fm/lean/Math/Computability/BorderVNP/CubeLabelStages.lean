@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeMeanExact
+import Computability.BorderVNP.CubeMeanExact
 
 /-! # Forward stages of the public sparse-label minimizer -/
 

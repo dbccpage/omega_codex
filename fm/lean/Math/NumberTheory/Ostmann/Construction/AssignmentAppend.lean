@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.AssignmentSplit
+import NumberTheory.Ostmann.Construction.AssignmentSplit
 
 namespace OAI
 

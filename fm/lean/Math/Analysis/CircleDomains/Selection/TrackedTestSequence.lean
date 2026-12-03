@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.RecursiveTestConstruction
+import Analysis.CircleDomains.Selection.RecursiveTestConstruction
 
 namespace OAI
 

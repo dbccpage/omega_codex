@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.ExtensionSectionDimension
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.Euler
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.PowerBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.ExtensionSectionDimension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.Euler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.PowerBaseChange
 
 /-! # Section Dimension Field Extension -/
 

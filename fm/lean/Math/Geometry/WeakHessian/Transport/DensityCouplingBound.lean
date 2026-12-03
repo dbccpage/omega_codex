@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.transport.HopfLpTransportPairing
-import geometry.weak_hessian.transport.DensityMeasure
-import geometry.weak_hessian.transport.CouplingCostHopfBound
+import Geometry.WeakHessian.Transport.HopfLpTransportPairing
+import Geometry.WeakHessian.Transport.DensityMeasure
+import Geometry.WeakHessian.Transport.CouplingCostHopfBound
 
 namespace OAI
 

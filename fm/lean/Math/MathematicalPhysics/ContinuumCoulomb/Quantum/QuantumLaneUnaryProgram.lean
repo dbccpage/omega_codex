@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialSlotProgram
-import computability.quantum_factoring.BitStackBoundedUnary
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialSlotProgram
+import Computability.QuantumFactoring.BitStackBoundedUnary
 
 namespace OAI
 

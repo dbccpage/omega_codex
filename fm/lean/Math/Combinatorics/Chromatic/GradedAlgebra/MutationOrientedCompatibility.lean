@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.MutatedPathCompletion
-import combinatorics.chromatic.walls.FiniteFiberInfinity
+import Combinatorics.Chromatic.Walls.MutatedPathCompletion
+import Combinatorics.Chromatic.Walls.FiniteFiberInfinity
 
 namespace OAI
 

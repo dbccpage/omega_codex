@@ -5,8 +5,8 @@ import Mathlib.Data.List.Nodup
 import Mathlib.Data.List.ProdSigma
 import Mathlib.Tactic.ByContra
 import Mathlib.Tactic.SplitIfs
-import computability.bin_packing.packing.K4Graph
-import computability.bin_packing.reductions.Target
+import Computability.BinPacking.Packing.K4Graph
+import Computability.BinPacking.Reductions.Target
 
 namespace OAI
 

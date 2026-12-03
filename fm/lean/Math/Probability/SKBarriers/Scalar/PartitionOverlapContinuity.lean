@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarOverlapContinuity
-import probability.sk_barriers.replicas.TwoPartitionOverlap
+import Probability.SKBarriers.Scalar.ScalarOverlapContinuity
+import Probability.SKBarriers.Replicas.TwoPartitionOverlap
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.ConformalChartTransport
-import analysis.circle_domains.reflection.RoundExteriorChartSides
+import Analysis.CircleDomains.Reflection.ConformalChartTransport
+import Analysis.CircleDomains.Reflection.RoundExteriorChartSides
 
 namespace OAI
 

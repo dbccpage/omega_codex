@@ -1,4 +1,4 @@
-import analysis.mahler.ReferencePoleFrame
+import Analysis.Mahler.ReferencePoleFrame
 
 namespace OAI
 

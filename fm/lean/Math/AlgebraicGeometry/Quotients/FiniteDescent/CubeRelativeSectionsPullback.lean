@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.CubeSectionsAsAlgebra
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeSectionsAsAlgebra
 
 /-! # Cube Relative Sections Pullback -/
 

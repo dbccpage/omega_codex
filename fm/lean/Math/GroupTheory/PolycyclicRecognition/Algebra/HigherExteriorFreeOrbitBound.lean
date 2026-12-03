@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ExteriorScalarDifference
-import group_theory.polycyclic_recognition.algebra.PolynomialExteriorShiftOperators
+import GroupTheory.PolycyclicRecognition.Algebra.ExteriorScalarDifference
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialExteriorShiftOperators
 
 namespace OAI
 

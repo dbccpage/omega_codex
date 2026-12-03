@@ -1,12 +1,12 @@
-import linear_algebra.matrix_exponent.lookup.Defs
-import linear_algebra.matrix_exponent.lookup.Counter
-import linear_algebra.matrix_exponent.CompareExchange
-import linear_algebra.matrix_exponent.AdjacentDuplicates
-import linear_algebra.matrix_exponent.diagram.Permute
-import linear_algebra.matrix_exponent.tagged.Array
-import linear_algebra.matrix_exponent.tagged.SortOne
-import linear_algebra.matrix_exponent.BitonicMerge
-import linear_algebra.matrix_exponent.lookup.ShortTag
+import LinearAlgebra.MatrixExponent.Lookup.Defs
+import LinearAlgebra.MatrixExponent.Lookup.Counter
+import LinearAlgebra.MatrixExponent.CompareExchange
+import LinearAlgebra.MatrixExponent.AdjacentDuplicates
+import LinearAlgebra.MatrixExponent.Diagram.Permute
+import LinearAlgebra.MatrixExponent.Tagged.Array
+import LinearAlgebra.MatrixExponent.Tagged.SortOne
+import LinearAlgebra.MatrixExponent.BitonicMerge
+import LinearAlgebra.MatrixExponent.Lookup.ShortTag
 import Mathlib.Data.Finset.Sort
 
 section

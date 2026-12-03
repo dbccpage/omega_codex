@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorEvaluatorWidths
-import computability.vpvnp.EvaluatorUniformBounds
-import computability.vpvnp.LiveEvaluatorRadius
-import computability.vpvnp.RAMTapePhysicalHalting
+import Computability.VPVNP.CompressorEvaluatorWidths
+import Computability.VPVNP.EvaluatorUniformBounds
+import Computability.VPVNP.LiveEvaluatorRadius
+import Computability.VPVNP.RAMTapePhysicalHalting
 
 /-!
 # Advised coordinate readers for the compressor label system

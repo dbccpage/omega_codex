@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.search.CodeFoldComputable
-import computability.min_uncut.estimates.HeapInitializationMath
+import Computability.MinUncut.Search.CodeFoldComputable
+import Computability.MinUncut.Estimates.HeapInitializationMath
 
 namespace OAI
 

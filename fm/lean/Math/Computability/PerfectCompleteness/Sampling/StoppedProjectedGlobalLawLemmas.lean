@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.StoppedProjectedArrays
-import computability.perfect_completeness.foundations.StoppedProjectedContext
+import Computability.PerfectCompleteness.Foundations.StoppedProjectedArrays
+import Computability.PerfectCompleteness.Foundations.StoppedProjectedContext
 
 namespace OAI
 

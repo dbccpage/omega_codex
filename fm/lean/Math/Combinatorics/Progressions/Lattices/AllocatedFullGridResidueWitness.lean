@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.AllocatedResidueSitePrimitiveAverage
-import combinatorics.progressions.sampling.AllocatedClippedFullGridGlobal
+import Combinatorics.Progressions.Lattices.AllocatedResidueSitePrimitiveAverage
+import Combinatorics.Progressions.Sampling.AllocatedClippedFullGridGlobal
 
 namespace OAI
 

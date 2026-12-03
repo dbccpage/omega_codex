@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.RelationsIncidence
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CoverCoefficientDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.RelationDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.RelationsIncidence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CoverCoefficientDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.RelationDetection
 
 /-! # Incidence Reflection -/
 

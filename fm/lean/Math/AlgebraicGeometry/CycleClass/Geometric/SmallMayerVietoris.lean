@@ -1,6 +1,6 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_geometry.cycle_class.geometric.RelativeHomologyExact
-import algebraic_topology.de_rham.comparison.SmallSingularSet
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicGeometry.CycleClass.Geometric.RelativeHomologyExact
+import AlgebraicTopology.DeRham.Comparison.SmallSingularSet
 import Mathlib.AlgebraicTopology.SimplicialSet.SubcomplexColimits
 import Mathlib.CategoryTheory.Abelian.CommSq
 import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory

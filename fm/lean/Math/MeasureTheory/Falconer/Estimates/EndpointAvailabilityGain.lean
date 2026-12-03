@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.EndpointScaleWindow
-import measure_theory.falconer.radial.RadialWindowAvailability
+import MeasureTheory.Falconer.Recursion.EndpointScaleWindow
+import MeasureTheory.Falconer.Radial.RadialWindowAvailability
 
 namespace OAI
 

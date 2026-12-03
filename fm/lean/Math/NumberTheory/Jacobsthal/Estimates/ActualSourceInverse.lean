@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.partitions.ActualBoxHarmonicInverse
-import number_theory.jacobsthal.partitions.ActualBoxList
+import NumberTheory.Jacobsthal.Partitions.ActualBoxHarmonicInverse
+import NumberTheory.Jacobsthal.Partitions.ActualBoxList
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.ReducedComponentStalk
-import number_theory.pi_exponent.geometry.SectionZeroStalk
+import NumberTheory.PiExponent.Geometry.ReducedComponentStalk
+import NumberTheory.PiExponent.Geometry.SectionZeroStalk
 
 namespace OAI
 

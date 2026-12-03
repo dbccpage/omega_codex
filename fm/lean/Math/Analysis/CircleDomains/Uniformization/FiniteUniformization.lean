@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.ConformalComposition
-import analysis.circle_domains.uniformization.FiniteCompletion
+import Analysis.CircleDomains.Uniformization.ConformalComposition
+import Analysis.CircleDomains.Uniformization.FiniteCompletion
 
 namespace OAI
 

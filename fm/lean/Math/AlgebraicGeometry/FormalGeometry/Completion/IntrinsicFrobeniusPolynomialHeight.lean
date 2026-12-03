@@ -1,8 +1,8 @@
-import algebraic_geometry.formal_geometry.completion.GroundNumericalPresentation
-import algebraic_geometry.formal_geometry.completion.endomorphism.HilbertSimilitude
-import algebraic_geometry.formal_geometry.completion.endomorphism.PolynomialHeight
-import algebraic_geometry.formal_geometry.completion.geometric.FrobeniusUnit
-import algebraic_geometry.formal_geometry.completion.geometric.FrobeniusLineBundle
+import AlgebraicGeometry.FormalGeometry.Completion.GroundNumericalPresentation
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphism.HilbertSimilitude
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphism.PolynomialHeight
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.FrobeniusUnit
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.FrobeniusLineBundle
 
 /-! # Intrinsic Frobenius Polynomial Height -/
 

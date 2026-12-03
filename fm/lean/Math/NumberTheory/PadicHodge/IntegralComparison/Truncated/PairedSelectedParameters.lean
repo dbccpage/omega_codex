@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.PairedResidue
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.PairedScalar
-import number_theory.padic_hodge.integral_comparison.finite_etale.PointParameterKernel
-import number_theory.padic_hodge.integral_comparison.principal_residue.ResidueRestriction
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.PairedResidue
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.PairedScalar
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.PointParameterKernel
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalResidue.ResidueRestriction
 
 /-! # Paired Selected Parameters -/
 

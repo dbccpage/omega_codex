@@ -1,5 +1,5 @@
-import hierarchy.Catalyst
-import hierarchy.CorrectionProducts
+import Hierarchy.Catalyst
+import Hierarchy.CorrectionProducts
 
 namespace OAI
 /-! # The unit-catalyst benchmark

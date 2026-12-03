@@ -1,6 +1,6 @@
-import computability.vpvnp.PairRefreshSelectedPackets
-import computability.vpvnp.PairVertexSelectedDesc
-import computability.vpvnp.PairVertexFrameData
+import Computability.VPVNP.PairRefreshSelectedPackets
+import Computability.VPVNP.PairVertexSelectedDesc
+import Computability.VPVNP.PairVertexFrameData
 
 /-!
 # Physical packet geometry at a selected refresh level

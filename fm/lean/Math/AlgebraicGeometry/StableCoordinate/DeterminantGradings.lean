@@ -1,5 +1,5 @@
-import algebraic_geometry.stable_coordinate.HomogeneousQuotient
-import algebraic_geometry.stable_coordinate.ObstructionDefinitions
+import AlgebraicGeometry.StableCoordinate.HomogeneousQuotient
+import AlgebraicGeometry.StableCoordinate.ObstructionDefinitions
 import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
 
 namespace OAI

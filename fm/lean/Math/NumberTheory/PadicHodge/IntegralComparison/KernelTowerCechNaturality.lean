@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.KernelTowerCechHomology
-import number_theory.padic_hodge.integral_comparison.KernelTowerMap
-import number_theory.padic_hodge.integral_comparison.ComputedHomologyNaturality
+import NumberTheory.PadicHodge.IntegralComparison.KernelTowerCechHomology
+import NumberTheory.PadicHodge.IntegralComparison.KernelTowerMap
+import NumberTheory.PadicHodge.IntegralComparison.ComputedHomologyNaturality
 
 /-! # Kernel Tower Cech Naturality -/
 

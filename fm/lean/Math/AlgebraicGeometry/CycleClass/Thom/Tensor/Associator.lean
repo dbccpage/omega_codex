@@ -1,4 +1,4 @@
-import algebraic_topology.kunneth.TensorHomologyD
+import AlgebraicTopology.Kunneth.TensorHomologyD
 
 /-! # Associator -/
 

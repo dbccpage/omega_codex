@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.cylinder.TwoOrientations
-import combinatorics.polynomial_vacuum.geometry.PolygonOrientationAssembly
+import Combinatorics.PolynomialVacuum.Cylinder.TwoOrientations
+import Combinatorics.PolynomialVacuum.Geometry.PolygonOrientationAssembly
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.modular_theory.FiniteTrace
+import Analysis.ModularTheory.FiniteTrace
 
 namespace OAI
 

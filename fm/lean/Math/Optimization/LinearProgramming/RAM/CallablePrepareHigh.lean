@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.CallablePrepareStep
+import Optimization.LinearProgramming.RAM.CallablePrepareStep
 
 /-! The high-bank pass copies or clears every cell from logical index five up
 to the declared finite footprint. The low five even locations are used as scratch. -/

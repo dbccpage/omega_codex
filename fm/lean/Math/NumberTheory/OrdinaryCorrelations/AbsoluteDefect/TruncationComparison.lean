@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.Truncation
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Truncation
 
 namespace OAI
 

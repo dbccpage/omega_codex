@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.EulerForcing
-import geometry.rcd.harmonic.RadialLinearRepresentatives
-import geometry.rcd.harmonic.AffineCenterBounds
+import Geometry.RCD.Sobolev.EulerForcing
+import Geometry.RCD.Harmonic.RadialLinearRepresentatives
+import Geometry.RCD.Harmonic.AffineCenterBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.TaggedWidePacketWantedFields
-import hierarchy.ProtocolRAMBoughtCatalogueCost
-import hierarchy.ProtocolRAMRowChoiceFits
+import Hierarchy.TaggedWidePacketWantedFields
+import Hierarchy.ProtocolRAMBoughtCatalogueCost
+import Hierarchy.ProtocolRAMRowChoiceFits
 
 namespace OAI
 /-! # Real expression work of per-atom wanted widths, including every repeated request -/

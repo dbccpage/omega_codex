@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.Closed
-import algebraic_geometry.abelian_moduli.reference_family.cech.ClassCoefficientNaturality
-import algebraic_geometry.abelian_moduli.reference_family.cech.TermModules
-import algebraic_geometry.sheaf_cohomology.AffineH
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.Closed
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.ClassCoefficientNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.TermModules
+import AlgebraicGeometry.SheafCohomology.AffineH
 
 /-! # Class Scalars -/
 

@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.CutGroupedProjectionLemmas
-import computability.perfect_completeness.decoding.CutProjectionAssembly
-import computability.perfect_completeness.repetition.CleanPhysicalReplay
+import Computability.PerfectCompleteness.Decoding.CutGroupedProjectionLemmas
+import Computability.PerfectCompleteness.Decoding.CutProjectionAssembly
+import Computability.PerfectCompleteness.Repetition.CleanPhysicalReplay
 
 namespace OAI
 

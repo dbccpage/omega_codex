@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeROMBinaryWidth
-import computability.near_square_root.InterchangeROMBinaryInterface
-import computability.near_square_root.InterchangeROMBinaryHaloTypes
-import computability.near_square_root.InterchangeBeadThreshold
+import Computability.NearSquareRoot.InterchangeROMBinaryWidth
+import Computability.NearSquareRoot.InterchangeROMBinaryInterface
+import Computability.NearSquareRoot.InterchangeROMBinaryHaloTypes
+import Computability.NearSquareRoot.InterchangeBeadThreshold
 
 /-! # A single descriptor program for binary rectangular interchange
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedCanvasPlacement
+import Hierarchy.DescentPackedCanvasPlacement
 
 namespace OAI
 /-! # Verify every pre-estimator lookup aperture in the relative address book -/

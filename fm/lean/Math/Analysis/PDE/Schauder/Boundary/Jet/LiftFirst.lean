@@ -1,6 +1,6 @@
-import analysis.pde.schauder.boundary.jet.LiftRegularization
-import analysis.pde.schauder.boundary.jet.LiftTaylor
-import analysis.pde.schauder.calculus.boundary.Reflection
+import Analysis.PDE.Schauder.Boundary.Jet.LiftRegularization
+import Analysis.PDE.Schauder.Boundary.Jet.LiftTaylor
+import Analysis.PDE.Schauder.Calculus.Boundary.Reflection
 
 noncomputable section
 open _root_.MeasureTheory Set Metric Filter InnerProductSpace

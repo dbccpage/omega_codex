@@ -1,6 +1,6 @@
-import probability.spanning_forest.AllPairIntrinsicBridge
-import probability.spanning_forest.IntrinsicPosteriorDrift
-import probability.spanning_forest.PosteriorNullCoordinates
+import Probability.SpanningForest.AllPairIntrinsicBridge
+import Probability.SpanningForest.IntrinsicPosteriorDrift
+import Probability.SpanningForest.PosteriorNullCoordinates
 
 namespace OAI
 

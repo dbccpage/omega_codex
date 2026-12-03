@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.sqrt_log_space.AttainedSignatures
-import algorithms.subexponential_sat.sqrt_log.BucketProgramSignatureSemantics
-import algorithms.subexponential_sat.sqrt_log.BucketProgramBounds
-import algorithms.subexponential_sat.BitProgramSpace
-import algorithms.subexponential_sat.SubexpRecordScan
-import algorithms.subexponential_sat.sqrt_log_space.Enumerators
-import algorithms.subexponential_sat.ProgramStateFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.AttainedSignatures
+import Algorithms.SubexponentialSAT.SqrtLog.BucketProgramSignatureSemantics
+import Algorithms.SubexponentialSAT.SqrtLog.BucketProgramBounds
+import Algorithms.SubexponentialSAT.BitProgramSpace
+import Algorithms.SubexponentialSAT.SubexpRecordScan
+import Algorithms.SubexponentialSAT.SqrtLogSpace.Enumerators
+import Algorithms.SubexponentialSAT.ProgramStateFrames
 
 /-!
 # Native full-key computation for the resumable attained-signature scan

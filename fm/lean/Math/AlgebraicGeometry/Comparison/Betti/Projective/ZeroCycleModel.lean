@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective.LaurentComplex
-import algebraic_geometry.sheaf_cohomology.projective.LaurentZeroCycleWeights
+import AlgebraicGeometry.Comparison.Betti.Projective.LaurentComplex
+import AlgebraicGeometry.SheafCohomology.Projective.LaurentZeroCycleWeights
 
 /-! # Zero Cycle Model -/
 

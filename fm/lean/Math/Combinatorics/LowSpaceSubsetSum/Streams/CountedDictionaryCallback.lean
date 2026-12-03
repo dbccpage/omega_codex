@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.streams.CountedRecordedDictionary
+import Combinatorics.LowSpaceSubsetSum.Streams.CountedRecordedDictionary
 
 namespace OAI
 

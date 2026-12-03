@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanRayBoundaryFamily
-import group_theory.polycyclic_recognition.geometry.CartanRayBoundaryInverse
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRayBoundaryFamily
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRayBoundaryInverse
 
 namespace OAI
 

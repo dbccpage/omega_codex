@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISATableState
-import computability.border_vnp.RoutingISADeterministic
-import computability.border_vnp.RoutingISACallInversion
+import Computability.BorderVNP.RoutingISATableState
+import Computability.BorderVNP.RoutingISADeterministic
+import Computability.BorderVNP.RoutingISACallInversion
 import Mathlib.Algebra.BigOperators.Intervals
 
 /-! # Exact tests with nonuniform per-iteration costs -/

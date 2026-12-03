@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousRadialCompletion
-import mathematical_physics.defocusing_nls.linear.HomogeneousRadialWeakTesting
-import mathematical_physics.defocusing_nls.linear.HomogeneousLocalRadialTesting
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRadialCompletion
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRadialWeakTesting
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLocalRadialTesting
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 
 namespace OAI

@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISARowAccum
-import computability.border_vnp.DiagonalTallyPacketBank
+import Computability.BorderVNP.CubeISARowAccum
+import Computability.BorderVNP.DiagonalTallyPacketBank
 
 /-! # Native radix decoding of the physical selector word
 

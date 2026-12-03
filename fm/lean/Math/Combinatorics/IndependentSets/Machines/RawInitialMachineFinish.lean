@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.machines.RawInitialMachineLoopData
+import Combinatorics.IndependentSets.Machines.RawInitialMachineLoopData
 
 namespace OAI
 

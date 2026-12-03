@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.WordRule
+import Geometry.PeriodicTiling.WordRule
 import Mathlib.Data.Int.Interval
 import Mathlib.Data.Finset.Card
 import Mathlib.Tactic.LinearCombination

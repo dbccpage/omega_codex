@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.NestedCompactTestPlan
-import analysis.circle_domains.probability.CompactPlanTestDensity
-import analysis.circle_domains.sobolev.MeasurePlanWeakDuality
+import Analysis.CircleDomains.Topology.NestedCompactTestPlan
+import Analysis.CircleDomains.Probability.CompactPlanTestDensity
+import Analysis.CircleDomains.Sobolev.MeasurePlanWeakDuality
 
 namespace OAI
 

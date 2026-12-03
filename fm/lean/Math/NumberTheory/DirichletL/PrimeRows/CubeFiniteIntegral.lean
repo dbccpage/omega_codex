@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.CubeFiniteError
+import NumberTheory.DirichletL.PrimeRows.CubeFiniteError
 
 namespace OAI
 

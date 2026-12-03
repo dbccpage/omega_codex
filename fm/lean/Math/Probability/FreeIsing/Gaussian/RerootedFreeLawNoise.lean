@@ -1,7 +1,7 @@
-import probability.free_ising.estimates.CylinderAutomorphism
-import probability.free_ising.estimates.InfiniteBlockIndependence
-import probability.free_ising.estimates.RelabelMeasure
-import probability.free_ising.gaussian.GlobalFreeLawNoise
+import Probability.FreeIsing.Estimates.CylinderAutomorphism
+import Probability.FreeIsing.Estimates.InfiniteBlockIndependence
+import Probability.FreeIsing.Estimates.RelabelMeasure
+import Probability.FreeIsing.Gaussian.GlobalFreeLawNoise
 
 namespace OAI
 

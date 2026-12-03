@@ -1,5 +1,5 @@
-import analysis.metric_entropy.PartitionGraph
-import analysis.metric_entropy.LogProfile
+import Analysis.MetricEntropy.PartitionGraph
+import Analysis.MetricEntropy.LogProfile
 import Mathlib.Analysis.Normed.Group.Constructions
 import Mathlib.Tactic.Linarith
 

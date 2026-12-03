@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.matrices.ExpDuhamel
-import probability.sk_ratio.matrices.LinEquiv
+import Probability.SKRatio.Matrices.ExpDuhamel
+import Probability.SKRatio.Matrices.LinEquiv
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialVolumeWeak
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialVolumeWeak
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 
 namespace OAI

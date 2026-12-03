@@ -1,5 +1,5 @@
-import computability.degree_rigidity.computability.ArithmeticRelations
-import computability.degree_rigidity.representation.GenericIdentity
+import Computability.DegreeRigidity.Computability.ArithmeticRelations
+import Computability.DegreeRigidity.Representation.GenericIdentity
 
 namespace OAI
 

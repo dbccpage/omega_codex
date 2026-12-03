@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.absorption.ConnectedUnitaryLift
-import analysis.jiang_su.absorption.TensorHalfFlipControl
-import analysis.jiang_su.absorption.OneSidedIntertwiningChain
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Absorption.ConnectedUnitaryLift
+import Analysis.JiangSu.Absorption.TensorHalfFlipControl
+import Analysis.JiangSu.Absorption.OneSidedIntertwiningChain
 
 namespace OAI
 

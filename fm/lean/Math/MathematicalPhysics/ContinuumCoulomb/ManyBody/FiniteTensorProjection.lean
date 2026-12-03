@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.many_body.FiniteTensorState
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FiniteTensorState
 
 namespace OAI
 

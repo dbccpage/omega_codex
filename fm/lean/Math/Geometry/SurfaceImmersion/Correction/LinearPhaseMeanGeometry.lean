@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.LinearPhaseChart
-import geometry.immersion.closed_surface.LocalMean
+import Geometry.SurfaceImmersion.Atlas.LinearPhaseChart
+import Geometry.Immersion.ClosedSurface.LocalMean
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.RealBulkKernel
-import number_theory.ostmann.arithmetic.BulkNodeSupportPolynomials
-import number_theory.ostmann.arithmetic.BulkSmoothRootCuts
+import NumberTheory.Ostmann.Arithmetic.RealBulkKernel
+import NumberTheory.Ostmann.Arithmetic.BulkNodeSupportPolynomials
+import NumberTheory.Ostmann.Arithmetic.BulkSmoothRootCuts
 
 namespace OAI
 

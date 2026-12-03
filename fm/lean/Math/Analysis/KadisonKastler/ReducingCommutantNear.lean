@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.ReducingCommutantCorner
-import analysis.kadison_kastler.FiniteFactorCommutantNear
-import analysis.kadison_kastler.PreparedPairCorrection
-import analysis.kadison_kastler.NearInclusionDistance
+import Analysis.KadisonKastler.ReducingCommutantCorner
+import Analysis.KadisonKastler.FiniteFactorCommutantNear
+import Analysis.KadisonKastler.PreparedPairCorrection
+import Analysis.KadisonKastler.NearInclusionDistance
 
 namespace OAI
 

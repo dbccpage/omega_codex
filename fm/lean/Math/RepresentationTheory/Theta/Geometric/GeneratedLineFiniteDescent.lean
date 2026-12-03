@@ -1,8 +1,8 @@
-import representation_theory.theta.geometric.finite.ParameterLimit
-import representation_theory.theta.geometric.picard.PicardPullback
-import algebraic_geometry.sheaf_cohomology.projective.GeneratedComplexMap
-import representation_theory.theta.geometric.ConstantFamilyGeneratedTwist
-import algebraic_geometry.foundations.scheme.ClosedProjective
+import RepresentationTheory.Theta.Geometric.Finite.ParameterLimit
+import RepresentationTheory.Theta.Geometric.Picard.PicardPullback
+import AlgebraicGeometry.SheafCohomology.Projective.GeneratedComplexMap
+import RepresentationTheory.Theta.Geometric.ConstantFamilyGeneratedTwist
+import AlgebraicGeometry.Foundations.Scheme.ClosedProjective
 
 /-! # Generated Line Finite Descent -/
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.FixedCandidateCRTLarge
-import computability.near_square_root.FixedCandidateCRTEffectiveHalfStage
-import computability.near_square_root.FixedCandidateJointParameters
+import Computability.NearSquareRoot.FixedCandidateCRTLarge
+import Computability.NearSquareRoot.FixedCandidateCRTEffectiveHalfStage
+import Computability.NearSquareRoot.FixedCandidateJointParameters
 
 /-! # Concrete CRT batches at the common computable acceptance threshold -/
 

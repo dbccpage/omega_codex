@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedLocalRankPages
+import Hierarchy.DescentDatedLocalRankPages
 
 namespace OAI
 /-! # The earlier path and private rank share a single original physical broadcast -/

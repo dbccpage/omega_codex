@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.tor.Support
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.Support
 import Mathlib.RingTheory.LocalRing.Module
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 

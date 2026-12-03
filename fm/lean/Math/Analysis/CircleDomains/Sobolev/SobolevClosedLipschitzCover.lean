@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.SquareOscillationLipschitz
-import analysis.circle_domains.sobolev.SquareAverageBounded
-import analysis.circle_domains.sobolev.CompactWeakDerivativeIntegral
+import Analysis.CircleDomains.Sobolev.SquareOscillationLipschitz
+import Analysis.CircleDomains.Sobolev.SquareAverageBounded
+import Analysis.CircleDomains.Sobolev.CompactWeakDerivativeIntegral
 
 namespace OAI
 

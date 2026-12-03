@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.boundary_model.DualFrame
-import algebraic_geometry.resolution.blowups.open.BoundaryCenterCoordinates
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.DualFrame
+import AlgebraicGeometry.Resolution.Blowups.Open.BoundaryCenterCoordinates
 
 /-! # Boundary Center Coordinates -/
 

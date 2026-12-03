@@ -1,4 +1,4 @@
-import analysis.pde.nonlinear.Freeze
+import Analysis.PDE.Nonlinear.Freeze
 
 /-! One localization scale works for all sufficiently small finite differences. -/
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaHyperbolicOperator
-import number_theory.cubic_moment.theta.CubicThetaFourierCoefficients
+import NumberTheory.CubicMoment.Theta.CubicThetaHyperbolicOperator
+import NumberTheory.CubicMoment.Theta.CubicThetaFourierCoefficients
 
 namespace OAI
 

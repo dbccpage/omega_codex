@@ -1,4 +1,4 @@
-import analysis.calculus.current.Superposition
+import Analysis.Calculus.Current.Superposition
 
 namespace OAI.Analysis.Calculus.Current
 

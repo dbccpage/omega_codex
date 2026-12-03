@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCuspCutoffMeasurable
-import number_theory.cubic_moment.theta.CubicThetaCuspCoordinateEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspCutoffMeasurable
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspCoordinateEnergy
 
 namespace OAI
 

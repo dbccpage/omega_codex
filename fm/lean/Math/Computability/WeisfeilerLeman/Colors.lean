@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.Model
+import Computability.WeisfeilerLeman.Model
 
 namespace OAI
 

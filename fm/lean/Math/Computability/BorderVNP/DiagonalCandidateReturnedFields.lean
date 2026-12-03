@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCandidateReturnedScan
-import computability.border_vnp.DiagonalCandidateFieldReturn
+import Computability.BorderVNP.DiagonalCandidateReturnedScan
+import Computability.BorderVNP.DiagonalCandidateFieldReturn
 
 /-! # The returned directory candidate on its installed processor fields -/
 

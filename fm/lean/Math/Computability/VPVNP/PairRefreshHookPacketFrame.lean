@@ -1,6 +1,6 @@
-import computability.vpvnp.PairRefreshHookReader
-import computability.vpvnp.PairRefreshVertexPacket
-import computability.vpvnp.PairShrinkOldHalfAddresses
+import Computability.VPVNP.PairRefreshHookReader
+import Computability.VPVNP.PairRefreshVertexPacket
+import Computability.VPVNP.PairShrinkOldHalfAddresses
 
 /-!
 # Physical packets and the DFS stack across a refresh hook

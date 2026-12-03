@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.Normalization
+import Computability.MultitapeWeakETH.Normalization
 
 /-! # Supply costs and simultaneous bounds for a common graph -/
 

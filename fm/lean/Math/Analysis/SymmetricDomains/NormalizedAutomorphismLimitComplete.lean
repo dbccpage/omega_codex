@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.VariableEulerAutomorphismFamily
-import analysis.symmetric_domains.OneParameterPositiveLocal
+import Analysis.SymmetricDomains.VariableEulerAutomorphismFamily
+import Analysis.SymmetricDomains.OneParameterPositiveLocal
 
 namespace OAI
 

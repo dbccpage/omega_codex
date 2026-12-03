@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.subgroup.TranslationRatio
-import algebraic_geometry.picard.poincare_bundle.TransportDefectComparison
-import algebraic_geometry.picard.poincare_bundle.subgroup.DefectCocycle
+import AlgebraicGeometry.Picard.PoincareBundle.Subgroup.TranslationRatio
+import AlgebraicGeometry.Picard.PoincareBundle.TransportDefectComparison
+import AlgebraicGeometry.Picard.PoincareBundle.Subgroup.DefectCocycle
 
 /-! # Translation Defect Change -/
 

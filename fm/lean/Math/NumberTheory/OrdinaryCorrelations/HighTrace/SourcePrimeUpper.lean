@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.SourceWitnessMajorant
-import number_theory.ordinary_correlations.high_trace.LinePrimeMemFullUsed
-import number_theory.ordinary_correlations.high_trace.Ordered
-import number_theory.ordinary_correlations.high_trace.UnselectedCard
+import NumberTheory.OrdinaryCorrelations.HighTrace.SourceWitnessMajorant
+import NumberTheory.OrdinaryCorrelations.HighTrace.LinePrimeMemFullUsed
+import NumberTheory.OrdinaryCorrelations.HighTrace.Ordered
+import NumberTheory.OrdinaryCorrelations.HighTrace.UnselectedCard
 
 namespace OAI
 

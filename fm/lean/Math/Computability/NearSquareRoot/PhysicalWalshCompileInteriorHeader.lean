@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshCompileSwapLiteral
-import computability.near_square_root.PhysicalWalshXorInteriorHeader
-import computability.near_square_root.PhysicalWalshXorDusk
-import computability.near_square_root.PhysicalWalshCompileScan
+import Computability.NearSquareRoot.PhysicalWalshCompileSwapLiteral
+import Computability.NearSquareRoot.PhysicalWalshXorInteriorHeader
+import Computability.NearSquareRoot.PhysicalWalshXorDusk
+import Computability.NearSquareRoot.PhysicalWalshCompileScan
 
 /-! # Uniform descriptor for a physical three-slot XOR
 

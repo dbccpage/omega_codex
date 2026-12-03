@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite_support.AffineGraphClosed
-import algebraic_geometry.divisors.line_bundles.finite_support.LocalGraphProjection
+import AlgebraicGeometry.Divisors.LineBundles.FiniteSupport.AffineGraphClosed
+import AlgebraicGeometry.Divisors.LineBundles.FiniteSupport.LocalGraphProjection
 
 /-! # Affine Graph Class -/
 

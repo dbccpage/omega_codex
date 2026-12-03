@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedTensorGap
-import mathematical_physics.continuum_coulomb.one_particle.CoreOrbitalProjection
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedTensorGap
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoreOrbitalProjection
 
 namespace OAI
 

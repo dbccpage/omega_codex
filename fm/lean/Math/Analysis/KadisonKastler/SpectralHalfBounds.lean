@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ProjectionSwapAverage
-import analysis.factor_generation.Supports
+import Analysis.KadisonKastler.ProjectionSwapAverage
+import Analysis.FactorGeneration.Supports
 
 namespace OAI
 

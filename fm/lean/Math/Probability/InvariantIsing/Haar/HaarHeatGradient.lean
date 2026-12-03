@@ -1,8 +1,8 @@
-import probability.invariant_ising.haar.HaarHeatGammaDerivative
-import probability.invariant_ising.haar.HaarHeatOperator
-import probability.invariant_ising.haar.HaarPolynomialEvolution
-import probability.invariant_ising.haar.HaarPolynomialCurvature
-import probability.invariant_ising.haar.HaarHeatConstants
+import Probability.InvariantIsing.Haar.HaarHeatGammaDerivative
+import Probability.InvariantIsing.Haar.HaarHeatOperator
+import Probability.InvariantIsing.Haar.HaarPolynomialEvolution
+import Probability.InvariantIsing.Haar.HaarPolynomialCurvature
+import Probability.InvariantIsing.Haar.HaarHeatConstants
 
 namespace OAI
 

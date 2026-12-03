@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.TailInterval
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.TailInterval
 
 namespace OAI.Algorithms
 

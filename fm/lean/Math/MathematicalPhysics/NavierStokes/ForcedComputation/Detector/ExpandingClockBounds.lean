@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingGateClock
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingGateClock
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 

@@ -1,4 +1,4 @@
-import computability.depth_three.RestrictionNormalization
+import Computability.DepthThree.RestrictionNormalization
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Data.Fintype.Option

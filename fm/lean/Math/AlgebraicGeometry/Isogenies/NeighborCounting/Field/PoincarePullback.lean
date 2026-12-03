@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.field.NormalizedPicardInjection
-import algebraic_geometry.isogenies.neighbor_counting.PoincareNormalization
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardAdjoints
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ReducedGroupRigidity
+import AlgebraicGeometry.Isogenies.NeighborCounting.Field.NormalizedPicardInjection
+import AlgebraicGeometry.Isogenies.NeighborCounting.PoincareNormalization
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardAdjoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ReducedGroupRigidity
 
 /-! # Poincare Pullback -/
 

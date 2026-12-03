@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.SlaterOccupation
-import analysis.laughlin.tensor.ExteriorAdjoint
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.SlaterOccupation
+import Analysis.Laughlin.Tensor.ExteriorAdjoint
 
 namespace OAI
 

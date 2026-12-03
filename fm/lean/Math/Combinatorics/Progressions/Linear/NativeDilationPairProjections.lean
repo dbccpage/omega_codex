@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ControlledComparisonModel
-import combinatorics.progressions.estimates.RealifiedDilationMultidegree
+import Combinatorics.Progressions.Estimates.ControlledComparisonModel
+import Combinatorics.Progressions.Estimates.RealifiedDilationMultidegree
 
 namespace OAI
 

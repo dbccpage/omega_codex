@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.polynomials.HilbertPolynomialBase
+import NumberTheory.PiExponent.Polynomials.HilbertPolynomialBase
 
 namespace OAI
 

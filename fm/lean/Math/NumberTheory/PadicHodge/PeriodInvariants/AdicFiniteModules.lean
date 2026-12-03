@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.AdicCompletionLinear
+import NumberTheory.PadicHodge.PeriodInvariants.AdicCompletionLinear
 import Mathlib.LinearAlgebra.Pi
 
 /-! # Adic Finite Modules -/

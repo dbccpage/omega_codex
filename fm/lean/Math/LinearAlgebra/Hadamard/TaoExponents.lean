@@ -1,4 +1,4 @@
-import linear_algebra.hadamard.Basic
+import LinearAlgebra.Hadamard.Basic
 import Mathlib.GroupTheory.Perm.Sign
 import Mathlib.Data.ZMod.Basic
 import Mathlib.Tactic.FinCases

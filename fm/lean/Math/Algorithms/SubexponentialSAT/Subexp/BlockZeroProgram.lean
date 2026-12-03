@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.StructuredCalls
-import algorithms.subexponential_sat.ParserProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.StructuredCalls
+import Algorithms.SubexponentialSAT.ParserProgram
 
 namespace OAI.Algorithms
 

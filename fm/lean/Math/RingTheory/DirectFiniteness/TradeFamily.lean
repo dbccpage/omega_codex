@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.TradeLines
+import RingTheory.DirectFiniteness.TradeLines
 
 namespace OAI
 

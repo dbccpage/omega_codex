@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCalendarArena
-import hierarchy.ProtocolRAMCalendarTailPositions
-import hierarchy.ProtocolRAMCalendarVerdict
+import Hierarchy.ProtocolRAMCalendarArena
+import Hierarchy.ProtocolRAMCalendarTailPositions
+import Hierarchy.ProtocolRAMCalendarVerdict
 
 namespace OAI
 /-! Protection of a stored purchase word at every later position in its reserve history. -/

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.LocalExponentialOpen
-import group_theory.polycyclic_recognition.geometry.ExponentialRangeSubgroup
+import GroupTheory.PolycyclicRecognition.Geometry.LocalExponentialOpen
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialRangeSubgroup
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.projective.FormOnDomain
-import algebraic_geometry.hodge_conjecture.cm_extraction.KaehlerNaturality
+import RepresentationTheory.Theta.Geometric.Projective.FormOnDomain
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.KaehlerNaturality
 
 /-! # Domain Naturality -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedPrimaryEmptyShape
-import hierarchy.DescentCalendarRootCensus
-import hierarchy.DescentCalendarVacantRootRange
+import Hierarchy.DescentNamedPrimaryEmptyShape
+import Hierarchy.DescentCalendarRootCensus
+import Hierarchy.DescentCalendarVacantRootRange
 
 namespace OAI
 /-! # All three native span digits vanish at a vacant registered primary -/

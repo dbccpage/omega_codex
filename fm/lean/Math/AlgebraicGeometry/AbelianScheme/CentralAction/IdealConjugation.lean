@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.central_action.Arithmetic
+import AlgebraicGeometry.AbelianScheme.CentralAction.Arithmetic
 
 /-! # Ideal Conjugation -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalBlockFamilyOuterBackgroundDefs
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalKernelStageOption
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalBlockFamilyOuterBackgroundDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalKernelStageOption
 
 namespace OAI
 

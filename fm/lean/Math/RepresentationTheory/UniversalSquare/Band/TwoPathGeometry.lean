@@ -1,8 +1,8 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.support.SubdiagramSupport
-import representation_theory.universal_square.band.OddStrip
-import representation_theory.universal_square.contraction.TwoPathContraction
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Support.SubdiagramSupport
+import RepresentationTheory.UniversalSquare.Band.OddStrip
+import RepresentationTheory.UniversalSquare.Contraction.TwoPathContraction
 
 namespace OAI
 

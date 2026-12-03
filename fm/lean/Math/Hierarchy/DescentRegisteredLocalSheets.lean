@@ -1,8 +1,8 @@
-import hierarchy.DescentRegisteredSheetParts
-import hierarchy.DescentRegisteredResetPrimitiveRegions
-import hierarchy.DescentOriginalLookupLimits
-import hierarchy.DescentResetSelectedLookupVolume
-import hierarchy.DescentResetSignedPlacementVolume
+import Hierarchy.DescentRegisteredSheetParts
+import Hierarchy.DescentRegisteredResetPrimitiveRegions
+import Hierarchy.DescentOriginalLookupLimits
+import Hierarchy.DescentResetSelectedLookupVolume
+import Hierarchy.DescentResetSignedPlacementVolume
 
 namespace OAI
 /-! Registered cost of the original local lookup passes and the compact signed-slot placement. -/

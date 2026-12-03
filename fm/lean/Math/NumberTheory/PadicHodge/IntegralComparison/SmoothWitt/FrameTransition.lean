@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.pd.TruncationTransition
-import number_theory.padic_hodge.integral_comparison.smooth_witt.WittFrame
+import NumberTheory.PadicHodge.IntegralComparison.PD.TruncationTransition
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.WittFrame
 
 /-! # Frame Transition -/
 

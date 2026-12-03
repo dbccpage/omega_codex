@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedCandidateFront
-import hierarchy.DescentResetPeerRawTables
+import Hierarchy.DescentDatedCandidateFront
+import Hierarchy.DescentResetPeerRawTables
 
 namespace OAI
 /-! # The original packed stem keys and the four lookup tables used before peer detection -/

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.HorizontalLinearDerivative
+import GroupTheory.PolycyclicRecognition.Geometry.HorizontalLinearDerivative
 import Mathlib.Analysis.LocallyConvex.Separation
 
 namespace OAI

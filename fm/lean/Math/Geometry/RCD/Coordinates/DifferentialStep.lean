@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.NormalizedJetStep
-import geometry.rcd.metric.ScalarMetricBootstrap
+import Geometry.RCD.Coordinates.NormalizedJetStep
+import Geometry.RCD.Metric.ScalarMetricBootstrap
 
 namespace OAI
 

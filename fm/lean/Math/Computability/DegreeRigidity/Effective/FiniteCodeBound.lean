@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.FiniteExtensionCode
+import Computability.DegreeRigidity.Effective.FiniteExtensionCode
 
 namespace OAI
 

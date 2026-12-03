@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.VertexPadding
-import combinatorics.independent_sets.expansion.PoweringLazy
-import combinatorics.independent_sets.expansion.Regularization
+import Combinatorics.IndependentSets.PCP.VertexPadding
+import Combinatorics.IndependentSets.Expansion.PoweringLazy
+import Combinatorics.IndependentSets.Expansion.Regularization
 
 namespace OAI
 

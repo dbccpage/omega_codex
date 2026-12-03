@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedProfileDimensions
+import Combinatorics.Progressions.Estimates.AllocatedProfileDimensions
 
 namespace OAI
 

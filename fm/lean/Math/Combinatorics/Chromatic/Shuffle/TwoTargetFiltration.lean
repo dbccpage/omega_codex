@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.TensorColumnNaturality
-import combinatorics.chromatic.walls.ShuffleFiltration
+import Combinatorics.Chromatic.Shuffle.TensorColumnNaturality
+import Combinatorics.Chromatic.Walls.ShuffleFiltration
 
 namespace OAI
 

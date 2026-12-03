@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.open.SupportSquare
-import algebraic_geometry.divisors.line_bundles.ThomOpenPullback
-import algebraic_geometry.complex_points.analytic.IntrinsicOpenDifferential
+import AlgebraicGeometry.Divisors.LineBundles.Open.SupportSquare
+import AlgebraicGeometry.Divisors.LineBundles.ThomOpenPullback
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicOpenDifferential
 
 /-! # Regular Ambient -/
 

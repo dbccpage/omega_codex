@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.rcd_heat.KantorovichRadius
-import analysis.rcd_heat.WeightedGradientConvex
+import Analysis.RCDHeat.KantorovichRadius
+import Analysis.RCDHeat.WeightedGradientConvex
 
 namespace OAI
 

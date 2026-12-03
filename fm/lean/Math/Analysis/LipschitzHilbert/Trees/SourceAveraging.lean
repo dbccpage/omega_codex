@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceCountParameters
-import analysis.lipschitz_hilbert.fourier.FourierAveragingScale
+import Analysis.LipschitzHilbert.Trees.SourceCountParameters
+import Analysis.LipschitzHilbert.Fourier.FourierAveragingScale
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.TraceCompactSeed
-import hierarchy.TraceReceiverWarmEntry
-import three_flat.diagonal.InitialSeedContinuation
+import Hierarchy.TraceCompactSeed
+import Hierarchy.TraceReceiverWarmEntry
+import ThreeFlat.Diagonal.InitialSeedContinuation
 
 namespace OAI
 /-! # All four true seed-half fields in the selected compact receiver -/

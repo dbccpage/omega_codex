@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.CanonicalAuxiliarySum
-import number_theory.ostmann.quadratic_center.ParameterKBounds
+import NumberTheory.Ostmann.QuadraticCenter.CanonicalAuxiliarySum
+import NumberTheory.Ostmann.QuadraticCenter.ParameterKBounds
 
 namespace OAI
 

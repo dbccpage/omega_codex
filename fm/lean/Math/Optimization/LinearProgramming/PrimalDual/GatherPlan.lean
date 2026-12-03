@@ -1,4 +1,4 @@
-import optimization.linear_programming.primal_dual.Gather
+import Optimization.LinearProgramming.PrimalDual.Gather
 
 /-! A fixed sequence of strided gathers reads below a boundary and writes disjoint
 dense windows above it. This is used to unpack both oracle returns. -/

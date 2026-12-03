@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.TensorPullbackComposition
-import algebraic_geometry.quotients.finite_descent.TensorPullbackOpen
-import algebraic_geometry.quotients.finite_descent.TensorPullbackUnit
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorPullbackComposition
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorPullbackOpen
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorPullbackUnit
 
 /-! # Tensor Pullback -/
 

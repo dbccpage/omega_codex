@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.plane_topology.TamePairJordanRegions
-import geometry.cannon.plane_topology.Spans
-import geometry.cannon.plane_topology.FreeArcDeleteConnected
+import Geometry.Cannon.PlaneTopology.TamePairJordanRegions
+import Geometry.Cannon.PlaneTopology.Spans
+import Geometry.Cannon.PlaneTopology.FreeArcDeleteConnected
 
 namespace OAI
 

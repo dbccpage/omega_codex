@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.MatrixDifferential
-import number_theory.arithmetic_groups.lattices.RationalZariski
-import number_theory.arithmetic_groups.lattices.NoetherianSubmonoid
+import NumberTheory.ArithmeticGroups.Lattices.MatrixDifferential
+import NumberTheory.ArithmeticGroups.Lattices.RationalZariski
+import NumberTheory.ArithmeticGroups.Lattices.NoetherianSubmonoid
 
 /-! # Differential Hull Group -/
 

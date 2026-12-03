@@ -1,6 +1,6 @@
-import hierarchy.ProbeMarketStockFrame
-import hierarchy.ProbePurchaseArchiveLifetime
-import hierarchy.ProbeDiscrepancyBoot
+import Hierarchy.ProbeMarketStockFrame
+import Hierarchy.ProbePurchaseArchiveLifetime
+import Hierarchy.ProbeDiscrepancyBoot
 
 namespace OAI
 /-! # A low native replay check pays the divergence of the actual purchased stock -/

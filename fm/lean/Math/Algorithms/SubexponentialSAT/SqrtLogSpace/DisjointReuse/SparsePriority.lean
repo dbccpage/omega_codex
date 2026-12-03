@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.DisjointSparsify
-import algorithms.subexponential_sat.Encoding
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointSparsify
+import Algorithms.SubexponentialSAT.Encoding
 import Mathlib.Data.Finset.Powerset
 import Mathlib.Data.List.MinMax
 import Mathlib.Data.Nat.Choose.Bounds

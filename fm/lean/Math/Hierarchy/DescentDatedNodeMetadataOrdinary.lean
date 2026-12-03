@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedNodeMetadataPack
-import hierarchy.DescentPackedNodeDigit
+import Hierarchy.DescentDatedNodeMetadataPack
+import Hierarchy.DescentPackedNodeDigit
 
 namespace OAI
 /-! # Producing the next occupied-node and arity books from the ordinary span-vector tape -/

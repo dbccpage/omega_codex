@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.CurveProjection
-import algebraic_geometry.seshadri.cohomology.FiniteCover
+import AlgebraicGeometry.Seshadri.Geometry.CurveProjection
+import AlgebraicGeometry.Seshadri.Cohomology.FiniteCover
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.power_free.StoppingTrees
+import NumberTheory.PowerFree.StoppingTrees
 
 namespace OAI
 

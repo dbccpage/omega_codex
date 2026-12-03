@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.MarkedJoined
+import NumberTheory.DirichletL.Reflection.MarkedJoined
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.GlobalProjections
+import Geometry.KahlerSplitting.GlobalProjections
 
 namespace OAI
 

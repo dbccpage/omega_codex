@@ -1,7 +1,7 @@
-import analysis.circle_domains.transfer.ModelHeightWorkingError
-import analysis.circle_domains.transfer.ModelAppendedPairs
-import analysis.circle_domains.sobolev.CutoffEnergyAlgebra
-import analysis.circle_domains.topology.PlanarPairCalculus
+import Analysis.CircleDomains.Transfer.ModelHeightWorkingError
+import Analysis.CircleDomains.Transfer.ModelAppendedPairs
+import Analysis.CircleDomains.Sobolev.CutoffEnergyAlgebra
+import Analysis.CircleDomains.Topology.PlanarPairCalculus
 
 namespace OAI
 

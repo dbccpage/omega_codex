@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.CurveLocalRings
-import algebraic_geometry.intersection_theory.projection_formula.BirationalStalk
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CurveLocalRings
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BirationalStalk
 
 /-! # Positive Order -/
 

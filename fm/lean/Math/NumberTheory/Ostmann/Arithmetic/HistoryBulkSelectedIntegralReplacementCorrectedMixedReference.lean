@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSelectedIntegralReplacementCorrectedMixed
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSelectedIntegralReplacementCorrectedMixed
 
 namespace OAI
 

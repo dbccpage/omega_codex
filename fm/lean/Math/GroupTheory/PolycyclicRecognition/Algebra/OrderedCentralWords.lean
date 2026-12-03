@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CentralWordCollection
+import GroupTheory.PolycyclicRecognition.Algebra.CentralWordCollection
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.List.OfFn
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingSpectrum
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingSpectrum
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.slicing.RectifiableCoarea
-import geometry.cat0_fillings.currents.Pushforward
-import geometry.cat0_fillings.prism.Family
-import geometry.cat0_fillings.prism.MixedMass
+import Geometry.CAT0Fillings.Slicing.RectifiableCoarea
+import Geometry.CAT0Fillings.Currents.Pushforward
+import Geometry.CAT0Fillings.Prism.Family
+import Geometry.CAT0Fillings.Prism.MixedMass
 
 namespace OAI
 

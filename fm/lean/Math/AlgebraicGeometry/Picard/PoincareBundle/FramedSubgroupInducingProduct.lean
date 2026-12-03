@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.FramedInducingFormula
-import algebraic_geometry.picard.poincare_bundle.subgroup.TranslationFibers
+import AlgebraicGeometry.Picard.PoincareBundle.FramedInducingFormula
+import AlgebraicGeometry.Picard.PoincareBundle.Subgroup.TranslationFibers
 
 /-! # Framed Subgroup Inducing Product -/
 

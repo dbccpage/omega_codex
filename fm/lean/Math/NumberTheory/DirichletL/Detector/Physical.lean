@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.Foundation
-import number_theory.dirichlet_l.detector.Row
-import number_theory.dirichlet_l.detector.Compensation
+import NumberTheory.DirichletL.Foundation
+import NumberTheory.DirichletL.Detector.Row
+import NumberTheory.DirichletL.Detector.Compensation
 
 namespace OAI
 

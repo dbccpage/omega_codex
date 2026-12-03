@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.MarkedLocalCoefficientValue
-import combinatorics.progressions.nilpotent.BCHPairCoordinateMetric
+import Combinatorics.Progressions.Estimates.MarkedLocalCoefficientValue
+import Combinatorics.Progressions.Nilpotent.BCHPairCoordinateMetric
 
 namespace OAI
 

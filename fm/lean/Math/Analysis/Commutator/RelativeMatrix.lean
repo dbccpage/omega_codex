@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.DiffuseProjection
-import analysis.commutator.FactorCorner
-import analysis.commutator.MatrixDiagonal
-import analysis.commutator.VonNeumannCStar
+import Analysis.Commutator.DiffuseProjection
+import Analysis.Commutator.FactorCorner
+import Analysis.Commutator.MatrixDiagonal
+import Analysis.Commutator.VonNeumannCStar
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeTeamNativeRowClock
-import computability.border_vnp.CubeISAOwnedRowSetupPacket
-import computability.border_vnp.CubeISALocalRowCode
-import computability.border_vnp.CubeTeamBudgetGuard
+import Computability.BorderVNP.CubeTeamNativeRowClock
+import Computability.BorderVNP.CubeISAOwnedRowSetupPacket
+import Computability.BorderVNP.CubeISALocalRowCode
+import Computability.BorderVNP.CubeTeamBudgetGuard
 
 /-! # Fixed-format bound on the native checked row clock -/
 

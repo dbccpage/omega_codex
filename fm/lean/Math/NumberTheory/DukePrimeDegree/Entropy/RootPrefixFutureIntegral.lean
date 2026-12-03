@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.RootPrefixFutureMass
-import number_theory.duke_prime_degree.entropy.RemainingFutureInformation
+import NumberTheory.DukePrimeDegree.Entropy.RootPrefixFutureMass
+import NumberTheory.DukePrimeDegree.Entropy.RemainingFutureInformation
 
 namespace OAI
 

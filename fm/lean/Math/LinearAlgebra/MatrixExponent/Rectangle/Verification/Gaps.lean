@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import linear_algebra.matrix_exponent.rectangle.verification.Model
+import LinearAlgebra.MatrixExponent.Rectangle.Verification.Model
 import Mathlib.Data.Fin.Tuple.Basic
 
 /-!

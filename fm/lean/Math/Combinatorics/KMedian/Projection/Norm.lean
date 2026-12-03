@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.probability.FiniteLaws
+import Combinatorics.KMedian.Probability.FiniteLaws
 
 namespace OAI
 

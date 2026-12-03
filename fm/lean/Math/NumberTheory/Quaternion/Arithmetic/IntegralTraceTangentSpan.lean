@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.NormTraceTangents
-import number_theory.quaternion.arithmetic.LocalScalarSpan
-import number_theory.quaternion.arithmetic.IntegralSemisimpleDirections
+import NumberTheory.Quaternion.Arithmetic.NormTraceTangents
+import NumberTheory.Quaternion.Arithmetic.LocalScalarSpan
+import NumberTheory.Quaternion.Arithmetic.IntegralSemisimpleDirections
 
 /-! # Integral Trace Tangent Span -/
 

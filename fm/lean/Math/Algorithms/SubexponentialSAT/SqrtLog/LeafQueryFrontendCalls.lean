@@ -1,11 +1,11 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafQueryFrontendOps
-import algorithms.subexponential_sat.sqrt_log.EarlyThreshold
-import algorithms.subexponential_sat.sqrt_log.HighIncidenceProgramPrepareBounds
-import algorithms.subexponential_sat.sqrt_log.HighIncidenceProgramMask
-import algorithms.subexponential_sat.sqrt_log.LeafStatisticsProgramAudit
-import algorithms.subexponential_sat.sqrt_log.LeafParametersProgramNative
-import algorithms.subexponential_sat.sqrt_log.LayoutOffsetProgramRun
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafQueryFrontendOps
+import Algorithms.SubexponentialSAT.SqrtLog.EarlyThreshold
+import Algorithms.SubexponentialSAT.SqrtLog.HighIncidenceProgramPrepareBounds
+import Algorithms.SubexponentialSAT.SqrtLog.HighIncidenceProgramMask
+import Algorithms.SubexponentialSAT.SqrtLog.LeafStatisticsProgramAudit
+import Algorithms.SubexponentialSAT.SqrtLog.LeafParametersProgramNative
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutOffsetProgramRun
 
 namespace OAI.Algorithms
 

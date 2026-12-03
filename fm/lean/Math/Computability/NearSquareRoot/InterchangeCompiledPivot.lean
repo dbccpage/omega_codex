@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeCompiledAtlas
-import computability.near_square_root.InterchangeSpectralRequest
+import Computability.NearSquareRoot.InterchangeCompiledAtlas
+import Computability.NearSquareRoot.InterchangeSpectralRequest
 
 namespace OAI
 namespace Computability

@@ -1,7 +1,7 @@
-import dynamics.entropy_counterexample.MapC1
-import dynamics.entropy_counterexample.MapMainRegularity
-import dynamics.entropy_counterexample.MapInputRegularity
-import dynamics.entropy_counterexample.RealizedRegisterRegularity
+import Dynamics.EntropyCounterexample.MapC1
+import Dynamics.EntropyCounterexample.MapMainRegularity
+import Dynamics.EntropyCounterexample.MapInputRegularity
+import Dynamics.EntropyCounterexample.RealizedRegisterRegularity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.OpenEmbeddingSheafExact
+import ArithmeticGeometry.OrdinaryLocus.Openness.OpenEmbeddingSheafExact
 
 /-! # Scheme Abelian Cohomology -/
 

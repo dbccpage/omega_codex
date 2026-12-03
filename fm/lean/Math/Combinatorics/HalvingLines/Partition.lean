@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.AtomicBounds
+import Combinatorics.HalvingLines.AtomicBounds
 
 namespace OAI
 

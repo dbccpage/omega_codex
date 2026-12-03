@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.machines.Walk
+import Computability.VertexCover.Machines.Walk
 
 namespace OAI
 

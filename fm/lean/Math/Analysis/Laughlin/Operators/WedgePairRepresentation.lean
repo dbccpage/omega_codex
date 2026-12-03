@@ -1,4 +1,4 @@
-import analysis.laughlin.operators.WedgePairRotation
+import Analysis.Laughlin.Operators.WedgePairRotation
 
 namespace OAI
 

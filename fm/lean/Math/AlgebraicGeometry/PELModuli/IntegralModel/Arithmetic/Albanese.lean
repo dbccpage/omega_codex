@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.EffectiveAlbaneseDescent
-import algebraic_geometry.pel_moduli.integral_model.HodgeComparisonCapstone
-import algebraic_geometry.pel_moduli.integral_model.Total
+import AlgebraicGeometry.PELModuli.IntegralModel.EffectiveAlbaneseDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.HodgeComparisonCapstone
+import AlgebraicGeometry.PELModuli.IntegralModel.Total
 
 /-! # Albanese -/
 

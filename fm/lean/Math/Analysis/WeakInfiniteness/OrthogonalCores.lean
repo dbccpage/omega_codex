@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.weak_infiniteness.CuntzCopies
-import analysis.weak_infiniteness.CutImplementation
-import analysis.weak_infiniteness.NonunitalSpectralTools2
-import analysis.weak_infiniteness.SupportedCorner
-import analysis.weak_infiniteness.TensorFoundations
+import Analysis.WeakInfiniteness.CuntzCopies
+import Analysis.WeakInfiniteness.CutImplementation
+import Analysis.WeakInfiniteness.NonunitalSpectralTools2
+import Analysis.WeakInfiniteness.SupportedCorner
+import Analysis.WeakInfiniteness.TensorFoundations
 
 namespace OAI
 

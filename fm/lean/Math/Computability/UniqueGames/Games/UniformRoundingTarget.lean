@@ -1,4 +1,4 @@
-import computability.unique_games.games.UniformTarget
+import Computability.UniqueGames.Games.UniformTarget
 
 namespace OAI
 

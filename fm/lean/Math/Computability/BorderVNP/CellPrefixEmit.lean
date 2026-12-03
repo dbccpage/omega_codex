@@ -1,6 +1,6 @@
-import computability.border_vnp.CellEmitBoolean
-import computability.border_vnp.CellProfileAuxRow
-import computability.quantum_factoring.BitStackAdder
+import Computability.BorderVNP.CellEmitBoolean
+import Computability.BorderVNP.CellProfileAuxRow
+import Computability.QuantumFactoring.BitStackAdder
 
 /-! # Native descriptor emission for one-hot prefix checks
 

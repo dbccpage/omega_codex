@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.GeometricComparisonAdapter
-import number_theory.padic_hodge.Arithmetic
+import NumberTheory.PadicHodge.GeometricComparisonAdapter
+import NumberTheory.PadicHodge.Arithmetic
 
 /-! # Intrinsic Purity -/
 

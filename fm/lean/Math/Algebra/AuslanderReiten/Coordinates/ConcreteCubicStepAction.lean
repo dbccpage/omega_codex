@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.coordinates.ConcreteCubicAction
-import algebra.auslander_reiten.evaluation.EvaluatedCoverStep
-import algebra.auslander_reiten.hom_complex.FullHomProductReindex
-import algebra.auslander_reiten.hom_complex.FullHomProductCoordinate
+import Algebra.AuslanderReiten.Coordinates.ConcreteCubicAction
+import Algebra.AuslanderReiten.Evaluation.EvaluatedCoverStep
+import Algebra.AuslanderReiten.HomComplex.FullHomProductReindex
+import Algebra.AuslanderReiten.HomComplex.FullHomProductCoordinate
 
 namespace OAI
 

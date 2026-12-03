@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarIssuedAllocation
-import computability.border_vnp.DiagonalUniformSourceOwnedAt
+import Computability.BorderVNP.DiagonalCalendarIssuedAllocation
+import Computability.BorderVNP.DiagonalUniformSourceOwnedAt
 
 /-! # The actual report source at the common calendar frame -/
 

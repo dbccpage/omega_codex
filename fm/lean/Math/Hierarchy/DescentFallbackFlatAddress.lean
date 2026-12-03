@@ -1,6 +1,6 @@
-import hierarchy.DescentResetTrunkRelay
-import hierarchy.DescentFallbackFlatRead
-import hierarchy.DescentContactReceiver
+import Hierarchy.DescentResetTrunkRelay
+import Hierarchy.DescentFallbackFlatRead
+import Hierarchy.DescentContactReceiver
 
 namespace OAI
 /-! # The numeric lookup of the ordered fallback tree names a real signed face -/

@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.Parameters
+import Combinatorics.SparsestCut.Parameters
 
 namespace OAI
 

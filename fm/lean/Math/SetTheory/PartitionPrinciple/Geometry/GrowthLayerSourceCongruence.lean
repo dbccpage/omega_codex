@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundFilterCopies
+import SetTheory.PartitionPrinciple.Forcing.GroundFilterCopies
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_twisting.Ampleness
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.TwistingBundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.AffinePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveTwisting.Ampleness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.TwistingBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.AffinePullback
 
 /-! # Presentation Ample Bundle -/
 

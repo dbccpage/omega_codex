@@ -1,5 +1,5 @@
-import analysis.mahler.GlobalVerticalGeometry
-import analysis.mahler.FiberPreimageEndpoint
+import Analysis.Mahler.GlobalVerticalGeometry
+import Analysis.Mahler.FiberPreimageEndpoint
 
 namespace OAI
 

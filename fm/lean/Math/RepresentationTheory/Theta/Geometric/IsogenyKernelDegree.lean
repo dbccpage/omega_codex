@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.IsogenyKernelLabels
-import representation_theory.theta.geometric.ConstantSchemeDegree
+import RepresentationTheory.Theta.Geometric.IsogenyKernelLabels
+import RepresentationTheory.Theta.Geometric.ConstantSchemeDegree
 
 /-! # Isogeny Kernel Degree -/
 

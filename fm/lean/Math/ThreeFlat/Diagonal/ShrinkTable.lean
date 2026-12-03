@@ -1,5 +1,5 @@
-import three_flat.diagonal.ShrinkFixedGrid
-import three_flat.diagonal.MotifChosenEnergy
+import ThreeFlat.Diagonal.ShrinkFixedGrid
+import ThreeFlat.Diagonal.MotifChosenEnergy
 
 namespace OAI
 /-! # A single finite shrink table for every later trace size -/

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.RayTangentContraction
-import group_theory.polycyclic_recognition.geometry.BoundaryLimits
+import GroupTheory.PolycyclicRecognition.Geometry.RayTangentContraction
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryLimits
 
 namespace OAI
 

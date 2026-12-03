@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.GeneratedUniversalClassification
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert.ClassificationTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert.ParameterScheme
-import algebraic_geometry.abelian_moduli.hilbert_construction.EmptyPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.GeneratedUniversalClassification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Hilbert.ClassificationTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Hilbert.ParameterScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EmptyPoints
 
 /-! # Universal Classification -/
 

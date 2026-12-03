@@ -1,6 +1,6 @@
 import Mathlib.Data.ZMod.Basic
 import Mathlib.Algebra.Field.ZMod
-import number_theory.ostmann.preliminaries.Projection
+import NumberTheory.Ostmann.Preliminaries.Projection
 
 namespace OAI
 

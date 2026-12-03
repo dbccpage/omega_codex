@@ -1,7 +1,7 @@
-import representation_theory.theta.kernel.IntrinsicLocalResidualAction
-import representation_theory.theta.kernel.IntrinsicLocalGaussian
-import representation_theory.weil.local.FieldGeneratorMatrices
-import representation_theory.weil.adelic_splitting.QuadraticGenerators
+import RepresentationTheory.Theta.Kernel.IntrinsicLocalResidualAction
+import RepresentationTheory.Theta.Kernel.IntrinsicLocalGaussian
+import RepresentationTheory.Weil.Local.FieldGeneratorMatrices
+import RepresentationTheory.Weil.AdelicSplitting.QuadraticGenerators
 
 /-! # Intrinsic Local Residual Field -/
 

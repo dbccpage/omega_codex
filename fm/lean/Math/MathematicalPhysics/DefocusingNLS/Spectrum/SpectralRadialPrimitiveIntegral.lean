@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialIntervalKernel
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialCoreTrace
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialIntervalKernel
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialCoreTrace
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.LebesgueDifferentiationThm
 
 namespace OAI

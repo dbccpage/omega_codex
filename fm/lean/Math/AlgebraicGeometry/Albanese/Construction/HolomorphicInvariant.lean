@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_variety.PureAverage
+import AlgebraicGeometry.AbelianVariety.PureAverage
 
 /-! # Holomorphic Invariant -/
 

@@ -1,4 +1,4 @@
-import analysis.backward_intertwiners.ModelProperties
+import Analysis.BackwardIntertwiners.ModelProperties
 
 namespace OAI
 

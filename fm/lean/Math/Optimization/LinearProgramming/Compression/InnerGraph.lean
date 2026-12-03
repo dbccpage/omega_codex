@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.InnerVectors
-import optimization.linear_programming.compression.RequestGraphNative
+import Optimization.LinearProgramming.Compression.InnerVectors
+import Optimization.LinearProgramming.Compression.RequestGraphNative
 
 /-! The graph subprogram already returns its typed slopes, offset and success bit on a
 self-delimiting wire. The larger controller consumes that exact format in place. -/

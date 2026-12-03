@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireSiteMatrix
+import Hierarchy.TaggedWireSiteMatrix
 
 namespace OAI
 /-! # Transport of a site matrix along two equal width ledgers -/

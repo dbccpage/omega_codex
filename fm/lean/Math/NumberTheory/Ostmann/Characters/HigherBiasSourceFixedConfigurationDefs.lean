@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.HigherBiasSourceConfigurationRoles
-import number_theory.ostmann.characters.HigherBiasSourceData
-import number_theory.ostmann.characters.HigherBiasSourceGaps
-import number_theory.ostmann.characters.HigherBiasSourceTargetsBounds
+import NumberTheory.Ostmann.Characters.HigherBiasSourceConfigurationRoles
+import NumberTheory.Ostmann.Characters.HigherBiasSourceData
+import NumberTheory.Ostmann.Characters.HigherBiasSourceGaps
+import NumberTheory.Ostmann.Characters.HigherBiasSourceTargetsBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.ScalarSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.IntegralLineBundleRestrictions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.ScalarSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IntegralLineBundleRestrictions
 
 /-! # Ratio Section Proportionality -/
 

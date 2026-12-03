@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.TranslationTheta
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HolomorphicIsoClass
-import algebraic_geometry.picard.theta_construction.TranslationDolbeaultSub
+import AlgebraicGeometry.Picard.ThetaConstruction.TranslationTheta
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HolomorphicIsoClass
+import AlgebraicGeometry.Picard.ThetaConstruction.TranslationDolbeaultSub
 
 /-! # Translation Class Comparison -/
 

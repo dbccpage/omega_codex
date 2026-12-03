@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialUniformTransportBound
-import mathematical_physics.defocusing_nls.profile.RadialMassDivergence
-import mathematical_physics.defocusing_nls.profile.RadialUniformTailDeformation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformTransportBound
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMassDivergence
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformTailDeformation
 
 namespace OAI
 

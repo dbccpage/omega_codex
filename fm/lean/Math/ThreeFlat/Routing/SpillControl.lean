@@ -1,4 +1,4 @@
-import three_flat.routing.SpillControlNetwork
+import ThreeFlat.Routing.SpillControlNetwork
 
 namespace OAI
 /-! # The complete deterministic selector for one sparse packing bank -/

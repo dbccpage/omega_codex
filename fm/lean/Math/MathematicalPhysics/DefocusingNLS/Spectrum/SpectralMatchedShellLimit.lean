@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralMatchedShellAbsorption
-import mathematical_physics.defocusing_nls.spectrum.SpectralBoundaryErrorLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralMatchedShellAbsorption
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralBoundaryErrorLimit
 
 namespace OAI
 

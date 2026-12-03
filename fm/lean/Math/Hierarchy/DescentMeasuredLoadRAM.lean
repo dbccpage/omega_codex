@@ -1,5 +1,5 @@
-import hierarchy.DescentMeasuredHeaderScan
-import hierarchy.DescentMeasuredMixer
+import Hierarchy.DescentMeasuredHeaderScan
+import Hierarchy.DescentMeasuredMixer
 
 namespace OAI
 /-! # Scatter the previously measured block loads into the sparse mixer's row vectors -/

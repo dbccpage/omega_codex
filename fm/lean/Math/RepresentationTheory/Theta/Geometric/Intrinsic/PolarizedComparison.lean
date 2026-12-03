@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.polarized.HodgeAlgebraization
-import algebraic_geometry.abelian_moduli.reference_family.HodgeInverse
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.HodgeAlgebraization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HodgeInverse
 
 /-! # Polarized Comparison -/
 

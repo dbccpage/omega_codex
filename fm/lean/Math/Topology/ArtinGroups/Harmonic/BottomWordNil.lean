@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.PositiveTwistModern
-import topology.artin_groups.harmonic.PositiveWord
-import topology.artin_groups.harmonic.FusionColorWord
+import Topology.ArtinGroups.Complexes.PositiveTwistModern
+import Topology.ArtinGroups.Harmonic.PositiveWord
+import Topology.ArtinGroups.Harmonic.FusionColorWord
 
 namespace OAI
 

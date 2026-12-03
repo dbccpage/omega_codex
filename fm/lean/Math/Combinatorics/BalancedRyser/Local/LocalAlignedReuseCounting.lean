@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.local.LocalPrescriptionCounting
+import Combinatorics.BalancedRyser.Local.LocalPrescriptionCounting
 
 namespace OAI
 

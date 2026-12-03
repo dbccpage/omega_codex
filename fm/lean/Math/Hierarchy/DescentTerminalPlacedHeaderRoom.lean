@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalPlacedHeaderColumns
+import Hierarchy.DescentTerminalPlacedHeaderColumns
 
 namespace OAI
 /-! # Address bounds at the beginning of a physical header overwrite -/

@@ -1,4 +1,4 @@
-import analysis.nuclearity.MatrixCPMapExtension
+import Analysis.Nuclearity.MatrixCPMapExtension
 
 namespace OAI
 

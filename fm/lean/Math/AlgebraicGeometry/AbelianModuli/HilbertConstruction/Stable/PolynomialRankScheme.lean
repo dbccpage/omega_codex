@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.RankChartPullbacks
-import algebraic_geometry.hilbert_scheme.presentations.relative.MonoFamilyGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.RankChartPullbacks
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.MonoFamilyGluing
 
 /-! # Polynomial Rank Scheme -/
 

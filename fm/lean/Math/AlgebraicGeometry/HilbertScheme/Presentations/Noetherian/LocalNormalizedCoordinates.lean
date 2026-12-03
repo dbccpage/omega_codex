@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.LocalFunction
-import algebraic_geometry.hilbert_scheme.presentations.normalized.DegreeIdealPresentation
-import algebraic_geometry.hilbert_scheme.presentations.uniform.FamilyReconstruction
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.LocalFunction
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.DegreeIdealPresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Uniform.FamilyReconstruction
 
 /-! # Local Normalized Coordinates -/
 

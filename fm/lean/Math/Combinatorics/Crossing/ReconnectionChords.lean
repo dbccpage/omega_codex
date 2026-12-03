@@ -1,5 +1,5 @@
-import combinatorics.crossing.CrossingReconnection
-import combinatorics.crossing.CrossingDiskNeighborhood
+import Combinatorics.Crossing.CrossingReconnection
+import Combinatorics.Crossing.CrossingDiskNeighborhood
 
 namespace OAI
 

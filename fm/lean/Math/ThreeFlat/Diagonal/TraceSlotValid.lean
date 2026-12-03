@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceSortSelect
-import three_flat.diagonal.TraceSlotFormat
+import ThreeFlat.Diagonal.TraceSortSelect
+import ThreeFlat.Diagonal.TraceSlotFormat
 
 namespace OAI
 /-! # Canonicality gates for the bit representation of a sorting message -/

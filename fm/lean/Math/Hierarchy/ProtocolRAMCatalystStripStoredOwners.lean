@@ -1,8 +1,8 @@
-import hierarchy.ProtocolRAMStoredMarkFlags
-import hierarchy.ProtocolRAMCatalystLiveOwners
-import hierarchy.ProtocolRAMCatalystOwnerWords
-import hierarchy.ProtocolRAMCalendarStripPortBanks
-import hierarchy.ProbePurchaseSockets
+import Hierarchy.ProtocolRAMStoredMarkFlags
+import Hierarchy.ProtocolRAMCatalystLiveOwners
+import Hierarchy.ProtocolRAMCatalystOwnerWords
+import Hierarchy.ProtocolRAMCalendarStripPortBanks
+import Hierarchy.ProbePurchaseSockets
 
 namespace OAI
 /-! # Reserve-owner words computed by the mounted outer and purchased strip ROMs -/

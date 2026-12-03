@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.dyadic.BlockInformation
+import Probability.GaussianInformation.Dyadic.BlockInformation
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Set

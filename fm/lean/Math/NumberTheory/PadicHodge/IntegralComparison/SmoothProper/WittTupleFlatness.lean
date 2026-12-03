@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittProductFlatness
-import number_theory.padic_hodge.integral_comparison.NonemptyProductProperty
-import number_theory.padic_hodge.integral_comparison.presentation.TupleProducts
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittProductFlatness
+import NumberTheory.PadicHodge.IntegralComparison.NonemptyProductProperty
+import NumberTheory.PadicHodge.IntegralComparison.Presentation.TupleProducts
 
 /-! # Witt Tuple Flatness -/
 

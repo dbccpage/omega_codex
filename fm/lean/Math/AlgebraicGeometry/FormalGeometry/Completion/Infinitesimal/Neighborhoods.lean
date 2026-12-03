@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.QuotientPower
+import AlgebraicGeometry.FormalGeometry.Completion.QuotientPower
 import Mathlib.AlgebraicGeometry.Limits
 
 /-! # Neighborhoods -/

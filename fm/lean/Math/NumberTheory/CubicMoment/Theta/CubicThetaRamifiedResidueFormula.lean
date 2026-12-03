@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaRamifiedUnitOperator
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedUnitOperator
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.AbelianNeighbors
-import algebraic_geometry.isogenies.neighbor_counting.field.CanonicalChoiceIsotropy
-import algebraic_geometry.isogenies.neighbor_counting.lifted.CanonicalQuotients
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.AbelianNeighbors
+import AlgebraicGeometry.Isogenies.NeighborCounting.Field.CanonicalChoiceIsotropy
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifted.CanonicalQuotients
 
 /-! # Canonical Isotropy -/
 

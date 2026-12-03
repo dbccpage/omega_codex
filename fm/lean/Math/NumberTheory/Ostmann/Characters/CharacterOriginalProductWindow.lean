@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterInitialAmplitude
-import number_theory.ostmann.characters.CharacterFullPrimeCells
+import NumberTheory.Ostmann.Characters.CharacterInitialAmplitude
+import NumberTheory.Ostmann.Characters.CharacterFullPrimeCells
 
 namespace OAI
 

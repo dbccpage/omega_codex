@@ -1,5 +1,5 @@
-import computability.vpvnp.PermanentPadding
-import computability.vpvnp.PermanentGraph
+import Computability.VPVNP.PermanentPadding
+import Computability.VPVNP.PermanentGraph
 
 /-!
 # Literal projections of the generic permanent

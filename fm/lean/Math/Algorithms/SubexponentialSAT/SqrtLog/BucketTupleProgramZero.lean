@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.BucketTupleProgramRepresentative
-import algorithms.subexponential_sat.SubexpDenseLiteralPadding
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.BucketTupleProgramRepresentative
+import Algorithms.SubexponentialSAT.SubexpDenseLiteralPadding
 
 namespace OAI.Algorithms
 

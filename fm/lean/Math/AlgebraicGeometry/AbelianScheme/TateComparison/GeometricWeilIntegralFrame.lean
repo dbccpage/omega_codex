@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricWeilBalance
-import algebraic_geometry.abelian_scheme.tate_comparison.BilinearDualTransport
-import algebraic_geometry.abelian_scheme.tate_comparison.SelfDualBlockLattices
-import algebraic_geometry.abelian_scheme.tate_comparison.ConcreteChosenFlags
-import algebraic_geometry.abelian_scheme.tate_comparison.Interface
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricWeilBalance
+import AlgebraicGeometry.AbelianScheme.TateComparison.BilinearDualTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.SelfDualBlockLattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.ConcreteChosenFlags
+import AlgebraicGeometry.AbelianScheme.TateComparison.Interface
 
 /-! # Geometric Weil Integral Frame -/
 

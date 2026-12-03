@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.RootFlow
-import group_theory.polycyclic_recognition.geometry.AlgebraExponential
+import GroupTheory.PolycyclicRecognition.Geometry.RootFlow
+import GroupTheory.PolycyclicRecognition.Geometry.AlgebraExponential
 
 namespace OAI
 

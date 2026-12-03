@@ -1,4 +1,4 @@
-import analysis.pde.green.PencilIntegral
+import Analysis.PDE.Green.PencilIntegral
 
 /-! Actual Hessians of test functions depending only on the extended time block. -/
 

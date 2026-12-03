@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.GlobalFunctionDimension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.GlobalFunctionDimension
 
 /-! # Pointed Family Fiber Connectedness -/
 

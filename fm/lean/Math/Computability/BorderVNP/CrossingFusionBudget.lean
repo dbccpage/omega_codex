@@ -1,6 +1,6 @@
-import computability.border_vnp.CrossingFusionFlags
-import computability.border_vnp.CrossingFusionStageFrames
-import computability.vpvnp.PolynomialBounds
+import Computability.BorderVNP.CrossingFusionFlags
+import Computability.BorderVNP.CrossingFusionStageFrames
+import Computability.VPVNP.PolynomialBounds
 
 /-! # Uniform sizes of the Boolean blocks in an iterated crossing
 

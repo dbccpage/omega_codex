@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionInverseRow
+import Computability.BorderVNP.TransmissionInverseRow
 
 /-! # A physical transmission run with its exact chronological choices -/
 

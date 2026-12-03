@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.HomogeneousGenerators
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.HomogeneousGenerators
 
 /-! # Generators Base Change -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.pcp.Folding
+import Computability.MaxCut.PCP.Folding
 
 namespace OAI
 

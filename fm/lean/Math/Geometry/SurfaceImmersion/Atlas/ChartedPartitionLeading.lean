@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.ChartedLeadingTensor
-import geometry.immersion.closed_surface.PhaseStock
-import geometry.immersion.closed_surface.AtlasPhases
+import Geometry.SurfaceImmersion.Atlas.ChartedLeadingTensor
+import Geometry.Immersion.ClosedSurface.PhaseStock
+import Geometry.Immersion.ClosedSurface.AtlasPhases
 
 namespace OAI
 

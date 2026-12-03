@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedScaledIdealCover
+import Combinatorics.Progressions.Estimates.AllocatedScaledIdealCover
 
 namespace OAI
 

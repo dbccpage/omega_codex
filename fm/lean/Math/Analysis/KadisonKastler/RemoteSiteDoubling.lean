@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TwoRatioSelfAbsorption
-import analysis.kadison_kastler.TwoRatioFiniteSites
+import Analysis.KadisonKastler.TwoRatioSelfAbsorption
+import Analysis.KadisonKastler.TwoRatioFiniteSites
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

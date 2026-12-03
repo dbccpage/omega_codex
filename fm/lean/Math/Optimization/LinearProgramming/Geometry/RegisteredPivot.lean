@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.PivotBasis
-import optimization.linear_programming.geometry.Admissible
+import Optimization.LinearProgramming.Geometry.PivotBasis
+import Optimization.LinearProgramming.Geometry.Admissible
 
 /-! All the normalized prefix rows used in a label test refer to one global minor assignment. -/
 namespace OAI

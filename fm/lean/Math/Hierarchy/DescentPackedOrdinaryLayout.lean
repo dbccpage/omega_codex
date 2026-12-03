@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedOrdinaryFromRows
-import hierarchy.DescentPackedLayoutFinish
-import hierarchy.DescentPackedMatchStageReturn
+import Hierarchy.DescentPackedOrdinaryFromRows
+import Hierarchy.DescentPackedLayoutFinish
+import Hierarchy.DescentPackedMatchStageReturn
 
 namespace OAI
 /-! # The common layout and six births of the native ordinary matcher -/

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialPolynomialStrip
-import number_theory.cubic_moment.transform.MetaplecticMellinShift
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialPolynomialStrip
+import NumberTheory.CubicMoment.Transform.MetaplecticMellinShift
 
 namespace OAI
 

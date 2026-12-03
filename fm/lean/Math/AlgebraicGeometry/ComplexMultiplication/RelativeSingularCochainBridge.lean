@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.SingularCochainBridge
-import algebraic_topology.cohomology.singular.RelativeSequence
-import algebraic_topology.singular.RelativeCochainG
+import AlgebraicGeometry.ComplexMultiplication.SingularCochainBridge
+import AlgebraicTopology.Cohomology.Singular.RelativeSequence
+import AlgebraicTopology.Singular.RelativeCochainG
 
 /-! # Relative Singular Cochain Bridge -/
 

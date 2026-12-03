@@ -1,5 +1,5 @@
 import Mathlib
-import probability.subsphere.geometry.Affine
+import Probability.Subsphere.Geometry.Affine
 
 namespace OAI
 

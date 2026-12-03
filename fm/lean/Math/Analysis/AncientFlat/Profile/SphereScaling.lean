@@ -1,4 +1,4 @@
-import analysis.ancient_flat.profile.SphereCalculus
+import Analysis.AncientFlat.Profile.SphereCalculus
 
 namespace OAI
 noncomputable section

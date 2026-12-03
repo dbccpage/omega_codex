@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.Polarized
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.DualPoincare
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.Rosati
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.PELExistence
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.Polarized
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.DualPoincare
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.Rosati
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.PELExistence
 
 /-! # PEL -/
 

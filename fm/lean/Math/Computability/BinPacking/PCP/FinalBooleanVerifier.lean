@@ -1,5 +1,5 @@
 import Mathlib.Data.List.FinRange
-import computability.bin_packing.pcp.Queries
+import Computability.BinPacking.PCP.Queries
 
 namespace OAI
 

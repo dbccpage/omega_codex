@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.first.TwoFunctor
-import number_theory.padic_hodge.geometric_comparison.TruncationBoundsGE
+import NumberTheory.PadicHodge.GeometricComparison.First.TwoFunctor
+import NumberTheory.PadicHodge.GeometricComparison.TruncationBoundsGE
 import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 
 /-! # Two Quotient -/

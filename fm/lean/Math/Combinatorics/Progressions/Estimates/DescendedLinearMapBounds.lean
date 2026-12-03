@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.EmbeddingCoordinateHeight
+import Combinatorics.Progressions.Geometry.EmbeddingCoordinateHeight
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import three_flat.ram.TickPhysicalABI
-import three_flat.ram.TickWordBounds
-import three_flat.diagonal.TickWorkspace
+import ThreeFlat.RAM.TickPhysicalABI
+import ThreeFlat.RAM.TickWordBounds
+import ThreeFlat.Diagonal.TickWorkspace
 
 namespace OAI
 /-! # Word addressability for the mounted layout at the paper parameters -/

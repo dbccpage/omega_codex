@@ -1,5 +1,5 @@
-import analysis.finite_factor.coupling.Crossing
-import analysis.finite_factor.coupling.Marginals
+import Analysis.FiniteFactor.Coupling.Crossing
+import Analysis.FiniteFactor.Coupling.Marginals
 import Mathlib.Probability.Kernel.Basic
 
 namespace OAI

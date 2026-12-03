@@ -1,8 +1,8 @@
 import Mathlib
-import computability.quantum_factoring.ExpressionPredicates
-import computability.quantum_factoring.ThresholdRetention
-import computability.quantum_factoring.TrialRetentionBounds
-import computability.quantum_factoring.ExpressionSharing
+import Computability.QuantumFactoring.ExpressionPredicates
+import Computability.QuantumFactoring.ThresholdRetention
+import Computability.QuantumFactoring.TrialRetentionBounds
+import Computability.QuantumFactoring.ExpressionSharing
 
 namespace OAI
 

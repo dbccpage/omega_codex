@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorLinearResidual
-import mathematical_physics.defocusing_nls.profile.RadialPolynomialSubunitLimit
-import mathematical_physics.defocusing_nls.profile.RadialPolynomialQuotientLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorLinearResidual
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPolynomialSubunitLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPolynomialQuotientLimit
 
 namespace OAI
 

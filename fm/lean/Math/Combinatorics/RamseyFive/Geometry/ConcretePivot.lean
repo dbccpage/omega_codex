@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.GuardedNodeEncoder
-import combinatorics.ramsey_five.trees.PivotTree
+import Combinatorics.RamseyFive.Geometry.GuardedNodeEncoder
+import Combinatorics.RamseyFive.Trees.PivotTree
 
 namespace OAI
 

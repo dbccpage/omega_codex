@@ -1,5 +1,5 @@
-import three_flat.ram.ChunkRequestContinue
-import three_flat.ram.ContinuationLink
+import ThreeFlat.RAM.ChunkRequestContinue
+import ThreeFlat.RAM.ContinuationLink
 import Mathlib.Data.Fin.VecNotation
 
 namespace OAI

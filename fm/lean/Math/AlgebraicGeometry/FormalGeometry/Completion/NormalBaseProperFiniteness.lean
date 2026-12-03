@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.proper.AffineFieldBaseChange
-import algebraic_geometry.formal_geometry.completion.IntegralGenericFiniteness
-import algebraic_geometry.formal_geometry.completion.proper.UnramifiedSections
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.AffineFieldBaseChange
+import AlgebraicGeometry.FormalGeometry.Completion.IntegralGenericFiniteness
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.UnramifiedSections
 import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 
 /-! # Normal Base Proper Finiteness -/

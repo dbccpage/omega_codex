@@ -20,7 +20,7 @@ import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt
 import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
 import Mathlib.Topology.Sheaves.Flasque
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.sheaf.InjectiveFlasque
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicTopology.Sheaf.InjectiveFlasque
 
 namespace OAI.AlgebraicTopology.Sheaf.FlasqueAcyclic
 

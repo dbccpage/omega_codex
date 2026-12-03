@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.SobolevPowerGammaIntegrable
-import geometry.rcd.sobolev.SobolevPowerSourceIntegrable
+import Geometry.RCD.Sobolev.SobolevPowerGammaIntegrable
+import Geometry.RCD.Sobolev.SobolevPowerSourceIntegrable
 
 namespace OAI
 

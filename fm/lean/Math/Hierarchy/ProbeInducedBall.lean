@@ -1,4 +1,4 @@
-import hierarchy.ProbeColumnWires
+import Hierarchy.ProbeColumnWires
 
 namespace OAI
 /-! # Paths inside the induced finite core of a radius test -/

@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.diagram.Pad
-import linear_algebra.matrix_exponent.assembly.Boundary
-import linear_algebra.matrix_exponent.assembly.history.FaceNames
-import linear_algebra.matrix_exponent.sphere.print.Seating
-import linear_algebra.matrix_exponent.transcript.match.Reciprocal
+import LinearAlgebra.MatrixExponent.Diagram.Pad
+import LinearAlgebra.MatrixExponent.Assembly.Boundary
+import LinearAlgebra.MatrixExponent.Assembly.History.FaceNames
+import LinearAlgebra.MatrixExponent.Sphere.Print.Seating
+import LinearAlgebra.MatrixExponent.Transcript.Match.Reciprocal
 
 /-!
 # Real and padding bits of a directed bundle

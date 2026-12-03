@@ -1,8 +1,8 @@
-import computability.vpvnp.PairShrinkABFrameAddress
-import computability.vpvnp.PairShrinkCallFields
-import computability.vpvnp.ShrinkLocalMaps
-import computability.vpvnp.PairSimulationMapRow
-import computability.vpvnp.LiveHeaderBits
+import Computability.VPVNP.PairShrinkABFrameAddress
+import Computability.VPVNP.PairShrinkCallFields
+import Computability.VPVNP.ShrinkLocalMaps
+import Computability.VPVNP.PairSimulationMapRow
+import Computability.VPVNP.LiveHeaderBits
 
 /-!
 # The four demand endpoints of a resident shrinking map

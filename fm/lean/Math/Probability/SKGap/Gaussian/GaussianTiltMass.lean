@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.EmpiricalLaw
-import probability.sk_gap.matrix.NormalLogConst
+import Probability.SKGap.Localization.EmpiricalLaw
+import Probability.SKGap.Matrix.NormalLogConst
 
 namespace OAI
 

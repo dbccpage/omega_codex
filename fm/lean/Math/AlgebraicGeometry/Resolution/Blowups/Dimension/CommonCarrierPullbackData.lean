@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.CommonCarrierCoefficientEquality
-import algebraic_geometry.resolution.blowups.etale.SchemeDimension
-import algebraic_geometry.resolution.blowups.etale.PullbackCenter
-import algebraic_geometry.resolution.blowups.dimension.CommonClosedCarrierData
+import AlgebraicGeometry.Resolution.Blowups.CommonCarrierCoefficientEquality
+import AlgebraicGeometry.Resolution.Blowups.Etale.SchemeDimension
+import AlgebraicGeometry.Resolution.Blowups.Etale.PullbackCenter
+import AlgebraicGeometry.Resolution.Blowups.Dimension.CommonClosedCarrierData
 
 /-! # Common Carrier Pullback Data -/
 

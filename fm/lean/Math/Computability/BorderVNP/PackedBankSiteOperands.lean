@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankProfileFactor
-import computability.border_vnp.PackedBankSiteView
-import computability.border_vnp.PackedBankReferences
+import Computability.BorderVNP.PackedBankProfileFactor
+import Computability.BorderVNP.PackedBankSiteView
+import Computability.BorderVNP.PackedBankReferences
 
 /-! # The profile packet operands at their sewn cable addresses
 

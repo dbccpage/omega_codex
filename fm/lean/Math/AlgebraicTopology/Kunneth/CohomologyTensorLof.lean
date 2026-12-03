@@ -1,4 +1,4 @@
-import algebraic_topology.kunneth.TensorAlexanderWhitney
+import AlgebraicTopology.Kunneth.TensorAlexanderWhitney
 
 /-! # Cohomology Tensor Lof -/
 

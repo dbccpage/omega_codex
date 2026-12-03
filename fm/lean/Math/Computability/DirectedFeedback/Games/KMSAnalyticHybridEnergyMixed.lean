@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.KMSAnalyticCodomainTransport
+import Computability.DirectedFeedback.Games.KMSAnalyticCodomainTransport
 
 namespace OAI
 

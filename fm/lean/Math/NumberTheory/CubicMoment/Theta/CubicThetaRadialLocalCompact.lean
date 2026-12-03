@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialEquicontinuity
-import number_theory.cubic_moment.theta.CubicThetaL2Cutoff
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialEquicontinuity
+import NumberTheory.CubicMoment.Theta.CubicThetaL2Cutoff
 import Mathlib.Topology.Order.ProjIcc
 import Mathlib.MeasureTheory.Function.LpSpace.ContinuousFunctions
 import RellichKondrachov.MeasureTheory.Function.LpSpace.Restrict

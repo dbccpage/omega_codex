@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.Model
-import analysis.coulomb_ionization.fermionic.FreqCut
+import Analysis.CoulombIonization.Model
+import Analysis.CoulombIonization.Fermionic.FreqCut
 
 namespace OAI
 

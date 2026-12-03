@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.homology.ArithmeticTangentBasis
-import group_theory.simple_amenable.homology.WindowEnclosureChains
+import GroupTheory.SimpleAmenable.Homology.ArithmeticTangentBasis
+import GroupTheory.SimpleAmenable.Homology.WindowEnclosureChains
 
 namespace OAI
 

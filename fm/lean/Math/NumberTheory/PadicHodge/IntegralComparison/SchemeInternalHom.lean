@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.SheafHomFunctoriality
+import ArithmeticGeometry.OrdinaryLocus.Openness.SheafHomFunctoriality
 import Mathlib.CategoryTheory.Preadditive.Yoneda.Basic
 import Mathlib.Algebra.Homology.Additive
 

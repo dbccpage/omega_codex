@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.supported.ProjectionDegreeNaturality
+import AlgebraicGeometry.CycleClass.Thom.Supported.ProjectionDegreeNaturality
 
 /-! # Both Support Enlargement -/
 

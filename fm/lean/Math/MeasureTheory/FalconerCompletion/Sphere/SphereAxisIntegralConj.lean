@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.RadialCutoffMemOfNeZero
+import MeasureTheory.FalconerCompletion.Graphs.RadialCutoffMemOfNeZero
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternPrimeFrozenNorm
-import number_theory.ostmann.characters.NormalizedResidueIndicator
+import NumberTheory.Ostmann.Arithmetic.MovingPatternPrimeFrozenNorm
+import NumberTheory.Ostmann.Characters.NormalizedResidueIndicator
 
 namespace OAI
 

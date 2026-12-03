@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.counting.CountingPhaseSchedule
+import Combinatorics.ContingencyTables.Counting.CountingPhaseSchedule
 
 namespace OAI
 

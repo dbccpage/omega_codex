@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.single.ColumnTopEdgeDegree
-import number_theory.padic_hodge.integral_comparison.functor.SingleTopEdge
+import NumberTheory.PadicHodge.IntegralComparison.Single.ColumnTopEdgeDegree
+import NumberTheory.PadicHodge.IntegralComparison.Functor.SingleTopEdge
 
 /-! # Single Top Edge Degree -/
 

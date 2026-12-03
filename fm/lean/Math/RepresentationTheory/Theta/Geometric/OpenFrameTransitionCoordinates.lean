@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.OpenTopUnitGluing
-import representation_theory.theta.geometric.ModuleIsoFrameUnits
-import representation_theory.theta.geometric.intrinsic.IsoUnitPullback
-import representation_theory.theta.geometric.pullback.OpenFrameRestriction
+import RepresentationTheory.Theta.Geometric.OpenTopUnitGluing
+import RepresentationTheory.Theta.Geometric.ModuleIsoFrameUnits
+import RepresentationTheory.Theta.Geometric.Intrinsic.IsoUnitPullback
+import RepresentationTheory.Theta.Geometric.Pullback.OpenFrameRestriction
 
 /-! # Open Frame Transition Coordinates -/
 

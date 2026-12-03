@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarSliceROM
+import Hierarchy.ProtocolRAMCalendarSliceROM
 
 namespace OAI
 /-! # Two consecutive immutable ROMs for integral feeding and half-stock acquisition -/

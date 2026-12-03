@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.ResidueExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.ResidueExactness
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Zero
 
 /-! # Universal Exactness -/

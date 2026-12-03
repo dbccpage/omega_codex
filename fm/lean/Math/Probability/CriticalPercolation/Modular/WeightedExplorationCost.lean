@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.modular.ClusterMassRestriction
-import probability.critical_percolation.modular.WeightedIncidenceSearch
-import probability.critical_percolation.modular.ModularIncidence
-import probability.critical_percolation.modular.PeakClusters
+import Probability.CriticalPercolation.Modular.ClusterMassRestriction
+import Probability.CriticalPercolation.Modular.WeightedIncidenceSearch
+import Probability.CriticalPercolation.Modular.ModularIncidence
+import Probability.CriticalPercolation.Modular.PeakClusters
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.renewal.MarkedRenewalComparison
+import NumberTheory.Jacobsthal.Renewal.MarkedRenewalComparison
 
 namespace OAI
 

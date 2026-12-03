@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.Encoding
-import computability.depth_three.MultiTapeMachine
-import computability.vpvnp.RegularArcGraph
-import computability.vpvnp.WireGeodesic
+import Algorithms.SubexponentialSAT.Encoding
+import Computability.DepthThree.MultiTapeMachine
+import Computability.VPVNP.RegularArcGraph
+import Computability.VPVNP.WireGeodesic
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-! # The variable-count hypothesis and the characteristic-zero alternative -/

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.ClosedTailBounds
+import Analysis.RieszRectifiability.Kernel.ClosedTailBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.CoordinateExponentialCount
-import number_theory.totient_asymptotic.CoordinateErrorAbsorption
-import number_theory.totient_asymptotic.CountingEnvelopeReal
+import NumberTheory.TotientAsymptotic.CoordinateExponentialCount
+import NumberTheory.TotientAsymptotic.CoordinateErrorAbsorption
+import NumberTheory.TotientAsymptotic.CountingEnvelopeReal
 
 namespace OAI
 

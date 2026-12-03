@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.koszul_point.SupportedTransfer
-import number_theory.padic_hodge.integral_comparison.principal.OrientedResidue
-import number_theory.padic_hodge.integral_comparison.principal_point.Fraction
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPoint.SupportedTransfer
+import NumberTheory.PadicHodge.IntegralComparison.Principal.OrientedResidue
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalPoint.Fraction
 
 /-! # Supported Lift -/
 

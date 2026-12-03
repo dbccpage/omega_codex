@@ -1,5 +1,5 @@
-import dynamics.smooth_obstruction.OrthogonalCocycle
-import dynamics.smooth_obstruction.DyadicChord
+import Dynamics.SmoothObstruction.OrthogonalCocycle
+import Dynamics.SmoothObstruction.DyadicChord
 
 namespace OAI
 

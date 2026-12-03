@@ -1,6 +1,6 @@
-import analysis.fourier.wave_packets.general.family.Regularity
-import analysis.fourier.wave_packets.general.family.Barriers
-import analysis.fourier.wave_packets.dirichlet.Theorem
+import Analysis.Fourier.WavePackets.General.Family.Regularity
+import Analysis.Fourier.WavePackets.General.Family.Barriers
+import Analysis.Fourier.WavePackets.Dirichlet.Theorem
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

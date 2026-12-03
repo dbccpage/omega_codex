@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedWalshCalendar
-import hierarchy.DescentPackedWalshCanonical
+import Hierarchy.DescentPackedWalshCalendar
+import Hierarchy.DescentPackedWalshCanonical
 
 namespace OAI
 /-! # One shared set of physical measurement inputs throughout the complete depth issuer -/

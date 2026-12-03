@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.HoppingBox
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.HoppingBox
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.rotation_weights.ConditionalBounds
+import Analysis.RotationWeights.ConditionalBounds
 
 namespace OAI
 

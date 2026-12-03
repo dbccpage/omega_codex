@@ -1,5 +1,5 @@
-import computability.perfect_completeness.construction.SourceChildKernelLemmas
-import computability.perfect_completeness.repetition.CleanEndpointSlots
+import Computability.PerfectCompleteness.Construction.SourceChildKernelLemmas
+import Computability.PerfectCompleteness.Repetition.CleanEndpointSlots
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.FiniteWeightCofactorComplete
-import number_theory.joint_dickman.amplification.BinLowFrequency
+import NumberTheory.JointDickman.Amplification.FiniteWeightCofactorComplete
+import NumberTheory.JointDickman.Amplification.BinLowFrequency
 
 namespace OAI
 

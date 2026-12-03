@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SpectralClipping
-import analysis.kadison_kastler.BlockMatrices
+import Analysis.KadisonKastler.SpectralClipping
+import Analysis.KadisonKastler.BlockMatrices
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Pi
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute
 

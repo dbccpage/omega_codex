@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.GridBumps
+import Geometry.Immersion.ClosedSurface.GridBumps
 
 namespace OAI
 

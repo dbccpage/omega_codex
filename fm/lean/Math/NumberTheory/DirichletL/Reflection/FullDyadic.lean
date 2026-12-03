@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.FullRaw
+import NumberTheory.DirichletL.Reflection.FullRaw
 
 namespace OAI
 

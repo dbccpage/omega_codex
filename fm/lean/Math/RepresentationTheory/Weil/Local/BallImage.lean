@@ -1,4 +1,4 @@
-import representation_theory.weil.local.QuadraticNormAt
+import RepresentationTheory.Weil.Local.QuadraticNormAt
 
 /-! # Ball Image -/
 

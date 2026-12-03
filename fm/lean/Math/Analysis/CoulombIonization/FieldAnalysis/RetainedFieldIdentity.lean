@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.CorePriceExcess
-import analysis.coulomb_ionization.field_analysis.CoreFieldPairing
-import analysis.coulomb_ionization.field_analysis.RetainedSmear
+import Analysis.CoulombIonization.Variational.CorePriceExcess
+import Analysis.CoulombIonization.FieldAnalysis.CoreFieldPairing
+import Analysis.CoulombIonization.FieldAnalysis.RetainedSmear
 
 namespace OAI
 

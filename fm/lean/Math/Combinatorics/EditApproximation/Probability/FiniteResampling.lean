@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.refinement.PhysicalParentDraw
+import Combinatorics.EditApproximation.Refinement.PhysicalParentDraw
 
 namespace OAI
 

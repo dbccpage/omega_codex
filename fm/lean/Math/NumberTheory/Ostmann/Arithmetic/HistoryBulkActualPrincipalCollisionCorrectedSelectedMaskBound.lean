@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalCollisionCorrectedSelectedMask
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalCollisionCorrectedSelectedMask
 
 namespace OAI
 

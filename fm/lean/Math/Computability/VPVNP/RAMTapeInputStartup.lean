@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeInput
-import computability.vpvnp.RAMTapeRoutinePorts
-import computability.vpvnp.RAMTapeNamed
+import Computability.VPVNP.RAMTapeInput
+import Computability.VPVNP.RAMTapeRoutinePorts
+import Computability.VPVNP.RAMTapeNamed
 
 /-!
 # Sequencing input measurement, public parameters and field parsing

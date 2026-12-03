@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothSchemeMaps
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
-import algebraic_geometry.foundations.scheme.IntegralProjective
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothSchemeMaps
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
+import AlgebraicGeometry.Foundations.Scheme.IntegralProjective
 import Mathlib.Geometry.Manifold.Diffeomorph
 
 /-! # Intrinsic Scheme Diffeomorph -/

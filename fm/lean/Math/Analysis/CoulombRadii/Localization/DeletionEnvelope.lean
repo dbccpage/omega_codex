@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.packets.AnnularIMS
-import analysis.coulomb_radii.packets.InnerMeshCap
-import analysis.coulomb_radii.field_analysis.DyadicInnerRMS
+import Analysis.CoulombRadii.Packets.AnnularIMS
+import Analysis.CoulombRadii.Packets.InnerMeshCap
+import Analysis.CoulombRadii.FieldAnalysis.DyadicInnerRMS
 
 namespace OAI
 

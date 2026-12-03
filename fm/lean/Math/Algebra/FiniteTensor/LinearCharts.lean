@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finite_tensor.JetTopology
+import Algebra.FiniteTensor.JetTopology
 
 namespace OAI
 

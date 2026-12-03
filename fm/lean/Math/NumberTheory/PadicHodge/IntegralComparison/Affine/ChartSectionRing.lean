@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.OrdinaryDeRhamFunctor
-import number_theory.padic_hodge.integral_comparison.crystalline.Presentation
+import NumberTheory.PadicHodge.IntegralComparison.OrdinaryDeRhamFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.Presentation
 
 /-! # Chart Section Ring -/
 

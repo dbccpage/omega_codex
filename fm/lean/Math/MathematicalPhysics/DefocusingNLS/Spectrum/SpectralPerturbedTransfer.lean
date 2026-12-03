@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralDuhamelEstimate
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarInitialBound
-import mathematical_physics.defocusing_nls.spectrum.SpectralActionGronwall
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralDuhamelEstimate
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarInitialBound
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralActionGronwall
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralThreeRegionTransfer
-import mathematical_physics.defocusing_nls.spectrum.SpectralDirichletGreenScaled
-import mathematical_physics.defocusing_nls.spectrum.SpectralOutgoingExtensionBound
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralThreeRegionTransfer
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralDirichletGreenScaled
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralOutgoingExtensionBound
 
 namespace OAI
 

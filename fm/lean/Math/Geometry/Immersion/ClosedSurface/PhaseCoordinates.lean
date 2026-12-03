@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.QuadraticMean
-import geometry.immersion.closed_surface.NormalFrame
+import Geometry.Immersion.ClosedSurface.QuadraticMean
+import Geometry.Immersion.ClosedSurface.NormalFrame
 
 namespace OAI
 

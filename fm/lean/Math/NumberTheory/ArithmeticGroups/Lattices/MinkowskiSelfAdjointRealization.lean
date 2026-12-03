@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.positive.Killing
+import NumberTheory.ArithmeticGroups.Lattices.Positive.Killing
 
 /-! # Minkowski Self Adjoint Realization -/
 

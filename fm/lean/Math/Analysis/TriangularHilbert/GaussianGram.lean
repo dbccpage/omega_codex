@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.CostBlock
+import Analysis.TriangularHilbert.CostBlock
 
 namespace OAI
 

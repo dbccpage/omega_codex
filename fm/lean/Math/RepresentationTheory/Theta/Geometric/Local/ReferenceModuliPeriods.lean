@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.local.ReferencePeriods
-import representation_theory.theta.geometric.reference_fiber.ModuliPoint
+import RepresentationTheory.Theta.Geometric.Local.ReferencePeriods
+import RepresentationTheory.Theta.Geometric.ReferenceFiber.ModuliPoint
 
 /-! # Reference Moduli Periods -/
 

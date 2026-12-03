@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.affine.MapPairs
-import number_theory.padic_hodge.geometric_comparison.semilattice.FiniteProductPreservation
+import NumberTheory.PadicHodge.GeometricComparison.Affine.MapPairs
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.FiniteProductPreservation
 
 /-! # Map Pair Products -/
 

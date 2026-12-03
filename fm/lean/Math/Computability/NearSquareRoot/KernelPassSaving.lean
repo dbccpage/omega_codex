@@ -1,7 +1,7 @@
-import computability.near_square_root.KernelGeneratedRepair
-import computability.near_square_root.KernelPassSearch
-import linear_algebra.finite_fourier.PrimeStrictSaving
-import linear_algebra.finite_fourier.PrimeRectangleSystem
+import Computability.NearSquareRoot.KernelGeneratedRepair
+import Computability.NearSquareRoot.KernelPassSearch
+import LinearAlgebra.FiniteFourier.PrimeStrictSaving
+import LinearAlgebra.FiniteFourier.PrimeRectangleSystem
 
 /-! # Strict recursive saving of the generated binary repair
 

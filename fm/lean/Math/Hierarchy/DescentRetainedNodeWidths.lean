@@ -1,8 +1,8 @@
-import hierarchy.DescentPhysicalSiteVolume
-import hierarchy.DescentBundleReentry
-import hierarchy.DescentResetWorldHistory
-import hierarchy.DescentBundleSeed
-import hierarchy.DescentScheduledBitHistory
+import Hierarchy.DescentPhysicalSiteVolume
+import Hierarchy.DescentBundleReentry
+import Hierarchy.DescentResetWorldHistory
+import Hierarchy.DescentBundleSeed
+import Hierarchy.DescentScheduledBitHistory
 
 namespace OAI
 /-! # Every inherited node retains its original arity and operand lengths throughout the calendar -/

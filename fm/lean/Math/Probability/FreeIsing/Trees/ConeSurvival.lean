@@ -1,5 +1,5 @@
-import probability.free_ising.trees.BranchingSurvivalLaw
-import probability.free_ising.trees.ConePercolation
+import Probability.FreeIsing.Trees.BranchingSurvivalLaw
+import Probability.FreeIsing.Trees.ConePercolation
 
 namespace OAI
 

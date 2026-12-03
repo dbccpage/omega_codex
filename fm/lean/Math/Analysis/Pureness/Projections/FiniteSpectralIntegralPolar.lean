@@ -1,6 +1,6 @@
-import analysis.pureness.projections.FiniteSpectralIntegral
-import analysis.pureness.stabilization.RankCyclic
-import analysis.pureness.stabilization.CuntzIdentities
+import Analysis.Pureness.Projections.FiniteSpectralIntegral
+import Analysis.Pureness.Stabilization.RankCyclic
+import Analysis.Pureness.Stabilization.CuntzIdentities
 
 namespace OAI
 noncomputable section

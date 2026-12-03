@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanFactorModel
-import group_theory.polycyclic_recognition.algebra.NormalProductRepresentation
-import group_theory.polycyclic_recognition.analysis.CompactLiftContinuity
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorModel
+import GroupTheory.PolycyclicRecognition.Algebra.NormalProductRepresentation
+import GroupTheory.PolycyclicRecognition.Analysis.CompactLiftContinuity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.ReferenceCompletionBlock
+import Combinatorics.ContingencyTables.Transport.ReferenceCompletionBlock
 
 namespace OAI
 

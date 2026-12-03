@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorBranchSegments
+import Computability.VPVNP.CompressorBranchSegments
 
 /-! # Native branch cuts of the fixed online descriptor table
 

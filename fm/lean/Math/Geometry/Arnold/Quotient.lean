@@ -1,4 +1,4 @@
-import geometry.arnold.FieldAlgebra
+import Geometry.Arnold.FieldAlgebra
 
 namespace OAI
 

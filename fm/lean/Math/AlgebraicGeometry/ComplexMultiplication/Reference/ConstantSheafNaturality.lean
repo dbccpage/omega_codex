@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.reference.ConstantPullback
+import AlgebraicGeometry.ComplexMultiplication.Reference.ConstantPullback
 
 /-! # Constant Sheaf Naturality -/
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.LaurentNormalization
-import analysis.circle_domains.modulus.NormalizedMetricUniformization
+import Analysis.CircleDomains.Modulus.LaurentNormalization
+import Analysis.CircleDomains.Modulus.NormalizedMetricUniformization
 
 namespace OAI
 

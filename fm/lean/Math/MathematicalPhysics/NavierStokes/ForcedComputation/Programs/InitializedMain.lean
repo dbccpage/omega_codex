@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.RecorderLoader
-import mathematical_physics.navier_stokes.forced_computation.programs.InitializedBundle
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.RecorderLoader
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.InitializedBundle
 
 namespace OAI
 

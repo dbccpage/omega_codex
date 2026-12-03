@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.WitnessWalkExact
+import Computability.MultitapeWeakETH.WitnessWalkExact
 
 /-! # Prefix codes and ordered emissions of a forest of private choices -/
 

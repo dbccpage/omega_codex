@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.routing.uniform.Colours
-import linear_algebra.matrix_exponent.routing.uniform.Meter
-import linear_algebra.matrix_exponent.routing.uniform.Tables
-import linear_algebra.matrix_exponent.routing.algorithm.Computability
-import linear_algebra.matrix_exponent.routing.algorithm.Spec
+import LinearAlgebra.MatrixExponent.Routing.Uniform.Colours
+import LinearAlgebra.MatrixExponent.Routing.Uniform.Meter
+import LinearAlgebra.MatrixExponent.Routing.Uniform.Tables
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Computability
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Spec
 
 section
 /-!

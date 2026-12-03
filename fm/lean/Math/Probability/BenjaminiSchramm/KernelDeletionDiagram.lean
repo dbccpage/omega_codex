@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.OpenTriangle
+import Probability.BenjaminiSchramm.OpenTriangle
 
 namespace OAI
 

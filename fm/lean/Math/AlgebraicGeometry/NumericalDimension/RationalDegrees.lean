@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.CanonicalPullbacks
+import AlgebraicGeometry.NumericalDimension.CanonicalPullbacks
 
 namespace OAI
 

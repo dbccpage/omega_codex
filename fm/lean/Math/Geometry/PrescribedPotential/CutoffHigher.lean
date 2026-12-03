@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.IntegerBounds
-import geometry.prescribed_potential.PatchDifferential
+import Geometry.PrescribedPotential.IntegerBounds
+import Geometry.PrescribedPotential.PatchDifferential
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.minimal.Comparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Minimal.Comparison
 
 /-! # Free Section Lifting -/
 

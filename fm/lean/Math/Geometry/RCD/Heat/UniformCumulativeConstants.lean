@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatBaseBounds
-import geometry.rcd.heat.RescaledHeatEnvelope
+import Geometry.RCD.Heat.HeatBaseBounds
+import Geometry.RCD.Heat.RescaledHeatEnvelope
 
 namespace OAI
 

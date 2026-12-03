@@ -1,5 +1,5 @@
-import hierarchy.DescentResetTapArity
-import hierarchy.DescentPrimitiveBirthCases
+import Hierarchy.DescentResetTapArity
+import Hierarchy.DescentPrimitiveBirthCases
 
 namespace OAI
 /-! # The primitive word at a physical reset tap or exceptional tree cell -/

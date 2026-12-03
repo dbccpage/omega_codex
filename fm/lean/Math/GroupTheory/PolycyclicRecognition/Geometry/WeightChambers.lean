@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ActiveRayConstraints
-import group_theory.polycyclic_recognition.geometry.GenericWeightDirections
+import GroupTheory.PolycyclicRecognition.Algebra.ActiveRayConstraints
+import GroupTheory.PolycyclicRecognition.Geometry.GenericWeightDirections
 
 namespace OAI
 

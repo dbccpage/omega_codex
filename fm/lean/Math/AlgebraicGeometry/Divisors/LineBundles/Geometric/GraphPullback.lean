@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.graph.ChowPullback
-import algebraic_geometry.divisors.line_bundles.graph_normal.InverseEquation
+import AlgebraicGeometry.Divisors.LineBundles.Graph.ChowPullback
+import AlgebraicGeometry.Divisors.LineBundles.GraphNormal.InverseEquation
 
 /-! # Graph Pullback -/
 

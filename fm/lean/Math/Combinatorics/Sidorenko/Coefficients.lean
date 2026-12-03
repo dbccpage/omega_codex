@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.Activation
+import Combinatorics.Sidorenko.Activation
 
 namespace OAI
 

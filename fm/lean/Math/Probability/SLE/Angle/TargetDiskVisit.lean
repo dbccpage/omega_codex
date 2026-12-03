@@ -1,5 +1,5 @@
-import probability.sle.angle.TargetDiskMass
-import probability.sle.loewner.ActualApproachAtRadius
+import Probability.SLE.Angle.TargetDiskMass
+import Probability.SLE.Loewner.ActualApproachAtRadius
 
 namespace OAI
 

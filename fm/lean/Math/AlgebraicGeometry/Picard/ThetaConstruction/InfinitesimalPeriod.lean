@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.IntegralDualModel
-import representation_theory.theta.geometric.VectorPeriodDualPoints
-import representation_theory.theta.geometric.dual.FamilyTranslationPoints
+import AlgebraicGeometry.Picard.ThetaConstruction.IntegralDualModel
+import RepresentationTheory.Theta.Geometric.VectorPeriodDualPoints
+import RepresentationTheory.Theta.Geometric.Dual.FamilyTranslationPoints
 
 /-! # Infinitesimal Period -/
 

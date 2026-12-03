@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereFiniteNormVariationalLimit
-import geometry.nodal_sets.charts.SphereUniformEnergyRepresentative
-import geometry.nodal_sets.charts.SphereVariationalContinuousRegularity
+import Geometry.NodalSets.Charts.SphereFiniteNormVariationalLimit
+import Geometry.NodalSets.Charts.SphereUniformEnergyRepresentative
+import Geometry.NodalSets.Charts.SphereVariationalContinuousRegularity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.RegularRootEntropyActual
-import number_theory.duke_prime_degree.entropy.RegularRootEntropySandwich
+import NumberTheory.DukePrimeDegree.Entropy.RegularRootEntropyActual
+import NumberTheory.DukePrimeDegree.Entropy.RegularRootEntropySandwich
 
 namespace OAI
 

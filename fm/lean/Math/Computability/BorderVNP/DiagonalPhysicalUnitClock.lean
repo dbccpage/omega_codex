@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalNativeTimedArenaReject
+import Computability.BorderVNP.DiagonalNativeTimedArenaReject
 
 /-! # Site-independent length of the transmitted packet unit check -/
 

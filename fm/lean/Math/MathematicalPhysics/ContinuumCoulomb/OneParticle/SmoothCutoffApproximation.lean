@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.SobolevDensityInput
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.SobolevDensityInput
 
 namespace OAI
 

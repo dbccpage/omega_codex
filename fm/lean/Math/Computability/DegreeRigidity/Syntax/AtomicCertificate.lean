@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.InternalAtomicTruth
+import Computability.DegreeRigidity.SetModels.InternalAtomicTruth
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedGridVerifierFactors
+import Computability.BorderVNP.PackedGridVerifierFactors
 
 /-! # Staging the use reports of weighted unary sources
 

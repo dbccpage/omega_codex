@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.HeavyTape
-import combinatorics.uniform_k_server.TierLabeledKeys
-import combinatorics.uniform_k_server.FirstStructure
+import Combinatorics.UniformKServer.HeavyTape
+import Combinatorics.UniformKServer.TierLabeledKeys
+import Combinatorics.UniformKServer.FirstStructure
 
 namespace OAI
 

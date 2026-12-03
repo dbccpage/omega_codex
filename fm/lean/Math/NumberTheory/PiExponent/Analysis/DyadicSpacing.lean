@@ -1,10 +1,10 @@
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Finset.Interval
 import Mathlib.Tactic.FieldSimp
-import number_theory.pi_exponent.analysis.DyadicPowers
-import number_theory.pi_exponent.analysis.DyadicSummation
-import number_theory.pi_exponent.analysis.FiniteSpacing
-import number_theory.pi_exponent.analysis.FlintHills
+import NumberTheory.PiExponent.Analysis.DyadicPowers
+import NumberTheory.PiExponent.Analysis.DyadicSummation
+import NumberTheory.PiExponent.Analysis.FiniteSpacing
+import NumberTheory.PiExponent.Analysis.FlintHills
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.mapped.LeftHomologyIso
+import AlgebraicGeometry.Crystalline.Cohomology.Mapped.LeftHomologyIso
 import Mathlib.Algebra.Homology.SingleHomology
 
 /-! # Zero Homology -/

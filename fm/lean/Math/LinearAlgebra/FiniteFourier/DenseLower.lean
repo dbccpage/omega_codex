@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.FeedbackBorder
-import linear_algebra.finite_fourier.Transform
+import LinearAlgebra.FiniteFourier.FeedbackBorder
+import LinearAlgebra.FiniteFourier.Transform
 import Mathlib.LinearAlgebra.Matrix.Rank
 import Mathlib.RingTheory.MvPolynomial.Basic
 

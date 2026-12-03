@@ -1,6 +1,6 @@
-import analysis.fourier.restriction.sparse.KernelMass
-import analysis.fourier.restriction.GramMass
-import analysis.fourier.restriction.sparse.Decay
+import Analysis.Fourier.Restriction.Sparse.KernelMass
+import Analysis.Fourier.Restriction.GramMass
+import Analysis.Fourier.Restriction.Sparse.Decay
 
 open OAI.Analysis.Fourier.Wave
 

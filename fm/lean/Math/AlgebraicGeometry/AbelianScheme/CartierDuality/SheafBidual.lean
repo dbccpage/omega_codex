@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafCharacterComparison
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafBaseChange
-import algebraic_geometry.abelian_scheme.cartier_duality.EvaluationBaseChange
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafCharacterComparison
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafBaseChange
+import AlgebraicGeometry.AbelianScheme.CartierDuality.EvaluationBaseChange
 
 /-! # Sheaf Bidual -/
 

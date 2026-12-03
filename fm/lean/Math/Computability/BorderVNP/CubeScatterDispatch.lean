@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterDigits
-import computability.border_vnp.RoutingISANativeTags
+import Computability.BorderVNP.CubeScatterDigits
+import Computability.BorderVNP.RoutingISANativeTags
 
 /-! # Finite native dispatch of the owned packet layout
 

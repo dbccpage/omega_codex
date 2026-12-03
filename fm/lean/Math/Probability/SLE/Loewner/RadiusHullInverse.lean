@@ -1,4 +1,4 @@
-import probability.sle.loewner.RadiusHalfPlaneHull
+import Probability.SLE.Loewner.RadiusHalfPlaneHull
 
 namespace OAI
 

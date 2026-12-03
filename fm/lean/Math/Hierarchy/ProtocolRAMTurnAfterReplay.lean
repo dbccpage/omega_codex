@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMTurnReplayed
-import hierarchy.ProtocolRAMCalendarPrefixWidths
-import hierarchy.ProtocolRAMTurnPaidCost
+import Hierarchy.ProtocolRAMTurnReplayed
+import Hierarchy.ProtocolRAMCalendarPrefixWidths
+import Hierarchy.ProtocolRAMTurnPaidCost
 
 namespace OAI
 /-! # Chronological weighted turn origins after the genuine paid-prefix and reserve replay -/

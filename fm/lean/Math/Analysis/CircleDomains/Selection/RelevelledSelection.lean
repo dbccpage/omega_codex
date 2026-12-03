@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.SelectableMaskedCoordinate
-import analysis.circle_domains.selection.RebasedLevelPresentations
+import Analysis.CircleDomains.Rigidity.SelectableMaskedCoordinate
+import Analysis.CircleDomains.Selection.RebasedLevelPresentations
 
 namespace OAI
 

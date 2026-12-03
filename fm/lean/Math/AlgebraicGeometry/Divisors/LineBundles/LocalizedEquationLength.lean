@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.PrimeIntersectionLength
+import AlgebraicGeometry.Divisors.LineBundles.PrimeIntersectionLength
 
 /-! # Localized Equation Length -/
 

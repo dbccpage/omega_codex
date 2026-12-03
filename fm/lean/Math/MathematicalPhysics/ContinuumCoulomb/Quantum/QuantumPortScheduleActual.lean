@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPortScheduleTape
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPortScheduleTape
 
 namespace OAI
 

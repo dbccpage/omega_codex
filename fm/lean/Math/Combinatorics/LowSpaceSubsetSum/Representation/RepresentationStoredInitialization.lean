@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.streams.MeasuredInitialization
-import combinatorics.low_space_subset_sum.representation.RepresentationStoredReader
+import Combinatorics.LowSpaceSubsetSum.Streams.MeasuredInitialization
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationStoredReader
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeLabelDirectoryProgram
-import computability.border_vnp.CubeLabelTraffic
+import Computability.BorderVNP.CubeLabelDirectoryProgram
+import Computability.BorderVNP.CubeLabelTraffic
 
 /-! # A common word envelope for initialization and all public label trials -/
 

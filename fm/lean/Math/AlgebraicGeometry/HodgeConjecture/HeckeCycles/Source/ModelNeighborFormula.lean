@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.local.NeighborFormula
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ComparisonModel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Local.NeighborFormula
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ComparisonModel
 
 /-! # Model Neighbor Formula -/
 

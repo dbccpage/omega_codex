@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.sparse_bounds.CenteredLineMoment
+import Probability.BinarySweep.SparseBounds.CenteredLineMoment
 
 namespace OAI
 

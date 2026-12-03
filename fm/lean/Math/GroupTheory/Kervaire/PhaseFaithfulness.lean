@@ -1,4 +1,4 @@
-import group_theory.kervaire.WeightedCycles
+import GroupTheory.Kervaire.WeightedCycles
 
 namespace OAI
 

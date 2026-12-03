@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalBareTupleReportCut
-import computability.border_vnp.DiagonalAdmittedReindexedReportData
-import computability.border_vnp.DiagonalAdmittedReportCut
+import Computability.BorderVNP.DiagonalBareTupleReportCut
+import Computability.BorderVNP.DiagonalAdmittedReindexedReportData
+import Computability.BorderVNP.DiagonalAdmittedReportCut
 
 namespace OAI
 namespace Computability

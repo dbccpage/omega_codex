@@ -1,7 +1,7 @@
-import analysis.finite_factor.coupling.TaggedAdmissibility
-import analysis.finite_factor.FiniteSingleTag
-import analysis.finite_factor.TagExponentialLower
-import analysis.finite_factor.crossed_product.ProjectionEvent
+import Analysis.FiniteFactor.Coupling.TaggedAdmissibility
+import Analysis.FiniteFactor.FiniteSingleTag
+import Analysis.FiniteFactor.TagExponentialLower
+import Analysis.FiniteFactor.CrossedProduct.ProjectionEvent
 
 namespace OAI
 

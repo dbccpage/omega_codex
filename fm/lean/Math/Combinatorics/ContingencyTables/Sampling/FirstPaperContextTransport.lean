@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.FirstPaperPhysicalMarginal
-import combinatorics.contingency_tables.transport.IntegerContextSlices
-import combinatorics.contingency_tables.transport.IntegerTransportLimit
+import Combinatorics.ContingencyTables.Sampling.FirstPaperPhysicalMarginal
+import Combinatorics.ContingencyTables.Transport.IntegerContextSlices
+import Combinatorics.ContingencyTables.Transport.IntegerTransportLimit
 
 namespace OAI
 

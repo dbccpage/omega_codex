@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.sampling.FirstPaperSuccessEvent
-import combinatorics.contingency_tables.transport.UniformPartialRejection
-import combinatorics.contingency_tables.sampling.FirstPaperOuterBudget
-import combinatorics.contingency_tables.transport.ReferenceDrawBounds
+import Combinatorics.ContingencyTables.Sampling.FirstPaperSuccessEvent
+import Combinatorics.ContingencyTables.Transport.UniformPartialRejection
+import Combinatorics.ContingencyTables.Sampling.FirstPaperOuterBudget
+import Combinatorics.ContingencyTables.Transport.ReferenceDrawBounds
 
 namespace OAI
 

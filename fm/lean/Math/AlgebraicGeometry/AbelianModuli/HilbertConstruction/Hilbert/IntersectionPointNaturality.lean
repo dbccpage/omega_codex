@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert.IntersectionUniversalFamilies
-import algebraic_geometry.abelian_moduli.hilbert_construction.AmbientTransportOverNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.FamilyPointNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Hilbert.IntersectionUniversalFamilies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AmbientTransportOverNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.FamilyPointNaturality
 
 /-! # Intersection Point Naturality -/
 

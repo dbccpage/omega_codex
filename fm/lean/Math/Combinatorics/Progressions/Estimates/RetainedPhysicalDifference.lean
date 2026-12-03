@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.RetainedPhysicalCRT
+import Combinatorics.Progressions.Lattices.RetainedPhysicalCRT
 
 namespace OAI
 

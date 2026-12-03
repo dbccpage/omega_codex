@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalResetJointScene
-import hierarchy.DescentPrivateMaskPeriod
-import hierarchy.DescentContactOutputDate
+import Hierarchy.DescentPhysicalResetJointScene
+import Hierarchy.DescentPrivateMaskPeriod
+import Hierarchy.DescentContactOutputDate
 
 namespace OAI
 /-! # Dated private and public target words for the four actual peer ranks -/

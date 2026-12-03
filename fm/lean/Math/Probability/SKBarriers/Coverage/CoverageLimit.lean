@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.coverage.EnergyTailGap
-import probability.sk_barriers.coverage.CoverageParameters
+import Probability.SKBarriers.Coverage.EnergyTailGap
+import Probability.SKBarriers.Coverage.CoverageParameters
 
 namespace OAI
 

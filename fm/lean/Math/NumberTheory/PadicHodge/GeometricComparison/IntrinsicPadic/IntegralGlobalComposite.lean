@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralGlobalLevel
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralGlobalOne
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.InjectiveBicomplexLevelCoordinates
-import number_theory.padic_hodge.geometric_comparison.BicomplexComponent
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralGlobalLevel
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralGlobalOne
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.InjectiveBicomplexLevelCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.BicomplexComponent
 
 /-! # Integral Global Composite -/
 

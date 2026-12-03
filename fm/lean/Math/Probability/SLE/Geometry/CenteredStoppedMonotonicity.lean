@@ -1,5 +1,5 @@
-import probability.sle.geometry.FiniteStoppedScalar
-import probability.sle.geometry.FiniteCenteredConsistency
+import Probability.SLE.Geometry.FiniteStoppedScalar
+import Probability.SLE.Geometry.FiniteCenteredConsistency
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.ActualCechTranspose
+import RingTheory.Multiplicity.ActualCechTranspose
 
 namespace OAI
 

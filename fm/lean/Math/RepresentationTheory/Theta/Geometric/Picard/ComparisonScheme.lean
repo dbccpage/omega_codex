@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.RigidifiedPicardDifference
-import algebraic_geometry.formal_geometry.completion.rigidified.ZeroSchemeFiniteType
+import RepresentationTheory.Theta.Geometric.RigidifiedPicardDifference
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.ZeroSchemeFiniteType
 
 /-! # Comparison Scheme -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.GiantCollisionError
+import NumberTheory.Ostmann.Arithmetic.GiantCollisionError
 
 namespace OAI
 

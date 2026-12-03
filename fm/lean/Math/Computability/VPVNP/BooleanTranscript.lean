@@ -1,4 +1,4 @@
-import computability.vpvnp.Circuits
+import Computability.VPVNP.Circuits
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Fin.Tuple.Basic

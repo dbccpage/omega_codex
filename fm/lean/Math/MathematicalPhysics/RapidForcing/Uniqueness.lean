@@ -1,4 +1,4 @@
-import mathematical_physics.rapid_forcing.CurlDerivatives
+import MathematicalPhysics.RapidForcing.CurlDerivatives
 
 namespace OAI
 

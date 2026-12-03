@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.LinearPurityBaseChange
-import number_theory.padic_hodge.integral_comparison.affine_principal.Hom
-import number_theory.padic_hodge.integral_comparison.affine.LinearResolutionPurity
+import NumberTheory.PadicHodge.IntegralComparison.LinearPurityBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.Hom
+import NumberTheory.PadicHodge.IntegralComparison.Affine.LinearResolutionPurity
 import Mathlib.RingTheory.Flat.Localization
 
 /-! # Linear Hom -/

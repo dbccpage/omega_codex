@@ -1,5 +1,5 @@
-import computability.vpvnp.MacaulayReadRouter
-import computability.vpvnp.CoordinateQueries
+import Computability.VPVNP.MacaulayReadRouter
+import Computability.VPVNP.CoordinateQueries
 
 /-!
 # Macaulay readers for prefix rank queries

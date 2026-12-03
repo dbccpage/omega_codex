@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.spec.PositiveBaseChangeLinearity
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.BaseChangeHomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.AllDegreeComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Spec.PositiveBaseChangeLinearity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.BaseChangeHomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.AllDegreeComparison
 
 /-! # Flat Cohomology Base Change -/
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternPrimeIntegralBridge
-import number_theory.ostmann.arithmetic.MovingPatternArithmeticData
-import number_theory.ostmann.arithmetic.MovingHarmonicSupport
+import NumberTheory.Ostmann.Arithmetic.MovingPatternPrimeIntegralBridge
+import NumberTheory.Ostmann.Arithmetic.MovingPatternArithmeticData
+import NumberTheory.Ostmann.Arithmetic.MovingHarmonicSupport
 
 namespace OAI
 

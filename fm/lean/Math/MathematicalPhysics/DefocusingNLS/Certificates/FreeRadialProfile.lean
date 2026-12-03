@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.FreeExterior
-import mathematical_physics.defocusing_nls.certificates.HighAngularPathEquation
+import MathematicalPhysics.DefocusingNLS.Certificates.FreeExterior
+import MathematicalPhysics.DefocusingNLS.Certificates.HighAngularPathEquation
 
 namespace OAI
 

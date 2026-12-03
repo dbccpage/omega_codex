@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.QuadraticDampingLimit
+import MeasureTheory.Falconer.Estimates.QuadraticDampingLimit
 
 namespace OAI
 

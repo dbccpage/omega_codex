@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialCrossingProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumListMergeProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumRouteSelectorCorrectness
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialCrossingProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListMergeProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRouteSelectorCorrectness
 
 namespace OAI
 

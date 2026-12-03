@@ -1,5 +1,5 @@
-import computability.integer_multiplication.cone.Rows
-import computability.integer_multiplication.echo.Shade
+import Computability.IntegerMultiplication.Cone.Rows
+import Computability.IntegerMultiplication.Echo.Shade
 
 namespace OAI
 namespace Computability

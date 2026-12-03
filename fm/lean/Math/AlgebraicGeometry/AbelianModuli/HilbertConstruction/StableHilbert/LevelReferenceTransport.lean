@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.ReferenceFamilyNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert_level.PointNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.ReferenceFamilyNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.HilbertLevel.PointNaturality
 
 /-! # Level Reference Transport -/
 

@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.integral_fillings.slicing.RectifiableCoarea
-import geometry.integral_fillings.slicing.ProfileIntegral
-import geometry.integral_fillings.currents.Negation
-import geometry.integral_fillings.slicing.BoundaryTests
-import geometry.integral_fillings.optimality.BallStokes
+import Geometry.IntegralFillings.Slicing.RectifiableCoarea
+import Geometry.IntegralFillings.Slicing.ProfileIntegral
+import Geometry.IntegralFillings.Currents.Negation
+import Geometry.IntegralFillings.Slicing.BoundaryTests
+import Geometry.IntegralFillings.Optimality.BallStokes
 
 namespace OAI
 

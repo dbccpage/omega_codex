@@ -1,5 +1,5 @@
-import hierarchy.DescentPreparedRootWords
-import hierarchy.DescentPrimitiveBirthDigits
+import Hierarchy.DescentPreparedRootWords
+import Hierarchy.DescentPrimitiveBirthDigits
 
 namespace OAI
 /-! # The immutable prior opcode register of a named side, rotor vertex and base -/

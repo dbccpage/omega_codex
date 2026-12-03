@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneTimeRegularity
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneL2Lift
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneTimeRegularity
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneL2Lift
 
 namespace OAI
 

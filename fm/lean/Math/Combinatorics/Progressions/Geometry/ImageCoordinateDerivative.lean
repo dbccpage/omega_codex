@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.WeightedImageDerivative
+import Combinatorics.Progressions.Estimates.WeightedImageDerivative
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarFrozenRouting
-import computability.border_vnp.DiagonalCalendarControlWords
-import computability.border_vnp.DiagonalCalendarTaskRoom
+import Computability.BorderVNP.DiagonalCalendarFrozenRouting
+import Computability.BorderVNP.DiagonalCalendarControlWords
+import Computability.BorderVNP.DiagonalCalendarTaskRoom
 
 /-! # Word and address space for the selected signed owner scanner -/
 

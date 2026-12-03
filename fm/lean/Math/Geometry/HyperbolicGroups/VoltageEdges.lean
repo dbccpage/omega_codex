@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.VoltageClosedCells
-import geometry.hyperbolic_groups.FinitePolyhedronPathAlgebra
+import Geometry.HyperbolicGroups.VoltageClosedCells
+import Geometry.HyperbolicGroups.FinitePolyhedronPathAlgebra
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import linear_algebra.matrix_multiplication.tensor.ComplexFactorialLogBounds
-import linear_algebra.matrix_multiplication.entropy.ComplexFiniteEntropy
-import linear_algebra.matrix_multiplication.entropy.ComplexEntropyContinuity
-import linear_algebra.matrix_multiplication.separation.ComplexRationalTypes
-import linear_algebra.matrix_multiplication.separation.ComplexTypeCounting
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexFactorialLogBounds
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexFiniteEntropy
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexEntropyContinuity
+import LinearAlgebra.MatrixMultiplication.Separation.ComplexRationalTypes
+import LinearAlgebra.MatrixMultiplication.Separation.ComplexTypeCounting
 import Mathlib.Data.Nat.Choose.Multinomial
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Tactic.NormNum

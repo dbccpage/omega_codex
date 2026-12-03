@@ -1,4 +1,4 @@
-import probability.free_ising.trees.Shells
+import Probability.FreeIsing.Trees.Shells
 
 namespace OAI
 

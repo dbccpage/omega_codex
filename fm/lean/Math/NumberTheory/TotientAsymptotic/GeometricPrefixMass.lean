@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.UnbandedSimplexMass
-import number_theory.totient_asymptotic.GeometricPrimeRegion
-import number_theory.totient_asymptotic.PrimeMassSplit
-import number_theory.totient_asymptotic.ExceptionalPrimeLayer
+import NumberTheory.TotientAsymptotic.UnbandedSimplexMass
+import NumberTheory.TotientAsymptotic.GeometricPrimeRegion
+import NumberTheory.TotientAsymptotic.PrimeMassSplit
+import NumberTheory.TotientAsymptotic.ExceptionalPrimeLayer
 
 namespace OAI
 

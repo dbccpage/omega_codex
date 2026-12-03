@@ -1,8 +1,8 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.topology.SignedScalarCircleModel
-import analysis.circle_domains.topology.CompactScalarModelFromCircle
-import analysis.circle_domains.selection.AppendingPairData
-import analysis.circle_domains.topology.FiniteCompactTests
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Topology.SignedScalarCircleModel
+import Analysis.CircleDomains.Topology.CompactScalarModelFromCircle
+import Analysis.CircleDomains.Selection.AppendingPairData
+import Analysis.CircleDomains.Topology.FiniteCompactTests
 
 namespace OAI
 

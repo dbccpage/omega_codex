@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.SequentialRepresentationDiagram
+import GroupTheory.PolycyclicRecognition.Algebra.SequentialRepresentationDiagram
 
 namespace OAI
 

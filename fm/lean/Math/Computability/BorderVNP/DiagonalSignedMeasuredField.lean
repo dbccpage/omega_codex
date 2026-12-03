@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSparseReportSources
-import computability.border_vnp.CellSparseExteriorTeamCost
+import Computability.BorderVNP.DiagonalSparseReportSources
+import Computability.BorderVNP.CellSparseExteriorTeamCost
 
 /-! # Measured native fields of an arbitrary owned signed call -/
 

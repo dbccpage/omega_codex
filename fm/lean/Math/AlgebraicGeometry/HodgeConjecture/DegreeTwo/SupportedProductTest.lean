@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ProductSupportRetraction
-import algebraic_geometry.hodge_conjecture.degree_two.CompactExteriorCup
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ProductSupportRetraction
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactExteriorCup
 
 /-! # Supported Product Test -/
 

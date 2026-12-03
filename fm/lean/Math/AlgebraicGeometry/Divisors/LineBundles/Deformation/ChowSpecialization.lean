@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.principal.FiberChowSpecialization
-import algebraic_geometry.divisors.line_bundles.deformation.FiberSpecialization
+import AlgebraicGeometry.Divisors.LineBundles.Principal.FiberChowSpecialization
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.FiberSpecialization
 
 /-! # Chow Specialization -/
 

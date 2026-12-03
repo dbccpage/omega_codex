@@ -1,9 +1,9 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.heat.ShortAverageHeatBound
-import geometry.rcd.metric.AverageMassEnvelope
-import geometry.rcd.heat.GaussianUpperHeatIncrement
-import geometry.rcd.metric.DyadicMassReindex
-import geometry.rcd.sobolev.DyadicBochnerMass
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Heat.ShortAverageHeatBound
+import Geometry.RCD.Metric.AverageMassEnvelope
+import Geometry.RCD.Heat.GaussianUpperHeatIncrement
+import Geometry.RCD.Metric.DyadicMassReindex
+import Geometry.RCD.Sobolev.DyadicBochnerMass
 
 namespace OAI
 

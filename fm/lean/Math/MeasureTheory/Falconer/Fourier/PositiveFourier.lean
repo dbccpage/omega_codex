@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.PositiveSuffix
-import measure_theory.falconer.fourier.DistanceSincCollision
+import MeasureTheory.Falconer.Shells.PositiveSuffix
+import MeasureTheory.Falconer.Fourier.DistanceSincCollision
 
 namespace OAI
 

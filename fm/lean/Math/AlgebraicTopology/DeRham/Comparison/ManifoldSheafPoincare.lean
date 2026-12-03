@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.ManifoldSheafLocalPrimitives
-import analysis.differential_forms.manifold.LocalPoincare
+import AlgebraicTopology.DeRham.Comparison.ManifoldSheafLocalPrimitives
+import Analysis.DifferentialForms.Manifold.LocalPoincare
 
 /-! # Manifold Sheaf Poincare -/
 

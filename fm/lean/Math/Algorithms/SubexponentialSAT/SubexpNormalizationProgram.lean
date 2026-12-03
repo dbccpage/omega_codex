@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpNormalizationPrefixProgram
-import algorithms.subexponential_sat.ExecCNFSemanticHelpers
-import algorithms.subexponential_sat.ExecClauseRelationScan
-import algorithms.subexponential_sat.ExecClauseDedupProgram
-import algorithms.subexponential_sat.ExecClauseSelfFilterProgram
-import algorithms.subexponential_sat.ExecCNFCodeTransport
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpNormalizationPrefixProgram
+import Algorithms.SubexponentialSAT.ExecCNFSemanticHelpers
+import Algorithms.SubexponentialSAT.ExecClauseRelationScan
+import Algorithms.SubexponentialSAT.ExecClauseDedupProgram
+import Algorithms.SubexponentialSAT.ExecClauseSelfFilterProgram
+import Algorithms.SubexponentialSAT.ExecCNFCodeTransport
 
 namespace OAI.Algorithms
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.RecursiveFrequencySupport
+import NumberTheory.Ostmann.Arithmetic.RecursiveFrequencySupport
 
 namespace OAI
 

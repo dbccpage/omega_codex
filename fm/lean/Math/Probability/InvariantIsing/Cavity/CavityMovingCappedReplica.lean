@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityExtraReplicaPrefix
-import probability.invariant_ising.cavity.CavityMovingReplicaTest
-import probability.invariant_ising.cavity.CavityCappedLogLimit
+import Probability.InvariantIsing.Cavity.CavityExtraReplicaPrefix
+import Probability.InvariantIsing.Cavity.CavityMovingReplicaTest
+import Probability.InvariantIsing.Cavity.CavityCappedLogLimit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.GlobalSectionsMono
+import AlgebraicGeometry.SheafCohomology.Projective.GlobalSectionsMono
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Kernels
 
 /-! # Global Sections Kernel -/

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternPrimeHaarComparison
-import number_theory.ostmann.arithmetic.MovingPatternCoefficientMass
+import NumberTheory.Ostmann.Arithmetic.MovingPatternPrimeHaarComparison
+import NumberTheory.Ostmann.Arithmetic.MovingPatternCoefficientMass
 
 namespace OAI
 

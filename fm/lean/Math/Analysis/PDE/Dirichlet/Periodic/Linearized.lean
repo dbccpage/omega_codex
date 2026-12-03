@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.periodic.Calculus
-import analysis.pde.dirichlet.Linearized
-import analysis.pde.dirichlet.Estimates
+import Analysis.PDE.Dirichlet.Periodic.Calculus
+import Analysis.PDE.Dirichlet.Linearized
+import Analysis.PDE.Dirichlet.Estimates
 
 open Filter Set Module
 open scoped Topology Matrix ComplexOrder

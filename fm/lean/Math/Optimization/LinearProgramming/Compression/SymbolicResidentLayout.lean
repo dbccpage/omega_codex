@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.SymbolicAreas
-import optimization.linear_programming.compression.MinorProxyCacheLayout
-import optimization.linear_programming.field_transfer.ProxyPackingLayout
+import Optimization.LinearProgramming.Compression.SymbolicAreas
+import Optimization.LinearProgramming.Compression.MinorProxyCacheLayout
+import Optimization.LinearProgramming.FieldTransfer.ProxyPackingLayout
 
 /-! Static caller addresses, memory bounds and protected intervals of the
 resident symbolic comparator. -/

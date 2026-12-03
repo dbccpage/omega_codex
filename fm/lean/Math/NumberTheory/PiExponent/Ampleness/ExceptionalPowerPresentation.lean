@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.ampleness.ExceptionalPowerSections
-import number_theory.pi_exponent.approximation.FrameSubopens
-import number_theory.pi_exponent.geometry.IdealSheafPowers
-import number_theory.pi_exponent.local_algebra.PresentedIdealIso
+import NumberTheory.PiExponent.Ampleness.ExceptionalPowerSections
+import NumberTheory.PiExponent.Approximation.FrameSubopens
+import NumberTheory.PiExponent.Geometry.IdealSheafPowers
+import NumberTheory.PiExponent.LocalAlgebra.PresentedIdealIso
 
 namespace OAI
 

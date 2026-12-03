@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.SemialgebraicOffsetLimitsFamily
-import analysis.symmetric_domains.NormalOffsetFamilyJoint
+import Analysis.SymmetricDomains.SemialgebraicOffsetLimitsFamily
+import Analysis.SymmetricDomains.NormalOffsetFamilyJoint
 
 namespace OAI
 

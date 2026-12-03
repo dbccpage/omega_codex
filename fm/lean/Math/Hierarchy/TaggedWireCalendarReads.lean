@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireReadBanks
-import hierarchy.ProtocolRAMCalendarVerdict
-import hierarchy.ProtocolRAMRepairHistogram
+import Hierarchy.TaggedWireReadBanks
+import Hierarchy.ProtocolRAMCalendarVerdict
+import Hierarchy.ProtocolRAMRepairHistogram
 
 namespace OAI
 /-! # Causal execution across frozen purchases, sparse stock commits, and calendar boundaries -/

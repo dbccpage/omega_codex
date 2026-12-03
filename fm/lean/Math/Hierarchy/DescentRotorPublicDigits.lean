@@ -1,6 +1,6 @@
-import hierarchy.DescentRotorActualAperture
-import hierarchy.DescentRotorPublicRanges
-import hierarchy.DescentFallbackRepeatedFields
+import Hierarchy.DescentRotorActualAperture
+import Hierarchy.DescentRotorPublicRanges
+import Hierarchy.DescentFallbackRepeatedFields
 
 namespace OAI
 /-! # Printed range fields of the true public operand at a rotor tap -/

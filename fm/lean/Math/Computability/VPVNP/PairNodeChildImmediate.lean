@@ -1,6 +1,6 @@
-import computability.vpvnp.PairNodeChildBankInit
-import computability.vpvnp.PairNodeChildCode
-import computability.vpvnp.PairNodeChildStage
+import Computability.VPVNP.PairNodeChildBankInit
+import Computability.VPVNP.PairNodeChildCode
+import Computability.VPVNP.PairNodeChildStage
 
 /-!
 # Child-argument scans on the eleven-operand vertex machine

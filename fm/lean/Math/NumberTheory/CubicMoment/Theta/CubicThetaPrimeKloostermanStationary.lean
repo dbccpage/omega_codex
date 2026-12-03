@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeKloostermanShift
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeKloostermanShift
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import hierarchy.DescentOrdinaryRegisteredHeaderRoom
-import hierarchy.DescentPhysicalSignedLayout
-import hierarchy.DescentMaximumDegreeQuota
-import hierarchy.DescentSenderBoardHeight
-import hierarchy.DescentDatedMaterialPhase
-import hierarchy.DescentDatedMeter
-import hierarchy.DescentOrdinaryShapeSlots
+import Hierarchy.DescentOrdinaryRegisteredHeaderRoom
+import Hierarchy.DescentPhysicalSignedLayout
+import Hierarchy.DescentMaximumDegreeQuota
+import Hierarchy.DescentSenderBoardHeight
+import Hierarchy.DescentDatedMaterialPhase
+import Hierarchy.DescentDatedMeter
+import Hierarchy.DescentOrdinaryShapeSlots
 
 namespace OAI
 /-! Operand and signed-cable field bounds for the original registered ordinary date. -/

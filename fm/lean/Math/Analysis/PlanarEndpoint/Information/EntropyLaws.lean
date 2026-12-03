@@ -1,7 +1,7 @@
-import analysis.planar_endpoint.information.ChainRule
-import analysis.planar_endpoint.information.Entropy
-import analysis.planar_endpoint.information.FiniteTables
-import analysis.planar_endpoint.information.Sampling
+import Analysis.PlanarEndpoint.Information.ChainRule
+import Analysis.PlanarEndpoint.Information.Entropy
+import Analysis.PlanarEndpoint.Information.FiniteTables
+import Analysis.PlanarEndpoint.Information.Sampling
 
 namespace OAI
 

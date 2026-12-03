@@ -1,4 +1,4 @@
-import analysis.rotation_weights.Covariance
+import Analysis.RotationWeights.Covariance
 
 namespace OAI
 

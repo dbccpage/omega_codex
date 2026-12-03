@@ -1,5 +1,5 @@
-import geometry.relativity.cks.SchwarzschildProfile
-import geometry.relativity.cks.LocalConstraints
+import Geometry.Relativity.CKS.SchwarzschildProfile
+import Geometry.Relativity.CKS.LocalConstraints
 
 namespace OAI
 

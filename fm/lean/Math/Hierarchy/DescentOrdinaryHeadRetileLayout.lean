@@ -1,4 +1,4 @@
-import hierarchy.DescentOverlapTables
+import Hierarchy.DescentOverlapTables
 
 namespace OAI
 /-! # Numerical floor for gathering original head columns and resizing their pitch -/

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.QuotientNeighborhoods
-import number_theory.duke_prime_degree.geometry.QuotientSeparatingCuts
+import NumberTheory.DukePrimeDegree.Geometry.QuotientNeighborhoods
+import NumberTheory.DukePrimeDegree.Geometry.QuotientSeparatingCuts
 
 namespace OAI
 

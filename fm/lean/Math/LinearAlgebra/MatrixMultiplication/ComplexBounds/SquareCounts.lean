@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.completion.Cardinality
-import linear_algebra.matrix_multiplication.completion.Termination
-import linear_algebra.matrix_multiplication.tensor.BaseTensorBudgets
-import linear_algebra.matrix_multiplication.entropy.ComplexEntropyContinuity
+import LinearAlgebra.MatrixMultiplication.Completion.Cardinality
+import LinearAlgebra.MatrixMultiplication.Completion.Termination
+import LinearAlgebra.MatrixMultiplication.Tensor.BaseTensorBudgets
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexEntropyContinuity
 
 namespace OAI
 

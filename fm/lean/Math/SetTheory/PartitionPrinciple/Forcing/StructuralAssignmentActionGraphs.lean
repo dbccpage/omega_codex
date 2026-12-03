@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.RefinementDataHistoryEntryFormulas
-import set_theory.partition_principle.transfinite.GroundStructuralRefinementHistories
+import SetTheory.PartitionPrinciple.Definability.RefinementDataHistoryEntryFormulas
+import SetTheory.PartitionPrinciple.Transfinite.GroundStructuralRefinementHistories
 
 namespace OAI
 

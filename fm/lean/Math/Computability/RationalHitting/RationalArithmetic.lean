@@ -1,4 +1,4 @@
-import computability.rational_hitting.UnaryArithmetic
+import Computability.RationalHitting.UnaryArithmetic
 
 namespace OAI
 

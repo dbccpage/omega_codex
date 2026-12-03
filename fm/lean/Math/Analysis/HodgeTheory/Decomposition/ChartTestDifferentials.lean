@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.ChartTestForms
-import analysis.hodge_theory.decomposition.SupportedSchwartz
-import analysis.hodge_theory.decomposition.Coordinate
+import Analysis.HodgeTheory.Decomposition.ChartTestForms
+import Analysis.HodgeTheory.Decomposition.SupportedSchwartz
+import Analysis.HodgeTheory.Decomposition.Coordinate
 
 /-! # Chart Test Differentials -/
 

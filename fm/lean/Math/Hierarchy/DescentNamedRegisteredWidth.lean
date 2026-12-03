@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedMaterialDigit
-import hierarchy.DescentRegisteredWidthCalendar
-import hierarchy.DescentNamedRegisteredEnd
+import Hierarchy.DescentNamedMaterialDigit
+import Hierarchy.DescentRegisteredWidthCalendar
+import Hierarchy.DescentNamedRegisteredEnd
 
 namespace OAI
 /-! # The selectors of the actual preceding row fit the registered ordinary operand purchase -/

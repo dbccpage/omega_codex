@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.HomogeneousCharacterLines
-import algebraic_geometry.picard.homomorphisms.UnbundledPoincareDetection
+import AlgebraicGeometry.AbelianScheme.CartierDuality.HomogeneousCharacterLines
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledPoincareDetection
 
 /-! # Character Dual Points -/
 

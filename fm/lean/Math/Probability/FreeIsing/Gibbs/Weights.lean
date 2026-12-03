@@ -1,4 +1,4 @@
-import probability.free_ising.estimates.FiniteWeightNormalization
+import Probability.FreeIsing.Estimates.FiniteWeightNormalization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized_hilbert.AffineCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.NormalizedHilbert.AffineCoordinates
 
 /-! # Chart Matrix Sections -/
 

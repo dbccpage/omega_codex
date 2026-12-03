@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.Factorization.Basic
-import number_theory.ostmann.arithmetic.PrimePowerSquares
+import NumberTheory.Ostmann.Arithmetic.PrimePowerSquares
 
 namespace OAI
 

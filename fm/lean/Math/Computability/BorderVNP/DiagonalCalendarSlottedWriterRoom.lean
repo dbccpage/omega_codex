@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarArgumentRoom
-import computability.border_vnp.DiagonalCandidateSlottedEntry
+import Computability.BorderVNP.DiagonalCalendarArgumentRoom
+import Computability.BorderVNP.DiagonalCandidateSlottedEntry
 
 /-! # Cable and publication bounds before the frozen candidate runs -/
 

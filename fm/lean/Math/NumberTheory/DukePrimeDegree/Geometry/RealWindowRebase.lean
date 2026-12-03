@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.NormalizedProductRectangle
+import NumberTheory.DukePrimeDegree.Geometry.NormalizedProductRectangle
 
 namespace OAI
 

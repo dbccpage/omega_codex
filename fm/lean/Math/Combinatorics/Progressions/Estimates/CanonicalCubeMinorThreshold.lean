@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.PolynomialSublevelThresholdBudget
-import combinatorics.progressions.probability.CubeMinorProbability
+import Combinatorics.Progressions.Polynomial.PolynomialSublevelThresholdBudget
+import Combinatorics.Progressions.Probability.CubeMinorProbability
 
 namespace OAI
 

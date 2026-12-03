@@ -1,4 +1,4 @@
-import algebra.determinantal.CurveParameters
+import Algebra.Determinantal.CurveParameters
 
 namespace OAI
 namespace PermanentBorder.FinitePlaneFrames

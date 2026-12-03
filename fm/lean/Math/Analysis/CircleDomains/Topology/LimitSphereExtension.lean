@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.SphereModelLimits
+import Analysis.CircleDomains.Topology.SphereModelLimits
 
 namespace OAI
 

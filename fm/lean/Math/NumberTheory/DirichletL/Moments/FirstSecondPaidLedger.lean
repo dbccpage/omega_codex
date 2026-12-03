@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.FirstSecondCapacityDefect
-import number_theory.dirichlet_l.moments.FirstPhysicalLedger
-import number_theory.dirichlet_l.moments.SecondCanonical
-import number_theory.dirichlet_l.moments.FinalStageLedger
+import NumberTheory.DirichletL.Moments.FirstSecondCapacityDefect
+import NumberTheory.DirichletL.Moments.FirstPhysicalLedger
+import NumberTheory.DirichletL.Moments.SecondCanonical
+import NumberTheory.DirichletL.Moments.FinalStageLedger
 
 namespace OAI
 

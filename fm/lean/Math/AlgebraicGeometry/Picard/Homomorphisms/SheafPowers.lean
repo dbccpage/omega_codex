@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.GroupSheafMaps
+import AlgebraicGeometry.Picard.Homomorphisms.GroupSheafMaps
 
 /-! # Sheaf Powers -/
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.SupportedGoodSetSelection
-import group_theory.polycyclic_recognition.geometry.ProfileFlowConvergence
+import GroupTheory.PolycyclicRecognition.Analysis.SupportedGoodSetSelection
+import GroupTheory.PolycyclicRecognition.Geometry.ProfileFlowConvergence
 
 namespace OAI
 

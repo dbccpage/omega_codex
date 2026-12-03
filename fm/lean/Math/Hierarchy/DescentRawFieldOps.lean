@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.DescentSixPartySeed
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentSixPartySeed
 
 namespace OAI
 /-! # Literal field instructions and addresses for the six-party geometry -/

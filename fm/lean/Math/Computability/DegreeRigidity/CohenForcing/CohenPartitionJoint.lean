@@ -1,6 +1,6 @@
-import computability.degree_rigidity.cohen_forcing.CohenPartitionBridge
-import computability.degree_rigidity.set_models.InternalOrderIsoTransport
-import computability.degree_rigidity.cohen_forcing.TaggedProductExtension
+import Computability.DegreeRigidity.CohenForcing.CohenPartitionBridge
+import Computability.DegreeRigidity.SetModels.InternalOrderIsoTransport
+import Computability.DegreeRigidity.CohenForcing.TaggedProductExtension
 
 namespace OAI
 

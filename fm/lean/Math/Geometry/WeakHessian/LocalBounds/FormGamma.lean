@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.entropy.LocalGradientParallelogramCheeger
-import geometry.weak_hessian.heat_flow.DriftResolvent
+import Geometry.WeakHessian.Entropy.LocalGradientParallelogramCheeger
+import Geometry.WeakHessian.HeatFlow.DriftResolvent
 
 namespace OAI
 

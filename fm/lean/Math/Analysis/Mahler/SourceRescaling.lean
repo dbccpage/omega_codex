@@ -1,5 +1,5 @@
-import analysis.mahler.RescaledMassMap
-import analysis.mahler.UniformJet
+import Analysis.Mahler.RescaledMassMap
+import Analysis.Mahler.UniformJet
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.RemainingRows
-import number_theory.ostmann.construction.SelectedSourceSupport
-import number_theory.ostmann.construction.SourceAssignmentSupport
+import NumberTheory.Ostmann.Construction.RemainingRows
+import NumberTheory.Ostmann.Construction.SelectedSourceSupport
+import NumberTheory.Ostmann.Construction.SourceAssignmentSupport
 
 namespace OAI
 

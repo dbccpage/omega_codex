@@ -1,6 +1,6 @@
-import probability.switch_chain.PairGeneratorSquare
-import probability.switch_chain.PairSwitchComparison
-import probability.switch_chain.PairLocalComparison
+import Probability.SwitchChain.PairGeneratorSquare
+import Probability.SwitchChain.PairSwitchComparison
+import Probability.SwitchChain.PairLocalComparison
 
 namespace OAI
 

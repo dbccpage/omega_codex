@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Polynomial.Eval.Coeff
-import algebraic_geometry.plane_curves.DividedFamilies
-import algebraic_geometry.plane_curves.RelationIdeals
+import AlgebraicGeometry.PlaneCurves.DividedFamilies
+import AlgebraicGeometry.PlaneCurves.RelationIdeals
 
 namespace OAI
 

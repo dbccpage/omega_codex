@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionRestartSchedule
-import combinatorics.contingency_tables.counting.CountingWordsBound
-import combinatorics.contingency_tables.counting.CountingMarkerBounds
+import Combinatorics.ContingencyTables.Counting.CompanionRestartSchedule
+import Combinatorics.ContingencyTables.Counting.CountingWordsBound
+import Combinatorics.ContingencyTables.Counting.CountingMarkerBounds
 
 namespace OAI
 

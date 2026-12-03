@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.operators.TracialProjectionTransport
+import Analysis.IrrationalRotation.Operators.TracialProjectionTransport
 import Mathlib.Analysis.InnerProductSpace.MeanErgodic
 import Mathlib.Analysis.InnerProductSpace.StarOrder
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order

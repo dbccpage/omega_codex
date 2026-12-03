@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketSources
+import Computability.BorderVNP.CellPacketSources
 
 /-! # Word, bit and instruction budgets for a mixed public and private packet -/
 

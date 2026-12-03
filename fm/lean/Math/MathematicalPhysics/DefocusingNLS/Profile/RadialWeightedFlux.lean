@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedSmooth
-import mathematical_physics.defocusing_nls.profile.RadialComplexFlux
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedSmooth
+import MathematicalPhysics.DefocusingNLS.Profile.RadialComplexFlux
 
 namespace OAI
 

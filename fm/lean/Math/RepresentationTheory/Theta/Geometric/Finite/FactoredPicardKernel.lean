@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.finite.ParameterPicardEquality
-import representation_theory.theta.geometric.finite.TypePicardKernel
+import RepresentationTheory.Theta.Geometric.Finite.ParameterPicardEquality
+import RepresentationTheory.Theta.Geometric.Finite.TypePicardKernel
 
 /-! # Factored Picard Kernel -/
 

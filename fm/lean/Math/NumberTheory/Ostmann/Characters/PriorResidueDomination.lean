@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.BinaryExposure
-import number_theory.ostmann.characters.WordSelection
+import NumberTheory.Ostmann.Characters.BinaryExposure
+import NumberTheory.Ostmann.Characters.WordSelection
 
 namespace OAI
 

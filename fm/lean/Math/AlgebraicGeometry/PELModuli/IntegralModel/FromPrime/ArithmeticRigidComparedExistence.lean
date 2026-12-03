@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.from_prime.ModelsExistence
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.RigidAddedFine
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.ReferenceComparison
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.Relation
+import AlgebraicGeometry.PELModuli.IntegralModel.FromPrime.ModelsExistence
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.RigidAddedFine
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.ReferenceComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.Relation
 
 /-! # Arithmetic Rigid Compared Existence -/
 

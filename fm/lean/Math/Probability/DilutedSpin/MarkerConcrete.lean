@@ -1,5 +1,5 @@
-import probability.diluted_spin.MarkerGeometry
-import probability.diluted_spin.MarkerPhysicalBridge
+import Probability.DilutedSpin.MarkerGeometry
+import Probability.DilutedSpin.MarkerPhysicalBridge
 
 namespace OAI
 

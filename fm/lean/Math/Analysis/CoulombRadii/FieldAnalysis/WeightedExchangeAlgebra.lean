@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.DeterminantBodyReal
-import analysis.coulomb_radii.field_analysis.Occupancy
+import Analysis.CoulombRadii.FieldAnalysis.DeterminantBodyReal
+import Analysis.CoulombRadii.FieldAnalysis.Occupancy
 
 namespace OAI
 

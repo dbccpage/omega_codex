@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.GlobalSmoothingBounds
-import geometry.surface_immersion.correction.ShiftedSmoothingBounds
+import Geometry.SurfaceImmersion.Correction.GlobalSmoothingBounds
+import Geometry.SurfaceImmersion.Correction.ShiftedSmoothingBounds
 
 namespace OAI
 

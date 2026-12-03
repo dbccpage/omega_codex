@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimeRampLocalLaw
+import NumberTheory.JointDickman.Arithmetic.PrimeRampLocalLaw
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

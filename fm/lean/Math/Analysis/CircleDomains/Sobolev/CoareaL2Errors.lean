@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.CoareaSummableErrors
-import analysis.circle_domains.sobolev.L2WeightedErrorSeries
-import analysis.circle_domains.sobolev.SobolevCoareaFiniteLevels
+import Analysis.CircleDomains.Sobolev.CoareaSummableErrors
+import Analysis.CircleDomains.Sobolev.L2WeightedErrorSeries
+import Analysis.CircleDomains.Sobolev.SobolevCoareaFiniteLevels
 
 namespace OAI
 

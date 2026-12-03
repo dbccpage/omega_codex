@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.RectangularVolume
-import number_theory.pi_exponent.approximation.WeightSeparationConstant
-import number_theory.pi_exponent.jets.TransverseMultiplicity
+import NumberTheory.PiExponent.Approximation.RectangularVolume
+import NumberTheory.PiExponent.Approximation.WeightSeparationConstant
+import NumberTheory.PiExponent.Jets.TransverseMultiplicity
 
 namespace OAI
 

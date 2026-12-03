@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.RoughCountPrefix
-import number_theory.joint_dickman.counting.HighCofactorWindow
+import NumberTheory.JointDickman.Arithmetic.RoughCountPrefix
+import NumberTheory.JointDickman.Counting.HighCofactorWindow
 
 namespace OAI
 

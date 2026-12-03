@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.MatrixUnitLift
+import MathematicalPhysics.Heisenberg.MatrixUnitLift
 
 namespace OAI
 

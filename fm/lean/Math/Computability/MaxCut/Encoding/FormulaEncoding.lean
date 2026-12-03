@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.encoding.Serialization
+import Computability.MaxCut.Encoding.Serialization
 
 namespace OAI
 

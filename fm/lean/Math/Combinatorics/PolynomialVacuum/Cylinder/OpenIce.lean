@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.OpenNetwork
+import Combinatorics.PolynomialVacuum.Cylinder.OpenNetwork
 
 namespace OAI
 

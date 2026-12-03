@@ -1,5 +1,5 @@
-import three_flat.routing.CallTagPrefix
-import three_flat.routing.LocalChecksSize
+import ThreeFlat.Routing.CallTagPrefix
+import ThreeFlat.Routing.LocalChecksSize
 import Mathlib.Data.Fin.VecNotation
 
 namespace OAI

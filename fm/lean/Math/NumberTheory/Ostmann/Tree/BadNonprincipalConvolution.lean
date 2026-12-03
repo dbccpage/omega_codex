@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.CrossedMoments
-import number_theory.ostmann.tree.SpectralParts
+import NumberTheory.Ostmann.Tree.CrossedMoments
+import NumberTheory.Ostmann.Tree.SpectralParts
 
 namespace OAI
 

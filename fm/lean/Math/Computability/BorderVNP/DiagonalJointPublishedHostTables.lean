@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSignedPinnedHost
+import Computability.BorderVNP.DiagonalSignedPinnedHost
 
 /-! # Simultaneous signed host tables on the original owners -/
 

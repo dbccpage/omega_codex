@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.AlgebraicQuotient
-import representation_theory.theta.geometric.TensorModulePullback
+import RepresentationTheory.Theta.Geometric.AlgebraicQuotient
+import RepresentationTheory.Theta.Geometric.TensorModulePullback
 
 /-! # Quotient Pullback -/
 

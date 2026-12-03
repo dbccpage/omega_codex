@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.AngularAtlas
-import analysis.pde.concentration.FrequencyParameters
+import Analysis.Fourier.WavePackets.AngularAtlas
+import Analysis.PDE.Concentration.FrequencyParameters
 
 open OAI.Analysis.Fourier.Wave
 

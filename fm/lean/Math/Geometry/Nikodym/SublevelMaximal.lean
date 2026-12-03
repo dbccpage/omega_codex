@@ -1,4 +1,4 @@
-import geometry.nikodym.TubeAverageContinuity
+import Geometry.Nikodym.TubeAverageContinuity
 
 open Set Filter _root_.MeasureTheory
 open scoped ENNReal Topology

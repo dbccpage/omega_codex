@@ -1,5 +1,5 @@
-import combinatorics.crossing.TruncatedDrawingInteriors
-import combinatorics.crossing.ReducedCrossingCorners
+import Combinatorics.Crossing.TruncatedDrawingInteriors
+import Combinatorics.Crossing.ReducedCrossingCorners
 
 namespace OAI
 

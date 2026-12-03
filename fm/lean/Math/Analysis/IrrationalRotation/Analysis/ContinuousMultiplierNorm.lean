@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.ScalarMultiplier
-import analysis.irrational_rotation.analysis.ContinuousLpInfinityNorm
+import Analysis.IrrationalRotation.Analysis.ScalarMultiplier
+import Analysis.IrrationalRotation.Analysis.ContinuousLpInfinityNorm
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import number_theory.cubic_moment.angular.AngularKummerAlgebra
-import number_theory.cubic_moment.angular.AngularStoppedPrimeBox
-import number_theory.cubic_moment.angular.AngularStoppedPrimeFactorization
-import number_theory.cubic_moment.decomposition.StoppedSelectedRow
-import number_theory.cubic_moment.decomposition.StoppedPrimeFactorization
+import NumberTheory.CubicMoment.Angular.AngularKummerAlgebra
+import NumberTheory.CubicMoment.Angular.AngularStoppedPrimeBox
+import NumberTheory.CubicMoment.Angular.AngularStoppedPrimeFactorization
+import NumberTheory.CubicMoment.Decomposition.StoppedSelectedRow
+import NumberTheory.CubicMoment.Decomposition.StoppedPrimeFactorization
 
 namespace OAI
 

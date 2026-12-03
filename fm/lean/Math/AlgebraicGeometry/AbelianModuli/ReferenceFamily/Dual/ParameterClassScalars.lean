@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.ClassScalarCompatibility
-import algebraic_geometry.abelian_moduli.reference_family.dual.ParameterDeformationClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.ClassScalarCompatibility
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ParameterDeformationClass
 
 /-! # Parameter Class Scalars -/
 

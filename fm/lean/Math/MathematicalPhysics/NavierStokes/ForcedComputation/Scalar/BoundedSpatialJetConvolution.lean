@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.BoundedKernelConvolution
-import mathematical_physics.navier_stokes.forced_computation.scalar.BoundedSpatialJetOperators
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.BoundedKernelConvolution
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.BoundedSpatialJetOperators
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 namespace OAI

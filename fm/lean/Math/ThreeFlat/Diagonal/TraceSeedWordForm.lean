@@ -1,5 +1,5 @@
-import three_flat.diagonal.TracePlanForest
-import three_flat.diagonal.TraceCursorWordLayout
+import ThreeFlat.Diagonal.TracePlanForest
+import ThreeFlat.Diagonal.TraceCursorWordLayout
 
 namespace OAI
 /-! # Identification of the initial trace forest form with the native word layout -/

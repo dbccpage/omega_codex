@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffMildResidual
-import mathematical_physics.defocusing_nls.linear.ExpandingResidualStability
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffMildResidual
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingResidualStability
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.linear_groups.RealVirtualSolvability
-import probability.critical_percolation.harmonic.HarmonicLinearQuotient
-import probability.critical_percolation.criticality.IndicableDegreeStep
-import probability.critical_percolation.criticality.VirtualIndicability
+import Probability.CriticalPercolation.LinearGroups.RealVirtualSolvability
+import Probability.CriticalPercolation.Harmonic.HarmonicLinearQuotient
+import Probability.CriticalPercolation.Criticality.IndicableDegreeStep
+import Probability.CriticalPercolation.Criticality.VirtualIndicability
 
 namespace OAI
 

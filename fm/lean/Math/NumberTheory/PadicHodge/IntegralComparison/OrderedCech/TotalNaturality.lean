@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.ordered_cech.QuasiIso
-import number_theory.padic_hodge.integral_comparison.BicomplexHorizontalEdge
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.QuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.BicomplexHorizontalEdge
 
 /-! # Total Naturality -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.variation.ComponentDivergence
+import Geometry.CubicTorus.Variation.ComponentDivergence
 
 namespace OAI
 

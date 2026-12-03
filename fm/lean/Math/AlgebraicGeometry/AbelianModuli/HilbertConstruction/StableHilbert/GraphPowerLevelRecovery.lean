@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.LevelRecoveryTransfer
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.GraphPowerParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.LocusPointRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.LabelEnumeration
-import algebraic_geometry.abelian_moduli.hilbert_construction.base.ChangedGroupGraph
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.LevelRecoveryTransfer
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.GraphPowerParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.LocusPointRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.LabelEnumeration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Base.ChangedGroupGraph
 
 /-! # Graph Power Level Recovery -/
 

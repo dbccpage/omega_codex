@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.bounded_smooth.WittAcyclicTerms
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSmooth.WittAcyclicTerms
 
 /-! # Witt Form Descent -/
 

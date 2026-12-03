@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.sampling.FirstPaperJointLaw
-import combinatorics.contingency_tables.transport.ReferenceDrawBounds
-import combinatorics.contingency_tables.dense.DenseMaximalReindex
-import combinatorics.contingency_tables.machines.FiniteWordPadding
+import Combinatorics.ContingencyTables.Sampling.FirstPaperJointLaw
+import Combinatorics.ContingencyTables.Transport.ReferenceDrawBounds
+import Combinatorics.ContingencyTables.Dense.DenseMaximalReindex
+import Combinatorics.ContingencyTables.Machines.FiniteWordPadding
 
 namespace OAI
 

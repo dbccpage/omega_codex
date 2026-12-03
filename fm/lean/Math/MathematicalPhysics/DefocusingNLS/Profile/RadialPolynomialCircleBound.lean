@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorPolynomial
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorPolynomial
 import Mathlib.Analysis.Polynomial.Fourier
 import Mathlib.Algebra.Polynomial.Eval.Degree
 

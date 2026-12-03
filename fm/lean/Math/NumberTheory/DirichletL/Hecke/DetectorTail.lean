@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.DetectorWitnessArithmetic
+import NumberTheory.DirichletL.Hecke.DetectorWitnessArithmetic
 
 namespace OAI
 

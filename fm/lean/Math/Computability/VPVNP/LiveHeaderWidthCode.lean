@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveHeaderWidths
-import computability.vpvnp.PrimedStackRAMNodeTable
-import computability.vpvnp.PrimedInputRAMOnce
-import computability.vpvnp.RAMRecords
+import Computability.VPVNP.LiveHeaderWidths
+import Computability.VPVNP.PrimedStackRAMNodeTable
+import Computability.VPVNP.PrimedInputRAMOnce
+import Computability.VPVNP.RAMRecords
 
 /-!
 # Native word code for the five first-half cut widths

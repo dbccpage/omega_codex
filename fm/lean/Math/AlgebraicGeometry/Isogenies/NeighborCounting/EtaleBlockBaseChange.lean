@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.EtaleGroupFunctor
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryBlocks
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.EtaleGroupFunctor
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryBlocks
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterBaseChange
 
 /-! # Etale Block Base Change -/
 

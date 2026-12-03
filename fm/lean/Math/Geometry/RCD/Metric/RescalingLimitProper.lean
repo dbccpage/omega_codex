@@ -1,4 +1,4 @@
-import geometry.rcd.metric.RescalingNetFamily
+import Geometry.RCD.Metric.RescalingNetFamily
 
 namespace OAI
 

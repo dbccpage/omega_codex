@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.pullback.SquareFrames
+import RepresentationTheory.Theta.Geometric.Pullback.SquareFrames
 
 /-! # Square Pullback Global Frames -/
 

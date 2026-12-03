@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpQuarticRing
-import algorithms.subexponential_sat.SubexpModulusConstruction
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpQuarticRing
+import Algorithms.SubexponentialSAT.SubexpModulusConstruction
 
 namespace OAI.Algorithms
 

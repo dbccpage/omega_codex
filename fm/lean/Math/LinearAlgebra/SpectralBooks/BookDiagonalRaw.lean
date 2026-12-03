@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.BookRaw
-import linear_algebra.spectral_books.StretchProducts
-import linear_algebra.spectral_books.DiagonalProduct
-import linear_algebra.spectral_books.TensorSemiring
+import LinearAlgebra.SpectralBooks.BookRaw
+import LinearAlgebra.SpectralBooks.StretchProducts
+import LinearAlgebra.SpectralBooks.DiagonalProduct
+import LinearAlgebra.SpectralBooks.TensorSemiring
 
 /-! # Identifying the common book diagonal with the full diagonal on its sites -/
 

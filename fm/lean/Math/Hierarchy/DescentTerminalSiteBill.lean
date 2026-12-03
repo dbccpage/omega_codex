@@ -1,6 +1,6 @@
-import hierarchy.DescentNormalizedEpochs
-import hierarchy.DescentPathParticles
-import hierarchy.DescentTerminalSiteTokens
+import Hierarchy.DescentNormalizedEpochs
+import Hierarchy.DescentPathParticles
+import Hierarchy.DescentTerminalSiteTokens
 
 namespace OAI
 /-! # Uniform local occurrence count of each real terminal coefficient branch -/

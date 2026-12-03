@@ -1,5 +1,5 @@
-import computability.border_vnp.CrossingFusionStageFrames
-import computability.border_vnp.CrossingFusionFlags
+import Computability.BorderVNP.CrossingFusionStageFrames
+import Computability.BorderVNP.CrossingFusionFlags
 
 /-!
 # Assembling the complete signed side verifier

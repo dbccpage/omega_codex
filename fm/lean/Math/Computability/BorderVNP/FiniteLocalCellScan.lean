@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteLocalCell
-import computability.border_vnp.FiniteCellCopiesContraction
+import Computability.BorderVNP.FiniteLocalCell
+import Computability.BorderVNP.FiniteCellCopiesContraction
 
 /-! # Sparse finite-field scans on the actual one-cell network
 

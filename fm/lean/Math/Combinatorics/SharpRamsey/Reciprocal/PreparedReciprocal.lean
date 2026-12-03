@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.reciprocal.ReciprocalMarginals
-import combinatorics.sharp_ramsey.learning.PreparedIncidence
+import Combinatorics.SharpRamsey.Reciprocal.ReciprocalMarginals
+import Combinatorics.SharpRamsey.Learning.PreparedIncidence
 
 namespace OAI
 

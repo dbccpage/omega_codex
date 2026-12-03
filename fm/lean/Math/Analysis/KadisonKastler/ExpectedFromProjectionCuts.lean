@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ExpectedFromContraction
+import Analysis.KadisonKastler.ExpectedFromContraction
 
 namespace OAI
 

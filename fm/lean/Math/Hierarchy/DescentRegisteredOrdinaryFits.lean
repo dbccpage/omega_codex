@@ -1,8 +1,8 @@
-import hierarchy.DescentRegisteredOrdinaryAdmission
-import hierarchy.DescentRegisteredOrdinaryResultRoom
-import hierarchy.DescentRegisteredOrdinaryFundedRoom
-import hierarchy.DescentRegisteredArgumentInletRoom
-import hierarchy.DescentDatePortArchiveFits
+import Hierarchy.DescentRegisteredOrdinaryAdmission
+import Hierarchy.DescentRegisteredOrdinaryResultRoom
+import Hierarchy.DescentRegisteredOrdinaryFundedRoom
+import Hierarchy.DescentRegisteredArgumentInletRoom
+import Hierarchy.DescentDatePortArchiveFits
 
 namespace OAI
 /-! # Admission of a registered ordinary program from its previous published banks -/

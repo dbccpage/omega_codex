@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FamilyConcreteOrdinaryFormulas
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReferencePolynomialTransport
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.AbsorbedOperators
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.Action
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.SpecializedPolynomial
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FamilyConcreteOrdinaryFormulas
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReferencePolynomialTransport
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.AbsorbedOperators
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.Action
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.SpecializedPolynomial
 
 /-! # Absorbed Polynomial -/
 

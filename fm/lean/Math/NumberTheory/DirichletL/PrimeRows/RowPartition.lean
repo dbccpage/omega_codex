@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.RowCount
-import number_theory.dirichlet_l.prime_rows.PhysicalLargeTail
+import NumberTheory.DirichletL.PrimeRows.RowCount
+import NumberTheory.DirichletL.PrimeRows.PhysicalLargeTail
 
 namespace OAI
 

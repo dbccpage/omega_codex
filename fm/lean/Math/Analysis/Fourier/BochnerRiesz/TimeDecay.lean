@@ -1,5 +1,5 @@
-import analysis.fourier.bochner_riesz.Kernel
-import analysis.fourier.bochner_riesz.TimeHolder
+import Analysis.Fourier.BochnerRiesz.Kernel
+import Analysis.Fourier.BochnerRiesz.TimeHolder
 
 open _root_.MeasureTheory
 open scoped ENNReal

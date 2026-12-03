@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.RoundedEndpointGain
-import measure_theory.falconer.recursion.ProfileGainParameters
-import measure_theory.falconer.recursion.ProfileScaleSelection
+import MeasureTheory.Falconer.Estimates.RoundedEndpointGain
+import MeasureTheory.Falconer.Recursion.ProfileGainParameters
+import MeasureTheory.Falconer.Recursion.ProfileScaleSelection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.PeriodicDirichlet
+import Analysis.Fourier.WavePackets.PeriodicDirichlet
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

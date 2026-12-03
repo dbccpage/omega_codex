@@ -1,5 +1,5 @@
-import probability.ising.Contraction
-import probability.ising.Influence
+import Probability.Ising.Contraction
+import Probability.Ising.Influence
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeModelLogTail
-import number_theory.cubic_moment.estimates.PrimeLowHeight
+import NumberTheory.CubicMoment.Estimates.PrimeModelLogTail
+import NumberTheory.CubicMoment.Estimates.PrimeLowHeight
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.PolynomialTermLagVariation
-import number_theory.joint_dickman.amplification.AmplitudeParameterVariation
+import NumberTheory.JointDickman.Counting.PolynomialTermLagVariation
+import NumberTheory.JointDickman.Amplification.AmplitudeParameterVariation
 
 namespace OAI
 

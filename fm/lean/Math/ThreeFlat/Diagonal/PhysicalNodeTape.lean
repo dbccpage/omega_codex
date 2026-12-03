@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalNodeBankLayout
-import three_flat.diagonal.NavigationArchiveFields
-import three_flat.ram.NavigationNodeRowProgram
+import ThreeFlat.Diagonal.PhysicalNodeBankLayout
+import ThreeFlat.Diagonal.NavigationArchiveFields
+import ThreeFlat.RAM.NavigationNodeRowProgram
 
 namespace OAI
 /-! # The compact stage-header tape used by the native node row loop -/

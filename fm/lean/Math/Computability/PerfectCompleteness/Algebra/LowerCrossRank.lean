@@ -1,10 +1,10 @@
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.LinearAlgebra.Matrix.Rank
-import computability.perfect_completeness.algebra.AffineFunctionalDependence
-import computability.perfect_completeness.algebra.BilinearGramCompressionLemmas
-import computability.perfect_completeness.algebra.UniformLinearImage
-import computability.perfect_completeness.machines.BinaryRankOneCount
-import computability.unique_games.games.FinishBoundsLemmas
+import Computability.PerfectCompleteness.Algebra.AffineFunctionalDependence
+import Computability.PerfectCompleteness.Algebra.BilinearGramCompressionLemmas
+import Computability.PerfectCompleteness.Algebra.UniformLinearImage
+import Computability.PerfectCompleteness.Machines.BinaryRankOneCount
+import Computability.UniqueGames.Games.FinishBoundsLemmas
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedSnapshotBeforeReset
-import hierarchy.DescentRegisteredSelectedReady
-import hierarchy.DescentNamedProfiledNumbers
+import Hierarchy.DescentNamedSnapshotBeforeReset
+import Hierarchy.DescentRegisteredSelectedReady
+import Hierarchy.DescentNamedProfiledNumbers
 
 namespace OAI
 open private source_cap from OAI.Hierarchy.DescentNamedOrdinaryCode

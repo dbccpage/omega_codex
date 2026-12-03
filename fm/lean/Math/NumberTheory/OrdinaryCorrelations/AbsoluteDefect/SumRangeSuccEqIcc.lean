@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.Poly
-import number_theory.ordinary_correlations.absolute_defect.PhaseAdd
-import number_theory.ordinary_correlations.absolute_defect.ArithmeticGeneratingUpper
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Poly
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PhaseAdd
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ArithmeticGeneratingUpper
 
 namespace OAI
 

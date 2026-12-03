@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.GroundTaggedComponentGraphs
-import set_theory.partition_principle.definability.TaggedGrowthLayerFormulas
-import set_theory.partition_principle.transfinite.GroundBatchBirths
+import SetTheory.PartitionPrinciple.Definability.GroundTaggedComponentGraphs
+import SetTheory.PartitionPrinciple.Definability.TaggedGrowthLayerFormulas
+import SetTheory.PartitionPrinciple.Transfinite.GroundBatchBirths
 
 namespace OAI
 

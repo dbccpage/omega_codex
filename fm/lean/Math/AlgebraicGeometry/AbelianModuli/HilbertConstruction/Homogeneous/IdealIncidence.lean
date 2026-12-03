@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.MultiplicationMatrices
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.MultiplicationMatrices
 import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal
 
 /-! # Ideal Incidence -/

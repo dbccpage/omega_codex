@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.IntegerCellCount
+import NumberTheory.Ostmann.Arithmetic.IntegerCellCount
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.ClockedVector
-import mathematical_physics.navier_stokes.forced_computation.programs.ResidualExpressions
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.ClockedVector
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.ResidualExpressions
 
 namespace OAI
 

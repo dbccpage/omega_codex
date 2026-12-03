@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.ResidueSampling
+import NumberTheory.TwoPointCorrelations.ResidueSampling
 
 namespace OAI
 

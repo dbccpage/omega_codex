@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangePayloadBank
-import computability.near_square_root.InterchangeSpectralMask
-import computability.near_square_root.KernelSwapRepair
+import Computability.NearSquareRoot.InterchangePayloadBank
+import Computability.NearSquareRoot.InterchangeSpectralMask
+import Computability.NearSquareRoot.KernelSwapRepair
 
 /-!
 # The sign-indexed finite repair table in the P192 row bank

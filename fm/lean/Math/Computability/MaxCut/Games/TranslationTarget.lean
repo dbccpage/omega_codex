@@ -1,8 +1,8 @@
 import Mathlib
-import computability.max_cut.encoding.Serialization
-import computability.max_cut.machines.MachineUniformCopyOrder
-import computability.max_cut.games.RealTarget
-import computability.max_cut.encoding.BinaryCoordinates
+import Computability.MaxCut.Encoding.Serialization
+import Computability.MaxCut.Machines.MachineUniformCopyOrder
+import Computability.MaxCut.Games.RealTarget
+import Computability.MaxCut.Encoding.BinaryCoordinates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousRegularPrimitive
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRegularPrimitive
 
 namespace OAI
 

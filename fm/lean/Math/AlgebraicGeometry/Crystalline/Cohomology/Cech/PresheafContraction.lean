@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.cech.Presheaf
-import algebraic_geometry.crystalline.cohomology.HomotopyOppositeUnop
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.Presheaf
+import AlgebraicGeometry.Crystalline.Cohomology.HomotopyOppositeUnop
 
 /-! # Presheaf Contraction -/
 

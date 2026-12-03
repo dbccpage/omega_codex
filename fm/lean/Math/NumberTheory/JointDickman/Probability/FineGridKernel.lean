@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.HistogramWindows
-import number_theory.joint_dickman.probability.FiniteKernelBilinear
+import NumberTheory.JointDickman.Counting.HistogramWindows
+import NumberTheory.JointDickman.Probability.FiniteKernelBilinear
 
 namespace OAI
 

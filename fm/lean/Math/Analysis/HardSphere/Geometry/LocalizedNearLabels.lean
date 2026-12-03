@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.thermodynamics.NearGridScale
+import Analysis.HardSphere.Thermodynamics.NearGridScale
 
 namespace OAI
 

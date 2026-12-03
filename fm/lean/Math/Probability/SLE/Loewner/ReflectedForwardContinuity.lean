@@ -1,5 +1,5 @@
-import probability.sle.loewner.InitialReflectedForward
-import probability.sle.geometry.HalfPlaneBoundaryExtension
+import Probability.SLE.Loewner.InitialReflectedForward
+import Probability.SLE.Geometry.HalfPlaneBoundaryExtension
 import TauCeti.Analysis.Complex.Conformal.NormalFamilies
 
 namespace OAI

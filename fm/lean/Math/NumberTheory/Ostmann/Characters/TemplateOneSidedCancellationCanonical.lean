@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceSupport
-import number_theory.ostmann.characters.TemplateOneSidedCancellationNodes
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceSupport
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationNodes
 
 namespace OAI
 

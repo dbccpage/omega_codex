@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global.MonomialSequence
-import algebraic_geometry.resolution.blowups.global_blowup.Projectivity
-import algebraic_geometry.foundations.scheme.IntegralProjective
+import AlgebraicGeometry.Resolution.Blowups.Global.MonomialSequence
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.Projectivity
+import AlgebraicGeometry.Foundations.Scheme.IntegralProjective
 
 /-! # Sequence -/
 

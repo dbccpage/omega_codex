@@ -1,5 +1,5 @@
-import computability.near_square_root.CommonAlphabetIOPipeline
-import computability.near_square_root.CommonAlphabetPublicNumbering
+import Computability.NearSquareRoot.CommonAlphabetIOPipeline
+import Computability.NearSquareRoot.CommonAlphabetPublicNumbering
 
 /-! # One numbered transition ROM with literal public input and output
 

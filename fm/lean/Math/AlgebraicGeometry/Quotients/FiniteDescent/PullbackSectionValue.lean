@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.PullbackSectionRestrict
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.Sections
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.Nonvanishing
+import AlgebraicGeometry.Quotients.FiniteDescent.PullbackSectionRestrict
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.Sections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.Nonvanishing
 
 /-! # Pullback Section Value -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.TransportedKernelRestriction
+import MathematicalPhysics.Boltzmann.Branching.TransportedKernelRestriction
 
 namespace OAI
 

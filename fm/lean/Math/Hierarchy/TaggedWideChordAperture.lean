@@ -1,5 +1,5 @@
-import hierarchy.TaggedWidePassiveRows
-import hierarchy.TaggedWideHost
+import Hierarchy.TaggedWidePassiveRows
+import Hierarchy.TaggedWideHost
 
 namespace OAI
 /-! # Canonical contiguous chord words in immutable per-neighbor site apertures -/

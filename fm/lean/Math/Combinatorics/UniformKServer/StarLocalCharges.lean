@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.EpochAlphaBudget
-import combinatorics.uniform_k_server.StarOutputMovement
+import Combinatorics.UniformKServer.EpochAlphaBudget
+import Combinatorics.UniformKServer.StarOutputMovement
 
 namespace OAI
 

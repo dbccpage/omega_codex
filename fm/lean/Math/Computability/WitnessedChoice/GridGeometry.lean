@@ -1,4 +1,4 @@
-import computability.witnessed_choice.TreeElimination
+import Computability.WitnessedChoice.TreeElimination
 
 namespace OAI
 

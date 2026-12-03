@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.Connected
-import number_theory.padic_hodge.integral_comparison.truncated.WittFinite
-import number_theory.padic_hodge.integral_comparison.NormalizedTopEdgeScalar
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.Connected
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.WittFinite
+import NumberTheory.PadicHodge.IntegralComparison.NormalizedTopEdgeScalar
 import Mathlib.RingTheory.WittVector.Compare
 
 /-! # Trace Cyclic -/

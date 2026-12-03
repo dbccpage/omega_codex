@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.GraphLiftInverse
+import MeasureTheory.Falconer.Graphs.GraphLiftInverse
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 
 namespace OAI

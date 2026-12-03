@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.GaloisCMType
-import algebraic_geometry.complex_multiplication.KnownExteriorCohomology
-import algebraic_geometry.complex_multiplication.KnownAlgebraicity
-import algebraic_geometry.complex_multiplication.ClassDescent
+import AlgebraicGeometry.ComplexMultiplication.GaloisCMType
+import AlgebraicGeometry.ComplexMultiplication.KnownExteriorCohomology
+import AlgebraicGeometry.ComplexMultiplication.KnownAlgebraicity
+import AlgebraicGeometry.ComplexMultiplication.ClassDescent
 import Mathlib.CategoryTheory.Limits.Shapes.Products
 
 /-! # Definitions -/

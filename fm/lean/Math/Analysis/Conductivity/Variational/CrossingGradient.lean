@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.flux.PotentialCurl
+import Analysis.Conductivity.Flux.PotentialCurl
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.cm.PolarizationLine
-import algebraic_geometry.pel_moduli.integral_model.PolarizationLineTransport
-import algebraic_geometry.pel_moduli.integral_model.AmpleSectionEmbedding
-import algebraic_geometry.pel_moduli.integral_model.GraphPowerSections
+import AlgebraicGeometry.PELModuli.IntegralModel.CM.PolarizationLine
+import AlgebraicGeometry.PELModuli.IntegralModel.PolarizationLineTransport
+import AlgebraicGeometry.PELModuli.IntegralModel.AmpleSectionEmbedding
+import AlgebraicGeometry.PELModuli.IntegralModel.GraphPowerSections
 
 /-! # Embedded Graph Powers -/
 

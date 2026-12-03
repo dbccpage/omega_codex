@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.SubgroupBarResolution
-import group_theory.polycyclic_recognition.algebra.FiniteIndexTrace
-import group_theory.polycyclic_recognition.finiteness.HomologyClassExhaustion
+import GroupTheory.PolycyclicRecognition.Finiteness.SubgroupBarResolution
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteIndexTrace
+import GroupTheory.PolycyclicRecognition.Finiteness.HomologyClassExhaustion
 
 namespace OAI
 

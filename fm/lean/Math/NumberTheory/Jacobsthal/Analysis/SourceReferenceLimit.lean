@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.SourceParentBenchmark
-import number_theory.jacobsthal.estimates.SourceReferenceRemainders
+import NumberTheory.Jacobsthal.Estimates.SourceParentBenchmark
+import NumberTheory.Jacobsthal.Estimates.SourceReferenceRemainders
 
 namespace OAI
 

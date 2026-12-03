@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.FiniteModuleIndependentBound
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteModuleIndependentBound
 import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
 
 namespace OAI

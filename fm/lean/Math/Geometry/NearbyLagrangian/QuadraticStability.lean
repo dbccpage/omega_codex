@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.BalancedStability
-import geometry.nearby_lagrangian.SquareCoordinates
+import Geometry.NearbyLagrangian.BalancedStability
+import Geometry.NearbyLagrangian.SquareCoordinates
 
 namespace OAI
 

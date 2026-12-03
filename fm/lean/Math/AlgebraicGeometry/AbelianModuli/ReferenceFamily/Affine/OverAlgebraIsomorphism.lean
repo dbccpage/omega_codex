@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.EtaleSplittingAt
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EtaleSplittingAt
 import Mathlib.AlgebraicGeometry.Group.Affine
 
 /-! # Over Algebra Isomorphism -/

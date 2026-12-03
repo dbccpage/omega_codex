@@ -1,6 +1,6 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.CongruenceElementary
-import topology.coarse_assembly.ConstructedConclusion
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.CongruenceElementary
+import Topology.CoarseAssembly.ConstructedConclusion
 
 namespace OAI
 

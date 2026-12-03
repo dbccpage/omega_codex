@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.RelativeLocalFlatness
-import representation_theory.theta.geometric.SpecLocalizationProperties
-import representation_theory.theta.geometric.SpecLocalRings
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeLocalFlatness
+import RepresentationTheory.Theta.Geometric.SpecLocalizationProperties
+import RepresentationTheory.Theta.Geometric.SpecLocalRings
 
 /-! # Relative Standard Flatness -/
 

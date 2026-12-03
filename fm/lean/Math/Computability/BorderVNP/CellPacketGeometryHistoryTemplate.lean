@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryHistoryRead
-import computability.border_vnp.CellPacketGeometryOrderedRun
+import Computability.BorderVNP.CellPacketGeometryHistoryRead
+import Computability.BorderVNP.CellPacketGeometryOrderedRun
 
 /-! # Fixed geometry slots for the complete frozen history and final binding rows -/
 

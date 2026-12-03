@@ -1,5 +1,5 @@
-import probability.matroid_prophet.pivots.Reindex
-import probability.matroid_prophet.pivots.Entropy
+import Probability.MatroidProphet.Pivots.Reindex
+import Probability.MatroidProphet.Pivots.Entropy
 
 namespace OAI
 

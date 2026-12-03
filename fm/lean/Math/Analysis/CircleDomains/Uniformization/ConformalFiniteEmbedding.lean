@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.FinitePlaneEmbedding
-import analysis.circle_domains.uniformization.ConformalLocalInverse
+import Analysis.CircleDomains.Topology.FinitePlaneEmbedding
+import Analysis.CircleDomains.Uniformization.ConformalLocalInverse
 
 namespace OAI
 

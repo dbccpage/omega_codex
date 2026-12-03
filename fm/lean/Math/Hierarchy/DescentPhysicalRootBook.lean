@@ -1,5 +1,5 @@
-import hierarchy.DescentPreparedPrivateRoots
-import hierarchy.DescentIssuedRotorRoles
+import Hierarchy.DescentPreparedPrivateRoots
+import Hierarchy.DescentIssuedRotorRoles
 
 namespace OAI
 /-! # Fixed root tables for real fallback cables, good cables, packet matrices and gate roles -/

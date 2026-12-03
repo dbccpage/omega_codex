@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.graded.HomogeneousDivision
-import algebraic_geometry.divisors.line_bundles.graded.ChartMultiplication
-import algebraic_geometry.divisors.line_bundles.projective.MapBase
+import AlgebraicGeometry.Divisors.LineBundles.Graded.HomogeneousDivision
+import AlgebraicGeometry.Divisors.LineBundles.Graded.ChartMultiplication
+import AlgebraicGeometry.Divisors.LineBundles.Projective.MapBase
 
 /-! # Principal Chart Kernel -/
 

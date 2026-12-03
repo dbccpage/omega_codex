@@ -1,5 +1,5 @@
-import geometry.einstein_four.Jacobi
-import geometry.einstein_four.VolumeConstants
+import Geometry.EinsteinFour.Jacobi
+import Geometry.EinsteinFour.VolumeConstants
 
 namespace OAI
 

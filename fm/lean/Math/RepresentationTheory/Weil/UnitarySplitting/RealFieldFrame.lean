@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.CircleFieldTransport
-import representation_theory.weil.unitary_splitting.Characters
+import RepresentationTheory.Weil.UnitarySplitting.CircleFieldTransport
+import RepresentationTheory.Weil.UnitarySplitting.Characters
 
 /-! # Real Field Frame -/
 

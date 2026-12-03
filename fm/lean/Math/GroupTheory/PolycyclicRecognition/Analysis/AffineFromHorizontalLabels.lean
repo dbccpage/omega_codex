@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.ExtremeFlowAffinity
-import group_theory.polycyclic_recognition.algebra.HorizontalGeneratorChange
-import group_theory.polycyclic_recognition.algebra.HorizontalExtremeSpanning
-import group_theory.polycyclic_recognition.analysis.GlobalProfileAffinity
+import GroupTheory.PolycyclicRecognition.Geometry.ExtremeFlowAffinity
+import GroupTheory.PolycyclicRecognition.Algebra.HorizontalGeneratorChange
+import GroupTheory.PolycyclicRecognition.Algebra.HorizontalExtremeSpanning
+import GroupTheory.PolycyclicRecognition.Analysis.GlobalProfileAffinity
 
 namespace OAI
 

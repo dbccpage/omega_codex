@@ -1,6 +1,6 @@
-import algebraic_topology.duality.poincare.CapAugmentation
-import algebraic_topology.duality.poincare.CanonicalCapNaturality
-import algebraic_topology.duality.poincare.NestedOpenCapNaturality
+import AlgebraicTopology.Duality.Poincare.CapAugmentation
+import AlgebraicTopology.Duality.Poincare.CanonicalCapNaturality
+import AlgebraicTopology.Duality.Poincare.NestedOpenCapNaturality
 
 /-! # Complex Manifold Trace -/
 

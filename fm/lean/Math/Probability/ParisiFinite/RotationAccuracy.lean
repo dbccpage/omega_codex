@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.SpinCoeAdd
+import Probability.ParisiFinite.SpinCoeAdd
 
 namespace OAI
 

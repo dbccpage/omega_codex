@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.FirstPaperStationaryMass
-import combinatorics.contingency_tables.transport.BalancedCompletionMass
-import combinatorics.contingency_tables.Parameters
+import Combinatorics.ContingencyTables.Sampling.FirstPaperStationaryMass
+import Combinatorics.ContingencyTables.Transport.BalancedCompletionMass
+import Combinatorics.ContingencyTables.Parameters
 
 namespace OAI
 

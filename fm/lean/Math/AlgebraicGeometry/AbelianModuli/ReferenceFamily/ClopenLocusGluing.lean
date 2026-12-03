@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.LocalLocusPointCriterion
+import AlgebraicGeometry.PELModuli.IntegralModel.LocalLocusPointCriterion
 import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 
 /-! # Clopen Locus Gluing -/

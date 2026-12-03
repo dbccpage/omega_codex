@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.IdentityLineCoordinates
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.ComponentSurjectivity
+import AlgebraicGeometry.Isogenies.NeighborCounting.IdentityLineCoordinates
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.ComponentSurjectivity
 
 /-! # Generic Point Coordinates -/
 

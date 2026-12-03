@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.BinaryPrefixOperators
+import GroupTheory.FiniteType.BinaryPrefixOperators
 
 namespace OAI
 

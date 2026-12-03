@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.ScalarComparison
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.ScalarComparison
 
 namespace OAI
 

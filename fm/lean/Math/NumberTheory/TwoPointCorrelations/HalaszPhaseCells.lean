@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.HalaszPhaseTaylor
+import NumberTheory.TwoPointCorrelations.HalaszPhaseTaylor
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import Mathlib.Analysis.PSeries
 

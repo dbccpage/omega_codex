@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.ParameterEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.ParameterEquivalence
 
 /-! # Empty Projective Families -/
 

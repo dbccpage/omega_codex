@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.kernel.Scheme
-import algebraic_geometry.picard.poincare_bundle.kernel.Splitting
-import algebraic_geometry.picard.poincare_bundle.EffectiveOverQuotient
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Scheme
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Splitting
+import AlgebraicGeometry.Picard.PoincareBundle.EffectiveOverQuotient
 
 /-! # Preimage Quotient -/
 

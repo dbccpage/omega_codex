@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.TranslatedCoreKernel
-import mathematical_physics.boltzmann.jets.FreeCoreMismatch
-import mathematical_physics.boltzmann.jets.PeriodicJetFamilies
+import MathematicalPhysics.Boltzmann.Branching.TranslatedCoreKernel
+import MathematicalPhysics.Boltzmann.Jets.FreeCoreMismatch
+import MathematicalPhysics.Boltzmann.Jets.PeriodicJetFamilies
 
 namespace OAI
 

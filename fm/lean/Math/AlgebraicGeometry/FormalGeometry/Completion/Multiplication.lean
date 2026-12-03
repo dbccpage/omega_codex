@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.Endomorphisms
-import algebraic_geometry.abelian_scheme.torsion_quotient.Etale
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphisms
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Etale
 
 /-! # Multiplication -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.ActualTubeArea
-import analysis.affine_bernstein.NewtonBasis
-import analysis.affine_bernstein.FiberArea
+import Analysis.AffineBernstein.ActualTubeArea
+import Analysis.AffineBernstein.NewtonBasis
+import Analysis.AffineBernstein.FiberArea
 
 namespace OAI
 

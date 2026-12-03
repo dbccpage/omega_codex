@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularDirichletCore
+import Geometry.RCD.Coordinates.RegularDirichletCore
 
 namespace OAI
 

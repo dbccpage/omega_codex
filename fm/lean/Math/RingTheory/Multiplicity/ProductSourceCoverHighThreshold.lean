@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.ProductSourceCoverOrdinaryPositive
+import RingTheory.Multiplicity.ProductSourceCoverOrdinaryPositive
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.IntersectionFrameValues
+import AlgebraicGeometry.Picard.PoincareBundle.IntersectionFrameValues
 
 /-! # Intersection Obstruction Values -/
 

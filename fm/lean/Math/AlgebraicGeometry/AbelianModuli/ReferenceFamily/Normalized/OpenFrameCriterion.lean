@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.ReducedOpenFrameConverse
-import algebraic_geometry.abelian_moduli.reference_family.global.FrameOverComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReducedOpenFrameConverse
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Global.FrameOverComparison
 
 /-! # Open Frame Criterion -/
 

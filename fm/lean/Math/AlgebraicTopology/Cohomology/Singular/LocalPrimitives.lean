@@ -1,6 +1,6 @@
-import algebraic_topology.cohomology.singular.Contractible
-import algebraic_topology.cohomology.singular.RepresentativesNaturality
-import algebraic_topology.cohomology.singular.ChartLocalContractible
+import AlgebraicTopology.Cohomology.Singular.Contractible
+import AlgebraicTopology.Cohomology.Singular.RepresentativesNaturality
+import AlgebraicTopology.Cohomology.Singular.ChartLocalContractible
 import Mathlib.Topology.Category.TopCat.Opens
 
 /-! # Local Primitives -/

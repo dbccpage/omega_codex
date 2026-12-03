@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.LineBundleSectionCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.SectionKoszulAcyclic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.LineBundleSectionCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.SectionKoszulAcyclic
 
 /-! # Line Bundle Koszul -/
 

@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.ContractingLocalHomeomorphism
+import NumberTheory.ArithmeticGroups.Lattices.ContractingLocalHomeomorphism
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv
 
 /-! # Contracting Inverse Function Theorem -/

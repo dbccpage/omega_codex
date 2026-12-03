@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.UniformCoefficientFreeze
+import NumberTheory.JointDickman.Counting.UniformCoefficientFreeze
 
 namespace OAI
 

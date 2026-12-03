@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.BlowupJetSurjectivity
-import number_theory.pi_exponent.ampleness.BlowupProperIntegral
-import number_theory.pi_exponent.geometry.LineBundleProduct
+import NumberTheory.PiExponent.Ampleness.BlowupJetSurjectivity
+import NumberTheory.PiExponent.Ampleness.BlowupProperIntegral
+import NumberTheory.PiExponent.Geometry.LineBundleProduct
 
 namespace OAI
 

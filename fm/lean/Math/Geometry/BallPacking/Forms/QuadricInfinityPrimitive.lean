@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.residues.AreaPolarChart
-import geometry.ball_packing.forms.CubicFubiniStudy
+import Geometry.BallPacking.Residues.AreaPolarChart
+import Geometry.BallPacking.Forms.CubicFubiniStudy
 
 namespace OAI
 

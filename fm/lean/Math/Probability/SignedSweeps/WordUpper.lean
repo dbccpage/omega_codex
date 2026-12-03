@@ -1,4 +1,4 @@
-import probability.signed_sweeps.WordTwirl
+import Probability.SignedSweeps.WordTwirl
 
 namespace OAI
 

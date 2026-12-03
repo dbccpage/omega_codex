@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ComplexCellMeans
-import number_theory.ostmann.construction.RichPrimeCellTargets
-import number_theory.ostmann.construction.PositiveWordBins
+import NumberTheory.Ostmann.Construction.ComplexCellMeans
+import NumberTheory.Ostmann.Construction.RichPrimeCellTargets
+import NumberTheory.Ostmann.Construction.PositiveWordBins
 
 namespace OAI
 

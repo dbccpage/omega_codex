@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordGreedyInit
-import computability.vpvnp.LiveOneShot
+import Computability.VPVNP.CompressorRecordGreedyInit
+import Computability.VPVNP.LiveOneShot
 import Mathlib.Tactic.Ring
 
 /-!

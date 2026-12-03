@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.ConeIntegration
-import measure_theory.falconer.angular.GnomonicCone
+import MeasureTheory.Falconer.Fourier.ConeIntegration
+import MeasureTheory.Falconer.Angular.GnomonicCone
 
 namespace OAI
 

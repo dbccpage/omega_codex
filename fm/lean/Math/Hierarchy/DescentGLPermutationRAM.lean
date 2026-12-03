@@ -1,6 +1,6 @@
-import hierarchy.DescentGLNativeSelection
-import hierarchy.ProtocolRAMRowChoice
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentGLNativeSelection
+import Hierarchy.ProtocolRAMRowChoice
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Native publication of a binary permutation from the selected row words -/

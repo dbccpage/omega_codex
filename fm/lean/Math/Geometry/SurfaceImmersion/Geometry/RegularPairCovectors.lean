@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.CovectorPullbackParameters
+import Geometry.SurfaceImmersion.Geometry.CovectorPullbackParameters
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.crossing.DrawingPorts
-import combinatorics.crossing.RoundCircleChords
+import Combinatorics.Crossing.DrawingPorts
+import Combinatorics.Crossing.RoundCircleChords
 
 namespace OAI
 

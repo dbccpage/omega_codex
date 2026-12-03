@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedSourceBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.EquivariantBlockIso
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedSourceBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.EquivariantBlockIso
 
 /-! # Polarized Base Change -/
 

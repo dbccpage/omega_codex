@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeAbsorbedIntervals
+import Combinatorics.Progressions.Estimates.NativeAbsorbedIntervals
 
 namespace OAI
 

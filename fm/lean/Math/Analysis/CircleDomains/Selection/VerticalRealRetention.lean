@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.RealSequenceRetention
-import analysis.circle_domains.transfer.VerticalRetainedCrossings
+import Analysis.CircleDomains.Selection.RealSequenceRetention
+import Analysis.CircleDomains.Transfer.VerticalRetainedCrossings
 
 namespace OAI
 

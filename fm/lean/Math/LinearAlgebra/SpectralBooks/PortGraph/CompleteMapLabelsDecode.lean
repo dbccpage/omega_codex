@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.port_graph.CompleteMapLabelsFace
+import LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsFace
 
 /-! # Decoding the minimum on each face from the one-edge equations -/
 

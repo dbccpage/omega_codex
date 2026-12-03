@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarIssuedAllocation
-import computability.border_vnp.DiagonalCalendarIssuedFinishAddresses
-import computability.border_vnp.DiagonalCalendarBuilderRoom
-import computability.border_vnp.DiagonalFrozenExecutionRange
+import Computability.BorderVNP.DiagonalCalendarIssuedAllocation
+import Computability.BorderVNP.DiagonalCalendarIssuedFinishAddresses
+import Computability.BorderVNP.DiagonalCalendarBuilderRoom
+import Computability.BorderVNP.DiagonalFrozenExecutionRange
 
 /-! # Calendar operands for issuing the original registered prefix -/
 

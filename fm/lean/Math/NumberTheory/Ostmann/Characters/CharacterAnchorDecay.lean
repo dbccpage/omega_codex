@@ -1,9 +1,9 @@
-import number_theory.ostmann.construction.SelectedNaturalAnchorDecay
-import number_theory.ostmann.characters.CharacterEnergyPrimeRange
-import number_theory.ostmann.characters.CharacterPriorMass
-import number_theory.ostmann.characters.CharacterDiagonalGap
-import number_theory.ostmann.characters.CharacterWordIntervals
-import number_theory.ostmann.characters.CharacterAtomIteration
+import NumberTheory.Ostmann.Construction.SelectedNaturalAnchorDecay
+import NumberTheory.Ostmann.Characters.CharacterEnergyPrimeRange
+import NumberTheory.Ostmann.Characters.CharacterPriorMass
+import NumberTheory.Ostmann.Characters.CharacterDiagonalGap
+import NumberTheory.Ostmann.Characters.CharacterWordIntervals
+import NumberTheory.Ostmann.Characters.CharacterAtomIteration
 
 namespace OAI
 

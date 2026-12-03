@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.IntegralTensorTheorem
-import linear_algebra.finite_fourier.PrimeKernelUniform
-import linear_algebra.finite_fourier.IntegralGridInputs
+import LinearAlgebra.FiniteFourier.IntegralTensorTheorem
+import LinearAlgebra.FiniteFourier.PrimeKernelUniform
+import LinearAlgebra.FiniteFourier.IntegralGridInputs
 
 /-! # Applying the uniform prime kernels to integral tensors
 

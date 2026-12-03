@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.OpenModels
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.OpenModels
 
 /-! # Open Immersion Models -/
 

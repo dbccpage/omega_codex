@@ -1,11 +1,11 @@
-import computability.border_vnp.DiagonalSelectedRegisteredPrefixRuns
-import computability.border_vnp.DiagonalCalendarRoutedInputs
-import computability.border_vnp.DiagonalCalendarOriginalHeader
-import computability.border_vnp.DiagonalCalendarIssuedHistory
-import computability.border_vnp.DiagonalCalendarFrozenBoots
-import computability.border_vnp.DiagonalCalendarFrozenRealization
-import computability.border_vnp.DiagonalDeployedIssuedAddresses
-import computability.border_vnp.DiagonalSelectedPreCallSources
+import Computability.BorderVNP.DiagonalSelectedRegisteredPrefixRuns
+import Computability.BorderVNP.DiagonalCalendarRoutedInputs
+import Computability.BorderVNP.DiagonalCalendarOriginalHeader
+import Computability.BorderVNP.DiagonalCalendarIssuedHistory
+import Computability.BorderVNP.DiagonalCalendarFrozenBoots
+import Computability.BorderVNP.DiagonalCalendarFrozenRealization
+import Computability.BorderVNP.DiagonalDeployedIssuedAddresses
+import Computability.BorderVNP.DiagonalSelectedPreCallSources
 
 /-! # Universal signed-prefix completion from the retained calendar registrations -/
 

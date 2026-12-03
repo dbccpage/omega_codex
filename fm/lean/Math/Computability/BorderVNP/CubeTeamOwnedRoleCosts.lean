@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeTeamRowClockStages
-import computability.border_vnp.CubeTeamOwnedDiagonalDispatch
-import computability.border_vnp.CubeTeamOwnedRole
+import Computability.BorderVNP.CubeTeamRowClockStages
+import Computability.BorderVNP.CubeTeamOwnedDiagonalDispatch
+import Computability.BorderVNP.CubeTeamOwnedRole
 
 /-! # Charging the row programs at their actual dispatch keys
 

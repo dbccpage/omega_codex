@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.global.StructureUnit
-import number_theory.padic_hodge.integral_comparison.cech.ZeroSections
+import NumberTheory.PadicHodge.IntegralComparison.Global.StructureUnit
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ZeroSections
 
 /-! # Structure Unit -/
 

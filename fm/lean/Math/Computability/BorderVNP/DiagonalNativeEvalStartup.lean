@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeUnitStartup
-import computability.border_vnp.DiagonalNativeEvaluate
+import Computability.BorderVNP.DiagonalNativeUnitStartup
+import Computability.BorderVNP.DiagonalNativeEvaluate
 
 /-! # Dispatch of the physically initialized evaluator on either common tag
 

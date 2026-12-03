@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveDyadicImprovementPower
-import number_theory.ostmann.QuadraticSieveExponentIteration
+import NumberTheory.Ostmann.QuadraticSieveDyadicImprovementPower
+import NumberTheory.Ostmann.QuadraticSieveExponentIteration
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.bounded.OpenSectionLevelGlobal
-import number_theory.padic_hodge.geometric_comparison.bounded.FlasqueCechGlobal
-import number_theory.padic_hodge.geometric_comparison.FlasqueCechTotal
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.OpenSectionLevelGlobal
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.FlasqueCechGlobal
+import NumberTheory.PadicHodge.GeometricComparison.FlasqueCechTotal
 
 /-! # Flasque Cech Level -/
 

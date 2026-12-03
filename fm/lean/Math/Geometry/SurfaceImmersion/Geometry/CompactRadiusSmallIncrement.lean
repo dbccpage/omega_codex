@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.UniformRadiusAtlasIncrement
-import geometry.surface_immersion.correction.AtlasPhaseMeanDomains
+import Geometry.SurfaceImmersion.Atlas.UniformRadiusAtlasIncrement
+import Geometry.SurfaceImmersion.Correction.AtlasPhaseMeanDomains
 
 namespace OAI
 

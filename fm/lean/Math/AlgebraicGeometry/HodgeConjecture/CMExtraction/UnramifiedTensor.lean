@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.UnramifiedTest
-import algebraic_geometry.hodge_conjecture.cm_extraction.UnramifiedFixed
-import algebraic_geometry.hodge_conjecture.cm_extraction.AuxiliaryCoordinate
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.UnramifiedTest
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.UnramifiedFixed
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AuxiliaryCoordinate
 
 /-! # Unramified Tensor -/
 

@@ -1,7 +1,7 @@
-import computability.degree_rigidity.cohen_forcing.CountableForcing
-import computability.degree_rigidity.representation.GenericTruth
-import computability.degree_rigidity.representation.GenericFiberIdeal
-import computability.degree_rigidity.representation.GenericSourceTransfer
+import Computability.DegreeRigidity.CohenForcing.CountableForcing
+import Computability.DegreeRigidity.Representation.GenericTruth
+import Computability.DegreeRigidity.Representation.GenericFiberIdeal
+import Computability.DegreeRigidity.Representation.GenericSourceTransfer
 
 namespace OAI
 

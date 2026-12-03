@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.ActualBinReconstruction
+import Analysis.LipschitzHilbert.Estimates.ActualBinReconstruction
 
 namespace OAI
 

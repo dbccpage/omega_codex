@@ -1,4 +1,4 @@
-import algebra.affine_cancellation.Modification
+import Algebra.AffineCancellation.Modification
 
 namespace OAI
 

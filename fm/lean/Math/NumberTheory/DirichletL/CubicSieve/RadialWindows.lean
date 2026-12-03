@@ -1,5 +1,5 @@
 import RellichKondrachov.Analysis.FunctionalSpaces.Sobolev.Euclidean.Rellich
-import number_theory.dirichlet_l.mean_square.PoissonSource
+import NumberTheory.DirichletL.MeanSquare.PoissonSource
 
 namespace OAI
 

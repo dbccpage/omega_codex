@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyRAMSerialize
-import computability.border_vnp.DiagonalTallyRAMAcceptance
+import Computability.BorderVNP.DiagonalTallyRAMSerialize
+import Computability.BorderVNP.DiagonalTallyRAMAcceptance
 
 /-! # The compiled distributed tally table and its literal output bits -/
 

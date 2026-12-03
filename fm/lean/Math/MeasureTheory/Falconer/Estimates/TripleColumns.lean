@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.EuclideanCross
+import MeasureTheory.Falconer.Geometry.EuclideanCross
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 
 namespace OAI

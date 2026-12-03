@@ -1,10 +1,10 @@
-import geometry.surface_immersion.primitive.IndependentProfiledPhase
-import geometry.surface_immersion.atlas.CrossAtlasTensorBounds
-import geometry.surface_immersion.atlas.CrossAtlasShiftedBounds
-import geometry.surface_immersion.primitive.ProfiledPhaseFastFamily
-import geometry.surface_immersion.primitive.ProfiledPhasePrimitive
-import geometry.surface_immersion.atlas.AtlasMetricJetMargins
-import geometry.surface_immersion.geometry.ExactFastFamily
+import Geometry.SurfaceImmersion.Primitive.IndependentProfiledPhase
+import Geometry.SurfaceImmersion.Atlas.CrossAtlasTensorBounds
+import Geometry.SurfaceImmersion.Atlas.CrossAtlasShiftedBounds
+import Geometry.SurfaceImmersion.Primitive.ProfiledPhaseFastFamily
+import Geometry.SurfaceImmersion.Primitive.ProfiledPhasePrimitive
+import Geometry.SurfaceImmersion.Atlas.AtlasMetricJetMargins
+import Geometry.SurfaceImmersion.Geometry.ExactFastFamily
 
 namespace OAI
 

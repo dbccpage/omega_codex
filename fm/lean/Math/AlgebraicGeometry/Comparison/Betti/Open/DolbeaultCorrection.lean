@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.closed.FormAntiholomorphicDirections
-import algebraic_geometry.divisor_class.chern.open.DolbeaultSquared
+import AlgebraicGeometry.Comparison.Betti.Closed.FormAntiholomorphicDirections
+import AlgebraicGeometry.DivisorClass.Chern.Open.DolbeaultSquared
 
 /-! # Dolbeault Correction -/
 

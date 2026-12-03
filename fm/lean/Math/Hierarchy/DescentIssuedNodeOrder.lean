@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryNodeOrder
-import hierarchy.DescentStageEdgeReceipt
+import Hierarchy.DescentOrdinaryNodeOrder
+import Hierarchy.DescentStageEdgeReceipt
 
 namespace OAI
 /-! # The single measured scan shared by physical cable and scalar-node ordinals -/

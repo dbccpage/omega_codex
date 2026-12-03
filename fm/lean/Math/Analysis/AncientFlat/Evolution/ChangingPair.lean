@@ -1,4 +1,4 @@
-import analysis.ancient_flat.kernel.SchwartzIBP
+import Analysis.AncientFlat.Kernel.SchwartzIBP
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cech.CohomologyConcentration
-import number_theory.padic_hodge.integral_comparison.ordered_cech.CechSingle
+import NumberTheory.PadicHodge.IntegralComparison.Cech.CohomologyConcentration
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.CechSingle
 
 /-! # Concentrated Cohomology -/
 

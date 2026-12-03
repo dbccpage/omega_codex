@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.SlotRadii
+import Analysis.LipschitzEquivalence.SlotRadii
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.StoppingLogBoundary
+import NumberTheory.CubicMoment.Decomposition.StoppingLogBoundary
 
 namespace OAI
 

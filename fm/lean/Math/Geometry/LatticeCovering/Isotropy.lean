@@ -1,4 +1,4 @@
-import geometry.lattice_covering.Horizontal
+import Geometry.LatticeCovering.Horizontal
 
 namespace OAI
 

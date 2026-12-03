@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageEndpointInput
+import Hierarchy.ProbeStageEndpointInput
 
 namespace OAI
 /-! # Physical postconditions of a single endpoint in its named banks -/

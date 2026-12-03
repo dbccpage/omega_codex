@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.poisson.Mecke
+import Probability.SphericalField.Poisson.Mecke
 
 namespace OAI
 

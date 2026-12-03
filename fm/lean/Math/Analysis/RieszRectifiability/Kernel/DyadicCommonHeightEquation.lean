@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.DyadicSourceTails
-import analysis.riesz_rectifiability.kernel.CommonHeightEquation
-import analysis.riesz_rectifiability.flatness.PlaneMeanCorrectionBump
-import analysis.riesz_rectifiability.kernel.InheritedDyadicTail
-import analysis.riesz_rectifiability.nets.HeightBallRadiusIndependence
-import analysis.riesz_rectifiability.flatness.IntrinsicDirectionalEquation
+import Analysis.RieszRectifiability.Kernel.DyadicSourceTails
+import Analysis.RieszRectifiability.Kernel.CommonHeightEquation
+import Analysis.RieszRectifiability.Flatness.PlaneMeanCorrectionBump
+import Analysis.RieszRectifiability.Kernel.InheritedDyadicTail
+import Analysis.RieszRectifiability.Nets.HeightBallRadiusIndependence
+import Analysis.RieszRectifiability.Flatness.IntrinsicDirectionalEquation
 
 namespace OAI
 

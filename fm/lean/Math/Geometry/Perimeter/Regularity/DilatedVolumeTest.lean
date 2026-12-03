@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.ConeRadialCap
+import Geometry.Perimeter.Regularity.ConeRadialCap
 
 namespace OAI
 

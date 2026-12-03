@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryEpoch
+import Computability.BorderVNP.PackedHistoryEpoch
 
 /-! # Wiring subdivision and final placement around the checked inner history
 

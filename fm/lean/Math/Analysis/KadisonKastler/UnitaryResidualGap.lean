@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.StateOrbitGap
-import analysis.kadison_kastler.CenteredVectorApproximation
+import Analysis.KadisonKastler.StateOrbitGap
+import Analysis.KadisonKastler.CenteredVectorApproximation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.ConjugationDefect
+import Analysis.IrrationalRotation.Model.ConjugationDefect
 import Mathlib.Analysis.Normed.Operator.Mul
 import Mathlib.Topology.Order.LiminfLimsup
 

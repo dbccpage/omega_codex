@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AllocatedLocalResidueReconstruction
+import Combinatorics.Progressions.Lattices.AllocatedLocalResidueReconstruction
 
 namespace OAI
 

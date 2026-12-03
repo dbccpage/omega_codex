@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.GlobalFunctionDimension
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointedFamilyFiberConnectedness
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.PropertyComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.MatrixRankScalarExtension
-import algebraic_geometry.hilbert_scheme.presentations.projective.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.GlobalFunctionDimension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointedFamilyFiberConnectedness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.PropertyComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.MatrixRankScalarExtension
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.BaseChange
 
 /-! # Connected Field Criterion -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.SurfaceRationalOrderIntersection
+import AlgebraicGeometry.Divisors.LineBundles.SurfaceRationalOrderIntersection
 
 /-! # Fraction Order Laws -/
 

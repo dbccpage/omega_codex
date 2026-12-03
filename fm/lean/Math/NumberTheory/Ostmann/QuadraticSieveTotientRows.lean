@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveLeadingIntegral
-import number_theory.ostmann.QuadraticSieveMainCancellationEstimate
+import NumberTheory.Ostmann.QuadraticSieveLeadingIntegral
+import NumberTheory.Ostmann.QuadraticSieveMainCancellationEstimate
 
 namespace OAI
 

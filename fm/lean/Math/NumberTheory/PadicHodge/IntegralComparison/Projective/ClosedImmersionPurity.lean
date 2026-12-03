@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.affine.ResolutionDualPurity
-import number_theory.padic_hodge.integral_comparison.closed.ImmersionQuotientSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ImageType
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ResolutionDualPurity
+import NumberTheory.PadicHodge.IntegralComparison.Closed.ImmersionQuotientSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ImageType
 
 /-! # Closed Immersion Purity -/
 

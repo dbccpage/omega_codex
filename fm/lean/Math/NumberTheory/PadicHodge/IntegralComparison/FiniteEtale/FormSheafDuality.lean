@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.EtaleFormRestriction
-import number_theory.padic_hodge.integral_comparison.finite_etale.TraceBasisRestriction
-import number_theory.padic_hodge.integral_comparison.affine.HomPrincipalExt
-import number_theory.padic_hodge.integral_comparison.principal.BasisGluingNormalization
-import number_theory.padic_hodge.integral_comparison.finite.MapPureTrace
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.EtaleFormRestriction
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.TraceBasisRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Affine.HomPrincipalExt
+import NumberTheory.PadicHodge.IntegralComparison.Principal.BasisGluingNormalization
+import NumberTheory.PadicHodge.IntegralComparison.Finite.MapPureTrace
 
 /-! # Form Sheaf Duality -/
 

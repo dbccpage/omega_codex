@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.affine.InfinitesimalSections
+import AlgebraicGeometry.FormalGeometry.Completion.Affine.InfinitesimalSections
 
 /-! # Chart Restriction -/
 

@@ -1,4 +1,4 @@
-import analysis.metric_entropy.Basic
+import Analysis.MetricEntropy.Basic
 import Mathlib.Analysis.Normed.Module.Convex
 import Mathlib.Topology.MetricSpace.ProperSpace
 

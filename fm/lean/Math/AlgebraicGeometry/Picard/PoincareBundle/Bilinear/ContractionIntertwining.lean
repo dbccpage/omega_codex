@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.bilinear.Transport
-import algebraic_geometry.picard.poincare_bundle.tensor.CongrMapComparison
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.Transport
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.CongrMapComparison
 
 /-! # Contraction Intertwining -/
 

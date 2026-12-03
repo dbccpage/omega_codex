@@ -1,4 +1,4 @@
-import analysis.integral_means.GoodPairs
+import Analysis.IntegralMeans.GoodPairs
 
 namespace OAI
 

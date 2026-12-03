@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.physical.UnitEdgeFootprintsDefinitions
+import Geometry.CylinderCovering.Physical.UnitEdgeFootprintsDefinitions
 
 namespace OAI
 

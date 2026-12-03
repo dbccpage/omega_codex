@@ -1,4 +1,4 @@
-import analysis.factor_generation.MatrixUnits
+import Analysis.FactorGeneration.MatrixUnits
 import Mathlib.Algebra.Group.End
 import Mathlib.Logic.Equiv.Prod
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.PairShrinkRoleVisitEffect
-import computability.vpvnp.PairShrinkRoleRowUpdate
-import computability.vpvnp.PairShrinkRoleFieldFrame
-import computability.vpvnp.PairShrinkVertexFrameScan
+import Computability.VPVNP.PairShrinkRoleVisitEffect
+import Computability.VPVNP.PairShrinkRoleRowUpdate
+import Computability.VPVNP.PairShrinkRoleFieldFrame
+import Computability.VPVNP.PairShrinkVertexFrameScan
 
 /-!
 # The cell update at a shrinking vertex of the scheduled tree

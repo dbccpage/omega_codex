@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.integral_fillings.optimality.BallCoarea
+import Geometry.IntegralFillings.Optimality.BallCoarea
 
 namespace OAI
 

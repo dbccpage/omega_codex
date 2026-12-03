@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.AmplifiedModel
-import analysis.free_words.HaarFiniteEndpointsDefinitions
+import Analysis.FreeWords.AmplifiedModel
+import Analysis.FreeWords.HaarFiniteEndpointsDefinitions
 
 namespace OAI
 

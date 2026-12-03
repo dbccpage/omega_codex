@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.QuadraticCancellationEq
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.QuadraticCancellationEq
 
 /-! # Quaternion Norm Symmetry -/
 

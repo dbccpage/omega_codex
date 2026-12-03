@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalLayout
-import computability.border_vnp.TransmissionExteriorInput
-import computability.vpvnp.RAMTapeSuccessorFields
+import Computability.BorderVNP.DiagonalLayout
+import Computability.BorderVNP.TransmissionExteriorInput
+import Computability.VPVNP.RAMTapeSuccessorFields
 
 /-! # Exterior link arrays in the signed diagonal input layout -/
 

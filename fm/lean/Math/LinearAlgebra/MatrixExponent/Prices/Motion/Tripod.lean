@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.prices.motion.Zoom
-import linear_algebra.matrix_exponent.FieldExtension
-import linear_algebra.matrix_exponent.prices.motion.TreePrice
-import linear_algebra.matrix_exponent.rectangle.face.Contact
-import linear_algebra.matrix_exponent.prices.motion.Rigidity
-import linear_algebra.matrix_exponent.rectangle.profile.Arms
-import linear_algebra.matrix_exponent.rectangle.verification.geometry.Ray
+import LinearAlgebra.MatrixExponent.Prices.Motion.Zoom
+import LinearAlgebra.MatrixExponent.FieldExtension
+import LinearAlgebra.MatrixExponent.Prices.Motion.TreePrice
+import LinearAlgebra.MatrixExponent.Rectangle.Face.Contact
+import LinearAlgebra.MatrixExponent.Prices.Motion.Rigidity
+import LinearAlgebra.MatrixExponent.Rectangle.Profile.Arms
+import LinearAlgebra.MatrixExponent.Rectangle.Verification.Geometry.Ray
 
 section
 /-!

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.BalancedLogSmallTwist
+import NumberTheory.CubicMoment.Estimates.BalancedLogSmallTwist
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.EndpointPath
-import algebraic_geometry.hodge_conjecture.cm_reduction.MonomialTransfer
+import AlgebraicGeometry.HodgeConjecture.CMReduction.EndpointPath
+import AlgebraicGeometry.HodgeConjecture.CMReduction.MonomialTransfer
 
 /-! # Four Factor Switches -/
 

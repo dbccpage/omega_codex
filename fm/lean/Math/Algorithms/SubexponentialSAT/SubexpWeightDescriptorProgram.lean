@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpWeightGather
-import algorithms.subexponential_sat.SubexpWeightLiteralProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpWeightGather
+import Algorithms.SubexponentialSAT.SubexpWeightLiteralProgram
 
 namespace OAI.Algorithms
 

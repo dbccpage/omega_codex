@@ -1,4 +1,4 @@
-import combinatorics.crossing.TruncatedCrossingRetention
+import Combinatorics.Crossing.TruncatedCrossingRetention
 
 namespace OAI
 

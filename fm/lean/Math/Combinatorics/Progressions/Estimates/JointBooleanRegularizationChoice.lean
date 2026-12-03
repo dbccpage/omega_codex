@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.JointBooleanRegularization
-import combinatorics.progressions.sampling.CubeSamplerGoodRegion
+import Combinatorics.Progressions.Estimates.JointBooleanRegularization
+import Combinatorics.Progressions.Sampling.CubeSamplerGoodRegion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.formula_hitting.Evaluation
-import algebra.formula_hitting.Series
+import Algebra.FormulaHitting.Evaluation
+import Algebra.FormulaHitting.Series
 
 namespace OAI
 

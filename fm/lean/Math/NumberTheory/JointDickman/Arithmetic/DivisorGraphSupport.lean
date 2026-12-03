@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.OffDiagonalEnergy
-import number_theory.joint_dickman.amplification.ArithGraph
+import NumberTheory.JointDickman.Counting.OffDiagonalEnergy
+import NumberTheory.JointDickman.Amplification.ArithGraph
 
 namespace OAI
 

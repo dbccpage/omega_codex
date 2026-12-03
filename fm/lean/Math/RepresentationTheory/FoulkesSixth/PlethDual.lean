@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.foulkes_sixth.SymOperations
+import RepresentationTheory.FoulkesSixth.SymOperations
 
 namespace OAI
 

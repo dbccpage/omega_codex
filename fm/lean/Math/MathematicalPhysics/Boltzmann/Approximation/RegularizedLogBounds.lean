@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.collision.GaussianEstimates
-import mathematical_physics.boltzmann.collision.VelocityWeight
+import MathematicalPhysics.Boltzmann.Collision.GaussianEstimates
+import MathematicalPhysics.Boltzmann.Collision.VelocityWeight
 
 namespace OAI
 

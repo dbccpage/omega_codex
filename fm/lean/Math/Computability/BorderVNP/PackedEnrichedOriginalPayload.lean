@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedRetainedFields
-import computability.border_vnp.PackedEnrichedHistoryRecords
-import computability.border_vnp.DiagonalExternalSewEnrichedOuter
+import Computability.BorderVNP.PackedRetainedFields
+import Computability.BorderVNP.PackedEnrichedHistoryRecords
+import Computability.BorderVNP.DiagonalExternalSewEnrichedOuter
 
 /-! # The original box payload at its terminal named site
 

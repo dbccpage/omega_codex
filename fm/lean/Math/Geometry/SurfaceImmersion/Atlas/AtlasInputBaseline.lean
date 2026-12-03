@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.CompactSectionBounds
-import geometry.surface_immersion.atlas.AtlasLinearMapBounds
+import Geometry.SurfaceImmersion.Geometry.CompactSectionBounds
+import Geometry.SurfaceImmersion.Atlas.AtlasLinearMapBounds
 
 namespace OAI
 

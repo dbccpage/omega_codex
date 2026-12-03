@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.BinaryRestoreFrame
-import optimization.linear_programming.compression.ServiceTableInsert
+import Optimization.LinearProgramming.Compression.BinaryRestoreFrame
+import Optimization.LinearProgramming.Compression.ServiceTableInsert
 
 /-! The common return-frame restoration and generator insertion bytecode. -/
 namespace OAI

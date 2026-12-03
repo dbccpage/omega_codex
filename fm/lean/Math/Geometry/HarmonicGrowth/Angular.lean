@@ -1,4 +1,4 @@
-import geometry.harmonic_growth.RealForms
+import Geometry.HarmonicGrowth.RealForms
 
 namespace OAI
 

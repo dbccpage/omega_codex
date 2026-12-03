@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.complex.AntiResolution
-import algebraic_geometry.comparison.betti.SigmaCompactAntiAcyclicity
-import algebraic_geometry.comparison.betti.acyclic.ResolutionExtCalculation
-import algebraic_geometry.comparison.betti.complex.SheafCohomology
+import AlgebraicGeometry.Comparison.Betti.Complex.AntiResolution
+import AlgebraicGeometry.Comparison.Betti.SigmaCompactAntiAcyclicity
+import AlgebraicGeometry.Comparison.Betti.Acyclic.ResolutionExtCalculation
+import AlgebraicGeometry.Comparison.Betti.Complex.SheafCohomology
 
 /-! # Acyclicity Criterion -/
 

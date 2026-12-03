@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.Resolution
-import number_theory.padic_hodge.geometric_comparison.finite.AffineCechAcyclic
-import number_theory.padic_hodge.geometric_comparison.TruncatedExt
-import number_theory.padic_hodge.geometric_comparison.TotalExt
-import algebraic_geometry.comparison.betti.finite.TotalDiagonal
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.Resolution
+import NumberTheory.PadicHodge.GeometricComparison.Finite.AffineCechAcyclic
+import NumberTheory.PadicHodge.GeometricComparison.TruncatedExt
+import NumberTheory.PadicHodge.GeometricComparison.TotalExt
+import AlgebraicGeometry.Comparison.Betti.Finite.TotalDiagonal
 
 /-! # Total Acyclic -/
 

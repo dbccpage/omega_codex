@@ -1,4 +1,4 @@
-import analysis.free_group_factor.LaurentApproximation
+import Analysis.FreeGroupFactor.LaurentApproximation
 
 namespace OAI
 

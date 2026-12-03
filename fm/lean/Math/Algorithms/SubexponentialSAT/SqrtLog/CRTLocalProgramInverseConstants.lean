@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.CRTLocalProgramConstant
-import algorithms.subexponential_sat.sqrt_log.DensePolynomialProgramConstructor
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.CRTLocalProgramConstant
+import Algorithms.SubexponentialSAT.SqrtLog.DensePolynomialProgramConstructor
 
 namespace OAI.Algorithms
 

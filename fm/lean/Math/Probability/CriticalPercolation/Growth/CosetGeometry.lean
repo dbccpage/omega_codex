@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.growth.HomogeneousGeometry
-import probability.critical_percolation.growth.CosetSparseGrowth
-import probability.critical_percolation.growth.HomogeneousGrowth
+import Probability.CriticalPercolation.Growth.HomogeneousGeometry
+import Probability.CriticalPercolation.Growth.CosetSparseGrowth
+import Probability.CriticalPercolation.Growth.HomogeneousGrowth
 
 namespace OAI
 

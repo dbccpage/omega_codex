@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.SpecialPlaneRotation
+import Probability.InvariantIsing.Haar.SpecialPlaneRotation
 
 namespace OAI
 

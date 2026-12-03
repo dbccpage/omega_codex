@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.graded.BaseChange
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.Truncation
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.BaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.Truncation
 import Mathlib.RingTheory.Flat.EquationalCriterion
 import Mathlib.RingTheory.Noetherian.Basic
 

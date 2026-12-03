@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.geometry.RankedMemoProgram
-import combinatorics.edit_approximation.refinement.PhysicalDependencyRank
-import combinatorics.edit_approximation.refinement.PhysicalLocalWarmup
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.RankedMemoProgram
+import Combinatorics.EditApproximation.Refinement.PhysicalDependencyRank
+import Combinatorics.EditApproximation.Refinement.PhysicalLocalWarmup
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

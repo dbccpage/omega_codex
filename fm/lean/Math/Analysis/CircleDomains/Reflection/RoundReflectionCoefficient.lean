@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.SphereCoefficient
-import analysis.circle_domains.reflection.ReflectionCoefficientExtension
+import Analysis.CircleDomains.Topology.SphereCoefficient
+import Analysis.CircleDomains.Reflection.ReflectionCoefficientExtension
 
 namespace OAI
 

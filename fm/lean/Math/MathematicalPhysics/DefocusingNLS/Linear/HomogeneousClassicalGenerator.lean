@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalGeneratorIntegral
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalLaplacian
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalGeneratorIntegral
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalLaplacian
 
 namespace OAI
 

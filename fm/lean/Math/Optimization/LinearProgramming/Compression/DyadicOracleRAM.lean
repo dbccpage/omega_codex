@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.Bisection
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.Lattice.Bisection
+import Optimization.LinearProgramming.RAM.Array
 
 /-! ## Costed RAM execution of dyadic bisection with a sign-query subroutine
 

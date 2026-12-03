@@ -1,4 +1,4 @@
-import computability.vpvnp.EvaluatorInputBank
+import Computability.VPVNP.EvaluatorInputBank
 
 /-!
 # Saving and restoring one variable-length Schur frame field

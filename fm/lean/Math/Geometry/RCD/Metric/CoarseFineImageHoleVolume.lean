@@ -1,5 +1,5 @@
-import geometry.rcd.metric.ScaledImageHoleVolume
-import geometry.rcd.coordinates.CenteredCoordinateNorm
+import Geometry.RCD.Metric.ScaledImageHoleVolume
+import Geometry.RCD.Coordinates.CenteredCoordinateNorm
 
 namespace OAI
 

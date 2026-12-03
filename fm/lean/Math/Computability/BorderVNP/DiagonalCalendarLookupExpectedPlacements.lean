@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarPhysicalLookupPlacements
-import computability.border_vnp.DiagonalCalendarIssuedPublicationOpenRoom
+import Computability.BorderVNP.DiagonalCalendarPhysicalLookupPlacements
+import Computability.BorderVNP.DiagonalCalendarIssuedPublicationOpenRoom
 
 /-! # Native placement with the open arena at the actual geometry output address -/
 

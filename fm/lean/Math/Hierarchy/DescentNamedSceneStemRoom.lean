@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedStemOperands
-import hierarchy.DescentSceneStemPortFits
-import hierarchy.DescentResetPublicCuts
+import Hierarchy.DescentNamedStemOperands
+import Hierarchy.DescentSceneStemPortFits
+import Hierarchy.DescentResetPublicCuts
 
 namespace OAI
 /-! The stem producer fits in the address range reserved by the named reset. -/

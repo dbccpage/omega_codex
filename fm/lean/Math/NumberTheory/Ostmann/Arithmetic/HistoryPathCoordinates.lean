@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryLinearization
+import NumberTheory.Ostmann.Arithmetic.HistoryLinearization
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.free_ising.posterior.VarianceInverseLimit
-import probability.free_ising.posterior.VarianceTimeIntegral
-import probability.free_ising.stochastic.FinitePosteriorVarianceBrownian
+import Probability.FreeIsing.Posterior.VarianceInverseLimit
+import Probability.FreeIsing.Posterior.VarianceTimeIntegral
+import Probability.FreeIsing.Stochastic.FinitePosteriorVarianceBrownian
 
 namespace OAI
 

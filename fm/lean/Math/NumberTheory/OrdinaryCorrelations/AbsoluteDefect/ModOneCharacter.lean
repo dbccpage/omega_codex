@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.VerticalSeries
-import number_theory.ordinary_correlations.absolute_defect.PowerSumLe
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.VerticalSeries
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PowerSumLe
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.HashMarkedReturn
-import algorithms.subexponential_sat.sqrt_log_space.HashMassStaged
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryInput
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashMarkedReturn
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashMassStaged
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryInput
 
 /-! Runtime of the actual marked-query return depends only on words that it
 erases or returns. Preserved accumulator/source/caller words may be arbitrary;

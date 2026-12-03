@@ -1,4 +1,4 @@
-import hierarchy.ProbePublicTimes
+import Hierarchy.ProbePublicTimes
 
 namespace OAI
 /-! # Shared finite precision for the price and discrepancy ROMs in the entire catalogue -/

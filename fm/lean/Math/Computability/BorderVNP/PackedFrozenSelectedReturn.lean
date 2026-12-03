@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenSelectedSchemas
-import computability.border_vnp.PackedInheritedWorkWrapped
+import Computability.BorderVNP.PackedFrozenSelectedSchemas
+import Computability.BorderVNP.PackedInheritedWorkWrapped
 
 /-! # Returning the complete frozen root tape through a physical epoch
 

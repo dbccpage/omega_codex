@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.DerivationExtensionFactor
-import analysis.kadison_kastler.CyclicGeneratorSpan
-import analysis.kadison_kastler.CountableProjectionFamilies
+import Analysis.KadisonKastler.DerivationExtensionFactor
+import Analysis.KadisonKastler.CyclicGeneratorSpan
+import Analysis.KadisonKastler.CountableProjectionFamilies
 
 namespace OAI
 

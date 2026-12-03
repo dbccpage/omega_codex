@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.LevelEmbeddedRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PrescribedPointLift
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PointRecoveryTarget
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.LevelEmbeddedRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PrescribedPointLift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PointRecoveryTarget
 
 /-! # Recovery Data -/
 

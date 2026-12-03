@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.FlasqueBiproduct
-import algebraic_geometry.comparison.betti.complex.Extension
+import AlgebraicGeometry.Comparison.Betti.FlasqueBiproduct
+import AlgebraicGeometry.Comparison.Betti.Complex.Extension
 
 /-! # Flasque Bounded Exactness -/
 

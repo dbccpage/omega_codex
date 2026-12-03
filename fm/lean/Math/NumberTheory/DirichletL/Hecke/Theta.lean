@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.EisensteinTheta
+import NumberTheory.DirichletL.EisensteinTheta
 import Mathlib.Analysis.SpecialFunctions.Gamma.Beta
 import Mathlib.NumberTheory.LSeries.MellinEqDirichlet
 

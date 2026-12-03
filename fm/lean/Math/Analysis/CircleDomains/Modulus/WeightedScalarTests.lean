@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.ScalarWeakLimits
+import Analysis.CircleDomains.Sobolev.ScalarWeakLimits
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 namespace OAI

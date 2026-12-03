@@ -1,7 +1,7 @@
-import geometry.rcd.sobolev.ActualPoissonMass
-import geometry.rcd.metric.PositiveDistanceLocality
-import geometry.rcd.harmonic.RadialDerivativeError
-import analysis.rcd_heat.HopfTransport
+import Geometry.RCD.Sobolev.ActualPoissonMass
+import Geometry.RCD.Metric.PositiveDistanceLocality
+import Geometry.RCD.Harmonic.RadialDerivativeError
+import Analysis.RCDHeat.HopfTransport
 
 namespace OAI
 

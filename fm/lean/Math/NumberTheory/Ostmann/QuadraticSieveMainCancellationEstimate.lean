@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveMainConvolutionTail
-import number_theory.ostmann.QuadraticSieveMainRemainderEstimate
+import NumberTheory.Ostmann.QuadraticSieveMainConvolutionTail
+import NumberTheory.Ostmann.QuadraticSieveMainRemainderEstimate
 
 namespace OAI
 

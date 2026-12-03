@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PPTRegularWitness
-import number_theory.totient_asymptotic.PPTHeadSelectedGrid
+import NumberTheory.TotientAsymptotic.PPTRegularWitness
+import NumberTheory.TotientAsymptotic.PPTHeadSelectedGrid
 
 namespace OAI
 

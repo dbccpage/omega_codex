@@ -1,14 +1,14 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.modulus.NormalizedComponentShrinking
-import analysis.circle_domains.uniformization.SelectedUniformization
-import analysis.circle_domains.selection.SelectedMixedSelection
-import analysis.circle_domains.selection.PresentedRealSeed
-import analysis.circle_domains.uniformization.Conformal
-import analysis.circle_domains.selection.DenseComplementaryDust
-import analysis.circle_domains.topology.AnchoredCollarFamily
-import analysis.circle_domains.selection.ExteriorZeroAnchor
-import analysis.circle_domains.sobolev.SphereChartDerivativeDecay
-import analysis.circle_domains.modulus.PositiveCountableWeights
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Modulus.NormalizedComponentShrinking
+import Analysis.CircleDomains.Uniformization.SelectedUniformization
+import Analysis.CircleDomains.Selection.SelectedMixedSelection
+import Analysis.CircleDomains.Selection.PresentedRealSeed
+import Analysis.CircleDomains.Uniformization.Conformal
+import Analysis.CircleDomains.Selection.DenseComplementaryDust
+import Analysis.CircleDomains.Topology.AnchoredCollarFamily
+import Analysis.CircleDomains.Selection.ExteriorZeroAnchor
+import Analysis.CircleDomains.Sobolev.SphereChartDerivativeDecay
+import Analysis.CircleDomains.Modulus.PositiveCountableWeights
 
 namespace OAI
 

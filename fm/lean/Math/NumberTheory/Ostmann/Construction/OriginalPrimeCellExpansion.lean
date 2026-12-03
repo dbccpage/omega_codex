@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkPrimeAtoms
-import number_theory.ostmann.construction.HarmonicWordPriors
+import NumberTheory.Ostmann.Arithmetic.BulkPrimeAtoms
+import NumberTheory.Ostmann.Construction.HarmonicWordPriors
 
 namespace OAI
 

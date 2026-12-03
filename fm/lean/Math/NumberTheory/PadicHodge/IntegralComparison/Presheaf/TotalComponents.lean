@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.presheaf.TotalCup
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.TotalCup
 
 /-! # Total Components -/
 

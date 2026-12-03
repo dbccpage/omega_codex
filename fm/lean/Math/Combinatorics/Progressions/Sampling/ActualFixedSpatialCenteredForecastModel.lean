@@ -1,6 +1,6 @@
-import combinatorics.progressions.geometry.ActualFixedSpatialPreparedCertificate
-import combinatorics.progressions.sampling.AllocatedExternalLocalGoodForecastPath
-import combinatorics.progressions.sampling.ForecastJacobianBudget
+import Combinatorics.Progressions.Geometry.ActualFixedSpatialPreparedCertificate
+import Combinatorics.Progressions.Sampling.AllocatedExternalLocalGoodForecastPath
+import Combinatorics.Progressions.Sampling.ForecastJacobianBudget
 
 namespace OAI
 

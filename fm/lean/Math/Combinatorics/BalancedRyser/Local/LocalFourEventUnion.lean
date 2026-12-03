@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.LocalFourEvents
-import combinatorics.balanced_ryser.local.LocalKernel
+import Combinatorics.BalancedRyser.Local.LocalFourEvents
+import Combinatorics.BalancedRyser.Local.LocalKernel
 
 namespace OAI
 

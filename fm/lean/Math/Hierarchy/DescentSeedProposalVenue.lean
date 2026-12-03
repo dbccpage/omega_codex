@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedProposalExecution
-import hierarchy.DescentSeedVenueTokenPhase
+import Hierarchy.DescentSeedProposalExecution
+import Hierarchy.DescentSeedVenueTokenPhase
 
 namespace OAI
 /-! # One fixed initialization on the entire original proposal, including malformed data -/

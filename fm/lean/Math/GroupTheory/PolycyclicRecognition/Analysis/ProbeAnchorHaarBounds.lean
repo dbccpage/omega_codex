@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.ProfileChainHeightBounds
-import group_theory.polycyclic_recognition.geometry.ConeHeightMultiplier
-import group_theory.polycyclic_recognition.analysis.BasedImagePaths
+import GroupTheory.PolycyclicRecognition.Geometry.ProfileChainHeightBounds
+import GroupTheory.PolycyclicRecognition.Geometry.ConeHeightMultiplier
+import GroupTheory.PolycyclicRecognition.Analysis.BasedImagePaths
 
 namespace OAI
 

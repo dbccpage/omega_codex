@@ -1,6 +1,6 @@
-import geometry.nikodym.riemannian.VolumeMap
-import geometry.nikodym.beltrami.SmoothMetric
-import geometry.nikodym.beltrami.Volume
+import Geometry.Nikodym.Riemannian.VolumeMap
+import Geometry.Nikodym.Beltrami.SmoothMetric
+import Geometry.Nikodym.Beltrami.Volume
 
 open Set _root_.MeasureTheory Matrix
 open scoped RealInnerProductSpace ENNReal ContDiff Matrix.Norms.Elementwise

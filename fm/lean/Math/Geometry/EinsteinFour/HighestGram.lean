@@ -1,4 +1,4 @@
-import geometry.einstein_four.HighestSquare
+import Geometry.EinsteinFour.HighestSquare
 import Mathlib.LinearAlgebra.Matrix.PosDef
 
 namespace OAI

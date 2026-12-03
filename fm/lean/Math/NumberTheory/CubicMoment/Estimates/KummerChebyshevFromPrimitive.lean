@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.PrimitiveCubicPrimeEstimate
-import number_theory.cubic_moment.estimates.PrimaryPrimeEstimateTransfer
-import number_theory.cubic_moment.estimates.CubicPrimeConductorScale
+import NumberTheory.CubicMoment.Estimates.PrimitiveCubicPrimeEstimate
+import NumberTheory.CubicMoment.Estimates.PrimaryPrimeEstimateTransfer
+import NumberTheory.CubicMoment.Estimates.CubicPrimeConductorScale
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.regularity.NormalisedPartialCutoff
+import Analysis.VlasovMaxwell.Regularity.NormalisedPartialCutoff
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.LocalCoefficient
-import probability.sk_gap.localization.Operation
+import Probability.SKGap.Localization.LocalCoefficient
+import Probability.SKGap.Localization.Operation
 
 namespace OAI
 

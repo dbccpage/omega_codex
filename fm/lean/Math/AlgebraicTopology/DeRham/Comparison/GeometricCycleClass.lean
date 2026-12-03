@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.GeometricCycleTrace
-import algebraic_topology.de_rham.comparison.RegularAmbientCohomology
-import algebraic_topology.duality.poincare.CompactSupportAnd
+import AlgebraicTopology.DeRham.Comparison.GeometricCycleTrace
+import AlgebraicTopology.DeRham.Comparison.RegularAmbientCohomology
+import AlgebraicTopology.Duality.Poincare.CompactSupportAnd
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 
 /-! # Geometric Cycle Class -/

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.ChartedTrialMajorants
+import Geometry.SurfaceImmersion.Atlas.ChartedTrialMajorants
 
 namespace OAI
 

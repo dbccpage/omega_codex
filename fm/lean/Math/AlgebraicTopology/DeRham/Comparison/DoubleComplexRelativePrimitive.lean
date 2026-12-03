@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.DoubleComplexQuasiIso
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexQuasiIso
 
 /-! # Double Complex Relative Primitive -/
 

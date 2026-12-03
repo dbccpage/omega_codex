@@ -1,5 +1,5 @@
-import probability.sle.loewner.InitialInverseRange
-import probability.sle.loewner.SlitChartFarHeight
+import Probability.SLE.Loewner.InitialInverseRange
+import Probability.SLE.Loewner.SlitChartFarHeight
 import TauCeti.Analysis.Complex.Conformal.Inverse.Function
 
 namespace OAI

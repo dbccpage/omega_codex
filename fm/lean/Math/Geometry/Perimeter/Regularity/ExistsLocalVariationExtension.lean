@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.SmoothLayerSumBounds
+import Geometry.Perimeter.Regularity.SmoothLayerSumBounds
 
 namespace OAI
 

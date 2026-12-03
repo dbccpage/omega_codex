@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.ReturnTowerCoverage
+import NumberTheory.DukePrimeDegree.Dynamics.ReturnTowerCoverage
 import Mathlib.Topology.Compactness.Compact
 
 namespace OAI

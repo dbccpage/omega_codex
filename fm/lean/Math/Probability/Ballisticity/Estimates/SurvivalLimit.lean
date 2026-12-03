@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.SurvivalConditional
+import Probability.Ballisticity.Estimates.SurvivalConditional
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.CechIso
-import number_theory.padic_hodge.integral_comparison.small.PresheafConeCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.FrameCech
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.CechIso
+import NumberTheory.PadicHodge.IntegralComparison.Small.PresheafConeCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.FrameCech
 
 /-! # Intrinsic Cone Coordinates -/
 

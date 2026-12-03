@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaShortOuterWindow
-import number_theory.cubic_moment.estimates.RestrictedNoStopWindow
+import NumberTheory.CubicMoment.Theta.CubicThetaShortOuterWindow
+import NumberTheory.CubicMoment.Estimates.RestrictedNoStopWindow
 
 namespace OAI
 

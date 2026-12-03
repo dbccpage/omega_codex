@@ -1,4 +1,4 @@
-import analysis.pde.energy.Comparison
+import Analysis.PDE.Energy.Comparison
 
 /-! Smooth defining-function cutoffs, including a uniformly bounded scaled
 normal derivative. These are used for tangential-flux integration by parts. -/

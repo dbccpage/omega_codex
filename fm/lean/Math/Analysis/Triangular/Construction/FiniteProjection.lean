@@ -1,4 +1,4 @@
-import analysis.triangular.construction.TailCoordinates
+import Analysis.Triangular.Construction.TailCoordinates
 
 namespace OAI
 

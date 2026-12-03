@@ -1,4 +1,4 @@
-import analysis.o_infinity.ClockCocycleFamily
+import Analysis.OInfinity.ClockCocycleFamily
 
 namespace OAI
 

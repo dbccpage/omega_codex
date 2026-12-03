@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.conductivity.branching.PhysicalBlockEnergySum
-import analysis.conductivity.variational.CompletePhysicalAttachment
-import analysis.conductivity.flux.PhysicalEndSmoothGreen
-import analysis.conductivity.variational.PhysicalSmoothTest
-import analysis.conductivity.sobolev.CentralPhysicalEnergy
+import Analysis.Conductivity.Branching.PhysicalBlockEnergySum
+import Analysis.Conductivity.Variational.CompletePhysicalAttachment
+import Analysis.Conductivity.Flux.PhysicalEndSmoothGreen
+import Analysis.Conductivity.Variational.PhysicalSmoothTest
+import Analysis.Conductivity.Sobolev.CentralPhysicalEnergy
 
 namespace OAI
 

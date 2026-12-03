@@ -1,9 +1,9 @@
-import hierarchy.ProtocolRAMBoughtMaxMetric
-import hierarchy.TaggedWideWindowLayout
-import hierarchy.ProbeFixedWideTerminal
-import hierarchy.TaggedWideTransportMask
-import hierarchy.TaggedWideFundedAnchors
-import hierarchy.ProtocolRAMPruneFlag
+import Hierarchy.ProtocolRAMBoughtMaxMetric
+import Hierarchy.TaggedWideWindowLayout
+import Hierarchy.ProbeFixedWideTerminal
+import Hierarchy.TaggedWideTransportMask
+import Hierarchy.TaggedWideFundedAnchors
+import Hierarchy.ProtocolRAMPruneFlag
 
 namespace OAI
 /-! # Original held advice and output banks of both purchased-window programs -/

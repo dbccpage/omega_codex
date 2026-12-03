@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.EtaleHomDerivation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EtaleHomDerivation
 import Mathlib.Algebra.Category.CommAlgCat.Basic
 import Mathlib.Algebra.Category.ModuleCat.Basic
 

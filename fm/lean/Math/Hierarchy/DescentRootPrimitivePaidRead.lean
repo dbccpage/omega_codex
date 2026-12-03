@@ -1,4 +1,4 @@
-import hierarchy.DescentPostedPaidActors
+import Hierarchy.DescentPostedPaidActors
 
 namespace OAI
 /-! # Reading the reset's funded column in the primitive birth chart -/

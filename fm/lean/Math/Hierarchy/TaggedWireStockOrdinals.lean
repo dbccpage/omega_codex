@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedAttemptStates
-import hierarchy.TaggedWireAttemptBalances
-import hierarchy.TaggedWireGoodsDistinct
+import Hierarchy.ProbeFixedAttemptStates
+import Hierarchy.TaggedWireAttemptBalances
+import Hierarchy.TaggedWireGoodsDistinct
 
 namespace OAI
 /-! # Native stock words collect onto their genuine center-to-center physical chords -/

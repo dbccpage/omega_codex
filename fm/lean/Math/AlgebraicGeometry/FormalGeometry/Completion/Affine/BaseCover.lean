@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.finite_torsor.Glued
-import algebraic_geometry.formal_geometry.completion.pro_etale.OpenCover
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.Glued
+import AlgebraicGeometry.FormalGeometry.Completion.ProEtale.OpenCover
 
 /-! # Base Cover -/
 

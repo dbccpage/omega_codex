@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.UnipotentExponentialHaar
+import NumberTheory.ArithmeticGroups.Lattices.UnipotentExponentialHaar
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 
 /-! # Unipotent Exponential Inverse Measure -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.proper.AffineBaseChange
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.AffineBaseChange
 
 /-! # Product Open -/
 

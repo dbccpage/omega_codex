@@ -1,9 +1,9 @@
-import number_theory.jacobsthal.estimates.FirstIsolatedPosition
-import number_theory.jacobsthal.estimates.IsolatedSourceScales
-import number_theory.jacobsthal.estimates.LargeGapCountErrors
-import number_theory.jacobsthal.estimates.ReferenceIsolatedExclusion
-import number_theory.jacobsthal.paths.ExpandedHardCapture
-import number_theory.jacobsthal.primes.IsolatedRealPrimeRange
+import NumberTheory.Jacobsthal.Estimates.FirstIsolatedPosition
+import NumberTheory.Jacobsthal.Estimates.IsolatedSourceScales
+import NumberTheory.Jacobsthal.Estimates.LargeGapCountErrors
+import NumberTheory.Jacobsthal.Estimates.ReferenceIsolatedExclusion
+import NumberTheory.Jacobsthal.Paths.ExpandedHardCapture
+import NumberTheory.Jacobsthal.Primes.IsolatedRealPrimeRange
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.WindowPolynomialBounds
-import number_theory.two_point.bounds.RoughShiftBoundary
+import NumberTheory.TwoPoint.Bounds.WindowPolynomialBounds
+import NumberTheory.TwoPoint.Bounds.RoughShiftBoundary
 
 namespace OAI
 

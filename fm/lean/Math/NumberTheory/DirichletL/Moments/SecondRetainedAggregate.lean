@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.SecondSourceFrequency
+import NumberTheory.DirichletL.Moments.SecondSourceFrequency
 
 namespace OAI
 

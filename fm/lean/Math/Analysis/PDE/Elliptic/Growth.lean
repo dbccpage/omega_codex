@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.LocalizedABP
-import analysis.pde.elliptic.GaussianBarrier
+import Analysis.PDE.Elliptic.LocalizedABP
+import Analysis.PDE.Elliptic.GaussianBarrier
 
 open Set _root_.MeasureTheory _root_.MeasureTheory.Measure
 noncomputable section

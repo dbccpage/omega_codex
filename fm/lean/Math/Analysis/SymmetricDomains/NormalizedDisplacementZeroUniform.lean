@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.HolomorphicNearIdLower
+import Analysis.SymmetricDomains.HolomorphicNearIdLower
 
 namespace OAI
 

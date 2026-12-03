@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.bounded_hochschild.PathWords
+import Analysis.BoundedHochschild.PathWords
 
 namespace OAI
 

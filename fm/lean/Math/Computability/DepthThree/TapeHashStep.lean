@@ -1,4 +1,4 @@
-import computability.depth_three.TapeNaturalAccess
+import Computability.DepthThree.TapeNaturalAccess
 
 namespace OAI
 

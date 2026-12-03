@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.MatrixProductCentral
+import Analysis.KadisonKastler.MatrixProductCentral
 
 namespace OAI
 

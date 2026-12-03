@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.TypeICompleted
-import number_theory.cubic_moment.estimates.MellinWeightFamily
+import NumberTheory.CubicMoment.Estimates.TypeICompleted
+import NumberTheory.CubicMoment.Estimates.MellinWeightFamily
 
 namespace OAI
 

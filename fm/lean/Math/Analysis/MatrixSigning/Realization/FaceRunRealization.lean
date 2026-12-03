@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.optimization.Transition
-import analysis.matrix_signing.realization.FaceChoiceRealization
-import analysis.matrix_signing.realization.DependentBranchRealization
+import Analysis.MatrixSigning.Optimization.Transition
+import Analysis.MatrixSigning.Realization.FaceChoiceRealization
+import Analysis.MatrixSigning.Realization.DependentBranchRealization
 
 namespace OAI
 

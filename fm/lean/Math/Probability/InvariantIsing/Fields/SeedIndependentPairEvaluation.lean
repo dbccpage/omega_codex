@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.SeedPairRecursion
-import probability.invariant_ising.core.PairProductShuffle
+import Probability.InvariantIsing.Fields.SeedPairRecursion
+import Probability.InvariantIsing.Core.PairProductShuffle
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import information_theory.entanglement.ConditionalUpdate
+import InformationTheory.Entanglement.ConditionalUpdate
 
 namespace OAI
 

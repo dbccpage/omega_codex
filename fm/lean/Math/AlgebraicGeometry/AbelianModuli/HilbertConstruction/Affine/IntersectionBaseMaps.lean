@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.AffineIntersection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.AffineIntersection
 
 /-! # Intersection Base Maps -/
 

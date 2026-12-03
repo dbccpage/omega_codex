@@ -1,5 +1,5 @@
-import probability.switch_chain.CrossToggleGain
-import probability.switch_chain.PairAffineInteraction
+import Probability.SwitchChain.CrossToggleGain
+import Probability.SwitchChain.PairAffineInteraction
 
 namespace OAI
 

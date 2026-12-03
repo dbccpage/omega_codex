@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.GramFrequencyConvergence
-import number_theory.dirichlet_l.detector.GramNonzeroFrequency
-import number_theory.dirichlet_l.detector.LowGramDiagonal
+import NumberTheory.DirichletL.Detector.GramFrequencyConvergence
+import NumberTheory.DirichletL.Detector.GramNonzeroFrequency
+import NumberTheory.DirichletL.Detector.LowGramDiagonal
 
 namespace OAI
 

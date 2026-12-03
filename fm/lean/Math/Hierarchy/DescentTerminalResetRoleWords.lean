@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalRoleBirthWords
-import hierarchy.DescentSliceFields
-import hierarchy.DescentResetTerminalNodeFields
+import Hierarchy.DescentTerminalRoleBirthWords
+import Hierarchy.DescentSliceFields
+import Hierarchy.DescentResetTerminalNodeFields
 
 namespace OAI
 /-! # The installed reset program's actual per-operand lane geometry determines its scalar header -/

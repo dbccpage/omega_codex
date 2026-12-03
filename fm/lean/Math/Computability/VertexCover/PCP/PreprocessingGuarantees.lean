@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.pcp.GraphGap
-import computability.vertex_cover.pcp.PreprocessingRegularSoundness
-import computability.vertex_cover.pcp.PreprocessingTableSpectral
+import Computability.VertexCover.PCP.GraphGap
+import Computability.VertexCover.PCP.PreprocessingRegularSoundness
+import Computability.VertexCover.PCP.PreprocessingTableSpectral
 
 namespace OAI
 

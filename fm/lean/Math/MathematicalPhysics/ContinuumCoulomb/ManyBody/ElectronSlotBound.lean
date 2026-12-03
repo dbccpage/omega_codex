@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.CoreOrbitalProjection
-import mathematical_physics.continuum_coulomb.one_particle.OneElectronCoordinates
-import analysis.coulomb_radii.field_analysis.WedgeMultiplicity
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoreOrbitalProjection
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.OneElectronCoordinates
+import Analysis.CoulombRadii.FieldAnalysis.WedgeMultiplicity
 
 namespace OAI
 

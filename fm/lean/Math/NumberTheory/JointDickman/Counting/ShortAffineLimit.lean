@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.ShortAffineDyadic
-import number_theory.joint_dickman.analysis.MellinShortLimit
+import NumberTheory.JointDickman.Counting.ShortAffineDyadic
+import NumberTheory.JointDickman.Analysis.MellinShortLimit
 
 namespace OAI
 

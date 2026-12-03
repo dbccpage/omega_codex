@@ -1,6 +1,6 @@
-import probability.posterior_replicas.geometry.DensityBinsGeometry
-import probability.posterior_replicas.geometry.LabelConvolution
-import probability.posterior_replicas.measures.ReferenceMoments
+import Probability.PosteriorReplicas.Geometry.DensityBinsGeometry
+import Probability.PosteriorReplicas.Geometry.LabelConvolution
+import Probability.PosteriorReplicas.Measures.ReferenceMoments
 
 namespace OAI
 

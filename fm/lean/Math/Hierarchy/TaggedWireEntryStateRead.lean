@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireEntryNative
+import Hierarchy.TaggedWireEntryNative
 
 namespace OAI
 /-! # Every actual first party state is recovered from its placed public words -/

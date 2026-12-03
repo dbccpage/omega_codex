@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMCatalystArchiveRun
-import hierarchy.ProtocolRAMCatalystArchiveSpace
-import hierarchy.ProtocolRAMCoreRouteCost
-import hierarchy.ProtocolRAMCoreCatalogueBudget
+import Hierarchy.ProtocolRAMCatalystArchiveRun
+import Hierarchy.ProtocolRAMCatalystArchiveSpace
+import Hierarchy.ProtocolRAMCoreRouteCost
+import Hierarchy.ProtocolRAMCoreCatalogueBudget
 
 namespace OAI
 /-! # Extra CPU text and native time for chronological owners and the actual route-index columns -/

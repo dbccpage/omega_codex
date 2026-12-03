@@ -1,5 +1,5 @@
-import computability.border_vnp.LabelIndexTrialRoom
-import computability.border_vnp.CubeLabelISAPassRoom
+import Computability.BorderVNP.LabelIndexTrialRoom
+import Computability.BorderVNP.CubeLabelISAPassRoom
 
 /-! # Static words of the indexed label chooser at every cell and bin -/
 

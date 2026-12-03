@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.CutSpaces
+import Combinatorics.Hamiltonian.CutSpaces
 
 namespace OAI
 

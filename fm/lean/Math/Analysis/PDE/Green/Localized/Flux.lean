@@ -1,5 +1,5 @@
-import analysis.pde.green.WeightedFlux
-import analysis.pde.green.localized.Divergence
+import Analysis.PDE.Green.WeightedFlux
+import Analysis.PDE.Green.Localized.Divergence
 
 /-! Quantitative small-flux estimates localized to an active time test. -/
 

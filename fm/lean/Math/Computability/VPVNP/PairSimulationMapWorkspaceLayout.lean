@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationMapWorkspace
+import Computability.VPVNP.PairSimulationMapWorkspace
 
 /-!
 # Consecutive scratch regions for a native map call

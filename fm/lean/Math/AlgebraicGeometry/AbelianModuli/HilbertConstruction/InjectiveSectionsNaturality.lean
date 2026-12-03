@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.RestrictedSectionsNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.CohomologyExcision
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RestrictedSectionsNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.CohomologyExcision
 
 /-! # Injective Sections Naturality -/
 

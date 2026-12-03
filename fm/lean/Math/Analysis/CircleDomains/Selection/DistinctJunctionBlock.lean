@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.ApproximateFiniteConcatenation
-import analysis.circle_domains.selection.SingleDustJunction
+import Analysis.CircleDomains.Selection.ApproximateFiniteConcatenation
+import Analysis.CircleDomains.Selection.SingleDustJunction
 
 namespace OAI
 

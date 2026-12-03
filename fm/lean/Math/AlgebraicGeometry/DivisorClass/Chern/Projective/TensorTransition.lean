@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective.WeightedTransition
-import algebraic_geometry.divisor_class.chern.projective.TensorDivergence
+import AlgebraicGeometry.DivisorClass.Chern.Projective.WeightedTransition
+import AlgebraicGeometry.DivisorClass.Chern.Projective.TensorDivergence
 
 /-! # Tensor Transition -/
 

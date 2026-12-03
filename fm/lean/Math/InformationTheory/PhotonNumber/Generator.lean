@@ -1,4 +1,4 @@
-import information_theory.photon_number.BeamForms
+import InformationTheory.PhotonNumber.BeamForms
 
 namespace OAI
 

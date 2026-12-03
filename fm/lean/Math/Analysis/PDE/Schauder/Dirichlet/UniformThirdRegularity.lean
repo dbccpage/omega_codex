@@ -1,5 +1,5 @@
-import analysis.pde.schauder.boundary.PathThird
-import analysis.pde.dirichlet.path.ThirdRegularity
+import Analysis.PDE.Schauder.Boundary.PathThird
+import Analysis.PDE.Dirichlet.Path.ThirdRegularity
 
 noncomputable section
 open Set Module

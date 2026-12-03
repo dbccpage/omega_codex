@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.TensorSpace
-import representation_theory.theta.adelic.QuadraticIntegralCoefficients
+import RepresentationTheory.Weil.AdelicSplitting.TensorSpace
+import RepresentationTheory.Theta.Adelic.QuadraticIntegralCoefficients
 
 /-! # Integral Frame Coordinates -/
 

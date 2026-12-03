@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenTapeSave
-import computability.border_vnp.PackedFrozenTapeRound
-import computability.border_vnp.PackedInheritedWorkNames
+import Computability.BorderVNP.PackedFrozenTapeSave
+import Computability.BorderVNP.PackedFrozenTapeRound
+import Computability.BorderVNP.PackedInheritedWorkNames
 
 /-! # Executable child history carry on the physical saved site rectangle
 

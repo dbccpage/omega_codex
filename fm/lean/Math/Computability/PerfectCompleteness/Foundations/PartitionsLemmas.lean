@@ -12,7 +12,7 @@ import Mathlib.LinearAlgebra.Span.Basic
 import Mathlib.Logic.Function.Basic
 import Mathlib.SetTheory.Cardinal.Finite
 import Mathlib.Tactic.Abel
-import computability.unique_games.reduction.BinaryLinear
+import Computability.UniqueGames.Reduction.BinaryLinear
 
 namespace OAI
 

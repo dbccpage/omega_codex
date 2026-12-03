@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.HighRowsCentralRamifiedQuotient
-import number_theory.dirichlet_l.prime_rows.SelectedBounds
+import NumberTheory.DirichletL.Detector.HighRowsCentralRamifiedQuotient
+import NumberTheory.DirichletL.PrimeRows.SelectedBounds
 
 namespace OAI
 

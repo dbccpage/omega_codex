@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalExternalFinePack
+import Computability.BorderVNP.DiagonalExternalFinePack
 
 /-! # Independent private choices inside each repeated input tile -/
 

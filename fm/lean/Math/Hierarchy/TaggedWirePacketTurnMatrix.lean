@@ -1,7 +1,7 @@
-import hierarchy.TaggedWirePacketTurnRows
-import hierarchy.TaggedWirePacketPortBits
-import hierarchy.TaggedWireTurnStartRead
-import hierarchy.TaggedWireTurnSparseMatrix
+import Hierarchy.TaggedWirePacketTurnRows
+import Hierarchy.TaggedWirePacketPortBits
+import Hierarchy.TaggedWireTurnStartRead
+import Hierarchy.TaggedWireTurnSparseMatrix
 
 namespace OAI
 /-! # The installed strip router evaluated on its actual native packet turn fields -/

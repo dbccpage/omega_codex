@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.CanonicalDirections
-import computability.perfect_completeness.foundations.CutContinuationAveraging
-import computability.perfect_completeness.foundations.HierarchicalFrozenTablesLemmas
+import Computability.PerfectCompleteness.Foundations.CanonicalDirections
+import Computability.PerfectCompleteness.Foundations.CutContinuationAveraging
+import Computability.PerfectCompleteness.Foundations.HierarchicalFrozenTablesLemmas
 
 namespace OAI
 

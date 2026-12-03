@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.sphere.surface.Pull
-import linear_algebra.matrix_exponent.sphere.surface.Ledger
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Pull
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Ledger
 
 /-! # A crossing in two adjacent cells -/
 

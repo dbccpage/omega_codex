@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.analysis.CubePerm
+import Computability.MaxCut.Analysis.CubePerm
 
 namespace OAI
 

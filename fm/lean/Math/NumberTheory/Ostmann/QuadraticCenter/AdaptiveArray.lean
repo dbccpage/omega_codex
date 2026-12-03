@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.AdaptiveArrayNearest
-import number_theory.ostmann.quadratic_center.AdaptiveArrayReduction
+import NumberTheory.Ostmann.QuadraticCenter.AdaptiveArrayNearest
+import NumberTheory.Ostmann.QuadraticCenter.AdaptiveArrayReduction
 
 namespace OAI
 

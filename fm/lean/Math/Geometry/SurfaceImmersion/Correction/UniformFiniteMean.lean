@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.FiniteMean
+import Geometry.Immersion.ClosedSurface.FiniteMean
 
 namespace OAI
 

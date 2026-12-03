@@ -1,6 +1,6 @@
 import Mathlib.Tactic
-import three_flat.BitNetworkGlue
-import three_flat.LocalTableNetwork
+import ThreeFlat.BitNetworkGlue
+import ThreeFlat.LocalTableNetwork
 
 namespace OAI
 /-! # An optional local tensor factor at each public slot

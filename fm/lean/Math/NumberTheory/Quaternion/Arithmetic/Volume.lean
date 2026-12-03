@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.Discrete
-import number_theory.arithmetic_groups.lattices.compact.QuotientLattice
+import NumberTheory.Quaternion.Arithmetic.Discrete
+import NumberTheory.ArithmeticGroups.Lattices.Compact.QuotientLattice
 
 /-! # Volume -/
 

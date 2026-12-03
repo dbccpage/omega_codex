@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.counting.CompanionWarmStart
+import Combinatorics.ContingencyTables.Counting.CompanionWarmStart
 
 namespace OAI
 

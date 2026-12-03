@@ -1,7 +1,7 @@
-import probability.free_ising.estimates.NNRealArtanhFormula
-import probability.free_ising.estimates.ProgressiveTimePrimitive
-import probability.free_ising.martingales.BoundedMartingaleDriftEnergy
-import probability.free_ising.trees.InnovationPathMap
+import Probability.FreeIsing.Estimates.NNRealArtanhFormula
+import Probability.FreeIsing.Estimates.ProgressiveTimePrimitive
+import Probability.FreeIsing.Martingales.BoundedMartingaleDriftEnergy
+import Probability.FreeIsing.Trees.InnovationPathMap
 
 namespace OAI
 

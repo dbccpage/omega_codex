@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.tensors.TerminalRelabel
+import LinearAlgebra.MatrixFields.Tensors.TerminalRelabel
 
 namespace OAI
 

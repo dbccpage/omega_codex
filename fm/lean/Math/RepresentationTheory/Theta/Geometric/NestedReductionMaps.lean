@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.affine.TestMaps
+import RepresentationTheory.Theta.Geometric.Affine.TestMaps
 import Mathlib.RingTheory.Ideal.Quotient.Nilpotent
 
 /-! # Nested Reduction Maps -/

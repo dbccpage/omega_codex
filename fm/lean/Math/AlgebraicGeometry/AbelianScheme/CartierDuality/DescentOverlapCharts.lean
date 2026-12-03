@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.IntrinsicInvariantDescent
-import algebraic_geometry.picard.poincare_bundle.ordinary.OpenInvariant
+import AlgebraicGeometry.AbelianScheme.CartierDuality.IntrinsicInvariantDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.OpenInvariant
 
 /-! # Descent Overlap Charts -/
 

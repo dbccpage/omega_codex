@@ -1,6 +1,6 @@
-import computability.near_square_root.FixedCandidateCRTBudget
-import computability.near_square_root.CRTTableNativePlanSpec
-import computability.near_square_root.PermutationLayoutMask
+import Computability.NearSquareRoot.FixedCandidateCRTBudget
+import Computability.NearSquareRoot.CRTTableNativePlanSpec
+import Computability.NearSquareRoot.PermutationLayoutMask
 
 /-! # Admission of concrete CRT target batches to the native sparse mask -/
 

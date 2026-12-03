@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.OccupationParameters
+import Probability.Ballisticity.Estimates.OccupationParameters
 
 namespace OAI
 

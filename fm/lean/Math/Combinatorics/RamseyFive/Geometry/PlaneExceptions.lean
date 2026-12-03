@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.probability.DimensionThreeSmallAmbient
-import combinatorics.ramsey_five.geometry.Peeling
-import combinatorics.ramsey_five.probability.DimensionTwoIntegrals
-import combinatorics.ramsey_five.geometry.PlaneExceptionScalars
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Probability.DimensionThreeSmallAmbient
+import Combinatorics.RamseyFive.Geometry.Peeling
+import Combinatorics.RamseyFive.Probability.DimensionTwoIntegrals
+import Combinatorics.RamseyFive.Geometry.PlaneExceptionScalars
 
 namespace OAI
 

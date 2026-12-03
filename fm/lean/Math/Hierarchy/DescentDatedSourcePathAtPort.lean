@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSourcePathHeaders
-import hierarchy.DescentOrdinaryCompactPeerRank
+import Hierarchy.DescentDatedSourcePathHeaders
+import Hierarchy.DescentOrdinaryCompactPeerRank
 
 namespace OAI
 /-! # The source rotor step recorded in an actual inherited operand -/

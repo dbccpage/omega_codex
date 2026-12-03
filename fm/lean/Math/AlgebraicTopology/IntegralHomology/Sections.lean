@@ -1,4 +1,4 @@
-import geometry.complex_bundle.Sections
+import Geometry.ComplexBundle.Sections
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 import Mathlib.Algebra.Category.ModuleCat.Colimits
 import Mathlib.AlgebraicTopology.SingularHomology.HomotopyInvariance

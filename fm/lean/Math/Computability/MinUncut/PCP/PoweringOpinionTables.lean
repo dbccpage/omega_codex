@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.pcp.PoweringReturn
+import Computability.MinUncut.PCP.PoweringReturn
 
 namespace OAI
 

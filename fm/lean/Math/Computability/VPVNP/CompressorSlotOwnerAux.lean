@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorSlotOwnerAgreement
-import computability.vpvnp.CompressorSlotOwnerRuns
+import Computability.VPVNP.CompressorSlotOwnerAgreement
+import Computability.VPVNP.CompressorSlotOwnerRuns
 
 /-!
 # Native initialization of the auxiliary endpoint owner tables

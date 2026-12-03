@@ -1,6 +1,6 @@
-import algebra.depth_five.LowerParameters
-import algebra.depth_five.ScheduleIntervals
-import algebra.depth_five.ScheduleInterior
+import Algebra.DepthFive.LowerParameters
+import Algebra.DepthFive.ScheduleIntervals
+import Algebra.DepthFive.ScheduleInterior
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.split_tangent.RationalFamilies
-import geometry.split_tangent.Basic
-import geometry.split_tangent.FormalBoxes
+import Geometry.SplitTangent.RationalFamilies
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.FormalBoxes
 
 namespace OAI
 

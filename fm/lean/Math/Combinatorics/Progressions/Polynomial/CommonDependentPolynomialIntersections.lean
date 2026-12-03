@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.MarkedShiftGeneratorBounds
+import Combinatorics.Progressions.Estimates.MarkedShiftGeneratorBounds
 
 namespace OAI
 

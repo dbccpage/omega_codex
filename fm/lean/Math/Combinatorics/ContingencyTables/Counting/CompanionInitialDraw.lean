@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.InitialFactorialBits
-import combinatorics.contingency_tables.transport.RealKernelApproximation
+import Combinatorics.ContingencyTables.Machines.InitialFactorialBits
+import Combinatorics.ContingencyTables.Transport.RealKernelApproximation
 
 namespace OAI
 

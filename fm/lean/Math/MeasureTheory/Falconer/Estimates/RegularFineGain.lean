@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.RegularRefinementPreparation
-import measure_theory.falconer.estimates.RegularRefinementContradiction
+import MeasureTheory.Falconer.Estimates.RegularRefinementPreparation
+import MeasureTheory.Falconer.Estimates.RegularRefinementContradiction
 
 namespace OAI
 

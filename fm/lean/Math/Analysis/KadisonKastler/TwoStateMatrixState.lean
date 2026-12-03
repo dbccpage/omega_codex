@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TwoStateMatrixAlgebra
-import analysis.kadison_kastler.ProductStateCentralizer
+import Analysis.KadisonKastler.TwoStateMatrixAlgebra
+import Analysis.KadisonKastler.ProductStateCentralizer
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.ScalarAbsorption
-import geometry.rcd.metric.VolumeBudget
+import Geometry.RCD.Sobolev.ScalarAbsorption
+import Geometry.RCD.Metric.VolumeBudget
 
 namespace OAI
 

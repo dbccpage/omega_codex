@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.AmbientInverse
-import algebraic_geometry.cycle_class.thom.ImageInvariant
-import algebraic_geometry.cycle_class.thom.open.ImageComplement
+import AlgebraicGeometry.CycleClass.Thom.AmbientInverse
+import AlgebraicGeometry.CycleClass.Thom.ImageInvariant
+import AlgebraicGeometry.CycleClass.Thom.Open.ImageComplement
 
 /-! # Ambient Image -/
 

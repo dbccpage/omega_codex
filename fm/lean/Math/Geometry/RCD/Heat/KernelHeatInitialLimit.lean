@@ -1,4 +1,4 @@
-import geometry.rcd.heat.KernelHeatSharpLipschitz
+import Geometry.RCD.Heat.KernelHeatSharpLipschitz
 
 namespace OAI
 

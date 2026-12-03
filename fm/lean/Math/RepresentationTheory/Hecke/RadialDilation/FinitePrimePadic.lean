@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.FinitePrimeProduct
-import representation_theory.hecke.radial_dilation.SymplecticMapComp
+import RepresentationTheory.Hecke.RadialDilation.FinitePrimeProduct
+import RepresentationTheory.Hecke.RadialDilation.SymplecticMapComp
 
 /-! # Finite Prime Padic -/
 

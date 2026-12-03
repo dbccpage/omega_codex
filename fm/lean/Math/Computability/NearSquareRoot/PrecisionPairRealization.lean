@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionPairTables
-import computability.integer_multiplication.brief.Blot
+import Computability.NearSquareRoot.PrecisionPairTables
+import Computability.IntegerMultiplication.Brief.Blot
 
 /-! # Polynomial-tape implementation of the rational local phase tables
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISAScheduleClockRuns
-import computability.border_vnp.RoutingISAScheduleClockCube
+import Computability.BorderVNP.RoutingISAScheduleClockRuns
+import Computability.BorderVNP.RoutingISAScheduleClockCube
 
 /-! # Uniform physical grouping and cube clocks
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.circuits.CircuitIsolation
-import number_theory.two_point.bounds.IndependentSampling
+import NumberTheory.TwoPoint.Circuits.CircuitIsolation
+import NumberTheory.TwoPoint.Bounds.IndependentSampling
 
 namespace OAI
 

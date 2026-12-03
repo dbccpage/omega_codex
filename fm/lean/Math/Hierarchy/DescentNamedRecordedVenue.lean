@@ -1,6 +1,6 @@
-import hierarchy.DescentRecordedVenueGeometry
-import hierarchy.DescentNamedResetOutput
-import hierarchy.DescentExteriorStaticHops
+import Hierarchy.DescentRecordedVenueGeometry
+import Hierarchy.DescentNamedResetOutput
+import Hierarchy.DescentExteriorStaticHops
 
 namespace OAI
 /-! # The permanent date uses the precise shape, capacities, pitches and host order of its reached reset -/

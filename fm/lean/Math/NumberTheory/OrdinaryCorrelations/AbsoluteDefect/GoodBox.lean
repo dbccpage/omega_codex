@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.ordinary_correlations.absolute_defect.SourceProductSmall
-import number_theory.ordinary_correlations.absolute_defect.MeanC
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SourceProductSmall
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.MeanC
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ConstituentScheduledNext
-import number_theory.ostmann.construction.ConstituentGuardedCopiedAmplitude
-import number_theory.ostmann.construction.CopiedAmplitudeFubini
+import NumberTheory.Ostmann.Construction.ConstituentScheduledNext
+import NumberTheory.Ostmann.Construction.ConstituentGuardedCopiedAmplitude
+import NumberTheory.Ostmann.Construction.CopiedAmplitudeFubini
 
 namespace OAI
 

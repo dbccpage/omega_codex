@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalAdmittedSourceCuts
-import computability.border_vnp.DiagonalSelectedLookupFrame
+import Computability.BorderVNP.DiagonalAdmittedSourceCuts
+import Computability.BorderVNP.DiagonalSelectedLookupFrame
 
 /-! # A single lookup publication for each member of the admitted broadcast family -/
 

@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalCanonicalFragmentPlacements
-import computability.border_vnp.DiagonalMatchingHostTables
-import computability.border_vnp.DiagonalOwnedWriterCellWord
-import computability.border_vnp.DiagonalPinnedPlacementKeys
-import computability.border_vnp.DiagonalOwnedReportSourceWords
-import computability.border_vnp.DiagonalExternalFragmentNativeWords
+import Computability.BorderVNP.DiagonalCanonicalFragmentPlacements
+import Computability.BorderVNP.DiagonalMatchingHostTables
+import Computability.BorderVNP.DiagonalOwnedWriterCellWord
+import Computability.BorderVNP.DiagonalPinnedPlacementKeys
+import Computability.BorderVNP.DiagonalOwnedReportSourceWords
+import Computability.BorderVNP.DiagonalExternalFragmentNativeWords
 
 /-! # The actual signed source words before the argument writer -/
 

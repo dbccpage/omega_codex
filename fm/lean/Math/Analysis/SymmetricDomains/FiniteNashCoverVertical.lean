@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.FiniteNashCoverAffine
-import analysis.symmetric_domains.VerticalPieceBasePolynomial
+import Analysis.SymmetricDomains.FiniteNashCoverAffine
+import Analysis.SymmetricDomains.VerticalPieceBasePolynomial
 
 namespace OAI
 

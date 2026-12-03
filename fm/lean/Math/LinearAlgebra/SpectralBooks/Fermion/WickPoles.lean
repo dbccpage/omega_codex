@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.fermion.WickOrder
-import linear_algebra.spectral_books.fermion.FermionFactor
+import LinearAlgebra.SpectralBooks.Fermion.WickOrder
+import LinearAlgebra.SpectralBooks.Fermion.FermionFactor
 
 /-! # Pole orders of partial Wick contractions
 

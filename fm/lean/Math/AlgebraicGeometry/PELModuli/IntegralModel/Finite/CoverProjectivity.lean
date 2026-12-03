@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.FiberProjectiveClassifier
-import algebraic_geometry.pel_moduli.integral_model.integral.TestHilbertPolynomial
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.FiberProjectiveClassifier
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.TestHilbertPolynomial
 
 /-! # Cover Projectivity -/
 

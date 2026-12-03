@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.laurent.SectorSum
-import algebraic_geometry.comparison.betti.MultilinearDiagonalPolynomial
+import AlgebraicGeometry.Comparison.Betti.Laurent.SectorSum
+import AlgebraicGeometry.Comparison.Betti.MultilinearDiagonalPolynomial
 
 /-! # Homogeneous Entire Polynomial -/
 

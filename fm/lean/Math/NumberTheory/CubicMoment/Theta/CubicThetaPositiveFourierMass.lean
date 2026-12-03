@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPositiveStripFubini
-import number_theory.cubic_moment.theta.CubicThetaFourierMass
-import number_theory.cubic_moment.theta.CubicThetaRadialWeightScaling
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveStripFubini
+import NumberTheory.CubicMoment.Theta.CubicThetaFourierMass
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialWeightScaling
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.modular.ActionOrbitTransport
-import probability.critical_percolation.growth.HomogeneousGeometry
-import probability.critical_percolation.growth.HomogeneousAverage
-import probability.critical_percolation.graph_geometry.FiniteActionAverage
-import probability.critical_percolation.harmonic.CayleyPoincare
+import Probability.CriticalPercolation.Modular.ActionOrbitTransport
+import Probability.CriticalPercolation.Growth.HomogeneousGeometry
+import Probability.CriticalPercolation.Growth.HomogeneousAverage
+import Probability.CriticalPercolation.GraphGeometry.FiniteActionAverage
+import Probability.CriticalPercolation.Harmonic.CayleyPoincare
 
 namespace OAI
 

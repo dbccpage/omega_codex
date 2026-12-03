@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.IntegralPlaneLattice
-import geometry.heilbronn_triangle.IntegralPlaneDeterminant
+import Geometry.HeilbronnTriangle.IntegralPlaneLattice
+import Geometry.HeilbronnTriangle.IntegralPlaneDeterminant
 
 namespace OAI
 

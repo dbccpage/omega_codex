@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.RadiusSigns
+import Analysis.LienardCycles.RadiusSigns
 
 namespace OAI
 

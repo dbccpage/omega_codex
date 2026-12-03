@@ -1,5 +1,5 @@
-import combinatorics.sharp_threshold.Probability
-import combinatorics.sharp_threshold.InfluenceReindex
+import Combinatorics.SharpThreshold.Probability
+import Combinatorics.SharpThreshold.InfluenceReindex
 
 namespace OAI
 

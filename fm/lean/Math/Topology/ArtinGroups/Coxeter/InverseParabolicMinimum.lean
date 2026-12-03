@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.coxeter.Parabolic
+import Topology.ArtinGroups.Coxeter.Parabolic
 
 namespace OAI
 

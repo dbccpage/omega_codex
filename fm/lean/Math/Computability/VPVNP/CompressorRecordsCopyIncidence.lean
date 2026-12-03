@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorDescriptorSpace
-import computability.vpvnp.CompressorRecordRefreshAllocation
-import computability.vpvnp.CompressorRecordsSchedule
-import computability.vpvnp.CompressorRecordsPhaseRecipe
-import computability.vpvnp.LiveAuxiliaryHeaders
+import Computability.VPVNP.CompressorDescriptorSpace
+import Computability.VPVNP.CompressorRecordRefreshAllocation
+import Computability.VPVNP.CompressorRecordsSchedule
+import Computability.VPVNP.CompressorRecordsPhaseRecipe
+import Computability.VPVNP.LiveAuxiliaryHeaders
 
 /-!
 # Copying the six incidence columns into the next level

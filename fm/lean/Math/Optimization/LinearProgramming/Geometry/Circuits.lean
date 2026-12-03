@@ -3,8 +3,8 @@ import Mathlib.LinearAlgebra.Matrix.ToLin
 import Mathlib.LinearAlgebra.Matrix.Rank
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.Tactic
-import optimization.linear_programming.geometry.ColumnBasis
-import optimization.linear_programming.geometry.MinimalSupport
+import Optimization.LinearProgramming.Geometry.ColumnBasis
+import Optimization.LinearProgramming.Geometry.MinimalSupport
 
 /-! Signed determinants of an arbitrary row prefix, as used in Section 2. -/
 namespace OAI

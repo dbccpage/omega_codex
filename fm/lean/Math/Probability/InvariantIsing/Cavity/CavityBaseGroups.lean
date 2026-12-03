@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavitySelectedGroupFrames
+import Probability.InvariantIsing.Cavity.CavitySelectedGroupFrames
 
 namespace OAI
 

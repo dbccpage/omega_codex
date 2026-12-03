@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.evolution.BurgersDerivative
+import Probability.SKValue.Evolution.BurgersDerivative
 
 namespace OAI
 

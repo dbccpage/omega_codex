@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalSliceRaw
-import hierarchy.DescentTerminalSliceScale
-import hierarchy.DescentTerminalPointerPrice
-import hierarchy.DescentResetReceiverPitch
+import Hierarchy.DescentTerminalSliceRaw
+import Hierarchy.DescentTerminalSliceScale
+import Hierarchy.DescentTerminalPointerPrice
+import Hierarchy.DescentResetReceiverPitch
 
 namespace OAI
 /-! # Native width of the recovered terminal operand arrays -/

@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedInputRAMFlowEval
-import computability.vpvnp.PrimedScheduleRAM
+import Computability.VPVNP.PrimedInputRAMFlowEval
+import Computability.VPVNP.PrimedScheduleRAM
 
 /-!
 # Finite table for a scheduled coefficient-counter call

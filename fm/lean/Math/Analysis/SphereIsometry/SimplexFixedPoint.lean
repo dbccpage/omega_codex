@@ -1,6 +1,6 @@
-import analysis.sphere_isometry.SimplexLimit
-import analysis.sphere_isometry.IteratedPoints
-import analysis.sphere_isometry.Sperner
+import Analysis.SphereIsometry.SimplexLimit
+import Analysis.SphereIsometry.IteratedPoints
+import Analysis.SphereIsometry.Sperner
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Data.Fintype.EquivFin
 

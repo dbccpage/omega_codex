@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.HarmonicScaledEnergy
-import geometry.rcd.harmonic.HomogeneousAffineImprovement
+import Geometry.RCD.Sobolev.HarmonicScaledEnergy
+import Geometry.RCD.Harmonic.HomogeneousAffineImprovement
 
 namespace OAI
 

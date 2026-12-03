@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalRandomGlobalQuery
-import combinatorics.edit_approximation.refinement.PhysicalRandomRequestProgress
-import combinatorics.edit_approximation.geometry.GlobalQueryProgress
+import Combinatorics.EditApproximation.Refinement.PhysicalRandomGlobalQuery
+import Combinatorics.EditApproximation.Refinement.PhysicalRandomRequestProgress
+import Combinatorics.EditApproximation.Geometry.GlobalQueryProgress
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import three_flat.ram.PhysicalPinsNat
-import three_flat.ram.HeaderScanProcedure
-import three_flat.ram.ExpressionArgumentReads
+import ThreeFlat.RAM.PhysicalPinsNat
+import ThreeFlat.RAM.HeaderScanProcedure
+import ThreeFlat.RAM.ExpressionArgumentReads
 
 namespace OAI
 /-! # Bounding the physical reads of an eagerly evaluated stage formula -/

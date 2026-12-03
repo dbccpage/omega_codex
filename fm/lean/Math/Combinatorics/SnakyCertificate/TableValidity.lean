@@ -1,4 +1,4 @@
-import combinatorics.snaky_certificate.TableList
+import Combinatorics.SnakyCertificate.TableList
 
 namespace OAI
 

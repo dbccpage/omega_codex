@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourceFrozenProfile
-import analysis.lipschitz_hilbert.trees.SourcePhysicalCoefficient
+import Analysis.LipschitzHilbert.Packets.SourceFrozenProfile
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalCoefficient
 
 namespace OAI
 

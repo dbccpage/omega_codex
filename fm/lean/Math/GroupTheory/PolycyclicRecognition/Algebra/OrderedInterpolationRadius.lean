@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.OrderedInterpolation
+import GroupTheory.PolycyclicRecognition.Algebra.OrderedInterpolation
 
 namespace OAI
 

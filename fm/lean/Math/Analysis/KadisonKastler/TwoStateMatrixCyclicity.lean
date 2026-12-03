@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TwoStateMatrixRepresentation
+import Analysis.KadisonKastler.TwoStateMatrixRepresentation
 
 namespace OAI
 

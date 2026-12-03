@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.IdealPrimeDescent
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.IdealPrimeDescent
 
 /-! # Localization Polynomial Membership -/
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.StrongCommutantTests
+import Analysis.KadisonKastler.StrongCommutantTests
 import Mathlib.Analysis.Normed.Operator.Completeness
 import Mathlib.Topology.MetricSpace.Cauchy
 

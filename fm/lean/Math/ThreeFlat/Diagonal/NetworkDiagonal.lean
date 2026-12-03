@@ -1,5 +1,5 @@
-import three_flat.diagonal.TemplateDiagonal
-import three_flat.diagonal.ApproximateNetwork
+import ThreeFlat.Diagonal.TemplateDiagonal
+import ThreeFlat.Diagonal.ApproximateNetwork
 
 namespace OAI
 /-! # Rank obstruction with the evaluator's addressed trivalent network

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.repetition.DistributionIdentities
+import Combinatorics.IndependentSets.Repetition.DistributionIdentities
 
 namespace OAI
 

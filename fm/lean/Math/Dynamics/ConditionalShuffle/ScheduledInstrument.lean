@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.HybridPrefix
+import Dynamics.ConditionalShuffle.HybridPrefix
 
 namespace OAI
 

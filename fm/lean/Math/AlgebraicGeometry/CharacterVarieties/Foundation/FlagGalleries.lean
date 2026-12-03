@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.foundation.PortPatches
+import AlgebraicGeometry.CharacterVarieties.Foundation.PortPatches
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.Order.ModularLattice
 

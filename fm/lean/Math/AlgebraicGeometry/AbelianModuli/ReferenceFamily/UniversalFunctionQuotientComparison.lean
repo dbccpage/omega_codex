@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.UniversalFunctionDualIso
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.PolarizationCancellation
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Specialization
-import algebraic_geometry.abelian_moduli.reference_family.pel.Classifying
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.UniversalFunctionDualIso
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.PolarizationCancellation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Specialization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.Classifying
 
 /-! # Universal Function Quotient Comparison -/
 

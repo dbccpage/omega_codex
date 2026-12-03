@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.SmoothPrincipalValue
+import Analysis.LipschitzHilbert.Estimates.SmoothPrincipalValue
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 

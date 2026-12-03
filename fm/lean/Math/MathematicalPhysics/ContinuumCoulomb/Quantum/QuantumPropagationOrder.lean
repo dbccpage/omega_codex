@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPropagationSupport
-import mathematical_physics.continuum_coulomb.quantum.QuantumRebitDiagonal
-import mathematical_physics.continuum_coulomb.quantum.QuantumRebitLocal
-import mathematical_physics.continuum_coulomb.quantum.QuantumPropagationTable
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPropagationSupport
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRebitDiagonal
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRebitLocal
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPropagationTable
 
 namespace OAI
 

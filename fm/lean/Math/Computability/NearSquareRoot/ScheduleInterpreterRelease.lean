@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleInterpreterAttempt
-import computability.near_square_root.ScheduleInterpreterCopy
+import Computability.NearSquareRoot.ScheduleInterpreterAttempt
+import Computability.NearSquareRoot.ScheduleInterpreterCopy
 
 /-!
 # Physical dispatch from a completed attempt to the output tape

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.affine.CechSectionEpi
-import algebraic_geometry.crystalline.cohomology.finite.PrincipalIntersections
-import algebraic_geometry.crystalline.cohomology.module.ProductSurjectivity
+import NumberTheory.PadicHodge.GeometricComparison.Affine.CechSectionEpi
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.PrincipalIntersections
+import AlgebraicGeometry.Crystalline.Cohomology.Module.ProductSurjectivity
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 
 /-! # Cech Short Exact -/

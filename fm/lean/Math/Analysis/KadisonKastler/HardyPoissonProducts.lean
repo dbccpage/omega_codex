@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PublishedHardyEvaluation
-import analysis.kadison_kastler.FourierConstant
-import analysis.kadison_kastler.PoissonProductEstimates
+import Analysis.KadisonKastler.PublishedHardyEvaluation
+import Analysis.KadisonKastler.FourierConstant
+import Analysis.KadisonKastler.PoissonProductEstimates
 
 namespace OAI
 

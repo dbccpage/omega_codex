@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.Constructions
-import algebraic_geometry.hodge_conjecture.cm_extraction.ComparisonIntrinsicClass
+import Analysis.HodgeTheory.Decomposition.Constructions
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ComparisonIntrinsicClass
 
 /-! # Theta -/
 

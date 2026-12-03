@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.DifferentiableLocalLift
-import algebraic_geometry.complex_points.analytic.IntrinsicOpenDifferential
-import algebraic_geometry.complex_points.analytic.OpenImmersion
+import RepresentationTheory.Theta.Geometric.DifferentiableLocalLift
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicOpenDifferential
+import AlgebraicGeometry.ComplexPoints.Analytic.OpenImmersion
 
 /-! # Open Differentiable Lift -/
 

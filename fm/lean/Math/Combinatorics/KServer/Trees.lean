@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_server.RankProportions
-import combinatorics.k_server.Rounding
+import Combinatorics.KServer.RankProportions
+import Combinatorics.KServer.Rounding
 
 namespace OAI
 

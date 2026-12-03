@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenPublicPopulationKeys
+import Computability.BorderVNP.ShortenPublicPopulationKeys
 
 /-! # Counting a batch of moved rows with one-hot relative-bin tags
 

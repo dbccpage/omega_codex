@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SchemeIntrinsicLift
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.LiftNaturality
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.PELSource
-import algebraic_geometry.abelian_scheme.tate_comparison.Interface
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SchemeIntrinsicLift
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.LiftNaturality
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.PELSource
+import AlgebraicGeometry.AbelianScheme.TateComparison.Interface
 
 /-! # Component Intrinsic Lift -/
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairNativeFrameDescriptor
-import computability.vpvnp.PairTerminalShadowSpan
+import Computability.VPVNP.PairNativeFrameDescriptor
+import Computability.VPVNP.PairTerminalShadowSpan
 
 /-! # Preservation of terminal geometry and auxiliary shadow through vertex calls -/
 

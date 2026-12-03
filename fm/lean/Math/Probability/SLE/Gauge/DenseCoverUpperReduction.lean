@@ -1,5 +1,5 @@
-import probability.sle.gauge.FiniteCoverAssembly
-import probability.sle.gauge.CoverNumerics
+import Probability.SLE.Gauge.FiniteCoverAssembly
+import Probability.SLE.Gauge.CoverNumerics
 
 namespace OAI
 

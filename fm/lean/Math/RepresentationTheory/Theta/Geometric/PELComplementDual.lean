@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.PELMultiplicationDual
-import algebraic_geometry.abelian_scheme.tate_comparison.MultiplicationPELIsogeny
-import algebraic_geometry.abelian_scheme.tate_comparison.ComplementaryIsogeny
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicPoincare
+import RepresentationTheory.Theta.Geometric.PELMultiplicationDual
+import AlgebraicGeometry.AbelianScheme.TateComparison.MultiplicationPELIsogeny
+import AlgebraicGeometry.AbelianScheme.TateComparison.ComplementaryIsogeny
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicPoincare
 
 /-! # PEL Complement Dual -/
 

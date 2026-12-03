@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.Basic
-import algebra.auslander_reiten.complete.CompleteResolutionTail
+import Algebra.AuslanderReiten.Basic
+import Algebra.AuslanderReiten.Complete.CompleteResolutionTail
 import Mathlib.CategoryTheory.Abelian.Projective.Ext
 
 namespace OAI

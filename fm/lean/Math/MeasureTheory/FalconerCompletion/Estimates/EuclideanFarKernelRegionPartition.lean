@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.estimates.FarChildMaximum
-import measure_theory.falconer_completion.graphs.SphereAxisIntegralNormBoundGeneral
+import MeasureTheory.FalconerCompletion.Estimates.FarChildMaximum
+import MeasureTheory.FalconerCompletion.Graphs.SphereAxisIntegralNormBoundGeneral
 
 namespace OAI
 

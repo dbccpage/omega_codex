@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.integral_first.ThreeCechAcyclic
-import number_theory.padic_hodge.geometric_comparison.first_three.OneEquivalence
+import NumberTheory.PadicHodge.GeometricComparison.IntegralFirst.ThreeCechAcyclic
+import NumberTheory.PadicHodge.GeometricComparison.FirstThree.OneEquivalence
 
 /-! # De Rham One Cech -/
 

@@ -1,6 +1,6 @@
-import three_flat.diagonal.FoldTraceSpace
-import three_flat.ram.CapacityBudget
-import three_flat.diagonal.NativeTrace
+import ThreeFlat.Diagonal.FoldTraceSpace
+import ThreeFlat.RAM.CapacityBudget
+import ThreeFlat.Diagonal.NativeTrace
 
 namespace OAI
 /-! # Public trace grid for H with its installed code and full evaluator tape -/

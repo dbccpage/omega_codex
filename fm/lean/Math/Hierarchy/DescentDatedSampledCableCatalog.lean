@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedCableJobCatalog
-import hierarchy.DescentDatedPostedParentNumbers
-import hierarchy.DescentSelectedBoardMaterial
-import hierarchy.DescentDatedNativeOccurrenceTicket
+import Hierarchy.DescentDatedCableJobCatalog
+import Hierarchy.DescentDatedPostedParentNumbers
+import Hierarchy.DescentSelectedBoardMaterial
+import Hierarchy.DescentDatedNativeOccurrenceTicket
 
 namespace OAI
 /-! # Actual elected source and sibling cells in the ordinary operand reader -/

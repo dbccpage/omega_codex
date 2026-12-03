@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.biholder_transport.local_flow.ModelTangentJet
-import analysis.biholder_transport.contact.CenterSupportFamily
-import analysis.biholder_transport.regularity.CenterPoleLimit
-import analysis.biholder_transport.convexity.MovingCenterSemibound
+import Analysis.BiholderTransport.LocalFlow.ModelTangentJet
+import Analysis.BiholderTransport.Contact.CenterSupportFamily
+import Analysis.BiholderTransport.Regularity.CenterPoleLimit
+import Analysis.BiholderTransport.Convexity.MovingCenterSemibound
 
 namespace OAI
 

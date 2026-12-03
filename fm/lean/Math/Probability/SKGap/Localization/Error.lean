@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.Bilinear
-import probability.sk_gap.matrix.MatrixSeminorm
+import Probability.SKGap.Localization.Bilinear
+import Probability.SKGap.Matrix.MatrixSeminorm
 
 namespace OAI
 

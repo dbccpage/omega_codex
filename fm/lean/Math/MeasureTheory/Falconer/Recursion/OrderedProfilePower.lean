@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.OrderedEndpointIntervals
+import MeasureTheory.Falconer.Recursion.OrderedEndpointIntervals
 
 namespace OAI
 

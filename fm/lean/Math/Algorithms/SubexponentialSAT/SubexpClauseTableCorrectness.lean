@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpClauseScopeCorrectness
-import algorithms.subexponential_sat.SubexpRankedTable
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpClauseScopeCorrectness
+import Algorithms.SubexponentialSAT.SubexpRankedTable
 
 namespace OAI.Algorithms
 

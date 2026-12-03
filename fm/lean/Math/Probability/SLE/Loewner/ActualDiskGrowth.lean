@@ -1,5 +1,5 @@
-import probability.sle.loewner.UnivalentSecondCoefficient
-import probability.sle.geometry.DiskGrowthFromSecondCoefficient
+import Probability.SLE.Loewner.UnivalentSecondCoefficient
+import Probability.SLE.Geometry.DiskGrowthFromSecondCoefficient
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.collision.FourierL2Identification
-import mathematical_physics.boltzmann.compactness.WeakL1Operations
+import MathematicalPhysics.Boltzmann.Collision.FourierL2Identification
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1Operations
 import Mathlib.Topology.Metrizable.Basic
 
 namespace OAI

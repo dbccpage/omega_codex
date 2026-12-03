@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalReportArgumentEmission
+import Computability.BorderVNP.DiagonalReportArgumentEmission
 
 /-! # Supplying the emission read on a returned calendar report -/
 

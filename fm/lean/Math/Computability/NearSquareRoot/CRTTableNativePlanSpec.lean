@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTTableNativePlan
+import Computability.NearSquareRoot.CRTTableNativePlan
 
 /-! # Correctness of the emitted CRT staging directory -/
 

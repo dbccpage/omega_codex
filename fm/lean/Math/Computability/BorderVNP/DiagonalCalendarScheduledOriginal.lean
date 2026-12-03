@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalOriginalReportDelivery
-import computability.border_vnp.DiagonalCalendarOriginalSiteRoom
-import computability.border_vnp.DiagonalCalendarOriginalPrograms
-import computability.border_vnp.DiagonalCalendarPlacementExtents
-import computability.border_vnp.PackedReportPrivateSlotBound
+import Computability.BorderVNP.DiagonalOriginalReportDelivery
+import Computability.BorderVNP.DiagonalCalendarOriginalSiteRoom
+import Computability.BorderVNP.DiagonalCalendarOriginalPrograms
+import Computability.BorderVNP.DiagonalCalendarPlacementExtents
+import Computability.BorderVNP.PackedReportPrivateSlotBound
 
 /-! # All original marked reports at the selected calendar's owned host return -/
 

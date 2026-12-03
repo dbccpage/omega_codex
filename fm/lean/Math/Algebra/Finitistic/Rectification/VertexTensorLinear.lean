@@ -1,4 +1,4 @@
-import algebra.finitistic.rectification.CornerPathTransport
+import Algebra.Finitistic.Rectification.CornerPathTransport
 
 namespace OAI
 noncomputable section

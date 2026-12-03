@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.AuxiliaryHecke
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ThetaClass
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.AuxiliaryHecke
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ThetaClass
 
 /-! # Auxiliary Betti Hecke -/
 

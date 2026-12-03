@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.PlaneLowRankCount
-import geometry.heilbronn_triangle.SpecialNormals
-import geometry.heilbronn_triangle.IntegralPlaneRows
+import Geometry.HeilbronnTriangle.PlaneLowRankCount
+import Geometry.HeilbronnTriangle.SpecialNormals
+import Geometry.HeilbronnTriangle.IntegralPlaneRows
 
 namespace OAI
 

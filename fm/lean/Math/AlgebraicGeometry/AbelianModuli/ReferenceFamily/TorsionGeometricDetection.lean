@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.TorsionEtaleAt
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionFunctoriality
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.Points
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TorsionEtaleAt
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionFunctoriality
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.Points
 
 /-! # Torsion Geometric Detection -/
 

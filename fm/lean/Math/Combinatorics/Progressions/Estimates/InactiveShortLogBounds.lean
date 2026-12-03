@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.ModeThresholdLogBudget
-import combinatorics.progressions.lattices.AffineCoefficientLaw
+import Combinatorics.Progressions.Dynamics.ModeThresholdLogBudget
+import Combinatorics.Progressions.Lattices.AffineCoefficientLaw
 
 namespace OAI
 

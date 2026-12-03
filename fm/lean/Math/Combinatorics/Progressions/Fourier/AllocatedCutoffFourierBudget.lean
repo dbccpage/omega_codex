@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.AllocatedCutoffLipschitzBudget
+import Combinatorics.Progressions.Dynamics.AllocatedCutoffLipschitzBudget
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.ParameterScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.ParameterScheme
 
 /-! # Chart Cover -/
 

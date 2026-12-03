@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.CascadeGenealogyBase
+import Probability.JammingConcavity.CascadeGenealogyBase
 
 namespace OAI
 

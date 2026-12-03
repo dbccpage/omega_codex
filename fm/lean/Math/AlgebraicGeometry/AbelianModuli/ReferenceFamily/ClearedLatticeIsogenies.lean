@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.LatticeReflectionCongruence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LatticeReflectionCongruence
 import Mathlib.Data.Nat.ModEq
 
 /-! # Cleared Lattice Isogenies -/

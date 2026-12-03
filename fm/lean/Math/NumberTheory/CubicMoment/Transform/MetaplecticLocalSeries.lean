@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticVoronoi
-import number_theory.cubic_gram.LatticeCounts
+import NumberTheory.CubicMoment.Transform.MetaplecticVoronoi
+import NumberTheory.CubicGram.LatticeCounts
 
 namespace OAI
 

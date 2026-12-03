@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.ProgramStateFrames
-import algorithms.subexponential_sat.StackRoutines
-import algorithms.subexponential_sat.RecordPrograms
+import Algorithms.SubexponentialSAT.ProgramStateFrames
+import Algorithms.SubexponentialSAT.StackRoutines
+import Algorithms.SubexponentialSAT.RecordPrograms
 
 /-! Register frames derived from the actual finite instruction tables and
 structured command syntax. These footprints describe code, not an assumed

@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.PrincipalFourierGrid
-import number_theory.ostmann.quadratic_center.LargeKernelFamily
-import number_theory.ostmann.preliminaries.FiniteMomentPerturbation
+import NumberTheory.Ostmann.ZeroDensity.PrincipalFourierGrid
+import NumberTheory.Ostmann.QuadraticCenter.LargeKernelFamily
+import NumberTheory.Ostmann.Preliminaries.FiniteMomentPerturbation
 
 namespace OAI
 

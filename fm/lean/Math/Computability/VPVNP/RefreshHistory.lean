@@ -1,5 +1,5 @@
-import computability.vpvnp.StatePassHistory
-import computability.vpvnp.DegreeRefreshPass
+import Computability.VPVNP.StatePassHistory
+import Computability.VPVNP.DegreeRefreshPass
 
 /-!
 # Local records of a degree refresh

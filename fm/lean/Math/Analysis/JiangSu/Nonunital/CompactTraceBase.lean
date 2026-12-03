@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.comparison.ProjectionDefect
-import analysis.jiang_su.nonunital.TracialState
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Comparison.ProjectionDefect
+import Analysis.JiangSu.Nonunital.TracialState
 
 namespace OAI
 

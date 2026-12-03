@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.AngularTransport
+import Analysis.Crouzeix.AngularTransport
 
 namespace OAI
 

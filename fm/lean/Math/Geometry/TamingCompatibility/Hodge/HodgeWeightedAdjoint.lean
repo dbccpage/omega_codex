@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.functional.NormalPatch
-import geometry.taming_compatibility.elliptic.OperatorCalculus
+import Geometry.TamingCompatibility.Functional.NormalPatch
+import Geometry.TamingCompatibility.Elliptic.OperatorCalculus
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafScopeResourceBoundsStatistics
-import algorithms.subexponential_sat.sqrt_log.CostAssemblyCodeParameters
-import algorithms.subexponential_sat.sqrt_log.HashSelectTermination
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafScopeResourceBoundsStatistics
+import Algorithms.SubexponentialSAT.SqrtLog.CostAssemblyCodeParameters
+import Algorithms.SubexponentialSAT.SqrtLog.HashSelectTermination
 
 namespace OAI.Algorithms
 

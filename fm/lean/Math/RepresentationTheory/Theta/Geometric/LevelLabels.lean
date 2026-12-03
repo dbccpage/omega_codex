@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.complex.ComplexLevel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.ComplexLevel
 
 /-! # Level Labels -/
 

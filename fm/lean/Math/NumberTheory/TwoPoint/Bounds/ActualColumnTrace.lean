@@ -1,7 +1,7 @@
-import number_theory.two_point.bounds.ActualColumnCatalog
-import number_theory.two_point.walks.ColumnTraceTotal
-import number_theory.two_point.bounds.TraceParameterBudget
-import number_theory.two_point.bounds.TraceErrorAbsorption
+import NumberTheory.TwoPoint.Bounds.ActualColumnCatalog
+import NumberTheory.TwoPoint.Walks.ColumnTraceTotal
+import NumberTheory.TwoPoint.Bounds.TraceParameterBudget
+import NumberTheory.TwoPoint.Bounds.TraceErrorAbsorption
 
 namespace OAI
 

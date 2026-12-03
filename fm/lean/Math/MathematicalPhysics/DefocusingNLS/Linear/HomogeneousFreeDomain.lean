@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousDilationDerivative
-import mathematical_physics.defocusing_nls.linear.HomogeneousSchrodingerDerivative
-import mathematical_physics.defocusing_nls.nonlinear.StrongOperatorDerivative
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousDilationDerivative
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSchrodingerDerivative
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StrongOperatorDerivative
 
 namespace OAI
 

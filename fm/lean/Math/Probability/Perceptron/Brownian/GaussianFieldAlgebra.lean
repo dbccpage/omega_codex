@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.brownian.CountableGaussianField
+import Probability.Perceptron.Brownian.CountableGaussianField
 
 namespace OAI
 

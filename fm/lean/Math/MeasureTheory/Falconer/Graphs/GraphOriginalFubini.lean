@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.GraphSpatialFubini
+import MeasureTheory.Falconer.Graphs.GraphSpatialFubini
 
 namespace OAI
 

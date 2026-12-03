@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.HomogeneousLocalizationAutomorphism
-import algebraic_geometry.intersection_theory.projection_formula.projection.SmoothOfCharts
-import algebraic_geometry.intersection_theory.projection_formula.projective.ConeSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.HomogeneousLocalizationAutomorphism
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.SmoothOfCharts
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.ConeSupport
 
 /-! # Independent Smooth -/
 

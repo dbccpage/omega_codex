@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterPaddingTail
-import computability.border_vnp.CubeHostScatterProgram
+import Computability.BorderVNP.CubeScatterPaddingTail
+import Computability.BorderVNP.CubeHostScatterProgram
 
 /-! # Reading the physical crossing bits copied into the host cell banks
 

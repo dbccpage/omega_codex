@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CornerHomogeneityTransfer
+import Analysis.KadisonKastler.CornerHomogeneityTransfer
 
 namespace OAI
 

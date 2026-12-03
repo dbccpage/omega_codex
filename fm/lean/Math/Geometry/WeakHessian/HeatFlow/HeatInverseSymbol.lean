@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.ExpNegQuadraticBound
+import Geometry.WeakHessian.LocalBounds.ExpNegQuadraticBound
 
 namespace OAI
 

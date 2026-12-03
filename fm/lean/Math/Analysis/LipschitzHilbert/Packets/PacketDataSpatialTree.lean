@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.PacketDataSelectedTree
-import analysis.lipschitz_hilbert.packets.PacketDataTreeSize
-import analysis.lipschitz_hilbert.trees.SourceSpatialTreePieces
+import Analysis.LipschitzHilbert.Packets.PacketDataSelectedTree
+import Analysis.LipschitzHilbert.Packets.PacketDataTreeSize
+import Analysis.LipschitzHilbert.Trees.SourceSpatialTreePieces
 
 namespace OAI
 

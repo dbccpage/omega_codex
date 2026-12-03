@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.SignedMultiplicity
-import combinatorics.chromatic.graded_algebra.CompleteUnit
+import Combinatorics.Chromatic.Walls.SignedMultiplicity
+import Combinatorics.Chromatic.GradedAlgebra.CompleteUnit
 
 namespace OAI
 

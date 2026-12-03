@@ -1,4 +1,4 @@
-import hierarchy.DescentResetMeasuredReturn
+import Hierarchy.DescentResetMeasuredReturn
 
 namespace OAI
 /-! # Operation count of the selected reset stencil, including every prior matrix bit plane -/

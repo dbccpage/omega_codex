@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.routing.algorithm.Inverse
-import linear_algebra.matrix_exponent.routing.uniform.Colours
-import linear_algebra.matrix_exponent.routing.algorithm.Matching
-import linear_algebra.matrix_exponent.routing.uniform.Recipe
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Inverse
+import LinearAlgebra.MatrixExponent.Routing.Uniform.Colours
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Matching
+import LinearAlgebra.MatrixExponent.Routing.Uniform.Recipe
 
 section
 /-! # Constructing inverse and pairing programs at arbitrary height -/

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetFieldShuffle
-import hierarchy.DescentResetStencilReaders
+import Hierarchy.DescentResetFieldShuffle
+import Hierarchy.DescentResetStencilReaders
 
 namespace OAI
 /-! # Reading the high-group-independent original coordinate planes in the reset -/

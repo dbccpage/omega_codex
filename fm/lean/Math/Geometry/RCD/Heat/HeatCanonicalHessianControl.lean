@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.CurvedCanonicalHessianMass
-import geometry.rcd.heat.HeatGeneratorAmplitude
+import Geometry.RCD.Sobolev.CurvedCanonicalHessianMass
+import Geometry.RCD.Heat.HeatGeneratorAmplitude
 
 namespace OAI
 

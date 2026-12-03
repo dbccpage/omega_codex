@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteConsistencyHandoff
+import Computability.BorderVNP.TeamSiteConsistencyHandoff
 
 /-! # Reading arbitrary proposed register links in physical processor order
 

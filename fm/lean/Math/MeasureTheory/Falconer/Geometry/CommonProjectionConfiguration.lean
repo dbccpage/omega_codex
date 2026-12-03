@@ -1,6 +1,6 @@
-import measure_theory.falconer.geometry.SeparatedProjectionBases
-import measure_theory.falconer.incidence.FiniteBallBounds
-import measure_theory.falconer.geometry.ProjectionCells
+import MeasureTheory.Falconer.Geometry.SeparatedProjectionBases
+import MeasureTheory.Falconer.Incidence.FiniteBallBounds
+import MeasureTheory.Falconer.Geometry.ProjectionCells
 
 namespace OAI
 

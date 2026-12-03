@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.Rigidity
+import Combinatorics.HalvingLines.Rigidity
 
 namespace OAI
 

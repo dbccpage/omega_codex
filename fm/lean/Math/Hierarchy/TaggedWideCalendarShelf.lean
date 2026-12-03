@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireTurnPhysical
-import hierarchy.TaggedWideControlDense
-import hierarchy.TaggedWideControlBoard
+import Hierarchy.TaggedWireTurnPhysical
+import Hierarchy.TaggedWideControlDense
+import Hierarchy.TaggedWideControlBoard
 
 namespace OAI
 /-! # The terminal comparator on the dense paid CPU and the public output aperture -/

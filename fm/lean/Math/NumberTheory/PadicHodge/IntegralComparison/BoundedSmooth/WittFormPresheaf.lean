@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_smooth.WittFormBasis
-import number_theory.padic_hodge.integral_comparison.crystalline.FreePresheafBiproduct
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSmooth.WittFormBasis
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.FreePresheafBiproduct
 
 /-! # Witt Form Presheaf -/
 

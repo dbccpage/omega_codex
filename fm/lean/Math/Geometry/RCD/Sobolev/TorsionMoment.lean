@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.LevelTruncation
+import Geometry.RCD.Sobolev.LevelTruncation
 import Mathlib.MeasureTheory.Integral.MeanInequalities
 
 namespace OAI

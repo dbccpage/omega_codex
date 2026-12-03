@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorFlowRebase
-import computability.vpvnp.CompressorTermRecord
-import computability.vpvnp.PrimedCounterCallPaths
-import computability.vpvnp.RAMChoicePrefix
-import computability.vpvnp.CompressorRecordsSchedule
+import Computability.VPVNP.CompressorFlowRebase
+import Computability.VPVNP.CompressorTermRecord
+import Computability.VPVNP.PrimedCounterCallPaths
+import Computability.VPVNP.RAMChoicePrefix
+import Computability.VPVNP.CompressorRecordsSchedule
 
 /-!
 # A fixed native worker for a strided motif scan

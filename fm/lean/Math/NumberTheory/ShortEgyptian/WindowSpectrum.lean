@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.FourierDiscrepancy
+import NumberTheory.ShortEgyptian.FourierDiscrepancy
 
 namespace OAI
 

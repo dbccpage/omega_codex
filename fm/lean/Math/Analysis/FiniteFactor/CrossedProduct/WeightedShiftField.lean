@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.FieldAlgebra
-import analysis.finite_factor.matrix.Covariance
+import Analysis.FiniteFactor.CrossedProduct.FieldAlgebra
+import Analysis.FiniteFactor.Matrix.Covariance
 
 namespace OAI
 

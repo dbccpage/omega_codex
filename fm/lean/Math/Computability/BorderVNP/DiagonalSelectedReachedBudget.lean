@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalSignedEmittedPrivateBudget
-import computability.border_vnp.DiagonalSignedPreparedPlacements
-import computability.border_vnp.DiagonalSignedProposedPrivateBudget
-import computability.border_vnp.DiagonalSelectedSparseSeen
-import computability.border_vnp.DiagonalSelectedReportBounds
-import computability.border_vnp.DiagonalPublishedCallPlacement
+import Computability.BorderVNP.DiagonalSignedEmittedPrivateBudget
+import Computability.BorderVNP.DiagonalSignedPreparedPlacements
+import Computability.BorderVNP.DiagonalSignedProposedPrivateBudget
+import Computability.BorderVNP.DiagonalSelectedSparseSeen
+import Computability.BorderVNP.DiagonalSelectedReportBounds
+import Computability.BorderVNP.DiagonalPublishedCallPlacement
 
 /-! # All owned private calls on one selected signed emission -/
 

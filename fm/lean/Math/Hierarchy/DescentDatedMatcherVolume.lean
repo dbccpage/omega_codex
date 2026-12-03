@@ -1,5 +1,5 @@
-import hierarchy.DescentDateBillVolume
-import hierarchy.DescentPrivateDonorBillNumbers
+import Hierarchy.DescentDateBillVolume
+import Hierarchy.DescentPrivateDonorBillNumbers
 
 namespace OAI
 /-! # Paying a full half-word matching dictionary with the current physical host population -/

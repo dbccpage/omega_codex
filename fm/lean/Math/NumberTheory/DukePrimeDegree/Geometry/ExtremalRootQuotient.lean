@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RootInductionStep
-import number_theory.duke_prime_degree.geometry.PositiveRootCoordinates
+import NumberTheory.DukePrimeDegree.Geometry.RootInductionStep
+import NumberTheory.DukePrimeDegree.Geometry.PositiveRootCoordinates
 
 namespace OAI
 

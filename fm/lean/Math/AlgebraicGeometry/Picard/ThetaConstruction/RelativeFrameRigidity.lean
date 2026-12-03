@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.UniversalGlobalFunctions
-import algebraic_geometry.formal_geometry.completion.rigidified.FrameMonomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.UniversalGlobalFunctions
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.FrameMonomorphism
 
 /-! # Relative Frame Rigidity -/
 

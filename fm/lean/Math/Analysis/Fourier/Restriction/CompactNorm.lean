@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.BRFarField
+import Analysis.Fourier.Restriction.BRFarField
 import Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 

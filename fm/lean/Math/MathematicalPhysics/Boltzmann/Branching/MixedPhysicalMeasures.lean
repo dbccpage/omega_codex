@@ -1,10 +1,10 @@
-import mathematical_physics.boltzmann.approximation.CutoffLossFrequency
-import mathematical_physics.boltzmann.approximation.PositiveSourceFormula
-import mathematical_physics.boltzmann.branching.IncomingLossRate
-import mathematical_physics.boltzmann.branching.MixedRealGain
-import mathematical_physics.boltzmann.collision.CollisionDissipation
-import mathematical_physics.boltzmann.compactness.KineticDensityMeasurable
-import mathematical_physics.boltzmann.compactness.PairBoundedTruncation
+import MathematicalPhysics.Boltzmann.Approximation.CutoffLossFrequency
+import MathematicalPhysics.Boltzmann.Approximation.PositiveSourceFormula
+import MathematicalPhysics.Boltzmann.Branching.IncomingLossRate
+import MathematicalPhysics.Boltzmann.Branching.MixedRealGain
+import MathematicalPhysics.Boltzmann.Collision.CollisionDissipation
+import MathematicalPhysics.Boltzmann.Compactness.KineticDensityMeasurable
+import MathematicalPhysics.Boltzmann.Compactness.PairBoundedTruncation
 
 namespace OAI
 

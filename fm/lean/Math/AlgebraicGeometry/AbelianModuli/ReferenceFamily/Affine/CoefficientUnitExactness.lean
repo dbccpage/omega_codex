@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.abelian.ResidueUnitExactness
-import algebraic_geometry.abelian_moduli.reference_family.affine.CoefficientPoints
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.ResidueUnitExactness
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.CoefficientPoints
 
 /-! # Coefficient Unit Exactness -/
 

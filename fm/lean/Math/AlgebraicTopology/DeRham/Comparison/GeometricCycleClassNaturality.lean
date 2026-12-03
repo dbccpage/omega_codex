@@ -1,8 +1,8 @@
-import algebraic_topology.de_rham.comparison.GeometricCycleClass
-import algebraic_topology.de_rham.comparison.RegularAmbientNaturality
-import algebraic_topology.de_rham.comparison.GeometricTraceNaturality
-import algebraic_topology.duality.poincare.ComplexCapDiffeomorphism
-import algebraic_geometry.cycle_class.geometric.LinearReduction
+import AlgebraicTopology.DeRham.Comparison.GeometricCycleClass
+import AlgebraicTopology.DeRham.Comparison.RegularAmbientNaturality
+import AlgebraicTopology.DeRham.Comparison.GeometricTraceNaturality
+import AlgebraicTopology.Duality.Poincare.ComplexCapDiffeomorphism
+import AlgebraicGeometry.CycleClass.Geometric.LinearReduction
 
 /-! # Geometric Cycle Class Naturality -/
 

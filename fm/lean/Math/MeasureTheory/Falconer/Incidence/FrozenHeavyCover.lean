@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.HeavyProjectedCover
-import measure_theory.falconer.radial.RadialFreezing
+import MeasureTheory.Falconer.Radial.HeavyProjectedCover
+import MeasureTheory.Falconer.Radial.RadialFreezing
 
 namespace OAI
 

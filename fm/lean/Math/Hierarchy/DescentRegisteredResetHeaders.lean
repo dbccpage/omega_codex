@@ -1,4 +1,4 @@
-import hierarchy.DescentResetArchiveCertificate
+import Hierarchy.DescentResetArchiveCertificate
 
 namespace OAI
 /-! The retained and newly introduced operand headers share the same posted ordinal registers. -/

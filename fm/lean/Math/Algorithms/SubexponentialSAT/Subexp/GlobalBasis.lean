@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.LocalEnumeration
-import algorithms.subexponential_sat.subexp.ConstructivePacking
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.LocalEnumeration
+import Algorithms.SubexponentialSAT.Subexp.ConstructivePacking
 
 namespace OAI.Algorithms
 

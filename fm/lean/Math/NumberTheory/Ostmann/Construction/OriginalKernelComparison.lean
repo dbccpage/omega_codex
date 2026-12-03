@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkKernelCellComparison
-import number_theory.ostmann.construction.OriginalPrimeCellExpectation
+import NumberTheory.Ostmann.Arithmetic.BulkKernelCellComparison
+import NumberTheory.Ostmann.Construction.OriginalPrimeCellExpectation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.LocalGenerators
+import RepresentationTheory.Theta.Adelic.LocalGenerators
 
 /-! # Polarization Lift -/
 

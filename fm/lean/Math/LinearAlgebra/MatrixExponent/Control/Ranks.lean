@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.control.BucketNet
-import linear_algebra.matrix_exponent.install.Weight
-import linear_algebra.matrix_exponent.coloring.VectorSort
+import LinearAlgebra.MatrixExponent.Control.BucketNet
+import LinearAlgebra.MatrixExponent.Install.Weight
+import LinearAlgebra.MatrixExponent.Coloring.VectorSort
 
 section
 /-!

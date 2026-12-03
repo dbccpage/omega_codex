@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sobolev.LocalPhysicalCorrectionBound
-import analysis.conductivity.variational.MetricControlledPiola
+import Analysis.Conductivity.Sobolev.LocalPhysicalCorrectionBound
+import Analysis.Conductivity.Variational.MetricControlledPiola
 
 namespace OAI
 

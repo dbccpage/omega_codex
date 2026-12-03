@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.QuotientRings
-import number_theory.padic_hodge.geometric_comparison.crystalline.FrameDiagramPullback
-import number_theory.padic_hodge.geometric_comparison.PrincipalFrameSquare
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.QuotientRings
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.FrameDiagramPullback
+import NumberTheory.PadicHodge.GeometricComparison.PrincipalFrameSquare
 
 /-! # Principal -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.Polarization
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.Polarization
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 
 /-! # Fiber Hom Equality -/

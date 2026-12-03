@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.FiniteBlockHeisenberg
-import representation_theory.hecke.radial_dilation.TensorCommutant
+import RepresentationTheory.Hecke.RadialDilation.FiniteBlockHeisenberg
+import RepresentationTheory.Hecke.RadialDilation.TensorCommutant
 
 /-! # Finite Auxiliary Action -/
 

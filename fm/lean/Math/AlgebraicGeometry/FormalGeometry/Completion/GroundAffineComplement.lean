@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.GroundPoleEq
-import algebraic_geometry.quotients.finite_descent.AffineRationalExists
-import algebraic_geometry.quotients.finite_descent.TensorSection
+import AlgebraicGeometry.FormalGeometry.Completion.GroundPoleEq
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineRationalExists
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorSection
 
 /-! # Ground Affine Complement -/
 

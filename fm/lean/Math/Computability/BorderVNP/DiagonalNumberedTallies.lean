@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalEvaluator
-import computability.border_vnp.ResidueNumberedExpansion
+import Computability.BorderVNP.DiagonalEvaluator
+import Computability.BorderVNP.ResidueNumberedExpansion
 
 /-! # Number the actual subtotal words in the same order as the arithmetic branch -/
 

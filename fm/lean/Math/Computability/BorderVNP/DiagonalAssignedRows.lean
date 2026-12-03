@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPhysicalAssignments
+import Computability.BorderVNP.DiagonalPhysicalAssignments
 
 /-! # Numbered rows read from the fully assigned compression terms -/
 

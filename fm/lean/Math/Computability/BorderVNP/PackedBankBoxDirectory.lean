@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankBoxOrdinal
-import computability.border_vnp.PackedBankBoxMerged
-import computability.border_vnp.CellPacketSources
+import Computability.BorderVNP.PackedBankBoxOrdinal
+import Computability.BorderVNP.PackedBankBoxMerged
+import Computability.BorderVNP.CellPacketSources
 
 /-! # Box ordinals in the transmitted sparse cell packet
 

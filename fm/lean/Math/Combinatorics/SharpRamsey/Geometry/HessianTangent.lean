@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.RichLines
+import Combinatorics.SharpRamsey.Geometry.RichLines
 
 namespace OAI
 

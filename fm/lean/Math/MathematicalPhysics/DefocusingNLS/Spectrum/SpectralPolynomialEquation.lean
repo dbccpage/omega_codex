@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPolynomialExpansion
-import mathematical_physics.defocusing_nls.profile.RadialExteriorExpansionEquation
-import mathematical_physics.defocusing_nls.nonlinear.OddPowerNonlinearity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPolynomialExpansion
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorExpansionEquation
+import MathematicalPhysics.DefocusingNLS.Nonlinear.OddPowerNonlinearity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.AmplificationRadicalChoice
-import number_theory.dirichlet_l.moments.FixedRowMask
-import number_theory.dirichlet_l.moments.FirstPhysicalSourceBound
+import NumberTheory.DirichletL.Moments.AmplificationRadicalChoice
+import NumberTheory.DirichletL.Moments.FixedRowMask
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourceBound
 
 namespace OAI
 

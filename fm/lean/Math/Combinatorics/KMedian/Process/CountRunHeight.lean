@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseCountRun
-import combinatorics.k_median.compression.RationalOperationHeight
+import Combinatorics.KMedian.Sparse.SparseCountRun
+import Combinatorics.KMedian.Compression.RationalOperationHeight
 
 namespace OAI
 

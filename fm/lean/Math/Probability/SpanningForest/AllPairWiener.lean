@@ -1,7 +1,7 @@
-import probability.spanning_forest.WienerSampler
-import probability.spanning_forest.AllPairPicardDecoder
-import probability.spanning_forest.PicardNonnegativeSampler
-import probability.spanning_forest.FactorSampler
+import Probability.SpanningForest.WienerSampler
+import Probability.SpanningForest.AllPairPicardDecoder
+import Probability.SpanningForest.PicardNonnegativeSampler
+import Probability.SpanningForest.FactorSampler
 
 namespace OAI
 

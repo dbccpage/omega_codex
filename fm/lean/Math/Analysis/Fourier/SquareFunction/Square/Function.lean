@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.Pointwise
-import analysis.fourier.square_function.Scaling
+import Analysis.Fourier.SquareFunction.Pointwise
+import Analysis.Fourier.SquareFunction.Scaling
 
 open OAI.Analysis.Fourier.Wave
 

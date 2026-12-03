@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.AutonomousStartup
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.AutonomousStartup
 
 namespace OAI
 

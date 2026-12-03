@@ -1,4 +1,4 @@
-import mathematical_physics.elasticity.BoundaryCalculus
+import MathematicalPhysics.Elasticity.BoundaryCalculus
 
 namespace OAI
 

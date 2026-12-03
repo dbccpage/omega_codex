@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.programs.PrefixListPrograms
-import mathematical_physics.continuum_coulomb.reduction.SourcePromise
-import computability.quantum_factoring.BitStackListMapWith
+import MathematicalPhysics.ContinuumCoulomb.Programs.PrefixListPrograms
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourcePromise
+import Computability.QuantumFactoring.BitStackListMapWith
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorGaussianMean
-import probability.invariant_ising.haar.HaarVariance
+import Probability.InvariantIsing.Arrays.TensorGaussianMean
+import Probability.InvariantIsing.Haar.HaarVariance
 
 namespace OAI
 

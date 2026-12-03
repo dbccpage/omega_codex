@@ -1,9 +1,9 @@
-import three_flat.ram.TickLinkMemory
-import three_flat.ram.CachedBlockCompose
-import three_flat.ram.CachedProcedureRun
-import three_flat.ram.OrdinalOpLoopNatural
-import three_flat.ram.NativeOpRows
-import three_flat.RawTickLinks
+import ThreeFlat.RAM.TickLinkMemory
+import ThreeFlat.RAM.CachedBlockCompose
+import ThreeFlat.RAM.CachedProcedureRun
+import ThreeFlat.RAM.OrdinalOpLoopNatural
+import ThreeFlat.RAM.NativeOpRows
+import ThreeFlat.RawTickLinks
 
 namespace OAI
 /-! # Native predecessor-link construction from eleven-word input cell records -/

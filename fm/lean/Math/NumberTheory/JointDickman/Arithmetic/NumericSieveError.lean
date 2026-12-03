@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.NumericAdditionBound
+import NumberTheory.JointDickman.Amplification.NumericAdditionBound
 
 namespace OAI
 

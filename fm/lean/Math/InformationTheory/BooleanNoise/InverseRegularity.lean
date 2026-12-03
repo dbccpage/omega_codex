@@ -1,6 +1,6 @@
-import information_theory.boolean_noise.InverseScalars
-import information_theory.boolean_noise.EndpointLimits
-import information_theory.boolean_noise.ArtanhBounds
+import InformationTheory.BooleanNoise.InverseScalars
+import InformationTheory.BooleanNoise.EndpointLimits
+import InformationTheory.BooleanNoise.ArtanhBounds
 
 namespace OAI
 

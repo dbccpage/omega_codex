@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.fourier.AttachedPeriodicFlux
+import Analysis.Conductivity.Fourier.AttachedPeriodicFlux
 
 namespace OAI
 

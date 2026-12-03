@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateOneSidedCancellationEmptyData
-import number_theory.ostmann.characters.TemplateOneSidedCancellationSourceData
-import number_theory.ostmann.characters.TemplateOneSidedCancellationSourceRowsBasic
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationEmptyData
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationSourceData
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationSourceRowsBasic
 
 namespace OAI
 

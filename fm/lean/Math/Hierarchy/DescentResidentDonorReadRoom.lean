@@ -1,4 +1,4 @@
-import hierarchy.DescentResidentDonorPlacement
+import Hierarchy.DescentResidentDonorPlacement
 
 namespace OAI
 /-! # Readable intervals of the issued donor's common rank and hub directories -/

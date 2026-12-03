@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOrdinarySignedInvoice
-import hierarchy.DescentSignedFeedTariff
+import Hierarchy.DescentDatedOrdinarySignedInvoice
+import Hierarchy.DescentSignedFeedTariff
 
 namespace OAI
 /-! # The ordinary signed successor on the old and new physical host rows -/

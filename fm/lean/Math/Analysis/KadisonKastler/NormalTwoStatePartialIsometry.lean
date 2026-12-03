@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.NormalTwoStateGeometry
-import analysis.kadison_kastler.PartialIsometryCorner
+import Analysis.KadisonKastler.NormalTwoStateGeometry
+import Analysis.KadisonKastler.PartialIsometryCorner
 
 namespace OAI
 

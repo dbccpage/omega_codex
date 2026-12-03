@@ -1,8 +1,8 @@
 import Mathlib.Topology.Order.ProjIcc
-import combinatorics.balanced_ryser.incidence.ProfileEmpiricalIncidence
-import combinatorics.balanced_ryser.profiles.ProfileContinuity
-import combinatorics.balanced_ryser.profiles.ProfileDetectionSource
-import combinatorics.balanced_ryser.profiles.ProfileGridDensity
+import Combinatorics.BalancedRyser.Incidence.ProfileEmpiricalIncidence
+import Combinatorics.BalancedRyser.Profiles.ProfileContinuity
+import Combinatorics.BalancedRyser.Profiles.ProfileDetectionSource
+import Combinatorics.BalancedRyser.Profiles.ProfileGridDensity
 
 namespace OAI
 

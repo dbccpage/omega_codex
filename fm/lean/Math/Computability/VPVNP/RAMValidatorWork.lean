@@ -1,7 +1,7 @@
-import computability.vpvnp.RAMValidatorBucket
-import computability.vpvnp.RAMValidatorPost
-import computability.vpvnp.RAMBitLocality
-import computability.vpvnp.RAMClock
+import Computability.VPVNP.RAMValidatorBucket
+import Computability.VPVNP.RAMValidatorPost
+import Computability.VPVNP.RAMBitLocality
+import Computability.VPVNP.RAMClock
 
 /-!
 # The executable single-site RAM transcript validator

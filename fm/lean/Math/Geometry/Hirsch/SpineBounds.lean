@@ -1,4 +1,4 @@
-import geometry.hirsch.Bands
+import Geometry.Hirsch.Bands
 
 noncomputable section
 

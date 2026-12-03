@@ -1,7 +1,7 @@
-import hierarchy.DescentProfiledOrdinaryOffer
-import hierarchy.DescentDatedSignedSpace
-import hierarchy.DescentDatedMeter
-import hierarchy.DescentSeedNumberRates
+import Hierarchy.DescentProfiledOrdinaryOffer
+import Hierarchy.DescentDatedSignedSpace
+import Hierarchy.DescentDatedMeter
+import Hierarchy.DescentSeedNumberRates
 
 namespace OAI
 /-! # Additional address space above the signed program on every ordinary offer -/

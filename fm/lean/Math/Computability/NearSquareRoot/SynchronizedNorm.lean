@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedLayerTensor
+import Computability.NearSquareRoot.SynchronizedLayerTensor
 import Mathlib.Analysis.CStarAlgebra.Matrix
 import Mathlib.LinearAlgebra.UnitaryGroup
 import Mathlib.Algebra.BigOperators.Ring.Finset

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.LatticeGroupDecomposition
+import NumberTheory.DukePrimeDegree.Geometry.LatticeGroupDecomposition
 
 namespace OAI
 

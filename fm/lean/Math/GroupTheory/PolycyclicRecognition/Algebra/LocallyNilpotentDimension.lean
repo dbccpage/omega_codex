@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentClassBound
-import group_theory.polycyclic_recognition.finiteness.PoincareDualityBase
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentClassBound
+import GroupTheory.PolycyclicRecognition.Finiteness.PoincareDualityBase
 
 namespace OAI
 

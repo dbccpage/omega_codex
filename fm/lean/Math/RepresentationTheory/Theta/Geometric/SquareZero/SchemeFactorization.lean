@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.square_zero.AffineFactorization
-import representation_theory.theta.geometric.square_zero.Reduction
-import representation_theory.theta.geometric.OpenRegularFunctionValues
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.Lifts
+import RepresentationTheory.Theta.Geometric.SquareZero.AffineFactorization
+import RepresentationTheory.Theta.Geometric.SquareZero.Reduction
+import RepresentationTheory.Theta.Geometric.OpenRegularFunctionValues
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.Lifts
 
 /-! # Scheme Factorization -/
 

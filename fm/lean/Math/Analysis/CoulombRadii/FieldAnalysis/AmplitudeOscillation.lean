@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.ScaledOscillation
+import Analysis.CoulombRadii.FieldAnalysis.ScaledOscillation
 
 namespace OAI
 

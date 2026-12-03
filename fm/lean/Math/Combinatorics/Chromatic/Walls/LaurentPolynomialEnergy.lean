@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.HNTorusFactor
+import Combinatorics.Chromatic.Walls.HNTorusFactor
 
 namespace OAI
 

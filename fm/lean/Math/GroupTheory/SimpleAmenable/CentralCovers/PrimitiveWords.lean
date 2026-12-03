@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.PrimitiveCopies
-import group_theory.simple_amenable.polygon_geometry.CommonTranslatedCopies
-import group_theory.simple_amenable.arithmetic.CompiledTranslations
-import group_theory.simple_amenable.central_covers.ConditionalFamilyLaws
+import GroupTheory.SimpleAmenable.CentralCovers.PrimitiveCopies
+import GroupTheory.SimpleAmenable.PolygonGeometry.CommonTranslatedCopies
+import GroupTheory.SimpleAmenable.Arithmetic.CompiledTranslations
+import GroupTheory.SimpleAmenable.CentralCovers.ConditionalFamilyLaws
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMWeightedScatter
-import hierarchy.ProtocolRAMStockAccounts
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProtocolRAMWeightedScatter
+import Hierarchy.ProtocolRAMStockAccounts
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Committing bought and consumed stock and publishing both cap columns -/

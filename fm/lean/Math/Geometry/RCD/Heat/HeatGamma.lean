@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatGammaSobolev
+import Geometry.RCD.Heat.HeatGammaSobolev
 
 namespace OAI
 

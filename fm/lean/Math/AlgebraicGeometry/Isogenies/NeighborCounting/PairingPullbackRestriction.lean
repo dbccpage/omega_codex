@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PairingBaseChangeFlip
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PerfectBlocks
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PairingBaseChangeFlip
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PerfectBlocks
 
 /-! # Pairing Pullback Restriction -/
 

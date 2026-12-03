@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.picard.ZeroFiberTriviality
-import representation_theory.theta.geometric.SpecClosedPoint
+import RepresentationTheory.Theta.Geometric.Picard.ZeroFiberTriviality
+import RepresentationTheory.Theta.Geometric.SpecClosedPoint
 
 /-! # Stalk Parameters -/
 

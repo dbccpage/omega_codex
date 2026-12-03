@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.OneSidedBilinearCells
+import NumberTheory.Ostmann.Characters.OneSidedBilinearCells
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.BranchFibers
-import representation_theory.theta.geometric.dual.BranchSplitting
+import AlgebraicGeometry.AbelianScheme.TateComparison.BranchFibers
+import RepresentationTheory.Theta.Geometric.Dual.BranchSplitting
 
 /-! # Singleton Branch Fibers -/
 

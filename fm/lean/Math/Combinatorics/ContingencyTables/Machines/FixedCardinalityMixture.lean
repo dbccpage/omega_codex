@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.machines.FixedCardinalityBits
-import combinatorics.contingency_tables.transport.FiniteScaledDraw
-import combinatorics.contingency_tables.machines.InitialLocalChoices
+import Combinatorics.ContingencyTables.Machines.FixedCardinalityBits
+import Combinatorics.ContingencyTables.Transport.FiniteScaledDraw
+import Combinatorics.ContingencyTables.Machines.InitialLocalChoices
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.CoulombPoisson
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombPoisson
 
 namespace OAI
 

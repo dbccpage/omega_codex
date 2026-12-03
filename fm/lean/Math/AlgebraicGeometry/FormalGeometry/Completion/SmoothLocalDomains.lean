@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.EtaleDomainLocalization
+import AlgebraicGeometry.FormalGeometry.Completion.EtaleDomainLocalization
 import Mathlib.RingTheory.Polynomial.UniqueFactorization
 import Mathlib.RingTheory.Localization.LocalizationLocalization
 import Mathlib.RingTheory.LocalProperties.IntegrallyClosed

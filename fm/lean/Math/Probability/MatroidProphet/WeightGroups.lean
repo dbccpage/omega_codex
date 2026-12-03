@@ -1,5 +1,5 @@
-import probability.matroid_prophet.CandidateFilter
-import probability.matroid_prophet.WeightedAccounting
+import Probability.MatroidProphet.CandidateFilter
+import Probability.MatroidProphet.WeightedAccounting
 
 namespace OAI
 

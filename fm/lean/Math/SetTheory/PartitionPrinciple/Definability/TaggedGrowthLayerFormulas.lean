@@ -1,6 +1,6 @@
-import set_theory.partition_principle.geometry.GroundExternalGroupEmbeddings
-import set_theory.partition_principle.transfinite.GroundCountableLayerCodes
-import set_theory.partition_principle.transfinite.GroundLayerBirthFibers
+import SetTheory.PartitionPrinciple.Geometry.GroundExternalGroupEmbeddings
+import SetTheory.PartitionPrinciple.Transfinite.GroundCountableLayerCodes
+import SetTheory.PartitionPrinciple.Transfinite.GroundLayerBirthFibers
 
 namespace OAI
 

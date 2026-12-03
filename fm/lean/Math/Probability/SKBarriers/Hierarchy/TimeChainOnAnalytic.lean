@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.TimeChainOn
-import probability.sk_barriers.hierarchy.TimeChainExactPenalty
-import probability.sk_barriers.scalar.SuffixPartitionSusceptibility
-import probability.sk_barriers.parisi.CDFCramer
+import Probability.SKBarriers.Hierarchy.TimeChainOn
+import Probability.SKBarriers.Hierarchy.TimeChainExactPenalty
+import Probability.SKBarriers.Scalar.SuffixPartitionSusceptibility
+import Probability.SKBarriers.Parisi.CDFCramer
 
 namespace OAI
 

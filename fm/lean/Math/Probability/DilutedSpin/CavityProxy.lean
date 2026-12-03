@@ -1,10 +1,10 @@
-import probability.diluted_spin.CavityInsertionAlgebra
-import probability.diluted_spin.CavityTrialIdentity
-import probability.diluted_spin.FunctionalContinuity
-import probability.diluted_spin.InsertionPoissonAlgebra
-import probability.diluted_spin.MixedPatterns
-import probability.diluted_spin.TowerPadding
-import probability.diluted_spin.UpperRootInsertion
+import Probability.DilutedSpin.CavityInsertionAlgebra
+import Probability.DilutedSpin.CavityTrialIdentity
+import Probability.DilutedSpin.FunctionalContinuity
+import Probability.DilutedSpin.InsertionPoissonAlgebra
+import Probability.DilutedSpin.MixedPatterns
+import Probability.DilutedSpin.TowerPadding
+import Probability.DilutedSpin.UpperRootInsertion
 
 namespace OAI
 

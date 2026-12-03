@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.NearCofactorMean
+import NumberTheory.JointDickman.Amplification.NearCofactorMean
 
 namespace OAI
 

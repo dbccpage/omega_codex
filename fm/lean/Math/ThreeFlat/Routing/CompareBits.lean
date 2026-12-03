@@ -1,5 +1,5 @@
-import three_flat.BitNetworkGlue
-import three_flat.LocalTableNetwork
+import ThreeFlat.BitNetworkGlue
+import ThreeFlat.LocalTableNetwork
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic
 

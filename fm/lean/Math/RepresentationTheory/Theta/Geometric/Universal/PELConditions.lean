@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.complex.PELClassification
+import RepresentationTheory.Theta.Geometric.Complex.PELClassification
 
 /-! # PEL Conditions -/
 

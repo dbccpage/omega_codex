@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpLayoutSpec
-import algorithms.subexponential_sat.SubexpParameters
-import algorithms.subexponential_sat.SparsificationBudget
-import algorithms.subexponential_sat.SubexpSmallInputs
-import algorithms.subexponential_sat.subexp.TailInterval
-import algorithms.subexponential_sat.subexp.SpectralRank
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpLayoutSpec
+import Algorithms.SubexponentialSAT.SubexpParameters
+import Algorithms.SubexponentialSAT.SparsificationBudget
+import Algorithms.SubexponentialSAT.SubexpSmallInputs
+import Algorithms.SubexponentialSAT.Subexp.TailInterval
+import Algorithms.SubexponentialSAT.Subexp.SpectralRank
 
 namespace OAI.Algorithms
 

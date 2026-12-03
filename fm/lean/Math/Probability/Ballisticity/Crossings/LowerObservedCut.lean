@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.crossings.FirstLayerHitConcat
-import probability.ballisticity.estimates.ObservedPotential
+import Probability.Ballisticity.Crossings.FirstLayerHitConcat
+import Probability.Ballisticity.Estimates.ObservedPotential
 
 namespace OAI
 

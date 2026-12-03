@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.picard.GlobalFunctions
-import algebraic_geometry.pel_moduli.integral_model.picard.ModuleHomSheaf
-import algebraic_geometry.isogenies.neighbor_counting.LineEndomorphisms
-import algebraic_geometry.isogenies.neighbor_counting.RigidifiedIso
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.GlobalFunctions
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.ModuleHomSheaf
+import AlgebraicGeometry.Isogenies.NeighborCounting.LineEndomorphisms
+import AlgebraicGeometry.Isogenies.NeighborCounting.RigidifiedIso
 
 /-! # Rigidified Uniqueness -/
 

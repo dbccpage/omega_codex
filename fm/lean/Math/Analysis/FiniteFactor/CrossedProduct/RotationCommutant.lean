@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.Transport
-import analysis.finite_factor.crossed_product.ScalarCommutant
+import Analysis.FiniteFactor.CrossedProduct.Transport
+import Analysis.FiniteFactor.CrossedProduct.ScalarCommutant
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.CuspIntegration
+import NumberTheory.DirichletL.Eisenstein.CuspIntegration
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionTerminalRegions
-import combinatorics.contingency_tables.transport.TerminalMassCover
+import Combinatorics.ContingencyTables.Counting.CompanionTerminalRegions
+import Combinatorics.ContingencyTables.Transport.TerminalMassCover
 
 namespace OAI
 

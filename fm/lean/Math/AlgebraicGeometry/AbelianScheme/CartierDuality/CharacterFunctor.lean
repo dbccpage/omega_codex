@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterSheaf
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterSheaf
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
 
 /-! # Character Functor -/

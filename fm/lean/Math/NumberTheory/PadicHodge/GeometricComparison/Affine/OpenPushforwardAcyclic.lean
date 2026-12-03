@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.affine.OpenResolution
-import number_theory.padic_hodge.geometric_comparison.module.PushforwardExtVanishing
+import NumberTheory.PadicHodge.GeometricComparison.Affine.OpenResolution
+import NumberTheory.PadicHodge.GeometricComparison.Module.PushforwardExtVanishing
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-! # Open Pushforward Acyclic -/

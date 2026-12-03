@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.SobolevLocalFlow
-import mathematical_physics.defocusing_nls.linear.SchrodingerTorus
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevLocalFlow
+import MathematicalPhysics.DefocusingNLS.Linear.SchrodingerTorus
 import Mathlib.Analysis.Calculus.Deriv.Slope
 
 namespace OAI

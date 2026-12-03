@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.RationalLieWordProjection
+import GroupTheory.PolycyclicRecognition.Geometry.RationalLieWordProjection
 import Mathlib.RingTheory.TensorProduct.Basic
 
 namespace OAI

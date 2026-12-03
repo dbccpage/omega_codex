@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.ExteriorClosureBounds
-import geometry.surface_immersion.primitive.ExteriorProfileBounds
+import Geometry.SurfaceImmersion.Geometry.ExteriorClosureBounds
+import Geometry.SurfaceImmersion.Primitive.ExteriorProfileBounds
 
 namespace OAI
 

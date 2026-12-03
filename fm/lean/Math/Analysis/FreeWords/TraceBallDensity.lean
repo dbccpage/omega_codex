@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.BoundedStrongContinuity
-import analysis.free_words.TraceStrongContinuity
+import Analysis.FreeWords.BoundedStrongContinuity
+import Analysis.FreeWords.TraceStrongContinuity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PublishedUltrapower
-import analysis.factor_generation.FiniteComparison
+import Analysis.KadisonKastler.PublishedUltrapower
+import Analysis.FactorGeneration.FiniteComparison
 
 namespace OAI
 

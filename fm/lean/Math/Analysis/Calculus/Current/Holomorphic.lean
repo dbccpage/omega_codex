@@ -1,4 +1,4 @@
-import analysis.calculus.current.Algebra
+import Analysis.Calculus.Current.Algebra
 
 /-! The holomorphic background `Φ` used to define the wave current.
 This file proves its differential along every complex direction. -/

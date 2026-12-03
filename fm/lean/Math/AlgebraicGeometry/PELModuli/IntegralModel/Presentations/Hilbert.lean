@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.Loci
+import AlgebraicGeometry.HilbertScheme.Presentations.Loci
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Hilbert -/

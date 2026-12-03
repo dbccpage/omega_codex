@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.BlockEnergyApproximation
-import number_theory.joint_dickman.amplification.SubsequencePositiveGraph
+import NumberTheory.JointDickman.Counting.BlockEnergyApproximation
+import NumberTheory.JointDickman.Amplification.SubsequencePositiveGraph
 
 namespace OAI
 

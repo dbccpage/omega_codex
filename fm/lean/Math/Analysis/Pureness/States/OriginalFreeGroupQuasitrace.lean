@@ -1,5 +1,5 @@
-import analysis.pureness.tensor.OriginalFreeGroupSpatialTensor
-import analysis.pureness.projections.UltralimitAWNormality
+import Analysis.Pureness.Tensor.OriginalFreeGroupSpatialTensor
+import Analysis.Pureness.Projections.UltralimitAWNormality
 
 namespace OAI
 noncomputable section

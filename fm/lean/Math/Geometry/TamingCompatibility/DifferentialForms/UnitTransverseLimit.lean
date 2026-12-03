@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.functional.CompactProfilePoint
-import geometry.taming_compatibility.charts.RadialAtlasProducer
+import Geometry.TamingCompatibility.Functional.CompactProfilePoint
+import Geometry.TamingCompatibility.Charts.RadialAtlasProducer
 
 namespace OAI
 

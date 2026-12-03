@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.ModulePresheafFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.ModulePresheafFunctor
 import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 import Mathlib.CategoryTheory.Preadditive.FunctorCategory
 

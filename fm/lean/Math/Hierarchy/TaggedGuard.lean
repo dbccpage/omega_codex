@@ -1,5 +1,5 @@
-import three_flat.LocalTableNetwork
-import three_flat.BitNetworkGlue
+import ThreeFlat.LocalTableNetwork
+import ThreeFlat.BitNetworkGlue
 import Mathlib.Tactic
 
 namespace OAI

@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamScales
+import Computability.BorderVNP.TeamScales
 
 /-!
 # Numerical room for the cube balancing and packet schedule

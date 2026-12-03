@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PhaseTensorValue
-import linear_algebra.finite_fourier.RectanglePoint
+import LinearAlgebra.FiniteFourier.PhaseTensorValue
+import LinearAlgebra.FiniteFourier.RectanglePoint
 
 /-! # The rectangle value used in the coefficient estimate
 

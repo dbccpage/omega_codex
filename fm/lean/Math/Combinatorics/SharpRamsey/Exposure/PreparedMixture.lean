@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.selection.MixedLoss
-import combinatorics.sharp_ramsey.selection.PredeletionMean
+import Combinatorics.SharpRamsey.Selection.MixedLoss
+import Combinatorics.SharpRamsey.Selection.PredeletionMean
 
 namespace OAI
 

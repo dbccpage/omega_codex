@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.OuterGrid
+import NumberTheory.TotientAsymptotic.OuterGrid
 
 namespace OAI
 

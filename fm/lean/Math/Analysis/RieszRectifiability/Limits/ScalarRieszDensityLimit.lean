@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.ScalarRieszSpatialDomination
-import analysis.riesz_rectifiability.limits.ScalarRieszTestLimit
+import Analysis.RieszRectifiability.Kernel.ScalarRieszSpatialDomination
+import Analysis.RieszRectifiability.Limits.ScalarRieszTestLimit
 
 namespace OAI
 

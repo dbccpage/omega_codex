@@ -1,5 +1,5 @@
-import probability.invariant_ising.core.FiniteWeightedCauchy
-import probability.invariant_ising.fields.SpinHammingEnergy
+import Probability.InvariantIsing.Core.FiniteWeightedCauchy
+import Probability.InvariantIsing.Fields.SpinHammingEnergy
 
 namespace OAI
 

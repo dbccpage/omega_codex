@@ -1,5 +1,5 @@
-import hierarchy.DescentMountedContactKey
-import hierarchy.DescentRotorArgumentCoverage
+import Hierarchy.DescentMountedContactKey
+import Hierarchy.DescentRotorArgumentCoverage
 
 namespace OAI
 namespace Hierarchy.DescentChosenRouter

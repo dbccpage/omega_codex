@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteSupply
+import Computability.BorderVNP.TeamSiteSupply
 
 /-! # Exact register banks on every processor clock exit
 

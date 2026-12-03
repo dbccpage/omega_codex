@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.StudentTestFromFlat
-import linear_algebra.spectral_books.vnp.BorderStretchReduction
+import LinearAlgebra.SpectralBooks.StudentTestFromFlat
+import LinearAlgebra.SpectralBooks.VNP.BorderStretchReduction
 
 /-! # The characteristic alternative via the effective boundary and weighted simulation
 

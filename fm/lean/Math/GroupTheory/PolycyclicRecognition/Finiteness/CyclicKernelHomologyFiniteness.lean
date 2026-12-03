@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.RankOneKernelFiniteness
-import group_theory.polycyclic_recognition.finiteness.CyclicTopHomologyInjection
+import GroupTheory.PolycyclicRecognition.Finiteness.RankOneKernelFiniteness
+import GroupTheory.PolycyclicRecognition.Finiteness.CyclicTopHomologyInjection
 
 namespace OAI
 

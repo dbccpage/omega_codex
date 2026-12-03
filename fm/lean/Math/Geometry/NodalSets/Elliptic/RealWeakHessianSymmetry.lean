@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealInteriorWeakUniqueness
+import Geometry.NodalSets.Elliptic.RealInteriorWeakUniqueness
 
 namespace OAI
 

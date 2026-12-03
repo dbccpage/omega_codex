@@ -1,8 +1,8 @@
-import hierarchy.DescentSourceSorted
-import hierarchy.DescentSharedCableExchange
-import hierarchy.DescentOrderedResetRows
-import hierarchy.DescentGroupSiteOrder
-import hierarchy.DescentObservedReservations
+import Hierarchy.DescentSourceSorted
+import Hierarchy.DescentSharedCableExchange
+import Hierarchy.DescentOrderedResetRows
+import Hierarchy.DescentGroupSiteOrder
+import Hierarchy.DescentObservedReservations
 
 namespace OAI
 /-! # True reset ticket chronology from prior source coordinates and the signed physical edge fields -/

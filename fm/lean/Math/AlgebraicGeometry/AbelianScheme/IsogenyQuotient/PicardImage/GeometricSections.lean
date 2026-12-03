@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.PicardImageIso
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.PicardImageIso
 
 /-! # Geometric Sections -/
 

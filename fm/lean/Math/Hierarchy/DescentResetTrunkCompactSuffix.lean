@@ -1,8 +1,8 @@
-import hierarchy.DescentResetTrunkCompactProgram
-import hierarchy.DescentResetTrunkCompactSheet
-import hierarchy.DescentResetTrunkOriginalHeaders
-import hierarchy.DescentResetTrunkCompactWindow
-import hierarchy.DescentResetTrunkCompactActors
+import Hierarchy.DescentResetTrunkCompactProgram
+import Hierarchy.DescentResetTrunkCompactSheet
+import Hierarchy.DescentResetTrunkOriginalHeaders
+import Hierarchy.DescentResetTrunkCompactWindow
+import Hierarchy.DescentResetTrunkCompactActors
 
 namespace OAI
 /-! # Authentic compact reset trunk on the preceding signed stem memory -/

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.RankOneRepresentation
-import group_theory.polycyclic_recognition.finiteness.PoincareTopHomology
-import group_theory.polycyclic_recognition.finiteness.FiniteIndexFiniteness
+import GroupTheory.PolycyclicRecognition.Algebra.RankOneRepresentation
+import GroupTheory.PolycyclicRecognition.Finiteness.PoincareTopHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.FiniteIndexFiniteness
 import Mathlib.RepresentationTheory.Homological.GroupHomology.Shapiro
 import Mathlib.RepresentationTheory.FiniteIndex
 

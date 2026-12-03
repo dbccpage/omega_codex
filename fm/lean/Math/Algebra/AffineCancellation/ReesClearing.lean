@@ -1,4 +1,4 @@
-import algebra.affine_cancellation.ReesReduction
+import Algebra.AffineCancellation.ReesReduction
 
 namespace OAI
 

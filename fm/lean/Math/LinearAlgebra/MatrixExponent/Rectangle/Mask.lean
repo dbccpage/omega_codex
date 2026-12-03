@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.rectangle.Weights
+import LinearAlgebra.MatrixExponent.Rectangle.Weights
 
 /-! # Output-cell restrictions of a weighted product -/
 

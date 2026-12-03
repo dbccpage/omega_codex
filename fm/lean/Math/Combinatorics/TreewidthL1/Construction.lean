@@ -1,4 +1,4 @@
-import combinatorics.treewidth_l1.ExpandedTree
+import Combinatorics.TreewidthL1.ExpandedTree
 
 namespace OAI
 

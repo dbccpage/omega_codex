@@ -1,5 +1,5 @@
-import geometry.rcd.heat.ActualHeatEnvelope
-import geometry.rcd.heat.UniformHeatMassIncrement
+import Geometry.RCD.Heat.ActualHeatEnvelope
+import Geometry.RCD.Heat.UniformHeatMassIncrement
 
 namespace OAI
 

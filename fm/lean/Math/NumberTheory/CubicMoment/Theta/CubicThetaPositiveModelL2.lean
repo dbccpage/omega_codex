@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPositiveCuspRestriction
-import number_theory.cubic_moment.theta.CubicThetaArithmeticModelL2
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveCuspRestriction
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticModelL2
 
 namespace OAI
 

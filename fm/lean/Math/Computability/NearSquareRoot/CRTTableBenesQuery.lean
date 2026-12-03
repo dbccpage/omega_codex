@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTTableWordRows
-import computability.near_square_root.CRTTableLevelEntry
+import Computability.NearSquareRoot.CRTTableWordRows
+import Computability.NearSquareRoot.CRTTableLevelEntry
 
 /-! # CRT queries for the block Beneš switch compiler -/
 

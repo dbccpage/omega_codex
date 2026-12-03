@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.FastCoefficientGeneratorBudget
-import combinatorics.progressions.estimates.BlockQuotientRows
-import combinatorics.progressions.geometry.RealFastCoefficientCoordinates
-import combinatorics.progressions.geometry.SubmoduleQuotientCoordinates
+import Combinatorics.Progressions.Dynamics.FastCoefficientGeneratorBudget
+import Combinatorics.Progressions.Estimates.BlockQuotientRows
+import Combinatorics.Progressions.Geometry.RealFastCoefficientCoordinates
+import Combinatorics.Progressions.Geometry.SubmoduleQuotientCoordinates
 
 namespace OAI
 

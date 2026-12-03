@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ComplexBinSummation
-import number_theory.two_point.walks.RetainedFinalScale
+import NumberTheory.TwoPoint.Bounds.ComplexBinSummation
+import NumberTheory.TwoPoint.Walks.RetainedFinalScale
 
 namespace OAI
 

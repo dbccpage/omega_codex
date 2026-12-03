@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.sphere.layout.Encode
+import LinearAlgebra.MatrixExponent.Sphere.Layout.Encode
 
 /-!
 # A common binary tree for each host position

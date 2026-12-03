@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.CoefficientModuleCharts
-import algebraic_geometry.hilbert_scheme.presentations.localized.DegreeScalarRestriction
+import AlgebraicGeometry.HilbertScheme.Presentations.CoefficientModuleCharts
+import AlgebraicGeometry.HilbertScheme.Presentations.Localized.DegreeScalarRestriction
 
 /-! # Coefficient Chart Degrees -/
 

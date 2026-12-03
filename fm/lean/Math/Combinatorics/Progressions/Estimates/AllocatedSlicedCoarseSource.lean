@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.AllocatedSpatialTermSupport
-import combinatorics.progressions.geometry.CoarseSpatialPartitionBudget
+import Combinatorics.Progressions.Geometry.AllocatedSpatialTermSupport
+import Combinatorics.Progressions.Geometry.CoarseSpatialPartitionBudget
 
 namespace OAI
 

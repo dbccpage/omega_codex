@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.component.ChoiceBounds
-import algebraic_geometry.resolution.blowups.global_component.Center
-import algebraic_geometry.resolution.blowups.global_surface.TangentGluing
+import AlgebraicGeometry.Resolution.Blowups.Component.ChoiceBounds
+import AlgebraicGeometry.Resolution.Blowups.GlobalComponent.Center
+import AlgebraicGeometry.Resolution.Blowups.GlobalSurface.TangentGluing
 
 /-! # Finite Bound -/
 

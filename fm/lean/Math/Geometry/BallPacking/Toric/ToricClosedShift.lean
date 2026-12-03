@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.toric.StationaryManifoldPullback
+import Geometry.BallPacking.Toric.StationaryManifoldPullback
 
 namespace OAI
 

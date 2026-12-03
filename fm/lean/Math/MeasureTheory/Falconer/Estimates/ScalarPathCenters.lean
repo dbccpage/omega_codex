@@ -1,6 +1,6 @@
-import measure_theory.falconer.geometry.DyadicSeparation
-import measure_theory.falconer.estimates.DyadicAncestors
-import measure_theory.falconer.estimates.PrefixCounting
+import MeasureTheory.Falconer.Geometry.DyadicSeparation
+import MeasureTheory.Falconer.Estimates.DyadicAncestors
+import MeasureTheory.Falconer.Estimates.PrefixCounting
 
 namespace OAI
 

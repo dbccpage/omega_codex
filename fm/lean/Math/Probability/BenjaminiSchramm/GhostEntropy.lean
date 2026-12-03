@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.ProbeEntropy
-import probability.benjamini_schramm.ProbabilityLower
+import Probability.BenjaminiSchramm.ProbeEntropy
+import Probability.BenjaminiSchramm.ProbabilityLower
 
 namespace OAI
 

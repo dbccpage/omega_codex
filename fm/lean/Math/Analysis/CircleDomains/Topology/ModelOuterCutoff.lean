@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.ModelExteriorEstimate
-import analysis.circle_domains.topology.FixedDiskCutoffs
+import Analysis.CircleDomains.Transfer.ModelExteriorEstimate
+import Analysis.CircleDomains.Topology.FixedDiskCutoffs
 
 namespace OAI
 

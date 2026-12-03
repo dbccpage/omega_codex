@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.LocalSmoothSeries
-import analysis.conductivity.fourier.TorusFlatMode
+import Analysis.Conductivity.Variational.LocalSmoothSeries
+import Analysis.Conductivity.Fourier.TorusFlatMode
 
 namespace OAI
 

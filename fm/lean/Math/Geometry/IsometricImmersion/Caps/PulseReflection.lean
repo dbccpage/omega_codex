@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.caps.CapReflectionCalculus
-import geometry.isometric_immersion.pulses.PulseProfiles
-import geometry.isometric_immersion.immersions.ActualShearHeight
+import Geometry.IsometricImmersion.Caps.CapReflectionCalculus
+import Geometry.IsometricImmersion.Pulses.PulseProfiles
+import Geometry.IsometricImmersion.Immersions.ActualShearHeight
 
 namespace OAI
 

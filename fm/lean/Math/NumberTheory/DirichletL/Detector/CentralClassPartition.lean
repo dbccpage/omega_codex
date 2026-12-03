@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.CentralClassArithmetic
-import number_theory.dirichlet_l.hecke.DetectorAmplitudeFirst
-import number_theory.dirichlet_l.hecke.DetectorClassBudget
+import NumberTheory.DirichletL.Detector.CentralClassArithmetic
+import NumberTheory.DirichletL.Hecke.DetectorAmplitudeFirst
+import NumberTheory.DirichletL.Hecke.DetectorClassBudget
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.polynomial.ComplexPolynomialWitnessProduct
-import linear_algebra.matrix_multiplication.polynomial.ComplexPolynomialExecutionSymmetry
+import LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPolynomialWitnessProduct
+import LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPolynomialExecutionSymmetry
 
 namespace OAI
 

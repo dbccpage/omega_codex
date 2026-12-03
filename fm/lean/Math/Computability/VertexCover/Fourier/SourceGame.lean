@@ -1,9 +1,9 @@
 import Mathlib
-import computability.vertex_cover.fourier.SourceContexts
-import computability.vertex_cover.fourier.GameDecoder
-import computability.vertex_cover.fourier.SourceTape
-import computability.vertex_cover.games.Sampling
-import computability.vertex_cover.games.Reindexing
+import Computability.VertexCover.Fourier.SourceContexts
+import Computability.VertexCover.Fourier.GameDecoder
+import Computability.VertexCover.Fourier.SourceTape
+import Computability.VertexCover.Games.Sampling
+import Computability.VertexCover.Games.Reindexing
 
 namespace OAI
 

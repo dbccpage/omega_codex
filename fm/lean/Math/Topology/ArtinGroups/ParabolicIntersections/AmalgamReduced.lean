@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.AmalgamGraph
+import Topology.ArtinGroups.ParabolicIntersections.AmalgamGraph
 import Mathlib.Data.List.ChainOfFn
 
 namespace OAI

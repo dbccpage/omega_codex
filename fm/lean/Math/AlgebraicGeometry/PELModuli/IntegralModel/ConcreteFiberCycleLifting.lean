@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.integral_model.FiberVanishing
-import algebraic_geometry.pel_moduli.integral_model.FiberResidueExactness
-import algebraic_geometry.pel_moduli.integral_model.ResidueKernelBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.FiberVanishing
+import AlgebraicGeometry.PELModuli.IntegralModel.FiberResidueExactness
+import AlgebraicGeometry.PELModuli.IntegralModel.ResidueKernelBaseChange
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
-import algebraic_geometry.sheaf_cohomology.projective.QuasicoherentAffinePullback
+import AlgebraicGeometry.SheafCohomology.Projective.QuasicoherentAffinePullback
 
 /-! # Concrete Fiber Cycle Lifting -/
 

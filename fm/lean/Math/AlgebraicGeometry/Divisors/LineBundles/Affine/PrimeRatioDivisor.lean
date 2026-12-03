@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.support.PrincipalQuotients
-import algebraic_geometry.divisors.line_bundles.affine.ProperReciprocity
+import AlgebraicGeometry.Divisors.LineBundles.Support.PrincipalQuotients
+import AlgebraicGeometry.Divisors.LineBundles.Affine.ProperReciprocity
 
 /-! # Prime Ratio Divisor -/
 

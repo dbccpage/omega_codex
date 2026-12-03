@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.DescriptorScaledKernel
-import measure_theory.falconer.estimates.GlobalDescriptorBounds
+import MeasureTheory.Falconer.Estimates.DescriptorScaledKernel
+import MeasureTheory.Falconer.Estimates.GlobalDescriptorBounds
 
 namespace OAI
 

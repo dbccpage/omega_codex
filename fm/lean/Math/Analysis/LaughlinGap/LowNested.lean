@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_gap.FourSpin
-import analysis.laughlin_gap.NestedAveraging
+import Analysis.LaughlinGap.FourSpin
+import Analysis.LaughlinGap.NestedAveraging
 
 namespace OAI
 

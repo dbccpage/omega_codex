@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.MarketFlowMachineOutput
-import optimization.linear_programming.price_game.MarketBitStackCanonicalCore
+import Optimization.LinearProgramming.PriceGame.MarketFlowMachineOutput
+import Optimization.LinearProgramming.PriceGame.MarketBitStackCanonicalCore
 
 /-! One polynomial finite bit program computes canonical prices and the dense allocation. -/
 

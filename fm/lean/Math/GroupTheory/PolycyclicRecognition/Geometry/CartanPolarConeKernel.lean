@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanSamplingParameters
-import group_theory.polycyclic_recognition.geometry.CartanConeAction
-import group_theory.polycyclic_recognition.geometry.CartanTransformedPolarTemplates
-import group_theory.polycyclic_recognition.geometry.IndependentWeightCone
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSamplingParameters
+import GroupTheory.PolycyclicRecognition.Geometry.CartanConeAction
+import GroupTheory.PolycyclicRecognition.Geometry.CartanTransformedPolarTemplates
+import GroupTheory.PolycyclicRecognition.Geometry.IndependentWeightCone
 
 namespace OAI
 

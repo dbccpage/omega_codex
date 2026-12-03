@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.dense.PalindromeFamilyCost
+import Probability.ThorpRouting.Dense.PalindromeFamilyCost
 
 namespace OAI
 

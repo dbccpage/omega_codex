@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryScaleGrid
-import combinatorics.edit_approximation.geometry.LocalCells
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryScaleGrid
+import Combinatorics.EditApproximation.Geometry.LocalCells
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

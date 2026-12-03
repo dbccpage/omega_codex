@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.FrozenFrequencyAverage
-import number_theory.ostmann.arithmetic.FrozenSpectatorAverage
-import number_theory.ostmann.arithmetic.FrozenRegularSupport
+import NumberTheory.Ostmann.Arithmetic.FrozenFrequencyAverage
+import NumberTheory.Ostmann.Arithmetic.FrozenSpectatorAverage
+import NumberTheory.Ostmann.Arithmetic.FrozenRegularSupport
 
 namespace OAI
 

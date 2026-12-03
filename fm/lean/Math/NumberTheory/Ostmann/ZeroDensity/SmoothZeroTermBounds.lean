@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.PublishedSmoothExplicitFormula
-import number_theory.ostmann.zero_density.HighZeroTailBound
+import NumberTheory.Ostmann.ZeroDensity.PublishedSmoothExplicitFormula
+import NumberTheory.Ostmann.ZeroDensity.HighZeroTailBound
 
 namespace OAI
 

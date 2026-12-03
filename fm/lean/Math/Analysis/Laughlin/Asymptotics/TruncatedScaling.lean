@@ -1,5 +1,5 @@
-import analysis.laughlin.asymptotics.LocalMetricLimit
-import analysis.laughlin.pair.EnergyReturn
+import Analysis.Laughlin.Asymptotics.LocalMetricLimit
+import Analysis.Laughlin.Pair.EnergyReturn
 
 namespace OAI
 

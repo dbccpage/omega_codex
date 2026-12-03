@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.calculus.HorizontalJetCalculus
-import geometry.isometric_immersion.darboux.QPrincipal
+import Geometry.IsometricImmersion.Calculus.HorizontalJetCalculus
+import Geometry.IsometricImmersion.Darboux.QPrincipal
 
 namespace OAI
 

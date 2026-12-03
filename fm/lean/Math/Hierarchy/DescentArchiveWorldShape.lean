@@ -1,5 +1,5 @@
-import hierarchy.DescentRecipeNodeTypes
-import hierarchy.DescentBundleHistory
+import Hierarchy.DescentRecipeNodeTypes
+import Hierarchy.DescentBundleHistory
 
 namespace OAI
 /-! # The physical interval shape of each original local recipe -/

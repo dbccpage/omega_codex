@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffProfileModeDerivative
-import mathematical_physics.defocusing_nls.linear.FourierCoordinateDerivative
-import mathematical_physics.defocusing_nls.profile.CartesianTransportCalculus
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffProfileModeDerivative
+import MathematicalPhysics.DefocusingNLS.Linear.FourierCoordinateDerivative
+import MathematicalPhysics.DefocusingNLS.Profile.CartesianTransportCalculus
 
 namespace OAI
 

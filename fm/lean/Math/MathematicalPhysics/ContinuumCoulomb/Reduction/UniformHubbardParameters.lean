@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.programs.PolynomialHoppingSmallness
+import MathematicalPhysics.ContinuumCoulomb.Programs.PolynomialHoppingSmallness
 
 namespace OAI
 

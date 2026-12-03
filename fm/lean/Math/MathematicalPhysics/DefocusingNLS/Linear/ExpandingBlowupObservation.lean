@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingPhysicalTrajectory
-import mathematical_physics.defocusing_nls.nonlinear.CutoffApproximateMode
-import mathematical_physics.defocusing_nls.certificates.SimilarityLimit
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPhysicalTrajectory
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffApproximateMode
+import MathematicalPhysics.DefocusingNLS.Certificates.SimilarityLimit
 
 namespace OAI
 

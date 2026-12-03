@@ -1,5 +1,5 @@
-import computability.perfect_completeness.reduction.OccurrenceGame
-import computability.unique_games.foundations.ValueLemmas
+import Computability.PerfectCompleteness.Reduction.OccurrenceGame
+import Computability.UniqueGames.Foundations.ValueLemmas
 
 namespace OAI
 

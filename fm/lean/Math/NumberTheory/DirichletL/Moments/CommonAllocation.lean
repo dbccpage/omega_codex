@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.CommonSectors
-import number_theory.dirichlet_l.moments.HeckeExpansion
+import NumberTheory.DirichletL.Moments.CommonSectors
+import NumberTheory.DirichletL.Moments.HeckeExpansion
 
 namespace OAI
 

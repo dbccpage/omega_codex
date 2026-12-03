@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.scheme.SmoothSupportOpen
+import AlgebraicGeometry.CycleClass.Thom.Scheme.SmoothSupportOpen
 
 /-! # Regular Point Criterion -/
 

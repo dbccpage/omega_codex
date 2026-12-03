@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.SpatialScalarSquare
+import Analysis.HardSphere.Geometry.SpatialScalarSquare
 
 namespace OAI
 

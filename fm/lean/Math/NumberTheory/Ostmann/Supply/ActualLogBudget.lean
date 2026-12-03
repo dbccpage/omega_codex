@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.PrimeLogReciprocal
-import number_theory.ostmann.supply.ResidueBudgetScale
+import NumberTheory.Ostmann.Preliminaries.PrimeLogReciprocal
+import NumberTheory.Ostmann.Supply.ResidueBudgetScale
 
 namespace OAI
 

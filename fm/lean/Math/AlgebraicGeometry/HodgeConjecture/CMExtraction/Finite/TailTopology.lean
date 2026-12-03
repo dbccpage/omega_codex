@@ -1,6 +1,6 @@
-import representation_theory.hecke.radial_dilation.FiniteMaskedGenerators
-import representation_theory.hecke.radial_dilation.FiniteQuadraticStabilization
-import representation_theory.hecke.radial_dilation.FinitePhaseImage
+import RepresentationTheory.Hecke.RadialDilation.FiniteMaskedGenerators
+import RepresentationTheory.Hecke.RadialDilation.FiniteQuadraticStabilization
+import RepresentationTheory.Hecke.RadialDilation.FinitePhaseImage
 
 /-! # Tail Topology -/
 

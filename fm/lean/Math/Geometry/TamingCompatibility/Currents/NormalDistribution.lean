@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.charts.LocalFormalAdjoint
-import geometry.taming_compatibility.functional.RawNormal
+import Geometry.TamingCompatibility.Charts.LocalFormalAdjoint
+import Geometry.TamingCompatibility.Functional.RawNormal
 
 namespace OAI
 

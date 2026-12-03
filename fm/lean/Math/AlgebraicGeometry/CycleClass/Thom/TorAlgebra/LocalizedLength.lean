@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.FlatExtension
-import algebraic_geometry.cycle_class.thom.LocalizedModuleLength
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.FlatExtension
+import AlgebraicGeometry.CycleClass.Thom.LocalizedModuleLength
 import Mathlib.RingTheory.Localization.BaseChange
 import Mathlib.RingTheory.Flat.Localization
 import Mathlib.RingTheory.TensorProduct.Quotient

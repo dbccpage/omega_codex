@@ -14,7 +14,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebra.homology.Notation
+import Algebra.Homology.Notation
 import Mathlib.Algebra.Homology.Embedding.CochainComplex
 import Mathlib.Topology.Sheaves.Flasque
 

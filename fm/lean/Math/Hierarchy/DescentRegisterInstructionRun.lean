@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisterTimelineCore
-import hierarchy.DescentCommonDateFamily
+import Hierarchy.DescentRegisterTimelineCore
+import Hierarchy.DescentCommonDateFamily
 
 namespace OAI
 /-! # Native execution and old words on the chronological register program -/

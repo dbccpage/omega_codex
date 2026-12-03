@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.IntegerMarginal
+import Combinatorics.ContingencyTables.Transport.IntegerMarginal
 
 namespace OAI
 

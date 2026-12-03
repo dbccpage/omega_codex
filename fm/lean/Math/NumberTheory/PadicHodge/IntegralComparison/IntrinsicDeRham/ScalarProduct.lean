@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.integral_de_rham.ScalarWedge
-import number_theory.padic_hodge.integral_comparison.integral_de_rham.CechProduct
-import algebraic_geometry.crystalline.cohomology.base.IntrinsicPresheafScalarComplex
+import NumberTheory.PadicHodge.IntegralComparison.IntegralDeRham.ScalarWedge
+import NumberTheory.PadicHodge.IntegralComparison.IntegralDeRham.CechProduct
+import AlgebraicGeometry.Crystalline.Cohomology.Base.IntrinsicPresheafScalarComplex
 
 /-! # Scalar Product -/
 

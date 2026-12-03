@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_ordered.TopSingle
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.TopSingleEdge
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicOrdered.TopSingle
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.TopSingleEdge
 
 /-! # Top Single Edge -/
 

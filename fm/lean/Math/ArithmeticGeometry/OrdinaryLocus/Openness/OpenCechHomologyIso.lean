@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.OpenCechShortComplex
+import ArithmeticGeometry.OrdinaryLocus.Openness.OpenCechShortComplex
 
 /-! # Open Cech Homology Iso -/
 

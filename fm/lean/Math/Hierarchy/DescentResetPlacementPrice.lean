@@ -1,6 +1,6 @@
-import hierarchy.DescentResetGroupingBounds
-import hierarchy.DescentResetRateNumbers
-import hierarchy.DescentResetPlacement
+import Hierarchy.DescentResetGroupingBounds
+import Hierarchy.DescentResetRateNumbers
+import Hierarchy.DescentResetPlacement
 
 namespace OAI
 /-! # Paying for all exceptional relay hops in one actual dyadic placement -/

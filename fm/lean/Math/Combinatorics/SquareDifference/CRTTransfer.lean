@@ -1,4 +1,4 @@
-import combinatorics.square_difference.Endpoint
+import Combinatorics.SquareDifference.Endpoint
 
 namespace OAI
 

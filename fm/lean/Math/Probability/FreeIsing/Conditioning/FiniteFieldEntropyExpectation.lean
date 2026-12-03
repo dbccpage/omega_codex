@@ -1,4 +1,4 @@
-import probability.free_ising.gaussian.FiniteFieldGaussianEnergy
+import Probability.FreeIsing.Gaussian.FiniteFieldGaussianEnergy
 
 namespace OAI
 

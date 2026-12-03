@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.ChartTransport
-import geometry.prescribed_potential.GlobalSobolev
+import Geometry.PrescribedPotential.ChartTransport
+import Geometry.PrescribedPotential.GlobalSobolev
 
 namespace OAI
 

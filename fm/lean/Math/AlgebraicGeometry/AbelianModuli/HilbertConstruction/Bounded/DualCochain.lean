@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.CochainTruncation
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.DualFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.CochainTruncation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.DualFunctor
 import Mathlib.Algebra.Homology.Embedding.Restriction
 
 /-! # Dual Cochain -/

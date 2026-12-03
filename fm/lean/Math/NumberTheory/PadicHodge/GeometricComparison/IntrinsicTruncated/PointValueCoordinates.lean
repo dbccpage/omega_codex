@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.PointValueData
-import number_theory.padic_hodge.integral_comparison.truncated_model.TopCoverPositiveValue
-import number_theory.padic_hodge.integral_comparison.module_cech.PositiveRefinementRecovery
-import number_theory.padic_hodge.integral_comparison.truncated_model.SourceTopRefinementData
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.PointValueData
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.TopCoverPositiveValue
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.PositiveRefinementRecovery
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SourceTopRefinementData
 
 /-! # Point Value Coordinates -/
 

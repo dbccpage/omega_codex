@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalTallyGadgetHandoff
-import computability.border_vnp.DiagonalReplayPhysicalRows
-import computability.border_vnp.DiagonalSourceOwnedReceipt
-import computability.border_vnp.DiagonalPrivatePathRead
-import computability.border_vnp.CubePhysicalSignedVisitOrder
+import Computability.BorderVNP.DiagonalTallyGadgetHandoff
+import Computability.BorderVNP.DiagonalReplayPhysicalRows
+import Computability.BorderVNP.DiagonalSourceOwnedReceipt
+import Computability.BorderVNP.DiagonalPrivatePathRead
+import Computability.BorderVNP.CubePhysicalSignedVisitOrder
 
 /-! # Reading the selected gadget deck at the actual source-owned return -/
 

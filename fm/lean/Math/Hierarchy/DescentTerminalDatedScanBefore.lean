@@ -1,10 +1,10 @@
-import hierarchy.DescentTerminalLastVenueShape
-import hierarchy.DescentStageVenueWireRoom
-import hierarchy.DescentTerminalResetBanks
-import hierarchy.DescentTerminalFundedPreflight
-import hierarchy.DescentNamedPreflightFormat
-import hierarchy.DescentNamedReplayCalendar
-import hierarchy.DescentWalshDyadicChosen
+import Hierarchy.DescentTerminalLastVenueShape
+import Hierarchy.DescentStageVenueWireRoom
+import Hierarchy.DescentTerminalResetBanks
+import Hierarchy.DescentTerminalFundedPreflight
+import Hierarchy.DescentNamedPreflightFormat
+import Hierarchy.DescentNamedReplayCalendar
+import Hierarchy.DescentWalshDyadicChosen
 
 namespace OAI
 /-! The paid, occupancy, cable and sorted-neighbor banks actually allocated by the last

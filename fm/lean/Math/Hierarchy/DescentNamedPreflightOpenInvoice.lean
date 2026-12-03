@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedFundedPreflight
-import hierarchy.DescentPreflightOpenPrice
+import Hierarchy.DescentNamedFundedPreflight
+import Hierarchy.DescentPreflightOpenPrice
 
 namespace OAI
 /-! # Charge the native, ROM-mounted terminal preflight at its chronological insertion point -/

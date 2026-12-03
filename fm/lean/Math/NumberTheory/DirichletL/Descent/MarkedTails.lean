@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.MarkBounds
-import number_theory.dirichlet_l.descent.PoissonTails
+import NumberTheory.DirichletL.Descent.MarkBounds
+import NumberTheory.DirichletL.Descent.PoissonTails
 
 namespace OAI
 

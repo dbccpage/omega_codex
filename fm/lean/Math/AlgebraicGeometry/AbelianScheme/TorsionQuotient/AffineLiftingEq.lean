@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.InfinitesimalEq
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.InfinitesimalEq
 import Mathlib.RingTheory.HopfAlgebra.Convolution
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 

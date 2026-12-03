@@ -1,5 +1,5 @@
-import geometry.relativity.cks.MatrixThreeJets
-import geometry.relativity.cks.MixedThreeJets
+import Geometry.Relativity.CKS.MatrixThreeJets
+import Geometry.Relativity.CKS.MixedThreeJets
 
 namespace OAI
 

@@ -14,7 +14,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_geometry.complex_point.Manifold
+import AlgebraicGeometry.ComplexPoint.Manifold
 import Mathlib.Geometry.Manifold.Algebra.SmoothFunctions
 import Mathlib.Geometry.Manifold.Sheaf.Basic
 

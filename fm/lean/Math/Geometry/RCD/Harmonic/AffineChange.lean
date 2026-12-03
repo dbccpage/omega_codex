@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.AffineProjection
+import Geometry.RCD.Harmonic.AffineProjection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.MotifFields
-import computability.multitape_weak_eth.SiteCheck
+import Computability.MultitapeWeakETH.MotifFields
+import Computability.MultitapeWeakETH.SiteCheck
 
 /-! # Decoding the motif selectors carried above a supply payload -/
 

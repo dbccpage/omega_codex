@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HistorySymbolicSupport
-import number_theory.ostmann.characters.TemplateHistory
+import NumberTheory.Ostmann.Characters.HistorySymbolicSupport
+import NumberTheory.Ostmann.Characters.TemplateHistory
 
 namespace OAI
 

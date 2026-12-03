@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SmallCoreBlockMoment
-import number_theory.cubic_moment.estimates.LargeCoreBlockMoment
-import number_theory.cubic_moment.estimates.NoncubeCutoffPowers
+import NumberTheory.CubicMoment.Estimates.SmallCoreBlockMoment
+import NumberTheory.CubicMoment.Estimates.LargeCoreBlockMoment
+import NumberTheory.CubicMoment.Estimates.NoncubeCutoffPowers
 
 namespace OAI
 

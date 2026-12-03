@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedDonorOutputs
-import hierarchy.DescentPrivateMatchedDate
-import hierarchy.DescentIssuedPublicDonor
+import Hierarchy.DescentDatedDonorOutputs
+import Hierarchy.DescentPrivateMatchedDate
+import Hierarchy.DescentIssuedPublicDonor
 
 namespace OAI
 /-! # Genuine matcher output words for the selected physical donor procedure -/

@@ -1,5 +1,5 @@
-import computability.integer_multiplication.phase.Plateau
-import computability.integer_multiplication.phase.Dew
+import Computability.IntegerMultiplication.Phase.Plateau
+import Computability.IntegerMultiplication.Phase.Dew
 
 namespace OAI
 namespace Computability

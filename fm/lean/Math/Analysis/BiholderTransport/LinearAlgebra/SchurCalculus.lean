@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.ProperPieces
-import analysis.biholder_transport.calculus.SecondDerivativeSlice
-import analysis.biholder_transport.regularity.SplitSelection
+import Analysis.BiholderTransport.Coordinates.ProperPieces
+import Analysis.BiholderTransport.Calculus.SecondDerivativeSlice
+import Analysis.BiholderTransport.Regularity.SplitSelection
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.DecisionOps
-import combinatorics.k_median_recovery.machines.CappedFold
-import combinatorics.k_median_recovery.recovery.OrderedMaximum
+import Combinatorics.KMedianRecovery.Recovery.DecisionOps
+import Combinatorics.KMedianRecovery.Machines.CappedFold
+import Combinatorics.KMedianRecovery.Recovery.OrderedMaximum
 
 namespace OAI
 

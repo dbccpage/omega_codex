@@ -1,6 +1,6 @@
-import analysis.factor_generation.RelativeGeneration
-import analysis.relative_generation.ConditionalMembership
-import analysis.relative_generation.DistanceSections
+import Analysis.FactorGeneration.RelativeGeneration
+import Analysis.RelativeGeneration.ConditionalMembership
+import Analysis.RelativeGeneration.DistanceSections
 
 namespace OAI
 

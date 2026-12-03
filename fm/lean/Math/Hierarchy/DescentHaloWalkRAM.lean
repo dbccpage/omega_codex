@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCheapCode
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProtocolRAMGeneratedWrite
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

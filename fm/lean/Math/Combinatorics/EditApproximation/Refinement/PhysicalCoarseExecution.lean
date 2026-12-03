@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalCoarseSeedLaw
-import combinatorics.edit_approximation.refinement.PhysicalFamilyRuntime
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalCoarseSeedLaw
+import Combinatorics.EditApproximation.Refinement.PhysicalFamilyRuntime
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

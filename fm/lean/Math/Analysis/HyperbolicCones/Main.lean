@@ -1,9 +1,9 @@
-import analysis.hyperbolic_cones.Pencil
-import analysis.hyperbolic_cones.TangentObstruction
-import analysis.hyperbolic_cones.Deformation
-import analysis.hyperbolic_cones.LinePolynomial
-import analysis.hyperbolic_cones.ConeZero
-import analysis.hyperbolic_cones.Coordinates
+import Analysis.HyperbolicCones.Pencil
+import Analysis.HyperbolicCones.TangentObstruction
+import Analysis.HyperbolicCones.Deformation
+import Analysis.HyperbolicCones.LinePolynomial
+import Analysis.HyperbolicCones.ConeZero
+import Analysis.HyperbolicCones.Coordinates
 
 namespace OAI
 

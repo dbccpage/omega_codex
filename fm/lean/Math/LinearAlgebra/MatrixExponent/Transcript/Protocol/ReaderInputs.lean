@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.transcript.protocol.Reader
+import LinearAlgebra.MatrixExponent.Transcript.Protocol.Reader
 
 /-!
 # Ordinary input bits beside ordered messages

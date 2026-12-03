@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.BoundaryEnergy
+import Analysis.DirectCrouzeix.BoundaryEnergy
 
 namespace OAI
 

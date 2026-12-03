@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PrimeDegreeCircuit
-import number_theory.two_point.bounds.PositivePrimeCostComparison
+import NumberTheory.TwoPoint.Bounds.PrimeDegreeCircuit
+import NumberTheory.TwoPoint.Bounds.PositivePrimeCostComparison
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.CorrectionPaths
+import Combinatorics.EuclideanRamsey.CorrectionPaths
 
 namespace OAI
 

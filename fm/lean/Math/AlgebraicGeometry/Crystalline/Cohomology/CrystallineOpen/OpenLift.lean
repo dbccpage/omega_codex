@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_open.Embedding
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineOpen.Embedding
 
 /-! # Open Lift -/
 

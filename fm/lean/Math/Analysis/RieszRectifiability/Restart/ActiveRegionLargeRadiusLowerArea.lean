@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionExteriorPlane
-import analysis.riesz_rectifiability.flatness.AffineExteriorDisk
+import Analysis.RieszRectifiability.Restart.ActiveRegionExteriorPlane
+import Analysis.RieszRectifiability.Flatness.AffineExteriorDisk
 
 namespace OAI
 

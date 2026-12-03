@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.beltrami.Axis
+import Geometry.Cannon.Beltrami.Axis
 
 namespace OAI
 

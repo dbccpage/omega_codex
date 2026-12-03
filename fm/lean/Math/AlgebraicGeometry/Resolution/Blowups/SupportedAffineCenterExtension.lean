@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.boundary.StratumNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.Boundary.StratumNeighborhood
 import Mathlib.RingTheory.Localization.Ideal
 import Mathlib.RingTheory.Nilpotent.Basic
 

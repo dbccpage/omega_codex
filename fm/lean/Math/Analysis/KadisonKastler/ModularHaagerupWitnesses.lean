@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CenteredTestCommutatorWitness
+import Analysis.KadisonKastler.CenteredTestCommutatorWitness
 
 namespace OAI
 

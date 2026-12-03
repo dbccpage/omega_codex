@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.ModFiveSmoothedContour
+import NumberTheory.TwoPointCorrelations.ModFiveSmoothedContour
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

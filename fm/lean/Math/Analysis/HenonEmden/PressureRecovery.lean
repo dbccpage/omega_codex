@@ -1,4 +1,4 @@
-import analysis.henon_emden.LayerAssembly
+import Analysis.HenonEmden.LayerAssembly
 
 namespace OAI
 

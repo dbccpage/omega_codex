@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.bridges.BridgeNoise
+import Analysis.HardSphere.Bridges.BridgeNoise
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.MixedBulkSymmetrization
-import number_theory.ostmann.arithmetic.MovingDiagonalEnergy
+import NumberTheory.Ostmann.Characters.MixedBulkSymmetrization
+import NumberTheory.Ostmann.Arithmetic.MovingDiagonalEnergy
 
 namespace OAI
 

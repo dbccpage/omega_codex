@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.SquareProjection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.SquareProjection
 
 /-! # Iterated Pullback Detection -/
 

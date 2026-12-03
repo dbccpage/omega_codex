@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeSelfAdjointSection
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeSelfAdjointSection
 
 namespace OAI
 

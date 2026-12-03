@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CenteredSmallCutoffs
-import analysis.circle_domains.sobolev.ComplexWeakGradient
+import Analysis.CircleDomains.Topology.CenteredSmallCutoffs
+import Analysis.CircleDomains.Sobolev.ComplexWeakGradient
 
 namespace OAI
 

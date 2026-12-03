@@ -1,4 +1,4 @@
-import representation_theory.kazhdan_lusztig.PositiveTransfer
+import RepresentationTheory.KazhdanLusztig.PositiveTransfer
 
 namespace OAI
 

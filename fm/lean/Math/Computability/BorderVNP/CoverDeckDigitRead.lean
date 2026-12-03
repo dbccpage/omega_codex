@@ -1,6 +1,6 @@
-import computability.border_vnp.CoverDeckTranslationKeys
-import computability.border_vnp.PackedDeckChoiceCircuit
-import computability.border_vnp.PackedChoiceMux
+import Computability.BorderVNP.CoverDeckTranslationKeys
+import Computability.BorderVNP.PackedDeckChoiceCircuit
+import Computability.BorderVNP.PackedChoiceMux
 
 /-! # Reading the selected child of a product-cover residue -/
 

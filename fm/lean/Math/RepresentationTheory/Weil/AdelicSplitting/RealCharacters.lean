@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.ArchimedeanCharacters
-import representation_theory.weil.adelic_splitting.FourierTools
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanCharacters
+import RepresentationTheory.Weil.AdelicSplitting.FourierTools
 
 /-! # Real Characters -/
 

@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GreedyAntichainStepFormulas
-import set_theory.partition_principle.forcing.GroundRawRefinementStageWitnesses
+import SetTheory.PartitionPrinciple.Definability.GreedyAntichainStepFormulas
+import SetTheory.PartitionPrinciple.Forcing.GroundRawRefinementStageWitnesses
 
 namespace OAI
 

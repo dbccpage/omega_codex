@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.LogRefinementOpen
+import AlgebraicGeometry.DivisorClass.Chern.LogRefinementOpen
 
 /-! # Double Log Refinement -/
 

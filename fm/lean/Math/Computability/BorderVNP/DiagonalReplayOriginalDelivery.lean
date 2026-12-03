@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalReplayReportAssembly
-import computability.border_vnp.DiagonalCandidateOriginalDelivery
+import Computability.BorderVNP.DiagonalReplayReportAssembly
+import Computability.BorderVNP.DiagonalCandidateOriginalDelivery
 
 /-! # Original bundle delivery throughout a returned replay -/
 

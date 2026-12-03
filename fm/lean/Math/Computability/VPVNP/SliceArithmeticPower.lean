@@ -1,4 +1,4 @@
-import computability.vpvnp.SliceArithmeticMul
+import Computability.VPVNP.SliceArithmeticMul
 import Mathlib.Data.Nat.Size
 
 /-!

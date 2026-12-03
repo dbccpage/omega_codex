@@ -1,4 +1,4 @@
-import analysis.allen_cahn.CompactCone
+import Analysis.AllenCahn.CompactCone
 
 namespace OAI
 

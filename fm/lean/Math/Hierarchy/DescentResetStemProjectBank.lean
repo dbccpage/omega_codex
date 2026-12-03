@@ -1,4 +1,4 @@
-import hierarchy.DescentVectorBookReshape
+import Hierarchy.DescentVectorBookReshape
 
 namespace OAI
 /-! # Reading each projected block of a stem from the vector transpose -/

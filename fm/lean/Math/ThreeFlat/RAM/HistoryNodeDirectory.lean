@@ -1,8 +1,8 @@
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Data.ZMod.Defs
 import Mathlib.Tactic.NormNum
-import three_flat.ram.ContinuationLink
-import three_flat.ram.HistoryBucketEmitter
+import ThreeFlat.RAM.ContinuationLink
+import ThreeFlat.RAM.HistoryBucketEmitter
 
 namespace OAI
 /-! # Compact chronological node and kernel tables shared by navigation and preparation -/

@@ -1,5 +1,5 @@
-import geometry.einstein_four.Energy
-import geometry.einstein_four.Quartic
+import Geometry.EinsteinFour.Energy
+import Geometry.EinsteinFour.Quartic
 
 namespace OAI
 

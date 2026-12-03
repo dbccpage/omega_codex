@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.AddConst
+import Geometry.WeakHessian.Sobolev.AddConst
 
 namespace OAI
 

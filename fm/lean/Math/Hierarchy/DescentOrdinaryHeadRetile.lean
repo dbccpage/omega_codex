@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryRoleRetile
-import hierarchy.DescentOrdinaryHeadRetileLayout
+import Hierarchy.DescentOrdinaryRoleRetile
+import Hierarchy.DescentOrdinaryHeadRetileLayout
 
 namespace OAI
 /-! # Materialize measured expressions at their source pitch and resample the host prefix -/

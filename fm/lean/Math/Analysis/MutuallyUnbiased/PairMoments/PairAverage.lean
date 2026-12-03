@@ -1,5 +1,5 @@
 import Mathlib.Data.Fintype.EquivFin
-import analysis.mutually_unbiased.moments.NormalizedPartitions
+import Analysis.MutuallyUnbiased.Moments.NormalizedPartitions
 
 namespace OAI
 

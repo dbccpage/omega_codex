@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.DispersionAlgebra
+import NumberTheory.CubicMoment.Estimates.DispersionAlgebra
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 namespace OAI

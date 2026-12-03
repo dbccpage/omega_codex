@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.ConditionalBalls
-import measure_theory.falconer.incidence.TroublesomeIncidence
+import MeasureTheory.Falconer.Geometry.ConditionalBalls
+import MeasureTheory.Falconer.Incidence.TroublesomeIncidence
 
 namespace OAI
 

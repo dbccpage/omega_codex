@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphTransformChart
-import measure_theory.falconer.angular.GraphRotatedWeights
+import MeasureTheory.Falconer.Graphs.GraphTransformChart
+import MeasureTheory.Falconer.Angular.GraphRotatedWeights
 
 namespace OAI
 

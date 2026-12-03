@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.IntervalEmbeddingFormulas
+import SetTheory.PartitionPrinciple.Definability.IntervalEmbeddingFormulas
 
 namespace OAI
 

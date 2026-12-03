@@ -1,6 +1,6 @@
-import hierarchy.ProbeStageOrdinalPrefix
-import hierarchy.ProbeStageOrdinalFrame
-import hierarchy.ProbeStageVisit
+import Hierarchy.ProbeStageOrdinalPrefix
+import Hierarchy.ProbeStageOrdinalFrame
+import Hierarchy.ProbeStageVisit
 
 namespace OAI
 /-! # The closed correctness theorem for the actual native allocator row -/

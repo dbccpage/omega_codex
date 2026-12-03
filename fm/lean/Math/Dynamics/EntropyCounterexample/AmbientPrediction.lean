@@ -1,7 +1,7 @@
-import dynamics.entropy_counterexample.Clock
-import dynamics.entropy_counterexample.SphereCutoffs
-import dynamics.entropy_counterexample.SphereDoubling
-import dynamics.entropy_counterexample.PredictionDerivative
+import Dynamics.EntropyCounterexample.Clock
+import Dynamics.EntropyCounterexample.SphereCutoffs
+import Dynamics.EntropyCounterexample.SphereDoubling
+import Dynamics.EntropyCounterexample.PredictionDerivative
 
 namespace OAI
 

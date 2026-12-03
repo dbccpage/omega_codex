@@ -1,11 +1,11 @@
-import hierarchy.GridCompilerAdmission
-import hierarchy.GridControllerSimGeometry
-import hierarchy.GridSimulationPublish
-import hierarchy.GridPhysicalRootCount
-import hierarchy.GridSimulationPadding
-import hierarchy.FactorCompilerBudget
-import hierarchy.GridTraceCap
-import hierarchy.TraceIterationTerminalRoom
+import Hierarchy.GridCompilerAdmission
+import Hierarchy.GridControllerSimGeometry
+import Hierarchy.GridSimulationPublish
+import Hierarchy.GridPhysicalRootCount
+import Hierarchy.GridSimulationPadding
+import Hierarchy.FactorCompilerBudget
+import Hierarchy.GridTraceCap
+import Hierarchy.TraceIterationTerminalRoom
 
 namespace OAI
 /-! # Native evaluator clock on the original grid

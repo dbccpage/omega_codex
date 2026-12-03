@@ -1,9 +1,9 @@
-import hierarchy.TaggedWideWindowLayout
-import hierarchy.TaggedWideFundedLocal
-import hierarchy.TaggedWideCalendarAssembly
-import hierarchy.TaggedWidePrograms
-import hierarchy.TaggedWideFundedGateRoom
-import hierarchy.TaggedWideWindowProgramLayout
+import Hierarchy.TaggedWideWindowLayout
+import Hierarchy.TaggedWideFundedLocal
+import Hierarchy.TaggedWideCalendarAssembly
+import Hierarchy.TaggedWidePrograms
+import Hierarchy.TaggedWideFundedGateRoom
+import Hierarchy.TaggedWideWindowProgramLayout
 
 namespace OAI
 /-! # Local purchased programs on the two actual signed calendar machines -/

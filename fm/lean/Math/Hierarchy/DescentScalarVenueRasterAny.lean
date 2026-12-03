@@ -1,5 +1,5 @@
-import hierarchy.DescentScalarVenueRaster
-import hierarchy.DescentScalarVenueHeaderAny
+import Hierarchy.DescentScalarVenueRaster
+import Hierarchy.DescentScalarVenueHeaderAny
 
 namespace OAI
 /-! # The fixed venue raster program on all RAM tapes -/

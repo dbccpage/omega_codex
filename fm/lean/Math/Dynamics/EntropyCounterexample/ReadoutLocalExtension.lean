@@ -1,6 +1,6 @@
-import dynamics.entropy_counterexample.ReadoutCover
-import dynamics.entropy_counterexample.ClockPeriodization
-import dynamics.entropy_counterexample.C1CoordinatePullback
+import Dynamics.EntropyCounterexample.ReadoutCover
+import Dynamics.EntropyCounterexample.ClockPeriodization
+import Dynamics.EntropyCounterexample.C1CoordinatePullback
 
 namespace OAI
 

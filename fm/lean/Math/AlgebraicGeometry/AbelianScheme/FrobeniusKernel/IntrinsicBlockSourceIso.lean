@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointsBlockHeightIso
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointsBlockPointsTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointsBlockHeightIso
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointsBlockPointsTransport
 
 /-! # Intrinsic Block Source Iso -/
 

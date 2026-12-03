@@ -11,8 +11,8 @@ import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 import Mathlib.LinearAlgebra.Matrix.Rank
 import Mathlib.LinearAlgebra.Quotient.Basic
 import Mathlib.LinearAlgebra.TensorProduct.Basic
-import computability.unique_games.analysis.MatrixRestrictions
-import computability.unique_games.reduction.BinaryLinear
+import Computability.UniqueGames.Analysis.MatrixRestrictions
+import Computability.UniqueGames.Reduction.BinaryLinear
 
 namespace OAI
 

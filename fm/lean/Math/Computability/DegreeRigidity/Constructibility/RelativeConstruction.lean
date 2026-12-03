@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.FiniteRealPacking
-import computability.degree_rigidity.constructibility.RelativeModel
+import Computability.DegreeRigidity.Effective.FiniteRealPacking
+import Computability.DegreeRigidity.Constructibility.RelativeModel
 
 namespace OAI
 

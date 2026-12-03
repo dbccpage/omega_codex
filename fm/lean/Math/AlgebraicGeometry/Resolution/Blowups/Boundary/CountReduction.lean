@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.boundary.AuxiliaryIdeal
+import AlgebraicGeometry.Resolution.Blowups.Boundary.AuxiliaryIdeal
 import Mathlib.Data.Finset.Card
 
 /-! # Count Reduction -/

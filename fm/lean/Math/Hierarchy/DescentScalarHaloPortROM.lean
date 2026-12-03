@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedPorts
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentPackedPorts
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # Address pages for a packed sorted halo roster -/

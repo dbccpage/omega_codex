@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.compression.CompressionContext
-import combinatorics.low_space_subset_sum.compression.BudgetedCompressionJoin
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionContext
+import Combinatorics.LowSpaceSubsetSum.Compression.BudgetedCompressionJoin
 
 namespace OAI
 

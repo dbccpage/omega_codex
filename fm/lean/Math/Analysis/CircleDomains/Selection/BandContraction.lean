@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.BandLimits
-import analysis.circle_domains.modulus.LevelIncidence
+import Analysis.CircleDomains.Uniformization.BandLimits
+import Analysis.CircleDomains.Modulus.LevelIncidence
 
 namespace OAI
 

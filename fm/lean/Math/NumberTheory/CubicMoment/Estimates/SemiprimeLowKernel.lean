@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.SemiprimeSmoothed
+import NumberTheory.CubicMoment.Estimates.SemiprimeSmoothed
 
 namespace OAI
 

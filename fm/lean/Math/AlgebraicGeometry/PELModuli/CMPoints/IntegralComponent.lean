@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.IntegralComplexComparison
-import algebraic_geometry.pel_moduli.cm_points.Clopen
-import algebraic_geometry.pel_moduli.cm_points.IntegralFamily
+import AlgebraicGeometry.PELModuli.CMPoints.IntegralComplexComparison
+import AlgebraicGeometry.PELModuli.CMPoints.Clopen
+import AlgebraicGeometry.PELModuli.CMPoints.IntegralFamily
 
 /-! # Integral Component -/
 

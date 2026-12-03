@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.RadialBudget
+import Analysis.LipschitzEquivalence.RadialBudget
 
 namespace OAI
 

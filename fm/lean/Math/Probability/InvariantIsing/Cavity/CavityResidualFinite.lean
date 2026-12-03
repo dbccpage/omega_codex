@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityResidualPartition
+import Probability.InvariantIsing.Cavity.CavityResidualPartition
 
 namespace OAI
 

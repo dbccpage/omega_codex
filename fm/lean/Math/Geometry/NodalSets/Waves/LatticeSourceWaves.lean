@@ -1,4 +1,4 @@
-import geometry.nodal_sets.waves.CompactSourceWaves
+import Geometry.NodalSets.Waves.CompactSourceWaves
 
 namespace OAI
 

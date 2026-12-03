@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.BoundedPathGrowth
-import group_theory.polycyclic_recognition.finiteness.DualityEndgame
-import group_theory.polycyclic_recognition.geometry.TransferredHeight
+import GroupTheory.PolycyclicRecognition.Analysis.BoundedPathGrowth
+import GroupTheory.PolycyclicRecognition.Finiteness.DualityEndgame
+import GroupTheory.PolycyclicRecognition.Geometry.TransferredHeight
 
 namespace OAI
 

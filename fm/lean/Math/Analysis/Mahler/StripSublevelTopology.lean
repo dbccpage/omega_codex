@@ -1,4 +1,4 @@
-import analysis.mahler.StripCompactSublevels
+import Analysis.Mahler.StripCompactSublevels
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 
 namespace OAI

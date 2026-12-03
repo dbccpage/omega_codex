@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideEconomicTariff
-import hierarchy.ProtocolRAMCatalystChargedSlab
+import Hierarchy.TaggedWideEconomicTariff
+import Hierarchy.ProtocolRAMCatalystChargedSlab
 
 namespace OAI
 /-! # Fixed linear space for the complete original calendar and its public terminal archive -/

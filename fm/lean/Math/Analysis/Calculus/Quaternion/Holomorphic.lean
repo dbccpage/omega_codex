@@ -1,4 +1,4 @@
-import analysis.calculus.current.Smooth
+import Analysis.Calculus.Current.Smooth
 
 namespace OAI.Analysis.Calculus.Quaternion
 

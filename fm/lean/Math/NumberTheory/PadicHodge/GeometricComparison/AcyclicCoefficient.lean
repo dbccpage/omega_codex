@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.acyclic.CocycleNormalization
-import algebraic_geometry.comparison.betti.ResolutionCocycleNaturality
+import AlgebraicGeometry.Comparison.Betti.Acyclic.CocycleNormalization
+import AlgebraicGeometry.Comparison.Betti.ResolutionCocycleNaturality
 
 /-! # Acyclic Coefficient -/
 

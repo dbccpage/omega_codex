@@ -1,4 +1,4 @@
-import computability.perfect_completeness.decoding.LeftDecoder
+import Computability.PerfectCompleteness.Decoding.LeftDecoder
 
 namespace OAI
 

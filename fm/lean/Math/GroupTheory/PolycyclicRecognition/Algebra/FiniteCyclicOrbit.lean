@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CyclicExteriorOrbitDependence
+import GroupTheory.PolycyclicRecognition.Algebra.CyclicExteriorOrbitDependence
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import Mathlib.Data.Int.Interval
 

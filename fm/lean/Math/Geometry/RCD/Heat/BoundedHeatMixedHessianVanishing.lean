@@ -1,6 +1,6 @@
-import geometry.rcd.heat.BoundedHeatMixedHessianDensity
-import geometry.rcd.sobolev.BoundedEnergyIntegrableWeight
-import geometry.rcd.harmonic.QuadraticErrorL1Limit
+import Geometry.RCD.Heat.BoundedHeatMixedHessianDensity
+import Geometry.RCD.Sobolev.BoundedEnergyIntegrableWeight
+import Geometry.RCD.Harmonic.QuadraticErrorL1Limit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.ConstructedTopFamily
-import analysis.lipschitz_hilbert.estimates.TopThreshold
+import Analysis.LipschitzHilbert.Estimates.ConstructedTopFamily
+import Analysis.LipschitzHilbert.Estimates.TopThreshold
 
 namespace OAI
 

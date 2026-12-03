@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.GraphBundleTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.ProductGraphEmbeddingComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.GraphBundleTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.ProductGraphEmbeddingComparison
 
 /-! # Monoidal Pullback Graph Bounds -/
 

@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.ShortVerticalError
-import analysis.lipschitz_hilbert.estimates.SharpTimeMoment
-import analysis.lipschitz_hilbert.fourier.KernelDifferencePairing
+import Analysis.LipschitzHilbert.Fourier.ShortVerticalError
+import Analysis.LipschitzHilbert.Estimates.SharpTimeMoment
+import Analysis.LipschitzHilbert.Fourier.KernelDifferencePairing
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.GridPrivateWidth
-import linear_algebra.spectral_books.MetricLimitPrice
-import linear_algebra.spectral_books.WidthLimit
+import LinearAlgebra.SpectralBooks.GridPrivateWidth
+import LinearAlgebra.SpectralBooks.MetricLimitPrice
+import LinearAlgebra.SpectralBooks.WidthLimit
 
 /-! # Diagonal prices in the ultralimit of the doubled grids
 

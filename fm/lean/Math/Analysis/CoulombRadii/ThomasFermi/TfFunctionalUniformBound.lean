@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.TfGradientField
+import Analysis.CoulombRadii.FormDomain.TfGradientField
 
 namespace OAI
 

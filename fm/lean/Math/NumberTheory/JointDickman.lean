@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.PaperMain
+import NumberTheory.JointDickman.PaperMain
 
 namespace OAI
 

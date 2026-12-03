@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalPublicRows
-import hierarchy.DescentShellScalarEnvelope
-import hierarchy.DescentGlobalControlRoom
-import hierarchy.DescentNativeSocketScale
-import hierarchy.DescentInitialPackage
+import Hierarchy.DescentTerminalPublicRows
+import Hierarchy.DescentShellScalarEnvelope
+import Hierarchy.DescentGlobalControlRoom
+import Hierarchy.DescentNativeSocketScale
+import Hierarchy.DescentInitialPackage
 
 namespace OAI
 /-! Address counts of the actual purchased terminal shell, including its original public ports. -/

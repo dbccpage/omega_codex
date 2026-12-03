@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.projection.Expansion
-import combinatorics.k_median.projection.MassNormalize
-import combinatorics.k_median.projection.Rounding
+import Combinatorics.KMedian.Projection.Expansion
+import Combinatorics.KMedian.Projection.MassNormalize
+import Combinatorics.KMedian.Projection.Rounding
 
 namespace OAI
 

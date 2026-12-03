@@ -1,7 +1,7 @@
 import Lean.Util.CollectAxioms
-import number_theory.padic_hodge.geometric_comparison.HeckeScalar
-import number_theory.padic_hodge.geometric_comparison.CommittedConditional
-import number_theory.padic_hodge.geometric_comparison.intrinsic.Target
+import NumberTheory.PadicHodge.GeometricComparison.HeckeScalar
+import NumberTheory.PadicHodge.GeometricComparison.CommittedConditional
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.Target
 
 /-! # Public -/
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeWordShiftControl
+import Computability.VPVNP.RAMTapeWordShiftControl
 
 /-!
 # Subtracting one from the binary shift amount

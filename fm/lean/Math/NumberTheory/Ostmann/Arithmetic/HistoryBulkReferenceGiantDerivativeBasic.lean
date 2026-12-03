@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkCorrectedXiBoundsZero
-import number_theory.ostmann.arithmetic.HistoryBulkGiantCorrectedBoundsOrder
-import number_theory.ostmann.arithmetic.HistoryBulkGiantCorrectedBoundsSource
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkCorrectedXiBoundsZero
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantCorrectedBoundsOrder
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantCorrectedBoundsSource
 
 namespace OAI
 

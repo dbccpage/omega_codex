@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.FamilyPullbacks
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ChartTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.FamilyPullbacks
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ChartTransport
 
 /-! # Family Transport -/
 

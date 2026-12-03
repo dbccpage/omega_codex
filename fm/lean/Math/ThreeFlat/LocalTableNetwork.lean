@@ -1,5 +1,5 @@
-import three_flat.BitNetwork
-import three_flat.PrefixFlags
+import ThreeFlat.BitNetwork
+import ThreeFlat.PrefixFlags
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Data.Fintype.EquivFin
 

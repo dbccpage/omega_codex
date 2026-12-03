@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.RightModuleProjection
-import analysis.bounded_hochschild.Cochains
+import Analysis.BoundedHochschild.RightModuleProjection
+import Analysis.BoundedHochschild.Cochains
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.sle.loewner.SlitCapacityQuotient
-import probability.sle.loewner.InitialForwardIncrement
-import probability.sle.loewner.FutureSlitRadius
+import Probability.SLE.Loewner.SlitCapacityQuotient
+import Probability.SLE.Loewner.InitialForwardIncrement
+import Probability.SLE.Loewner.FutureSlitRadius
 
 namespace OAI
 

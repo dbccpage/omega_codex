@@ -1,6 +1,6 @@
-import computability.vpvnp.RankQueryTimeBounds
-import computability.vpvnp.RankQueryExecutionSpace
-import computability.vpvnp.RankCursorSchurSpace
+import Computability.VPVNP.RankQueryTimeBounds
+import Computability.VPVNP.RankQueryExecutionSpace
+import Computability.VPVNP.RankCursorSchurSpace
 
 /-!
 # Rank resources with a separately bounded scalar-entry routine

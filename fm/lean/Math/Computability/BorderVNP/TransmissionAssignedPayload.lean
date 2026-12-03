@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionReceivedFields
+import Computability.BorderVNP.TransmissionReceivedFields
 
 /-! # Assigning genuine data and shared bits to their scheduled unordered-pair ordinals -/
 

@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.UpperUnitriangularGroup
-import number_theory.arithmetic_groups.lattices.IdempotentGroupProduct
+import NumberTheory.ArithmeticGroups.Lattices.UpperUnitriangularGroup
+import NumberTheory.ArithmeticGroups.Lattices.IdempotentGroupProduct
 
 /-! # Upper Unipotent Block Retraction -/
 

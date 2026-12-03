@@ -1,4 +1,4 @@
-import combinatorics.binary_edit.FiniteTreeGeometry
+import Combinatorics.BinaryEdit.FiniteTreeGeometry
 
 namespace OAI
 

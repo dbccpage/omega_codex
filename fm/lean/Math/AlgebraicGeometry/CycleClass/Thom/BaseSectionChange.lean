@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.IntrinsicGraphSection
-import algebraic_geometry.cycle_class.thom.ThomOpenRestriction
+import AlgebraicGeometry.CycleClass.Thom.IntrinsicGraphSection
+import AlgebraicGeometry.CycleClass.Thom.ThomOpenRestriction
 
 /-! # Base Section Change -/
 

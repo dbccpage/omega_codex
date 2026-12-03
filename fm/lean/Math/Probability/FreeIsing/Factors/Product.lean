@@ -1,7 +1,7 @@
-import probability.free_ising.estimates.IndependentLabelSampler
-import probability.free_ising.factors.ZeroFactor
-import probability.free_ising.ising.ParameterRange
-import probability.free_ising.spins.ProductLaw
+import Probability.FreeIsing.Estimates.IndependentLabelSampler
+import Probability.FreeIsing.Factors.ZeroFactor
+import Probability.FreeIsing.Ising.ParameterRange
+import Probability.FreeIsing.Spins.ProductLaw
 
 namespace OAI
 

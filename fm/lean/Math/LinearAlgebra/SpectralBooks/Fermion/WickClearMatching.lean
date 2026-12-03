@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.fermion.WickClear
-import linear_algebra.spectral_books.fermion.WickPoles
-import linear_algebra.spectral_books.fermion.WickPolynomial
+import LinearAlgebra.SpectralBooks.Fermion.WickClear
+import LinearAlgebra.SpectralBooks.Fermion.WickPoles
+import LinearAlgebra.SpectralBooks.Fermion.WickPolynomial
 
 /-! # Coefficients of an individual cleared Wick matching
 

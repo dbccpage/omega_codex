@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.projective.PolynomialRestriction
-import algebraic_geometry.pel_moduli.integral_model.projective.TwistKernel
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.PolynomialRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.TwistKernel
 
 /-! # Polynomial Kernel -/
 

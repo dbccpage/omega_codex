@@ -1,5 +1,5 @@
-import computability.vpvnp.BooleanTranscript
-import computability.vpvnp.VerifierFormula
+import Computability.VPVNP.BooleanTranscript
+import Computability.VPVNP.VerifierFormula
 
 /-!
 # Arithmetic formulas for a Boolean verifier's transcript

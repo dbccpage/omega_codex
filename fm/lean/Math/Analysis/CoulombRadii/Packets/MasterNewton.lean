@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_radii.packets.CoulombKernel
-import analysis.coulomb_radii.packets.PacketWidthScalar
-import analysis.coulomb_radii.packets.PacketDensity
-import analysis.coulomb_radii.field_analysis.MeridianMap
+import Analysis.CoulombRadii.Packets.CoulombKernel
+import Analysis.CoulombRadii.Packets.PacketWidthScalar
+import Analysis.CoulombRadii.Packets.PacketDensity
+import Analysis.CoulombRadii.FieldAnalysis.MeridianMap
 
 namespace OAI
 

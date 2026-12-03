@@ -1,4 +1,4 @@
-import probability.sle.gauge.ActualRibbonMass
+import Probability.SLE.Gauge.ActualRibbonMass
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.resolutions.MapResolutionExt
-import algebra.auslander_reiten.cocycles.CocycleFunctor
+import Algebra.AuslanderReiten.Resolutions.MapResolutionExt
+import Algebra.AuslanderReiten.Cocycles.CocycleFunctor
 
 namespace OAI
 

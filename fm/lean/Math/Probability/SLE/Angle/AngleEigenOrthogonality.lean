@@ -1,4 +1,4 @@
-import probability.sle.angle.AngleStationaryFlux
+import Probability.SLE.Angle.AngleStationaryFlux
 
 namespace OAI
 

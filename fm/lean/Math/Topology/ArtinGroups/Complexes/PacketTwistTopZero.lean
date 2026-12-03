@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.UpperBound
-import topology.artin_groups.complexes.HighDualCycleZero
+import Topology.ArtinGroups.Complexes.UpperBound
+import Topology.ArtinGroups.Complexes.HighDualCycleZero
 
 namespace OAI
 

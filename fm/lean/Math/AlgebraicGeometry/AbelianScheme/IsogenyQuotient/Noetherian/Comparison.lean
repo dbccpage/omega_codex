@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.DualIso
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.PolarizationCancellation
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Specialization
-import algebraic_geometry.abelian_moduli.reference_family.pel.Classifying
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.DualIso
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.PolarizationCancellation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Specialization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.Classifying
 
 /-! # Comparison -/
 

@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.MovingReducedDiagonalComparison
-import number_theory.ostmann.arithmetic.MovingOuterVariationScale
-import number_theory.ostmann.construction.RegularMultiplierNorm
-import number_theory.ostmann.arithmetic.MovingPatternGiantBounds
+import NumberTheory.Ostmann.Arithmetic.MovingReducedDiagonalComparison
+import NumberTheory.Ostmann.Arithmetic.MovingOuterVariationScale
+import NumberTheory.Ostmann.Construction.RegularMultiplierNorm
+import NumberTheory.Ostmann.Arithmetic.MovingPatternGiantBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pureness.quasitrace.QuasitraceUnitary
-import analysis.pureness.quasitrace.QuasitraceMatrixDiagonal
+import Analysis.Pureness.Quasitrace.QuasitraceUnitary
+import Analysis.Pureness.Quasitrace.QuasitraceMatrixDiagonal
 import Mathlib.Analysis.Matrix.Spectrum
 
 namespace OAI

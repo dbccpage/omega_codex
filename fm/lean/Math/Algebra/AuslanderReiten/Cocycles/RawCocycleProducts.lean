@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.stable.RawSourceDegrees
-import algebra.auslander_reiten.cocycles.ReversedCocycleMap
+import Algebra.AuslanderReiten.Stable.RawSourceDegrees
+import Algebra.AuslanderReiten.Cocycles.ReversedCocycleMap
 
 namespace OAI
 

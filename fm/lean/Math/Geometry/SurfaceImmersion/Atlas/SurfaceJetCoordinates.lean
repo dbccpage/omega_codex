@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.JetVelocityLoop
-import geometry.surface_immersion.geometry.LowJetChainRule
+import Geometry.SurfaceImmersion.Primitive.JetVelocityLoop
+import Geometry.SurfaceImmersion.Geometry.LowJetChainRule
 
 namespace OAI
 

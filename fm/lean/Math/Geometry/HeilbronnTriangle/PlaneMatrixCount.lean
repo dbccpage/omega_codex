@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.PlaneRowTransport
-import geometry.heilbronn_triangle.LatticePacking
+import Geometry.HeilbronnTriangle.PlaneRowTransport
+import Geometry.HeilbronnTriangle.LatticePacking
 
 namespace OAI
 

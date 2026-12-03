@@ -1,6 +1,6 @@
-import dynamics.entropy_counterexample.CoordinateGoodCover
-import geometry.singular_homology.TetrahedronGoodCover
-import geometry.singular_homology.TetrahedronRadialHomeomorph
+import Dynamics.EntropyCounterexample.CoordinateGoodCover
+import Geometry.SingularHomology.TetrahedronGoodCover
+import Geometry.SingularHomology.TetrahedronRadialHomeomorph
 
 namespace OAI
 

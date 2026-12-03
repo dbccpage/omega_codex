@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyReportOperandSource
-import computability.border_vnp.DiagonalTallyReportBitsRead
+import Computability.BorderVNP.DiagonalTallyReportOperandSource
+import Computability.BorderVNP.DiagonalTallyReportBitsRead
 
 /-! # Every actual prepared cell operand can be consumed by the native materializer -/
 

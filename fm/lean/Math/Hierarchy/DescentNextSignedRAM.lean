@@ -1,7 +1,7 @@
-import hierarchy.DescentNextSignedWindow
-import hierarchy.DescentPackedZip
-import hierarchy.DescentColonySplitRAM
-import hierarchy.DescentPackedPorts
+import Hierarchy.DescentNextSignedWindow
+import Hierarchy.DescentPackedZip
+import Hierarchy.DescentColonySplitRAM
+import Hierarchy.DescentPackedPorts
 
 namespace OAI
 /-! # Numerical SIMD publication of the complete next signed six-field cable panel -/

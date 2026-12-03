@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.oracle_programs.Fresh
-import probability.log_concave.oracle_programs.IndependentSeq
-import probability.log_concave.sampling.AverageLipschitz
+import Probability.LogConcave.OraclePrograms.Fresh
+import Probability.LogConcave.OraclePrograms.IndependentSeq
+import Probability.LogConcave.Sampling.AverageLipschitz
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.Definitions
-import geometry.heilbronn_triangle.FinalScaling
-import geometry.heilbronn_triangle.AlterationAsymptotics
+import Geometry.HeilbronnTriangle.Definitions
+import Geometry.HeilbronnTriangle.FinalScaling
+import Geometry.HeilbronnTriangle.AlterationAsymptotics
 
 namespace OAI
 

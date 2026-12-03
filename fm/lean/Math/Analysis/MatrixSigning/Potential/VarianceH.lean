@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.matrices.Sandwich2
-import analysis.matrix_signing.potential.Coordinates
-import analysis.matrix_signing.matrices.SandwichShiftInverse
-import analysis.matrix_signing.matrices.OperatorNorm
+import Analysis.MatrixSigning.Matrices.Sandwich2
+import Analysis.MatrixSigning.Potential.Coordinates
+import Analysis.MatrixSigning.Matrices.SandwichShiftInverse
+import Analysis.MatrixSigning.Matrices.OperatorNorm
 
 namespace OAI
 

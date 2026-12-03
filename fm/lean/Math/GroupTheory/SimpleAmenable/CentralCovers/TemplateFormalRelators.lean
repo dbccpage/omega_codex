@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.PairControl
-import group_theory.simple_amenable.central_covers.CentralRangeReflection
+import GroupTheory.SimpleAmenable.CentralCovers.PairControl
+import GroupTheory.SimpleAmenable.CentralCovers.CentralRangeReflection
 
 namespace OAI
 

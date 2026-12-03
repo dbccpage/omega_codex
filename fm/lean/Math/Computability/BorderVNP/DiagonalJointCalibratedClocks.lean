@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalJointCalibratedFront
-import computability.border_vnp.DiagonalWriterProfileClock
+import Computability.BorderVNP.DiagonalJointCalibratedFront
+import Computability.BorderVNP.DiagonalWriterProfileClock
 
 /-! # The two front clock windows of a joint return on its calibrated wire -/
 

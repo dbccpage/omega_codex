@@ -1,4 +1,4 @@
-import representation_theory.saxl.StripReduction
+import RepresentationTheory.Saxl.StripReduction
 
 namespace OAI
 

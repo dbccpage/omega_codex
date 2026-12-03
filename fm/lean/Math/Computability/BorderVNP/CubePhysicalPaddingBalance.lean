@@ -1,6 +1,6 @@
-import computability.border_vnp.CubePhysicalPaddingRank
-import computability.border_vnp.CubeCableChoice
-import computability.border_vnp.CubeGroupLoad
+import Computability.BorderVNP.CubePhysicalPaddingRank
+import Computability.BorderVNP.CubeCableChoice
+import Computability.BorderVNP.CubeGroupLoad
 
 /-! # Translating balanced bit loads to the public interval capacities
 

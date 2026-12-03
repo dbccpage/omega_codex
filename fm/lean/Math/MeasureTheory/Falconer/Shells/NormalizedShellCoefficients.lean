@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.NormalizedInverseFactors
+import MeasureTheory.Falconer.Geometry.NormalizedInverseFactors
 
 namespace OAI
 

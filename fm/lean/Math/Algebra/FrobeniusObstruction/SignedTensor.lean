@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.frobenius_obstruction.FormTensor
+import Algebra.FrobeniusObstruction.FormTensor
 
 namespace OAI
 

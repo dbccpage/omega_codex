@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.ProjectiveDiagonalEquations
-import algebraic_geometry.cycle_class.thom.diagonal.LocalIsolation
-import algebraic_geometry.cycle_class.thom.IsolatedVector
+import AlgebraicGeometry.CycleClass.Thom.ProjectiveDiagonalEquations
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.LocalIsolation
+import AlgebraicGeometry.CycleClass.Thom.IsolatedVector
 
 /-! # Local -/
 

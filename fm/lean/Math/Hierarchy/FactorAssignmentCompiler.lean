@@ -1,5 +1,5 @@
-import hierarchy.FactorCompiledOwners
-import hierarchy.FactorCompilerBudget
+import Hierarchy.FactorCompiledOwners
+import Hierarchy.FactorCompilerBudget
 
 namespace OAI
 /-! # Native assignment contract used by the receiver and the verifier -/

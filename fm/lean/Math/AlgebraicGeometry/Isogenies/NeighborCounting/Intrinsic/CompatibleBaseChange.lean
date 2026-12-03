@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.CompatibleBaseChange
-import algebraic_geometry.isogenies.neighbor_counting.ModulePullbackHom
-import algebraic_geometry.isogenies.neighbor_counting.FramedDescent
-import algebraic_geometry.isogenies.neighbor_counting.NormalizedSquares
+import AlgebraicGeometry.Isogenies.NeighborCounting.CompatibleBaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.ModulePullbackHom
+import AlgebraicGeometry.Isogenies.NeighborCounting.FramedDescent
+import AlgebraicGeometry.Isogenies.NeighborCounting.NormalizedSquares
 
 /-! # Compatible Base Change -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.QuarterMoments
+import Combinatorics.StripMass.QuarterMoments
 
 namespace OAI
 

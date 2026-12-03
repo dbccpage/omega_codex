@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.machines.InverseBounds
+import Analysis.MatrixSigning.Machines.InverseBounds
 
 namespace OAI
 

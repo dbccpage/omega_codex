@@ -1,6 +1,6 @@
-import geometry.surface_immersion.whitney.SurfaceQuadraticDoubleChart
-import geometry.surface_immersion.whitney.QuadraticDoubleTransverse
-import geometry.surface_immersion.geometry.SurfaceRegularPairLocus
+import Geometry.SurfaceImmersion.Whitney.SurfaceQuadraticDoubleChart
+import Geometry.SurfaceImmersion.Whitney.QuadraticDoubleTransverse
+import Geometry.SurfaceImmersion.Geometry.SurfaceRegularPairLocus
 
 namespace OAI
 

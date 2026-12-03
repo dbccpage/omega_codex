@@ -1,10 +1,10 @@
-import computability.border_vnp.DiagonalCalendarBuilderRoom
-import computability.border_vnp.DiagonalCalendarPlannerLookup
-import computability.border_vnp.DiagonalCalendarLookupSignedWords
-import computability.border_vnp.DiagonalRegisteredReportBuilderLabel
-import computability.border_vnp.DiagonalCalendarFrozenReportK
-import computability.border_vnp.DiagonalCalendarCanonicalReportSource
-import computability.border_vnp.DiagonalSelectedIssuedReportPayment
+import Computability.BorderVNP.DiagonalCalendarBuilderRoom
+import Computability.BorderVNP.DiagonalCalendarPlannerLookup
+import Computability.BorderVNP.DiagonalCalendarLookupSignedWords
+import Computability.BorderVNP.DiagonalRegisteredReportBuilderLabel
+import Computability.BorderVNP.DiagonalCalendarFrozenReportK
+import Computability.BorderVNP.DiagonalCalendarCanonicalReportSource
+import Computability.BorderVNP.DiagonalSelectedIssuedReportPayment
 
 /-! # The checked calendar builder and its reached reports -/
 

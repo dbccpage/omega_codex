@@ -1,6 +1,6 @@
-import computability.unique_games.machines.FinalCNFPattern
-import computability.unique_games.pcp.CleanupLemmas
-import computability.unique_games.pcp.GenericGraphTables
+import Computability.UniqueGames.Machines.FinalCNFPattern
+import Computability.UniqueGames.PCP.CleanupLemmas
+import Computability.UniqueGames.PCP.GenericGraphTables
 
 namespace OAI
 

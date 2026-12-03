@@ -1,5 +1,5 @@
-import computability.border_vnp.CubePhysicalCellOperandOrder
-import computability.border_vnp.PackedBundleGroups
+import Computability.BorderVNP.CubePhysicalCellOperandOrder
+import Computability.BorderVNP.PackedBundleGroups
 
 /-! # Inverting the actual stable owner directory of unary reports
 

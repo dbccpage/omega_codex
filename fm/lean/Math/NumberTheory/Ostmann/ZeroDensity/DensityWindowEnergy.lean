@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityLocalizedPolynomial
+import NumberTheory.Ostmann.ZeroDensity.DensityLocalizedPolynomial
 
 namespace OAI
 

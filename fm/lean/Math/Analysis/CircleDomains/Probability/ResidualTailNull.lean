@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.ResidualConstraints
-import analysis.circle_domains.probability.CountableVisitNorm
+import Analysis.CircleDomains.Selection.ResidualConstraints
+import Analysis.CircleDomains.Probability.CountableVisitNorm
 import Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence
 
 namespace OAI

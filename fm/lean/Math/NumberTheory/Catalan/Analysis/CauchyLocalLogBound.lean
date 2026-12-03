@@ -1,7 +1,7 @@
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
-import number_theory.catalan.analysis.CauchyLogJump
-import number_theory.catalan.estimates.CauchyKernel
+import NumberTheory.Catalan.Analysis.CauchyLogJump
+import NumberTheory.Catalan.Estimates.CauchyKernel
 
 namespace OAI
 

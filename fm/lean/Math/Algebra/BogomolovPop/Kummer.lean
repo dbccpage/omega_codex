@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.bogomolov_pop.Canonical
-import algebra.bogomolov_pop.PowerCompletion
+import Algebra.BogomolovPop.Canonical
+import Algebra.BogomolovPop.PowerCompletion
 
 namespace OAI
 

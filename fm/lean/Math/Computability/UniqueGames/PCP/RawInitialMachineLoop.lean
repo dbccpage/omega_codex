@@ -1,5 +1,5 @@
-import computability.unique_games.pcp.RawInitialMachineBody
-import computability.unique_games.pcp.RawInitialMachineFinish
+import Computability.UniqueGames.PCP.RawInitialMachineBody
+import Computability.UniqueGames.PCP.RawInitialMachineFinish
 
 namespace OAI
 

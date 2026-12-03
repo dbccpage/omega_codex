@@ -1,4 +1,4 @@
-import representation_theory.foulkes_howe.SymmetricLift
+import RepresentationTheory.FoulkesHowe.SymmetricLift
 
 namespace OAI
 

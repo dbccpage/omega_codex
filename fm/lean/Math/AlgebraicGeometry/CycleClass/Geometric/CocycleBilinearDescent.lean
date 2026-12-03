@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.RepresentativesNaturality
+import AlgebraicTopology.Cohomology.Singular.RepresentativesNaturality
 import Mathlib.LinearAlgebra.Quotient.Bilinear
 
 /-! # Cocycle Bilinear Descent -/

@@ -1,8 +1,8 @@
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedMarkedPath
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedLabelCountAt
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedModelInterval
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedSupportedPath
-import analysis.lipschitz_hilbert.trees.SourcePlaneWeightCost
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedMarkedPath
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedLabelCountAt
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedModelInterval
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedSupportedPath
+import Analysis.LipschitzHilbert.Trees.SourcePlaneWeightCost
 
 namespace OAI
 

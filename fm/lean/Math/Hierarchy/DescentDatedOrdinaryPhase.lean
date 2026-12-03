@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedOrdinaryAny
-import hierarchy.DescentDatedOrdinaryHardware
-import hierarchy.DescentPrivateNativePhase
-import hierarchy.DescentTerminalExecUnique
+import Hierarchy.DescentDatedOrdinaryAny
+import Hierarchy.DescentDatedOrdinaryHardware
+import Hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentTerminalExecUnique
 
 namespace OAI
 /-! # The uniquely determined memory at the end of the public ordinary-date program -/

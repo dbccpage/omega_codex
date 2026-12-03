@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMNativeOccurrenceFormat
-import hierarchy.ProtocolRAMCalendarPriced
-import hierarchy.ProtocolRAMCommittedPortLayout
+import Hierarchy.ProtocolRAMNativeOccurrenceFormat
+import Hierarchy.ProtocolRAMCalendarPriced
+import Hierarchy.ProtocolRAMCommittedPortLayout
 
 namespace OAI
 /-! # Bind the mutable occurrence gate after the real repair-mask addresses have been placed -/

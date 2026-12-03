@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.marked.PeriodTransport
-import algebraic_geometry.abelian_moduli.reference_family.LatticeDivision
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Marked.PeriodTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LatticeDivision
 
 /-! # Marked Lattice Iso -/
 

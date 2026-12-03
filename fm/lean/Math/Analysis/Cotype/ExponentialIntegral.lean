@@ -1,4 +1,4 @@
-import analysis.cotype.ComplexPowerGapInverse
+import Analysis.Cotype.ComplexPowerGapInverse
 import Mathlib.Analysis.SpecialFunctions.Exponential
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import Mathlib.Analysis.Normed.Operator.Mul

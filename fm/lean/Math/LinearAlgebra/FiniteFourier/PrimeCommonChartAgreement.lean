@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeCommonCoordinates
-import linear_algebra.finite_fourier.PrimeEndpointAuxiliary
+import LinearAlgebra.FiniteFourier.PrimeCommonCoordinates
+import LinearAlgebra.FiniteFourier.PrimeEndpointAuxiliary
 
 /-! # Uniform spectator coordinates for the ordinary prime queries
 

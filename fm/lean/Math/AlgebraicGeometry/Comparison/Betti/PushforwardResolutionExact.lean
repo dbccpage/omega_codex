@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.sheaf.LocalExactness
-import algebraic_geometry.sheaf_cohomology.cech.InjectiveResolutionSections
+import AlgebraicGeometry.Comparison.Betti.Sheaf.LocalExactness
+import AlgebraicGeometry.SheafCohomology.Cech.InjectiveResolutionSections
 import Mathlib.Topology.Sheaves.Functors
 
 /-! # Pushforward Resolution Exact -/

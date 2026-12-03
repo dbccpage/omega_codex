@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.TensorProfiles
+import NumberTheory.PrimeGaps.TensorProfiles
 
 namespace OAI
 

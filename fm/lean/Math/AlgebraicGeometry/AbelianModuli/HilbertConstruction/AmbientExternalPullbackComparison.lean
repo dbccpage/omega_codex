@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.AmbientExternalSectionPairing
-import algebraic_geometry.abelian_moduli.hilbert_construction.external.SectionRefinement
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.RestrictedSectionComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AmbientExternalSectionPairing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.External.SectionRefinement
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.RestrictedSectionComposition
 
 /-! # Ambient External Pullback Comparison -/
 

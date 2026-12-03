@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.HalaszHyperbola
+import NumberTheory.TwoPointCorrelations.HalaszHyperbola
 import Mathlib.Analysis.SpecialFunctions.Stirling
 
 namespace OAI

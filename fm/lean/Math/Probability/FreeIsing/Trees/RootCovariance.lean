@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.CylinderBasics
-import probability.free_ising.trees.GibbsMarginal
-import probability.free_ising.trees.LeafCovariance
+import Probability.FreeIsing.Estimates.CylinderBasics
+import Probability.FreeIsing.Trees.GibbsMarginal
+import Probability.FreeIsing.Trees.LeafCovariance
 
 namespace OAI
 

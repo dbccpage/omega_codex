@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkHandlerPrepared
-import computability.vpvnp.PairShrinkPartyNative
-import computability.vpvnp.PairShrinkHiddenReadback
+import Computability.VPVNP.PairShrinkHandlerPrepared
+import Computability.VPVNP.PairShrinkPartyNative
+import Computability.VPVNP.PairShrinkHiddenReadback
 
 /-!
 # Resident map arguments after the party gather

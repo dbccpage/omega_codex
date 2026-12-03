@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.VanishingMajorant
-import mathematical_physics.boltzmann.compactness.EntropyIntegralBalance
+import MathematicalPhysics.Boltzmann.Branching.VanishingMajorant
+import MathematicalPhysics.Boltzmann.Compactness.EntropyIntegralBalance
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Tactic.FinCases
-import analysis.laughlin.finite_flux.ComputeLDL09
+import Analysis.Laughlin.FiniteFlux.ComputeLDL09
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PrescribedWordBounds
-import analysis.kadison_kastler.FaithfulRepresentation
+import Analysis.KadisonKastler.PrescribedWordBounds
+import Analysis.KadisonKastler.FaithfulRepresentation
 import Mathlib.Topology.Algebra.StarSubalgebra
 
 namespace OAI

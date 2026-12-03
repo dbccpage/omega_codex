@@ -1,4 +1,4 @@
-import analysis.ancient_flat.evolution.ClassicalAncientWindow
+import Analysis.AncientFlat.Evolution.ClassicalAncientWindow
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetHostPadRegisters
-import hierarchy.DescentPackedMatchChooserFrame
+import Hierarchy.DescentResetHostPadRegisters
+import Hierarchy.DescentPackedMatchChooserFrame
 
 namespace OAI
 /-! # Exact predecessor operands and role bytes in the new host rectangle -/

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.kernel.GeneralDrift
+import Probability.GaussianInformation.Kernel.GeneralDrift
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Metric Set

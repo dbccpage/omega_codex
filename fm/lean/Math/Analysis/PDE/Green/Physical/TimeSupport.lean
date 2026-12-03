@@ -1,4 +1,4 @@
-import analysis.pde.green.physical.TimeBox
+import Analysis.PDE.Green.Physical.TimeBox
 
 /-! Compact time tests can be compared with the actual moving-fiber energy
 without assigning an artificial boundary condition outside their support. -/

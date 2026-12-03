@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarModulus
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarModulus
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 

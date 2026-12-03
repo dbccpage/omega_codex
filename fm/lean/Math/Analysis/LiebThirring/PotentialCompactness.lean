@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.LocalWeight
+import Analysis.LiebThirring.LocalWeight
 
 namespace OAI
 

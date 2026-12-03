@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.CanonicalComplexBin
-import number_theory.two_point.bounds.BinCutoffGeometry
+import NumberTheory.TwoPoint.Walks.CanonicalComplexBin
+import NumberTheory.TwoPoint.Bounds.BinCutoffGeometry
 
 namespace OAI
 

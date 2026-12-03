@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.reference.IntegralActiveKernels
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.GenericActiveKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.IntegralActiveKernels
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.GenericActiveKernel
 
 /-! # Generic Active Kernels -/
 

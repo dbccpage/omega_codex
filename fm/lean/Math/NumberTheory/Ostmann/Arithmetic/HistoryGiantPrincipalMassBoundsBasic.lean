@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MixedCellGridReplacementBasic
-import number_theory.ostmann.arithmetic.PrimeCellSmoothReplacement
-import number_theory.ostmann.Section07SmoothPartitionBasic
+import NumberTheory.Ostmann.Arithmetic.MixedCellGridReplacementBasic
+import NumberTheory.Ostmann.Arithmetic.PrimeCellSmoothReplacement
+import NumberTheory.Ostmann.Section07SmoothPartitionBasic
 
 namespace OAI
 

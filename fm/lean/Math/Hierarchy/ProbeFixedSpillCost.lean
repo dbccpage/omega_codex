@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedOriginalPrice
-import hierarchy.ProbeCoreWalks
-import hierarchy.ProtocolRAMCalendarRouteBox
+import Hierarchy.ProbeFixedOriginalPrice
+import Hierarchy.ProbeCoreWalks
+import Hierarchy.ProtocolRAMCalendarRouteBox
 
 namespace OAI
 /-! # Pricing the row-major ordinary spill paths at the actual original catalogue addresses -/

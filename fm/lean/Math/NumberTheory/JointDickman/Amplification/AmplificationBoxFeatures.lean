@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.AmplificationTensorProfile
+import NumberTheory.JointDickman.Probability.AmplificationTensorProfile
 
 namespace OAI
 

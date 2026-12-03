@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.rational.DomainSmooth
-import representation_theory.theta.geometric.projective.FormOnDomain
+import RepresentationTheory.Theta.Geometric.Rational.DomainSmooth
+import RepresentationTheory.Theta.Geometric.Projective.FormOnDomain
 
 /-! # Theta Pullback -/
 

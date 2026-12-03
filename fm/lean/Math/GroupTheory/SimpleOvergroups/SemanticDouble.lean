@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_overgroups.BoundedForms
-import group_theory.simple_overgroups.SemanticEnlargements
+import GroupTheory.SimpleOvergroups.BoundedForms
+import GroupTheory.SimpleOvergroups.SemanticEnlargements
 
 namespace OAI
 

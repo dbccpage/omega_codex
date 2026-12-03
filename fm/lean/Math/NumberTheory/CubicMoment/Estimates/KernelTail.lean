@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.IntervalSmoothing
+import NumberTheory.CubicMoment.Estimates.IntervalSmoothing
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pde.concentration.FiberVolume
+import Analysis.PDE.Concentration.FiberVolume
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

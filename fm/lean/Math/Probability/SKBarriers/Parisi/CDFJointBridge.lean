@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.TimeChainOn
-import probability.sk_barriers.hierarchy.TimeChainJointHessian
-import probability.sk_barriers.parisi.CDFJointSusceptibility
+import Probability.SKBarriers.Hierarchy.TimeChainOn
+import Probability.SKBarriers.Hierarchy.TimeChainJointHessian
+import Probability.SKBarriers.Parisi.CDFJointSusceptibility
 
 namespace OAI
 

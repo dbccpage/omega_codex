@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMPurchaseSourceLayout
-import hierarchy.ProtocolRAMPurchaseKey
-import hierarchy.ProtocolRAMPurchaseInventory
-import hierarchy.ProbeAdvisedPurchase
+import Hierarchy.ProtocolRAMPurchaseSourceLayout
+import Hierarchy.ProtocolRAMPurchaseKey
+import Hierarchy.ProtocolRAMPurchaseInventory
+import Hierarchy.ProbeAdvisedPurchase
 
 namespace OAI
 /-! # Public addresses of the frozen sampler source and decision banks -/

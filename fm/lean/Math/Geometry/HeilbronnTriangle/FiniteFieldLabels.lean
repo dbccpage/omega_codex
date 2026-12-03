@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.NormDeterminant
-import geometry.heilbronn_triangle.Definitions
+import Geometry.HeilbronnTriangle.NormDeterminant
+import Geometry.HeilbronnTriangle.Definitions
 
 namespace OAI
 

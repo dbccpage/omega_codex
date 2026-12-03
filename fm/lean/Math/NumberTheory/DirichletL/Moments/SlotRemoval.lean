@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.DetectorSlotSelection
+import NumberTheory.DirichletL.Hecke.DetectorSlotSelection
 
 namespace OAI
 

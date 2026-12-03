@@ -1,4 +1,4 @@
-import analysis.pure_infiniteness.RelativeOneStep
+import Analysis.PureInfiniteness.RelativeOneStep
 
 namespace OAI
 

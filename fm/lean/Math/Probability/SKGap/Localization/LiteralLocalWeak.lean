@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.LocalResidualInduction
-import probability.sk_gap.localization.LiteralLocalInput
+import Probability.SKGap.Localization.LocalResidualInduction
+import Probability.SKGap.Localization.LiteralLocalInput
 
 namespace OAI
 

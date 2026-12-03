@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.jets.ConormalPairing
+import NumberTheory.PiExponent.Jets.ConormalPairing
 
 namespace OAI
 

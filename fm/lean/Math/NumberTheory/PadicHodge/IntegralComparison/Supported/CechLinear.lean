@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.supported.CechHomotopyEquivalence
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechLinear
+import NumberTheory.PadicHodge.IntegralComparison.Supported.CechHomotopyEquivalence
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechLinear
 
 /-! # Cech Linear -/
 

@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.integral_first.ThreeFormCoherence
-import number_theory.padic_hodge.geometric_comparison.integral.DeRhamOneCech
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.CechBicomplex
-import algebraic_geometry.crystalline.cohomology.ProperCoherentCech
-import number_theory.padic_hodge.integral_comparison.module.TotalFiniteness
+import NumberTheory.PadicHodge.GeometricComparison.IntegralFirst.ThreeFormCoherence
+import NumberTheory.PadicHodge.GeometricComparison.Integral.DeRhamOneCech
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.CechBicomplex
+import AlgebraicGeometry.Crystalline.Cohomology.ProperCoherentCech
+import NumberTheory.PadicHodge.IntegralComparison.Module.TotalFiniteness
 
 /-! # Three Cech Finiteness -/
 

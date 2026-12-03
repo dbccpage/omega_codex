@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_variety.CupMap
-import algebraic_geometry.abelian_variety.BettiNumbers
+import AlgebraicGeometry.AbelianVariety.CupMap
+import AlgebraicGeometry.AbelianVariety.BettiNumbers
 
 /-! # Cup Dimensions -/
 

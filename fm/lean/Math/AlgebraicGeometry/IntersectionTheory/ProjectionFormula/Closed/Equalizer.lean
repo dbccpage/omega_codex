@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.closed.FiberPoints
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.FiberPoints
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
 /-! # Equalizer -/

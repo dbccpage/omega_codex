@@ -1,5 +1,5 @@
-import geometry.einstein_four.JacobiLogDetSeries
-import geometry.einstein_four.JacobiSeriesIntegral
+import Geometry.EinsteinFour.JacobiLogDetSeries
+import Geometry.EinsteinFour.JacobiSeriesIntegral
 
 namespace OAI
 

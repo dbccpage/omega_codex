@@ -1,4 +1,4 @@
-import analysis.henon_emden.Distribution
+import Analysis.HenonEmden.Distribution
 
 namespace OAI
 

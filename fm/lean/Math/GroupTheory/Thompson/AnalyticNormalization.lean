@@ -1,4 +1,4 @@
-import group_theory.thompson.UnitBall
+import GroupTheory.Thompson.UnitBall
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith

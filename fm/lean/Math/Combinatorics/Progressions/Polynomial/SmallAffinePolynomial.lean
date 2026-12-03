@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NonprincipalDilation
-import combinatorics.progressions.lattices.AffineAuxiliaryVariables
+import Combinatorics.Progressions.Estimates.NonprincipalDilation
+import Combinatorics.Progressions.Lattices.AffineAuxiliaryVariables
 
 namespace OAI
 

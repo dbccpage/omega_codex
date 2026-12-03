@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.OrientedSplitBound
+import NumberTheory.JointDickman.Probability.OrientedSplitBound
 
 namespace OAI
 

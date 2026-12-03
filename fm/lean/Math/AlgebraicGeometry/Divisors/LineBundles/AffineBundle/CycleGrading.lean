@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.affine_space.BundleRankZero
-import algebraic_geometry.divisors.line_bundles.affine_space.CycleGrading
-import algebraic_geometry.divisors.line_bundles.ImmersionDimension
-import algebraic_geometry.divisors.line_bundles.open.ImmersionNoetherian
-import algebraic_geometry.divisors.line_bundles.graded.GlobalSpecialization
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.BundleRankZero
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.CycleGrading
+import AlgebraicGeometry.Divisors.LineBundles.ImmersionDimension
+import AlgebraicGeometry.Divisors.LineBundles.Open.ImmersionNoetherian
+import AlgebraicGeometry.Divisors.LineBundles.Graded.GlobalSpecialization
 
 /-! # Cycle Grading -/
 

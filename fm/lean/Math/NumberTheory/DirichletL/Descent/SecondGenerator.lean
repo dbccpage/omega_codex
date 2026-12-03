@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.GeneratorTransport
-import number_theory.dirichlet_l.descent.SecondFreshAssembly
+import NumberTheory.DirichletL.Descent.GeneratorTransport
+import NumberTheory.DirichletL.Descent.SecondFreshAssembly
 
 namespace OAI
 

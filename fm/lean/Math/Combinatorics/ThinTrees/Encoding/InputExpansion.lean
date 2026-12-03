@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.thin_trees.encoding.CanonicalExpansion
-import combinatorics.thin_trees.encoding.InputArrays
+import Combinatorics.ThinTrees.Encoding.CanonicalExpansion
+import Combinatorics.ThinTrees.Encoding.InputArrays
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.determinantal.LocalDerivations
+import Algebra.Determinantal.LocalDerivations
 
 namespace OAI
 namespace PermanentBorder.ReducedBranchConductor

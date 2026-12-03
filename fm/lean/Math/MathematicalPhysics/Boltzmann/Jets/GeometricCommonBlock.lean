@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.LateBoxCommonDamping
-import mathematical_physics.boltzmann.branching.CommonHistoryCore
-import mathematical_physics.boltzmann.branching.WindowLocalizedSource
-import mathematical_physics.boltzmann.compactness.LocalizedHotMassGrowth
+import MathematicalPhysics.Boltzmann.Branching.LateBoxCommonDamping
+import MathematicalPhysics.Boltzmann.Branching.CommonHistoryCore
+import MathematicalPhysics.Boltzmann.Branching.WindowLocalizedSource
+import MathematicalPhysics.Boltzmann.Compactness.LocalizedHotMassGrowth
 
 namespace OAI
 

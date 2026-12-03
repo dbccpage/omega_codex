@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.central_sequences.CountableArraySaturation
-import analysis.jiang_su.traceless.TracelessCanonicalPure
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.CentralSequences.CountableArraySaturation
+import Analysis.JiangSu.Traceless.TracelessCanonicalPure
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationLeafSuccessorCode
+import Computability.VPVNP.PairSimulationLeafSuccessorCode
 
 /-!
 # Choosing the source arc and offset for an active successor field

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.GeneratedLineMorphismAlgebraization
-import algebraic_geometry.abelian_moduli.reference_family.tensor.HolomorphicMorphism
-import algebraic_geometry.abelian_moduli.reference_family.CommonGeneratedTwist
-import representation_theory.theta.geometric.complex.PointsDetectSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.GeneratedLineMorphismAlgebraization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Tensor.HolomorphicMorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CommonGeneratedTwist
+import RepresentationTheory.Theta.Geometric.Complex.PointsDetectSections
 
 /-! # Holomorphic Line Morphism Algebraization -/
 

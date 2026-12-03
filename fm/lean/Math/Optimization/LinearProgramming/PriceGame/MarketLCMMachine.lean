@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.MarketInputsMachine
-import optimization.linear_programming.price_game.TrialExecutionMarketBounds
+import Optimization.LinearProgramming.PriceGame.MarketInputsMachine
+import Optimization.LinearProgramming.PriceGame.TrialExecutionMarketBounds
 
 /-! # Binary LCM unit for adaptive market calls -/
 

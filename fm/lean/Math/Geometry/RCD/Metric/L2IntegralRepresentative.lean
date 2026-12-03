@@ -1,4 +1,4 @@
-import geometry.rcd.metric.SupportedL2Continuity
+import Geometry.RCD.Metric.SupportedL2Continuity
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import Mathlib.MeasureTheory.Integral.Prod
 

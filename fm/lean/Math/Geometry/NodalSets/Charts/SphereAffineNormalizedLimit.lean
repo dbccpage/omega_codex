@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereAffinePositiveInterval
-import geometry.nodal_sets.charts.SphereNormalizedGlobalLimit
+import Geometry.NodalSets.Charts.SphereAffinePositiveInterval
+import Geometry.NodalSets.Charts.SphereNormalizedGlobalLimit
 
 namespace OAI
 

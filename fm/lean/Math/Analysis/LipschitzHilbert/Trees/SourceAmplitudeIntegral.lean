@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceAmplitudeExponential
-import analysis.lipschitz_hilbert.trees.SourceAmplitudeMeasurable
-import analysis.lipschitz_hilbert.trees.SourceFiniteExponentialIntegral
+import Analysis.LipschitzHilbert.Trees.SourceAmplitudeExponential
+import Analysis.LipschitzHilbert.Trees.SourceAmplitudeMeasurable
+import Analysis.LipschitzHilbert.Trees.SourceFiniteExponentialIntegral
 
 namespace OAI
 

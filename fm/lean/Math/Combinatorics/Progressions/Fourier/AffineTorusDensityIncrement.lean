@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ProgressionPartitionComposition
-import combinatorics.progressions.estimates.SimultaneousDirichlet
+import Combinatorics.Progressions.Estimates.ProgressionPartitionComposition
+import Combinatorics.Progressions.Estimates.SimultaneousDirichlet
 
 namespace OAI
 

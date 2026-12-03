@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.BoundaryFusionEquation
+import Combinatorics.HoneycombChords.BoundaryFusionEquation
 import Lean.Elab.Tactic.Omega
 
 namespace OAI

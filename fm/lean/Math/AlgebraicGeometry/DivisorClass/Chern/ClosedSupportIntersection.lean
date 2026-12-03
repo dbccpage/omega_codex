@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.supported.SectionsLeftExact
+import AlgebraicGeometry.DivisorClass.Chern.Supported.SectionsLeftExact
 
 /-! # Closed Support Intersection -/
 

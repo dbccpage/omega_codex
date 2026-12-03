@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.ModelCartesian
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.ModelCartesian
 import Mathlib.RingTheory.Smooth.NoetherianDescent
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import Mathlib.AlgebraicGeometry.Noetherian

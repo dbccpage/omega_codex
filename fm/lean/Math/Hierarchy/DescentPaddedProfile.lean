@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedSingletonDepth
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentPackedSingletonDepth
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # Isolated padded hosts do not affect the finite native reset depth sweeps -/

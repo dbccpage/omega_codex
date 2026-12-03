@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteApproximationPeriodGraph
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceIntrinsicFrameDeterminant
-import algebraic_geometry.hodge_conjecture.theta_cycle.ApproximationCovariance
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceIntrinsicHalfRatio
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteApproximationPeriodGraph
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceIntrinsicFrameDeterminant
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ApproximationCovariance
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceIntrinsicHalfRatio
 
 /-! # Concrete Approximation Frame Determinant -/
 

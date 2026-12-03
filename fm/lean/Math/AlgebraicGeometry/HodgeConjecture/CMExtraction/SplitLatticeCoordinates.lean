@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.SplitCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.SplitLatticeProduct
-import algebraic_geometry.hodge_conjecture.cm_extraction.LatticeGenerators
-import algebraic_geometry.hodge_conjecture.cm_extraction.ScalarRangeCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SplitCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SplitLatticeProduct
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LatticeGenerators
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ScalarRangeCoordinates
 
 /-! # Split Lattice Coordinates -/
 

@@ -1,6 +1,6 @@
-import analysis.unitarizability.FiniteSigns
-import analysis.unitarizability.NetOperator
-import analysis.unitarizability.FiniteSynthesis
+import Analysis.Unitarizability.FiniteSigns
+import Analysis.Unitarizability.NetOperator
+import Analysis.Unitarizability.FiniteSynthesis
 
 namespace OAI
 

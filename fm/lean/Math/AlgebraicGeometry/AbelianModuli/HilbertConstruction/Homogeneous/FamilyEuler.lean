@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.FamilyEuler
-import algebraic_geometry.abelian_moduli.hilbert_construction.ClosedPicardClasses
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.FamilyEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedPicardClasses
 
 /-! # Family Euler -/
 

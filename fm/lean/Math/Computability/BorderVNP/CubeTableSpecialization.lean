@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeIdentity
-import computability.border_vnp.CrossingGadgetReduction
+import Computability.BorderVNP.CubeIdentity
+import Computability.BorderVNP.CrossingGadgetReduction
 
 /-!
 # Integral equations for a fixed cube identity

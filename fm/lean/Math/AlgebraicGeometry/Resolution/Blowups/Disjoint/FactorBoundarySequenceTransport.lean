@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.disjoint.FactorSequenceTransport
-import algebraic_geometry.resolution.blowups.boundary.IntegralIsoTransport
-import algebraic_geometry.resolution.blowups.global_boundary.RefinementAtlas
-import algebraic_geometry.resolution.blowups.disjoint.FactorBoundaryRefinement
+import AlgebraicGeometry.Resolution.Blowups.Disjoint.FactorSequenceTransport
+import AlgebraicGeometry.Resolution.Blowups.Boundary.IntegralIsoTransport
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.RefinementAtlas
+import AlgebraicGeometry.Resolution.Blowups.Disjoint.FactorBoundaryRefinement
 
 /-! # Factor Boundary Sequence Transport -/
 

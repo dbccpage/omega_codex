@@ -1,8 +1,8 @@
-import hierarchy.DescentOriginalFundedCourse
-import hierarchy.DescentDatedSeedAppendedProfile
-import hierarchy.DescentDatedSeedInitialHeld
+import Hierarchy.DescentOriginalFundedCourse
+import Hierarchy.DescentDatedSeedAppendedProfile
+import Hierarchy.DescentDatedSeedInitialHeld
 
-import hierarchy.DescentWideSeedOriginalInvoice
+import Hierarchy.DescentWideSeedOriginalInvoice
 
 namespace OAI
 /-! # The original funded calendar on the actual appended, checked and booted selector tape -/

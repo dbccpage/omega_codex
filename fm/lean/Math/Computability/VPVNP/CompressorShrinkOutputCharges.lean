@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkScheduledOutput
-import computability.vpvnp.CompressorShrinkScheduledCharges
+import Computability.VPVNP.CompressorShrinkScheduledOutput
+import Computability.VPVNP.CompressorShrinkScheduledCharges
 
 /-! # Source traffic of the four post-selection shrinking windows
 

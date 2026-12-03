@@ -1,9 +1,9 @@
-import combinatorics.edit_approximation.refinement.ComputedPhysicalUniform
-import combinatorics.edit_approximation.refinement.ComputedWidthEnvelope
-import combinatorics.edit_approximation.refinement.PhysicalFamilyWork
-import combinatorics.edit_approximation.refinement.PhysicalFamilyRejectionWork
-import combinatorics.edit_approximation.refinement.ComputedFamilySampling
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.ComputedPhysicalUniform
+import Combinatorics.EditApproximation.Refinement.ComputedWidthEnvelope
+import Combinatorics.EditApproximation.Refinement.PhysicalFamilyWork
+import Combinatorics.EditApproximation.Refinement.PhysicalFamilyRejectionWork
+import Combinatorics.EditApproximation.Refinement.ComputedFamilySampling
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

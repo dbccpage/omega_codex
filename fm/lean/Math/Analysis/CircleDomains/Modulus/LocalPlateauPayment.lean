@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.LocalRetainedBarrier
-import analysis.circle_domains.selection.LocalPlateauContour
+import Analysis.CircleDomains.Modulus.LocalRetainedBarrier
+import Analysis.CircleDomains.Selection.LocalPlateauContour
 
 namespace OAI
 

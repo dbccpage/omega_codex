@@ -1,5 +1,5 @@
-import geometry.rcd.metric.EuclideanGreenIdentity
-import geometry.rcd.coordinates.GevreyConvolution
+import Geometry.RCD.Metric.EuclideanGreenIdentity
+import Geometry.RCD.Coordinates.GevreyConvolution
 
 namespace OAI
 

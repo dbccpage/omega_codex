@@ -1,6 +1,6 @@
-import hierarchy.DescentHubDirectory
-import hierarchy.DescentCommonGroups
-import hierarchy.DescentPackMass
+import Hierarchy.DescentHubDirectory
+import Hierarchy.DescentCommonGroups
+import Hierarchy.DescentPackMass
 
 namespace OAI
 /-! # One common finite position directory for the next block of each normalized branch -/

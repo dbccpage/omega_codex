@@ -1,8 +1,8 @@
-import arithmetic_geometry.descent.cm_variety.ChartPeriodLattice
-import arithmetic_geometry.descent.cm_variety.ExponentialNaturality
-import arithmetic_geometry.descent.cm_variety.IntrinsicFiberLieGroup
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothSchemeMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.Schemes
+import ArithmeticGeometry.Descent.CMVariety.ChartPeriodLattice
+import ArithmeticGeometry.Descent.CMVariety.ExponentialNaturality
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicFiberLieGroup
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothSchemeMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.Schemes
 
 /-! # Chart Lattice Action -/
 

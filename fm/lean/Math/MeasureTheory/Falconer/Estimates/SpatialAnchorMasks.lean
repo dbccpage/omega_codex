@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.CircleMaskSupport
+import MeasureTheory.Falconer.Angular.CircleMaskSupport
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionPositiveScaleArea
-import analysis.riesz_rectifiability.restart.ActiveScaleBallSelection
+import Analysis.RieszRectifiability.Restart.ActiveRegionPositiveScaleArea
+import Analysis.RieszRectifiability.Restart.ActiveScaleBallSelection
 
 namespace OAI
 

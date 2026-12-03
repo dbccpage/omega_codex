@@ -1,7 +1,7 @@
-import computability.border_vnp.ParseBatchUniversal
-import computability.border_vnp.ParseBatchScalarExtension
-import computability.border_vnp.DiagonalCellLeaves
-import computability.border_vnp.DiagonalTallies
+import Computability.BorderVNP.ParseBatchUniversal
+import Computability.BorderVNP.ParseBatchScalarExtension
+import Computability.BorderVNP.DiagonalCellLeaves
+import Computability.BorderVNP.DiagonalTallies
 
 /-! # Initial power and Boolean events on the physical batched query network -/
 

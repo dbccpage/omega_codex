@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.Encoding
+import Combinatorics.VariableWL.Encoding
 
 namespace OAI
 

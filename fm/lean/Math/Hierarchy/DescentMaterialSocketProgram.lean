@@ -1,5 +1,5 @@
-import hierarchy.DescentMaterialProgram
-import hierarchy.DescentOrdinaryMaterialSocket
+import Hierarchy.DescentMaterialProgram
+import Hierarchy.DescentOrdinaryMaterialSocket
 
 namespace OAI
 /-! # Literal returned, routed and origin sockets of the public material plan -/

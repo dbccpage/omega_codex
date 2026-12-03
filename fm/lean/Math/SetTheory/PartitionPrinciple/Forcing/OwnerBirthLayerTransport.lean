@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.GroundHeightPushforward
-import set_theory.partition_principle.transfinite.OwnerBirthLayers
+import SetTheory.PartitionPrinciple.Geometry.GroundHeightPushforward
+import SetTheory.PartitionPrinciple.Transfinite.OwnerBirthLayers
 
 namespace OAI
 

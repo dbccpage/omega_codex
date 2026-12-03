@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkKernelIntegralComparison
-import number_theory.ostmann.arithmetic.BulkCoordinateEnumeration
+import NumberTheory.Ostmann.Arithmetic.BulkKernelIntegralComparison
+import NumberTheory.Ostmann.Arithmetic.BulkCoordinateEnumeration
 
 namespace OAI
 

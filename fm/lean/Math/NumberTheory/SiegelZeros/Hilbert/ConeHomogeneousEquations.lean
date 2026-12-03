@@ -1,7 +1,7 @@
 import Mathlib.Data.Finsupp.Option
 import Mathlib.RingTheory.Ideal.Maps
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
-import number_theory.siegel_zeros.local_algebra.ConePrimeLocalization
+import NumberTheory.SiegelZeros.LocalAlgebra.ConePrimeLocalization
 
 namespace OAI
 

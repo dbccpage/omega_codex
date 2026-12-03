@@ -1,9 +1,9 @@
-import algebraic_geometry.foundations.scheme.FunctionFieldScalar
-import algebraic_geometry.foundations.scheme.FunctionFieldFiniteType
-import algebraic_geometry.foundations.scheme.SpecScalarTransport
-import algebraic_geometry.foundations.scheme.DifferentialTranscendenceDegree
-import algebraic_geometry.foundations.scheme.DifferentialBaseIso
-import algebraic_geometry.foundations.scheme.TranscendenceDegreeTransfer
+import AlgebraicGeometry.Foundations.Scheme.FunctionFieldScalar
+import AlgebraicGeometry.Foundations.Scheme.FunctionFieldFiniteType
+import AlgebraicGeometry.Foundations.Scheme.SpecScalarTransport
+import AlgebraicGeometry.Foundations.Scheme.DifferentialTranscendenceDegree
+import AlgebraicGeometry.Foundations.Scheme.DifferentialBaseIso
+import AlgebraicGeometry.Foundations.Scheme.TranscendenceDegreeTransfer
 
 /-! # Transcendence Dimension -/
 

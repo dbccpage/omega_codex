@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.LayerFrontierGeometry
-import probability.benjamini_schramm.OrbitHeightComparison
-import probability.benjamini_schramm.GhostMomentBound
+import Probability.BenjaminiSchramm.LayerFrontierGeometry
+import Probability.BenjaminiSchramm.OrbitHeightComparison
+import Probability.BenjaminiSchramm.GhostMomentBound
 
 namespace OAI
 

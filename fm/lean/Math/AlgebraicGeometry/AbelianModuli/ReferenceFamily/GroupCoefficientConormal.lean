@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.DualLiftConormal
-import algebraic_geometry.abelian_moduli.reference_family.GroupLiftOpenCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.DualLiftConormal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.GroupLiftOpenCoordinates
 
 /-! # Group Coefficient Conormal -/
 

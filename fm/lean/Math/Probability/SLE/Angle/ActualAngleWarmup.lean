@@ -1,9 +1,9 @@
-import probability.sle.loewner.CanonicalInverseAngle
-import probability.sle.geometry.NormalizedCanonicalRestart
-import probability.sle.geometry.StoppedMarkedStateMeasurability
-import probability.sle.geometry.FiniteDensityAtRadiusState
-import probability.sle.mass.RestartStoppedMass
-import probability.sle.geometry.RestartWeightedKernel
+import Probability.SLE.Loewner.CanonicalInverseAngle
+import Probability.SLE.Geometry.NormalizedCanonicalRestart
+import Probability.SLE.Geometry.StoppedMarkedStateMeasurability
+import Probability.SLE.Geometry.FiniteDensityAtRadiusState
+import Probability.SLE.Mass.RestartStoppedMass
+import Probability.SLE.Geometry.RestartWeightedKernel
 
 namespace OAI
 

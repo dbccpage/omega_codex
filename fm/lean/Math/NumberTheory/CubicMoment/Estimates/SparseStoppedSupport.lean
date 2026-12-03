@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SparseLateSupport
-import number_theory.cubic_moment.estimates.LateStopDivisor
-import number_theory.cubic_moment.decomposition.DistinguishedUniform
+import NumberTheory.CubicMoment.Estimates.SparseLateSupport
+import NumberTheory.CubicMoment.Estimates.LateStopDivisor
+import NumberTheory.CubicMoment.Decomposition.DistinguishedUniform
 
 namespace OAI
 

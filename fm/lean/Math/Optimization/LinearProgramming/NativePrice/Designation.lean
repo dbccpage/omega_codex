@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.RAM.Array
 
 /-! Convert the validated designation scalar into two bounded RAM address cursors. -/
 namespace OAI

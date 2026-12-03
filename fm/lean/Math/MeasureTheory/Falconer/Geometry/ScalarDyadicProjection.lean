@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarScaleAlignment
-import measure_theory.falconer.geometry.ScalarUnitProjection
+import MeasureTheory.Falconer.Estimates.ScalarScaleAlignment
+import MeasureTheory.Falconer.Geometry.ScalarUnitProjection
 
 namespace OAI
 

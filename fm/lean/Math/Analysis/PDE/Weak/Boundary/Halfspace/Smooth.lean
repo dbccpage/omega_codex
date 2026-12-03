@@ -1,6 +1,6 @@
-import analysis.pde.weak.boundary.halfspace.Regularity
-import analysis.pde.weak.boundary.CoefficientBounds
-import analysis.pde.weak.boundary.ValueRegularity
+import Analysis.PDE.Weak.Boundary.Halfspace.Regularity
+import Analysis.PDE.Weak.Boundary.CoefficientBounds
+import Analysis.PDE.Weak.Boundary.ValueRegularity
 
 noncomputable section
 open Set _root_.MeasureTheory Filter InnerProductSpace

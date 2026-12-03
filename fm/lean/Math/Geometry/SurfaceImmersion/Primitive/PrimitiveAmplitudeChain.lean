@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.PrimitiveAmplitudeParameterBounds
+import Geometry.SurfaceImmersion.Primitive.PrimitiveAmplitudeParameterBounds
 
 namespace OAI
 

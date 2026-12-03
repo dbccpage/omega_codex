@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenDenseExecution
+import Computability.BorderVNP.ShortenDenseExecution
 
 /-!
 # Site executions on states retaining every public pin

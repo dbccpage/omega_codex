@@ -1,10 +1,10 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.product_measure.BitMeasure
-import probability.critical_percolation.graph_geometry.EuclideanEllipse
-import probability.critical_percolation.graph_geometry.EllipseSeed
-import probability.critical_percolation.graph_geometry.EllipseExit
-import probability.critical_percolation.gluing.CorridorGraph
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.ProductMeasure.BitMeasure
+import Probability.CriticalPercolation.GraphGeometry.EuclideanEllipse
+import Probability.CriticalPercolation.GraphGeometry.EllipseSeed
+import Probability.CriticalPercolation.GraphGeometry.EllipseExit
+import Probability.CriticalPercolation.Gluing.CorridorGraph
 
 namespace OAI
 

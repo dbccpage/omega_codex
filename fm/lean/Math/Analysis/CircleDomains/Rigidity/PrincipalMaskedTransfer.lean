@@ -1,7 +1,7 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.rigidity.ActualMaskedTransfer
-import analysis.circle_domains.uniformization.FiniteModelCoordinates
-import analysis.circle_domains.transfer.CompletedChart
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Rigidity.ActualMaskedTransfer
+import Analysis.CircleDomains.Uniformization.FiniteModelCoordinates
+import Analysis.CircleDomains.Transfer.CompletedChart
 
 namespace OAI
 

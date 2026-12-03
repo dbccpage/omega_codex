@@ -1,4 +1,4 @@
-import probability.cube_shuffle.CycleColoring
+import Probability.CubeShuffle.CycleColoring
 
 namespace OAI
 

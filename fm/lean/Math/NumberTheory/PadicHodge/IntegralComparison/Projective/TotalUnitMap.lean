@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_tower.TotalTrace
-import number_theory.padic_hodge.integral_comparison.projective_refinement.Serre
-import number_theory.padic_hodge.integral_comparison.trace.TotalRefinement
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveTower.TotalTrace
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveRefinement.Serre
+import NumberTheory.PadicHodge.IntegralComparison.Trace.TotalRefinement
 
 /-! # Total Unit Map -/
 

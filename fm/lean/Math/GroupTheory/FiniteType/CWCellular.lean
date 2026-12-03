@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.SingularSigma
+import GroupTheory.FiniteType.SingularSigma
 
 namespace OAI
 

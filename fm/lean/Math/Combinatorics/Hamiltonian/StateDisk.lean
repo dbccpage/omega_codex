@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.DiskRegions
+import Combinatorics.Hamiltonian.DiskRegions
 
 namespace OAI
 

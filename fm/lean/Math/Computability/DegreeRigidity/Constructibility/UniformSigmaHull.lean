@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.UniformFragmentHull
-import computability.degree_rigidity.set_models.SmallWitnessBound
+import Computability.DegreeRigidity.Constructibility.UniformFragmentHull
+import Computability.DegreeRigidity.SetModels.SmallWitnessBound
 
 namespace OAI
 

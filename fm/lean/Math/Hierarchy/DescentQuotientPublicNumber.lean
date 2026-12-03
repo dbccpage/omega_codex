@@ -1,5 +1,5 @@
-import hierarchy.DescentQuotientSourceOperand
-import hierarchy.DescentNamedPublicBlock
+import Hierarchy.DescentQuotientSourceOperand
+import Hierarchy.DescentNamedPublicBlock
 
 namespace OAI
 /-! An actual public raw operand at an actual compact node yields the very same

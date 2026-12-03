@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.CampaignRecovery
-import optimization.linear_programming.price_game.TrialExecutionCharge
-import optimization.linear_programming.price_game.TrialExecutionComplexity
+import Optimization.LinearProgramming.PriceGame.CampaignRecovery
+import Optimization.LinearProgramming.PriceGame.TrialExecutionCharge
+import Optimization.LinearProgramming.PriceGame.TrialExecutionComplexity
 
 /-! Unconditional correctness of the recursive expert algorithm of Sections 4–7. -/
 

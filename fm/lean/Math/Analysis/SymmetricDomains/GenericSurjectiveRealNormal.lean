@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.ProjectionTangentGeneric
+import Analysis.SymmetricDomains.ProjectionTangentGeneric
 
 namespace OAI
 

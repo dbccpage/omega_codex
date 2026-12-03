@@ -1,5 +1,5 @@
-import combinatorics.spherical_ramsey.Model
-import combinatorics.spherical_ramsey.DerivationCoordinates
+import Combinatorics.SphericalRamsey.Model
+import Combinatorics.SphericalRamsey.DerivationCoordinates
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Ring
 

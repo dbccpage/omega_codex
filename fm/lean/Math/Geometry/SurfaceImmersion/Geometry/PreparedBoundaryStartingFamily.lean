@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.PreparedPointCrossings
-import geometry.surface_immersion.geometry.SphericalInitialBoundary
+import Geometry.SurfaceImmersion.Primitive.PreparedPointCrossings
+import Geometry.SurfaceImmersion.Geometry.SphericalInitialBoundary
 
 namespace OAI
 

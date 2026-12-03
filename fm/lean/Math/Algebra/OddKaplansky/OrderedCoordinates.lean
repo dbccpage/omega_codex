@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.OrderedGroup
+import Algebra.OddKaplansky.OrderedGroup
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentSIMDLookup
+import Hierarchy.DescentSIMDLookup
 
 namespace OAI
 /-! # The value of one genuine packed operand cell in its physical row -/

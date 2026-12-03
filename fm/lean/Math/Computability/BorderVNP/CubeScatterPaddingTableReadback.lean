@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeScatterPaddingPublished
-import computability.border_vnp.CubePhysicalGreedyTally
-import computability.border_vnp.CubeDirectedIntervalTables
+import Computability.BorderVNP.CubeScatterPaddingPublished
+import Computability.BorderVNP.CubePhysicalGreedyTally
+import Computability.BorderVNP.CubeDirectedIntervalTables
 
 /-! # Native greedy, directed interval and packet-directory readout for padding -/
 

@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.Quotients
+import Combinatorics.Hamiltonian.Quotients
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.pureness.stabilization.Rank
-import analysis.pureness.stabilization.FunctionalIntertwining
-import analysis.pureness.stabilization.Cuntz
+import Analysis.Pureness.Stabilization.Rank
+import Analysis.Pureness.Stabilization.FunctionalIntertwining
+import Analysis.Pureness.Stabilization.Cuntz
 
 namespace OAI
 noncomputable section

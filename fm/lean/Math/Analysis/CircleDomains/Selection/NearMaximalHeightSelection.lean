@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.NearExtremalHeightCloseness
-import analysis.circle_domains.uniformization.ModelUniformBounds
+import Analysis.CircleDomains.Selection.NearExtremalHeightCloseness
+import Analysis.CircleDomains.Uniformization.ModelUniformBounds
 
 namespace OAI
 

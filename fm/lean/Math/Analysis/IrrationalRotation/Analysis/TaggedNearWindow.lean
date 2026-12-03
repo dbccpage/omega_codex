@@ -1,10 +1,10 @@
-import analysis.irrational_rotation.model.CircleParameters
-import analysis.irrational_rotation.model.MixedRadixCircle
-import analysis.irrational_rotation.sampling.MixedRadixCircle
-import analysis.irrational_rotation.sampling.CircleCharacterDynamics
-import analysis.irrational_rotation.rotation.CircleParameterBlocks
-import analysis.irrational_rotation.sampling.PhaseRanges
-import analysis.irrational_rotation.rotation.FiniteSupportCocycle
+import Analysis.IrrationalRotation.Model.CircleParameters
+import Analysis.IrrationalRotation.Model.MixedRadixCircle
+import Analysis.IrrationalRotation.Sampling.MixedRadixCircle
+import Analysis.IrrationalRotation.Sampling.CircleCharacterDynamics
+import Analysis.IrrationalRotation.Rotation.CircleParameterBlocks
+import Analysis.IrrationalRotation.Sampling.PhaseRanges
+import Analysis.IrrationalRotation.Rotation.FiniteSupportCocycle
 
 namespace OAI
 

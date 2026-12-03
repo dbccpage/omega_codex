@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatEntropyVariation
-import geometry.rcd.coordinates.NormalizedTiltLpVariation
+import Geometry.RCD.Heat.HeatEntropyVariation
+import Geometry.RCD.Coordinates.NormalizedTiltLpVariation
 
 namespace OAI
 

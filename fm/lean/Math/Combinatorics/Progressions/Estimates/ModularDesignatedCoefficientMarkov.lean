@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.ModularDesignatedCoefficientRank
-import combinatorics.progressions.linear.PreparedSpatialKernelBlocks
+import Combinatorics.Progressions.Linear.ModularDesignatedCoefficientRank
+import Combinatorics.Progressions.Linear.PreparedSpatialKernelBlocks
 
 namespace OAI
 

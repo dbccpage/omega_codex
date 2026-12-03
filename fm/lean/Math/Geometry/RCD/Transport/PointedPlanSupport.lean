@@ -1,4 +1,4 @@
-import geometry.rcd.transport.PointedPlanCompactness
+import Geometry.RCD.Transport.PointedPlanCompactness
 
 namespace OAI
 

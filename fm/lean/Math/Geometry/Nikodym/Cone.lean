@@ -1,4 +1,4 @@
-import geometry.nikodym.ProjectiveIntegral
+import Geometry.Nikodym.ProjectiveIntegral
 
 noncomputable section
 open Set

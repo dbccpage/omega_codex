@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.FineVariation
-import combinatorics.uniform_k_server.StarParameters
+import Combinatorics.UniformKServer.FineVariation
+import Combinatorics.UniformKServer.StarParameters
 
 namespace OAI
 

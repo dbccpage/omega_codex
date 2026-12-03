@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundFlatLimitConditions
-import set_theory.partition_principle.transfinite.RefinementHistoryPrefixLevels
+import SetTheory.PartitionPrinciple.Forcing.GroundFlatLimitConditions
+import SetTheory.PartitionPrinciple.Transfinite.RefinementHistoryPrefixLevels
 
 namespace OAI
 

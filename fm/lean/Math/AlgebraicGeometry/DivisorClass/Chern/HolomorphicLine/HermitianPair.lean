@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_line.MetricWeight
-import algebraic_geometry.divisor_class.chern.holomorphic.OpenExtension
-import analysis.differential_forms.manifold.Holomorphic
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.MetricWeight
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.OpenExtension
+import Analysis.DifferentialForms.Manifold.Holomorphic
 
 /-! # Hermitian Pair -/
 

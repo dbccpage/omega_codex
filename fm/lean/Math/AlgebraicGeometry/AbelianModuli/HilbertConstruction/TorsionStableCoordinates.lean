@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.KernelClassifierFormula
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.TorsionStableRankLift
-import algebraic_geometry.abelian_moduli.hilbert_construction.configuration.CoordinateRelations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.KernelClassifierFormula
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.TorsionStableRankLift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Configuration.CoordinateRelations
 
 /-! # Torsion Stable Coordinates -/
 

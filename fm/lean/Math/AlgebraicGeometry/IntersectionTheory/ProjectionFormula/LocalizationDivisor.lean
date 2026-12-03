@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.LocalizationStalks
-import algebraic_geometry.intersection_theory.projection_formula.divisor.DivisorRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.LocalizationStalks
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.DivisorRestriction
 
 /-! # Localization Divisor -/
 

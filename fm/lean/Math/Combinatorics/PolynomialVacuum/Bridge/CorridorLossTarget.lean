@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_corridor.Bridges
+import Combinatorics.HoneycombCorridor.Bridges
 
 namespace OAI
 

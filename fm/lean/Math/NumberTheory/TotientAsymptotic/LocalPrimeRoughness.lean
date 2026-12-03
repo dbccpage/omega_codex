@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.LocalSuffixComparisonData
-import number_theory.totient_asymptotic.GeometricLowerBudget
+import NumberTheory.TotientAsymptotic.LocalSuffixComparisonData
+import NumberTheory.TotientAsymptotic.GeometricLowerBudget
 
 namespace OAI
 

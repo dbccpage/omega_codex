@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.pd.FormsBaseQuotient
-import number_theory.padic_hodge.integral_comparison.pd.FormsBaseExtension
+import NumberTheory.PadicHodge.IntegralComparison.PD.FormsBaseQuotient
+import NumberTheory.PadicHodge.IntegralComparison.PD.FormsBaseExtension
 
 /-! # Ordinary Base Quotient -/
 

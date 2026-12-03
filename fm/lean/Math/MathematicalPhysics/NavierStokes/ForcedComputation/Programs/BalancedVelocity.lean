@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.BalancedLoader
-import mathematical_physics.navier_stokes.forced_computation.programs.StartupEffective
-import mathematical_physics.navier_stokes.forced_computation.flow.CompactEuclideanEnergy
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.BalancedLoader
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.StartupEffective
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.CompactEuclideanEnergy
 
 namespace OAI
 

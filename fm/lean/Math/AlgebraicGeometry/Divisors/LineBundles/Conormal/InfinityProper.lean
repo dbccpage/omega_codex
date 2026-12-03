@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.conormal.InfinitySupport
-import algebraic_geometry.divisors.line_bundles.conormal.ProjectiveProper
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.InfinitySupport
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.ProjectiveProper
 
 /-! # Infinity Proper -/
 

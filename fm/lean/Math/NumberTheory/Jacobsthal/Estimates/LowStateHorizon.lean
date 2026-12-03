@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.AdmittedHarmonicPaths
+import NumberTheory.Jacobsthal.Paths.AdmittedHarmonicPaths
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingPrimeRootGuard
+import NumberTheory.Ostmann.Arithmetic.MovingPrimeRootGuard
 
 namespace OAI
 

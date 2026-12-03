@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.incoming.Neighborhoods
-import number_theory.padic_hodge.integral_comparison.bounded_open.Support
+import NumberTheory.PadicHodge.IntegralComparison.Incoming.Neighborhoods
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.Support
 
 /-! # Neighborhoods -/
 

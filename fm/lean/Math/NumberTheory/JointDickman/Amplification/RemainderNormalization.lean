@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.WeightedRemainderLaw
-import number_theory.joint_dickman.probability.GraphResidueNormalization
+import NumberTheory.JointDickman.Amplification.WeightedRemainderLaw
+import NumberTheory.JointDickman.Probability.GraphResidueNormalization
 
 namespace OAI
 

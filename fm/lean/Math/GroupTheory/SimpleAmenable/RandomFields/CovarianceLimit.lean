@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.random_fields.PolygonCovarianceEnergy
-import group_theory.simple_amenable.random_fields.FiniteFieldConcentration
-import group_theory.simple_amenable.arithmetic.DyadicArithmetic
+import GroupTheory.SimpleAmenable.RandomFields.PolygonCovarianceEnergy
+import GroupTheory.SimpleAmenable.RandomFields.FiniteFieldConcentration
+import GroupTheory.SimpleAmenable.Arithmetic.DyadicArithmetic
 
 namespace OAI
 

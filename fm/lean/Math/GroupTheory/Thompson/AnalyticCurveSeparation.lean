@@ -1,5 +1,5 @@
-import group_theory.thompson.AnalyticCurve
-import group_theory.thompson.AnalyticSeparation
+import GroupTheory.Thompson.AnalyticCurve
+import GroupTheory.Thompson.AnalyticSeparation
 
 namespace OAI
 

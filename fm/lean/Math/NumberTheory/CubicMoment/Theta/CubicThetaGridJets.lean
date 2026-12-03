@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaCoordinateJets
+import NumberTheory.CubicMoment.Theta.CubicThetaCoordinateJets
 
 namespace OAI
 

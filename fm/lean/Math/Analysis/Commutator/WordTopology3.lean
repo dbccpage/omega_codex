@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.WordTopology
-import analysis.commutator.WordTopology2
+import Analysis.Commutator.WordTopology
+import Analysis.Commutator.WordTopology2
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import computability.vpvnp.PairVirtualCursorLeafNumbered
-import computability.vpvnp.PairVirtualCursorLeafHeader
-import computability.vpvnp.PairVirtualCursorLeafArena
-import computability.vpvnp.PairVirtualPreparedRoot
-import computability.vpvnp.PairVertexRoleHandlers
-import computability.vpvnp.PairVertexSelectedDesc
+import Computability.VPVNP.PairVirtualCursorLeafNumbered
+import Computability.VPVNP.PairVirtualCursorLeafHeader
+import Computability.VPVNP.PairVirtualCursorLeafArena
+import Computability.VPVNP.PairVirtualPreparedRoot
+import Computability.VPVNP.PairVertexRoleHandlers
+import Computability.VPVNP.PairVertexSelectedDesc
 
 /-! # Native cursor leaves of the canonical virtual-pair scan -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.Integration
-import algebraic_geometry.divisor_class.chern.ReferenceHodgeHolomorphicBundles
-import algebraic_geometry.complex_multiplication.hodge_comparison.RationalIntegrationDefect
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.Integration
+import AlgebraicGeometry.DivisorClass.Chern.ReferenceHodgeHolomorphicBundles
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RationalIntegrationDefect
 
 /-! # Betti -/
 

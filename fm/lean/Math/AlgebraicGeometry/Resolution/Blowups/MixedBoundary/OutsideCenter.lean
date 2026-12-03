@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.mixed.UnitDenominatorBoundary
-import algebraic_geometry.resolution.blowups.mixed_boundary.BaseChange
-import algebraic_geometry.resolution.blowups.boundary.OutsideCenter
+import AlgebraicGeometry.Resolution.Blowups.Mixed.UnitDenominatorBoundary
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.BaseChange
+import AlgebraicGeometry.Resolution.Blowups.Boundary.OutsideCenter
 
 /-! # Outside Center -/
 

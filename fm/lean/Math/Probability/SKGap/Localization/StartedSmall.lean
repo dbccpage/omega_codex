@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.stability.OrdinaryClosure
-import probability.sk_gap.matrix.StartedNodeTrace
+import Probability.SKGap.Stability.OrdinaryClosure
+import Probability.SKGap.Matrix.StartedNodeTrace
 
 namespace OAI
 

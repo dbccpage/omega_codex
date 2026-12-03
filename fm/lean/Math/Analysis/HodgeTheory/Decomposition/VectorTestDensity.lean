@@ -1,7 +1,7 @@
-import analysis.hodge_theory.decomposition.VectorLocalElliptic
-import analysis.hodge_theory.decomposition.VectorSobolevDensity
-import analysis.hodge_theory.decomposition.ChartCoefficientFaithful
-import analysis.hodge_theory.decomposition.CompatibleRealInner
+import Analysis.HodgeTheory.Decomposition.VectorLocalElliptic
+import Analysis.HodgeTheory.Decomposition.VectorSobolevDensity
+import Analysis.HodgeTheory.Decomposition.ChartCoefficientFaithful
+import Analysis.HodgeTheory.Decomposition.CompatibleRealInner
 
 /-! # Vector Test Density -/
 

@@ -1,4 +1,4 @@
-import analysis.mahler.LogJet
+import Analysis.Mahler.LogJet
 import Mathlib.Analysis.Calculus.FDeriv.Congr
 
 namespace OAI

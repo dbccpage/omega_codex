@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshChildLanes
-import computability.near_square_root.PhysicalWalshBank
+import Computability.NearSquareRoot.PhysicalWalshChildLanes
+import Computability.NearSquareRoot.PhysicalWalshBank
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Data.List.FinRange
 

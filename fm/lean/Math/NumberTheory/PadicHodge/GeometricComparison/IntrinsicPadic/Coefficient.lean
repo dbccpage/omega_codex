@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.OrdinaryAffineTotal
-import number_theory.padic_hodge.geometric_comparison.intrinsic_integral.CoefficientTotal
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralReducedBaseIso
+import NumberTheory.PadicHodge.GeometricComparison.OrdinaryAffineTotal
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicIntegral.CoefficientTotal
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralReducedBaseIso
 import Mathlib.Algebra.Homology.ShortComplex.PreservesHomology
 
 /-! # Coefficient -/

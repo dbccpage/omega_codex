@@ -1,4 +1,4 @@
-import hierarchy.DescentResetOriginalDate
+import Hierarchy.DescentResetOriginalDate
 
 namespace OAI
 /-! # Simultaneous measured operand readback for every mixed public original-word slot -/

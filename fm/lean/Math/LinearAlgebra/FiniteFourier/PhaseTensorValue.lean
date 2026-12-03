@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PhaseUnitValue
+import LinearAlgebra.FiniteFourier.PhaseUnitValue
 
 /-! # Tensor values obtained from the spectrum of controlled phases -/
 

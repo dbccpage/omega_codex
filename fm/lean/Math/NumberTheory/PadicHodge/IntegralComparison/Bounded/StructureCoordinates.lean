@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.StructureTransportUnit
-import number_theory.padic_hodge.integral_comparison.bounded_open.Sheaves
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.StructureTransportUnit
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.Sheaves
 
 /-! # Structure Coordinates -/
 

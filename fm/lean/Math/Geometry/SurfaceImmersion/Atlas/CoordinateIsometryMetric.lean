@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.PhaseMetricConvexity
+import Geometry.SurfaceImmersion.Atlas.PhaseMetricConvexity
 
 namespace OAI
 

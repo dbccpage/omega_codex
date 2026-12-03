@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.ComputedQueryRawWork
-import combinatorics.edit_approximation.binary.BitQueryNormalizationCost
+import Combinatorics.EditApproximation.Refinement.ComputedQueryRawWork
+import Combinatorics.EditApproximation.Binary.BitQueryNormalizationCost
 
 namespace OAI
 

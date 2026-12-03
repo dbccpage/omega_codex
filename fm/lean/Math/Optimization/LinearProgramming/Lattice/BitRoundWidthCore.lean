@@ -1,7 +1,7 @@
-import optimization.linear_programming.lattice.BitRadix
-import optimization.linear_programming.lattice.BitDriverWire
-import optimization.linear_programming.lattice.ProjectionGram
-import optimization.linear_programming.lattice.QuerySize
+import Optimization.LinearProgramming.Lattice.BitRadix
+import Optimization.LinearProgramming.Lattice.BitDriverWire
+import Optimization.LinearProgramming.Lattice.ProjectionGram
+import Optimization.LinearProgramming.Lattice.QuerySize
 
 /-! Polynomial packet widths at the outer boundary of the adaptive rounding machine. -/
 namespace OAI

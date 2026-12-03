@@ -1,5 +1,5 @@
-import algebra.affine_cancellation.Bundle
-import algebra.affine_cancellation.HomogeneousExtraction
+import Algebra.AffineCancellation.Bundle
+import Algebra.AffineCancellation.HomogeneousExtraction
 
 namespace OAI
 

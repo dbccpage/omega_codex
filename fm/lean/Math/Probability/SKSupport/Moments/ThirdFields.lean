@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.moments.StripSquareMoment
-import probability.sk_support.moments.JetFields
+import Probability.SKSupport.Moments.StripSquareMoment
+import Probability.SKSupport.Moments.JetFields
 
 namespace OAI
 

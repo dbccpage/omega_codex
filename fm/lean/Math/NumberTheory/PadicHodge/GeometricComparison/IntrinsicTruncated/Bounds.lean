@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.TruncatedModel
-import number_theory.padic_hodge.integral_comparison.smooth.ThickeningCohomologyBound
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.TruncatedModel
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ThickeningCohomologyBound
 
 /-! # Bounds -/
 

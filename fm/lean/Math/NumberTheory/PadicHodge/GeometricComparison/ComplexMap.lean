@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.TruncatedFunctorIso
-import number_theory.padic_hodge.geometric_comparison.first_three.OneTransport
+import NumberTheory.PadicHodge.GeometricComparison.TruncatedFunctorIso
+import NumberTheory.PadicHodge.GeometricComparison.FirstThree.OneTransport
 
 /-! # Complex Map -/
 

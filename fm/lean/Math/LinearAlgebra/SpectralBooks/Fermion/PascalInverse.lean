@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.fermion.PascalBinet
-import linear_algebra.spectral_books.fermion.PascalTriangular
+import LinearAlgebra.SpectralBooks.Fermion.PascalBinet
+import LinearAlgebra.SpectralBooks.Fermion.PascalTriangular
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
 /-! # Integral unimodularity of the fermion pairing

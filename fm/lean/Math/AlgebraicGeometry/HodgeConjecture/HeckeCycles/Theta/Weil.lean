@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.GeometricSource
-import representation_theory.theta.geometric.LinearTheta
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.GeometricSource
+import RepresentationTheory.Theta.Geometric.LinearTheta
 
 /-! # Weil -/
 

@@ -1,6 +1,6 @@
-import algebraic_topology.products.SingularReversal
-import algebraic_topology.products.SingularChainScalarExtension
-import algebraic_topology.products.SingularChainDualTransport
+import AlgebraicTopology.Products.SingularReversal
+import AlgebraicTopology.Products.SingularChainScalarExtension
+import AlgebraicTopology.Products.SingularChainDualTransport
 
 /-! # Singular Reversal Homotopy -/
 

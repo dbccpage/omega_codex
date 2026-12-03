@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.calculus.CompactOriginalCore
-import geometry.weak_hessian.local_bounds.GraphReuse
+import Geometry.WeakHessian.Calculus.CompactOriginalCore
+import Geometry.WeakHessian.LocalBounds.GraphReuse
 
 namespace OAI
 

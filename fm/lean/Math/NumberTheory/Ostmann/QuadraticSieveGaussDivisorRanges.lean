@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveDivisorRangeUniform
-import number_theory.ostmann.QuadraticSieveGaussRows
+import NumberTheory.Ostmann.QuadraticSieveDivisorRangeUniform
+import NumberTheory.Ostmann.QuadraticSieveGaussRows
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.SimplexCoordinates
-import geometry.hyperbolic_groups.TriangleSquare
-import geometry.hyperbolic_groups.VoltageEdges
+import Geometry.HyperbolicGroups.SimplexCoordinates
+import Geometry.HyperbolicGroups.TriangleSquare
+import Geometry.HyperbolicGroups.VoltageEdges
 
 namespace OAI
 

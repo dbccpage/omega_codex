@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.Switch
+import Analysis.TriangularHilbert.Switch
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.ActualFixedSpatialDenseSliceCenter
-import combinatorics.progressions.probability.AllocatedExternalCandidateRetainedSliceLaw
+import Combinatorics.Progressions.Geometry.ActualFixedSpatialDenseSliceCenter
+import Combinatorics.Progressions.Probability.AllocatedExternalCandidateRetainedSliceLaw
 
 namespace OAI
 

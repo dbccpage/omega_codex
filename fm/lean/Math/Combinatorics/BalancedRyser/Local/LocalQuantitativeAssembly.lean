@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.local.LocalEndpointCompletion
+import Combinatorics.BalancedRyser.Local.LocalEndpointCompletion
 
 namespace OAI
 

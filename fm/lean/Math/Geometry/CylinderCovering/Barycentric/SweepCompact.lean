@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.barycentric.SweepsDefinitions
-import geometry.cylinder_covering.radial.Coordinates
+import Geometry.CylinderCovering.Barycentric.SweepsDefinitions
+import Geometry.CylinderCovering.Radial.Coordinates
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentResetEvidenceScale
-import hierarchy.DescentResetReceivedSourcePrice
-import hierarchy.DescentScalarGrowth
+import Hierarchy.DescentResetEvidenceScale
+import Hierarchy.DescentResetReceivedSourcePrice
+import Hierarchy.DescentScalarGrowth
 
 namespace OAI
 /-! A single polynomial in the original root control bounds both candidate-evidence

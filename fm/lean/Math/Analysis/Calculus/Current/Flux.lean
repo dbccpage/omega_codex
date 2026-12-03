@@ -1,4 +1,4 @@
-import analysis.calculus.current.Crude
+import Analysis.Calculus.Current.Crude
 
 /-! Exact cancellation of the cofactor's lateral normal flux. -/
 

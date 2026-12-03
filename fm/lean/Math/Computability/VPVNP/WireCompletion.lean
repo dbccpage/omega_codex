@@ -1,4 +1,4 @@
-import computability.vpvnp.WireGeodesic
+import Computability.VPVNP.WireGeodesic
 import Mathlib.Topology.MetricSpace.Cauchy
 import Mathlib.Topology.MetricSpace.Isometry
 import Mathlib.Topology.Sequences

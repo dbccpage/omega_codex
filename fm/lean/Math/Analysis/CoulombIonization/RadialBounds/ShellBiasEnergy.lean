@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.CoreHistoryAverageBarrier
-import analysis.coulomb_ionization.radial_bounds.dShellForm
-import analysis.coulomb_ionization.radial_bounds.ShellBias
+import Analysis.CoulombIonization.Localization.CoreHistoryAverageBarrier
+import Analysis.CoulombIonization.RadialBounds.dShellForm
+import Analysis.CoulombIonization.RadialBounds.ShellBias
 
 namespace OAI
 

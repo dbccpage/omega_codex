@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.separators.PreparedSeparatorWork
-import combinatorics.low_space_subset_sum.counting.CountedCeilLog
+import Combinatorics.LowSpaceSubsetSum.Separators.PreparedSeparatorWork
+import Combinatorics.LowSpaceSubsetSum.Counting.CountedCeilLog
 
 namespace OAI
 

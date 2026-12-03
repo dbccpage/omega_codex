@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.finite_type.CategoryTheoryShortComplex
-import group_theory.finite_type.CosetCoordinates
+import GroupTheory.FiniteType.CategoryTheoryShortComplex
+import GroupTheory.FiniteType.CosetCoordinates
 
 namespace OAI
 

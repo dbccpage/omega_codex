@@ -1,4 +1,4 @@
-import probability.sle.geometry.HarmonicExitLimit
+import Probability.SLE.Geometry.HarmonicExitLimit
 
 namespace OAI
 

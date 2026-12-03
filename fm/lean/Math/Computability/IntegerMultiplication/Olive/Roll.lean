@@ -1,5 +1,5 @@
-import computability.integer_multiplication.olive.Roses
-import computability.integer_multiplication.olive.Grove
+import Computability.IntegerMultiplication.Olive.Roses
+import Computability.IntegerMultiplication.Olive.Grove
 
 namespace OAI
 namespace Computability

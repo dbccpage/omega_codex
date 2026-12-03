@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.jets.BeamGainNormalOrder
-import mathematical_physics.boltzmann.compactness.FiniteDepthKernelOrder
-import mathematical_physics.boltzmann.compactness.PhysicalGainStrictTime
-import mathematical_physics.boltzmann.compactness.PhysicalGainStrictTime
-import mathematical_physics.boltzmann.compactness.LocalizedBlockComparison
+import MathematicalPhysics.Boltzmann.Jets.BeamGainNormalOrder
+import MathematicalPhysics.Boltzmann.Compactness.FiniteDepthKernelOrder
+import MathematicalPhysics.Boltzmann.Compactness.PhysicalGainStrictTime
+import MathematicalPhysics.Boltzmann.Compactness.PhysicalGainStrictTime
+import MathematicalPhysics.Boltzmann.Compactness.LocalizedBlockComparison
 
 namespace OAI
 

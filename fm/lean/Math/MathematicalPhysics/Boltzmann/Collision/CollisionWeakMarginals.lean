@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.branching.LossIntegrability
-import mathematical_physics.boltzmann.collision.CollisionMeasure
-import mathematical_physics.boltzmann.collision.VelocityPolynomialBounds
-import mathematical_physics.boltzmann.compactness.WeakL1Operations
-import mathematical_physics.boltzmann.jets.SpatialCutoffIntegrability
+import MathematicalPhysics.Boltzmann.Branching.LossIntegrability
+import MathematicalPhysics.Boltzmann.Collision.CollisionMeasure
+import MathematicalPhysics.Boltzmann.Collision.VelocityPolynomialBounds
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1Operations
+import MathematicalPhysics.Boltzmann.Jets.SpatialCutoffIntegrability
 
 namespace OAI
 

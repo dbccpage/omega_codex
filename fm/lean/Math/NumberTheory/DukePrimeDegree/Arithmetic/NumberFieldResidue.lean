@@ -1,5 +1,5 @@
 import Mathlib.NumberTheory.NumberField.DedekindZeta
-import number_theory.duke_prime_degree.arithmetic.ResidueComparison
+import NumberTheory.DukePrimeDegree.Arithmetic.ResidueComparison
 
 namespace OAI
 

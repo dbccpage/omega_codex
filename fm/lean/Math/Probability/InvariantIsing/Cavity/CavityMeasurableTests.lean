@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityFiberFactor
+import Probability.InvariantIsing.Cavity.CavityFiberFactor
 import Mathlib.MeasureTheory.Function.ContinuousMapDense
 
 namespace OAI

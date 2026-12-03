@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.geometry.InvariantForm
+import Topology.ArtinGroups.Geometry.InvariantForm
 
 namespace OAI
 

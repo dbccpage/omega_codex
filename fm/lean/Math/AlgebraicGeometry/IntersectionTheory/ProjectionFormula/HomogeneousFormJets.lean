@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.LocalizedJetGeneration
-import algebraic_geometry.foundations.scheme.PolynomialToProjectiveChart
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.LocalizedJetGeneration
+import AlgebraicGeometry.Foundations.Scheme.PolynomialToProjectiveChart
 
 /-! # Homogeneous Form Jets -/
 

@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceSharpDensityForest
-import analysis.lipschitz_hilbert.trees.SourceDensityRadius
-import analysis.lipschitz_hilbert.packets.SourcePacketDensity
+import Analysis.LipschitzHilbert.Trees.SourceSharpDensityForest
+import Analysis.LipschitzHilbert.Trees.SourceDensityRadius
+import Analysis.LipschitzHilbert.Packets.SourcePacketDensity
 
 namespace OAI
 

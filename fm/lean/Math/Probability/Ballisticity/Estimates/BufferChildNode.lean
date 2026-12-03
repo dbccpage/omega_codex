@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.BufferRestorationScript
-import probability.ballisticity.geometry.BufferStructuralHeight
+import Probability.Ballisticity.Estimates.BufferRestorationScript
+import Probability.Ballisticity.Geometry.BufferStructuralHeight
 
 namespace OAI
 

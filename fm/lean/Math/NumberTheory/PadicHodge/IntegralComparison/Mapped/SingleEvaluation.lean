@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.mapped.SingleCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Mapped.SingleCoordinates
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-! # Single Evaluation -/

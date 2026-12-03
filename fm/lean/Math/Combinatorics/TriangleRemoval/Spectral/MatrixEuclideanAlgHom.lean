@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.process.IncidenceDegree
-import combinatorics.triangle_removal.stability.Volterra
-import combinatorics.triangle_removal.spectral.MatrixExpL2Bound
+import Combinatorics.TriangleRemoval.Process.IncidenceDegree
+import Combinatorics.TriangleRemoval.Stability.Volterra
+import Combinatorics.TriangleRemoval.Spectral.MatrixExpL2Bound
 
 namespace OAI
 

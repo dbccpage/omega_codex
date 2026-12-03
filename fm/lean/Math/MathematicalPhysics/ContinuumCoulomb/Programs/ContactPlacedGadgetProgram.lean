@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.ContactRationalPlaceProgram
-import computability.quantum_factoring.BitStackListMapWith
+import MathematicalPhysics.ContinuumCoulomb.Programs.ContactRationalPlaceProgram
+import Computability.QuantumFactoring.BitStackListMapWith
 
 namespace OAI
 

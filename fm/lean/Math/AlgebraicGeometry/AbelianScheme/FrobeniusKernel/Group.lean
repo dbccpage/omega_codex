@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Embedded
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientWitnessBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Embedded
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientWitnessBaseChange
 
 /-! # Group -/
 

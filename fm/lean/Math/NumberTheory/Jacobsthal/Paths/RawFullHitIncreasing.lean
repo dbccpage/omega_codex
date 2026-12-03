@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.RawInitialIncreasing
+import NumberTheory.Jacobsthal.Estimates.RawInitialIncreasing
 
 namespace OAI
 

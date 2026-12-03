@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.LabeledGenerators
+import Combinatorics.HadwigerCounterexample.LabeledGenerators
 
 namespace OAI
 

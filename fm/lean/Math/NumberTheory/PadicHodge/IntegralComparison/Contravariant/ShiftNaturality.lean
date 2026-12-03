@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.contravariant.ResolutionShift
-import number_theory.padic_hodge.integral_comparison.augmented.ResolutionCycleMaps
-import number_theory.padic_hodge.integral_comparison.ext.SourceConnectingNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.ResolutionShift
+import NumberTheory.PadicHodge.IntegralComparison.Augmented.ResolutionCycleMaps
+import NumberTheory.PadicHodge.IntegralComparison.Ext.SourceConnectingNaturality
 
 /-! # Shift Naturality -/
 

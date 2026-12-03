@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Polynomial.Eval.Defs
-import computability.unique_games.machines.Runtime
-import computability.unique_games.pcp.SourceLoopInitLemmas
+import Computability.UniqueGames.Machines.Runtime
+import Computability.UniqueGames.PCP.SourceLoopInitLemmas
 
 namespace OAI
 

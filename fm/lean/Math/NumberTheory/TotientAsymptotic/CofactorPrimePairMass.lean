@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.UniformPrimePairBound
-import number_theory.totient_asymptotic.TotientRatioLogLog
+import NumberTheory.TotientAsymptotic.UniformPrimePairBound
+import NumberTheory.TotientAsymptotic.TotientRatioLogLog
 
 namespace OAI
 

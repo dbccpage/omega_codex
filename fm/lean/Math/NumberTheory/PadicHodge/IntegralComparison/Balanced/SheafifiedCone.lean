@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.balanced.FrameSourcePrecomposition
-import number_theory.padic_hodge.integral_comparison.sheafified.ConstantCechMap
-import number_theory.padic_hodge.integral_comparison.balanced.IntrinsicFrameAugmentation
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.FrameSourcePrecomposition
+import NumberTheory.PadicHodge.IntegralComparison.Sheafified.ConstantCechMap
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.IntrinsicFrameAugmentation
 
 /-! # Sheafified Cone -/
 

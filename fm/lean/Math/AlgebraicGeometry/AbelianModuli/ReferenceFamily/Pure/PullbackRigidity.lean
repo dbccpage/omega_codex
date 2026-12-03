@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.pure.PullbackTorsionRigidity
-import algebraic_geometry.abelian_moduli.reference_family.geometric.FunctionRigidity
-import algebraic_geometry.abelian_moduli.reference_family.abelian.BaseChangeFunctionSheaf
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.PullbackTorsionRigidity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Geometric.FunctionRigidity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.BaseChangeFunctionSheaf
 
 /-! # Pullback Rigidity -/
 

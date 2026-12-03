@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.SparseIteration
+import Computability.MultitapeWeakETH.SparseIteration
 
 /-! # A completed run of the tape worklist has the disjoint traversal's visit bound -/
 

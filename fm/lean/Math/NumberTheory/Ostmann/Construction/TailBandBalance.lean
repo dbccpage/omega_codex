@@ -1,9 +1,9 @@
-import number_theory.ostmann.preliminaries.UniformTailStability
-import number_theory.ostmann.construction.RoundedTailScale
-import number_theory.ostmann.construction.TypicalTailAssembly
-import number_theory.ostmann.supply.CollisionPrimeCellBudget
-import number_theory.ostmann.construction.TailFourierMass
-import number_theory.ostmann.characters.HigherCharacterDecorrelation
+import NumberTheory.Ostmann.Preliminaries.UniformTailStability
+import NumberTheory.Ostmann.Construction.RoundedTailScale
+import NumberTheory.Ostmann.Construction.TypicalTailAssembly
+import NumberTheory.Ostmann.Supply.CollisionPrimeCellBudget
+import NumberTheory.Ostmann.Construction.TailFourierMass
+import NumberTheory.Ostmann.Characters.HigherCharacterDecorrelation
 
 namespace OAI
 

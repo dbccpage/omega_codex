@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.amplification.FlexibleCloud
-import combinatorics.k_median.pcp.GlobalRegularization
+import Combinatorics.KMedian.Amplification.FlexibleCloud
+import Combinatorics.KMedian.PCP.GlobalRegularization
 
 namespace OAI
 

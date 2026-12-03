@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.hard_sphere.geometry.HeadLift
-import analysis.hard_sphere.geometry.InnerClmRealRight
-import analysis.hard_sphere.geometry.LabelLift
-import analysis.hard_sphere.geometry.FinsetProd
-import analysis.hard_sphere.geometry.CoeScalar
+import Analysis.HardSphere.Geometry.HeadLift
+import Analysis.HardSphere.Geometry.InnerClmRealRight
+import Analysis.HardSphere.Geometry.LabelLift
+import Analysis.HardSphere.Geometry.FinsetProd
+import Analysis.HardSphere.Geometry.CoeScalar
 
 namespace OAI
 

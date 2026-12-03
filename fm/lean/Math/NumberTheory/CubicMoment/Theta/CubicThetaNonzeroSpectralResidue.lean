@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaScatteringResidue
-import number_theory.cubic_moment.theta.CubicThetaZeroRadialPositive
+import NumberTheory.CubicMoment.Theta.CubicThetaScatteringResidue
+import NumberTheory.CubicMoment.Theta.CubicThetaZeroRadialPositive
 
 namespace OAI
 

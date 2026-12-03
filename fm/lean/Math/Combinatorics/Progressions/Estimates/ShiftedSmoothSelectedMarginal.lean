@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.PrincipalCoefficientMarginal
-import combinatorics.progressions.probability.ShiftedSmoothLawBounds
-import combinatorics.progressions.probability.ShiftedSmoothProductLaw
-import combinatorics.progressions.probability.UniformSelectedCoefficientProductLaw
+import Combinatorics.Progressions.Estimates.PrincipalCoefficientMarginal
+import Combinatorics.Progressions.Probability.ShiftedSmoothLawBounds
+import Combinatorics.Progressions.Probability.ShiftedSmoothProductLaw
+import Combinatorics.Progressions.Probability.UniformSelectedCoefficientProductLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.free_entropy.GaussianProjectionMoments
+import Analysis.FreeEntropy.GaussianProjectionMoments
 
 namespace OAI
 

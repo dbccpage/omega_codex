@@ -1,4 +1,4 @@
-import number_theory.prime_packets.RootCharts
+import NumberTheory.PrimePackets.RootCharts
 import Mathlib.MeasureTheory.Function.Piecewise
 import Mathlib.Topology.Bases
 

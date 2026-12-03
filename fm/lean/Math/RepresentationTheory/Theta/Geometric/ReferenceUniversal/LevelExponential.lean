@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.reference_universal.UniversalLevel
-import representation_theory.theta.geometric.intrinsic.RationalExponential
+import RepresentationTheory.Theta.Geometric.ReferenceUniversal.UniversalLevel
+import RepresentationTheory.Theta.Geometric.Intrinsic.RationalExponential
 
 /-! # Level Exponential -/
 

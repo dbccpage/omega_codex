@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.HuxleyDuality
+import NumberTheory.CubicMoment.Estimates.HuxleyDuality
 
 namespace OAI
 

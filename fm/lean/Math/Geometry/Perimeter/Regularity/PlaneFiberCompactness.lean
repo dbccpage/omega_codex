@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.EllipticLocality
-import geometry.perimeter.regularity.NormalCoordinates
+import Geometry.Perimeter.Regularity.EllipticLocality
+import Geometry.Perimeter.Regularity.NormalCoordinates
 
 namespace OAI
 

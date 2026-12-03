@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.FiniteAmplitudeGeometric
+import Analysis.LipschitzHilbert.Estimates.FiniteAmplitudeGeometric
 
 namespace OAI
 

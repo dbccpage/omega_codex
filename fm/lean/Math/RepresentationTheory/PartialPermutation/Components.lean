@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.partial_permutation.Model
-import representation_theory.partial_permutation.ModuleTransport
+import RepresentationTheory.PartialPermutation.Model
+import RepresentationTheory.PartialPermutation.ModuleTransport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.relative.LogarithmicBoundary
-import algebraic_geometry.resolution.blowups.OptionalBoundaryLabels
+import AlgebraicGeometry.Resolution.Blowups.Relative.LogarithmicBoundary
+import AlgebraicGeometry.Resolution.Blowups.OptionalBoundaryLabels
 
 /-! # Boundary History Extension -/
 

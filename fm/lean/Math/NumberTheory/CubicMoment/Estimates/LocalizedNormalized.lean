@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.LogLocalizedIntegral
-import number_theory.cubic_moment.estimates.LocalizedPowerScale
-import number_theory.cubic_moment.estimates.HeightBilinearValue
+import NumberTheory.CubicMoment.Estimates.LogLocalizedIntegral
+import NumberTheory.CubicMoment.Estimates.LocalizedPowerScale
+import NumberTheory.CubicMoment.Estimates.HeightBilinearValue
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.second_neighborhood.PruningDefinitions
+import Combinatorics.SecondNeighborhood.PruningDefinitions
 import Mathlib.Data.Matrix.Mul
 import Mathlib.Basic.Real.Basic
 

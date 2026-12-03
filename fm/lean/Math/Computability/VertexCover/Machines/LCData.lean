@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.machines.TableBase
-import computability.vertex_cover.machines.FinCode
+import Computability.VertexCover.Machines.TableBase
+import Computability.VertexCover.Machines.FinCode
 
 namespace OAI
 

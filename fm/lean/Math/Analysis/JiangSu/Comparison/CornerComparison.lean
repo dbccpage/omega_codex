@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.matrix_algebras.FiniteCorners
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.MatrixAlgebras.FiniteCorners
 
 namespace OAI
 

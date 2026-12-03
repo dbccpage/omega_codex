@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.reduction.BinaryWellCharges
+import MathematicalPhysics.ContinuumCoulomb.Reduction.BinaryWellCharges
 
 namespace OAI
 

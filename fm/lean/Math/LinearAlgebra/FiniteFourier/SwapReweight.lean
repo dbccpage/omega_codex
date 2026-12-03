@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.SwapWeights
+import LinearAlgebra.FiniteFourier.SwapWeights
 
 /-! # Reweighting two copied swap labels at a common site -/
 

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.HessianL1MassBound
+import Geometry.RCD.Sobolev.HessianL1MassBound
 
 namespace OAI
 

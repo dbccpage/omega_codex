@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.storage.IntervalDomainExecution
-import combinatorics.low_space_subset_sum.storage.MeasuredFilterCells
-import combinatorics.low_space_subset_sum.storage.MeasuredSortCells
+import Combinatorics.LowSpaceSubsetSum.Storage.IntervalDomainExecution
+import Combinatorics.LowSpaceSubsetSum.Storage.MeasuredFilterCells
+import Combinatorics.LowSpaceSubsetSum.Storage.MeasuredSortCells
 
 namespace OAI
 

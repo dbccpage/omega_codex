@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SobolevForwardDomain
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevForwardDomain
 
 namespace OAI
 

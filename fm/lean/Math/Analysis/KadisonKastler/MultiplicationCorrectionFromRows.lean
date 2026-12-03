@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.AsymptoticRowCochain
-import analysis.kadison_kastler.HaagerupSlices
-import analysis.kadison_kastler.MultiplicationCorrectionFromCochains
-import analysis.kadison_kastler.PublishedCorrection
+import Analysis.KadisonKastler.AsymptoticRowCochain
+import Analysis.KadisonKastler.HaagerupSlices
+import Analysis.KadisonKastler.MultiplicationCorrectionFromCochains
+import Analysis.KadisonKastler.PublishedCorrection
 
 namespace OAI
 

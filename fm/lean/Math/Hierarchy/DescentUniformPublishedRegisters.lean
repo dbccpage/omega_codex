@@ -1,4 +1,4 @@
-import hierarchy.DescentPublishedRegisterShape
+import Hierarchy.DescentPublishedRegisterShape
 
 namespace OAI
 /-! # Returned register bounds over a common family of selected reset schedules -/

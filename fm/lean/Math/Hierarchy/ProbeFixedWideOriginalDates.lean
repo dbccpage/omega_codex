@@ -1,10 +1,10 @@
-import hierarchy.ProbeFixedWideOriginalRolePages
-import hierarchy.ProbeFixedWideControlIssued
-import hierarchy.ProbeFixedWideSparseIssued
-import hierarchy.TaggedWideSparsePrefixImage
-import hierarchy.TaggedWideOriginalRevenue
-import hierarchy.TaggedWideTransportMask
-import hierarchy.TaggedWideWindowPorts
+import Hierarchy.ProbeFixedWideOriginalRolePages
+import Hierarchy.ProbeFixedWideControlIssued
+import Hierarchy.ProbeFixedWideSparseIssued
+import Hierarchy.TaggedWideSparsePrefixImage
+import Hierarchy.TaggedWideOriginalRevenue
+import Hierarchy.TaggedWideTransportMask
+import Hierarchy.TaggedWideWindowPorts
 
 namespace OAI
 /-! # One execution of all original physical date and width pages -/

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarOwnedHostWordsType
-import computability.border_vnp.DiagonalReportSourcePlacement
+import Computability.BorderVNP.DiagonalCalendarOwnedHostWordsType
+import Computability.BorderVNP.DiagonalReportSourcePlacement
 
 /-! # The compact roster and the registered source read the same W owner -/
 

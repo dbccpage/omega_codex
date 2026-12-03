@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCoreSections
-import number_theory.cubic_moment.theta.CubicThetaSectionDifferential
+import NumberTheory.CubicMoment.Theta.CubicThetaCoreSections
+import NumberTheory.CubicMoment.Theta.CubicThetaSectionDifferential
 
 namespace OAI
 

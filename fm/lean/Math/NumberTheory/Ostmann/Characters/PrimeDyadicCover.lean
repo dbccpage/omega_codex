@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.PrimeResidueCost
+import NumberTheory.Ostmann.Characters.PrimeResidueCost
 
 namespace OAI
 

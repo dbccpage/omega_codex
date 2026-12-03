@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.SlopeLevels
+import Analysis.RCDHeat.SlopeLevels
 
 namespace OAI
 

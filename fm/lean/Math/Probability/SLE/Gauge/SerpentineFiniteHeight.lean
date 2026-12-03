@@ -1,4 +1,4 @@
-import probability.sle.gauge.SerpentineTerminalGuide
+import Probability.SLE.Gauge.SerpentineTerminalGuide
 
 namespace OAI
 

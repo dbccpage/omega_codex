@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.GraphGeometry
+import Computability.MultitapeWeakETH.GraphGeometry
 
 /-! # Placement on the vertices of an arbitrary bounded-degree multigraph -/
 

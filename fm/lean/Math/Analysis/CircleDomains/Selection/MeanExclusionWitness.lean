@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.MeanCircuitExclusion
-import analysis.circle_domains.topology.MixedMapDiskExclusion
+import Analysis.CircleDomains.Selection.MeanCircuitExclusion
+import Analysis.CircleDomains.Topology.MixedMapDiskExclusion
 
 namespace OAI
 

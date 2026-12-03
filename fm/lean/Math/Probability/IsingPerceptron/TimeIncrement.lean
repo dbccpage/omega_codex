@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.OrderedQuantile
+import Probability.IsingPerceptron.OrderedQuantile
 
 namespace OAI
 

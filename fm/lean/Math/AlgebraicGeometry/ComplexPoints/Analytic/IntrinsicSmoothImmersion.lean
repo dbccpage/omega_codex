@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothClosedImmersion
-import algebraic_geometry.complex_points.analytic.SchemeImmersionPointTopology
-import algebraic_geometry.complex_points.analytic.IntrinsicOpenDifferential
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothClosedImmersion
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeImmersionPointTopology
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicOpenDifferential
 
 /-! # Intrinsic Smooth Immersion -/
 

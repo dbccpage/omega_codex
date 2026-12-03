@@ -1,5 +1,5 @@
-import probability.free_ising.energy.ProgressiveIsingCovariance
-import probability.free_ising.posterior.DerivativeBounds
+import Probability.FreeIsing.Energy.ProgressiveIsingCovariance
+import Probability.FreeIsing.Posterior.DerivativeBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.PoissonGradientBridge
-import geometry.rcd.sobolev.PoissonHessianInput
-import geometry.rcd.sobolev.DirectionalGradientBound
+import Geometry.RCD.Sobolev.PoissonGradientBridge
+import Geometry.RCD.Sobolev.PoissonHessianInput
+import Geometry.RCD.Sobolev.DirectionalGradientBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.family_tangent.Primitives
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.ClassZeroCriterion
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyTangent.Primitives
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.ClassZeroCriterion
 
 /-! # Primitive Criterion -/
 

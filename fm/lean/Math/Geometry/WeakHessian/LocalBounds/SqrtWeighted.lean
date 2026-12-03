@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.WeightedPairing
+import Geometry.WeakHessian.LocalBounds.WeightedPairing
 
 namespace OAI
 

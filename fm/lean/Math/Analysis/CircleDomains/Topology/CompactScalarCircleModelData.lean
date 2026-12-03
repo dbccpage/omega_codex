@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.SpherePlaneContinuity
-import analysis.circle_domains.sobolev.SmoothPlaneSobolev
-import analysis.circle_domains.topology.LimitSphereExtension
+import Analysis.CircleDomains.Topology.SpherePlaneContinuity
+import Analysis.CircleDomains.Sobolev.SmoothPlaneSobolev
+import Analysis.CircleDomains.Topology.LimitSphereExtension
 
 namespace OAI
 

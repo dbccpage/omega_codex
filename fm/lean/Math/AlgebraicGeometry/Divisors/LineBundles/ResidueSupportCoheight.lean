@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.point.DimensionBound
-import algebraic_geometry.divisors.line_bundles.normal.PointResidue
-import algebraic_geometry.divisors.line_bundles.open.PrincipalRestriction
-import algebraic_geometry.divisors.line_bundles.point.SupportNaturality
+import AlgebraicGeometry.Divisors.LineBundles.Point.DimensionBound
+import AlgebraicGeometry.Divisors.LineBundles.Normal.PointResidue
+import AlgebraicGeometry.Divisors.LineBundles.Open.PrincipalRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportNaturality
 
 /-! # Residue Support Coheight -/
 

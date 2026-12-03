@@ -1,5 +1,5 @@
-import analysis.mahler.ConformalSeries
-import analysis.mahler.UniformError
+import Analysis.Mahler.ConformalSeries
+import Analysis.Mahler.UniformError
 import Mathlib.Analysis.Complex.RealDeriv
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 

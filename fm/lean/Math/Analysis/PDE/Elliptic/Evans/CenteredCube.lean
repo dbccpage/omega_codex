@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.evans.BallExtrema
+import Analysis.PDE.Elliptic.Evans.BallExtrema
 
 open Set Metric BoxIntegral
 noncomputable section

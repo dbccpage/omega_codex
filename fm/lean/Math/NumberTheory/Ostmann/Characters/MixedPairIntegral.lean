@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HarmonicPairIntegral
+import NumberTheory.Ostmann.Arithmetic.HarmonicPairIntegral
 
 namespace OAI
 

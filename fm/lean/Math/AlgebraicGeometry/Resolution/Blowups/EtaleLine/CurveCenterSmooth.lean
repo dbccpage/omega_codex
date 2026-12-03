@@ -1,9 +1,9 @@
-import algebraic_geometry.resolution.blowups.affine.BlowupSmoothOpenDescent
-import algebraic_geometry.resolution.blowups.curve.CenterFiniteFrameCover
-import algebraic_geometry.resolution.blowups.etale_line.OpenBaseChange
-import algebraic_geometry.resolution.blowups.etale_line.CenterRefinement
-import algebraic_geometry.resolution.blowups.etale_line.PrincipalCenterSmooth
-import algebraic_geometry.resolution.blowups.locally.PrincipalBlowup
+import AlgebraicGeometry.Resolution.Blowups.Affine.BlowupSmoothOpenDescent
+import AlgebraicGeometry.Resolution.Blowups.Curve.CenterFiniteFrameCover
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.OpenBaseChange
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.CenterRefinement
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.PrincipalCenterSmooth
+import AlgebraicGeometry.Resolution.Blowups.Locally.PrincipalBlowup
 
 /-! # Curve Center Smooth -/
 

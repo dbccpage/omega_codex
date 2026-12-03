@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.RestrictedOriginalTreeLimit
-import probability.invariant_ising.magnetic.RestrictedFullTreeCutoff
-import probability.invariant_ising.magnetic.RestrictedFullTest
+import Probability.InvariantIsing.Magnetic.RestrictedOriginalTreeLimit
+import Probability.InvariantIsing.Magnetic.RestrictedFullTreeCutoff
+import Probability.InvariantIsing.Magnetic.RestrictedFullTest
 
 namespace OAI
 

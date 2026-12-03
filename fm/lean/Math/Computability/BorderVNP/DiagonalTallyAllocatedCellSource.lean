@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTallyReportAllocatedWrites
-import computability.border_vnp.DiagonalTallyReportOperandBounds
-import computability.border_vnp.DiagonalTallyCubeOperands
+import Computability.BorderVNP.DiagonalTallyReportAllocatedWrites
+import Computability.BorderVNP.DiagonalTallyReportOperandBounds
+import Computability.BorderVNP.DiagonalTallyCubeOperands
 
 /-! # Reading the native sparse input stream from its actual physical allocations -/
 

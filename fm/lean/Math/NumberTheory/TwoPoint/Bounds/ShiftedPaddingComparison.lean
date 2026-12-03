@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.VariablePaddingDeletion
-import number_theory.two_point.bounds.PositiveCostPeriodicity
+import NumberTheory.TwoPoint.Bounds.VariablePaddingDeletion
+import NumberTheory.TwoPoint.Bounds.PositiveCostPeriodicity
 
 namespace OAI
 

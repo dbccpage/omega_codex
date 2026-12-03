@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.DoubleComplexSupport
-import algebraic_topology.de_rham.comparison.DoubleComplexDifferential
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexSupport
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexDifferential
 
 /-! # Double Complex Lower Support -/
 

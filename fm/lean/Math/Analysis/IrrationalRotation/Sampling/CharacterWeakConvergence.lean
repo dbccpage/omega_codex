@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.sampling.SeparatedCharacterFrequencies
+import Analysis.IrrationalRotation.Sampling.SeparatedCharacterFrequencies
 import Mathlib.Analysis.Fourier.AddCircleMulti
 import Mathlib.Topology.MetricSpace.Equicontinuity
 

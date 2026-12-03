@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenPublicPopulationInput
+import Computability.BorderVNP.ShortenPublicPopulationInput
 
 /-! # Whole-pack motions and the actual combined integer populations
 

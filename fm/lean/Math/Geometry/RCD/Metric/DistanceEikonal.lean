@@ -1,6 +1,6 @@
-import geometry.rcd.transport.CompressedRadialPlan
-import geometry.rcd.transport.RadialPlanSlope
-import geometry.rcd.transport.RadialGeodesic
+import Geometry.RCD.Transport.CompressedRadialPlan
+import Geometry.RCD.Transport.RadialPlanSlope
+import Geometry.RCD.Transport.RadialGeodesic
 
 namespace OAI
 

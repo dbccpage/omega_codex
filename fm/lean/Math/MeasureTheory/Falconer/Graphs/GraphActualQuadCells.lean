@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphNonedgeIndexCount
-import measure_theory.falconer.estimates.ProfileMassError
+import MeasureTheory.Falconer.Graphs.GraphNonedgeIndexCount
+import MeasureTheory.Falconer.Estimates.ProfileMassError
 
 namespace OAI
 

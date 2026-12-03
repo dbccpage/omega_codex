@@ -1,5 +1,5 @@
-import hierarchy.DescentResetRankedWindowRate
-import hierarchy.DescentResetSelectedMaskPrice
+import Hierarchy.DescentResetRankedWindowRate
+import Hierarchy.DescentResetSelectedMaskPrice
 
 namespace OAI
 /-! # The seven packed exponent bounds and eight physical tables of the selected ranking window -/

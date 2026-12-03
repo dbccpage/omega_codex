@@ -1,7 +1,7 @@
 import Mathlib
-import algebra.frobenius_obstruction.Obstruction
-import algebra.algebraic_obstruction.CorrectionOperator
-import algebra.algebraic_obstruction.TaylorRemainder
+import Algebra.FrobeniusObstruction.Obstruction
+import Algebra.AlgebraicObstruction.CorrectionOperator
+import Algebra.AlgebraicObstruction.TaylorRemainder
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.analysis.JointModelDensity
-import number_theory.jacobsthal.primes.StableSourceChebyshev
+import NumberTheory.Jacobsthal.Analysis.JointModelDensity
+import NumberTheory.Jacobsthal.Primes.StableSourceChebyshev
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.UniformInteriorSlack
-import group_theory.polycyclic_recognition.analysis.BoxWordExpansion
+import GroupTheory.PolycyclicRecognition.Algebra.UniformInteriorSlack
+import GroupTheory.PolycyclicRecognition.Analysis.BoxWordExpansion
 
 namespace OAI
 

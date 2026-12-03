@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalNativeOwnerBank
-import computability.border_vnp.DiagonalNativeArgumentRoster
-import computability.border_vnp.DiagonalProducedRoster
-import computability.border_vnp.DiagonalTallySignedHeaderReplay
+import Computability.BorderVNP.DiagonalNativeOwnerBank
+import Computability.BorderVNP.DiagonalNativeArgumentRoster
+import Computability.BorderVNP.DiagonalProducedRoster
+import Computability.BorderVNP.DiagonalTallySignedHeaderReplay
 
 /-! # Protected words through all signed controls, reports, and private task writers -/
 

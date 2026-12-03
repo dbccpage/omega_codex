@@ -1,6 +1,6 @@
-import three_flat.ram.TickPhysicalABI
-import three_flat.ram.TickMountedPins
-import three_flat.diagonal.TickPairProjection
+import ThreeFlat.RAM.TickPhysicalABI
+import ThreeFlat.RAM.TickMountedPins
+import ThreeFlat.Diagonal.TickPairProjection
 
 namespace OAI
 /-! # Source addresses for the selected tree's external pairs and final wires -/

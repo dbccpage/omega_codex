@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.SourceDominantBlend
-import analysis.lipschitz_hilbert.trees.SourcePathValues
+import Analysis.LipschitzHilbert.Phase.SourceDominantBlend
+import Analysis.LipschitzHilbert.Trees.SourcePathValues
 
 namespace OAI
 

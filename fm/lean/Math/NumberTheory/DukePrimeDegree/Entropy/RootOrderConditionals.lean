@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RootOrderCoordinates
-import number_theory.duke_prime_degree.geometry.RemainingRootProductBoxes
+import NumberTheory.DukePrimeDegree.Geometry.RootOrderCoordinates
+import NumberTheory.DukePrimeDegree.Geometry.RemainingRootProductBoxes
 
 namespace OAI
 

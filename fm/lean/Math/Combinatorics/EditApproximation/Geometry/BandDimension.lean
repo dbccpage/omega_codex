@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.RepresentativeBands
-import combinatorics.edit_approximation.geometry.ActionVectors
-import combinatorics.edit_approximation.refinement.ComputedGroupNumerical
+import Combinatorics.EditApproximation.Geometry.RepresentativeBands
+import Combinatorics.EditApproximation.Geometry.ActionVectors
+import Combinatorics.EditApproximation.Refinement.ComputedGroupNumerical
 
 namespace OAI
 

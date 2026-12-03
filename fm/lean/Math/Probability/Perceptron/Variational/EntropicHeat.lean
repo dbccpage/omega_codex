@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.EntropicParameter
+import Probability.Perceptron.Variational.EntropicParameter
 
 namespace OAI
 

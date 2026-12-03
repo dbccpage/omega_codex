@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.CorrelatedFiniteInsertion
+import Analysis.CoulombIonization.Variational.CorrelatedFiniteInsertion
 
 namespace OAI
 

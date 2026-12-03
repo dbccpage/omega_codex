@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.PolynomialGerms
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.GenericPolynomialGCD
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.PolynomialGerms
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.GenericPolynomialGCD
 
 /-! # Generic Holomorphic Polynomial -/
 

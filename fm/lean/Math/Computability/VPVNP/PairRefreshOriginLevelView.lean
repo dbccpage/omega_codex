@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshSelectedPackets
-import computability.vpvnp.PairRefreshTraversalOriginBits
+import Computability.VPVNP.PairRefreshSelectedPackets
+import Computability.VPVNP.PairRefreshTraversalOriginBits
 
 /-! # Reindexing a selected refresh kernel at its physical port
 

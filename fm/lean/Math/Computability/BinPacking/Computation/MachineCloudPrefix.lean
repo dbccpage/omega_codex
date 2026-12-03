@@ -1,4 +1,4 @@
-import computability.bin_packing.pcp.PreprocessingMachineBounds
+import Computability.BinPacking.PCP.PreprocessingMachineBounds
 
 namespace OAI
 

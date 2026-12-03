@@ -1,4 +1,4 @@
-import computability.wl_identification.RingPresentation
+import Computability.WLIdentification.RingPresentation
 
 namespace OAI
 

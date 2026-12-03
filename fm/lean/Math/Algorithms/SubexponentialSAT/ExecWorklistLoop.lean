@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecWorklistProgram
-import algorithms.subexponential_sat.ExecSparsifyMeasured
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecWorklistProgram
+import Algorithms.SubexponentialSAT.ExecSparsifyMeasured
 
 namespace OAI.Algorithms
 

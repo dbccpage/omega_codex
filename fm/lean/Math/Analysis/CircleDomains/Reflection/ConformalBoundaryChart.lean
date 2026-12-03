@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.ConformalBoundaryApproach
-import analysis.circle_domains.reflection.LocalModulusContinuation
-import analysis.circle_domains.uniformization.ConformalLocalInverse
+import Analysis.CircleDomains.Topology.ConformalBoundaryApproach
+import Analysis.CircleDomains.Reflection.LocalModulusContinuation
+import Analysis.CircleDomains.Uniformization.ConformalLocalInverse
 
 namespace OAI
 

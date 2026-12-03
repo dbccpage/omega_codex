@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.book.BookTangentLimit
-import linear_algebra.spectral_books.book.BookPriceFlat
-import linear_algebra.spectral_books.GridPriceLimit
-import linear_algebra.spectral_books.SpectralFlatLaw
+import LinearAlgebra.SpectralBooks.Book.BookTangentLimit
+import LinearAlgebra.SpectralBooks.Book.BookPriceFlat
+import LinearAlgebra.SpectralBooks.GridPriceLimit
+import LinearAlgebra.SpectralBooks.SpectralFlatLaw
 
 /-!
 # The contracted configurations in the tangent hull

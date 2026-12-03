@@ -1,8 +1,8 @@
-import combinatorics.edit_approximation.refinement.ComputedIndexedCoarseWork
-import combinatorics.edit_approximation.refinement.ComputedCoarseSamplingWork
-import combinatorics.edit_approximation.refinement.ComputedExecutionCosts
-import combinatorics.edit_approximation.refinement.ComputedCoarsePreparation
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.ComputedIndexedCoarseWork
+import Combinatorics.EditApproximation.Refinement.ComputedCoarseSamplingWork
+import Combinatorics.EditApproximation.Refinement.ComputedExecutionCosts
+import Combinatorics.EditApproximation.Refinement.ComputedCoarsePreparation
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

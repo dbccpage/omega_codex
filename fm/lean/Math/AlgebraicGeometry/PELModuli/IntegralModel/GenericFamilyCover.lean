@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.Coefficient
-import algebraic_geometry.pel_moduli.integral_model.fixed.SourceToCoefficient
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.Coefficient
+import AlgebraicGeometry.PELModuli.IntegralModel.Fixed.SourceToCoefficient
 
 /-! # Generic Family Cover -/
 

@@ -1,5 +1,5 @@
-import analysis.mahler.InverseRadialRegularity
-import analysis.mahler.StripGeometry
+import Analysis.Mahler.InverseRadialRegularity
+import Analysis.Mahler.StripGeometry
 import Mathlib.Analysis.Calculus.FDeriv.RestrictScalars
 
 namespace OAI

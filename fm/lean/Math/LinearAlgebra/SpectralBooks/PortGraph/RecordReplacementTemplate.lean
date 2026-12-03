@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.RecordReplacementTerm
-import linear_algebra.spectral_books.port_graph.RecordReplacementSmallShape
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementTerm
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementSmallShape
 
 /-! # Numbered replacement templates for the terms of a patch record
 

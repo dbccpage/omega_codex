@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TraceHilbertActions
-import analysis.factor_generation.MatrixSequence
+import Analysis.KadisonKastler.TraceHilbertActions
+import Analysis.FactorGeneration.MatrixSequence
 
 namespace OAI
 

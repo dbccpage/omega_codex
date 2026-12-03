@@ -1,6 +1,6 @@
-import analysis.circle_domains.probability.TerminalArcLaw
-import analysis.circle_domains.topology.DyadicOpenCover
-import analysis.circle_domains.selection.PhysicalSubpaths
+import Analysis.CircleDomains.Probability.TerminalArcLaw
+import Analysis.CircleDomains.Topology.DyadicOpenCover
+import Analysis.CircleDomains.Selection.PhysicalSubpaths
 import Mathlib.MeasureTheory.Measure.Regular
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 

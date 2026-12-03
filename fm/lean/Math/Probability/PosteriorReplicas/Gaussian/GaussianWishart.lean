@@ -1,4 +1,4 @@
-import probability.posterior_replicas.gaussian.GramTransform
+import Probability.PosteriorReplicas.Gaussian.GramTransform
 
 namespace OAI
 

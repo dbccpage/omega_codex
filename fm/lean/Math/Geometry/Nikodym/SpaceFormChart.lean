@@ -1,6 +1,6 @@
-import geometry.nikodym.SpaceFormLocal
-import geometry.nikodym.MetricNormalization
-import geometry.nikodym.IsometryBeltrami
+import Geometry.Nikodym.SpaceFormLocal
+import Geometry.Nikodym.MetricNormalization
+import Geometry.Nikodym.IsometryBeltrami
 
 noncomputable section
 namespace OAI.Geometry.Nikodym

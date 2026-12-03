@@ -1,5 +1,5 @@
-import computability.border_vnp.CubePhysicalGreedyTally
-import computability.border_vnp.RoutingISASignedTaskArena
+import Computability.BorderVNP.CubePhysicalGreedyTally
+import Computability.BorderVNP.RoutingISASignedTaskArena
 
 /-! # Native greedy owners on the registered planner coordinates -/
 

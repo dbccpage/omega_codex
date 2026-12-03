@@ -1,4 +1,4 @@
-import probability.matroid_prophet.FocalTransfer
+import Probability.MatroidProphet.FocalTransfer
 
 namespace OAI
 

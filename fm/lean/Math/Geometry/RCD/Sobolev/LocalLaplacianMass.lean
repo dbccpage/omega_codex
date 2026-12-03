@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.WeakLaplacianLowerMass
+import Geometry.RCD.Sobolev.WeakLaplacianLowerMass
 
 namespace OAI
 

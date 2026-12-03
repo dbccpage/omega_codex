@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.AnnularEventNumericsBarrier
+import Analysis.CoulombIonization.RadialBounds.AnnularEventNumericsBarrier
 
 namespace OAI
 

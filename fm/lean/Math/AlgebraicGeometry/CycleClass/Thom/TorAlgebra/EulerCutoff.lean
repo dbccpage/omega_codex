@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.LeftBoundEuler
-import algebraic_geometry.cycle_class.thom.tor_algebra.EulerTransport
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.LeftBoundEuler
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.EulerTransport
 
 /-! # Euler Cutoff -/
 

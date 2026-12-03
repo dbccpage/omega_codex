@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketSupplementalBatchTyped
-import computability.border_vnp.RoutingISATypedBatchEntry
+import Computability.BorderVNP.CellPacketSupplementalBatchTyped
+import Computability.BorderVNP.RoutingISATypedBatchEntry
 
 /-! # The consecutive supplemental and typed argument scans in the signed cell evaluator -/
 

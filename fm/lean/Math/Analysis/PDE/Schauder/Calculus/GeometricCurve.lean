@@ -1,7 +1,7 @@
-import analysis.pde.schauder.calculus.PositiveImplicitCurve
-import analysis.pde.schauder.calculus.PushbackEquation
-import analysis.pde.schauder.calculus.PushbackComparison
-import analysis.pde.schauder.calculus.DomainPushback
+import Analysis.PDE.Schauder.Calculus.PositiveImplicitCurve
+import Analysis.PDE.Schauder.Calculus.PushbackEquation
+import Analysis.PDE.Schauder.Calculus.PushbackComparison
+import Analysis.PDE.Schauder.Calculus.DomainPushback
 
 open Set Metric Filter Module
 open scoped Topology ContDiff ComplexOrder Matrix.Norms.Elementwise

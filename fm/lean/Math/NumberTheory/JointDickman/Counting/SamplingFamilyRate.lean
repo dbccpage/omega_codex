@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.SamplingErrorBounds
+import NumberTheory.JointDickman.Counting.SamplingErrorBounds
 
 namespace OAI
 

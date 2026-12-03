@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.HessianActionProduct
-import geometry.rcd.sobolev.LocalMixedSourceIdentity
+import Geometry.RCD.Sobolev.HessianActionProduct
+import Geometry.RCD.Sobolev.LocalMixedSourceIdentity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global.MixedCenterSupportCharts
-import algebraic_geometry.resolution.blowups.global.UniformIncidenceTransform
+import AlgebraicGeometry.Resolution.Blowups.Global.MixedCenterSupportCharts
+import AlgebraicGeometry.Resolution.Blowups.Global.UniformIncidenceTransform
 
 /-! # Center Atlas Gluing -/
 

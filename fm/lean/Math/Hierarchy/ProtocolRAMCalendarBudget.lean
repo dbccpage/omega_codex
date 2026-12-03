@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarSpend
+import Hierarchy.ProtocolRAMCalendarSpend
 
 namespace OAI
 /-! # The signed terminal budget of the executed RAM probing calendar -/

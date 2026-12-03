@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.TwoStepQuotientNaturality
+import AlgebraicGeometry.DivisorClass.Chern.TwoStepQuotientNaturality
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.ExtClass
 
 /-! # Two Step Ext -/

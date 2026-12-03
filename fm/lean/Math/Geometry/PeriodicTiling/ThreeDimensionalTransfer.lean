@@ -1,9 +1,9 @@
-import geometry.periodic_tiling.TilingTranslation
-import geometry.periodic_tiling.RigidSectionGeometry
-import geometry.periodic_tiling.MarkedTileExistence
-import geometry.periodic_tiling.MarkedTileDescent
-import geometry.periodic_tiling.LatticeThickening
-import geometry.periodic_tiling.LatticePeriodicity
+import Geometry.PeriodicTiling.TilingTranslation
+import Geometry.PeriodicTiling.RigidSectionGeometry
+import Geometry.PeriodicTiling.MarkedTileExistence
+import Geometry.PeriodicTiling.MarkedTileDescent
+import Geometry.PeriodicTiling.LatticeThickening
+import Geometry.PeriodicTiling.LatticePeriodicity
 
 namespace OAI
 

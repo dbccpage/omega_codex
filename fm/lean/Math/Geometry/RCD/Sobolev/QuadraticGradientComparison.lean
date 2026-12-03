@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.QuadraticCutoffIdentity
-import geometry.rcd.harmonic.QuadraticGramError
+import Geometry.RCD.Sobolev.QuadraticCutoffIdentity
+import Geometry.RCD.Harmonic.QuadraticGramError
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.PEL
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.FineTarget
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.PEL
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.FineTarget
 
 /-! # Quotient Fine Target -/
 

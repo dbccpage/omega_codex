@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.EntropySparseCover
+import Dynamics.EntropyCounterexample.EntropySparseCover
 
 namespace OAI
 

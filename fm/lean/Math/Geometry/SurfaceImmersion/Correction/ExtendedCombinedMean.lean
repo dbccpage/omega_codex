@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.LocalCombinedMeanBounds
+import Geometry.SurfaceImmersion.Correction.LocalCombinedMeanBounds
 
 namespace OAI
 

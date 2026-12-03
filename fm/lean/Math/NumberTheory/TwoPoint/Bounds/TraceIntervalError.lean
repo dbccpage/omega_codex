@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.PhysicalMatrixComparison
+import NumberTheory.TwoPoint.Bounds.PhysicalMatrixComparison
 
 namespace OAI
 

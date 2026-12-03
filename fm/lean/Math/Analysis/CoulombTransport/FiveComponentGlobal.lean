@@ -1,7 +1,7 @@
-import analysis.coulomb_transport.FiveComponentGeometry
-import analysis.coulomb_transport.FiveComponentCanonical
-import analysis.coulomb_transport.GoodTypePermutation
-import analysis.coulomb_transport.GluedCertificateForward
+import Analysis.CoulombTransport.FiveComponentGeometry
+import Analysis.CoulombTransport.FiveComponentCanonical
+import Analysis.CoulombTransport.GoodTypePermutation
+import Analysis.CoulombTransport.GluedCertificateForward
 
 namespace OAI
 

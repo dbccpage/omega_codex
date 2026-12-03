@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.RawPair
-import probability.ballisticity.coupling.SeedStateOrder
+import Probability.Ballisticity.Estimates.RawPair
+import Probability.Ballisticity.Coupling.SeedStateOrder
 
 namespace OAI
 

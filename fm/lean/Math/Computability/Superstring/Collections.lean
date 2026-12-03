@@ -1,4 +1,4 @@
-import computability.superstring.HostNormalization
+import Computability.Superstring.HostNormalization
 
 namespace OAI
 

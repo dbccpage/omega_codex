@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.L2ProjectionSynthesis
+import Analysis.KadisonKastler.L2ProjectionSynthesis
 
 namespace OAI
 

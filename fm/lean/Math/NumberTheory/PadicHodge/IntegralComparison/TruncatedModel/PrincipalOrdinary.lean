@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.OrdinarySectionMap
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalFractionClass
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalCoefficientComponent
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.OrdinarySectionMap
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalFractionClass
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalCoefficientComponent
 
 /-! # Principal Ordinary -/
 

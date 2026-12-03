@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.PointProducts
-import algebraic_geometry.abelian_scheme.isogeny_quotient.RigidifiedPointFrames
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.ProductIsomorphisms
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.PointProducts
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RigidifiedPointFrames
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.ProductIsomorphisms
 
 /-! # Normalized Point Products -/
 

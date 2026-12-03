@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFinitePressureLimit
-import probability.invariant_ising.spectral.FiniteSpectralMeasure
+import Probability.InvariantIsing.Cavity.CavityFinitePressureLimit
+import Probability.InvariantIsing.Spectral.FiniteSpectralMeasure
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.PrimeField
+import NumberTheory.Quaternion.Arithmetic.PrimeField
 import Mathlib.LinearAlgebra.Matrix.ToLin
-import number_theory.quaternion.arithmetic.TangentCone
+import NumberTheory.Quaternion.Arithmetic.TangentCone
 
 /-! # Regular Matrix Embedding -/
 

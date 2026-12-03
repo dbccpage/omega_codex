@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.local_algebra.CoordinateLocalizedPrime
-import number_theory.siegel_zeros.local_algebra.ResidueTensorQuotientAlgEquiv
+import NumberTheory.SiegelZeros.LocalAlgebra.CoordinateLocalizedPrime
+import NumberTheory.SiegelZeros.LocalAlgebra.ResidueTensorQuotientAlgEquiv
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.BinLabelCircuit
+import Computability.QuantumFactoring.BinLabelCircuit
 
 namespace OAI
 

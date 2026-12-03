@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.SourceDirectionLatticeCount
+import Analysis.LipschitzHilbert.Geometry.SourceDirectionLatticeCount
 
 namespace OAI
 

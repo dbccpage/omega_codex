@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighBranchSpace
-import algorithms.subexponential_sat.sqrt_log.LeafProgramPreparedBranchCount
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedyProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighBranchSpace
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedBranchCount
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyProgram
 
 /-! The actual current-high decoder, kept independent of the complete query
 and high-loop composition so the fixed stream can consume its proved run. -/

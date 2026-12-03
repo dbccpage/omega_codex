@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.PeriodCrossTerms
-import representation_theory.theta.adelic.LocalGaussianValues
+import RepresentationTheory.Theta.Adelic.PeriodCrossTerms
+import RepresentationTheory.Theta.Adelic.LocalGaussianValues
 
 /-! # Gaussian Product -/
 

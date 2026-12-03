@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.CoherentSchwartz
+import Analysis.CoulombIonization.FormDomain.CoherentSchwartz
 
 namespace OAI
 

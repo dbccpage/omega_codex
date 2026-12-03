@@ -1,5 +1,5 @@
-import hierarchy.TaggedRadixPins
-import hierarchy.TaggedRadixStages
+import Hierarchy.TaggedRadixPins
+import Hierarchy.TaggedRadixStages
 
 namespace OAI
 /-! # Pin the initial radix array and test the final array -/

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.machines.MachineLazyRows
-import computability.min_uncut.pcp.PreprocessingOverlayWords
+import Computability.MinUncut.Machines.MachineLazyRows
+import Computability.MinUncut.PCP.PreprocessingOverlayWords
 
 namespace OAI
 

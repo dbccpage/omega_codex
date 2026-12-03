@@ -1,4 +1,4 @@
-import combinatorics.infinite_matroid.Basic
+import Combinatorics.InfiniteMatroid.Basic
 
 namespace OAI
 

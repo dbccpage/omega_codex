@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.pi_exponent.cohomology.CurveZeroEuler
+import NumberTheory.PiExponent.Cohomology.CurveZeroEuler
 
 namespace OAI
 

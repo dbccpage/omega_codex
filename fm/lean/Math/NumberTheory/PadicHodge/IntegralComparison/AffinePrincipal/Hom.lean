@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.affine_principal.PrincipalComplex
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.PrincipalComplex
 
 /-! # Hom -/
 

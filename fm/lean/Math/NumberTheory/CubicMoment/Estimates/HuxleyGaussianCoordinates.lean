@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.HuxleyGaussianPoisson
-import number_theory.cubic_moment.estimates.HuxleyCoordinateGeometry
+import NumberTheory.CubicMoment.Estimates.HuxleyGaussianPoisson
+import NumberTheory.CubicMoment.Estimates.HuxleyCoordinateGeometry
 
 namespace OAI
 

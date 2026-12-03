@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.AmbientAction
-import algebraic_geometry.abelian_moduli.reference_family.EmbeddedBilinearIsometry
-import algebraic_geometry.abelian_moduli.reference_family.PrescribedSubspaceTransport
-import algebraic_geometry.abelian_moduli.reference_family.principal.BallAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.AmbientAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EmbeddedBilinearIsometry
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PrescribedSubspaceTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Principal.BallAction
 
 /-! # Prescribed Action -/
 

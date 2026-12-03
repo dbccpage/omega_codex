@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.WeakOperatorCompactness
-import analysis.factor_generation.OperatorLimits
+import Analysis.KadisonSimilarity.Representation.WeakOperatorCompactness
+import Analysis.FactorGeneration.OperatorLimits
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.trees.SourceCrossAdjointEnergy
-import analysis.lipschitz_hilbert.packets.PacketDataUniversalAdjointEnergy
-import analysis.lipschitz_hilbert.packets.PacketDataAdjointPolarization
-import analysis.lipschitz_hilbert.packets.PacketDataModelCostPolynomial
+import Analysis.LipschitzHilbert.Trees.SourceCrossAdjointEnergy
+import Analysis.LipschitzHilbert.Packets.PacketDataUniversalAdjointEnergy
+import Analysis.LipschitzHilbert.Packets.PacketDataAdjointPolarization
+import Analysis.LipschitzHilbert.Packets.PacketDataModelCostPolynomial
 
 namespace OAI
 

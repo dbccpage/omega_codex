@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PreprocessingRegularTables
-import combinatorics.independent_sets.expansion.PreprocessingPaddingTables
-import combinatorics.independent_sets.expansion.PreprocessingOverlayTables
-import combinatorics.independent_sets.expansion.LazySpectral
+import Combinatorics.IndependentSets.Expansion.PreprocessingRegularTables
+import Combinatorics.IndependentSets.Expansion.PreprocessingPaddingTables
+import Combinatorics.IndependentSets.Expansion.PreprocessingOverlayTables
+import Combinatorics.IndependentSets.Expansion.LazySpectral
 
 namespace OAI
 

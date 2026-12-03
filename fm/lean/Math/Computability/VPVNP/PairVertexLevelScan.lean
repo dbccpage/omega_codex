@@ -1,5 +1,5 @@
-import computability.vpvnp.PairVertexLevelBounds
-import computability.vpvnp.PairNodeChildLoop
+import Computability.VPVNP.PairVertexLevelBounds
+import Computability.VPVNP.PairNodeChildLoop
 
 /-!
 # Finding the producing level of a popped DFS node

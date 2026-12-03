@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.CoefficientPadic
-import algebraic_geometry.hodge_conjecture.cm_extraction.LatticeGenerators
-import algebraic_geometry.hodge_conjecture.cm_extraction.SplitLatticeProduct
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.CoefficientPadic
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LatticeGenerators
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SplitLatticeProduct
 
 /-! # Split Vector Evaluation -/
 

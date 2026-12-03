@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.LocalElliptic
-import algebraic_geometry.complex_multiplication.hodge_comparison.SmoothMetricLocalization
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.LocalElliptic
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SmoothMetricLocalization
 
 /-! # Variety Interior Regularity -/
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.GenericSmoothNeighborhood
+import ArithmeticGeometry.Descent.CMVariety.GenericSmoothNeighborhood
 
 /-! # Relative Generic Smooth -/
 

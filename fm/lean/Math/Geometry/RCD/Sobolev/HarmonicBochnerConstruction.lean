@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.DirectionalGradientBound
-import geometry.rcd.heat.HarmonicBochnerHeat
-import geometry.rcd.sobolev.HarmonicBochnerMass
+import Geometry.RCD.Sobolev.DirectionalGradientBound
+import Geometry.RCD.Heat.HarmonicBochnerHeat
+import Geometry.RCD.Sobolev.HarmonicBochnerMass
 
 namespace OAI
 

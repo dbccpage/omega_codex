@@ -1,7 +1,7 @@
-import combinatorics.graph_threshold.Basic
-import combinatorics.graph_threshold.ProbabilityTree
-import combinatorics.graph_threshold.CopyOrbits
-import combinatorics.graph_threshold.Predecessor
+import Combinatorics.GraphThreshold.Basic
+import Combinatorics.GraphThreshold.ProbabilityTree
+import Combinatorics.GraphThreshold.CopyOrbits
+import Combinatorics.GraphThreshold.Predecessor
 import Mathlib.Data.Finset.Card
 import Mathlib.Tactic
 

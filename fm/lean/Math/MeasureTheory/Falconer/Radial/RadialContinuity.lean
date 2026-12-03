@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.RadialPreparation
+import MeasureTheory.Falconer.Radial.RadialPreparation
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 namespace OAI

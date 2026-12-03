@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.heat_flow.HodgeResolvent
+import Geometry.TamingCompatibility.HeatFlow.HodgeResolvent
 
 namespace OAI
 

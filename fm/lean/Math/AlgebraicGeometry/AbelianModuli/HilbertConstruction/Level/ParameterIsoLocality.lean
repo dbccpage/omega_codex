@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.MonoidHomOpenLocality
-import algebraic_geometry.abelian_moduli.hilbert_construction.ParameterPullbackLevelCoherence
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.GlobalSectionExt
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MonoidHomOpenLocality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ParameterPullbackLevelCoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.GlobalSectionExt
 
 /-! # Parameter Iso Locality -/
 

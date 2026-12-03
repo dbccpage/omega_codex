@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISATypedTaskSetup
-import computability.border_vnp.RoutingISATypedTaskStep
-import computability.border_vnp.RoutingISATableEvents
+import Computability.BorderVNP.RoutingISATypedTaskSetup
+import Computability.BorderVNP.RoutingISATypedTaskStep
+import Computability.BorderVNP.RoutingISATableEvents
 
 /-! # End-to-end native execution of the typed cell-task producer -/
 

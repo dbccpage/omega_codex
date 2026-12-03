@@ -1,7 +1,7 @@
-import analysis.kadison_similarity.representation.GlobalFiberRestriction
-import analysis.kadison_similarity.representation.RepresentationCenterTransport
-import analysis.kadison_similarity.representation.JointRankOneFactors
-import analysis.kadison_similarity.representation.ProjectionCentralData
+import Analysis.KadisonSimilarity.Representation.GlobalFiberRestriction
+import Analysis.KadisonSimilarity.Representation.RepresentationCenterTransport
+import Analysis.KadisonSimilarity.Representation.JointRankOneFactors
+import Analysis.KadisonSimilarity.Representation.ProjectionCentralData
 
 namespace OAI
 

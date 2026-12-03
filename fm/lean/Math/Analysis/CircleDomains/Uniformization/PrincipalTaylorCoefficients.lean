@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.HolomorphicCircleCoefficients
+import Analysis.CircleDomains.Reflection.HolomorphicCircleCoefficients
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 import Mathlib.Data.Nat.Choose.Cast
 

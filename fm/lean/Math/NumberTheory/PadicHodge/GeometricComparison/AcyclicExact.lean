@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.acyclic.CocycleNormalization
-import algebraic_geometry.comparison.betti.acyclic.HomNaturality
-import algebraic_geometry.comparison.betti.derived.CocycleFunctor
+import AlgebraicGeometry.Comparison.Betti.Acyclic.CocycleNormalization
+import AlgebraicGeometry.Comparison.Betti.Acyclic.HomNaturality
+import AlgebraicGeometry.Comparison.Betti.Derived.CocycleFunctor
 
 /-! # Acyclic Exact -/
 

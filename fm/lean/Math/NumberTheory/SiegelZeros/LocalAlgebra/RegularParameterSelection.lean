@@ -5,7 +5,7 @@ import Mathlib.RingTheory.KrullDimension.Zero
 import Mathlib.RingTheory.LocalRing.RingHom.Basic
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 import Mathlib.RingTheory.Regular.RegularSequence
-import number_theory.siegel_zeros.structure.GenericCombination
+import NumberTheory.SiegelZeros.Structure.GenericCombination
 
 namespace OAI
 

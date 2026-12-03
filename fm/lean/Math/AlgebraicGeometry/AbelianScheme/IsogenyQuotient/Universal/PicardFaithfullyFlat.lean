@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.BundleNormalization
-import algebraic_geometry.isogenies.neighbor_counting.PoincareNormalization
-import algebraic_geometry.formal_geometry.completion.product.LineNormalization
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.BundleNormalization
+import AlgebraicGeometry.Isogenies.NeighborCounting.PoincareNormalization
+import AlgebraicGeometry.FormalGeometry.Completion.Product.LineNormalization
 
 /-! # Picard Faithfully Flat -/
 

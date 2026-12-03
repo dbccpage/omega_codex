@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWidePacketFields
-import hierarchy.TaggedWireSignedSocketKey
-import hierarchy.TaggedWidePacketWantedRead
+import Hierarchy.ProbeFixedWidePacketFields
+import Hierarchy.TaggedWireSignedSocketKey
+import Hierarchy.TaggedWidePacketWantedRead
 
 namespace OAI
 /-! # The actual emitted neighbor key on a signed packet input half-chord -/

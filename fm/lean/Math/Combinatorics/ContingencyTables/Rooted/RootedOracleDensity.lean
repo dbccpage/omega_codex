@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedScaledBounds
-import combinatorics.contingency_tables.counting.CompanionOracleFibres
+import Combinatorics.ContingencyTables.Rooted.RootedScaledBounds
+import Combinatorics.ContingencyTables.Counting.CompanionOracleFibres
 
 namespace OAI
 

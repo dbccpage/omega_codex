@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.CommonOpenCocycle
-import algebraic_geometry.abelian_moduli.reference_family.dual.CommonOpenRestriction
-import algebraic_geometry.abelian_moduli.reference_family.affine_product.DerivationNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.CommonOpenCocycle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.CommonOpenRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AffineProduct.DerivationNaturality
 
 /-! # Common Open Coefficient Restriction -/
 

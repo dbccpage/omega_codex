@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryNodeDirectoryFields
-import three_flat.diagonal.PhysicalNodeArchiveRun
+import ThreeFlat.RAM.HistoryNodeDirectoryFields
+import ThreeFlat.Diagonal.PhysicalNodeArchiveRun
 
 namespace OAI
 /-! # The five directory fields of every genuinely published chronological node -/

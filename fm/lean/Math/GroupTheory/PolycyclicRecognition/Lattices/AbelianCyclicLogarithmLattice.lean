@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.LinearExponentialAction
-import group_theory.polycyclic_recognition.lattices.SmoothRealActionLattice
-import group_theory.polycyclic_recognition.lattices.FreeAbelianCyclicLattice
+import GroupTheory.PolycyclicRecognition.Geometry.LinearExponentialAction
+import GroupTheory.PolycyclicRecognition.Lattices.SmoothRealActionLattice
+import GroupTheory.PolycyclicRecognition.Lattices.FreeAbelianCyclicLattice
 
 namespace OAI
 

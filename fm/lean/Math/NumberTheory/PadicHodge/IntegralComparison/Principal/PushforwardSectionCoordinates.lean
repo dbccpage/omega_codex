@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.principal.PushforwardSection
+import NumberTheory.PadicHodge.IntegralComparison.Principal.PushforwardSection
 
 /-! # Pushforward Section Coordinates -/
 

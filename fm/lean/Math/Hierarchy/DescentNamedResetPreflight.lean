@@ -1,9 +1,9 @@
-import hierarchy.DescentNamedEntryReady
-import hierarchy.DescentNamedSheetAccess
-import hierarchy.DescentNamedOriginalNumberRoom
-import hierarchy.DescentNamedOriginalRootBanks
-import hierarchy.DescentPhysicalStemOperand
-import hierarchy.DescentPhysicalJointRoom
+import Hierarchy.DescentNamedEntryReady
+import Hierarchy.DescentNamedSheetAccess
+import Hierarchy.DescentNamedOriginalNumberRoom
+import Hierarchy.DescentNamedOriginalRootBanks
+import Hierarchy.DescentPhysicalStemOperand
+import Hierarchy.DescentPhysicalJointRoom
 
 namespace OAI
 /-! The real reset date uses the same finite public addresses on every input memory. -/

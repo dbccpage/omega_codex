@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.vlasov_maxwell.continuation.GlobalBoundaryBound
-import analysis.vlasov_maxwell.regularity.PhysicalC0
-import analysis.vlasov_maxwell.population.TransportSingularBulk
+import Analysis.VlasovMaxwell.Continuation.GlobalBoundaryBound
+import Analysis.VlasovMaxwell.Regularity.PhysicalC0
+import Analysis.VlasovMaxwell.Population.TransportSingularBulk
 
 namespace OAI
 

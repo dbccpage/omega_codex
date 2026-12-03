@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.ModFiveCenterBounds
+import NumberTheory.TwoPointCorrelations.ModFiveCenterBounds
 import StrongPNT.Erdos970.PNT2_LogDerivative
 
 namespace OAI

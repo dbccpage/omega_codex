@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.Maps
-import algebraic_geometry.abelian_moduli.reference_family.LatticeDivision
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.Maps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LatticeDivision
 
 /-! # Lattice Map -/
 

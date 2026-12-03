@@ -1,4 +1,4 @@
-import probability.classical_on.EdgeOperators
+import Probability.ClassicalON.EdgeOperators
 
 namespace OAI
 

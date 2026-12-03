@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.WeightedCompare
+import Analysis.TriangularHilbert.WeightedCompare
 
 namespace OAI
 

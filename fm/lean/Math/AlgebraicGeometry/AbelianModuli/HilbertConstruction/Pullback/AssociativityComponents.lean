@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.SquareModuleMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.SquareModuleMaps
 
 /-! # Associativity Components -/
 

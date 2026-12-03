@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.polynomial.Envelope
-import algebraic_geometry.crystalline.cohomology.pd.DeRhamEquivalence
-import algebraic_geometry.crystalline.cohomology.polynomial.Poincare
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.Envelope
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRhamEquivalence
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.Poincare
 
 /-! # Envelope Poincare -/
 

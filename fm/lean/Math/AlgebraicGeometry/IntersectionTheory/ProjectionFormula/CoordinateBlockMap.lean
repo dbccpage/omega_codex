@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.SplitProjectiveMap
-import algebraic_geometry.intersection_theory.projection_formula.HomogeneousChartRenaming
-import algebraic_geometry.intersection_theory.projection_formula.LinearFormBasis
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SplitProjectiveMap
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.HomogeneousChartRenaming
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.LinearFormBasis
 
 /-! # Coordinate Block Map -/
 

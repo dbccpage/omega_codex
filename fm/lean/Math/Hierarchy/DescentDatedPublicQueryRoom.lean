@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarPublicValues
-import hierarchy.DescentNativePublicQueryBound
+import Hierarchy.DescentCalendarPublicValues
+import Hierarchy.DescentNativePublicQueryBound
 
 namespace OAI
 /-! # The actual reset capacity on every occupied compact receiver -/

@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.RaceLoop
+import Combinatorics.ParityLifts.RaceLoop
 
 namespace OAI
 

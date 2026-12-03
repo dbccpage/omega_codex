@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.DominationDecoder
+import Combinatorics.MatchingPSD.DominationDecoder
 
 namespace OAI
 

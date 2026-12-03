@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralSecondFluxTesting
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralSecondFluxTesting
 
 namespace OAI
 

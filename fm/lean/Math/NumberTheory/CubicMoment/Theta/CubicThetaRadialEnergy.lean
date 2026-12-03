@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCuspHardy
-import number_theory.cubic_moment.theta.CubicThetaCuspPotential
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspHardy
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspPotential
 
 namespace OAI
 

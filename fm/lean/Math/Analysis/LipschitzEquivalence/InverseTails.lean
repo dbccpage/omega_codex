@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.HilbertDecomposition
+import Analysis.LipschitzEquivalence.HilbertDecomposition
 
 namespace OAI
 

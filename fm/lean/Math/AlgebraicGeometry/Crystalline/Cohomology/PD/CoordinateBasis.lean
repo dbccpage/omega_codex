@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.pd.OneForms
+import AlgebraicGeometry.Crystalline.Cohomology.PD.OneForms
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 import Mathlib.LinearAlgebra.Pi
 

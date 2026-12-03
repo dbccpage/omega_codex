@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.boundary.ChartCutoffs
-import analysis.pde.dirichlet.rough.boundary.PeriodicInverse
+import Analysis.PDE.Dirichlet.Rough.Boundary.ChartCutoffs
+import Analysis.PDE.Dirichlet.Rough.Boundary.PeriodicInverse
 
 noncomputable section
 open Set Filter Metric

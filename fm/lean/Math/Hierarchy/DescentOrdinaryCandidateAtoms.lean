@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryLocalBirth
-import hierarchy.DescentPackedLocalAtoms
+import Hierarchy.DescentOrdinaryLocalBirth
+import Hierarchy.DescentPackedLocalAtoms
 
 namespace OAI
 /-! # Occupancy of the physical donor and six-party node slots -/

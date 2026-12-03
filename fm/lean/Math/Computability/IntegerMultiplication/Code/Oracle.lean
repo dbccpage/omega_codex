@@ -1,4 +1,4 @@
-import computability.integer_multiplication.code.Train
+import Computability.IntegerMultiplication.Code.Train
 import Mathlib
 
 namespace OAI

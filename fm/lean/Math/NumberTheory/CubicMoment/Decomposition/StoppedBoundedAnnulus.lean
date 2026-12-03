@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.decomposition.StoppedBoundedRadial
-import number_theory.cubic_moment.estimates.FinitePoissonRadial
-import number_theory.cubic_moment.estimates.PoissonDyadicSum
+import NumberTheory.CubicMoment.Decomposition.StoppedBoundedRadial
+import NumberTheory.CubicMoment.Estimates.FinitePoissonRadial
+import NumberTheory.CubicMoment.Estimates.PoissonDyadicSum
 
 namespace OAI
 

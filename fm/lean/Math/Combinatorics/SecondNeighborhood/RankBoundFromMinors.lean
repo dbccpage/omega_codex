@@ -1,6 +1,6 @@
-import combinatorics.second_neighborhood.GenericRankSelection
-import combinatorics.second_neighborhood.KernelBasisLifts
-import combinatorics.second_neighborhood.CompositeRankBound
+import Combinatorics.SecondNeighborhood.GenericRankSelection
+import Combinatorics.SecondNeighborhood.KernelBasisLifts
+import Combinatorics.SecondNeighborhood.CompositeRankBound
 
 namespace OAI
 

@@ -1,12 +1,12 @@
-import geometry.periodic_tiling.ShiftMultiplicity
+import Geometry.PeriodicTiling.ShiftMultiplicity
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Data.Finset.Max
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Tactic.Linarith
 import Lean.Elab.Tactic.Omega
 import Mathlib.Tactic.Ring
-import geometry.periodic_tiling.ActivationTiles
-import geometry.periodic_tiling.Dependence
+import Geometry.PeriodicTiling.ActivationTiles
+import Geometry.PeriodicTiling.Dependence
 import Mathlib.Logic.Equiv.Prod
 
 namespace OAI

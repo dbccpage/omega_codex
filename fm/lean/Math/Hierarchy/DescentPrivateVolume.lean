@@ -1,5 +1,5 @@
-import hierarchy.DescentBitQuotient
-import hierarchy.DescentMergedSiteLoad
+import Hierarchy.DescentBitQuotient
+import Hierarchy.DescentMergedSiteLoad
 
 namespace OAI
 /-! # A contracted cable becomes a private variable with its original, already counted width -/

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentProducts
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentProducts
 import Mathlib.Analysis.Matrix.Normed
 
 namespace OAI

@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.RestrictedTreeFullRegular
+import Probability.InvariantIsing.Magnetic.RestrictedTreeFullRegular
 
 namespace OAI
 

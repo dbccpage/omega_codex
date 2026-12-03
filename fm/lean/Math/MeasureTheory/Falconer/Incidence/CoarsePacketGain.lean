@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.GoodCoarseRows
-import measure_theory.falconer.estimates.QuantitativePacketPoints
-import measure_theory.falconer.incidence.LocalPencilPacketGain
+import MeasureTheory.Falconer.Estimates.GoodCoarseRows
+import MeasureTheory.Falconer.Estimates.QuantitativePacketPoints
+import MeasureTheory.Falconer.Incidence.LocalPencilPacketGain
 
 namespace OAI
 

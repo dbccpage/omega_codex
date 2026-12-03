@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.frobenius_obstruction.TangentCharts
-import algebra.frobenius_obstruction.VanishingIdeals
+import Algebra.FrobeniusObstruction.TangentCharts
+import Algebra.FrobeniusObstruction.VanishingIdeals
 
 namespace OAI
 

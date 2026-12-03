@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.radial.TriangleDefinitions
-import geometry.cylinder_covering.beams.Neighborhood
-import geometry.triangular_covering.Main
+import Geometry.CylinderCovering.Radial.TriangleDefinitions
+import Geometry.CylinderCovering.Beams.Neighborhood
+import Geometry.TriangularCovering.Main
 
 namespace OAI
 

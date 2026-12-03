@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Calculus.MeanValue
-import number_theory.ostmann.zero_density.RieszPositiveRecovery
+import NumberTheory.Ostmann.ZeroDensity.RieszPositiveRecovery
 
 namespace OAI
 

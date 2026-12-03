@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.SampledFlatCLM
+import Probability.SKGap.Localization.SampledFlatCLM
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.cavity.CavityExpectedCompensator
-import probability.perceptron.cavity.CavityAnnealedUncap
-import probability.perceptron.sphere.GaussianCoordinateProjection
+import Probability.Perceptron.Cavity.CavityExpectedCompensator
+import Probability.Perceptron.Cavity.CavityAnnealedUncap
+import Probability.Perceptron.Sphere.GaussianCoordinateProjection
 
 namespace OAI
 

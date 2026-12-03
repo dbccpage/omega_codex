@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.FrequencyComparison
+import MathematicalPhysics.BFSS.FrequencyComparison
 
 namespace OAI
 

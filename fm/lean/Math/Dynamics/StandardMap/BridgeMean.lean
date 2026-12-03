@@ -1,4 +1,4 @@
-import dynamics.standard_map.BridgeAggregate
+import Dynamics.StandardMap.BridgeAggregate
 
 namespace OAI
 

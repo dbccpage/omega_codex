@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.complex.SheafCechBicomplex
-import algebraic_geometry.comparison.betti.finite.TotalExtension
-import algebraic_topology.de_rham.comparison.CechTotalFunctor
+import AlgebraicGeometry.Comparison.Betti.Complex.SheafCechBicomplex
+import AlgebraicGeometry.Comparison.Betti.Finite.TotalExtension
+import AlgebraicTopology.DeRham.Comparison.CechTotalFunctor
 import Mathlib.Algebra.Homology.TotalComplexSymmetry
 
 /-! # Sheaf Cech Total -/

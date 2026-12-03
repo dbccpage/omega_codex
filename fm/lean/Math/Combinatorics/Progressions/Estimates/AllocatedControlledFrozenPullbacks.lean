@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedRecoveredChartSlow
+import Combinatorics.Progressions.Geometry.AllocatedRecoveredChartSlow
 
 namespace OAI
 

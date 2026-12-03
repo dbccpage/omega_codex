@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalLocalTallies
+import Computability.BorderVNP.DiagonalLocalTallies
 
 /-!
 # Unary count words inside packed local boxes

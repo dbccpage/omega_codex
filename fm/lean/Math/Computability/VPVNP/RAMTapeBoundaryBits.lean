@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeWord
-import computability.vpvnp.RAMValidatorBoundaryWord
+import Computability.VPVNP.RAMTapeWord
+import Computability.VPVNP.RAMValidatorBoundaryWord
 import Mathlib.Tactic.DeriveFintype
 import Mathlib.Data.Fintype.Sigma
 

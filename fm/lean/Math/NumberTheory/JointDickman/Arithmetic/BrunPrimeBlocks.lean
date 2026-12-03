@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.BrunBlocks
-import number_theory.joint_dickman.arithmetic.SieveDimensionLog
+import NumberTheory.JointDickman.Arithmetic.BrunBlocks
+import NumberTheory.JointDickman.Arithmetic.SieveDimensionLog
 
 namespace OAI
 

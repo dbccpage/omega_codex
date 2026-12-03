@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.ScalarRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.TopologicalSheafRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.ScalarRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TopologicalSheafRestriction
 
 /-! # Module Sheaf Restriction Carrier -/
 

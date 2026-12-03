@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.SecondPhysicalRecursive
+import NumberTheory.DirichletL.Descent.SecondPhysicalRecursive
 
 namespace OAI
 

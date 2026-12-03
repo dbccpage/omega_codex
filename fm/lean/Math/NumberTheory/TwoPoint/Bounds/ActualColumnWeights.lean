@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.ColumnPaddingBridge
-import number_theory.two_point.walks.ColumnMatrixTrace
+import NumberTheory.TwoPoint.Walks.ColumnPaddingBridge
+import NumberTheory.TwoPoint.Walks.ColumnMatrixTrace
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.NestedChart
+import AlgebraicGeometry.Seshadri.Geometry.NestedChart
 
 namespace OAI
 

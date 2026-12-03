@@ -1,5 +1,5 @@
-import computability.vpvnp.CycleCriterion
-import computability.vpvnp.CycleQueryRow
+import Computability.VPVNP.CycleCriterion
+import Computability.VPVNP.CycleQueryRow
 
 /-!
 # Exact query budget for the Hamiltonian matrix check

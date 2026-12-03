@@ -1,5 +1,5 @@
-import geometry.nikodym.AtlasMaps
-import geometry.nikodym.IntrinsicVolume
+import Geometry.Nikodym.AtlasMaps
+import Geometry.Nikodym.IntrinsicVolume
 
 noncomputable section
 open Set _root_.MeasureTheory Manifold Bundle

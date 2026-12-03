@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.SelectedCenteredJointSupport
-import combinatorics.progressions.probability.MixedSelectedCoefficientProbability
+import Combinatorics.Progressions.Geometry.SelectedCenteredJointSupport
+import Combinatorics.Progressions.Probability.MixedSelectedCoefficientProbability
 
 namespace OAI
 

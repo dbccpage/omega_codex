@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.CyclicMatrix
+import Analysis.Commutator.CyclicMatrix
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.topology.CenteredHomeomorph
-import geometry.cannon.beltrami.ContinuousMemLpRestrict
-import geometry.cannon.topology.EquicontinuousCompactBound
+import Geometry.Cannon.Topology.CenteredHomeomorph
+import Geometry.Cannon.Beltrami.ContinuousMemLpRestrict
+import Geometry.Cannon.Topology.EquicontinuousCompactBound
 
 namespace OAI
 

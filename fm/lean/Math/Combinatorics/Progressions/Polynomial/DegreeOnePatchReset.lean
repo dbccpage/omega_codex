@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.UniformWeightTorusModel
+import Combinatorics.Progressions.Fourier.UniformWeightTorusModel
 
 namespace OAI
 

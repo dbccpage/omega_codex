@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalShrinkPublished
-import three_flat.diagonal.ProgramDirectory
-import three_flat.diagonal.ShrinkRecordBase
+import ThreeFlat.Diagonal.PhysicalShrinkPublished
+import ThreeFlat.Diagonal.ProgramDirectory
+import ThreeFlat.Diagonal.ShrinkRecordBase
 
 namespace OAI
 /-! # Admission and publication for a complete physical binary shrinking stage -/

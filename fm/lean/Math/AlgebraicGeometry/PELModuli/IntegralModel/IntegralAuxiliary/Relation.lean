@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.JointMonicity
-import algebraic_geometry.pel_moduli.integral_model.reduced.RepresentedRelations
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.JointMonicity
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.RepresentedRelations
 
 /-! # Relation -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.conformal.SphereMeasure
-import geometry.cannon.conformal.WeakQSPartialsLocally
+import Geometry.Cannon.Conformal.SphereMeasure
+import Geometry.Cannon.Conformal.WeakQSPartialsLocally
 
 namespace OAI
 

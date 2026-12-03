@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.ManifoldSmoothingLinearity
-import geometry.surface_immersion.geometry.LocalizedCompositionBounds
+import Geometry.SurfaceImmersion.Correction.ManifoldSmoothingLinearity
+import Geometry.SurfaceImmersion.Geometry.LocalizedCompositionBounds
 
 namespace OAI
 

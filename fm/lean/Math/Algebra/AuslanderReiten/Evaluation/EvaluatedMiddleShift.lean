@@ -1,8 +1,8 @@
-import algebra.auslander_reiten.evaluation.EvaluatedBaseShift
-import algebra.auslander_reiten.resolutions.FiniteResolutionProduct
-import algebra.auslander_reiten.coordinates.MappedBiproductHom
-import algebra.auslander_reiten.hom_complex.TensorFullHomZero
-import algebra.auslander_reiten.hom_complex.FullHomShiftedHomotopy
+import Algebra.AuslanderReiten.Evaluation.EvaluatedBaseShift
+import Algebra.AuslanderReiten.Resolutions.FiniteResolutionProduct
+import Algebra.AuslanderReiten.Coordinates.MappedBiproductHom
+import Algebra.AuslanderReiten.HomComplex.TensorFullHomZero
+import Algebra.AuslanderReiten.HomComplex.FullHomShiftedHomotopy
 
 namespace OAI
 

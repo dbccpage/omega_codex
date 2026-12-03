@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.FrozenFourier
-import analysis.hodge_theory.decomposition.WeightedPlancherel
+import Analysis.HodgeTheory.Decomposition.FrozenFourier
+import Analysis.HodgeTheory.Decomposition.WeightedPlancherel
 
 /-! # Frozen Energy -/
 

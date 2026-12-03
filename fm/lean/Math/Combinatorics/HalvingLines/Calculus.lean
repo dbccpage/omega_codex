@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.Zoom
+import Combinatorics.HalvingLines.Zoom
 
 namespace OAI
 

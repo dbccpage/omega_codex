@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.homology.TranslationCoefficientAction
-import group_theory.simple_amenable.simplicial.ConstantCoefficient
-import group_theory.simple_amenable.homology.GroupoidComponentHomology
+import GroupTheory.SimpleAmenable.Homology.TranslationCoefficientAction
+import GroupTheory.SimpleAmenable.Simplicial.ConstantCoefficient
+import GroupTheory.SimpleAmenable.Homology.GroupoidComponentHomology
 
 namespace OAI
 

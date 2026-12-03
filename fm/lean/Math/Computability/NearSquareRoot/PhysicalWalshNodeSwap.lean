@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshSwapOrdinal
-import computability.near_square_root.PhysicalWalshNodeHeader
+import Computability.NearSquareRoot.PhysicalWalshSwapOrdinal
+import Computability.NearSquareRoot.PhysicalWalshNodeHeader
 
 /-! # Interchanging two wide slots of a recursive Walsh node
 

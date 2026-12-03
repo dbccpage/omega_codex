@@ -1,8 +1,8 @@
-import analysis.circle_domains.rigidity.SelectableMaskedCoordinate
-import analysis.circle_domains.selection.RealCoordinateData
-import analysis.circle_domains.selection.RealCoordinateFamily
-import analysis.circle_domains.selection.ZeroRealCoordinate
-import analysis.circle_domains.rigidity.OrderedMaskedSelection
+import Analysis.CircleDomains.Rigidity.SelectableMaskedCoordinate
+import Analysis.CircleDomains.Selection.RealCoordinateData
+import Analysis.CircleDomains.Selection.RealCoordinateFamily
+import Analysis.CircleDomains.Selection.ZeroRealCoordinate
+import Analysis.CircleDomains.Rigidity.OrderedMaskedSelection
 
 namespace OAI
 

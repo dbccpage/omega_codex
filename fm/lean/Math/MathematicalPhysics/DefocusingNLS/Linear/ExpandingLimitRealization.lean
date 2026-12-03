@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingSpacetimeObservation
-import mathematical_physics.defocusing_nls.linear.ExpandingLocalConvergence
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalWeakLimit
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingSpacetimeObservation
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingLocalConvergence
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalWeakLimit
 
 namespace OAI
 

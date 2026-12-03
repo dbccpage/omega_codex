@@ -1,5 +1,5 @@
-import probability.strong_rayleigh.InnovationSampler
-import probability.strong_rayleigh.ReferenceObservation
+import Probability.StrongRayleigh.InnovationSampler
+import Probability.StrongRayleigh.ReferenceObservation
 
 namespace OAI
 

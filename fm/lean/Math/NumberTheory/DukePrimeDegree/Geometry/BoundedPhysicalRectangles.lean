@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.PhysicalIndependentBoxes
-import number_theory.duke_prime_degree.geometry.PrefixBoundedRegions
+import NumberTheory.DukePrimeDegree.Geometry.PhysicalIndependentBoxes
+import NumberTheory.DukePrimeDegree.Geometry.PrefixBoundedRegions
 
 namespace OAI
 

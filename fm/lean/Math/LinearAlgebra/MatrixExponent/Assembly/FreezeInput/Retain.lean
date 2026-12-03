@@ -1,13 +1,13 @@
-import linear_algebra.matrix_exponent.assembly.Boundary
-import linear_algebra.matrix_exponent.coloring.VectorSort
-import linear_algebra.matrix_exponent.assembly.Neighborhood
-import linear_algebra.matrix_exponent.assembly.Serial
-import linear_algebra.matrix_exponent.assembly.template.Presents
-import linear_algebra.matrix_exponent.assembly.attachment.Frame
-import linear_algebra.matrix_exponent.assembly.Hold
-import linear_algebra.matrix_exponent.assembly.template.Sweep
-import linear_algebra.matrix_exponent.assembly.RetagStore
-import linear_algebra.matrix_exponent.assembly.prepare.Parcel
+import LinearAlgebra.MatrixExponent.Assembly.Boundary
+import LinearAlgebra.MatrixExponent.Coloring.VectorSort
+import LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+import LinearAlgebra.MatrixExponent.Assembly.Serial
+import LinearAlgebra.MatrixExponent.Assembly.Template.Presents
+import LinearAlgebra.MatrixExponent.Assembly.Attachment.Frame
+import LinearAlgebra.MatrixExponent.Assembly.Hold
+import LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
+import LinearAlgebra.MatrixExponent.Assembly.RetagStore
+import LinearAlgebra.MatrixExponent.Assembly.Prepare.Parcel
 
 /-! # Certifying a directed presentation by checking individual bits -/
 

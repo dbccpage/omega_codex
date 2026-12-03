@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPlacedPermutation
-import computability.near_square_root.SynchronizedPlacementTape
+import Computability.NearSquareRoot.SynchronizedPlacedPermutation
+import Computability.NearSquareRoot.SynchronizedPlacementTape
 
 /-! # Unary tape queries for a permutation at a borrowing placement
 

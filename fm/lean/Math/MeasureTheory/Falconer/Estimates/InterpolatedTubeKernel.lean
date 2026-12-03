@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.CommonTubePacking
-import measure_theory.falconer.estimates.CommonTubePower
+import MeasureTheory.Falconer.Estimates.CommonTubePacking
+import MeasureTheory.Falconer.Estimates.CommonTubePower
 
 namespace OAI
 

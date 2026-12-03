@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.principal.TerminalSections
-import number_theory.padic_hodge.integral_comparison.principal_residue.AffineCoordinates
-import number_theory.padic_hodge.integral_comparison.koszul.NormalPurity
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechForgetNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Principal.TerminalSections
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalResidue.AffineCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.NormalPurity
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechForgetNaturality
 
 /-! # Koszul Terminal Coordinates -/
 

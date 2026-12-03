@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldRadialBackward
+import Probability.InvariantIsing.Fields.FieldRadialBackward
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.posterior_replicas.regression.ProductDensity
+import Probability.PosteriorReplicas.Regression.ProductDensity
 
 namespace OAI
 

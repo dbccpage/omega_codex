@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.seams.InternalSeams
+import AlgebraicGeometry.CharacterVarieties.Seams.InternalSeams
 
 namespace OAI
 

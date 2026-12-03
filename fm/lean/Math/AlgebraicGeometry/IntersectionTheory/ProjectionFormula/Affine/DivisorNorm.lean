@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.Order
-import algebraic_geometry.intersection_theory.projection_formula.affine.ResidueDegree
-import algebraic_geometry.divisors.line_bundles.Ord
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.Order
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ResidueDegree
+import AlgebraicGeometry.Divisors.LineBundles.Ord
 
 /-! # Divisor Norm -/
 

@@ -1,6 +1,6 @@
-import hierarchy.TraceDistribution
-import hierarchy.PhysicalTracePlan
-import three_flat.diagonal.TraceCursorFactor
+import Hierarchy.TraceDistribution
+import Hierarchy.PhysicalTracePlan
+import ThreeFlat.Diagonal.TraceCursorFactor
 
 namespace OAI
 /-! # Contraction and locality of the repeated weighted verifier -/

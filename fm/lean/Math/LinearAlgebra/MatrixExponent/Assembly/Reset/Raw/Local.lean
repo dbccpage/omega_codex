@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.assembly.reset.Routes
-import linear_algebra.matrix_exponent.assembly.history.Prefix
-import linear_algebra.matrix_exponent.assembly.reset.Repost
-import linear_algebra.matrix_exponent.assembly.reset.Move
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Routes
+import LinearAlgebra.MatrixExponent.Assembly.History.Prefix
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Repost
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Move
 
 /-! # Consistency of the reserved slot of a matched good unit -/
 

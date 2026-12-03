@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.ResidueLocalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.ModuleTensorHomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ModuleSupportAnnihilation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.ResidueLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.ModuleTensorHomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ModuleSupportAnnihilation
 
 /-! # Homology Support -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.Model
+import Geometry.CAT0Fillings.Model
 
 namespace OAI
 

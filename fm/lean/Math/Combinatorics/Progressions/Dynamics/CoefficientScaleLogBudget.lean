@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.JointTupleTolerance
+import Combinatorics.Progressions.Estimates.JointTupleTolerance
 
 namespace OAI
 

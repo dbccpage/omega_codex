@@ -1,5 +1,5 @@
 import Mathlib
-import probability.contingency.AllMarginLaw
+import Probability.Contingency.AllMarginLaw
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.allen_cahn.Conjugation
-import analysis.allen_cahn.ResolventJets
+import Analysis.AllenCahn.Conjugation
+import Analysis.AllenCahn.ResolventJets
 
 namespace OAI
 

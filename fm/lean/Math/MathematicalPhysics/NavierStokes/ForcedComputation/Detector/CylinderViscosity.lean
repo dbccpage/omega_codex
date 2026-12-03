@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.CylinderWeightCalculus
-import mathematical_physics.navier_stokes.forced_computation.detector.CylinderPressureTransport
-import mathematical_physics.navier_stokes.shear_flows.EnergyComparison
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CylinderWeightCalculus
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CylinderPressureTransport
+import MathematicalPhysics.NavierStokes.ShearFlows.EnergyComparison
 
 namespace OAI
 

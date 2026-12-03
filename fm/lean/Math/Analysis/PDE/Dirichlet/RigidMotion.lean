@@ -1,4 +1,4 @@
-import analysis.calculus.quaternion.Algebra
+import Analysis.Calculus.Quaternion.Algebra
 
 /-! The quaternionic infinitesimal rotation used in the mixed boundary
 derivative estimate of `sections/dirichlet.tex`. -/

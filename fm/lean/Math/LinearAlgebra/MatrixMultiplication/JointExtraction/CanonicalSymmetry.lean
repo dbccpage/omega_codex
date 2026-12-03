@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.joint_extraction.CanonicalMixed
-import linear_algebra.matrix_multiplication.recovery.EquivOrbitTransport
+import LinearAlgebra.MatrixMultiplication.JointExtraction.CanonicalMixed
+import LinearAlgebra.MatrixMultiplication.Recovery.EquivOrbitTransport
 
 namespace OAI
 

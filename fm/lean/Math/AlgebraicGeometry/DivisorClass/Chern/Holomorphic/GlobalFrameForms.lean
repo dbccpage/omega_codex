@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_smooth.Frames
-import algebraic_geometry.divisor_class.chern.ConnectionChartDerivative
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSmooth.Frames
+import AlgebraicGeometry.DivisorClass.Chern.ConnectionChartDerivative
 
 /-! # Global Frame Forms -/
 

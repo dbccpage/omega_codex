@@ -1,4 +1,4 @@
-import geometry.rcd.metric.PowerPacking
+import Geometry.RCD.Metric.PowerPacking
 
 namespace OAI
 

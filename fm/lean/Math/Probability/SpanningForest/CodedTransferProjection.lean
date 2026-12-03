@@ -1,6 +1,6 @@
-import probability.spanning_forest.CodeTransferKernel
-import probability.spanning_forest.CodedInclusion
-import probability.spanning_forest.FiniteKernelBridge
+import Probability.SpanningForest.CodeTransferKernel
+import Probability.SpanningForest.CodedInclusion
+import Probability.SpanningForest.FiniteKernelBridge
 
 namespace OAI
 

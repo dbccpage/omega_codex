@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMProgram
+import Computability.VPVNP.RAMProgram
 import Mathlib.Data.ZMod.Defs
 
 namespace OAI

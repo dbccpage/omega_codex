@@ -1,4 +1,4 @@
-import probability.critical_percolation.modular.PeakReturn
+import Probability.CriticalPercolation.Modular.PeakReturn
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.SphereChartWeakDerivative
+import Geometry.NodalSets.Charts.SphereChartWeakDerivative
 
 namespace OAI
 

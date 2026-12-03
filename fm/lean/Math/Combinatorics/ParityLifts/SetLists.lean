@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.LeafMachine
+import Combinatorics.ParityLifts.LeafMachine
 
 namespace OAI
 

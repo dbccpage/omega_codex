@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveStageLink
-import computability.vpvnp.RAMChain
+import Computability.VPVNP.LiveStageLink
+import Computability.VPVNP.RAMChain
 
 /-!
 # Relocating the operands of a native component template

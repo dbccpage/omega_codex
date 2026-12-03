@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.LinearRestrictionDenominatorSize
-import combinatorics.progressions.estimates.LinearRestrictionHeight
+import Combinatorics.Progressions.Estimates.LinearRestrictionDenominatorSize
+import Combinatorics.Progressions.Estimates.LinearRestrictionHeight
 
 namespace OAI
 

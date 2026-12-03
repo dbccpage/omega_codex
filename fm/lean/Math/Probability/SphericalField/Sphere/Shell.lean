@@ -1,6 +1,6 @@
 import Mathlib
-import probability.spherical_field.sphere.WeightedBands
-import probability.spherical_field.sphere.Bridge
+import Probability.SphericalField.Sphere.WeightedBands
+import Probability.SphericalField.Sphere.Bridge
 
 namespace OAI
 

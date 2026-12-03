@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.FreimanInverseLift
-import combinatorics.progressions.geometry.DenseRealBoxCell
+import Combinatorics.Progressions.Estimates.FreimanInverseLift
+import Combinatorics.Progressions.Geometry.DenseRealBoxCell
 
 namespace OAI
 

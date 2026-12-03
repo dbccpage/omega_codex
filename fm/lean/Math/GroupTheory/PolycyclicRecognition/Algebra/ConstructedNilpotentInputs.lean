@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.UnconditionalNilpotentModel
-import group_theory.polycyclic_recognition.algebra.PolynomialModelDynkin
-import group_theory.polycyclic_recognition.analysis.NilpotentHaarConstruction
+import GroupTheory.PolycyclicRecognition.Algebra.UnconditionalNilpotentModel
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialModelDynkin
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentHaarConstruction
 
 namespace OAI
 

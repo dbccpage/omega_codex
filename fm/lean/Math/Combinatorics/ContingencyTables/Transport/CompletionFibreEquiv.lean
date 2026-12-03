@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.PhysicalOriginalResiduals
-import combinatorics.contingency_tables.transport.ReferenceCompletionBlock
-import combinatorics.contingency_tables.transport.TableMarginTransport
+import Combinatorics.ContingencyTables.Sampling.PhysicalOriginalResiduals
+import Combinatorics.ContingencyTables.Transport.ReferenceCompletionBlock
+import Combinatorics.ContingencyTables.Transport.TableMarginTransport
 
 namespace OAI
 

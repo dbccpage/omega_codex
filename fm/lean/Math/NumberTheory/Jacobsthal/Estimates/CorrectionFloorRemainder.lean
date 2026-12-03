@@ -1,7 +1,7 @@
-import number_theory.jacobsthal.analysis.ContinuousCorrectionLimit
-import number_theory.jacobsthal.conclusions.JacobsthalSourceScale
-import number_theory.jacobsthal.harmonic.AuxiliaryPolynomialLifting
-import number_theory.jacobsthal.partitions.BoxInflation
+import NumberTheory.Jacobsthal.Analysis.ContinuousCorrectionLimit
+import NumberTheory.Jacobsthal.Conclusions.JacobsthalSourceScale
+import NumberTheory.Jacobsthal.Harmonic.AuxiliaryPolynomialLifting
+import NumberTheory.Jacobsthal.Partitions.BoxInflation
 
 namespace OAI
 

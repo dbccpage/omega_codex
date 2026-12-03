@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.matrix.LogDetConcentration
-import probability.sk_gap.localization.CubeApprox
+import Probability.SKGap.Matrix.LogDetConcentration
+import Probability.SKGap.Localization.CubeApprox
 
 namespace OAI
 

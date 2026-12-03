@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.Points
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HomogeneousPointClass
+import AlgebraicGeometry.Picard.ThetaConstruction.Points
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HomogeneousPointClass
 
 /-! # Complex Bijection -/
 

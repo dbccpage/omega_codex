@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular.BoundaryShuffle
-import algebraic_geometry.abelian_moduli.reference_family.RectangleMixedClassProjection
-import algebraic_geometry.quotients.finite_descent.CubeProductComponentRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.BoundaryShuffle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RectangleMixedClassProjection
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeProductComponentRestriction
 
 /-! # Rectangle Boundary Shuffle -/
 

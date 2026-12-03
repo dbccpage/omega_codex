@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.machines.MachineRegularTable
+import Computability.DirectedFeedback.Machines.MachineRegularTable
 
 namespace OAI
 

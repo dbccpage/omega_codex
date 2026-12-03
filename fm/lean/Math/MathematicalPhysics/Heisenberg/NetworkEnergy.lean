@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.RoutedNetworks
+import MathematicalPhysics.Heisenberg.RoutedNetworks
 
 namespace OAI
 

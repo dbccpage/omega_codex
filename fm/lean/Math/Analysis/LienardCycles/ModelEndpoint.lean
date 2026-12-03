@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.QuadraticDerivatives
+import Analysis.LienardCycles.QuadraticDerivatives
 
 namespace OAI
 

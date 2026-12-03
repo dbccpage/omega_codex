@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeRouteRawHistogram
-import computability.border_vnp.CubeRoutePinnedSchedule
+import Computability.BorderVNP.CubeRouteRawHistogram
+import Computability.BorderVNP.CubeRoutePinnedSchedule
 
 /-! # The real public schedule on every binary candidate declaration -/
 

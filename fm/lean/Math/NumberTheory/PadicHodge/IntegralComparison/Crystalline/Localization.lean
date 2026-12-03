@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.Coverings
-import number_theory.padic_hodge.integral_comparison.divided_power.Localization
-import number_theory.padic_hodge.integral_comparison.quotient.QuotientPullback
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.Coverings
+import NumberTheory.PadicHodge.IntegralComparison.DividedPower.Localization
+import NumberTheory.PadicHodge.IntegralComparison.Quotient.QuotientPullback
 
 /-! # Localization -/
 

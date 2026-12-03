@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.geometry.UpperTimeCut
+import Analysis.VlasovMaxwell.Geometry.UpperTimeCut
 
 namespace OAI
 

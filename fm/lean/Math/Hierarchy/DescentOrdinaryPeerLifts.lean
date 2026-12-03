@@ -1,6 +1,6 @@
-import hierarchy.DescentPrivateNativePhase
-import hierarchy.DescentStaticWordCheap
-import hierarchy.DescentPackedZip
+import Hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 /-! Lifting a physically reached old host to a successor host number.

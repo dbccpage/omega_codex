@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.LocalSparseKernelContraction
+import NumberTheory.Ostmann.Supply.LocalSparseKernelContraction
 
 namespace OAI
 

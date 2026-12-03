@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.EntropyPlanExtension
+import Analysis.RCDHeat.EntropyPlanExtension
 
 namespace OAI
 

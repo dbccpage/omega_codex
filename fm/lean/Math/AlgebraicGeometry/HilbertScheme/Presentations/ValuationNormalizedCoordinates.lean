@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.ValuationGrassmannian
-import algebraic_geometry.hilbert_scheme.presentations.normalized.DegreeIdealPresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.ValuationGrassmannian
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.DegreeIdealPresentation
 
 /-! # Valuation Normalized Coordinates -/
 

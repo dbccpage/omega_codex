@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.BrutalFiltration
-import algebraic_geometry.intersection_theory.projection_formula.tensor.SpectralIsomorphisms
-import algebraic_geometry.intersection_theory.projection_formula.BrutalTensorSpectralSequence
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BrutalFiltration
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.SpectralIsomorphisms
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BrutalTensorSpectralSequence
 
 /-! # Stable Page -/
 

@@ -1,5 +1,5 @@
-import set_theory.partition_principle.transfinite.GroundMainPrefixLimitBottom
-import set_theory.partition_principle.transfinite.GroundMainPrefixPriorFields
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainPrefixLimitBottom
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainPrefixPriorFields
 
 namespace OAI
 

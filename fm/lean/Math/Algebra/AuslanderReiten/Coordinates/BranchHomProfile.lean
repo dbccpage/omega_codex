@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.coordinates.BranchHomCoordinates
-import algebra.auslander_reiten.cones.ConcreteTwoConeProfile
+import Algebra.AuslanderReiten.Coordinates.BranchHomCoordinates
+import Algebra.AuslanderReiten.Cones.ConcreteTwoConeProfile
 
 namespace OAI
 

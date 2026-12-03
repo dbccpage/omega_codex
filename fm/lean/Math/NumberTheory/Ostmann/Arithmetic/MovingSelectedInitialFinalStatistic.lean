@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSelectedInitialFullEnergy
-import number_theory.ostmann.arithmetic.MovingTemplateAmplitudeStatistic
+import NumberTheory.Ostmann.Arithmetic.MovingSelectedInitialFullEnergy
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateAmplitudeStatistic
 
 namespace OAI
 

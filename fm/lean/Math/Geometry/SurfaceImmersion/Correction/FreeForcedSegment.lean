@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.LowJetSegment
-import geometry.surface_immersion.geometry.ScaledNonlinearBounds
+import Geometry.SurfaceImmersion.Geometry.LowJetSegment
+import Geometry.SurfaceImmersion.Geometry.ScaledNonlinearBounds
 
 namespace OAI
 

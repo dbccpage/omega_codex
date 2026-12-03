@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.Model
+import Probability.ThorpShuffle.Model
 
 namespace OAI
 

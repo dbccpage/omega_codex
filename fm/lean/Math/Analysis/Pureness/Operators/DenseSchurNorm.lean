@@ -1,4 +1,4 @@
-import analysis.pureness.operators.FiniteSchurFactorization
+import Analysis.Pureness.Operators.FiniteSchurFactorization
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 
 namespace OAI

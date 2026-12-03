@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.physical.CapNormalizedDefinitions
-import geometry.cylinder_covering.physical.CapFinite
-import geometry.cylinder_covering.physical.Minimum
+import Geometry.CylinderCovering.Physical.CapNormalizedDefinitions
+import Geometry.CylinderCovering.Physical.CapFinite
+import Geometry.CylinderCovering.Physical.Minimum
 
 namespace OAI
 

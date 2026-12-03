@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.ArchimedeanFourier
-import representation_theory.weil.unitary_splitting.PartialSchwartzFourier
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanFourier
+import RepresentationTheory.Weil.UnitarySplitting.PartialSchwartzFourier
 
 /-! # Complex Partial Fourier -/
 

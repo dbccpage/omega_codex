@@ -1,7 +1,7 @@
-import probability.free_ising.brownian.DenseModification
-import probability.free_ising.brownian.DyadicMoments
-import probability.free_ising.brownian.Existence
-import probability.free_ising.estimates.DyadicContinuity
+import Probability.FreeIsing.Brownian.DenseModification
+import Probability.FreeIsing.Brownian.DyadicMoments
+import Probability.FreeIsing.Brownian.Existence
+import Probability.FreeIsing.Estimates.DyadicContinuity
 
 namespace OAI
 

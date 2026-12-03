@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryNormalizedProfile
-import computability.border_vnp.PackedHistoryAllWordProjection
+import Computability.BorderVNP.PackedHistoryNormalizedProfile
+import Computability.BorderVNP.PackedHistoryAllWordProjection
 
 /-! # Original profile codes and augmented physical outputs on every shared input -/
 

@@ -1,4 +1,4 @@
-import computability.star_height.LateSchedule
+import Computability.StarHeight.LateSchedule
 
 namespace OAI
 

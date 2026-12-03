@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.ProjectiveMaps
-import algebraic_topology.de_rham.comparison.ManifoldPureClassesPullback
+import AlgebraicTopology.DeRham.Comparison.ProjectiveMaps
+import AlgebraicTopology.DeRham.Comparison.ManifoldPureClassesPullback
 
 /-! # Projective Pure Pullback -/
 

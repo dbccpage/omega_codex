@@ -1,5 +1,5 @@
-import probability.diluted_spin.RootMultileafMatrix
-import probability.diluted_spin.ScheduledFrameError
+import Probability.DilutedSpin.RootMultileafMatrix
+import Probability.DilutedSpin.ScheduledFrameError
 
 namespace OAI
 

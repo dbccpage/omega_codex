@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.TuplePrism
+import GroupTheory.PolycyclicRecognition.Algebra.TuplePrism
 import Mathlib.Algebra.Category.ModuleCat.Adjunctions
 import Mathlib.RepresentationTheory.Homological.Resolution
 

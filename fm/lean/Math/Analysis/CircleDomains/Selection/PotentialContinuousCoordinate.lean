@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.PotentialPhysicalPlateaus
-import analysis.circle_domains.selection.PhysicalRealCoordinate
+import Analysis.CircleDomains.Selection.PotentialPhysicalPlateaus
+import Analysis.CircleDomains.Selection.PhysicalRealCoordinate
 
 namespace OAI
 

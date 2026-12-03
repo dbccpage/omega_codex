@@ -1,8 +1,8 @@
-import computability.vpvnp.PrimedCounterAdmin
-import computability.vpvnp.PrimedCounterCall
-import computability.vpvnp.PrimedCounterCursor
-import computability.vpvnp.PrimedInputRAMOpcodes
-import computability.vpvnp.PrimedInputRAMPortCode
+import Computability.VPVNP.PrimedCounterAdmin
+import Computability.VPVNP.PrimedCounterCall
+import Computability.VPVNP.PrimedCounterCursor
+import Computability.VPVNP.PrimedInputRAMOpcodes
+import Computability.VPVNP.PrimedInputRAMPortCode
 
 /-!
 # Fixed native program for one primed pair

@@ -1,4 +1,4 @@
-import hierarchy.DescentResetPublicOperandBook
+import Hierarchy.DescentResetPublicOperandBook
 
 namespace OAI
 /-! # Identifying a physically read row after identifying the original board and operand menu -/

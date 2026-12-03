@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.execution.VariableRetention
+import Combinatorics.SharpRamsey.Execution.VariableRetention
 
 namespace OAI
 

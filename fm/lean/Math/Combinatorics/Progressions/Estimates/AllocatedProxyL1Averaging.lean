@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedContinuousProxyAveraging
-import combinatorics.progressions.estimates.PhysicalActiveIdealSite
+import Combinatorics.Progressions.Estimates.AllocatedContinuousProxyAveraging
+import Combinatorics.Progressions.Estimates.PhysicalActiveIdealSite
 
 namespace OAI
 

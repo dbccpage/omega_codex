@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.tensor.UnitKernel
-import algebraic_geometry.abelian_moduli.reference_family.DetectedKernelContraction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Tensor.UnitKernel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DetectedKernelContraction
 
 /-! # Unit Kernel Basis -/
 

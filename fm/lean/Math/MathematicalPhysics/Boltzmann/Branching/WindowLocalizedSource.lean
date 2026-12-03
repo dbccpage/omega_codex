@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.CellLocalizedSource
-import mathematical_physics.boltzmann.branching.LateBoxAccessMeasure
-import mathematical_physics.boltzmann.jets.AnnularTightness
+import MathematicalPhysics.Boltzmann.Branching.CellLocalizedSource
+import MathematicalPhysics.Boltzmann.Branching.LateBoxAccessMeasure
+import MathematicalPhysics.Boltzmann.Jets.AnnularTightness
 
 namespace OAI
 

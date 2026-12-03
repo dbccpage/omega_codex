@@ -1,4 +1,4 @@
-import analysis.mahler.WedgeUnit
+import Analysis.Mahler.WedgeUnit
 
 namespace OAI
 

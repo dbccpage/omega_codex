@@ -1,5 +1,5 @@
-import computability.border_vnp.CellEmitAddressCost
-import computability.border_vnp.CellEmitStatement
+import Computability.BorderVNP.CellEmitAddressCost
+import Computability.BorderVNP.CellEmitStatement
 
 /-! # Sharp native printing clocks for compact control statements -/
 

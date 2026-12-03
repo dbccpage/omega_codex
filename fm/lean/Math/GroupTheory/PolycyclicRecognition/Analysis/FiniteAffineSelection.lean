@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.AffineMeanApproximation
+import GroupTheory.PolycyclicRecognition.Analysis.AffineMeanApproximation
 import Mathlib.Data.Fintype.Order
 
 namespace OAI

@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalRouteInstalled
-import hierarchy.DescentTerminalPositionedBooks
+import Hierarchy.DescentTerminalRouteInstalled
+import Hierarchy.DescentTerminalPositionedBooks
 
 namespace OAI
 /-! # Native route reads from the paid six-column book and installed finite tables -/

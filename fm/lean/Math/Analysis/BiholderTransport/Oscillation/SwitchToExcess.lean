@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.biholder_transport.oscillation.ScalarFirstSwitch
-import analysis.biholder_transport.coordinates.RayBenchmark
-import analysis.biholder_transport.oscillation.LowerSwitch
-import analysis.biholder_transport.convexity.ConvexNormSq
-import analysis.biholder_transport.oscillation.SwitchNorms
+import Analysis.BiholderTransport.Oscillation.ScalarFirstSwitch
+import Analysis.BiholderTransport.Coordinates.RayBenchmark
+import Analysis.BiholderTransport.Oscillation.LowerSwitch
+import Analysis.BiholderTransport.Convexity.ConvexNormSq
+import Analysis.BiholderTransport.Oscillation.SwitchNorms
 
 namespace OAI
 

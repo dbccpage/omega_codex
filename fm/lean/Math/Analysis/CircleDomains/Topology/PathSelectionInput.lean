@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.Conformal
-import analysis.circle_domains.probability.PathHitLaws
+import Analysis.CircleDomains.Uniformization.Conformal
+import Analysis.CircleDomains.Probability.PathHitLaws
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 
 namespace OAI

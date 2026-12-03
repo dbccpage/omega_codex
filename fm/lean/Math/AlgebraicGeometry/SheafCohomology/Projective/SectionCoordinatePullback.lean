@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.FrameCoordinatePullback
+import ArithmeticGeometry.OrdinaryLocus.Openness.FrameCoordinatePullback
 
 /-! # Section Coordinate Pullback -/
 

@@ -1,6 +1,6 @@
-import geometry.rcd.heat.SmallRadiusOriginalMean
-import geometry.rcd.heat.PoissonHeatShiftedMass
-import geometry.rcd.sobolev.SobolevWeakEnergyLower
+import Geometry.RCD.Heat.SmallRadiusOriginalMean
+import Geometry.RCD.Heat.PoissonHeatShiftedMass
+import Geometry.RCD.Sobolev.SobolevWeakEnergyLower
 
 namespace OAI
 

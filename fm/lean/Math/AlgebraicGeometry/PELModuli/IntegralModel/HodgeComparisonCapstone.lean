@@ -1,5 +1,5 @@
-import algebraic_geometry.albanese.HodgeComparisonIs
-import algebraic_geometry.pel_moduli.integral_model.AlbaneseCohomology
+import AlgebraicGeometry.Albanese.HodgeComparisonIs
+import AlgebraicGeometry.PELModuli.IntegralModel.AlbaneseCohomology
 
 /-! # Hodge Comparison Capstone -/
 

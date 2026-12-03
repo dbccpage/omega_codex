@@ -1,5 +1,5 @@
-import computability.integer_multiplication.well.Stretch
-import computability.integer_multiplication.rivulet.Market
+import Computability.IntegerMultiplication.Well.Stretch
+import Computability.IntegerMultiplication.Rivulet.Market
 
 namespace OAI
 namespace Computability

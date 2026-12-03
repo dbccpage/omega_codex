@@ -1,6 +1,6 @@
-import analysis.pde.elliptic.boundary.fourth.ChartAssembly
-import analysis.pde.elliptic.calculus.boundary.ChartFields
-import analysis.pde.elliptic.DirichletChartEllipticity
+import Analysis.PDE.Elliptic.Boundary.Fourth.ChartAssembly
+import Analysis.PDE.Elliptic.Calculus.Boundary.ChartFields
+import Analysis.PDE.Elliptic.DirichletChartEllipticity
 
 noncomputable section
 open Set Filter

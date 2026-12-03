@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.AIGCompiler
-import computability.quantum_factoring.NetworkEmissionVector
-import computability.quantum_factoring.NetworkEmissionRewire
+import Computability.QuantumFactoring.AIGCompiler
+import Computability.QuantumFactoring.NetworkEmissionVector
+import Computability.QuantumFactoring.NetworkEmissionRewire
 
 namespace OAI
 

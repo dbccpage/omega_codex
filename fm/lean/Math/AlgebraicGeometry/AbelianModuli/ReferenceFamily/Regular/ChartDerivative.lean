@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.PointDerivations
-import algebraic_geometry.complex_points.analytic.AffineOpenDifferential
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PointDerivations
+import AlgebraicGeometry.ComplexPoints.Analytic.AffineOpenDifferential
 
 /-! # Chart Derivative -/
 

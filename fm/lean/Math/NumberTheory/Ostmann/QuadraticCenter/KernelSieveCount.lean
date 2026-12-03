@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.KernelCoefficientActual
-import number_theory.ostmann.quadratic_center.KernelFiberSelection
-import number_theory.ostmann.QuadraticSieveSigned
+import NumberTheory.Ostmann.QuadraticCenter.KernelCoefficientActual
+import NumberTheory.Ostmann.QuadraticCenter.KernelFiberSelection
+import NumberTheory.Ostmann.QuadraticSieveSigned
 
 namespace OAI
 

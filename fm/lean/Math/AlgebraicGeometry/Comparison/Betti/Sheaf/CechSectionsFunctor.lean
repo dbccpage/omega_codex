@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.cech.FactorSections
-import algebraic_geometry.comparison.betti.cech.Functor
+import AlgebraicGeometry.Comparison.Betti.Cech.FactorSections
+import AlgebraicGeometry.Comparison.Betti.Cech.Functor
 
 /-! # Cech Sections Functor -/
 

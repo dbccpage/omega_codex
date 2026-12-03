@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalResetDateOperands
-import hierarchy.DescentNamedResetAtlas
-import hierarchy.DescentPhysicalRankPortPhase
+import Hierarchy.DescentPhysicalResetDateOperands
+import Hierarchy.DescentNamedResetAtlas
+import Hierarchy.DescentPhysicalRankPortPhase
 
 namespace OAI
 /-! # Public sector order and compact port table of the named reset date -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.LogarithmicConnectionChange
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.TorusConnection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LogarithmicConnectionChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.TorusConnection
 
 /-! # Logarithmic Change -/
 

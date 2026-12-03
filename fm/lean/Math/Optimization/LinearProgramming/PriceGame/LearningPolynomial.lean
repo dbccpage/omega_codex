@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.LearningPool
-import optimization.linear_programming.price_game.Complexity
+import Optimization.LinearProgramming.PriceGame.LearningPool
+import Optimization.LinearProgramming.PriceGame.Complexity
 
 /-! Effective fixed degrees for the generated expert catalogue in Section 7. -/
 

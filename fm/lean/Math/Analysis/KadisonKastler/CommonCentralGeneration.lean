@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.RepresentationCommutantInclusion
-import analysis.kadison_similarity.tracial.JointCStarSource
-import analysis.kadison_similarity.tracial.CentralCStarSource
+import Analysis.KadisonKastler.RepresentationCommutantInclusion
+import Analysis.KadisonSimilarity.Tracial.JointCStarSource
+import Analysis.KadisonSimilarity.Tracial.CentralCStarSource
 
 namespace OAI
 

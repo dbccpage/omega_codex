@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.ChartRouting
-import mathematical_physics.navier_stokes.velocity_detection.PeriodizationExtendEventuallyEqFinite
+import MathematicalPhysics.NavierStokes.VelocityDetection.ChartRouting
+import MathematicalPhysics.NavierStokes.VelocityDetection.PeriodizationExtendEventuallyEqFinite
 
 namespace OAI
 

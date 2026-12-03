@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.smooth_yau.estimates.UniformPolynomialSmallBall
-import geometry.smooth_yau.geometry.ActualMetricSuperpositionSmallBall
-import geometry.smooth_yau.geometry.MetricCenterPolynomialNetCoverage
-import geometry.smooth_yau.smoothness.ExistsSmoothComplexCutoff
+import Geometry.SmoothYau.Estimates.UniformPolynomialSmallBall
+import Geometry.SmoothYau.Geometry.ActualMetricSuperpositionSmallBall
+import Geometry.SmoothYau.Geometry.MetricCenterPolynomialNetCoverage
+import Geometry.SmoothYau.Smoothness.ExistsSmoothComplexCutoff
 
 namespace OAI
 

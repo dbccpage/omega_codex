@@ -1,5 +1,5 @@
-import geometry.rcd.transport.LocalFeatureConvexImage
-import geometry.rcd.sobolev.ConvexDifferenceSpace
+import Geometry.RCD.Transport.LocalFeatureConvexImage
+import Geometry.RCD.Sobolev.ConvexDifferenceSpace
 
 namespace OAI
 

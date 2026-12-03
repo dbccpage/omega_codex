@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.SaturatedRoundTrip
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.GeneratedFamilyRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.SaturatedRoundTrip
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.GeneratedFamilyRecovery
 
 /-! # Affine Parameter Equivalence -/
 

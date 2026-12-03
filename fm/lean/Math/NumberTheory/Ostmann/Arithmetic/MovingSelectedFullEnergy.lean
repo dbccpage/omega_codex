@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSelectedTemplateEnergy
-import number_theory.ostmann.arithmetic.MovingWeightedEnergyPartition
+import NumberTheory.Ostmann.Arithmetic.MovingSelectedTemplateEnergy
+import NumberTheory.Ostmann.Arithmetic.MovingWeightedEnergyPartition
 
 namespace OAI
 

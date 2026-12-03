@@ -1,8 +1,8 @@
-import hierarchy.DescentPhysicalResetSceneInputs
-import hierarchy.DescentResetPeerJointPackedPrice
-import hierarchy.DescentResetPeerJointAuxRun
-import hierarchy.DescentResetPeerJointAuxPrice
-import hierarchy.DescentResetCompactedCandidates
+import Hierarchy.DescentPhysicalResetSceneInputs
+import Hierarchy.DescentResetPeerJointPackedPrice
+import Hierarchy.DescentResetPeerJointAuxRun
+import Hierarchy.DescentResetPeerJointAuxPrice
+import Hierarchy.DescentResetCompactedCandidates
 
 namespace OAI
 /-! # Compact receiver rank operands from the physical current and previous rosters -/

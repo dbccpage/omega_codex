@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.OneSidedTor
-import algebraic_geometry.intersection_theory.projection_formula.tor.Euler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.OneSidedTor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.Euler
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 import Mathlib.RingTheory.LocalRing.Length
 

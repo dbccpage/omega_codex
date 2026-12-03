@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingGiantPhase
-import number_theory.ostmann.characters.MixedBoundedPhaseStatistic
+import NumberTheory.Ostmann.Arithmetic.MovingGiantPhase
+import NumberTheory.Ostmann.Characters.MixedBoundedPhaseStatistic
 
 namespace OAI
 

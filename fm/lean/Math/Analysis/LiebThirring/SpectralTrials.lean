@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.FlagApproximation
+import Analysis.LiebThirring.FlagApproximation
 
 namespace OAI
 

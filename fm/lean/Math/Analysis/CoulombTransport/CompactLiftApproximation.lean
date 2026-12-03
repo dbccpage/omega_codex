@@ -1,7 +1,7 @@
-import analysis.coulomb_transport.CellwiseLift
-import analysis.coulomb_transport.SeparatedLiftApproximation
-import analysis.coulomb_transport.DensityMeasure
-import analysis.coulomb_transport.EqualInfima
+import Analysis.CoulombTransport.CellwiseLift
+import Analysis.CoulombTransport.SeparatedLiftApproximation
+import Analysis.CoulombTransport.DensityMeasure
+import Analysis.CoulombTransport.EqualInfima
 
 namespace OAI
 

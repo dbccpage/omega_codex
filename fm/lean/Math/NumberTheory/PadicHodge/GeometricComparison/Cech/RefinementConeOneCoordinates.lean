@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.cech.RefinementOneEdge
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.ConeRefinementComponents
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.ConeComponentCongr
+import NumberTheory.PadicHodge.GeometricComparison.Cech.RefinementOneEdge
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.ConeRefinementComponents
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.ConeComponentCongr
 
 /-! # Refinement Cone One Coordinates -/
 

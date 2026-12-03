@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.CappedBilinearError
-import analysis.riesz_rectifiability.kernel.LocalHeightData
-import analysis.riesz_rectifiability.limits.HeightPairingOuterLimit
+import Analysis.RieszRectifiability.Kernel.CappedBilinearError
+import Analysis.RieszRectifiability.Kernel.LocalHeightData
+import Analysis.RieszRectifiability.Limits.HeightPairingOuterLimit
 
 namespace OAI
 

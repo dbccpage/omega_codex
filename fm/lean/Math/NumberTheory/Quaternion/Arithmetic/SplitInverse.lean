@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.SplitMatrices
+import NumberTheory.Quaternion.Arithmetic.SplitMatrices
 
 /-! # Split Inverse -/
 

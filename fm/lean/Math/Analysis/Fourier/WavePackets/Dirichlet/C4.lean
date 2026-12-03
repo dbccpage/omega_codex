@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.PeriodicDirichletAssembly
-import analysis.pde.dirichlet.boundary.continuity.Existence
+import Analysis.Fourier.WavePackets.PeriodicDirichletAssembly
+import Analysis.PDE.Dirichlet.Boundary.Continuity.Existence
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

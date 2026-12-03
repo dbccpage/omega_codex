@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.balanced.SheafifiedCone
-import number_theory.padic_hodge.integral_comparison.constant_section.ComplexNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.SheafifiedCone
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.ComplexNaturality
 
 /-! # Sheafified Source Coordinates -/
 

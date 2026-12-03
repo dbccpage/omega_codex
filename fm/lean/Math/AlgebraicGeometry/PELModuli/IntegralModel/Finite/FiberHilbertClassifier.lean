@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.FiberHilbertFamily
-import algebraic_geometry.abelian_scheme.torsion_quotient.Quasi
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.FiberHilbertFamily
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Quasi
 
 /-! # Fiber Hilbert Classifier -/
 

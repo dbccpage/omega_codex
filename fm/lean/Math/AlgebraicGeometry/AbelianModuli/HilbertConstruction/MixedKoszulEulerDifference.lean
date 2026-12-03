@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.MixedKoszulTensorTerms
-import algebraic_geometry.abelian_moduli.hilbert_construction.KoszulEulerSums
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.EulerShifts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MixedKoszulTensorTerms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.KoszulEulerSums
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.EulerShifts
 
 /-! # Mixed Koszul Euler Difference -/
 

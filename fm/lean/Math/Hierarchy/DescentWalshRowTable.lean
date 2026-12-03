@@ -1,6 +1,6 @@
-import hierarchy.DescentWalshInteger
-import hierarchy.DescentIntegerRow
-import hierarchy.DescentGLNativeSelection
+import Hierarchy.DescentWalshInteger
+import Hierarchy.DescentIntegerRow
+import Hierarchy.DescentGLNativeSelection
 
 namespace OAI
 /-! # Integer Walsh scores at all candidate row indices -/

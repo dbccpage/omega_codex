@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.embeddings.TriangleGrowth
-import combinatorics.triangle_removal.process.ValidAttachments
+import Combinatorics.TriangleRemoval.Embeddings.TriangleGrowth
+import Combinatorics.TriangleRemoval.Process.ValidAttachments
 
 namespace OAI
 

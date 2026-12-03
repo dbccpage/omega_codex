@@ -1,5 +1,5 @@
-import geometry.rcd.transport.PathMeetingSplice
-import geometry.rcd.transport.ContactCrossLength
+import Geometry.RCD.Transport.PathMeetingSplice
+import Geometry.RCD.Transport.ContactCrossLength
 
 namespace OAI
 

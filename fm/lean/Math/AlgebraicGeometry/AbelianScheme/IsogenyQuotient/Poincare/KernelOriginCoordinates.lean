@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.ProductPoints
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.FamilyScalarFrame
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.ProductPoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.FamilyScalarFrame
 
 /-! # Kernel Origin Coordinates -/
 

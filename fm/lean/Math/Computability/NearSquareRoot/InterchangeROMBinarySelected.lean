@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMBinarySelectedCore
-import computability.near_square_root.InterchangeROMBinaryParts
-import computability.near_square_root.InterchangeROMFamily
+import Computability.NearSquareRoot.InterchangeROMBinarySelectedCore
+import Computability.NearSquareRoot.InterchangeROMBinaryParts
+import Computability.NearSquareRoot.InterchangeROMFamily
 
 /-! # Selected binary rectangle commands for the interchange exponents -/
 

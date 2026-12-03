@@ -1,7 +1,7 @@
-import hierarchy.DescentOrdinaryArchivedRanges
-import hierarchy.DescentRegisteredOrdinaryHeaderWriter
-import hierarchy.DescentOrdinaryArchiveSpans
-import hierarchy.DescentArchiveSpanRows
+import Hierarchy.DescentOrdinaryArchivedRanges
+import Hierarchy.DescentRegisteredOrdinaryHeaderWriter
+import Hierarchy.DescentOrdinaryArchiveSpans
+import Hierarchy.DescentArchiveSpanRows
 
 namespace OAI
 /-! # The three physical range pages after the registered ordinary instruction -/

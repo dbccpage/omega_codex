@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.reconstruction.Identification
+import Geometry.CAT0Fillings.Reconstruction.Identification
 
 namespace OAI
 

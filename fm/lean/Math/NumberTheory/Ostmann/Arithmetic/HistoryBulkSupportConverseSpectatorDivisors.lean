@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConverseSkeleton
-import number_theory.ostmann.arithmetic.HistorySignedResiduesPrecision
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConverseSkeleton
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesPrecision
 
 namespace OAI
 

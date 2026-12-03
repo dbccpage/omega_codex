@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.CycleSelection
-import number_theory.ostmann.tree.Diagram
+import NumberTheory.Ostmann.Tree.CycleSelection
+import NumberTheory.Ostmann.Tree.Diagram
 
 namespace OAI
 

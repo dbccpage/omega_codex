@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.FiniteDimensionalAverage
+import Analysis.Commutator.FiniteDimensionalAverage
 
 namespace OAI
 

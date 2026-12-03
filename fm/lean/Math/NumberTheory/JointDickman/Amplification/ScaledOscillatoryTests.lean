@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.OscillatoryTests
+import NumberTheory.JointDickman.Amplification.OscillatoryTests
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 namespace OAI

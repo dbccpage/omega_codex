@@ -1,7 +1,7 @@
-import computability.border_vnp.RoutingISAScheduleClockLocalRoles
-import computability.border_vnp.CubeTeamRawArenaRoles
-import computability.border_vnp.CubeScatterRowCrossKeys
-import computability.border_vnp.CubeSharedRowsPhysical
+import Computability.BorderVNP.RoutingISAScheduleClockLocalRoles
+import Computability.BorderVNP.CubeTeamRawArenaRoles
+import Computability.BorderVNP.CubeScatterRowCrossKeys
+import Computability.BorderVNP.CubeSharedRowsPhysical
 
 /-! # Measuring a returned row from the unvalidated local receive buffer
 

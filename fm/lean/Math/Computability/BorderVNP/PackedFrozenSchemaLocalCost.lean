@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedFrozenSchemaLeaves
-import computability.border_vnp.PackedFrozenSchemaMeasures
-import computability.border_vnp.PackedFrozenHistoryCapacity
-import computability.border_vnp.PackedFrozenBottomSeed
+import Computability.BorderVNP.PackedFrozenSchemaLeaves
+import Computability.BorderVNP.PackedFrozenSchemaMeasures
+import Computability.BorderVNP.PackedFrozenHistoryCapacity
+import Computability.BorderVNP.PackedFrozenBottomSeed
 
 /-! # Local roster, scalar-tag and payload capacities of each concrete immutable block -/
 

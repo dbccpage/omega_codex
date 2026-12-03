@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.MinorLoadCell
-import optimization.linear_programming.ram.MinorLoadLoops
-import optimization.linear_programming.compression.MinorLoadInput
-import optimization.linear_programming.compression.RationalMinorSize
+import Optimization.LinearProgramming.Compression.MinorLoadCell
+import Optimization.LinearProgramming.RAM.MinorLoadLoops
+import Optimization.LinearProgramming.Compression.MinorLoadInput
+import Optimization.LinearProgramming.Compression.RationalMinorSize
 
 /-! A fixed program for loading any square minor from a dense rational or ordered-field
 matrix. The address bank supplies the selected input matrix and the two index arrays. -/

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateAdaptedProducts
+import NumberTheory.Ostmann.Characters.TemplateAdaptedProducts
 
 namespace OAI
 

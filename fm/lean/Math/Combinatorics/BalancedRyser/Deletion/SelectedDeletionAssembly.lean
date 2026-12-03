@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.deletion.SelectedDeletionKernel
-import combinatorics.balanced_ryser.deletion.SelectedDeletionPMF
-import combinatorics.balanced_ryser.probability.UniformThreshold
+import Combinatorics.BalancedRyser.Deletion.SelectedDeletionKernel
+import Combinatorics.BalancedRyser.Deletion.SelectedDeletionPMF
+import Combinatorics.BalancedRyser.Probability.UniformThreshold
 
 namespace OAI
 

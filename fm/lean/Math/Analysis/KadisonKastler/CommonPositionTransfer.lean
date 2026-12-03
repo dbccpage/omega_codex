@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PublishedCommonPosition
-import analysis.kadison_kastler.FaithfulRepresentation
+import Analysis.KadisonKastler.PublishedCommonPosition
+import Analysis.KadisonKastler.FaithfulRepresentation
 
 namespace OAI
 

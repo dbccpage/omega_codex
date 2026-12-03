@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.ComponentDescent
-import algebraic_geometry.pel_moduli.cm_points.ReductionComplex
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.ComplexComparison
+import AlgebraicGeometry.PELModuli.CMPoints.ComponentDescent
+import AlgebraicGeometry.PELModuli.CMPoints.ReductionComplex
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.ComplexComparison
 
 /-! # Integral Complex Comparison -/
 

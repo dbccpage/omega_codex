@@ -1,5 +1,5 @@
-import geometry.rcd.transport.MeasuredTransportSupport
-import geometry.rcd.metric.UniformInteriorLimitMass
+import Geometry.RCD.Transport.MeasuredTransportSupport
+import Geometry.RCD.Metric.UniformInteriorLimitMass
 
 namespace OAI
 

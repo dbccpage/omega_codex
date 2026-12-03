@@ -1,5 +1,5 @@
-import hierarchy.MatrixBound
-import linear_algebra.spectral_books.GaussianNumeric
+import Hierarchy.MatrixBound
+import LinearAlgebra.SpectralBooks.GaussianNumeric
 
 namespace OAI
 /-! # The exact Gaussian constant and its certified rational lower bound -/

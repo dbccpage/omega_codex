@@ -1,5 +1,5 @@
-import computability.logspace.ConfigurationEvaluation
-import computability.logspace.RowEvaluation
+import Computability.Logspace.ConfigurationEvaluation
+import Computability.Logspace.RowEvaluation
 
 namespace OAI
 

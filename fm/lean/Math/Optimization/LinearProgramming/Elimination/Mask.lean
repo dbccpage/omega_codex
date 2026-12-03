@@ -1,4 +1,4 @@
-import optimization.linear_programming.elimination.Basic
+import Optimization.LinearProgramming.Elimination.Basic
 
 /-! Fixed-size Gram tests for adaptive basis extraction. A column which is switched off
 becomes a private unit vector at a new coordinate. This lets every branch use a determinant

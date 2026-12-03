@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.split.FilteredFactorInclusions
-import number_theory.arithmetic_groups.lattices.LocalIwasawaProduct
-import number_theory.arithmetic_groups.lattices.bracket.SubgroupLocalProduct
+import NumberTheory.ArithmeticGroups.Lattices.Split.FilteredFactorInclusions
+import NumberTheory.ArithmeticGroups.Lattices.LocalIwasawaProduct
+import NumberTheory.ArithmeticGroups.Lattices.Bracket.SubgroupLocalProduct
 
 /-! # Local Split Filtered Product -/
 

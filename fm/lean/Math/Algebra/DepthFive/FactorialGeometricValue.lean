@@ -1,4 +1,4 @@
-import algebra.depth_five.LocalFactorialExpansion
+import Algebra.DepthFive.LocalFactorialExpansion
 
 namespace OAI
 

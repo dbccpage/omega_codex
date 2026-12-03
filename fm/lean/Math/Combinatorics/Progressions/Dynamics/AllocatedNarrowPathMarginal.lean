@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedFixedScaleJointMarginal
-import combinatorics.progressions.estimates.SelectedJointSiteDomination
+import Combinatorics.Progressions.Estimates.AllocatedFixedScaleJointMarginal
+import Combinatorics.Progressions.Estimates.SelectedJointSiteDomination
 
 namespace OAI
 

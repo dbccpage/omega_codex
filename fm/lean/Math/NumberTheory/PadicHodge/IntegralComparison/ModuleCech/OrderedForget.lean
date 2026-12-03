@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.module.OrderedCoverCoordinates
-import number_theory.padic_hodge.integral_comparison.ordered_cech.OrdinaryCoefficientProjection
+import NumberTheory.PadicHodge.IntegralComparison.Module.OrderedCoverCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.OrdinaryCoefficientProjection
 
 /-! # Ordered Forget -/
 

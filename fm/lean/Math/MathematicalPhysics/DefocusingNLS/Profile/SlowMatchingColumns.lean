@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.SlowLaguerreDecay
-import mathematical_physics.defocusing_nls.profile.SlowJetUniqueness
-import mathematical_physics.defocusing_nls.certificates.MatchingColumns
+import MathematicalPhysics.DefocusingNLS.Profile.SlowLaguerreDecay
+import MathematicalPhysics.DefocusingNLS.Profile.SlowJetUniqueness
+import MathematicalPhysics.DefocusingNLS.Certificates.MatchingColumns
 
 namespace OAI
 

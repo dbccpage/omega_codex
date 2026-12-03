@@ -2,7 +2,7 @@ import Mathlib.AlgebraicGeometry.Modules.Tilde
 import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory
 import Mathlib.CategoryTheory.Limits.Preserves.Limits
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.Limits
-import algebraic_geometry.picard.poincare_bundle.affine.QuasiCoherent
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.QuasiCoherent
 
 /-! # Tilde Exact -/
 

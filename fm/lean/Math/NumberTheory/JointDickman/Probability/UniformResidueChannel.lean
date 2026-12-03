@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.ChannelGrid
+import NumberTheory.JointDickman.Probability.ChannelGrid
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.principal.CartierFiber
-import algebraic_geometry.divisors.line_bundles.finite.GradedOverPushforward
-import algebraic_geometry.divisors.line_bundles.scheme.SupportSection
+import AlgebraicGeometry.Divisors.LineBundles.Principal.CartierFiber
+import AlgebraicGeometry.Divisors.LineBundles.Finite.GradedOverPushforward
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SupportSection
 
 /-! # Fiber Over Cycle -/
 

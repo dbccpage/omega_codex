@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarBinaryGrowth
-import measure_theory.falconer.estimates.ScalarPluennecke
+import MeasureTheory.Falconer.Estimates.ScalarBinaryGrowth
+import MeasureTheory.Falconer.Estimates.ScalarPluennecke
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.gauge.FiniteMomentMonotonicity
-import probability.sle.loewner.ActualRadiusStopsRegular
+import Probability.SLE.Gauge.FiniteMomentMonotonicity
+import Probability.SLE.Loewner.ActualRadiusStopsRegular
 
 namespace OAI
 

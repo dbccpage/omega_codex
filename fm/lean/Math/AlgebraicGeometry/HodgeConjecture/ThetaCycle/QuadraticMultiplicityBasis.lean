@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallArithmetic
-import algebraic_geometry.hodge_conjecture.theta_cycle.MultiplicityArithmeticTransport
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallArithmetic
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.MultiplicityArithmeticTransport
 
 /-! # Quadratic Multiplicity Basis -/
 

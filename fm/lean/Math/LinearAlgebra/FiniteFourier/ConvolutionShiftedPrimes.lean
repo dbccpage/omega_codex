@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.ConvolutionTotientHarmonic
-import number_theory.totient_asymptotic.UniformPrimePairBound
-import number_theory.two_point.halasz.HalaszPrimeSupply
+import LinearAlgebra.FiniteFourier.ConvolutionTotientHarmonic
+import NumberTheory.TotientAsymptotic.UniformPrimePairBound
+import NumberTheory.TwoPoint.Halasz.HalaszPrimeSupply
 import Mathlib.Tactic
 
 /-! # Primes with smooth predecessors

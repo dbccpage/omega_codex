@@ -1,6 +1,6 @@
-import analysis.pde.concentration.lattice.Faces
-import analysis.pde.concentration.physical.Coordinates
-import analysis.pde.green.physical.BoundaryTransfer
+import Analysis.PDE.Concentration.Lattice.Faces
+import Analysis.PDE.Concentration.Physical.Coordinates
+import Analysis.PDE.Green.Physical.BoundaryTransfer
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

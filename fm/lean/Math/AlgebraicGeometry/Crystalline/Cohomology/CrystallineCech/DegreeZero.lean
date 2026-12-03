@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.SheafCechAugmentation
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.Covers
+import AlgebraicGeometry.Crystalline.Cohomology.SheafCechAugmentation
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.Covers
 
 /-! # Degree Zero -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPortPartners
-import hierarchy.DescentTerminalReachedOrder
+import Hierarchy.DescentTerminalPortPartners
+import Hierarchy.DescentTerminalReachedOrder
 
 namespace OAI
 /-! # Every terminal port group corresponds to a real neighbor or the exterior -/

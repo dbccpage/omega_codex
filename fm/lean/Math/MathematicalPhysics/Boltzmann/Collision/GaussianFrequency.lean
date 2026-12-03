@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.jets.JetProfiles
-import mathematical_physics.boltzmann.branching.LossIntegrability
+import MathematicalPhysics.Boltzmann.Jets.JetProfiles
+import MathematicalPhysics.Boltzmann.Branching.LossIntegrability
 
 namespace OAI
 

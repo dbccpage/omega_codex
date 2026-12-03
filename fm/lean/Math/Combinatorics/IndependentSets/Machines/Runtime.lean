@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.LoopInitialization
-import combinatorics.independent_sets.pcp.Finish
+import Combinatorics.IndependentSets.PCP.LoopInitialization
+import Combinatorics.IndependentSets.PCP.Finish
 
 namespace OAI
 

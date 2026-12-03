@@ -1,7 +1,7 @@
-import measure_theory.falconer.estimates.DescriptorMasks
-import measure_theory.falconer.estimates.AllDimensionalParallelExceptional
-import measure_theory.falconer.geometry.ProjectionExceptional
-import measure_theory.falconer.estimates.RegularizationProperties
+import MeasureTheory.Falconer.Estimates.DescriptorMasks
+import MeasureTheory.Falconer.Estimates.AllDimensionalParallelExceptional
+import MeasureTheory.Falconer.Geometry.ProjectionExceptional
+import MeasureTheory.Falconer.Estimates.RegularizationProperties
 
 namespace OAI
 

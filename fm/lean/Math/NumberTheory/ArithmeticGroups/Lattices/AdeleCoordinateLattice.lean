@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.Discrete
+import NumberTheory.ArithmeticGroups.Lattices.Discrete
 
 /-! # Adele Coordinate Lattice -/
 

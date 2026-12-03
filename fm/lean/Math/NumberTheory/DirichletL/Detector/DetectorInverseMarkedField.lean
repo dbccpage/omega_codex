@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.dictionary.InverseMarkedReferenceFiberEnergy
-import number_theory.dirichlet_l.dictionary.InverseMarkedUniform
-import number_theory.dirichlet_l.hecke.DetectorDyadicGeometry
+import NumberTheory.DirichletL.Dictionary.InverseMarkedReferenceFiberEnergy
+import NumberTheory.DirichletL.Dictionary.InverseMarkedUniform
+import NumberTheory.DirichletL.Hecke.DetectorDyadicGeometry
 
 namespace OAI
 

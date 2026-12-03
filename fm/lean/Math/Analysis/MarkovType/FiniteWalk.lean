@@ -1,6 +1,6 @@
-import analysis.markov_type.FiniteWalkWitness
-import analysis.markov_type.WalkMarkedDisplacement
-import analysis.markov_type.ChartPathProbability
+import Analysis.MarkovType.FiniteWalkWitness
+import Analysis.MarkovType.WalkMarkedDisplacement
+import Analysis.MarkovType.ChartPathProbability
 import Mathlib.Tactic.FieldSimp
 
 namespace OAI

@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.sheet_flows.ScheduledForce
-import mathematical_physics.sheet_flows.JetProfiles
+import MathematicalPhysics.SheetFlows.ScheduledForce
+import MathematicalPhysics.SheetFlows.JetProfiles
 
 namespace OAI
 

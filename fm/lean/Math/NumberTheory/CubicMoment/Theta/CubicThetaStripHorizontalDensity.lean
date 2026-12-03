@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaStripRepresentative
+import NumberTheory.CubicMoment.Theta.CubicThetaStripRepresentative
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 
 namespace OAI

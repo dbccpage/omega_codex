@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceBoundaryScales
-import analysis.lipschitz_hilbert.phase.SourcePredictionParameters
+import Analysis.LipschitzHilbert.Trees.SourceBoundaryScales
+import Analysis.LipschitzHilbert.Phase.SourcePredictionParameters
 
 namespace OAI
 

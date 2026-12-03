@@ -1,5 +1,5 @@
-import probability.spanning_forest.ObservationPosterior
-import probability.spanning_forest.PosteriorDrift
+import Probability.SpanningForest.ObservationPosterior
+import Probability.SpanningForest.PosteriorDrift
 
 namespace OAI
 

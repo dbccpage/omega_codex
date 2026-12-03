@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalPublicRead
+import Hierarchy.DescentTerminalPublicRead
 
 namespace OAI
 /-! # Whole-word public fields from the true final three-pass exterior output -/

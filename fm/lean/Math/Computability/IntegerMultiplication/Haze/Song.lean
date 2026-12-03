@@ -1,4 +1,4 @@
-import computability.integer_multiplication.haze.Spruce
+import Computability.IntegerMultiplication.Haze.Spruce
 
 namespace OAI
 namespace Computability

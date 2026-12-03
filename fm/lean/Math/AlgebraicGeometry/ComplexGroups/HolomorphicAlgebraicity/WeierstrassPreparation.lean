@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.Moments
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.SymmetricRootsOn
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.Moments
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.SymmetricRootsOn
 
 /-! # Weierstrass Preparation -/
 

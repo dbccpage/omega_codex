@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.CompatibleRootsOfUnity
-import algebraic_geometry.abelian_scheme.tate_comparison.Add
+import AlgebraicGeometry.AbelianScheme.TateComparison.CompatibleRootsOfUnity
+import AlgebraicGeometry.AbelianScheme.TateComparison.Add
 
 /-! # Root Torsion Coordinates -/
 

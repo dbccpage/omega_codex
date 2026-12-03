@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.affine.TestMonomorphisms
+import RepresentationTheory.Theta.Geometric.Affine.TestMonomorphisms
 
 /-! # Subobject Pullback Points -/
 

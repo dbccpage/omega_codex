@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.AmplifierExpansion
-import number_theory.ostmann.quadratic_center.MomentWeight
+import NumberTheory.Ostmann.QuadraticCenter.AmplifierExpansion
+import NumberTheory.Ostmann.QuadraticCenter.MomentWeight
 
 namespace OAI
 

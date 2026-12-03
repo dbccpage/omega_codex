@@ -1,5 +1,5 @@
-import analysis.pureness.group_algebra.ReducedGroupCStarAlgebra
-import analysis.pureness.tensor.SpatialUnitVectorSlice
+import Analysis.Pureness.GroupAlgebra.ReducedGroupCStarAlgebra
+import Analysis.Pureness.Tensor.SpatialUnitVectorSlice
 
 namespace OAI
 noncomputable section

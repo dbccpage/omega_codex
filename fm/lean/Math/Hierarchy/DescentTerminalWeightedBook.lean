@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalWeightShelf
-import hierarchy.DescentTerminalBookNative
+import Hierarchy.DescentTerminalWeightShelf
+import Hierarchy.DescentTerminalBookNative
 
 namespace OAI
 /-! # Printing all six book fields with their physically installed weight dictionaries -/

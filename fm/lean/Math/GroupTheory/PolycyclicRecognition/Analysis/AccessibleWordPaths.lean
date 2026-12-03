@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.SuccessfulSamplePaths
-import group_theory.polycyclic_recognition.analysis.RescaledWordEndpoints
+import GroupTheory.PolycyclicRecognition.Analysis.SuccessfulSamplePaths
+import GroupTheory.PolycyclicRecognition.Analysis.RescaledWordEndpoints
 
 namespace OAI
 

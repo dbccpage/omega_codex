@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.binary.BinaryGroupActionReads
-import combinatorics.edit_approximation.binary.BinaryUnskippedReads
-import combinatorics.edit_approximation.binary.BinaryPreparedCellGroup
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryGroupActionReads
+import Combinatorics.EditApproximation.Binary.BinaryUnskippedReads
+import Combinatorics.EditApproximation.Binary.BinaryPreparedCellGroup
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

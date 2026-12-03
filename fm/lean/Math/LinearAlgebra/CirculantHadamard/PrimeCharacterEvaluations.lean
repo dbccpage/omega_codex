@@ -1,7 +1,7 @@
-import linear_algebra.circulant_hadamard.CyclicEvaluation
-import linear_algebra.circulant_hadamard.CyclicPolynomial
-import linear_algebra.circulant_hadamard.PrimeComponents
-import linear_algebra.circulant_hadamard.CyclotomicRings
+import LinearAlgebra.CirculantHadamard.CyclicEvaluation
+import LinearAlgebra.CirculantHadamard.CyclicPolynomial
+import LinearAlgebra.CirculantHadamard.PrimeComponents
+import LinearAlgebra.CirculantHadamard.CyclotomicRings
 import Mathlib.Algebra.Star.BigOperators
 import Mathlib.Tactic.Linarith
 

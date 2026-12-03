@@ -1,5 +1,5 @@
-import geometry.relativity.cks.HeatBase
-import geometry.relativity.cks.InducedSphereCalculus
+import Geometry.Relativity.CKS.HeatBase
+import Geometry.Relativity.CKS.InducedSphereCalculus
 
 namespace OAI
 

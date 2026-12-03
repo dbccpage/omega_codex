@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.HighExclusiveLocalLaw
+import NumberTheory.JointDickman.Amplification.HighExclusiveLocalLaw
 
 namespace OAI
 

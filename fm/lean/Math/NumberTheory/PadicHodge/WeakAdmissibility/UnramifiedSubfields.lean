@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.CoefficientFunctoriality
-import number_theory.padic_hodge.weak_admissibility.ResidueCoefficientField
+import NumberTheory.PadicHodge.WeakAdmissibility.CoefficientFunctoriality
+import NumberTheory.PadicHodge.WeakAdmissibility.ResidueCoefficientField
 
 /-! # Unramified Subfields -/
 

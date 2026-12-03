@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.normalization.Length
+import AlgebraicGeometry.CycleClass.Thom.Normalization.Length
 import Mathlib.Algebra.Module.Torsion.Basic
 import Mathlib.RingTheory.Localization.Integer
 

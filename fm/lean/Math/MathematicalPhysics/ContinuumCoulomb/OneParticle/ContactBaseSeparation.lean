@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.ContactGadgets
-import mathematical_physics.continuum_coulomb.one_particle.ContactPathBounds
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactGadgets
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactPathBounds
 import Mathlib.Data.Nat.Dist
 
 namespace OAI

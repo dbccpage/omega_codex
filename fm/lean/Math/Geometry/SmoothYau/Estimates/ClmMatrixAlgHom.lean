@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.DistanceSquare
-import geometry.smooth_yau.smoothness.FderivCofactorApply
+import Geometry.SmoothYau.Smoothness.DistanceSquare
+import Geometry.SmoothYau.Smoothness.FderivCofactorApply
 
 namespace OAI
 

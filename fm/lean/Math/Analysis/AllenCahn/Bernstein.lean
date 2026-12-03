@@ -1,4 +1,4 @@
-import analysis.allen_cahn.TensorSources
+import Analysis.AllenCahn.TensorSources
 
 namespace OAI
 

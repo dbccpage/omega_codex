@@ -1,6 +1,6 @@
-import hierarchy.HistorySelectedSeedWords
-import three_flat.ram.HistoryCommandParameter
-import three_flat.ram.HistoryReadyTape
+import Hierarchy.HistorySelectedSeedWords
+import ThreeFlat.RAM.HistoryCommandParameter
+import ThreeFlat.RAM.HistoryReadyTape
 
 namespace OAI
 /-! # Native procedure of a reached receiver leaf -/

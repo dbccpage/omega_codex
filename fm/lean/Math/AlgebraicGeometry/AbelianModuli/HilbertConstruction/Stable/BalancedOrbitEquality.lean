@@ -1,8 +1,8 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.PointInverseNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.CoordinateCoverage
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.RankChartsOverBase
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.ChartNormalizedRankPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.configuration.ProjectiveTransport
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.PointInverseNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.CoordinateCoverage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.RankChartsOverBase
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.ChartNormalizedRankPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Configuration.ProjectiveTransport
 
 /-! # Balanced Orbit Equality -/
 

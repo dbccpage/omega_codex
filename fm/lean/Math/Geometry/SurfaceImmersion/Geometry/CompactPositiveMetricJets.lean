@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.CompactPositiveTensorBound
-import geometry.surface_immersion.atlas.ConvexQuadraticPhase
+import Geometry.SurfaceImmersion.Geometry.CompactPositiveTensorBound
+import Geometry.SurfaceImmersion.Atlas.ConvexQuadraticPhase
 
 namespace OAI
 

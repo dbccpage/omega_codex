@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.ImageOrigin
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FppfSheafRestriction
-import algebraic_geometry.formal_geometry.completion.FppfPairLift
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.ImageOrigin
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FppfSheafRestriction
+import AlgebraicGeometry.FormalGeometry.Completion.FppfPairLift
 
 /-! # Image Group -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.TopResidue
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.TopResidue
 import Mathlib.RingTheory.Finiteness.Basic
 
 /-! # Polynomial Residues -/

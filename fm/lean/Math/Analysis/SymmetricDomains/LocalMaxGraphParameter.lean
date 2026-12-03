@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.LogarithmicPeakBound
+import Analysis.SymmetricDomains.LogarithmicPeakBound
 
 namespace OAI
 

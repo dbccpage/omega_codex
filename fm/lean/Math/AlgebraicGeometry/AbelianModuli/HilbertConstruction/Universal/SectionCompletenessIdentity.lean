@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.universal.SectionCompletenessOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.SectionIsomorphismCriteria
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.Coherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Universal.SectionCompletenessOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.SectionIsomorphismCriteria
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.Coherence
 
 /-! # Section Completeness Identity -/
 

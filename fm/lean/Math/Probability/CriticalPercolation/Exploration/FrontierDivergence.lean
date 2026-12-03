@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.criticality.CylinderApproximation
-import probability.critical_percolation.exploration.SliceExploration
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.Criticality.CylinderApproximation
+import Probability.CriticalPercolation.Exploration.SliceExploration
 
 namespace OAI
 

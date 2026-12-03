@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.ConullFieldExtension
-import analysis.kadison_similarity.representation.NonunitalRangeRepresentation
+import Analysis.KadisonSimilarity.Representation.ConullFieldExtension
+import Analysis.KadisonSimilarity.Representation.NonunitalRangeRepresentation
 import Mathlib.Analysis.CStarAlgebra.Unitization
 
 namespace OAI

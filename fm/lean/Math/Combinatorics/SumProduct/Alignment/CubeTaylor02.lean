@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.sum_product.alignment.CorrectedBox07
-import combinatorics.sum_product.alignment.CubeTaylor01
-import combinatorics.sum_product.alignment.ScalarDifference01
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.CorrectedBox07
+import Combinatorics.SumProduct.Alignment.CubeTaylor01
+import Combinatorics.SumProduct.Alignment.ScalarDifference01
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

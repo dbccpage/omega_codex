@@ -1,4 +1,4 @@
-import dynamics.standard_map.ForwardChart
+import Dynamics.StandardMap.ForwardChart
 
 namespace OAI
 

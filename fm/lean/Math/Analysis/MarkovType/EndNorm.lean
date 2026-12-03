@@ -1,6 +1,6 @@
-import analysis.markov_type.AlternatingNorm
-import analysis.markov_type.PrefixBlocks
-import analysis.markov_type.PrefixIndicators
+import Analysis.MarkovType.AlternatingNorm
+import Analysis.MarkovType.PrefixBlocks
+import Analysis.MarkovType.PrefixIndicators
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.Linarith
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.CutoffEnergyIntegral
-import analysis.riesz_rectifiability.kernel.CappedBilinearKernel
+import Analysis.RieszRectifiability.Kernel.CutoffEnergyIntegral
+import Analysis.RieszRectifiability.Kernel.CappedBilinearKernel
 
 namespace OAI
 

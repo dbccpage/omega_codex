@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.LineConvolutionL4
-import analysis.lipschitz_hilbert.fourier.ReflectedBandProjection
+import Analysis.LipschitzHilbert.Fourier.LineConvolutionL4
+import Analysis.LipschitzHilbert.Fourier.ReflectedBandProjection
 
 namespace OAI
 

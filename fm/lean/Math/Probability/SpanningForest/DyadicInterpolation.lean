@@ -1,4 +1,4 @@
-import probability.spanning_forest.SchauderTents
+import Probability.SpanningForest.SchauderTents
 
 namespace OAI
 

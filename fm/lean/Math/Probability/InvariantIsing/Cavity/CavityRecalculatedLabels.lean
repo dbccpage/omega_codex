@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityCanonicalContinuity
-import probability.invariant_ising.cavity.CavityCanonicalBlockLimit
+import Probability.InvariantIsing.Cavity.CavityCanonicalContinuity
+import Probability.InvariantIsing.Cavity.CavityCanonicalBlockLimit
 
 namespace OAI
 

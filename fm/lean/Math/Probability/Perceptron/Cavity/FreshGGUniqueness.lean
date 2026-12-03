@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.FreshReplicaKernel
-import probability.perceptron.variational.UniformQuantileCells
+import Probability.Perceptron.Cavity.FreshReplicaKernel
+import Probability.Perceptron.Variational.UniformQuantileCells
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RescaledPhaseDefect
-import geometry.nodal_sets.waves.LatticeMainLogJets
+import Geometry.NodalSets.Elliptic.RescaledPhaseDefect
+import Geometry.NodalSets.Waves.LatticeMainLogJets
 
 namespace OAI
 

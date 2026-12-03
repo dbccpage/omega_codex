@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedParticipantMerge
-import computability.border_vnp.DiagonalSignedRetainedPacket
+import Computability.BorderVNP.DiagonalSignedParticipantMerge
+import Computability.BorderVNP.DiagonalSignedRetainedPacket
 
 /-! # Initializing signed parser placements from actual report and sort memories -/
 

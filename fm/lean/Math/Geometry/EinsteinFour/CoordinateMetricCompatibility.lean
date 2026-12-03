@@ -1,4 +1,4 @@
-import geometry.einstein_four.ActualRicciContraction
+import Geometry.EinsteinFour.ActualRicciContraction
 
 namespace OAI
 

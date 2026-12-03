@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.FordCofactorStep
+import NumberTheory.TotientAsymptotic.FordCofactorStep
 
 namespace OAI
 

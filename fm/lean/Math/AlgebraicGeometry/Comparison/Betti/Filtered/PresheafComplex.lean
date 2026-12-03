@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.filtered.SmoothComplex
-import algebraic_geometry.comparison.betti.MapCochainOf
+import AlgebraicGeometry.Comparison.Betti.Filtered.SmoothComplex
+import AlgebraicGeometry.Comparison.Betti.MapCochainOf
 
 /-! # Presheaf Complex -/
 

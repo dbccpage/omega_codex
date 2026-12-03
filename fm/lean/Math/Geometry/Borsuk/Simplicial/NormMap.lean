@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.borsuk.sphere_geometry.OddSphereMap
-import geometry.borsuk.smith_theory.Involution
-import geometry.borsuk.simplicial.Equivariance
+import Geometry.Borsuk.SphereGeometry.OddSphereMap
+import Geometry.Borsuk.SmithTheory.Involution
+import Geometry.Borsuk.Simplicial.Equivariance
 
 namespace OAI
 

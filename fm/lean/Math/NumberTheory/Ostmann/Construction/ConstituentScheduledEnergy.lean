@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentEnergyTransport
-import number_theory.ostmann.construction.ScheduledSampledEnergy
+import NumberTheory.Ostmann.Construction.ConstituentEnergyTransport
+import NumberTheory.Ostmann.Construction.ScheduledSampledEnergy
 
 namespace OAI
 

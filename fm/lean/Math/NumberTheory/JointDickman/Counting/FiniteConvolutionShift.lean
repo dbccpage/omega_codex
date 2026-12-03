@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.DiscreteShortEnergy
+import NumberTheory.JointDickman.Counting.DiscreteShortEnergy
 
 namespace OAI
 

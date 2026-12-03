@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ModularCoreStability
-import analysis.kadison_kastler.FixedProductRepresentation
-import analysis.kadison_kastler.PublishedExpectedMatrixSubfactor
+import Analysis.KadisonKastler.ModularCoreStability
+import Analysis.KadisonKastler.FixedProductRepresentation
+import Analysis.KadisonKastler.PublishedExpectedMatrixSubfactor
 
 namespace OAI
 

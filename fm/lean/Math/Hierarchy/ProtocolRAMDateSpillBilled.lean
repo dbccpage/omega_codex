@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarFeedCharge
+import Hierarchy.ProtocolRAMCalendarFeedCharge
 
 namespace OAI
 /-! # The exact paid occurrences for one clipped or fed inventory -/

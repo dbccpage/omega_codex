@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularDifferentialExpr
+import MeasureTheory.Falconer.Angular.AngularDifferentialExpr
 import Mathlib.Tactic.GCongr
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.Positivity

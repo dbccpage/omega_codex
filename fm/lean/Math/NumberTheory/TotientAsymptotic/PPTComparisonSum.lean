@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PPTTailParameters
+import NumberTheory.TotientAsymptotic.PPTTailParameters
 
 namespace OAI
 

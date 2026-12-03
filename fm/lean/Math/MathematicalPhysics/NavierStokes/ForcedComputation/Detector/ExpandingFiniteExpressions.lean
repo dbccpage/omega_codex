@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingGateExpressions
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingDrift
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingGateExpressions
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingDrift
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

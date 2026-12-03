@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.affine_bundle.CycleGrading
-import algebraic_geometry.divisors.line_bundles.affine_bundle.AbsoluteClass
-import algebraic_geometry.divisors.line_bundles.line_bundle.GenericClass
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.CycleGrading
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.AbsoluteClass
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.GenericClass
 
 /-! # Over Grading -/
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.RoutineSpace
-import computability.vpvnp.SpaceRunMonotone
-import computability.vpvnp.RAMTapeSuccessorRecord
-import computability.vpvnp.SliceArithmeticCallClear
+import Computability.VPVNP.RoutineSpace
+import Computability.VPVNP.SpaceRunMonotone
+import Computability.VPVNP.RAMTapeSuccessorRecord
+import Computability.VPVNP.SliceArithmeticCallClear
 
 /-!
 # Staging and cleaning the fixed banks of coefficient-query subroutines

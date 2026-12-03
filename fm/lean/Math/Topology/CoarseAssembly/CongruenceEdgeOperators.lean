@@ -1,5 +1,5 @@
-import topology.coarse_assembly.CongruenceSurjective
-import topology.coarse_assembly.FiniteFiberMaps
+import Topology.CoarseAssembly.CongruenceSurjective
+import Topology.CoarseAssembly.FiniteFiberMaps
 
 namespace OAI
 

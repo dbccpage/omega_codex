@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.ClassComparison
-import linear_algebra.spectral_books.ConcreteSpectrum
+import LinearAlgebra.SpectralBooks.ClassComparison
+import LinearAlgebra.SpectralBooks.ConcreteSpectrum
 
 /-!
 # Strict spectral comparison with a varying preferred wire

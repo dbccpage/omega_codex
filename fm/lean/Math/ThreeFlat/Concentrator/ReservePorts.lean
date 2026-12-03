@@ -1,4 +1,4 @@
-import three_flat.concentrator.EdgeMixing
+import ThreeFlat.Concentrator.EdgeMixing
 
 namespace OAI
 /-! # Candidate incidences in the reserve graph -/

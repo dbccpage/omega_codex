@@ -1,4 +1,4 @@
-import number_theory.two_point.circuits.CircuitDyadicBudgets
+import NumberTheory.TwoPoint.Circuits.CircuitDyadicBudgets
 
 namespace OAI
 

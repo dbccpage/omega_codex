@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PolishConjugacyRelation
+import Analysis.KadisonKastler.PolishConjugacyRelation
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 import Mathlib.MeasureTheory.Measure.Typeclasses.Finite
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.renewal.RegenerationInputPotential
+import NumberTheory.Jacobsthal.Renewal.RegenerationInputPotential
 
 namespace OAI
 

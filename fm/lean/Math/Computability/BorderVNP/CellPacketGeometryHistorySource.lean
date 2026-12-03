@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometryHistoryLookup
+import Computability.BorderVNP.CellPacketGeometryHistoryLookup
 
 /-! # Physical upstream inputs to the sorted sparse packet geometry -/
 

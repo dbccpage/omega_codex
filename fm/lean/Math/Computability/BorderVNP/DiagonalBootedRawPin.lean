@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeBootPinStart
-import computability.border_vnp.DiagonalExternalFreeCanonical
+import Computability.BorderVNP.DiagonalNativeBootPinStart
+import Computability.BorderVNP.DiagonalExternalFreeCanonical
 
 /-! # The raw substituted row at all the booted signed pin returns -/
 

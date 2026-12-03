@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.matrix_signing.complexity.PolynomialOptimize
-import analysis.matrix_signing.complexity.PolynomialExplicit
-import analysis.matrix_signing.complexity.PolynomialFaceBasics
-import analysis.matrix_signing.complexity.PolynomialMatrixSum
-import analysis.matrix_signing.realization.VarianceRealization
+import Analysis.MatrixSigning.Complexity.PolynomialOptimize
+import Analysis.MatrixSigning.Complexity.PolynomialExplicit
+import Analysis.MatrixSigning.Complexity.PolynomialFaceBasics
+import Analysis.MatrixSigning.Complexity.PolynomialMatrixSum
+import Analysis.MatrixSigning.Realization.VarianceRealization
 
 namespace OAI
 

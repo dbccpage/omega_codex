@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.line.FrameUnits
-import algebraic_geometry.picard.poincare_bundle.bilinear.ContractionPullback
-import algebraic_geometry.picard.poincare_bundle.bilinear.Transport
+import AlgebraicGeometry.Picard.PoincareBundle.Line.FrameUnits
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.ContractionPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.Transport
 
 /-! # Frame Products -/
 

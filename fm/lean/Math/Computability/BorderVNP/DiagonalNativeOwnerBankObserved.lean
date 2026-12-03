@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalNativeOwnerBankRoster
-import computability.border_vnp.DiagonalPhysicalPinStart
-import computability.border_vnp.DiagonalPositiveCoreSignedDirectory
-import computability.border_vnp.FiniteEvaluatorCubeHostRetention
-import computability.border_vnp.RoutingISASignedPrepOwned
+import Computability.BorderVNP.DiagonalNativeOwnerBankRoster
+import Computability.BorderVNP.DiagonalPhysicalPinStart
+import Computability.BorderVNP.DiagonalPositiveCoreSignedDirectory
+import Computability.BorderVNP.FiniteEvaluatorCubeHostRetention
+import Computability.BorderVNP.RoutingISASignedPrepOwned
 
 /-! # Dispatch ownership on the actually observed all-team positive preparation -/
 

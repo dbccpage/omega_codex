@@ -1,7 +1,7 @@
-import optimization.linear_programming.ram.CallableRawTapes
-import optimization.linear_programming.recovery.WitnessTableCore
-import optimization.linear_programming.recovery.MaskedLayout
-import optimization.linear_programming.recovery.DenseEncoding
+import Optimization.LinearProgramming.RAM.CallableRawTapes
+import Optimization.LinearProgramming.Recovery.WitnessTableCore
+import Optimization.LinearProgramming.Recovery.MaskedLayout
+import Optimization.LinearProgramming.Recovery.DenseEncoding
 
 /-! The normalized-equation solver receives its usual serialized tapes from the
 same masked matrix and header produced by the ordinary support routine. -/

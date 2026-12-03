@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.product.CoordinateSwap
-import analysis.irrational_rotation.sampling.ProductSampling
+import Analysis.IrrationalRotation.Product.CoordinateSwap
+import Analysis.IrrationalRotation.Sampling.ProductSampling
 
 namespace OAI
 

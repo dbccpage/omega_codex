@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.PolynomialSection
-import combinatorics.chromatic.walls.RealLatticeRealization
-import combinatorics.chromatic.walls.ForwardPolynomialMutation
+import Combinatorics.Chromatic.Walls.PolynomialSection
+import Combinatorics.Chromatic.Walls.RealLatticeRealization
+import Combinatorics.Chromatic.Walls.ForwardPolynomialMutation
 
 namespace OAI
 

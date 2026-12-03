@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.CanonicalCoefficientIdeal
-import algebraic_geometry.resolution.blowups.WeightedHypersurfaceTransform
+import AlgebraicGeometry.Resolution.Blowups.CanonicalCoefficientIdeal
+import AlgebraicGeometry.Resolution.Blowups.WeightedHypersurfaceTransform
 
 /-! # Canonical Coefficient Transform -/
 

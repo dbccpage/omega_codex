@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.Derivation
-import algebraic_geometry.hodge_conjecture.degree_two.EtaleDerivation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.Derivation
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.EtaleDerivation
 
 /-! # Etale Transition Derivation -/
 

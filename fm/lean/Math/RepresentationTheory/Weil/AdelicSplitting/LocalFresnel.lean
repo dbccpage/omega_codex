@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.ArchimedeanFresnel
-import representation_theory.weil.adelic_splitting.LocalKernel
-import representation_theory.weil.local.Analytic
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanFresnel
+import RepresentationTheory.Weil.AdelicSplitting.LocalKernel
+import RepresentationTheory.Weil.Local.Analytic
 
 /-! # Local Fresnel -/
 

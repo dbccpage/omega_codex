@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.scheme_normalization.Ambient
-import algebraic_geometry.divisors.line_bundles.scheme.NormalizedPrincipalCycle
-import algebraic_geometry.divisors.line_bundles.finite.GradedClassZero
-import algebraic_geometry.divisors.line_bundles.scheme.GradedPrincipalClass
-import algebraic_geometry.divisors.line_bundles.open.GradedOverRestriction
+import AlgebraicGeometry.Divisors.LineBundles.SchemeNormalization.Ambient
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.NormalizedPrincipalCycle
+import AlgebraicGeometry.Divisors.LineBundles.Finite.GradedClassZero
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.GradedPrincipalClass
+import AlgebraicGeometry.Divisors.LineBundles.Open.GradedOverRestriction
 
 /-! # Normalized Graded Push -/
 

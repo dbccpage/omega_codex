@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityRestrictedTilt
-import probability.invariant_ising.cavity.CavityBoundedRegularizationError
-import probability.invariant_ising.cavity.CavityTailIntegral
+import Probability.InvariantIsing.Cavity.CavityRestrictedTilt
+import Probability.InvariantIsing.Cavity.CavityBoundedRegularizationError
+import Probability.InvariantIsing.Cavity.CavityTailIntegral
 
 namespace OAI
 

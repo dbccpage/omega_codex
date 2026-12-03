@@ -1,4 +1,4 @@
-import group_theory.thompson.IntervalHomeomorph
+import GroupTheory.Thompson.IntervalHomeomorph
 import Mathlib.Data.Finset.Sort
 import Lean.Elab.Tactic.Omega
 

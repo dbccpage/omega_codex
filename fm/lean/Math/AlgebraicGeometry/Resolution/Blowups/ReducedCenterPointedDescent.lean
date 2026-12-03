@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.ideal_sheaf.CongruentMaps
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.CongruentMaps
 
 /-! # Reduced Center Pointed Descent -/
 

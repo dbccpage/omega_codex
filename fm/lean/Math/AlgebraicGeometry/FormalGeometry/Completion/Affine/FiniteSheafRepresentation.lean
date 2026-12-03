@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.finite_torsor.AffineScheme
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.AffineScheme
 
 /-! # Finite Sheaf Representation -/
 

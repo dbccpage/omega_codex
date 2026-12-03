@@ -1,5 +1,5 @@
-import computability.border_vnp.ModelGateExtension
-import computability.vpvnp.GradedComponents
+import Computability.BorderVNP.ModelGateExtension
+import Computability.VPVNP.GradedComponents
 
 /-! # Homogenization of a multiplication gate
 

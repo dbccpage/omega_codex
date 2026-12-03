@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.ResolutionMapBaseChange
-import number_theory.padic_hodge.integral_comparison.projective_coefficient.Purity
+import NumberTheory.PadicHodge.IntegralComparison.ResolutionMapBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveCoefficient.Purity
 
 /-! # Coefficient Evaluation Base Change -/
 

@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.probability.BoundedDrift
-import combinatorics.balanced_ryser.probability.FiniteHistory
+import Combinatorics.BalancedRyser.Probability.BoundedDrift
+import Combinatorics.BalancedRyser.Probability.FiniteHistory
 
 namespace OAI
 

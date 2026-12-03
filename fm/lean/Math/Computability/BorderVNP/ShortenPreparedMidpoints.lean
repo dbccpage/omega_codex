@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPreparedLabels
-import computability.border_vnp.ShortenEpochQuotientMidpoint
+import Computability.BorderVNP.ShortenPreparedLabels
+import Computability.BorderVNP.ShortenEpochQuotientMidpoint
 
 /-!
 # Midpoint addresses for the actual prepared placements

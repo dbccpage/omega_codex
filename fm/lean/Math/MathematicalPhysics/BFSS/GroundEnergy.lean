@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.GroundLine
+import MathematicalPhysics.BFSS.GroundLine
 
 namespace OAI
 

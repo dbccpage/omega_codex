@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.vlasov_maxwell.regularity.TameDerivative
-import analysis.vlasov_maxwell.regularity.SmoothIntegral
-import analysis.vlasov_maxwell.regularity.VelocityDerivatives
-import analysis.vlasov_maxwell.regularity.CurvatureBounds
+import Analysis.VlasovMaxwell.Regularity.TameDerivative
+import Analysis.VlasovMaxwell.Regularity.SmoothIntegral
+import Analysis.VlasovMaxwell.Regularity.VelocityDerivatives
+import Analysis.VlasovMaxwell.Regularity.CurvatureBounds
 
 namespace OAI
 

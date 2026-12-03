@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTPositionProgramTableRun
+import Computability.NearSquareRoot.CRTPositionProgramTableRun
 
 /-! # Position permutation in a general header regime and arbitrary record width -/
 

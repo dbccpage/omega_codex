@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.GroundPairCompositions
+import SetTheory.PartitionPrinciple.Definability.GroundPairCompositions
 
 namespace OAI
 

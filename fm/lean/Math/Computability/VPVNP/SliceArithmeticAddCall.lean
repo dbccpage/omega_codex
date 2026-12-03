@@ -1,6 +1,6 @@
-import computability.vpvnp.SliceArithmeticAdd
-import computability.vpvnp.SliceArithmeticCallPorts
-import computability.vpvnp.SliceArithmeticCallCopies
+import Computability.VPVNP.SliceArithmeticAdd
+import Computability.VPVNP.SliceArithmeticCallPorts
+import Computability.VPVNP.SliceArithmeticCallCopies
 
 /-!
 # Vector addition with a clean calling convention

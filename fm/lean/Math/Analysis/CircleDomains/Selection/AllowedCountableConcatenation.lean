@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.ConcatenatedIncidenceBounds
-import analysis.circle_domains.probability.ConcatenatedResidualNull
-import analysis.circle_domains.topology.BasePathCodes
+import Analysis.CircleDomains.Modulus.ConcatenatedIncidenceBounds
+import Analysis.CircleDomains.Probability.ConcatenatedResidualNull
+import Analysis.CircleDomains.Topology.BasePathCodes
 
 namespace OAI
 

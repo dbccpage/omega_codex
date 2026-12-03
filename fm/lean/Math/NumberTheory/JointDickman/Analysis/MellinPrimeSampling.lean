@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.MellinSieveRemainder
+import NumberTheory.JointDickman.Analysis.MellinSieveRemainder
 
 namespace OAI
 

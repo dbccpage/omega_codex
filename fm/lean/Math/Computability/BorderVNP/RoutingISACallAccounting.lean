@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISACallTrace
+import Computability.BorderVNP.RoutingISACallTrace
 
 /-! # Private path identities, weights and aggregate charges in a cell directory -/
 

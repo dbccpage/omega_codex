@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.ReferenceComparison
-import algebraic_geometry.pel_moduli.integral_model.integral_pel.PELFrameGeometry
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.ReferenceComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPEL.PELFrameGeometry
 
 /-! # Generic Projection -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.encoding.VerticesBits
-import computability.max_cut.estimates.VecEquivSymmVal
+import Computability.MaxCut.Encoding.VerticesBits
+import Computability.MaxCut.Estimates.VecEquivSymmVal
 
 namespace OAI
 

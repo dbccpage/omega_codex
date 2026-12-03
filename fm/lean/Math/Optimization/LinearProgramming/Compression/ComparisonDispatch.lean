@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Call
+import Optimization.LinearProgramming.RAM.Call
 import Mathlib.Tactic.IntervalCases
 
 /-! A fixed caller for two three-outcome comparison programs. -/

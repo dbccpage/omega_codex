@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.SourceBundleStates
+import GroupTheory.PolycyclicRecognition.Algebra.SourceBundleStates
 import Mathlib.Topology.MetricSpace.Pseudo.Pi
 
 namespace OAI

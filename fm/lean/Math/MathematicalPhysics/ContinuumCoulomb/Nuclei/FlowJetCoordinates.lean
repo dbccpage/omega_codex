@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.FlowPathEquation
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.FlowPathEquation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.pde.concentration.GaussianCurrent
-import analysis.pde.concentration.packet.Gaussian
-import analysis.pde.concentration.packet.Phase
+import Analysis.PDE.Concentration.GaussianCurrent
+import Analysis.PDE.Concentration.Packet.Gaussian
+import Analysis.PDE.Concentration.Packet.Phase
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

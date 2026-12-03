@@ -1,4 +1,4 @@
-import probability.sle.stochastic.ProgressiveRandomTime
+import Probability.SLE.Stochastic.ProgressiveRandomTime
 
 namespace OAI
 

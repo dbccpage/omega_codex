@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalRecordedVenueRoom
-import hierarchy.DescentNamedResetOutput
+import Hierarchy.DescentPhysicalRecordedVenueRoom
+import Hierarchy.DescentNamedResetOutput
 
 namespace OAI
 /-! # The original reset calendar dimensions are the dimensions of its actual actor scene -/

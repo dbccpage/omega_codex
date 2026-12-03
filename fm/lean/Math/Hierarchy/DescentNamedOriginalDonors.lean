@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedDonorWiring
-import hierarchy.DescentNamedWordReturn
-import hierarchy.DescentReachedOriginalNumericFields
+import Hierarchy.DescentNamedDonorWiring
+import Hierarchy.DescentNamedWordReturn
+import Hierarchy.DescentReachedOriginalNumericFields
 
 namespace OAI
 /-! The real three-column native donor receipt on the final, compact original-number rack. -/

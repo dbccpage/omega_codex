@@ -4,9 +4,9 @@ Derived from AINTLIB:
 The upstream AINTLIB repository is licensed under Apache 2.0.
 This file has been modified.
 -/
-import algebraic_geometry.abelian_moduli.hilbert_construction.FlasqueCechSectionExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.GlobalAugmentationComplex
-import algebraic_geometry.abelian_moduli.hilbert_construction.TopologicalSheafCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FlasqueCechSectionExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.GlobalAugmentationComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TopologicalSheafCohomology
 
 /-! # Flasque Intrinsic Cech Exactness -/
 

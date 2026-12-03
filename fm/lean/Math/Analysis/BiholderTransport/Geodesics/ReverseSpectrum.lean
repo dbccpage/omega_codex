@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.volume.SpectralDeterminants
+import Analysis.BiholderTransport.Volume.SpectralDeterminants
 
 namespace OAI
 

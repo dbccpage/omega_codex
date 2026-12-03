@@ -1,11 +1,11 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpQuarticSharedTest
-import algorithms.subexponential_sat.SubexpQuarticRecordLoad
-import algorithms.subexponential_sat.SubexpQuarticBootstrap
-import algorithms.subexponential_sat.SubexpAlphabetProgram
-import algorithms.subexponential_sat.SubexpOrderedTupleProgram
-import algorithms.subexponential_sat.CounterNormalizeProgram
-import algorithms.subexponential_sat.subexp.BlockSearchProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpQuarticSharedTest
+import Algorithms.SubexponentialSAT.SubexpQuarticRecordLoad
+import Algorithms.SubexponentialSAT.SubexpQuarticBootstrap
+import Algorithms.SubexponentialSAT.SubexpAlphabetProgram
+import Algorithms.SubexponentialSAT.SubexpOrderedTupleProgram
+import Algorithms.SubexponentialSAT.CounterNormalizeProgram
+import Algorithms.SubexponentialSAT.Subexp.BlockSearchProgram
 
 namespace OAI.Algorithms
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.LogCech
+import AlgebraicGeometry.DivisorClass.Chern.LogCech
 
 /-! # Log Gauge -/
 

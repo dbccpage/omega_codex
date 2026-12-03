@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.Localization.LocalizationLocalization
-import number_theory.pi_exponent.geometry.CurveFunctionFieldCompatibility
+import NumberTheory.PiExponent.Geometry.CurveFunctionFieldCompatibility
 
 namespace OAI
 

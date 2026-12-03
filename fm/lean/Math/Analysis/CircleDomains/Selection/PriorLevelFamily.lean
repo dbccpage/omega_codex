@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.PhysicalCoordinateCoarea
-import analysis.circle_domains.sobolev.PeriodWeightedCoarea
+import Analysis.CircleDomains.Sobolev.PhysicalCoordinateCoarea
+import Analysis.CircleDomains.Sobolev.PeriodWeightedCoarea
 
 namespace OAI
 

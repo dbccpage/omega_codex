@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.rectangle.Rows
+import LinearAlgebra.MatrixExponent.Rectangle.Rows
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!

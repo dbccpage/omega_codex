@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.JoinedSimplex
-import number_theory.totient_asymptotic.PointEnclosure
-import number_theory.totient_asymptotic.TailCutScale
+import NumberTheory.TotientAsymptotic.JoinedSimplex
+import NumberTheory.TotientAsymptotic.PointEnclosure
+import NumberTheory.TotientAsymptotic.TailCutScale
 
 namespace OAI
 

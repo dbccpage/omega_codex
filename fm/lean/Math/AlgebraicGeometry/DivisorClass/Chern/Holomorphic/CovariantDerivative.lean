@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.SmoothScalarExterior
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.Connection
-import algebraic_geometry.divisor_class.chern.holomorphic_line.AntiForms
+import AlgebraicGeometry.DivisorClass.Chern.SmoothScalarExterior
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.Connection
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.AntiForms
 
 /-! # Covariant Derivative -/
 

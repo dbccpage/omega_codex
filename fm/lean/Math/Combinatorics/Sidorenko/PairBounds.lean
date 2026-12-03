@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.Coercivity
+import Combinatorics.Sidorenko.Coercivity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.ChargedDependencyExpansion
+import Combinatorics.EditApproximation.Geometry.ChargedDependencyExpansion
 
 namespace OAI
 

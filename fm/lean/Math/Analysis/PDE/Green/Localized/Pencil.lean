@@ -1,5 +1,5 @@
-import analysis.pde.green.localized.Boundary
-import analysis.pde.green.CellPencil
+import Analysis.PDE.Green.Localized.Boundary
+import Analysis.PDE.Green.CellPencil
 
 /-! The determinant-pencil identity with boundary assumptions localized to
 the support of the time test. -/

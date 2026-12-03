@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.PrincipalContours
-import number_theory.dirichlet_l.ContinuationPolynomialContour
+import NumberTheory.DirichletL.Detector.PrincipalContours
+import NumberTheory.DirichletL.ContinuationPolynomialContour
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective.PurityConcentration
-import number_theory.padic_hodge.integral_comparison.projective.LocalDualLine
+import NumberTheory.PadicHodge.IntegralComparison.Projective.PurityConcentration
+import NumberTheory.PadicHodge.IntegralComparison.Projective.LocalDualLine
 
 /-! # Complement Adjunction -/
 

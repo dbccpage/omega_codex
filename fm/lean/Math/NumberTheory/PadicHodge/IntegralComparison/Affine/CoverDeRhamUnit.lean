@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.base.SmallDeRhamCechUnit
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.CechComplex
+import AlgebraicGeometry.Crystalline.Cohomology.Base.SmallDeRhamCechUnit
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.CechComplex
 
 /-! # Cover De Rham Unit -/
 

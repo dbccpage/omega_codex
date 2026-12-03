@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedProductCoarseSourceAssembly
-import combinatorics.progressions.lattices.AllocatedCommonPrimitiveAffine
+import Combinatorics.Progressions.Estimates.AllocatedProductCoarseSourceAssembly
+import Combinatorics.Progressions.Lattices.AllocatedCommonPrimitiveAffine
 
 namespace OAI
 

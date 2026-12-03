@@ -1,5 +1,5 @@
-import probability.free_ising.gaussian.CutChannels
-import probability.free_ising.ising.RootGaussianCut
+import Probability.FreeIsing.Gaussian.CutChannels
+import Probability.FreeIsing.Ising.RootGaussianCut
 
 namespace OAI
 

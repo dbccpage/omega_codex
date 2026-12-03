@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.active.Cosets
-import representation_theory.theta.geometric.IntegralKernel
+import RepresentationTheory.Theta.Geometric.Active.Cosets
+import RepresentationTheory.Theta.Geometric.IntegralKernel
 
 /-! # Algebra -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityKernelLineBound
+import NumberTheory.Ostmann.ZeroDensity.DensityKernelLineBound
 
 namespace OAI
 

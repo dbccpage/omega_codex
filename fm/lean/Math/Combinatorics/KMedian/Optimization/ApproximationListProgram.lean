@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.optimization.LPBinaryTrajectory
-import combinatorics.k_median.programs.NearestListProgram
+import Combinatorics.KMedian.Optimization.LPBinaryTrajectory
+import Combinatorics.KMedian.Programs.NearestListProgram
 
 namespace OAI
 

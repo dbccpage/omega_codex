@@ -1,5 +1,5 @@
-import probability.sle.geometry.CenteredDiskLaw
-import probability.sle.geometry.CenteredStoppedTails
+import Probability.SLE.Geometry.CenteredDiskLaw
+import Probability.SLE.Geometry.CenteredStoppedTails
 
 namespace OAI
 

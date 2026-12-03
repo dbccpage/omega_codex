@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.affine_bernstein.ActualProductBounds
-import analysis.affine_bernstein.SigmaCapHelpers
-import analysis.affine_bernstein.WholeGraphAreaTransport
-import analysis.affine_bernstein.ActualAreaMass
-import analysis.affine_bernstein.ProductAmbientCoordinates
-import analysis.affine_bernstein.PositiveMassAlgebra
+import Analysis.AffineBernstein.ActualProductBounds
+import Analysis.AffineBernstein.SigmaCapHelpers
+import Analysis.AffineBernstein.WholeGraphAreaTransport
+import Analysis.AffineBernstein.ActualAreaMass
+import Analysis.AffineBernstein.ProductAmbientCoordinates
+import Analysis.AffineBernstein.PositiveMassAlgebra
 
 namespace OAI
 

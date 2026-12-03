@@ -1,4 +1,4 @@
-import probability.sle.geometry.HolomorphicRadialFlux
+import Probability.SLE.Geometry.HolomorphicRadialFlux
 
 namespace OAI
 

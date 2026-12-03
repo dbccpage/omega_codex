@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarLocalTentMoments
+import Probability.SKBarriers.Scalar.ScalarLocalTentMoments
 
 namespace OAI
 

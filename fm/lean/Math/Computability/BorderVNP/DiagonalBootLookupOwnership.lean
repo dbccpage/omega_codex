@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalBootLookupInputs
-import computability.border_vnp.DiagonalSignedWriterDictionary
-import computability.border_vnp.DiagonalBareOwnedHandoff
+import Computability.BorderVNP.DiagonalBootLookupInputs
+import Computability.BorderVNP.DiagonalSignedWriterDictionary
+import Computability.BorderVNP.DiagonalBareOwnedHandoff
 
 /-! # The canonical delivery and ownership handoff at a replayed lookup -/
 

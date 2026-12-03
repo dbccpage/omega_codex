@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.restricted_tilting.AssociatedLattices
-import representation_theory.restricted_tilting.TiltingBounds
+import RepresentationTheory.RestrictedTilting.AssociatedLattices
+import RepresentationTheory.RestrictedTilting.TiltingBounds
 
 namespace OAI
 

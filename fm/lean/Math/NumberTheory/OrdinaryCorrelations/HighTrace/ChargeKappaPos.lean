@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.PrimeSystem
-import number_theory.ordinary_correlations.high_trace.Epsilon
+import NumberTheory.OrdinaryCorrelations.HighTrace.PrimeSystem
+import NumberTheory.OrdinaryCorrelations.HighTrace.Epsilon
 
 namespace OAI
 

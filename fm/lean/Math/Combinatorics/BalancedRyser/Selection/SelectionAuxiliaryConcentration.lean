@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.probability.DriftUnionBound
-import combinatorics.balanced_ryser.selection.SelectionAuxiliaryConditional
+import Combinatorics.BalancedRyser.Probability.DriftUnionBound
+import Combinatorics.BalancedRyser.Selection.SelectionAuxiliaryConditional
 
 namespace OAI
 

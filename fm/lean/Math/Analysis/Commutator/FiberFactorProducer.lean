@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.commutator.FactorCorner
-import analysis.commutator.FieldBicommutant
-import analysis.commutator.FieldUniqueness
-import analysis.commutator.ProjectionCommutant
-import analysis.commutator.RankOneFactor
+import Analysis.Commutator.FactorCorner
+import Analysis.Commutator.FieldBicommutant
+import Analysis.Commutator.FieldUniqueness
+import Analysis.Commutator.ProjectionCommutant
+import Analysis.Commutator.RankOneFactor
 
 namespace OAI
 

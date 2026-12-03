@@ -1,4 +1,4 @@
-import computability.perfect_completeness.foundations.SignedCostEnvelope
+import Computability.PerfectCompleteness.Foundations.SignedCostEnvelope
 
 namespace OAI
 

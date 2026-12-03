@@ -1,7 +1,7 @@
 import Mathlib
-import ring_theory.multiplicity.ReesRootCechEuler
-import ring_theory.multiplicity.ReesRootPermutation
-import ring_theory.multiplicity.TensorCechEuler
+import RingTheory.Multiplicity.ReesRootCechEuler
+import RingTheory.Multiplicity.ReesRootPermutation
+import RingTheory.Multiplicity.TensorCechEuler
 
 namespace OAI
 

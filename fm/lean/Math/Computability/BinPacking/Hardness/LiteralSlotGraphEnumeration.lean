@@ -1,6 +1,6 @@
 import Mathlib.Data.List.Basic
 import Mathlib.Data.List.OfFn
-import computability.bin_packing.machines.PackingPowerProgram
+import Computability.BinPacking.Machines.PackingPowerProgram
 
 namespace OAI
 

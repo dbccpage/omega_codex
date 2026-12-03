@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.PowerCancellationPairing
-import algebraic_geometry.sheaf_cohomology.projective.GlobalTensorSectionCoherence
+import AlgebraicGeometry.SheafCohomology.Projective.PowerCancellationPairing
+import AlgebraicGeometry.SheafCohomology.Projective.GlobalTensorSectionCoherence
 
 /-! # Restricted Unit Tensor Section -/
 

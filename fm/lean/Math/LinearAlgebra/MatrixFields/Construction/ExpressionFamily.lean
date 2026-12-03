@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.arithmetic.ArithmeticPrograms
+import LinearAlgebra.MatrixFields.Arithmetic.ArithmeticPrograms
 
 namespace OAI
 

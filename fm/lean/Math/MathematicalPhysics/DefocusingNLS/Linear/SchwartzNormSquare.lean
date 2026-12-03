@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousDerivativeConjugation
-import mathematical_physics.defocusing_nls.linear.SchwartzSeparatedPeriodization
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousDerivativeConjugation
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzSeparatedPeriodization
 
 namespace OAI
 

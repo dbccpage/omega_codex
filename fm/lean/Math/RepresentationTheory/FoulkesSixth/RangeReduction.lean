@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.foulkes_sixth.IndependentChart
-import representation_theory.foulkes_sixth.BlockInjection
+import RepresentationTheory.FoulkesSixth.IndependentChart
+import RepresentationTheory.FoulkesSixth.BlockInjection
 
 namespace OAI
 

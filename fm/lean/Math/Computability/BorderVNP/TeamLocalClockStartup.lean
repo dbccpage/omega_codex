@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamLocalClockStartupLayout
+import Computability.BorderVNP.TeamLocalClockStartupLayout
 
 /-!
 # Entering the clocked processor from its physical successor link

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.affine_line.OverProduct
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.OverProduct
 import Mathlib.Topology.Algebra.Polynomial
 
 /-! # Complex Affine Points -/

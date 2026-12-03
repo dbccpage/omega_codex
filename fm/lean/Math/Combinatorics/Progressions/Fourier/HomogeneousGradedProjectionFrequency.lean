@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.GradedPieceRepresentative
-import combinatorics.progressions.linear.HomogeneousGradedProjectionBounds
+import Combinatorics.Progressions.Estimates.GradedPieceRepresentative
+import Combinatorics.Progressions.Linear.HomogeneousGradedProjectionBounds
 
 namespace OAI
 

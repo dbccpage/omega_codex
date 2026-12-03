@@ -1,5 +1,5 @@
-import hierarchy.ProbeAltimeter
-import hierarchy.ProbeLimit
+import Hierarchy.ProbeAltimeter
+import Hierarchy.ProbeLimit
 
 namespace OAI
 /-! # Long physical readings converge to the signed coordinates of the shared frame -/

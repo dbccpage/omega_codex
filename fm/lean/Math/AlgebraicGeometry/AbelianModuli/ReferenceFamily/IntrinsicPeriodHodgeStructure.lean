@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.PeriodProjection
-import algebraic_geometry.abelian_moduli.reference_family.TypeElevenBilinear
-import algebraic_geometry.complex_multiplication.EmbeddingHodgeType
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.PeriodProjection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TypeElevenBilinear
+import AlgebraicGeometry.ComplexMultiplication.EmbeddingHodgeType
 
 /-! # Intrinsic Period Hodge Structure -/
 

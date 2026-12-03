@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.ProfilePoissonDyadic
-import number_theory.cubic_moment.estimates.ProfilePoissonTail
-import number_theory.cubic_moment.estimates.SmallBPoissonScale
+import NumberTheory.CubicMoment.Estimates.ProfilePoissonDyadic
+import NumberTheory.CubicMoment.Estimates.ProfilePoissonTail
+import NumberTheory.CubicMoment.Estimates.SmallBPoissonScale
 
 namespace OAI
 noncomputable section

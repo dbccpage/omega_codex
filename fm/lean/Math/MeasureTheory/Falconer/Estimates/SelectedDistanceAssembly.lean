@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.ParentRetainedEnergy
-import measure_theory.falconer.angular.GraphRotatedWeights
-import measure_theory.falconer.angular.FiniteAngularSquare
+import MeasureTheory.Falconer.Graphs.ParentRetainedEnergy
+import MeasureTheory.Falconer.Angular.GraphRotatedWeights
+import MeasureTheory.Falconer.Angular.FiniteAngularSquare
 
 namespace OAI
 

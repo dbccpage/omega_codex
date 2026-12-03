@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.RetainedDivisorMass
-import number_theory.two_point_correlations.Basic
+import NumberTheory.TwoPointCorrelations.RetainedDivisorMass
+import NumberTheory.TwoPointCorrelations.Basic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionGrid
-import computability.near_square_root.PrecisionPhaseStream
+import Computability.NearSquareRoot.PrecisionGrid
+import Computability.NearSquareRoot.PrecisionPhaseStream
 
 /-!
 # Phase-table prefix multiplication on bounded records

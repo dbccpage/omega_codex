@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.absolute_defect.OrdinaryShortPowerLogarithmic
-import number_theory.ordinary_correlations.absolute_defect.PrimeCountLe
-import number_theory.ordinary_correlations.absolute_defect.FinitePhaseGrid
-import number_theory.ordinary_correlations.absolute_defect.ForwardIntegrableOn
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.OrdinaryShortPowerLogarithmic
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrimeCountLe
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.FinitePhaseGrid
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ForwardIntegrableOn
 
 namespace OAI
 

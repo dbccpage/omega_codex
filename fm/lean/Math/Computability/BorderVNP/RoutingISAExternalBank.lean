@@ -1,5 +1,5 @@
-import computability.border_vnp.CellGeneratorWire
-import computability.border_vnp.CellSparseCompiled
+import Computability.BorderVNP.CellGeneratorWire
+import Computability.BorderVNP.CellSparseCompiled
 
 /-!
 # Seeding a cell's actual external assignment bank

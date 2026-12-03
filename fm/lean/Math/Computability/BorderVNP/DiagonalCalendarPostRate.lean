@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSupportedPostRate
-import computability.border_vnp.DiagonalChosenSignedCalendar
+import Computability.BorderVNP.DiagonalSupportedPostRate
+import Computability.BorderVNP.DiagonalChosenSignedCalendar
 
 /-! # The two signed post-call bounds used at an admitted calendar length -/
 

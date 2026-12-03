@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Field.Equiv
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 import Mathlib.RingTheory.Localization.Ideal
-import number_theory.pi_exponent.local_algebra.CoordinateTranscendenceLocalization
+import NumberTheory.PiExponent.LocalAlgebra.CoordinateTranscendenceLocalization
 
 namespace OAI
 

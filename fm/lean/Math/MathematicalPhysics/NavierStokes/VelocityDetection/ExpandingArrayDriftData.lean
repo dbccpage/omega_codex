@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.velocity_detection.ArrayScalars
-import mathematical_physics.navier_stokes.velocity_detection.MildScalarContDiffScalar
-import mathematical_physics.navier_stokes.velocity_detection.SmoothProfilesLocalSupportImpulse
+import MathematicalPhysics.NavierStokes.VelocityDetection.ArrayScalars
+import MathematicalPhysics.NavierStokes.VelocityDetection.MildScalarContDiffScalar
+import MathematicalPhysics.NavierStokes.VelocityDetection.SmoothProfilesLocalSupportImpulse
 
 namespace OAI
 

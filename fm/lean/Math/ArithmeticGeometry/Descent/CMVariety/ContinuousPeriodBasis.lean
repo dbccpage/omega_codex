@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.LocalPeriod
+import ArithmeticGeometry.Descent.CMVariety.LocalPeriod
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
 

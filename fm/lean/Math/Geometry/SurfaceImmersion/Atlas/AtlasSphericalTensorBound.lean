@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.EuclideanChartRead
-import geometry.surface_immersion.geometry.SphericalTensorBound
+import Geometry.SurfaceImmersion.Atlas.EuclideanChartRead
+import Geometry.SurfaceImmersion.Geometry.SphericalTensorBound
 
 namespace OAI
 

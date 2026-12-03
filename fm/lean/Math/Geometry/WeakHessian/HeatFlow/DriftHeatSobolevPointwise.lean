@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.PointwiseHeatGradient
-import geometry.weak_hessian.heat_flow.DriftHeatSobolev
+import Geometry.WeakHessian.HeatFlow.PointwiseHeatGradient
+import Geometry.WeakHessian.HeatFlow.DriftHeatSobolev
 
 namespace OAI
 

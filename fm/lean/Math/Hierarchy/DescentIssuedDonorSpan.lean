@@ -1,6 +1,6 @@
-import hierarchy.DescentIssuedPublicDonor
-import hierarchy.DescentDatedDonorArea
-import hierarchy.DescentDatedDonorOutputs
+import Hierarchy.DescentIssuedPublicDonor
+import Hierarchy.DescentDatedDonorArea
+import Hierarchy.DescentDatedDonorOutputs
 
 namespace OAI
 /-! # The actual selected donor and meter lie in the fixed per-date address slice -/

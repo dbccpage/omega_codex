@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cech.TupleRestrictionFunctor
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Cech.TupleRestrictionFunctor
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechCoordinates
 
 /-! # Projection -/
 

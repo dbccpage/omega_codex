@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalChargedSignedPacket
-import computability.border_vnp.DiagonalCalendarFrozenRealization
-import computability.border_vnp.DiagonalSelectedReportRows
-import computability.border_vnp.DiagonalFrozenIssuedReportReadback
+import Computability.BorderVNP.DiagonalChargedSignedPacket
+import Computability.BorderVNP.DiagonalCalendarFrozenRealization
+import Computability.BorderVNP.DiagonalSelectedReportRows
+import Computability.BorderVNP.DiagonalFrozenIssuedReportReadback
 
 /-! # Both native report readbacks at an original selected history and physical team -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.machines.FiberGraphMachine
+import Computability.MinUncut.Machines.FiberGraphMachine
 
 namespace OAI
 

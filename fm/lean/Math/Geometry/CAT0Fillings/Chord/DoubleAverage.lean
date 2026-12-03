@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.chord.Barycenter
+import Geometry.CAT0Fillings.Chord.Barycenter
 
 namespace OAI
 

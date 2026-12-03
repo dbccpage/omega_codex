@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SaturatedIdealCoordinateLift
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.AffineClassification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SaturatedIdealCoordinateLift
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.AffineClassification
 
 /-! # Saturated Coordinate Recovery -/
 

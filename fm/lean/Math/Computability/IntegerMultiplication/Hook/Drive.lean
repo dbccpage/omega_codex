@@ -1,4 +1,4 @@
-import computability.integer_multiplication.hook.Compass
+import Computability.IntegerMultiplication.Hook.Compass
 
 namespace OAI
 namespace Computability

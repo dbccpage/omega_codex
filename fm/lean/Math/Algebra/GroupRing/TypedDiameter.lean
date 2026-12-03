@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.ExpansionDiameter
+import Algebra.GroupRing.ExpansionDiameter
 
 namespace OAI
 

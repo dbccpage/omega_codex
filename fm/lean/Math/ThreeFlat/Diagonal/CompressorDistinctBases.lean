@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorPacking
+import ThreeFlat.Diagonal.CompressorPacking
 
 namespace OAI
 /-! # The three surviving roles have distinct bases -/

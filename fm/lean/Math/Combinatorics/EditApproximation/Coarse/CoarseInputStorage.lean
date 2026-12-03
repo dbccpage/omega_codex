@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.coarse.CoarseInputGuard
-import combinatorics.edit_approximation.refinement.ComputedRetainedValues
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Coarse.CoarseInputGuard
+import Combinatorics.EditApproximation.Refinement.ComputedRetainedValues
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

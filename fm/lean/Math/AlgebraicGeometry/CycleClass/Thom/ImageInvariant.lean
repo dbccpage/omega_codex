@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.EquationThomClass
-import algebraic_geometry.cycle_class.thom.OpenRestriction
-import algebraic_geometry.cycle_class.thom.normal_pair.Differential
-import algebraic_geometry.cycle_class.thom.ExteriorImageCup
-import algebraic_geometry.cycle_class.thom.FixedNormalPair
+import AlgebraicGeometry.CycleClass.Thom.EquationThomClass
+import AlgebraicGeometry.CycleClass.Thom.OpenRestriction
+import AlgebraicGeometry.CycleClass.Thom.NormalPair.Differential
+import AlgebraicGeometry.CycleClass.Thom.ExteriorImageCup
+import AlgebraicGeometry.CycleClass.Thom.FixedNormalPair
 
 /-! # Image Invariant -/
 

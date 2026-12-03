@@ -1,5 +1,5 @@
-import computability.near_square_root.SelectedWalshRowProfile
-import computability.near_square_root.SelectedKernelProfiles
+import Computability.NearSquareRoot.SelectedWalshRowProfile
+import Computability.NearSquareRoot.SelectedKernelProfiles
 
 /-! # The Walsh source files used by the guarded multiplication scheduler -/
 

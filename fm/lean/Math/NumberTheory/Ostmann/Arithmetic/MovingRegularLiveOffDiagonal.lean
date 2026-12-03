@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingRegularOffDiagonal
+import NumberTheory.Ostmann.Arithmetic.MovingRegularOffDiagonal
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import linear_algebra.matrix_fields.certificates.CertificatesReplay
-import linear_algebra.matrix_fields.entropy.StageCLaw
+import LinearAlgebra.MatrixFields.Certificates.CertificatesReplay
+import LinearAlgebra.MatrixFields.Entropy.StageCLaw
 
 namespace OAI
 

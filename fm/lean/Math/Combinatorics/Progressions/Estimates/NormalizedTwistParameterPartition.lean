@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
-import combinatorics.progressions.geometry.BoxBlockBudget
-import combinatorics.progressions.lattices.ComparableResidueProgressionPartition
+import Combinatorics.Progressions.Geometry.BoxBlockBudget
+import Combinatorics.Progressions.Lattices.ComparableResidueProgressionPartition
 
 namespace OAI
 

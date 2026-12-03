@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.biholder_transport.calculus.LowerTaylorComposition
-import analysis.biholder_transport.calculus.SampleJetData
-import analysis.biholder_transport.regularity.MovingPrefix
-import analysis.biholder_transport.regularity.RoughLinear
+import Analysis.BiholderTransport.Calculus.LowerTaylorComposition
+import Analysis.BiholderTransport.Calculus.SampleJetData
+import Analysis.BiholderTransport.Regularity.MovingPrefix
+import Analysis.BiholderTransport.Regularity.RoughLinear
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.MeasuredRadialCutoffSupport
-import geometry.rcd.coordinates.NormalizedUniformMean
-import geometry.rcd.sobolev.HarmonicScaledEnergy
+import Geometry.RCD.Sobolev.MeasuredRadialCutoffSupport
+import Geometry.RCD.Coordinates.NormalizedUniformMean
+import Geometry.RCD.Sobolev.HarmonicScaledEnergy
 
 namespace OAI
 

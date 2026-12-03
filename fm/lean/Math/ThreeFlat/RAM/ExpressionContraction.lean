@@ -1,5 +1,5 @@
-import three_flat.ram.GeneratedContraction
-import three_flat.ram.ExpressionScan
+import ThreeFlat.RAM.GeneratedContraction
+import ThreeFlat.RAM.ExpressionScan
 
 namespace OAI
 /-! # Native generation and contraction from a word expression -/

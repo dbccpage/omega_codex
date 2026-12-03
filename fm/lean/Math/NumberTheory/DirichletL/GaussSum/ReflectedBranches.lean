@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.NormalizedMass
+import NumberTheory.DirichletL.CubicSieve.NormalizedMass
 
 namespace OAI
 

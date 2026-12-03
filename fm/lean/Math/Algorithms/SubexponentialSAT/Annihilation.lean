@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.Types
-import algorithms.subexponential_sat.RowInterpolation
-import algorithms.subexponential_sat.MatrixSupport
-import algorithms.subexponential_sat.SubspaceDimension
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Types
+import Algorithms.SubexponentialSAT.RowInterpolation
+import Algorithms.SubexponentialSAT.MatrixSupport
+import Algorithms.SubexponentialSAT.SubspaceDimension
 
 namespace OAI.Algorithms
 

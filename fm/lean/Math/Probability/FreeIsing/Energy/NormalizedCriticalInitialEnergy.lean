@@ -1,5 +1,5 @@
-import probability.free_ising.conditioning.FiniteEntropySmallTime
-import probability.free_ising.stochastic.NormalizedBrownianVarianceComparison
+import Probability.FreeIsing.Conditioning.FiniteEntropySmallTime
+import Probability.FreeIsing.Stochastic.NormalizedBrownianVarianceComparison
 
 namespace OAI
 

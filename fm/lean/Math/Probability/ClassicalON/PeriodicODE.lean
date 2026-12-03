@@ -1,4 +1,4 @@
-import probability.classical_on.PotentialRotation
+import Probability.ClassicalON.PotentialRotation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.NormalizedLocalGysin
-import algebraic_geometry.hodge_conjecture.degree_two.RegularCompactGysin
-import algebraic_topology.de_rham.comparison.GeometricCycleTrace
+import AlgebraicGeometry.DivisorClass.Chern.NormalizedLocalGysin
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RegularCompactGysin
+import AlgebraicTopology.DeRham.Comparison.GeometricCycleTrace
 
 /-! # Normalized Global Gysin -/
 

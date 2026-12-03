@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.CoordinateFrameSelection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.CoordinateFrameSelection
 import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 import Mathlib.LinearAlgebra.Dimension.Finrank
 

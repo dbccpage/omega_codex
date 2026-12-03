@@ -1,5 +1,5 @@
 import Mathlib.Tactic.FinCases
-import three_flat.diagonal.NavigationArchive
+import ThreeFlat.Diagonal.NavigationArchive
 
 namespace OAI
 /-! # Evaluation of the native five-word kernel and two-word half-header at every initial site -/

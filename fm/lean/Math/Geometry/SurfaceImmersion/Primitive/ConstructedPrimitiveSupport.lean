@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.CompactPrimitiveSupport
-import geometry.surface_immersion.atlas.SurfacePhaseAmplitude
-import geometry.surface_immersion.primitive.PhasePrimitiveGlobalTensor
+import Geometry.SurfaceImmersion.Primitive.CompactPrimitiveSupport
+import Geometry.SurfaceImmersion.Atlas.SurfacePhaseAmplitude
+import Geometry.SurfaceImmersion.Primitive.PhasePrimitiveGlobalTensor
 
 namespace OAI
 

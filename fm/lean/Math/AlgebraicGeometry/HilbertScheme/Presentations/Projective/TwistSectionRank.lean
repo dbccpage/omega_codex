@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.IntegerTwistSections
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.DegreeRank
-import algebraic_geometry.sheaf_cohomology.projective.NonnegativeLaurentPolynomials
-import algebraic_geometry.hilbert_scheme.presentations.NegativeLaurentSections
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.IntegerTwistSections
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.DegreeRank
+import AlgebraicGeometry.SheafCohomology.Projective.NonnegativeLaurentPolynomials
+import AlgebraicGeometry.HilbertScheme.Presentations.NegativeLaurentSections
 
 /-! # Twist Section Rank -/
 

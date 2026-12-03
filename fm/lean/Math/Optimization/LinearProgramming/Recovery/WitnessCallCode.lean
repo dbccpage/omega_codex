@@ -1,8 +1,8 @@
-import optimization.linear_programming.recovery.WitnessProgramCode
-import optimization.linear_programming.recovery.BankRead
-import optimization.linear_programming.ram.FrameHeaders
-import optimization.linear_programming.ram.CallableReentrant
-import optimization.linear_programming.ram.CallableOddCalls
+import Optimization.LinearProgramming.Recovery.WitnessProgramCode
+import Optimization.LinearProgramming.Recovery.BankRead
+import Optimization.LinearProgramming.RAM.FrameHeaders
+import Optimization.LinearProgramming.RAM.CallableReentrant
+import Optimization.LinearProgramming.RAM.CallableOddCalls
 
 /-! The finite witness subroutine and the return of its scalar coordinates to the LP caller. -/
 namespace OAI

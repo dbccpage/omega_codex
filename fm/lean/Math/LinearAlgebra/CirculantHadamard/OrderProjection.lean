@@ -1,5 +1,5 @@
-import linear_algebra.circulant_hadamard.CyclicNorm
-import linear_algebra.circulant_hadamard.ProjectionCoefficients
+import LinearAlgebra.CirculantHadamard.CyclicNorm
+import LinearAlgebra.CirculantHadamard.ProjectionCoefficients
 import Mathlib.GroupTheory.Index
 import Mathlib.Algebra.Ring.Int.Parity
 import Mathlib.Tactic.NormNum

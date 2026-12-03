@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.GroebnerElimination
+import AlgebraicGeometry.HilbertScheme.Presentations.GroebnerElimination
 
 /-! # Weighted Rename -/
 

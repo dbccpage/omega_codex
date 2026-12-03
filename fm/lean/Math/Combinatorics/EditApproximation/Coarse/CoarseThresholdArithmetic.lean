@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.coarse.CoarseGridArithmetic
-import combinatorics.edit_approximation.binary.BinaryAffineGuard
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Coarse.CoarseGridArithmetic
+import Combinatorics.EditApproximation.Binary.BinaryAffineGuard
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,6 +1,6 @@
-import hierarchy.DescentMixedPrivateRoots
-import hierarchy.DescentPackedVenueOrdinals
-import hierarchy.DescentCoarseCoordinates
+import Hierarchy.DescentMixedPrivateRoots
+import Hierarchy.DescentPackedVenueOrdinals
+import Hierarchy.DescentCoarseCoordinates
 
 namespace OAI
 /-! # Presence of a good-base ticket from its true selected depth and one old stencil bit -/

@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.SignWirePublicPorts
-import optimization.linear_programming.compression.SignWireHighShell
-import optimization.linear_programming.compression.SignWireCallback
+import Optimization.LinearProgramming.Compression.SignWirePublicPorts
+import Optimization.LinearProgramming.Compression.SignWireHighShell
+import Optimization.LinearProgramming.Compression.SignWireCallback
 
 /-! Public scalar-bit decoding and reply writes preserve the finite numerical
 window of an arbitrary ordered field when packet storage sits beyond it. -/

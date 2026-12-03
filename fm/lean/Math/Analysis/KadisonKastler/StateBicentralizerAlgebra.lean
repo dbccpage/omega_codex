@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.StateBicentralizerStar
+import Analysis.KadisonKastler.StateBicentralizerStar
 
 namespace OAI
 

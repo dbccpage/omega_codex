@@ -1,8 +1,8 @@
-import number_theory.ostmann.arithmetic.MovingPatternMixedIntegralCRT
-import number_theory.ostmann.arithmetic.MovingPatternArithmeticData
-import number_theory.ostmann.arithmetic.MovingSupportedSeparatedDiagonalRate
-import number_theory.ostmann.arithmetic.MovingHarmonicSupport
-import number_theory.ostmann.arithmetic.MovingLeafAmplitude
+import NumberTheory.Ostmann.Arithmetic.MovingPatternMixedIntegralCRT
+import NumberTheory.Ostmann.Arithmetic.MovingPatternArithmeticData
+import NumberTheory.Ostmann.Arithmetic.MovingSupportedSeparatedDiagonalRate
+import NumberTheory.Ostmann.Arithmetic.MovingHarmonicSupport
+import NumberTheory.Ostmann.Arithmetic.MovingLeafAmplitude
 
 namespace OAI
 

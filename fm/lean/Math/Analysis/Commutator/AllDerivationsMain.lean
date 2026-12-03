@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.DerivationBoundTransfer
-import analysis.commutator.StableUniversalAssembly
+import Analysis.Commutator.DerivationBoundTransfer
+import Analysis.Commutator.StableUniversalAssembly
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TracialMatrixInjectivity
-import analysis.kadison_kastler.OriginalIrreducibleSubfactor
+import Analysis.KadisonKastler.TracialMatrixInjectivity
+import Analysis.KadisonKastler.OriginalIrreducibleSubfactor
 
 namespace OAI
 

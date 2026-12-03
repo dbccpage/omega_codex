@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.GradientTensorCoordinates
-import algebraic_geometry.divisor_class.chern.TensorMetricRe
+import AlgebraicGeometry.DivisorClass.Chern.GradientTensorCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.TensorMetricRe
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 /-! # Gradient Tensor Coefficient -/

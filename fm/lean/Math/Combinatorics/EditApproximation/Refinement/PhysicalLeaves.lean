@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.refinement.StageWarmup
+import Combinatorics.EditApproximation.Refinement.StageWarmup
 
 namespace OAI
 

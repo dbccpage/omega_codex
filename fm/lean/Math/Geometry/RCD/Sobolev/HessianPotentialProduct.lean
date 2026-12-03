@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.HessianActionProduct
+import Geometry.RCD.Sobolev.HessianActionProduct
 
 namespace OAI
 

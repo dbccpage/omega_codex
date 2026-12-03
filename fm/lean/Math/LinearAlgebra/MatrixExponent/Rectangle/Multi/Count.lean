@@ -5,12 +5,12 @@ import Mathlib.Algebra.Order.Ring.Int
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Order.Preorder.Finite
 import Mathlib.Data.Fintype.Perm
-import linear_algebra.matrix_exponent.rectangle.profile.Pairing
+import LinearAlgebra.MatrixExponent.Rectangle.Profile.Pairing
 import Mathlib.Data.Sym.Card
 import Mathlib.Algebra.MonoidAlgebra.Basic
 import Mathlib.Basic.NNReal.Basic
-import linear_algebra.matrix_exponent.spectral.Path
-import linear_algebra.matrix_exponent.prices.Chord
+import LinearAlgebra.MatrixExponent.Spectral.Path
+import LinearAlgebra.MatrixExponent.Prices.Chord
 
 /-! # The volume correction per variable -/
 

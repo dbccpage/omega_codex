@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.StationarityDensity
+import Analysis.BernoulliCone.StationarityDensity
 
 namespace OAI
 

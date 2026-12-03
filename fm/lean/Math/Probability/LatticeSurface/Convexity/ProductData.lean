@@ -1,7 +1,7 @@
 import Mathlib
-import probability.lattice_surface.convexity.ProductGraph
-import probability.lattice_surface.convexity.ProductVolume
-import probability.lattice_surface.dynamics.ShiftData
+import Probability.LatticeSurface.Convexity.ProductGraph
+import Probability.LatticeSurface.Convexity.ProductVolume
+import Probability.LatticeSurface.Dynamics.ShiftData
 
 namespace OAI
 

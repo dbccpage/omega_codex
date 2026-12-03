@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.EllipticRecovery
-import analysis.pde.dirichlet.NormalRemainder
+import Analysis.PDE.Elliptic.Boundary.EllipticRecovery
+import Analysis.PDE.Dirichlet.NormalRemainder
 
 /-! Tangential and mixed bilinear bounds give an operator-norm bound for
 the remainder after removing the unknown normal-normal coefficient. -/

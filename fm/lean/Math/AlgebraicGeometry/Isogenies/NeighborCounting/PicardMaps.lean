@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.Data
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.Data
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.BaseChange
 
 /-! # Picard Maps -/
 

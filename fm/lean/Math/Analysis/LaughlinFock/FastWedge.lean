@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.RationalWedge
+import Analysis.LaughlinFock.RationalWedge
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.parisi_finite.OrdinaryInverseSpecial
-import probability.parisi_finite.RestrictLeft
+import Probability.ParisiFinite.OrdinaryInverseSpecial
+import Probability.ParisiFinite.RestrictLeft
 
 namespace OAI
 

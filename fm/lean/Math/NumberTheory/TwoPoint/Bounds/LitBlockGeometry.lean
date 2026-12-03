@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.ColumnWordSlices
-import number_theory.two_point.bounds.LowRankColumnEncoding
+import NumberTheory.TwoPoint.Walks.ColumnWordSlices
+import NumberTheory.TwoPoint.Bounds.LowRankColumnEncoding
 
 namespace OAI
 

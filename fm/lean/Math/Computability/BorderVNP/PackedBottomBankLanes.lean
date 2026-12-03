@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBottomBankWitness
+import Computability.BorderVNP.PackedBottomBankWitness
 
 /-! # Physical reading criteria for the forced part of a padded private slab -/
 

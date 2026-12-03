@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.CorrelatedAlternatingHaar
-import group_theory.polycyclic_recognition.algebra.AlternatingWordOrder
+import GroupTheory.PolycyclicRecognition.Analysis.CorrelatedAlternatingHaar
+import GroupTheory.PolycyclicRecognition.Algebra.AlternatingWordOrder
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.SourceFarGramReduction
-import analysis.lipschitz_hilbert.trees.SourceReferenceWeightedMaximal
+import Analysis.LipschitzHilbert.Geometry.SourceFarGramReduction
+import Analysis.LipschitzHilbert.Trees.SourceReferenceWeightedMaximal
 
 namespace OAI
 

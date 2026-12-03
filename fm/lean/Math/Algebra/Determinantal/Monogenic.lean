@@ -1,4 +1,4 @@
-import algebra.determinantal.FiberDimension
+import Algebra.Determinantal.FiberDimension
 
 namespace OAI
 

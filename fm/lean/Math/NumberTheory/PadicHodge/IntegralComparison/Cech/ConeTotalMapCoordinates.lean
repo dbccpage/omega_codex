@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.ConeNaturality
-import algebraic_geometry.crystalline.cohomology.cech.TotalQuasiIso
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.ConeNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.TotalQuasiIso
 
 /-! # Cone Total Map Coordinates -/
 

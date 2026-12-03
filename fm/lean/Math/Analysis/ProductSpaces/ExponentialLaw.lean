@@ -1,4 +1,4 @@
-import analysis.product_spaces.GaussianBounds
+import Analysis.ProductSpaces.GaussianBounds
 
 namespace OAI
 

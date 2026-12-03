@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsCopyIncidence
-import computability.vpvnp.CompressorSlotOutputLayout
+import Computability.VPVNP.CompressorRecordsCopyIncidence
+import Computability.VPVNP.CompressorSlotOutputLayout
 
 /-!
 # Address bounds for copying the shrinking incidence directory

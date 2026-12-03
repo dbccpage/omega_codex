@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.WeilCharacterTransport
-import algebraic_geometry.abelian_scheme.cartier_duality.WeilPairing
+import AlgebraicGeometry.Picard.PoincareBundle.WeilCharacterTransport
+import AlgebraicGeometry.AbelianScheme.CartierDuality.WeilPairing
 
 /-! # Weil Intrinsic Character -/
 

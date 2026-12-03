@@ -1,4 +1,4 @@
-import analysis.mahler.ConformalSeries
+import Analysis.Mahler.ConformalSeries
 import Mathlib.Analysis.Complex.RealDeriv
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 import Mathlib.Analysis.Calculus.Deriv.MeanValue

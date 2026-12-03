@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.CompactLimit
+import Analysis.PDE.Dirichlet.CompactLimit
 import Mathlib.Topology.ContinuousMap.Bounded.Normed
 import Mathlib.Analysis.Normed.Group.Submodule
 

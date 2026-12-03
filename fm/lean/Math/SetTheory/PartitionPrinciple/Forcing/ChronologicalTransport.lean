@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.BinaryTiles
+import SetTheory.PartitionPrinciple.Geometry.BinaryTiles
 
 namespace OAI
 

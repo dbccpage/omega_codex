@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.fermion.WickFields
-import linear_algebra.spectral_books.fermion.WickHomogeneous
-import linear_algebra.spectral_books.fermion.WickFinite
+import LinearAlgebra.SpectralBooks.Fermion.WickFields
+import LinearAlgebra.SpectralBooks.Fermion.WickHomogeneous
+import LinearAlgebra.SpectralBooks.Fermion.WickFinite
 
 /-! # Stabilization of normal products on finite Fock spaces -/
 

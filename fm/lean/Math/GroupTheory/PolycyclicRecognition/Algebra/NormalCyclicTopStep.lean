@@ -1,8 +1,8 @@
-import group_theory.polycyclic_recognition.finiteness.CyclicInvariantTopHomology
-import group_theory.polycyclic_recognition.algebra.InvariantTopTwist
-import group_theory.polycyclic_recognition.algebra.RationalLineProperties
-import group_theory.polycyclic_recognition.finiteness.NestedNormalHomology
-import group_theory.polycyclic_recognition.finiteness.HomologyBoundTransport
+import GroupTheory.PolycyclicRecognition.Finiteness.CyclicInvariantTopHomology
+import GroupTheory.PolycyclicRecognition.Algebra.InvariantTopTwist
+import GroupTheory.PolycyclicRecognition.Algebra.RationalLineProperties
+import GroupTheory.PolycyclicRecognition.Finiteness.NestedNormalHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.HomologyBoundTransport
 
 namespace OAI
 

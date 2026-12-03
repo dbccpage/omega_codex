@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.CircuitParallel
-import linear_algebra.finite_fourier.LayerSynchronization
-import linear_algebra.finite_fourier.ScalarDescent
+import LinearAlgebra.FiniteFourier.CircuitParallel
+import LinearAlgebra.FiniteFourier.LayerSynchronization
+import LinearAlgebra.FiniteFourier.ScalarDescent
 import Mathlib.Algebra.Order.Floor.Div
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 

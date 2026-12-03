@@ -1,6 +1,6 @@
-import computability.vpvnp.FixedNativeProgram
-import computability.vpvnp.PaperPairParameters
-import computability.vpvnp.LiveProgramWordFit
+import Computability.VPVNP.FixedNativeProgram
+import Computability.VPVNP.PaperPairParameters
+import Computability.VPVNP.LiveProgramWordFit
 
 /-!
 # A common word-capacity threshold for the literal program

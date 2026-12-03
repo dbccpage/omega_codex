@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISAFragmentArena
+import Computability.BorderVNP.RoutingISAFragmentArena
 
 /-! # Machine word bounds for the fragment writer's control table -/
 

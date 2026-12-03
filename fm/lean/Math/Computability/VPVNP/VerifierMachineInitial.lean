@@ -1,5 +1,5 @@
-import computability.bin_packing.cook_levin.ConfigIndex
-import computability.vpvnp.VerifierMachineSimulation
+import Computability.BinPacking.CookLevin.ConfigIndex
+import Computability.VPVNP.VerifierMachineSimulation
 
 /-!
 # Loading the coefficient machine's Boolean registers

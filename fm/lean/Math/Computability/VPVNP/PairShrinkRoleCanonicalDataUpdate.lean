@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkRoleCanonicalPacketFits
-import computability.vpvnp.PairShrinkSiteInitialPackets
-import computability.vpvnp.PairShrinkRoleCanonicalUpdate
+import Computability.VPVNP.PairShrinkRoleCanonicalPacketFits
+import Computability.VPVNP.PairShrinkSiteInitialPackets
+import Computability.VPVNP.PairShrinkRoleCanonicalUpdate
 
 /-!
 # The shrinking row update from its published site and popped parent

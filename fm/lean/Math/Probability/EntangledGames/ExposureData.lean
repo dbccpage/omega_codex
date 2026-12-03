@@ -1,4 +1,4 @@
-import probability.entangled_games.FreshStates
+import Probability.EntangledGames.FreshStates
 
 namespace OAI
 

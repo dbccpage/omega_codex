@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.IntegerExtensionHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.IntegerExtensionHomology
 
 namespace OAI
 

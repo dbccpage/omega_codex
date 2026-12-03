@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryPairKernelReplacementPointwise
+import NumberTheory.Ostmann.Arithmetic.HistoryPairKernelReplacementPointwise
 
 namespace OAI
 

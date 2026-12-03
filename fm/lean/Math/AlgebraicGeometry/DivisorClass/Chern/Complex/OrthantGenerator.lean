@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.OrthantCircleNormalization
-import algebraic_geometry.cycle_class.geometric.ComplexLocalTopHomology
+import AlgebraicGeometry.DivisorClass.Chern.OrthantCircleNormalization
+import AlgebraicGeometry.CycleClass.Geometric.ComplexLocalTopHomology
 
 /-! # Orthant Generator -/
 

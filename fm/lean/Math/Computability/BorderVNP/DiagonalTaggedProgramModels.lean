@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTagProgramRead
+import Computability.BorderVNP.DiagonalTagProgramRead
 
 /-! # Original work predicates along the actual embeddings of retained sites -/
 

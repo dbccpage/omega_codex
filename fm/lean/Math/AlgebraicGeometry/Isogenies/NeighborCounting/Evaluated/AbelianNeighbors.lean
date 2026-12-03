@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.KernelModels
-import algebraic_geometry.isogenies.neighbor_counting.ModeledAbelian
-import algebraic_geometry.abelian_scheme.isogeny_quotient.BlockStability
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.KernelModels
+import AlgebraicGeometry.Isogenies.NeighborCounting.ModeledAbelian
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.BlockStability
 
 /-! # Abelian Neighbors -/
 

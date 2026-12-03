@@ -1,8 +1,8 @@
-import probability.free_ising.estimates.BoundedAverageConcentration
-import probability.free_ising.gaussian.InwardGaussianCutMean
-import probability.free_ising.gaussian.InwardProducts
-import probability.free_ising.trees.CutLevelConcentration
-import probability.free_ising.trees.InwardCutProducts
+import Probability.FreeIsing.Estimates.BoundedAverageConcentration
+import Probability.FreeIsing.Gaussian.InwardGaussianCutMean
+import Probability.FreeIsing.Gaussian.InwardProducts
+import Probability.FreeIsing.Trees.CutLevelConcentration
+import Probability.FreeIsing.Trees.InwardCutProducts
 
 namespace OAI
 

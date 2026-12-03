@@ -1,5 +1,5 @@
-import hierarchy.DescentBaseDepthLayout
-import hierarchy.DescentMeasuredBaseGeometry
+import Hierarchy.DescentBaseDepthLayout
+import Hierarchy.DescentMeasuredBaseGeometry
 
 namespace OAI
 /-! # Readback of every computed base depth from the old physical census

@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorSliceRAM
+import Computability.VPVNP.CompressorSliceRAM
 
 /-!
 # Indexing the copy records incident to each field

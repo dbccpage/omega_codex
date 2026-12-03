@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.reference_universal.FieldMarking
-import representation_theory.theta.geometric.relative.FieldEquiv
-import representation_theory.theta.geometric.intrinsic.HolomorphicTransport
+import RepresentationTheory.Theta.Geometric.ReferenceUniversal.FieldMarking
+import RepresentationTheory.Theta.Geometric.Relative.FieldEquiv
+import RepresentationTheory.Theta.Geometric.Intrinsic.HolomorphicTransport
 
 /-! # Transported Field Marking -/
 

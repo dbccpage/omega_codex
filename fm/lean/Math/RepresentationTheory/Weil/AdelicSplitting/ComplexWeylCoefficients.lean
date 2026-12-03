@@ -1,7 +1,7 @@
-import representation_theory.weil.adelic_splitting.ComplexPartialFourier
-import representation_theory.weil.adelic_splitting.ComplexTemperate
-import representation_theory.weil.unitary_splitting.RealWeylCoefficients
-import representation_theory.weil.adelic_splitting.ArchimedeanCharacters
+import RepresentationTheory.Weil.AdelicSplitting.ComplexPartialFourier
+import RepresentationTheory.Weil.AdelicSplitting.ComplexTemperate
+import RepresentationTheory.Weil.UnitarySplitting.RealWeylCoefficients
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanCharacters
 
 /-! # Complex Weyl Coefficients -/
 

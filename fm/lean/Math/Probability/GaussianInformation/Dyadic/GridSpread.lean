@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.dyadic.Covers
+import Probability.GaussianInformation.Dyadic.Covers
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Set

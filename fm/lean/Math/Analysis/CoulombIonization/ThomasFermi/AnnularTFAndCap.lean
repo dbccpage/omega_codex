@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.dInverseLocalTF
+import Analysis.CoulombIonization.ThomasFermi.dInverseLocalTF
 
 namespace OAI
 

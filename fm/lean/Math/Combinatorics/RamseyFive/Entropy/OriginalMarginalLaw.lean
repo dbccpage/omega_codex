@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.LevelTreeTrims
+import Combinatorics.RamseyFive.Entropy.LevelTreeTrims
 
 namespace OAI
 

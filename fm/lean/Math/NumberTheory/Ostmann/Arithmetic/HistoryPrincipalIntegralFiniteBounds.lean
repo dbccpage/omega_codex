@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPrincipalIntegralBoundsBasic
-import number_theory.ostmann.arithmetic.HistoryPrincipalIntegralFiniteSum
+import NumberTheory.Ostmann.Arithmetic.HistoryPrincipalIntegralBoundsBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryPrincipalIntegralFiniteSum
 
 namespace OAI
 

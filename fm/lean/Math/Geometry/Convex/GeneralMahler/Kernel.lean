@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.Entropy
-import geometry.convex.general_mahler.hermite.H
+import Geometry.Convex.GeneralMahler.Entropy
+import Geometry.Convex.GeneralMahler.Hermite.H
 
 namespace OAI
 /-! Kernel integrations for §04. Plane is Euclidean pair (with product

@@ -1,5 +1,5 @@
-import combinatorics.matrix_removal.Host
-import combinatorics.matrix_removal.CopyBoundFixed
+import Combinatorics.MatrixRemoval.Host
+import Combinatorics.MatrixRemoval.CopyBoundFixed
 
 namespace OAI
 

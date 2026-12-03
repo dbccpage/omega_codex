@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.BoundaryFormEvaluation
+import MathematicalPhysics.DefocusingNLS.Certificates.BoundaryFormEvaluation
 
 namespace OAI
 

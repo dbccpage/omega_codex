@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaCompletedLow
-import number_theory.cubic_moment.transform.MetaplecticShortInverse
-import number_theory.cubic_moment.theta.CubicThetaCenteredLow
+import NumberTheory.CubicMoment.Theta.CubicThetaCompletedLow
+import NumberTheory.CubicMoment.Transform.MetaplecticShortInverse
+import NumberTheory.CubicMoment.Theta.CubicThetaCenteredLow
 
 namespace OAI
 

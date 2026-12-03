@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.StarCoupling
-import geometry.hyperbolic_groups.Distinct
-import geometry.hyperbolic_groups.StarError
+import Geometry.HyperbolicGroups.StarCoupling
+import Geometry.HyperbolicGroups.Distinct
+import Geometry.HyperbolicGroups.StarError
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedOperandWriter
-import hierarchy.DescentOperandSeedColumns
-import hierarchy.DescentSeedInitialRoster
+import Hierarchy.DescentSeedOperandWriter
+import Hierarchy.DescentOperandSeedColumns
+import Hierarchy.DescentSeedInitialRoster
 
 namespace OAI
 

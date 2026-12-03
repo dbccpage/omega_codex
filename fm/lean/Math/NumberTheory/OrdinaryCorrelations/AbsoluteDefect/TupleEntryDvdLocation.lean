@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.MixedWeight
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.MixedWeight
 
 namespace OAI
 

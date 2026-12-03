@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ProjectionStrataSynthesis
-import analysis.kadison_kastler.IsometryRangeCoordinates
+import Analysis.KadisonKastler.ProjectionStrataSynthesis
+import Analysis.KadisonKastler.IsometryRangeCoordinates
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.energy.CanonicalUniformReference
-import number_theory.dirichlet_l.moments.FirstAmplifiedPaidAdmission
-import number_theory.dirichlet_l.energy.AmplifiedRayDictionary
+import NumberTheory.DirichletL.Energy.CanonicalUniformReference
+import NumberTheory.DirichletL.Moments.FirstAmplifiedPaidAdmission
+import NumberTheory.DirichletL.Energy.AmplifiedRayDictionary
 
 namespace OAI
 

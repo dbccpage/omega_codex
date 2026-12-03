@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ParameterPullbackIsoComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.MorphismBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ParameterPullbackIsoComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.MorphismBaseChange
 
 /-! # Base Map Morphism Equality -/
 

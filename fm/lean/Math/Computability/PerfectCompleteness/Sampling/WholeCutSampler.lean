@@ -1,7 +1,7 @@
-import computability.perfect_completeness.construction.CutChildGrouping
-import computability.perfect_completeness.sampling.CutSamplerRefinement
-import computability.perfect_completeness.sampling.RationalFiniteLawLemmas
-import computability.perfect_completeness.sampling.WholeArraySampler
+import Computability.PerfectCompleteness.Construction.CutChildGrouping
+import Computability.PerfectCompleteness.Sampling.CutSamplerRefinement
+import Computability.PerfectCompleteness.Sampling.RationalFiniteLawLemmas
+import Computability.PerfectCompleteness.Sampling.WholeArraySampler
 
 namespace OAI
 

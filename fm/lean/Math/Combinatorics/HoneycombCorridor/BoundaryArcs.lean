@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.BoundaryContainment
-import combinatorics.honeycomb_corridor.CycleSplice
+import Combinatorics.HoneycombCorridor.BoundaryContainment
+import Combinatorics.HoneycombCorridor.CycleSplice
 
 namespace OAI
 

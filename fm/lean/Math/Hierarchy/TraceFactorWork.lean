@@ -1,7 +1,7 @@
-import hierarchy.TraceDistributionScale
-import three_flat.diagonal.HistoryStageCharges
-import three_flat.ram.ContractionGuess
-import three_flat.ram.ContractionReturns
+import Hierarchy.TraceDistributionScale
+import ThreeFlat.Diagonal.HistoryStageCharges
+import ThreeFlat.RAM.ContractionGuess
+import ThreeFlat.RAM.ContractionReturns
 
 namespace OAI
 /-! # Work of one selected history of compiled trace factors

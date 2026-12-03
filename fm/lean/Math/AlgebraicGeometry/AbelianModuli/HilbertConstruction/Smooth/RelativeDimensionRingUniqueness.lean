@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.NontrivialBasicLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NontrivialBasicLocalization
 import Mathlib.RingTheory.RingHom.StandardSmooth
 import Mathlib.RingTheory.RingHom.Locally
 import Mathlib.RingTheory.Smooth.StandardSmoothCotangent

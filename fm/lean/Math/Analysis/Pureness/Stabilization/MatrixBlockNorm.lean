@@ -1,4 +1,4 @@
-import analysis.pureness.stabilization.MatrixBlock
+import Analysis.Pureness.Stabilization.MatrixBlock
 
 namespace OAI
 noncomputable section

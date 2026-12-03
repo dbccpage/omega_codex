@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.DivisorNoncubeDyadic
-import number_theory.cubic_moment.angular.AngularDivisorNoncubeAnnulus
-import number_theory.cubic_moment.estimates.PoissonDyadicSum
+import NumberTheory.CubicMoment.Estimates.DivisorNoncubeDyadic
+import NumberTheory.CubicMoment.Angular.AngularDivisorNoncubeAnnulus
+import NumberTheory.CubicMoment.Estimates.PoissonDyadicSum
 
 namespace OAI
 

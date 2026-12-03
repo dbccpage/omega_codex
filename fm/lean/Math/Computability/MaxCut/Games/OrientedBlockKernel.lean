@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.RowErasureSliceQuotient
-import computability.max_cut.games.OrientationVectors
+import Computability.MaxCut.Games.RowErasureSliceQuotient
+import Computability.MaxCut.Games.OrientationVectors
 
 namespace OAI
 

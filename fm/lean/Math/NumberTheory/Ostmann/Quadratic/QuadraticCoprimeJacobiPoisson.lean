@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticPrimitivePoisson
-import number_theory.ostmann.quadratic.QuadraticCoprimePoisson
+import NumberTheory.Ostmann.Quadratic.QuadraticPrimitivePoisson
+import NumberTheory.Ostmann.Quadratic.QuadraticCoprimePoisson
 
 namespace OAI
 

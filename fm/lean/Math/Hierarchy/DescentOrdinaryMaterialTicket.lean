@@ -1,8 +1,8 @@
-import hierarchy.DescentOrdinaryRawRankFields
-import hierarchy.DescentOrdinaryDonorMaterial
-import hierarchy.DescentOrdinaryDonorRankDirectory
-import hierarchy.DescentDonorChartTables
-import hierarchy.DescentStaticTablePages
+import Hierarchy.DescentOrdinaryRawRankFields
+import Hierarchy.DescentOrdinaryDonorMaterial
+import Hierarchy.DescentOrdinaryDonorRankDirectory
+import Hierarchy.DescentDonorChartTables
+import Hierarchy.DescentStaticTablePages
 
 namespace OAI
 /-! The source-ticket high digit comes from the reverse-path rank table in the original donor rack. -/

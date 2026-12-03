@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.exterior.Jet
+import MathematicalPhysics.Transonic.Exterior.Jet
 
 namespace OAI
 

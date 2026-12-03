@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.SobolevBound
+import Analysis.LiebThirring.SobolevBound
 
 namespace OAI
 

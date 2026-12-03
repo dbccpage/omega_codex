@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISASignedPhysicalRoomRate
-import computability.border_vnp.RoutingISASignedPhysicalRoomReader
-import computability.border_vnp.RoutingISASignedPhysicalRoomSeed
+import Computability.BorderVNP.RoutingISASignedPhysicalRoomRate
+import Computability.BorderVNP.RoutingISASignedPhysicalRoomReader
+import Computability.BorderVNP.RoutingISASignedPhysicalRoomSeed
 
 /-! # The complete selected signed-task address space on the joint diagonal schedule -/
 

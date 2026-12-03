@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideNumberedBranchRoles
-import hierarchy.TaggedWideFundedBoundary
-import hierarchy.TaggedWideFundedCursorRows
-import hierarchy.TaggedWireFundedContinuation
+import Hierarchy.TaggedWideNumberedBranchRoles
+import Hierarchy.TaggedWideFundedBoundary
+import Hierarchy.TaggedWideFundedCursorRows
+import Hierarchy.TaggedWireFundedContinuation
 
 namespace OAI
 /-! # The original site-bit placements of a complete signed categorical path -/

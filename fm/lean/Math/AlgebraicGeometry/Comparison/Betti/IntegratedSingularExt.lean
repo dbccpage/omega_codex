@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.IntegrationCocycleNormalization
-import algebraic_geometry.comparison.betti.SingularExtNaturality
+import AlgebraicGeometry.Comparison.Betti.IntegrationCocycleNormalization
+import AlgebraicGeometry.Comparison.Betti.SingularExtNaturality
 
 /-! # Integrated Singular Ext -/
 

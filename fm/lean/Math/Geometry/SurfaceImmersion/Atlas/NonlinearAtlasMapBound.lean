@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.NonlinearAtlasAnsatz
+import Geometry.SurfaceImmersion.Atlas.NonlinearAtlasAnsatz
 
 namespace OAI
 

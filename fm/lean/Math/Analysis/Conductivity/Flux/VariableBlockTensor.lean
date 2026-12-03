@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.flux.PhysicalBlockTensor
-import analysis.conductivity.flux.VariableCollarTensor
+import Analysis.Conductivity.Flux.PhysicalBlockTensor
+import Analysis.Conductivity.Flux.VariableCollarTensor
 
 namespace OAI
 

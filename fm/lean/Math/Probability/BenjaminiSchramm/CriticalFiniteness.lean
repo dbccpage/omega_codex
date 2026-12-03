@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.PhaseInput
-import probability.critical_percolation.criticality.LayerContradiction
+import Probability.BenjaminiSchramm.PhaseInput
+import Probability.CriticalPercolation.Criticality.LayerContradiction
 
 namespace OAI
 

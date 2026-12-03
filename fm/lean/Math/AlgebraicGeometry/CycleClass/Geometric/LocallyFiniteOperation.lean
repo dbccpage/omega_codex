@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteCompact
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteCompact
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 import Mathlib.Data.Set.Finite.Lattice
 

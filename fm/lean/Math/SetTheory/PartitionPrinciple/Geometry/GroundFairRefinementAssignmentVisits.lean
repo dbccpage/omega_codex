@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.GroundFlatCarrierSequences
-import set_theory.partition_principle.transfinite.FairPreparationBirthPersistence
-import set_theory.partition_principle.transfinite.GroundRecursiveRowCompleteProjection
+import SetTheory.PartitionPrinciple.Definability.GroundFlatCarrierSequences
+import SetTheory.PartitionPrinciple.Transfinite.FairPreparationBirthPersistence
+import SetTheory.PartitionPrinciple.Transfinite.GroundRecursiveRowCompleteProjection
 
 namespace OAI
 

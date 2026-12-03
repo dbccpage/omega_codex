@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.HessianTrace
+import Analysis.PDE.Elliptic.HessianTrace
 
 open InnerProductSpace
 noncomputable section

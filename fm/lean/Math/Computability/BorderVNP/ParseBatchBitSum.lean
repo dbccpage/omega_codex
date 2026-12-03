@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchBitsQuery
-import computability.border_vnp.ParseBatchWeights
+import Computability.BorderVNP.ParseBatchBitsQuery
+import Computability.BorderVNP.ParseBatchWeights
 
 /-! # Lemma 2.3's weighted contraction over the actual guessed record bits -/
 

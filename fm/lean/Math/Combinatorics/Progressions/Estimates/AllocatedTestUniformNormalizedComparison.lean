@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedTestUniformCoarseJointStatement
+import Combinatorics.Progressions.Estimates.AllocatedTestUniformCoarseJointStatement
 
 namespace OAI
 

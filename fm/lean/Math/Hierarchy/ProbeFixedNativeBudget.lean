@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedCatalogueBudget
-import hierarchy.ProbeFixedOriginalPrice
-import hierarchy.ProbeFixedEventCosts
-import hierarchy.ProbeFixedBirthFees
+import Hierarchy.ProbeFixedCatalogueBudget
+import Hierarchy.ProbeFixedOriginalPrice
+import Hierarchy.ProbeFixedEventCosts
+import Hierarchy.ProbeFixedBirthFees
 
 namespace OAI
 /-! # The actual fixed chart's terminal paid-link and residual-stock inequality -/

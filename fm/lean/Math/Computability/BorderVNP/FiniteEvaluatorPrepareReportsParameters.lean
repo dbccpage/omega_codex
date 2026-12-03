@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteEvaluatorPrepareReportsSources
+import Computability.BorderVNP.FiniteEvaluatorPrepareReportsSources
 
 /-! # The seven finite task parameters from the sorted geometry and real report image
 

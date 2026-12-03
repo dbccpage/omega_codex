@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.CounterLoops
-import algorithms.subexponential_sat.sqrt_log_space.Counters
-import algorithms.subexponential_sat.sqrt_log_space.HeadSumProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CounterLoops
+import Algorithms.SubexponentialSAT.SqrtLogSpace.Counters
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadSumProgram
 
 /-! Sharp storage bounds for binary head-assignment controllers. Only the
 counter's retained word length enters the local controller budget; every other

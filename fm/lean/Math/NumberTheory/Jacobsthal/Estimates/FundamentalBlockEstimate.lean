@@ -2,7 +2,7 @@ import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Tactic
-import number_theory.jacobsthal.primes.PrimeDensityBlocks
+import NumberTheory.Jacobsthal.Primes.PrimeDensityBlocks
 
 namespace OAI
 

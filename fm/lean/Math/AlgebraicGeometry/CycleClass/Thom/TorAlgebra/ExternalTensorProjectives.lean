@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.TensorOverBaseProjectives
-import algebraic_geometry.cycle_class.thom.tor_algebra.TensorModel
-import algebraic_geometry.cycle_class.thom.tensor.ProductRightAlgebra
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.TensorOverBaseProjectives
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.TensorModel
+import AlgebraicGeometry.CycleClass.Thom.Tensor.ProductRightAlgebra
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 
 /-! # External Tensor Projectives -/

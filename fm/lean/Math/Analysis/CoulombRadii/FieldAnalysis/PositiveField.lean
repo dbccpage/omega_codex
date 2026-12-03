@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.BallTrial
-import analysis.coulomb_radii.packets.ScaledWindow
-import analysis.coulomb_radii.form_domain.FieldOptimization
+import Analysis.CoulombRadii.FormDomain.BallTrial
+import Analysis.CoulombRadii.Packets.ScaledWindow
+import Analysis.CoulombRadii.FormDomain.FieldOptimization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.ProductChartVolume
-import geometry.nodal_sets.charts.TargetChartBasis
+import Geometry.NodalSets.Charts.ProductChartVolume
+import Geometry.NodalSets.Charts.TargetChartBasis
 
 namespace OAI
 

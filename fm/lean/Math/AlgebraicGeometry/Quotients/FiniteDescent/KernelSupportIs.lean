@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.ProjectiveDual
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectiveDual
 import Mathlib.LinearAlgebra.TensorProduct.RightExactness
 import Mathlib.RingTheory.LocalRing.Module
 import Mathlib.RingTheory.Spectrum.Prime.Module

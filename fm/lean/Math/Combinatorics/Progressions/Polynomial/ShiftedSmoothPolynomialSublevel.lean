@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.ShiftedSmoothFiniteGridLaw
+import Combinatorics.Progressions.Sampling.ShiftedSmoothFiniteGridLaw
 
 namespace OAI
 

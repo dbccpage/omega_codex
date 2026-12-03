@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ScalarDolbeaultCommutation
-import algebraic_geometry.divisor_class.chern.ParametricCauchyLocalPrimitive
+import AlgebraicGeometry.DivisorClass.Chern.ScalarDolbeaultCommutation
+import AlgebraicGeometry.DivisorClass.Chern.ParametricCauchyLocalPrimitive
 
 /-! # Product Dolbeault Derivatives -/
 

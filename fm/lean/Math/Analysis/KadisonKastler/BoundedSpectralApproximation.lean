@@ -1,5 +1,5 @@
-import analysis.factor_generation.SpectralApproximation
-import analysis.kadison_kastler.PublishedTypeIIIProjection
+import Analysis.FactorGeneration.SpectralApproximation
+import Analysis.KadisonKastler.PublishedTypeIIIProjection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.EmpiricalSpectralLaw
+import Probability.InvariantIsing.Spectral.EmpiricalSpectralLaw
 
 namespace OAI
 

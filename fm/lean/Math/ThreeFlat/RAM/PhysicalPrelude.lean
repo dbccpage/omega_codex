@@ -1,8 +1,8 @@
-import three_flat.ram.PhysicalInputPhases
-import three_flat.ram.PhysicalImageData
-import three_flat.ram.PhysicalTraceSource
-import three_flat.ram.PhysicalFieldTable
-import three_flat.ram.PhysicalPinsInput
+import ThreeFlat.RAM.PhysicalInputPhases
+import ThreeFlat.RAM.PhysicalImageData
+import ThreeFlat.RAM.PhysicalTraceSource
+import ThreeFlat.RAM.PhysicalFieldTable
+import ThreeFlat.RAM.PhysicalPinsInput
 
 namespace OAI
 /-! # The actual six-phase H initialization procedure on a paired binary input tape -/

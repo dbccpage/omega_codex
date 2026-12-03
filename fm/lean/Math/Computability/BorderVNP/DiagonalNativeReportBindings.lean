@@ -1,9 +1,9 @@
-import computability.border_vnp.CellTeamReportCharge
-import computability.border_vnp.PackedBottomReportBundle
-import computability.border_vnp.PackedSeedCoreChoices
-import computability.border_vnp.RoutingISASignedPhysicalRoomReportRows
-import computability.border_vnp.RoutingISASignedPrepReportRows
-import computability.border_vnp.DiagonalTallyAllocatedInputsDirectory
+import Computability.BorderVNP.CellTeamReportCharge
+import Computability.BorderVNP.PackedBottomReportBundle
+import Computability.BorderVNP.PackedSeedCoreChoices
+import Computability.BorderVNP.RoutingISASignedPhysicalRoomReportRows
+import Computability.BorderVNP.RoutingISASignedPrepReportRows
+import Computability.BorderVNP.DiagonalTallyAllocatedInputsDirectory
 
 /-! # The native binding scan on arbitrary reports for the original retained sites
 

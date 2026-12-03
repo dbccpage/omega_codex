@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.BilinearKernelIdentity
-import number_theory.cubic_moment.estimates.PrimeMellinTransfer
+import NumberTheory.CubicMoment.Estimates.BilinearKernelIdentity
+import NumberTheory.CubicMoment.Estimates.PrimeMellinTransfer
 
 namespace OAI
 

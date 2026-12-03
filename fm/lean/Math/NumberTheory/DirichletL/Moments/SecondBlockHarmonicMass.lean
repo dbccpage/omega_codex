@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SecondBlockCount
-import number_theory.dirichlet_l.moments.OriginalCommonHarmonic
+import NumberTheory.DirichletL.Moments.SecondBlockCount
+import NumberTheory.DirichletL.Moments.OriginalCommonHarmonic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Data.Fintype.CardEmbedding
-import number_theory.ostmann.construction.WeightedRepeatRemoval
+import NumberTheory.Ostmann.Construction.WeightedRepeatRemoval
 
 namespace OAI
 

@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.prescribed_potential.PatchCutoffs
-import geometry.prescribed_potential.PotentialDensityDifferential
-import geometry.prescribed_potential.RealNonlinearCommutator
-import geometry.prescribed_potential.RealSobolev
-import geometry.prescribed_potential.SobolevProduct
-import geometry.prescribed_ricci.CofactorLocalization
+import Geometry.PrescribedPotential.PatchCutoffs
+import Geometry.PrescribedPotential.PotentialDensityDifferential
+import Geometry.PrescribedPotential.RealNonlinearCommutator
+import Geometry.PrescribedPotential.RealSobolev
+import Geometry.PrescribedPotential.SobolevProduct
+import Geometry.PrescribedRicci.CofactorLocalization
 
 namespace OAI
 

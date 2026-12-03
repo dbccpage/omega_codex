@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.MultiplicativeLineData
-import algebraic_geometry.picard.poincare_bundle.FramePullbackComposition
-import algebraic_geometry.isogenies.neighbor_counting.RigidifiedIso
+import AlgebraicGeometry.Picard.PoincareBundle.MultiplicativeLineData
+import AlgebraicGeometry.Picard.PoincareBundle.FramePullbackComposition
+import AlgebraicGeometry.Isogenies.NeighborCounting.RigidifiedIso
 
 /-! # Global Normalized Line Frame -/
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeTailProductMellin
-import number_theory.cubic_moment.decomposition.PrimeProductPolynomialBounds
+import NumberTheory.CubicMoment.Estimates.PrimeTailProductMellin
+import NumberTheory.CubicMoment.Decomposition.PrimeProductPolynomialBounds
 
 namespace OAI
 

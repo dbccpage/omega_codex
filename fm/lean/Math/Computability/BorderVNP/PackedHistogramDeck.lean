@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedLookup
-import computability.border_vnp.CoverDeck
+import Computability.BorderVNP.PackedLookup
+import Computability.BorderVNP.CoverDeck
 
 /-! # Circuit realizations of the deck fiber histograms
 

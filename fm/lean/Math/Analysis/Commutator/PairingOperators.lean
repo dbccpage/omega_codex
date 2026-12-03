@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.CrossingPairings
-import analysis.commutator.PairingElimination
-import analysis.commutator.TensorPermutations3
+import Analysis.Commutator.CrossingPairings
+import Analysis.Commutator.PairingElimination
+import Analysis.Commutator.TensorPermutations3
 
 namespace OAI
 

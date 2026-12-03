@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.LocalAutomorphismODEGroup2
-import analysis.symmetric_domains.NormalizedAutomorphismLimitComplete
+import Analysis.SymmetricDomains.LocalAutomorphismODEGroup2
+import Analysis.SymmetricDomains.NormalizedAutomorphismLimitComplete
 
 namespace OAI
 

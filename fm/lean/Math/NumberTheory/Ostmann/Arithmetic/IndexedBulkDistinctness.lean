@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkDistinctnessRemoval
-import number_theory.ostmann.construction.FiniteFormulaRenaming
+import NumberTheory.Ostmann.Arithmetic.BulkDistinctnessRemoval
+import NumberTheory.Ostmann.Construction.FiniteFormulaRenaming
 
 namespace OAI
 

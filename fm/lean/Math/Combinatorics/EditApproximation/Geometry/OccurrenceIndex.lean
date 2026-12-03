@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.OccurrencePrefix
-import combinatorics.edit_approximation.refinement.PhysicalInitial
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.OccurrencePrefix
+import Combinatorics.EditApproximation.Refinement.PhysicalInitial
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

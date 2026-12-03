@@ -1,5 +1,5 @@
-import hierarchy.DescentColonySelectionRAM
-import hierarchy.DescentColonyCandidateHardware
+import Hierarchy.DescentColonySelectionRAM
+import Hierarchy.DescentColonyCandidateHardware
 
 namespace OAI
 /-! # ROM, register and instruction costs of the full multiplier selection -/

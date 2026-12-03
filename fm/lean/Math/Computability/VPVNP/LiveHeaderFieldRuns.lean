@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveHeaderRuns
-import computability.vpvnp.LiveHeaderFields
+import Computability.VPVNP.LiveHeaderRuns
+import Computability.VPVNP.LiveHeaderFields
 
 /-!
 # Native payload scans of the incident cuts

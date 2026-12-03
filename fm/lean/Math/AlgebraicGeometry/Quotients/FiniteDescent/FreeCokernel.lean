@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.FlatKernelProd
+import AlgebraicGeometry.Quotients.FiniteDescent.FlatKernelProd
 import Mathlib.RingTheory.Finiteness.Basic
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 

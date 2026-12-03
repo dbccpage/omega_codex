@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.SubspaceCechD
-import algebraic_topology.de_rham.comparison.DoubleComplexMapComponents
+import AlgebraicGeometry.DivisorClass.Chern.SubspaceCechD
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexMapComponents
 
 /-! # Cech Sequence -/
 

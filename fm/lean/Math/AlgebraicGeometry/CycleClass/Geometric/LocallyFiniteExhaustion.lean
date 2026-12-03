@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.geometric.SpatialExhaustion
-import algebraic_geometry.cycle_class.geometric.LocalHomologyPresheaf
-import algebraic_geometry.cycle_class.geometric.RelativeChainCoefficients
-import algebraic_geometry.cycle_class.geometric.CoherentLifting
-import topology.euclidean.Telescope
+import AlgebraicGeometry.CycleClass.Geometric.SpatialExhaustion
+import AlgebraicGeometry.CycleClass.Geometric.LocalHomologyPresheaf
+import AlgebraicGeometry.CycleClass.Geometric.RelativeChainCoefficients
+import AlgebraicGeometry.CycleClass.Geometric.CoherentLifting
+import Topology.Euclidean.Telescope
 
 /-! # Locally Finite Exhaustion -/
 

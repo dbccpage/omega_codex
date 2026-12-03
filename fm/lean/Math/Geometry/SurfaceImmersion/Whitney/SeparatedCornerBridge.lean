@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.LocalCornerBridgeSeparation
-import geometry.surface_immersion.whitney.PathCornerNeighborhood
+import Geometry.SurfaceImmersion.Whitney.LocalCornerBridgeSeparation
+import Geometry.SurfaceImmersion.Whitney.PathCornerNeighborhood
 
 namespace OAI
 

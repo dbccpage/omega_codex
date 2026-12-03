@@ -1,6 +1,6 @@
-import dynamics.entropy_counterexample.ClockProfiles
-import dynamics.entropy_counterexample.GainCircle
-import dynamics.entropy_counterexample.C1CoordinatePullback
+import Dynamics.EntropyCounterexample.ClockProfiles
+import Dynamics.EntropyCounterexample.GainCircle
+import Dynamics.EntropyCounterexample.C1CoordinatePullback
 
 namespace OAI
 

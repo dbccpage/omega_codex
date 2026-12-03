@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticFieldFamily
+import Probability.InvariantIsing.Magnetic.MagneticFieldFamily
 
 namespace OAI
 

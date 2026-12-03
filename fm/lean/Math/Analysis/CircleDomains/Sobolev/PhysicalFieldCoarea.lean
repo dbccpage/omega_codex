@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.PhysicalLipschitzCoarea
-import analysis.circle_domains.sobolev.WeakCovectorGradient
+import Analysis.CircleDomains.Sobolev.PhysicalLipschitzCoarea
+import Analysis.CircleDomains.Sobolev.WeakCovectorGradient
 
 namespace OAI
 

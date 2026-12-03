@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.DifferentialOrder
+import AlgebraicGeometry.Resolution.Blowups.DifferentialOrder
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 import Mathlib.Algebra.Algebra.Rat
 

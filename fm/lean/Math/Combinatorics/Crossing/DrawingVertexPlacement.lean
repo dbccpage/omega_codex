@@ -1,5 +1,5 @@
-import combinatorics.crossing.DrawingPorts
-import combinatorics.crossing.VertexDiskSpokes
+import Combinatorics.Crossing.DrawingPorts
+import Combinatorics.Crossing.VertexDiskSpokes
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.ArithmeticOffDiagonalGraph
+import NumberTheory.JointDickman.Amplification.ArithmeticOffDiagonalGraph
 
 namespace OAI
 

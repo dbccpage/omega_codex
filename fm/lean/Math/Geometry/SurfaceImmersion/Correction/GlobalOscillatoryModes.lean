@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.VectorChartRead
-import geometry.surface_immersion.atlas.SupportedAtlasRestore
-import geometry.immersion.closed_surface.CrossModes
+import Geometry.SurfaceImmersion.Atlas.VectorChartRead
+import Geometry.SurfaceImmersion.Atlas.SupportedAtlasRestore
+import Geometry.Immersion.ClosedSurface.CrossModes
 
 namespace OAI
 

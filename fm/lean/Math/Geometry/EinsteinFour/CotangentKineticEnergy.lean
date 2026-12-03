@@ -1,5 +1,5 @@
-import geometry.einstein_four.CotangentHamiltonian
-import geometry.einstein_four.MetricInverseCalculus
+import Geometry.EinsteinFour.CotangentHamiltonian
+import Geometry.EinsteinFour.MetricInverseCalculus
 
 namespace OAI
 

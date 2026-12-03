@@ -1,1 +1,1 @@
-import combinatorics.honeycomb_corridor.Excursions
+import Combinatorics.HoneycombCorridor.Excursions

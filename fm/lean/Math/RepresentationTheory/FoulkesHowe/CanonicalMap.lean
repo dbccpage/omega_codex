@@ -1,6 +1,6 @@
-import representation_theory.foulkes_howe.GeneratorLift
-import representation_theory.foulkes_howe.FoulkesMultilinear
-import representation_theory.foulkes_howe.FoulkesSymmetries
+import RepresentationTheory.FoulkesHowe.GeneratorLift
+import RepresentationTheory.FoulkesHowe.FoulkesMultilinear
+import RepresentationTheory.FoulkesHowe.FoulkesSymmetries
 
 namespace OAI
 

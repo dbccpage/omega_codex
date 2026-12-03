@@ -1,8 +1,8 @@
-import analysis.irrational_rotation.rotation.RotationDecay
-import analysis.irrational_rotation.rotation.UniformRotationAverage
-import analysis.irrational_rotation.analysis.TruncatedLogIntegral
-import analysis.irrational_rotation.analysis.ExponentialDecay
-import analysis.irrational_rotation.rotation.AnalyticWeightBridge
+import Analysis.IrrationalRotation.Rotation.RotationDecay
+import Analysis.IrrationalRotation.Rotation.UniformRotationAverage
+import Analysis.IrrationalRotation.Analysis.TruncatedLogIntegral
+import Analysis.IrrationalRotation.Analysis.ExponentialDecay
+import Analysis.IrrationalRotation.Rotation.AnalyticWeightBridge
 
 namespace OAI
 

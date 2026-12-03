@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TypeIIIPrescribedRank
-import analysis.kadison_kastler.VectorSupportProjection
+import Analysis.KadisonKastler.TypeIIIPrescribedRank
+import Analysis.KadisonKastler.VectorSupportProjection
 
 namespace OAI
 

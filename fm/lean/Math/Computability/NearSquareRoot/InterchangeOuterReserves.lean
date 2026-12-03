@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangePivotBatch
-import computability.near_square_root.InterchangeBatchFrame
-import computability.near_square_root.InterchangeSpectralFibre
-import computability.near_square_root.InterchangeRepairPhysical
+import Computability.NearSquareRoot.InterchangePivotBatch
+import Computability.NearSquareRoot.InterchangeBatchFrame
+import Computability.NearSquareRoot.InterchangeSpectralFibre
+import Computability.NearSquareRoot.InterchangeRepairPhysical
 
 /-! # The two full-volume reserve strips surrounding the main spectral swap
 

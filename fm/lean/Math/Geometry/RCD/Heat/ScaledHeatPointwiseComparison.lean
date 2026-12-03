@@ -1,5 +1,5 @@
-import geometry.rcd.heat.ScaledHeatPlanComparison
-import geometry.rcd.transport.PointwisePlanComparison
+import Geometry.RCD.Heat.ScaledHeatPlanComparison
+import Geometry.RCD.Transport.PointwisePlanComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Analysis.CStarAlgebra.Unitary.Span
-import analysis.factor_generation.CornerTrace
+import Analysis.FactorGeneration.CornerTrace
 
 namespace OAI
 

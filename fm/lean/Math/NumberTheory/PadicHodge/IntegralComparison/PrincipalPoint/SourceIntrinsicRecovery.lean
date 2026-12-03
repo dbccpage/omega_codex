@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal_point.CanonicalSource
-import number_theory.padic_hodge.integral_comparison.principal_source.IntrinsicRecovery
-import number_theory.padic_hodge.integral_comparison.principal_source.ClassFixed
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalPoint.CanonicalSource
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.IntrinsicRecovery
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.ClassFixed
 
 /-! # Source Intrinsic Recovery -/
 

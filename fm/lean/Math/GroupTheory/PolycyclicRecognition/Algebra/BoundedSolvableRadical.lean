@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.DirectedDerivedSeries
+import GroupTheory.PolycyclicRecognition.Algebra.DirectedDerivedSeries
 import Mathlib.Order.Zorn
 import Mathlib.GroupTheory.QuotientGroup.Basic
 

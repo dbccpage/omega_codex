@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszIntegerKernel
-import number_theory.two_point.short_intervals.MRTSparseCofactor
+import NumberTheory.TwoPoint.Halasz.HalaszIntegerKernel
+import NumberTheory.TwoPoint.ShortIntervals.MRTSparseCofactor
 
 namespace OAI
 

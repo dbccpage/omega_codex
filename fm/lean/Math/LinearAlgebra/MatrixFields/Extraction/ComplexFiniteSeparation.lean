@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.tensors.ComplexDotPairing
+import LinearAlgebra.MatrixFields.Tensors.ComplexDotPairing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.deformation.Maps
-import algebraic_geometry.divisors.line_bundles.deformation.FiniteType
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.Maps
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.FiniteType
 import Mathlib.AlgebraicGeometry.Noetherian
 import Mathlib.Algebra.MonoidAlgebra.NoZeroDivisors
 

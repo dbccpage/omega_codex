@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaQuotientCharts
-import number_theory.cubic_moment.theta.CubicThetaCompactCoreCover
+import NumberTheory.CubicMoment.Theta.CubicThetaQuotientCharts
+import NumberTheory.CubicMoment.Theta.CubicThetaCompactCoreCover
 
 namespace OAI
 

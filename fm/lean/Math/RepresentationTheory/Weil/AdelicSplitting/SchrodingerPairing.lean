@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.Normalization
-import representation_theory.weil.unitary_splitting.Heisenberg
-import representation_theory.weil.unitary_splitting.CayleyCompositionPhase
+import RepresentationTheory.Weil.AdelicSplitting.Normalization
+import RepresentationTheory.Weil.UnitarySplitting.Heisenberg
+import RepresentationTheory.Weil.UnitarySplitting.CayleyCompositionPhase
 
 /-! # Schrodinger Pairing -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ClosureSplitting
-import representation_theory.hecke.radial_dilation.SplitPrimeSupport
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ClosureSplitting
+import RepresentationTheory.Hecke.RadialDilation.SplitPrimeSupport
 
 /-! # Scalar Bounds -/
 

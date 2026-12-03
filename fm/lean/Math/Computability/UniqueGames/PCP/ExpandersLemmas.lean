@@ -4,11 +4,11 @@ import Mathlib.Algebra.BigOperators.Intervals
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import computability.unique_games.pcp.AlphabetRetractionLemmas
-import computability.unique_games.pcp.CayleySampling
-import computability.unique_games.pcp.CayleyTailCount
-import computability.unique_games.pcp.InitialGraphLemmas
-import computability.unique_games.pcp.InputLemmas
+import Computability.UniqueGames.PCP.AlphabetRetractionLemmas
+import Computability.UniqueGames.PCP.CayleySampling
+import Computability.UniqueGames.PCP.CayleyTailCount
+import Computability.UniqueGames.PCP.InitialGraphLemmas
+import Computability.UniqueGames.PCP.InputLemmas
 
 namespace OAI
 

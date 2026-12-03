@@ -1,4 +1,4 @@
-import geometry.hirsch.Nesting
+import Geometry.Hirsch.Nesting
 
 noncomputable section
 

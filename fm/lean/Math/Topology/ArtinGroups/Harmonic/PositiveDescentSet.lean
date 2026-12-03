@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.PositiveReverseHom
-import topology.artin_groups.coxeter.ParabolicLongest
+import Topology.ArtinGroups.Harmonic.PositiveReverseHom
+import Topology.ArtinGroups.Coxeter.ParabolicLongest
 
 namespace OAI
 

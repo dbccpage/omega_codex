@@ -1,4 +1,4 @@
-import analysis.nodal_length.Commutator
+import Analysis.NodalLength.Commutator
 
 namespace OAI
 

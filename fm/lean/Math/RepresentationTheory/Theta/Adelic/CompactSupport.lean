@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.Evaluation
-import representation_theory.theta.adelic.RestrictedBoxes
+import RepresentationTheory.Theta.Adelic.Evaluation
+import RepresentationTheory.Theta.Adelic.RestrictedBoxes
 
 /-! # Compact Support -/
 

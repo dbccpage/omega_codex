@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.ExactOptimum
+import Combinatorics.UniformKServer.ExactOptimum
 
 namespace OAI
 

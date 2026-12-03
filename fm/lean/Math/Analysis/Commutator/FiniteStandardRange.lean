@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.FiniteStandardGauge
+import Analysis.Commutator.FiniteStandardGauge
 
 namespace OAI
 

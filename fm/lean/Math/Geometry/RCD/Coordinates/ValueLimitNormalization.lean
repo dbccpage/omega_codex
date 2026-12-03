@@ -1,5 +1,5 @@
-import geometry.rcd.metric.MeasuredValueLimitNorm
-import geometry.rcd.harmonic.HarmonicAffineImprovement
+import Geometry.RCD.Metric.MeasuredValueLimitNorm
+import Geometry.RCD.Harmonic.HarmonicAffineImprovement
 
 namespace OAI
 

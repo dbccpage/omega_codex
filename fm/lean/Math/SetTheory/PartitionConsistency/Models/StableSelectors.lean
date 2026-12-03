@@ -1,5 +1,5 @@
 import Mathlib
-import set_theory.partition_consistency.models.GermSelectors
+import SetTheory.PartitionConsistency.Models.GermSelectors
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.BalancedCenterSelection
-import number_theory.ostmann.construction.NominalTotalsScale
+import NumberTheory.Ostmann.Construction.BalancedCenterSelection
+import NumberTheory.Ostmann.Construction.NominalTotalsScale
 
 namespace OAI
 

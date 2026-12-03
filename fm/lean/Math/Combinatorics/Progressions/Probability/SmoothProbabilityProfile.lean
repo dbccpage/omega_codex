@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Calculus.BumpFunction.Normed
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-import combinatorics.progressions.estimates.SmoothSublevelCutoff
+import Combinatorics.Progressions.Estimates.SmoothSublevelCutoff
 
 namespace OAI
 

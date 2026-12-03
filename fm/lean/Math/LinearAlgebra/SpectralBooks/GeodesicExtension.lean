@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.midpoint_tower.GeodesicExtensionUnion
-import linear_algebra.spectral_books.GeodesicExtensionUltrapower
-import linear_algebra.spectral_books.FiniteIntervalExtension
+import LinearAlgebra.SpectralBooks.MidpointTower.GeodesicExtensionUnion
+import LinearAlgebra.SpectralBooks.GeodesicExtensionUltrapower
+import LinearAlgebra.SpectralBooks.FiniteIntervalExtension
 
 /-! # Complete geodesic extensions of finite spectral configurations
 

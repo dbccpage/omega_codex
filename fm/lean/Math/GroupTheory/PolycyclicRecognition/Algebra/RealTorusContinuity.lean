@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.RealTorusAction
+import GroupTheory.PolycyclicRecognition.Algebra.RealTorusAction
 
 namespace OAI
 

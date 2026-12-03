@@ -1,5 +1,5 @@
-import probability.free_ising.critical.CodedPercolation
-import probability.free_ising.trees.ClusterFactorEnvironment
+import Probability.FreeIsing.Critical.CodedPercolation
+import Probability.FreeIsing.Trees.ClusterFactorEnvironment
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.BoundedBoxContainment
-import analysis.riesz_rectifiability.kernel.GlobalSingularHeight
+import Analysis.RieszRectifiability.Kernel.BoundedBoxContainment
+import Analysis.RieszRectifiability.Kernel.GlobalSingularHeight
 
 namespace OAI
 

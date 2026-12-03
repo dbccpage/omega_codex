@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.HighSeries
-import number_theory.dirichlet_l.detector.SourcePrimeFactor
-import number_theory.dirichlet_l.IdealEuler
+import NumberTheory.DirichletL.Detector.HighSeries
+import NumberTheory.DirichletL.Detector.SourcePrimeFactor
+import NumberTheory.DirichletL.IdealEuler
 
 namespace OAI
 

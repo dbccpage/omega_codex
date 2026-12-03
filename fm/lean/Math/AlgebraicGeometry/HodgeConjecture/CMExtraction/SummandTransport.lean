@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ComparisonBetti
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ComparisonProjectors
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ComparisonBetti
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ComparisonProjectors
 
 /-! # Summand Transport -/
 

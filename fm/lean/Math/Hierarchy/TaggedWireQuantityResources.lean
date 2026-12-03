@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireQuantityDecoder
-import hierarchy.TaggedWireStripTender
-import hierarchy.ProtocolRAMBoughtCatalogueCost
+import Hierarchy.TaggedWireQuantityDecoder
+import Hierarchy.TaggedWireStripTender
+import Hierarchy.ProtocolRAMBoughtCatalogueCost
 
 namespace OAI
 /-! # Bounded quantity work and interpretation in the installed strip tender -/

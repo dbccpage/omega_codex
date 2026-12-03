@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.ConditionalDensity
-import analysis.coulomb_radii.thomas_fermi.PatchResponse
-import analysis.coulomb_radii.packets.PatchKernelDuality
+import Analysis.CoulombRadii.RandomFields.ConditionalDensity
+import Analysis.CoulombRadii.ThomasFermi.PatchResponse
+import Analysis.CoulombRadii.Packets.PatchKernelDuality
 
 namespace OAI
 

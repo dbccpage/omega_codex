@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.NormSeries
-import number_theory.cubic_gram.LatticePoisson
+import NumberTheory.CubicMoment.Estimates.NormSeries
+import NumberTheory.CubicGram.LatticePoisson
 
 namespace OAI
 

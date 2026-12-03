@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryCountedGroupWork
-import combinatorics.edit_approximation.binary.BinaryPhysicalContinuation
-import combinatorics.edit_approximation.geometry.CellGroupSelection
+import Combinatorics.EditApproximation.Binary.BinaryCountedGroupWork
+import Combinatorics.EditApproximation.Binary.BinaryPhysicalContinuation
+import Combinatorics.EditApproximation.Geometry.CellGroupSelection
 
 namespace OAI
 

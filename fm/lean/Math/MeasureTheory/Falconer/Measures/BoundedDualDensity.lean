@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.FiberTrace
+import MeasureTheory.Falconer.Graphs.FiberTrace
 
 namespace OAI
 

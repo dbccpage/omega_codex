@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.ExtensionProduct
-import linear_algebra.finite_fourier.CircuitComposition
-import linear_algebra.finite_fourier.CircuitReindex
+import LinearAlgebra.FiniteFourier.ExtensionProduct
+import LinearAlgebra.FiniteFourier.CircuitComposition
+import LinearAlgebra.FiniteFourier.CircuitReindex
 
 /-! # Circuit cost of multiplication in a power basis
 

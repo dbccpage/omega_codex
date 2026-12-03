@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.Translation
+import Combinatorics.ThinTrees.Translation
 
 namespace OAI
 

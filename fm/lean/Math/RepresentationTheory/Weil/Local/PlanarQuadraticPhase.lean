@@ -1,5 +1,5 @@
-import representation_theory.weil.local.OscillatoryTailTools
-import representation_theory.weil.local.ArchimedeanTestSpace
+import RepresentationTheory.Weil.Local.OscillatoryTailTools
+import RepresentationTheory.Weil.Local.ArchimedeanTestSpace
 
 /-! # Planar Quadratic Phase -/
 

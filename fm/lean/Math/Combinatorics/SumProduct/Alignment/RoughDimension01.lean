@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sum_product.alignment.RoughSplit01
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.RoughSplit01
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

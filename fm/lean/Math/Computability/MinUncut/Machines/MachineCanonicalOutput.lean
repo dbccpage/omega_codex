@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.machines.MachineFiniteAlphabet
+import Computability.MinUncut.Machines.MachineFiniteAlphabet
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledRecenter
-import analysis.lipschitz_hilbert.phase.SourceAngularOrdinaryTree
+import Analysis.LipschitzHilbert.Trees.SourceLabeledRecenter
+import Analysis.LipschitzHilbert.Phase.SourceAngularOrdinaryTree
 
 namespace OAI
 

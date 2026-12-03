@@ -1,6 +1,6 @@
-import three_flat.diagonal.HistoryStageCharges
-import three_flat.diagonal.PhysicalRefreshIssuedStage
-import three_flat.diagonal.PhysicalRefreshPreparedDepth
+import ThreeFlat.Diagonal.HistoryStageCharges
+import ThreeFlat.Diagonal.PhysicalRefreshIssuedStage
+import ThreeFlat.Diagonal.PhysicalRefreshPreparedDepth
 
 namespace OAI
 /-! # Resource and depth measurements through the selected refresh installer -/

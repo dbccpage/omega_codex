@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionInitialDraw
-import combinatorics.contingency_tables.counting.CompanionMinMass
+import Combinatorics.ContingencyTables.Counting.CompanionInitialDraw
+import Combinatorics.ContingencyTables.Counting.CompanionMinMass
 
 namespace OAI
 

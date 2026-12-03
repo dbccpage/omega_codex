@@ -1,9 +1,9 @@
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Data.List.OfFn
 import Mathlib.Tactic.Linarith
-import computability.perfect_completeness.machines.CircuitLemmas
-import computability.perfect_completeness.machines.ProducerBootstrapLemmas
-import computability.unique_games.machines.MachineLemmas
+import Computability.PerfectCompleteness.Machines.CircuitLemmas
+import Computability.PerfectCompleteness.Machines.ProducerBootstrapLemmas
+import Computability.UniqueGames.Machines.MachineLemmas
 
 namespace OAI
 

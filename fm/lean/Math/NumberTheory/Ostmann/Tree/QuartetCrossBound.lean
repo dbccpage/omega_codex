@@ -1,6 +1,6 @@
-import number_theory.ostmann.tree.QuartetAverage
-import number_theory.ostmann.tree.QuartetCrossAction
-import number_theory.ostmann.tree.SquareMajorant
+import NumberTheory.Ostmann.Tree.QuartetAverage
+import NumberTheory.Ostmann.Tree.QuartetCrossAction
+import NumberTheory.Ostmann.Tree.SquareMajorant
 
 namespace OAI
 

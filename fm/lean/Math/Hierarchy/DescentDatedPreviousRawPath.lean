@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedRawDonorMembership
-import hierarchy.DescentDatedOperandCommonPath
+import Hierarchy.DescentDatedRawDonorMembership
+import Hierarchy.DescentDatedOperandCommonPath
 
 namespace OAI
 /-! # One authenticated receiver ordinal for the retained signed source and the raw material endpoint -/

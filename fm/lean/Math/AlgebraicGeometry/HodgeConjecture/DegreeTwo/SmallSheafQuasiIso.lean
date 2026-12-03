@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.BinarySmallSheafComparison
-import algebraic_geometry.hodge_conjecture.degree_two.IntersectSupportRelativeMap
-import algebraic_geometry.hodge_conjecture.degree_two.SupportCupCochain
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.BinarySmallSheafComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntersectSupportRelativeMap
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportCupCochain
 
 /-! # Small Sheaf Quasi Iso -/
 

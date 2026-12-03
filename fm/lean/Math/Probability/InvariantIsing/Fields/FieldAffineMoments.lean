@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldAffineAverageDerivative
-import probability.invariant_ising.fields.FieldShiftMoments
+import Probability.InvariantIsing.Fields.FieldAffineAverageDerivative
+import Probability.InvariantIsing.Fields.FieldShiftMoments
 
 namespace OAI
 

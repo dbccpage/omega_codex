@@ -1,5 +1,5 @@
-import probability.gamma_passage.GoodSiteBlocks
-import probability.gamma_passage.SourceConnector
+import Probability.GammaPassage.GoodSiteBlocks
+import Probability.GammaPassage.SourceConnector
 
 namespace OAI
 

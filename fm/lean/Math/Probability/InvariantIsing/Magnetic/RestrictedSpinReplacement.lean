@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedBlockSpinEvaluation
-import probability.invariant_ising.magnetic.MagneticBlockPathConvergence
+import Probability.InvariantIsing.Magnetic.RestrictedBlockSpinEvaluation
+import Probability.InvariantIsing.Magnetic.MagneticBlockPathConvergence
 
 namespace OAI
 

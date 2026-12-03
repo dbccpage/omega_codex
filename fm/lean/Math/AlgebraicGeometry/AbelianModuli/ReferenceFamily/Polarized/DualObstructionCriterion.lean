@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.normalized.PolarizedLevelProduct
-import algebraic_geometry.abelian_moduli.reference_family.abelian.DualProductTriviality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Normalized.PolarizedLevelProduct
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.DualProductTriviality
 
 /-! # Dual Obstruction Criterion -/
 

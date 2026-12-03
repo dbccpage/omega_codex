@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PPTComparisonGrid
-import number_theory.totient_asymptotic.PPTGridError
+import NumberTheory.TotientAsymptotic.PPTComparisonGrid
+import NumberTheory.TotientAsymptotic.PPTGridError
 
 namespace OAI
 

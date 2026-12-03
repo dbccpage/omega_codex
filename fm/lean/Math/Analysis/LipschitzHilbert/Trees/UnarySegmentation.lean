@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.IntervalSegmentCharging
+import Analysis.LipschitzHilbert.Estimates.IntervalSegmentCharging
 
 namespace OAI
 

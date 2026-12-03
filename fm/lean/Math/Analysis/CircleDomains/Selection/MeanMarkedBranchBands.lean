@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.MeanMarkedBands
-import analysis.circle_domains.probability.ArcBoundaryMeasure
+import Analysis.CircleDomains.Selection.MeanMarkedBands
+import Analysis.CircleDomains.Probability.ArcBoundaryMeasure
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentActorMass
-import hierarchy.DescentSharedRows
-import hierarchy.DescentSaturatedHubLedger
-import hierarchy.DescentColonyLoads
+import Hierarchy.DescentActorMass
+import Hierarchy.DescentSharedRows
+import Hierarchy.DescentSaturatedHubLedger
+import Hierarchy.DescentColonyLoads
 
 namespace OAI
 /-! # Remixed host occurrences under the actual old terminal, at hubs and ordinary rows -/

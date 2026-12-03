@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavitySpinIsometry
+import Probability.InvariantIsing.Cavity.CavitySpinIsometry
 
 namespace OAI
 

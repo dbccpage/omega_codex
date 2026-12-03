@@ -1,5 +1,5 @@
-import three_flat.ram.TickProcedureContracts
-import three_flat.ram.NextStage
+import ThreeFlat.RAM.TickProcedureContracts
+import ThreeFlat.RAM.NextStage
 
 namespace OAI
 /-! # Native admission postconditions and exact stage-pointer advancement -/

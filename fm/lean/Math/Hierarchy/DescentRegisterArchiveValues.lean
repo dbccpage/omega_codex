@@ -1,5 +1,5 @@
-import hierarchy.DescentDatePortArchiveRead
-import hierarchy.DescentArchiveOriginalSlot
+import Hierarchy.DescentDatePortArchiveRead
+import Hierarchy.DescentArchiveOriginalSlot
 
 namespace OAI
 /-! # Reading an original node's range at its genuine receiver coordinate -/

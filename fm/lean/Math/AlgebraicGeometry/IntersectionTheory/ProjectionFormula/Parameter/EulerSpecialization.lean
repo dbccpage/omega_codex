@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.parameter.TorSpecialization
-import algebraic_geometry.intersection_theory.projection_formula.parameter.TensorRegular
-import algebraic_geometry.intersection_theory.projection_formula.PrimeFiltrationEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.TorSpecialization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.TensorRegular
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PrimeFiltrationEuler
 
 /-! # Euler Specialization -/
 

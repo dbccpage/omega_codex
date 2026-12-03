@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.SingleAdditiveSections
-import number_theory.padic_hodge.integral_comparison.principal.AdditiveRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Principal.SingleAdditiveSections
+import NumberTheory.PadicHodge.IntegralComparison.Principal.AdditiveRestriction
 
 /-! # Single Additive Forget -/
 

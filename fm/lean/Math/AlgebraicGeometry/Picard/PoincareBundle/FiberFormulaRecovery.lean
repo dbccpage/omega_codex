@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.reference.PositiveFormula
+import AlgebraicGeometry.Picard.PoincareBundle.Reference.PositiveFormula
 
 /-! # Fiber Formula Recovery -/
 

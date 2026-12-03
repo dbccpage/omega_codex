@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.PointValueCoordinates
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.ShiftTopEdge
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismSourceTopRefinement
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.PointValueCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.ShiftTopEdge
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismSourceTopRefinement
 
 /-! # Point Value Edges -/
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.TypeIMixedWeights
-import number_theory.cubic_moment.theta.CubicThetaTypeILogCoefficients
+import NumberTheory.CubicMoment.Estimates.TypeIMixedWeights
+import NumberTheory.CubicMoment.Theta.CubicThetaTypeILogCoefficients
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.periodic_lattice.RationalArithmetic
+import Analysis.PeriodicLattice.RationalArithmetic
 
 namespace OAI
 

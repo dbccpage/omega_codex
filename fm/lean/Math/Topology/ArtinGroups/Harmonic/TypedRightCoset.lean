@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.ArtinReindex
-import topology.artin_groups.harmonic.LiftedDeck
-import topology.artin_groups.realizations.OrderWeightsContractibleLower2
+import Topology.ArtinGroups.Harmonic.ArtinReindex
+import Topology.ArtinGroups.Harmonic.LiftedDeck
+import Topology.ArtinGroups.Realizations.OrderWeightsContractibleLower2
 
 namespace OAI
 

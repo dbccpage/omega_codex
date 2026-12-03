@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialModeResidual
-import geometry.surface_immersion.correction.SupportedFreeLinearity
+import Geometry.SurfaceImmersion.Correction.PolynomialModeResidual
+import Geometry.SurfaceImmersion.Correction.SupportedFreeLinearity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.FixedSourceChildCollision
-import computability.perfect_completeness.decoding.LowerCutScalarProjectionLemmas
-import computability.perfect_completeness.decoding.LowerCutUniformCoordinatesLemmas
+import Computability.PerfectCompleteness.Decoding.FixedSourceChildCollision
+import Computability.PerfectCompleteness.Decoding.LowerCutScalarProjectionLemmas
+import Computability.PerfectCompleteness.Decoding.LowerCutUniformCoordinatesLemmas
 
 namespace OAI
 

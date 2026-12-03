@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.estimates.UniformAlgebra
-import computability.min_uncut.encoding.DerivedResolver
-import computability.min_uncut.estimates.UniformOutput
+import Computability.MinUncut.Estimates.UniformAlgebra
+import Computability.MinUncut.Encoding.DerivedResolver
+import Computability.MinUncut.Estimates.UniformOutput
 
 namespace OAI
 

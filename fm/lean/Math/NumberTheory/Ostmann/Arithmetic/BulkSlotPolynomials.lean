@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.RealSlotEvaluation
-import number_theory.ostmann.arithmetic.MovingSampleSizes
+import NumberTheory.Ostmann.Arithmetic.RealSlotEvaluation
+import NumberTheory.Ostmann.Arithmetic.MovingSampleSizes
 
 namespace OAI
 

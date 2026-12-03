@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FirstSectorEnergy
-import number_theory.dirichlet_l.moments.OriginalChildEnergy
-import number_theory.dirichlet_l.moments.HeckeColumnWindow
+import NumberTheory.DirichletL.Moments.FirstSectorEnergy
+import NumberTheory.DirichletL.Moments.OriginalChildEnergy
+import NumberTheory.DirichletL.Moments.HeckeColumnWindow
 
 namespace OAI
 

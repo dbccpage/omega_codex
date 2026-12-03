@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.abelian.CechComparison
-import algebraic_geometry.divisor_class.chern.abelian.CechCoordinates
-import algebraic_geometry.sheaf_cohomology.cech.PositiveCycleHomology
+import AlgebraicGeometry.DivisorClass.Chern.Abelian.CechComparison
+import AlgebraicGeometry.DivisorClass.Chern.Abelian.CechCoordinates
+import AlgebraicGeometry.SheafCohomology.Cech.PositiveCycleHomology
 
 /-! # Cech Classes -/
 

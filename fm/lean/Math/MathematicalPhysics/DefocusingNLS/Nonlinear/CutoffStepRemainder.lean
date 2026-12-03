@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.StableGraphWeightedSource
-import mathematical_physics.defocusing_nls.nonlinear.CutoffNonlinearStep
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StableGraphWeightedSource
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffNonlinearStep
 
 namespace OAI
 

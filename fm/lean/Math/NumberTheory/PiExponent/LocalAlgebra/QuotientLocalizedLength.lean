@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.Length
-import number_theory.pi_exponent.local_algebra.LocalizationQuotientParameters
-import number_theory.pi_exponent.local_algebra.QuotientLengthEquivalence
+import NumberTheory.PiExponent.LocalAlgebra.LocalizationQuotientParameters
+import NumberTheory.PiExponent.LocalAlgebra.QuotientLengthEquivalence
 
 namespace OAI
 

@@ -1,1 +1,1 @@
-import probability.thorp_results.Main
+import Probability.ThorpResults.Main

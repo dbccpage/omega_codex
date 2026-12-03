@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.ResidueRestriction
-import number_theory.two_point.bounds.PaddingResidueTilt
-import number_theory.two_point.bounds.PrimeDegreeTail
+import NumberTheory.TwoPoint.Bounds.ResidueRestriction
+import NumberTheory.TwoPoint.Bounds.PaddingResidueTilt
+import NumberTheory.TwoPoint.Bounds.PrimeDegreeTail
 
 namespace OAI
 

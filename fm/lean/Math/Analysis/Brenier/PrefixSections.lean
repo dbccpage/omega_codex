@@ -1,4 +1,4 @@
-import analysis.brenier.Sections
+import Analysis.Brenier.Sections
 
 namespace OAI
 

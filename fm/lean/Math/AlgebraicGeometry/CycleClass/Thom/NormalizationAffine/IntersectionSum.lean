@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normalization_affine.IntersectionSupport
-import algebraic_geometry.cycle_class.thom.normalization_affine.GraphClasses
+import AlgebraicGeometry.CycleClass.Thom.NormalizationAffine.IntersectionSupport
+import AlgebraicGeometry.CycleClass.Thom.NormalizationAffine.GraphClasses
 
 /-! # Intersection Sum -/
 

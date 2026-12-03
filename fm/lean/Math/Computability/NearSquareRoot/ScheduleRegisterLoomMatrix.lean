@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleRegisterLoomPayload
-import computability.near_square_root.InterchangeROMTableArithmetic
+import Computability.NearSquareRoot.ScheduleRegisterLoomPayload
+import Computability.NearSquareRoot.InterchangeROMTableArithmetic
 import Mathlib.Data.List.FinRange
 
 /-! # Four-register modular matrix instructions on packed interchange streams -/

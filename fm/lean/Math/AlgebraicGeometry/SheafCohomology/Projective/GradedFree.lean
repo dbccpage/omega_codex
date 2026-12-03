@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.GradedMinimalCoverResidues
-import algebraic_geometry.sheaf_cohomology.projective.SplitKernelAugmentation
-import algebraic_geometry.sheaf_cohomology.projective.GradedSyzygyDimension
+import AlgebraicGeometry.SheafCohomology.Projective.GradedMinimalCoverResidues
+import AlgebraicGeometry.SheafCohomology.Projective.SplitKernelAugmentation
+import AlgebraicGeometry.SheafCohomology.Projective.GradedSyzygyDimension
 
 /-! # Graded Free -/
 

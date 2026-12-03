@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.HeatTime
+import Analysis.TriangularHilbert.HeatTime
 
 namespace OAI
 

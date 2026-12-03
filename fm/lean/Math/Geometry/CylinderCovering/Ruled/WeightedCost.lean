@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.ruled.SquareArea
-import geometry.cylinder_covering.ruled.Patch
-import geometry.cylinder_covering.ruled.RetentionArea
-import geometry.cylinder_covering.physical.WeightLipschitz
+import Geometry.CylinderCovering.Ruled.SquareArea
+import Geometry.CylinderCovering.Ruled.Patch
+import Geometry.CylinderCovering.Ruled.RetentionArea
+import Geometry.CylinderCovering.Physical.WeightLipschitz
 
 namespace OAI
 

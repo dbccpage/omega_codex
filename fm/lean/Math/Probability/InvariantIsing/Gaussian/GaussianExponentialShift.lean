@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianTiltLinearGrowth
+import Probability.InvariantIsing.Gaussian.GaussianTiltLinearGrowth
 
 namespace OAI
 

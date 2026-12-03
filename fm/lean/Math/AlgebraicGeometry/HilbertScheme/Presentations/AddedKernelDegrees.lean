@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.AddedCechKernel
+import AlgebraicGeometry.HilbertScheme.Presentations.AddedCechKernel
 
 /-! # Added Kernel Degrees -/
 

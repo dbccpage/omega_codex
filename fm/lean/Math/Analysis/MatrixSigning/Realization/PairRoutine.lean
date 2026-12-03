@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.realization.CleanRoutine
-import analysis.matrix_signing.machines.InputHeaderPrimitives
-import analysis.matrix_signing.machines.StackTransfer
+import Analysis.MatrixSigning.Realization.CleanRoutine
+import Analysis.MatrixSigning.Machines.InputHeaderPrimitives
+import Analysis.MatrixSigning.Machines.StackTransfer
 
 namespace OAI
 

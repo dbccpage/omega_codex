@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.profile.SlowConjugation
-import mathematical_physics.defocusing_nls.spectrum.SpectralEndpointMultiplicity
-import mathematical_physics.defocusing_nls.profile.RadialFreeSpectralDisk
-import mathematical_physics.defocusing_nls.profile.ProfileExistence
+import MathematicalPhysics.DefocusingNLS.Profile.SlowConjugation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralEndpointMultiplicity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeSpectralDisk
+import MathematicalPhysics.DefocusingNLS.Profile.ProfileExistence
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarTailLists
-import hierarchy.ProtocolRAMCalendarVerdict
+import Hierarchy.ProtocolRAMCalendarTailLists
+import Hierarchy.ProtocolRAMCalendarVerdict
 
 namespace OAI
 /-! # Observed before- and after-states of each segment of the native calendar -/

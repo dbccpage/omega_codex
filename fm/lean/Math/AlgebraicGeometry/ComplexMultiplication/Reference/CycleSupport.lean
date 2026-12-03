@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.reference.DimensionCycleSupports
-import algebraic_geometry.complex_multiplication.PointBettiBridge
-import algebraic_geometry.complex_multiplication.AnalyticIntrinsicAtlasRegular
-import algebraic_geometry.complex_points.analytic.SupportRegularBoundary
+import AlgebraicGeometry.ComplexMultiplication.Reference.DimensionCycleSupports
+import AlgebraicGeometry.ComplexMultiplication.PointBettiBridge
+import AlgebraicGeometry.ComplexMultiplication.AnalyticIntrinsicAtlasRegular
+import AlgebraicGeometry.ComplexPoints.Analytic.SupportRegularBoundary
 
 /-! # Cycle Support -/
 

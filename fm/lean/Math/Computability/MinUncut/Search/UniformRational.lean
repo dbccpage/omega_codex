@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.estimates.UniformRestrict
-import computability.min_uncut.estimates.AlgebraicSigns
+import Computability.MinUncut.Estimates.UniformRestrict
+import Computability.MinUncut.Estimates.AlgebraicSigns
 
 namespace OAI
 

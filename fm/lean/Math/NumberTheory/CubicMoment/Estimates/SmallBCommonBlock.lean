@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SmallBCommonRow
-import number_theory.cubic_moment.estimates.HeightGramContinuity
+import NumberTheory.CubicMoment.Estimates.SmallBCommonRow
+import NumberTheory.CubicMoment.Estimates.HeightGramContinuity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.ExplicitSpatialSampler
+import Combinatorics.Progressions.Sampling.ExplicitSpatialSampler
 
 namespace OAI
 

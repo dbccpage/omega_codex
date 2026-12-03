@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideSettlement
-import hierarchy.ProbeFixedDatedMarket
+import Hierarchy.ProbeFixedWideSettlement
+import Hierarchy.ProbeFixedDatedMarket
 
 namespace OAI
 /-! # Dated purchase readiness on the original signed, priced, retained input tape -/

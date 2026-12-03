@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.LocalCorrelationExpansion
-import number_theory.ostmann.quadratic_center.LocalCorrelationFibers
+import NumberTheory.Ostmann.QuadraticCenter.LocalCorrelationExpansion
+import NumberTheory.Ostmann.QuadraticCenter.LocalCorrelationFibers
 
 namespace OAI
 

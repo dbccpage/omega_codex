@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.PlaneProductCycle
-import algebraic_geometry.divisor_class.chern.SphereAssemblyChains
-import algebraic_geometry.divisor_class.chern.ProductHalfBoundary
+import AlgebraicGeometry.DivisorClass.Chern.PlaneProductCycle
+import AlgebraicGeometry.DivisorClass.Chern.SphereAssemblyChains
+import AlgebraicGeometry.DivisorClass.Chern.ProductHalfBoundary
 
 /-! # Product Sphere Comparison -/
 

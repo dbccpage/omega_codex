@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.supported.ProjectionEvenIntersection
-import algebraic_geometry.cycle_class.thom.ImageIntersectionTo
+import AlgebraicGeometry.CycleClass.Thom.Supported.ProjectionEvenIntersection
+import AlgebraicGeometry.CycleClass.Thom.ImageIntersectionTo
 
 /-! # Projection Image Intersection -/
 

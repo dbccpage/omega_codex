@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorDescriptorSpace
-import computability.vpvnp.CompressorFormulaRow
-import computability.vpvnp.CompressorRecordsCursorParameters
+import Computability.VPVNP.CompressorDescriptorSpace
+import Computability.VPVNP.CompressorFormulaRow
+import Computability.VPVNP.CompressorRecordsCursorParameters
 
 /-!
 # Bootstrapping the runtime descriptor stride

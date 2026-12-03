@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.CapTransport
+import MeasureTheory.Falconer.Angular.CapTransport
 import Mathlib.MeasureTheory.Integral.Lebesgue.Add
 import Mathlib.MeasureTheory.Measure.WithDensity
 

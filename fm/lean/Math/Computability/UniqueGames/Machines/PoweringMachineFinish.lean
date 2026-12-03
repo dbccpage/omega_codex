@@ -1,5 +1,5 @@
-import computability.unique_games.machines.MachineDrainManyLemmas
-import computability.unique_games.machines.MachineUnaryAffineAt
+import Computability.UniqueGames.Machines.MachineDrainManyLemmas
+import Computability.UniqueGames.Machines.MachineUnaryAffineAt
 
 namespace OAI
 

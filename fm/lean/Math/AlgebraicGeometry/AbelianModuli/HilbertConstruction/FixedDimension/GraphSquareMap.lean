@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.EmbeddingNumerics
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.SquareFiniteMorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.BasisSectionGeneration
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.GraphPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.EmbeddingNumerics
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.SquareFiniteMorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BasisSectionGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.GraphPolynomial
 
 /-! # Graph Square Map -/
 

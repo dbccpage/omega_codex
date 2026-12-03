@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.segment.Mean
-import geometry.convex.general_mahler.segment.Stats
+import Geometry.Convex.GeneralMahler.Segment.Mean
+import Geometry.Convex.GeneralMahler.Segment.Stats
 
 namespace OAI
 /-! Interval on t; second derivative majorants. -/

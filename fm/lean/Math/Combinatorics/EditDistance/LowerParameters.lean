@@ -1,5 +1,5 @@
-import combinatorics.edit_distance.PrimePool
-import combinatorics.edit_distance.FamilyRecursion
+import Combinatorics.EditDistance.PrimePool
+import Combinatorics.EditDistance.FamilyRecursion
 
 namespace OAI
 

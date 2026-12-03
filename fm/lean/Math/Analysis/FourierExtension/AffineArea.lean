@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.fourier_extension.GraphBounds
-import analysis.fourier_extension.ChartMeasure
+import Analysis.FourierExtension.GraphBounds
+import Analysis.FourierExtension.ChartMeasure
 
 namespace OAI
 

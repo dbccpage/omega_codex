@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningAiryHalfLineLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningDataBound
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningAiryHalfLineLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningDataBound
 import Mathlib.Topology.Sequences
 
 namespace OAI

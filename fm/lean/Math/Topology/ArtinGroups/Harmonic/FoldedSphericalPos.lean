@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.CandidateCapped
+import Topology.ArtinGroups.Harmonic.CandidateCapped
 
 namespace OAI
 

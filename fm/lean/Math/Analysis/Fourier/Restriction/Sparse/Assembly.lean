@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.FiniteCover
-import analysis.fourier.restriction.BallCover
+import Analysis.Fourier.Restriction.FiniteCover
+import Analysis.Fourier.Restriction.BallCover
 
 open OAI.Analysis.Fourier.Wave
 

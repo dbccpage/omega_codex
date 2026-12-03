@@ -1,7 +1,7 @@
-import geometry.nodal_sets.charts.SphereFiniteSmoothPartition
-import geometry.nodal_sets.charts.SphereReferenceMeasurePositive
-import geometry.nodal_sets.elliptic.IntrinsicCompactWeakEquation
-import geometry.nodal_sets.elliptic.IntrinsicEnergyFiniteSum
+import Geometry.NodalSets.Charts.SphereFiniteSmoothPartition
+import Geometry.NodalSets.Charts.SphereReferenceMeasurePositive
+import Geometry.NodalSets.Elliptic.IntrinsicCompactWeakEquation
+import Geometry.NodalSets.Elliptic.IntrinsicEnergyFiniteSum
 
 namespace OAI
 

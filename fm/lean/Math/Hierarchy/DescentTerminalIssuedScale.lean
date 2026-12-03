@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalSpanPrice
-import hierarchy.DescentTerminalScheduleScale
-import hierarchy.DescentTerminalPaletteScale
+import Hierarchy.DescentTerminalSpanPrice
+import Hierarchy.DescentTerminalScheduleScale
+import Hierarchy.DescentTerminalPaletteScale
 
 namespace OAI
 /-! # Paid and short terminal charts for the actual normalized shape at every sufficiently large height -/

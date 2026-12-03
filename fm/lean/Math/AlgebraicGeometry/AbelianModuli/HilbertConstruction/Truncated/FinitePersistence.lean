@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.SingleDegreeGeneration
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.ProjectiveFamily
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.QuotientBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.finite.DegreeFlatness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.SingleDegreeGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.ProjectiveFamily
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.QuotientBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.DegreeFlatness
 
 /-! # Finite Persistence -/
 

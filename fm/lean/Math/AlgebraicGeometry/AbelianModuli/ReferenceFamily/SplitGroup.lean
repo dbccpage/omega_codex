@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.ConstantSectionsOn
-import algebraic_geometry.abelian_moduli.reference_family.SchemeSplitting
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ConstantSectionsOn
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SchemeSplitting
 import Mathlib.Algebra.Group.MinimalAxioms
 
 /-! # Split Group -/

@@ -1,5 +1,5 @@
-import analysis.triangular.construction.ActualInterpolation
-import analysis.triangular.signs.DeletedQuotient
+import Analysis.Triangular.Construction.ActualInterpolation
+import Analysis.Triangular.Signs.DeletedQuotient
 
 namespace OAI
 

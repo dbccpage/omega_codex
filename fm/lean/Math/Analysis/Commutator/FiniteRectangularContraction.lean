@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.FiniteSquareContraction
-import analysis.commutator.RightCopies
-import analysis.commutator.MatrixPadding
+import Analysis.Commutator.FiniteSquareContraction
+import Analysis.Commutator.RightCopies
+import Analysis.Commutator.MatrixPadding
 
 namespace OAI
 

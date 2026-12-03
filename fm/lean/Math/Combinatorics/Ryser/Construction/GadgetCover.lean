@@ -1,5 +1,5 @@
-import combinatorics.ryser.construction.CoverPencil
-import combinatorics.ryser.geometry.Cardinality
+import Combinatorics.Ryser.Construction.CoverPencil
+import Combinatorics.Ryser.Geometry.Cardinality
 import Lean.Elab.Tactic.Omega
 
 namespace OAI

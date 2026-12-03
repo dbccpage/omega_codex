@@ -1,4 +1,4 @@
-import computability.vpvnp.WireSpectrum
+import Computability.VPVNP.WireSpectrum
 
 /-! # Regrouping a restriction along an arbitrary placement of its parties -/
 

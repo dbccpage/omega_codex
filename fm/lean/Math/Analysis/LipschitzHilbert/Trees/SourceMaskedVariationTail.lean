@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceMaskedPhysicalTail
-import analysis.lipschitz_hilbert.trees.SourcePhysicalTail
+import Analysis.LipschitzHilbert.Trees.SourceMaskedPhysicalTail
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalTail
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentOperandStateCodec
-import hierarchy.DescentDensePrivateAliases
-import hierarchy.DescentSharedCableNames
+import Hierarchy.DescentOperandStateCodec
+import Hierarchy.DescentDensePrivateAliases
+import Hierarchy.DescentSharedCableNames
 
 namespace OAI
 /-! # Resolving reached short pointers to scalar argument numbers -/

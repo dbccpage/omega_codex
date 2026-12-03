@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.RankTwoOrbitTree
-import combinatorics.progressions.linear.SharedFreeCommonProjection
+import Combinatorics.Progressions.Linear.RankTwoOrbitTree
+import Combinatorics.Progressions.Linear.SharedFreeCommonProjection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.CartierGluing
+import AlgebraicGeometry.SurfaceCones.CartierGluing
 
 namespace OAI
 

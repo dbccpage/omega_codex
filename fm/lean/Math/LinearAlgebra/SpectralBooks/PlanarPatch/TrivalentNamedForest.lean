@@ -1,8 +1,8 @@
-import linear_algebra.spectral_books.planar_patch.TrivalentVertexCycles
-import linear_algebra.spectral_books.planar_surgery.PlanarReturnWord
-import linear_algebra.spectral_books.port_graph.PlanarAssemblyIncidence
-import geometry.hyperbolic_groups.PictureLeaf
-import geometry.hyperbolic_groups.IndexedFillingValue
+import LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentVertexCycles
+import LinearAlgebra.SpectralBooks.PlanarSurgery.PlanarReturnWord
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyIncidence
+import Geometry.HyperbolicGroups.PictureLeaf
+import Geometry.HyperbolicGroups.IndexedFillingValue
 
 /-! # First return of the actual tree forest in named dart coordinates
 

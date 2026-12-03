@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.dual.TensorEvaluation
-import representation_theory.theta.geometric.OpenRegularFunctionValues
-import algebraic_geometry.foundations.scheme.AffineSchemeComplexPoints
+import RepresentationTheory.Theta.Geometric.Dual.TensorEvaluation
+import RepresentationTheory.Theta.Geometric.OpenRegularFunctionValues
+import AlgebraicGeometry.Foundations.Scheme.AffineSchemeComplexPoints
 import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 
 /-! # Section Evaluation -/

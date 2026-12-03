@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityPrecisionTiltLaw
+import Probability.InvariantIsing.Cavity.CavityPrecisionTiltLaw
 
 namespace OAI
 

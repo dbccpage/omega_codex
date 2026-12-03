@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighMarkedCleanup
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryInput
-import algorithms.subexponential_sat.sqrt_log_space.AcceptedQueryStage
-import algorithms.subexponential_sat.sqrt_log_space.NativeLeafSemantics
-import algorithms.subexponential_sat.sqrt_log.LeafQueryFrontendHighRun
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighMarkedCleanup
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryInput
+import Algorithms.SubexponentialSAT.SqrtLogSpace.AcceptedQueryStage
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeLeafSemantics
+import Algorithms.SubexponentialSAT.SqrtLog.LeafQueryFrontendHighRun
 
 /-! Typed source and empty-workspace relations follow from the actual trial
 and accepted source stages. Changing the marked clause does not change the

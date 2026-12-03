@@ -1,4 +1,4 @@
-import analysis.integral_means.LogIncrement
+import Analysis.IntegralMeans.LogIncrement
 
 namespace OAI
 

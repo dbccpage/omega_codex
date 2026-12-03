@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteEvaluatorCubeTripleInverse
+import Computability.BorderVNP.FiniteEvaluatorCubeTripleInverse
 
 /-! # Installed finite-field cube deck followed by the genuine owned-group scan
 

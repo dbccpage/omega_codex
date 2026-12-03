@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.FarSelectionGeometry
+import Analysis.LipschitzHilbert.Geometry.FarSelectionGeometry
 
 namespace OAI
 

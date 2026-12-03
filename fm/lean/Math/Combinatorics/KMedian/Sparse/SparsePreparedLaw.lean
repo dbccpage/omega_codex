@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.rounding.GridClipping
-import combinatorics.k_median.rounding.RationalRetain
-import combinatorics.k_median.sparse.SparseOuterCounts
-import combinatorics.k_median.sparse.SparseRescaledInner
+import Combinatorics.KMedian.Rounding.GridClipping
+import Combinatorics.KMedian.Rounding.RationalRetain
+import Combinatorics.KMedian.Sparse.SparseOuterCounts
+import Combinatorics.KMedian.Sparse.SparseRescaledInner
 
 namespace OAI
 

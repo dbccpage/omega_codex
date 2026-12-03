@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveHeaderCutInput
-import computability.vpvnp.LiveHeaderBoundedRun
+import Computability.VPVNP.LiveHeaderCutInput
+import Computability.VPVNP.LiveHeaderBoundedRun
 
 /-!
 # Copying the distributed live advice

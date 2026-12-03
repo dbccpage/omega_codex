@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.DegreeReplacement
-import combinatorics.independent_sets.expansion.CloudRounding
+import Combinatorics.IndependentSets.Expansion.DegreeReplacement
+import Combinatorics.IndependentSets.Expansion.CloudRounding
 
 namespace OAI
 

@@ -3,13 +3,13 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import topology.dimension.ClosedSubset
-import algebraic_geometry.stratification.BasicLe
-import algebraic_geometry.cycle.ComponentNormal
-import algebraic_geometry.smooth.Equidimensional
-import algebraic_geometry.complex_point.SmoothCoordinates
-import algebraic_geometry.cycle.ComponentDimension
-import category_theory.concrete_category.Notation
+import Topology.Dimension.ClosedSubset
+import AlgebraicGeometry.Stratification.BasicLe
+import AlgebraicGeometry.Cycle.ComponentNormal
+import AlgebraicGeometry.Smooth.Equidimensional
+import AlgebraicGeometry.ComplexPoint.SmoothCoordinates
+import AlgebraicGeometry.Cycle.ComponentDimension
+import CategoryTheory.ConcreteCategory.Notation
 
 /-! # Singular Locus Dimension -/
 

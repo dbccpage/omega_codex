@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.ModuleSpectralNorms
+import RepresentationTheory.VertexAlgebra.ModuleSpectralNorms
 
 namespace OAI
 

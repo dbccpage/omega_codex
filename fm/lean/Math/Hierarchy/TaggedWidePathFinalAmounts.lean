@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideNumberedFinalAmounts
-import hierarchy.TaggedWidePathRoleCells
+import Hierarchy.TaggedWideNumberedFinalAmounts
+import Hierarchy.TaggedWidePathRoleCells
 
 namespace OAI
 /-! # Final socket quantities on the authenticated funded path -/

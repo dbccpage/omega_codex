@@ -1,5 +1,5 @@
-import geometry.complex_ball.PrescribedSignsWeak
-import algebraic_geometry.complex_multiplication.cm.TraceForm
+import Geometry.ComplexBall.PrescribedSignsWeak
+import AlgebraicGeometry.ComplexMultiplication.CM.TraceForm
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 import Mathlib.LinearAlgebra.TensorProduct.Prod
 

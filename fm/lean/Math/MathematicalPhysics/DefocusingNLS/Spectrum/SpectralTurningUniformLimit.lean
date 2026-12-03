@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningCoefficient
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningScaleLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningCoefficient
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningScaleLimit
 import Mathlib.Topology.UniformSpace.UniformConvergence
 
 namespace OAI

@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.normalization.DivisorComparison
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.DivisorComparison
 
 /-! # Function Divisor -/
 

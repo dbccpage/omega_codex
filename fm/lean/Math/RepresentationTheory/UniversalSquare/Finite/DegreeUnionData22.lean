@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.finite.DegreeRegionData22
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Finite.DegreeRegionData22
 
 namespace OAI
 

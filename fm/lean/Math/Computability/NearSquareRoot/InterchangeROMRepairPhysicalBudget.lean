@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalBounded
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalBounded
 
 /-! # Shared time and peak bounds of the physical ground repair -/
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.LocalArgumentBranch
-import analysis.circle_domains.modulus.NormalizedArgument
-import analysis.circle_domains.sobolev.CircleDifferential
+import Analysis.CircleDomains.Sobolev.LocalArgumentBranch
+import Analysis.CircleDomains.Modulus.NormalizedArgument
+import Analysis.CircleDomains.Sobolev.CircleDifferential
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 

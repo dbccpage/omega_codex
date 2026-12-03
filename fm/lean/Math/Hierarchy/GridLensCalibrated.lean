@@ -1,5 +1,5 @@
-import hierarchy.GridBandwidth
-import hierarchy.GridLensRealization
+import Hierarchy.GridBandwidth
+import Hierarchy.GridLensRealization
 
 namespace OAI
 /-! # The strict mounted lens estimate at the common dyadic scales -/

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.RowClosure
+import NumberTheory.DirichletL.Hecke.RowClosure
 
 namespace OAI
 

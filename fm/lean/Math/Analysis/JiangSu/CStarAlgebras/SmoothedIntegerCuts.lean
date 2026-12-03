@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.Model
-import analysis.jiang_su.c_star_algebras.CutoffRank
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Model
+import Analysis.JiangSu.CStarAlgebras.CutoffRank
 
 namespace OAI
 

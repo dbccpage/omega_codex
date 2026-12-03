@@ -1,5 +1,5 @@
-import computability.vpvnp.RankCoordinateDimension
-import computability.vpvnp.RankCoordinateColumn
+import Computability.VPVNP.RankCoordinateDimension
+import Computability.VPVNP.RankCoordinateColumn
 
 /-! # Physical scalar reads from the two Cramer minors
 

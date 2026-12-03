@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.DominantFunctionField
-import algebraic_geometry.sheaf_cohomology.projective.FiniteFlatChartModule
-import algebraic_geometry.quotients.finite_descent.NormalSectionsIn
+import AlgebraicGeometry.SheafCohomology.Projective.DominantFunctionField
+import AlgebraicGeometry.SheafCohomology.Projective.FiniteFlatChartModule
+import AlgebraicGeometry.Quotients.FiniteDescent.NormalSectionsIn
 import Mathlib.RingTheory.IntegralClosure.IntegralRestrict
 
 /-! # Finite Function Field -/

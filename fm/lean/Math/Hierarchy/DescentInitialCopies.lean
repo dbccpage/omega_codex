@@ -1,5 +1,5 @@
-import hierarchy.DescentInitialPackage
-import hierarchy.CatalystIndependentCopies
+import Hierarchy.DescentInitialPackage
+import Hierarchy.CatalystIndependentCopies
 
 namespace OAI
 /-! # The exact unstacked S-copy input tensor with physical hub labels -/

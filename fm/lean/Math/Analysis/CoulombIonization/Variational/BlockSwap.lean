@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.RetainedKineticLower
-import analysis.coulomb_ionization.form_domain.BlockEnergetics
+import Analysis.CoulombIonization.FieldAnalysis.RetainedKineticLower
+import Analysis.CoulombIonization.FormDomain.BlockEnergetics
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.ObservationSmooth
-import analysis.coulomb_ionization.localization.ScoreDirectional
+import Analysis.CoulombIonization.Localization.ObservationSmooth
+import Analysis.CoulombIonization.Localization.ScoreDirectional
 
 namespace OAI
 

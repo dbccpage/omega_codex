@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.signed_program.SignedFrameEncoding
-import linear_algebra.spectral_books.signed_program.SignedFrameRun
-import linear_algebra.spectral_books.signed_frame.SignedFrameVerifier
-import linear_algebra.spectral_books.signed_program.SignedProgramHot
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedFrameEncoding
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedFrameRun
+import LinearAlgebra.SpectralBooks.SignedFrame.SignedFrameVerifier
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramHot
 
 /-! # The full clock, final sign and parse check in the Boolean verifier -/
 

@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationLeafWork
-import combinatorics.low_space_subset_sum.representation.RepresentationSnapshots
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationLeafWork
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationSnapshots
 
 namespace OAI
 

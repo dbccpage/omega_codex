@@ -1,6 +1,6 @@
-import combinatorics.progressions.sampling.ControlledJointGrid
-import combinatorics.progressions.sampling.JointTupleGrid
-import combinatorics.progressions.sampling.PrincipalCoefficientGridFamily
+import Combinatorics.Progressions.Sampling.ControlledJointGrid
+import Combinatorics.Progressions.Sampling.JointTupleGrid
+import Combinatorics.Progressions.Sampling.PrincipalCoefficientGridFamily
 
 namespace OAI
 

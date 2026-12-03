@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AllocatedRecenteredSeparatedMass
+import Combinatorics.Progressions.Probability.AllocatedRecenteredSeparatedMass
 
 namespace OAI
 

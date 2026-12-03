@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.RigidifiedLine
-import algebraic_geometry.picard.homomorphisms.UnbundledPoincareDetection
-import algebraic_geometry.picard.homomorphisms.UnbundledHomogeneousPullback
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.RigidifiedLine
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledPoincareDetection
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledHomogeneousPullback
 
 /-! # Poincare Pullback Line -/
 

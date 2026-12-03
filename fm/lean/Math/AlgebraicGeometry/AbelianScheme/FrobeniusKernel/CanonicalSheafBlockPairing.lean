@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalSheafBlockPoints
-import algebraic_geometry.abelian_scheme.frobenius_kernel.SourcePolarizationAdjoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalSheafBlockPoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.SourcePolarizationAdjoints
 
 /-! # Canonical Sheaf Block Pairing -/
 

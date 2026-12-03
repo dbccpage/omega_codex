@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.RationalSquareRoot
-import mathematical_physics.continuum_coulomb.one_particle.CappedCoulombKernel
-import mathematical_physics.continuum_coulomb.programs.BisectionProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RationalSquareRoot
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CappedCoulombKernel
+import MathematicalPhysics.ContinuumCoulomb.Programs.BisectionProgram
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_smooth.EnergyCoercivity
-import algebraic_geometry.divisor_class.chern.CoerciveHilbertSource
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSmooth.EnergyCoercivity
+import AlgebraicGeometry.DivisorClass.Chern.CoerciveHilbertSource
 
 /-! # Green -/
 

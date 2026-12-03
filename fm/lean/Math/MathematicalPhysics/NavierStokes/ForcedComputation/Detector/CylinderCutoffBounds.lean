@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.CylinderCutoffLimit
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CylinderCutoffLimit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.ModFivePrimes
+import NumberTheory.TwoPoint.Fourier.ModFivePrimes
 
 namespace OAI
 

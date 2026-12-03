@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceProgramCandidate
-import three_flat.diagonal.TraceProgramDispatch
+import ThreeFlat.Diagonal.TraceProgramCandidate
+import ThreeFlat.Diagonal.TraceProgramDispatch
 
 namespace OAI
 /-! # Uniform native instruction dispatch from the physical program text -/

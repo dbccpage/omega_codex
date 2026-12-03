@@ -1,4 +1,4 @@
-import computability.vpvnp.SlotGreedyScan
+import Computability.VPVNP.SlotGreedyScan
 import Mathlib.Data.Fintype.EquivFin
 
 /-!

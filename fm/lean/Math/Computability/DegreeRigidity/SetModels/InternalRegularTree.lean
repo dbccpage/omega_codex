@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.RegularTreeRun
+import Computability.DegreeRigidity.SetModels.RegularTreeRun
 
 namespace OAI
 

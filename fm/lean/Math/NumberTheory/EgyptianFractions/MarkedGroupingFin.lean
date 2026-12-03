@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.DivisorDensity
-import number_theory.egyptian_fractions.MarkedGroupingUnits
+import NumberTheory.EgyptianFractions.DivisorDensity
+import NumberTheory.EgyptianFractions.MarkedGroupingUnits
 
 namespace OAI
 noncomputable section

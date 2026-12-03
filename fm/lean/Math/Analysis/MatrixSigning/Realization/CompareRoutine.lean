@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.realization.PairRoutine
-import analysis.matrix_signing.arithmetic.CleanRationalCompare
+import Analysis.MatrixSigning.Realization.PairRoutine
+import Analysis.MatrixSigning.Arithmetic.CleanRationalCompare
 
 namespace OAI
 

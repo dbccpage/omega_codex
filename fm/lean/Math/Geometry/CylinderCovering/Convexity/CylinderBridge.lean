@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.convexity.CylinderBridgeDefinitions
-import geometry.triangular_covering.Main
-import geometry.cylinder_covering.convexity.OpenBaseApproximation
+import Geometry.CylinderCovering.Convexity.CylinderBridgeDefinitions
+import Geometry.TriangularCovering.Main
+import Geometry.CylinderCovering.Convexity.OpenBaseApproximation
 
 namespace OAI
 

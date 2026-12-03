@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.RootPrefixLocalRestriction
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixLocalRestriction
 
 namespace OAI
 

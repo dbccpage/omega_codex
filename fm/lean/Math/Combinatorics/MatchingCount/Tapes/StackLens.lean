@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.tapes.StackEmbedding
+import Combinatorics.MatchingCount.Tapes.StackEmbedding
 
 namespace OAI
 

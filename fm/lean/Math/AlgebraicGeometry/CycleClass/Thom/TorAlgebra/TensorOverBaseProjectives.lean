@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.TensorOverBase
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.TensorOverBase
 import Mathlib.LinearAlgebra.DirectSum.Finsupp
 import Mathlib.Algebra.Category.ModuleCat.Projective
 import Mathlib.CategoryTheory.Preadditive.Projective.Preserves

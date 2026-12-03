@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBottomBundleHeader
+import Computability.BorderVNP.PackedBottomBundleHeader
 
 /-! # The weighted-source cursor across a cell's ordered bottom bundles
 

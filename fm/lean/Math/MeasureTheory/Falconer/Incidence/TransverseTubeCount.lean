@@ -1,6 +1,6 @@
-import measure_theory.falconer.incidence.FiniteLoomisWhitney
-import measure_theory.falconer.geometry.IntegerRectangle
-import measure_theory.falconer.geometry.TransverseGridCoordinates
+import MeasureTheory.Falconer.Incidence.FiniteLoomisWhitney
+import MeasureTheory.Falconer.Geometry.IntegerRectangle
+import MeasureTheory.Falconer.Geometry.TransverseGridCoordinates
 
 namespace OAI
 

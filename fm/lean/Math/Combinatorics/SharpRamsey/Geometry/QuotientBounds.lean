@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.QuotientSupports
+import Combinatorics.SharpRamsey.Geometry.QuotientSupports
 
 namespace OAI
 

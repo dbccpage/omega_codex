@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.CharacterSectionProjectors
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.CharacterSectionProjectors
 
 /-! # Character Sheaf Sections -/
 

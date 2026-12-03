@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialComplexFlux
+import MathematicalPhysics.DefocusingNLS.Profile.RadialComplexFlux
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 

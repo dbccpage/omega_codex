@@ -1,4 +1,4 @@
-import geometry.lattice_covering.CircuitSums
+import Geometry.LatticeCovering.CircuitSums
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.GnomonicAffinePlate
-import measure_theory.falconer.radial.RadialDyadicBracket
+import MeasureTheory.Falconer.Radial.GnomonicAffinePlate
+import MeasureTheory.Falconer.Radial.RadialDyadicBracket
 
 namespace OAI
 

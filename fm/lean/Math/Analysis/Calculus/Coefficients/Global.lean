@@ -1,4 +1,4 @@
-import analysis.calculus.coefficients.Basic
+import Analysis.Calculus.Coefficients.Basic
 
 open Set Filter _root_.MeasureTheory Module
 open scoped Topology ContDiff

@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.assembly.Compute
-import linear_algebra.matrix_exponent.assembly.Neighborhood
+import LinearAlgebra.MatrixExponent.Assembly.Compute
+import LinearAlgebra.MatrixExponent.Assembly.Neighborhood
 import Mathlib.GroupTheory.Perm.ViaEmbedding
-import linear_algebra.matrix_exponent.assembly.Hold
-import linear_algebra.matrix_exponent.coloring.VectorSort
-import linear_algebra.matrix_exponent.transcript.route.Graph
-import linear_algebra.matrix_exponent.install.Products
+import LinearAlgebra.MatrixExponent.Assembly.Hold
+import LinearAlgebra.MatrixExponent.Coloring.VectorSort
+import LinearAlgebra.MatrixExponent.Transcript.Route.Graph
+import LinearAlgebra.MatrixExponent.Install.Products
 
 /-!
 # A controlled payload transfer

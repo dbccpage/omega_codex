@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedColumnBatch
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentPackedColumnBatch
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # Labels, registers and slots of a list of physical column scans -/

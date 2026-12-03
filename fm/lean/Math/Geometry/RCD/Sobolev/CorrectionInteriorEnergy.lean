@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.HarmonicGradientInput
-import geometry.rcd.sobolev.WeakRadialCancellation
+import Geometry.RCD.Sobolev.HarmonicGradientInput
+import Geometry.RCD.Sobolev.WeakRadialCancellation
 
 namespace OAI
 

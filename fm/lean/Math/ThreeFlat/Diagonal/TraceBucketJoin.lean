@@ -1,6 +1,6 @@
-import three_flat.bit_network.OrderedPair
-import three_flat.bit_network.PinMap
-import three_flat.bit_network.RectangularHidden
+import ThreeFlat.BitNetwork.OrderedPair
+import ThreeFlat.BitNetwork.PinMap
+import ThreeFlat.BitNetwork.RectangularHidden
 
 namespace OAI
 /-! # Row-major emission for a hidden-free prefix and a rectangular bucket -/

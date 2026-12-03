@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.DirectedCuts
+import RingTheory.BassTrace.DirectedCuts
 
 namespace OAI
 

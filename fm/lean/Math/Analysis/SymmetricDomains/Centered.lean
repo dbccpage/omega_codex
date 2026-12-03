@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.AffineBand
+import Analysis.SymmetricDomains.AffineBand
 
 namespace OAI
 

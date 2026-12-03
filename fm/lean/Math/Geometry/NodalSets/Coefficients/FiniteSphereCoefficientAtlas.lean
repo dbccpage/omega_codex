@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.SphereChartTransition
+import Geometry.NodalSets.Charts.SphereChartTransition
 
 namespace OAI
 

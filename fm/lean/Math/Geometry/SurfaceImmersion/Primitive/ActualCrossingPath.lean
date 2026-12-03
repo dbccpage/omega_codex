@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.AdmissibleCrossingPath
-import geometry.surface_immersion.primitive.CompactCrossingNormal
+import Geometry.SurfaceImmersion.Primitive.AdmissibleCrossingPath
+import Geometry.SurfaceImmersion.Primitive.CompactCrossingNormal
 
 namespace OAI
 

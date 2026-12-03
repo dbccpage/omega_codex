@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.PacketInsert
-import analysis.coulomb_ionization.variational.SpatialRotation
-import analysis.coulomb_ionization.variational.TruncatedCoulomb
+import Analysis.CoulombIonization.Localization.PacketInsert
+import Analysis.CoulombIonization.Variational.SpatialRotation
+import Analysis.CoulombIonization.Variational.TruncatedCoulomb
 
 namespace OAI
 

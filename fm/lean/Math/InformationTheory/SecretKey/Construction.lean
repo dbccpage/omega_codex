@@ -1,4 +1,4 @@
-import information_theory.secret_key.MatrixBasics
+import InformationTheory.SecretKey.MatrixBasics
 
 namespace OAI
 

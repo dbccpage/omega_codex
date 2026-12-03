@@ -1,9 +1,9 @@
-import computability.vpvnp.LiveVirtualPairPaperDescriptor
-import computability.vpvnp.LiveVirtualPairNativeAssembly
-import computability.vpvnp.LiveTerminalProtectedAddresses
-import computability.vpvnp.LiveCompressedPairOnlineWord
-import computability.vpvnp.PairTerminalLowCells
-import computability.vpvnp.PairTerminalPackedPrefix
+import Computability.VPVNP.LiveVirtualPairPaperDescriptor
+import Computability.VPVNP.LiveVirtualPairNativeAssembly
+import Computability.VPVNP.LiveTerminalProtectedAddresses
+import Computability.VPVNP.LiveCompressedPairOnlineWord
+import Computability.VPVNP.PairTerminalLowCells
+import Computability.VPVNP.PairTerminalPackedPrefix
 
 /-! # The counter words presented to the selected terminal vertices -/
 

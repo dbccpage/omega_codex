@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.QuotientClassification
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.IdealIncidence
-import algebraic_geometry.hilbert_scheme.presentations.RelationsBaseChangeMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.QuotientClassification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.IdealIncidence
+import AlgebraicGeometry.HilbertScheme.Presentations.RelationsBaseChangeMap
 
 /-! # Relation Base Change -/
 

@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.EliminationRootOrder
-import number_theory.duke_prime_degree.geometry.UpperRootDilation
-import number_theory.duke_prime_degree.geometry.UpperRootWindows
+import NumberTheory.DukePrimeDegree.Geometry.EliminationRootOrder
+import NumberTheory.DukePrimeDegree.Geometry.UpperRootDilation
+import NumberTheory.DukePrimeDegree.Geometry.UpperRootWindows
 
 namespace OAI
 

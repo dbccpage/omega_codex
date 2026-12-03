@@ -1,5 +1,5 @@
-import analysis.pureness.tensor.SpatialSubgroupPolynomial
-import analysis.pureness.operators.DenseOperatorConvergence
+import Analysis.Pureness.Tensor.SpatialSubgroupPolynomial
+import Analysis.Pureness.Operators.DenseOperatorConvergence
 
 namespace OAI
 noncomputable section

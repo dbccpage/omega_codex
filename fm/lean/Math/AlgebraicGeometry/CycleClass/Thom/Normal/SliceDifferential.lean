@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normal.SliceAnalytic
-import algebraic_geometry.cycle_class.thom.normal_pair.TangentKernel
+import AlgebraicGeometry.CycleClass.Thom.Normal.SliceAnalytic
+import AlgebraicGeometry.CycleClass.Thom.NormalPair.TangentKernel
 
 /-! # Slice Differential -/
 

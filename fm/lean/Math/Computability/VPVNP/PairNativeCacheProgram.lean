@@ -1,7 +1,7 @@
-import computability.vpvnp.PairNativeOperandVector
-import computability.vpvnp.PairNativeCacheTable
-import computability.vpvnp.PairSimulationLeafCachedSources
-import computability.vpvnp.PairSimulationLeafSourceOperands
+import Computability.VPVNP.PairNativeOperandVector
+import Computability.VPVNP.PairNativeCacheTable
+import Computability.VPVNP.PairSimulationLeafCachedSources
+import Computability.VPVNP.PairSimulationLeafSourceOperands
 
 /-! # The private operand-cache program embedded in a final-vertex pair burst
 

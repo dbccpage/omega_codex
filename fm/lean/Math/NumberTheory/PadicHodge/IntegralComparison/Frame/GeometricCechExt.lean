@@ -1,10 +1,10 @@
-import number_theory.padic_hodge.integral_comparison.acyclic.ChainMixedNaturality
-import number_theory.padic_hodge.integral_comparison.acyclic.ChainFunctorCoordinates
-import number_theory.padic_hodge.integral_comparison.presentation.GeometricCoordinates
-import number_theory.padic_hodge.integral_comparison.frame.CosimplicialRefinement
-import number_theory.padic_hodge.integral_comparison.frame_cech.ExtCoordinates
-import number_theory.padic_hodge.integral_comparison.module.ProductScalarKernel
-import number_theory.padic_hodge.integral_comparison.InverseCoordinateHomology
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ChainMixedNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ChainFunctorCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Presentation.GeometricCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Frame.CosimplicialRefinement
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.ExtCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Module.ProductScalarKernel
+import NumberTheory.PadicHodge.IntegralComparison.InverseCoordinateHomology
 
 /-! # Geometric Cech Ext -/
 

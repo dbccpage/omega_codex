@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaCuspCutoffEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspCutoffEnergy
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 
 namespace OAI

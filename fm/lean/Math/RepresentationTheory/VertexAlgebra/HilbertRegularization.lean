@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.vertex_algebra.BoundedMultiplierSingle
-import representation_theory.vertex_algebra.CutoffPowerControl
+import RepresentationTheory.VertexAlgebra.BoundedMultiplierSingle
+import RepresentationTheory.VertexAlgebra.CutoffPowerControl
 
 namespace OAI
 

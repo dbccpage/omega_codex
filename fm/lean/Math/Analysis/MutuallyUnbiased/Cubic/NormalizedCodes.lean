@@ -1,5 +1,5 @@
 import Mathlib.Tactic.FinCases
-import analysis.mutually_unbiased.cubic.FiveCycle
+import Analysis.MutuallyUnbiased.Cubic.FiveCycle
 
 namespace OAI
 

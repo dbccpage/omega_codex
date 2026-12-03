@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsShrinkInput
-import computability.vpvnp.CompressorShrinkTermAllocation
+import Computability.VPVNP.CompressorRecordsShrinkInput
+import Computability.VPVNP.CompressorShrinkTermAllocation
 
 /-!
 # Selecting shrinking terms from a completed graph-input pass

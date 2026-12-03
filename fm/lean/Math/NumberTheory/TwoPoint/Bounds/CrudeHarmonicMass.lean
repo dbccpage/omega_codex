@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.PrimeReciprocalLaw
+import NumberTheory.TwoPoint.Bounds.PrimeReciprocalLaw
 import Mathlib.NumberTheory.Harmonic.Bounds
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 

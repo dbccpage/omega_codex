@@ -1,6 +1,6 @@
-import analysis.pde.nonlinear.IndexedSchauder
-import analysis.pde.dirichlet.moore.Matrix
-import analysis.pde.dirichlet.Derivative
+import Analysis.PDE.Nonlinear.IndexedSchauder
+import Analysis.PDE.Dirichlet.Moore.Matrix
+import Analysis.PDE.Dirichlet.Derivative
 
 /-! Hölder control of actual third derivatives after the first Moore bootstrap. -/
 

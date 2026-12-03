@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.SmoothClosedSections
-import number_theory.padic_hodge.integral_comparison.closed.QuotientSectionNormalization
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.SmoothClosedSections
+import NumberTheory.PadicHodge.IntegralComparison.Closed.QuotientSectionNormalization
 
 /-! # Closed Quotient Coordinates -/
 

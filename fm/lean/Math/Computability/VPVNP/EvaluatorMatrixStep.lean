@@ -1,6 +1,6 @@
-import computability.vpvnp.EvaluatorIndexChoice
-import computability.vpvnp.Evaluator
-import computability.vpvnp.StructuredStackCount
+import Computability.VPVNP.EvaluatorIndexChoice
+import Computability.VPVNP.Evaluator
+import Computability.VPVNP.StructuredStackCount
 
 /-!
 # Streaming one matrix-index path of the finite algebra evaluator

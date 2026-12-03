@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.ball_maps.QuadricLargeAmbientPacking
+import Geometry.BallPacking.BallMaps.QuadricLargeAmbientPacking
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.machines.Tape2
+import Combinatorics.IndependentSets.Machines.Tape2
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import category_theory.thomason.gray.GrayChainGlobeRestriction
-import category_theory.thomason.gray.GridGlobeCylinderComparison
-import category_theory.thomason.gray.TopologicalConePrism
-import category_theory.thomason.transfer.StrictPushoutGeneration
+import CategoryTheory.Thomason.Gray.GrayChainGlobeRestriction
+import CategoryTheory.Thomason.Gray.GridGlobeCylinderComparison
+import CategoryTheory.Thomason.Gray.TopologicalConePrism
+import CategoryTheory.Thomason.Transfer.StrictPushoutGeneration
 import Mathlib.AlgebraicTopology.SimplicialSet.ProdStdSimplexOne
 import Mathlib.Data.Set.UnionLift
 import Mathlib.Topology.LocallyFinite

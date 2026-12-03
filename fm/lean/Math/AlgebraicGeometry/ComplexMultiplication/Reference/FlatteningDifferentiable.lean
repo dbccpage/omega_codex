@@ -1,4 +1,4 @@
-import algebraic_geometry.closed_immersion.HolomorphicChartsAt
+import AlgebraicGeometry.ClosedImmersion.HolomorphicChartsAt
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 import Mathlib.Geometry.Manifold.MFDeriv.FDeriv
 

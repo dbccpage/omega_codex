@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.WeylResolutionOperator
-import representation_theory.weil.unitary_splitting.FourierPairing
+import RepresentationTheory.Weil.UnitarySplitting.WeylResolutionOperator
+import RepresentationTheory.Weil.UnitarySplitting.FourierPairing
 
 /-! # Ultra Weyl Energy -/
 

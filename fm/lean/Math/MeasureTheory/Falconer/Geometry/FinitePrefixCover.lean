@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.PointBallCounts
-import measure_theory.falconer.estimates.CoarsePlanarRounding
+import MeasureTheory.Falconer.Geometry.PointBallCounts
+import MeasureTheory.Falconer.Estimates.CoarsePlanarRounding
 
 namespace OAI
 

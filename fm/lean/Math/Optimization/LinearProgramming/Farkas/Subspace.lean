@@ -1,4 +1,4 @@
-import optimization.linear_programming.farkas.Basic
+import Optimization.LinearProgramming.Farkas.Basic
 import Mathlib.LinearAlgebra.SesquilinearForm.Orthogonal
 import Mathlib.LinearAlgebra.Matrix.Notation
 import Mathlib.Tactic.Ring

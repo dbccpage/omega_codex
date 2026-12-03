@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorSliceIndexedStarts
-import computability.vpvnp.CompressorShrinkKernelSlices
-import computability.vpvnp.CompressorRecordsDemandWidths
+import Computability.VPVNP.CompressorSliceIndexedStarts
+import Computability.VPVNP.CompressorShrinkKernelSlices
+import Computability.VPVNP.CompressorRecordsDemandWidths
 
 /-!
 # All AB copy slices in the shrinking graph

@@ -1,7 +1,7 @@
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Logic.Equiv.Basic
-import computability.perfect_completeness.construction.TreeSourceSpaces
-import computability.perfect_completeness.foundations.CanonicalKeys
+import Computability.PerfectCompleteness.Construction.TreeSourceSpaces
+import Computability.PerfectCompleteness.Foundations.CanonicalKeys
 
 namespace OAI
 

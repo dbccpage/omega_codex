@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.control.ControlledPrefix
+import Probability.Perceptron.Control.ControlledPrefix
 
 namespace OAI
 

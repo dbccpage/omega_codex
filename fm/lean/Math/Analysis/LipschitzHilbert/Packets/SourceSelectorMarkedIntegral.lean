@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.SourceSelectorReversePathPredictor
-import analysis.lipschitz_hilbert.trees.SourceReverseMarkedIntegral
+import Analysis.LipschitzHilbert.Phase.SourceSelectorReversePathPredictor
+import Analysis.LipschitzHilbert.Trees.SourceReverseMarkedIntegral
 
 namespace OAI
 

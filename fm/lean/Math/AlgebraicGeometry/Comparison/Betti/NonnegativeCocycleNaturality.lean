@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.ExtendedAcyclicCocycles
-import algebraic_geometry.comparison.betti.acyclic.HomNaturality
+import AlgebraicGeometry.Comparison.Betti.ExtendedAcyclicCocycles
+import AlgebraicGeometry.Comparison.Betti.Acyclic.HomNaturality
 
 /-! # Nonnegative Cocycle Naturality -/
 

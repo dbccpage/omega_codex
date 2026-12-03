@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.modulus.Cost
-import geometry.cannon.plane_topology.Hat
-import geometry.cannon.energy.LiftPath
+import Geometry.Cannon.Modulus.Cost
+import Geometry.Cannon.PlaneTopology.Hat
+import Geometry.Cannon.Energy.LiftPath
 
 namespace OAI
 

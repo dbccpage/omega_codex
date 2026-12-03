@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingPorts
-import mathematical_physics.continuum_coulomb.quantum.QuantumGridNeighborsFour
-import mathematical_physics.continuum_coulomb.quantum.QuantumBufferedBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingPorts
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGridNeighborsFour
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBufferedBounds
 
 namespace OAI
 

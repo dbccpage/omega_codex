@@ -1,9 +1,9 @@
-import analysis.lipschitz_hilbert.phase.SourceBlockPredictor
-import analysis.lipschitz_hilbert.trees.SourceBlockPathMotion
-import analysis.lipschitz_hilbert.trees.SourceBlockPathMass
-import analysis.lipschitz_hilbert.packets.SourceSupportedSelectorMotion
-import analysis.lipschitz_hilbert.packets.SourceSupportedSelectorInsignificant
-import analysis.lipschitz_hilbert.trees.SourcePhysicalAmplitudeMeasurable
+import Analysis.LipschitzHilbert.Phase.SourceBlockPredictor
+import Analysis.LipschitzHilbert.Trees.SourceBlockPathMotion
+import Analysis.LipschitzHilbert.Trees.SourceBlockPathMass
+import Analysis.LipschitzHilbert.Packets.SourceSupportedSelectorMotion
+import Analysis.LipschitzHilbert.Packets.SourceSupportedSelectorInsignificant
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalAmplitudeMeasurable
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.LocalUnitFrequency
-import number_theory.dirichlet_l.detector.HighRowsSeries
-import number_theory.dirichlet_l.detector.HighRowsLocal
+import NumberTheory.DirichletL.Detector.LocalUnitFrequency
+import NumberTheory.DirichletL.Detector.HighRowsSeries
+import NumberTheory.DirichletL.Detector.HighRowsLocal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.FiniteTypeAlgebraFree
-import algebraic_geometry.hilbert_scheme.presentations.principal.LocalizationFreeRefinement
+import AlgebraicGeometry.HilbertScheme.Presentations.FiniteTypeAlgebraFree
+import AlgebraicGeometry.HilbertScheme.Presentations.Principal.LocalizationFreeRefinement
 
 /-! # Finite Algebra Family Free -/
 

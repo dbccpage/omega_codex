@@ -1,5 +1,5 @@
-import computability.vpvnp.EvaluatorProgramInput
-import computability.vpvnp.EvaluatorInputBank
+import Computability.VPVNP.EvaluatorProgramInput
+import Computability.VPVNP.EvaluatorInputBank
 
 /-!
 # Advice and exponent fields on a single binary input

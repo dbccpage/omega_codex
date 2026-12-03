@@ -1,4 +1,4 @@
-import topology.coarse_assembly.SigmaCycleRepresentation
+import Topology.CoarseAssembly.SigmaCycleRepresentation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.DegreeRefreshConversion
-import computability.vpvnp.DegreeRefreshWidths
+import Computability.VPVNP.DegreeRefreshConversion
+import Computability.VPVNP.DegreeRefreshWidths
 
 /-!
 # Cost of each admitted expander-motif term

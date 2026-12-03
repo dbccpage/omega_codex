@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.PeriodHolomorphic
-import representation_theory.theta.adelic.BallHolomorphicSquare
+import RepresentationTheory.Theta.Adelic.PeriodHolomorphic
+import RepresentationTheory.Theta.Adelic.BallHolomorphicSquare
 
 /-! # Geometric Half Frame -/
 

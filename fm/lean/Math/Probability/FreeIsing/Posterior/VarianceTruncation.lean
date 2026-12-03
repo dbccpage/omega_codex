@@ -1,4 +1,4 @@
-import probability.free_ising.posterior.VarianceTimeIntegral
+import Probability.FreeIsing.Posterior.VarianceTimeIntegral
 
 namespace OAI
 

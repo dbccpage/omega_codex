@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularNormalizedCoordinateTuple
-import number_theory.cubic_moment.angular.AngularFirstUniformCoordinateNeighborhood
-import number_theory.cubic_moment.angular.AngularBalancedUniformCoordinateNeighborhood
+import NumberTheory.CubicMoment.Angular.AngularNormalizedCoordinateTuple
+import NumberTheory.CubicMoment.Angular.AngularFirstUniformCoordinateNeighborhood
+import NumberTheory.CubicMoment.Angular.AngularBalancedUniformCoordinateNeighborhood
 
 namespace OAI
 

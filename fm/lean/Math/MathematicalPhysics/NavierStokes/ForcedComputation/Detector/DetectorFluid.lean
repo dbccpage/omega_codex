@@ -1,7 +1,7 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorScalar
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorDivergence
-import mathematical_physics.navier_stokes.forced_computation.detector.TriangularFluid
-import mathematical_physics.navier_stokes.forced_computation.programs.FiniteTimeUniqueness
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorScalar
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorDivergence
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.TriangularFluid
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.FiniteTimeUniqueness
 
 namespace OAI
 

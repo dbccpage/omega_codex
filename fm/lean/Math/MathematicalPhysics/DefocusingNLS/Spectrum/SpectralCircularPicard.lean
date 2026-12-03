@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCircularSource
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCircularSource
 
 namespace OAI
 

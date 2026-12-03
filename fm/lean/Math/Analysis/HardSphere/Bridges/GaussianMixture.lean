@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.bridges.ReverseTime
-import analysis.hard_sphere.bridges.GaussianDensity
+import Analysis.HardSphere.Bridges.ReverseTime
+import Analysis.HardSphere.Bridges.GaussianDensity
 
 namespace OAI
 

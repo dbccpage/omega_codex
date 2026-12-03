@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.TensorFrameTopology
-import representation_theory.theta.adelic.PhaseCoordinates
+import RepresentationTheory.Theta.Adelic.TensorFrameTopology
+import RepresentationTheory.Theta.Adelic.PhaseCoordinates
 
 /-! # Real Tensor Coordinates -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedPhaseTerminalEdge
-import number_theory.ostmann.characters.TemplateOneSidedSourceScalesBands
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseTerminalEdge
+import NumberTheory.Ostmann.Characters.TemplateOneSidedSourceScalesBands
 
 namespace OAI
 

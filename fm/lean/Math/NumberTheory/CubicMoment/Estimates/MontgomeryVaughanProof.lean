@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.MeanValueGaussianEnergy
+import NumberTheory.CubicMoment.Estimates.MeanValueGaussianEnergy
 
 namespace OAI
 

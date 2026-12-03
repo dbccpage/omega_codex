@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PrefixProjection
+import NumberTheory.TotientAsymptotic.PrefixProjection
 
 namespace OAI
 

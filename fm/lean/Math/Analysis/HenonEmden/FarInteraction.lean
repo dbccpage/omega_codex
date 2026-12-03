@@ -1,4 +1,4 @@
-import analysis.henon_emden.NearLocalization
+import Analysis.HenonEmden.NearLocalization
 
 namespace OAI
 

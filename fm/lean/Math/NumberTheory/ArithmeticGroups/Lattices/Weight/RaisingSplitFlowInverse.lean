@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.weight.RaisingSplitFlow
-import number_theory.arithmetic_groups.lattices.split.ConjugationBracketOperators
+import NumberTheory.ArithmeticGroups.Lattices.Weight.RaisingSplitFlow
+import NumberTheory.ArithmeticGroups.Lattices.Split.ConjugationBracketOperators
 
 /-! # Raising Split Flow Inverse -/
 

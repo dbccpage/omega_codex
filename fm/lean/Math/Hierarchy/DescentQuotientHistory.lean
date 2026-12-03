@@ -1,5 +1,5 @@
-import hierarchy.DescentKernelHistory
-import hierarchy.DescentNetworkPartition
+import Hierarchy.DescentKernelHistory
+import Hierarchy.DescentNetworkPartition
 
 namespace OAI
 /-! # Operand-preserving history compilation for a real quotient site -/

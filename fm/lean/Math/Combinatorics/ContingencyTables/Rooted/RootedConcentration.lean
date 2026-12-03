@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.rooted.RootedMultiplierUpdate
-import combinatorics.contingency_tables.rooted.RootedWarmStart
-import combinatorics.contingency_tables.counting.CompanionConcentration
-import combinatorics.contingency_tables.transport.ObservableTrajectory
+import Combinatorics.ContingencyTables.Rooted.RootedMultiplierUpdate
+import Combinatorics.ContingencyTables.Rooted.RootedWarmStart
+import Combinatorics.ContingencyTables.Counting.CompanionConcentration
+import Combinatorics.ContingencyTables.Transport.ObservableTrajectory
 
 namespace OAI
 

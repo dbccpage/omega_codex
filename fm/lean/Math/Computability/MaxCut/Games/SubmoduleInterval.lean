@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.A5Scalar
+import Computability.MaxCut.Games.A5Scalar
 
 namespace OAI
 

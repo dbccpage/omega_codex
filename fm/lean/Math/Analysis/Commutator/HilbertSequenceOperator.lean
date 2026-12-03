@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.HilbertSequence
+import Analysis.Commutator.HilbertSequence
 
 namespace OAI
 

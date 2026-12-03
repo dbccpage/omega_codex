@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.FieldEndomorphismDescent
-import algebraic_geometry.pel_moduli.cm_points.AbelianProducts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FieldEndomorphismDescent
+import AlgebraicGeometry.PELModuli.CMPoints.AbelianProducts
 
 /-! # Algebraically Closed Hom Descent -/
 

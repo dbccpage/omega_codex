@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.compactness.BVLocalTranslation
+import Geometry.CubicTorus.Compactness.BVLocalTranslation
 
 namespace OAI
 

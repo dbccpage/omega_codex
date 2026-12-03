@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.TraceRetraction
-import algebraic_geometry.abelian_moduli.hilbert_construction.level_multiplication.StructureTrace
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.TraceRetraction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LevelMultiplication.StructureTrace
 
 /-! # Line Trace -/
 

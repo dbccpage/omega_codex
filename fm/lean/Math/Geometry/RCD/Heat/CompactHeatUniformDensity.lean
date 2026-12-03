@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactHeatHalfDensityBound
-import geometry.rcd.heat.CompactHeatTimeReverse
+import Geometry.RCD.Heat.CompactHeatHalfDensityBound
+import Geometry.RCD.Heat.CompactHeatTimeReverse
 
 namespace OAI
 

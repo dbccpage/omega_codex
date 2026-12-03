@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanPathAlternatingComparison
-import group_theory.polycyclic_recognition.geometry.CartanSourceTerminalCover
-import group_theory.polycyclic_recognition.algebra.TemplateThickeningLimit
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPathAlternatingComparison
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSourceTerminalCover
+import GroupTheory.PolycyclicRecognition.Algebra.TemplateThickeningLimit
 
 namespace OAI
 

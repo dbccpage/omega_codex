@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.BochnerMeasureFromSource
+import Geometry.RCD.Sobolev.BochnerMeasureFromSource
 
 namespace OAI
 

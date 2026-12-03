@@ -4,8 +4,8 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Naganori Yamaguchi (assisted by OpenAI Codex)
 This file has been modified.
 -/
-import number_theory.padic_hodge.weak_admissibility.BaseChangeNormTrace
-import number_theory.padic_hodge.weak_admissibility.FiniteProductNormTrace
+import NumberTheory.PadicHodge.WeakAdmissibility.BaseChangeNormTrace
+import NumberTheory.PadicHodge.WeakAdmissibility.FiniteProductNormTrace
 
 /-! # Tensor Product Product Formulas -/
 

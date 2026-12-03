@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.CanonicalCompleteRank
-import number_theory.dirichlet_l.descent.CanonicalCompleteNormalized
+import NumberTheory.DirichletL.Descent.CanonicalCompleteRank
+import NumberTheory.DirichletL.Descent.CanonicalCompleteNormalized
 
 namespace OAI
 

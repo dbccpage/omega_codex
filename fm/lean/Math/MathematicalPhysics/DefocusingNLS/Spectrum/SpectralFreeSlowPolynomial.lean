@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialFreePochhammer
-import mathematical_physics.defocusing_nls.spectrum.SpectralPolynomialExpansion
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreePochhammer
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPolynomialExpansion
 
 namespace OAI
 

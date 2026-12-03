@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.isotropic.SecondUnitFrame
-import algebraic_geometry.picard.poincare_bundle.canonical_poincare.LineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Isotropic.SecondUnitFrame
+import AlgebraicGeometry.Picard.PoincareBundle.CanonicalPoincare.LineDescent
 
 /-! # Second Unit Frame -/
 

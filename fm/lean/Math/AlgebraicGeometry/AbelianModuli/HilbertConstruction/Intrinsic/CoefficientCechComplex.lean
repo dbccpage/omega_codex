@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered.CoefficientCechTerms
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.PresheafAdditive
-import algebraic_geometry.abelian_moduli.hilbert_construction.FormalCoproductEvaluationAdditive
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ordered.CoefficientCechTerms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.PresheafAdditive
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FormalCoproductEvaluationAdditive
 import Mathlib.CategoryTheory.Sites.SheafCohomology.Cech
 
 /-! # Coefficient Cech Complex -/

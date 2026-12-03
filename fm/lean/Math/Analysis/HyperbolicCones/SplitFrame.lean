@@ -1,4 +1,4 @@
-import analysis.hyperbolic_cones.SplitBasic
+import Analysis.HyperbolicCones.SplitBasic
 
 namespace OAI
 

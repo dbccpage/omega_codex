@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.StoppedFields
+import Probability.SLE.StoppedFields
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleLineSourceFamily
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteLineLagrangianPair
-import algebraic_geometry.hodge_conjecture.theta_cycle.HeckeCycles
-import algebraic_topology.kunneth.ProjectiveCupPurity
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleLineSourceFamily
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteLineLagrangianPair
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.HeckeCycles
+import AlgebraicTopology.Kunneth.ProjectiveCupPurity
 
 /-! # Concrete Source Families -/
 

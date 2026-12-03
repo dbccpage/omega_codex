@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCatalystTerminalLayout
-import hierarchy.ProtocolRAMNativeReserveSink
+import Hierarchy.ProtocolRAMCatalystTerminalLayout
+import Hierarchy.ProtocolRAMNativeReserveSink
 
 namespace OAI
 /-! # Preserving original paid archive words through reserve and route settlement -/

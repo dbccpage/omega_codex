@@ -1,5 +1,5 @@
-import probability.free_ising.posterior.GaussianEnergy
-import probability.free_ising.posterior.SqrtObservationDerivative
+import Probability.FreeIsing.Posterior.GaussianEnergy
+import Probability.FreeIsing.Posterior.SqrtObservationDerivative
 
 namespace OAI
 

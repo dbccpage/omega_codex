@@ -1,4 +1,4 @@
-import analysis.o_infinity.BergTower
+import Analysis.OInfinity.BergTower
 
 namespace OAI
 

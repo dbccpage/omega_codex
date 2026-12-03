@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.cones.TwoConeSkeleton
+import Algebra.AuslanderReiten.Cones.TwoConeSkeleton
 
 namespace OAI
 

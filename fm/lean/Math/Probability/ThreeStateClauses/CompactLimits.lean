@@ -1,7 +1,7 @@
 import Mathlib
-import probability.three_state_clauses.Degradation
-import probability.three_state_clauses.RegularLaw
-import probability.three_state_clauses.Projection
+import Probability.ThreeStateClauses.Degradation
+import Probability.ThreeStateClauses.RegularLaw
+import Probability.ThreeStateClauses.Projection
 
 namespace OAI
 

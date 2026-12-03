@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.bilinear.StabilizerLocalImage
-import number_theory.arithmetic_groups.lattices.bilinear.DerivationExponential
-import number_theory.arithmetic_groups.lattices.minkowski.LieTangent
+import NumberTheory.ArithmeticGroups.Lattices.Bilinear.StabilizerLocalImage
+import NumberTheory.ArithmeticGroups.Lattices.Bilinear.DerivationExponential
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.LieTangent
 
 /-! # Lie Local Exponential -/
 

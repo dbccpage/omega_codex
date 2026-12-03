@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.WeightedCauchy
-import analysis.coulomb_ionization.radial_bounds.RadialSelectedCounts
-import analysis.coulomb_ionization.radial_bounds.CoreHistoryCountsBarrier
+import Analysis.CoulombIonization.Variational.WeightedCauchy
+import Analysis.CoulombIonization.RadialBounds.RadialSelectedCounts
+import Analysis.CoulombIonization.RadialBounds.CoreHistoryCountsBarrier
 
 namespace OAI
 

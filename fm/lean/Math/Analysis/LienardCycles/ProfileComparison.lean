@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.ScalarComparison
+import Analysis.LienardCycles.ScalarComparison
 
 namespace OAI
 

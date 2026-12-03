@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.pd.LocalizationUniversal
-import algebraic_geometry.crystalline.cohomology.LocalizationReductionKernel
-import algebraic_geometry.crystalline.cohomology.pd.Thickening
+import AlgebraicGeometry.Crystalline.Cohomology.PD.LocalizationUniversal
+import AlgebraicGeometry.Crystalline.Cohomology.LocalizationReductionKernel
+import AlgebraicGeometry.Crystalline.Cohomology.PD.Thickening
 
 /-! # Localized PD -/
 

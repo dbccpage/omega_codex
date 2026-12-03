@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceBitInput
-import three_flat.diagonal.TraceBitNetwork
-import three_flat.diagonal.TraceStaticNetwork
+import ThreeFlat.Diagonal.TraceBitInput
+import ThreeFlat.Diagonal.TraceBitNetwork
+import ThreeFlat.Diagonal.TraceStaticNetwork
 
 namespace OAI
 /-! # Weighted semantics on the compressed public bit header -/

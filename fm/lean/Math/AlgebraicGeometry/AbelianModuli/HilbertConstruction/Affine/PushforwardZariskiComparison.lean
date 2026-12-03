@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.PushforwardComplex
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.ZariskiComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.Image
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.PushforwardComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.ZariskiComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.Image
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-! # Pushforward Zariski Comparison -/

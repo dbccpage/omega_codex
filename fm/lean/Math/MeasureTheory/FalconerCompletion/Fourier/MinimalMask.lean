@@ -1,12 +1,12 @@
 import Mathlib
-import measure_theory.falconer.fourier.DistanceSincCollision
-import measure_theory.falconer.fourier.DistanceSincSpectralIdentity
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.angular.EndpointMask
-import measure_theory.falconer_completion.estimates.EuclideanFarKernelRegionPartition
-import measure_theory.falconer_completion.graphs.NearGrid
-import measure_theory.falconer_completion.recursion.ExistsFarSeparationPower2
+import MeasureTheory.Falconer.Fourier.DistanceSincCollision
+import MeasureTheory.Falconer.Fourier.DistanceSincSpectralIdentity
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Angular.EndpointMask
+import MeasureTheory.FalconerCompletion.Estimates.EuclideanFarKernelRegionPartition
+import MeasureTheory.FalconerCompletion.Graphs.NearGrid
+import MeasureTheory.FalconerCompletion.Recursion.ExistsFarSeparationPower2
 
 namespace OAI
 

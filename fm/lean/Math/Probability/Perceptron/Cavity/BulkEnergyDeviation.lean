@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.BulkDeviation
-import probability.perceptron.variational.IntegratedThermal
+import Probability.Perceptron.Cavity.BulkDeviation
+import Probability.Perceptron.Variational.IntegratedThermal
 
 namespace OAI
 

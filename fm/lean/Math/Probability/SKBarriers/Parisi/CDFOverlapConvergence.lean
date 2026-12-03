@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFUniformQuantiles
-import probability.sk_barriers.parisi.QuantileOverlapContinuity
+import Probability.SKBarriers.Parisi.CDFUniformQuantiles
+import Probability.SKBarriers.Parisi.QuantileOverlapContinuity
 
 namespace OAI
 

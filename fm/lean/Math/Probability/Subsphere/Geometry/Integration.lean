@@ -1,5 +1,5 @@
 import Mathlib
-import probability.subsphere.Model
+import Probability.Subsphere.Model
 
 namespace OAI
 

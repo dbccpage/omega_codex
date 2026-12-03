@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.tensor_bounds.TensorPhases
+import Probability.BinarySweep.TensorBounds.TensorPhases
 
 namespace OAI
 

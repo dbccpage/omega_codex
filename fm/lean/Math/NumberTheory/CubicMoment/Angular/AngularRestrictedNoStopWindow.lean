@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularShortOuterWindow
-import number_theory.cubic_moment.estimates.RestrictedNoStopWindow
+import NumberTheory.CubicMoment.Angular.AngularShortOuterWindow
+import NumberTheory.CubicMoment.Estimates.RestrictedNoStopWindow
 
 namespace OAI
 

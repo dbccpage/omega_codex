@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundMainFinalStructuralLateProfileExclusions
+import SetTheory.PartitionPrinciple.Geometry.GroundMainFinalStructuralLateProfileExclusions
 
 namespace OAI
 

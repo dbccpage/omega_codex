@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RelativeRankMatrixState
-import analysis.kadison_kastler.MatrixStateHomogeneity
+import Analysis.KadisonKastler.RelativeRankMatrixState
+import Analysis.KadisonKastler.MatrixStateHomogeneity
 
 namespace OAI
 

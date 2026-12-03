@@ -1,6 +1,6 @@
-import probability.diluted_spin.MatrixPhysical
-import probability.diluted_spin.RootProjectionIntegrability
-import probability.diluted_spin.ScheduledFrameGeometry
+import Probability.DilutedSpin.MatrixPhysical
+import Probability.DilutedSpin.RootProjectionIntegrability
+import Probability.DilutedSpin.ScheduledFrameGeometry
 
 namespace OAI
 

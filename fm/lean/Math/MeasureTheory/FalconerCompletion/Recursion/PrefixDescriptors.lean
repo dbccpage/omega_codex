@@ -1,12 +1,12 @@
 import Mathlib
-import measure_theory.falconer.fourier.DistanceSincSpectralIdentity
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.MinimalDescriptorLength
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.fourier.MinimalMask
-import measure_theory.falconer_completion.graphs.AllMaskProductAdmissible2
-import measure_theory.falconer_completion.recursion.MaskScale2
-import measure_theory.falconer_completion.shells.PrefixShell
+import MeasureTheory.Falconer.Fourier.DistanceSincSpectralIdentity
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.MinimalDescriptorLength
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Fourier.MinimalMask
+import MeasureTheory.FalconerCompletion.Graphs.AllMaskProductAdmissible2
+import MeasureTheory.FalconerCompletion.Recursion.MaskScale2
+import MeasureTheory.FalconerCompletion.Shells.PrefixShell
 
 namespace OAI
 

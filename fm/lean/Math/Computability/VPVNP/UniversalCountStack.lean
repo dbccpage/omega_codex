@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeUnaryWordValue
-import computability.vpvnp.StructuredStackLink
+import Computability.VPVNP.RAMTapeUnaryWordValue
+import Computability.VPVNP.StructuredStackLink
 import Mathlib.Tactic.DeriveFintype
 
 /-!

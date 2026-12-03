@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalJointSeedStorage
-import computability.border_vnp.PackedFrozenSeedExecute
-import computability.border_vnp.PackedHistoryScheduleBudget
-import computability.border_vnp.PackedBankCompiledScalars
-import computability.border_vnp.PackedTerminalBoxWordFits
+import Computability.BorderVNP.DiagonalJointSeedStorage
+import Computability.BorderVNP.PackedFrozenSeedExecute
+import Computability.BorderVNP.PackedHistoryScheduleBudget
+import Computability.BorderVNP.PackedBankCompiledScalars
+import Computability.BorderVNP.PackedTerminalBoxWordFits
 
 /-! # Room for the relocated operands and paid literals in the selected signed packet -/
 

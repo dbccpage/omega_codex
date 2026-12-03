@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedEarnedCalendarRates
-import hierarchy.DescentNamedPreflightAt
-import hierarchy.DescentDatedTerminalAperture
+import Hierarchy.DescentNamedEarnedCalendarRates
+import Hierarchy.DescentNamedPreflightAt
+import Hierarchy.DescentDatedTerminalAperture
 
 namespace OAI
 /-! # Address and scalar room for the original dated preflight and its two purchased row banks -/

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.RecursiveNames
+import Computability.DegreeRigidity.SetModels.RecursiveNames
 import Mathlib.Data.Set.Countable
 
 namespace OAI

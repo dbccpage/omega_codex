@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global.ResidualNeighborhood
-import algebraic_geometry.resolution.blowups.locally.PrincipalRegular
+import AlgebraicGeometry.Resolution.Blowups.Global.ResidualNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.Locally.PrincipalRegular
 
 /-! # Principal Comaximal Factors -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.central_action.PullHomRebase
-import algebraic_geometry.abelian_scheme.central_action.LinePullHom
+import AlgebraicGeometry.AbelianScheme.CentralAction.PullHomRebase
+import AlgebraicGeometry.AbelianScheme.CentralAction.LinePullHom
 
 /-! # Pull Hom Descended -/
 

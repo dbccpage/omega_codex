@@ -1,4 +1,4 @@
-import analysis.henon_emden.Gradients
+import Analysis.HenonEmden.Gradients
 
 namespace OAI
 

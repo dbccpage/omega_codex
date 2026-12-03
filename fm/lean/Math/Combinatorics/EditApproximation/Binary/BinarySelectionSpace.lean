@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryActionSelection
-import combinatorics.edit_approximation.binary.BinaryOptimizerSpace
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryActionSelection
+import Combinatorics.EditApproximation.Binary.BinaryOptimizerSpace
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

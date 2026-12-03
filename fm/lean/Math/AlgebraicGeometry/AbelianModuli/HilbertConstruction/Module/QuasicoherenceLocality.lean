@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ModulePresentations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ModulePresentations
 
 /-! # Quasicoherence Locality -/
 

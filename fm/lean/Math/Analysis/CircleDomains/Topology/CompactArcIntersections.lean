@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.CompactPhysicalArcLaw
-import analysis.circle_domains.topology.SubarcIntersectionCount
+import Analysis.CircleDomains.Probability.CompactPhysicalArcLaw
+import Analysis.CircleDomains.Topology.SubarcIntersectionCount
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.ObservedTruncationResidual
-import combinatorics.progressions.linear.ProductANOVASectionNormalizedBound
-import combinatorics.progressions.probability.CylinderJointMass
+import Combinatorics.Progressions.Estimates.ObservedTruncationResidual
+import Combinatorics.Progressions.Linear.ProductANOVASectionNormalizedBound
+import Combinatorics.Progressions.Probability.CylinderJointMass
 
 namespace OAI
 

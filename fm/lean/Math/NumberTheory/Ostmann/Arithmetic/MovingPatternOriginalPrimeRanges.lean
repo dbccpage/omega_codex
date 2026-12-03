@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternOriginalPrimeSharp
-import number_theory.ostmann.arithmetic.MovingPatternGiantConditions
-import number_theory.ostmann.arithmetic.MovingPatternPriorArithmetic
+import NumberTheory.Ostmann.Arithmetic.MovingPatternOriginalPrimeSharp
+import NumberTheory.Ostmann.Arithmetic.MovingPatternGiantConditions
+import NumberTheory.Ostmann.Arithmetic.MovingPatternPriorArithmetic
 
 namespace OAI
 

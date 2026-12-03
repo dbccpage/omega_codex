@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.Model
+import Geometry.Cannon.Model
 
 namespace OAI
 

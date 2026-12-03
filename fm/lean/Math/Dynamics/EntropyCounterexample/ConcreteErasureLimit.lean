@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.ConcreteErasure
-import dynamics.entropy_counterexample.MapFiniteOrbit
+import Dynamics.EntropyCounterexample.ConcreteErasure
+import Dynamics.EntropyCounterexample.MapFiniteOrbit
 
 namespace OAI
 

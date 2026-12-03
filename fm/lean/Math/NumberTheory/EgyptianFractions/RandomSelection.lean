@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.SimultaneousSelection
-import number_theory.egyptian_fractions.IndependentBlockSelection
+import NumberTheory.EgyptianFractions.SimultaneousSelection
+import NumberTheory.EgyptianFractions.IndependentBlockSelection
 
 namespace OAI
 noncomputable section

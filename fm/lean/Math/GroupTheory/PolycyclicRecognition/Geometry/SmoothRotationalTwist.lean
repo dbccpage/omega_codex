@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CompactRotationalTwist
-import group_theory.polycyclic_recognition.geometry.TransportedManifold
+import GroupTheory.PolycyclicRecognition.Geometry.CompactRotationalTwist
+import GroupTheory.PolycyclicRecognition.Geometry.TransportedManifold
 
 namespace OAI
 

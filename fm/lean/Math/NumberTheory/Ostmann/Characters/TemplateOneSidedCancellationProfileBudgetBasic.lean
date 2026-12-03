@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedCancellationSourceNormalizedData
-import number_theory.ostmann.characters.TemplateOneSidedNumericInputsGrowth
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationSourceNormalizedData
+import NumberTheory.Ostmann.Characters.TemplateOneSidedNumericInputsGrowth
 
 namespace OAI
 

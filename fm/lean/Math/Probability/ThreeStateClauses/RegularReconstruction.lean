@@ -1,6 +1,6 @@
 import Mathlib
-import probability.three_state_clauses.RegularStatistics
-import probability.three_state_clauses.InformationLoss
+import Probability.ThreeStateClauses.RegularStatistics
+import Probability.ThreeStateClauses.InformationLoss
 
 namespace OAI
 

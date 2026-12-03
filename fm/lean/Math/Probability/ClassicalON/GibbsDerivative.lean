@@ -1,4 +1,4 @@
-import probability.classical_on.AssociationCore
+import Probability.ClassicalON.AssociationCore
 
 namespace OAI
 

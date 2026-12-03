@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.HashMassAdapter
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashMassAdapter
 
 /-! Fixed polynomial overhead for the actual marked-mass command. The query
 cost bound is charged for every original clause reference, including the last. -/

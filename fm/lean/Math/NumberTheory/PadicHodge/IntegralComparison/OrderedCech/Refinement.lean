@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.ordered_cech.Naturality
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.Refinement
-import number_theory.padic_hodge.geometric_comparison.cech.FamilyRefinement
-import algebraic_topology.de_rham.comparison.DoubleComplexMap
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.Naturality
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.Refinement
+import NumberTheory.PadicHodge.GeometricComparison.Cech.FamilyRefinement
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexMap
 
 /-! # Refinement -/
 

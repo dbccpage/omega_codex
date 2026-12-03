@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.nilpotent.NilpotentFinite
-import probability.critical_percolation.nilpotent.NilpotentRankOne
-import probability.critical_percolation.nilpotent.AbelianAlternatives
-import probability.critical_percolation.graph_geometry.FiniteKernelDescent
+import Probability.CriticalPercolation.Nilpotent.NilpotentFinite
+import Probability.CriticalPercolation.Nilpotent.NilpotentRankOne
+import Probability.CriticalPercolation.Nilpotent.AbelianAlternatives
+import Probability.CriticalPercolation.GraphGeometry.FiniteKernelDescent
 
 namespace OAI
 

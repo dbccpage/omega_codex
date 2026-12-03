@@ -1,5 +1,5 @@
-import probability.sle.gauge.CanonicalDiskMomentTails
-import probability.sle.gauge.GaugeTailSum
+import Probability.SLE.Gauge.CanonicalDiskMomentTails
+import Probability.SLE.Gauge.GaugeTailSum
 
 namespace OAI
 

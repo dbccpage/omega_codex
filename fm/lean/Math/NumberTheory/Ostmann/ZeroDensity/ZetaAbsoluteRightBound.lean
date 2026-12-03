@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.CharacterAbsoluteRightBound
+import NumberTheory.Ostmann.Characters.CharacterAbsoluteRightBound
 
 namespace OAI
 

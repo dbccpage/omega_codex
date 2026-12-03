@@ -1,5 +1,5 @@
-import hierarchy.DescentParentGroupSlot
-import hierarchy.DescentOrdinaryDonorOrder
+import Hierarchy.DescentParentGroupSlot
+import Hierarchy.DescentOrdinaryDonorOrder
 
 namespace OAI
 /-! # Ordering original positive donor slots within one old group -/

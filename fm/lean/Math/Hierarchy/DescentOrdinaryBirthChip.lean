@@ -1,5 +1,5 @@
-import hierarchy.DescentDonorChipLookup
-import hierarchy.DescentMaskedColumn
+import Hierarchy.DescentDonorChipLookup
+import Hierarchy.DescentMaskedColumn
 
 namespace OAI
 /-! # Compile the real ordinary donor gather into the newborn argument chip -/

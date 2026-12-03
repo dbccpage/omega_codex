@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RowRestrictedDeckSiteMask
-import combinatorics.progressions.linear.AllocatedFixedKernelReplacement
+import Combinatorics.Progressions.Estimates.RowRestrictedDeckSiteMask
+import Combinatorics.Progressions.Linear.AllocatedFixedKernelReplacement
 
 namespace OAI
 

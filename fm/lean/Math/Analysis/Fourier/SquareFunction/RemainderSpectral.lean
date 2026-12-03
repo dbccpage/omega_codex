@@ -1,7 +1,7 @@
-import analysis.fourier.square_function.radius.DyadicReverse
-import analysis.fourier.square_function.square.L2
-import analysis.fourier.square_function.Scaling
-import analysis.fourier.bochner_riesz.RadialPartition
+import Analysis.Fourier.SquareFunction.Radius.DyadicReverse
+import Analysis.Fourier.SquareFunction.Square.L2
+import Analysis.Fourier.SquareFunction.Scaling
+import Analysis.Fourier.BochnerRiesz.RadialPartition
 
 open OAI.Analysis.Fourier.Wave
 

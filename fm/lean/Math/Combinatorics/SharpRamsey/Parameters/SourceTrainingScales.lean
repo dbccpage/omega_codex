@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.parameters.SourcePencilScales
+import Combinatorics.SharpRamsey.Parameters.SourcePencilScales
 
 namespace OAI
 

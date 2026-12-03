@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.PushforwardResolutionExact
-import algebraic_geometry.comparison.betti.sheaf.PushforwardInjective
-import algebraic_geometry.comparison.betti.AugmentedComplexQuasiIso
+import AlgebraicGeometry.Comparison.Betti.PushforwardResolutionExact
+import AlgebraicGeometry.Comparison.Betti.Sheaf.PushforwardInjective
+import AlgebraicGeometry.Comparison.Betti.AugmentedComplexQuasiIso
 
 /-! # Pushforward Injective Resolution -/
 

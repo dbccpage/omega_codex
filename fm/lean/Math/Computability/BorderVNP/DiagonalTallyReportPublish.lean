@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTallyReportMemory
-import computability.border_vnp.DiagonalResidueRAMLeadSum
-import computability.border_vnp.RoutingISATableState
+import Computability.BorderVNP.DiagonalTallyReportMemory
+import Computability.BorderVNP.DiagonalResidueRAMLeadSum
+import Computability.BorderVNP.RoutingISATableState
 
 /-! # Publishing supplemental counters and guessing the actual compact report bits -/
 

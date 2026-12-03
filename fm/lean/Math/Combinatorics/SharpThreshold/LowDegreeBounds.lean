@@ -1,5 +1,5 @@
-import combinatorics.sharp_threshold.LowDegreeConstants
-import combinatorics.sharp_threshold.LowDegreeInfluence
+import Combinatorics.SharpThreshold.LowDegreeConstants
+import Combinatorics.SharpThreshold.LowDegreeInfluence
 
 namespace OAI
 

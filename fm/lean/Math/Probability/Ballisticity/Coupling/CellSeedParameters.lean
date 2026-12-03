@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.coupling.FreshBudgetEvent
+import Probability.Ballisticity.Coupling.FreshBudgetEvent
 
 namespace OAI
 

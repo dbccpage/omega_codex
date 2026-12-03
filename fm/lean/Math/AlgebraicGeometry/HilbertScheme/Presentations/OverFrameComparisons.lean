@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.FrameComparisonTransitions
-import algebraic_geometry.sheaf_cohomology.projective.FramedLocalHom
-import algebraic_geometry.sheaf_cohomology.projective.OpenFrames
+import AlgebraicGeometry.HilbertScheme.Presentations.FrameComparisonTransitions
+import AlgebraicGeometry.SheafCohomology.Projective.FramedLocalHom
+import AlgebraicGeometry.SheafCohomology.Projective.OpenFrames
 
 /-! # Over Frame Comparisons -/
 

@@ -1,6 +1,6 @@
-import computability.fourier_transform.TensorProgram
-import computability.fourier_transform.SectorPrograms
-import computability.fourier_transform.SectorIdentities
+import Computability.FourierTransform.TensorProgram
+import Computability.FourierTransform.SectorPrograms
+import Computability.FourierTransform.SectorIdentities
 
 namespace OAI
 

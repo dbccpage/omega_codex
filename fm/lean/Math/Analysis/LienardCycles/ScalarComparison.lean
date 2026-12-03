@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.ActualFitTransport
+import Analysis.LienardCycles.ActualFitTransport
 
 namespace OAI
 

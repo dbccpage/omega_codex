@@ -1,4 +1,4 @@
-import hierarchy.DescentPhysicalPrivatePanelCapture
+import Hierarchy.DescentPhysicalPrivatePanelCapture
 
 namespace OAI
 /-! # Compact auxiliary words survive the private, mixed and stem-coordinate scans -/

@@ -1,5 +1,5 @@
-import geometry.hirsch.Blocking
-import geometry.hirsch.Excess
+import Geometry.Hirsch.Blocking
+import Geometry.Hirsch.Excess
 
 noncomputable section
 

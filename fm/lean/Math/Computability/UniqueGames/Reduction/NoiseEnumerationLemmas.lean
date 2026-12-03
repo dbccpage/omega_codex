@@ -1,6 +1,6 @@
 import Mathlib.Data.List.NodupEquivFin
 import Mathlib.Data.List.Perm.Basic
-import computability.unique_games.reduction.ActualSourceLemmas
+import Computability.UniqueGames.Reduction.ActualSourceLemmas
 
 namespace OAI
 

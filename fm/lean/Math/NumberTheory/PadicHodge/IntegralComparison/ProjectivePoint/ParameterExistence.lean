@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.PointParameterData
-import number_theory.padic_hodge.integral_comparison.intrinsic.PointParameterBasis
-import number_theory.padic_hodge.integral_comparison.principal.ConormalBasis
-import number_theory.padic_hodge.integral_comparison.affine.EtaleCoordinateRestriction
-import number_theory.padic_hodge.integral_comparison.smooth.ClosedDimension
-import number_theory.padic_hodge.integral_comparison.koszul_point.Ideal
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.PointParameterData
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.PointParameterBasis
+import NumberTheory.PadicHodge.IntegralComparison.Principal.ConormalBasis
+import NumberTheory.PadicHodge.IntegralComparison.Affine.EtaleCoordinateRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ClosedDimension
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPoint.Ideal
 import Mathlib.RingTheory.Artinian.Ring
 
 /-! # Parameter Existence -/

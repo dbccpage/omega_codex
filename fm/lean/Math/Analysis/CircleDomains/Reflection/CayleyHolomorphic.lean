@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.HalfPlaneDiskInverse
+import Analysis.CircleDomains.Topology.HalfPlaneDiskInverse
 import Mathlib.Analysis.Calculus.Deriv.Inv
 
 namespace OAI

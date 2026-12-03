@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.bilinear.ActionLaws
-import algebraic_geometry.picard.poincare_bundle.bilinear.Transport
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.ActionLaws
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.Transport
 
 /-! # Algebra Transport -/
 

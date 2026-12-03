@@ -1,5 +1,5 @@
-import probability.signed_sweeps.HookArms
-import probability.signed_sweeps.PairDecomposition
+import Probability.SignedSweeps.HookArms
+import Probability.SignedSweeps.PairDecomposition
 
 namespace OAI
 

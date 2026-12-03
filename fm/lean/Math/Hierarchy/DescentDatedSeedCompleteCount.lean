@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSeedActualTokens
-import hierarchy.DescentSeedProposalCount
+import Hierarchy.DescentDatedSeedActualTokens
+import Hierarchy.DescentSeedProposalCount
 
 namespace OAI
 /-! # The original source population in the complete initialized tape -/

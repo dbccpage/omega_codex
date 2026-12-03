@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.GreedyFormula
+import Algebra.OddKaplansky.GreedyFormula
 
 namespace OAI
 

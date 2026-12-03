@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.LocalSobolevPoincare
+import Analysis.CircleDomains.Sobolev.LocalSobolevPoincare
 
 namespace OAI
 

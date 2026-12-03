@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.GridMass
+import Combinatorics.ContingencyTables.Dense.GridMass
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.SmoothedConcavity
+import Probability.GaussianPropeller.SmoothedConcavity
 
 namespace OAI
 

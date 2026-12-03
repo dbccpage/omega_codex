@@ -1,4 +1,4 @@
-import probability.free_ising.posterior.FinitePosterior
+import Probability.FreeIsing.Posterior.FinitePosterior
 
 namespace OAI
 

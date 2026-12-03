@@ -1,5 +1,5 @@
-import analysis.pureness.comparison.SpatialFiniteMatrices
-import analysis.pureness.stabilization.MatrixLimitLift
+import Analysis.Pureness.Comparison.SpatialFiniteMatrices
+import Analysis.Pureness.Stabilization.MatrixLimitLift
 
 namespace OAI
 noncomputable section

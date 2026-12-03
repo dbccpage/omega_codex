@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RealFirstCoefficientHorizontal
+import Combinatorics.Progressions.Estimates.RealFirstCoefficientHorizontal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.ruled_covering.Main
-import geometry.cylinder_covering.ruled.ComparisonDefinitions
+import Geometry.RuledCovering.Main
+import Geometry.CylinderCovering.Ruled.ComparisonDefinitions
 
 namespace OAI
 

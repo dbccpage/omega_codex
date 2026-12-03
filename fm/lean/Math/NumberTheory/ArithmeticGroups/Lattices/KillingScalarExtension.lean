@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.KillingScalarDescent
+import NumberTheory.ArithmeticGroups.Lattices.KillingScalarDescent
 
 /-! # Killing Scalar Extension -/
 

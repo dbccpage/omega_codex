@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.RelativeBlockRank
-import algebraic_geometry.pel_moduli.cm_points.ComponentHeight
-import algebraic_geometry.pel_moduli.integral_model.Coproduct
+import AlgebraicGeometry.PELModuli.CMPoints.RelativeBlockRank
+import AlgebraicGeometry.PELModuli.CMPoints.ComponentHeight
+import AlgebraicGeometry.PELModuli.IntegralModel.Coproduct
 
 /-! # Integral Block Rank -/
 

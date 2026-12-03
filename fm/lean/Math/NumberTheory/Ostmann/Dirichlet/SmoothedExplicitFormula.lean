@@ -1,5 +1,5 @@
-import number_theory.ostmann.dirichlet.SmoothedExplicitTruncation
-import number_theory.ostmann.zero_density.Target
+import NumberTheory.Ostmann.Dirichlet.SmoothedExplicitTruncation
+import NumberTheory.Ostmann.ZeroDensity.Target
 
 namespace OAI
 

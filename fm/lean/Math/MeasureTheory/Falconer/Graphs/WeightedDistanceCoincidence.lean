@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.WeightedDistanceFourier
-import measure_theory.falconer.geometry.PositiveDistanceBins
+import MeasureTheory.Falconer.Fourier.WeightedDistanceFourier
+import MeasureTheory.Falconer.Geometry.PositiveDistanceBins
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.IntWeak
+import Analysis.TriangularHilbert.IntWeak
 
 namespace OAI
 

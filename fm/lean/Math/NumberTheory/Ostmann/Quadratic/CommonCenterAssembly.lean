@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.CommonCenterMoments
-import number_theory.ostmann.quadratic.CommonCenterReduction
+import NumberTheory.Ostmann.Quadratic.CommonCenterMoments
+import NumberTheory.Ostmann.Quadratic.CommonCenterReduction
 
 namespace OAI
 

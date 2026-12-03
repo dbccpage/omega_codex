@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.GeometricMatrix
+import LinearAlgebra.FiniteFourier.GeometricMatrix
 
 /-! # Coordinate matrix of the dyadic prime-axis splitting
 

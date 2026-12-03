@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.finite_torsor.RestrictedAffine
-import algebraic_geometry.formal_geometry.completion.pro_etale.IsoBase
-import algebraic_geometry.formal_geometry.completion.pro_etale.SliceEquivalence
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.RestrictedAffine
+import AlgebraicGeometry.FormalGeometry.Completion.ProEtale.IsoBase
+import AlgebraicGeometry.FormalGeometry.Completion.ProEtale.SliceEquivalence
 
 /-! # Affine Slices -/
 

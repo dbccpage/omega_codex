@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.BootstrapNormalized
-import number_theory.totient_asymptotic.BootstrapMajorant
-import number_theory.totient_asymptotic.DyadicEnvelopeMaximum
+import NumberTheory.TotientAsymptotic.BootstrapNormalized
+import NumberTheory.TotientAsymptotic.BootstrapMajorant
+import NumberTheory.TotientAsymptotic.DyadicEnvelopeMaximum
 
 namespace OAI
 

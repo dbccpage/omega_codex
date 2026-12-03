@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.projection.CupEnlargement
-import algebraic_geometry.cycle_class.thom.supported.ProjectionDegree
+import AlgebraicGeometry.CycleClass.Thom.Projection.CupEnlargement
+import AlgebraicGeometry.CycleClass.Thom.Supported.ProjectionDegree
 
 /-! # Projection Cup -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.TraceMeasurability
+import Probability.SLE.TraceMeasurability
 
 namespace OAI
 

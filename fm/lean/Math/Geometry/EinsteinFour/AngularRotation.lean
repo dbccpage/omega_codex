@@ -1,4 +1,4 @@
-import geometry.einstein_four.AngularQuadratic
+import Geometry.EinsteinFour.AngularQuadratic
 
 namespace OAI
 

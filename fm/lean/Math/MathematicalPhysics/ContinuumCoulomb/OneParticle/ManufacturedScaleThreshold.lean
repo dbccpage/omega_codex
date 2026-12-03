@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.ScalarScaleBudgets
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ScalarScaleBudgets
 
 namespace OAI
 

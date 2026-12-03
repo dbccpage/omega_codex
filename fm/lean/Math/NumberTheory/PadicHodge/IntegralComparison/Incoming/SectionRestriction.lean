@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.sheaf.InjectiveRestrictionSections
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.InjectiveRestrictionSections
 import Mathlib.CategoryTheory.Linear.FunctorCategory
 
 /-! # Section Restriction -/

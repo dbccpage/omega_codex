@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.TracialMatrixInjectivity
-import analysis.kadison_kastler.TracialCauchySchwarz
-import analysis.kadison_kastler.ExpectedCentralizer
-import analysis.kadison_kastler.MatrixStagesInClosure
+import Analysis.KadisonKastler.TracialMatrixInjectivity
+import Analysis.KadisonKastler.TracialCauchySchwarz
+import Analysis.KadisonKastler.ExpectedCentralizer
+import Analysis.KadisonKastler.MatrixStagesInClosure
 
 namespace OAI
 

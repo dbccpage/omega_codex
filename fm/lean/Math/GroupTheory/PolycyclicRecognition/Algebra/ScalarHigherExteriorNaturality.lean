@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.ScalarHigherHomologyExterior
-import group_theory.polycyclic_recognition.algebra.AbelianMultilinearNaturality
-import group_theory.polycyclic_recognition.finiteness.ExteriorSquareHomologyNaturality
+import GroupTheory.PolycyclicRecognition.Finiteness.ScalarHigherHomologyExterior
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianMultilinearNaturality
+import GroupTheory.PolycyclicRecognition.Finiteness.ExteriorSquareHomologyNaturality
 
 namespace OAI
 

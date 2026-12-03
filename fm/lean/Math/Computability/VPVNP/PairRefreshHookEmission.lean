@@ -1,8 +1,8 @@
-import computability.vpvnp.PairRefreshHookOrigin
-import computability.vpvnp.PairRefreshHookRecover
-import computability.vpvnp.PairRefreshHookEffect
-import computability.vpvnp.PairRefreshTraversalQuiet
-import computability.vpvnp.PairTreeEmissions
+import Computability.VPVNP.PairRefreshHookOrigin
+import Computability.VPVNP.PairRefreshHookRecover
+import Computability.VPVNP.PairRefreshHookEffect
+import Computability.VPVNP.PairRefreshTraversalQuiet
+import Computability.VPVNP.PairTreeEmissions
 
 /-!
 # The physical refresh job and its selected term

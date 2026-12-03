@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.PolicyWeightedRecursion
-import measure_theory.falconer.estimates.PolicyRootDecay
+import MeasureTheory.Falconer.Recursion.PolicyWeightedRecursion
+import MeasureTheory.Falconer.Estimates.PolicyRootDecay
 
 namespace OAI
 

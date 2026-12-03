@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.CocycleSwitchNext
+import AlgebraicGeometry.Picard.PoincareBundle.CocycleSwitchNext
 
 /-! # Cocycle Normalization -/
 

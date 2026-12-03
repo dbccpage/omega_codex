@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.SobolevDifferential
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SobolevDifferential
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-! # Fourier Energy -/

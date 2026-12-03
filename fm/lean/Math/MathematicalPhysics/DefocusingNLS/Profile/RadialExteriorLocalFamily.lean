@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorContinuousTail
-import mathematical_physics.defocusing_nls.profile.RadialExteriorTailRemoval
-import mathematical_physics.defocusing_nls.profile.RadialExteriorUniformTail
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorContinuousTail
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorTailRemoval
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorUniformTail
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.acyclic.CocycleNormalization
+import AlgebraicGeometry.Comparison.Betti.Acyclic.CocycleNormalization
 
 /-! # Hom Naturality -/
 

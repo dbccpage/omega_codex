@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalRectangle
-import number_theory.dirichlet_l.moments.ExceptionalCappedAmplitude
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalRectangle
+import NumberTheory.DirichletL.Moments.ExceptionalCappedAmplitude
 
 namespace OAI
 noncomputable section

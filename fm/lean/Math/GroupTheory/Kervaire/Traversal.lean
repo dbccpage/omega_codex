@@ -1,4 +1,4 @@
-import group_theory.kervaire.FixedSpaces
+import GroupTheory.Kervaire.FixedSpaces
 
 namespace OAI
 

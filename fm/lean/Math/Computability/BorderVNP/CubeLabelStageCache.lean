@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeLabelTrialTables
-import computability.border_vnp.CubeLabelStages
-import computability.border_vnp.CubeLabelPassFit
-import computability.border_vnp.LabelIndexTrialRoom
+import Computability.BorderVNP.CubeLabelTrialTables
+import Computability.BorderVNP.CubeLabelStages
+import Computability.BorderVNP.CubeLabelPassFit
+import Computability.BorderVNP.LabelIndexTrialRoom
 
 /-! # Cache and chosen labels after each physical stage
 

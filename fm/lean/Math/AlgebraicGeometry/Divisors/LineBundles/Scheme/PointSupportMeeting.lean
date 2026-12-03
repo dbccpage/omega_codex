@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme.OpenSupportedCycle
-import algebraic_geometry.cycle_class.thom.proper_image.AnalyticRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.OpenSupportedCycle
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.AnalyticRestriction
 
 /-! # Point Support Meeting -/
 

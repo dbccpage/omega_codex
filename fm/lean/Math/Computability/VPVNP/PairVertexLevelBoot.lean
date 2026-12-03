@@ -1,5 +1,5 @@
-import computability.vpvnp.PairVertexLevelBounds
-import computability.vpvnp.PairSimulationPrivateSlices
+import Computability.VPVNP.PairVertexLevelBounds
+import Computability.VPVNP.PairSimulationPrivateSlices
 
 /-! # Hosted initialization of the descending traversal-level scan -/
 

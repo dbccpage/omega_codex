@@ -1,7 +1,7 @@
-import number_theory.egyptian_fractions.TerminalRecursion
-import number_theory.egyptian_fractions.TerminalDepth
-import number_theory.egyptian_fractions.ResidueStep
-import number_theory.egyptian_fractions.BinaryExpansion
+import NumberTheory.EgyptianFractions.TerminalRecursion
+import NumberTheory.EgyptianFractions.TerminalDepth
+import NumberTheory.EgyptianFractions.ResidueStep
+import NumberTheory.EgyptianFractions.BinaryExpansion
 
 namespace OAI
 noncomputable section

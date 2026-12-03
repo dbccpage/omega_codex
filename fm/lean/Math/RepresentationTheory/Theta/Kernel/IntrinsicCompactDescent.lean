@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicCompactChoices
-import representation_theory.theta.kernel.TopFixedLevelTransport
-import representation_theory.theta.kernel.IntrinsicFamilyDescent
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactChoices
+import RepresentationTheory.Theta.Kernel.TopFixedLevelTransport
+import RepresentationTheory.Theta.Kernel.IntrinsicFamilyDescent
 
 /-! # Intrinsic Compact Descent -/
 

@@ -1,8 +1,8 @@
-import computability.vpvnp.LiveProgram
-import computability.vpvnp.LivePairStageTag
-import computability.vpvnp.CompressorRecordsOnlineWorkspace
-import computability.vpvnp.CompressorDescriptorCursorFrame
-import computability.vpvnp.CompressorHistoryArenaBase
+import Computability.VPVNP.LiveProgram
+import Computability.VPVNP.LivePairStageTag
+import Computability.VPVNP.CompressorRecordsOnlineWorkspace
+import Computability.VPVNP.CompressorDescriptorCursorFrame
+import Computability.VPVNP.CompressorHistoryArenaBase
 
 /-!
 # The eleven-operand compressed pair instruction table

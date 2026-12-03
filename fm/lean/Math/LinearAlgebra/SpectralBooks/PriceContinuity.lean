@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.Width
-import linear_algebra.spectral_books.PlacementConvexity
+import LinearAlgebra.SpectralBooks.Width
+import LinearAlgebra.SpectralBooks.PlacementConvexity
 import Mathlib.Analysis.Normed.Affine.Convex
 import Mathlib.Analysis.LocallyConvex.Separation
 import Mathlib.Analysis.InnerProductSpace.Dual

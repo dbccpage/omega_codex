@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.WeilCharacter
-import algebraic_geometry.abelian_scheme.isogeny_quotient.reference.PoincareCharacter
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.PolarizationAdapter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.WeilCharacter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Reference.PoincareCharacter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.PolarizationAdapter
 
 /-! # Poincare Weil Character -/
 

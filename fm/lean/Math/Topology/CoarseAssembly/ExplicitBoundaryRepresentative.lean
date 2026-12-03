@@ -1,5 +1,5 @@
-import topology.coarse_assembly.AmpleRipsFamily
-import topology.coarse_assembly.ExplicitBoundaryConclusion
+import Topology.CoarseAssembly.AmpleRipsFamily
+import Topology.CoarseAssembly.ExplicitBoundaryConclusion
 
 namespace OAI
 

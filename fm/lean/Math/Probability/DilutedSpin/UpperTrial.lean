@@ -1,7 +1,7 @@
-import probability.diluted_spin.CavityProxy
-import probability.diluted_spin.CenteredTrialLocal
-import probability.diluted_spin.FunctionalStability
-import probability.diluted_spin.TrialPhysical
+import Probability.DilutedSpin.CavityProxy
+import Probability.DilutedSpin.CenteredTrialLocal
+import Probability.DilutedSpin.FunctionalStability
+import Probability.DilutedSpin.TrialPhysical
 
 namespace OAI
 

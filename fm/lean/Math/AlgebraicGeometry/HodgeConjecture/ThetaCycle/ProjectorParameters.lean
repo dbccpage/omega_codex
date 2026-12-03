@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntertwiningBasis
-import algebraic_geometry.hodge_conjecture.theta_cycle.ApproximationSequence
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntertwiningBasis
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ApproximationSequence
 
 /-! # Projector Parameters -/
 

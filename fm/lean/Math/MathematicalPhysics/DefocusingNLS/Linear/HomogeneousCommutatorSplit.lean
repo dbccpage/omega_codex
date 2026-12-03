@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousFrequencySplit
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFrequencySplit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.acyclic.ResolutionHom
+import AlgebraicGeometry.Comparison.Betti.Acyclic.ResolutionHom
 import Mathlib.Algebra.Homology.ShortComplex.Ab
 import Mathlib.Algebra.Category.Grp.Zero
 import Mathlib.CategoryTheory.Preadditive.Yoneda.Limits

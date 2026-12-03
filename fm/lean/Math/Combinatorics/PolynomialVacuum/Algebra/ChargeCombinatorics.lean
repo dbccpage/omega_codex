@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.FullCyclicity
+import Combinatorics.PolynomialVacuum.Algebra.FullCyclicity
 
 namespace OAI
 

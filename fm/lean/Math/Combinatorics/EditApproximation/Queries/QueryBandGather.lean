@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryInitialGather
-import combinatorics.edit_approximation.queries.QueryRepresentatives
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryInitialGather
+import Combinatorics.EditApproximation.Queries.QueryRepresentatives
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

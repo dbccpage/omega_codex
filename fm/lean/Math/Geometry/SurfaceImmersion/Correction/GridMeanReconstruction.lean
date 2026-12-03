@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.GridPhaseCutoffs
-import geometry.surface_immersion.atlas.ChartedPartitionLeading
+import Geometry.SurfaceImmersion.Atlas.GridPhaseCutoffs
+import Geometry.SurfaceImmersion.Atlas.ChartedPartitionLeading
 
 namespace OAI
 

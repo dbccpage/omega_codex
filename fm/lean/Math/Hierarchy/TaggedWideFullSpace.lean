@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideFullRates
+import Hierarchy.TaggedWideFullRates
 
 namespace OAI
 /-! # Strict native word room at the rank, corrected ballot, and final turn boundaries -/

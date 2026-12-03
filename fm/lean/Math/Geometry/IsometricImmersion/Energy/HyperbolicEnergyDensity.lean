@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.energy.MultiplierIntegral
+import Geometry.IsometricImmersion.Energy.MultiplierIntegral
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 
 namespace OAI

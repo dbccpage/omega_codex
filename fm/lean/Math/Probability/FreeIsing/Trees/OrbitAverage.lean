@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.WeightedOrbitAverage
-import probability.free_ising.trees.RootedTransitivity
-import probability.free_ising.trees.Shells
+import Probability.FreeIsing.Estimates.WeightedOrbitAverage
+import Probability.FreeIsing.Trees.RootedTransitivity
+import Probability.FreeIsing.Trees.Shells
 
 namespace OAI
 

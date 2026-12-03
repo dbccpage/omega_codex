@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.dictionary.InverseRawReference
-import number_theory.dirichlet_l.dictionary.InverseRawUniform
-import number_theory.dirichlet_l.detector.FinalAssemblyCountParameters
-import number_theory.dirichlet_l.detector.DetectorMomentData
+import NumberTheory.DirichletL.Dictionary.InverseRawReference
+import NumberTheory.DirichletL.Dictionary.InverseRawUniform
+import NumberTheory.DirichletL.Detector.FinalAssemblyCountParameters
+import NumberTheory.DirichletL.Detector.DetectorMomentData
 
 namespace OAI
 

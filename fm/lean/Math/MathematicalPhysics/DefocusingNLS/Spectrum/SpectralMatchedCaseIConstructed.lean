@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralMatchedCaseI
-import mathematical_physics.defocusing_nls.spectrum.SpectralNaturalRadius
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralMatchedCaseI
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNaturalRadius
 
 namespace OAI
 

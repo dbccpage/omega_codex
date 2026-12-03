@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.NoChangeCoinOperator
-import number_theory.joint_dickman.amplification.OrientedProbabilityBound
+import NumberTheory.JointDickman.Probability.NoChangeCoinOperator
+import NumberTheory.JointDickman.Amplification.OrientedProbabilityBound
 
 namespace OAI
 

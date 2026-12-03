@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarLocatedEmitter
-import computability.border_vnp.DiagonalCalendarFrozenBoots
-import computability.border_vnp.DiagonalCalendarBootChecks
-import computability.border_vnp.DiagonalInstalledTableHistories
+import Computability.BorderVNP.DiagonalCalendarLocatedEmitter
+import Computability.BorderVNP.DiagonalCalendarFrozenBoots
+import Computability.BorderVNP.DiagonalCalendarBootChecks
+import Computability.BorderVNP.DiagonalInstalledTableHistories
 
 /-! # Decoding a returned public history at the signed calendar's actual boot -/
 

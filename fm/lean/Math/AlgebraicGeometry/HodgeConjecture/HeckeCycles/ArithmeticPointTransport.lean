@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ArithmeticProductPoints
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PointTransportDetection
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ProductFactorBaseChange
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ArithmeticProductPoints
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PointTransportDetection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ProductFactorBaseChange
 
 /-! # Arithmetic Point Transport -/
 

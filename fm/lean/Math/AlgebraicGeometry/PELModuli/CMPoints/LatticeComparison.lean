@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.LatticeDenominators
-import algebraic_geometry.pel_moduli.cm_points.ScalarQuotientMk
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LatticeDenominators
+import AlgebraicGeometry.PELModuli.CMPoints.ScalarQuotientMk
 
 /-! # Lattice Comparison -/
 

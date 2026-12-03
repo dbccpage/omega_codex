@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBottomGridSite
-import computability.border_vnp.PackedBankRoundRowSize
+import Computability.BorderVNP.PackedBottomGridSite
+import Computability.BorderVNP.PackedBankRoundRowSize
 
 /-! # Public row sizes and references at the actual grid birth sites -/
 

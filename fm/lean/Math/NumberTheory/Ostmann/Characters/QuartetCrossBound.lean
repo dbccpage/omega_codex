@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.QuartetOrientedValue
+import NumberTheory.Ostmann.Characters.QuartetOrientedValue
 
 namespace OAI
 

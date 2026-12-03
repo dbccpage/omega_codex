@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.calculus.MetricTwoJet
+import Geometry.IsometricImmersion.Calculus.MetricTwoJet
 import Mathlib.Tactic.FunProp
 
 namespace OAI

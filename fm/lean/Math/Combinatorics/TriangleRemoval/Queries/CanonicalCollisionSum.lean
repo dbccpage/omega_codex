@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.RootedCountedTracedRepeat
-import combinatorics.triangle_removal.embeddings.EmbeddedWitnessPathSize
+import Combinatorics.TriangleRemoval.Tracking.RootedCountedTracedRepeat
+import Combinatorics.TriangleRemoval.Embeddings.EmbeddedWitnessPathSize
 
 namespace OAI
 

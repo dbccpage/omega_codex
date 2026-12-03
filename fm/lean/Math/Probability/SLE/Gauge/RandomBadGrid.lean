@@ -1,4 +1,4 @@
-import probability.sle.gauge.GoodGridRestriction
+import Probability.SLE.Gauge.GoodGridRestriction
 
 namespace OAI
 

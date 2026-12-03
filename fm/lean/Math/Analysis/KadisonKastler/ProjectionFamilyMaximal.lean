@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ProjectionFamilyAdmissible
-import analysis.kadison_kastler.ProjectionFamilyPinchingInsert
+import Analysis.KadisonKastler.ProjectionFamilyAdmissible
+import Analysis.KadisonKastler.ProjectionFamilyPinchingInsert
 
 namespace OAI
 

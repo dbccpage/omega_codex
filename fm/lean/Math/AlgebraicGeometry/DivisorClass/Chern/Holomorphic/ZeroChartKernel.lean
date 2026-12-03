@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.projective.ZeroChartHolomorphic
-import algebraic_geometry.divisor_class.chern.holomorphic.ZeroChartPair
-import algebraic_geometry.divisor_class.chern.holomorphic_line.Dolbeault
+import AlgebraicGeometry.DivisorClass.Chern.Projective.ZeroChartHolomorphic
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ZeroChartPair
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.Dolbeault
 import Mathlib.Analysis.Calculus.DiffContOnCl
 
 /-! # Zero Chart Kernel -/

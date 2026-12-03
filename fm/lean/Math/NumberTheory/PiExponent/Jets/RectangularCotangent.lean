@@ -1,6 +1,6 @@
 import Mathlib
 import Mathlib.RingTheory.MvPowerSeries.Derivative
-import number_theory.pi_exponent.jets.TransverseMultiplicity
+import NumberTheory.PiExponent.Jets.TransverseMultiplicity
 
 namespace OAI
 

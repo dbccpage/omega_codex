@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeCoordinateDifference
+import NumberTheory.CubicMoment.Estimates.PrimeCoordinateDifference
 
 namespace OAI
 

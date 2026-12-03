@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticDivisorBands
+import NumberTheory.Ostmann.Quadratic.QuadraticDivisorBands
 
 namespace OAI
 

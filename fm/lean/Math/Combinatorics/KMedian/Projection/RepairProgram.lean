@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.amplification.RegularSpec
-import combinatorics.k_median.machines.ListAllProgram
-import combinatorics.k_median.projection.CSPProjection
+import Combinatorics.KMedian.Amplification.RegularSpec
+import Combinatorics.KMedian.Machines.ListAllProgram
+import Combinatorics.KMedian.Projection.CSPProjection
 
 namespace OAI
 

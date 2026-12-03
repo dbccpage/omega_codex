@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.AdjointSquareHom
-import algebraic_geometry.picard.poincare_bundle.cech.AdjunctionChange
+import AlgebraicGeometry.Picard.PoincareBundle.AdjointSquareHom
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.AdjunctionChange
 
 /-! # Restriction Arrows -/
 

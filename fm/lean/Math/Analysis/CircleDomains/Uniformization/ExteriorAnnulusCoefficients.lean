@@ -1,7 +1,7 @@
-import analysis.circle_domains.topology.ExteriorCoefficientCircle
-import analysis.circle_domains.uniformization.FiniteCoefficientRadial
-import analysis.circle_domains.sobolev.CircleAverageAngularIntegral
-import analysis.circle_domains.sobolev.ExteriorAnnulusArea
+import Analysis.CircleDomains.Topology.ExteriorCoefficientCircle
+import Analysis.CircleDomains.Uniformization.FiniteCoefficientRadial
+import Analysis.CircleDomains.Sobolev.CircleAverageAngularIntegral
+import Analysis.CircleDomains.Sobolev.ExteriorAnnulusArea
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.StoppingCoreSeparation
+import Analysis.RieszRectifiability.Restart.StoppingCoreSeparation
 
 namespace OAI
 

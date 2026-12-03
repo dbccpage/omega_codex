@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.CoordinateTranscendence
-import algebraic_geometry.intersection_theory.projection_formula.proper.PencilFiberComparison
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.CoordinateTranscendence
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Proper.PencilFiberComparison
 
 /-! # Parameter Germs -/
 

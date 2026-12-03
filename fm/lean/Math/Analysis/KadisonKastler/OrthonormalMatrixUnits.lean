@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FiniteMatrixUnitBasis
+import Analysis.KadisonKastler.FiniteMatrixUnitBasis
 
 namespace OAI
 

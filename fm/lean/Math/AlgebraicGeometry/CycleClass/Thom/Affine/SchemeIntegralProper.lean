@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.integral.AffineCompactness
-import algebraic_geometry.complex_points.analytic.AffineSchemePointTopology
-import algebraic_geometry.complex_points.analytic.FiniteTypeSchemeTopology
+import AlgebraicGeometry.CycleClass.Thom.Integral.AffineCompactness
+import AlgebraicGeometry.ComplexPoints.Analytic.AffineSchemePointTopology
+import AlgebraicGeometry.ComplexPoints.Analytic.FiniteTypeSchemeTopology
 import Mathlib.AlgebraicGeometry.Morphisms.Integral
 
 /-! # Scheme Integral Proper -/

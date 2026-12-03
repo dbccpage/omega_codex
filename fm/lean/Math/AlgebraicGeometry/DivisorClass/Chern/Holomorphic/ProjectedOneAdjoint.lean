@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.CovariantOneDolbeaultPair
-import algebraic_geometry.divisor_class.chern.holomorphic.AntiMultiplication
-import algebraic_geometry.divisor_class.chern.holomorphic.GlobalCovariantAdjoint
+import AlgebraicGeometry.DivisorClass.Chern.CovariantOneDolbeaultPair
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.AntiMultiplication
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.GlobalCovariantAdjoint
 
 /-! # Projected One Adjoint -/
 

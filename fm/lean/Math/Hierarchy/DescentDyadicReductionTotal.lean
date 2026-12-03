@@ -1,5 +1,5 @@
-import hierarchy.DescentDyadicReductionRun
-import hierarchy.DescentWalshDyadicChosen
+import Hierarchy.DescentDyadicReductionRun
+import Hierarchy.DescentWalshDyadicChosen
 
 namespace OAI
 /-! # Reading every host sum from the terminal word array, with the clock of that same program -/

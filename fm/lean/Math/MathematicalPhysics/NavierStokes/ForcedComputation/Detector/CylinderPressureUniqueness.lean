@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.CylinderPointwiseUniqueness
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CylinderPointwiseUniqueness
 
 namespace OAI
 

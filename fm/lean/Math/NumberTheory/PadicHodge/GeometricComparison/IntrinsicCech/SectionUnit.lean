@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.Functor
-import number_theory.padic_hodge.geometric_comparison.cech.TermsAreSheaves
-import number_theory.padic_hodge.geometric_comparison.SheafificationSectionComplexIso
-import number_theory.padic_hodge.geometric_comparison.section.Hypercohomology
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.Functor
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TermsAreSheaves
+import NumberTheory.PadicHodge.GeometricComparison.SheafificationSectionComplexIso
+import NumberTheory.PadicHodge.GeometricComparison.Section.Hypercohomology
 
 /-! # Section Unit -/
 

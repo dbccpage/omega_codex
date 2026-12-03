@@ -1,5 +1,5 @@
-import hierarchy.ProbeStripDirectoryCore
-import hierarchy.ProtocolRAMReportGroupROM
+import Hierarchy.ProbeStripDirectoryCore
+import Hierarchy.ProtocolRAMReportGroupROM
 
 namespace OAI
 /-! # Stored column inputs and the public purchase directory -/

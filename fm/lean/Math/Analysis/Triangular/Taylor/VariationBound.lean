@@ -1,6 +1,6 @@
-import analysis.triangular.schwartz.SpectralCLM
-import analysis.triangular.envelope.EnvelopeSumsBase
-import analysis.triangular.envelope.EnvelopeNorms
+import Analysis.Triangular.Schwartz.SpectralCLM
+import Analysis.Triangular.Envelope.EnvelopeSumsBase
+import Analysis.Triangular.Envelope.EnvelopeNorms
 
 namespace OAI
 

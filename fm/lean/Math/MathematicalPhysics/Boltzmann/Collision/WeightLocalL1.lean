@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.ChartPointLift
-import mathematical_physics.boltzmann.branching.VaryingBoundedMultiplier
-import mathematical_physics.boltzmann.collision.VelocityWeight
+import MathematicalPhysics.Boltzmann.Branching.ChartPointLift
+import MathematicalPhysics.Boltzmann.Branching.VaryingBoundedMultiplier
+import MathematicalPhysics.Boltzmann.Collision.VelocityWeight
 
 namespace OAI
 

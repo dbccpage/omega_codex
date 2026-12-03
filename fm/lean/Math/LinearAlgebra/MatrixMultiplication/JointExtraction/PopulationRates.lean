@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.joint_extraction.Population
-import linear_algebra.matrix_multiplication.joint_extraction.TypeCounts
-import linear_algebra.matrix_multiplication.entropy.ComplexTypeEntropy
-import linear_algebra.matrix_multiplication.entropy.ComplexSeparationAsymptotics
+import LinearAlgebra.MatrixMultiplication.JointExtraction.Population
+import LinearAlgebra.MatrixMultiplication.JointExtraction.TypeCounts
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexTypeEntropy
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexSeparationAsymptotics
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.CoordinateBlocks
-import combinatorics.hadwiger_counterexample.TensorIntersections
+import Combinatorics.HadwigerCounterexample.CoordinateBlocks
+import Combinatorics.HadwigerCounterexample.TensorIntersections
 
 namespace OAI
 

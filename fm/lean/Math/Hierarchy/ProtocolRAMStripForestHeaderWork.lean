@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarStripForestHeader
-import hierarchy.ProtocolRAMStripTreeFinalWork
+import Hierarchy.ProtocolRAMCalendarStripForestHeader
+import Hierarchy.ProtocolRAMStripTreeFinalWork
 
 namespace OAI
 /-! # Instruction count of a strip forest using the installed occurrence header -/

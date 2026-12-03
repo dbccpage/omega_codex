@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SemiprimePolynomialBounds
-import number_theory.cubic_moment.estimates.ZeroMellinDecay
-import number_theory.cubic_moment.estimates.TwoRangeSignedTail
+import NumberTheory.CubicMoment.Estimates.SemiprimePolynomialBounds
+import NumberTheory.CubicMoment.Estimates.ZeroMellinDecay
+import NumberTheory.CubicMoment.Estimates.TwoRangeSignedTail
 
 namespace OAI
 

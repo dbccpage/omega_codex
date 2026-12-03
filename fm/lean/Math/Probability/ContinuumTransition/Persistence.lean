@@ -1,4 +1,4 @@
-import probability.continuum_transition.ScaledLocalization
+import Probability.ContinuumTransition.ScaledLocalization
 
 namespace OAI
 

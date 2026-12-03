@@ -1,7 +1,7 @@
-import geometry.heilbronn_triangle.LiftingProbability
-import geometry.heilbronn_triangle.DeterminantResidue
-import geometry.heilbronn_triangle.BadTripleAverage
-import geometry.heilbronn_triangle.DigitObstruction
+import Geometry.HeilbronnTriangle.LiftingProbability
+import Geometry.HeilbronnTriangle.DeterminantResidue
+import Geometry.HeilbronnTriangle.BadTripleAverage
+import Geometry.HeilbronnTriangle.DigitObstruction
 
 namespace OAI
 

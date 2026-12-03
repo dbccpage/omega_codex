@@ -1,7 +1,7 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationStoredArrays
-import combinatorics.low_space_subset_sum.representation.RepresentationArrayInitialization
-import combinatorics.low_space_subset_sum.storage.StoredRestriction
-import combinatorics.low_space_subset_sum.storage.StoredParentExecution
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationStoredArrays
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationArrayInitialization
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredRestriction
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredParentExecution
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_graph.PowerEuler
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_graph.PowerMultiplication
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareGraph.PowerEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareGraph.PowerMultiplication
 
 /-! # Power Euler Scaling -/
 

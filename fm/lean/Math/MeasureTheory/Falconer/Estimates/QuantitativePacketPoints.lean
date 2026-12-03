@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.CoarsePacketPoints
-import measure_theory.falconer.incidence.FiniteBallBounds
+import MeasureTheory.Falconer.Incidence.CoarsePacketPoints
+import MeasureTheory.Falconer.Incidence.FiniteBallBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.vertical.ProductParameters
-import algebraic_geometry.picard.poincare_bundle.FiberBilinearComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Vertical.ProductParameters
+import AlgebraicGeometry.Picard.PoincareBundle.FiberBilinearComposition
 
 /-! # Parameter Recovery -/
 

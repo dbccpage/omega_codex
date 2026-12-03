@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairLocalLevel
-import algebraic_geometry.pel_moduli.integral_model.LevelFromLocalSections
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairLocalLevel
+import AlgebraicGeometry.PELModuli.IntegralModel.LevelFromLocalSections
 
 /-! # Pair Level -/
 

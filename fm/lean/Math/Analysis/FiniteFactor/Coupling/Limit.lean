@@ -1,4 +1,4 @@
-import analysis.finite_factor.coupling.Prefix
+import Analysis.FiniteFactor.Coupling.Prefix
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.GammaRealContourBound
-import number_theory.ostmann.zero_density.CharacterContourZeros
+import NumberTheory.Ostmann.ZeroDensity.GammaRealContourBound
+import NumberTheory.Ostmann.ZeroDensity.CharacterContourZeros
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SchrodingerGenerator
+import MathematicalPhysics.DefocusingNLS.Linear.SchrodingerGenerator
 
 namespace OAI
 

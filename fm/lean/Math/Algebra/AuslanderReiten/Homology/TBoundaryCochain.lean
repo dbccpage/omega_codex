@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.bar.TBarLift
-import algebra.auslander_reiten.cocycles.TwistedBoundary
-import algebra.auslander_reiten.modules.TwistedOneCochain
+import Algebra.AuslanderReiten.Bar.TBarLift
+import Algebra.AuslanderReiten.Cocycles.TwistedBoundary
+import Algebra.AuslanderReiten.Modules.TwistedOneCochain
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.pullback.UnitComposition
+import RepresentationTheory.Theta.Geometric.Pullback.UnitComposition
 
 /-! # Frame Composition -/
 

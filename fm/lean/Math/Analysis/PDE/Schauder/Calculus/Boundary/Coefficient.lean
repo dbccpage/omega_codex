@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.boundary.Normalization
-import analysis.pde.nonlinear.Dilation
+import Analysis.PDE.Schauder.Calculus.Boundary.Normalization
+import Analysis.PDE.Nonlinear.Dilation
 
 /-! Hölder coefficients under a boundary-preserving linear normalization. -/
 

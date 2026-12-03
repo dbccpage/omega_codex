@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.inversion.InitialEnergyCallerReference
-import number_theory.dirichlet_l.descent.SecondSquarefree
-import number_theory.dirichlet_l.descent.ChildCutoff
+import NumberTheory.DirichletL.Inversion.InitialEnergyCallerReference
+import NumberTheory.DirichletL.Descent.SecondSquarefree
+import NumberTheory.DirichletL.Descent.ChildCutoff
 
 namespace OAI
 

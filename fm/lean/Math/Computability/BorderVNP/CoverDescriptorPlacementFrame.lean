@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverProductPlacementFrame
+import Computability.BorderVNP.CoverProductPlacementFrame
 
 /-! # Placing dynamically typed segment rows
 

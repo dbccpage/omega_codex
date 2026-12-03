@@ -1,6 +1,6 @@
-import analysis.laughlin.four_body.CARReadout
-import analysis.laughlin.tensor.Antisymmetry
-import analysis.laughlin.tensor.ExteriorRotation
+import Analysis.Laughlin.FourBody.CARReadout
+import Analysis.Laughlin.Tensor.Antisymmetry
+import Analysis.Laughlin.Tensor.ExteriorRotation
 
 namespace OAI
 

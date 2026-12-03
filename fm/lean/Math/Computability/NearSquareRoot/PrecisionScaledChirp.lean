@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionPairRealization
-import computability.integer_multiplication.grid.Value
-import computability.integer_multiplication.fourier.Phase
+import Computability.NearSquareRoot.PrecisionPairRealization
+import Computability.IntegerMultiplication.Grid.Value
+import Computability.IntegerMultiplication.Fourier.Phase
 
 /-! # Preparing the scaled chirp multiplier as a rational pair
 

@@ -1,6 +1,6 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.regular.CStarEstimates
-import analysis.kaplansky.regular.FreeEstimates
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.Regular.CStarEstimates
+import Analysis.Kaplansky.Regular.FreeEstimates
 
 namespace OAI
 

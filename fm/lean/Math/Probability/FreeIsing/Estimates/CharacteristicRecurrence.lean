@@ -1,4 +1,4 @@
-import probability.free_ising.estimates.ExponentialTaylor
+import Probability.FreeIsing.Estimates.ExponentialTaylor
 
 namespace OAI
 

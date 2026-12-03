@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.flows.FlowVariation
-import geometry.isometric_immersion.calculus.FinitePrimitive
+import Geometry.IsometricImmersion.Flows.FlowVariation
+import Geometry.IsometricImmersion.Calculus.FinitePrimitive
 
 namespace OAI
 

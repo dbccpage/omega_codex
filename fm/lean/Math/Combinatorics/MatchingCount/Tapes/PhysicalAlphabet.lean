@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.machines.BoolPostCompiler
-import combinatorics.matching_count.machines.PhysicalRestriction
-import combinatorics.matching_count.machines.PhysicalProcess
+import Combinatorics.MatchingCount.Machines.BoolPostCompiler
+import Combinatorics.MatchingCount.Machines.PhysicalRestriction
+import Combinatorics.MatchingCount.Machines.PhysicalProcess
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedResidentSigned
-import hierarchy.DescentSeedInitialCensus
+import Hierarchy.DescentSeedResidentSigned
+import Hierarchy.DescentSeedInitialCensus
 
 namespace OAI
 /-! # All genuine physical source words at the first ordinary date -/

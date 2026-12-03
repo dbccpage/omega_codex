@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.ForcingCoefficient
+import Geometry.RCD.Harmonic.ForcingCoefficient
 
 namespace OAI
 

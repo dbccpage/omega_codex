@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.DyadicTimeLength
-import analysis.circle_domains.modulus.PhysicalCompactLength
-import analysis.circle_domains.probability.DyadicMeasurePartition
+import Analysis.CircleDomains.Modulus.DyadicTimeLength
+import Analysis.CircleDomains.Modulus.PhysicalCompactLength
+import Analysis.CircleDomains.Probability.DyadicMeasurePartition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.kernel.IntersectionFrames
-import algebraic_geometry.picard.poincare_bundle.GlobalFrameNaturality
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.IntersectionFrames
+import AlgebraicGeometry.Picard.PoincareBundle.GlobalFrameNaturality
 
 /-! # Intersection Frame Pullbacks -/
 

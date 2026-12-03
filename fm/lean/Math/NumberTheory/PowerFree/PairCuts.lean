@@ -1,4 +1,4 @@
-import number_theory.power_free.PairHilbert
+import NumberTheory.PowerFree.PairHilbert
 
 namespace OAI
 

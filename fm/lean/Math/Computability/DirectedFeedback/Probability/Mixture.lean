@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.ProductLaw
+import Computability.DirectedFeedback.Games.ProductLaw
 
 namespace OAI
 

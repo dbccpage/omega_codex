@@ -1,6 +1,6 @@
-import algebra.affine_cancellation.PositiveInvariant
-import algebra.affine_cancellation.FractionDerivation
-import algebra.affine_cancellation.DifferentialSlice
+import Algebra.AffineCancellation.PositiveInvariant
+import Algebra.AffineCancellation.FractionDerivation
+import Algebra.AffineCancellation.DifferentialSlice
 
 namespace OAI
 

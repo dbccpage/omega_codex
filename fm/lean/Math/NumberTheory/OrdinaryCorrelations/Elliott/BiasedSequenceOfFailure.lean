@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.elliott.Cesaro
+import NumberTheory.OrdinaryCorrelations.Elliott.Cesaro
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.CharacterCanonicalRieszComparison
+import NumberTheory.Ostmann.ZeroDensity.CharacterCanonicalRieszComparison
 
 namespace OAI
 

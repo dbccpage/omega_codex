@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.GroupNerveCoordinates
-import group_theory.simple_amenable.simplicial.PiFiber
+import GroupTheory.SimpleAmenable.Simplicial.GroupNerveCoordinates
+import GroupTheory.SimpleAmenable.Simplicial.PiFiber
 
 namespace OAI
 

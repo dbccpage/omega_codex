@@ -1,4 +1,4 @@
-import measure_theory.self_similar.WindowGain
+import MeasureTheory.SelfSimilar.WindowGain
 
 namespace OAI
 

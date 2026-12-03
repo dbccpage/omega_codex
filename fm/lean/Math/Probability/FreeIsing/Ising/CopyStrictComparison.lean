@@ -1,6 +1,6 @@
-import probability.free_ising.energy.SubcriticalResponseComparison
-import probability.free_ising.ising.CopyResponseRowPaths
-import probability.free_ising.ising.ObservationComparison
+import Probability.FreeIsing.Energy.SubcriticalResponseComparison
+import Probability.FreeIsing.Ising.CopyResponseRowPaths
+import Probability.FreeIsing.Ising.ObservationComparison
 
 namespace OAI
 

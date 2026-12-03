@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedSpillWord
-import hierarchy.ProbeFixedSpillPlacement
+import Hierarchy.ProbeFixedSpillWord
+import Hierarchy.ProbeFixedSpillPlacement
 
 namespace OAI
 /-! # Clipping on the actual placed payload and purchased port banks -/

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.LoopDensityBumpSelection
+import Geometry.SurfaceImmersion.Primitive.LoopDensityBumpSelection
 
 namespace OAI
 

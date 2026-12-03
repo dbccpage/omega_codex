@@ -1,6 +1,6 @@
-import set_theory.partition_principle.geometry.GroundCompletedMapRecognition
-import set_theory.partition_principle.geometry.GroundCompressionMarkingRecognition
-import set_theory.partition_principle.geometry.GroundInitialCompletedCompressionCertificates
+import SetTheory.PartitionPrinciple.Geometry.GroundCompletedMapRecognition
+import SetTheory.PartitionPrinciple.Geometry.GroundCompressionMarkingRecognition
+import SetTheory.PartitionPrinciple.Geometry.GroundInitialCompletedCompressionCertificates
 
 namespace OAI
 

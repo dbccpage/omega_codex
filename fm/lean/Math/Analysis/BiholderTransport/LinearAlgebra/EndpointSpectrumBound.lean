@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.biholder_transport.regularity.FiniteIntervalMesh
-import analysis.biholder_transport.linear_algebra.ShearedSpectrum
-import analysis.biholder_transport.linear_algebra.ConvexSpectrum
-import analysis.biholder_transport.regularity.SingularValuesBound
+import Analysis.BiholderTransport.Regularity.FiniteIntervalMesh
+import Analysis.BiholderTransport.LinearAlgebra.ShearedSpectrum
+import Analysis.BiholderTransport.LinearAlgebra.ConvexSpectrum
+import Analysis.BiholderTransport.Regularity.SingularValuesBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.GnomonicCap
+import MeasureTheory.Falconer.Angular.GnomonicCap
 
 namespace OAI
 

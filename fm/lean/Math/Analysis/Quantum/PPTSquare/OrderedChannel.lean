@@ -1,4 +1,4 @@
-import analysis.quantum.ppt_square.PairResult
+import Analysis.Quantum.PPTSquare.PairResult
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.LocalZeroGradientConstant
-import analysis.circle_domains.sobolev.WeakHeightIdentification
+import Analysis.CircleDomains.Sobolev.LocalZeroGradientConstant
+import Analysis.CircleDomains.Sobolev.WeakHeightIdentification
 
 namespace OAI
 

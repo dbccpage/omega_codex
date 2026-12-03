@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.HigherBiasSourceConfigurationsLists
+import NumberTheory.Ostmann.Characters.HigherBiasSourceConfigurationsLists
 
 namespace OAI
 

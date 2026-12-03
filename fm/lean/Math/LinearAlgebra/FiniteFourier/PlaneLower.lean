@@ -1,9 +1,9 @@
-import linear_algebra.finite_fourier.CharacterExtension
-import linear_algebra.finite_fourier.RadialPlaneLaws
-import linear_algebra.finite_fourier.PhaseTransfer
-import linear_algebra.finite_fourier.RectangleWidth
-import linear_algebra.finite_fourier.DenseLower
-import linear_algebra.finite_fourier.InverseBorder
+import LinearAlgebra.FiniteFourier.CharacterExtension
+import LinearAlgebra.FiniteFourier.RadialPlaneLaws
+import LinearAlgebra.FiniteFourier.PhaseTransfer
+import LinearAlgebra.FiniteFourier.RectangleWidth
+import LinearAlgebra.FiniteFourier.DenseLower
+import LinearAlgebra.FiniteFourier.InverseBorder
 
 /-!
 # The Fourier lower bound from the spectral-plane theorem

@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Polynomial.Eval.Defs
-import number_theory.catalan.estimates.CauchyKernel
+import NumberTheory.Catalan.Estimates.CauchyKernel
 
 namespace OAI
 

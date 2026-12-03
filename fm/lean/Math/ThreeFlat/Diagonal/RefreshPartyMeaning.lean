@@ -1,4 +1,4 @@
-import three_flat.diagonal.RefreshPartyAddress
+import ThreeFlat.Diagonal.RefreshPartyAddress
 
 namespace OAI
 /-! # Meaning of the numerical refresh pin scope at every local endpoint -/

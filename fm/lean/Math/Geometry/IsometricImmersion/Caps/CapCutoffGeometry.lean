@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.caps.EllipticCutoff
-import geometry.isometric_immersion.flows.FlowTransport
-import geometry.isometric_immersion.coordinates.PatchGeometry
+import Geometry.IsometricImmersion.Caps.EllipticCutoff
+import Geometry.IsometricImmersion.Flows.FlowTransport
+import Geometry.IsometricImmersion.Coordinates.PatchGeometry
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 
 namespace OAI

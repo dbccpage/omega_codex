@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.RealBarrierTests
-import analysis.circle_domains.selection.FreeLevelSections
+import Analysis.CircleDomains.Modulus.RealBarrierTests
+import Analysis.CircleDomains.Selection.FreeLevelSections
 
 namespace OAI
 

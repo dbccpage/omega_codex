@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumDistributedPositive
-import mathematical_physics.continuum_coulomb.quantum.QuantumReferenceComparison
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumDistributedPositive
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumReferenceComparison
 
 namespace OAI
 

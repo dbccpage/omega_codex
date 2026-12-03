@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.affine.SchemeGraphAnalytic
-import algebraic_geometry.cycle_class.thom.product.OpenEmbedding
-import algebraic_geometry.complex_points.analytic.IntrinsicOpenDifferential
+import AlgebraicGeometry.CycleClass.Thom.Affine.SchemeGraphAnalytic
+import AlgebraicGeometry.CycleClass.Thom.Product.OpenEmbedding
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicOpenDifferential
 
 /-! # Intrinsic Graph Ambient Embedding -/
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.TensorPlaneCoordinates
-import geometry.surface_immersion.atlas.TensorPlaneWeight
+import Geometry.SurfaceImmersion.Atlas.TensorPlaneCoordinates
+import Geometry.SurfaceImmersion.Atlas.TensorPlaneWeight
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_open.Injectives
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineOpen.Injectives
 
 /-! # Sheaves -/
 

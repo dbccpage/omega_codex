@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_tower.Duality
-import number_theory.padic_hodge.integral_comparison.TowerCechPositiveNaturality
-import number_theory.padic_hodge.integral_comparison.IsoIndexTransport
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveTower.Duality
+import NumberTheory.PadicHodge.IntegralComparison.TowerCechPositiveNaturality
+import NumberTheory.PadicHodge.IntegralComparison.IsoIndexTransport
 
 /-! # Cohomology Naturality -/
 

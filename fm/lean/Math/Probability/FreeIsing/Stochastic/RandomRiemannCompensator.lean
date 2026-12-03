@@ -1,4 +1,4 @@
-import probability.free_ising.energy.EnergyRiemannApproximation
+import Probability.FreeIsing.Energy.EnergyRiemannApproximation
 
 namespace OAI
 

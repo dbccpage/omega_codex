@@ -1,4 +1,4 @@
-import geometry.hirsch.Interpolation
+import Geometry.Hirsch.Interpolation
 
 noncomputable section
 

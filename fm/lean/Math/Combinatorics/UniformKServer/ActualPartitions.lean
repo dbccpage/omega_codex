@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.HiddenCausality
-import combinatorics.uniform_k_server.PartitionScales
-import combinatorics.uniform_k_server.TierInsertion
+import Combinatorics.UniformKServer.HiddenCausality
+import Combinatorics.UniformKServer.PartitionScales
+import Combinatorics.UniformKServer.TierInsertion
 
 namespace OAI
 

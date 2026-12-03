@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralAlgebra
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ReducedDeRhamMap
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralAlgebra
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ReducedDeRhamMap
 
 /-! # Reduced Source -/
 

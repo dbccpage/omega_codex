@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterLineBaseChange
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterLineBaseChange
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 import Mathlib.CategoryTheory.Sites.Over
 

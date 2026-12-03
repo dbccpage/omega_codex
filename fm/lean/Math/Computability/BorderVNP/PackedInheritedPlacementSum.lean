@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedPlacementTies
+import Computability.BorderVNP.PackedInheritedPlacementTies
 
 /-! # Eliminating the final canonical incidence staging
 

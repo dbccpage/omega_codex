@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PeriodMap
+import AlgebraicGeometry.AbelianScheme.TateComparison.PeriodMap
 import Mathlib.LinearAlgebra.TensorProduct.Tower
 
 /-! # Period Naturality -/

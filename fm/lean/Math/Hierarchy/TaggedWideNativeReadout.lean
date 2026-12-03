@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideReadoutParts
-import hierarchy.TaggedWidePhysical
+import Hierarchy.TaggedWideReadoutParts
+import Hierarchy.TaggedWidePhysical
 
 namespace OAI
 /-! # A cofinal protocol readout from the actual priced guarded circuits -/

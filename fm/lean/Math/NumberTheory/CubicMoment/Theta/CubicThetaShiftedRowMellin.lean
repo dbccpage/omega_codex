@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaShiftedUnfold
-import number_theory.cubic_moment.theta.CubicThetaShiftedCuspGaussian
-import number_theory.cubic_moment.theta.CubicThetaShiftedWeightFactor
-import number_theory.cubic_moment.theta.CubicThetaInvertedRowMellin
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedUnfold
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedCuspGaussian
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedWeightFactor
+import NumberTheory.CubicMoment.Theta.CubicThetaInvertedRowMellin
 
 namespace OAI
 

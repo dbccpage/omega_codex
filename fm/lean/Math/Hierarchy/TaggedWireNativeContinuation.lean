@@ -1,5 +1,5 @@
-import hierarchy.TaggedWirePathContinuation
-import hierarchy.TaggedWireCausalTape
+import Hierarchy.TaggedWirePathContinuation
+import Hierarchy.TaggedWireCausalTape
 
 namespace OAI
 /-! # Positive native packet words suffice to extend a physical history -/

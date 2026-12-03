@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometrySiteWords
+import Computability.BorderVNP.CellPacketGeometrySiteWords
 
 /-! # Stable source ordinals for the public parts of a sparse cell packet -/
 

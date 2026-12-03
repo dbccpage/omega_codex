@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicBlockCompletion
-import representation_theory.theta.kernel.IntrinsicSplitting
+import RepresentationTheory.Theta.Kernel.IntrinsicBlockCompletion
+import RepresentationTheory.Theta.Kernel.IntrinsicSplitting
 
 /-! # Intrinsic Phase Transport -/
 

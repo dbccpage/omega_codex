@@ -1,8 +1,8 @@
-import algebraic_geometry.hilbert_scheme.presentations.matrix_pivot.PivotCokernel
-import algebraic_geometry.hilbert_scheme.presentations.matrix_pivot.Rank
-import algebraic_geometry.hilbert_scheme.presentations.local.MatrixMinors
-import algebraic_geometry.hilbert_scheme.presentations.projective.QuotientRetraction
-import algebraic_geometry.hilbert_scheme.presentations.flat.ExactKernels
+import AlgebraicGeometry.HilbertScheme.Presentations.MatrixPivot.PivotCokernel
+import AlgebraicGeometry.HilbertScheme.Presentations.MatrixPivot.Rank
+import AlgebraicGeometry.HilbertScheme.Presentations.Local.MatrixMinors
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.QuotientRetraction
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.ExactKernels
 
 /-! # Flat Matrix Pivot Cover -/
 

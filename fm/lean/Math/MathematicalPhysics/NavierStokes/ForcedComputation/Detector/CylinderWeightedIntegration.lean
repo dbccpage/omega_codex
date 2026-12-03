@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.CylinderDivergence
-import mathematical_physics.navier_stokes.forced_computation.detector.TriangularLift
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CylinderDivergence
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.TriangularLift
 
 namespace OAI
 

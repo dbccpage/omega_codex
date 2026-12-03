@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.process.ActiveHypergraph
-import combinatorics.triangle_removal.queries.GridCollision
-import combinatorics.triangle_removal.queries.MessageCandidatesReindex
+import Combinatorics.TriangleRemoval.Process.ActiveHypergraph
+import Combinatorics.TriangleRemoval.Queries.GridCollision
+import Combinatorics.TriangleRemoval.Queries.MessageCandidatesReindex
 
 namespace OAI
 

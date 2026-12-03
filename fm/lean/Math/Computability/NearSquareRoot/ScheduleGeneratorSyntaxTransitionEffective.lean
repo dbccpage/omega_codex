@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleGeneratorSyntaxTransition
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxTransition
 
 /-! # Primitive recursiveness of compiled stack transitions
 

@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.specification.RawBandPipeline
-import combinatorics.edit_approximation.specification.RawBandOuterBridges
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Specification.RawBandPipeline
+import Combinatorics.EditApproximation.Specification.RawBandOuterBridges
+import Combinatorics.EditApproximation.Definitions
 
 @[simp] theorem OAI.EditApproximation.BinaryFraction.preparedComputedCellSourceWithWorkRawBand_eq : @OAI.EditApproximation.BinaryFraction.preparedComputedCellSourceWithWorkRawBand = @OAI.EditApproximation.BinaryFraction.preparedComputedCellSourceWithWork := by
   unfold OAI.EditApproximation.BinaryFraction.preparedComputedCellSourceWithWorkRawBand OAI.EditApproximation.BinaryFraction.preparedComputedCellSourceWithWork

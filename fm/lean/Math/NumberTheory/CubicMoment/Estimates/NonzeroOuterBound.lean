@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CoprimeOuterComplete
+import NumberTheory.CubicMoment.Estimates.CoprimeOuterComplete
 
 namespace OAI
 

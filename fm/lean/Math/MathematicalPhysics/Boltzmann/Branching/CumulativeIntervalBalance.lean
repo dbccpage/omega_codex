@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.compactness.WeakTimeLocalization
+import MathematicalPhysics.Boltzmann.Compactness.WeakTimeLocalization
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 
 namespace OAI

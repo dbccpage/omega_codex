@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.ShiftedSubsolutionLevelDecay
+import Geometry.RCD.Sobolev.ShiftedSubsolutionLevelDecay
 
 namespace OAI
 

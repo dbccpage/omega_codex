@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.QuotientPoints
-import algebraic_geometry.foundations.scheme.PresentedComplexPoints
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.QuotientPoints
+import AlgebraicGeometry.Foundations.Scheme.PresentedComplexPoints
 
 /-! # Presented Algebra -/
 

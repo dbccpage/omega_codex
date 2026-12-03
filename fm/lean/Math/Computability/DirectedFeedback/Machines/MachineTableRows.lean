@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.machines.MachinePreservingLookupClean
+import Computability.DirectedFeedback.Machines.MachinePreservingLookupClean
 
 namespace OAI
 

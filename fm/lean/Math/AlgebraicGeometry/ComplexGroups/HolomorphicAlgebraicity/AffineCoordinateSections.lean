@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.SchemePointSeparation
-import algebraic_geometry.complex_points.analytic.ProjectiveScheme
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.SchemePointSeparation
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveScheme
 
 /-! # Affine Coordinate Sections -/
 

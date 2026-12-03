@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.ProductEnergyMaximum
+import MeasureTheory.Falconer.Graphs.ProductEnergyMaximum
 
 namespace OAI
 

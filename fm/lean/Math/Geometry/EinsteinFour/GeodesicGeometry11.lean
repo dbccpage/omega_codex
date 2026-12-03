@@ -1,10 +1,10 @@
-import geometry.einstein_four.CurvatureTensors02
-import geometry.einstein_four.FrameVolume
-import geometry.einstein_four.GeodesicGeometry04
-import geometry.einstein_four.HodgeTheory08
-import geometry.einstein_four.HodgeTheory09
-import geometry.einstein_four.HodgeTheory11
-import geometry.einstein_four.ScalarRegularity06
+import Geometry.EinsteinFour.CurvatureTensors02
+import Geometry.EinsteinFour.FrameVolume
+import Geometry.EinsteinFour.GeodesicGeometry04
+import Geometry.EinsteinFour.HodgeTheory08
+import Geometry.EinsteinFour.HodgeTheory09
+import Geometry.EinsteinFour.HodgeTheory11
+import Geometry.EinsteinFour.ScalarRegularity06
 
 namespace OAI
 

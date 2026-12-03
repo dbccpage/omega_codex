@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundSizeWitnesses
+import SetTheory.PartitionPrinciple.Forcing.GroundSizeWitnesses
 
 namespace OAI
 

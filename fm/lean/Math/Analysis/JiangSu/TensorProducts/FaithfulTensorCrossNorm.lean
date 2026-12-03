@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.cuntz_semigroup.CuntzRescaling
-import analysis.jiang_su.c_star_algebras.CStarNormCompletion
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.CuntzSemigroup.CuntzRescaling
+import Analysis.JiangSu.CStarAlgebras.CStarNormCompletion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.FermionicNear
+import Analysis.CoulombRadii.FieldAnalysis.FermionicNear
 
 namespace OAI
 

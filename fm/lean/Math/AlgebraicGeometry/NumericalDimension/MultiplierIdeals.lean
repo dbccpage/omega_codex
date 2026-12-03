@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.DivisorPresheaves
-import algebraic_geometry.numerical_dimension.NormalCrossings
+import AlgebraicGeometry.NumericalDimension.DivisorPresheaves
+import AlgebraicGeometry.NumericalDimension.NormalCrossings
 
 namespace OAI
 

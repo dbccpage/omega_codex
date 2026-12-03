@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.mixed_cech.AugmentationRestriction
-import algebraic_geometry.crystalline.cohomology.mixed.SheafQuasiIsoLocality
+import AlgebraicGeometry.Crystalline.Cohomology.MixedCech.AugmentationRestriction
+import AlgebraicGeometry.Crystalline.Cohomology.Mixed.SheafQuasiIsoLocality
 
 /-! # Resolution -/
 

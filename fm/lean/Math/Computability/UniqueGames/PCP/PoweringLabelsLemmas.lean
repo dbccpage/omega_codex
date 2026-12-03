@@ -9,8 +9,8 @@ import Mathlib.Data.Fintype.Sigma
 import Mathlib.Data.Fintype.Sum
 import Mathlib.Data.List.OfFn
 import Mathlib.Basic.Real.Basic
-import computability.unique_games.pcp.AlphabetReductionLemmas
-import computability.unique_games.pcp.InitialGraphLemmas
+import Computability.UniqueGames.PCP.AlphabetReductionLemmas
+import Computability.UniqueGames.PCP.InitialGraphLemmas
 
 namespace OAI
 

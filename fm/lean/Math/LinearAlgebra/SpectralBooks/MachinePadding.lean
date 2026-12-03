@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.SignedMachine
+import LinearAlgebra.SpectralBooks.SignedMachine
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Algebra.BigOperators.Ring.Finset

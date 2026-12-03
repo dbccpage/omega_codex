@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.GaussianStateKernel
+import Analysis.KadisonKastler.GaussianStateKernel
 
 namespace OAI
 

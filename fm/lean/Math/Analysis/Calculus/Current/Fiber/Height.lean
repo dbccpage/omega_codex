@@ -1,4 +1,4 @@
-import analysis.calculus.current.Flux
+import Analysis.Calculus.Current.Flux
 
 /-! The lower height bound follows from the actual fiber and time inequalities. -/
 

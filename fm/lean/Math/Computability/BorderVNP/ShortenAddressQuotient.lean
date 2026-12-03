@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenAddressCost
+import Computability.BorderVNP.ShortenAddressCost
 
 /-!
 # Combining seeds in the quotient host

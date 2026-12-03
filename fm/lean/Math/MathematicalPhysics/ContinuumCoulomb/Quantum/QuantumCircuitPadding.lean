@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialXZBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialXZBounds
 
 namespace OAI
 

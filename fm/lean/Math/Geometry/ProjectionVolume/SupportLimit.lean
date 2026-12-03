@@ -1,6 +1,6 @@
-import geometry.projection_volume.OuterApproximation
-import geometry.projection_volume.Translation
-import geometry.projection_volume.PolytopeCauchy
+import Geometry.ProjectionVolume.OuterApproximation
+import Geometry.ProjectionVolume.Translation
+import Geometry.ProjectionVolume.PolytopeCauchy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.affine.ProEtaleRepresentation
+import AlgebraicGeometry.FormalGeometry.Completion.Affine.ProEtaleRepresentation
 import Mathlib.CategoryTheory.Sites.DenseSubsite.Basic
 
 /-! # Site Density -/

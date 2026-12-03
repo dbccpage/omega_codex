@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.DenseCommutes
-import analysis.commutator.FiberCommutator
+import Analysis.Commutator.DenseCommutes
+import Analysis.Commutator.FiberCommutator
 
 namespace OAI
 

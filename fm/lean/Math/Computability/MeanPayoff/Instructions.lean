@@ -1,4 +1,4 @@
-import computability.mean_payoff.Registers
+import Computability.MeanPayoff.Registers
 
 namespace OAI
 

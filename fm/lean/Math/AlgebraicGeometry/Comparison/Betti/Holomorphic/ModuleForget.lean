@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.ManifoldHolomorphicModuleSheaf
-import algebraic_geometry.comparison.betti.holomorphic.SheafSections
+import AlgebraicGeometry.Comparison.Betti.ManifoldHolomorphicModuleSheaf
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.SheafSections
 
 /-! # Module Forget -/
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedShorterReportedPublish
-import hierarchy.TaggedShorterSlotWidthNative
+import Hierarchy.TaggedShorterReportedPublish
+import Hierarchy.TaggedShorterSlotWidthNative
 
 namespace OAI
 /-! # Selector-independent advice for the final sparse RAM publisher -/

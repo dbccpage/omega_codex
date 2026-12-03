@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_frame.Transitions
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReindexedOpenFrameTransitions
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.FromOpenFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveFrame.Transitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReindexedOpenFrameTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.FromOpenFrames
 
 /-! # Bundle -/
 

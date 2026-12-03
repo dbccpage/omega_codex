@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CubicNumeratorCharacter
-import number_theory.cubic_gram.MixedPoisson
+import NumberTheory.CubicMoment.Estimates.CubicNumeratorCharacter
+import NumberTheory.CubicGram.MixedPoisson
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.CoordinateBalls
+import Geometry.PrescribedPotential.CoordinateBalls
 
 namespace OAI
 

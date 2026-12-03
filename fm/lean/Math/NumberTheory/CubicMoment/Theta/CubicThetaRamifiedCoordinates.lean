@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaFactorUniqueness
-import number_theory.cubic_moment.estimates.RamifiedPrimaryDecomposition
+import NumberTheory.CubicMoment.Theta.CubicThetaFactorUniqueness
+import NumberTheory.CubicMoment.Estimates.RamifiedPrimaryDecomposition
 
 namespace OAI
 

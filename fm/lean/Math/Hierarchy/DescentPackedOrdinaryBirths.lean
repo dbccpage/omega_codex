@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchOrdinary
-import hierarchy.DescentPackedSixBirthTables
+import Hierarchy.DescentPackedMatchOrdinary
+import Hierarchy.DescentPackedSixBirthTables
 
 namespace OAI
 /-! # Six actual party records directly on the normalized ordinary matcher run -/

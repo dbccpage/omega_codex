@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.oracle_programs.Expression
-import probability.log_concave.numerics.MeanTree
-import probability.log_concave.oracle_programs.SeedProgram
+import Probability.LogConcave.OraclePrograms.Expression
+import Probability.LogConcave.Numerics.MeanTree
+import Probability.LogConcave.OraclePrograms.SeedProgram
 
 namespace OAI
 

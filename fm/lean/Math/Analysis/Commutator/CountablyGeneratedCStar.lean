@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.CountableStrongTests
-import analysis.commutator.DenseCommutes
-import analysis.commutator.MatrixTowerGNS
+import Analysis.Commutator.CountableStrongTests
+import Analysis.Commutator.DenseCommutes
+import Analysis.Commutator.MatrixTowerGNS
 
 namespace OAI
 

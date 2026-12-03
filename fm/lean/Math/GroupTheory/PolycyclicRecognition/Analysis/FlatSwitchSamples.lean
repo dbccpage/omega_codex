@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.VectorSwitchParameters
-import group_theory.polycyclic_recognition.algebra.ParameterSplit
+import GroupTheory.PolycyclicRecognition.Algebra.VectorSwitchParameters
+import GroupTheory.PolycyclicRecognition.Algebra.ParameterSplit
 
 namespace OAI
 

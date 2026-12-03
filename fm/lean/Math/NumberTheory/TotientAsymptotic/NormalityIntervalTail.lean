@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.IntervalChernoff
-import number_theory.totient_asymptotic.NormalityTilt
+import NumberTheory.TotientAsymptotic.IntervalChernoff
+import NumberTheory.TotientAsymptotic.NormalityTilt
 
 namespace OAI
 

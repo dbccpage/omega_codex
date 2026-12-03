@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.CubePoincare
+import Combinatorics.SparsestCut.CubePoincare
 
 namespace OAI
 

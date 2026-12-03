@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.hyperbolic_groups.BigonRemove
-import geometry.hyperbolic_groups.EdgeMergeComponents
-import geometry.hyperbolic_groups.MergeWalk
-import geometry.hyperbolic_groups.StepChain
-import geometry.hyperbolic_groups.WalkCell
+import Geometry.HyperbolicGroups.BigonRemove
+import Geometry.HyperbolicGroups.EdgeMergeComponents
+import Geometry.HyperbolicGroups.MergeWalk
+import Geometry.HyperbolicGroups.StepChain
+import Geometry.HyperbolicGroups.WalkCell
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import algebraic_geometry.pel_moduli.integral_model.FieldSectionModules
-import arithmetic_geometry.ordinary_locus.openness.LineBundleQuasicoherent
-import arithmetic_geometry.ordinary_locus.openness.LineBundleOn
+import AlgebraicGeometry.PELModuli.IntegralModel.FieldSectionModules
+import ArithmeticGeometry.OrdinaryLocus.Openness.LineBundleQuasicoherent
+import ArithmeticGeometry.OrdinaryLocus.Openness.LineBundleOn
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 import Mathlib.LinearAlgebra.DFinsupp
-import arithmetic_geometry.ordinary_locus.openness.CanonicalChartSections
-import algebraic_geometry.pel_moduli.integral_model.FieldAffineSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.CanonicalChartSections
+import AlgebraicGeometry.PELModuli.IntegralModel.FieldAffineSections
 
 /-! # Field Line Local Sections -/
 

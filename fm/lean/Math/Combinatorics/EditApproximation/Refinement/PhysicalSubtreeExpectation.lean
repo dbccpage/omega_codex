@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.refinement.PhysicalSubtreeRegret
+import Combinatorics.EditApproximation.Refinement.PhysicalSubtreeRegret
 
 namespace OAI
 

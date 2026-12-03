@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.EtaleAffineNeighborhood
-import algebraic_geometry.cycle_class.thom.EtaleCoordinateDimension
+import AlgebraicGeometry.CycleClass.Thom.EtaleAffineNeighborhood
+import AlgebraicGeometry.CycleClass.Thom.EtaleCoordinateDimension
 
 /-! # Etale Projective Neighborhood -/
 

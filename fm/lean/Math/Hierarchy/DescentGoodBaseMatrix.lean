@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalMatrix
-import hierarchy.DescentPackedWords
-import hierarchy.DescentSelectedRotor
-import hierarchy.DescentMatrixScheduler
+import Hierarchy.DescentTerminalMatrix
+import Hierarchy.DescentPackedWords
+import Hierarchy.DescentSelectedRotor
+import Hierarchy.DescentMatrixScheduler
 
 namespace OAI
 /-! # A configured degree-three reset of the good base's original bundle rows -/

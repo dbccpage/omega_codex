@@ -1,5 +1,5 @@
 import Mathlib
-import set_theory.partition_consistency.logic.Proofs
+import SetTheory.PartitionConsistency.Logic.Proofs
 
 namespace OAI
 

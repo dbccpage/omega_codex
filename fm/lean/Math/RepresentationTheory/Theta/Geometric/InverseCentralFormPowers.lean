@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.CentralFormTrace
-import representation_theory.theta.geometric.rational.FormComposition
+import RepresentationTheory.Theta.Geometric.CentralFormTrace
+import RepresentationTheory.Theta.Geometric.Rational.FormComposition
 
 /-! # Inverse Central Form Powers -/
 

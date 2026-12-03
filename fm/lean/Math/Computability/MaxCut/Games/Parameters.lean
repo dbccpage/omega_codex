@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.RepetitionUpper
-import computability.max_cut.pcp.SelectionSequence
+import Computability.MaxCut.PCP.RepetitionUpper
+import Computability.MaxCut.PCP.SelectionSequence
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedHistoryDenseStep
-import computability.border_vnp.ShortenPreparedCatalog
-import computability.border_vnp.ShortenCatalogProgram
-import computability.border_vnp.ShortenCubeEnumeration
+import Computability.BorderVNP.PackedHistoryDenseStep
+import Computability.BorderVNP.ShortenPreparedCatalog
+import Computability.BorderVNP.ShortenCatalogProgram
+import Computability.BorderVNP.ShortenCubeEnumeration
 
 /-!
 # Successor catalog for interval allocation in the public dense order

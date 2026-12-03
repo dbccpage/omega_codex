@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.ChartGradientMap
+import Analysis.BiholderTransport.Coordinates.ChartGradientMap
 
 namespace OAI
 

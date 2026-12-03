@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorSplitRows
+import ThreeFlat.Diagonal.CompressorSplitRows
 
 namespace OAI
 /-! # Restoring the old graph and its split displacement across the ordered scratch region -/

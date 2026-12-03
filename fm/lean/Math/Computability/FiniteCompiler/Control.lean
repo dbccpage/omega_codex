@@ -1,4 +1,4 @@
-import computability.finite_compiler.Simulator
+import Computability.FiniteCompiler.Simulator
 
 namespace OAI
 

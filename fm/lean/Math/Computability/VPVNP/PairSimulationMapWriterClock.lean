@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationMapArgumentWriter
-import computability.vpvnp.CompressorRegisterSetupClock
+import Computability.VPVNP.PairSimulationMapArgumentWriter
+import Computability.VPVNP.CompressorRegisterSetupClock
 
 /-!
 # Canonical event sequence of the map argument writer

@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.UnipotentLogLocalContinuity
-import number_theory.arithmetic_groups.lattices.split.ConjugationBracketOperators
+import NumberTheory.ArithmeticGroups.Lattices.UnipotentLogLocalContinuity
+import NumberTheory.ArithmeticGroups.Lattices.Split.ConjugationBracketOperators
 
 /-! # Unipotent Split Flow -/
 

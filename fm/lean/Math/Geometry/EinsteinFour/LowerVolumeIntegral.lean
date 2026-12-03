@@ -1,4 +1,4 @@
-import geometry.einstein_four.RadialIntegrals
+import Geometry.EinsteinFour.RadialIntegrals
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.unitarizability.SparseSplitting
+import Analysis.Unitarizability.SparseSplitting
 import Mathlib.Algebra.Order.Floor.Ring
 import Mathlib.Data.Fintype.Card
 

@@ -1,4 +1,4 @@
-import number_theory.siegel_zeros.entire_functions.AffineCircles
+import NumberTheory.SiegelZeros.EntireFunctions.AffineCircles
 
 namespace OAI
 

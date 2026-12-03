@@ -1,5 +1,5 @@
-import information_theory.entanglement.EveBlocks
-import information_theory.entanglement.ScalarGap
+import InformationTheory.Entanglement.EveBlocks
+import InformationTheory.Entanglement.ScalarGap
 
 namespace OAI
 

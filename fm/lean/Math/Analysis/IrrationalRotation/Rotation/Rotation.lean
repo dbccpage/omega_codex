@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.Rotation
-import analysis.irrational_rotation.rotation.WeightedShiftPowers
-import analysis.irrational_rotation.rotation.FieldDiagonal
+import Analysis.IrrationalRotation.Model.Rotation
+import Analysis.IrrationalRotation.Rotation.WeightedShiftPowers
+import Analysis.IrrationalRotation.Rotation.FieldDiagonal
 import Mathlib.Dynamics.Ergodic.AddCircleAdd
 import Mathlib.Tactic
 

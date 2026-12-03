@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.support.Map
-import algebraic_geometry.divisors.line_bundles.Ord
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.Map
+import AlgebraicGeometry.Divisors.LineBundles.Ord
 
 /-! # Closed Section Cycle -/
 

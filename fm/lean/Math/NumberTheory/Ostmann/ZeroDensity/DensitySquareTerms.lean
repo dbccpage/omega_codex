@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.DensitySmoothedKernel
-import number_theory.ostmann.zero_density.DensitySquareSeries
+import NumberTheory.Ostmann.ZeroDensity.DensitySmoothedKernel
+import NumberTheory.Ostmann.ZeroDensity.DensitySquareSeries
 
 namespace OAI
 

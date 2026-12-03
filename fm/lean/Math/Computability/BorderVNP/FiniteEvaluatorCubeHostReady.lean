@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorCubeHostFits
-import computability.border_vnp.FiniteEvaluatorCubeHostSource
+import Computability.BorderVNP.FiniteEvaluatorCubeHostFits
+import Computability.BorderVNP.FiniteEvaluatorCubeHostSource
 
 /-! # Executable host-copy bounds from the authenticated physical tables
 

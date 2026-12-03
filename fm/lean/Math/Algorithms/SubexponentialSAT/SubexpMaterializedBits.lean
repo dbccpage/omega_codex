@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpScopeMaterializer
-import algorithms.subexponential_sat.SubexpClauseRowProgram
-import algorithms.subexponential_sat.BooleanPackingLE
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpScopeMaterializer
+import Algorithms.SubexponentialSAT.SubexpClauseRowProgram
+import Algorithms.SubexponentialSAT.BooleanPackingLE
 
 namespace OAI.Algorithms
 

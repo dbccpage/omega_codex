@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.partitions.GeometricTotalBoxMass
-import number_theory.jacobsthal.probability.ActualUnlistedEvent
+import NumberTheory.Jacobsthal.Partitions.GeometricTotalBoxMass
+import NumberTheory.Jacobsthal.Probability.ActualUnlistedEvent
 
 namespace OAI
 

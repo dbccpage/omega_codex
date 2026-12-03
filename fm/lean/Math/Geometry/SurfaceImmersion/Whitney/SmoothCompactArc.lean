@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.CompactArcJoin
+import Geometry.SurfaceImmersion.Whitney.CompactArcJoin
 
 namespace OAI
 

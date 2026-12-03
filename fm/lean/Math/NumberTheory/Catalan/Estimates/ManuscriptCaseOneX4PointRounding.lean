@@ -1,6 +1,6 @@
-import number_theory.catalan.analysis.ManuscriptLogErrorBudgets
-import number_theory.catalan.estimates.ManuscriptCaseOneX4Substitute
-import number_theory.catalan.estimates.ManuscriptTermRounding
+import NumberTheory.Catalan.Analysis.ManuscriptLogErrorBudgets
+import NumberTheory.Catalan.Estimates.ManuscriptCaseOneX4Substitute
+import NumberTheory.Catalan.Estimates.ManuscriptTermRounding
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.hirsch.Regular
+import Geometry.Hirsch.Regular
 import Mathlib.Combinatorics.SimpleGraph.Metric
 import Mathlib.Analysis.Convex.KreinMilman
 import Mathlib.Analysis.Normed.Module.FiniteDimension

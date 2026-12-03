@@ -1,4 +1,4 @@
-import combinatorics.planar_l1.Separation
+import Combinatorics.PlanarL1.Separation
 
 namespace OAI
 

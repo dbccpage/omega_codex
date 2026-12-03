@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.LogIntervalApproximation
+import NumberTheory.JointDickman.Amplification.LogIntervalApproximation
 
 namespace OAI
 

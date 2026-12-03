@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.LogarithmicCutoff
+import Geometry.SurfaceImmersion.Atlas.LogarithmicCutoff
 
 namespace OAI
 

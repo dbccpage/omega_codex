@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.EllipticExcessStep
-import geometry.perimeter.regularity.EllipticRescale
+import Geometry.Perimeter.Regularity.EllipticExcessStep
+import Geometry.Perimeter.Regularity.EllipticRescale
 
 namespace OAI
 

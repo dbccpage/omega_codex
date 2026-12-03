@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverDeckEnumerationCost
-import computability.rational_hitting.SignedArithmetic
+import Computability.BorderVNP.CoverDeckEnumerationCost
+import Computability.RationalHitting.SignedArithmetic
 
 /-!
 # Bit cost of modular tile-address multiplication

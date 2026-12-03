@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.variational.TiltMeanCenteredAbsSq
-import probability.perceptron.variational.GaussianCoupling
-import probability.perceptron.variational.IndexedGaussianCovariance
+import Probability.Perceptron.Variational.TiltMeanCenteredAbsSq
+import Probability.Perceptron.Variational.GaussianCoupling
+import Probability.Perceptron.Variational.IndexedGaussianCovariance
 
 namespace OAI
 

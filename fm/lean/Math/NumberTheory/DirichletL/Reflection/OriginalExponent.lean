@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.OriginalSaving
-import number_theory.dirichlet_l.reflection.RetainedCaps
+import NumberTheory.DirichletL.Reflection.OriginalSaving
+import NumberTheory.DirichletL.Reflection.RetainedCaps
 
 namespace OAI
 

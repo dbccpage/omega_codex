@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.thin_trees.flow.RootedRelaxation
+import Combinatorics.ThinTrees.Flow.RootedRelaxation
 
 namespace OAI
 

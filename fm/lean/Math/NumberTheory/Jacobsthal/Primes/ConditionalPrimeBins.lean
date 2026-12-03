@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.RetainedIntervalUpper
+import NumberTheory.Jacobsthal.Partitions.RetainedIntervalUpper
 
 namespace OAI
 

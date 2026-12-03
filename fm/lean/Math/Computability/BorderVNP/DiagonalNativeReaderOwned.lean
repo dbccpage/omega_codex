@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeBootPinStart
-import computability.border_vnp.DiagonalTallySignedHeaderWriters
+import Computability.BorderVNP.DiagonalNativeBootPinStart
+import Computability.BorderVNP.DiagonalTallySignedHeaderWriters
 
 /-! # Retained reader fields on the genuine pin, schedule and cube-owned returns -/
 

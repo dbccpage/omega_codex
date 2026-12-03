@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.progressions.Model
+import Combinatorics.Progressions.Model
 
 namespace OAI
 

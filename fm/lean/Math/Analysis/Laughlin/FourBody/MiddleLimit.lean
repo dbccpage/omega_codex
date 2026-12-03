@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.ErrorMatrix
-import analysis.laughlin.four_body.WedgeCompression
+import Analysis.Laughlin.FourBody.ErrorMatrix
+import Analysis.Laughlin.FourBody.WedgeCompression
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.two_point.short_intervals.MRTPrimeBands
-import number_theory.two_point.bounds.RoughSieveProbability
-import number_theory.two_point.bounds.CrudeWordCounting
+import NumberTheory.TwoPoint.ShortIntervals.MRTPrimeBands
+import NumberTheory.TwoPoint.Bounds.RoughSieveProbability
+import NumberTheory.TwoPoint.Bounds.CrudeWordCounting
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.plane_coloring.ContinuumLimits
-import geometry.plane_coloring.GraphPatches
+import Geometry.PlaneColoring.ContinuumLimits
+import Geometry.PlaneColoring.GraphPatches
 
 namespace OAI
 

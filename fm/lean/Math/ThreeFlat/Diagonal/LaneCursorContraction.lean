@@ -1,4 +1,4 @@
-import three_flat.diagonal.LaneCursorRelay
+import ThreeFlat.Diagonal.LaneCursorRelay
 
 namespace OAI
 /-! # Local bucket and relay factors on the lifted cursor -/

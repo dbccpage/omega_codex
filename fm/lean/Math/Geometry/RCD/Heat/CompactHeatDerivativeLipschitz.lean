@@ -1,4 +1,4 @@
-import geometry.rcd.heat.CompactHeatSecondDerivativeBound
+import Geometry.RCD.Heat.CompactHeatSecondDerivativeBound
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

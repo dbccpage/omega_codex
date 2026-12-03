@@ -1,4 +1,4 @@
-import analysis.laughlin.four_body.FastChoose
+import Analysis.Laughlin.FourBody.FastChoose
 
 namespace OAI
 

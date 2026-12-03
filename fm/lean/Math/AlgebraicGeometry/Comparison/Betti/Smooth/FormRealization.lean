@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.OneFormRealization
-import analysis.differential_forms.manifold.LocallyConstant
-import analysis.differential_forms.manifold.FunctionMultiplication
-import analysis.differential_forms.manifold.PullbackLaws
+import AlgebraicGeometry.Comparison.Betti.OneFormRealization
+import Analysis.DifferentialForms.Manifold.LocallyConstant
+import Analysis.DifferentialForms.Manifold.FunctionMultiplication
+import Analysis.DifferentialForms.Manifold.PullbackLaws
 
 /-! # Form Realization -/
 

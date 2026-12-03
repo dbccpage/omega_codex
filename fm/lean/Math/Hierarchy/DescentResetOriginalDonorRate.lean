@@ -1,5 +1,5 @@
-import hierarchy.DescentResetOriginalDonors
-import hierarchy.DescentResetStemProjectRate
+import Hierarchy.DescentResetOriginalDonors
+import Hierarchy.DescentResetStemProjectRate
 
 namespace OAI
 /-! # Address rate of the genuine original donor shelves -/

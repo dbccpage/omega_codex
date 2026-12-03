@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.PhaseChartRealization
-import geometry.immersion.closed_surface.UniformMean
+import Geometry.SurfaceImmersion.Atlas.PhaseChartRealization
+import Geometry.Immersion.ClosedSurface.UniformMean
 
 namespace OAI
 

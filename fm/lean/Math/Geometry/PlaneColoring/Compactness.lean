@@ -1,4 +1,4 @@
-import geometry.plane_coloring.WeakColoring
+import Geometry.PlaneColoring.WeakColoring
 
 namespace OAI
 

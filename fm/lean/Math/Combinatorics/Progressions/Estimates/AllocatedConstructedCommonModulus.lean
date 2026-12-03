@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AllocatedFullGridCoefficientBudget
+import Combinatorics.Progressions.Sampling.AllocatedFullGridCoefficientBudget
 
 namespace OAI
 

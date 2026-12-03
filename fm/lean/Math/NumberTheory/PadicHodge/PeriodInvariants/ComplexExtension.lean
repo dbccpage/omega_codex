@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.ComplexIso
-import number_theory.padic_hodge.period_invariants.LinearExtension
+import NumberTheory.PadicHodge.PeriodInvariants.ComplexIso
+import NumberTheory.PadicHodge.PeriodInvariants.LinearExtension
 
 /-! # Complex Extension -/
 

@@ -1,5 +1,5 @@
-import probability.signed_sweeps.MarkedTrace
-import probability.signed_sweeps.OccupiedSweep
+import Probability.SignedSweeps.MarkedTrace
+import Probability.SignedSweeps.OccupiedSweep
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.CoherentTwistPresentation
-import number_theory.pi_exponent.approximation.FrameTensorPowers
+import NumberTheory.PiExponent.Approximation.CoherentTwistPresentation
+import NumberTheory.PiExponent.Approximation.FrameTensorPowers
 
 namespace OAI
 

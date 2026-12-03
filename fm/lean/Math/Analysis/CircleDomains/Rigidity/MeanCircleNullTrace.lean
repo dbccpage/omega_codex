@@ -1,7 +1,7 @@
-import analysis.circle_domains.rigidity.MeanIndexNullTrace
-import analysis.circle_domains.topology.MeanIndexCircle
-import analysis.circle_domains.transfer.LogarithmicCutCharts
-import analysis.circle_domains.probability.CircleNullImage
+import Analysis.CircleDomains.Rigidity.MeanIndexNullTrace
+import Analysis.CircleDomains.Topology.MeanIndexCircle
+import Analysis.CircleDomains.Transfer.LogarithmicCutCharts
+import Analysis.CircleDomains.Probability.CircleNullImage
 
 namespace OAI
 

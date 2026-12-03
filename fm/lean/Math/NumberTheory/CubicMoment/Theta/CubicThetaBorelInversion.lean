@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaBorelPullback
-import number_theory.cubic_moment.theta.CubicThetaInversionMass
+import NumberTheory.CubicMoment.Theta.CubicThetaBorelPullback
+import NumberTheory.CubicMoment.Theta.CubicThetaInversionMass
 
 namespace OAI
 

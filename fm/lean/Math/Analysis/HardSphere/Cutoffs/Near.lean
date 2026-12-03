@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.Model
-import analysis.hard_sphere.cutoffs.ThreeTorus
+import Analysis.HardSphere.Model
+import Analysis.HardSphere.Cutoffs.ThreeTorus
 
 namespace OAI
 

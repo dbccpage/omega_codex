@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.NaturalCovariance
+import Combinatorics.PolynomialVacuum.Algebra.NaturalCovariance
 
 namespace OAI
 

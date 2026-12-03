@@ -1,5 +1,5 @@
-import analysis.pureness.tensor.SpatialFourierCoefficients
-import analysis.pureness.group_algebra.ReducedGroupMatrixCoefficients
+import Analysis.Pureness.Tensor.SpatialFourierCoefficients
+import Analysis.Pureness.GroupAlgebra.ReducedGroupMatrixCoefficients
 
 namespace OAI
 noncomputable section

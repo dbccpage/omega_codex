@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.SuffixFactorization
+import NumberTheory.TotientAsymptotic.SuffixFactorization
 
 namespace OAI
 

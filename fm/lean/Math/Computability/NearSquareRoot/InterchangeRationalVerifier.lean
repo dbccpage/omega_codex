@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeCompiledAtlas
+import Computability.NearSquareRoot.InterchangeCompiledAtlas
 
 /-!
 # Finite verification of native P192 address programs

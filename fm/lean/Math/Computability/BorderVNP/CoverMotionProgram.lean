@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverMotionTable
+import Computability.BorderVNP.CoverMotionTable
 
 /-!
 # Bit implementation of the finite quaternion motion table

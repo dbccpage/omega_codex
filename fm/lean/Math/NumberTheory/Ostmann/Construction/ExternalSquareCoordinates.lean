@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ExternalSquareFibers
+import NumberTheory.Ostmann.Construction.ExternalSquareFibers
 
 namespace OAI
 

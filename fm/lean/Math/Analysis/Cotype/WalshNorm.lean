@@ -1,4 +1,4 @@
-import analysis.cotype.FiniteRankWalsh
+import Analysis.Cotype.FiniteRankWalsh
 
 namespace OAI
 

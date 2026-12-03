@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.SlabLoad
+import RingTheory.DirectFiniteness.SlabLoad
 
 namespace OAI
 

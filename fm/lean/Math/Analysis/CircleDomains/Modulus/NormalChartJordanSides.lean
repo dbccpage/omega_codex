@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.RegularJordanBoundaryChart
-import analysis.circle_domains.topology.JordanLocalSides
+import Analysis.CircleDomains.Reflection.RegularJordanBoundaryChart
+import Analysis.CircleDomains.Topology.JordanLocalSides
 
 namespace OAI
 

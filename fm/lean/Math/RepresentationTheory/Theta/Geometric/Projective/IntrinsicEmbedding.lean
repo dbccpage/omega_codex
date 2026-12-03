@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ProjectiveCoordinatesM
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.SegreAt
-import algebraic_geometry.complex_points.analytic.ProjectiveVarietyRealization
-import algebraic_geometry.complex_points.analytic.ProjectiveVarietyCompactness
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ProjectiveCoordinatesM
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.SegreAt
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveVarietyRealization
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveVarietyCompactness
 
 /-! # Intrinsic Embedding -/
 

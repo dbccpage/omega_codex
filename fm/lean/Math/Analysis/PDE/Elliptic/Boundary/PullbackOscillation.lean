@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.chart.Error
+import Analysis.PDE.Elliptic.Boundary.Chart.Error
 
 /-! Oscillation of the actual pulled-back Hessian. The lower-order chart
 error only uses two derivatives of u and three of the fixed chart. -/

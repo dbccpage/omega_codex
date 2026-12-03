@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedBankBoxMerged
-import computability.border_vnp.PackedBankBoxOrdinal
-import computability.border_vnp.PackedCellWireView
-import computability.border_vnp.ShortenStaticRowsAccess
+import Computability.BorderVNP.PackedBankBoxMerged
+import Computability.BorderVNP.PackedBankBoxOrdinal
+import Computability.BorderVNP.PackedCellWireView
+import Computability.BorderVNP.ShortenStaticRowsAccess
 
 /-! # Actual cable bases of a sewn paid-term site
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialUniformEvaluation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialUniformEvaluation
 import Mathlib.MeasureTheory.Measure.OpenPos
 
 namespace OAI

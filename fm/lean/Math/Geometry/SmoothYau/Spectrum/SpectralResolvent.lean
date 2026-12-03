@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.limits.ManifoldSobolevInclusionCoordinate
+import Geometry.SmoothYau.Limits.ManifoldSobolevInclusionCoordinate
 
 namespace OAI
 

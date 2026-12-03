@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.TensorLeafCoefficients
+import Probability.InvariantIsing.Arrays.TensorLeafCoefficients
 
 namespace OAI
 

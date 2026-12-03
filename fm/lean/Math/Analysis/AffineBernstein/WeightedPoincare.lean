@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.SegmentEnergy
+import Analysis.AffineBernstein.SegmentEnergy
 
 namespace OAI
 

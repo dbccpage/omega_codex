@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteScalarRounds
+import Computability.BorderVNP.FiniteScalarRounds
 
 /-! # Finite-field cell return from the checked compact input writer
 

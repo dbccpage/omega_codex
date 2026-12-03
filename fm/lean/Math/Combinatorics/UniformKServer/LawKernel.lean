@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.FiniteProbability
+import Combinatorics.UniformKServer.FiniteProbability
 
 namespace OAI
 

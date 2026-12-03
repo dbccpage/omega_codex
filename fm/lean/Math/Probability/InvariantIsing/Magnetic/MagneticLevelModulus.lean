@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldMagnetizationModulus
-import probability.invariant_ising.magnetic.MagneticFieldLevels
+import Probability.InvariantIsing.Fields.FieldMagnetizationModulus
+import Probability.InvariantIsing.Magnetic.MagneticFieldLevels
 
 namespace OAI
 

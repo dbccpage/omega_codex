@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.operators.VectorTraceNormality
-import analysis.irrational_rotation.spectral.ProductTracialSpectral
+import Analysis.IrrationalRotation.Operators.VectorTraceNormality
+import Analysis.IrrationalRotation.Spectral.ProductTracialSpectral
 
 namespace OAI
 

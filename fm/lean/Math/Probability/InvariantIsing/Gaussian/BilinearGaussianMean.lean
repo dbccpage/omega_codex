@@ -1,5 +1,5 @@
-import probability.invariant_ising.gaussian.BilinearGaussianComparison
-import probability.invariant_ising.gaussian.IndexedGaussianIntegrability
+import Probability.InvariantIsing.Gaussian.BilinearGaussianComparison
+import Probability.InvariantIsing.Gaussian.IndexedGaussianIntegrability
 
 namespace OAI
 

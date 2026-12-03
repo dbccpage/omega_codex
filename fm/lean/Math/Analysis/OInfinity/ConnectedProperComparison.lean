@@ -1,4 +1,4 @@
-import analysis.o_infinity.RowCompletionBuffer
+import Analysis.OInfinity.RowCompletionBuffer
 
 namespace OAI
 

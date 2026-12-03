@@ -14,11 +14,11 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebra.ring_theory.SmoothKrullDimension
+import Algebra.RingTheory.SmoothKrullDimension
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
-import algebraic_geometry.cycle.ComponentDimension
-import algebraic_geometry.complex_point.SmoothCoordinates
-import category_theory.concrete_category.Notation
+import AlgebraicGeometry.Cycle.ComponentDimension
+import AlgebraicGeometry.ComplexPoint.SmoothCoordinates
+import CategoryTheory.ConcreteCategory.Notation
 import Mathlib.RingTheory.KrullDimension.Field
 import Mathlib.RingTheory.KrullDimension.Polynomial
 import Mathlib.RingTheory.Unramified.LocalStructure

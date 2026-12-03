@@ -14,16 +14,16 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.sheaf.Constant
-import algebraic_geometry.hodge.AnalyticDifferentialLt
-import algebraic_geometry.smooth.Equidimensional
+import AlgebraicTopology.Sheaf.Constant
+import AlgebraicGeometry.Hodge.AnalyticDifferentialLt
+import AlgebraicGeometry.Smooth.Equidimensional
 import Mathlib.Algebra.Homology.Embedding.CochainComplex
 import Mathlib.Algebra.Homology.Embedding.Extend
 import Mathlib.Algebra.Homology.SingleHomology
 import Mathlib.Topology.Sheaves.Abelian
-import category_theory.concrete_category.Notation
-import algebraic_geometry.hodge.HolomorphicPoincare
-import topology.sheaves.StalkExact
+import CategoryTheory.ConcreteCategory.Notation
+import AlgebraicGeometry.Hodge.HolomorphicPoincare
+import Topology.Sheaves.StalkExact
 import Mathlib.Algebra.Category.Grp.Zero
 import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 import Mathlib.Topology.Sheaves.Sheafify

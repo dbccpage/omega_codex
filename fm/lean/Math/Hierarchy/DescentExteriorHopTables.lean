@@ -1,6 +1,6 @@
-import hierarchy.DescentExteriorReplay
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.ProtocolRAMEndpointPrefixCheap
+import Hierarchy.DescentExteriorReplay
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProtocolRAMEndpointPrefixCheap
 
 namespace OAI
 /-! # Producing the two host-ancestry tables from one reached mode word -/

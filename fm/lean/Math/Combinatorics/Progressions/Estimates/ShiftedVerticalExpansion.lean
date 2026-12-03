@@ -1,6 +1,6 @@
-import combinatorics.progressions.nilpotent.BoxNiltestDetection
-import combinatorics.progressions.nilpotent.NativeSquareNiltest
-import combinatorics.progressions.nilpotent.PolarizedVerticalNiltest
+import Combinatorics.Progressions.Nilpotent.BoxNiltestDetection
+import Combinatorics.Progressions.Nilpotent.NativeSquareNiltest
+import Combinatorics.Progressions.Nilpotent.PolarizedVerticalNiltest
 
 namespace OAI
 

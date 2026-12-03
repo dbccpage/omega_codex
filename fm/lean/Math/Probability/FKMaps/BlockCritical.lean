@@ -1,4 +1,4 @@
-import probability.fk_maps.SeamLengths
+import Probability.FKMaps.SeamLengths
 
 namespace OAI
 

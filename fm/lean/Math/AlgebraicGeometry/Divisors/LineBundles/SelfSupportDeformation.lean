@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.SelfSupportDeformationPolynomial
-import algebraic_geometry.divisors.line_bundles.affine_line.Space
-import algebraic_geometry.divisors.line_bundles.global.Specialization
+import AlgebraicGeometry.Divisors.LineBundles.SelfSupportDeformationPolynomial
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.Space
+import AlgebraicGeometry.Divisors.LineBundles.Global.Specialization
 
 /-! # Self Support Deformation -/
 

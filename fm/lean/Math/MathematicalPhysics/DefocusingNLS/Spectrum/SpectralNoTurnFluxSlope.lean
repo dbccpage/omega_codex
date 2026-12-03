@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralNoTurnComparison
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNoTurnComparison
 
 namespace OAI
 

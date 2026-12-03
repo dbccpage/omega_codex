@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.ActualSmallWidth
+import Analysis.LienardCycles.ActualSmallWidth
 
 namespace OAI
 

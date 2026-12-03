@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumInternalRouteSeparation
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumInternalRouteSeparation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.AngularLabelEligibility
-import measure_theory.falconer.recursion.ParentBinFamily
+import MeasureTheory.Falconer.Angular.AngularLabelEligibility
+import MeasureTheory.Falconer.Recursion.ParentBinFamily
 
 namespace OAI
 

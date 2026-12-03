@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.FieldUnboundedMultiplier
+import Analysis.IrrationalRotation.Model.FieldUnboundedMultiplier
 import Mathlib.Analysis.InnerProductSpace.LinearPMap
 import Mathlib.Tactic
 

@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.FourierOperator
+import Analysis.HodgeTheory.Decomposition.FourierOperator
 import Mathlib.Analysis.Fourier.LpSpace
 
 /-! # Weighted Plancherel -/

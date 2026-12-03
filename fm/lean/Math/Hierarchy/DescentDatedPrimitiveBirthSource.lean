@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalRoleRooms
-import hierarchy.DescentPhysicalResetRoleFrames
-import hierarchy.DescentPrimitiveBirthCases
+import Hierarchy.DescentPhysicalRoleRooms
+import Hierarchy.DescentPhysicalResetRoleFrames
+import Hierarchy.DescentPrimitiveBirthCases
 
 namespace OAI
 /-! # Direct readings at the installed primitive instruction after the physical reset -/

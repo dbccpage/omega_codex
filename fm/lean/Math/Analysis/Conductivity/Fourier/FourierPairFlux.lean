@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.fourier.FourierEndConcomitant
-import analysis.conductivity.fourier.FourierEndFlux
-import analysis.conductivity.flux.FlatBackgroundTensor
+import Analysis.Conductivity.Fourier.FourierEndConcomitant
+import Analysis.Conductivity.Fourier.FourierEndFlux
+import Analysis.Conductivity.Flux.FlatBackgroundTensor
 
 namespace OAI
 

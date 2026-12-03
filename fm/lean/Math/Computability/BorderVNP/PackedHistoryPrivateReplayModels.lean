@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedHistoryPrivateSave
-import computability.border_vnp.PackedHistorySiteModelRows
-import computability.border_vnp.PackedHistoryLeafPrograms
-import computability.border_vnp.PackedInheritedFlatValue
+import Computability.BorderVNP.PackedHistoryPrivateSave
+import Computability.BorderVNP.PackedHistorySiteModelRows
+import Computability.BorderVNP.PackedHistoryLeafPrograms
+import Computability.BorderVNP.PackedInheritedFlatValue
 
 /-! # Local field models of the original adaptive private histories
 

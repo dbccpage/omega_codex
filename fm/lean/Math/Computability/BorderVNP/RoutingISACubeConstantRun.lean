@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISACubeConstants
-import computability.border_vnp.RoutingISAInverse
-import computability.border_vnp.RoutingISATableEvents
+import Computability.BorderVNP.RoutingISACubeConstants
+import Computability.BorderVNP.RoutingISAInverse
+import Computability.BorderVNP.RoutingISATableEvents
 
 /-! # Native installation of the cube lookup operands -/
 

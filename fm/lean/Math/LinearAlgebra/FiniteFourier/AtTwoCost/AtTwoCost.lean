@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.PackedWidthCost
-import linear_algebra.finite_fourier.convolution_grid.AtTwoPrimeGridCircuit
-import linear_algebra.finite_fourier.jet_assembly.JetOpenAssemblyCost
+import LinearAlgebra.FiniteFourier.PackedWidthCost
+import LinearAlgebra.FiniteFourier.ConvolutionGrid.AtTwoPrimeGridCircuit
+import LinearAlgebra.FiniteFourier.JetAssembly.JetOpenAssemblyCost
 
 /-! # Gate costs of the two-local packed transforms
 

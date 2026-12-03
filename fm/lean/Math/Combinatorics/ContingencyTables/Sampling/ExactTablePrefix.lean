@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.ExactPhysicalProgram
-import combinatorics.contingency_tables.sampling.ExactPrefixFeasibility
-import combinatorics.contingency_tables.machines.PackedMatrixInjective
+import Combinatorics.ContingencyTables.Sampling.ExactPhysicalProgram
+import Combinatorics.ContingencyTables.Sampling.ExactPrefixFeasibility
+import Combinatorics.ContingencyTables.Machines.PackedMatrixInjective
 
 namespace OAI
 

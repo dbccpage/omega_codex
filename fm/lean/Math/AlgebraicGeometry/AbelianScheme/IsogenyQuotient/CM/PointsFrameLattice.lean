@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsTateBlocks
-import algebraic_geometry.abelian_scheme.tate_comparison.Lattices
-import algebraic_geometry.abelian_scheme.tate_comparison.Isogeny
-import algebraic_geometry.abelian_scheme.tate_comparison.LatticeTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsTateBlocks
+import AlgebraicGeometry.AbelianScheme.TateComparison.Lattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.Isogeny
+import AlgebraicGeometry.AbelianScheme.TateComparison.LatticeTransport
 
 /-! # Points Frame Lattice -/
 

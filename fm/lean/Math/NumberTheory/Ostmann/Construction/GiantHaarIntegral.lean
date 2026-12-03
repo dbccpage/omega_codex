@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.GiantHaarDensity
+import NumberTheory.Ostmann.ZeroDensity.GiantHaarDensity
 
 namespace OAI
 

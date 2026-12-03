@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FilledPEL
-import algebraic_geometry.hodge_conjecture.cm_extraction.CMPELResidualCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FilledPEL
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CMPELResidualCoordinates
 
 /-! # Residual Coordinates -/
 

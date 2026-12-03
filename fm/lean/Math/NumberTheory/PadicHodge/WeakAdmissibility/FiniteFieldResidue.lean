@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.WittUnramified
-import number_theory.padic_hodge.weak_admissibility.DeRhamField
+import NumberTheory.PadicHodge.WeakAdmissibility.WittUnramified
+import NumberTheory.PadicHodge.WeakAdmissibility.DeRhamField
 
 /-! # Finite Field Residue -/
 

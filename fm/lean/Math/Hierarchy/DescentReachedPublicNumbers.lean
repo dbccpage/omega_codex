@@ -1,10 +1,10 @@
-import hierarchy.DescentOriginalPublicEmitter
-import hierarchy.DescentOriginalBoardGeometry
-import hierarchy.DescentReachedMixedHeaders
-import hierarchy.DescentOriginalSectorRetention
-import hierarchy.DescentResetStemOriginalSlots
-import hierarchy.DescentResetPublicParentPosted
-import hierarchy.DescentPhysicalRankSheetIntake
+import Hierarchy.DescentOriginalPublicEmitter
+import Hierarchy.DescentOriginalBoardGeometry
+import Hierarchy.DescentReachedMixedHeaders
+import Hierarchy.DescentOriginalSectorRetention
+import Hierarchy.DescentResetStemOriginalSlots
+import Hierarchy.DescentResetPublicParentPosted
+import Hierarchy.DescentPhysicalRankSheetIntake
 
 namespace OAI
 /-! # Trunk and direct original numbers from the measured public fields and earlier signed donors -/

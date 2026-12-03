@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.OrderSupportedCenterNaturality
-import algebraic_geometry.resolution.blowups.control_prefix.ComparisonCoherence
-import algebraic_geometry.resolution.blowups.global_blowup.OpenComparison
+import AlgebraicGeometry.Resolution.Blowups.OrderSupportedCenterNaturality
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.ComparisonCoherence
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.OpenComparison
 
 /-! # Comparison Open -/
 

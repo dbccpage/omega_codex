@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.MinimalFamilyModule
+import Analysis.KadisonKastler.MinimalFamilyModule
 
 namespace OAI
 

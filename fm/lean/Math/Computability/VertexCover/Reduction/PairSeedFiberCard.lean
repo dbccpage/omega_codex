@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.reduction.PairHitsProbability
-import computability.vertex_cover.reduction.HonestSelectionCompatible
+import Computability.VertexCover.Reduction.PairHitsProbability
+import Computability.VertexCover.Reduction.HonestSelectionCompatible
 
 namespace OAI
 

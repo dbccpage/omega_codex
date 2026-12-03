@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.AmplificationSourceError
-import number_theory.dirichlet_l.moments.AmplificationErrorPool
+import NumberTheory.DirichletL.Moments.AmplificationSourceError
+import NumberTheory.DirichletL.Moments.AmplificationErrorPool
 
 namespace OAI
 

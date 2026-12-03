@@ -1,7 +1,7 @@
-import measure_theory.dyadic_avoidance.AdaptiveLabels
-import measure_theory.dyadic_avoidance.ExposureMoments
-import measure_theory.dyadic_avoidance.CenterExposure
-import measure_theory.dyadic_avoidance.SelectorMoment
+import MeasureTheory.DyadicAvoidance.AdaptiveLabels
+import MeasureTheory.DyadicAvoidance.ExposureMoments
+import MeasureTheory.DyadicAvoidance.CenterExposure
+import MeasureTheory.DyadicAvoidance.SelectorMoment
 
 namespace OAI
 

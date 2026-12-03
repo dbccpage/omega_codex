@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.SectionMorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.LineBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.SectionMorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.LineBundles
 
 /-! # Section Morphism Ampleness -/
 

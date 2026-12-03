@@ -1,6 +1,6 @@
-import three_flat.diagonal.HistoryAssembly
-import three_flat.ram.HistoryJoinWords
-import three_flat.ram.HistoryFactorLibrary
+import ThreeFlat.Diagonal.HistoryAssembly
+import ThreeFlat.RAM.HistoryJoinWords
+import ThreeFlat.RAM.HistoryFactorLibrary
 
 namespace OAI
 /-! # Chronological row translation implements the recursive cell network

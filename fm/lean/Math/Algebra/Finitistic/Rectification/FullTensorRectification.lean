@@ -1,5 +1,5 @@
-import algebra.finitistic.rectification.TensorArrowComparison
-import algebra.finitistic.rectification.CanonicalArrowCompatibility
+import Algebra.Finitistic.Rectification.TensorArrowComparison
+import Algebra.Finitistic.Rectification.CanonicalArrowCompatibility
 
 namespace OAI
 noncomputable section

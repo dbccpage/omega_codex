@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.ShiftedMultiplesCard
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ShiftedMultiplesCard
 
 namespace OAI
 

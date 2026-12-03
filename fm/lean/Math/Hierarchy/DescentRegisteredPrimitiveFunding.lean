@@ -1,8 +1,8 @@
-import hierarchy.DescentRegisteredTailFunding
-import hierarchy.DescentDatedPrimitiveCalibration
-import hierarchy.DescentDatedPrimitiveFunding
-import hierarchy.DescentFundedPrimitiveWidths
-import hierarchy.DescentOrdinaryPrimitiveFee
+import Hierarchy.DescentRegisteredTailFunding
+import Hierarchy.DescentDatedPrimitiveCalibration
+import Hierarchy.DescentDatedPrimitiveFunding
+import Hierarchy.DescentFundedPrimitiveWidths
+import Hierarchy.DescentOrdinaryPrimitiveFee
 
 namespace OAI
 /-! Native primitive cost at the actual ordinary date with the original registered predecessor. -/

@@ -1,4 +1,4 @@
-import probability.switch_chain.SwitchPairFiber
+import Probability.SwitchChain.SwitchPairFiber
 
 namespace OAI
 

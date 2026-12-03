@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.HeatRegularizedEntropy
+import Geometry.RCD.Coordinates.HeatRegularizedEntropy
 
 namespace OAI
 

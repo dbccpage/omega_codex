@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.Verschiebung
-import algebraic_geometry.abelian_scheme.frobenius_kernel.GeometricIsogeny
+import AlgebraicGeometry.Picard.Homomorphisms.Verschiebung
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.GeometricIsogeny
 
 /-! # Frobenius Points -/
 

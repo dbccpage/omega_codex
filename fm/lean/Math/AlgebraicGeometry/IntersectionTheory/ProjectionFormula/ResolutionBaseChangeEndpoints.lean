@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.ResolutionScalarContraction
-import algebraic_geometry.intersection_theory.projection_formula.ScalarLeftInverse
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ResolutionScalarContraction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ScalarLeftInverse
 
 /-! # Resolution Base Change Endpoints -/
 

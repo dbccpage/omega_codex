@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.fourier.SpectralTerminalL2
-import analysis.conductivity.sources.FluxCylinder
+import Analysis.Conductivity.Fourier.SpectralTerminalL2
+import Analysis.Conductivity.Sources.FluxCylinder
 
 namespace OAI
 

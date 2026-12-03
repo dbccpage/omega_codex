@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul.DuplicateFraction
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.DuplicateFraction
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechHomotopy
 
 /-! # Map -/
 

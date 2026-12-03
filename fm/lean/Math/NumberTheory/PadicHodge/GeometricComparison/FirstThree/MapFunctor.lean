@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.first_three.ThreeComplex
+import NumberTheory.PadicHodge.GeometricComparison.FirstThree.ThreeComplex
 import Mathlib.Algebra.Homology.Additive
 
 /-! # Map Functor -/

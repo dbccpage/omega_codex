@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.SplitPolynomialPowers
-import algebraic_geometry.comparison.betti.CompletionCompatibleEquiv
+import AlgebraicGeometry.Comparison.Betti.SplitPolynomialPowers
+import AlgebraicGeometry.Comparison.Betti.CompletionCompatibleEquiv
 
 /-! # Split Coordinate Completion -/
 

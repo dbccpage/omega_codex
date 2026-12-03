@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallAmbientPairing
-import algebraic_geometry.hodge_conjecture.cm_extraction.UnitaryFrameAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallAmbientPairing
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.UnitaryFrameAction
 
 /-! # Ball Frame Matrices -/
 

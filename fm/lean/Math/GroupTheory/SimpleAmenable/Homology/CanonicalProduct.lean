@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.homology.ConeHomology
-import group_theory.simple_amenable.homology.ConnectedProduct
-import group_theory.simple_amenable.simplicial.SimplicialConnectedProduct
+import GroupTheory.SimpleAmenable.Homology.ConeHomology
+import GroupTheory.SimpleAmenable.Homology.ConnectedProduct
+import GroupTheory.SimpleAmenable.Simplicial.SimplicialConnectedProduct
 
 namespace OAI
 

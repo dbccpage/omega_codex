@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.DefectSegment
+import Geometry.RCD.Harmonic.DefectSegment
 
 namespace OAI
 

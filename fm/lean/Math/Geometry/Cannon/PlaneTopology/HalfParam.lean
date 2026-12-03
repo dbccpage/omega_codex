@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.plane_topology.FiniteVertexSet
-import geometry.cannon.plane_topology.TameEdgeIncidenceOpen
+import Geometry.Cannon.PlaneTopology.FiniteVertexSet
+import Geometry.Cannon.PlaneTopology.TameEdgeIncidenceOpen
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeSubsetNormTail
+import NumberTheory.CubicMoment.Estimates.PrimeSubsetNormTail
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import linear_algebra.matrix_state.Postselection
-import representation_theory.finite_unitary.Reconstruction
-import representation_theory.row_column.SignedWords
+import LinearAlgebra.MatrixState.Postselection
+import RepresentationTheory.FiniteUnitary.Reconstruction
+import RepresentationTheory.RowColumn.SignedWords
 
 namespace OAI
 

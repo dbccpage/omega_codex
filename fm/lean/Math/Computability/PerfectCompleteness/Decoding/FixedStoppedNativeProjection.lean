@@ -1,7 +1,7 @@
-import computability.perfect_completeness.decoding.CleanPhysicalDecoderLaw
-import computability.perfect_completeness.decoding.CutProjectionGeometry
-import computability.perfect_completeness.foundations.StoppedProjectedArrays
-import computability.perfect_completeness.sampling.FixedStoppedPhysicalLawLemmas
+import Computability.PerfectCompleteness.Decoding.CleanPhysicalDecoderLaw
+import Computability.PerfectCompleteness.Decoding.CutProjectionGeometry
+import Computability.PerfectCompleteness.Foundations.StoppedProjectedArrays
+import Computability.PerfectCompleteness.Sampling.FixedStoppedPhysicalLawLemmas
 
 namespace OAI
 

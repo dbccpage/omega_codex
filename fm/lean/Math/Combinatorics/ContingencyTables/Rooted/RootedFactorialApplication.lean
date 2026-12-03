@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedCountIdentification
-import combinatorics.contingency_tables.counting.CompanionFactorialApplication
+import Combinatorics.ContingencyTables.Rooted.RootedCountIdentification
+import Combinatorics.ContingencyTables.Counting.CompanionFactorialApplication
 
 namespace OAI
 

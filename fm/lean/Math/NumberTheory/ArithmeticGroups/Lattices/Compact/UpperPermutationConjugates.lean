@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.PermutationLogControl
+import NumberTheory.ArithmeticGroups.Lattices.PermutationLogControl
 
 /-! # Upper Permutation Conjugates -/
 

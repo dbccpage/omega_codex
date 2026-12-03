@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.DipoleSwitch
+import Geometry.HyperbolicGroups.DipoleSwitch
 
 namespace OAI
 

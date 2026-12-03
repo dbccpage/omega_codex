@@ -1,5 +1,5 @@
-import analysis.nuclearity.UnitizedFiniteCoefficientCone
-import analysis.pure_infiniteness.OneStepPointNormClosure
+import Analysis.Nuclearity.UnitizedFiniteCoefficientCone
+import Analysis.PureInfiniteness.OneStepPointNormClosure
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.PoissonCutoffErrors
-import geometry.rcd.metric.ContainingMassL2Error
+import Geometry.RCD.Sobolev.PoissonCutoffErrors
+import Geometry.RCD.Metric.ContainingMassL2Error
 
 namespace OAI
 

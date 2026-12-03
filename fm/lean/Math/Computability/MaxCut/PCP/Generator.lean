@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.machines.RuntimeSpace
-import computability.max_cut.pcp.Gap
+import Computability.MaxCut.Machines.RuntimeSpace
+import Computability.MaxCut.PCP.Gap
 
 namespace OAI
 

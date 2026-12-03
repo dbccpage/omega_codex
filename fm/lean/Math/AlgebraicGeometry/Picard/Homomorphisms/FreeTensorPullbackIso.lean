@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.FreePresheafPullback
+import AlgebraicGeometry.Picard.Homomorphisms.FreePresheafPullback
 
 /-! # Free Tensor Pullback Iso -/
 

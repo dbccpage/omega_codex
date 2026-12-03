@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.TwoRootClassMixture
+import MeasureTheory.Falconer.Shells.TwoRootClassMixture
 
 namespace OAI
 

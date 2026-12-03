@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalLeafFold
-import hierarchy.DescentTerminalHeaderScatter
-import hierarchy.DescentTerminalExecUnique
+import Hierarchy.DescentTerminalLeafFold
+import Hierarchy.DescentTerminalHeaderScatter
+import Hierarchy.DescentTerminalExecUnique
 
 namespace OAI
 /-! # Defined cheap scalar print memory on every selector, including rejected ones -/

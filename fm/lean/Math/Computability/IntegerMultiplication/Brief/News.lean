@@ -1,6 +1,6 @@
-import computability.integer_multiplication.brief.Plan
-import computability.integer_multiplication.grid.Stage
-import computability.integer_multiplication.param.Payout
+import Computability.IntegerMultiplication.Brief.Plan
+import Computability.IntegerMultiplication.Grid.Stage
+import Computability.IntegerMultiplication.Param.Payout
 
 namespace OAI
 namespace Computability

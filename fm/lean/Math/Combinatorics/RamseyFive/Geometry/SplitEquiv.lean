@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.Center
-import combinatorics.ramsey_five.decoding.CoordinateMap
+import Combinatorics.RamseyFive.Geometry.Center
+import Combinatorics.RamseyFive.Decoding.CoordinateMap
 
 namespace OAI
 

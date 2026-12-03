@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryMotifTariffRefreshEntry
-import three_flat.diagonal.RefreshHalfPrefix
+import ThreeFlat.RAM.HistoryMotifTariffRefreshEntry
+import ThreeFlat.Diagonal.RefreshHalfPrefix
 
 namespace OAI
 /-! # Refresh gather inputs and archived root fields -/

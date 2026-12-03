@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CrosscapSecondDerivative
-import geometry.surface_immersion.geometry.SurfaceDirectionBlock
+import Geometry.SurfaceImmersion.Whitney.CrosscapSecondDerivative
+import Geometry.SurfaceImmersion.Geometry.SurfaceDirectionBlock
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Vandermonde
-import number_theory.duke_prime_degree.geometry.FiniteOrderSpectrum
+import NumberTheory.DukePrimeDegree.Geometry.FiniteOrderSpectrum
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.PrimeDivisorImmersion
-import algebraic_geometry.cycle_class.thom.immersion.Trace
+import AlgebraicGeometry.CycleClass.Thom.PrimeDivisorImmersion
+import AlgebraicGeometry.CycleClass.Thom.Immersion.Trace
 
 /-! # Prime Divisor Trace -/
 

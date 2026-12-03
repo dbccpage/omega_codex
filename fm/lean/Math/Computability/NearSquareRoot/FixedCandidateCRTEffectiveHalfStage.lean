@@ -1,6 +1,6 @@
-import computability.near_square_root.FixedCandidateCRTHalfStage
-import computability.near_square_root.FixedCandidateCRTEffectiveNative
-import computability.near_square_root.SynchronizedPermutationSweepEffectiveStages
+import Computability.NearSquareRoot.FixedCandidateCRTHalfStage
+import Computability.NearSquareRoot.FixedCandidateCRTEffectiveNative
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffectiveStages
 
 /-! # Effective CRT half-stage and full native sweep
 

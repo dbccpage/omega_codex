@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.MinimalModel
+import Topology.ArtinGroups.Complexes.MinimalModel
 
 namespace OAI
 

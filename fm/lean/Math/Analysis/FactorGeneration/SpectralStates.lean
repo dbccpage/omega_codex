@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Star.UnitaryStarAlgAut
-import analysis.factor_generation.SpectralDimension
+import Analysis.FactorGeneration.SpectralDimension
 
 namespace OAI
 

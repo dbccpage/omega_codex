@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.IntegerFiberUniformBound
+import Combinatorics.Progressions.Lattices.IntegerFiberUniformBound
 
 namespace OAI
 

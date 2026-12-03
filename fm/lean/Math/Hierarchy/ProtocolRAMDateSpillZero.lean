@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.ProtocolRAMRowText
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProtocolRAMRowText
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # A single zero-width prefix for every dated spill rank -/

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.RegularFunctionDescent
-import representation_theory.theta.geometric.DominantLinePullback
+import RepresentationTheory.Theta.Geometric.RegularFunctionDescent
+import RepresentationTheory.Theta.Geometric.DominantLinePullback
 
 /-! # Framed Function Descent -/
 

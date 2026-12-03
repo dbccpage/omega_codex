@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.RieszLogPolynomial
+import NumberTheory.JointDickman.Analysis.RieszLogPolynomial
 
 namespace OAI
 

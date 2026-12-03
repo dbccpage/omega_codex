@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.ProductCoefficientAffineShift
+import GroupTheory.FiniteType.ProductCoefficientAffineShift
 
 namespace OAI
 

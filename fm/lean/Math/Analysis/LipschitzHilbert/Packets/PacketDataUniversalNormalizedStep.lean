@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PacketDataNormalizedRemovalStep
+import Analysis.LipschitzHilbert.Packets.PacketDataNormalizedRemovalStep
 
 namespace OAI
 

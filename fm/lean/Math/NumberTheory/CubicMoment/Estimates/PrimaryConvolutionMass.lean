@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ShortFactorMoments
-import number_theory.cubic_moment.estimates.TypeIFinal
+import NumberTheory.CubicMoment.Estimates.ShortFactorMoments
+import NumberTheory.CubicMoment.Estimates.TypeIFinal
 
 namespace OAI
 

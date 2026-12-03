@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.PolynomialAffineFamily
+import Geometry.SurfaceImmersion.Correction.PolynomialAffineFamily
 
 namespace OAI
 

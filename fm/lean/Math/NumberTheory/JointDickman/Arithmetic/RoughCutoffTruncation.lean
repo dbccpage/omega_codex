@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.RoughUniformExpansion
-import number_theory.joint_dickman.arithmetic.RoughErrorLimits
+import NumberTheory.JointDickman.Arithmetic.RoughUniformExpansion
+import NumberTheory.JointDickman.Arithmetic.RoughErrorLimits
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.waves.UniformActualWaveSize
+import Geometry.NodalSets.Waves.UniformActualWaveSize
 
 namespace OAI
 

@@ -2,7 +2,7 @@ import Mathlib.Algebra.Order.Archimedean.Real.Basic
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
-import computability.unique_games.inverse.AffineWitnessLemmas
+import Computability.UniqueGames.Inverse.AffineWitnessLemmas
 
 namespace OAI
 

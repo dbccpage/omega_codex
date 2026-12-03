@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMStageVerify
-import computability.near_square_root.InterchangeFlatAtlasPacking
-import computability.near_square_root.InterchangeVerifiedAtlas
+import Computability.NearSquareRoot.InterchangeROMStageVerify
+import Computability.NearSquareRoot.InterchangeFlatAtlasPacking
+import Computability.NearSquareRoot.InterchangeVerifiedAtlas
 
 /-! # Checked source indices and oriented chart slots in each sparse stage route -/
 

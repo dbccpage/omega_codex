@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.RoundedPlanarObstruction
-import measure_theory.falconer.estimates.PlanarCommonBudget
-import measure_theory.falconer.geometry.ProjectionRatioRegularity
+import MeasureTheory.Falconer.Estimates.RoundedPlanarObstruction
+import MeasureTheory.Falconer.Estimates.PlanarCommonBudget
+import MeasureTheory.Falconer.Geometry.ProjectionRatioRegularity
 
 namespace OAI
 

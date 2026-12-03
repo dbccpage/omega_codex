@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.FiberSectionTrace
-import number_theory.padic_hodge.integral_comparison.intrinsic.SectionPrincipalSupport
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.FiberSectionTrace
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.SectionPrincipalSupport
 
 /-! # Fiber Section Support -/
 

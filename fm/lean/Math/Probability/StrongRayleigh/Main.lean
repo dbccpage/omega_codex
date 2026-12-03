@@ -1,11 +1,11 @@
-import probability.strong_rayleigh.Model
-import probability.strong_rayleigh.RayleighResponse
-import probability.strong_rayleigh.FiniteDPPExistence
-import probability.strong_rayleigh.FiniteDPPStability
-import probability.strong_rayleigh.CountableAssembly
-import probability.strong_rayleigh.MarginalBridge
-import probability.strong_rayleigh.TranslationAssembly
-import probability.strong_rayleigh.GroupFactorProof
+import Probability.StrongRayleigh.Model
+import Probability.StrongRayleigh.RayleighResponse
+import Probability.StrongRayleigh.FiniteDPPExistence
+import Probability.StrongRayleigh.FiniteDPPStability
+import Probability.StrongRayleigh.CountableAssembly
+import Probability.StrongRayleigh.MarginalBridge
+import Probability.StrongRayleigh.TranslationAssembly
+import Probability.StrongRayleigh.GroupFactorProof
 
 namespace OAI
 

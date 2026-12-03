@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPublishedArgumentWindow
-import computability.border_vnp.DiagonalLocatedTableFront
-import computability.border_vnp.DiagonalChosenSignedCalendar
+import Computability.BorderVNP.DiagonalPublishedArgumentWindow
+import Computability.BorderVNP.DiagonalLocatedTableFront
+import Computability.BorderVNP.DiagonalChosenSignedCalendar
 
 /-! # The argument charge for the two saved banks of the actual frozen table -/
 

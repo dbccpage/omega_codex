@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.GnomonicPrunedLaw
-import measure_theory.falconer.geometry.SelectTransverseChartTriple
+import MeasureTheory.Falconer.Angular.GnomonicPrunedLaw
+import MeasureTheory.Falconer.Geometry.SelectTransverseChartTriple
 
 namespace OAI
 

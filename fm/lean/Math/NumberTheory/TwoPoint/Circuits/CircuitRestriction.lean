@@ -1,4 +1,4 @@
-import number_theory.two_point.circuits.CircuitFourierTruncation
+import NumberTheory.TwoPoint.Circuits.CircuitFourierTruncation
 
 namespace OAI
 

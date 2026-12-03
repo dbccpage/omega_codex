@@ -1,5 +1,5 @@
-import computability.border_vnp.ResidueAmbientJet
-import computability.border_vnp.ResiduePins
+import Computability.BorderVNP.ResidueAmbientJet
+import Computability.BorderVNP.ResiduePins
 
 /-!
 # Iteration of the branch change-of-coordinates formula

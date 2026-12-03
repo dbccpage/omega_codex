@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.AnchorTruncation
-import analysis.circle_domains.topology.ConstantPhysicalPath
-import analysis.circle_domains.modulus.JoinedJunctionCost
+import Analysis.CircleDomains.Selection.AnchorTruncation
+import Analysis.CircleDomains.Topology.ConstantPhysicalPath
+import Analysis.CircleDomains.Modulus.JoinedJunctionCost
 
 namespace OAI
 

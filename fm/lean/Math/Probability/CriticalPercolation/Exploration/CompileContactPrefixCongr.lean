@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.entropy.ReverseGuess
-import probability.critical_percolation.gluing.ContactExitPivot
+import Probability.CriticalPercolation.Entropy.ReverseGuess
+import Probability.CriticalPercolation.Gluing.ContactExitPivot
 
 namespace OAI
 

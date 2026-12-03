@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.many_body.FockTwoBodyContraction
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FockTwoBodyContraction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.ManifoldLipschitz
-import analysis.biholder_transport.coordinates.ChartCostJets
+import Analysis.BiholderTransport.Coordinates.ManifoldLipschitz
+import Analysis.BiholderTransport.Coordinates.ChartCostJets
 
 namespace OAI
 

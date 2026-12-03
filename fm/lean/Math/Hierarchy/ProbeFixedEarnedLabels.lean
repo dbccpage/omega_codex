@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedEarnedMate
-import hierarchy.TaggedWireEarnedMeasuredRow
+import Hierarchy.ProbeFixedEarnedMate
+import Hierarchy.TaggedWireEarnedMeasuredRow
 
 namespace OAI
 /-! # The three physical charged operands on an elected occurrence -/

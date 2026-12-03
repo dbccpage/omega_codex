@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSelectedPairCapacity
+import Computability.BorderVNP.DiagonalSelectedPairCapacity
 
 /-! # The capacity of the original native rows on a selected signed history -/
 

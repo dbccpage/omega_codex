@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.AscendingRefinement
-import group_theory.polycyclic_recognition.algebra.DirectedLowerCentral
+import GroupTheory.PolycyclicRecognition.Algebra.AscendingRefinement
+import GroupTheory.PolycyclicRecognition.Algebra.DirectedLowerCentral
 
 namespace OAI
 

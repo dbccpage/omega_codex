@@ -1,7 +1,7 @@
-import hierarchy.DescentOrdinaryDonorRows
-import hierarchy.DescentHaloCompilation
-import hierarchy.DescentHaloRebaseRAM
-import hierarchy.DescentPackedOperandOrigins
+import Hierarchy.DescentOrdinaryDonorRows
+import Hierarchy.DescentHaloCompilation
+import Hierarchy.DescentHaloRebaseRAM
+import Hierarchy.DescentPackedOperandOrigins
 
 namespace OAI
 /-! # The inherited parent ticket from its physical eleven-role address -/

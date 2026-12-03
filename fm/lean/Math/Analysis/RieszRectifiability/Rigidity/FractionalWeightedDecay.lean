@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.FractionalSpatialDecay
-import analysis.riesz_rectifiability.kernel.PolynomialDecayBounds
-import analysis.riesz_rectifiability.limits.SchwartzMomentContinuity
+import Analysis.RieszRectifiability.Rigidity.FractionalSpatialDecay
+import Analysis.RieszRectifiability.Kernel.PolynomialDecayBounds
+import Analysis.RieszRectifiability.Limits.SchwartzMomentContinuity
 
 namespace OAI
 

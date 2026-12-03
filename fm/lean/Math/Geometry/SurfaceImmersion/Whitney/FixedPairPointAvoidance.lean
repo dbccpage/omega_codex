@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.FixedSurfacePairPatch
-import geometry.surface_immersion.whitney.SurfacePairPointAvoidance
+import Geometry.SurfaceImmersion.Whitney.FixedSurfacePairPatch
+import Geometry.SurfaceImmersion.Whitney.SurfacePairPointAvoidance
 
 namespace OAI
 

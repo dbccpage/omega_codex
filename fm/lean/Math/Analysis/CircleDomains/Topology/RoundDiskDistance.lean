@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.FiniteCircleGreen
+import Analysis.CircleDomains.Topology.FiniteCircleGreen
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.Topology.MetricSpace.HausdorffDistance
 

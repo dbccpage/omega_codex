@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.CoordinateBandTransfer
+import NumberTheory.TotientAsymptotic.CoordinateBandTransfer
 
 namespace OAI
 

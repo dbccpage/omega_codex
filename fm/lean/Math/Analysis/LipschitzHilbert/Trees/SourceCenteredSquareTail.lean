@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceCenteredSquareBound
-import analysis.lipschitz_hilbert.trees.SourcePhysicalSquareTail
-import analysis.lipschitz_hilbert.trees.SourceBadEventUnion
+import Analysis.LipschitzHilbert.Trees.SourceCenteredSquareBound
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalSquareTail
+import Analysis.LipschitzHilbert.Trees.SourceBadEventUnion
 
 namespace OAI
 

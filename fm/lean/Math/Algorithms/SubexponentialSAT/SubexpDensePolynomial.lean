@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.PolynomialAlgorithm
-import algorithms.subexponential_sat.SubexpSymbolicCost
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.PolynomialAlgorithm
+import Algorithms.SubexponentialSAT.SubexpSymbolicCost
 
 namespace OAI.Algorithms
 

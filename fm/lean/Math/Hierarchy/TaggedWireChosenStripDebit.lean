@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireElectedStripDebit
+import Hierarchy.TaggedWireElectedStripDebit
 
 namespace OAI
 /-! # Original per-port debits on the full, padded signed repair board -/

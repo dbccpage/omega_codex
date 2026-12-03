@@ -1,5 +1,5 @@
-import combinatorics.crossing.AdjacentSurgeryDrawing
-import combinatorics.crossing.PolygonalParametrizationCover
+import Combinatorics.Crossing.AdjacentSurgeryDrawing
+import Combinatorics.Crossing.PolygonalParametrizationCover
 
 namespace OAI
 

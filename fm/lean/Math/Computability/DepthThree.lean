@@ -1,4 +1,4 @@
-import computability.depth_three.Main
-import computability.depth_three.MachineCompilation
-import computability.depth_three.TapeProductLength
-import computability.depth_three.TapeScan
+import Computability.DepthThree.Main
+import Computability.DepthThree.MachineCompilation
+import Computability.DepthThree.TapeProductLength
+import Computability.DepthThree.TapeScan

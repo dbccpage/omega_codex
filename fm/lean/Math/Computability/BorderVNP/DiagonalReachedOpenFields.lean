@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCandidateReportedFrame
+import Computability.BorderVNP.DiagonalCandidateReportedFrame
 
 /-! # Reading the original writer frame from its own reached opening -/
 

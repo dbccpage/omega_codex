@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.Hits
-import combinatorics.ramsey_five.geometry.CoreGeometry
+import Combinatorics.RamseyFive.Entropy.Hits
+import Combinatorics.RamseyFive.Geometry.CoreGeometry
 
 namespace OAI
 

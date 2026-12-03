@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.SupportAnnulus
-import analysis.affine_bernstein.SupportRadial
+import Analysis.AffineBernstein.SupportAnnulus
+import Analysis.AffineBernstein.SupportRadial
 
 namespace OAI
 

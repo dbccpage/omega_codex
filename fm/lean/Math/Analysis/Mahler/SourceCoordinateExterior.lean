@@ -1,5 +1,5 @@
-import analysis.mahler.SourceRealExterior
-import analysis.mahler.SourceTopCoordinates
+import Analysis.Mahler.SourceRealExterior
+import Analysis.Mahler.SourceTopCoordinates
 
 namespace OAI
 

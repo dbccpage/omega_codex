@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.FiniteLatticePairing
-import combinatorics.chromatic.quantum_torus.GraphRationalModel
+import Combinatorics.Chromatic.Walls.FiniteLatticePairing
+import Combinatorics.Chromatic.QuantumTorus.GraphRationalModel
 
 namespace OAI
 

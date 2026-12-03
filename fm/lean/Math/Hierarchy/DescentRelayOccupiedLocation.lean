@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalOperandLocation
-import hierarchy.DescentResetOriginalOperandSite
+import Hierarchy.DescentOriginalOperandLocation
+import Hierarchy.DescentResetOriginalOperandSite
 
 namespace OAI
 /-! # The occupied compact archive row at a genuine reset relay -/

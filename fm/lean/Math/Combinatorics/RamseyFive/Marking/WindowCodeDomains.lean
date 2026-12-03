@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.marking.AllWindowBounds
+import Combinatorics.RamseyFive.Marking.AllWindowBounds
 
 namespace OAI
 

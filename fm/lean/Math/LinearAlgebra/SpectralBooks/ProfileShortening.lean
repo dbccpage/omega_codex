@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.ProfileAmplification
-import linear_algebra.spectral_books.ProfileBroadcast
-import linear_algebra.spectral_books.ProfileNetworkGrouping
-import linear_algebra.spectral_books.ProfileWireCost
+import LinearAlgebra.SpectralBooks.ProfileAmplification
+import LinearAlgebra.SpectralBooks.ProfileBroadcast
+import LinearAlgebra.SpectralBooks.ProfileNetworkGrouping
+import LinearAlgebra.SpectralBooks.ProfileWireCost
 
 /-! # Shortening with profiles from an exact sum of crossing networks
 

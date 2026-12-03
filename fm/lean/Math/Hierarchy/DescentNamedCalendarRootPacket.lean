@@ -1,9 +1,9 @@
-import hierarchy.DescentNamedMatrixPorts
-import hierarchy.DescentNamedRootSigned
-import hierarchy.DescentIndexedCalendarPacket
-import hierarchy.DescentPhysicalRootSpectra
-import hierarchy.DescentNamedActorReady
-import hierarchy.DescentPhysicalResetDateOutput
+import Hierarchy.DescentNamedMatrixPorts
+import Hierarchy.DescentNamedRootSigned
+import Hierarchy.DescentIndexedCalendarPacket
+import Hierarchy.DescentPhysicalRootSpectra
+import Hierarchy.DescentNamedActorReady
+import Hierarchy.DescentPhysicalResetDateOutput
 
 namespace OAI
 /-! # The original matrix and four header tables at the reached named reset date -/

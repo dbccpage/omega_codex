@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.FirstPaperBooleanStep
+import Combinatorics.ContingencyTables.Sampling.FirstPaperBooleanStep
 
 namespace OAI
 

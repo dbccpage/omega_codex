@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.smooth.CompanionOrder
-import algebraic_geometry.resolution.blowups.boundary.CountReduction
-import algebraic_geometry.resolution.blowups.ResidualDropAllPrimes
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CompanionOrder
+import AlgebraicGeometry.Resolution.Blowups.Boundary.CountReduction
+import AlgebraicGeometry.Resolution.Blowups.ResidualDropAllPrimes
 
 /-! # Boundary Auxiliary Order -/
 

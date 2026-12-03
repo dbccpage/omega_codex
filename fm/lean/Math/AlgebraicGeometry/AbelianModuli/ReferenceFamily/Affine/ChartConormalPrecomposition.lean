@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.DualLiftPrecomposition
-import algebraic_geometry.abelian_moduli.reference_family.affine.ChartCoefficientConormal
-import algebraic_geometry.abelian_moduli.reference_family.constructed.ConormalCongruence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.DualLiftPrecomposition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.ChartCoefficientConormal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Constructed.ConormalCongruence
 
 /-! # Chart Conormal Precomposition -/
 

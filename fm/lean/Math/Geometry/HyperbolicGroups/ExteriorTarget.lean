@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.PolygonTarget
-import geometry.hyperbolic_groups.FrozenWalk
-import geometry.hyperbolic_groups.ProtectedNormal
+import Geometry.HyperbolicGroups.PolygonTarget
+import Geometry.HyperbolicGroups.FrozenWalk
+import Geometry.HyperbolicGroups.ProtectedNormal
 
 namespace OAI
 

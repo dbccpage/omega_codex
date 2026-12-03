@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedBottomWeightedTagRead
-import computability.border_vnp.PackedBottomWiredSite
-import computability.border_vnp.DiagonalBottomBundleAlive
-import computability.border_vnp.DiagonalBottomScalarCounts
+import Computability.BorderVNP.PackedBottomWeightedTagRead
+import Computability.BorderVNP.PackedBottomWiredSite
+import Computability.BorderVNP.DiagonalBottomBundleAlive
+import Computability.BorderVNP.DiagonalBottomScalarCounts
 
 /-! # Pointwise read of the actual tagged seed program at its original inputs
 

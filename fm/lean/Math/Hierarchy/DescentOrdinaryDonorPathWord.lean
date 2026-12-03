@@ -1,7 +1,7 @@
-import hierarchy.DescentOrdinaryRawSeatWords
-import hierarchy.DescentDonorTerrain
-import hierarchy.DescentPackedParentIncidence
-import hierarchy.DescentScalarOwnerBoardRead
+import Hierarchy.DescentOrdinaryRawSeatWords
+import Hierarchy.DescentDonorTerrain
+import Hierarchy.DescentPackedParentIncidence
+import Hierarchy.DescentScalarOwnerBoardRead
 
 namespace OAI
 /-! # Recover both actual endpoint paths from the donor's previous physical words -/

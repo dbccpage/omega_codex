@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.conditioning.RoutePartition
-import analysis.hard_sphere.bridges.PhysicalSecondMoment
+import Analysis.HardSphere.Conditioning.RoutePartition
+import Analysis.HardSphere.Bridges.PhysicalSecondMoment
 
 namespace OAI
 

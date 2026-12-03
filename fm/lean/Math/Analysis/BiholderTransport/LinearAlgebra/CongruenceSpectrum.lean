@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.SpectralContinuity
-import analysis.biholder_transport.linear_algebra.JoinSpectrum
+import Analysis.BiholderTransport.LinearAlgebra.SpectralContinuity
+import Analysis.BiholderTransport.LinearAlgebra.JoinSpectrum
 
 namespace OAI
 

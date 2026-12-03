@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.TensorAssociatorComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.TensorPowerValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.TensorAssociatorComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.TensorPowerValues
 
 /-! # Tensor Associator Values -/
 

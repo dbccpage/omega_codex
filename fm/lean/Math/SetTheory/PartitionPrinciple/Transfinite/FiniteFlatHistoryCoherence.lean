@@ -1,6 +1,6 @@
-import set_theory.partition_principle.geometry.GroundRowAssignmentTransitionFamilies
-import set_theory.partition_principle.geometry.RefinementIndexThreeLevels
-import set_theory.partition_principle.transfinite.RefinementHistoryPrefixLevels
+import SetTheory.PartitionPrinciple.Geometry.GroundRowAssignmentTransitionFamilies
+import SetTheory.PartitionPrinciple.Geometry.RefinementIndexThreeLevels
+import SetTheory.PartitionPrinciple.Transfinite.RefinementHistoryPrefixLevels
 
 namespace OAI
 

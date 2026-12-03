@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.CoordinateRegularReplacement
+import Geometry.SurfaceImmersion.Atlas.CoordinateRegularReplacement
 
 namespace OAI
 

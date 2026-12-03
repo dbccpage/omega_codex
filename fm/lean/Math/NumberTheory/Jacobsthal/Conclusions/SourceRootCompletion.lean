@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.SourceRootErrorLower
-import number_theory.jacobsthal.paths.SourceStoppedCorrection
+import NumberTheory.Jacobsthal.Estimates.SourceRootErrorLower
+import NumberTheory.Jacobsthal.Paths.SourceStoppedCorrection
 
 namespace OAI
 

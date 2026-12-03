@@ -1,4 +1,4 @@
-import combinatorics.planar_l1.Crossings
+import Combinatorics.PlanarL1.Crossings
 
 namespace OAI
 

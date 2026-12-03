@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.NewtonInterior
+import Analysis.CoulombRadii.FieldAnalysis.NewtonInterior
 
 namespace OAI
 

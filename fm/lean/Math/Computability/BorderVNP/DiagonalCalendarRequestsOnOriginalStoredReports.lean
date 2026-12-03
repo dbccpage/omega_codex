@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarChargeOnOriginalStoredReport
-import computability.border_vnp.DiagonalCalendarOriginalRequestFamily
-import computability.border_vnp.DiagonalCalendarStoredOriginalReportFamily
+import Computability.BorderVNP.DiagonalCalendarChargeOnOriginalStoredReport
+import Computability.BorderVNP.DiagonalCalendarOriginalRequestFamily
+import Computability.BorderVNP.DiagonalCalendarStoredOriginalReportFamily
 
 /-! # The actual paid requests of a single original report family -/
 

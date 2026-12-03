@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.boone_higman.PartialAffine
-import group_theory.boone_higman.Steinberg
-import group_theory.finite_type.HomotopyFunctor
-import group_theory.simple_overgroups.TruncatedAlgebra
+import GroupTheory.BooneHigman.PartialAffine
+import GroupTheory.BooneHigman.Steinberg
+import GroupTheory.FiniteType.HomotopyFunctor
+import GroupTheory.SimpleOvergroups.TruncatedAlgebra
 
 namespace OAI
 

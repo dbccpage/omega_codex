@@ -1,4 +1,4 @@
-import measure_theory.self_similar.TypedLaw
+import MeasureTheory.SelfSimilar.TypedLaw
 
 namespace OAI
 

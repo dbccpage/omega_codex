@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.CharacteristicSigns
+import Analysis.LienardCycles.CharacteristicSigns
 
 namespace OAI
 

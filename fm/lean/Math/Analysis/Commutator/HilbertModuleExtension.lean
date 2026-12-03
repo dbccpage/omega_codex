@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.FreeSymmetry15
+import Analysis.Commutator.FreeSymmetry15
 
 namespace OAI
 

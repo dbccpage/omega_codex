@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.JointConvexity
+import LinearAlgebra.SpectralBooks.JointConvexity
 import Mathlib.Analysis.Convex.Function
 
 /-! # Joint convexity of tensor prices in a normed real spectral space -/

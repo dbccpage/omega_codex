@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.Characters
+import AlgebraicGeometry.AbelianScheme.CartierDuality.Characters
 import Mathlib.AlgebraicGeometry.Limits
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 import Mathlib.CategoryTheory.Sites.SheafHom

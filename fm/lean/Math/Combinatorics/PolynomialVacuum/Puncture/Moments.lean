@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.puncture.Calibration
+import Combinatorics.PolynomialVacuum.Puncture.Calibration
 
 namespace OAI
 

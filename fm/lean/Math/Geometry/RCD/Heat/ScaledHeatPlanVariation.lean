@@ -1,7 +1,7 @@
-import geometry.rcd.heat.BoundedPlanHeatSecondVariation
-import geometry.rcd.heat.CenteredActionRadiusBound
-import geometry.rcd.heat.ScaledHeatHessianLimit
-import geometry.rcd.transport.ScaledPlanHessianLimit
+import Geometry.RCD.Heat.BoundedPlanHeatSecondVariation
+import Geometry.RCD.Heat.CenteredActionRadiusBound
+import Geometry.RCD.Heat.ScaledHeatHessianLimit
+import Geometry.RCD.Transport.ScaledPlanHessianLimit
 
 namespace OAI
 

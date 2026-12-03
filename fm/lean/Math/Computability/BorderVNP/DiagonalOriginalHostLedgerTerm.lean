@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarIssuedHostInstaller
-import computability.border_vnp.DiagonalOriginalOwnerReplayTerm
-import computability.border_vnp.DiagonalSelectedLookupSites
+import Computability.BorderVNP.DiagonalCalendarIssuedHostInstaller
+import Computability.BorderVNP.DiagonalOriginalOwnerReplayTerm
+import Computability.BorderVNP.DiagonalSelectedLookupSites
 
 /-! # Installing the original host reader at its observed registered route -/
 

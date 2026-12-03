@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.NaturalTensorMapCartesian
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.TensorImmersion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NaturalTensorMapCartesian
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.TensorImmersion
 
 /-! # Immersion Extension -/
 

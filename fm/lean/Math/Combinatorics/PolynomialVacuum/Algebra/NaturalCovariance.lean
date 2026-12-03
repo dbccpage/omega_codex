@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.NaturalParameters
-import combinatorics.polynomial_vacuum.algebra.NaturalUncup
+import Combinatorics.PolynomialVacuum.Algebra.NaturalParameters
+import Combinatorics.PolynomialVacuum.Algebra.NaturalUncup
 
 namespace OAI
 

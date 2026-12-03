@@ -1,6 +1,6 @@
-import combinatorics.polynomial_vacuum.algebra.PenultimateCup
-import combinatorics.polynomial_vacuum.algebra.ExchangeDifference
-import combinatorics.polynomial_vacuum.algebra.FirstCupInterpolation
+import Combinatorics.PolynomialVacuum.Algebra.PenultimateCup
+import Combinatorics.PolynomialVacuum.Algebra.ExchangeDifference
+import Combinatorics.PolynomialVacuum.Algebra.FirstCupInterpolation
 
 namespace OAI
 

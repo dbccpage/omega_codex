@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.DyadicLittleO
+import NumberTheory.CubicMoment.Estimates.DyadicLittleO
 
 namespace OAI
 

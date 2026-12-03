@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective_refinement.DualMap
-import number_theory.padic_hodge.integral_comparison.affine.HomCohomologyNaturality
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveRefinement.DualMap
+import NumberTheory.PadicHodge.IntegralComparison.Affine.HomCohomologyNaturality
 
 /-! # Intrinsic Square -/
 

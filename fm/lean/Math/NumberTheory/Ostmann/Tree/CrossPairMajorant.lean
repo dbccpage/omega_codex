@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.QuartetTotalMoment
-import number_theory.ostmann.characters.QuartetSymmetry
+import NumberTheory.Ostmann.Characters.QuartetTotalMoment
+import NumberTheory.Ostmann.Characters.QuartetSymmetry
 
 namespace OAI
 

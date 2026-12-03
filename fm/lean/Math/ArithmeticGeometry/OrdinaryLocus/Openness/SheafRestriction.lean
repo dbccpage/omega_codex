@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.SheafTensor
+import ArithmeticGeometry.OrdinaryLocus.Openness.SheafTensor
 import Mathlib.CategoryTheory.Sites.PreservesLocallyBijective
 
 /-! # Sheaf Restriction -/

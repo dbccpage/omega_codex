@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GradedFractionMapNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.LinearCoordinateIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GradedFractionMapNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.LinearCoordinateIsomorphism
 
 /-! # Projective Fraction Coordinates -/
 

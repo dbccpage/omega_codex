@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.finite_affine.DivisorGraphImage
-import algebraic_geometry.divisors.line_bundles.finite_affine.GraphDimension
-import algebraic_geometry.divisors.line_bundles.finite_support.AffineGraphClosed
-import algebraic_geometry.cycle_class.thom.scheme_divisor.GysinAmbient
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.DivisorGraphImage
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.GraphDimension
+import AlgebraicGeometry.Divisors.LineBundles.FiniteSupport.AffineGraphClosed
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.GysinAmbient
 
 /-! # Divisor Gysin Thom -/
 

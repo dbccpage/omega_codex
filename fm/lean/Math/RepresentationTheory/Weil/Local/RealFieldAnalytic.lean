@@ -1,5 +1,5 @@
-import representation_theory.weil.local.RealFieldEq
-import representation_theory.weil.local.FieldFourier
+import RepresentationTheory.Weil.Local.RealFieldEq
+import RepresentationTheory.Weil.Local.FieldFourier
 
 /-! # Real Field Analytic -/
 

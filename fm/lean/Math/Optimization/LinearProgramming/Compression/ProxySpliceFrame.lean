@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ProxyProgram
-import optimization.linear_programming.compression.ProxyRangeFootprint
+import Optimization.LinearProgramming.Compression.ProxyProgram
+import Optimization.LinearProgramming.Compression.ProxyRangeFootprint
 
 /-! Caller frames for the raw logarithm proxy and its three linking splices. -/
 

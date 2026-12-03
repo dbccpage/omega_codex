@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.approximation.PositiveSourceFormula
-import mathematical_physics.boltzmann.branching.MomentAverageBound
-import mathematical_physics.boltzmann.compactness.WeakTimeBalance
+import MathematicalPhysics.Boltzmann.Approximation.PositiveSourceFormula
+import MathematicalPhysics.Boltzmann.Branching.MomentAverageBound
+import MathematicalPhysics.Boltzmann.Compactness.WeakTimeBalance
 
 namespace OAI
 

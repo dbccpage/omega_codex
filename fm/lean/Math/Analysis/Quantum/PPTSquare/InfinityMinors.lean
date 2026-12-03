@@ -1,4 +1,4 @@
-import analysis.quantum.ppt_square.AffineMinors
+import Analysis.Quantum.PPTSquare.AffineMinors
 
 namespace OAI
 

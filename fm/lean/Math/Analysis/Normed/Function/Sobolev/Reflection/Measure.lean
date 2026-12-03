@@ -1,4 +1,4 @@
-import analysis.normed.function.sobolev.reflection.Map
+import Analysis.Normed.Function.Sobolev.Reflection.Map
 
 open Set _root_.MeasureTheory Filter
 noncomputable section

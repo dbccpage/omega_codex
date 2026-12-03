@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.IntervalSequenceFormulas
-import set_theory.partition_principle.geometry.GroundSingleAttachment
+import SetTheory.PartitionPrinciple.Definability.IntervalSequenceFormulas
+import SetTheory.PartitionPrinciple.Geometry.GroundSingleAttachment
 
 namespace OAI
 

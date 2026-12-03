@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.ReverseCapsAllRadii
+import MeasureTheory.Falconer.Angular.ReverseCapsAllRadii
 
 namespace OAI
 

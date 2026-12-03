@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.ArcRemoval
+import Combinatorics.PolynomialVacuum.Cylinder.ArcRemoval
 
 namespace OAI
 

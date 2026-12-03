@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.NormalizedTwistLocalizedFourierSelection
-import combinatorics.progressions.polynomial.OrdinaryPolynomialPhaseAffineInverse
+import Combinatorics.Progressions.Fourier.NormalizedTwistLocalizedFourierSelection
+import Combinatorics.Progressions.Polynomial.OrdinaryPolynomialPhaseAffineInverse
 
 namespace OAI
 

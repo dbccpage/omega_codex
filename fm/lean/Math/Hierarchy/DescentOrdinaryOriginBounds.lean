@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentTerminalChartScale
 import Mathlib.Data.Nat.Log
 
 namespace OAI

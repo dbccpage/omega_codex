@@ -1,4 +1,4 @@
-import hierarchy.DescentFundedRootObservation
+import Hierarchy.DescentFundedRootObservation
 
 namespace OAI
 /-! # Reading the saved fallback packet at the public operand width -/

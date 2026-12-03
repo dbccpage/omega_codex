@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ChargingFeedback
-import optimization.linear_programming.price_game.ChargingProbe
+import Optimization.LinearProgramming.PriceGame.ChargingFeedback
+import Optimization.LinearProgramming.PriceGame.ChargingProbe
 
 /-! # The test of a probe with its actual inherited and pivot child states -/
 

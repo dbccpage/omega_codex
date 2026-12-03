@@ -1,6 +1,6 @@
-import analysis.pde.weak.boundary.chart.Equation
-import analysis.pde.weak.boundary.chart.LocalEllipticity
-import analysis.pde.weak.elliptic.BoundaryClassical
+import Analysis.PDE.Weak.Boundary.Chart.Equation
+import Analysis.PDE.Weak.Boundary.Chart.LocalEllipticity
+import Analysis.PDE.Weak.Elliptic.BoundaryClassical
 
 noncomputable section
 open Set Filter _root_.MeasureTheory InnerProductSpace

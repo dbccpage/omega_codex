@@ -1,5 +1,5 @@
-import combinatorics.progressions.fixed_density.SourceFullOrderedRemoval
-import combinatorics.progressions.fixed_density.StrongOrderedComplexRegularity
+import Combinatorics.Progressions.FixedDensity.SourceFullOrderedRemoval
+import Combinatorics.Progressions.FixedDensity.StrongOrderedComplexRegularity
 
 namespace OAI
 

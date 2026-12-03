@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.coarse.CoarsePenaltyArithmetic
-import combinatorics.edit_approximation.coarse.CoarseArrayEval
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Coarse.CoarsePenaltyArithmetic
+import Combinatorics.EditApproximation.Coarse.CoarseArrayEval
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

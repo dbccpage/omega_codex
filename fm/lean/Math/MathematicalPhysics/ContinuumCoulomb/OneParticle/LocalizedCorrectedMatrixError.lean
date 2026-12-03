@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedCorrectedOneBody
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedCorrectedOneBody
 
 namespace OAI
 

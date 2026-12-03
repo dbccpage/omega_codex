@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.divided.PolynomialOneForms
-import algebraic_geometry.crystalline.cohomology.pd.FormSlots
+import AlgebraicGeometry.Crystalline.Cohomology.Divided.PolynomialOneForms
+import AlgebraicGeometry.Crystalline.Cohomology.PD.FormSlots
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 
 /-! # Polynomial Poincare -/

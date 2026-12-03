@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.IsomorphismTransportEquivalence
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.Coherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.IsomorphismTransportEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.Coherence
 
 /-! # Base Square Equivalence -/
 

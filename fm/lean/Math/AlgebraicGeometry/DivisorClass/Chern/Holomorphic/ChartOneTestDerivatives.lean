@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.ChartTestDerivatives
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ChartTestDerivatives
 
 /-! # Chart One Test Derivatives -/
 

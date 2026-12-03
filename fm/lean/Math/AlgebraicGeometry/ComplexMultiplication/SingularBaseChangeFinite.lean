@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.ScalarExtensionObject
-import algebraic_geometry.complex_multiplication.coefficient.Finite
+import AlgebraicGeometry.ComplexMultiplication.ScalarExtensionObject
+import AlgebraicGeometry.ComplexMultiplication.Coefficient.Finite
 import Mathlib.LinearAlgebra.Dimension.Constructions
 
 /-! # Singular Base Change Finite -/

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalExternalSewIntervals
+import Computability.BorderVNP.DiagonalExternalSewIntervals
 
 /-! # Public exterior cable records at an initial site
 

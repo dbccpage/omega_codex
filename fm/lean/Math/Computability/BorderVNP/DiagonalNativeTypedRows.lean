@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativePackedProduct
-import computability.border_vnp.RoutingISATypedNativeValue
+import Computability.BorderVNP.DiagonalNativePackedProduct
+import Computability.BorderVNP.RoutingISATypedNativeValue
 
 /-! # Live typed source rows for the positive private cell calls -/
 

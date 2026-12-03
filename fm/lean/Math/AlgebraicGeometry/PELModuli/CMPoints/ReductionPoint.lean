@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.IntegralOrdinary
-import algebraic_geometry.pel_moduli.cm_points.ArithmeticPadicBase
-import algebraic_geometry.pel_moduli.cm_points.ComponentReduction
+import AlgebraicGeometry.PELModuli.CMPoints.IntegralOrdinary
+import AlgebraicGeometry.PELModuli.CMPoints.ArithmeticPadicBase
+import AlgebraicGeometry.PELModuli.CMPoints.ComponentReduction
 
 /-! # Reduction Point -/
 

@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.HessianDensityMassBound
-import geometry.rcd.sobolev.BochnerMassExponential
-import geometry.rcd.heat.GaussianLinearGrowth
+import Geometry.RCD.Sobolev.HessianDensityMassBound
+import Geometry.RCD.Sobolev.BochnerMassExponential
+import Geometry.RCD.Heat.GaussianLinearGrowth
 
 namespace OAI
 

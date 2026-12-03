@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.moore.RealOperator
-import analysis.normed.function.holder.banach.Composition
+import Analysis.PDE.Dirichlet.Moore.RealOperator
+import Analysis.Normed.Function.Holder.Banach.Composition
 
 open Set
 open scoped Matrix.Norms.Elementwise

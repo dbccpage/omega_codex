@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.CalabiConnection
-import geometry.prescribed_potential.CalabiRicciContraction
-import geometry.prescribed_potential.MatrixTensorCalculus
+import Geometry.PrescribedPotential.CalabiConnection
+import Geometry.PrescribedPotential.CalabiRicciContraction
+import Geometry.PrescribedPotential.MatrixTensorCalculus
 
 namespace OAI
 

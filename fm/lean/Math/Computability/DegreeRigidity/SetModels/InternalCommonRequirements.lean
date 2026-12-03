@@ -1,6 +1,6 @@
-import computability.degree_rigidity.computability.ArithmeticCommonRequirement
-import computability.degree_rigidity.ordinal_codes.NumericalCohenProductSets
-import computability.degree_rigidity.cohen_forcing.CohenProductSplitting
+import Computability.DegreeRigidity.Computability.ArithmeticCommonRequirement
+import Computability.DegreeRigidity.OrdinalCodes.NumericalCohenProductSets
+import Computability.DegreeRigidity.CohenForcing.CohenProductSplitting
 
 namespace OAI
 

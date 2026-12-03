@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.SmoothUpperTest
-import analysis.biholder_transport.coordinates.CoordinateExpansion
-import analysis.biholder_transport.geodesics.GoodContact
+import Analysis.BiholderTransport.Coordinates.SmoothUpperTest
+import Analysis.BiholderTransport.Coordinates.CoordinateExpansion
+import Analysis.BiholderTransport.Geodesics.GoodContact
 
 namespace OAI
 

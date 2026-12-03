@@ -1,4 +1,4 @@
-import probability.sat_variance.FailureWindows
+import Probability.SATVariance.FailureWindows
 
 namespace OAI
 

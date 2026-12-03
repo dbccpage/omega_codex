@@ -1,6 +1,6 @@
 import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 import Mathlib.RingTheory.MvPolynomial.Basic
-import number_theory.pi_exponent.local_algebra.PrimeHilbertDimension
+import NumberTheory.PiExponent.LocalAlgebra.PrimeHilbertDimension
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Tactic.NoncommRing
-import analysis.laughlin.operators.CAR
+import Analysis.Laughlin.Operators.CAR
 
 namespace OAI
 

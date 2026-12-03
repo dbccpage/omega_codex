@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.FiberwiseMultiplicationIso
-import algebraic_geometry.picard.poincare_bundle.kernel.FramesPullback
+import AlgebraicGeometry.Picard.PoincareBundle.FiberwiseMultiplicationIso
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.FramesPullback
 
 /-! # Frames Transverse Transport -/
 

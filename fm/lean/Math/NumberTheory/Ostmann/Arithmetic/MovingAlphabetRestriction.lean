@@ -1,8 +1,8 @@
-import number_theory.ostmann.construction.SupportedAlphabetSum
-import number_theory.ostmann.arithmetic.MovingOriginalWeightRelabel
-import number_theory.ostmann.arithmetic.MovingFrequencyCoefficient
-import number_theory.ostmann.arithmetic.MovingTemplateCoefficient
-import number_theory.ostmann.arithmetic.MovingPatternTree
+import NumberTheory.Ostmann.Construction.SupportedAlphabetSum
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalWeightRelabel
+import NumberTheory.Ostmann.Arithmetic.MovingFrequencyCoefficient
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateCoefficient
+import NumberTheory.Ostmann.Arithmetic.MovingPatternTree
 
 namespace OAI
 

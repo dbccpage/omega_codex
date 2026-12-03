@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.ImageIntersectionCup
-import algebraic_geometry.cycle_class.thom.integral.Product
+import AlgebraicGeometry.CycleClass.Thom.ImageIntersectionCup
+import AlgebraicGeometry.CycleClass.Thom.Integral.Product
 
 /-! # Intersection -/
 

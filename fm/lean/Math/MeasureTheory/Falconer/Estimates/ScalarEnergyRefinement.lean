@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.IntegerEnergyRefinement
-import measure_theory.falconer.estimates.ScalarRuzsa
+import MeasureTheory.Falconer.Geometry.IntegerEnergyRefinement
+import MeasureTheory.Falconer.Estimates.ScalarRuzsa
 
 namespace OAI
 

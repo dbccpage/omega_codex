@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.numerics.OptimizerBitEnvelope
-import combinatorics.edit_approximation.geometry.LocalWorkEnvelope
+import Combinatorics.EditApproximation.Numerics.OptimizerBitEnvelope
+import Combinatorics.EditApproximation.Geometry.LocalWorkEnvelope
 
 namespace OAI
 

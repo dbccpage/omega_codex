@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.geometry.PacketDataSignedPacketPacking
-import analysis.lipschitz_hilbert.packets.PacketDataInteractionGeometry
-import analysis.lipschitz_hilbert.packets.PacketDataSelectedPackets
+import Analysis.LipschitzHilbert.Geometry.PacketDataSignedPacketPacking
+import Analysis.LipschitzHilbert.Packets.PacketDataInteractionGeometry
+import Analysis.LipschitzHilbert.Packets.PacketDataSelectedPackets
 
 namespace OAI
 

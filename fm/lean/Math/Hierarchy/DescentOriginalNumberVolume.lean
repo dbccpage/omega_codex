@@ -1,6 +1,6 @@
-import hierarchy.DescentOriginalNumberFormatVolume
-import hierarchy.DescentResetOriginalDonorFunded
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentOriginalNumberFormatVolume
+import Hierarchy.DescentResetOriginalDonorFunded
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! Population estimate for every physically published original-number page. -/

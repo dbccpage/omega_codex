@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.approximation.CapNonlinearHotLimit
+import MathematicalPhysics.Boltzmann.Approximation.CapNonlinearHotLimit
 
 namespace OAI
 

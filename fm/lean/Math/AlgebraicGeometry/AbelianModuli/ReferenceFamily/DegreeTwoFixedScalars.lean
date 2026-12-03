@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.Datum
-import number_theory.arithmetic_groups.Trace
-import number_theory.arithmetic_groups.Algebraic
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Datum
+import NumberTheory.ArithmeticGroups.Trace
+import NumberTheory.ArithmeticGroups.Algebraic
 import Mathlib.LinearAlgebra.QuadraticForm.Basic
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic

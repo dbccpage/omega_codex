@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_boundary.AtlasBlowup
-import algebraic_geometry.resolution.blowups.global_boundary.SequenceCompatibility
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.AtlasBlowup
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.SequenceCompatibility
 
 /-! # Intersection Canonical -/
 

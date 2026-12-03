@@ -1,6 +1,6 @@
-import analysis.fourier.square_function.SharpEnvelope
-import analysis.fourier.square_function.VectorMaximal
-import analysis.fourier.square_function.LocalizedL2
+import Analysis.Fourier.SquareFunction.SharpEnvelope
+import Analysis.Fourier.SquareFunction.VectorMaximal
+import Analysis.Fourier.SquareFunction.LocalizedL2
 
 open OAI.Analysis.Fourier.Wave
 

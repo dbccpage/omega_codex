@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.GeneratedBlowupCover
-import algebraic_geometry.resolution.blowups.etale_line.RetractionStep
+import AlgebraicGeometry.Resolution.Blowups.GeneratedBlowupCover
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.RetractionStep
 
 /-! # Blowup Cover -/
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.oracle_spec.Compression
-import optimization.linear_programming.Specification
+import Optimization.LinearProgramming.OracleSpec.Compression
+import Optimization.LinearProgramming.Specification
 import Mathlib.Algebra.Polynomial.Eval.Defs
 
 /-! Independent ordinary-input interface between the marked-subspace RAM and the

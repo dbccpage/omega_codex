@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.potential.PairCone
-import analysis.matrix_signing.potential.StrictEpigraph
+import Analysis.MatrixSigning.Potential.PairCone
+import Analysis.MatrixSigning.Potential.StrictEpigraph
 
 namespace OAI
 

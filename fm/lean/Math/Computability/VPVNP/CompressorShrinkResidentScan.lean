@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorShrinkResidentOwners
+import Computability.VPVNP.CompressorShrinkResidentOwners
 
 /-!
 # Executing the dense resident owner scan

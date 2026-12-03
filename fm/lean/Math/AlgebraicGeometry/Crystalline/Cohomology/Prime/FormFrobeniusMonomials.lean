@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.prime.FormFrobeniusWeights
+import AlgebraicGeometry.Crystalline.Cohomology.Prime.FormFrobeniusWeights
 import Mathlib.Algebra.MvPolynomial.Expand
 
 /-! # Form Frobenius Monomials -/

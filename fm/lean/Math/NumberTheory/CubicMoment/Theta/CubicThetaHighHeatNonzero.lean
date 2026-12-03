@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaComplexHeight
-import number_theory.cubic_moment.theta.CubicThetaHeatSmallNonzero
+import NumberTheory.CubicMoment.Theta.CubicThetaComplexHeight
+import NumberTheory.CubicMoment.Theta.CubicThetaHeatSmallNonzero
 import Mathlib.Analysis.Analytic.IsolatedZeros
 
 namespace OAI

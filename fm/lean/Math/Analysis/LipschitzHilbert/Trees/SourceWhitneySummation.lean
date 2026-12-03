@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.SourceWhitneyPacking
-import analysis.lipschitz_hilbert.trees.SourceShortDyadicBudget
+import Analysis.LipschitzHilbert.Geometry.SourceWhitneyPacking
+import Analysis.LipschitzHilbert.Trees.SourceShortDyadicBudget
 
 namespace OAI
 

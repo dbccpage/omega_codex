@@ -1,6 +1,6 @@
-import analysis.nuclearity.NuclearTensorOperatorExtension
-import analysis.nuclearity.CPRepresentationDomain
-import analysis.operator_algebra.FunctionalCommutant
+import Analysis.Nuclearity.NuclearTensorOperatorExtension
+import Analysis.Nuclearity.CPRepresentationDomain
+import Analysis.OperatorAlgebra.FunctionalCommutant
 
 namespace OAI
 

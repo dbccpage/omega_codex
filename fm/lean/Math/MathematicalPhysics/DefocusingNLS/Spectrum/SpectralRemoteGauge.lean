@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteReductionStep
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteReductionStep
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 
 namespace OAI

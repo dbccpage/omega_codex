@@ -1,6 +1,6 @@
-import geometry.perimeter.regularity.MinimalGraphEquation
-import geometry.perimeter.regularity.MinimalGraphSmooth
-import geometry.perimeter.regularity.BlowupHolderGraph
+import Geometry.Perimeter.Regularity.MinimalGraphEquation
+import Geometry.Perimeter.Regularity.MinimalGraphSmooth
+import Geometry.Perimeter.Regularity.BlowupHolderGraph
 
 namespace OAI
 

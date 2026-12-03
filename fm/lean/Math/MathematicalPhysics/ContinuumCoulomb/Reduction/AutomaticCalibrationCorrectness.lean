@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.programs.AutomaticCalibrationProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.AutomaticCalibrationProgram
 
 namespace OAI
 

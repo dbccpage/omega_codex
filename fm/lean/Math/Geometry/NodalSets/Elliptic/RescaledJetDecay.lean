@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.MainAmplitude
-import geometry.nodal_sets.elliptic.RescaledHigherJets
-import geometry.nodal_sets.elliptic.RescaledPhase
+import Geometry.NodalSets.Elliptic.MainAmplitude
+import Geometry.NodalSets.Elliptic.RescaledHigherJets
+import Geometry.NodalSets.Elliptic.RescaledPhase
 
 namespace OAI
 

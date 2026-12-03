@@ -1,4 +1,4 @@
-import analysis.character_criterion.MaxTensor
+import Analysis.CharacterCriterion.MaxTensor
 
 namespace OAI
 

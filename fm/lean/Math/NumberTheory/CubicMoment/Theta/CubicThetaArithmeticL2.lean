@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaArithmeticCuspMass
-import number_theory.cubic_moment.theta.CubicThetaCuspNeighborhoodCover
-import number_theory.cubic_moment.theta.CubicThetaGlobalL2
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticCuspMass
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspNeighborhoodCover
+import NumberTheory.CubicMoment.Theta.CubicThetaGlobalL2
 
 namespace OAI
 

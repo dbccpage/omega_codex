@@ -1,4 +1,4 @@
-import computability.star_height.ScheduleClock
+import Computability.StarHeight.ScheduleClock
 
 namespace OAI
 

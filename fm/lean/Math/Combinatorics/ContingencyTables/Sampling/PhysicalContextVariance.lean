@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.ContextGraphEnergy
+import Combinatorics.ContingencyTables.Transport.ContextGraphEnergy
 
 namespace OAI
 

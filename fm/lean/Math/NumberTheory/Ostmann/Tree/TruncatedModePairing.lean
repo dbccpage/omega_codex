@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.SparseTruncatedOperator
+import NumberTheory.Ostmann.Characters.SparseTruncatedOperator
 
 namespace OAI
 

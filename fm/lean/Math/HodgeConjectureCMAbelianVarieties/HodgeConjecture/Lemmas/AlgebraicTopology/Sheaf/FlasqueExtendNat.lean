@@ -16,10 +16,10 @@ limitations under the License.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.sheaf.FlasqueQuasiIso
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebra.homology.MapExtendNaturality
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicTopology.Sheaf.FlasqueQuasiIso
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.Algebra.Homology.MapExtendNaturality
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebra.homology.Notation
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Mathlib.Algebra.Homology.Notation
 
 namespace OAI.AlgebraicTopology.Sheaf.FlasqueExtendNat
 

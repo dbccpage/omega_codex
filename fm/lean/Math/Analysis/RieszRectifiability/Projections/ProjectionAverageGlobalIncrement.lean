@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.projections.FiniteProjectionAveraging
+import Analysis.RieszRectifiability.Projections.FiniteProjectionAveraging
 
 namespace OAI
 

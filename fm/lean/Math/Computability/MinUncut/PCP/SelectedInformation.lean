@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.Completion
-import computability.min_uncut.games.Pinsker
+import Computability.MinUncut.PCP.Completion
+import Computability.MinUncut.Games.Pinsker
 
 namespace OAI
 

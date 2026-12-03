@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.DualFrameCoefficientPurity
-import number_theory.padic_hodge.integral_comparison.CoefficientLinePurity
+import NumberTheory.PadicHodge.IntegralComparison.DualFrameCoefficientPurity
+import NumberTheory.PadicHodge.IntegralComparison.CoefficientLinePurity
 
 /-! # Purity -/
 

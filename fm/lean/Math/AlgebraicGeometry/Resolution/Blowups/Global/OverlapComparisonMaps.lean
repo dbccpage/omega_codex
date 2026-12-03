@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_blowup.OverlapChart
-import algebraic_geometry.resolution.blowups.global.ComparisonChartPoint
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.OverlapChart
+import AlgebraicGeometry.Resolution.Blowups.Global.ComparisonChartPoint
 
 /-! # Overlap Comparison Maps -/
 

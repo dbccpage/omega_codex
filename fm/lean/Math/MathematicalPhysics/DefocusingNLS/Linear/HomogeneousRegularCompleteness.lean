@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousRegularStateZero
-import mathematical_physics.defocusing_nls.linear.HomogeneousRegularBasis
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalGluing
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRegularStateZero
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRegularBasis
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalGluing
 
 namespace OAI
 

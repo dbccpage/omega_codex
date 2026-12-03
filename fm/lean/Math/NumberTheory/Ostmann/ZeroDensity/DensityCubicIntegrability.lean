@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.DensityPackedCharacterMoments
-import number_theory.ostmann.zero_density.DensityWeightedProductCauchy
+import NumberTheory.Ostmann.ZeroDensity.DensityPackedCharacterMoments
+import NumberTheory.Ostmann.ZeroDensity.DensityWeightedProductCauchy
 
 namespace OAI
 

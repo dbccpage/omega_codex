@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ParameterProjectorAnalytic
-import algebraic_geometry.hodge_conjecture.theta_cycle.CoordinateProjector
-import algebraic_geometry.hodge_conjecture.theta_cycle.PeriodLimit
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ParameterProjectorAnalytic
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CoordinateProjector
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.PeriodLimit
 
 /-! # Parameter Half Det -/
 

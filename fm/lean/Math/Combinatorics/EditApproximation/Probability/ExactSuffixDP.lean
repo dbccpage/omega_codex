@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.AlignmentSplitting
-import combinatorics.edit_approximation.geometry.Leaves
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.AlignmentSplitting
+import Combinatorics.EditApproximation.Geometry.Leaves
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

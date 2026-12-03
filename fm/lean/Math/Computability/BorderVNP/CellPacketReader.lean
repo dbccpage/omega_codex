@@ -1,5 +1,5 @@
-import computability.border_vnp.CellDirectoryWire
-import computability.quantum_factoring.BitStackConstants
+import Computability.BorderVNP.CellDirectoryWire
+import Computability.QuantumFactoring.BitStackConstants
 
 /-! # Finite-stack readers of literal cell-packet prefixes
 

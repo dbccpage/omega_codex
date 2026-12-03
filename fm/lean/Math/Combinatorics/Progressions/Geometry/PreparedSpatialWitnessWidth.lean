@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.PhysicalBadProductErrorBudget
+import Combinatorics.Progressions.Dynamics.PhysicalBadProductErrorBudget
 
 namespace OAI
 

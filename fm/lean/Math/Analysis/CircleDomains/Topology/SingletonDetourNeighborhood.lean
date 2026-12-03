@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.QuotientCollarJordan
-import analysis.circle_domains.topology.QuotientDiskTopology
-import analysis.circle_domains.topology.FiniteBoundaryDetour
+import Analysis.CircleDomains.Topology.QuotientCollarJordan
+import Analysis.CircleDomains.Topology.QuotientDiskTopology
+import Analysis.CircleDomains.Topology.FiniteBoundaryDetour
 import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 
 namespace OAI

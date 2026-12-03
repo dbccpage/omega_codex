@@ -1,4 +1,4 @@
-import analysis.backward_intertwiners.FiberTails
+import Analysis.BackwardIntertwiners.FiberTails
 
 namespace OAI
 

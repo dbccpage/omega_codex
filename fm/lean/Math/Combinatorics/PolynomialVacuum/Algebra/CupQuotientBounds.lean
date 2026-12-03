@@ -1,6 +1,6 @@
-import combinatorics.polynomial_vacuum.algebra.CupDivisibility
-import combinatorics.polynomial_vacuum.algebra.LagrangeDegree
-import combinatorics.polynomial_vacuum.algebra.KillSite
+import Combinatorics.PolynomialVacuum.Algebra.CupDivisibility
+import Combinatorics.PolynomialVacuum.Algebra.LagrangeDegree
+import Combinatorics.PolynomialVacuum.Algebra.KillSite
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.PrimeDivisorCompactTrace
-import algebraic_geometry.cycle_class.thom.proper_image.FundamentalDegreeTransport
+import AlgebraicGeometry.CycleClass.Thom.PrimeDivisorCompactTrace
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.FundamentalDegreeTransport
 
 /-! # Prime Divisor Ambient Trace -/
 

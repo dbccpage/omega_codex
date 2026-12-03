@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.ChartedPartitionLeading
-import geometry.surface_immersion.correction.TensorAtlasMean
-import geometry.surface_immersion.atlas.TensorPlaneWeight
+import Geometry.SurfaceImmersion.Atlas.ChartedPartitionLeading
+import Geometry.SurfaceImmersion.Correction.TensorAtlasMean
+import Geometry.SurfaceImmersion.Atlas.TensorPlaneWeight
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSelectedEpochOffset
-import computability.border_vnp.PackedResources
+import Computability.BorderVNP.PackedSelectedEpochOffset
+import Computability.BorderVNP.PackedResources
 
 /-! # Summing the measured public combining work over the true copy tree
 

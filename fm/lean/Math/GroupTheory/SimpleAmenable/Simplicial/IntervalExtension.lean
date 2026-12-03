@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.IntervalBar
+import GroupTheory.SimpleAmenable.Simplicial.IntervalBar
 
 namespace OAI
 

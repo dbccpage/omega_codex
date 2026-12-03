@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.ComplexCharts
-import analysis.differential_forms.manifold.ManifoldPullback
+import Analysis.DifferentialForms.Manifold.ComplexCharts
+import Analysis.DifferentialForms.Manifold.ManifoldPullback
 
 /-! # Holomorphic -/
 

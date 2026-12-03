@@ -1,5 +1,5 @@
-import hierarchy.NativeFactorOrdinalCore
-import hierarchy.GridFactorPinSchedule
+import Hierarchy.NativeFactorOrdinalCore
+import Hierarchy.GridFactorPinSchedule
 
 namespace OAI
 /-! # Numbered input pins for the authentic physical trace -/

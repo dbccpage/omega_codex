@@ -1,5 +1,5 @@
-import number_theory.catalan.arithmetic.OddPrimeEvenBlockPartition
-import number_theory.catalan.arithmetic.OddPrimePlusStartingDigits
+import NumberTheory.Catalan.Arithmetic.OddPrimeEvenBlockPartition
+import NumberTheory.Catalan.Arithmetic.OddPrimePlusStartingDigits
 
 namespace OAI
 

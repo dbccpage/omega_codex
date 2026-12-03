@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.ConductivityHeightCompactness
-import analysis.circle_domains.sobolev.WeakHeightNull
+import Analysis.CircleDomains.Rigidity.ConductivityHeightCompactness
+import Analysis.CircleDomains.Sobolev.WeakHeightNull
 
 namespace OAI
 

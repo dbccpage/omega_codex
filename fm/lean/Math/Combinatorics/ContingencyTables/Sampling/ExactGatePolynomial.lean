@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.ExactInputBounds
-import combinatorics.contingency_tables.sampling.ExactGatePublic
-import combinatorics.contingency_tables.sampling.PhysicalCostPolynomial
+import Combinatorics.ContingencyTables.Sampling.ExactInputBounds
+import Combinatorics.ContingencyTables.Sampling.ExactGatePublic
+import Combinatorics.ContingencyTables.Sampling.PhysicalCostPolynomial
 
 namespace OAI
 

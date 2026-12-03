@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.compactness.WeakLinearMomentLimit
-import mathematical_physics.boltzmann.branching.HotWindowInput
-import mathematical_physics.boltzmann.branching.HotPositiveRegion
+import MathematicalPhysics.Boltzmann.Compactness.WeakLinearMomentLimit
+import MathematicalPhysics.Boltzmann.Branching.HotWindowInput
+import MathematicalPhysics.Boltzmann.Branching.HotPositiveRegion
 
 namespace OAI
 

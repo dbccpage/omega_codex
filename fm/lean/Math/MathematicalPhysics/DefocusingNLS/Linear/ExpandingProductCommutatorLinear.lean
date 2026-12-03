@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.TorusProductCommutator
+import MathematicalPhysics.DefocusingNLS.Linear.TorusProductCommutator
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.AffineResidueTranscendence
-import number_theory.pi_exponent.local_algebra.ClosedPointLocalDimension
+import NumberTheory.PiExponent.LocalAlgebra.AffineResidueTranscendence
+import NumberTheory.PiExponent.LocalAlgebra.ClosedPointLocalDimension
 
 namespace OAI
 

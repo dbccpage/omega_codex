@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.OrdinaryFormBase
-import number_theory.padic_hodge.integral_comparison.AlgebraSheafificationScalars
+import AlgebraicGeometry.Crystalline.Cohomology.OrdinaryFormBase
+import NumberTheory.PadicHodge.IntegralComparison.AlgebraSheafificationScalars
 
 /-! # Ordinary Form Sheaf -/
 

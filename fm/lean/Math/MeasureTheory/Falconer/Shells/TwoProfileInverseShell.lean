@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.InverseJetShell
-import measure_theory.falconer.recursion.TwoProfileInverseIntegrable
+import MeasureTheory.Falconer.Fourier.InverseJetShell
+import MeasureTheory.Falconer.Recursion.TwoProfileInverseIntegrable
 
 namespace OAI
 

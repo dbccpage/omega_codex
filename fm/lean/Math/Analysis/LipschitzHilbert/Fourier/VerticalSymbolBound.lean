@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.VerticalFrameBound
+import Analysis.LipschitzHilbert.Packets.VerticalFrameBound
 
 namespace OAI
 

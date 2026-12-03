@@ -1,9 +1,9 @@
-import number_theory.cubic_moment.angular.AngularPrimeMoebiusExtraction
-import number_theory.cubic_moment.angular.AngularLongPrimeCutoff
-import number_theory.cubic_moment.angular.AngularKummerAlgebra
-import number_theory.cubic_moment.angular.AngularLongPrimeSW
-import number_theory.cubic_moment.estimates.PrimeMoebiusExtraction
-import number_theory.cubic_moment.estimates.LongPrimeCutoff
+import NumberTheory.CubicMoment.Angular.AngularPrimeMoebiusExtraction
+import NumberTheory.CubicMoment.Angular.AngularLongPrimeCutoff
+import NumberTheory.CubicMoment.Angular.AngularKummerAlgebra
+import NumberTheory.CubicMoment.Angular.AngularLongPrimeSW
+import NumberTheory.CubicMoment.Estimates.PrimeMoebiusExtraction
+import NumberTheory.CubicMoment.Estimates.LongPrimeCutoff
 
 namespace OAI
 

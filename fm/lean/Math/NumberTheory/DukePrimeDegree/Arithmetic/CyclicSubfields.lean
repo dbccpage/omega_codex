@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.arithmetic.CyclicRealCharacters
-import number_theory.duke_prime_degree.arithmetic.PermutationEuler
+import NumberTheory.DukePrimeDegree.Arithmetic.CyclicRealCharacters
+import NumberTheory.DukePrimeDegree.Arithmetic.PermutationEuler
 
 namespace OAI
 

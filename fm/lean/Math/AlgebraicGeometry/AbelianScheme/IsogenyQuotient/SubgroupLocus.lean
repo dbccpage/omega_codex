@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SubgroupFunctor
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AgreementLocus
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SubgroupFunctor
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AgreementLocus
 
 /-! # Subgroup Locus -/
 

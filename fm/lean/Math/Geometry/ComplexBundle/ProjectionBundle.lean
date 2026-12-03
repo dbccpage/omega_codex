@@ -1,4 +1,4 @@
-import geometry.complex_bundle.Projection
+import Geometry.ComplexBundle.Projection
 import Mathlib.Topology.VectorBundle.Basic
 
 namespace OAI

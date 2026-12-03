@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PublishedProperInfiniteProjection
+import Analysis.KadisonKastler.PublishedProperInfiniteProjection
 
 namespace OAI
 

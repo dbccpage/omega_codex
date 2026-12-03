@@ -1,4 +1,4 @@
-import algebraic_topology.fundamental_class.SimplexSupport
+import AlgebraicTopology.FundamentalClass.SimplexSupport
 
 /-! # Affine Orientation -/
 

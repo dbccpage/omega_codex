@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.coxeter.Parabolic
-import topology.artin_groups.coxeter.AlternatingNextRoot
+import Topology.ArtinGroups.Coxeter.Parabolic
+import Topology.ArtinGroups.Coxeter.AlternatingNextRoot
 
 namespace OAI
 

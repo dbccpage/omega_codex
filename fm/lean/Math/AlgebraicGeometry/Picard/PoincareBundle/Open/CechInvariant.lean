@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.open.CechCoherence
-import algebraic_geometry.picard.poincare_bundle.cech.InvariantRestriction
-import algebraic_geometry.picard.poincare_bundle.ModuleLocality
+import AlgebraicGeometry.Picard.PoincareBundle.Open.CechCoherence
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.InvariantRestriction
+import AlgebraicGeometry.Picard.PoincareBundle.ModuleLocality
 
 /-! # Cech Invariant -/
 

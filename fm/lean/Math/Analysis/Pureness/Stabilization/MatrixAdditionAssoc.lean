@@ -1,5 +1,5 @@
-import analysis.pureness.stabilization.MatrixTripleLayout
-import analysis.pureness.stabilization.MatrixAdditionComm
+import Analysis.Pureness.Stabilization.MatrixTripleLayout
+import Analysis.Pureness.Stabilization.MatrixAdditionComm
 
 namespace OAI
 noncomputable section

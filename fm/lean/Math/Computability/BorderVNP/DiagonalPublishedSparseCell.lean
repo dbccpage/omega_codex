@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalReturnedSparseCell
-import computability.border_vnp.DiagonalExternalFragmentPublishedReads
-import computability.border_vnp.DiagonalExternalFragmentOrder
+import Computability.BorderVNP.DiagonalReturnedSparseCell
+import Computability.BorderVNP.DiagonalExternalFragmentPublishedReads
+import Computability.BorderVNP.DiagonalExternalFragmentOrder
 
 /-! # Source intervals of the sparse call on a published signed report -/
 

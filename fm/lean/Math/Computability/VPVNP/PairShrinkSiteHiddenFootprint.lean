@@ -1,9 +1,9 @@
-import computability.vpvnp.PairShrinkCanonicalSite
-import computability.vpvnp.PairShrinkHiddenResidentFootprint
-import computability.vpvnp.PairShrinkNodeStageCost
-import computability.vpvnp.PairShrinkRoleHiddenTyped
-import computability.vpvnp.PairShrinkRolePackedHidden
-import computability.vpvnp.PairShrinkRolePhysicalHidden
+import Computability.VPVNP.PairShrinkCanonicalSite
+import Computability.VPVNP.PairShrinkHiddenResidentFootprint
+import Computability.VPVNP.PairShrinkNodeStageCost
+import Computability.VPVNP.PairShrinkRoleHiddenTyped
+import Computability.VPVNP.PairShrinkRolePackedHidden
+import Computability.VPVNP.PairShrinkRolePhysicalHidden
 
 /-!
 # Hidden-stage reads of a packed shrinking site

@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelPassComputableSyntax
-import computability.near_square_root.ScheduleGeneratorSyntaxFold
+import Computability.NearSquareRoot.KernelPassComputableSyntax
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxFold
 
 /-! # Effective interpretation of a prefix program with total computable leaves -/
 

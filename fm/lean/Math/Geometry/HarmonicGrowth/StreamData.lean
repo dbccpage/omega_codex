@@ -1,7 +1,7 @@
-import geometry.harmonic_growth.AngularTrace
-import geometry.harmonic_growth.PulseSystem
-import geometry.harmonic_growth.AngularStream
-import geometry.harmonic_growth.GlobalControl
+import Geometry.HarmonicGrowth.AngularTrace
+import Geometry.HarmonicGrowth.PulseSystem
+import Geometry.HarmonicGrowth.AngularStream
+import Geometry.HarmonicGrowth.GlobalControl
 
 namespace OAI
 

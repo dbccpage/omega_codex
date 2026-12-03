@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledResidualEnvelope
+import Analysis.LipschitzHilbert.Trees.SourceLabeledResidualEnvelope
 
 namespace OAI
 

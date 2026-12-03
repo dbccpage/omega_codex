@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.SpectralArrayGG
+import Probability.InvariantIsing.Spectral.SpectralArrayGG
 import Mathlib.MeasureTheory.Measure.Prokhorov
 
 namespace OAI

@@ -1,4 +1,4 @@
-import computability.border_vnp.ParseBatchVerifierKeys
+import Computability.BorderVNP.ParseBatchVerifierKeys
 
 /-!
 # Contraction of the physical parse and histogram guesses

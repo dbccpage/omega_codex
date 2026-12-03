@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.Nonunimodular
+import Probability.BenjaminiSchramm.Nonunimodular
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ReverseCopyCoprime
-import number_theory.ostmann.construction.ExpandedPrimeReplay
-import number_theory.ostmann.arithmetic.TotalAtomUnits
+import NumberTheory.Ostmann.Construction.ReverseCopyCoprime
+import NumberTheory.Ostmann.Construction.ExpandedPrimeReplay
+import NumberTheory.Ostmann.Arithmetic.TotalAtomUnits
 
 namespace OAI
 

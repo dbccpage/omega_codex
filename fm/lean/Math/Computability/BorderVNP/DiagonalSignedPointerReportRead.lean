@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSignedOpaquePointerRange
-import computability.border_vnp.CubeRouteDataLayouts
-import computability.border_vnp.DiagonalSignedOpaqueReportRetention
+import Computability.BorderVNP.DiagonalSignedOpaquePointerRange
+import Computability.BorderVNP.CubeRouteDataLayouts
+import Computability.BorderVNP.DiagonalSignedOpaqueReportRetention
 
 /-! # The signed source operand after a real native report on the selected packet -/
 

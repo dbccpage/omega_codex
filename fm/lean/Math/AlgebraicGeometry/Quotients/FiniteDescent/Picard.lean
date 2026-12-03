@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.MonoidalLine
-import algebraic_geometry.quotients.finite_descent.InvertibleProjectionTensor
-import algebraic_geometry.quotients.finite_descent.ProperModification
+import AlgebraicGeometry.Quotients.FiniteDescent.MonoidalLine
+import AlgebraicGeometry.Quotients.FiniteDescent.InvertibleProjectionTensor
+import AlgebraicGeometry.Quotients.FiniteDescent.ProperModification
 
 /-! # Picard -/
 

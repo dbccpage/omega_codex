@@ -3,9 +3,9 @@ import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Finset.Max
 import Mathlib.Data.Fintype.Sigma
 import Mathlib.Tactic.NormNum
-import computability.unique_games.pcp.AlphabetReductionLemmas
-import computability.unique_games.pcp.GraphTables
-import computability.unique_games.pcp.InitialGraphLemmas
+import Computability.UniqueGames.PCP.AlphabetReductionLemmas
+import Computability.UniqueGames.PCP.GraphTables
+import Computability.UniqueGames.PCP.InitialGraphLemmas
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.WholeShellMass
+import NumberTheory.Ostmann.Construction.WholeShellMass
 
 namespace OAI
 

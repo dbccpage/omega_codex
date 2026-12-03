@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.Functor
+import AlgebraicTopology.Cohomology.Singular.Functor
 import Mathlib.AlgebraicTopology.SimplicialSet.Homology.HomotopyInvariance
 import Mathlib.Topology.Homotopy.TopCat.ToSSet
 import Mathlib.Topology.Homotopy.Equiv

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.MixedRealPoint
-import combinatorics.progressions.estimates.NormalizedCoefficientRemainder
+import Combinatorics.Progressions.Estimates.MixedRealPoint
+import Combinatorics.Progressions.Estimates.NormalizedCoefficientRemainder
 
 namespace OAI
 

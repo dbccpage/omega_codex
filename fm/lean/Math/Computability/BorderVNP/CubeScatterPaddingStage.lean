@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterPaddingLayout
-import computability.border_vnp.RoutingISATableEvents
+import Computability.BorderVNP.CubeScatterPaddingLayout
+import Computability.BorderVNP.RoutingISATableEvents
 
 /-! # Loading the endpoint owner and the directed-bin padding interval
 

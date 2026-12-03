@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.CharacteristicLimit
+import Analysis.LienardCycles.CharacteristicLimit
 
 namespace OAI
 

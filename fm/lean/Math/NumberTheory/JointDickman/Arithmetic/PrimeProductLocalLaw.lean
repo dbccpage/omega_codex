@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimeProductLogLaw
+import NumberTheory.JointDickman.Arithmetic.PrimeProductLogLaw
 
 namespace OAI
 

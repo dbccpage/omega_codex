@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ProductScalingWords
+import Analysis.KadisonKastler.ProductScalingWords
 
 namespace OAI
 

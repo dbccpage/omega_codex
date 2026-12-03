@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.RationalSmoothCechAugmentation
-import algebraic_geometry.complex_multiplication.hodge_comparison.RationalCohomologyMap
-import algebraic_geometry.divisor_class.chern.cech.Obj
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RationalSmoothCechAugmentation
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RationalCohomologyMap
+import AlgebraicGeometry.DivisorClass.Chern.Cech.Obj
 
 /-! # Rational Cech Class -/
 

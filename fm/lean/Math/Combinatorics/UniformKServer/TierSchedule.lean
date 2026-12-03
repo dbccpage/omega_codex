@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.ChronologicalBound
+import Combinatorics.UniformKServer.ChronologicalBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global.MixedAtlasOpenGluing
-import algebraic_geometry.resolution.blowups.global_boundary.RefinementAtlas
+import AlgebraicGeometry.Resolution.Blowups.Global.MixedAtlasOpenGluing
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.RefinementAtlas
 
 /-! # Uniform Atlas Open Gluing -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSelectedSparseSchedule
-import computability.border_vnp.PackedFinalCellSparseClock
+import Computability.BorderVNP.DiagonalSelectedSparseSchedule
+import Computability.BorderVNP.PackedFinalCellSparseClock
 
 /-! # A scheduled physical private call at a genuine owner-sorted cell -/
 

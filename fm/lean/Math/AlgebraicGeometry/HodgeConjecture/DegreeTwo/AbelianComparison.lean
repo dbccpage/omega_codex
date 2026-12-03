@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.AbelianUniformizationEq
-import algebraic_geometry.hodge_conjecture.degree_two.LatticePeriod
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.AbelianUniformizationEq
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LatticePeriod
 
 /-! # Abelian Comparison -/
 

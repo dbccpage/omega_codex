@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.amplification.RegularizationObjects
-import combinatorics.k_median.amplification.TestSum
+import Combinatorics.KMedian.Amplification.RegularizationObjects
+import Combinatorics.KMedian.Amplification.TestSum
 
 namespace OAI
 

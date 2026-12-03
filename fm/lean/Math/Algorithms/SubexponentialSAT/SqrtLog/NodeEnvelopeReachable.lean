@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.NodeEnvelopeWords
-import algorithms.subexponential_sat.sqrt_log.MomentsAssemblyProgramReachableModel
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.NodeEnvelopeWords
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsAssemblyProgramReachableModel
 
 namespace OAI.Algorithms
 

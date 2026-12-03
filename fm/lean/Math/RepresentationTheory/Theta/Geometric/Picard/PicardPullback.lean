@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.AlgebraicDifferenceBundle
+import RepresentationTheory.Theta.Geometric.AlgebraicDifferenceBundle
 
 /-! # Picard Pullback -/
 

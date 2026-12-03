@@ -1,7 +1,7 @@
-import computability.unique_games.reduction.AddressMachineInitial
-import computability.unique_games.reduction.AddressOutputSize
-import computability.unique_games.reduction.AddressTuplePolynomialLemmas
-import computability.unique_games.reduction.CanonicalBodyTemplateLemmas
+import Computability.UniqueGames.Reduction.AddressMachineInitial
+import Computability.UniqueGames.Reduction.AddressOutputSize
+import Computability.UniqueGames.Reduction.AddressTuplePolynomialLemmas
+import Computability.UniqueGames.Reduction.CanonicalBodyTemplateLemmas
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.DivisorProductMean
+import NumberTheory.JointDickman.Arithmetic.DivisorProductMean
 
 namespace OAI
 

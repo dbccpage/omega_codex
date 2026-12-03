@@ -1,7 +1,7 @@
-import computability.degree_rigidity.representation.NativeGenericWitness
-import computability.degree_rigidity.constructibility.RelativePersistentDescent
-import computability.degree_rigidity.constructibility.FixedRelativeGround
-import computability.degree_rigidity.representation.CommonGenericModels
+import Computability.DegreeRigidity.Representation.NativeGenericWitness
+import Computability.DegreeRigidity.Constructibility.RelativePersistentDescent
+import Computability.DegreeRigidity.Constructibility.FixedRelativeGround
+import Computability.DegreeRigidity.Representation.CommonGenericModels
 
 namespace OAI
 

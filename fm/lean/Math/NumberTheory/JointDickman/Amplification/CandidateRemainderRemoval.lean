@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.CandidateMeanBridge
+import NumberTheory.JointDickman.Amplification.CandidateMeanBridge
 
 namespace OAI
 

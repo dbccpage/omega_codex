@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.de_rham.Int
-import number_theory.padic_hodge.geometric_comparison.SheafificationComplex
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.Int
+import NumberTheory.PadicHodge.GeometricComparison.SheafificationComplex
 
 /-! # Sheafification Pullback Square -/
 

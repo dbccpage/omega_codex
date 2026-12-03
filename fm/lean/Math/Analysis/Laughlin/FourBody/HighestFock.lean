@@ -1,7 +1,7 @@
-import analysis.laughlin.fock.RankOneHaar
-import analysis.laughlin.four_body.FockCovariance
-import analysis.laughlin.four_body.MultiplicityHaar
-import analysis.laughlin.four_body.WeightSlice
+import Analysis.Laughlin.Fock.RankOneHaar
+import Analysis.Laughlin.FourBody.FockCovariance
+import Analysis.Laughlin.FourBody.MultiplicityHaar
+import Analysis.Laughlin.FourBody.WeightSlice
 
 namespace OAI
 

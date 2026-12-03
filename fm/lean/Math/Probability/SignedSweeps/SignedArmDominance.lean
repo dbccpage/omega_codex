@@ -1,6 +1,6 @@
-import probability.signed_sweeps.PairDominance
-import probability.signed_sweeps.MajorizationFactorial
-import probability.signed_sweeps.HookArms
+import Probability.SignedSweeps.PairDominance
+import Probability.SignedSweeps.MajorizationFactorial
+import Probability.SignedSweeps.HookArms
 
 namespace OAI
 

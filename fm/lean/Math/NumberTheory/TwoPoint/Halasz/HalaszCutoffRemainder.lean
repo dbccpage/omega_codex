@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszHurwitzCutoff
+import NumberTheory.TwoPoint.Halasz.HalaszHurwitzCutoff
 
 namespace OAI
 

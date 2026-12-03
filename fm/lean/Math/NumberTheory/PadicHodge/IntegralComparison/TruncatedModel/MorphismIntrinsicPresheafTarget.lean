@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PresheafFrameGlobalTarget
-import number_theory.padic_hodge.integral_comparison.ExactRefinedGlobalTarget
-import number_theory.padic_hodge.integral_comparison.smooth_witt.DeRham
-import number_theory.padic_hodge.integral_comparison.witt.CoefficientCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PresheafFrameGlobalTarget
+import NumberTheory.PadicHodge.IntegralComparison.ExactRefinedGlobalTarget
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.DeRham
+import NumberTheory.PadicHodge.IntegralComparison.Witt.CoefficientCoordinates
 
 /-! # Morphism Intrinsic Presheaf Target -/
 

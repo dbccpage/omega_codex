@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.ScalarMultiplier
-import analysis.irrational_rotation.analysis.FieldsNorm
+import Analysis.IrrationalRotation.Model.ScalarMultiplier
+import Analysis.IrrationalRotation.Analysis.FieldsNorm
 import Mathlib.MeasureTheory.Function.SimpleFuncDenseLp
 import Mathlib.MeasureTheory.Function.L2Space
 

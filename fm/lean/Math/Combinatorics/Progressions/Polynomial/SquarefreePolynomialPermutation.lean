@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Pi
-import combinatorics.progressions.estimates.SquarefreeSplitCount
+import Combinatorics.Progressions.Estimates.SquarefreeSplitCount
 
 namespace OAI
 

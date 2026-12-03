@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.phase.SourceAngularGridRebase
-import analysis.lipschitz_hilbert.trees.SourceDensityRebase
-import analysis.lipschitz_hilbert.packets.PacketDataDensity
-import analysis.lipschitz_hilbert.packets.PacketDataScaleRestriction
+import Analysis.LipschitzHilbert.Phase.SourceAngularGridRebase
+import Analysis.LipschitzHilbert.Trees.SourceDensityRebase
+import Analysis.LipschitzHilbert.Packets.PacketDataDensity
+import Analysis.LipschitzHilbert.Packets.PacketDataScaleRestriction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.ThetaHeatKernelBound
+import NumberTheory.CubicMoment.Estimates.ThetaHeatKernelBound
 
 namespace OAI
 

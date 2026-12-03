@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.CoreBounds
+import Geometry.PrescribedPotential.CoreBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorSlotWidth
-import computability.vpvnp.CompressorSlotOutputLayout
-import computability.vpvnp.CompressorSlotState
+import Computability.VPVNP.CompressorSlotWidth
+import Computability.VPVNP.CompressorSlotOutputLayout
+import Computability.VPVNP.CompressorSlotState
 
 /-!
 # The selected shrinking state's canonical width column

@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.complexes.GeneratorVector
-import topology.artin_groups.coxeter.PositiveBraidRel
-import topology.artin_groups.harmonic.RowReflect
-import topology.artin_groups.complexes.PlacementSignedWeight
+import Topology.ArtinGroups.Complexes.GeneratorVector
+import Topology.ArtinGroups.Coxeter.PositiveBraidRel
+import Topology.ArtinGroups.Harmonic.RowReflect
+import Topology.ArtinGroups.Complexes.PlacementSignedWeight
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingOrderedPhysicalSymbol
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingOrderedPhysicalSymbol
 
 namespace OAI
 

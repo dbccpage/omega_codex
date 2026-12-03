@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.TorusAdjointExpansion
-import combinatorics.chromatic.graded_algebra.MutationRootMap
-import combinatorics.chromatic.graded_algebra.SimpleBinomial
+import Combinatorics.Chromatic.Walls.TorusAdjointExpansion
+import Combinatorics.Chromatic.GradedAlgebra.MutationRootMap
+import Combinatorics.Chromatic.GradedAlgebra.SimpleBinomial
 
 namespace OAI
 

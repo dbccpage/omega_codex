@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.linear.Changes
+import AlgebraicGeometry.HilbertScheme.Presentations.Linear.Changes
 
 /-! # Infinite Field Bound -/
 

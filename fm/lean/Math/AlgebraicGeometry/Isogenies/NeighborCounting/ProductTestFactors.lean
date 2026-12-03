@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.PoincareNormalization
+import AlgebraicGeometry.Isogenies.NeighborCounting.PoincareNormalization
 
 /-! # Product Test Factors -/
 

@@ -1,5 +1,5 @@
-import geometry.rcd.heat.GaussianErrorBudget
-import geometry.rcd.heat.DirectionalHeatError
+import Geometry.RCD.Heat.GaussianErrorBudget
+import Geometry.RCD.Heat.DirectionalHeatError
 
 namespace OAI
 

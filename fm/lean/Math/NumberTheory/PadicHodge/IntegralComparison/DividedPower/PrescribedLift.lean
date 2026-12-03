@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.divided_power.PrescribedPushout
-import number_theory.padic_hodge.integral_comparison.divided_power.PushoutExt
+import NumberTheory.PadicHodge.IntegralComparison.DividedPower.PrescribedPushout
+import NumberTheory.PadicHodge.IntegralComparison.DividedPower.PushoutExt
 
 /-! # Prescribed Lift -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.DiagonalCounterpartReindexBands
+import NumberTheory.Ostmann.Construction.DiagonalCounterpartReindexBands
 
 namespace OAI
 

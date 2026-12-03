@@ -1,6 +1,6 @@
-import hierarchy.DescentEarlierRootPlacement
-import hierarchy.DescentCalendarMoverWindow
-import hierarchy.DescentDatedCanonicalBirthRegisters
+import Hierarchy.DescentEarlierRootPlacement
+import Hierarchy.DescentCalendarMoverWindow
+import Hierarchy.DescentDatedCanonicalBirthRegisters
 
 namespace OAI
 /-! # The packed prior-home selection observed by the primitive mover -/

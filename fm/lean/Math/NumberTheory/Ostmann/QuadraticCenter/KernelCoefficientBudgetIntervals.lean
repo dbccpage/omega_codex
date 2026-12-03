@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.KernelCoefficientBudget
+import NumberTheory.Ostmann.QuadraticCenter.KernelCoefficientBudget
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.ZeroVariation
+import Analysis.LienardCycles.ZeroVariation
 
 namespace OAI
 

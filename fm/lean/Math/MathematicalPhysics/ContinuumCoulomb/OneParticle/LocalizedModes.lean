@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarNormalized
-import mathematical_physics.continuum_coulomb.one_particle.VerticalEnergy
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarNormalized
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.VerticalEnergy
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

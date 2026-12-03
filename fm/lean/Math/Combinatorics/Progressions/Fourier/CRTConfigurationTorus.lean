@@ -1,6 +1,6 @@
 import Mathlib.Data.ZMod.QuotientRing
-import combinatorics.progressions.estimates.ComplexFiniteMeans
-import combinatorics.progressions.fourier.RectangularGridCharacter
+import Combinatorics.Progressions.Estimates.ComplexFiniteMeans
+import Combinatorics.Progressions.Fourier.RectangularGridCharacter
 
 namespace OAI
 

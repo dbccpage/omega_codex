@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.TopCovariantPacket
+import Analysis.LipschitzHilbert.Packets.TopCovariantPacket
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 
 namespace OAI

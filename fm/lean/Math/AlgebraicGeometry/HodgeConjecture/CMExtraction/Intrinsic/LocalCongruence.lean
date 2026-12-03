@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.LocalBlocks
-import algebraic_geometry.hodge_conjecture.cm_extraction.PadicRationalLattice
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.LocalBlocks
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PadicRationalLattice
 
 /-! # Local Congruence -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.ContainedKernelPhysicalDisplacement
+import Combinatorics.Progressions.Linear.ContainedKernelPhysicalDisplacement
 
 namespace OAI
 

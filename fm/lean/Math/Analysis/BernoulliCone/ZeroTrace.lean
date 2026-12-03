@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.CompactZeroFiber
+import Analysis.BernoulliCone.CompactZeroFiber
 
 namespace OAI
 

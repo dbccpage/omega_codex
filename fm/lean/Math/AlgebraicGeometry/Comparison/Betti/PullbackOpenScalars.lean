@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.PullbackUnitScalars
-import algebraic_geometry.sheaf_cohomology.projective.Dual
+import AlgebraicGeometry.Comparison.Betti.PullbackUnitScalars
+import AlgebraicGeometry.SheafCohomology.Projective.Dual
 
 /-! # Pullback Open Scalars -/
 

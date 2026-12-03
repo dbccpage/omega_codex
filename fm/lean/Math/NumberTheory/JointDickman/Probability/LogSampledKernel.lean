@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.SampledMajorKernel
-import number_theory.joint_dickman.amplification.LogOscillatoryTest
+import NumberTheory.JointDickman.Probability.SampledMajorKernel
+import NumberTheory.JointDickman.Amplification.LogOscillatoryTest
 
 namespace OAI
 

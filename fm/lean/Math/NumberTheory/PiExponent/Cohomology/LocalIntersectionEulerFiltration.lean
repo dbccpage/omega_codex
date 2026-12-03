@@ -1,6 +1,6 @@
 import Mathlib.Tactic
-import number_theory.pi_exponent.local_algebra.LocalIntersectionExactStep
-import number_theory.pi_exponent.local_algebra.LocalIntersectionPrimeFiltration
+import NumberTheory.PiExponent.LocalAlgebra.LocalIntersectionExactStep
+import NumberTheory.PiExponent.LocalAlgebra.LocalIntersectionPrimeFiltration
 
 namespace OAI
 

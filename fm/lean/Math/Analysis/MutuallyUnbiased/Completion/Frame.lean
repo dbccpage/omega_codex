@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.completion.Complement
+import Analysis.MutuallyUnbiased.Completion.Complement
 
 namespace OAI
 

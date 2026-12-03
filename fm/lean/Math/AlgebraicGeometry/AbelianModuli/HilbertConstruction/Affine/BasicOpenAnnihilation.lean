@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ModuleZeroCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.LocalizationAnnihilation
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_open.QuasicoherentLocalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.QuasicoherentFiniteTypeSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ModuleZeroCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.LocalizationAnnihilation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineOpen.QuasicoherentLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.QuasicoherentFiniteTypeSections
 
 /-! # Basic Open Annihilation -/
 

@@ -1,8 +1,8 @@
-import linear_algebra.spectral_books.chord_graph.ChordGeometry
-import linear_algebra.spectral_books.FinitePlacementDiameter
-import linear_algebra.spectral_books.PriceOrdinary
-import linear_algebra.spectral_books.TensorGroupCompose
-import linear_algebra.spectral_books.site_tensor.TreeWirePacket
+import LinearAlgebra.SpectralBooks.ChordGraph.ChordGeometry
+import LinearAlgebra.SpectralBooks.FinitePlacementDiameter
+import LinearAlgebra.SpectralBooks.PriceOrdinary
+import LinearAlgebra.SpectralBooks.TensorGroupCompose
+import LinearAlgebra.SpectralBooks.SiteTensor.TreeWirePacket
 
 /-! # Restriction classes of chord graphs
 

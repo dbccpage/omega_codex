@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.DivisorProductDifference
+import NumberTheory.JointDickman.Arithmetic.DivisorProductDifference
 
 namespace OAI
 

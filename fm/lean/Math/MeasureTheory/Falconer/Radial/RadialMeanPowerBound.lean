@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.RadialMeanPowers
+import MeasureTheory.Falconer.Radial.RadialMeanPowers
 
 namespace OAI
 

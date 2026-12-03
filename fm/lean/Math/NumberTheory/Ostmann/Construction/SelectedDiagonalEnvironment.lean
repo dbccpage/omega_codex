@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.DiagonalEnvironment
-import number_theory.ostmann.construction.SelectedCounterpartWindows
-import number_theory.ostmann.construction.SelectedRemainingBands
-import number_theory.ostmann.construction.SourceFrequencyBounds
+import NumberTheory.Ostmann.Construction.DiagonalEnvironment
+import NumberTheory.Ostmann.Construction.SelectedCounterpartWindows
+import NumberTheory.Ostmann.Construction.SelectedRemainingBands
+import NumberTheory.Ostmann.Construction.SourceFrequencyBounds
 
 namespace OAI
 

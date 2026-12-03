@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.TriangleDrift
+import Combinatorics.TriangleRemoval.Tracking.TriangleDrift
 
 namespace OAI
 

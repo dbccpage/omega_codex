@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.TensorCoefficientChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.TensorCoefficientDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.TensorCoefficientChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.TensorCoefficientDetection
 
 /-! # Tensor Coefficient Surjectivity -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.HaarEndpointsDefinitions
+import Analysis.FreeWords.HaarEndpointsDefinitions
 
 namespace OAI
 

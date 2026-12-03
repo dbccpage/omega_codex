@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaArithmeticWeakDefect
-import number_theory.cubic_moment.theta.CubicThetaCompactC1Energy
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticWeakDefect
+import NumberTheory.CubicMoment.Theta.CubicThetaCompactC1Energy
 
 namespace OAI
 

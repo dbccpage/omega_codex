@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.ActualCouplingError
+import NumberTheory.Jacobsthal.Probability.ActualCouplingError
 
 namespace OAI
 

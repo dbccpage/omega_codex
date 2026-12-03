@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.central_action.FramedTate
-import algebraic_geometry.abelian_scheme.central_action.SplitScalar
-import algebraic_geometry.abelian_scheme.central_action.TateKernels
-import algebraic_geometry.abelian_scheme.central_action.TateGeometry
+import AlgebraicGeometry.AbelianScheme.CentralAction.FramedTate
+import AlgebraicGeometry.AbelianScheme.CentralAction.SplitScalar
+import AlgebraicGeometry.AbelianScheme.CentralAction.TateKernels
+import AlgebraicGeometry.AbelianScheme.CentralAction.TateGeometry
 
 /-! # Tate Lattices -/
 

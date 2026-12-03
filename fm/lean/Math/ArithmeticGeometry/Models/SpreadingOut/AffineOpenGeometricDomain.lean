@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.SmoothGeometricIntegrality
-import arithmetic_geometry.models.spreading_out.GeometricPrincipal
+import ArithmeticGeometry.Models.SpreadingOut.SmoothGeometricIntegrality
+import ArithmeticGeometry.Models.SpreadingOut.GeometricPrincipal
 
 /-! # Affine Open Geometric Domain -/
 

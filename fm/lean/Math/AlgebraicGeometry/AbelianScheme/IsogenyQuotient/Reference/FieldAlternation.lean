@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.CanonicalPairingBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.PolarizationAlternating
-import algebraic_geometry.picard.poincare_bundle.field.Extension
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.CanonicalPairingBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.PolarizationAlternating
+import AlgebraicGeometry.Picard.PoincareBundle.Field.Extension
 
 /-! # Field Alternation -/
 

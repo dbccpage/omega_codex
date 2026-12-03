@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.dynamics.SynchronizedReturns
-import number_theory.duke_prime_degree.dynamics.ShearingReturnGeometry
-import number_theory.duke_prime_degree.dynamics.ShearingSelectedConvergence
+import NumberTheory.DukePrimeDegree.Dynamics.SynchronizedReturns
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingReturnGeometry
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingSelectedConvergence
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.holomorphic.ModuleForget
-import algebraic_geometry.comparison.betti.AnalytifiedForm
-import algebraic_geometry.comparison.betti.algebraic.HolomorphicSheafMap
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.ModuleForget
+import AlgebraicGeometry.Comparison.Betti.AnalytifiedForm
+import AlgebraicGeometry.Comparison.Betti.Algebraic.HolomorphicSheafMap
 
 /-! # Image Forget -/
 

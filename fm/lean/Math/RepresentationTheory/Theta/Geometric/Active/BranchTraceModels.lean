@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.cleared.BranchTraceModels
-import representation_theory.theta.geometric.active.FormClearing
-import representation_theory.theta.geometric.IteratedSchemePullback
+import RepresentationTheory.Theta.Geometric.Cleared.BranchTraceModels
+import RepresentationTheory.Theta.Geometric.Active.FormClearing
+import RepresentationTheory.Theta.Geometric.IteratedSchemePullback
 
 /-! # Branch Trace Models -/
 

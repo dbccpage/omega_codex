@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PairedKernels
-import algebraic_geometry.abelian_scheme.cartier_duality.Evaluation
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PairedKernels
+import AlgebraicGeometry.AbelianScheme.CartierDuality.Evaluation
 
 /-! # Intrinsic Annihilator Points -/
 

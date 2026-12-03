@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTGeneralTypical
+import NumberTheory.TwoPoint.ShortIntervals.MRTGeneralTypical
 
 namespace OAI
 

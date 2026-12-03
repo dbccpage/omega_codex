@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicOscillatorGaussian
-import representation_theory.weil.local.FieldOscillator
-import representation_theory.theta.adelic.DataTheta
+import RepresentationTheory.Theta.Kernel.IntrinsicOscillatorGaussian
+import RepresentationTheory.Weil.Local.FieldOscillator
+import RepresentationTheory.Theta.Adelic.DataTheta
 
 /-! # Intrinsic Local Gaussian -/
 

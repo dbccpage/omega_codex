@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedFrozenNamedKernel
+import Computability.BorderVNP.PackedFrozenNamedKernel
 
 /-! # Guard and geometry of the native tape node on arbitrary histograms
 

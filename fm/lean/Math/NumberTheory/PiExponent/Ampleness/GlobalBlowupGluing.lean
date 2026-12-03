@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.AffineBlowupUniversal
-import number_theory.pi_exponent.ampleness.BlowupUniversalBaseChange
+import NumberTheory.PiExponent.Ampleness.AffineBlowupUniversal
+import NumberTheory.PiExponent.Ampleness.BlowupUniversalBaseChange
 
 namespace OAI
 

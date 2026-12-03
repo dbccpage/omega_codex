@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.FreeSymmetry16
-import analysis.commutator.StrongContinuity
+import Analysis.Commutator.FreeSymmetry16
+import Analysis.Commutator.StrongContinuity
 
 namespace OAI
 

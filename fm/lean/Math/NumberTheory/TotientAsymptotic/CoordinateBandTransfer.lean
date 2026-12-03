@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.CoordinateCube
+import NumberTheory.TotientAsymptotic.CoordinateCube
 
 namespace OAI
 

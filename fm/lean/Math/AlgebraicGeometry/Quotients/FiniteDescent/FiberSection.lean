@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.ModelSection
-import algebraic_geometry.quotients.finite_descent.CechModelBaseChange
+import AlgebraicGeometry.Quotients.FiniteDescent.ModelSection
+import AlgebraicGeometry.Quotients.FiniteDescent.CechModelBaseChange
 import Mathlib.AlgebraicGeometry.Fiber
 
 /-! # Fiber Section -/

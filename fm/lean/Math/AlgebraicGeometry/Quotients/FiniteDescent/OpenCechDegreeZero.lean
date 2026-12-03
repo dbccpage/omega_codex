@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.CubeVectorSpaceContraction
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeVectorSpaceContraction
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 import Mathlib.Algebra.Category.ModuleCat.Limits
 

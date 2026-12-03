@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.LogDet
-import geometry.convex.general_mahler.Edge
+import Geometry.Convex.GeneralMahler.LogDet
+import Geometry.Convex.GeneralMahler.Edge
 
 namespace OAI
 /-! Path z↦c(z)I+∫_{-∞}^z WP, for fixed standard input. -/

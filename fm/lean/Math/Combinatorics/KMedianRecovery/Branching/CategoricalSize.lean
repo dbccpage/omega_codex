@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.encoding.LabelSize
-import combinatorics.k_median_recovery.branching.CategoricalChoice
+import Combinatorics.KMedianRecovery.Encoding.LabelSize
+import Combinatorics.KMedianRecovery.Branching.CategoricalChoice
 
 namespace OAI
 

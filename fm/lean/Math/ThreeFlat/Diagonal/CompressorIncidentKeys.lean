@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorNodeIncident
+import ThreeFlat.Diagonal.CompressorNodeIncident
 
 namespace OAI
 /-! # First incident records at distinct evaluated keys -/

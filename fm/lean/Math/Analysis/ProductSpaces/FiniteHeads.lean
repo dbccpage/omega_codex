@@ -1,4 +1,4 @@
-import analysis.product_spaces.ConditionalBounds
+import Analysis.ProductSpaces.ConditionalBounds
 
 namespace OAI
 

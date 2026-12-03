@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.SegmentWeights
-import analysis.lipschitz_hilbert.estimates.TopMovingLogAbsorption
+import Analysis.LipschitzHilbert.Estimates.SegmentWeights
+import Analysis.LipschitzHilbert.Estimates.TopMovingLogAbsorption
 
 namespace OAI
 

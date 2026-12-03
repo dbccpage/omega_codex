@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.MaskedCofiniteMetric
-import analysis.circle_domains.rigidity.MaskTopology
-import analysis.circle_domains.sobolev.CircleFilledEnergy
+import Analysis.CircleDomains.Rigidity.MaskedCofiniteMetric
+import Analysis.CircleDomains.Rigidity.MaskTopology
+import Analysis.CircleDomains.Sobolev.CircleFilledEnergy
 
 namespace OAI
 

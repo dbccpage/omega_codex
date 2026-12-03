@@ -1,11 +1,11 @@
-import hierarchy.DescentDatedOperandRootSize
-import hierarchy.DescentDatedOperandPageSockets
-import hierarchy.DescentDatedLocalRankPages
-import hierarchy.DescentDatedOriginMouth
-import hierarchy.DescentDatedWOrigin
-import hierarchy.DescentDatedOldHeaderProgram
-import hierarchy.DescentDatedMaterialSockets
-import hierarchy.DescentDatedRoutedArguments
+import Hierarchy.DescentDatedOperandRootSize
+import Hierarchy.DescentDatedOperandPageSockets
+import Hierarchy.DescentDatedLocalRankPages
+import Hierarchy.DescentDatedOriginMouth
+import Hierarchy.DescentDatedWOrigin
+import Hierarchy.DescentDatedOldHeaderProgram
+import Hierarchy.DescentDatedMaterialSockets
+import Hierarchy.DescentDatedRoutedArguments
 
 namespace OAI
 /-! # Original bank addresses of the preceding actor, matched seat and newborn mouth -/

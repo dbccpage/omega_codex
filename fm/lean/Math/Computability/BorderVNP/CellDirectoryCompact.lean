@@ -1,5 +1,5 @@
-import computability.border_vnp.CellGadgetRowsCompact
-import computability.border_vnp.CellBoxFactorCompact
+import Computability.BorderVNP.CellGadgetRowsCompact
+import Computability.BorderVNP.CellBoxFactorCompact
 
 /-! # Static description size of the complete sparse cell validator -/
 

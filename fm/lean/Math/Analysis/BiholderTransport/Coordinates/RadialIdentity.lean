@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.cost_geometry.CostGradient
-import analysis.biholder_transport.linear_algebra.HessianSmooth
+import Analysis.BiholderTransport.CostGeometry.CostGradient
+import Analysis.BiholderTransport.LinearAlgebra.HessianSmooth
 
 namespace OAI
 

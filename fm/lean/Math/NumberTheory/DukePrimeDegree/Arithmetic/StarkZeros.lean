@@ -1,6 +1,6 @@
-import number_theory.prime_packets.FunctionalEquation
-import number_theory.duke_prime_degree.arithmetic.PacketBridge
-import number_theory.duke_prime_degree.arithmetic.PublishedStark
+import NumberTheory.PrimePackets.FunctionalEquation
+import NumberTheory.DukePrimeDegree.Arithmetic.PacketBridge
+import NumberTheory.DukePrimeDegree.Arithmetic.PublishedStark
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.DifferenceBundleNormalization
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.RigidifiedLine
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionScheme
+import RepresentationTheory.Theta.Geometric.DifferenceBundleNormalization
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.RigidifiedLine
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionScheme
 
 /-! # Relative Difference Bundle -/
 

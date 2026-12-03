@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.NegativeTwistCoefficients
-import arithmetic_geometry.ordinary_locus.openness.BaseOpenSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.NegativeTwistCoefficients
+import ArithmeticGeometry.OrdinaryLocus.Openness.BaseOpenSections
 
 /-! # Negative Twist Map Coefficients -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.SpinFieldDynamics
+import MathematicalPhysics.Heisenberg.SpinFieldDynamics
 
 namespace OAI
 

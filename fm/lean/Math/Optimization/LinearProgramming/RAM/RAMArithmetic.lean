@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.RAMCount
+import Optimization.LinearProgramming.RAM.RAMCount
 
 /-! Indexed arithmetic used to locate entries of the dense LP matrices. -/
 namespace OAI

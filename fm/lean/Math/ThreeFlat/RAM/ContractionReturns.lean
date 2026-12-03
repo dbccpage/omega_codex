@@ -1,5 +1,5 @@
-import three_flat.ram.ContractionCells
-import three_flat.ram.Subroutine
+import ThreeFlat.RAM.ContractionCells
+import ThreeFlat.RAM.Subroutine
 
 namespace OAI
 /-! # Uniform termination of every contraction branch -/

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.LocalMeasureGradient
-import geometry.weak_hessian.local_bounds.HopfWeightedEnergy
-import geometry.weak_hessian.local_bounds.HopfEnergyComparison
+import Geometry.WeakHessian.Sobolev.LocalMeasureGradient
+import Geometry.WeakHessian.LocalBounds.HopfWeightedEnergy
+import Geometry.WeakHessian.LocalBounds.HopfEnergyComparison
 
 namespace OAI
 

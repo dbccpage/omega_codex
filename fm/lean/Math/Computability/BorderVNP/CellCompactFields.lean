@@ -1,4 +1,4 @@
-import computability.border_vnp.CellProfileCompact
+import Computability.BorderVNP.CellProfileCompact
 
 /-! # Bounding numeric fields in a compact profile descriptor -/
 

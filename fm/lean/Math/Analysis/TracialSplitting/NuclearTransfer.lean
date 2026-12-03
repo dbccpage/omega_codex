@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.ConditionalSplitting
+import Analysis.TracialSplitting.ConditionalSplitting
 
 namespace OAI
 

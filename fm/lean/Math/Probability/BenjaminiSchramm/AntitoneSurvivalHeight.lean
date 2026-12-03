@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.PeakSurvivalRealHeight
+import Probability.BenjaminiSchramm.PeakSurvivalRealHeight
 
 namespace OAI
 

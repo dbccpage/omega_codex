@@ -14,7 +14,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebra.de_rham.Basic
+import Algebra.DeRham.Basic
 
 /-! # Basic Squared -/
 

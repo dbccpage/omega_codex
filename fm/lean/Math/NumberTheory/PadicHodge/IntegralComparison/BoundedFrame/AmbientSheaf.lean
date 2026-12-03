@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.bounded.RelativeSheafComplex
-import number_theory.padic_hodge.integral_comparison.bounded.SliceImage
-import number_theory.padic_hodge.integral_comparison.crystalline.StructureDescent
-import number_theory.padic_hodge.integral_comparison.crystalline.FreePresheafBiproduct
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.RelativeSheafComplex
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.SliceImage
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.StructureDescent
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.FreePresheafBiproduct
 
 /-! # Ambient Sheaf -/
 

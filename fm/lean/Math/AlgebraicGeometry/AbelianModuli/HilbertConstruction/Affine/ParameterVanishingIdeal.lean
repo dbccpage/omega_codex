@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.QuotientCoefficientMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.QuotientCoefficientMap
 import Mathlib.RingTheory.Spectrum.Prime.Basic
 
 /-! # Parameter Vanishing Ideal -/

@@ -1,4 +1,4 @@
-import dynamics.standard_map.CurveSubdivision
+import Dynamics.StandardMap.CurveSubdivision
 
 namespace OAI
 

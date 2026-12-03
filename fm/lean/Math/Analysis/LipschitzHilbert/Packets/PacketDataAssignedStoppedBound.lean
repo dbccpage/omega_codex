@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedTopEnvelope
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedReference
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedPhysical
-import analysis.lipschitz_hilbert.trees.SourceAssignedTopOffchild
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedTopEnvelope
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedReference
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedPhysical
+import Analysis.LipschitzHilbert.Trees.SourceAssignedTopOffchild
 
 namespace OAI
 

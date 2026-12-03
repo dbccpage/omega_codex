@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.complex.Extension
+import AlgebraicGeometry.Comparison.Betti.Complex.Extension
 
 /-! # Transpose -/
 

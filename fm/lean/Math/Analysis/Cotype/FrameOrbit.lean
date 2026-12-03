@@ -1,4 +1,4 @@
-import analysis.cotype.PairedExtension
+import Analysis.Cotype.PairedExtension
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.Algebra.BigOperators.Pi
 

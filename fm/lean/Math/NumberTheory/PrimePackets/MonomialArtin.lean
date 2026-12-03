@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.prime_packets.FrobeniusTower
-import number_theory.prime_packets.PermutationArtin
+import NumberTheory.PrimePackets.FrobeniusTower
+import NumberTheory.PrimePackets.PermutationArtin
 
 namespace OAI
 

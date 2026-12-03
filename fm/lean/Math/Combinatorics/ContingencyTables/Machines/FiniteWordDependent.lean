@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.FiniteDependentLaw
-import combinatorics.contingency_tables.machines.FiniteWordWalk
+import Combinatorics.ContingencyTables.Transport.FiniteDependentLaw
+import Combinatorics.ContingencyTables.Machines.FiniteWordWalk
 
 namespace OAI
 

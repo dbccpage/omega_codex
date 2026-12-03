@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.ProperAffineCover
-import number_theory.padic_hodge.integral_comparison.open.FiniteFrame
-import number_theory.padic_hodge.integral_comparison.principal.OpenCover
-import number_theory.padic_hodge.integral_comparison.small.CrystallineLocalization
+import NumberTheory.PadicHodge.IntegralComparison.ProperAffineCover
+import NumberTheory.PadicHodge.IntegralComparison.Open.FiniteFrame
+import NumberTheory.PadicHodge.IntegralComparison.Principal.OpenCover
+import NumberTheory.PadicHodge.IntegralComparison.Small.CrystallineLocalization
 
 /-! # Proper Crystalline Frames -/
 

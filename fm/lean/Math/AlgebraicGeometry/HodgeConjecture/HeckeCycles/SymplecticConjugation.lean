@@ -1,4 +1,4 @@
-import representation_theory.theta.PoissonAutomorphyGaussianParabolic
+import RepresentationTheory.Theta.PoissonAutomorphyGaussianParabolic
 
 /-! # Symplectic Conjugation -/
 

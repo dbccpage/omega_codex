@@ -1,4 +1,4 @@
-import probability.diluted_spin.KernelTower
+import Probability.DilutedSpin.KernelTower
 
 namespace OAI
 

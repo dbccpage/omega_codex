@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.CartierDualityTorsionComparison
-import algebraic_geometry.pel_moduli.cm_points.CartierDualityTorsionIsogeny
-import algebraic_geometry.pel_moduli.cm_points.DualityPairing
+import AlgebraicGeometry.PELModuli.CMPoints.CartierDualityTorsionComparison
+import AlgebraicGeometry.PELModuli.CMPoints.CartierDualityTorsionIsogeny
+import AlgebraicGeometry.PELModuli.CMPoints.DualityPairing
 
 /-! # Cartier Duality Canonical Pairing -/
 

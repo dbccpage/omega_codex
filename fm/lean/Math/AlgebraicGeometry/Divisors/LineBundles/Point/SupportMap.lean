@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.point.SupportNaturality
-import algebraic_geometry.cycle_class.geometric.StratumClosure
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportNaturality
+import AlgebraicGeometry.CycleClass.Geometric.StratumClosure
 
 /-! # Support Map -/
 

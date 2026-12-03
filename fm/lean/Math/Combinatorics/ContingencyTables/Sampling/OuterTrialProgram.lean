@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.OuterTableProgram
+import Combinatorics.ContingencyTables.Sampling.OuterTableProgram
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalOperator
-import geometry.prescribed_potential.KaehlerClosedDerivatives
-import geometry.prescribed_potential.SymmetricPrincipalFrame
+import Geometry.PrescribedPotential.GlobalOperator
+import Geometry.PrescribedPotential.KaehlerClosedDerivatives
+import Geometry.PrescribedPotential.SymmetricPrincipalFrame
 
 namespace OAI
 

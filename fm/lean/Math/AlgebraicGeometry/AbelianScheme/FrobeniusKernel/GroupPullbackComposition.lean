@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.BaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.BaseChange
 
 /-! # Group Pullback Composition -/
 

@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.RepresentativeBallGrowth
+import Combinatorics.Ramsey.CycleClique.Construction.RepresentativeBallGrowth
 
 namespace OAI
 

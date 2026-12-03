@@ -1,6 +1,6 @@
-import dynamics.entropy_counterexample.PolynomialSpectralBound
-import geometry.singular_homology.HomologyTransfer
-import dynamics.entropy_counterexample.FiniteSpectrumBound
+import Dynamics.EntropyCounterexample.PolynomialSpectralBound
+import Geometry.SingularHomology.HomologyTransfer
+import Dynamics.EntropyCounterexample.FiniteSpectrumBound
 
 namespace OAI
 

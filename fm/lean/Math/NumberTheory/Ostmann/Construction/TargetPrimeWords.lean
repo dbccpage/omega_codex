@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.PrimeShellIndex
-import number_theory.ostmann.construction.TargetShellLocation
-import number_theory.ostmann.construction.RichGridShell
+import NumberTheory.Ostmann.Construction.PrimeShellIndex
+import NumberTheory.Ostmann.Construction.TargetShellLocation
+import NumberTheory.Ostmann.Construction.RichGridShell
 
 namespace OAI
 

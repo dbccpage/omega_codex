@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPositiveHeaderSyntax
-import computability.border_vnp.CubePhysicalAlignedClaims
-import computability.border_vnp.CubeTeamDeclarationReturn
+import Computability.BorderVNP.DiagonalPositiveHeaderSyntax
+import Computability.BorderVNP.CubePhysicalAlignedClaims
+import Computability.BorderVNP.CubeTeamDeclarationReturn
 
 /-! # Header fields forced by actual distributed declaration and subtotal scans -/
 

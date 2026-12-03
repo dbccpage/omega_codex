@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.convexity.GlobalDefinitions
-import geometry.cylinder_covering.rational.RealizationDefinitions
-import geometry.cylinder_covering.rational.CeilingIntegralDefinitions
-import geometry.cylinder_covering.rational.EnergyIntegralDefinitions
+import Geometry.CylinderCovering.Convexity.GlobalDefinitions
+import Geometry.CylinderCovering.Rational.RealizationDefinitions
+import Geometry.CylinderCovering.Rational.CeilingIntegralDefinitions
+import Geometry.CylinderCovering.Rational.EnergyIntegralDefinitions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.OpenPullbackCoherence
-import algebraic_geometry.picard.homomorphisms.ModuleHomTransport
+import AlgebraicGeometry.Picard.Homomorphisms.OpenPullbackCoherence
+import AlgebraicGeometry.Picard.Homomorphisms.ModuleHomTransport
 
 /-! # Restricted Hom Transport -/
 

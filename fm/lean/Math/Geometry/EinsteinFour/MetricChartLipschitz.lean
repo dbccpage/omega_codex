@@ -1,4 +1,4 @@
-import geometry.einstein_four.MetricChartPath
+import Geometry.EinsteinFour.MetricChartPath
 
 namespace OAI
 

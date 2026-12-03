@@ -1,5 +1,5 @@
-import computability.unique_games.decoding.ActualAdviceUpperLemmas
-import computability.unique_games.decoding.VisiblePoliciesLemmas
+import Computability.UniqueGames.Decoding.ActualAdviceUpperLemmas
+import Computability.UniqueGames.Decoding.VisiblePoliciesLemmas
 
 namespace OAI
 

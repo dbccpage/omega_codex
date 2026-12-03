@@ -1,13 +1,13 @@
-import number_theory.pi_exponent.ampleness.ClosedAmpleRestriction
-import number_theory.pi_exponent.ampleness.ProjectiveO1Ample
-import number_theory.pi_exponent.cohomology.CartierEulerPair
-import number_theory.pi_exponent.cohomology.EulerCutoff
-import number_theory.pi_exponent.cohomology.EulerPolynomialInterpolation
-import number_theory.pi_exponent.cohomology.EulerRegularSections
-import number_theory.pi_exponent.cohomology.EulerSupportDimension
-import number_theory.pi_exponent.cohomology.EulerTwistTransport
-import number_theory.pi_exponent.cohomology.ProjectiveEmbeddingCohomologyBound
-import number_theory.pi_exponent.geometry.ProjectiveSpaceFinite
+import NumberTheory.PiExponent.Ampleness.ClosedAmpleRestriction
+import NumberTheory.PiExponent.Ampleness.ProjectiveO1Ample
+import NumberTheory.PiExponent.Cohomology.CartierEulerPair
+import NumberTheory.PiExponent.Cohomology.EulerCutoff
+import NumberTheory.PiExponent.Cohomology.EulerPolynomialInterpolation
+import NumberTheory.PiExponent.Cohomology.EulerRegularSections
+import NumberTheory.PiExponent.Cohomology.EulerSupportDimension
+import NumberTheory.PiExponent.Cohomology.EulerTwistTransport
+import NumberTheory.PiExponent.Cohomology.ProjectiveEmbeddingCohomologyBound
+import NumberTheory.PiExponent.Geometry.ProjectiveSpaceFinite
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalIssuedNativeSources
-import computability.border_vnp.DiagonalIssuedPrefixInputs
+import Computability.BorderVNP.DiagonalIssuedNativeSources
+import Computability.BorderVNP.DiagonalIssuedPrefixInputs
 
 /-! # The issued-source observations on the positive continuation's actual prefix -/
 

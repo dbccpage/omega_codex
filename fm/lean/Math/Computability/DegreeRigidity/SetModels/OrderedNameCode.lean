@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.GroundInclusion
-import computability.degree_rigidity.syntax.SigmaSyntax
+import Computability.DegreeRigidity.Representation.GroundInclusion
+import Computability.DegreeRigidity.Syntax.SigmaSyntax
 
 namespace OAI
 

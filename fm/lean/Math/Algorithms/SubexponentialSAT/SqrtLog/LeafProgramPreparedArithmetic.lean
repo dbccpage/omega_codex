@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramPreparedArithmeticBase
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedArithmeticBase
 
 namespace OAI.Algorithms
 /-! The shared arithmetic context of the node and reconstruction programs is

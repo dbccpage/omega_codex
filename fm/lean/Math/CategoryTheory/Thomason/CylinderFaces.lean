@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.RectangleComposition
+import CategoryTheory.Thomason.RectangleComposition
 
 namespace OAI
 

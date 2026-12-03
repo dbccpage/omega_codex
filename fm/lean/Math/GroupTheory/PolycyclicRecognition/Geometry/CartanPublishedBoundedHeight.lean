@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanPublishedHeightSelection
-import group_theory.polycyclic_recognition.geometry.CartanNormalizedBoundedHeight
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPublishedHeightSelection
+import GroupTheory.PolycyclicRecognition.Geometry.CartanNormalizedBoundedHeight
 
 namespace OAI
 

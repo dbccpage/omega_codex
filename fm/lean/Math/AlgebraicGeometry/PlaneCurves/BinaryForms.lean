@@ -10,8 +10,8 @@ import Mathlib.LinearAlgebra.Finsupp.Supported
 import Mathlib.LinearAlgebra.Finsupp.VectorSpace
 import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal
 import Mathlib.RingTheory.Ideal.Prime
-import algebraic_geometry.plane_curves.Forms
-import algebraic_geometry.plane_curves.LineObstructions
+import AlgebraicGeometry.PlaneCurves.Forms
+import AlgebraicGeometry.PlaneCurves.LineObstructions
 
 namespace OAI
 

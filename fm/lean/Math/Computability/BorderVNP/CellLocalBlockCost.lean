@@ -1,6 +1,6 @@
-import computability.border_vnp.CellLocalPrepareCost
-import computability.border_vnp.CellEmitSequenceCost
-import computability.border_vnp.CellEmitStatementCost
+import Computability.BorderVNP.CellLocalPrepareCost
+import Computability.BorderVNP.CellEmitSequenceCost
+import Computability.BorderVNP.CellEmitStatementCost
 
 /-! # Sharp native cost of printing one prepared private box
 

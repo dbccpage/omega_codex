@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.additive.OrderedCover
-import number_theory.padic_hodge.integral_comparison.ordered_cech.EdgeRefinement
-import number_theory.padic_hodge.integral_comparison.principal.RelativeSupportedClass
+import NumberTheory.PadicHodge.IntegralComparison.Additive.OrderedCover
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.EdgeRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Principal.RelativeSupportedClass
 
 /-! # Pure Section Class -/
 

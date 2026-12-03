@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.RankNorm
-import analysis.hyperbolic_cones.KernelLimit
+import Analysis.HyperbolicCones.RankNorm
+import Analysis.HyperbolicCones.KernelLimit
 
 namespace OAI
 

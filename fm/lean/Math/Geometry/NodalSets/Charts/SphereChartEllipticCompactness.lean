@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereChartL2Comparison
-import geometry.nodal_sets.coefficients.IntrinsicDivergenceCoefficients
-import geometry.nodal_sets.elliptic.RealEllipticLocalCompactness
+import Geometry.NodalSets.Charts.SphereChartL2Comparison
+import Geometry.NodalSets.Coefficients.IntrinsicDivergenceCoefficients
+import Geometry.NodalSets.Elliptic.RealEllipticLocalCompactness
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.MatrixTrace
-import analysis.kadison_kastler.ClippedCoefficients
-import analysis.kadison_kastler.UltrapowerExpectation
+import Analysis.KadisonKastler.MatrixTrace
+import Analysis.KadisonKastler.ClippedCoefficients
+import Analysis.KadisonKastler.UltrapowerExpectation
 
 namespace OAI
 

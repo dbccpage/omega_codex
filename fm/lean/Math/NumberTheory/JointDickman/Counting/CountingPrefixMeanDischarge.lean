@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.CountingPrefixMean
-import number_theory.joint_dickman.counting.CountingModelMeanDischarge
+import NumberTheory.JointDickman.Counting.CountingPrefixMean
+import NumberTheory.JointDickman.Counting.CountingModelMeanDischarge
 
 namespace OAI
 

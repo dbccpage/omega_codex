@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.TraceCharacter
-import number_theory.dirichlet_l.ConductorPresentation
+import NumberTheory.DirichletL.TraceCharacter
+import NumberTheory.DirichletL.ConductorPresentation
 
 namespace OAI
 

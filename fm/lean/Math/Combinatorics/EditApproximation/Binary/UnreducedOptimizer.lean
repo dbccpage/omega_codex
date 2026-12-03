@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.UnreducedNumerics
-import combinatorics.edit_approximation.numerics.VectorOptimizerWork
-import combinatorics.edit_approximation.numerics.OptimizerBits
+import Combinatorics.EditApproximation.Binary.UnreducedNumerics
+import Combinatorics.EditApproximation.Numerics.VectorOptimizerWork
+import Combinatorics.EditApproximation.Numerics.OptimizerBits
 
 namespace OAI
 

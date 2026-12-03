@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CyclicRowFactorization
+import Analysis.KadisonKastler.CyclicRowFactorization
 
 namespace OAI
 

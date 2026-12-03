@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
-import number_theory.ostmann.characters.CharacterWordSupport
+import NumberTheory.Ostmann.Characters.CharacterWordSupport
 
 namespace OAI
 

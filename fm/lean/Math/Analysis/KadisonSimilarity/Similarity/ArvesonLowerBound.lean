@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.Hyperreflexivity
-import analysis.kadison_similarity.representation.FiniteAmplificationReduction
+import Analysis.KadisonSimilarity.Hyperreflexivity
+import Analysis.KadisonSimilarity.Representation.FiniteAmplificationReduction
 
 namespace OAI
 

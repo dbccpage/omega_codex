@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.StoppedPrimeBox
+import NumberTheory.CubicMoment.Decomposition.StoppedPrimeBox
 
 namespace OAI
 

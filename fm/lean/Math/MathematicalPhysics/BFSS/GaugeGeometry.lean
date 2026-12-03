@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.TaylorBounds
+import MathematicalPhysics.BFSS.TaylorBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RegularCoreActions
+import Analysis.KadisonKastler.RegularCoreActions
 
 namespace OAI
 

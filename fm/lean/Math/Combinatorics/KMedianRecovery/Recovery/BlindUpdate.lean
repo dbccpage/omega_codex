@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.sampling.SamplingRate
+import Combinatorics.KMedianRecovery.Sampling.SamplingRate
 
 namespace OAI
 

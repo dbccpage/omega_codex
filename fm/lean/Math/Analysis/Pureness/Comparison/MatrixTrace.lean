@@ -1,4 +1,4 @@
-import analysis.pureness.comparison.SpectralMeasure
+import Analysis.Pureness.Comparison.SpectralMeasure
 import Mathlib.Analysis.CStarAlgebra.CStarMatrix
 
 namespace OAI

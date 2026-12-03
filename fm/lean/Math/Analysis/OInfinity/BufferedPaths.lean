@@ -1,5 +1,5 @@
-import analysis.o_infinity.BufferedIteration
-import analysis.o_infinity.FixedSpareStabilization
+import Analysis.OInfinity.BufferedIteration
+import Analysis.OInfinity.FixedSpareStabilization
 
 namespace OAI
 

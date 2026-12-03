@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitSwapRead
-import optimization.linear_programming.lattice.BitSwapPacking
+import Optimization.LinearProgramming.Lattice.BitSwapRead
+import Optimization.LinearProgramming.Lattice.BitSwapPacking
 
 /-! Pack all the native coefficient rows after the adjacent swap. -/
 

@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.PrimeEndpointCost
-import linear_algebra.finite_fourier.PrimeEndpointSplit
-import linear_algebra.finite_fourier.PrimeCommonCostPhase
+import LinearAlgebra.FiniteFourier.PrimeEndpointCost
+import LinearAlgebra.FiniteFourier.PrimeEndpointSplit
+import LinearAlgebra.FiniteFourier.PrimeCommonCostPhase
 
 /-! # The cost of the two-half Fourier endpoint
 

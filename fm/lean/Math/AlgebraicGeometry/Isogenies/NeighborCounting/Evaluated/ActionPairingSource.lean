@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.PairingSourceMaps
-import algebraic_geometry.isogenies.neighbor_counting.ActionPairingSourceData
-import algebraic_geometry.isogenies.neighbor_counting.PointDataSpecialization
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.PairingSourceMaps
+import AlgebraicGeometry.Isogenies.NeighborCounting.ActionPairingSourceData
+import AlgebraicGeometry.Isogenies.NeighborCounting.PointDataSpecialization
 
 /-! # Action Pairing Source -/
 

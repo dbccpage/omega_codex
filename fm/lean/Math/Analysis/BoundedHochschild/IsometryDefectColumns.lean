@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.PartialIsoProducts
+import Analysis.BoundedHochschild.PartialIsoProducts
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_topology.de_rham.comparison.DuffyFaces
-import algebraic_topology.cohomology.singular.EvaluationNaturality
-import algebraic_geometry.cycle_class.geometric.LocalHomology
-import algebraic_geometry.cycle_class.geometric.CompactSupportCharts
-import algebraic_geometry.cycle_class.geometric.ClosedBall
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicTopology.DeRham.Comparison.DuffyFaces
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
+import AlgebraicGeometry.CycleClass.Geometric.LocalHomology
+import AlgebraicGeometry.CycleClass.Geometric.CompactSupportCharts
+import AlgebraicGeometry.CycleClass.Geometric.ClosedBall
 
 /-! # Local Simplex -/
 

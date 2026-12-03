@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.regular.SequenceModule
-import algebraic_geometry.intersection_theory.projection_formula.regular.QuotientFiniteSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Regular.SequenceModule
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Regular.QuotientFiniteSupport
 
 /-! # Sequence Finite Support -/
 

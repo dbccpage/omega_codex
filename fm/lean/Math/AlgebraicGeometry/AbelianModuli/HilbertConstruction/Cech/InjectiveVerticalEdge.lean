@@ -4,8 +4,8 @@ Derived from AINTLIB:
 The upstream AINTLIB repository is licensed under Apache 2.0.
 This file has been modified.
 -/
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.InjectiveAugmentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.total_complex.VerticalEdge
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.InjectiveAugmentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TotalComplex.VerticalEdge
 
 /-! # Injective Vertical Edge -/
 

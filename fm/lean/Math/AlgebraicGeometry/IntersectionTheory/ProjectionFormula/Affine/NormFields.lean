@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.FractionField
-import algebraic_geometry.intersection_theory.projection_formula.affine.FunctionFields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.FractionField
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.FunctionFields
 
 /-! # Norm Fields -/
 

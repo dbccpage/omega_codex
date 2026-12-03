@@ -1,4 +1,4 @@
-import computability.vpvnp.PairRefreshHalfDecoder
+import Computability.VPVNP.PairRefreshHalfDecoder
 
 /-!
 # Selecting a shrinking node's stored parent argument

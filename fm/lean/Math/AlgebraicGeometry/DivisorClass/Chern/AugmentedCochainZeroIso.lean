@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.AugmentedResolutionComparison
-import algebraic_geometry.hodge_conjecture.degree_two.ResolutionHomotopy
+import AlgebraicGeometry.DivisorClass.Chern.AugmentedResolutionComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ResolutionHomotopy
 
 /-! # Augmented Cochain Zero Iso -/
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.Poisson
+import NumberTheory.DirichletL.Moments.Poisson
 
 namespace OAI
 

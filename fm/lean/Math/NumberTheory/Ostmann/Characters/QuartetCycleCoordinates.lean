@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.QuartetIndexCoordinates
-import number_theory.ostmann.characters.QuartetSignClassification
-import number_theory.ostmann.characters.CycleMovingPair
+import NumberTheory.Ostmann.Characters.QuartetIndexCoordinates
+import NumberTheory.Ostmann.Characters.QuartetSignClassification
+import NumberTheory.Ostmann.Characters.CycleMovingPair
 
 namespace OAI
 

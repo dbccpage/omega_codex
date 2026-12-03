@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.CriticalRescaleH1
-import geometry.taming_compatibility.elliptic.UniformBootstrap
+import Geometry.TamingCompatibility.Elliptic.CriticalRescaleH1
+import Geometry.TamingCompatibility.Elliptic.UniformBootstrap
 
 namespace OAI
 

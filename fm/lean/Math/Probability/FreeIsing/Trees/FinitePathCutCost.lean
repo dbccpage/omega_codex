@@ -1,4 +1,4 @@
-import probability.free_ising.trees.PathCutCost
+import Probability.FreeIsing.Trees.PathCutCost
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.ShiftedCompleteCohomologyAdditive
-import group_theory.polycyclic_recognition.finiteness.NormalizedSyzygyIteration
-import group_theory.polycyclic_recognition.algebra.SequentialModuleTail
+import GroupTheory.PolycyclicRecognition.Finiteness.ShiftedCompleteCohomologyAdditive
+import GroupTheory.PolycyclicRecognition.Finiteness.NormalizedSyzygyIteration
+import GroupTheory.PolycyclicRecognition.Algebra.SequentialModuleTail
 
 namespace OAI
 

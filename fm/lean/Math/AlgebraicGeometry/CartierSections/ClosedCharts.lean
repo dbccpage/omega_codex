@@ -3,7 +3,7 @@ Copyright (c) 2026 OpenAI. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: OpenAI
 -/
-import algebraic_geometry.cartier_sections.ChartCompletion
+import AlgebraicGeometry.CartierSections.ChartCompletion
 import Mathlib.FieldTheory.IsAlgClosed.Basic
 import Mathlib.RingTheory.Localization.AtPrime.Extension
 import Mathlib.RingTheory.Unramified.LocalRing

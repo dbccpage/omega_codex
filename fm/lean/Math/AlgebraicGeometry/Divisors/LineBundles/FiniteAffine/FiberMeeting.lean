@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite_affine.PrincipalCoefficients
-import algebraic_geometry.divisors.line_bundles.scheme.PointSupportMeeting
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.PrincipalCoefficients
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.PointSupportMeeting
 
 /-! # Fiber Meeting -/
 

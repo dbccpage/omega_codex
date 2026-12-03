@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.sphere.SpherePlaneWave2
+import MeasureTheory.FalconerCompletion.Sphere.SpherePlaneWave2
 
 namespace OAI
 

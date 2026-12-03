@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.ReferenceMinorization
-import mathematical_physics.boltzmann.branching.ReferenceBranchingHistories
-import mathematical_physics.boltzmann.branching.ReferenceHistoryMoments
+import MathematicalPhysics.Boltzmann.Branching.ReferenceMinorization
+import MathematicalPhysics.Boltzmann.Branching.ReferenceBranchingHistories
+import MathematicalPhysics.Boltzmann.Branching.ReferenceHistoryMoments
 
 namespace OAI
 

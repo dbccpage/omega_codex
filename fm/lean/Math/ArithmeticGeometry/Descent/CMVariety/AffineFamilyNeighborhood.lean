@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.CanonicalAffineSection
+import ArithmeticGeometry.Descent.CMVariety.CanonicalAffineSection
 
 /-! # Affine Family Neighborhood -/
 

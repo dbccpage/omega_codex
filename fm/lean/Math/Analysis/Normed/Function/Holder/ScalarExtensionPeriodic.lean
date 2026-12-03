@@ -1,6 +1,6 @@
-import analysis.normed.function.holder.ScalarExtensionMap
-import analysis.normed.function.holder.ScalarExtensionSymmetry
-import analysis.normed.function.holder.C2HolderLattice
+import Analysis.Normed.Function.Holder.ScalarExtensionMap
+import Analysis.Normed.Function.Holder.ScalarExtensionSymmetry
+import Analysis.Normed.Function.Holder.C2HolderLattice
 
 open Set Module
 open scoped BoundedContinuousFunction

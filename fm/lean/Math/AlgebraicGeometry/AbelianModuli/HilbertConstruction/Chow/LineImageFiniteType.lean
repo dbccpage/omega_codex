@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.IntegralImageFiniteType
-import algebraic_geometry.abelian_moduli.hilbert_construction.chow.LineQuasicoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.IntegralImageFiniteType
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chow.LineQuasicoherence
 
 /-! # Line Image Finite Type -/
 

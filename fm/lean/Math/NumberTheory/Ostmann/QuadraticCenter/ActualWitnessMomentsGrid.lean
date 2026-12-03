@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.ActualWitnessMomentsBasic
-import number_theory.ostmann.quadratic_center.QuadraticEnergyNumeric
-import number_theory.ostmann.quadratic_center.WitnessArraySplit
+import NumberTheory.Ostmann.QuadraticCenter.ActualWitnessMomentsBasic
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticEnergyNumeric
+import NumberTheory.Ostmann.QuadraticCenter.WitnessArraySplit
 
 namespace OAI
 

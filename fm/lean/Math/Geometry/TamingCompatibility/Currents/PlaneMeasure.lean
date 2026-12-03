@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.FourthMomentKernel
-import geometry.taming_compatibility.differential_forms.EuclideanUnitPlanes
+import Geometry.TamingCompatibility.DifferentialForms.FourthMomentKernel
+import Geometry.TamingCompatibility.DifferentialForms.EuclideanUnitPlanes
 
 namespace OAI
 

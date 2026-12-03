@@ -1,4 +1,4 @@
-import analysis.character_criterion.ConeModel
+import Analysis.CharacterCriterion.ConeModel
 
 namespace OAI
 

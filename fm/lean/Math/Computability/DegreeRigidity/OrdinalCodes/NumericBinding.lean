@@ -1,5 +1,5 @@
-import computability.degree_rigidity.ordinal_codes.NumericHierarchy
-import computability.degree_rigidity.set_models.BindCanonicalArithmetic
+import Computability.DegreeRigidity.OrdinalCodes.NumericHierarchy
+import Computability.DegreeRigidity.SetModels.BindCanonicalArithmetic
 
 namespace OAI
 

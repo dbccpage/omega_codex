@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.ProfileCommonSmall
-import number_theory.cubic_moment.estimates.ProfileCommonLarge
-import number_theory.cubic_moment.estimates.SmallBVarianceRemainder
+import NumberTheory.CubicMoment.Estimates.ProfileCommonSmall
+import NumberTheory.CubicMoment.Estimates.ProfileCommonLarge
+import NumberTheory.CubicMoment.Estimates.SmallBVarianceRemainder
 
 namespace OAI
 noncomputable section

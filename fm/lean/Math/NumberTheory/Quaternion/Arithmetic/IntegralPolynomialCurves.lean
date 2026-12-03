@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.PolynomialAdditiveCurves
-import number_theory.quaternion.arithmetic.LocalAdeles
+import NumberTheory.Quaternion.Arithmetic.PolynomialAdditiveCurves
+import NumberTheory.Quaternion.Arithmetic.LocalAdeles
 
 /-! # Integral Polynomial Curves -/
 

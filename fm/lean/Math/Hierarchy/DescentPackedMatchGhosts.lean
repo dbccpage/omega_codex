@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchSourceSeat
-import hierarchy.DescentPackedMatchedGeometry
+import Hierarchy.DescentPackedMatchSourceSeat
+import Hierarchy.DescentPackedMatchedGeometry
 
 namespace OAI
 /-! # Exactly one occupied source seat and genuinely zero unoccupied packed requests -/

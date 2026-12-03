@@ -1,5 +1,5 @@
-import linear_algebra.circulant_hadamard.FirstOrderResidue
-import linear_algebra.circulant_hadamard.ResidueTorsion
+import LinearAlgebra.CirculantHadamard.FirstOrderResidue
+import LinearAlgebra.CirculantHadamard.ResidueTorsion
 import Mathlib.Algebra.CharP.Two
 import Mathlib.Algebra.Group.Units.Hom
 import Mathlib.Tactic.Ring

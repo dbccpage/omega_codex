@@ -1,5 +1,5 @@
-import hierarchy.DescentSignedPrimitiveBanks
-import hierarchy.DescentPackedHostLookupROM
+import Hierarchy.DescentSignedPrimitiveBanks
+import Hierarchy.DescentPackedHostLookupROM
 
 namespace OAI
 /-! Physical containment of sliced columns and packed lookup ROMs in a dated

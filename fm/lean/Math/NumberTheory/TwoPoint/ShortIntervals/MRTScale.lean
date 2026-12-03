@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.WindowPolynomialBounds
+import NumberTheory.TwoPoint.Bounds.WindowPolynomialBounds
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

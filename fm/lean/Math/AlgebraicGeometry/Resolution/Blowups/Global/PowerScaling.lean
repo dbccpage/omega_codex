@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.smooth.CenterPowerRoot
-import algebraic_geometry.resolution.blowups.global.SmoothCenterBlowup
-import algebraic_geometry.resolution.blowups.global_controlled.Factorization
-import algebraic_geometry.resolution.blowups.ControlledPowerScaling
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CenterPowerRoot
+import AlgebraicGeometry.Resolution.Blowups.Global.SmoothCenterBlowup
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.Factorization
+import AlgebraicGeometry.Resolution.Blowups.ControlledPowerScaling
 import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-! # Power Scaling -/

@@ -1,10 +1,10 @@
 import Mathlib.Algebra.BigOperators.Expect
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
-import computability.unique_games.analysis.AntecedentCountLemmas
-import computability.unique_games.analysis.DegreeCover
-import computability.unique_games.analysis.FiberEnergyLemmas
-import computability.unique_games.analysis.MatrixCharactersLemmas
+import Computability.UniqueGames.Analysis.AntecedentCountLemmas
+import Computability.UniqueGames.Analysis.DegreeCover
+import Computability.UniqueGames.Analysis.FiberEnergyLemmas
+import Computability.UniqueGames.Analysis.MatrixCharactersLemmas
 
 namespace OAI
 

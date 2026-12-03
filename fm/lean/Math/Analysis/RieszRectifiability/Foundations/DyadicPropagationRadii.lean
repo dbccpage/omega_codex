@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.ScaleInvariantExcessPropagation
+import Analysis.RieszRectifiability.Nets.ScaleInvariantExcessPropagation
 
 namespace OAI
 

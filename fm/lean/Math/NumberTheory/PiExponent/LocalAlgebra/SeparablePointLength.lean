@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.pi_exponent.local_algebra.WeightedBezout
+import NumberTheory.PiExponent.LocalAlgebra.WeightedBezout
 
 namespace OAI
 

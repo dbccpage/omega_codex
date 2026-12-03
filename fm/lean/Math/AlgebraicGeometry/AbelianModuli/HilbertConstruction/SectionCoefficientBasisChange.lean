@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.SectionTensorScalarMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.SectionTensorScalarMap
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 
 /-! # Section Coefficient Basis Change -/

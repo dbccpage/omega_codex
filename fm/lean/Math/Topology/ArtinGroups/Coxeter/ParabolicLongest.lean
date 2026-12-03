@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.RestrictionHomRange
+import Topology.ArtinGroups.Harmonic.RestrictionHomRange
 
 namespace OAI
 

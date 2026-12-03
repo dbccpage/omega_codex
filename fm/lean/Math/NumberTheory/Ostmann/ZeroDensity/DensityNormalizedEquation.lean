@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.DensitySquareEquation
-import number_theory.ostmann.zero_density.CompletedCharacterConjugation
+import NumberTheory.Ostmann.ZeroDensity.DensitySquareEquation
+import NumberTheory.Ostmann.ZeroDensity.CompletedCharacterConjugation
 
 namespace OAI
 

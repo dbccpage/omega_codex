@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.AnalytificationUnit
-import algebraic_geometry.comparison.betti.smooth.ExteriorFrames
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.AnalytificationUnit
+import AlgebraicGeometry.Comparison.Betti.Smooth.ExteriorFrames
 
 /-! # Analytification Free -/
 

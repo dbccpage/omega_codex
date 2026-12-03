@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.MeasurableTubeCover
+import MeasureTheory.Falconer.Radial.MeasurableTubeCover
 
 namespace OAI
 

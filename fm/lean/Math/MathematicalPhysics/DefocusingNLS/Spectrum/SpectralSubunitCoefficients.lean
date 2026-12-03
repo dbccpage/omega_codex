@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCoefficientContinuity
-import mathematical_physics.defocusing_nls.profile.RadialUniformAnnulus
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCoefficientContinuity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformAnnulus
 import Mathlib.Analysis.SpecificLimits.Normed
 
 namespace OAI

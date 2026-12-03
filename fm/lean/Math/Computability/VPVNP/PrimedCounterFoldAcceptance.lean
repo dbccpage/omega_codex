@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedCounterFoldOrder
+import Computability.VPVNP.PrimedCounterFoldOrder
 
 /-!
 # Acceptance of the absolute-cursor parser loop

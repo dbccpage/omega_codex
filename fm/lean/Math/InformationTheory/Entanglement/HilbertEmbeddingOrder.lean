@@ -1,4 +1,4 @@
-import information_theory.entanglement.HilbertEmbedding
+import InformationTheory.Entanglement.HilbertEmbedding
 
 namespace OAI
 

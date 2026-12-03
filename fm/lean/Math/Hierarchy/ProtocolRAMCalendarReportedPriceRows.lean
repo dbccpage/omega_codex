@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarPricedPosting
-import hierarchy.ProtocolRAMCalendarFeedStock
+import Hierarchy.ProtocolRAMCalendarPricedPosting
+import Hierarchy.ProtocolRAMCalendarFeedStock
 
 namespace OAI
 /-! # Archived price word ranges for physical repair and feed events -/

@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.harmonic.CharacterChord
-import number_theory.jacobsthal.sieve.DivisorHarmonic
+import NumberTheory.Jacobsthal.Harmonic.CharacterChord
+import NumberTheory.Jacobsthal.Sieve.DivisorHarmonic
 
 namespace OAI
 

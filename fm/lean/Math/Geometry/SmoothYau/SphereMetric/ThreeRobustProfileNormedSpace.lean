@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.smooth_yau.estimates.ExistsBoxIccSubsetOpen
-import geometry.smooth_yau.estimates.ExistsExhaustibleSignedEnvelope
-import geometry.smooth_yau.estimates.ThreeNoncancelNormedSpace
-import geometry.smooth_yau.geometry.ExistsGlobalBoxAmplifiedProfile
-import geometry.smooth_yau.geometry.ThreeLogNormedSpace
+import Geometry.SmoothYau.Estimates.ExistsBoxIccSubsetOpen
+import Geometry.SmoothYau.Estimates.ExistsExhaustibleSignedEnvelope
+import Geometry.SmoothYau.Estimates.ThreeNoncancelNormedSpace
+import Geometry.SmoothYau.Geometry.ExistsGlobalBoxAmplifiedProfile
+import Geometry.SmoothYau.Geometry.ThreeLogNormedSpace
 
 namespace OAI
 

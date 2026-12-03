@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedMatchRoster
-import hierarchy.DescentPackedMatchStreamRank
-import hierarchy.DescentOldOccurrenceReceipt
+import Hierarchy.DescentPackedMatchRoster
+import Hierarchy.DescentPackedMatchStreamRank
+import Hierarchy.DescentOldOccurrenceReceipt
 
 namespace OAI
 /-! # The packed source and destination handles of every actual old marked edge -/

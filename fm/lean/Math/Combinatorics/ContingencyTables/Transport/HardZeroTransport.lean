@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.RecursiveSignedTransport
+import Combinatorics.ContingencyTables.Transport.RecursiveSignedTransport
 
 namespace OAI
 

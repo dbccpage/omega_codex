@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.projective.CubicEndCoordinates
-import geometry.ball_packing.toric.CubicCoefficientDifferential
+import Geometry.BallPacking.Projective.CubicEndCoordinates
+import Geometry.BallPacking.Toric.CubicCoefficientDifferential
 
 namespace OAI
 

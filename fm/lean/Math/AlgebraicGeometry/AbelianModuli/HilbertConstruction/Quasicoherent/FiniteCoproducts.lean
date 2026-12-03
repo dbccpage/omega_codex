@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.Coproducts
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.CoproductSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.TypeFromAffineSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.QuasicoherentFiniteTypeSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.Coproducts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.CoproductSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.TypeFromAffineSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.QuasicoherentFiniteTypeSections
 
 /-! # Finite Coproducts -/
 

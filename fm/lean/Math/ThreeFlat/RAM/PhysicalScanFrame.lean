@@ -1,4 +1,4 @@
-import three_flat.ram.ExpressionScan
+import ThreeFlat.RAM.ExpressionScan
 
 namespace OAI
 /-! # A relocatable native prefix that emits a dense array of described words -/

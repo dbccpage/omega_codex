@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.LateralMass
-import combinatorics.honeycomb_corridor.StripWindows
+import Combinatorics.HoneycombCorridor.LateralMass
+import Combinatorics.HoneycombCorridor.StripWindows
 
 namespace OAI
 

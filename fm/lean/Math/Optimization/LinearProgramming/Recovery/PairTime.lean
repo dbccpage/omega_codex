@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.PairBuilderProgram
-import optimization.linear_programming.recovery.PairTimePolynomial
+import Optimization.LinearProgramming.Recovery.PairBuilderProgram
+import Optimization.LinearProgramming.Recovery.PairTimePolynomial
 
 /-! Polynomial runtime witness of the fixed complementary-pair recovery ROM. -/
 

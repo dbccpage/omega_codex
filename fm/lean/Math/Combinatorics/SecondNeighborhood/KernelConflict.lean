@@ -1,5 +1,5 @@
-import combinatorics.second_neighborhood.KernelRestriction
-import combinatorics.second_neighborhood.MaxSupportKernel
+import Combinatorics.SecondNeighborhood.KernelRestriction
+import Combinatorics.SecondNeighborhood.MaxSupportKernel
 
 namespace OAI
 

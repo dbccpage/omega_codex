@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.NormalizedCoordinateCutoff
-import combinatorics.progressions.linear.CoordinateZeroProjection
+import Combinatorics.Progressions.Geometry.NormalizedCoordinateCutoff
+import Combinatorics.Progressions.Linear.CoordinateZeroProjection
 
 namespace OAI
 

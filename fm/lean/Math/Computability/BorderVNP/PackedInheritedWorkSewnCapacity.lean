@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedWorkCellRoom
-import computability.border_vnp.PackedBankInheritedScalarCapacity
+import Computability.BorderVNP.PackedInheritedWorkCellRoom
+import Computability.BorderVNP.PackedBankInheritedScalarCapacity
 
 /-! # Address cost when final sewing carries the whole preceding extent -/
 

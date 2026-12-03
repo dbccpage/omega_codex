@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.open.HolomorphicEmbeddingRestriction
-import algebraic_geometry.cycle_class.thom.normalization_divisor.LocalGraph
-import algebraic_geometry.cycle_class.thom.affine.SchemeGraphAnalytic
+import AlgebraicGeometry.CycleClass.Thom.Open.HolomorphicEmbeddingRestriction
+import AlgebraicGeometry.CycleClass.Thom.NormalizationDivisor.LocalGraph
+import AlgebraicGeometry.CycleClass.Thom.Affine.SchemeGraphAnalytic
 
 /-! # Affine Coordinates -/
 

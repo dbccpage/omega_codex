@@ -1,4 +1,4 @@
-import probability.critical_z3.Basic
+import Probability.CriticalZ3.Basic
 
 namespace OAI
 

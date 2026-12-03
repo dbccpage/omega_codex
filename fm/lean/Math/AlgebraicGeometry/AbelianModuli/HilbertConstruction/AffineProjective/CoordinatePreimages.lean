@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_projective.CoordinateMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.Preimages
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineProjective.CoordinateMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.Preimages
 
 /-! # Coordinate Preimages -/
 

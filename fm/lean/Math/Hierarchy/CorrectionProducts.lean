@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.CrossingWireClass
-import linear_algebra.spectral_books.SpanValue
+import LinearAlgebra.SpectralBooks.CrossingWireClass
+import LinearAlgebra.SpectralBooks.SpanValue
 
 namespace OAI
 /-! # Spectral evaluation of independent correction factors

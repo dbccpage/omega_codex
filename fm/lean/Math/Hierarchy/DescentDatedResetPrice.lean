@@ -1,5 +1,5 @@
-import hierarchy.DescentResetRowsAfterSolver
-import hierarchy.DescentResetFieldPrice
+import Hierarchy.DescentResetRowsAfterSolver
+import Hierarchy.DescentResetFieldPrice
 
 namespace OAI
 /-! # Word and bit invoice of the real post-estimator instructions and table stores -/

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.HeatKernelsNormalEqKernel
-import mathematical_physics.navier_stokes.velocity_detection.PeriodicJetsCalculus
+import MathematicalPhysics.NavierStokes.VelocityDetection.HeatKernelsNormalEqKernel
+import MathematicalPhysics.NavierStokes.VelocityDetection.PeriodicJetsCalculus
 
 namespace OAI
 

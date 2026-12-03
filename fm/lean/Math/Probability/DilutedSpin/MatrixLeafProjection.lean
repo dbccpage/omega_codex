@@ -1,5 +1,5 @@
-import probability.diluted_spin.ShapeMatrix
-import probability.diluted_spin.StemCovarianceTransfer
+import Probability.DilutedSpin.ShapeMatrix
+import Probability.DilutedSpin.StemCovarianceTransfer
 
 namespace OAI
 

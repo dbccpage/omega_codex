@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.torus.PolarizationCurvature
-import analysis.differential_forms.manifold.Holomorphic
-import algebraic_geometry.complex_multiplication.hodge_comparison.ManifoldMetric
+import RepresentationTheory.Theta.Geometric.Torus.PolarizationCurvature
+import Analysis.DifferentialForms.Manifold.Holomorphic
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ManifoldMetric
 
 /-! # Period Curvature Invariance -/
 

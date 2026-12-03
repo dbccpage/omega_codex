@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.CodingExtraction
+import Computability.DegreeRigidity.Effective.CodingExtraction
 
 namespace OAI
 

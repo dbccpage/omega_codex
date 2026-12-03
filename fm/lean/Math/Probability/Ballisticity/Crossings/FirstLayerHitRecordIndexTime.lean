@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.geometry.SignedHeight
-import probability.ballisticity.estimates.SurvivingLane
+import Probability.Ballisticity.Geometry.SignedHeight
+import Probability.Ballisticity.Estimates.SurvivingLane
 
 namespace OAI
 

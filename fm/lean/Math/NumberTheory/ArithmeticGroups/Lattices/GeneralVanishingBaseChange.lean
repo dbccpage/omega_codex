@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.ReducedFieldBaseChange
-import number_theory.arithmetic_groups.lattices.SeparableCoordinateIdeal
+import NumberTheory.ArithmeticGroups.Lattices.ReducedFieldBaseChange
+import NumberTheory.ArithmeticGroups.Lattices.SeparableCoordinateIdeal
 
 /-! # General Vanishing Base Change -/
 

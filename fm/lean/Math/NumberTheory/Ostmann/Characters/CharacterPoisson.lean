@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.MixedIndicator
-import number_theory.ostmann.construction.NormalizedCRTPoisson
+import NumberTheory.Ostmann.Characters.MixedIndicator
+import NumberTheory.Ostmann.Construction.NormalizedCRTPoisson
 
 namespace OAI
 

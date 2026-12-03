@@ -1,6 +1,6 @@
-import representation_theory.theta.DerivativeFactorizationPrerequisites
-import representation_theory.theta.Factorization
-import representation_theory.theta.Compatibility
+import RepresentationTheory.Theta.DerivativeFactorizationPrerequisites
+import RepresentationTheory.Theta.Factorization
+import RepresentationTheory.Theta.Compatibility
 
 /-! # Derivative Factorization -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_overgroups.ArrayNames
-import group_theory.simple_overgroups.EnlargementCore
+import GroupTheory.SimpleOvergroups.ArrayNames
+import GroupTheory.SimpleOvergroups.EnlargementCore
 
 namespace OAI
 

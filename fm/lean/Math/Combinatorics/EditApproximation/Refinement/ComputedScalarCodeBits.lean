@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.refinement.PhysicalFamilyEncoding
-import combinatorics.edit_approximation.refinement.ComputedSourceAddressBits
-import combinatorics.edit_approximation.refinement.ComputedWarmupReadBudget
-import combinatorics.edit_approximation.refinement.PhysicalRequestBits
+import Combinatorics.EditApproximation.Refinement.PhysicalFamilyEncoding
+import Combinatorics.EditApproximation.Refinement.ComputedSourceAddressBits
+import Combinatorics.EditApproximation.Refinement.ComputedWarmupReadBudget
+import Combinatorics.EditApproximation.Refinement.PhysicalRequestBits
 
 namespace OAI
 

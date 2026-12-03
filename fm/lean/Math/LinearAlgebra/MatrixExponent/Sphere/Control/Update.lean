@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.sphere.control.View
-import linear_algebra.matrix_exponent.sphere.surface.Accounting
-import linear_algebra.matrix_exponent.sphere.surface.Cardinality
+import LinearAlgebra.MatrixExponent.Sphere.Control.View
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Accounting
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Cardinality
 
 /-!
 # Reusing short key names

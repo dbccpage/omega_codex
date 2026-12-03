@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.ModFivePositivity
+import NumberTheory.TwoPointCorrelations.ModFivePositivity
 import Mathlib.Analysis.Calculus.LogDeriv
 
 namespace OAI

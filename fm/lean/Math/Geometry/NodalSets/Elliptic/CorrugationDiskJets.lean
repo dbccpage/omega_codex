@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.CorrugationPeriodicCell
+import Geometry.NodalSets.Elliptic.CorrugationPeriodicCell
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.transform.MetaplecticPrimalShort
+import NumberTheory.CubicMoment.Transform.MetaplecticPrimalShort
 
 namespace OAI
 

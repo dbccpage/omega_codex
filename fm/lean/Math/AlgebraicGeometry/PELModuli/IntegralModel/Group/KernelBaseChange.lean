@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.group.PointsBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.PointsBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
 
 /-! # Kernel Base Change -/
 

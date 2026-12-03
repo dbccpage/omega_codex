@@ -1,4 +1,4 @@
-import combinatorics.spherical_ramsey.WitnessScalars
+import Combinatorics.SphericalRamsey.WitnessScalars
 import Mathlib.Tactic.FinCases
 
 namespace OAI

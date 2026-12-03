@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.functional.QuadraticShell
+import Geometry.TamingCompatibility.Functional.QuadraticShell
 
 namespace OAI
 

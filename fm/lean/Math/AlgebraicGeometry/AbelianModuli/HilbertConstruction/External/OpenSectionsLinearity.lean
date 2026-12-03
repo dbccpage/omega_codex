@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.ExternalZeroCohomologyScalars
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.ExternalAllCohomologyNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.ExternalFactorCechTensor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.ExternalZeroCohomologyScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.ExternalAllCohomologyNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.ExternalFactorCechTensor
 
 /-! # Open Sections Linearity -/
 

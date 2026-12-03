@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.RayOrthogonality
-import number_theory.dirichlet_l.hecke.LogDerivative
+import NumberTheory.DirichletL.RayOrthogonality
+import NumberTheory.DirichletL.Hecke.LogDerivative
 
 namespace OAI
 

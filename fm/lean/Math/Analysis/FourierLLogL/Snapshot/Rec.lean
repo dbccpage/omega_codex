@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.snapshot.Difference
-import analysis.fourier_l_log_l.snapshot.Near
+import Analysis.FourierLLogL.Snapshot.Difference
+import Analysis.FourierLLogL.Snapshot.Near
 
 /-! # Timing of snapshot replacement and local charges -/
 

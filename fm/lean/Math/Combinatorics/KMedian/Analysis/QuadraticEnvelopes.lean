@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.analysis.BernsteinFalse
-import combinatorics.k_median.analysis.BernsteinTrue
-import combinatorics.k_median.analysis.ChargeTransfer
+import Combinatorics.KMedian.Analysis.BernsteinFalse
+import Combinatorics.KMedian.Analysis.BernsteinTrue
+import Combinatorics.KMedian.Analysis.ChargeTransfer
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.simplex.DiameterDefinitions
+import Geometry.CylinderCovering.Simplex.DiameterDefinitions
 
 namespace OAI
 

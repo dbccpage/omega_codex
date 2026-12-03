@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.framed_crystalline.DerivedEvaluation
-import algebraic_geometry.crystalline.cohomology.framed_polynomial.TowerSurjectivity
-import algebraic_geometry.crystalline.cohomology.SequentialLimit
+import AlgebraicGeometry.Crystalline.Cohomology.FramedCrystalline.DerivedEvaluation
+import AlgebraicGeometry.Crystalline.Cohomology.FramedPolynomial.TowerSurjectivity
+import AlgebraicGeometry.Crystalline.Cohomology.SequentialLimit
 
 /-! # Tower Section Lifting -/
 

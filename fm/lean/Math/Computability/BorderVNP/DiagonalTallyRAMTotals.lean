@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyRAMSum
+import Computability.BorderVNP.DiagonalTallyRAMSum
 
 /-! # Writing every global parameter and gadget total
 

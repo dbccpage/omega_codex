@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.homomorphisms.FreeTensorPullbackIso
-import algebraic_geometry.picard.homomorphisms.PresheafTensorPullbackNatural
-import algebraic_geometry.picard.homomorphisms.PresheafGenerators
+import AlgebraicGeometry.Picard.Homomorphisms.FreeTensorPullbackIso
+import AlgebraicGeometry.Picard.Homomorphisms.PresheafTensorPullbackNatural
+import AlgebraicGeometry.Picard.Homomorphisms.PresheafGenerators
 
 /-! # Presheaf Tensor Pullback Iso -/
 

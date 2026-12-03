@@ -1,7 +1,7 @@
-import number_theory.duke_prime_degree.entropy.ControlledRootFuture
-import number_theory.duke_prime_degree.geometry.ControlledRadialHeight
-import number_theory.duke_prime_degree.entropy.RadialFutureLifts
-import number_theory.duke_prime_degree.geometry.CountableRootPrefixAtoms
+import NumberTheory.DukePrimeDegree.Entropy.ControlledRootFuture
+import NumberTheory.DukePrimeDegree.Geometry.ControlledRadialHeight
+import NumberTheory.DukePrimeDegree.Entropy.RadialFutureLifts
+import NumberTheory.DukePrimeDegree.Geometry.CountableRootPrefixAtoms
 
 namespace OAI
 

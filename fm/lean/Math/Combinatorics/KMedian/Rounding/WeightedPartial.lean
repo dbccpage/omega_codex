@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.rounding.WeightedRounding
-import combinatorics.k_median.probability.SumLaws
+import Combinatorics.KMedian.Rounding.WeightedRounding
+import Combinatorics.KMedian.Probability.SumLaws
 
 namespace OAI
 

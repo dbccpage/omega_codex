@@ -1,5 +1,5 @@
-import geometry.rcd.transport.RenyiDisjointAdditivity
-import geometry.rcd.coordinates.NormalizedHeatEntropy
+import Geometry.RCD.Transport.RenyiDisjointAdditivity
+import Geometry.RCD.Coordinates.NormalizedHeatEntropy
 
 namespace OAI
 

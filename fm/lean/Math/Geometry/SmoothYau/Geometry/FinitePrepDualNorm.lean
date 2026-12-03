@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.estimates.PreparationWaveSecondGtOne
-import geometry.smooth_yau.limits.OscDualNorm
-import geometry.smooth_yau.smoothness.CompactDisjointSmoothCutoffs
+import Geometry.SmoothYau.Estimates.PreparationWaveSecondGtOne
+import Geometry.SmoothYau.Limits.OscDualNorm
+import Geometry.SmoothYau.Smoothness.CompactDisjointSmoothCutoffs
 
 namespace OAI
 

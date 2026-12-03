@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.AmbientTailGiantEndpoint
-import number_theory.ostmann.preliminaries.LargeSummandTails
-import number_theory.ostmann.preliminaries.TailCollisionCutoff
+import NumberTheory.Ostmann.Construction.AmbientTailGiantEndpoint
+import NumberTheory.Ostmann.Preliminaries.LargeSummandTails
+import NumberTheory.Ostmann.Preliminaries.TailCollisionCutoff
 
 namespace OAI
 

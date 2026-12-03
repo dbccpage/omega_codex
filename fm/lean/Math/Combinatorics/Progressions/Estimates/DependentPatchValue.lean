@@ -1,7 +1,7 @@
 import Mathlib.Data.Fin.Tuple.Sort
 import Mathlib.Topology.Algebra.InfiniteSum.Real
-import combinatorics.progressions.fourier.RationalLiftCharacterTwist
-import combinatorics.progressions.results.Basic
+import Combinatorics.Progressions.Fourier.RationalLiftCharacterTwist
+import Combinatorics.Progressions.Results.Basic
 
 namespace OAI
 

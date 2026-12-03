@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.cm.AllTestGraphBounds
-import algebraic_geometry.pel_moduli.integral_model.presentations.ActionScheme
+import AlgebraicGeometry.PELModuli.IntegralModel.CM.AllTestGraphBounds
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.ActionScheme
 
 /-! # Rosati Action Ambient -/
 

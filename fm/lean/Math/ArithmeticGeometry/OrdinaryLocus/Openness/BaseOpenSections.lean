@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.TensorSectionRestriction
-import algebraic_geometry.sheaf_cohomology.projective.AdditiveCoproductSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorSectionRestriction
+import AlgebraicGeometry.SheafCohomology.Projective.AdditiveCoproductSections
 
 /-! # Base Open Sections -/
 

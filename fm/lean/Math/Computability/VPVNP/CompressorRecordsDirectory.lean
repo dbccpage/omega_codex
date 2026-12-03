@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsSchedule
-import computability.vpvnp.CompressorRecordsController
+import Computability.VPVNP.CompressorRecordsSchedule
+import Computability.VPVNP.CompressorRecordsController
 
 /-!
 # Native execution of a level-major descriptor directory

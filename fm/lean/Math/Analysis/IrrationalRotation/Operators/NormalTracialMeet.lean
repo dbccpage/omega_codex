@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.operators.NormalTracialTransport
-import analysis.irrational_rotation.analysis.VonNeumannSupportGeometry
+import Analysis.IrrationalRotation.Operators.NormalTracialTransport
+import Analysis.IrrationalRotation.Analysis.VonNeumannSupportGeometry
 
 namespace OAI
 

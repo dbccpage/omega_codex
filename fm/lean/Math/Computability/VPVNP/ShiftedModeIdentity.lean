@@ -1,5 +1,5 @@
-import computability.vpvnp.ShiftedReadout
-import computability.vpvnp.ShiftedResidue
+import Computability.VPVNP.ShiftedReadout
+import Computability.VPVNP.ShiftedResidue
 
 /-!
 # Matrix identity for shifted fermionic crossing

@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.SelectedLevelPresentation
-import analysis.circle_domains.selection.RealCoordinateSubfamily
+import Analysis.CircleDomains.Selection.SelectedLevelPresentation
+import Analysis.CircleDomains.Selection.RealCoordinateSubfamily
 
 namespace OAI
 

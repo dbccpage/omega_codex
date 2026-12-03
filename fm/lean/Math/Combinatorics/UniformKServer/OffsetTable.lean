@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.ExecutableDyadic
-import combinatorics.uniform_k_server.OffsetExistence
-import combinatorics.uniform_k_server.OffsetRealization
+import Combinatorics.UniformKServer.ExecutableDyadic
+import Combinatorics.UniformKServer.OffsetExistence
+import Combinatorics.UniformKServer.OffsetRealization
 
 namespace OAI
 

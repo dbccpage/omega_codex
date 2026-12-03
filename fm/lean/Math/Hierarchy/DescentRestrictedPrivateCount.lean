@@ -1,4 +1,4 @@
-import hierarchy.DescentLivePrivateWords
+import Hierarchy.DescentLivePrivateWords
 
 namespace OAI
 /-! # Restricting the private names preserves their used cardinality -/

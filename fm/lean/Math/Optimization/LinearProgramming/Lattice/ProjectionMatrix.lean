@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.Projection
+import Optimization.LinearProgramming.Lattice.Projection
 import Mathlib.Data.Matrix.Mul
 
 /-! A rational matrix for the orthogonal complement projection at each rounding step. -/

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.primes.PrimeIntervalFlags
+import NumberTheory.Jacobsthal.Primes.PrimeIntervalFlags
 
 namespace OAI
 

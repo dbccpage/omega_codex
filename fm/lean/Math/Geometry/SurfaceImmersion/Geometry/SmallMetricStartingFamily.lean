@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.UniformSmallStartingMetric
+import Geometry.SurfaceImmersion.Geometry.UniformSmallStartingMetric
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.quantum_factoring.BooleanNetwork
+import Computability.QuantumFactoring.BooleanNetwork
 
 /-! # Local equations for a Boolean circuit trace
 

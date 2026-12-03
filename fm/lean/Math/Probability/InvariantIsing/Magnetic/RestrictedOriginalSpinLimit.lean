@@ -1,8 +1,8 @@
-import probability.invariant_ising.magnetic.RestrictedOriginalFullComparison
-import probability.invariant_ising.magnetic.RestrictedPhysicalSpinCutoff
-import probability.invariant_ising.cavity.CavitySpectralCutoffRadii
-import probability.invariant_ising.cavity.CavityCompressionLimitGeometry
-import probability.invariant_ising.cavity.CavitySplitSpinTest
+import Probability.InvariantIsing.Magnetic.RestrictedOriginalFullComparison
+import Probability.InvariantIsing.Magnetic.RestrictedPhysicalSpinCutoff
+import Probability.InvariantIsing.Cavity.CavitySpectralCutoffRadii
+import Probability.InvariantIsing.Cavity.CavityCompressionLimitGeometry
+import Probability.InvariantIsing.Cavity.CavitySplitSpinTest
 
 namespace OAI
 

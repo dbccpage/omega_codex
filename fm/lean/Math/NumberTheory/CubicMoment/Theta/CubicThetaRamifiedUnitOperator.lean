@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRamifiedPhaseEigen
-import number_theory.cubic_moment.theta.CubicThetaRamifiedForcingPhase
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedPhaseEigen
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedForcingPhase
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.encoding.QuadraticPresentation
+import Algebra.Finitistic.Encoding.QuadraticPresentation
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 
 namespace OAI

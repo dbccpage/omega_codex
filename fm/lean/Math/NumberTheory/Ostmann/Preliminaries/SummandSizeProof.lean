@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.SummandSqrtLower
-import number_theory.ostmann.preliminaries.PublishedSummandBounds
+import NumberTheory.Ostmann.Preliminaries.SummandSqrtLower
+import NumberTheory.Ostmann.Preliminaries.PublishedSummandBounds
 
 namespace OAI
 

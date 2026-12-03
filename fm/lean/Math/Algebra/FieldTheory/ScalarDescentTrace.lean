@@ -1,5 +1,5 @@
-import algebra.field_theory.ScalarDescentOf
-import algebra.field_theory.TracePairing
+import Algebra.FieldTheory.ScalarDescentOf
+import Algebra.FieldTheory.TracePairing
 
 /-! # Scalar Descent Trace -/
 

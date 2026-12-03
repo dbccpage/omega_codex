@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.control.QuantileControlTail
-import probability.perceptron.variational.ContactTail
+import Probability.Perceptron.Control.QuantileControlTail
+import Probability.Perceptron.Variational.ContactTail
 
 namespace OAI
 

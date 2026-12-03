@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSelectedUniversalSymbolicFamilyBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSelectedUniversalSymbolicFamilyBasic
 
 namespace OAI
 

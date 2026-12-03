@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.MinkowskiLatticeFrames
-import number_theory.quaternion.arithmetic.LatticeCovolumeTransport
+import NumberTheory.Quaternion.Arithmetic.MinkowskiLatticeFrames
+import NumberTheory.Quaternion.Arithmetic.LatticeCovolumeTransport
 
 /-! # Adelic Lattice Covolume -/
 

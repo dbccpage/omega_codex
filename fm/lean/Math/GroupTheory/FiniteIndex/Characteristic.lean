@@ -1,4 +1,4 @@
-import group_theory.finite_index.FiniteKernel
+import GroupTheory.FiniteIndex.FiniteKernel
 
 namespace OAI
 

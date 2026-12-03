@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AllocatedCommonResidueMask
+import Combinatorics.Progressions.Lattices.AllocatedCommonResidueMask
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchCapacities
-import hierarchy.DescentNamedGeometry
+import Hierarchy.DescentPackedMatchCapacities
+import Hierarchy.DescentNamedGeometry
 
 namespace OAI
 /-! # Positive physical neighbor bins are ordered by first original site -/

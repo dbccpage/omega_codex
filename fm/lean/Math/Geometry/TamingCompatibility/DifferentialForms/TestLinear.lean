@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.functional.WeakNormalEquation
+import Geometry.TamingCompatibility.Functional.WeakNormalEquation
 
 namespace OAI
 

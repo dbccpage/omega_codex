@@ -1,5 +1,5 @@
-import probability.free_ising.critical.Branching
-import probability.free_ising.trees.BranchingSurvivalLaw
+import Probability.FreeIsing.Critical.Branching
+import Probability.FreeIsing.Trees.BranchingSurvivalLaw
 
 namespace OAI
 

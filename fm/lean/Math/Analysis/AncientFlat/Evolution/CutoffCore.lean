@@ -1,5 +1,5 @@
-import analysis.ancient_flat.geometry.InteriorCutoff
-import analysis.ancient_flat.evolution.TraceFour
+import Analysis.AncientFlat.Geometry.InteriorCutoff
+import Analysis.AncientFlat.Evolution.TraceFour
 
 namespace OAI
 noncomputable section

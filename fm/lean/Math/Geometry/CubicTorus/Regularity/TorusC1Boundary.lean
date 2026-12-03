@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.MinimalGraphDensity
+import Geometry.CubicTorus.Regularity.MinimalGraphDensity
 
 namespace OAI
 

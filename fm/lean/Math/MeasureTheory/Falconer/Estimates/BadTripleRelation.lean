@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.EndpointBadTriples
-import measure_theory.falconer.radial.RadialPairSeparation
+import MeasureTheory.Falconer.Estimates.EndpointBadTriples
+import MeasureTheory.Falconer.Radial.RadialPairSeparation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.support.ActiveChambers
-import geometry.borsuk.support.NegativeFibre
+import Geometry.Borsuk.Support.ActiveChambers
+import Geometry.Borsuk.Support.NegativeFibre
 
 namespace OAI
 

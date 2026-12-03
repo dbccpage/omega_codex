@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedHistoryMass
-import hierarchy.DescentMarkedCensusRows
+import Hierarchy.DescentPackedHistoryMass
+import Hierarchy.DescentMarkedCensusRows
 
 namespace OAI
 /-! # Local quantum ports and true packed census multiplicities -/

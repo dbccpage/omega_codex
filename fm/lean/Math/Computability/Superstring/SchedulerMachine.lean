@@ -1,4 +1,4 @@
-import computability.superstring.GroupPoly
+import Computability.Superstring.GroupPoly
 
 namespace OAI
 

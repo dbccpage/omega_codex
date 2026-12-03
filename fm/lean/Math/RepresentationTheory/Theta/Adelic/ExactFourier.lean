@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.UniformPoisson
-import representation_theory.weil.adelic_splitting.FourierRelations
+import RepresentationTheory.Weil.AdelicSplitting.UniformPoisson
+import RepresentationTheory.Weil.AdelicSplitting.FourierRelations
 
 /-! # Exact Fourier -/
 

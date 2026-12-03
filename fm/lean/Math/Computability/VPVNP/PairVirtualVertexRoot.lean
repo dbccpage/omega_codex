@@ -1,9 +1,9 @@
-import computability.vpvnp.PairVertexRootInputs
-import computability.vpvnp.PairTerminalVertexFramePacked
-import computability.vpvnp.PairVertexActiveRoot
-import computability.vpvnp.PairVertexAscendingPaths
-import computability.vpvnp.PairTerminalNativeTable
-import computability.vpvnp.LiveVirtualPairReadback
+import Computability.VPVNP.PairVertexRootInputs
+import Computability.VPVNP.PairTerminalVertexFramePacked
+import Computability.VPVNP.PairVertexActiveRoot
+import Computability.VPVNP.PairVertexAscendingPaths
+import Computability.VPVNP.PairTerminalNativeTable
+import Computability.VPVNP.LiveVirtualPairReadback
 
 /-!
 # The actual virtual counter at the native terminal root

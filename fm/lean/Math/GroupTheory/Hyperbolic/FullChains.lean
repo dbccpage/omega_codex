@@ -1,4 +1,4 @@
-import group_theory.hyperbolic.CyclicAction
+import GroupTheory.Hyperbolic.CyclicAction
 
 namespace OAI
 

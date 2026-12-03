@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.SieveConvolution
+import NumberTheory.PrimePackets.SieveConvolution
 
 namespace OAI
 

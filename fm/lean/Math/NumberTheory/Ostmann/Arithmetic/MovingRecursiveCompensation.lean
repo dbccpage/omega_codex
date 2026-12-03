@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingRecursiveSupport
-import number_theory.ostmann.arithmetic.MovingSamplePatternBudget
+import NumberTheory.Ostmann.Arithmetic.MovingRecursiveSupport
+import NumberTheory.Ostmann.Arithmetic.MovingSamplePatternBudget
 
 namespace OAI
 

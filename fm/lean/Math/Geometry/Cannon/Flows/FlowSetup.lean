@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.energy.RecordData
+import Geometry.Cannon.Energy.RecordData
 
 namespace OAI
 

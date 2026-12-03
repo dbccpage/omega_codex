@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.open.RegularAmbient
-import algebraic_geometry.divisors.line_bundles.scheme_cycle.NormalRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Open.RegularAmbient
+import AlgebraicGeometry.Divisors.LineBundles.SchemeCycle.NormalRestriction
 
 /-! # Supported Open Pullback -/
 

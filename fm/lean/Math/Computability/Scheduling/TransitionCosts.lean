@@ -1,4 +1,4 @@
-import computability.scheduling.StateBounds
+import Computability.Scheduling.StateBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.SpectralStepDischarge
-import analysis.kadison_similarity.tracial.GNSTracialGeometry
+import Analysis.KadisonSimilarity.Representation.SpectralStepDischarge
+import Analysis.KadisonSimilarity.Tracial.GNSTracialGeometry
 
 namespace OAI
 

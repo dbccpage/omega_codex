@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralReducedBaseIso
-import number_theory.padic_hodge.integral_comparison.SurjectiveBaseProduct
-import number_theory.padic_hodge.integral_comparison.IdealQuotientRestrictionProduct
-import number_theory.padic_hodge.integral_comparison.OrdinaryReductionProduct
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralReducedBaseIso
+import NumberTheory.PadicHodge.IntegralComparison.SurjectiveBaseProduct
+import NumberTheory.PadicHodge.IntegralComparison.IdealQuotientRestrictionProduct
+import NumberTheory.PadicHodge.IntegralComparison.OrdinaryReductionProduct
 
 /-! # Reduced Base Product -/
 

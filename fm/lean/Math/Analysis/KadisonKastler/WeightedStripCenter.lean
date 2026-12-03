@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.WeightedStripOperatorBoundary
+import Analysis.KadisonKastler.WeightedStripOperatorBoundary
 
 namespace OAI
 

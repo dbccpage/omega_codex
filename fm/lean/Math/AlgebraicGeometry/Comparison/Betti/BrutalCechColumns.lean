@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.BrutalCechAcyclicity
-import algebraic_geometry.comparison.betti.cech.Column
-import algebraic_geometry.comparison.betti.AdditiveTotalColumn
+import AlgebraicGeometry.Comparison.Betti.BrutalCechAcyclicity
+import AlgebraicGeometry.Comparison.Betti.Cech.Column
+import AlgebraicGeometry.Comparison.Betti.AdditiveTotalColumn
 
 /-! # Brutal Cech Columns -/
 

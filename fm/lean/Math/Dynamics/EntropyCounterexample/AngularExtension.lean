@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.AngularDerivative
+import Dynamics.EntropyCounterexample.AngularDerivative
 
 namespace OAI
 

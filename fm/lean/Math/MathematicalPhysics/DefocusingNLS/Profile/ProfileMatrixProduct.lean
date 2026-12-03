@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.ProfileCertificateRecipe
-import mathematical_physics.defocusing_nls.certificates.ForwardMatching
+import MathematicalPhysics.DefocusingNLS.Profile.ProfileCertificateRecipe
+import MathematicalPhysics.DefocusingNLS.Certificates.ForwardMatching
 
 namespace OAI
 

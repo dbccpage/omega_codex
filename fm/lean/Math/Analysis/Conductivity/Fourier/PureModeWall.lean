@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.walls.RecenteredWallField
+import Analysis.Conductivity.Walls.RecenteredWallField
 
 namespace OAI
 

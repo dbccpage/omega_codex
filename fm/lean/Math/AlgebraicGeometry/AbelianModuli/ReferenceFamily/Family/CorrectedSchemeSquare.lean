@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.CorrectedProducts
-import algebraic_geometry.abelian_moduli.reference_family.affine.AlgebraSquare
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.CorrectedProducts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.AlgebraSquare
 
 /-! # Corrected Scheme Square -/
 

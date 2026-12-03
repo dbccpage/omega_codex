@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.TerminalJordanSide
+import Analysis.CircleDomains.Topology.TerminalJordanSide
 
 namespace OAI
 

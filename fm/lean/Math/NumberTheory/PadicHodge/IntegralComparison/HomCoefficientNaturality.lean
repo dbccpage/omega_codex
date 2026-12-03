@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.HomCoefficientFunctor
+import NumberTheory.PadicHodge.IntegralComparison.HomCoefficientFunctor
 
 /-! # Hom Coefficient Naturality -/
 

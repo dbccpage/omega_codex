@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.MonotoneItineraries
+import Dynamics.EntropyCounterexample.MonotoneItineraries
 
 namespace OAI
 

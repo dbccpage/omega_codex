@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.FiniteHistoryPairLaw
+import NumberTheory.Jacobsthal.Probability.FiniteHistoryPairLaw
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenNodeProgram
-import computability.border_vnp.PackedFrozenVirtualMeasured
+import Computability.BorderVNP.PackedFrozenNodeProgram
+import Computability.BorderVNP.PackedFrozenVirtualMeasured
 
 /-! # The actual selected geometric stage emits the four chronological tape sections -/
 

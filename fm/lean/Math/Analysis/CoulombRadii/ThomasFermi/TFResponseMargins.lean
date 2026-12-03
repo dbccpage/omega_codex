@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.thomas_fermi.PatchResponse
+import Analysis.CoulombRadii.ThomasFermi.PatchResponse
 
 namespace OAI
 

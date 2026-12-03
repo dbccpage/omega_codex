@@ -1,4 +1,4 @@
-import mathematical_physics.critical_sk.Equilibrium
+import MathematicalPhysics.CriticalSK.Equilibrium
 
 namespace OAI
 

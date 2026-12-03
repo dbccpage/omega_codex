@@ -1,9 +1,9 @@
-import hierarchy.DescentDatedCandidateSheets
-import hierarchy.DescentResetOriginalZeroHaloPrice
-import hierarchy.DescentStemCoordinateBook
-import hierarchy.DescentResetNumberStem
-import hierarchy.DescentResetPrivateOriginal
-import hierarchy.DescentResetPublicWordLookup
+import Hierarchy.DescentDatedCandidateSheets
+import Hierarchy.DescentResetOriginalZeroHaloPrice
+import Hierarchy.DescentStemCoordinateBook
+import Hierarchy.DescentResetNumberStem
+import Hierarchy.DescentResetPrivateOriginal
+import Hierarchy.DescentResetPublicWordLookup
 
 namespace OAI
 /-! The original-number pages for stems, graph contacts, the public trunk and the private roots. -/

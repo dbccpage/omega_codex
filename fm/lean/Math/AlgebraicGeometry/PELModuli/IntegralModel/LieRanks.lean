@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral.LieEquations
-import algebraic_geometry.pel_moduli.integral_model.LieFiniteness
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.LieEquations
+import AlgebraicGeometry.PELModuli.IntegralModel.LieFiniteness
 
 /-! # Lie Ranks -/
 

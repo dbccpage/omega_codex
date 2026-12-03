@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.RoughSelbergDelange
-import number_theory.joint_dickman.arithmetic.RoughCoefficients
-import number_theory.joint_dickman.amplification.WeightedPowerExpansion
+import NumberTheory.JointDickman.Arithmetic.RoughSelbergDelange
+import NumberTheory.JointDickman.Arithmetic.RoughCoefficients
+import NumberTheory.JointDickman.Amplification.WeightedPowerExpansion
 
 namespace OAI
 

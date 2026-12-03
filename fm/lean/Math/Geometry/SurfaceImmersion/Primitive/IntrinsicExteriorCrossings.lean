@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.BoundaryJetCurvature
-import geometry.surface_immersion.primitive.BoundaryJetCrossings
+import Geometry.SurfaceImmersion.Geometry.BoundaryJetCurvature
+import Geometry.SurfaceImmersion.Primitive.BoundaryJetCrossings
 
 namespace OAI
 

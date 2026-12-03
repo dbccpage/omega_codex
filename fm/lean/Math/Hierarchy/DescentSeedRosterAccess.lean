@@ -1,4 +1,4 @@
-import hierarchy.DescentSeedInitialTable
+import Hierarchy.DescentSeedInitialTable
 
 namespace OAI
 /-! # Sizes and disjoint native ranges of all initial directories -/

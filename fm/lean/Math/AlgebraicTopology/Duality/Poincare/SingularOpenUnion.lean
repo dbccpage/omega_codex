@@ -1,7 +1,7 @@
-import topology.euclidean.IncreasingCover
-import topology.euclidean.FilteredCohomology
-import algebraic_topology.cohomology.singular.IncreasingCochains
-import algebraic_geometry.cycle_class.geometric.RelativeChainSupport
+import Topology.Euclidean.IncreasingCover
+import Topology.Euclidean.FilteredCohomology
+import AlgebraicTopology.Cohomology.Singular.IncreasingCochains
+import AlgebraicGeometry.CycleClass.Geometric.RelativeChainSupport
 import Mathlib.Algebra.Category.ModuleCat.FilteredColimits
 import Mathlib.CategoryTheory.Limits.Types.Filtered
 

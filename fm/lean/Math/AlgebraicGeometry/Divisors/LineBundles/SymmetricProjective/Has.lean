@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.symmetric_projective.Integral
-import algebraic_geometry.divisors.line_bundles.symmetric.RankOneProjective
-import algebraic_geometry.divisors.line_bundles.line_bundle.GenericClass
-import algebraic_geometry.divisors.line_bundles.integral.FiberFieldNaturality
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricProjective.Integral
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.RankOneProjective
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.GenericClass
+import AlgebraicGeometry.Divisors.LineBundles.Integral.FiberFieldNaturality
 
 /-! # Has -/
 

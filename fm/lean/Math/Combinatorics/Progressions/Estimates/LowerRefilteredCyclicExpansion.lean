@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CappedDistanceReconstruction
-import combinatorics.progressions.linear.SingleRefilteredKernel
+import Combinatorics.Progressions.Estimates.CappedDistanceReconstruction
+import Combinatorics.Progressions.Linear.SingleRefilteredKernel
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.ultrapower.UltraSaturation
-import analysis.kaplansky.ultrapower.PartialIsometry
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.Ultrapower.UltraSaturation
+import Analysis.Kaplansky.Ultrapower.PartialIsometry
 
 namespace OAI
 

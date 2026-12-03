@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.operators.LpOperatorExt
+import Analysis.IrrationalRotation.Operators.LpOperatorExt
 import Mathlib.MeasureTheory.Function.ContinuousMapDense
 
 namespace OAI

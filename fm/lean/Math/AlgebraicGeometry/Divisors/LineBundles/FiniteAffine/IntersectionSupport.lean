@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.finite_affine.DivisorComplement
-import algebraic_geometry.divisors.line_bundles.finite.ParentThomCoordinates
-import algebraic_geometry.cycle_class.thom.scheme_divisor.IntersectionPullback
-import algebraic_geometry.cycle_class.thom.ImageIntersectionTo
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.DivisorComplement
+import AlgebraicGeometry.Divisors.LineBundles.Finite.ParentThomCoordinates
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.IntersectionPullback
+import AlgebraicGeometry.CycleClass.Thom.ImageIntersectionTo
 
 /-! # Intersection Support -/
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.AtlasLinearizedMetric
-import geometry.surface_immersion.atlas.TensorPlaneWeight
+import Geometry.SurfaceImmersion.Correction.AtlasLinearizedMetric
+import Geometry.SurfaceImmersion.Atlas.TensorPlaneWeight
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.continuum_transition.LatticeBounds
+import Probability.ContinuumTransition.LatticeBounds
 
 namespace OAI
 

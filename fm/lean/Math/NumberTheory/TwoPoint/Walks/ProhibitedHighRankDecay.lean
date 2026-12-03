@@ -1,7 +1,7 @@
-import number_theory.two_point.walks.HighRankWeightedWords
-import number_theory.two_point.walks.ProhibitedTraceTerms
-import number_theory.two_point.bounds.SuppliedTupleWords
-import number_theory.two_point.walks.TupleLitOrigins
+import NumberTheory.TwoPoint.Walks.HighRankWeightedWords
+import NumberTheory.TwoPoint.Walks.ProhibitedTraceTerms
+import NumberTheory.TwoPoint.Bounds.SuppliedTupleWords
+import NumberTheory.TwoPoint.Walks.TupleLitOrigins
 
 namespace OAI
 

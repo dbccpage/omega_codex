@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.universal.HolomorphicTransport
-import representation_theory.theta.geometric.universal.DistinguishedRank
-import representation_theory.theta.geometric.reference.BallSigns
-import representation_theory.theta.geometric.family.HolomorphicBallPeriods
+import RepresentationTheory.Theta.Geometric.Universal.HolomorphicTransport
+import RepresentationTheory.Theta.Geometric.Universal.DistinguishedRank
+import RepresentationTheory.Theta.Geometric.Reference.BallSigns
+import RepresentationTheory.Theta.Geometric.Family.HolomorphicBallPeriods
 
 /-! # Ball Periods -/
 

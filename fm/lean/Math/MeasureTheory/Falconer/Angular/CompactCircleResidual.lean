@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.CircleStationaryPartition
-import measure_theory.falconer.angular.StationaryChartAmplitude
+import MeasureTheory.Falconer.Angular.CircleStationaryPartition
+import MeasureTheory.Falconer.Angular.StationaryChartAmplitude
 
 namespace OAI
 

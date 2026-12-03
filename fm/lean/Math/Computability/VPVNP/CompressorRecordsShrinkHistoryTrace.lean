@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordsSelectedFinish
-import computability.vpvnp.CompressorRecordsOrdinalFootprint
-import computability.vpvnp.RAMChoicePrefix
+import Computability.VPVNP.CompressorRecordsSelectedFinish
+import Computability.VPVNP.CompressorRecordsOrdinalFootprint
+import Computability.VPVNP.RAMChoicePrefix
 
 /-!
 # Linking the selected shrinking placement and role scans

@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.ContinuousInnerDerivations
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousInnerDerivations
 import Mathlib.Topology.Instances.Matrix
 
 /-! # Killing Determinant -/

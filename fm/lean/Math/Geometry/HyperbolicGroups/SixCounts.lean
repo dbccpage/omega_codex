@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.Concentration
-import geometry.hyperbolic_groups.Chernoff
+import Geometry.HyperbolicGroups.Concentration
+import Geometry.HyperbolicGroups.Chernoff
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.rotation_weights.ProjectionIdentity
+import Analysis.RotationWeights.ProjectionIdentity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.CompactPhasePartition
-import geometry.surface_immersion.atlas.SupportedWeightedSeminorm
-import geometry.immersion.closed_surface.ComplexPullback
+import Geometry.SurfaceImmersion.Atlas.CompactPhasePartition
+import Geometry.SurfaceImmersion.Atlas.SupportedWeightedSeminorm
+import Geometry.Immersion.ClosedSurface.ComplexPullback
 
 namespace OAI
 

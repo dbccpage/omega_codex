@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.ScaledSpectrum
-import analysis.biholder_transport.linear_algebra.ScaledQuadraticBoundEigenvalues
+import Analysis.BiholderTransport.LinearAlgebra.ScaledSpectrum
+import Analysis.BiholderTransport.LinearAlgebra.ScaledQuadraticBoundEigenvalues
 
 namespace OAI
 

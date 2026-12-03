@@ -1,4 +1,4 @@
-import probability.renewal.SumLaw
+import Probability.Renewal.SumLaw
 
 namespace OAI
 

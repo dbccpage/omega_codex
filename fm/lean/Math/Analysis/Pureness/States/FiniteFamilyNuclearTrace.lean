@@ -1,8 +1,8 @@
-import analysis.pureness.states.FiniteFamilySpatialExtension
-import analysis.pureness.states.FiniteFamilyTraceReduction
-import analysis.pureness.states.FiniteFamilyRegularized
-import analysis.pureness.states.RegularizedStateQuotientTrace
-import analysis.pureness.states.RegularizedStateTraceIdentification
+import Analysis.Pureness.States.FiniteFamilySpatialExtension
+import Analysis.Pureness.States.FiniteFamilyTraceReduction
+import Analysis.Pureness.States.FiniteFamilyRegularized
+import Analysis.Pureness.States.RegularizedStateQuotientTrace
+import Analysis.Pureness.States.RegularizedStateTraceIdentification
 
 namespace OAI
 noncomputable section

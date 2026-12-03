@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.ArithmeticCandidateRoots
-import number_theory.joint_dickman.probability.MaskedResidueModel
-import number_theory.joint_dickman.amplification.CandidateForcedEvent
+import NumberTheory.JointDickman.Amplification.ArithmeticCandidateRoots
+import NumberTheory.JointDickman.Probability.MaskedResidueModel
+import NumberTheory.JointDickman.Amplification.CandidateForcedEvent
 
 namespace OAI
 

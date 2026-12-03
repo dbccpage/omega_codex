@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionDigitBox
-import computability.near_square_root.PrecisionGridDigits
-import computability.near_square_root.SynchronizedCRTStream
+import Computability.NearSquareRoot.PrecisionDigitBox
+import Computability.NearSquareRoot.PrecisionGridDigits
+import Computability.NearSquareRoot.SynchronizedCRTStream
 
 /-! # Interpretation of the input records after the balanced CRT permutation -/
 

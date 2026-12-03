@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedPublicValues
-import hierarchy.DescentPublicTreeFields
+import Hierarchy.DescentDatedPublicValues
+import Hierarchy.DescentPublicTreeFields
 
 namespace OAI
 /-! # The fallback reader on the actual auxiliary and group/fine register sheet -/

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentFrequencySupport
-import number_theory.ostmann.construction.SupportedPivotTuples
+import NumberTheory.Ostmann.Construction.ConstituentFrequencySupport
+import NumberTheory.Ostmann.Construction.SupportedPivotTuples
 
 namespace OAI
 

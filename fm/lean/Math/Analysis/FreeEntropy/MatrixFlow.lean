@@ -1,4 +1,4 @@
-import analysis.free_entropy.GaussianFlow
+import Analysis.FreeEntropy.GaussianFlow
 
 namespace OAI
 

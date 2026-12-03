@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticContinuationSpatial
+import Probability.InvariantIsing.Magnetic.MagneticContinuationSpatial
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.PrincipalRealBeltrami
+import Analysis.CircleDomains.Rigidity.PrincipalRealBeltrami
 
 namespace OAI
 

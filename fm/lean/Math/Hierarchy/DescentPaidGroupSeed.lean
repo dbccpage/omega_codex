@@ -1,9 +1,9 @@
-import hierarchy.DescentSeedPaidCableStage
-import hierarchy.DescentSeedCableFieldSource
-import hierarchy.DescentSeedSignedFull
-import hierarchy.DescentCollectedPhase
-import hierarchy.DescentSeedAtomBudget
-import hierarchy.DescentStageAllWidths
+import Hierarchy.DescentSeedPaidCableStage
+import Hierarchy.DescentSeedCableFieldSource
+import Hierarchy.DescentSeedSignedFull
+import Hierarchy.DescentCollectedPhase
+import Hierarchy.DescentSeedAtomBudget
+import Hierarchy.DescentStageAllWidths
 
 namespace OAI
 /-! # The genuine paid ordinary epoch starts at the actual physical source -/

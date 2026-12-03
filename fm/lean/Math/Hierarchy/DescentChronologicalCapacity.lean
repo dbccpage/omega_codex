@@ -1,8 +1,8 @@
-import hierarchy.DescentPrivateShapeNumbers
-import hierarchy.DescentCensusResetRows
-import hierarchy.DescentOrderedReentry
-import hierarchy.DescentIssuedChronology
-import hierarchy.DescentStageAllWidths
+import Hierarchy.DescentPrivateShapeNumbers
+import Hierarchy.DescentCensusResetRows
+import Hierarchy.DescentOrderedReentry
+import Hierarchy.DescentIssuedChronology
+import Hierarchy.DescentStageAllWidths
 
 namespace OAI
 /-! # Branch-independent physical census extents for the chronological compiler -/

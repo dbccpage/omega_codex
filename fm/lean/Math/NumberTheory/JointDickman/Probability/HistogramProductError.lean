@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.HistogramAmplitudeBound
-import number_theory.joint_dickman.probability.ResidueProductError
+import NumberTheory.JointDickman.Probability.HistogramAmplitudeBound
+import NumberTheory.JointDickman.Probability.ResidueProductError
 
 namespace OAI
 

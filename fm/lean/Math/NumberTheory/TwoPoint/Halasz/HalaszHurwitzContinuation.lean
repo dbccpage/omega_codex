@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszHurwitzDifference
-import number_theory.two_point.short_intervals.MRTWeakHurwitzGrowth
+import NumberTheory.TwoPoint.Halasz.HalaszHurwitzDifference
+import NumberTheory.TwoPoint.ShortIntervals.MRTWeakHurwitzGrowth
 import Mathlib.Analysis.Analytic.Uniqueness
 import Mathlib.Analysis.Convex.Topology
 

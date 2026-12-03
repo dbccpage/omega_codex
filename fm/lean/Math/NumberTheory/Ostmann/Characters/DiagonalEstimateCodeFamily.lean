@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.DiagonalEstimateCopiedCodesCounts
-import number_theory.ostmann.characters.DiagonalEstimateScales
+import NumberTheory.Ostmann.Characters.DiagonalEstimateCopiedCodesCounts
+import NumberTheory.Ostmann.Characters.DiagonalEstimateScales
 
 namespace OAI
 

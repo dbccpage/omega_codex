@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LayoutNumeratorBounds
-import algorithms.subexponential_sat.sqrt_log.LayoutScaledMatrices
-import algorithms.subexponential_sat.sqrt_log.SpectralRank
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutNumeratorBounds
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutScaledMatrices
+import Algorithms.SubexponentialSAT.SqrtLog.SpectralRank
 
 namespace OAI.Algorithms
 

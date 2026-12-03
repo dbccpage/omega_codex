@@ -1,6 +1,6 @@
-import hierarchy.DescentDyadicSpan
-import hierarchy.DescentStaticWordCheap
-import hierarchy.DescentNativeBankLookup
+import Hierarchy.DescentDyadicSpan
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentNativeBankLookup
 
 namespace OAI
 /-! # Literal input pages of the primitive header control directory -/

@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.periodic.MooreBarrier
+import Analysis.PDE.Dirichlet.Periodic.MooreBarrier
 
 open Set Filter Module
 open scoped Topology Matrix.Norms.Elementwise ComplexOrder

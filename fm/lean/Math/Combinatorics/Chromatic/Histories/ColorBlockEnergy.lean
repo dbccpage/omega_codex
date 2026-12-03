@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.OrderedIndependentProduct
-import combinatorics.chromatic.walls.SquarefreeBlocks
+import Combinatorics.Chromatic.QuantumTorus.OrderedIndependentProduct
+import Combinatorics.Chromatic.Walls.SquarefreeBlocks
 
 namespace OAI
 

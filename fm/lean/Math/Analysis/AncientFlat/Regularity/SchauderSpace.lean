@@ -1,5 +1,5 @@
-import analysis.ancient_flat.regularity.SchauderJetTime
-import analysis.ancient_flat.regularity.SchauderLag
+import Analysis.AncientFlat.Regularity.SchauderJetTime
+import Analysis.AncientFlat.Regularity.SchauderLag
 
 namespace OAI
 noncomputable section

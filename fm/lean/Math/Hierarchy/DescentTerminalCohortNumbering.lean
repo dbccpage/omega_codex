@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMPortRanks
+import Hierarchy.ProtocolRAMPortRanks
 
 namespace OAI
 /-! # Consecutive indices of the positions with a given common home -/

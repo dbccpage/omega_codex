@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Homology.HomotopyCategory.HomComplex
 import Mathlib.CategoryTheory.Abelian.Projective.Extend
-import algebra.auslander_reiten.base_change.ScalarExtensionComplete
+import Algebra.AuslanderReiten.BaseChange.ScalarExtensionComplete
 
 namespace OAI
 

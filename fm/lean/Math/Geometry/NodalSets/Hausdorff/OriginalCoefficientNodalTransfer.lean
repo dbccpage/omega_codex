@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.OriginalCoefficientComparison
-import geometry.nodal_sets.spectral.TargetUniformProjection
+import Geometry.NodalSets.Coefficients.OriginalCoefficientComparison
+import Geometry.NodalSets.Spectral.TargetUniformProjection
 
 namespace OAI
 

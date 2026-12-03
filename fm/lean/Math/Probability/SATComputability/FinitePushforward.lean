@@ -1,5 +1,5 @@
-import probability.sat_computability.IncidentMasks
-import probability.sat_computability.PoissonCounts
+import Probability.SATComputability.IncidentMasks
+import Probability.SATComputability.PoissonCounts
 
 namespace OAI
 

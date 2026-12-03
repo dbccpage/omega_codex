@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.VectorCutoffDifferential
+import Analysis.HodgeTheory.Decomposition.VectorCutoffDifferential
 
 /-! # Pair Locality -/
 

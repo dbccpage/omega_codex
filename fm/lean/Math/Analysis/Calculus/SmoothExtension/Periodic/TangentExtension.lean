@@ -1,4 +1,4 @@
-import analysis.calculus.smooth_extension.periodic.TangentPeriodization
+import Analysis.Calculus.SmoothExtension.Periodic.TangentPeriodization
 
 noncomputable section
 open Set Filter Metric Module

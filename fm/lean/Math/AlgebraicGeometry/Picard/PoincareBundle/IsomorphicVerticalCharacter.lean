@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.IsomorphicVerticalDescent
-import algebraic_geometry.picard.poincare_bundle.IsomorphicKernelFrames
-import algebraic_geometry.picard.poincare_bundle.kernel_frame.Ext
+import AlgebraicGeometry.Picard.PoincareBundle.IsomorphicVerticalDescent
+import AlgebraicGeometry.Picard.PoincareBundle.IsomorphicKernelFrames
+import AlgebraicGeometry.Picard.PoincareBundle.KernelFrame.Ext
 
 /-! # Isomorphic Vertical Character -/
 

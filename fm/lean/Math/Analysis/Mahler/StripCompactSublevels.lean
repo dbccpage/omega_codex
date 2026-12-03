@@ -1,4 +1,4 @@
-import analysis.mahler.StripRankGeometry
+import Analysis.Mahler.StripRankGeometry
 import Mathlib.Topology.MetricSpace.ProperSpace.Lemmas
 
 namespace OAI

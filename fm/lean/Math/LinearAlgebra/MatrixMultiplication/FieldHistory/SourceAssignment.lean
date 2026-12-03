@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_history.Source
-import linear_algebra.matrix_multiplication.field_history.GroupedRecovery
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Source
+import LinearAlgebra.MatrixMultiplication.FieldHistory.GroupedRecovery
 
 namespace OAI
 

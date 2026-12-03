@@ -1,4 +1,4 @@
-import computability.rational_hitting.Compiler
+import Computability.RationalHitting.Compiler
 
 namespace OAI
 

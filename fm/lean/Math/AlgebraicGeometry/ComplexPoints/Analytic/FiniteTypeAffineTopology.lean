@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_points.analytic.ClosedImmersionPointTopology
-import algebraic_geometry.complex_points.analytic.GeneratingCoordinates
-import algebraic_geometry.complex_points.analytic.PolynomialEvaluation
+import AlgebraicGeometry.ComplexPoints.Analytic.ClosedImmersionPointTopology
+import AlgebraicGeometry.ComplexPoints.Analytic.GeneratingCoordinates
+import AlgebraicGeometry.ComplexPoints.Analytic.PolynomialEvaluation
 import Mathlib.RingTheory.FiniteType
 import Mathlib.Topology.Compactness.LocallyCompact
 

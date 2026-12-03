@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeSpectralRuns
+import Computability.NearSquareRoot.InterchangeSpectralRuns
 
 /-!
 # Building every comparison fibre from the field and suffix rulers

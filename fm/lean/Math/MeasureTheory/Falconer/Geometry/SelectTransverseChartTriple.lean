@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.AnchoredPairFailure
-import measure_theory.falconer.estimates.SelectBoundedCommonTriple
+import MeasureTheory.Falconer.Estimates.AnchoredPairFailure
+import MeasureTheory.Falconer.Estimates.SelectBoundedCommonTriple
 
 namespace OAI
 

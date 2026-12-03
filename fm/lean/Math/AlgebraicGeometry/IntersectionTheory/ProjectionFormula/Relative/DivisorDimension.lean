@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.DivisorDimension
-import algebraic_geometry.cycles.functoriality.FunctionFields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.DivisorDimension
+import AlgebraicGeometry.Cycles.Functoriality.FunctionFields
 
 /-! # Divisor Dimension -/
 

@@ -1,5 +1,5 @@
-import analysis.allen_cahn.PositiveJets
-import analysis.allen_cahn.JetCompactness
+import Analysis.AllenCahn.PositiveJets
+import Analysis.AllenCahn.JetCompactness
 
 namespace OAI
 

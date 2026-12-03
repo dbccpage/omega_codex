@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.PriorPerturbationVariance
-import probability.invariant_ising.fields.PriorTensorNamespace
+import Probability.InvariantIsing.Fields.PriorPerturbationVariance
+import Probability.InvariantIsing.Fields.PriorTensorNamespace
 
 namespace OAI
 

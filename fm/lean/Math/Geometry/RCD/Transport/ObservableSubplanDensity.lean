@@ -1,4 +1,4 @@
-import geometry.rcd.transport.ObservableSubplans
+import Geometry.RCD.Transport.ObservableSubplans
 import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
 
 namespace OAI

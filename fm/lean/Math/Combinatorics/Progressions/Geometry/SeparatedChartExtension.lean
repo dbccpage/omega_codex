@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.LipschitzExtensionAlongMap
+import Combinatorics.Progressions.Estimates.LipschitzExtensionAlongMap
 
 namespace OAI
 

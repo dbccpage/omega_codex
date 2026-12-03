@@ -1,5 +1,5 @@
-import geometry.rcd.metric.ComparisonModel
-import geometry.rcd.coordinates.RegularTangents
+import Geometry.RCD.Metric.ComparisonModel
+import Geometry.RCD.Coordinates.RegularTangents
 
 namespace OAI
 

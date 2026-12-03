@@ -1,6 +1,6 @@
-import hierarchy.DescentProfiledResetOperandPanels
-import hierarchy.DescentMatchedPanelTags
-import hierarchy.DescentNamedResetArchiveTags
+import Hierarchy.DescentProfiledResetOperandPanels
+import Hierarchy.DescentMatchedPanelTags
+import Hierarchy.DescentNamedResetArchiveTags
 
 namespace OAI
 /-! # All actual tagged operand pages on the registered successor memory -/

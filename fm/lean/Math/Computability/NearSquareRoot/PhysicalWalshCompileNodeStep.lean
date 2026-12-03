@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshCompileFrames
-import computability.near_square_root.PhysicalWalshCompileDispatchPlans
+import Computability.NearSquareRoot.PhysicalWalshCompileFrames
+import Computability.NearSquareRoot.PhysicalWalshCompileDispatchPlans
 
 /-! # The named successor of the recursive Walsh program -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.RegularFiberDomain
+import Analysis.AffineBernstein.RegularFiberDomain
 
 namespace OAI
 

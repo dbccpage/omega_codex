@@ -1,12 +1,12 @@
 import Mathlib.MeasureTheory.Measure.Prod
 import Mathlib.MeasureTheory.Constructions.Pi
-import probability.matroid_secretary.secretary.SourcePrefixLaw
-import probability.matroid_secretary.secretary.Precommit
-import probability.matroid_secretary.weights.FiniteWeightLawTheorems
-import probability.matroid_secretary.secretary.ConditionalLaw
-import probability.matroid_prophet.Main
-import probability.matroid_secretary.secretary.PrefixObservationModel
-import probability.matroid_secretary.secretary.ProbabilityModel
+import Probability.MatroidSecretary.Secretary.SourcePrefixLaw
+import Probability.MatroidSecretary.Secretary.Precommit
+import Probability.MatroidSecretary.Weights.FiniteWeightLawTheorems
+import Probability.MatroidSecretary.Secretary.ConditionalLaw
+import Probability.MatroidProphet.Main
+import Probability.MatroidSecretary.Secretary.PrefixObservationModel
+import Probability.MatroidSecretary.Secretary.ProbabilityModel
 
 namespace OAI
 

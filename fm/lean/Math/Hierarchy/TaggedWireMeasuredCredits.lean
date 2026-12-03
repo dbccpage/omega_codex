@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireRowCredit
-import hierarchy.ProbeNativePacketAmounts
+import Hierarchy.TaggedWireRowCredit
+import Hierarchy.ProbeNativePacketAmounts
 
 namespace OAI
 /-! # A true elected packet's contribution to a native credit destination -/

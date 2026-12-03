@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Integral.Prod
-import combinatorics.progressions.geometry.CompactBoxIntegral
+import Combinatorics.Progressions.Geometry.CompactBoxIntegral
 
 namespace OAI
 

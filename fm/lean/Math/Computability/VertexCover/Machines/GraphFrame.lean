@@ -1,10 +1,10 @@
 import Mathlib
-import computability.vertex_cover.machines.ListSearch
-import computability.vertex_cover.machines.ListFilter
-import computability.vertex_cover.machines.Codec
-import computability.vertex_cover.machines.FixedOps
-import computability.vertex_cover.machines.LCData
-import computability.vertex_cover.machines.DescriptorMath
+import Computability.VertexCover.Machines.ListSearch
+import Computability.VertexCover.Machines.ListFilter
+import Computability.VertexCover.Machines.Codec
+import Computability.VertexCover.Machines.FixedOps
+import Computability.VertexCover.Machines.LCData
+import Computability.VertexCover.Machines.DescriptorMath
 
 namespace OAI
 

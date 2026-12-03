@@ -1,6 +1,6 @@
-import geometry.rcd.transport.HarmonicOptimalPlanMean
-import geometry.rcd.coordinates.LocalPoissonRegularExtension
-import geometry.rcd.transport.CompressedFiniteUnique
+import Geometry.RCD.Transport.HarmonicOptimalPlanMean
+import Geometry.RCD.Coordinates.LocalPoissonRegularExtension
+import Geometry.RCD.Transport.CompressedFiniteUnique
 
 namespace OAI
 

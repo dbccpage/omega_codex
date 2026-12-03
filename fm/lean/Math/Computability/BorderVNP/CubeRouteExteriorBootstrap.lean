@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeScatterTransmissionHeader
+import Computability.BorderVNP.CubeScatterTransmissionHeader
 
 /-! # Starting the public schedule before its payload widths have been computed -/
 

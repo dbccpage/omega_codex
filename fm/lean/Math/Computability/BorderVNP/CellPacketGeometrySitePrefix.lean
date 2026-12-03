@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometrySiteOrder
+import Computability.BorderVNP.CellPacketGeometrySiteOrder
 
 /-! # Real record prefix after the public stable site sort
 

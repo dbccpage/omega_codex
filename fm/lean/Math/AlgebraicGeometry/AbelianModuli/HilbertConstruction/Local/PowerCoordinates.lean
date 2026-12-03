@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.FrameCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.Comparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.FrameCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.Comparison
 
 /-! # Power Coordinates -/
 

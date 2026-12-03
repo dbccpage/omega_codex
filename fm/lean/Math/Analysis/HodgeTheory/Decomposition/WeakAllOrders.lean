@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.WeakEquationLocalization
-import analysis.hodge_theory.decomposition.LocalAllOrders
-import analysis.hodge_theory.decomposition.SmoothChartForcing
+import Analysis.HodgeTheory.Decomposition.WeakEquationLocalization
+import Analysis.HodgeTheory.Decomposition.LocalAllOrders
+import Analysis.HodgeTheory.Decomposition.SmoothChartForcing
 
 /-! # Weak All Orders -/
 

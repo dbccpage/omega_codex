@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.RieszKernelBounds
+import NumberTheory.Jacobsthal.Probability.RieszKernelBounds
 
 namespace OAI
 

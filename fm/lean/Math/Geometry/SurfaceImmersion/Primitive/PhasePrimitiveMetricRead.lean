@@ -1,8 +1,8 @@
-import geometry.surface_immersion.atlas.AtlasSelfTensorRead
-import geometry.surface_immersion.geometry.InverseTensorPullback
-import geometry.surface_immersion.atlas.PhaseMetricRead
-import geometry.surface_immersion.geometry.LocalizedTensorPullbackBound
-import geometry.surface_immersion.atlas.AtlasTensorTransition
+import Geometry.SurfaceImmersion.Atlas.AtlasSelfTensorRead
+import Geometry.SurfaceImmersion.Geometry.InverseTensorPullback
+import Geometry.SurfaceImmersion.Atlas.PhaseMetricRead
+import Geometry.SurfaceImmersion.Geometry.LocalizedTensorPullbackBound
+import Geometry.SurfaceImmersion.Atlas.AtlasTensorTransition
 
 namespace OAI
 

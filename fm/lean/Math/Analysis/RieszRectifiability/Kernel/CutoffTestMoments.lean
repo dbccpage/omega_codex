@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.ShellHeightL1
-import analysis.riesz_rectifiability.kernel.CutoffEnergyIntegral
+import Analysis.RieszRectifiability.Kernel.ShellHeightL1
+import Analysis.RieszRectifiability.Kernel.CutoffEnergyIntegral
 
 namespace OAI
 

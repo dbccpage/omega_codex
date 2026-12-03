@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.GeometricBoundaryDepth
+import Analysis.LipschitzHilbert.Trees.GeometricBoundaryDepth
 
 namespace OAI
 

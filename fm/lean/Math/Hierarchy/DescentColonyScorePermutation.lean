@@ -1,4 +1,4 @@
-import hierarchy.DescentColonyScoreCore
+import Hierarchy.DescentColonyScoreCore
 
 namespace OAI
 /-! # The forward binary multiplier search gives the inverse load permutation -/

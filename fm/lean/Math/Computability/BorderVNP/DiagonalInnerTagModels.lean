@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalStageSavedTags
-import computability.border_vnp.DiagonalFlattenTagModels
+import Computability.BorderVNP.DiagonalStageSavedTags
+import Computability.BorderVNP.DiagonalFlattenTagModels
 
 /-! # All pointwise sparse observations on the selected normalized inner history -/
 

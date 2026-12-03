@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCalendarCandidateOnOriginalReports
-import computability.border_vnp.DiagonalCalendarHostWordsOnOriginalReports
-import computability.border_vnp.DiagonalCalendarHostReportAtCells
-import computability.border_vnp.DiagonalAttainedReportOperands
-import computability.border_vnp.DiagonalReturnedEntryPlacement
+import Computability.BorderVNP.DiagonalCalendarCandidateOnOriginalReports
+import Computability.BorderVNP.DiagonalCalendarHostWordsOnOriginalReports
+import Computability.BorderVNP.DiagonalCalendarHostReportAtCells
+import Computability.BorderVNP.DiagonalAttainedReportOperands
+import Computability.BorderVNP.DiagonalReturnedEntryPlacement
 
 /-! # The returned report memory on the original registered fields and teams -/
 

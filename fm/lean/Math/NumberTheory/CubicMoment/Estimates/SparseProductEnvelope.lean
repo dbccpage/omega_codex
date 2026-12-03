@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SparseStoppedBilinear
-import number_theory.cubic_moment.estimates.SparseEnvelopeWeights
+import NumberTheory.CubicMoment.Estimates.SparseStoppedBilinear
+import NumberTheory.CubicMoment.Estimates.SparseEnvelopeWeights
 
 namespace OAI
 

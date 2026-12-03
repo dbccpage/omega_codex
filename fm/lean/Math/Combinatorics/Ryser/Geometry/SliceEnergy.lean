@@ -1,4 +1,4 @@
-import combinatorics.ryser.geometry.ProjectionPair
+import Combinatorics.Ryser.Geometry.ProjectionPair
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Tactic.FieldSimp

@@ -14,15 +14,15 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.support.Cohomology
-import algebraic_topology.support.DerivedSectionsLocalization
-import algebraic_topology.support.SectionRestrictionCone
-import algebraic_topology.support.DerivedSectionsNaturality
-import algebraic_topology.support.FlasqueSections
-import algebra.homology.DerivedCategoryInjectiveHom
-import algebra.homology.HomComplexSingle
+import AlgebraicTopology.Support.Cohomology
+import AlgebraicTopology.Support.DerivedSectionsLocalization
+import AlgebraicTopology.Support.SectionRestrictionCone
+import AlgebraicTopology.Support.DerivedSectionsNaturality
+import AlgebraicTopology.Support.FlasqueSections
+import Algebra.Homology.DerivedCategoryInjectiveHom
+import Algebra.Homology.HomComplexSingle
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.Basic
-import algebra.homology.Notation
+import Algebra.Homology.Notation
 
 /-! # Cohomology Injective Model -/
 

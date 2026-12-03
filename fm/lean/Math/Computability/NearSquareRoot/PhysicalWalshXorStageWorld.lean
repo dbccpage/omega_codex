@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshXorGate
-import computability.near_square_root.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.PhysicalWalshXorGate
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
 
 /-! # The runtime instruction and data seen by the native XOR opcode
 

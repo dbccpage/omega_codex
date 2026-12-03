@@ -1,4 +1,4 @@
-import analysis.laughlin.exterior.Scaling
+import Analysis.Laughlin.Exterior.Scaling
 
 namespace OAI
 

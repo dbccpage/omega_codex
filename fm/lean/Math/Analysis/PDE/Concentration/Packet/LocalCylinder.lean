@@ -1,7 +1,7 @@
-import analysis.pde.concentration.packet.LocalComparison
-import analysis.pde.concentration.packet.LocalPropagation
-import analysis.pde.concentration.LocalEnergyCylinder
-import analysis.pde.concentration.packet.EnergyCylinder
+import Analysis.PDE.Concentration.Packet.LocalComparison
+import Analysis.PDE.Concentration.Packet.LocalPropagation
+import Analysis.PDE.Concentration.LocalEnergyCylinder
+import Analysis.PDE.Concentration.Packet.EnergyCylinder
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

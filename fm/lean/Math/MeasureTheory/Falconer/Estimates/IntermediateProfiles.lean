@@ -1,6 +1,6 @@
-import measure_theory.falconer.geometry.ProfileGrid
-import measure_theory.falconer.estimates.RegularizationScales
-import measure_theory.falconer.estimates.OccupiedClasses
+import MeasureTheory.Falconer.Geometry.ProfileGrid
+import MeasureTheory.Falconer.Estimates.RegularizationScales
+import MeasureTheory.Falconer.Estimates.OccupiedClasses
 
 namespace OAI
 

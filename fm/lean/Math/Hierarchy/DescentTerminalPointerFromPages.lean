@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPointerIssue
-import hierarchy.DescentTerminalPointerArchive
+import Hierarchy.DescentTerminalPointerIssue
+import Hierarchy.DescentTerminalPointerArchive
 
 namespace OAI
 /-! # One attained memory from the previous books to the genuine numbered scalar operands -/

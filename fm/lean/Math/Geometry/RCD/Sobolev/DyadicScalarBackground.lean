@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.DyadicBochnerMass
+import Geometry.RCD.Sobolev.DyadicBochnerMass
 
 namespace OAI
 

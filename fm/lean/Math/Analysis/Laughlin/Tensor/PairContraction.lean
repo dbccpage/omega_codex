@@ -1,5 +1,5 @@
-import analysis.laughlin.fock.Hamiltonian
-import analysis.laughlin.tensor.ExteriorIsometry
+import Analysis.Laughlin.Fock.Hamiltonian
+import Analysis.Laughlin.Tensor.ExteriorIsometry
 
 namespace OAI
 

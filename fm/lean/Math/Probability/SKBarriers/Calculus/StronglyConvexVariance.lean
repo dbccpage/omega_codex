@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.calculus.CubeMoments
-import probability.sk_barriers.calculus.CoordinateBounds
+import Probability.SKBarriers.Calculus.CubeMoments
+import Probability.SKBarriers.Calculus.CoordinateBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentResolverBudgetNumbers
-import hierarchy.DescentDatedOperandProgram
-import hierarchy.DescentArgumentPageWordTariff
+import Hierarchy.DescentResolverBudgetNumbers
+import Hierarchy.DescentDatedOperandProgram
+import Hierarchy.DescentArgumentPageWordTariff
 
 namespace OAI
 /-! # The original seven-column resolver at the density of its actual incoming words -/

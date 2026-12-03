@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.FrameProgram
+import Computability.MultitapeWeakETH.FrameProgram
 
 /-! # Soundness and zero-padding checks for the physical history reader -/
 

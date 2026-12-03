@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.machines.MachineSingleOrbitBridge
+import Computability.DirectedFeedback.Machines.MachineSingleOrbitBridge
 
 namespace OAI
 

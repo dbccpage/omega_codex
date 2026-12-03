@@ -1,5 +1,5 @@
-import hierarchy.DescentDonorSourceQuery
-import hierarchy.DescentStaticTablePages
+import Hierarchy.DescentDonorSourceQuery
+import Hierarchy.DescentStaticTablePages
 
 namespace OAI
 /-! # The literal short-key selection pages for return of a source incidence rank -/

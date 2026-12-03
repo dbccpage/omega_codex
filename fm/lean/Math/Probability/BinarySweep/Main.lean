@@ -1,7 +1,7 @@
 import Mathlib
-import probability.binary_sweep.Model
-import probability.binary_sweep.conditional.ConditionalSign
-import probability.binary_sweep.mixing.BinaryMixingBounds
+import Probability.BinarySweep.Model
+import Probability.BinarySweep.Conditional.ConditionalSign
+import Probability.BinarySweep.Mixing.BinaryMixingBounds
 
 namespace OAI
 

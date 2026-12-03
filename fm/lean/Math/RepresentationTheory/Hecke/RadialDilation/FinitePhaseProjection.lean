@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.FiniteBlockIntertwiner
-import representation_theory.hecke.radial_dilation.MatrixProjection
+import RepresentationTheory.Hecke.RadialDilation.FiniteBlockIntertwiner
+import RepresentationTheory.Hecke.RadialDilation.MatrixProjection
 
 /-! # Finite Phase Projection -/
 

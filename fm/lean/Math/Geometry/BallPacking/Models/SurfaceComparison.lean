@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.models.DisjointClocks
+import Geometry.BallPacking.Models.DisjointClocks
 
 namespace OAI
 

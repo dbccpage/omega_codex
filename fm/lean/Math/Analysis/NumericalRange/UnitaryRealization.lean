@@ -1,4 +1,4 @@
-import analysis.numerical_range.PulledDensity
+import Analysis.NumericalRange.PulledDensity
 
 namespace OAI
 

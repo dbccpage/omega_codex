@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ArithmeticPointTransport
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SpecialOrdinaryFrobenius
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ArithmeticPointTransport
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SpecialOrdinaryFrobenius
 
 /-! # Special Detection -/
 

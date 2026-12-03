@@ -1,4 +1,4 @@
-import geometry.hirsch.Propagation
+import Geometry.Hirsch.Propagation
 
 noncomputable section
 

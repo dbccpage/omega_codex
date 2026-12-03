@@ -1,6 +1,6 @@
-import measure_theory.falconer.recursion.PrefixPolicyGeometry
-import measure_theory.falconer.graphs.PrefixSuccessorEnergy
-import measure_theory.falconer.estimates.ActualDistanceEquation12
+import MeasureTheory.Falconer.Recursion.PrefixPolicyGeometry
+import MeasureTheory.Falconer.Graphs.PrefixSuccessorEnergy
+import MeasureTheory.Falconer.Estimates.ActualDistanceEquation12
 
 namespace OAI
 

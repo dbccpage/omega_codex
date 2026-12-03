@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.GroupedCharactersPrimitiveBound
-import number_theory.ostmann.supply.PrimePowerTransferBasic
+import NumberTheory.Ostmann.Supply.GroupedCharactersPrimitiveBound
+import NumberTheory.Ostmann.Supply.PrimePowerTransferBasic
 
 namespace OAI
 

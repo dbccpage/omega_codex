@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.Model
+import AlgebraicGeometry.Seshadri.Model
 
 namespace OAI
 

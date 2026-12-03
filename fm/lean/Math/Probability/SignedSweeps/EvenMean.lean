@@ -1,5 +1,5 @@
-import probability.signed_sweeps.EvenDensity
-import probability.signed_sweeps.WordTensorBasis
+import Probability.SignedSweeps.EvenDensity
+import Probability.SignedSweeps.WordTensorBasis
 
 namespace OAI
 

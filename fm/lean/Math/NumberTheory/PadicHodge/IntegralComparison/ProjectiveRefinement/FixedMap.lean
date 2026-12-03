@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective_refinement.Serre
-import number_theory.padic_hodge.integral_comparison.projective_refinement.DualCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveRefinement.Serre
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveRefinement.DualCoordinates
 
 /-! # Fixed Map -/
 

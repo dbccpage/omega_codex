@@ -1,4 +1,4 @@
-import information_theory.boolean_noise.LRegularity
+import InformationTheory.BooleanNoise.LRegularity
 
 namespace OAI
 

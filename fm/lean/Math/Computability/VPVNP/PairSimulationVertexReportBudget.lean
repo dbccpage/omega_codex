@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTraversalTraffic
-import computability.vpvnp.PairTraversalCost
-import computability.vpvnp.CursorBranchCommunication
+import Computability.VPVNP.PairTraversalTraffic
+import Computability.VPVNP.PairTraversalCost
+import Computability.VPVNP.CursorBranchCommunication
 
 /-!
 # Charging a final vertex's actual report against its transcript caps

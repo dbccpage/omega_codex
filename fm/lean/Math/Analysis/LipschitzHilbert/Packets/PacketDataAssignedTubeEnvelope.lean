@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedLinearEnvelope
-import analysis.lipschitz_hilbert.phase.SourcePhaseNorm
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedLinearEnvelope
+import Analysis.LipschitzHilbert.Phase.SourcePhaseNorm
 
 namespace OAI
 

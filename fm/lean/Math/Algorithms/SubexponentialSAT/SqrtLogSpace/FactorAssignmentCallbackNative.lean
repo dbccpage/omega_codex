@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.sqrt_log_space.FactorAssignmentCallback
-import algorithms.subexponential_sat.sqrt_log_space.FactorAssignmentBranches
-import algorithms.subexponential_sat.sqrt_log_space.FactorTableDenotation
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactorSpec
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactorJet
-import algorithms.subexponential_sat.sqrt_log.LeafProgramAssignmentConcrete
-import algorithms.subexponential_sat.sqrt_log_space.QueryJetSelected
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorAssignmentCallback
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorAssignmentBranches
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorTableDenotation
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactorSpec
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactorJet
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramAssignmentConcrete
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryJetSelected
 
 /-! Concrete physical inputs for the streamed factor callback. The source
 context is the actual q.ctx, and the dispatcher determines every selected row

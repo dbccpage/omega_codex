@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.geometric.DerivativePuncturedHomotopy
-import algebraic_geometry.cycle_class.geometric.RelativeHomotopy
-import algebraic_geometry.cycle_class.geometric.LocalHomology
-import algebraic_geometry.cycle_class.geometric.LocalExcision
-import algebraic_geometry.cycle_class.geometric.ComplexLinearPuncturedHomotopy
+import AlgebraicGeometry.CycleClass.Geometric.DerivativePuncturedHomotopy
+import AlgebraicGeometry.CycleClass.Geometric.RelativeHomotopy
+import AlgebraicGeometry.CycleClass.Geometric.LocalHomology
+import AlgebraicGeometry.CycleClass.Geometric.LocalExcision
+import AlgebraicGeometry.CycleClass.Geometric.ComplexLinearPuncturedHomotopy
 import Mathlib.LinearAlgebra.Matrix.ToLin
 
 /-! # Local Derivative Homology -/

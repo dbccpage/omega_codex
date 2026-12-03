@@ -4,8 +4,8 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Chris Birkbeck
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.FrameSections
-import algebraic_geometry.sheaf_cohomology.projective.OverGenerator
+import AlgebraicGeometry.SheafCohomology.Projective.FrameSections
+import AlgebraicGeometry.SheafCohomology.Projective.OverGenerator
 
 /-! # Open Frames -/
 

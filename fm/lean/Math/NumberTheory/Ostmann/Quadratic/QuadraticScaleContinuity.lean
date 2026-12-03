@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticPhaseContinuity
-import number_theory.ostmann.characters.SchwartzWeightVariation
+import NumberTheory.Ostmann.Quadratic.QuadraticPhaseContinuity
+import NumberTheory.Ostmann.Characters.SchwartzWeightVariation
 
 namespace OAI
 

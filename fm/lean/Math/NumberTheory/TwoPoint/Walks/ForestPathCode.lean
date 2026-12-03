@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.CanonicalForest
+import NumberTheory.TwoPoint.Walks.CanonicalForest
 
 namespace OAI
 

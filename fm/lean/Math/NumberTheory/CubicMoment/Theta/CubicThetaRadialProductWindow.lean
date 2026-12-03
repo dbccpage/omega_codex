@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialTypeIIntegral
-import number_theory.cubic_moment.estimates.TypeIProductWindow
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialTypeIIntegral
+import NumberTheory.CubicMoment.Estimates.TypeIProductWindow
 
 namespace OAI
 

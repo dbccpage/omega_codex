@@ -1,6 +1,6 @@
-import analysis.planar_packing.ResidualBase
-import analysis.planar_packing.DataTail
-import analysis.planar_packing.TableNorms
+import Analysis.PlanarPacking.ResidualBase
+import Analysis.PlanarPacking.DataTail
+import Analysis.PlanarPacking.TableNorms
 
 namespace OAI
 

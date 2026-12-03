@@ -1,11 +1,11 @@
-import category_theory.thomason.simplicial.FiniteRelativeRealizationLifting
-import category_theory.thomason.simplicial.KanBaseChangeExhaustion
-import category_theory.thomason.simplicial.SimplicialSpanFactorization
-import category_theory.thomason.simplicial.SkeletalWeakEquivalences
-import category_theory.thomason.simplicial.SubdivisionUnions
-import category_theory.thomason.transfer.HornAttachmentWeakEquivalences
-import category_theory.thomason.transfer.SimplicialRangeGluing
-import category_theory.thomason.transfer.ThomasonQuillenBridge
+import CategoryTheory.Thomason.Simplicial.FiniteRelativeRealizationLifting
+import CategoryTheory.Thomason.Simplicial.KanBaseChangeExhaustion
+import CategoryTheory.Thomason.Simplicial.SimplicialSpanFactorization
+import CategoryTheory.Thomason.Simplicial.SkeletalWeakEquivalences
+import CategoryTheory.Thomason.Simplicial.SubdivisionUnions
+import CategoryTheory.Thomason.Transfer.HornAttachmentWeakEquivalences
+import CategoryTheory.Thomason.Transfer.SimplicialRangeGluing
+import CategoryTheory.Thomason.Transfer.ThomasonQuillenBridge
 
 namespace OAI
 

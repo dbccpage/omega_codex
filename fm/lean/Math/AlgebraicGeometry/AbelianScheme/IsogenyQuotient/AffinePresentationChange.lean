@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.ConstantConormalNaturality
-import algebraic_geometry.abelian_moduli.reference_family.affine.PresentationRegularSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.ConstantConormalNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.PresentationRegularSections
 
 /-! # Affine Presentation Change -/
 

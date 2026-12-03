@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeScatterPacketPrepared
-import computability.border_vnp.CubeScatterSinglePrepared
-import computability.border_vnp.CubeISAOwnedSingleTape
+import Computability.BorderVNP.CubeScatterPacketPrepared
+import Computability.BorderVNP.CubeScatterSinglePrepared
+import Computability.BorderVNP.CubeISAOwnedSingleTape
 
 /-! # Private choices in the order of the native packet and singleton trials
 

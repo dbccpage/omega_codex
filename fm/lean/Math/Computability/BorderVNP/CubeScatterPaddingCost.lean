@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeScatterPaddingTail
-import computability.border_vnp.CubeScatterPadding
-import computability.border_vnp.CubeGroupLoad
+import Computability.BorderVNP.CubeScatterPaddingTail
+import Computability.BorderVNP.CubeScatterPadding
+import Computability.BorderVNP.CubeGroupLoad
 
 /-! # Charging the actual native padding tests to the owned groups
 

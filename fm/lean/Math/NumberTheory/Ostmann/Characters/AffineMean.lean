@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.AffineOperator
-import number_theory.ostmann.preliminaries.FiniteMean
+import NumberTheory.Ostmann.Characters.AffineOperator
+import NumberTheory.Ostmann.Preliminaries.FiniteMean
 
 namespace OAI
 

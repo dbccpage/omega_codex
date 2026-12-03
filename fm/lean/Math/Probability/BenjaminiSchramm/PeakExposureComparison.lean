@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.PeakUpperExposure
+import Probability.BenjaminiSchramm.PeakUpperExposure
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.BallArithmetic
-import algebraic_geometry.hodge_conjecture.hecke_cycles.real.CharacterNormalization
-import representation_theory.theta.adelic.DataTheta
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.BallArithmetic
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Real.CharacterNormalization
+import RepresentationTheory.Theta.Adelic.DataTheta
 
 /-! # Ball Character -/
 

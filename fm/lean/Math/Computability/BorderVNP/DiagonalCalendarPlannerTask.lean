@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarReportInventory
-import computability.border_vnp.DiagonalCalendarEarlyParameters
+import Computability.BorderVNP.DiagonalCalendarReportInventory
+import Computability.BorderVNP.DiagonalCalendarEarlyParameters
 
 /-! # The signed planner arena at the installed field calendar -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.SchemeDescentComparison
-import algebraic_geometry.pel_moduli.integral_model.prescribed.AbelianSchemeDescentComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.SchemeDescentComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.Prescribed.AbelianSchemeDescentComparison
 
 /-! # Pair -/
 

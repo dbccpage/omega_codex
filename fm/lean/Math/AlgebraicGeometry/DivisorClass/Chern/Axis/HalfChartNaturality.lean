@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.axis.HalfChains
-import algebraic_geometry.divisor_class.chern.axis.ZeroEquator
+import AlgebraicGeometry.DivisorClass.Chern.Axis.HalfChains
+import AlgebraicGeometry.DivisorClass.Chern.Axis.ZeroEquator
 
 /-! # Half Chart Naturality -/
 

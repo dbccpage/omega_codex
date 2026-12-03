@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.EndomorphismUnits
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.PointGroups
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.TorsionDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EndomorphismUnits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.PointGroups
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.TorsionDetection
 import Mathlib.GroupTheory.Index
 
 /-! # Unit Subgroup -/

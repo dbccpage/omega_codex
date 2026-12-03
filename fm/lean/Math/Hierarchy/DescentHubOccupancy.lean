@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedVenueOrdinals
-import hierarchy.DescentNextCoordinates
-import hierarchy.DescentPackMass
+import Hierarchy.DescentPackedVenueOrdinals
+import Hierarchy.DescentNextCoordinates
+import Hierarchy.DescentPackMass
 
 namespace OAI
 /-! # Every allocated external hub row has a real occurrence in each new block -/

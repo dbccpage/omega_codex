@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.lattices.NilpotentLatticeLinearAction
-import group_theory.polycyclic_recognition.lattices.LatticeAutomorphismUnipotent
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentLatticeLinearAction
+import GroupTheory.PolycyclicRecognition.Lattices.LatticeAutomorphismUnipotent
 import Mathlib.GroupTheory.GroupAction.ConjAct
 
 namespace OAI

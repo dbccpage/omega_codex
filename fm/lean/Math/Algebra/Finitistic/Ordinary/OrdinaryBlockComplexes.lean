@@ -1,6 +1,6 @@
-import algebra.finitistic.ordinary.OrdinaryBlockModules
-import algebra.finitistic.ordinary.OrdinaryProductSplitting
-import algebra.finitistic.ordinary.OrdinaryOffDiagonalObjects
+import Algebra.Finitistic.Ordinary.OrdinaryBlockModules
+import Algebra.Finitistic.Ordinary.OrdinaryProductSplitting
+import Algebra.Finitistic.Ordinary.OrdinaryOffDiagonalObjects
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FiniteGroupCorrection
-import analysis.kadison_kastler.ClosedUnitaryApproximation
+import Analysis.KadisonKastler.FiniteGroupCorrection
+import Analysis.KadisonKastler.ClosedUnitaryApproximation
 
 namespace OAI
 

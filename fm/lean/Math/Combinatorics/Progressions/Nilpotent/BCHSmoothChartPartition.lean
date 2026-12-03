@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AmbientImageExtension
-import combinatorics.progressions.estimates.NormalizedCutoffs
-import combinatorics.progressions.nilpotent.BCHQuotientLocalIsometry
+import Combinatorics.Progressions.Estimates.AmbientImageExtension
+import Combinatorics.Progressions.Estimates.NormalizedCutoffs
+import Combinatorics.Progressions.Nilpotent.BCHQuotientLocalIsometry
 
 namespace OAI
 

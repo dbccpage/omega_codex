@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.Cylinder
+import NumberTheory.OrdinaryCorrelations.HighTrace.Cylinder
 
 namespace OAI
 

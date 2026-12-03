@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.DifferenceAxisTransport
-import representation_theory.theta.geometric.DescendedDifferenceBundle
+import RepresentationTheory.Theta.Geometric.DifferenceAxisTransport
+import RepresentationTheory.Theta.Geometric.DescendedDifferenceBundle
 
 /-! # Difference Descent Axis Frame -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISARowAccumSubtotals
+import Computability.BorderVNP.CubeISARowAccumSubtotals
 
 /-! # The ordered packet and singleton streams of a declaration row
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceSelectedGram
-import analysis.lipschitz_hilbert.packets.AnalyzingCoefficients
+import Analysis.LipschitzHilbert.Trees.SourceSelectedGram
+import Analysis.LipschitzHilbert.Packets.AnalyzingCoefficients
 
 namespace OAI
 

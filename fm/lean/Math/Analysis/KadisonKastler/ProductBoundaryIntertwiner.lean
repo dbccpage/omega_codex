@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MeasurableProductCocycle
-import analysis.kadison_kastler.MeasurableBoundaryIntertwiner
+import Analysis.KadisonKastler.MeasurableProductCocycle
+import Analysis.KadisonKastler.MeasurableBoundaryIntertwiner
 
 namespace OAI
 

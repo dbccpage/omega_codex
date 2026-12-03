@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.SourceRefinedCell
+import NumberTheory.Jacobsthal.Partitions.SourceRefinedCell
 
 namespace OAI
 

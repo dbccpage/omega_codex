@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialSequenceExtension
-import mathematical_physics.defocusing_nls.profile.RadialShootingCanonicalSelection
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSequenceExtension
+import MathematicalPhysics.DefocusingNLS.Profile.RadialShootingCanonicalSelection
 
 namespace OAI
 

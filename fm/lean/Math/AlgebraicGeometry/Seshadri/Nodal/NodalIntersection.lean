@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.jets.FormalAdic
+import AlgebraicGeometry.Seshadri.Jets.FormalAdic
 
 namespace OAI
 

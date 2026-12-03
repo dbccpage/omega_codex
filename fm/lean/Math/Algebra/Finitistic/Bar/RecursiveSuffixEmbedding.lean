@@ -1,6 +1,6 @@
-import algebra.finitistic.bar.SuffixNaturality
-import algebra.finitistic.bar.BarCoordinateNaturality
-import algebra.finitistic.bar.ModuleMultibarCoordinates
+import Algebra.Finitistic.Bar.SuffixNaturality
+import Algebra.Finitistic.Bar.BarCoordinateNaturality
+import Algebra.Finitistic.Bar.ModuleMultibarCoordinates
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits TensorProduct TrivSqZeroExt

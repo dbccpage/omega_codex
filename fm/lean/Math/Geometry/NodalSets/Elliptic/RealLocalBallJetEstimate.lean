@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealCutoffBallIntegrals
-import geometry.nodal_sets.elliptic.RealLocalInteriorJetEstimate
+import Geometry.NodalSets.Elliptic.RealCutoffBallIntegrals
+import Geometry.NodalSets.Elliptic.RealLocalInteriorJetEstimate
 
 namespace OAI
 

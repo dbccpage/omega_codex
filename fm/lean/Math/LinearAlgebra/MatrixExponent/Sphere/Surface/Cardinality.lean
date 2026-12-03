@@ -1,8 +1,8 @@
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Tactic.GCongr
-import linear_algebra.matrix_exponent.sphere.surface.Remnants
-import linear_algebra.matrix_exponent.sphere.private.Install
-import linear_algebra.matrix_exponent.sphere.install.Owners
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Remnants
+import LinearAlgebra.MatrixExponent.Sphere.Private.Install
+import LinearAlgebra.MatrixExponent.Sphere.Install.Owners
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.FieldTheory.Finite.Basic
 

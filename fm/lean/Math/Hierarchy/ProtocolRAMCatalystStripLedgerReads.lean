@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCatalystStripStoredOwners
-import hierarchy.ProtocolRAMCatalystDatedPorts
+import Hierarchy.ProtocolRAMCatalystStripStoredOwners
+import Hierarchy.ProtocolRAMCatalystDatedPorts
 
 namespace OAI
 /-! # Both physical ownership lookups on the actual chronological ledger -/

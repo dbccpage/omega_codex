@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.cook_levin.TM2Response
+import Combinatorics.KMedian.CookLevin.TM2Response
 
 namespace OAI
 

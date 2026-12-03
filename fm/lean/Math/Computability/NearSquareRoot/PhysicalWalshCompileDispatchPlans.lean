@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshCompileDispatch
-import computability.near_square_root.PhysicalWalshCompileXorPacket
-import computability.near_square_root.PhysicalWalshCompileFamily
+import Computability.NearSquareRoot.PhysicalWalshCompileDispatch
+import Computability.NearSquareRoot.PhysicalWalshCompileXorPacket
+import Computability.NearSquareRoot.PhysicalWalshCompileFamily
 
 /-! # Emitting the normalized Walsh successor kernel on its reached lanes -/
 

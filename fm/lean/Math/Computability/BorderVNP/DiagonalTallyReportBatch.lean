@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyReportCell
+import Computability.BorderVNP.DiagonalTallyReportCell
 
 /-! # Complete native report preparation over the true owned-cell array -/
 

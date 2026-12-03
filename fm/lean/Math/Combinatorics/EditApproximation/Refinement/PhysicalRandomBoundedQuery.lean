@@ -1,8 +1,8 @@
-import combinatorics.edit_approximation.refinement.PhysicalRandomGlobalQuery
-import combinatorics.edit_approximation.refinement.PhysicalRandomRequestBounds
-import combinatorics.edit_approximation.refinement.PhysicalBoundedQuery
-import combinatorics.edit_approximation.geometry.SourceRankedRestriction
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalRandomGlobalQuery
+import Combinatorics.EditApproximation.Refinement.PhysicalRandomRequestBounds
+import Combinatorics.EditApproximation.Refinement.PhysicalBoundedQuery
+import Combinatorics.EditApproximation.Geometry.SourceRankedRestriction
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

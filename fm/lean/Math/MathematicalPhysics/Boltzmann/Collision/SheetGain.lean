@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.collision.CarlemanOperator
-import mathematical_physics.boltzmann.collision.GaussianEstimates
-import mathematical_physics.boltzmann.collision.WeightAlgebra
-import mathematical_physics.boltzmann.jets.GeometricSlice
+import MathematicalPhysics.Boltzmann.Collision.CarlemanOperator
+import MathematicalPhysics.Boltzmann.Collision.GaussianEstimates
+import MathematicalPhysics.Boltzmann.Collision.WeightAlgebra
+import MathematicalPhysics.Boltzmann.Jets.GeometricSlice
 import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 
 namespace OAI

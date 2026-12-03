@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.OuterTightness
+import MathematicalPhysics.Boltzmann.Branching.OuterTightness
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.cubic_gram.GramPoisson
+import NumberTheory.CubicGram.GramPoisson
 
 namespace OAI
 

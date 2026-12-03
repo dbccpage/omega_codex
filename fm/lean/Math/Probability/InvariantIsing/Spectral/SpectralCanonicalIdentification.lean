@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.SpectralCanonicalSymbols
-import probability.invariant_ising.fields.CanonicalRootReconstruction
+import Probability.InvariantIsing.Spectral.SpectralCanonicalSymbols
+import Probability.InvariantIsing.Fields.CanonicalRootReconstruction
 
 namespace OAI
 

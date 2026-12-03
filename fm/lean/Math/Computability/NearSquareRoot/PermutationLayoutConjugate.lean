@@ -1,6 +1,6 @@
-import computability.near_square_root.PermutationLayoutDirectory
-import computability.near_square_root.PermutationLayoutMask
-import computability.near_square_root.CRTPositionProgramNative
+import Computability.NearSquareRoot.PermutationLayoutDirectory
+import Computability.NearSquareRoot.PermutationLayoutMask
+import Computability.NearSquareRoot.CRTPositionProgramNative
 
 /-! # Natural-address action of the conjugated prepared sparse XOR -/
 

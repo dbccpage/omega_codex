@@ -1,4 +1,4 @@
-import computability.vpvnp.PairShrinkHiddenSegment
+import Computability.VPVNP.PairShrinkHiddenSegment
 
 /-! # Header and field execution in the hosted hidden segment -/
 

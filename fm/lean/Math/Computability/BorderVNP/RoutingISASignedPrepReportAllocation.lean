@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISASignedPrepReports
-import computability.border_vnp.DiagonalTallyAllocatedInputsTape
-import computability.border_vnp.DiagonalTallyAllocatedCellSource
+import Computability.BorderVNP.RoutingISASignedPrepReports
+import Computability.BorderVNP.DiagonalTallyAllocatedInputsTape
+import Computability.BorderVNP.DiagonalTallyAllocatedCellSource
 
 /-! # Native report returns from the original physical allocation -/
 

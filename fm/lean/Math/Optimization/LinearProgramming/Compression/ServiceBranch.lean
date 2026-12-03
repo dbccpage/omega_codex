@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.ServiceProgram
-import optimization.linear_programming.compression.ServiceDecision
-import optimization.linear_programming.compression.ServiceResources
-import optimization.linear_programming.compression.ServiceReturn
+import Optimization.LinearProgramming.Compression.ServiceProgram
+import Optimization.LinearProgramming.Compression.ServiceDecision
+import Optimization.LinearProgramming.Compression.ServiceResources
+import Optimization.LinearProgramming.Compression.ServiceReturn
 
 /-! The real return-tag branch, the public success encoder and the sorted insertion
 share one compiled ROM. A restart retains the newly copied row for the next request. -/

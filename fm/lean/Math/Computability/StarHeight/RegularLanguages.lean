@@ -1,4 +1,4 @@
-import computability.star_height.UsableCopies
+import Computability.StarHeight.UsableCopies
 
 namespace OAI
 

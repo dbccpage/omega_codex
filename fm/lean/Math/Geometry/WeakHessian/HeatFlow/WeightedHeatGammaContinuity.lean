@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.TripleTimeContinuity
-import geometry.weak_hessian.local_bounds.GammaRepresentativePairing
+import Geometry.WeakHessian.LocalBounds.TripleTimeContinuity
+import Geometry.WeakHessian.LocalBounds.GammaRepresentativePairing
 
 namespace OAI
 

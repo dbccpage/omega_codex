@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszCollisionPartition
+import NumberTheory.TwoPoint.Halasz.HalaszCollisionPartition
 
 namespace OAI
 

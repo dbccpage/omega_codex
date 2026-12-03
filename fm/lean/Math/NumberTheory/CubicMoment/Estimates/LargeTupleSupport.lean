@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LargeTuplePartition
-import number_theory.cubic_moment.estimates.SemiprimeRange
+import NumberTheory.CubicMoment.Estimates.LargeTuplePartition
+import NumberTheory.CubicMoment.Estimates.SemiprimeRange
 
 namespace OAI
 

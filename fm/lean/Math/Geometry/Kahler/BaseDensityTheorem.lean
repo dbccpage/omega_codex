@@ -1,4 +1,4 @@
-import geometry.kahler.BaseDensityThreshold
+import Geometry.Kahler.BaseDensityThreshold
 
 namespace OAI
 

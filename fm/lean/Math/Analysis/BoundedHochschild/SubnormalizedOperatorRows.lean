@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.OperatorRowAverages
+import Analysis.BoundedHochschild.OperatorRowAverages
 
 namespace OAI
 

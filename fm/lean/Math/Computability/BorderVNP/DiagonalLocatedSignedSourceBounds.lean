@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalLocatedSignedGrid
+import Computability.BorderVNP.DiagonalLocatedSignedGrid
 
 /-! # The actual original block and retained program fit the short frozen history words -/
 

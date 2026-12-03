@@ -1,4 +1,4 @@
-import geometry.rcd.transport.OptimalGeodesicLengths
+import Geometry.RCD.Transport.OptimalGeodesicLengths
 
 namespace OAI
 

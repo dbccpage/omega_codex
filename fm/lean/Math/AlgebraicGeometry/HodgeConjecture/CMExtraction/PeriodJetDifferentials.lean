@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.NumberCoefficients
-import algebraic_geometry.hodge_conjecture.cm_extraction.PeriodJet
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.NumberCoefficients
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PeriodJet
 
 /-! # Period Jet Differentials -/
 

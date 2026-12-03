@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMStripNativeIDs
-import hierarchy.ProtocolRAMBoughtCatalogueSupport
+import Hierarchy.ProtocolRAMStripNativeIDs
+import Hierarchy.ProtocolRAMBoughtCatalogueSupport
 
 namespace OAI
 /-! # A genuine repair use keeps the global ordinal of its original purchase -/

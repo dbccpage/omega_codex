@@ -1,15 +1,15 @@
-import analysis.mutually_unbiased.gram_assembly.Block5Reindex0
-import analysis.mutually_unbiased.gram_assembly.Block5Reindex1
-import analysis.mutually_unbiased.gram_assembly.Block5Reindex2
-import analysis.mutually_unbiased.gram_assembly.Block5Reindex3
-import analysis.mutually_unbiased.gram_assembly.Block5Reindex4
-import analysis.mutually_unbiased.gram_assembly.Block5Reindex5
-import analysis.mutually_unbiased.gram_assembly.Block5Reindex6
-import analysis.mutually_unbiased.gram_assembly.Block5Reindex7
-import analysis.mutually_unbiased.gram_assembly.Block5Reindex8
-import analysis.mutually_unbiased.gram_assembly.Block5Reindex9
-import analysis.mutually_unbiased.gram_assembly.Block5Reindex10
-import analysis.mutually_unbiased.gram_assembly.Block5Reindex11
+import Analysis.MutuallyUnbiased.GramAssembly.Block5Reindex0
+import Analysis.MutuallyUnbiased.GramAssembly.Block5Reindex1
+import Analysis.MutuallyUnbiased.GramAssembly.Block5Reindex2
+import Analysis.MutuallyUnbiased.GramAssembly.Block5Reindex3
+import Analysis.MutuallyUnbiased.GramAssembly.Block5Reindex4
+import Analysis.MutuallyUnbiased.GramAssembly.Block5Reindex5
+import Analysis.MutuallyUnbiased.GramAssembly.Block5Reindex6
+import Analysis.MutuallyUnbiased.GramAssembly.Block5Reindex7
+import Analysis.MutuallyUnbiased.GramAssembly.Block5Reindex8
+import Analysis.MutuallyUnbiased.GramAssembly.Block5Reindex9
+import Analysis.MutuallyUnbiased.GramAssembly.Block5Reindex10
+import Analysis.MutuallyUnbiased.GramAssembly.Block5Reindex11
 
 namespace OAI
 

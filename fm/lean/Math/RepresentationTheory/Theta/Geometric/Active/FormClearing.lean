@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.InverseCentralFormPowers
-import algebraic_geometry.abelian_scheme.tate_comparison.CentralConvolution
+import RepresentationTheory.Theta.Geometric.InverseCentralFormPowers
+import AlgebraicGeometry.AbelianScheme.TateComparison.CentralConvolution
 
 /-! # Form Clearing -/
 

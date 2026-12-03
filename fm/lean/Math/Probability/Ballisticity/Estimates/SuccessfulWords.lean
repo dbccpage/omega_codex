@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.TupleEndpoint
+import Probability.Ballisticity.Estimates.TupleEndpoint
 
 namespace OAI
 

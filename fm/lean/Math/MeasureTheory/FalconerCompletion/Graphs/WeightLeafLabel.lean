@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.IntervalRamp
+import MeasureTheory.FalconerCompletion.Graphs.IntervalRamp
 
 namespace OAI
 

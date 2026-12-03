@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.PrimeSubsetSieve
+import NumberTheory.Ostmann.Supply.PrimeSubsetSieve
 
 namespace OAI
 

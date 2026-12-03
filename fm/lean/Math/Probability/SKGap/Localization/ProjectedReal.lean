@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.localization.IntegralAbsSet
-import probability.sk_gap.brownian.PathBiasBase
-import probability.sk_gap.localization.Conjugation
+import Probability.SKGap.Localization.IntegralAbsSet
+import Probability.SKGap.Brownian.PathBiasBase
+import Probability.SKGap.Localization.Conjugation
 
 namespace OAI
 

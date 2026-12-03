@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.AmplifiedRepeatScalesBasic
-import number_theory.ostmann.quadratic_center.KernelCoefficient
+import NumberTheory.Ostmann.QuadraticCenter.AmplifiedRepeatScalesBasic
+import NumberTheory.Ostmann.QuadraticCenter.KernelCoefficient
 
 namespace OAI
 

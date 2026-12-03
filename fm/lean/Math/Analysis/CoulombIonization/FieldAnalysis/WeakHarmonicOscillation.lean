@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.WeakHarmonicMean
-import analysis.coulomb_ionization.localization.PacketScaleControl
+import Analysis.CoulombIonization.FieldAnalysis.WeakHarmonicMean
+import Analysis.CoulombIonization.Localization.PacketScaleControl
 
 namespace OAI
 

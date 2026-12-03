@@ -1,5 +1,5 @@
-import geometry.complex_ball.RealQuadratic
-import geometry.complex_ball.ArithmeticQuotientBoostBall
+import Geometry.ComplexBall.RealQuadratic
+import Geometry.ComplexBall.ArithmeticQuotientBoostBall
 
 /-! # Real Points -/
 

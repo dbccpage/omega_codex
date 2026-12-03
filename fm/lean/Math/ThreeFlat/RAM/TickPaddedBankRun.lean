@@ -1,4 +1,4 @@
-import three_flat.ram.TickPaddedROM
+import ThreeFlat.RAM.TickPaddedROM
 
 namespace OAI
 /-! # Physical effect of the linked padding and shared library bank -/

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_value.gaussian.BrownianCoordinates
-import probability.sk_value.equations.AestronglyMeasurableInitialMax
-import probability.sk_value.equations.GradientStripCore
+import Probability.SKValue.Gaussian.BrownianCoordinates
+import Probability.SKValue.Equations.AestronglyMeasurableInitialMax
+import Probability.SKValue.Equations.GradientStripCore
 
 namespace OAI
 

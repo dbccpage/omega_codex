@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CountingTerminalSchedule
-import combinatorics.contingency_tables.counting.CountingScheduleSizes
+import Combinatorics.ContingencyTables.Counting.CountingTerminalSchedule
+import Combinatorics.ContingencyTables.Counting.CountingScheduleSizes
 
 namespace OAI
 

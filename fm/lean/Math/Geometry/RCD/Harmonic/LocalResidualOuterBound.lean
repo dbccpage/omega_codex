@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.UniformResidualOuterBound
-import geometry.rcd.coordinates.BoundedSplittingCoordinates
+import Geometry.RCD.Harmonic.UniformResidualOuterBound
+import Geometry.RCD.Coordinates.BoundedSplittingCoordinates
 
 namespace OAI
 

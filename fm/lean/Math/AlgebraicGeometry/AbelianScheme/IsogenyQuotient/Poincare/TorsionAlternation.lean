@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SymmetricKernelAlternation
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.LineDescent
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SymmetricKernelAlternation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.LineDescent
 
 /-! # Torsion Alternation -/
 

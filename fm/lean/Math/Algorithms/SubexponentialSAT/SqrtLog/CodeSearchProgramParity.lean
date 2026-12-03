@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.CodeSearchProgramKernel
-import algorithms.subexponential_sat.sqrt_log.WalshExistenceParity
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.CodeSearchProgramKernel
+import Algorithms.SubexponentialSAT.SqrtLog.WalshExistenceParity
 
 namespace OAI.Algorithms
 

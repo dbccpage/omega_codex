@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshGrouped
-import computability.near_square_root.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.PhysicalWalshGrouped
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
 
 /-! # Fixed commands on the boundary of the grouped Walsh sweep
 

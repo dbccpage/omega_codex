@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.SourceRichPoints
-import number_theory.jacobsthal.estimates.SourceRichSetContradiction
+import NumberTheory.Jacobsthal.Estimates.SourceRichPoints
+import NumberTheory.Jacobsthal.Estimates.SourceRichSetContradiction
 
 namespace OAI
 

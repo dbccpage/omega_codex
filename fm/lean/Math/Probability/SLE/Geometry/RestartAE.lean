@@ -1,4 +1,4 @@
-import probability.sle.geometry.RandomRestartEvents
+import Probability.SLE.Geometry.RandomRestartEvents
 
 namespace OAI
 

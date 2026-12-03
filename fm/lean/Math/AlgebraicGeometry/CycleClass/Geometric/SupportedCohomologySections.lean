@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.SheafGluing
-import algebraic_geometry.cycle_class.geometric.SupportStalkVanishes
+import AlgebraicTopology.Cohomology.Singular.SheafGluing
+import AlgebraicGeometry.CycleClass.Geometric.SupportStalkVanishes
 
 /-! # Supported Cohomology Sections -/
 

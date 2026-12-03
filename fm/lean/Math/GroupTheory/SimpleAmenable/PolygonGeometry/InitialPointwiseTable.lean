@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.FinitelyManyTranslationRelations
-import group_theory.simple_amenable.central_covers.GenuineFiniteGeneration
-import group_theory.simple_amenable.polygon_geometry.CanonicalSectors
-import group_theory.simple_amenable.configurations.PointwisePolygonTables
+import GroupTheory.SimpleAmenable.CentralCovers.FinitelyManyTranslationRelations
+import GroupTheory.SimpleAmenable.CentralCovers.GenuineFiniteGeneration
+import GroupTheory.SimpleAmenable.PolygonGeometry.CanonicalSectors
+import GroupTheory.SimpleAmenable.Configurations.PointwisePolygonTables
 
 namespace OAI
 

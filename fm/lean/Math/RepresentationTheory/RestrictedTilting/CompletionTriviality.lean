@@ -1,4 +1,4 @@
-import representation_theory.restricted_tilting.AdicJets
+import RepresentationTheory.RestrictedTilting.AdicJets
 
 namespace OAI
 

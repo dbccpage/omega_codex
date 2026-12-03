@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.open.AffineChartBase
-import algebraic_geometry.divisors.line_bundles.deformation.MapInjective
+import AlgebraicGeometry.Divisors.LineBundles.Open.AffineChartBase
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.MapInjective
 
 /-! # Deformation Diagram -/
 

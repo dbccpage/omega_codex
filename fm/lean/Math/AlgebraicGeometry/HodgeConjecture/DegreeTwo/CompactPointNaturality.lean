@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.CompactPointNormalization
-import algebraic_topology.duality.poincare.CompactSupportHomeomorph
-import algebraic_geometry.cycle_class.geometric.ComplexLocalPurityNaturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactPointNormalization
+import AlgebraicTopology.Duality.Poincare.CompactSupportHomeomorph
+import AlgebraicGeometry.CycleClass.Geometric.ComplexLocalPurityNaturality
 
 /-! # Compact Point Naturality -/
 

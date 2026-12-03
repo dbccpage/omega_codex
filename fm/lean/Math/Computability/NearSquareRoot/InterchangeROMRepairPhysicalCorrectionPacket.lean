@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalCorrection
-import computability.near_square_root.InterchangeROMRepairPhysicalCorrectionBroadcast
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalCorrection
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalCorrectionBroadcast
 
 /-! # Correction on the native header and the two live check banks -/
 

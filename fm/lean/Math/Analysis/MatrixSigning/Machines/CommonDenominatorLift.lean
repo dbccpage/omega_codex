@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.RationalBounds
+import Analysis.MatrixSigning.Arithmetic.RationalBounds
 
 namespace OAI
 

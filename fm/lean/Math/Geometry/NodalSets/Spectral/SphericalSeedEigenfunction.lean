@@ -1,7 +1,7 @@
-import geometry.nodal_sets.charts.SphereAmbientLaplacian
-import geometry.nodal_sets.elliptic.SeedAmbientHarmonic
-import geometry.nodal_sets.elliptic.SeedConcretePoint
-import geometry.nodal_sets.elliptic.SeedRadialDerivatives
+import Geometry.NodalSets.Charts.SphereAmbientLaplacian
+import Geometry.NodalSets.Elliptic.SeedAmbientHarmonic
+import Geometry.NodalSets.Elliptic.SeedConcretePoint
+import Geometry.NodalSets.Elliptic.SeedRadialDerivatives
 
 namespace OAI
 

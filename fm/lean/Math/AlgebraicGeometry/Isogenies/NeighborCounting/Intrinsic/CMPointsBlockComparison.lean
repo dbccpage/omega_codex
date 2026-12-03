@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsProjectorSum
-import algebraic_geometry.abelian_scheme.isogeny_quotient.GroupMaps
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsProjectorSum
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.GroupMaps
 
 /-! # CM Points Block Comparison -/
 

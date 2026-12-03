@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.analysis.IndependentSecondMomentLower
-import computability.vertex_cover.analysis.DenseHighFraction
+import Computability.VertexCover.Analysis.IndependentSecondMomentLower
+import Computability.VertexCover.Analysis.DenseHighFraction
 
 namespace OAI
 

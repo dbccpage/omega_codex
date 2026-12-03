@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Neighbors
-import algebraic_geometry.betti.Scheme
+import AlgebraicGeometry.AbelianScheme.TateComparison.Neighbors
+import AlgebraicGeometry.Betti.Scheme
 import Mathlib.RingTheory.Kaehler.Basic
 import Mathlib.Algebra.Category.CommAlgCat.Basic
 

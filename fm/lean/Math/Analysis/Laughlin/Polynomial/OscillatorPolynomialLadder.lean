@@ -1,4 +1,4 @@
-import analysis.laughlin.polynomial.OscillatorPolynomial
+import Analysis.Laughlin.Polynomial.OscillatorPolynomial
 
 namespace OAI
 

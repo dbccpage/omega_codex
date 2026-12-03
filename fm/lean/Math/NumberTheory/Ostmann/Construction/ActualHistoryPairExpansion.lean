@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.DiagonalEnvironmentTerms
-import number_theory.ostmann.construction.SmoothHistoryFactor
+import NumberTheory.Ostmann.Construction.DiagonalEnvironmentTerms
+import NumberTheory.Ostmann.Construction.SmoothHistoryFactor
 
 namespace OAI
 

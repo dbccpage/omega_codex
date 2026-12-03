@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ProductOrbitCongruence
+import Combinatorics.Progressions.Estimates.ProductOrbitCongruence
 
 namespace OAI
 

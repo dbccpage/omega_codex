@@ -1,5 +1,5 @@
-import algebra.finitistic.rectification.RectificationTotal
-import algebra.finitistic.rectification.ColumnFinite
+import Algebra.Finitistic.Rectification.RectificationTotal
+import Algebra.Finitistic.Rectification.ColumnFinite
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits HomologicalComplex CochainComplex

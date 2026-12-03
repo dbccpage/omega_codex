@@ -1,4 +1,4 @@
-import analysis.brenier.Translation
+import Analysis.Brenier.Translation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.CanonicalFrozenEnergy
-import number_theory.dirichlet_l.reflection.CanonicalInactiveEnergyUniformDegree
+import NumberTheory.DirichletL.Reflection.CanonicalFrozenEnergy
+import NumberTheory.DirichletL.Reflection.CanonicalInactiveEnergyUniformDegree
 
 namespace OAI
 

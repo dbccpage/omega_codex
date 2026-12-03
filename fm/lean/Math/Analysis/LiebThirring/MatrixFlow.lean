@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.RowSigns
+import Analysis.LiebThirring.RowSigns
 
 namespace OAI
 

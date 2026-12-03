@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.scheme.IdealPullbackMap
-import algebraic_geometry.divisors.line_bundles.module.PullbackUnitSections
-import algebraic_geometry.divisors.line_bundles.module.SectionPullbackComposition
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.IdealPullbackMap
+import AlgebraicGeometry.Divisors.LineBundles.Module.PullbackUnitSections
+import AlgebraicGeometry.Divisors.LineBundles.Module.SectionPullbackComposition
 
 /-! # Ideal Pullback Sections -/
 

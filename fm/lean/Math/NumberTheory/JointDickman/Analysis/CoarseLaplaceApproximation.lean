@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.CoarseFeaturePolynomial
+import NumberTheory.JointDickman.Amplification.CoarseFeaturePolynomial
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Data.Sym.Sym2
-import combinatorics.balanced_ryser.probability.SlotProbability
+import Combinatorics.BalancedRyser.Probability.SlotProbability
 
 namespace OAI
 

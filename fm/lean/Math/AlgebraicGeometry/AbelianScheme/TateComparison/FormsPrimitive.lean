@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.ProjectiveFormFaithfulness
-import algebraic_geometry.abelian_scheme.tate_comparison.PrimitiveFormTrace
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BettiEndAdditivity
-import algebraic_geometry.albanese.construction.SegreClosed
+import AlgebraicGeometry.AbelianScheme.TateComparison.ProjectiveFormFaithfulness
+import AlgebraicGeometry.AbelianScheme.TateComparison.PrimitiveFormTrace
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BettiEndAdditivity
+import AlgebraicGeometry.Albanese.Construction.SegreClosed
 
 /-! # Forms Primitive -/
 

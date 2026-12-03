@@ -1,5 +1,5 @@
-import three_flat.ram.DescriptorScan
-import three_flat.ram.DescriptorExpr
+import ThreeFlat.RAM.DescriptorScan
+import ThreeFlat.RAM.DescriptorExpr
 
 namespace OAI
 /-! # Scanning an interval with a compiled row-address expression -/

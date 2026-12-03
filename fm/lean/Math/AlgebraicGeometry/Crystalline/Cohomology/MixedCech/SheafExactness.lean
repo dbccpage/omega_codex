@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.mixed.SheafLocality
+import AlgebraicGeometry.Crystalline.Cohomology.Mixed.SheafLocality
 import Mathlib.Algebra.Homology.SingleHomology
 
 /-! # Sheaf Exactness -/

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.calculus.SecondDerivativeTaylor
-import analysis.biholder_transport.contact.SmoothSupportSemibound
+import Analysis.BiholderTransport.Calculus.SecondDerivativeTaylor
+import Analysis.BiholderTransport.Contact.SmoothSupportSemibound
 
 namespace OAI
 

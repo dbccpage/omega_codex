@@ -1,4 +1,4 @@
-import geometry.hirsch.LocalBooks
+import Geometry.Hirsch.LocalBooks
 
 noncomputable section
 

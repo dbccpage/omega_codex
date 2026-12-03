@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.DolbeaultClosable
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.DolbeaultClosable
 import Mathlib.Topology.Algebra.Module.LinearPMap
 
 /-! # Closed Dolbeault Operator -/

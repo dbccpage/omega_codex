@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryOrderedBuffer
-import computability.border_vnp.PackedFrozenTapeSections
+import Computability.BorderVNP.CellPacketGeometryOrderedBuffer
+import Computability.BorderVNP.PackedFrozenTapeSections
 
 /-! # Reading the emitted packet source fields from genuine retained site programs -/
 

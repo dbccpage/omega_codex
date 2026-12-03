@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.InverseWeyl
+import NumberTheory.Ostmann.QuadraticCenter.InverseWeyl
 
 namespace OAI
 

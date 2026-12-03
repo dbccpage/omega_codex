@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.HeightTailSplit
-import analysis.riesz_rectifiability.nets.FarPairingCancellation
+import Analysis.RieszRectifiability.Kernel.HeightTailSplit
+import Analysis.RieszRectifiability.Nets.FarPairingCancellation
 
 namespace OAI
 

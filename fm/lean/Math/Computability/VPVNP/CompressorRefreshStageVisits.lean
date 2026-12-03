@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRefreshScheduledRuns
-import computability.vpvnp.CompressorPhaseVisits
+import Computability.VPVNP.CompressorRefreshScheduledRuns
+import Computability.VPVNP.CompressorPhaseVisits
 
 /-!
 # Multiplicities of the actual degree-refresh recipes

@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalFrozenPointerWords
-import hierarchy.DescentTerminalPointerWordRoom
-import hierarchy.DescentSignedCableCodec
-import hierarchy.DescentOccurrenceAllowance
-import hierarchy.DescentTerminalSeedStampWidth
+import Hierarchy.DescentTerminalFrozenPointerWords
+import Hierarchy.DescentTerminalPointerWordRoom
+import Hierarchy.DescentSignedCableCodec
+import Hierarchy.DescentOccurrenceAllowance
+import Hierarchy.DescentTerminalSeedStampWidth
 
 namespace OAI
 /-! # The actual last-stage signed, frozen and local pointer widths on the same named branch -/

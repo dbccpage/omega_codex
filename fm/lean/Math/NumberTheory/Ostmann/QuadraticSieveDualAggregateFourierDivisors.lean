@@ -1,6 +1,6 @@
-import number_theory.ostmann.QuadraticSieveDualAggregateDyadic
-import number_theory.ostmann.QuadraticSieveDualAggregateFourierBoundary
-import number_theory.ostmann.QuadraticSieveDualAggregateFourierScale
+import NumberTheory.Ostmann.QuadraticSieveDualAggregateDyadic
+import NumberTheory.Ostmann.QuadraticSieveDualAggregateFourierBoundary
+import NumberTheory.Ostmann.QuadraticSieveDualAggregateFourierScale
 
 namespace OAI
 

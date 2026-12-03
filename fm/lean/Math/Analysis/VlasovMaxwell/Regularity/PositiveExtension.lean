@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.maxwell.WaveGradient
+import Analysis.VlasovMaxwell.Maxwell.WaveGradient
 
 namespace OAI
 

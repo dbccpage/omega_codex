@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.angular.AngularLargeTupleFlatSum
+import NumberTheory.CubicMoment.Angular.AngularLargeTupleFlatSum
 
 namespace OAI
 

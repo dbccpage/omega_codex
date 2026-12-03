@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.ActualPartition
-import geometry.hyperbolic_groups.RelativePartition
-import geometry.hyperbolic_groups.RelativeFragment
+import Geometry.HyperbolicGroups.ActualPartition
+import Geometry.HyperbolicGroups.RelativePartition
+import Geometry.HyperbolicGroups.RelativeFragment
 
 namespace OAI
 

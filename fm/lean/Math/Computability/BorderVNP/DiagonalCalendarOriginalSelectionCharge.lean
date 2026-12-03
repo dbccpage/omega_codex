@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarOriginalSelectionArgument
-import computability.border_vnp.DiagonalCalendarOriginalSelectionWriter
-import computability.border_vnp.DiagonalCalendarOriginalReportOperation
-import computability.border_vnp.DiagonalEmittedNativeWindow
+import Computability.BorderVNP.DiagonalCalendarOriginalSelectionArgument
+import Computability.BorderVNP.DiagonalCalendarOriginalSelectionWriter
+import Computability.BorderVNP.DiagonalCalendarOriginalReportOperation
+import Computability.BorderVNP.DiagonalEmittedNativeWindow
 
 /-! # Charging a funded emission on its original selected frame -/
 

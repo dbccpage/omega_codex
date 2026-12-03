@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordsShrinkRankSpace
+import Computability.VPVNP.CompressorRecordsShrinkRankSpace
 
 /-!
 # Four consecutive placement columns for a shrinking pass

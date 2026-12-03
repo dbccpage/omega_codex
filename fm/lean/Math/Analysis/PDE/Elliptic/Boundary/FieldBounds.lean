@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.FieldCalculus
-import analysis.pde.dirichlet.RealOperator
+import Analysis.PDE.Elliptic.Boundary.FieldCalculus
+import Analysis.PDE.Dirichlet.RealOperator
 
 /-! Quantitative commutator bounds for genuine variable tangent derivatives. -/
 

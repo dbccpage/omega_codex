@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PeriodicHeatPoisson
-import mathematical_physics.navier_stokes.forced_computation.scalar.PeriodicHeatEquation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PeriodicHeatPoisson
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PeriodicHeatEquation
 
 namespace OAI
 

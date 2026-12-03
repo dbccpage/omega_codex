@@ -1,7 +1,7 @@
-import hierarchy.DescentRecipeNodeTypes
-import hierarchy.DescentBitGadget
-import hierarchy.DescentBitUnbundling
-import hierarchy.DescentOrdinaryHistory
+import Hierarchy.DescentRecipeNodeTypes
+import Hierarchy.DescentBitGadget
+import Hierarchy.DescentBitUnbundling
+import Hierarchy.DescentOrdinaryHistory
 
 namespace OAI
 /-! # Typed local descriptions on actual selected worlds and their normalizations -/

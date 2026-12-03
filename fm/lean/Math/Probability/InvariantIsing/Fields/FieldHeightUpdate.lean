@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldHeightChart
+import Probability.InvariantIsing.Fields.FieldHeightChart
 
 namespace OAI
 

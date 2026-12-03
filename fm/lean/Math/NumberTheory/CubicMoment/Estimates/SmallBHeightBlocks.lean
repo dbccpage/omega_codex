@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SmallBCoreBlock
-import number_theory.cubic_moment.estimates.ArbitraryHeightMean
+import NumberTheory.CubicMoment.Estimates.SmallBCoreBlock
+import NumberTheory.CubicMoment.Estimates.ArbitraryHeightMean
 
 namespace OAI
 

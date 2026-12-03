@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.EquationLookup
+import Computability.MaxCut.Games.EquationLookup
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.principal.FramedHomComplex
+import NumberTheory.PadicHodge.IntegralComparison.Principal.FramedHomComplex
 
 /-! # Framed Hom Naturality -/
 

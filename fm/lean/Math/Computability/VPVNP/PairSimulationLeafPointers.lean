@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationLeafScalarLoad
+import Computability.VPVNP.PairSimulationLeafScalarLoad
 
 /-!
 # Allocating the auxiliary validator's private stack ports

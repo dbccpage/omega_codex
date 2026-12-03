@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.DetectorBatch
-import number_theory.dirichlet_l.prime_rows.CubeSupportedWitness
+import NumberTheory.DirichletL.Detector.DetectorBatch
+import NumberTheory.DirichletL.PrimeRows.CubeSupportedWitness
 
 namespace OAI
 

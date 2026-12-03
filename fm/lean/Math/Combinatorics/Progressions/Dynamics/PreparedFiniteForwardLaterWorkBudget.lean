@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedFiniteForwardFixedCenterThreshold
+import Combinatorics.Progressions.Estimates.PreparedFiniteForwardFixedCenterThreshold
 
 namespace OAI
 

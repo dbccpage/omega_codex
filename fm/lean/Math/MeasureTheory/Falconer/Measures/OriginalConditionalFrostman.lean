@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.ProfileIncrementFrostman
+import MeasureTheory.Falconer.Recursion.ProfileIncrementFrostman
 
 namespace OAI
 

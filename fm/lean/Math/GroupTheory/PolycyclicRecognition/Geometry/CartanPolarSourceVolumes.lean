@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanTiledOffsetRates
-import group_theory.polycyclic_recognition.analysis.ConeSourceCellVolumes
+import GroupTheory.PolycyclicRecognition.Geometry.CartanTiledOffsetRates
+import GroupTheory.PolycyclicRecognition.Analysis.ConeSourceCellVolumes
 
 namespace OAI
 

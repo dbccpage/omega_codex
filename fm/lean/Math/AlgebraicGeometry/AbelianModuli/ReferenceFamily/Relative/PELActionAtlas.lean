@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.OpenPELRepresentations
-import algebraic_geometry.abelian_moduli.reference_family.RepresentationAtlasProperties
-import algebraic_geometry.abelian_moduli.reference_family.RepresentationAtlasIs
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.OpenPELRepresentations
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RepresentationAtlasProperties
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RepresentationAtlasIs
 
 /-! # PEL Action Atlas -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeGreedy
+import Computability.BorderVNP.CubeGreedy
 
 /-!
 # Deterministically balanced cell labels

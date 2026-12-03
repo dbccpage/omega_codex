@@ -1,4 +1,4 @@
-import analysis.integral_means.InverseDensity
+import Analysis.IntegralMeans.InverseDensity
 
 namespace OAI
 

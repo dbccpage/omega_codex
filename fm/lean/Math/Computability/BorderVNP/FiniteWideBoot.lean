@@ -1,4 +1,4 @@
-import computability.border_vnp.GeometryAdviceStripe
+import Computability.BorderVNP.GeometryAdviceStripe
 
 /-! # Deinterleaving the first finite-field startup frame for any batch size
 

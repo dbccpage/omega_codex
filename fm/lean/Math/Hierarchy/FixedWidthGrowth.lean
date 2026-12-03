@@ -1,4 +1,4 @@
-import hierarchy.FixedGraphForcing
+import Hierarchy.FixedGraphForcing
 
 namespace OAI
 /-! # Absorbing fixed graph error in the growing edge width -/

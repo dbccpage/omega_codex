@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.OffsetBlockPrior
-import probability.invariant_ising.cavity.RepeatedBlockRemainderPrior
+import Probability.InvariantIsing.Cavity.OffsetBlockPrior
+import Probability.InvariantIsing.Cavity.RepeatedBlockRemainderPrior
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.DeterminantQueries
+import Computability.VPVNP.DeterminantQueries
 
 /-!
 # Greedy row and column coordinate queries

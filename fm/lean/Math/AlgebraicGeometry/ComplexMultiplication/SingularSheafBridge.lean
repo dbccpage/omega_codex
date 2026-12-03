@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.SingularPresheafBridge
-import algebraic_geometry.complex_multiplication.ScalarForgettingSheafification
-import algebraic_topology.cohomology.singular.SheafResolution
+import AlgebraicGeometry.ComplexMultiplication.SingularPresheafBridge
+import AlgebraicGeometry.ComplexMultiplication.ScalarForgettingSheafification
+import AlgebraicTopology.Cohomology.Singular.SheafResolution
 
 /-! # Singular Sheaf Bridge -/
 

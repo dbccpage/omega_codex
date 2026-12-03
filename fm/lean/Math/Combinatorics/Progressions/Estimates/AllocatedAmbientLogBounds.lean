@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AllocatedAmbientDensity
+import Combinatorics.Progressions.Probability.AllocatedAmbientDensity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.planar_patch.TrivalentContour
-import linear_algebra.spectral_books.planar_patch.TrivalentStubNames
+import LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentContour
+import LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentStubNames
 import Mathlib.Logic.Equiv.Fin.Rotate
 
 /-! # Boundary names and numbered turns of a trivalent replacement

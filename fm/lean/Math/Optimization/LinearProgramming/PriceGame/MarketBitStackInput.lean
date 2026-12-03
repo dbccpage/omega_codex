@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.MarketBitStackBridge
-import optimization.linear_programming.price_game.MarketInputsMachine
-import optimization.linear_programming.price_game.LearningGenerationCost
+import Optimization.LinearProgramming.PriceGame.MarketBitStackBridge
+import Optimization.LinearProgramming.PriceGame.MarketInputsMachine
+import Optimization.LinearProgramming.PriceGame.LearningGenerationCost
 
 /-! Rational input for the serialized Bellman computation. The bit machine collects every
 edge cost and terminal reward, computes a common positive denominator, scales signed entries,

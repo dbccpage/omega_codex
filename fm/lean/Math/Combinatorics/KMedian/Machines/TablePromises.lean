@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.machines.RawCSP
+import Combinatorics.KMedian.Machines.RawCSP
 
 namespace OAI
 

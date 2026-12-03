@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCatalystTerminalLower
+import Hierarchy.ProtocolRAMCatalystTerminalLower
 
 namespace OAI
 /-! # Reading all five physical rank inputs after the settlement has printed its rows -/

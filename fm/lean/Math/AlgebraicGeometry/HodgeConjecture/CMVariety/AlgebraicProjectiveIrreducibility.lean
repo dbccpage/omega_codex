@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraizationRoot
-import geometry.complex_torus.riemann_projectivity.AnalyticIrreducibilityEq
-import geometry.complex_torus.riemann_projectivity.ProjectiveClosureIs
-import algebraic_geometry.complex_points.analytic.PolynomialDerivative
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraizationRoot
+import Geometry.ComplexTorus.RiemannProjectivity.AnalyticIrreducibilityEq
+import Geometry.ComplexTorus.RiemannProjectivity.ProjectiveClosureIs
+import AlgebraicGeometry.ComplexPoints.Analytic.PolynomialDerivative
 
 /-! # Algebraic Projective Irreducibility -/
 

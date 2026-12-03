@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.etale.DividedCoordinateLift
+import NumberTheory.PadicHodge.IntegralComparison.Etale.DividedCoordinateLift
 
 /-! # Divided Coordinate Retraction -/
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledElementaryRun
-import computability.integer_multiplication.strip.Bearing
+import Computability.NearSquareRoot.CRTControlledElementaryRun
+import Computability.IntegerMultiplication.Strip.Bearing
 
 /-! # Linear preparation and collection of complete row packets
 

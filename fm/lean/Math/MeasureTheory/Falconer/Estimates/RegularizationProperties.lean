@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.FrostmanProfiles
-import measure_theory.falconer.recursion.UnitProfiles
+import MeasureTheory.Falconer.Recursion.FrostmanProfiles
+import MeasureTheory.Falconer.Recursion.UnitProfiles
 
 namespace OAI
 

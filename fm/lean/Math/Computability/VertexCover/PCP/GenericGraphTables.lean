@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.pcp.PreprocessingTables
+import Computability.VertexCover.PCP.PreprocessingTables
 
 namespace OAI
 

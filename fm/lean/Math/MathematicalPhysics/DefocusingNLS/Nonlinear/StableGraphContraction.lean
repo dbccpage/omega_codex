@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.StableGraphForward
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StableGraphForward
 import Mathlib.Topology.MetricSpace.Contracting
 
 namespace OAI

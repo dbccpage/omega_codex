@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.SharpRecoveryEnergy
-import geometry.rcd.sobolev.CompactGradientRepresentative
+import Geometry.RCD.Sobolev.SharpRecoveryEnergy
+import Geometry.RCD.Sobolev.CompactGradientRepresentative
 
 namespace OAI
 

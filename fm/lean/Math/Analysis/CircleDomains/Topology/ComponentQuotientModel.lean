@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.QuotientTopology
-import analysis.circle_domains.topology.ClosedRelationQuotient
-import analysis.circle_domains.topology.ClosedMapSecondCountable
+import Analysis.CircleDomains.Topology.QuotientTopology
+import Analysis.CircleDomains.Topology.ClosedRelationQuotient
+import Analysis.CircleDomains.Topology.ClosedMapSecondCountable
 import Mathlib.Topology.Metrizable.Urysohn
 
 namespace OAI

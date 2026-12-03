@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedOrdinaryRotation
-import hierarchy.DescentDatedOrdinaryProgram
-import hierarchy.DescentExteriorRotationWord
+import Hierarchy.DescentPackedOrdinaryRotation
+import Hierarchy.DescentDatedOrdinaryProgram
+import Hierarchy.DescentExteriorRotationWord
 
 namespace OAI
 /-! # The exact native program on every concrete old world agrees with its public date code -/

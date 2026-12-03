@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.DivisionBodyTime
+import Analysis.MatrixSigning.Arithmetic.DivisionBodyTime
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.diluted_spin.ConcreteHistory
-import probability.diluted_spin.ProfileHistory
+import Probability.DilutedSpin.ConcreteHistory
+import Probability.DilutedSpin.ProfileHistory
 
 namespace OAI
 

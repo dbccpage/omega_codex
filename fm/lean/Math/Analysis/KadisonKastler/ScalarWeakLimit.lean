@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ScalarBoundaryMean
-import analysis.kadison_kastler.WeakHilbertConvexLimit
+import Analysis.KadisonKastler.ScalarBoundaryMean
+import Analysis.KadisonKastler.WeakHilbertConvexLimit
 
 namespace OAI
 

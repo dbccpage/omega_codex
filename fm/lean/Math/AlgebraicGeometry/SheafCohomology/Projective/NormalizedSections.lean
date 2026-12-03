@@ -1,8 +1,8 @@
-import algebraic_geometry.sheaf_cohomology.projective.PolynomialSectionMap
-import algebraic_geometry.sheaf_cohomology.projective.UnitSection
-import arithmetic_geometry.ordinary_locus.openness.TensorUnitCoefficient
-import algebraic_geometry.sheaf_cohomology.projective.PolynomialQuotient
-import algebraic_geometry.sheaf_cohomology.projective.ChartScalars
+import AlgebraicGeometry.SheafCohomology.Projective.PolynomialSectionMap
+import AlgebraicGeometry.SheafCohomology.Projective.UnitSection
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorUnitCoefficient
+import AlgebraicGeometry.SheafCohomology.Projective.PolynomialQuotient
+import AlgebraicGeometry.SheafCohomology.Projective.ChartScalars
 
 /-! # Normalized Sections -/
 

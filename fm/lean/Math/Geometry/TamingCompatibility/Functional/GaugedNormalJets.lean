@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.functional.NormalMap
-import geometry.taming_compatibility.differential_forms.WeightedLower
+import Geometry.TamingCompatibility.Functional.NormalMap
+import Geometry.TamingCompatibility.DifferentialForms.WeightedLower
 
 namespace OAI
 

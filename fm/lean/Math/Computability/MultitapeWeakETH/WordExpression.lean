@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.TerminalColumns
-import computability.vpvnp.CompressorRecordsPhaseRecipe
+import Computability.MultitapeWeakETH.TerminalColumns
+import Computability.VPVNP.CompressorRecordsPhaseRecipe
 
 /-! # Interpreting descriptor address expressions directly on bit tapes -/
 

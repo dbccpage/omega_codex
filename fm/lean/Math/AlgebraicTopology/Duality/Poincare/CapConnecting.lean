@@ -1,6 +1,6 @@
-import algebraic_topology.duality.poincare.SupportRelativeCap
-import algebraic_topology.duality.poincare.ConnectingRepresentatives
-import algebraic_topology.duality.poincare.MixedCapHomology
+import AlgebraicTopology.Duality.Poincare.SupportRelativeCap
+import AlgebraicTopology.Duality.Poincare.ConnectingRepresentatives
+import AlgebraicTopology.Duality.Poincare.MixedCapHomology
 
 /-! # Cap Connecting -/
 

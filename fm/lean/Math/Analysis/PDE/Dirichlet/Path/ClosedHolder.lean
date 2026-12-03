@@ -1,9 +1,9 @@
-import analysis.pde.dirichlet.path.Solution
-import analysis.pde.dirichlet.path.Ellipticity
-import analysis.pde.dirichlet.path.C1
-import analysis.pde.dirichlet.DensityPathLogLipschitz
-import analysis.pde.elliptic.boundary.ClosedCompact
-import analysis.pde.elliptic.HessianNorm
+import Analysis.PDE.Dirichlet.Path.Solution
+import Analysis.PDE.Dirichlet.Path.Ellipticity
+import Analysis.PDE.Dirichlet.Path.C1
+import Analysis.PDE.Dirichlet.DensityPathLogLipschitz
+import Analysis.PDE.Elliptic.Boundary.ClosedCompact
+import Analysis.PDE.Elliptic.HessianNorm
 
 open Set Module Metric InnerProductSpace
 open scoped Matrix ComplexOrder

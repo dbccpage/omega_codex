@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.FinitePointMass
+import NumberTheory.JointDickman.Amplification.FinitePointMass
 
 namespace OAI
 

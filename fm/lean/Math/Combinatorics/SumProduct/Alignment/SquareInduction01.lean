@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sum_product.alignment.AbelianMalcev02
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.AbelianMalcev02
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

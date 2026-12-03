@@ -1,7 +1,7 @@
-import analysis.fourier.wave_packets.general.family.Extensions
-import analysis.fourier.wave_packets.general.family.Solution
-import analysis.fourier.wave_packets.packet.Symbol
-import analysis.fourier.wave_packets.dirichlet.Closed
+import Analysis.Fourier.WavePackets.General.Family.Extensions
+import Analysis.Fourier.WavePackets.General.Family.Solution
+import Analysis.Fourier.WavePackets.Packet.Symbol
+import Analysis.Fourier.WavePackets.Dirichlet.Closed
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

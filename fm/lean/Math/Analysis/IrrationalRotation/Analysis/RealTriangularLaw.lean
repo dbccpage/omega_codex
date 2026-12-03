@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.RealTriangularLaw
-import analysis.irrational_rotation.couplings.ProductCouplingCircle
-import analysis.irrational_rotation.sampling.ProductSampling
+import Analysis.IrrationalRotation.Model.RealTriangularLaw
+import Analysis.IrrationalRotation.Couplings.ProductCouplingCircle
+import Analysis.IrrationalRotation.Sampling.ProductSampling
 
 namespace OAI
 

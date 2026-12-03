@@ -1,4 +1,4 @@
-import combinatorics.two_way_automata.RelationMonoid
+import Combinatorics.TwoWayAutomata.RelationMonoid
 
 namespace OAI
 

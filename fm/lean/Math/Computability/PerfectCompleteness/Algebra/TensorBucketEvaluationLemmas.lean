@@ -1,9 +1,9 @@
 import Mathlib.LinearAlgebra.TensorProduct.Associator
-import computability.perfect_completeness.algebra.BilinearGramCompressionLemmas
-import computability.perfect_completeness.algebra.EvaluationMatrix
-import computability.perfect_completeness.construction.HiddenBucketBias
-import computability.perfect_completeness.construction.NodeEmbedding
-import computability.perfect_completeness.foundations.PartitionsLemmas
+import Computability.PerfectCompleteness.Algebra.BilinearGramCompressionLemmas
+import Computability.PerfectCompleteness.Algebra.EvaluationMatrix
+import Computability.PerfectCompleteness.Construction.HiddenBucketBias
+import Computability.PerfectCompleteness.Construction.NodeEmbedding
+import Computability.PerfectCompleteness.Foundations.PartitionsLemmas
 
 namespace OAI
 

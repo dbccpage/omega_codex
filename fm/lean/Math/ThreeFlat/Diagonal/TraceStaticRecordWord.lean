@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceStaticRecordData
-import three_flat.diagonal.TraceRecordWord
+import ThreeFlat.Diagonal.TraceStaticRecordData
+import ThreeFlat.Diagonal.TraceRecordWord
 
 namespace OAI
 /-! # Word bounds for the complete static trace control table -/

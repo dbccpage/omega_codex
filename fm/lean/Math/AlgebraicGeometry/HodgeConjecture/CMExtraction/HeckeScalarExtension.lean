@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.SphericalGU
-import representation_theory.satake.GL3TorusIwasawa
+import RepresentationTheory.Theta.Geometric.SphericalGU
+import RepresentationTheory.Satake.GL3TorusIwasawa
 import Mathlib.LinearAlgebra.DirectSum.Finsupp
 
 /-! # Hecke Scalar Extension -/

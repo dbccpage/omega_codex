@@ -1,5 +1,5 @@
-import analysis.nuclearity.CommutingCutZero
-import analysis.weak_infiniteness.TensorAbsorption
+import Analysis.Nuclearity.CommutingCutZero
+import Analysis.WeakInfiniteness.TensorAbsorption
 
 namespace OAI
 

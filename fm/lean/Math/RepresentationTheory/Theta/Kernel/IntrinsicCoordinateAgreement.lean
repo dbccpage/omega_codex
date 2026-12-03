@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicRealTransport
-import representation_theory.theta.kernel.IntrinsicTensorComponents
+import RepresentationTheory.Theta.Kernel.IntrinsicRealTransport
+import RepresentationTheory.Theta.Kernel.IntrinsicTensorComponents
 
 /-! # Intrinsic Coordinate Agreement -/
 

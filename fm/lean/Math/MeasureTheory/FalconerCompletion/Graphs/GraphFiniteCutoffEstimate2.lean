@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.GraphFiniteCrossedEstimate
-import measure_theory.falconer_completion.graphs.GraphFiniteCutoffEstimate
-import measure_theory.falconer_completion.recursion.AngularMomentLe2
+import MeasureTheory.FalconerCompletion.Graphs.GraphFiniteCrossedEstimate
+import MeasureTheory.FalconerCompletion.Graphs.GraphFiniteCutoffEstimate
+import MeasureTheory.FalconerCompletion.Recursion.AngularMomentLe2
 
 namespace OAI
 

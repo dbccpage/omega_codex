@@ -1,8 +1,8 @@
 import Mathlib
-import algebraic_geometry.relative_triviality.ProjectiveLine
-import algebraic_geometry.relative_triviality.IsomorphismLocus
-import algebraic_geometry.relative_triviality.CechBaseChange
-import algebraic_geometry.relative_triviality.Frames
+import AlgebraicGeometry.RelativeTriviality.ProjectiveLine
+import AlgebraicGeometry.RelativeTriviality.IsomorphismLocus
+import AlgebraicGeometry.RelativeTriviality.CechBaseChange
+import AlgebraicGeometry.RelativeTriviality.Frames
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.CompactInclusion
-import analysis.hodge_theory.decomposition.WeakGraphInversion
+import Analysis.HodgeTheory.Decomposition.CompactInclusion
+import Analysis.HodgeTheory.Decomposition.WeakGraphInversion
 
 /-! # Poisson Operators -/
 

@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.PrefixWiring
+import Combinatorics.VariableWL.PrefixWiring
 
 namespace OAI
 

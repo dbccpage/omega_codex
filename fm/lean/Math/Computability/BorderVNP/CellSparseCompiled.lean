@@ -1,5 +1,5 @@
-import computability.border_vnp.CellGadgetRows
-import computability.border_vnp.CellSparseSignedResult
+import Computability.BorderVNP.CellGadgetRows
+import Computability.BorderVNP.CellSparseSignedResult
 
 /-! # Compiling a sparse private cell validator
 

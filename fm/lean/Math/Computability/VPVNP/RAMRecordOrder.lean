@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMMemory
+import Computability.VPVNP.RAMMemory
 
 /-!
 # Deterministic comparison of complete RAM record slots

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.ExteriorPowerBaseChange
-import number_theory.padic_hodge.geometric_comparison.ExteriorPowerCongr
-import algebraic_geometry.crystalline.cohomology.FormsEquivalenceD
+import NumberTheory.PadicHodge.GeometricComparison.ExteriorPowerBaseChange
+import NumberTheory.PadicHodge.GeometricComparison.ExteriorPowerCongr
+import AlgebraicGeometry.Crystalline.Cohomology.FormsEquivalenceD
 import Mathlib.RingTheory.Etale.Kaehler
 
 /-! # Etale Equivalence -/

@@ -1,5 +1,5 @@
-import computability.vpvnp.CursorBranchBudget
-import computability.vpvnp.CompressorRecordsCursorCoordinates
+import Computability.VPVNP.CursorBranchBudget
+import Computability.VPVNP.CompressorRecordsCursorCoordinates
 
 /-!
 # Lane choice and physical addresses of the compressed pair

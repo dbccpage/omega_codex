@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.ControlWireState
-import optimization.linear_programming.price_game.ControlTrialMachine
-import optimization.linear_programming.price_game.ControlScalarMachine
-import computability.quantum_factoring.BitStackSubtractor
+import Optimization.LinearProgramming.PriceGame.ControlWireState
+import Optimization.LinearProgramming.PriceGame.ControlTrialMachine
+import Optimization.LinearProgramming.PriceGame.ControlScalarMachine
+import Computability.QuantumFactoring.BitStackSubtractor
 
 /-! Bit-stack layouts and constructors for the explicit trial stack machine. The
 public dimension is unary and the range and all price data are binary. -/

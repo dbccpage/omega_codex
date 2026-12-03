@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.square_zero.AffineDetection
-import representation_theory.theta.geometric.square_zero.Spectrum
+import RepresentationTheory.Theta.Geometric.SquareZero.AffineDetection
+import RepresentationTheory.Theta.Geometric.SquareZero.Spectrum
 import Mathlib.AlgebraicGeometry.OpenImmersion
 
 /-! # Scheme Detection -/

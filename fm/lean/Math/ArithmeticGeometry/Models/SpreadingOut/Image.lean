@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.SchematicClosure
+import ArithmeticGeometry.Models.SpreadingOut.SchematicClosure
 import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 

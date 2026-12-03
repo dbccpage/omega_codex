@@ -1,11 +1,11 @@
-import hierarchy.DescentArchiveCellReads
-import hierarchy.DescentReachedPinOrigin
-import hierarchy.DescentReachedPrivateJob
-import hierarchy.DescentDatedPreviousPageValue
-import hierarchy.DescentIssuedOperandKey
-import hierarchy.DescentRegisterArchiveValues
-import hierarchy.DescentGatheredRangeWord
-import hierarchy.DescentReachedPublicPointer
+import Hierarchy.DescentArchiveCellReads
+import Hierarchy.DescentReachedPinOrigin
+import Hierarchy.DescentReachedPrivateJob
+import Hierarchy.DescentDatedPreviousPageValue
+import Hierarchy.DescentIssuedOperandKey
+import Hierarchy.DescentRegisterArchiveValues
+import Hierarchy.DescentGatheredRangeWord
+import Hierarchy.DescentReachedPublicPointer
 
 namespace OAI
 /-! The four previous header digits at the registered ordinary job of an original exterior pin. -/

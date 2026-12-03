@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.paths.NearPotential
+import Analysis.HardSphere.Paths.NearPotential
 
 namespace OAI
 

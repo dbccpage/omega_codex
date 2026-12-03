@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveCompressedPairReachable
-import computability.vpvnp.LiveDeterministicReachable
-import computability.vpvnp.LiveCompressedPairFrames
+import Computability.VPVNP.LiveCompressedPairReachable
+import Computability.VPVNP.LiveDeterministicReachable
+import Computability.VPVNP.LiveCompressedPairFrames
 
 /-!
 # Protecting live memory throughout the actual compressed pair

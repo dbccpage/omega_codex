@@ -1,5 +1,5 @@
-import analysis.coulomb_radii.field_analysis.SlotTensor
-import analysis.coulomb_radii.field_analysis.TwoBodyTensorIntegrable
+import Analysis.CoulombRadii.FieldAnalysis.SlotTensor
+import Analysis.CoulombRadii.FieldAnalysis.TwoBodyTensorIntegrable
 
 namespace OAI
 

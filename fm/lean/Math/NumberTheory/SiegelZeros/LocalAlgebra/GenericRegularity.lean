@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Dual.Lemmas
-import number_theory.siegel_zeros.intersection.TorusProjectiveClosure
+import NumberTheory.SiegelZeros.Intersection.TorusProjectiveClosure
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_intrinsic.AlgebraicTransport
-import algebraic_geometry.abelian_moduli.reference_family.reference.FixedLabelCongruence
-import algebraic_geometry.abelian_moduli.reference_family.level.Stabilizers
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceIntrinsic.AlgebraicTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.FixedLabelCongruence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Level.Stabilizers
 
 /-! # Level Transport -/
 

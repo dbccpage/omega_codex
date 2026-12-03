@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.SchwartzFirstMomentTails
-import analysis.riesz_rectifiability.kernel.FarTestKernelBounds
+import Analysis.RieszRectifiability.Kernel.SchwartzFirstMomentTails
+import Analysis.RieszRectifiability.Kernel.FarTestKernelBounds
 
 namespace OAI
 

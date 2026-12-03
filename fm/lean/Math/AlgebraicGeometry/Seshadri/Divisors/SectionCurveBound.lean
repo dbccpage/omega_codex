@@ -1,9 +1,9 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.EtaleRealization
-import algebraic_geometry.seshadri.divisors.SectionComponent
-import algebraic_geometry.seshadri.intersection.EffectiveDegree
-import algebraic_geometry.seshadri.local_algebra.ExactPointOrder
-import algebraic_geometry.seshadri.local_algebra.CurveOrderExact
+import AlgebraicGeometry.Seshadri.Geometry.EtaleRealization
+import AlgebraicGeometry.Seshadri.Divisors.SectionComponent
+import AlgebraicGeometry.Seshadri.Intersection.EffectiveDegree
+import AlgebraicGeometry.Seshadri.LocalAlgebra.ExactPointOrder
+import AlgebraicGeometry.Seshadri.LocalAlgebra.CurveOrderExact
 
 namespace OAI
 

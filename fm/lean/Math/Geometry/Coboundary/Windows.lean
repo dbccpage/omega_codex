@@ -1,5 +1,5 @@
-import geometry.coboundary.Polynomial
-import combinatorics.coboundary.Cones
+import Geometry.Coboundary.Polynomial
+import Combinatorics.Coboundary.Cones
 
 namespace OAI
 

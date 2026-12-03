@@ -1,4 +1,4 @@
-import algebra.formal_group.honda.Leading
+import Algebra.FormalGroup.Honda.Leading
 
 namespace OAI
 

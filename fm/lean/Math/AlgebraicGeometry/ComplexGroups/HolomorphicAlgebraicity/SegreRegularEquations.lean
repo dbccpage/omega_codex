@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.AffineCoordinateSections
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.SegreAt
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.AffineCoordinateSections
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.SegreAt
 
 /-! # Segre Regular Equations -/
 

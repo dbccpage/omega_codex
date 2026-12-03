@@ -1,5 +1,5 @@
-import probability.sat_computability.ClauseProcess
-import probability.sat_computability.PoissonMaskAggregation
+import Probability.SATComputability.ClauseProcess
+import Probability.SATComputability.PoissonMaskAggregation
 
 namespace OAI
 

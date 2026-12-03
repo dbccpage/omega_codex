@@ -1,7 +1,7 @@
-import combinatorics.progressions.lattices.JointAffineUnitSource
-import combinatorics.progressions.linear.KernelJetSupportIdentity
-import combinatorics.progressions.linear.SelectedKernelReconstruction
-import combinatorics.progressions.polynomial.IntegerPolynomialActiveProfileSupport
+import Combinatorics.Progressions.Lattices.JointAffineUnitSource
+import Combinatorics.Progressions.Linear.KernelJetSupportIdentity
+import Combinatorics.Progressions.Linear.SelectedKernelReconstruction
+import Combinatorics.Progressions.Polynomial.IntegerPolynomialActiveProfileSupport
 
 namespace OAI
 

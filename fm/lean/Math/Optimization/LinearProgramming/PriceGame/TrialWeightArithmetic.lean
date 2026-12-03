@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.TrialMarketDataBounds
+import Optimization.LinearProgramming.PriceGame.TrialMarketDataBounds
 import Mathlib.Data.Nat.Log
 
 namespace OAI

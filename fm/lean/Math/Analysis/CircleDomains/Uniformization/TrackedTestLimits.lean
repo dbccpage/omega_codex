@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.TrackedTestSequence
-import analysis.circle_domains.probability.SummableTestLimits
-import analysis.circle_domains.probability.SummableRecursiveBudget
+import Analysis.CircleDomains.Selection.TrackedTestSequence
+import Analysis.CircleDomains.Probability.SummableTestLimits
+import Analysis.CircleDomains.Probability.SummableRecursiveBudget
 
 namespace OAI
 

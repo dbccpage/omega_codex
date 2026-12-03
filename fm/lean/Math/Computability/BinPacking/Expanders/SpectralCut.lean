@@ -5,8 +5,8 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import computability.bin_packing.information.GameDecoder
-import computability.bin_packing.pcp.CloudRounding
+import Computability.BinPacking.Information.GameDecoder
+import Computability.BinPacking.PCP.CloudRounding
 
 namespace OAI
 

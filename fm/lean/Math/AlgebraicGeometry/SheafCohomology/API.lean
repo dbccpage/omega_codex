@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.sheaf_cohomology.ClosedImmersion
+import AlgebraicGeometry.SheafCohomology.ClosedImmersion
 
 /-! # API -/
 

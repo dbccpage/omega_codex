@@ -1,6 +1,6 @@
-import computability.vpvnp.PairVertexRoleDomains
-import computability.vpvnp.PairVertexCursorDomain
-import computability.vpvnp.PairSimulationLeafSegment
+import Computability.VPVNP.PairVertexRoleDomains
+import Computability.VPVNP.PairVertexCursorDomain
+import Computability.VPVNP.PairSimulationLeafSegment
 
 /-! # Exact native cursor execution on the selected vertex domain -/
 

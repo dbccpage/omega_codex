@@ -1,6 +1,6 @@
-import hierarchy.DescentReachedRootRows
-import hierarchy.DescentObservedSocketCarrier
-import hierarchy.DescentObservedRotorFaces
+import Hierarchy.DescentReachedRootRows
+import Hierarchy.DescentObservedSocketCarrier
+import Hierarchy.DescentObservedRotorFaces
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.GroupStage

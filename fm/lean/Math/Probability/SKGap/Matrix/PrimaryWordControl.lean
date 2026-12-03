@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.MarkedDiagnostic
+import Probability.SKGap.Localization.MarkedDiagnostic
 
 namespace OAI
 

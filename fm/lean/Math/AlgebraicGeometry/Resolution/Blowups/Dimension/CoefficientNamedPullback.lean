@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.dimension.CoefficientProgram
-import algebraic_geometry.resolution.blowups.modeled.UniformAtlasEtalePullback
-import algebraic_geometry.resolution.blowups.SameEtalePullbackExistence
-import algebraic_geometry.resolution.blowups.SameSymmetry
+import AlgebraicGeometry.Resolution.Blowups.Dimension.CoefficientProgram
+import AlgebraicGeometry.Resolution.Blowups.Modeled.UniformAtlasEtalePullback
+import AlgebraicGeometry.Resolution.Blowups.SameEtalePullbackExistence
+import AlgebraicGeometry.Resolution.Blowups.SameSymmetry
 
 /-! # Coefficient Named Pullback -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.cascade.FocusedShapes
+import Probability.SphericalField.Cascade.FocusedShapes
 
 namespace OAI
 

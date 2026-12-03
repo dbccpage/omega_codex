@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.CodeLawCandidateBounds
+import Analysis.CircleDomains.Probability.CodeLawCandidateBounds
 
 namespace OAI
 

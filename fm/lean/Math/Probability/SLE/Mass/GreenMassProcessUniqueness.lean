@@ -1,6 +1,6 @@
-import probability.sle.geometry.PositiveKernelTests
-import probability.sle.loewner.StoppedInversePaths
-import probability.sle.mass.RadonProcessAEUniqueness
+import Probability.SLE.Geometry.PositiveKernelTests
+import Probability.SLE.Loewner.StoppedInversePaths
+import Probability.SLE.Mass.RadonProcessAEUniqueness
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalAppendixNumbers
+import Hierarchy.DescentTerminalAppendixNumbers
 import Mathlib.Tactic.FinCases
-import hierarchy.DescentTerminalEmitterBoot
-import hierarchy.DescentTerminalEmitter
+import Hierarchy.DescentTerminalEmitterBoot
+import Hierarchy.DescentTerminalEmitter
 
 namespace OAI
 /-! # Four original hidden-word views and six immutable terminal chip tables -/

@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.RemainingIntrinsicProduct
-import number_theory.duke_prime_degree.geometry.NextGroupCoordinates
-import number_theory.duke_prime_degree.geometry.ExtremalRemainingEntries
+import NumberTheory.DukePrimeDegree.Geometry.RemainingIntrinsicProduct
+import NumberTheory.DukePrimeDegree.Geometry.NextGroupCoordinates
+import NumberTheory.DukePrimeDegree.Geometry.ExtremalRemainingEntries
 
 namespace OAI
 

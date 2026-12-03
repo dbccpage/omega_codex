@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.coarse.CoarseReadBudget
-import combinatorics.edit_approximation.coarse.CoarseIndexedCostComparison
-import combinatorics.edit_approximation.coarse.CoarseIndexBudget
+import Combinatorics.EditApproximation.Coarse.CoarseReadBudget
+import Combinatorics.EditApproximation.Coarse.CoarseIndexedCostComparison
+import Combinatorics.EditApproximation.Coarse.CoarseIndexBudget
 
 namespace OAI
 

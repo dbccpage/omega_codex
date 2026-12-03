@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.interpolation.AdaptiveODERegular
+import Probability.SKBarriers.Interpolation.AdaptiveODERegular
 
 namespace OAI
 

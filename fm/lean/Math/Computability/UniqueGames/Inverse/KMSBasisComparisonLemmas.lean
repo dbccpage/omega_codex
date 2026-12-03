@@ -4,10 +4,10 @@ import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.LinearAlgebra.Pi
 import Mathlib.Logic.Equiv.Basic
 import Mathlib.SetTheory.Cardinal.NatCard
-import computability.unique_games.inverse.KMSAnalyticHybridEnergyImageTransportCoreLemmas
-import computability.unique_games.inverse.KMSFoundationLemmas
-import computability.unique_games.inverse.MatrixChartIntervalsLemmas
-import computability.unique_games.inverse.MatrixChartLemmas
+import Computability.UniqueGames.Inverse.KMSAnalyticHybridEnergyImageTransportCoreLemmas
+import Computability.UniqueGames.Inverse.KMSFoundationLemmas
+import Computability.UniqueGames.Inverse.MatrixChartIntervalsLemmas
+import Computability.UniqueGames.Inverse.MatrixChartLemmas
 
 namespace OAI
 

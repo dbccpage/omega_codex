@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.SortedList
-import combinatorics.matching_count.machines.TreeFastLookup
+import Combinatorics.MatchingCount.Algorithm.SortedList
+import Combinatorics.MatchingCount.Machines.TreeFastLookup
 
 namespace OAI
 

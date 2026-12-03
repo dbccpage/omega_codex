@@ -1,6 +1,6 @@
-import number_theory.catalan.energy.BarrierFinitePotentialRat
-import number_theory.catalan.energy.BarrierTwoNormPPrefix060
-import number_theory.catalan.energy.BarrierTwoNormVPrefix225
+import NumberTheory.Catalan.Energy.BarrierFinitePotentialRat
+import NumberTheory.Catalan.Energy.BarrierTwoNormPPrefix060
+import NumberTheory.Catalan.Energy.BarrierTwoNormVPrefix225
 
 namespace OAI
 

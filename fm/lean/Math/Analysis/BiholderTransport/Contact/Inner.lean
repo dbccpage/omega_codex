@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.Calculus
+import Analysis.BiholderTransport.LinearAlgebra.Calculus
 
 namespace OAI
 

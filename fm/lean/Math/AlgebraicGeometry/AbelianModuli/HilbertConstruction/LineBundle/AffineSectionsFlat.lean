@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.Frames
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_open.QuasicoherentLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.Frames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineOpen.QuasicoherentLocalization
 import Mathlib.RingTheory.Flat.Localization
 
 /-! # Affine Sections Flat -/

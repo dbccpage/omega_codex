@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PacketDataMaskedValue
+import Analysis.LipschitzHilbert.Packets.PacketDataMaskedValue
 
 namespace OAI
 

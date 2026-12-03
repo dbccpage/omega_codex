@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.Supports
-import algebraic_geometry.intersection_theory.projection_formula.divisor.CycleMoving
-import algebraic_geometry.intersection_theory.projection_formula.AdjacentSupportStalk
-import algebraic_geometry.intersection_theory.projection_formula.NestedSupportPrime
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Supports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.CycleMoving
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.AdjacentSupportStalk
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.NestedSupportPrime
 
 /-! # Support Cycle -/
 

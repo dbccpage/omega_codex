@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveGaussDivisorRanges
-import number_theory.ostmann.QuadraticSieveMellinDivisorRanges
+import NumberTheory.Ostmann.QuadraticSieveGaussDivisorRanges
+import NumberTheory.Ostmann.QuadraticSieveMellinDivisorRanges
 
 namespace OAI
 

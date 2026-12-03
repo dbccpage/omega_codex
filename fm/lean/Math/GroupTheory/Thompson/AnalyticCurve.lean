@@ -1,5 +1,5 @@
-import group_theory.thompson.AnalyticOscillator
-import group_theory.thompson.AnalyticScalarDerivatives
+import GroupTheory.Thompson.AnalyticOscillator
+import GroupTheory.Thompson.AnalyticScalarDerivatives
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Analysis.Normed.Module.RCLike.Basic
 import Mathlib.Tactic.FieldSimp

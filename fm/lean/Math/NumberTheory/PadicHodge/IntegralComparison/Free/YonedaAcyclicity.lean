@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.free.YonedaSliceSections
-import number_theory.padic_hodge.integral_comparison.ExactInjectiveResolution
-import number_theory.padic_hodge.integral_comparison.resolution_hom.Acyclicity
+import NumberTheory.PadicHodge.IntegralComparison.Free.YonedaSliceSections
+import NumberTheory.PadicHodge.IntegralComparison.ExactInjectiveResolution
+import NumberTheory.PadicHodge.IntegralComparison.ResolutionHom.Acyclicity
 
 /-! # Yoneda Acyclicity -/
 

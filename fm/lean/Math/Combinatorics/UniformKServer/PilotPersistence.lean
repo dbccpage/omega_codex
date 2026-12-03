@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.PilotSlope
-import combinatorics.uniform_k_server.PilotExtension
-import combinatorics.uniform_k_server.PilotStability
+import Combinatorics.UniformKServer.PilotSlope
+import Combinatorics.UniformKServer.PilotExtension
+import Combinatorics.UniformKServer.PilotStability
 
 namespace OAI
 

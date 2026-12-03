@@ -1,4 +1,4 @@
-import combinatorics.treewidth_l1.TreeGeometry
+import Combinatorics.TreewidthL1.TreeGeometry
 
 namespace OAI
 

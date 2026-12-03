@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.pcp.PoweringTest
-import computability.vertex_cover.machines.Address
-import computability.vertex_cover.machines.NatWalk
+import Computability.VertexCover.PCP.PoweringTest
+import Computability.VertexCover.Machines.Address
+import Computability.VertexCover.Machines.NatWalk
 
 namespace OAI
 

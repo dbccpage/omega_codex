@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.entropy.BinaryReversePrices
+import Probability.CriticalPercolation.Entropy.BinaryReversePrices
 
 namespace OAI
 

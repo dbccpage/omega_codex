@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.deformation.BaseScalarTower
-import algebraic_geometry.divisors.line_bundles.smooth.LocalizationLocus
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.BaseScalarTower
+import AlgebraicGeometry.Divisors.LineBundles.Smooth.LocalizationLocus
 
 /-! # Localization Smooth -/
 

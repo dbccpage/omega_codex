@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierDualityWeilNaturality
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierDualityPolarizationAdjoints
-import algebraic_geometry.abelian_scheme.frobenius_kernel.SheafPairingTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierDualityWeilNaturality
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierDualityPolarizationAdjoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.SheafPairingTransport
 
 /-! # Cartier Duality Polarization Naturality -/
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.ScaledNonlinearBounds
+import Geometry.SurfaceImmersion.Geometry.ScaledNonlinearBounds
 
 namespace OAI
 

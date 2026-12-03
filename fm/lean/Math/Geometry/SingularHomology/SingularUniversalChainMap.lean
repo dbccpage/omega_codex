@@ -1,7 +1,7 @@
-import geometry.singular_homology.SimplexCoordinates
-import geometry.singular_homology.SingularUniversalFinsupp
-import geometry.singular_homology.SingularChainsFinsuppBoundary
-import geometry.singular_homology.SingularAcyclicModels
+import Geometry.SingularHomology.SimplexCoordinates
+import Geometry.SingularHomology.SingularUniversalFinsupp
+import Geometry.SingularHomology.SingularChainsFinsuppBoundary
+import Geometry.SingularHomology.SingularAcyclicModels
 
 namespace OAI
 

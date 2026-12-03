@@ -1,9 +1,9 @@
-import hierarchy.DescentSubroundExteriorTokens
-import hierarchy.DescentSeedExteriorTokens
-import hierarchy.DescentOrdinaryRecipeCount
-import hierarchy.DescentCoalescedRecords
-import hierarchy.DescentStageAtoms
-import hierarchy.DescentBundleSeed
+import Hierarchy.DescentSubroundExteriorTokens
+import Hierarchy.DescentSeedExteriorTokens
+import Hierarchy.DescentOrdinaryRecipeCount
+import Hierarchy.DescentCoalescedRecords
+import Hierarchy.DescentStageAtoms
+import Hierarchy.DescentBundleSeed
 
 namespace OAI
 /-! # Actual operand nodes are the paid records together with the original exposed equalities -/

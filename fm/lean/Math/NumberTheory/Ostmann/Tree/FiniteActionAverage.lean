@@ -1,5 +1,5 @@
 import Mathlib.GroupTheory.GroupAction.Basic
-import number_theory.ostmann.preliminaries.TestFunctions
+import NumberTheory.Ostmann.Preliminaries.TestFunctions
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.CoefficientTotal
-import number_theory.padic_hodge.geometric_comparison.finite.CechCoefficientComposition
-import number_theory.padic_hodge.geometric_comparison.NaturalTotalChain
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.CoefficientTotal
+import NumberTheory.PadicHodge.GeometricComparison.Finite.CechCoefficientComposition
+import NumberTheory.PadicHodge.GeometricComparison.NaturalTotalChain
 
 /-! # Coefficient Composition -/
 

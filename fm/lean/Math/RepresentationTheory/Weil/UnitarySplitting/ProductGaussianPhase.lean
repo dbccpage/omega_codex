@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.GaussianDiscriminant
-import representation_theory.weil.unitary_splitting.HermitianNormForms
+import RepresentationTheory.Weil.UnitarySplitting.GaussianDiscriminant
+import RepresentationTheory.Weil.UnitarySplitting.HermitianNormForms
 
 /-! # Product Gaussian Phase -/
 

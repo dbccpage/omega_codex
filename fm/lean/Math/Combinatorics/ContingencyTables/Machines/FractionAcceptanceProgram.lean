@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.FixedCardinalityProgram
-import combinatorics.matching_count.complexity.TreeFractionCosts
+import Combinatorics.ContingencyTables.Machines.FixedCardinalityProgram
+import Combinatorics.MatchingCount.Complexity.TreeFractionCosts
 
 namespace OAI
 

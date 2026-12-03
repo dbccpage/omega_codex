@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.ParameterLineNaturality
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterTorsionFactor
+import AlgebraicGeometry.AbelianScheme.CartierDuality.ParameterLineNaturality
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterTorsionFactor
 
 /-! # Picard Homomorphism -/
 

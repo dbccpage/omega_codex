@@ -1,6 +1,6 @@
-import three_flat.routing.PackedRows
-import three_flat.routing.SwitchPins
-import three_flat.routing.CompareWord
+import ThreeFlat.Routing.PackedRows
+import ThreeFlat.Routing.SwitchPins
+import ThreeFlat.Routing.CompareWord
 
 namespace OAI
 /-! # One-switch stable sorting with a continuation on the sorted record bits

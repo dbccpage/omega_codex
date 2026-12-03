@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ImageAnnihilation
-import algebraic_geometry.abelian_moduli.hilbert_construction.chart.ExtensionRestrictions
-import algebraic_geometry.abelian_moduli.hilbert_construction.chart.ExtensionTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ImageAnnihilation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chart.ExtensionRestrictions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chart.ExtensionTransitions
 
 /-! # Overlap Stabilization -/
 

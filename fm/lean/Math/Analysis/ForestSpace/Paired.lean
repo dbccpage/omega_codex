@@ -1,4 +1,4 @@
-import analysis.forest_space.FiniteGeometry
+import Analysis.ForestSpace.FiniteGeometry
 
 namespace OAI
 

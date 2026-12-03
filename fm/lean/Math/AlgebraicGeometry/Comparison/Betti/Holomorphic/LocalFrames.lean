@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.MatrixUnits
-import algebraic_geometry.comparison.betti.MatrixFrameBasis
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.MatrixUnits
+import AlgebraicGeometry.Comparison.Betti.MatrixFrameBasis
 
 /-! # Local Frames -/
 

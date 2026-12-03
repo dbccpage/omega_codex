@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DifferencePointBundles
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.BaseChange
-import algebraic_geometry.picard.theta_construction.DifferenceClassBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DifferencePointBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.BaseChange
+import AlgebraicGeometry.Picard.ThetaConstruction.DifferenceClassBaseChange
 
 /-! # Difference Field Specialization -/
 

@@ -1,8 +1,8 @@
-import representation_theory.theta.adelic.ExactLevi
-import representation_theory.theta.adelic.RationalSU
-import representation_theory.theta.adelic.ThetaEvaluation
-import representation_theory.theta.adelic.CongruenceLevel
-import representation_theory.weil.adelic_splitting.No
+import RepresentationTheory.Theta.Adelic.ExactLevi
+import RepresentationTheory.Theta.Adelic.RationalSU
+import RepresentationTheory.Theta.Adelic.ThetaEvaluation
+import RepresentationTheory.Theta.Adelic.CongruenceLevel
+import RepresentationTheory.Weil.AdelicSplitting.No
 
 /-! # Special Unitary Theta -/
 

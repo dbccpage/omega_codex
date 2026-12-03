@@ -1,6 +1,6 @@
-import number_theory.two_point.halasz.HalaszWeakHurwitzTheorem
-import number_theory.two_point.short_intervals.MRTRieszEstimate
-import number_theory.two_point.short_intervals.MRTWeakVKTheorem
+import NumberTheory.TwoPoint.Halasz.HalaszWeakHurwitzTheorem
+import NumberTheory.TwoPoint.ShortIntervals.MRTRieszEstimate
+import NumberTheory.TwoPoint.ShortIntervals.MRTWeakVKTheorem
 
 namespace OAI
 

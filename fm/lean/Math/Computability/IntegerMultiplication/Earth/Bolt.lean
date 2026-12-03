@@ -1,4 +1,4 @@
-import computability.integer_multiplication.earth.Sea
+import Computability.IntegerMultiplication.Earth.Sea
 
 namespace OAI
 namespace Computability

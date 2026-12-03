@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.OpenConvolution
+import LinearAlgebra.FiniteFourier.OpenConvolution
 
 /-! # Bilinear coefficients of open convolution reductions -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankRoundSchema
-import computability.border_vnp.PackedBankInheritedPlacedMass
+import Computability.BorderVNP.PackedBankRoundSchema
+import Computability.BorderVNP.PackedBankInheritedPlacedMass
 
 /-! # Final merged directory sizes from actual cumulative site loads
 

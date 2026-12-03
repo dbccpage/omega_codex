@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.InverseThirdHolder
-import analysis.pde.elliptic.boundary.third.Subtract
+import Analysis.PDE.Elliptic.Boundary.InverseThirdHolder
+import Analysis.PDE.Elliptic.Boundary.Third.Subtract
 
 /-! Restoring the fixed boundary datum after returning a local estimate
 through the inverse chart. -/

@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.NormalTransport
+import Analysis.InterpolatedFactors.NormalTransport
 
 namespace OAI
 

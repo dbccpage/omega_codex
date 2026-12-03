@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.CohomologyUniformLifting
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.OneSmallCrystalline
+import NumberTheory.PadicHodge.IntegralComparison.Principal.CohomologyUniformLifting
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.OneSmallCrystalline
 
 /-! # Crystalline Uniform Lifting -/
 

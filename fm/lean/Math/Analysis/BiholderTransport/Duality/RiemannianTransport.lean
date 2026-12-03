@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.biholder_transport.volume.RadialNull
-import analysis.biholder_transport.regularity.CompactAE
-import analysis.biholder_transport.coordinates.ActiveDifferentiability
-import analysis.biholder_transport.volume.MeasureContacts
+import Analysis.BiholderTransport.Volume.RadialNull
+import Analysis.BiholderTransport.Regularity.CompactAE
+import Analysis.BiholderTransport.Coordinates.ActiveDifferentiability
+import Analysis.BiholderTransport.Volume.MeasureContacts
 
 namespace OAI
 

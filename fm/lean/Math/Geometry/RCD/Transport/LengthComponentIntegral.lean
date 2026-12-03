@@ -1,4 +1,4 @@
-import geometry.rcd.transport.ComponentScalarMidpoint
+import Geometry.RCD.Transport.ComponentScalarMidpoint
 
 namespace OAI
 

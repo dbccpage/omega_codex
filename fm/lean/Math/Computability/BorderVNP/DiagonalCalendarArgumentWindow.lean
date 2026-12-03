@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarDeployment
-import computability.border_vnp.DiagonalCalendarControlFormats
-import computability.border_vnp.DiagonalCalendarPostRate
-import computability.border_vnp.DiagonalLocatedTableArgument
+import Computability.BorderVNP.DiagonalCalendarDeployment
+import Computability.BorderVNP.DiagonalCalendarControlFormats
+import Computability.BorderVNP.DiagonalCalendarPostRate
+import Computability.BorderVNP.DiagonalLocatedTableArgument
 
 /-! # The argument window on the calendar's two actual sorted packet banks -/
 

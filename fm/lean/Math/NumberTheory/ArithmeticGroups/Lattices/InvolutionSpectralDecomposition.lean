@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.InvariantSymmetricEigenspaces
+import NumberTheory.ArithmeticGroups.Lattices.InvariantSymmetricEigenspaces
 import Mathlib.Tactic.Module
 
 /-! # Involution Spectral Decomposition -/

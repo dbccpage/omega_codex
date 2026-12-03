@@ -1,6 +1,6 @@
-import computability.degree_rigidity.constructibility.UniformOwnRealsName
-import computability.degree_rigidity.constructibility.UniformSeparationName
-import computability.degree_rigidity.set_models.ModelDegreeUniverse
+import Computability.DegreeRigidity.Constructibility.UniformOwnRealsName
+import Computability.DegreeRigidity.Constructibility.UniformSeparationName
+import Computability.DegreeRigidity.SetModels.ModelDegreeUniverse
 
 namespace OAI
 

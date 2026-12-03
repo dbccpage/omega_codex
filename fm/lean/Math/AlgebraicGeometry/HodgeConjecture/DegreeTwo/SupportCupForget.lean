@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.BinarySmallForgetSupport
-import algebraic_geometry.hodge_conjecture.degree_two.SupportCupCochain
-import algebraic_geometry.cycle_class.geometric.RelativeCupCohomology
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.BinarySmallForgetSupport
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportCupCochain
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCupCohomology
 
 /-! # Support Cup Forget -/
 

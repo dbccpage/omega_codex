@@ -1,7 +1,7 @@
-import hierarchy.TraceReceiverOwnerPairs
-import three_flat.diagonal.NavigationScalar
-import three_flat.diagonal.TickScratchRegion
-import three_flat.ram.HistoryNodeReverseCode
+import Hierarchy.TraceReceiverOwnerPairs
+import ThreeFlat.Diagonal.NavigationScalar
+import ThreeFlat.Diagonal.TickScratchRegion
+import ThreeFlat.RAM.HistoryNodeReverseCode
 
 namespace OAI
 /-! # Mounting the receiver-local decoded tick and chronological owner directory -/

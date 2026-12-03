@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorSourceSequence
-import computability.vpvnp.CompressorWorkspaceBranchCut
-import computability.vpvnp.LiveStagePaths
+import Computability.VPVNP.CompressorSourceSequence
+import Computability.VPVNP.CompressorWorkspaceBranchCut
+import Computability.VPVNP.LiveStagePaths
 
 /-! # Framed descriptor intervals and the terminal calendar call -/
 

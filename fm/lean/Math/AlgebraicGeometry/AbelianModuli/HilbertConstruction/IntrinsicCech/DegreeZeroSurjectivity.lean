@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic_cech.TopDegreeZero
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IntrinsicCech.TopDegreeZero
 
 /-! # Degree Zero Surjectivity -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.QuantumTorusTrace
+import Combinatorics.Chromatic.Shuffle.QuantumTorusTrace
 
 namespace OAI
 

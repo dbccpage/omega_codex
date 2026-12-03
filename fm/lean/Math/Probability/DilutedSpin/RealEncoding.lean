@@ -1,6 +1,6 @@
-import probability.diluted_spin.FiniteHierarchyDense
-import probability.diluted_spin.ProductTower
-import probability.diluted_spin.TrialPhysical
+import Probability.DilutedSpin.FiniteHierarchyDense
+import Probability.DilutedSpin.ProductTower
+import Probability.DilutedSpin.TrialPhysical
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.calculus.CompactCoreLocalization
+import Geometry.WeakHessian.Calculus.CompactCoreLocalization
 
 namespace OAI
 

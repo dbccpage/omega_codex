@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.EndTransferBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.EndTransferBaseChange
 
 /-! # End Transfer Compatibility -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.betti.ProjectiveComponentForms
-import algebraic_topology.cohomology.singular.RepresentativesNaturality
-import analysis.differential_forms.manifold.ClosedPullback
+import AlgebraicGeometry.Betti.ProjectiveComponentForms
+import AlgebraicTopology.Cohomology.Singular.RepresentativesNaturality
+import Analysis.DifferentialForms.Manifold.ClosedPullback
 
 /-! # Projective Component Class Meaning -/
 

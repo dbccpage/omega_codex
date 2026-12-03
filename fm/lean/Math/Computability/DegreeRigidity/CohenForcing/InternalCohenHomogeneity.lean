@@ -1,4 +1,4 @@
-import computability.degree_rigidity.cohen_forcing.InternalCohenBitFlip
+import Computability.DegreeRigidity.CohenForcing.InternalCohenBitFlip
 
 namespace OAI
 

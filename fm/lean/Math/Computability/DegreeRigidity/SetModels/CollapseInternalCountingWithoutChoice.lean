@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.CollapseCountWithoutChoice
+import Computability.DegreeRigidity.SetModels.CollapseCountWithoutChoice
 
 namespace OAI
 

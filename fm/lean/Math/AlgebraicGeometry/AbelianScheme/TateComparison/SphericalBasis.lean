@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.IntegralTypeUniqueness
-import algebraic_geometry.abelian_scheme.tate_comparison.RationalSpan
+import AlgebraicGeometry.AbelianScheme.TateComparison.IntegralTypeUniqueness
+import AlgebraicGeometry.AbelianScheme.TateComparison.RationalSpan
 
 /-! # Spherical Basis -/
 

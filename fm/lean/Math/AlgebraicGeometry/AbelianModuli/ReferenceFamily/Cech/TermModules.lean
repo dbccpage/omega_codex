@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.cech.TermRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.line.Bundles
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.TermRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Line.Bundles
 import Mathlib.Algebra.Module.TransferInstance
 
 /-! # Term Modules -/

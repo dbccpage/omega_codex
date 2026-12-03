@@ -1,4 +1,4 @@
-import analysis.numerical_range.BoundaryNormals
+import Analysis.NumericalRange.BoundaryNormals
 
 namespace OAI
 

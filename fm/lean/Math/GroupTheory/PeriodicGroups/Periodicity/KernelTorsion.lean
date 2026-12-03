@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.homology.KernelStability
+import GroupTheory.PeriodicGroups.Homology.KernelStability
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.LinearAlgebra.Dual.Defs
-import computability.unique_games.quadratic.BlockNoiseProbabilityLemmas
-import computability.unique_games.quadratic.BlockRestriction
+import Computability.UniqueGames.Quadratic.BlockNoiseProbabilityLemmas
+import Computability.UniqueGames.Quadratic.BlockRestriction
 
 namespace OAI
 

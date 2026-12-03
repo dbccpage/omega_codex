@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.TotalComponentLift
+import NumberTheory.PadicHodge.IntegralComparison.TotalComponentLift
 
 /-! # Total Component Map -/
 

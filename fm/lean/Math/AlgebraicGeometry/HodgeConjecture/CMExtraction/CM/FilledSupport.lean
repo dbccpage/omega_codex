@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.QuadraticScalarSupport
-import algebraic_geometry.hodge_conjecture.cm_extraction.RationalPrimeSupport
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.FiniteTensorUnitary
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.ActivePlace
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.QuadraticScalarSupport
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.RationalPrimeSupport
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.FiniteTensorUnitary
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.ActivePlace
 
 /-! # Filled Support -/
 

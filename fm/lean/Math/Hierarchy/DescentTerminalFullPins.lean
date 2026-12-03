@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalCandidateHistory
-import hierarchy.DescentTerminalCandidateType
-import hierarchy.DescentTerminalPublicIdentity
-import hierarchy.DescentExteriorPackedHostPins
+import Hierarchy.DescentTerminalCandidateHistory
+import Hierarchy.DescentTerminalCandidateType
+import Hierarchy.DescentTerminalPublicIdentity
+import Hierarchy.DescentExteriorPackedHostPins
 
 namespace OAI
 /-! # Candidate pins for the original profile tape, all exterior proposals and the terminal chip -/

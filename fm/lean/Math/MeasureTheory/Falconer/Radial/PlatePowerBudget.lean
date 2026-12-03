@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.FinitePlateException
+import MeasureTheory.Falconer.Radial.FinitePlateException
 
 namespace OAI
 

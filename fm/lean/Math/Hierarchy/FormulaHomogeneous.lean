@@ -1,5 +1,5 @@
-import hierarchy.Models
-import hierarchy.Interpolation
+import Hierarchy.Models
+import Hierarchy.Interpolation
 import Mathlib.Algebra.MvPolynomial.CommRing
 
 namespace OAI

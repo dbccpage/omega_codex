@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.PrimeEuler
-import algebraic_geometry.cycle_class.thom.tor_algebra.ZeroDimensionalEuler
-import algebraic_geometry.cycle_class.thom.tor_algebra.EulerTransport
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.PrimeEuler
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.ZeroDimensionalEuler
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.EulerTransport
 
 /-! # Regular Prime Devissage -/
 

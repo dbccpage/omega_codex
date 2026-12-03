@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.DenseGroupCoverage
+import NumberTheory.Ostmann.Characters.DenseGroupCoverage
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.nikodym.HausdorffCover
-import measure_theory.kakeya.Hausdorff
+import Geometry.Nikodym.HausdorffCover
+import MeasureTheory.Kakeya.Hausdorff
 
 open OAI.Analysis.Fourier.Wave
 

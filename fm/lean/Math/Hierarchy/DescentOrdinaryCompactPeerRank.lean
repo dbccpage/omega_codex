@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryCompactPeer
-import hierarchy.DescentOrdinaryMeasuredPeer
-import hierarchy.DescentPackedChildNeighborIssued
+import Hierarchy.DescentOrdinaryCompactPeer
+import Hierarchy.DescentOrdinaryMeasuredPeer
+import Hierarchy.DescentPackedChildNeighborIssued
 
 namespace OAI
 /-! # Read the real sorted successor slot at its compact physical host ordinal -/

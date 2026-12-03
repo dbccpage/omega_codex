@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.NoiseEnergy
+import Probability.ThorpShuffle.NoiseEnergy
 
 namespace OAI
 

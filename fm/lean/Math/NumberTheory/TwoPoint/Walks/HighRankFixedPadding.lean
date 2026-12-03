@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.TupleRankFiberSum
-import number_theory.two_point.bounds.CrudeColumnPatterns
+import NumberTheory.TwoPoint.Walks.TupleRankFiberSum
+import NumberTheory.TwoPoint.Bounds.CrudeColumnPatterns
 
 namespace OAI
 

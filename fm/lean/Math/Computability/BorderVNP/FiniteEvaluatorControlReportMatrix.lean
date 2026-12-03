@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorOwnedReportRows
-import computability.border_vnp.FiniteEvaluatorReportMatrixReadback
+import Computability.BorderVNP.FiniteEvaluatorOwnedReportRows
+import Computability.BorderVNP.FiniteEvaluatorReportMatrixReadback
 
 /-! # Scalar reports at the original controlled receive banks
 

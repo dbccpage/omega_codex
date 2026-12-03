@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.separators.SeparatorWorkBound
-import combinatorics.low_space_subset_sum.representation.RepresentationLeafDomains
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorWorkBound
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationLeafDomains
 import Mathlib.Algebra.Order.Floor.Div
 
 namespace OAI

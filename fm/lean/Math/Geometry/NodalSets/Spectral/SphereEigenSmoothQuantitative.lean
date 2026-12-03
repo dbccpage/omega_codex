@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealSmoothCutoffJetBound
-import geometry.nodal_sets.spectral.SphereEigenSmoothRepresentative
+import Geometry.NodalSets.Elliptic.RealSmoothCutoffJetBound
+import Geometry.NodalSets.Spectral.SphereEigenSmoothRepresentative
 
 namespace OAI
 

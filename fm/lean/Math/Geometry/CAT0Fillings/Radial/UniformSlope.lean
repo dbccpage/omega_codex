@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.radial.SpatialForm
+import Geometry.CAT0Fillings.Radial.SpatialForm
 
 namespace OAI
 

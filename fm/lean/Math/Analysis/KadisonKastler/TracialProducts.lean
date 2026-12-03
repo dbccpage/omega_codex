@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TracialCauchySchwarz
+import Analysis.KadisonKastler.TracialCauchySchwarz
 
 namespace OAI
 

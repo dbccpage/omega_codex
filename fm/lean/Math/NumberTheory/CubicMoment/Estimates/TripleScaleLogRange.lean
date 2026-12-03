@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.TripleScaleSpread
+import NumberTheory.CubicMoment.Estimates.TripleScaleSpread
 
 namespace OAI
 

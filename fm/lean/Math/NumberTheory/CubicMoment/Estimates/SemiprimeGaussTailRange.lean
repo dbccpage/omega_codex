@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SemiprimeGaussTailPartition
-import number_theory.cubic_moment.estimates.SemiprimeRange
-import number_theory.cubic_moment.estimates.TailPrimeMiddleRange
+import NumberTheory.CubicMoment.Estimates.SemiprimeGaussTailPartition
+import NumberTheory.CubicMoment.Estimates.SemiprimeRange
+import NumberTheory.CubicMoment.Estimates.TailPrimeMiddleRange
 
 namespace OAI
 

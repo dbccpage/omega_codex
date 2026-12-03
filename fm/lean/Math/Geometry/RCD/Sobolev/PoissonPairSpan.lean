@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.PoissonFamilyGradient
-import geometry.rcd.sobolev.PoissonSpan
+import Geometry.RCD.Sobolev.PoissonFamilyGradient
+import Geometry.RCD.Sobolev.PoissonSpan
 
 namespace OAI
 

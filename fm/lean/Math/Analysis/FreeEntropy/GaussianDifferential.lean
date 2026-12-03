@@ -1,4 +1,4 @@
-import analysis.free_entropy.GaussianKernel
+import Analysis.FreeEntropy.GaussianKernel
 
 namespace OAI
 

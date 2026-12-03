@@ -1,4 +1,4 @@
-import analysis.product_spaces.RandomSigns
+import Analysis.ProductSpaces.RandomSigns
 
 namespace OAI
 

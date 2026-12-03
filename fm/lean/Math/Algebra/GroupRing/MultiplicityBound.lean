@@ -1,7 +1,7 @@
 import Mathlib
-import algebra.group_ring.EntropyStages
-import algebra.group_ring.ChainCoverage
-import algebra.group_ring.IntervalSelfLinks
+import Algebra.GroupRing.EntropyStages
+import Algebra.GroupRing.ChainCoverage
+import Algebra.GroupRing.IntervalSelfLinks
 
 namespace OAI
 

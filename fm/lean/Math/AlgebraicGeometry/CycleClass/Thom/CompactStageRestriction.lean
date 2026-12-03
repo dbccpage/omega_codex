@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.local.CompactStage
+import AlgebraicGeometry.CycleClass.Thom.Local.CompactStage
 
 /-! # Compact Stage Restriction -/
 

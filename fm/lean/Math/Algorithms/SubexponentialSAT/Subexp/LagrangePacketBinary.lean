@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.LagrangePacketProgram
-import algorithms.subexponential_sat.CounterConversions
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.LagrangePacketProgram
+import Algorithms.SubexponentialSAT.CounterConversions
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageCompactEndpointSetup
-import hierarchy.ProbeStageCompactEndpointScatter
+import Hierarchy.ProbeStageCompactEndpointSetup
+import Hierarchy.ProbeStageCompactEndpointScatter
 
 namespace OAI
 /-! # Exact native endpoint image and actual saturation charge at the fixed row -/

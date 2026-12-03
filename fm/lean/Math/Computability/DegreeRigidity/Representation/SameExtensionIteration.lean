@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.SameExtensionCommonIdeal
-import computability.degree_rigidity.effective.FiniteOverwriteHull
+import Computability.DegreeRigidity.Representation.SameExtensionCommonIdeal
+import Computability.DegreeRigidity.Effective.FiniteOverwriteHull
 
 namespace OAI
 

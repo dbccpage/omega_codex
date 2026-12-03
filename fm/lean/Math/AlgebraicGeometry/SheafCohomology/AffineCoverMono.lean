@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Category.ModuleCat.Presheaf.EpiMono
-import algebraic_geometry.sheaf_cohomology.AffineCover
+import AlgebraicGeometry.SheafCohomology.AffineCover
 
 /-! # Affine Cover Mono -/
 

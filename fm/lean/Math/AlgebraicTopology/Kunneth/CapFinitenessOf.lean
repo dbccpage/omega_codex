@@ -1,5 +1,5 @@
-import algebraic_topology.kunneth.ChainSplittingD
-import algebraic_topology.products.CapBoundary
+import AlgebraicTopology.Kunneth.ChainSplittingD
+import AlgebraicTopology.Products.CapBoundary
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 
 /-! # Cap Finiteness Of -/

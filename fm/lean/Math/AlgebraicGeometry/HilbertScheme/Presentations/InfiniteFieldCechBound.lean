@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.linear.ChangeCechExactness
-import algebraic_geometry.hilbert_scheme.presentations.RegularCoordinateFlag
+import AlgebraicGeometry.HilbertScheme.Presentations.Linear.ChangeCechExactness
+import AlgebraicGeometry.HilbertScheme.Presentations.RegularCoordinateFlag
 
 /-! # Infinite Field Cech Bound -/
 

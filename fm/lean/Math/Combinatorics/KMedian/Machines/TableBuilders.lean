@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.machines.Ordered
-import combinatorics.k_median.machines.RawCSP
+import Combinatorics.KMedian.Machines.Ordered
+import Combinatorics.KMedian.Machines.RawCSP
 
 namespace OAI
 

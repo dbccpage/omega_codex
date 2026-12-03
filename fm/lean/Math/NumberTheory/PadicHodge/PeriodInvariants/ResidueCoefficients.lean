@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.IntegralGeometry
+import NumberTheory.PadicHodge.PeriodInvariants.IntegralGeometry
 
 /-! # Residue Coefficients -/
 

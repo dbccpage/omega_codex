@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.Moduli
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Moduli
 
 /-! # Cofinal Moduli -/
 

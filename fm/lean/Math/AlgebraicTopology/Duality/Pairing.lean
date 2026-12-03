@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.MixedCapHomology
-import algebraic_topology.cohomology.singular.UniversalCoefficient
+import AlgebraicTopology.Duality.Poincare.MixedCapHomology
+import AlgebraicTopology.Cohomology.Singular.UniversalCoefficient
 import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-! # Pairing -/

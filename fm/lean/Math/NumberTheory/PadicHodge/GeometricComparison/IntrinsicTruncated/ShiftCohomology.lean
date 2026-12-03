@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.Cohomology
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.EtaleGeometry
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.Cohomology
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.EtaleGeometry
 
 /-! # Shift Cohomology -/
 

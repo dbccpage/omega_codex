@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatPointEvaluation
+import Geometry.RCD.Heat.HeatPointEvaluation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedRotationReceipt
-import hierarchy.DescentPostedResetCheckpoints
-import hierarchy.DescentPhysicalResetDateOutput
+import Hierarchy.DescentNamedRotationReceipt
+import Hierarchy.DescentPostedResetCheckpoints
+import Hierarchy.DescentPhysicalResetDateOutput
 
 namespace OAI
 /-! # The reached reset basis read back from the posted date on its actual history -/

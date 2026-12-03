@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.UniformTwist
-import probability.free_ising.trees.RootedBroadcast
+import Probability.FreeIsing.Estimates.UniformTwist
+import Probability.FreeIsing.Trees.RootedBroadcast
 
 namespace OAI
 

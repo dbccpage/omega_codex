@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.geometric.CechInvariant
-import algebraic_geometry.picard.poincare_bundle.TildeMate
-import algebraic_geometry.picard.poincare_bundle.affine.Composition
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.CechInvariant
+import AlgebraicGeometry.Picard.PoincareBundle.TildeMate
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.Composition
 
 /-! # Mate Normalization -/
 

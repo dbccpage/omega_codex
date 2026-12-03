@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.evolution.JetParity
+import Probability.SKValue.Evolution.JetParity
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.machines.MachineRegularLift
-import computability.max_cut.machines.MachinePortReindex
-import computability.max_cut.pcp.PreprocessingLazyWords
+import Computability.MaxCut.Machines.MachineRegularLift
+import Computability.MaxCut.Machines.MachinePortReindex
+import Computability.MaxCut.PCP.PreprocessingLazyWords
 
 namespace OAI
 

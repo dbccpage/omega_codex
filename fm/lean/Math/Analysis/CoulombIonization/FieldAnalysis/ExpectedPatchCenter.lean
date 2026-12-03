@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.ActualMeanComparison
-import analysis.coulomb_ionization.variational.PatchCenterIntegrable
+import Analysis.CoulombIonization.ThomasFermi.ActualMeanComparison
+import Analysis.CoulombIonization.Variational.PatchCenterIntegrable
 
 namespace OAI
 

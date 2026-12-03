@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageLocations
+import Hierarchy.ProbeStageLocations
 
 namespace OAI
 /-! # Disjoint locations used by a native chronology record -/

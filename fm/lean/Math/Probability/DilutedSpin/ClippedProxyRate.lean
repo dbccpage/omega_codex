@@ -1,6 +1,6 @@
-import probability.diluted_spin.ClippedCavityProxy
-import probability.diluted_spin.PhysicalCavityPoisson
-import probability.diluted_spin.PhysicalCavityRate
+import Probability.DilutedSpin.ClippedCavityProxy
+import Probability.DilutedSpin.PhysicalCavityPoisson
+import Probability.DilutedSpin.PhysicalCavityRate
 
 namespace OAI
 

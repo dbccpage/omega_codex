@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ConstituentGuardedNext
+import NumberTheory.Ostmann.Construction.ConstituentGuardedNext
 
 namespace OAI
 

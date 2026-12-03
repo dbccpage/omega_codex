@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.HarmonicBochnerConstruction
+import Geometry.RCD.Sobolev.HarmonicBochnerConstruction
 
 namespace OAI
 

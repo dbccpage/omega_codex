@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.SmoothCechDoubleComplex
+import AlgebraicTopology.DeRham.Comparison.SmoothCechDoubleComplex
 import Mathlib.Algebra.Homology.Additive
 
 /-! # Cech Double Complex Functor -/

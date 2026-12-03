@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.screening.OutCap
-import analysis.coulomb_radii.screening.CountMoments
+import Analysis.CoulombRadii.Screening.OutCap
+import Analysis.CoulombRadii.Screening.CountMoments
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.smooth.HypersurfaceTransformNeighborhoods
-import algebraic_geometry.resolution.blowups.global_blowup.PointedCenterSmooth
-import algebraic_geometry.resolution.blowups.locally.PrincipalRegular
-import algebraic_geometry.resolution.blowups.global.SmoothCenterBlowup
+import AlgebraicGeometry.Resolution.Blowups.Smooth.HypersurfaceTransformNeighborhoods
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.PointedCenterSmooth
+import AlgebraicGeometry.Resolution.Blowups.Locally.PrincipalRegular
+import AlgebraicGeometry.Resolution.Blowups.Global.SmoothCenterBlowup
 
 /-! # Smooth Hypersurface Transform -/
 

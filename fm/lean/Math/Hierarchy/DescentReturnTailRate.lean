@@ -1,5 +1,5 @@
-import hierarchy.DescentReturnTailNumbers
-import hierarchy.DescentReturnSharedPages
+import Hierarchy.DescentReturnTailNumbers
+import Hierarchy.DescentReturnSharedPages
 
 namespace OAI
 /-! # One calibrated rate for the full successor, metadata, final operands, and count -/

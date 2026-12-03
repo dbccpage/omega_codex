@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.CubeIdentity
-import algebraic_geometry.formal_geometry.completion.CubicalBilinear
-import algebraic_geometry.formal_geometry.completion.endomorphism.PicardBilinear
+import AlgebraicGeometry.FormalGeometry.Completion.CubeIdentity
+import AlgebraicGeometry.FormalGeometry.Completion.CubicalBilinear
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphism.PicardBilinear
 
 /-! # Scheme Point Picard Pairing -/
 

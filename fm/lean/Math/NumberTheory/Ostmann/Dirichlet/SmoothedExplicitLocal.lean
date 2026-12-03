@@ -22,7 +22,7 @@ import Mathlib.NumberTheory.LSeries.PrimesInAP
 import Mathlib.Tactic
 import Mathlib.Tactic.Bound
 import Mathlib.Tactic.GCongr
-import number_theory.ostmann.dirichlet.Zeros
+import NumberTheory.Ostmann.Dirichlet.Zeros
 import PrimeNumberTheoremAnd.Erdos970.Auxiliary
 import PrimeNumberTheoremAnd.Erdos970.ResidueCalcOnRectangles
 

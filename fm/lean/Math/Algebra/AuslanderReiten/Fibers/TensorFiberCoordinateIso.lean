@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.evaluation.ConcreteTensorFiber
+import Algebra.AuslanderReiten.Evaluation.ConcreteTensorFiber
 
 namespace OAI
 

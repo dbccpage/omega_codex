@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CountingCutoffError
+import NumberTheory.JointDickman.Counting.CountingCutoffError
 
 namespace OAI
 

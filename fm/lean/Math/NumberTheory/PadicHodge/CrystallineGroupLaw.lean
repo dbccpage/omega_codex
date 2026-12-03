@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.CrystallineAxes
-import number_theory.padic_hodge.CrystallineDimension
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CrystallineEndAction
+import NumberTheory.PadicHodge.CrystallineAxes
+import NumberTheory.PadicHodge.CrystallineDimension
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CrystallineEndAction
 
 /-! # Crystalline Group Law -/
 

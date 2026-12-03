@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaArithmeticHorizontalTower
-import number_theory.cubic_moment.theta.CubicThetaJointDifferential
-import number_theory.cubic_moment.theta.CubicThetaInversionDifferential
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticHorizontalTower
+import NumberTheory.CubicMoment.Theta.CubicThetaJointDifferential
+import NumberTheory.CubicMoment.Theta.CubicThetaInversionDifferential
 
 namespace OAI
 

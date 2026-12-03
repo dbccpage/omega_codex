@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.RegularCompactGysin
-import algebraic_geometry.cycle_class.geometric.RegularFixedNormalPair
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RegularCompactGysin
+import AlgebraicGeometry.CycleClass.Geometric.RegularFixedNormalPair
 
 /-! # Fixed Normal Smoothness -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.calculus.CubeVariance
-import probability.sk_barriers.calculus.CubeMeasures
+import Probability.SKBarriers.Calculus.CubeVariance
+import Probability.SKBarriers.Calculus.CubeMeasures
 
 namespace OAI
 

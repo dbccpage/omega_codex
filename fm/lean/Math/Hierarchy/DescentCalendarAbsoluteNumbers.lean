@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedReceiverInputs
-import hierarchy.DescentWalshPrecision
+import Hierarchy.DescentNamedReceiverInputs
+import Hierarchy.DescentWalshPrecision
 
 namespace OAI
 /-! # A common bound on the local numerical inputs of every purchased calendar -/

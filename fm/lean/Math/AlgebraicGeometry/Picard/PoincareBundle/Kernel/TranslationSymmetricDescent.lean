@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.TranslationSymmetryIndependence
-import algebraic_geometry.picard.poincare_bundle.symmetric.KernelLineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.TranslationSymmetryIndependence
+import AlgebraicGeometry.Picard.PoincareBundle.Symmetric.KernelLineDescent
 
 /-! # Translation Symmetric Descent -/
 

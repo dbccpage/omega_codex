@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.ZetaKernel
+import NumberTheory.PrimeGaps.ZetaKernel
 
 namespace OAI
 

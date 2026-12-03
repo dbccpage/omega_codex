@@ -1,8 +1,8 @@
-import computability.border_vnp.TeamTapeSortingRecords
-import computability.vpvnp.RAMTapeRecordBuffer
-import computability.vpvnp.RAMTapeWordOperands
-import computability.vpvnp.RAMTapeUnaryWordValue
-import computability.vpvnp.RAMTapeRoutinePorts
+import Computability.BorderVNP.TeamTapeSortingRecords
+import Computability.VPVNP.RAMTapeRecordBuffer
+import Computability.VPVNP.RAMTapeWordOperands
+import Computability.VPVNP.RAMTapeUnaryWordValue
+import Computability.VPVNP.RAMTapeRoutinePorts
 
 /-! # Word staging for consecutive time-zero team records
 

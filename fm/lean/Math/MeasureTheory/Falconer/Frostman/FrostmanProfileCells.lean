@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.ProfileEnvelopes
-import measure_theory.falconer.geometry.ScaledDyadicPacking
-import measure_theory.falconer.estimates.ClassPruning
+import MeasureTheory.Falconer.Estimates.ProfileEnvelopes
+import MeasureTheory.Falconer.Geometry.ScaledDyadicPacking
+import MeasureTheory.Falconer.Estimates.ClassPruning
 import Mathlib.Algebra.Order.Archimedean.Basic
 
 namespace OAI

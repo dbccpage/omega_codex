@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.FirstRetainedBlock
+import NumberTheory.DirichletL.Moments.FirstRetainedBlock
 
 namespace OAI
 

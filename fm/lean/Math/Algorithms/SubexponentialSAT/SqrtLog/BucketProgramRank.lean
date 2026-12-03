@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.BucketProgramAttained
-import algorithms.subexponential_sat.sqrt_log.LayoutRankSignature
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.BucketProgramAttained
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutRankSignature
 
 namespace OAI.Algorithms
 

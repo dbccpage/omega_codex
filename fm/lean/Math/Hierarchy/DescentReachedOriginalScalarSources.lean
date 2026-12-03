@@ -1,8 +1,8 @@
-import hierarchy.DescentOriginalScalarPrefix
-import hierarchy.DescentCalendarMeasuredChannels
-import hierarchy.DescentOriginalNumberSelfShape
-import hierarchy.DescentPhysicalRankSheetIntake
-import hierarchy.DescentResetSignedAll
+import Hierarchy.DescentOriginalScalarPrefix
+import Hierarchy.DescentCalendarMeasuredChannels
+import Hierarchy.DescentOriginalNumberSelfShape
+import Hierarchy.DescentPhysicalRankSheetIntake
+import Hierarchy.DescentResetSignedAll
 
 namespace OAI
 /-! # The four original number inputs on the reached pre-publication memory -/

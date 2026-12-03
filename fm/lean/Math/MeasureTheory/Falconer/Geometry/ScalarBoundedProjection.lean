@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarZoomBounds
-import measure_theory.falconer.geometry.ScalarDyadicProjection
+import MeasureTheory.Falconer.Estimates.ScalarZoomBounds
+import MeasureTheory.Falconer.Geometry.ScalarDyadicProjection
 
 namespace OAI
 

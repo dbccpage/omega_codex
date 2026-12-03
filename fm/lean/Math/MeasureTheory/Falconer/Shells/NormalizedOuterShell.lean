@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.OuterRootGraphBound
-import measure_theory.falconer.estimates.OuterEntryProfile
+import MeasureTheory.Falconer.Graphs.OuterRootGraphBound
+import MeasureTheory.Falconer.Estimates.OuterEntryProfile
 
 namespace OAI
 

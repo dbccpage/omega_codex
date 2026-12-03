@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.SmoothDoubleArcAppend
-import geometry.surface_immersion.whitney.OrderedArcSeparation
+import Geometry.SurfaceImmersion.Whitney.SmoothDoubleArcAppend
+import Geometry.SurfaceImmersion.Whitney.OrderedArcSeparation
 
 namespace OAI
 

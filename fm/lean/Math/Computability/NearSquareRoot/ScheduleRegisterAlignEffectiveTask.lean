@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelEffectiveFamily
+import Computability.NearSquareRoot.KernelEffectiveFamily
 
 /-! # Effective command families with an input-dependent clock
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.ideal_sheaf.CarrierBaseChange
-import algebraic_geometry.resolution.blowups.etale.PullbackCenter
-import algebraic_geometry.resolution.blowups.smooth.GlobalCoefficientEtalePullback
-import algebraic_geometry.resolution.blowups.global.SequenceCoefficientPersistence
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.CarrierBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Etale.PullbackCenter
+import AlgebraicGeometry.Resolution.Blowups.Smooth.GlobalCoefficientEtalePullback
+import AlgebraicGeometry.Resolution.Blowups.Global.SequenceCoefficientPersistence
 
 /-! # Intrinsic Carrier Restriction -/
 

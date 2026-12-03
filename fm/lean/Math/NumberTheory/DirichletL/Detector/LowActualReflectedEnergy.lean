@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.LowActualIdealLists
-import number_theory.dirichlet_l.detector.LowElementRows
+import NumberTheory.DirichletL.Detector.LowActualIdealLists
+import NumberTheory.DirichletL.Detector.LowElementRows
 
 namespace OAI
 

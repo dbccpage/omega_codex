@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.arithmetic.ZetaOrder
-import number_theory.duke_prime_degree.arithmetic.PermutationEuler
+import NumberTheory.DukePrimeDegree.Arithmetic.ZetaOrder
+import NumberTheory.DukePrimeDegree.Arithmetic.PermutationEuler
 
 namespace OAI
 

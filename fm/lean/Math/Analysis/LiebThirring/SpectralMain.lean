@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.OneState
+import Analysis.LiebThirring.OneState
 
 namespace OAI
 

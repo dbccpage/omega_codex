@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISACompactWriteBits
-import computability.border_vnp.RoutingISACompactWriteStep
-import computability.border_vnp.RoutingISABlockAppend
+import Computability.BorderVNP.RoutingISACompactWriteBits
+import Computability.BorderVNP.RoutingISACompactWriteStep
+import Computability.BorderVNP.RoutingISABlockAppend
 
 /-!
 # Reading a payload word and writing its two framed bits

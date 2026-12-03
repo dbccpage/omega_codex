@@ -1,6 +1,6 @@
-import three_flat.diagonal.TickSlotForest
-import three_flat.diagonal.HistoryPackedSources
-import three_flat.bit_network.PinMap
+import ThreeFlat.Diagonal.TickSlotForest
+import ThreeFlat.Diagonal.HistoryPackedSources
+import ThreeFlat.BitNetwork.PinMap
 
 namespace OAI
 /-! # Fusing terminal physical pin projection with the slot root copy -/

@@ -1,6 +1,6 @@
-import geometry.foundations.ConvexStdSimplexMetric
+import Geometry.Foundations.ConvexStdSimplexMetric
 import Mathlib.Topology.Algebra.Monoid.FunOnFinite
-import algebraic_topology.cohomology.singular.Basic
+import AlgebraicTopology.Cohomology.Singular.Basic
 import Mathlib.AlgebraicTopology.SimplicialSet.Subcomplex
 import Mathlib.AlgebraicTopology.SimplicialSet.TopAdj
 import Mathlib.Analysis.Calculus.ContDiff.Basic

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.PolynomialFilterExpressions
-import computability.quantum_factoring.ArithmeticSyntaxEmission
+import Computability.QuantumFactoring.PolynomialFilterExpressions
+import Computability.QuantumFactoring.ArithmeticSyntaxEmission
 
 namespace OAI
 

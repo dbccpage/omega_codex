@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.modeled.NormalChartOverlap
-import algebraic_geometry.resolution.blowups.integral.ModeledNormalChart
+import AlgebraicGeometry.Resolution.Blowups.Modeled.NormalChartOverlap
+import AlgebraicGeometry.Resolution.Blowups.Integral.ModeledNormalChart
 
 /-! # Normal Chart Overlap -/
 

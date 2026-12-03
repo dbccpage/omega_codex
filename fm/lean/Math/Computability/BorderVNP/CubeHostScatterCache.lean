@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeHostScatterRows
-import computability.border_vnp.CubeHostScatterCoupling
+import Computability.BorderVNP.CubeHostScatterRows
+import Computability.BorderVNP.CubeHostScatterCoupling
 
 /-! # Resolving physical label, ordinal, metadata and endpoint pointers on an owned live row -/
 

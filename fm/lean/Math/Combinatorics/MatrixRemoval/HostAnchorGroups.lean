@@ -1,6 +1,6 @@
-import combinatorics.matrix_removal.AnchorGroups
-import combinatorics.matrix_removal.AnchorProperties
-import combinatorics.matrix_removal.HostTwins
+import Combinatorics.MatrixRemoval.AnchorGroups
+import Combinatorics.MatrixRemoval.AnchorProperties
+import Combinatorics.MatrixRemoval.HostTwins
 
 namespace OAI
 

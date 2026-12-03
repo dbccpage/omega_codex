@@ -1,5 +1,5 @@
-import probability.sle.geometry.ExteriorCapacityRemainder
-import probability.sle.loewner.ReflectedExteriorHeight
+import Probability.SLE.Geometry.ExteriorCapacityRemainder
+import Probability.SLE.Loewner.ReflectedExteriorHeight
 
 namespace OAI
 

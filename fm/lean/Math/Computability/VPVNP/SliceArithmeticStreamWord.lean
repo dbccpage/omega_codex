@@ -1,5 +1,5 @@
-import computability.vpvnp.EvaluatorRadixDivision
-import computability.vpvnp.RAMTapeSuccessorRecord
+import Computability.VPVNP.EvaluatorRadixDivision
+import Computability.VPVNP.RAMTapeSuccessorRecord
 
 /-!
 # Word transfers for the streamed extension-field evaluator

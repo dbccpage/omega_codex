@@ -1,5 +1,5 @@
-import optimization.linear_programming.primal_dual.SubroutineCalls
-import optimization.linear_programming.primal_dual.CallSegmentsCore
+import Optimization.LinearProgramming.PrimalDual.SubroutineCalls
+import Optimization.LinearProgramming.PrimalDual.CallSegmentsCore
 
 namespace OAI
 namespace Optimization

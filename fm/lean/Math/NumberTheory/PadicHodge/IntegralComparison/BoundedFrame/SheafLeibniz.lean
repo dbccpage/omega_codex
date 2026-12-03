@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.CoefficientLeibniz
-import number_theory.padic_hodge.integral_comparison.sheafified.CochainPairing
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.CoefficientLeibniz
+import NumberTheory.PadicHodge.IntegralComparison.Sheafified.CochainPairing
 
 /-! # Sheaf Leibniz -/
 

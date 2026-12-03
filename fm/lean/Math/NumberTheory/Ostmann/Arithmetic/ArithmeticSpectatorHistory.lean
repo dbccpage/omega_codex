@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.ArithmeticSpectatorNode
-import number_theory.ostmann.construction.TransferConjugations
-import number_theory.ostmann.tree.RationalTreeLeaves
+import NumberTheory.Ostmann.Arithmetic.ArithmeticSpectatorNode
+import NumberTheory.Ostmann.Construction.TransferConjugations
+import NumberTheory.Ostmann.Tree.RationalTreeLeaves
 
 namespace OAI
 

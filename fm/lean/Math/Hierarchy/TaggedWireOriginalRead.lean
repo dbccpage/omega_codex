@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireOriginalPublicRead
-import hierarchy.ProtocolRAMTurnRoleData
-import hierarchy.TaggedWireOriginalRows
-import hierarchy.TaggedWireVirtualOperands
+import Hierarchy.TaggedWireOriginalPublicRead
+import Hierarchy.ProtocolRAMTurnRoleData
+import Hierarchy.TaggedWireOriginalRows
+import Hierarchy.TaggedWireVirtualOperands
 
 namespace OAI
 

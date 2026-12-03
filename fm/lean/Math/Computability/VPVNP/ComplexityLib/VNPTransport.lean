@@ -1,4 +1,4 @@
-import computability.vpvnp.complexity_lib.Family
+import Computability.VPVNP.ComplexityLib.Family
 
 /-! # Transport of Boolean-sum verifiers from numbered variables -/
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.WeightedDistanceNestedDomination
-import measure_theory.falconer.fourier.PositiveDistanceSpatialKernel
+import MeasureTheory.Falconer.Estimates.WeightedDistanceNestedDomination
+import MeasureTheory.Falconer.Fourier.PositiveDistanceSpatialKernel
 
 namespace OAI
 

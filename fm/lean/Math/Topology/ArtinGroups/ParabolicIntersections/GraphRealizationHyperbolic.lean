@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.GraphRealizationSpace
-import topology.artin_groups.parabolic_intersections.TreeShortcutHyperbolic
+import Topology.ArtinGroups.ParabolicIntersections.GraphRealizationSpace
+import Topology.ArtinGroups.ParabolicIntersections.TreeShortcutHyperbolic
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Order.Chebyshev
-import number_theory.ostmann.quadratic.QuadraticRoughBound
-import number_theory.ostmann.quadratic.QuadraticDyadicDivisors
+import NumberTheory.Ostmann.Quadratic.QuadraticRoughBound
+import NumberTheory.Ostmann.Quadratic.QuadraticDyadicDivisors
 
 namespace OAI
 

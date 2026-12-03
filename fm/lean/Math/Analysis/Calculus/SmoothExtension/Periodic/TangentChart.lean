@@ -1,6 +1,6 @@
-import analysis.calculus.smooth_extension.periodic.TangentExtension
-import analysis.pde.elliptic.PeriodicChartCoverage
-import analysis.pde.elliptic.boundary.chart.Fields
+import Analysis.Calculus.SmoothExtension.Periodic.TangentExtension
+import Analysis.PDE.Elliptic.PeriodicChartCoverage
+import Analysis.PDE.Elliptic.Boundary.Chart.Fields
 
 noncomputable section
 open Set Filter Metric Module

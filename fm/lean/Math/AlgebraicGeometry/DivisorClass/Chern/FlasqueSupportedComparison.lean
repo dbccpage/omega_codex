@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.supported.SectionQuasiIso
-import algebraic_geometry.hodge_conjecture.degree_two.FlasqueResolutionComparison
+import AlgebraicGeometry.DivisorClass.Chern.Supported.SectionQuasiIso
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.FlasqueResolutionComparison
 
 /-! # Flasque Supported Comparison -/
 

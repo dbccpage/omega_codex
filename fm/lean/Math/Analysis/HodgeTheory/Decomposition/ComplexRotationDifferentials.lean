@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.ExteriorRotation
+import Analysis.HodgeTheory.Decomposition.ExteriorRotation
 
 /-! # Complex Rotation Differentials -/
 

@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.DihedralCornerDensity
-import analysis.kadison_similarity.free_product.FreeDihedral
+import Analysis.KadisonSimilarity.FreeProduct.DihedralCornerDensity
+import Analysis.KadisonSimilarity.FreeProduct.FreeDihedral
 
 namespace OAI
 

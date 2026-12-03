@@ -1,5 +1,5 @@
-import analysis.ancient_flat.regularity.LowerUnitInterpolation
-import analysis.ancient_flat.evolution.NearConstant
+import Analysis.AncientFlat.Regularity.LowerUnitInterpolation
+import Analysis.AncientFlat.Evolution.NearConstant
 
 namespace OAI
 noncomputable section

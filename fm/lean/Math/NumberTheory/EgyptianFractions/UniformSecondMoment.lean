@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.SecondMomentAssembly
-import number_theory.egyptian_fractions.FiniteExposureAverage
+import NumberTheory.EgyptianFractions.SecondMomentAssembly
+import NumberTheory.EgyptianFractions.FiniteExposureAverage
 
 namespace OAI
 noncomputable section

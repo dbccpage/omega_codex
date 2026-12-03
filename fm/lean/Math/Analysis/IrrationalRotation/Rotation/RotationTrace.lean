@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.operators.CovariantTracialVector
-import analysis.irrational_rotation.rotation.RotationFieldRepresentation
-import analysis.irrational_rotation.rotation.RotationHilbert
+import Analysis.IrrationalRotation.Operators.CovariantTracialVector
+import Analysis.IrrationalRotation.Rotation.RotationFieldRepresentation
+import Analysis.IrrationalRotation.Rotation.RotationHilbert
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.factor_generation.OperatorLimits
-import analysis.factor_generation.Ultrapower
+import Analysis.FactorGeneration.OperatorLimits
+import Analysis.FactorGeneration.Ultrapower
 
 namespace OAI
 

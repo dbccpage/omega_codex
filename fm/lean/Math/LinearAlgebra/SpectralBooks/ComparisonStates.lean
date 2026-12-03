@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.spectrum.MultiplicativeStates
-import linear_algebra.matrix_multiplication.auxiliary_separation.spectrum.StateObstruction
-import linear_algebra.spectral_books.Spectrum
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Spectrum.MultiplicativeStates
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Spectrum.StateObstruction
+import LinearAlgebra.SpectralBooks.Spectrum
 
 /-! # A spectral point from absence of additive compression
 

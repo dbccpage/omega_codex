@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorSelectedDirectoryHistory
-import computability.vpvnp.CompressorBlockMetadataPackets
+import Computability.VPVNP.CompressorSelectedDirectoryHistory
+import Computability.VPVNP.CompressorBlockMetadataPackets
 
 /-!
 # Native metadata publications for selected directory histories

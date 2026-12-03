@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.Envelope
-import algebraic_geometry.crystalline.cohomology.pd.DeRhamEquivalence
+import NumberTheory.PadicHodge.IntegralComparison.Envelope
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRhamEquivalence
 
 /-! # Envelope Forms -/
 

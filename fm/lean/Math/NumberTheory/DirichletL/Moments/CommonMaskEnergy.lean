@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.CommonMaskExpansion
-import number_theory.dirichlet_l.moments.NaturalRowSourceDictionary
-import number_theory.dirichlet_l.moments.PositiveSummability
+import NumberTheory.DirichletL.Moments.CommonMaskExpansion
+import NumberTheory.DirichletL.Moments.NaturalRowSourceDictionary
+import NumberTheory.DirichletL.Moments.PositiveSummability
 
 namespace OAI
 

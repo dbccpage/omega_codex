@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMProcessorGraphTerminal
-import computability.vpvnp.RAMTapeSiteGraphRun
-import computability.vpvnp.RAMTapeSitePostLink
+import Computability.VPVNP.RAMProcessorGraphTerminal
+import Computability.VPVNP.RAMTapeSiteGraphRun
+import Computability.VPVNP.RAMTapeSitePostLink
 
 /-!
 # Acceptance of the physical site processor on a fixed private bit string

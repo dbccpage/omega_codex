@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ArithmeticEquationPoints
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ProjectedTargetExtension
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ArithmeticEquationPoints
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ProjectedTargetExtension
 
 /-! # Target Equation Projection -/
 

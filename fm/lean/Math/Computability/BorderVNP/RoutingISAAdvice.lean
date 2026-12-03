@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISABroadcastModel
-import computability.border_vnp.RoutingISATableState
+import Computability.BorderVNP.RoutingISABroadcastModel
+import Computability.BorderVNP.RoutingISATableState
 
 /-! # Copying one literal advice bit per processor to a consecutive array -/
 

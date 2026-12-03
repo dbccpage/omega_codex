@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedCoefficient
-import mathematical_physics.continuum_coulomb.quantum.QuantumPauliRounding
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedCoefficient
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPauliRounding
 
 namespace OAI
 

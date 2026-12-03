@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.uniform.LocalHolder
-import analysis.pde.elliptic.boundary.fourth.Tensor
+import Analysis.PDE.Dirichlet.Uniform.LocalHolder
+import Analysis.PDE.Elliptic.Boundary.Fourth.Tensor
 
 open Set Metric Module
 noncomputable section

@@ -1,4 +1,4 @@
-import probability.sle.mass.CanonicalMassFirstVisit
+import Probability.SLE.Mass.CanonicalMassFirstVisit
 
 namespace OAI
 

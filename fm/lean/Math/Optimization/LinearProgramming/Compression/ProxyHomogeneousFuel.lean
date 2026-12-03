@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.ProxyFuelQueries
+import Optimization.LinearProgramming.Compression.ProxyFuelQueries
 
 /-! The initialized proxy cutoff also covers homogeneous dyadic comparison rows,
 including their common integer scale and the additional proxy-denominator factor. -/

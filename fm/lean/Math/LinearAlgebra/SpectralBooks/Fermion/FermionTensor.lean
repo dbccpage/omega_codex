@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.fermion.FermionFactor
-import linear_algebra.spectral_books.shifted_crossing.ShortenTensor
+import LinearAlgebra.SpectralBooks.Fermion.FermionFactor
+import LinearAlgebra.SpectralBooks.ShiftedCrossing.ShortenTensor
 
 /-! # The two integral fermionic channels over every coefficient field -/
 

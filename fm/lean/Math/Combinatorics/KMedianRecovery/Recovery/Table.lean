@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.SetFunction
-import combinatorics.k_median_recovery.recovery.Average
+import Combinatorics.KMedianRecovery.Recovery.SetFunction
+import Combinatorics.KMedianRecovery.Recovery.Average
 
 namespace OAI
 

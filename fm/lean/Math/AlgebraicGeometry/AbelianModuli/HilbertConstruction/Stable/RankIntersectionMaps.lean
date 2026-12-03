@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_intersection.SchemeRank
-import algebraic_geometry.abelian_moduli.hilbert_construction.matrix.RankLocusTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.BalancedChartPullbacks
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableIntersection.SchemeRank
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Matrix.RankLocusTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.BalancedChartPullbacks
 
 /-! # Rank Intersection Maps -/
 

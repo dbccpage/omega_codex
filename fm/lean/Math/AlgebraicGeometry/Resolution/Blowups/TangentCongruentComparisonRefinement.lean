@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.relative.EtaleNaturality
-import algebraic_geometry.resolution.blowups.ideal.ImageCongruence
+import AlgebraicGeometry.Resolution.Blowups.Relative.EtaleNaturality
+import AlgebraicGeometry.Resolution.Blowups.Ideal.ImageCongruence
 
 /-! # Tangent Congruent Comparison Refinement -/
 

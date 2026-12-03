@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.SheafLocalBijectivity
+import AlgebraicGeometry.Divisors.LineBundles.SheafLocalBijectivity
 import Mathlib.Algebra.Category.Grp.Colimits
 import Mathlib.Algebra.Category.Grp.FilteredColimits
 

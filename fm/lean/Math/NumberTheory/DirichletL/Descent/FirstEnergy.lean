@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstModeAssembly
-import number_theory.dirichlet_l.descent.FirstModeChild
+import NumberTheory.DirichletL.Descent.FirstModeAssembly
+import NumberTheory.DirichletL.Descent.FirstModeChild
 
 namespace OAI
 

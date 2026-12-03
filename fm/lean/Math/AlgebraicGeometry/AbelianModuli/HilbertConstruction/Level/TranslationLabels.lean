@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.BaseTranslations
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.Scheme
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant_scheme.Morphisms
-import algebraic_geometry.abelian_moduli.hilbert_construction.RepresentingIsoPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.BaseTranslations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.Scheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConstantScheme.Morphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RepresentingIsoPoints
 
 /-! # Translation Labels -/
 

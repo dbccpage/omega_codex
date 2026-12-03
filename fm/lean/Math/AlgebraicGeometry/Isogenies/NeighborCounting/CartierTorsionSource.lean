@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicCartierSheafSource
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicCartierSheafSource
 
 /-! # Cartier Torsion Source -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.EvaluationDVR
-import algebraic_geometry.hodge_conjecture.hecke_cycles.LiftedReduction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.EvaluationDVR
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.LiftedReduction
 
 /-! # Evaluation Base Square -/
 

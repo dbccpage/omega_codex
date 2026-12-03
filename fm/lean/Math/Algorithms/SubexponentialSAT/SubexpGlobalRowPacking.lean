@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpGlobalRowSelection
-import algorithms.subexponential_sat.subexp.PackingMetadata
-import algorithms.subexponential_sat.SubexpIncidenceSlotBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpGlobalRowSelection
+import Algorithms.SubexponentialSAT.Subexp.PackingMetadata
+import Algorithms.SubexponentialSAT.SubexpIncidenceSlotBounds
 
 namespace OAI.Algorithms
 

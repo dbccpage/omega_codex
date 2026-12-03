@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.OccurrenceCounts
-import number_theory.two_point.bounds.PrimeReciprocalLaw
+import NumberTheory.TwoPoint.Bounds.OccurrenceCounts
+import NumberTheory.TwoPoint.Bounds.PrimeReciprocalLaw
 
 namespace OAI
 

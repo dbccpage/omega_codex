@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.SourcePriorGridDeletionBasic
+import NumberTheory.Ostmann.Construction.SourcePriorGridDeletionBasic
 
 namespace OAI
 

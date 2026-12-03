@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.LowCommonBound
+import NumberTheory.DirichletL.Detector.LowCommonBound
 
 namespace OAI
 

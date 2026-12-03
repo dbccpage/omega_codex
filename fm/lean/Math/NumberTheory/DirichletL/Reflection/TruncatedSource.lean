@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.DyadicBox
-import number_theory.dirichlet_l.reflection.HeightTail
+import NumberTheory.DirichletL.Reflection.DyadicBox
+import NumberTheory.DirichletL.Reflection.HeightTail
 
 namespace OAI
 

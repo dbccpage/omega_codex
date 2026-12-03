@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.DimensionalBochnerTest
-import geometry.rcd.coordinates.RegularCoreBochner
+import Geometry.RCD.Sobolev.DimensionalBochnerTest
+import Geometry.RCD.Coordinates.RegularCoreBochner
 
 namespace OAI
 

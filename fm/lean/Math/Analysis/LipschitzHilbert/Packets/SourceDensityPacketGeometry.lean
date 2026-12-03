@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceDensityPowerForest
-import analysis.lipschitz_hilbert.trees.SourceSlottedCoefficient
+import Analysis.LipschitzHilbert.Trees.SourceDensityPowerForest
+import Analysis.LipschitzHilbert.Trees.SourceSlottedCoefficient
 
 namespace OAI
 

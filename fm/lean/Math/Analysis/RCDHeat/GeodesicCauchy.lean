@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.rcd_heat.FisherLimit
-import analysis.rcd_heat.WeightedPlan
+import Analysis.RCDHeat.FisherLimit
+import Analysis.RCDHeat.WeightedPlan
 
 namespace OAI
 

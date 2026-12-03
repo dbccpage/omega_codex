@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.FlatAffineParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.CartesianGlobalExcision
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.FamilyFactorization
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.CohomologyRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.FlatAffineParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.CartesianGlobalExcision
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.FamilyFactorization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.CohomologyRestriction
 
 /-! # Finite Flat Global Cohomology -/
 

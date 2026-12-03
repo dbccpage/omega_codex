@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorCellWeight
-import computability.vpvnp.RAMTapeWordSlice
+import Computability.BorderVNP.FiniteEvaluatorCellWeight
+import Computability.VPVNP.RAMTapeWordSlice
 
 /-! # One fixed deck word for each selected cube field element
 

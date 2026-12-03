@@ -1,4 +1,4 @@
-import dynamics.standard_map.BridgeExclusions
+import Dynamics.StandardMap.BridgeExclusions
 
 namespace OAI
 

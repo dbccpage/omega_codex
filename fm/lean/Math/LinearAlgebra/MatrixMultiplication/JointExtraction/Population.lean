@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.joint_extraction.CoarseHashing
-import linear_algebra.matrix_multiplication.separation.ComplexTypeCounting
+import LinearAlgebra.MatrixMultiplication.JointExtraction.CoarseHashing
+import LinearAlgebra.MatrixMultiplication.Separation.ComplexTypeCounting
 
 namespace OAI
 

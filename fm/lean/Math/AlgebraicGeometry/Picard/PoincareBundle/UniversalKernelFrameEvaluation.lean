@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.kernel_frame.Global
-import algebraic_geometry.picard.poincare_bundle.GlobalPullbackFrame
+import AlgebraicGeometry.Picard.PoincareBundle.KernelFrame.Global
+import AlgebraicGeometry.Picard.PoincareBundle.GlobalPullbackFrame
 
 /-! # Universal Kernel Frame Evaluation -/
 

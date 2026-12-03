@@ -1,8 +1,8 @@
 import Mathlib
-import probability.ballisticity.walk.JointPathIndependence
-import probability.ballisticity.crossings.SharedInteriorCross
-import probability.ballisticity.estimates.SharedLimitNormalPast
-import probability.ballisticity.estimates.OccupationLimit
+import Probability.Ballisticity.Walk.JointPathIndependence
+import Probability.Ballisticity.Crossings.SharedInteriorCross
+import Probability.Ballisticity.Estimates.SharedLimitNormalPast
+import Probability.Ballisticity.Estimates.OccupationLimit
 
 namespace OAI
 

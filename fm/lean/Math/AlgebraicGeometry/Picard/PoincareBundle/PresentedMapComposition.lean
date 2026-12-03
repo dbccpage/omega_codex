@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.affine.PresentedMapFullness
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.PresentedMapFullness
 
 /-! # Presented Map Composition -/
 

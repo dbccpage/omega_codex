@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.HolomorphicIdentity
+import Geometry.KahlerSplitting.HolomorphicIdentity
 
 namespace OAI
 

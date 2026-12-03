@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.ObservationSmallScale
-import analysis.coulomb_radii.form_domain.RawAnnularMoment
-import analysis.coulomb_radii.random_fields.PosteriorShellError
+import Analysis.CoulombRadii.RandomFields.ObservationSmallScale
+import Analysis.CoulombRadii.FormDomain.RawAnnularMoment
+import Analysis.CoulombRadii.RandomFields.PosteriorShellError
 
 namespace OAI
 

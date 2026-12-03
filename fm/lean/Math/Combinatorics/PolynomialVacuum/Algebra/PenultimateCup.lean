@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.PartialCupScalar
-import combinatorics.polynomial_vacuum.algebra.InterpolatedCups
+import Combinatorics.PolynomialVacuum.Algebra.PartialCupScalar
+import Combinatorics.PolynomialVacuum.Algebra.InterpolatedCups
 
 namespace OAI
 

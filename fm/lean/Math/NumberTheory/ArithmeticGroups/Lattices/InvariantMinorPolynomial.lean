@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.DerivationMatrixDeterminant
-import number_theory.arithmetic_groups.lattices.MatrixDifferential
-import number_theory.arithmetic_groups.lattices.infinitesimal.PolynomialConstants
+import NumberTheory.ArithmeticGroups.Lattices.DerivationMatrixDeterminant
+import NumberTheory.ArithmeticGroups.Lattices.MatrixDifferential
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.PolynomialConstants
 
 /-! # Invariant Minor Polynomial -/
 

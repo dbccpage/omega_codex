@@ -1,7 +1,7 @@
-import computability.near_square_root.FixedCandidateCRTSweep
-import computability.near_square_root.FixedCandidateCRTBudget
-import computability.near_square_root.CRTTableNativePlan
-import computability.near_square_root.SynchronizedPermutationActiveIDs
+import Computability.NearSquareRoot.FixedCandidateCRTSweep
+import Computability.NearSquareRoot.FixedCandidateCRTBudget
+import Computability.NearSquareRoot.CRTTableNativePlan
+import Computability.NearSquareRoot.SynchronizedPermutationActiveIDs
 
 /-! # Selecting active CRT targets by physical batch and switch depth -/
 

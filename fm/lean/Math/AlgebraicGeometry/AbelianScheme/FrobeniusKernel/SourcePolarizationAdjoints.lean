@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierDualityPolarizationAdjoints
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierDualityCanonical
-import algebraic_geometry.abelian_scheme.frobenius_kernel.UnbundledPicardComparison
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardAdjoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierDualityPolarizationAdjoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierDualityCanonical
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.UnbundledPicardComparison
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardAdjoints
 
 /-! # Source Polarization Adjoints -/
 

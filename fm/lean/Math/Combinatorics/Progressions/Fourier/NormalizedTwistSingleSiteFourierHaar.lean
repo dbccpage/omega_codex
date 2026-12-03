@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Integral.Pi
-import combinatorics.progressions.estimates.AmbientBooleanReconstruction
-import combinatorics.progressions.estimates.PhysicalSingleSiteCommonCover
+import Combinatorics.Progressions.Estimates.AmbientBooleanReconstruction
+import Combinatorics.Progressions.Estimates.PhysicalSingleSiteCommonCover
 
 namespace OAI
 

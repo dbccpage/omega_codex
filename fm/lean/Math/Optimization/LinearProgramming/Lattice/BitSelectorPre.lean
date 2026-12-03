@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitClearRows
-import optimization.linear_programming.lattice.ShortSelectorCore
+import Optimization.LinearProgramming.Lattice.BitClearRows
+import Optimization.LinearProgramming.Lattice.ShortSelectorCore
 
 /-! Build the exact integral graph basis for the first-row LLL selector on framed words. -/
 namespace OAI

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseSignedRounding
-import combinatorics.k_median.sparse.SparseStarActivation
+import Combinatorics.KMedian.Sparse.SparseSignedRounding
+import Combinatorics.KMedian.Sparse.SparseStarActivation
 
 namespace OAI
 

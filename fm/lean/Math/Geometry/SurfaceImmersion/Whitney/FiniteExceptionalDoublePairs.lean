@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.PreparedSurfaceFiniteFibers
+import Geometry.SurfaceImmersion.Geometry.PreparedSurfaceFiniteFibers
 
 namespace OAI
 

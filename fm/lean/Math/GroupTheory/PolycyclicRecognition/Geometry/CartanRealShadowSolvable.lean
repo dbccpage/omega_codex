@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanRealShadow
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRealShadow
 import Mathlib.Algebra.Lie.Solvable
 
 namespace OAI

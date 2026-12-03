@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.DyadicTransformationReduction
+import Geometry.RCD.Coordinates.DyadicTransformationReduction
 
 namespace OAI
 

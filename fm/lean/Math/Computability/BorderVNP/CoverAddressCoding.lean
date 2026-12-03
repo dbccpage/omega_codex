@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverDeckBitArithmetic
-import computability.border_vnp.StackBooleanFrame
+import Computability.BorderVNP.CoverDeckBitArithmetic
+import Computability.BorderVNP.StackBooleanFrame
 
 /-! # Canonical bit wires for cover addresses
 

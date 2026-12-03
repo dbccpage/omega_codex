@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanProbeBridgeLength
-import group_theory.polycyclic_recognition.analysis.NormalizedProbeGenerator
-import group_theory.polycyclic_recognition.geometry.SequenceSmallExponentialProducts
+import GroupTheory.PolycyclicRecognition.Geometry.CartanProbeBridgeLength
+import GroupTheory.PolycyclicRecognition.Analysis.NormalizedProbeGenerator
+import GroupTheory.PolycyclicRecognition.Geometry.SequenceSmallExponentialProducts
 
 namespace OAI
 

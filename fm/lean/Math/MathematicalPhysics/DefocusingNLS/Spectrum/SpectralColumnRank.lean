@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralColumnIndependence
-import mathematical_physics.defocusing_nls.spectrum.SpectralCircularUniqueness
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralColumnIndependence
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCircularUniqueness
 
 namespace OAI
 

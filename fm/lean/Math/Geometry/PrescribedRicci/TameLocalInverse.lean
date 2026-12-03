@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_ricci.SobolevCommutatorBound
-import geometry.prescribed_ricci.SobolevFamilyBounds
-import geometry.prescribed_ricci.SobolevInterpolation
+import Geometry.PrescribedRicci.SobolevCommutatorBound
+import Geometry.PrescribedRicci.SobolevFamilyBounds
+import Geometry.PrescribedRicci.SobolevInterpolation
 
 namespace OAI
 

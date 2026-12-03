@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.DensityMassBound
+import Analysis.CircleDomains.Probability.DensityMassBound
 import Mathlib.MeasureTheory.Measure.Prod
 
 namespace OAI

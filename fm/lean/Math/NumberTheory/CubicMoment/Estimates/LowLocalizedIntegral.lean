@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.LowNearIntegrated
-import number_theory.cubic_moment.estimates.LowFarHeight
-import number_theory.cubic_moment.estimates.LogLocalizedIntegral
+import NumberTheory.CubicMoment.Estimates.LowNearIntegrated
+import NumberTheory.CubicMoment.Estimates.LowFarHeight
+import NumberTheory.CubicMoment.Estimates.LogLocalizedIntegral
 
 namespace OAI
 

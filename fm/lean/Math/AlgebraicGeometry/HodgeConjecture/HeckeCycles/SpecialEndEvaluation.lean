@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ExtendingPointAction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EndTransport
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ExtendingPointAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EndTransport
 
 /-! # Special End Evaluation -/
 

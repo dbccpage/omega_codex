@@ -1,8 +1,8 @@
-import geometry.rcd.sobolev.PoissonScalarFamily
-import geometry.rcd.sobolev.FiniteEnergyRepresentatives
-import geometry.rcd.sobolev.SignedTestFunctional
-import geometry.rcd.coordinates.LocalPositiveBilinearMeasure
-import geometry.rcd.sobolev.AnnularLipschitzCutoff
+import Geometry.RCD.Sobolev.PoissonScalarFamily
+import Geometry.RCD.Sobolev.FiniteEnergyRepresentatives
+import Geometry.RCD.Sobolev.SignedTestFunctional
+import Geometry.RCD.Coordinates.LocalPositiveBilinearMeasure
+import Geometry.RCD.Sobolev.AnnularLipschitzCutoff
 
 namespace OAI
 

@@ -2,7 +2,7 @@ import Mathlib.Algebra.MvPolynomial.PDeriv
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 import Mathlib.RingTheory.Localization.FractionRing
-import number_theory.pi_exponent.analysis.AlgebraicLogarithmicObstruction
+import NumberTheory.PiExponent.Analysis.AlgebraicLogarithmicObstruction
 
 namespace OAI
 

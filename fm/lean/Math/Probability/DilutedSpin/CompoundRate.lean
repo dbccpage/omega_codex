@@ -1,7 +1,7 @@
-import probability.diluted_spin.CompoundCoupling
-import probability.diluted_spin.CompoundSuperposition
-import probability.diluted_spin.InsertionStability
-import probability.diluted_spin.NormalizedCutoff
+import Probability.DilutedSpin.CompoundCoupling
+import Probability.DilutedSpin.CompoundSuperposition
+import Probability.DilutedSpin.InsertionStability
+import Probability.DilutedSpin.NormalizedCutoff
 
 namespace OAI
 

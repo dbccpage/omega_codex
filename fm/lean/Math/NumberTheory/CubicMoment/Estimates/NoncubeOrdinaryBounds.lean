@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.OrdinaryMixedSieve
-import number_theory.cubic_gram.FullCubeExtraction
+import NumberTheory.CubicMoment.Estimates.OrdinaryMixedSieve
+import NumberTheory.CubicGram.FullCubeExtraction
 
 namespace OAI
 

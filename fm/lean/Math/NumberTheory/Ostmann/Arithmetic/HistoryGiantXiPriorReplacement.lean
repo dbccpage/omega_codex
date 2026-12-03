@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantXiPriorReplacementMixed
-import number_theory.ostmann.arithmetic.HistoryGiantXiPriorReplacementPrime
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantXiPriorReplacementMixed
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantXiPriorReplacementPrime
 
 namespace OAI
 

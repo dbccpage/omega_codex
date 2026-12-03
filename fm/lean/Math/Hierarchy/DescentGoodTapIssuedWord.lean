@@ -1,6 +1,6 @@
-import hierarchy.DescentGoodRotorSlots
-import hierarchy.DescentInstalledRotorStem
-import hierarchy.DescentGoodTapStemKey
+import Hierarchy.DescentGoodRotorSlots
+import Hierarchy.DescentInstalledRotorStem
+import Hierarchy.DescentGoodTapStemKey
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.ClosedReset.Window

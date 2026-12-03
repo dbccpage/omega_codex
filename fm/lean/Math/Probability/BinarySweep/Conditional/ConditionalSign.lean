@@ -1,7 +1,7 @@
 import Mathlib
-import probability.binary_sweep.sparse_bounds.ConditionalCentered
-import probability.binary_sweep.trajectories.PathSign
-import probability.binary_sweep.finite_laws.RemainingSign
+import Probability.BinarySweep.SparseBounds.ConditionalCentered
+import Probability.BinarySweep.Trajectories.PathSign
+import Probability.BinarySweep.FiniteLaws.RemainingSign
 
 namespace OAI
 

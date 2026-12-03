@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.SquareIntrinsicFiberFormula
+import AlgebraicGeometry.Picard.PoincareBundle.SquareIntrinsicFiberFormula
 
 /-! # Square Intrinsic Base Formula -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.PoleLine
-import algebraic_geometry.formal_geometry.completion.GroundDenominator
+import AlgebraicGeometry.Quotients.FiniteDescent.PoleLine
+import AlgebraicGeometry.FormalGeometry.Completion.GroundDenominator
 
 /-! # Ground Pole Line -/
 

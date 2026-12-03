@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.parabolic.ForwardConstruction
+import Probability.SKSupport.Parabolic.ForwardConstruction
 
 namespace OAI
 

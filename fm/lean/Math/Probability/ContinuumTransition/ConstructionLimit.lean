@@ -1,4 +1,4 @@
-import probability.continuum_transition.TailPressure
+import Probability.ContinuumTransition.TailPressure
 
 namespace OAI
 

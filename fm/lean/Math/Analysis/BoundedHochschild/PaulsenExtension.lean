@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.PaulsenPositivity
-import analysis.bounded_hochschild.UnitalPositiveExtension
+import Analysis.BoundedHochschild.PaulsenPositivity
+import Analysis.BoundedHochschild.UnitalPositiveExtension
 
 namespace OAI
 

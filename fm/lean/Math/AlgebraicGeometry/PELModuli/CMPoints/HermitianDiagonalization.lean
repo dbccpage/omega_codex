@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.cm_points.RationalNegativeLine
+import AlgebraicGeometry.PELModuli.CMPoints.RationalNegativeLine
 import Mathlib.LinearAlgebra.QuadraticForm.Basic
 
 /-! # Hermitian Diagonalization -/

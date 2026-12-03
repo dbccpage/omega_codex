@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.DifferencePicardClasses
-import representation_theory.theta.geometric.ConstantPicardPullback
-import representation_theory.theta.geometric.AlgebraicTranslation
+import RepresentationTheory.Theta.Geometric.DifferencePicardClasses
+import RepresentationTheory.Theta.Geometric.ConstantPicardPullback
+import RepresentationTheory.Theta.Geometric.AlgebraicTranslation
 
 /-! # Point Bundle Classes -/
 

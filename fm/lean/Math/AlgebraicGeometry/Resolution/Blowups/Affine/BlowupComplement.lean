@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.PrincipalBlowup
-import algebraic_geometry.resolution.blowups.blowup.FlatBaseChange
-import algebraic_geometry.resolution.blowups.blowup.Complement
+import AlgebraicGeometry.Resolution.Blowups.PrincipalBlowup
+import AlgebraicGeometry.Resolution.Blowups.Blowup.FlatBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Complement
 
 /-! # Blowup Complement -/
 

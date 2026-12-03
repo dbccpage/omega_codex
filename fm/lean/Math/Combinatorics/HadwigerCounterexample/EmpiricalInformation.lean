@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.MutualInformation
-import combinatorics.hadwiger_counterexample.SumRankBounds
+import Combinatorics.HadwigerCounterexample.MutualInformation
+import Combinatorics.HadwigerCounterexample.SumRankBounds
 
 namespace OAI
 

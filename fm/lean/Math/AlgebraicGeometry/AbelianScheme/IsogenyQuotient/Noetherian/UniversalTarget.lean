@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.IntrinsicFineTargetData
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.PairingFibers
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.Isotropic
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.IntrinsicFineTargetData
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.PairingFibers
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.Isotropic
 
 /-! # Universal Target -/
 

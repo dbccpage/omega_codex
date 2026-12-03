@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.ZeroGrowthReflection
-import number_theory.dirichlet_l.energy.ZeroReferenceError
+import NumberTheory.DirichletL.Energy.ZeroGrowthReflection
+import NumberTheory.DirichletL.Energy.ZeroReferenceError
 
 namespace OAI
 

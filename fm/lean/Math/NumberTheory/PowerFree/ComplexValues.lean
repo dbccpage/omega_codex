@@ -1,4 +1,4 @@
-import number_theory.power_free.WeightedHypersurfaces
+import NumberTheory.PowerFree.WeightedHypersurfaces
 
 namespace OAI
 

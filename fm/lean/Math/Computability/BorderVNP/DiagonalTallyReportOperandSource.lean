@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyReportWrites
+import Computability.BorderVNP.DiagonalTallyReportWrites
 
 /-! # Reading the source fields and absolute pointer arrays of actual report operands -/
 

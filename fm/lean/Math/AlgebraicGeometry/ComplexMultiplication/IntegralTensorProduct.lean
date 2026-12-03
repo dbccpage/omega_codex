@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.ClosedPoints
+import AlgebraicGeometry.ComplexMultiplication.ClosedPoints
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.RingTheory.TensorProduct.Nontrivial
 import Mathlib.Algebra.Ring.Basic

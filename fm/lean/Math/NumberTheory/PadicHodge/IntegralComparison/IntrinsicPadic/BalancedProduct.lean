@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.Balanced
-import number_theory.padic_hodge.integral_comparison.balanced_bounded.Augmentation
-import number_theory.padic_hodge.integral_comparison.MultiplicativeDescent
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.Balanced
+import NumberTheory.PadicHodge.IntegralComparison.BalancedBounded.Augmentation
+import NumberTheory.PadicHodge.IntegralComparison.MultiplicativeDescent
 
 /-! # Balanced Product -/
 

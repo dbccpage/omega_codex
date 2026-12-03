@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.transfer.PrincipalAbsentMixedTransfer
-import analysis.circle_domains.selection.RealPreservingBranches
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Transfer.PrincipalAbsentMixedTransfer
+import Analysis.CircleDomains.Selection.RealPreservingBranches
 
 namespace OAI
 

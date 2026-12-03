@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.hardness.Analysis
-import combinatorics.k_median.hardness.Encoding
+import Combinatorics.KMedian.Hardness.Analysis
+import Combinatorics.KMedian.Hardness.Encoding
 
 namespace OAI
 

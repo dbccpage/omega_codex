@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.operators.FreeResolventDenseRange
-import analysis.hard_sphere.geometry.AvoidanceReflectionNorm
-import analysis.hard_sphere.comparison.LaplaceIntegrand
+import Analysis.HardSphere.Operators.FreeResolventDenseRange
+import Analysis.HardSphere.Geometry.AvoidanceReflectionNorm
+import Analysis.HardSphere.Comparison.LaplaceIntegrand
 
 namespace OAI
 

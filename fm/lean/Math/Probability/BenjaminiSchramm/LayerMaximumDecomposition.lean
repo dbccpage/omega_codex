@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.LayerFirstMoments
-import probability.benjamini_schramm.SlabLastMaximum
+import Probability.BenjaminiSchramm.LayerFirstMoments
+import Probability.BenjaminiSchramm.SlabLastMaximum
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.StationaryProductIntegral
+import MeasureTheory.Falconer.Angular.StationaryProductIntegral
 
 namespace OAI
 

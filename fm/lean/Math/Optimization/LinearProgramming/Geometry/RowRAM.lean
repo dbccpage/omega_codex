@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.Loops
-import optimization.linear_programming.geometry.PowerRAM
+import Optimization.LinearProgramming.RAM.Loops
+import Optimization.LinearProgramming.Geometry.PowerRAM
 
 /-! A row pass over packed minor/log/price triples. The scalar rounding kernel has its
 own scratch area; the input, output, outer counters, and chosen pivot persist across cells. -/

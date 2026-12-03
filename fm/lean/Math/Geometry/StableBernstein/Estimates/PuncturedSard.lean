@@ -14,7 +14,7 @@ import Mathlib.Tactic.IntervalCases
 import Mathlib.Tactic.NormNum
 import Mathlib.Topology.Compactness.Lindelof
 import Mathlib.Topology.MetricSpace.HausdorffDimension
-import geometry.stable_bernstein.geometry.Geometry
+import Geometry.StableBernstein.Geometry.Geometry
 
 namespace OAI
 

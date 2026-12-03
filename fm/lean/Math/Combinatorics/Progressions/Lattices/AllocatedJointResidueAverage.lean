@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedJointPointApproximation
+import Combinatorics.Progressions.Estimates.AllocatedJointPointApproximation
 
 namespace OAI
 

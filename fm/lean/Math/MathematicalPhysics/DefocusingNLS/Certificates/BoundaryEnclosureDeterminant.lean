@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.BoundaryEnclosureStateLink
+import MathematicalPhysics.DefocusingNLS.Certificates.BoundaryEnclosureStateLink
 
 namespace OAI
 

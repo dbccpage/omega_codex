@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeRouteScheduledWriters
-import computability.border_vnp.RoutingISASignedTaskArena
-import computability.border_vnp.PackedHistoryRoutingFrame
+import Computability.BorderVNP.CubeRouteScheduledWriters
+import Computability.BorderVNP.RoutingISASignedTaskArena
+import Computability.BorderVNP.PackedHistoryRoutingFrame
 
 /-! # Routing-array pointers in the ordinary signed boot bank -/
 

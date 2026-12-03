@@ -1,5 +1,5 @@
-import three_flat.diagonal.TickVerifiedTrace
-import three_flat.diagonal.TraceVolumePins
+import ThreeFlat.Diagonal.TickVerifiedTrace
+import ThreeFlat.Diagonal.TraceVolumePins
 
 namespace OAI
 /-! # The fixed mounted evaluator on the dyadic trace grid -/

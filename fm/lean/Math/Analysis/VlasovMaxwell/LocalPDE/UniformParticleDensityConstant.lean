@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.continuation.PhysicalBinBasePrefix
+import Analysis.VlasovMaxwell.Continuation.PhysicalBinBasePrefix
 
 namespace OAI
 

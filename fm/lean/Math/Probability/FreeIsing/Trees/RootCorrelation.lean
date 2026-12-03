@@ -1,6 +1,6 @@
-import probability.free_ising.spins.Moments
-import probability.free_ising.stochastic.FiniteLawIntegral
-import probability.free_ising.trees.PathCylinders
+import Probability.FreeIsing.Spins.Moments
+import Probability.FreeIsing.Stochastic.FiniteLawIntegral
+import Probability.FreeIsing.Trees.PathCylinders
 
 namespace OAI
 

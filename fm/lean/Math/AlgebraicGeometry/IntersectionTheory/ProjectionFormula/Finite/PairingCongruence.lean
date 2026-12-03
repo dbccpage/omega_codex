@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.CompatibleRelations
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CompatibleRelations
 
 /-! # Pairing Congruence -/
 

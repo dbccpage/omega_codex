@@ -1,5 +1,5 @@
-import probability.posterior_replicas.geometry.TupleMoments
-import probability.posterior_replicas.measures.ProductFibers
+import Probability.PosteriorReplicas.Geometry.TupleMoments
+import Probability.PosteriorReplicas.Measures.ProductFibers
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedTicketNativeKeys
-import hierarchy.DescentDatedSourcePathHeaders
-import hierarchy.DescentOrdinaryOriginPorts
-import hierarchy.DescentOperandStateCodec
+import Hierarchy.DescentDatedTicketNativeKeys
+import Hierarchy.DescentDatedSourcePathHeaders
+import Hierarchy.DescentOrdinaryOriginPorts
+import Hierarchy.DescentOperandStateCodec
 
 namespace OAI
 /-! The native socket key at a retained or newborn W stamp. -/

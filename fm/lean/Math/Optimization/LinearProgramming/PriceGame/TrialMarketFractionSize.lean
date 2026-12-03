@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.TrialWeightArithmetic
-import optimization.linear_programming.price_game.TrialExecutionPackets
+import Optimization.LinearProgramming.PriceGame.TrialWeightArithmetic
+import Optimization.LinearProgramming.PriceGame.TrialExecutionPackets
 
 /-! Bit widths for the actual fractional allocations and all prefix sums of a signed gain. -/
 namespace OAI

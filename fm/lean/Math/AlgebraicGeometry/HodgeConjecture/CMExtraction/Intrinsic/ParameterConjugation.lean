@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ParameterUniqueness
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.MinusculeParameters
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ParameterUniqueness
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.MinusculeParameters
 
 /-! # Parameter Conjugation -/
 

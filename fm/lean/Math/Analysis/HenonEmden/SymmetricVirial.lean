@@ -1,4 +1,4 @@
-import analysis.henon_emden.OriginVirial
+import Analysis.HenonEmden.OriginVirial
 
 namespace OAI
 

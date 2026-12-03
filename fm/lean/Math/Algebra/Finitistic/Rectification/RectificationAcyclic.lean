@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Homology.DerivedCategory.KProjective
 import Mathlib.Algebra.Homology.HomotopyCategory.ShortExact
-import algebra.finitistic.rectification.RectificationTotal
+import Algebra.Finitistic.Rectification.RectificationTotal
 
 namespace OAI
 

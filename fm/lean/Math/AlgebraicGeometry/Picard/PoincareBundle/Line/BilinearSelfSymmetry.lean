@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.LineEndomorphisms
-import algebraic_geometry.abelian_moduli.hilbert_construction.bilinear.Sheaves
-import algebraic_geometry.abelian_scheme.isogeny_quotient.BilinearFlip
+import AlgebraicGeometry.Isogenies.NeighborCounting.LineEndomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bilinear.Sheaves
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.BilinearFlip
 
 /-! # Bilinear Self Symmetry -/
 

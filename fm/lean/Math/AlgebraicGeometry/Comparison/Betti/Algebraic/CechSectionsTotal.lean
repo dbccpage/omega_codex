@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.algebraic.CechResolution
-import algebraic_geometry.comparison.betti.AdditiveConstantSections
-import algebraic_geometry.comparison.betti.finite.TotalExtension
+import AlgebraicGeometry.Comparison.Betti.Algebraic.CechResolution
+import AlgebraicGeometry.Comparison.Betti.AdditiveConstantSections
+import AlgebraicGeometry.Comparison.Betti.Finite.TotalExtension
 
 /-! # Cech Sections Total -/
 

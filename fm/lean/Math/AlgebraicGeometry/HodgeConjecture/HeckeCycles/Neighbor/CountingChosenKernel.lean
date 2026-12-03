@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.neighbor.CountingKernelParameters
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.BlockIntersection
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.KernelPoints
-import algebraic_geometry.abelian_scheme.tate_comparison.SplitSubgroups
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Neighbor.CountingKernelParameters
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.BlockIntersection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.KernelPoints
+import AlgebraicGeometry.AbelianScheme.TateComparison.SplitSubgroups
 
 /-! # Counting Chosen Kernel -/
 

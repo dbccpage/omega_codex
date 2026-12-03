@@ -1,10 +1,10 @@
-import number_theory.ordinary_correlations.high_trace.DivisorFamily
-import number_theory.ordinary_correlations.high_trace.CardTreeVerticesLe
-import number_theory.ordinary_correlations.high_trace.Epsilon
-import number_theory.ordinary_correlations.high_trace.SourceSystem
-import number_theory.ordinary_correlations.high_trace.SourceCoreEquiv
-import number_theory.ordinary_correlations.high_trace.SourceFullTraceRaw
-import number_theory.ordinary_correlations.elliott.DeletedOut
+import NumberTheory.OrdinaryCorrelations.HighTrace.DivisorFamily
+import NumberTheory.OrdinaryCorrelations.HighTrace.CardTreeVerticesLe
+import NumberTheory.OrdinaryCorrelations.HighTrace.Epsilon
+import NumberTheory.OrdinaryCorrelations.HighTrace.SourceSystem
+import NumberTheory.OrdinaryCorrelations.HighTrace.SourceCoreEquiv
+import NumberTheory.OrdinaryCorrelations.HighTrace.SourceFullTraceRaw
+import NumberTheory.OrdinaryCorrelations.Elliott.DeletedOut
 
 namespace OAI
 

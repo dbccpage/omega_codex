@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.PositiveDistancePushforward
-import measure_theory.falconer.geometry.BinEstimates
+import MeasureTheory.Falconer.Estimates.PositiveDistancePushforward
+import MeasureTheory.Falconer.Geometry.BinEstimates
 
 namespace OAI
 

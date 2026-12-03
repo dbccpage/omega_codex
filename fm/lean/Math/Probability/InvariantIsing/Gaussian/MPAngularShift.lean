@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.MPAngularIntegrability
+import Probability.InvariantIsing.Gaussian.MPAngularIntegrability
 
 namespace OAI
 

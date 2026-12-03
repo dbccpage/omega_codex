@@ -1,8 +1,8 @@
-import combinatorics.progressions.dynamics.ProductCutoffExponentialBudget
-import combinatorics.progressions.estimates.CommonStrideGowersTransfer
-import combinatorics.progressions.estimates.FiniteCommonStrideFamily
-import combinatorics.progressions.estimates.SampledCommonSlice
-import combinatorics.progressions.lattices.IntegerBoxCoordinateEquiv
+import Combinatorics.Progressions.Dynamics.ProductCutoffExponentialBudget
+import Combinatorics.Progressions.Estimates.CommonStrideGowersTransfer
+import Combinatorics.Progressions.Estimates.FiniteCommonStrideFamily
+import Combinatorics.Progressions.Estimates.SampledCommonSlice
+import Combinatorics.Progressions.Lattices.IntegerBoxCoordinateEquiv
 
 namespace OAI
 

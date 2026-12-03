@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.stable.SourceStableCoordinates
-import algebra.auslander_reiten.hom_complex.FullHomNaturality
+import Algebra.AuslanderReiten.Stable.SourceStableCoordinates
+import Algebra.AuslanderReiten.HomComplex.FullHomNaturality
 
 namespace OAI
 

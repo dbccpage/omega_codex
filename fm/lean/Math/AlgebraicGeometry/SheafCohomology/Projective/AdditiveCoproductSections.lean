@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.BaseGlobalSectionsExact
-import algebraic_geometry.sheaf_cohomology.projective.CoproductMatrixComponents
+import AlgebraicGeometry.SheafCohomology.Projective.BaseGlobalSectionsExact
+import AlgebraicGeometry.SheafCohomology.Projective.CoproductMatrixComponents
 import Mathlib.Algebra.Category.ModuleCat.Products
 
 /-! # Additive Coproduct Sections -/

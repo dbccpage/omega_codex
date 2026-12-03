@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ActualFarEquation24
-import measure_theory.falconer.estimates.ActualFarBuffer
+import MeasureTheory.Falconer.Estimates.ActualFarEquation24
+import MeasureTheory.Falconer.Estimates.ActualFarBuffer
 
 namespace OAI
 

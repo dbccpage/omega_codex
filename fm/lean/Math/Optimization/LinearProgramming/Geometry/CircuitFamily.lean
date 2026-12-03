@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.Basic
-import optimization.linear_programming.geometry.Circuits
-import optimization.linear_programming.geometry.Clipping
+import Optimization.LinearProgramming.Geometry.Basic
+import Optimization.LinearProgramming.Geometry.Circuits
+import Optimization.LinearProgramming.Geometry.Clipping
 
 /-! The finite compressed circuit family and its active set in Section 2. -/
 namespace OAI

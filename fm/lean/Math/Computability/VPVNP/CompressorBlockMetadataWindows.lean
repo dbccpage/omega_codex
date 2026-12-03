@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorBlockMetadataPackets
-import computability.vpvnp.CompressorBlockMetadataOperandReads
-import computability.vpvnp.CompressorShrinkForward
+import Computability.VPVNP.CompressorBlockMetadataPackets
+import Computability.VPVNP.CompressorBlockMetadataOperandReads
+import Computability.VPVNP.CompressorShrinkForward
 
 /-! # Installing the DFS metadata in shrinking and refresh substeps -/
 

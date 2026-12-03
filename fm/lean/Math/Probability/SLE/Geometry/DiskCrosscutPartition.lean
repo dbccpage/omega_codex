@@ -1,5 +1,5 @@
-import probability.sle.geometry.DiskBoundaryRegion
-import probability.sle.geometry.TransportCrosscutPartition
+import Probability.SLE.Geometry.DiskBoundaryRegion
+import Probability.SLE.Geometry.TransportCrosscutPartition
 
 namespace OAI
 

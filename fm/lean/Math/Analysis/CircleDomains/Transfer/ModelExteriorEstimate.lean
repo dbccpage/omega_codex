@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.ModelUniformBounds
+import Analysis.CircleDomains.Uniformization.ModelUniformBounds
 
 namespace OAI
 

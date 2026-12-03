@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.WeightRounding
+import Computability.MaxCut.Games.WeightRounding
 
 namespace OAI
 

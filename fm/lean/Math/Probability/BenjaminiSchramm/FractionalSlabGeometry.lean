@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.FractionalBandTransport
+import Probability.BenjaminiSchramm.FractionalBandTransport
 
 namespace OAI
 

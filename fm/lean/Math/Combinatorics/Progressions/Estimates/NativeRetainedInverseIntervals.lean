@@ -1,6 +1,6 @@
-import combinatorics.progressions.linear.AdaptedRankCorrelation
-import combinatorics.progressions.linear.NativeRankFamilyConstruction
-import combinatorics.progressions.linear.NativeRankIteration
+import Combinatorics.Progressions.Linear.AdaptedRankCorrelation
+import Combinatorics.Progressions.Linear.NativeRankFamilyConstruction
+import Combinatorics.Progressions.Linear.NativeRankIteration
 
 namespace OAI
 

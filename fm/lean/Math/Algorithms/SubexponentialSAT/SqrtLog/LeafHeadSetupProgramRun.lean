@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafHeadSetupProgramInitialize
-import algorithms.subexponential_sat.sqrt_log.LeafHeadSetupProgramLoop
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafHeadSetupProgramInitialize
+import Algorithms.SubexponentialSAT.SqrtLog.LeafHeadSetupProgramLoop
 
 namespace OAI.Algorithms
 

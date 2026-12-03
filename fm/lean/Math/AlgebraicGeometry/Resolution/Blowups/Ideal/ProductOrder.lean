@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.ClosedWeightedOrder
+import AlgebraicGeometry.Resolution.Blowups.ClosedWeightedOrder
 
 /-! # Product Order -/
 

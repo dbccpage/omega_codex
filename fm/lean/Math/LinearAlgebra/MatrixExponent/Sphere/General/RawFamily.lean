@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.sphere.verifier.Caps
-import linear_algebra.matrix_exponent.sphere.panel.Terminal
-import linear_algebra.matrix_exponent.sphere.panel.Border
-import linear_algebra.matrix_exponent.sphere.general.Scales
-import linear_algebra.matrix_exponent.sphere.proof.ScalarHost
-import linear_algebra.matrix_exponent.sphere.proof.ControllerSize
-import linear_algebra.matrix_exponent.sphere.general.RawSpec
+import LinearAlgebra.MatrixExponent.Sphere.Verifier.Caps
+import LinearAlgebra.MatrixExponent.Sphere.Panel.Terminal
+import LinearAlgebra.MatrixExponent.Sphere.Panel.Border
+import LinearAlgebra.MatrixExponent.Sphere.General.Scales
+import LinearAlgebra.MatrixExponent.Sphere.Proof.ScalarHost
+import LinearAlgebra.MatrixExponent.Sphere.Proof.ControllerSize
+import LinearAlgebra.MatrixExponent.Sphere.General.RawSpec
 
 /-! # Reading the initial caps in occupied slot order -/
 

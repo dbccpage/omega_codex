@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkOutputAllocation
-import computability.vpvnp.CompressorRecordsSelectedFinish
+import Computability.VPVNP.CompressorShrinkOutputAllocation
+import Computability.VPVNP.CompressorRecordsSelectedFinish
 
 /-! # The selected shrinking rows in the allocated output pass
 

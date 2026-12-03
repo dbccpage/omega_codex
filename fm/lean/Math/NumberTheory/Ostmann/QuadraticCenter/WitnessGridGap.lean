@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.OffWitnessFamily
+import NumberTheory.Ostmann.QuadraticCenter.OffWitnessFamily
 
 namespace OAI
 

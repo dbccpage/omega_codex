@@ -1,5 +1,5 @@
-import hierarchy.DescentDonorWidths
-import hierarchy.DescentPackedMatchedInput
+import Hierarchy.DescentDonorWidths
+import Hierarchy.DescentPackedMatchedInput
 
 namespace OAI
 /-! # Widths of the bounded packed donor fields -/

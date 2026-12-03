@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.NoetherianVerticalImage
-import algebraic_geometry.pel_moduli.integral_model.open.BaseFunctorRepresentation
-import algebraic_geometry.albanese.construction.ReducedFactor
+import AlgebraicGeometry.PELModuli.IntegralModel.NoetherianVerticalImage
+import AlgebraicGeometry.PELModuli.IntegralModel.Open.BaseFunctorRepresentation
+import AlgebraicGeometry.Albanese.Construction.ReducedFactor
 
 /-! # Noetherian Generic Closed Locus -/
 

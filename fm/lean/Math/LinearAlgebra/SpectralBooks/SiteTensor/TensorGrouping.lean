@@ -1,9 +1,9 @@
-import linear_algebra.spectral_books.TensorGroupRaw
-import linear_algebra.spectral_books.TensorGroupAdd
-import linear_algebra.spectral_books.site_tensor.Diagonal
-import linear_algebra.spectral_books.site_tensor.DiagonalEmbedding
-import linear_algebra.spectral_books.RawLogPrice
-import linear_algebra.spectral_books.NatSpectralExponent
+import LinearAlgebra.SpectralBooks.TensorGroupRaw
+import LinearAlgebra.SpectralBooks.TensorGroupAdd
+import LinearAlgebra.SpectralBooks.SiteTensor.Diagonal
+import LinearAlgebra.SpectralBooks.SiteTensor.DiagonalEmbedding
+import LinearAlgebra.SpectralBooks.RawLogPrice
+import LinearAlgebra.SpectralBooks.NatSpectralExponent
 
 /-! # Grouping placed tensors on restriction classes
 

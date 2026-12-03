@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyRAMAllocate
+import Computability.BorderVNP.DiagonalTallyRAMAllocate
 
 /-! # The complete tally instruction path with its runtime allocator -/
 

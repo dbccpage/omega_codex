@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternPrimeSelectedPriors
-import number_theory.ostmann.arithmetic.MovingOriginalEnergyRate
-import number_theory.ostmann.arithmetic.MovingPatternEnumeration
+import NumberTheory.Ostmann.Arithmetic.MovingPatternPrimeSelectedPriors
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalEnergyRate
+import NumberTheory.Ostmann.Arithmetic.MovingPatternEnumeration
 
 namespace OAI
 

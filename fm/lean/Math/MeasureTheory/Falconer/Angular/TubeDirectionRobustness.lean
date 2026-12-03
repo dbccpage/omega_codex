@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.ReverseRadialGeometry
+import MeasureTheory.Falconer.Radial.ReverseRadialGeometry
 
 namespace OAI
 

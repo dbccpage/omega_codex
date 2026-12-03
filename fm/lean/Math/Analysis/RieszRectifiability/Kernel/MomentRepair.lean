@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.EnergyIdentity
+import Analysis.RieszRectifiability.Kernel.EnergyIdentity
 
 namespace OAI
 

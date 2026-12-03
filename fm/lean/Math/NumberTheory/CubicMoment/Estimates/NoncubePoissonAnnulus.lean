@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.NoncubeRadialForm
-import number_theory.cubic_moment.estimates.FinitePoissonRadial
+import NumberTheory.CubicMoment.Estimates.NoncubeRadialForm
+import NumberTheory.CubicMoment.Estimates.FinitePoissonRadial
 
 namespace OAI
 

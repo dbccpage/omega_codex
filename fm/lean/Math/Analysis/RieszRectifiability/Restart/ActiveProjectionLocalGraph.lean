@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveProjectionLocalComparison
-import analysis.riesz_rectifiability.projections.ProjectionPerturbationCone
-import analysis.riesz_rectifiability.projections.ProjectionConeGraph
+import Analysis.RieszRectifiability.Restart.ActiveProjectionLocalComparison
+import Analysis.RieszRectifiability.Projections.ProjectionPerturbationCone
+import Analysis.RieszRectifiability.Projections.ProjectionConeGraph
 
 namespace OAI
 

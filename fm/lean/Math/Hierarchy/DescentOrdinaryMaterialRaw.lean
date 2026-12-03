@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryMaterialParent
-import hierarchy.DescentOrdinaryMaterialSocket
-import hierarchy.DescentOrdinaryRankKeys
+import Hierarchy.DescentOrdinaryMaterialParent
+import Hierarchy.DescentOrdinaryMaterialSocket
+import Hierarchy.DescentOrdinaryRankKeys
 
 namespace OAI
 /-! Rebase a single original parent into the true receiving rack while retaining its two rooted endpoints. -/

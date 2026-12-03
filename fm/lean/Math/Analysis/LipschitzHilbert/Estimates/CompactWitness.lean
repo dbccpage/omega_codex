@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.WitnessLineAverage
+import Analysis.LipschitzHilbert.Fourier.WitnessLineAverage
 import Mathlib.MeasureTheory.Measure.Regular
 
 namespace OAI

@@ -1,6 +1,6 @@
-import number_theory.ostmann.conclusion.LowLevelBadPairs
-import number_theory.ostmann.construction.DiagonalPermutationCount
-import number_theory.ostmann.construction.SelectedDiagonalEnvironment
+import NumberTheory.Ostmann.Conclusion.LowLevelBadPairs
+import NumberTheory.Ostmann.Construction.DiagonalPermutationCount
+import NumberTheory.Ostmann.Construction.SelectedDiagonalEnvironment
 
 namespace OAI
 

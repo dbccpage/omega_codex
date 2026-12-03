@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledScaleEnergy
-import analysis.lipschitz_hilbert.trees.SourceComparablePlanarGram
+import Analysis.LipschitzHilbert.Trees.SourceLabeledScaleEnergy
+import Analysis.LipschitzHilbert.Trees.SourceComparablePlanarGram
 
 namespace OAI
 

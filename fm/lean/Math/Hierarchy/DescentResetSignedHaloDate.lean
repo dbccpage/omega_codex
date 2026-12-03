@@ -1,6 +1,6 @@
-import hierarchy.DescentResetSignedHaloPacked
-import hierarchy.DescentResetSignedHaloDecoder
-import hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentResetSignedHaloPacked
+import Hierarchy.DescentResetSignedHaloDecoder
+import Hierarchy.DescentPrivateNativePhase
 
 namespace OAI
 /-! # One clocked source of the earlier source-halo cargo of all signed ports -/

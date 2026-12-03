@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.AugmentedVolume
-import geometry.prescribed_potential.RealNonlinearDerivative
+import Geometry.PrescribedPotential.AugmentedVolume
+import Geometry.PrescribedPotential.RealNonlinearDerivative
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.IntrinsicRetracts
-import algebraic_geometry.abelian_scheme.cartier_duality.RepresentedMorphisms
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafBlocks
+import AlgebraicGeometry.AbelianScheme.CartierDuality.IntrinsicRetracts
+import AlgebraicGeometry.AbelianScheme.CartierDuality.RepresentedMorphisms
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafBlocks
 import Mathlib.CategoryTheory.Monoidal.Cartesian.GrpLimits
 import Mathlib.CategoryTheory.Idempotents.Basic
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarScaledCard
-import measure_theory.falconer.estimates.ScalarDifferenceDoubling
+import MeasureTheory.Falconer.Estimates.ScalarScaledCard
+import MeasureTheory.Falconer.Estimates.ScalarDifferenceDoubling
 
 namespace OAI
 

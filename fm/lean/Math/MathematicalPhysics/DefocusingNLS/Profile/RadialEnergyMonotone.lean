@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialEnergyZero
+import MathematicalPhysics.DefocusingNLS.Profile.RadialEnergyZero
 import Mathlib.Topology.Order.OrderClosed
 
 namespace OAI

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.operators.Conjugation
-import analysis.irrational_rotation.spectral.QuasinilpotentCommuting
+import Analysis.IrrationalRotation.Operators.Conjugation
+import Analysis.IrrationalRotation.Spectral.QuasinilpotentCommuting
 
 namespace OAI
 

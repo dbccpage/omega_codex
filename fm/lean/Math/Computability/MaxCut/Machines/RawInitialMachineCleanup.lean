@@ -1,8 +1,8 @@
 import Mathlib
-import computability.max_cut.machines.Machine2
-import computability.max_cut.machines.RawInitialMachineBudget
-import computability.max_cut.machines.CompareLoop
-import computability.max_cut.machines.RawInitialMachineModel
+import Computability.MaxCut.Machines.Machine2
+import Computability.MaxCut.Machines.RawInitialMachineBudget
+import Computability.MaxCut.Machines.CompareLoop
+import Computability.MaxCut.Machines.RawInitialMachineModel
 
 namespace OAI
 

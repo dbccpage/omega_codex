@@ -1,9 +1,9 @@
-import representation_theory.weil.adelic_splitting.SymplecticGeneration
-import representation_theory.weil.adelic_splitting.Oscillator
-import representation_theory.weil.adelic_splitting.NonarchimedeanIntertwiner
-import representation_theory.weil.adelic_splitting.NonarchimedeanNormalization
-import representation_theory.weil.adelic_splitting.RealNormalization
-import representation_theory.weil.adelic_splitting.ComplexNormalization
+import RepresentationTheory.Weil.AdelicSplitting.SymplecticGeneration
+import RepresentationTheory.Weil.AdelicSplitting.Oscillator
+import RepresentationTheory.Weil.AdelicSplitting.NonarchimedeanIntertwiner
+import RepresentationTheory.Weil.AdelicSplitting.NonarchimedeanNormalization
+import RepresentationTheory.Weil.AdelicSplitting.RealNormalization
+import RepresentationTheory.Weil.AdelicSplitting.ComplexNormalization
 
 /-! # Local Surjectivity -/
 

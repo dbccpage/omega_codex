@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.supported.ProjectiveSupportIsolation
+import AlgebraicGeometry.CycleClass.Thom.Supported.ProjectiveSupportIsolation
 
 /-! # Intersection -/
 

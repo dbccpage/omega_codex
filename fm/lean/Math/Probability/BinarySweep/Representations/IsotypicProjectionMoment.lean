@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.tensor_bounds.SignedTypeCentrality
-import probability.binary_sweep.matrix_bounds.SpectralMoment
+import Probability.BinarySweep.TensorBounds.SignedTypeCentrality
+import Probability.BinarySweep.MatrixBounds.SpectralMoment
 
 namespace OAI
 

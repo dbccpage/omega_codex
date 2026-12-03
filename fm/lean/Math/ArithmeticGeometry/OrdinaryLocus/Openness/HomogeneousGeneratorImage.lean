@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.HomogeneousFilteredImage
-import arithmetic_geometry.ordinary_locus.openness.FilteredModuleFg
+import ArithmeticGeometry.OrdinaryLocus.Openness.HomogeneousFilteredImage
+import ArithmeticGeometry.OrdinaryLocus.Openness.FilteredModuleFg
 
 /-! # Homogeneous Generator Image -/
 

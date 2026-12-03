@@ -1,4 +1,4 @@
-import analysis.free_entropy.Basic
+import Analysis.FreeEntropy.Basic
 
 namespace OAI
 

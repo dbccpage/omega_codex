@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.PhaseChartGeometry
-import geometry.surface_immersion.correction.PolynomialBudgetAlgebra
+import Geometry.SurfaceImmersion.Atlas.PhaseChartGeometry
+import Geometry.SurfaceImmersion.Correction.PolynomialBudgetAlgebra
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 
 namespace OAI

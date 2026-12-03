@@ -1,5 +1,5 @@
-import combinatorics.second_neighborhood.GenericRankCoefficients
-import combinatorics.second_neighborhood.MatrixMaps
+import Combinatorics.SecondNeighborhood.GenericRankCoefficients
+import Combinatorics.SecondNeighborhood.MatrixMaps
 
 namespace OAI
 

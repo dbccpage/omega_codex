@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.NonprincipalContour
+import NumberTheory.DirichletL.PrimeRows.NonprincipalContour
 
 namespace OAI
 

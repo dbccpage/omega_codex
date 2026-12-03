@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.Moments
-import algorithms.subexponential_sat.sqrt_log.SquarefreeJet
-import algorithms.subexponential_sat.Truncation
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.Moments
+import Algorithms.SubexponentialSAT.SqrtLog.SquarefreeJet
+import Algorithms.SubexponentialSAT.Truncation
 
 namespace OAI.Algorithms
 

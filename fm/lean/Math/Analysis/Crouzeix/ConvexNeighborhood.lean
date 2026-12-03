@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.Convexity
+import Analysis.Crouzeix.Convexity
 
 namespace OAI
 

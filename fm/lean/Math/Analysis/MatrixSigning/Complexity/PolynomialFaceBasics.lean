@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.complexity.PolynomialLists
-import analysis.matrix_signing.complexity.PolynomialFind
-import analysis.matrix_signing.complexity.PolynomialSchedule
-import analysis.matrix_signing.realization.FaceQueryRealization
+import Analysis.MatrixSigning.Complexity.PolynomialLists
+import Analysis.MatrixSigning.Complexity.PolynomialFind
+import Analysis.MatrixSigning.Complexity.PolynomialSchedule
+import Analysis.MatrixSigning.Realization.FaceQueryRealization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SecondCanonicalNonunit
-import number_theory.dirichlet_l.moments.RankinLabels
+import NumberTheory.DirichletL.Moments.SecondCanonicalNonunit
+import NumberTheory.DirichletL.Moments.RankinLabels
 
 namespace OAI
 

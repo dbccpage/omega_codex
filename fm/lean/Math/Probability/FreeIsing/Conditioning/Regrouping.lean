@@ -1,4 +1,4 @@
-import probability.free_ising.conditioning.DiscreteConditioning
+import Probability.FreeIsing.Conditioning.DiscreteConditioning
 
 namespace OAI
 

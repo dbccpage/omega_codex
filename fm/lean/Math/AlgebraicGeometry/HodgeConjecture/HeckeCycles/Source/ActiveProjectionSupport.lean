@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.PELProjection
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PELPhaseProjection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.PELProjection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PELPhaseProjection
 
 /-! # Active Projection Support -/
 

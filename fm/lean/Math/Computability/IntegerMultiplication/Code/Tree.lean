@@ -1,4 +1,4 @@
-import computability.integer_multiplication.TMProgram
+import Computability.IntegerMultiplication.TMProgram
 import Mathlib.Data.Fintype.EquivFin
 
 /-!

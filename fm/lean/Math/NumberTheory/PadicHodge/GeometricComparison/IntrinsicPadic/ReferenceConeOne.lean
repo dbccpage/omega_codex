@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ConeObjectCoordinates
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CommonHomologyMaps
-import number_theory.padic_hodge.geometric_comparison.cech_cone.HomologyHeterogeneous
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ConeObjectCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CommonHomologyMaps
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.HomologyHeterogeneous
 
 /-! # Reference Cone One -/
 

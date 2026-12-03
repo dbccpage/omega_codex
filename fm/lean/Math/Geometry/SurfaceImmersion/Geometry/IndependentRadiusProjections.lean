@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.GenericRadiusParameters
+import Geometry.SurfaceImmersion.Geometry.GenericRadiusParameters
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedZip
-import hierarchy.DescentStaticWordColumn
-import hierarchy.DescentPackedPorts
+import Hierarchy.DescentPackedZip
+import Hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentPackedPorts
 
 namespace OAI
 /-! # Native sums of fixed bit fields from heterogeneous packed input columns -/

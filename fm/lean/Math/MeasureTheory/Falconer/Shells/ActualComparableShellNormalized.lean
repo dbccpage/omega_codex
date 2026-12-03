@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.ActualComparableShellDistance
-import measure_theory.falconer.measures.ComparableNormalization
+import MeasureTheory.Falconer.Shells.ActualComparableShellDistance
+import MeasureTheory.Falconer.Measures.ComparableNormalization
 
 namespace OAI
 

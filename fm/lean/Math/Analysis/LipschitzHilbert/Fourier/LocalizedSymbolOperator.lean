@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.SeparatedSymbolOperator
-import analysis.lipschitz_hilbert.fourier.LocalizedSymbolIdentity
+import Analysis.LipschitzHilbert.Fourier.SeparatedSymbolOperator
+import Analysis.LipschitzHilbert.Fourier.LocalizedSymbolIdentity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionObservedUpdateProgram
-import combinatorics.contingency_tables.counting.CompanionObservationQueriesLaw
-import combinatorics.contingency_tables.counting.CompanionPhaseFinishSemantics
+import Combinatorics.ContingencyTables.Counting.CompanionObservedUpdateProgram
+import Combinatorics.ContingencyTables.Counting.CompanionObservationQueriesLaw
+import Combinatorics.ContingencyTables.Counting.CompanionPhaseFinishSemantics
 
 namespace OAI
 

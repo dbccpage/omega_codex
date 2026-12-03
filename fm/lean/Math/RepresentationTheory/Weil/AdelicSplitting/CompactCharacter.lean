@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.NonarchimedeanIntertwiner
+import RepresentationTheory.Weil.AdelicSplitting.NonarchimedeanIntertwiner
 
 /-! # Compact Character -/
 

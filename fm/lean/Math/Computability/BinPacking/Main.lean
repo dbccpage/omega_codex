@@ -1,4 +1,4 @@
-import computability.bin_packing.results.Aggregate
+import Computability.BinPacking.Results.Aggregate
 
 namespace OAI
 

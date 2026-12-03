@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PositiveCharacterIdeal
+import GroupTheory.PolycyclicRecognition.Algebra.PositiveCharacterIdeal
 import Mathlib.RingTheory.Finiteness.Basic
 
 namespace OAI

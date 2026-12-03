@@ -1,4 +1,4 @@
-import computability.near_square_root.ShortWordSpace
+import Computability.NearSquareRoot.ShortWordSpace
 
 /-! # Repeated handoff between the controller and the physical digit routine
 

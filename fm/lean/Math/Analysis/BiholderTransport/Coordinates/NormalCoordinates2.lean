@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.calculus.ImplicitNeighborhood
-import analysis.biholder_transport.geodesics.GaussLemma
+import Analysis.BiholderTransport.Calculus.ImplicitNeighborhood
+import Analysis.BiholderTransport.Geodesics.GaussLemma
 
 namespace OAI
 

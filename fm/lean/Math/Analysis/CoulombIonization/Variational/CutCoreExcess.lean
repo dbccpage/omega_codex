@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.SpatialProductFactor
-import analysis.coulomb_ionization.variational.CorePriceExcess
+import Analysis.CoulombIonization.Variational.SpatialProductFactor
+import Analysis.CoulombIonization.Variational.CorePriceExcess
 
 namespace OAI
 

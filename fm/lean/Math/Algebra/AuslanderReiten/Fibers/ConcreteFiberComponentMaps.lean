@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.fibers.ConcreteFiberComponents
-import algebra.auslander_reiten.fibers.ConcreteFiberTriangle
-import algebra.auslander_reiten.resolutions.FiniteResolutionProductInclusions
-import algebra.auslander_reiten.coordinates.BranchHomCoordinates
+import Algebra.AuslanderReiten.Fibers.ConcreteFiberComponents
+import Algebra.AuslanderReiten.Fibers.ConcreteFiberTriangle
+import Algebra.AuslanderReiten.Resolutions.FiniteResolutionProductInclusions
+import Algebra.AuslanderReiten.Coordinates.BranchHomCoordinates
 
 namespace OAI
 

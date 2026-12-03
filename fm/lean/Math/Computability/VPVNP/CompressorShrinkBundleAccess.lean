@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkWidthFootprints
-import computability.vpvnp.CompressorShrinkBundleWalk
+import Computability.VPVNP.CompressorShrinkWidthFootprints
+import Computability.VPVNP.CompressorShrinkBundleWalk
 
 /-!
 # External accesses of the last five dense shrinking visits

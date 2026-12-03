@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ChartFrame
+import MeasureTheory.Falconer.Geometry.ChartFrame
 
 namespace OAI
 

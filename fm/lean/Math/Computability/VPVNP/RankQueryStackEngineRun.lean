@@ -1,5 +1,5 @@
-import computability.vpvnp.RankQueryStackEngineStep
-import computability.vpvnp.RankQueryStackBounds
+import Computability.VPVNP.RankQueryStackEngineStep
+import Computability.VPVNP.RankQueryStackBounds
 
 /-! # Execution and space of the physical Schur continuation control -/
 

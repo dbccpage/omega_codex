@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.MeasurableTerminalArcs
-import analysis.circle_domains.probability.LastEntryLaw
+import Analysis.CircleDomains.Probability.MeasurableTerminalArcs
+import Analysis.CircleDomains.Probability.LastEntryLaw
 
 namespace OAI
 

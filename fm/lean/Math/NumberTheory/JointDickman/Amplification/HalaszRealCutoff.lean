@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.HalaszMeanLimit
+import NumberTheory.JointDickman.Amplification.HalaszMeanLimit
 
 namespace OAI
 

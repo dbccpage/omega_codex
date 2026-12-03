@@ -1,5 +1,5 @@
-import probability.gamma_passage.MeanPairSeminorm
-import probability.gamma_passage.MeanPositive
+import Probability.GammaPassage.MeanPairSeminorm
+import Probability.GammaPassage.MeanPositive
 import Mathlib.Tactic.FinCases
 
 namespace OAI

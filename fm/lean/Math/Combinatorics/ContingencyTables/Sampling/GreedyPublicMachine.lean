@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.GreedyPublicProgram
-import combinatorics.contingency_tables.machines.LiteralProgram
+import Combinatorics.ContingencyTables.Sampling.GreedyPublicProgram
+import Combinatorics.ContingencyTables.Machines.LiteralProgram
 
 namespace OAI
 

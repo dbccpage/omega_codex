@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideSelectedPreclipArchive
+import Hierarchy.TaggedWideSelectedPreclipArchive
 
 namespace OAI
 /-! # Stock and spill in the original selected preclip state -/

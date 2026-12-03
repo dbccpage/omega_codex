@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryMarkAfterHosts
-import hierarchy.DescentDatedSignedInput
+import Hierarchy.DescentOrdinaryMarkAfterHosts
+import Hierarchy.DescentDatedSignedInput
 
 namespace OAI
 /-! The actual mark term of each public signed-program socket reads the preceding physical mark image. -/

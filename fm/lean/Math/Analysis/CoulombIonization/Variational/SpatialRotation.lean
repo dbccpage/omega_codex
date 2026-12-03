@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.PacketDensity
+import Analysis.CoulombIonization.Localization.PacketDensity
 
 namespace OAI
 

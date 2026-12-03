@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.heat_flow.HodgeHeatJointSmooth
-import geometry.taming_compatibility.hodge.HodgeParametrixDomain
+import Geometry.TamingCompatibility.HeatFlow.HodgeHeatJointSmooth
+import Geometry.TamingCompatibility.Hodge.HodgeParametrixDomain
 
 namespace OAI
 

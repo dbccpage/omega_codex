@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.completion.Conditioning
+import LinearAlgebra.MatrixMultiplication.Completion.Conditioning
 
 namespace OAI
 

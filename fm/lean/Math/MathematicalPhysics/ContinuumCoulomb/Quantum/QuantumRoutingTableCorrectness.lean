@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRoutingTable
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRoutingTable
 
 namespace OAI
 

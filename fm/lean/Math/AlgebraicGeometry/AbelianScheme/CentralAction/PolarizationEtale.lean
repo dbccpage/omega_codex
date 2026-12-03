@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.central_action.ReducedFiber
-import algebraic_geometry.abelian_scheme.central_action.GroupKernel
-import algebraic_geometry.abelian_scheme.central_action.ScalarIsogeny
+import AlgebraicGeometry.AbelianScheme.CentralAction.ReducedFiber
+import AlgebraicGeometry.AbelianScheme.CentralAction.GroupKernel
+import AlgebraicGeometry.AbelianScheme.CentralAction.ScalarIsogeny
 
 /-! # Polarization Etale -/
 

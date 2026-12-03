@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpFieldRowPreparation
-import algorithms.subexponential_sat.SubexpScopeMaterializer
-import algorithms.subexponential_sat.SubexpCandidateRowProgram
-import algorithms.subexponential_sat.RankAssignmentLift
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpFieldRowPreparation
+import Algorithms.SubexponentialSAT.SubexpScopeMaterializer
+import Algorithms.SubexponentialSAT.SubexpCandidateRowProgram
+import Algorithms.SubexponentialSAT.RankAssignmentLift
 
 namespace OAI.Algorithms
 

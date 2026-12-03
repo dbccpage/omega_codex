@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.bar.BarTensorRegular
+import Algebra.AuslanderReiten.Bar.BarTensorRegular
 
 namespace OAI
 

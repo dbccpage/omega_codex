@@ -1,4 +1,4 @@
-import computability.integer_multiplication.brief.Signed
+import Computability.IntegerMultiplication.Brief.Signed
 
 /-! # Tape selection from a table of generated local coefficients -/
 

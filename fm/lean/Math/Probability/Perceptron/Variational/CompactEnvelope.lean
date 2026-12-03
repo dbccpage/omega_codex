@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.pressure.FiniteTerminal
+import Probability.Perceptron.Pressure.FiniteTerminal
 
 namespace OAI
 

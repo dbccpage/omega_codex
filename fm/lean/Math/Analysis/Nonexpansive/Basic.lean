@@ -1,4 +1,4 @@
-import analysis.nonexpansive.Model
+import Analysis.Nonexpansive.Model
 
 namespace OAI
 

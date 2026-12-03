@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.constant_section.ComplexMap
-import number_theory.padic_hodge.integral_comparison.constant_section.Coordinates
-import number_theory.padic_hodge.integral_comparison.sheafified.CochainUnit
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.ComplexMap
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.Coordinates
+import NumberTheory.PadicHodge.IntegralComparison.Sheafified.CochainUnit
 
 /-! # Constant Cochain Coordinates -/
 

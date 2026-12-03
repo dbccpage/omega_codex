@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedWellField
-import mathematical_physics.continuum_coulomb.nuclei.SlabConfinement
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedWellField
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabConfinement
 
 namespace OAI
 

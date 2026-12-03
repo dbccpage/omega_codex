@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.CapLocalization
-import measure_theory.falconer.angular.QuantitativeCaps
+import MeasureTheory.Falconer.Angular.CapLocalization
+import MeasureTheory.Falconer.Angular.QuantitativeCaps
 
 namespace OAI
 

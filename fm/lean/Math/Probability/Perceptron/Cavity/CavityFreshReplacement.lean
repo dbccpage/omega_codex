@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.CavityFiniteEvaluation
+import Probability.Perceptron.Cavity.CavityFiniteEvaluation
 
 namespace OAI
 

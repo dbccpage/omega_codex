@@ -1,7 +1,7 @@
-import computability.vpvnp.PairShrinkABFrameAddress
-import computability.vpvnp.CompressorFormulaFootprint
-import computability.vpvnp.PairShrinkArgumentReadBounds
-import computability.vpvnp.PairShrinkCallABI
+import Computability.VPVNP.PairShrinkABFrameAddress
+import Computability.VPVNP.CompressorFormulaFootprint
+import Computability.VPVNP.PairShrinkArgumentReadBounds
+import Computability.VPVNP.PairShrinkCallABI
 
 /-!
 # External reads of a shrinking AB copy

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.ComputedLayoutChoices
-import algorithms.subexponential_sat.subexp.ComputedLocalEnumeration
-import algorithms.subexponential_sat.subexp.ComputedBlockwiseEnumeration
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.ComputedLayoutChoices
+import Algorithms.SubexponentialSAT.Subexp.ComputedLocalEnumeration
+import Algorithms.SubexponentialSAT.Subexp.ComputedBlockwiseEnumeration
 
 namespace OAI.Algorithms
 

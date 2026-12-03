@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaAngularPolynomialStrip
-import number_theory.cubic_moment.estimates.MellinHeckeContour
+import NumberTheory.CubicMoment.Theta.CubicThetaAngularPolynomialStrip
+import NumberTheory.CubicMoment.Estimates.MellinHeckeContour
 
 namespace OAI
 

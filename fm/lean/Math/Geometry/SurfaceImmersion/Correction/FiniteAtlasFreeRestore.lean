@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.FiniteAtlasFreeMetric
+import Geometry.SurfaceImmersion.Correction.FiniteAtlasFreeMetric
 
 namespace OAI
 

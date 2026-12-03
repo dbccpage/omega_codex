@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LayoutDenominatorProgram
-import algorithms.subexponential_sat.sqrt_log.IntegerRingLiftProgramCached
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutDenominatorProgram
+import Algorithms.SubexponentialSAT.SqrtLog.IntegerRingLiftProgramCached
 
 namespace OAI.Algorithms
 

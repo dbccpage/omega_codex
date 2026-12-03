@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.ClockedLipschitz
-import mathematical_physics.navier_stokes.forced_computation.programs.ClockedRationalEvaluation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.ClockedLipschitz
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.ClockedRationalEvaluation
 
 namespace OAI
 

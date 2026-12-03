@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.encoding.CanonicalWordTemplate
+import Computability.DirectedFeedback.Encoding.CanonicalWordTemplate
 
 namespace OAI
 

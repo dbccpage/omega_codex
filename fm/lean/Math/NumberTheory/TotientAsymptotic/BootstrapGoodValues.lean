@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.BootstrapRegularity
-import number_theory.totient_asymptotic.BootstrapViolation
+import NumberTheory.TotientAsymptotic.BootstrapRegularity
+import NumberTheory.TotientAsymptotic.BootstrapViolation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.FinitePastDecorrelation
+import Probability.Ballisticity.Estimates.FinitePastDecorrelation
 
 namespace OAI
 

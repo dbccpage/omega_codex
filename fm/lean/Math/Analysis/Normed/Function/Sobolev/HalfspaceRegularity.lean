@@ -1,5 +1,5 @@
-import analysis.normed.function.sobolev.HalfspaceEmbedding
-import analysis.pde.weak.boundary.halfspace.Family
+import Analysis.Normed.Function.Sobolev.HalfspaceEmbedding
+import Analysis.PDE.Weak.Boundary.Halfspace.Family
 
 open Set Filter _root_.MeasureTheory
 open scoped ContDiff

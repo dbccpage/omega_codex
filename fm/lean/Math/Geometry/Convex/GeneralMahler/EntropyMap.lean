@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.GainIndent
-import geometry.convex.general_mahler.Scatter
+import Geometry.Convex.GeneralMahler.GainIndent
+import Geometry.Convex.GeneralMahler.Scatter
 
 namespace OAI
 /-! Change of variables/Jensen for the projection scatter map. -/

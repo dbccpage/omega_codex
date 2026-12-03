@@ -1,7 +1,7 @@
-import hierarchy.DescentResetOrdinalParts
-import hierarchy.DescentResetDyadicOrder
-import hierarchy.DescentNativeResetEdgeTape
-import hierarchy.DescentOrderedGrainPrecedence
+import Hierarchy.DescentResetOrdinalParts
+import Hierarchy.DescentResetDyadicOrder
+import Hierarchy.DescentNativeResetEdgeTape
+import Hierarchy.DescentOrderedGrainPrecedence
 
 namespace OAI
 /-! # Authentic reset-parent comparisons without forming the global parent address -/

@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.spectral.Rank
-import linear_algebra.matrix_exponent.spectral.Transport
+import LinearAlgebra.MatrixExponent.Spectral.Rank
+import LinearAlgebra.MatrixExponent.Spectral.Transport
 import Mathlib.Data.Fintype.Option
-import linear_algebra.matrix_exponent.spectral.Rule
+import LinearAlgebra.MatrixExponent.Spectral.Rule
 
 /-!
 # Direct sums as ordinary sums of restrictions

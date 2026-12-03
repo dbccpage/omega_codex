@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.CellAverages
+import Combinatorics.MatchingPSD.CellAverages
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkRoleImageChildren
-import computability.vpvnp.PairShrinkRoleBind
+import Computability.VPVNP.PairShrinkRoleImageChildren
+import Computability.VPVNP.PairShrinkRoleBind
 
 /-! # Reading the child packets of a selected shrinking site -/
 

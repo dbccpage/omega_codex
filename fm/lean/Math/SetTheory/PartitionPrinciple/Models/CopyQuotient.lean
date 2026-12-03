@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.CompatibleCopies
+import SetTheory.PartitionPrinciple.Geometry.CompatibleCopies
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.ChartEndomorphismDerivative
-import algebraic_geometry.complex_points.analytic.IntrinsicDerivativeScalars
+import ArithmeticGeometry.Descent.CMVariety.ChartEndomorphismDerivative
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicDerivativeScalars
 
 /-! # Complex Chart Tangents -/
 

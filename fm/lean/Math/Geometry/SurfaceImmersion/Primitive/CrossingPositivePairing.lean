@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.CoordinateGauss
-import geometry.surface_immersion.geometry.OrderedBoundaryInvariant
+import Geometry.SurfaceImmersion.Atlas.CoordinateGauss
+import Geometry.SurfaceImmersion.Geometry.OrderedBoundaryInvariant
 
 namespace OAI
 

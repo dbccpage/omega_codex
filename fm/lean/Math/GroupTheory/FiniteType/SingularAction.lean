@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.PartialResolutionPartialCyclesFg
+import GroupTheory.FiniteType.PartialResolutionPartialCyclesFg
 
 namespace OAI
 

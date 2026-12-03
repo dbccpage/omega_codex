@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarIssuedExecution
-import computability.border_vnp.DiagonalCalendarFrozenRealization
-import computability.border_vnp.DiagonalSelectedRunAsEnriched
+import Computability.BorderVNP.DiagonalCalendarIssuedExecution
+import Computability.BorderVNP.DiagonalCalendarFrozenRealization
+import Computability.BorderVNP.DiagonalSelectedRunAsEnriched
 
 /-! # Completing the actual calendar deployment on its issued native cells -/
 

@@ -5,7 +5,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebra.homology.derived_category.MappingCoconeShortExact
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Definitions.Algebra.Homology.DerivedCategory.MappingCoconeShortExact
 
 namespace OAI.Algebra.Homology.DerivedCategoryMapOf
 

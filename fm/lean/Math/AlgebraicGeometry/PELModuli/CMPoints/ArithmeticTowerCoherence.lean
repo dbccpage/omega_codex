@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.TowerComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.TowerComparison
 
 /-! # Arithmetic Tower Coherence -/
 

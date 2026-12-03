@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.bar.BarComplex
+import Algebra.AuslanderReiten.Bar.BarComplex
 import Mathlib.Algebra.Homology.HomologicalComplex
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.LinearAlgebra.Basis.VectorSpace

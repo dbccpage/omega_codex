@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralAnnulusClassicalFlux
-import mathematical_physics.defocusing_nls.spectrum.SpectralClassicalFluxAE
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralAnnulusClassicalFlux
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralClassicalFluxAE
 
 namespace OAI
 

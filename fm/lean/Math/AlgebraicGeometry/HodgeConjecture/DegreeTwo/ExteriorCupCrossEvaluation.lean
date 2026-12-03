@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ExteriorCupSmallEvaluation
-import algebraic_geometry.hodge_conjecture.degree_two.RationalizedFunctionalExt
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ExteriorCupSmallEvaluation
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RationalizedFunctionalExt
 
 /-! # Exterior Cup Cross Evaluation -/
 

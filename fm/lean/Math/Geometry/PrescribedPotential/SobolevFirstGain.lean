@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.SobolevReconstruction
-import geometry.prescribed_potential.WeakDerivativeLocalization
+import Geometry.PrescribedPotential.SobolevReconstruction
+import Geometry.PrescribedPotential.WeakDerivativeLocalization
 
 namespace OAI
 

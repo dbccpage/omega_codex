@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized.OverlapFunctor
-import algebraic_geometry.hilbert_scheme.presentations.relative.UnitOpen
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.OverlapFunctor
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.UnitOpen
 
 /-! # Overlap -/
 

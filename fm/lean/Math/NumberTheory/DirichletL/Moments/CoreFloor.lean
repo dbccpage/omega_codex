@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.BottomStage
+import NumberTheory.DirichletL.Moments.BottomStage
 
 namespace OAI
 

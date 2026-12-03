@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.CodeSearchProgramGraphCountTail
-import algorithms.subexponential_sat.sqrt_log.CodeSearchProgramBinaryWeight
-import algorithms.subexponential_sat.sqrt_log.CodeSearchProgramWord
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.CodeSearchProgramGraphCountTail
+import Algorithms.SubexponentialSAT.SqrtLog.CodeSearchProgramBinaryWeight
+import Algorithms.SubexponentialSAT.SqrtLog.CodeSearchProgramWord
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LargeTupleSmoothIdentity
-import number_theory.cubic_moment.estimates.LargeTupleGrouping
+import NumberTheory.CubicMoment.Estimates.LargeTupleSmoothIdentity
+import NumberTheory.CubicMoment.Estimates.LargeTupleGrouping
 
 namespace OAI
 

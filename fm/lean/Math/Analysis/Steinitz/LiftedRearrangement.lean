@@ -1,4 +1,4 @@
-import analysis.steinitz.SectionEnergy
+import Analysis.Steinitz.SectionEnergy
 
 namespace OAI
 

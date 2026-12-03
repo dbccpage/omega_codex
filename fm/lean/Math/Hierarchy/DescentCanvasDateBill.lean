@@ -1,5 +1,5 @@
-import hierarchy.DescentCanvasNumericBill
-import hierarchy.DescentEstimatorDateTariff
+import Hierarchy.DescentCanvasNumericBill
+import Hierarchy.DescentEstimatorDateTariff
 
 namespace OAI
 /-! # The full dated reset prelude at its actual signed-cable and packed group sizes -/

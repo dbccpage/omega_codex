@@ -1,4 +1,4 @@
-import linear_algebra.moore.Basic
+import LinearAlgebra.Moore.Basic
 import Mathlib.LinearAlgebra.Matrix.Rank
 
 noncomputable section

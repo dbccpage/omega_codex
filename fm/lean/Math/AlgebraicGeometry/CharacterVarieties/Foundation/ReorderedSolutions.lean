@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.foundation.Hurwitz
+import AlgebraicGeometry.CharacterVarieties.Foundation.Hurwitz
 
 namespace OAI
 

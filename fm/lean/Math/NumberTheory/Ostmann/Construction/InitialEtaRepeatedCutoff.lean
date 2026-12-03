@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.InitialEtaMinPrime
-import number_theory.ostmann.construction.LevelZeroFrequencySupport
-import number_theory.ostmann.construction.RepeatedPeriod
+import NumberTheory.Ostmann.Construction.InitialEtaMinPrime
+import NumberTheory.Ostmann.Construction.LevelZeroFrequencySupport
+import NumberTheory.Ostmann.Construction.RepeatedPeriod
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TraceVectorTransfer
-import analysis.kadison_kastler.RowPairing
+import Analysis.KadisonKastler.TraceVectorTransfer
+import Analysis.KadisonKastler.RowPairing
 
 namespace OAI
 

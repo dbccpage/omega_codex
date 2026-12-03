@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittCechExactSequence
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittCechLinearEquiv
-import number_theory.padic_hodge.integral_comparison.smooth_proper.BoundedZeroFiniteness
-import number_theory.padic_hodge.integral_comparison.ExactHomologyFiniteness
-import number_theory.padic_hodge.integral_comparison.witt.CoefficientNoetherian
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittCechExactSequence
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittCechLinearEquiv
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.BoundedZeroFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.ExactHomologyFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.Witt.CoefficientNoetherian
 
 /-! # Bounded Finiteness -/
 

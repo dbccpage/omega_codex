@@ -1,4 +1,4 @@
-import analysis.laughlin.pair.NormalizedLadder
+import Analysis.Laughlin.Pair.NormalizedLadder
 
 namespace OAI
 

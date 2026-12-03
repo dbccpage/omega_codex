@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.rounds.contraction.beat.Select
-import linear_algebra.matrix_exponent.rounds.contraction.beat.Fanout
-import linear_algebra.matrix_exponent.assembly.attachment.Carry
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Beat.Select
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Beat.Fanout
+import LinearAlgebra.MatrixExponent.Assembly.Attachment.Carry
 
 /-! # Local controller widths with the full border retained -/
 

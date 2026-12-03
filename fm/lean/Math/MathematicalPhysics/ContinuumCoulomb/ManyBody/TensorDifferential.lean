@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.ClassicalTensor
-import mathematical_physics.continuum_coulomb.one_particle.WeakComplexLaplacian
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ClassicalTensor
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.WeakComplexLaplacian
 
 namespace OAI
 

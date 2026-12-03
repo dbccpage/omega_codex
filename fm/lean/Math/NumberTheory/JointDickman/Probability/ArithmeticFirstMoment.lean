@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.WeightedFirstMoment
-import number_theory.joint_dickman.probability.ArithmeticSecondMoment
+import NumberTheory.JointDickman.Probability.WeightedFirstMoment
+import NumberTheory.JointDickman.Probability.ArithmeticSecondMoment
 
 namespace OAI
 

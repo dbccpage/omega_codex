@@ -1,8 +1,8 @@
-import geometry.rcd.coordinates.MetricLimitHausdorffNormalization
-import geometry.rcd.metric.MetricLawCompactness
-import geometry.rcd.metric.PointedCompactness
-import geometry.rcd.metric.MeasurablePointedApproximation
-import geometry.rcd.metric.LowerCurvatureVolume
+import Geometry.RCD.Coordinates.MetricLimitHausdorffNormalization
+import Geometry.RCD.Metric.MetricLawCompactness
+import Geometry.RCD.Metric.PointedCompactness
+import Geometry.RCD.Metric.MeasurablePointedApproximation
+import Geometry.RCD.Metric.LowerCurvatureVolume
 
 namespace OAI
 

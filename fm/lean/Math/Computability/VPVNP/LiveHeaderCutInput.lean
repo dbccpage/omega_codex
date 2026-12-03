@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveExponentBuffers
-import computability.vpvnp.LiveHeaderFieldRuns
-import computability.vpvnp.LiveHeaderIndexInput
-import computability.vpvnp.LiveHeaderPhysical
+import Computability.VPVNP.LiveExponentBuffers
+import Computability.VPVNP.LiveHeaderFieldRuns
+import Computability.VPVNP.LiveHeaderIndexInput
+import Computability.VPVNP.LiveHeaderPhysical
 
 /-!
 # Native readback of the two incident live cuts

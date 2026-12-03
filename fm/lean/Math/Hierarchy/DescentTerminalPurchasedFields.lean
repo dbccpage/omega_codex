@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPrimitiveSchedule
-import hierarchy.DescentTerminalNormalizedFields
+import Hierarchy.DescentTerminalPrimitiveSchedule
+import Hierarchy.DescentTerminalNormalizedFields
 
 namespace OAI
 /-! # Semantic readback of the purchased six-field program on a true normalized branch site -/

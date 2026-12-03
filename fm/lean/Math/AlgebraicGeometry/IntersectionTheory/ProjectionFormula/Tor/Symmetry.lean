@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.tor.OneFirst
-import algebraic_geometry.intersection_theory.projection_formula.tor.OneSecond
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.OneFirst
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.OneSecond
 import Mathlib.Algebra.Category.ModuleCat.ProjectiveDimension
 
 /-! # Symmetry -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.IntegralTransform
-import algebraic_geometry.abelian_scheme.tate_comparison.CentralConvolution
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IntegralTransform
+import AlgebraicGeometry.AbelianScheme.TateComparison.CentralConvolution
 
 /-! # Central Minuscule -/
 

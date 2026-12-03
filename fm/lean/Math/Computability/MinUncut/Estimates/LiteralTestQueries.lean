@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.search.FiniteQueryFamily
-import computability.min_uncut.estimates.TableTestFunctions
-import computability.min_uncut.estimates.ComparisonSoundness
+import Computability.MinUncut.Search.FiniteQueryFamily
+import Computability.MinUncut.Estimates.TableTestFunctions
+import Computability.MinUncut.Estimates.ComparisonSoundness
 
 namespace OAI
 

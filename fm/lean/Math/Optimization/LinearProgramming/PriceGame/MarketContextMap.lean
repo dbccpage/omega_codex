@@ -1,4 +1,4 @@
-import optimization.linear_programming.oracle_spec.Arithmetic
+import Optimization.LinearProgramming.OracleSpec.Arithmetic
 
 /-! A polynomial-time bit-stack map with a serialized read-only context. The context is
 retained by the loop while each computed output is consed onto its accumulator. -/

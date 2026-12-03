@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.AlgebraicTensorFrames
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.FrameCoordinates
+import RepresentationTheory.Theta.Geometric.AlgebraicTensorFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.FrameCoordinates
 
 /-! # Tensor Transition -/
 

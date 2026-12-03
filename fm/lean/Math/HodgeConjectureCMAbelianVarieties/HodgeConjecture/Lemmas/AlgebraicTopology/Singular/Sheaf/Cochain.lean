@@ -16,10 +16,10 @@ limitations under the License.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.definitions.algebraic_topology.singular.sheaf.Cochain
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Definitions.AlgebraicTopology.Singular.Sheaf.Cochain
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.topology.sheaves.StalkExact
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.Contractible
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Mathlib.Topology.Sheaves.StalkExact
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Contractible
 import Mathlib.AlgebraicTopology.SimplicialSet.Homology.HomologyZero
 import Mathlib.Topology.Homotopy.TopCat.ZerothHomotopy
 import Mathlib.Topology.Sheaves.Sheafify

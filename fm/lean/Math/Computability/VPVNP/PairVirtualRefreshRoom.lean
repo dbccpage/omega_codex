@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshSelectedRoom
-import computability.vpvnp.PairVirtualRootBudget
+import Computability.VPVNP.PairRefreshSelectedRoom
+import Computability.VPVNP.PairVirtualRootBudget
 
 /-! # Capacity of all chronological refresh rows in the virtual pair -/
 

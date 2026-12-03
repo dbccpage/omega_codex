@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.quotient.CoefficientEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.Quotient.CoefficientEvaluation
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 
 /-! # Free Coefficient Purity -/

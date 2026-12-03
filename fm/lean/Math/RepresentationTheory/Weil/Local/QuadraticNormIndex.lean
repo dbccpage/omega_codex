@@ -1,5 +1,5 @@
-import representation_theory.weil.local.QuadraticNormSquareQuotient
-import representation_theory.weil.local.FiniteSquareClasses
+import RepresentationTheory.Weil.Local.QuadraticNormSquareQuotient
+import RepresentationTheory.Weil.Local.FiniteSquareClasses
 
 /-! # Quadratic Norm Index -/
 

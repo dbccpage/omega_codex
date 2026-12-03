@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.branching.SuccessfulFavorableProbability
-import combinatorics.k_median_recovery.branching.ObservableSuccessfulCompletion
+import Combinatorics.KMedianRecovery.Branching.SuccessfulFavorableProbability
+import Combinatorics.KMedianRecovery.Branching.ObservableSuccessfulCompletion
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.BidegreeRestriction
+import AlgebraicTopology.DeRham.Comparison.BidegreeRestriction
 import Mathlib.Analysis.Complex.RealDeriv
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Tactic.NormNum

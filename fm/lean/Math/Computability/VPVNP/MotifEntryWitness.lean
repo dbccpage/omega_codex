@@ -1,5 +1,5 @@
-import computability.vpvnp.MotifConversion
-import computability.vpvnp.NetworkMonomials
+import Computability.VPVNP.MotifConversion
+import Computability.VPVNP.NetworkMonomials
 
 /-!
 # Monomial witnesses for fixed-motif entries

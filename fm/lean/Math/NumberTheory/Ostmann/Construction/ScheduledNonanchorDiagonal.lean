@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ScheduledMatchedPairDecay
-import number_theory.ostmann.construction.ScheduledAnchorSymmetry
-import number_theory.ostmann.construction.ConstituentMatchingPairSum
+import NumberTheory.Ostmann.Construction.ScheduledMatchedPairDecay
+import NumberTheory.Ostmann.Construction.ScheduledAnchorSymmetry
+import NumberTheory.Ostmann.Construction.ConstituentMatchingPairSum
 
 namespace OAI
 

@@ -1,14 +1,14 @@
-import linear_algebra.matrix_exponent.sphere.private.Preparation
+import LinearAlgebra.MatrixExponent.Sphere.Private.Preparation
 import Mathlib.Data.Nat.ModEq
 import Mathlib.Algebra.BigOperators.Group.List.Basic
 import Mathlib.Data.List.OfFn
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Logic.Equiv.Fin.Basic
-import linear_algebra.matrix_exponent.sphere.Interpolation
+import LinearAlgebra.MatrixExponent.Sphere.Interpolation
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
-import linear_algebra.matrix_exponent.sphere.Seam
+import LinearAlgebra.MatrixExponent.Sphere.Seam
 import Mathlib.Data.List.FinRange
-import linear_algebra.matrix_exponent.sphere.Block
+import LinearAlgebra.MatrixExponent.Sphere.Block
 import Mathlib.Tactic.Positivity
 
 section

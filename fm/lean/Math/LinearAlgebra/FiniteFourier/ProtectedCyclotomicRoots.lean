@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.ProtectedCyclotomicDomain
+import LinearAlgebra.FiniteFourier.ProtectedCyclotomicDomain
 
 /-! # Fourier roots over protected rationals
 

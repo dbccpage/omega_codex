@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.FiniteMaskCoordinates
-import representation_theory.hecke.radial_dilation.SymplecticMapComp
+import RepresentationTheory.Hecke.RadialDilation.FiniteMaskCoordinates
+import RepresentationTheory.Hecke.RadialDilation.SymplecticMapComp
 
 /-! # Finite Padic Other Prime -/
 

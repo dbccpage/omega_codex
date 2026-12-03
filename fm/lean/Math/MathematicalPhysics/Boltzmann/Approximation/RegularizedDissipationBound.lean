@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.approximation.PositiveComparisonBound
-import mathematical_physics.boltzmann.approximation.RegularizedEntropyIntegrability
+import MathematicalPhysics.Boltzmann.Approximation.PositiveComparisonBound
+import MathematicalPhysics.Boltzmann.Approximation.RegularizedEntropyIntegrability
 
 namespace OAI
 

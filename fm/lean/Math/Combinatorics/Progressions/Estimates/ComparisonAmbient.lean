@@ -1,6 +1,6 @@
-import combinatorics.progressions.nilpotent.ComparisonLayerBracket
-import combinatorics.progressions.nilpotent.CyclicNiltestApproximation
-import combinatorics.progressions.polynomial.RefilteredPolynomialProjection
+import Combinatorics.Progressions.Nilpotent.ComparisonLayerBracket
+import Combinatorics.Progressions.Nilpotent.CyclicNiltestApproximation
+import Combinatorics.Progressions.Polynomial.RefilteredPolynomialProjection
 
 namespace OAI
 

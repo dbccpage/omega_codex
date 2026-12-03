@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.ConfigurationEvaluation
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.TorsionConfigurationDeterminesIdeal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.ConfigurationEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.TorsionConfigurationDeterminesIdeal
 
 /-! # Torsion Configuration Evaluation Kernel -/
 

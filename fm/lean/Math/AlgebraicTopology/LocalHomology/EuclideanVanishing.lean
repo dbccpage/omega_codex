@@ -3,8 +3,8 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebraic_topology.local_homology.PuncturedEuclidean
-import algebraic_topology.singular.HomologyZeroNaturality
+import AlgebraicTopology.LocalHomology.PuncturedEuclidean
+import AlgebraicTopology.Singular.HomologyZeroNaturality
 import Mathlib.Algebra.Homology.HomologySequenceLemmas
 import Mathlib.Analysis.Normed.Module.Connected
 

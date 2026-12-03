@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.metrics.ModelCoercivity
+import Geometry.IsometricImmersion.Metrics.ModelCoercivity
 
 namespace OAI
 

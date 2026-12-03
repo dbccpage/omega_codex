@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.RetainedQuarterFilter
-import computability.quantum_factoring.TreePreparationPolynomial
-import computability.quantum_factoring.RetainedPrefixPolynomial
+import Computability.QuantumFactoring.RetainedQuarterFilter
+import Computability.QuantumFactoring.TreePreparationPolynomial
+import Computability.QuantumFactoring.RetainedPrefixPolynomial
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.optimization.SchurWitnessHead
+import Analysis.MatrixSigning.Optimization.SchurWitnessHead
 
 namespace OAI
 

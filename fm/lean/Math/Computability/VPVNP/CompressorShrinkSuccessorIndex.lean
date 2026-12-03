@@ -1,4 +1,4 @@
-import computability.vpvnp.PairVertexLevelSchedule
+import Computability.VPVNP.PairVertexLevelSchedule
 
 namespace OAI
 namespace Computability

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.HNDetectorBasics
-import combinatorics.chromatic.walls.TriangularDirectSum
+import Combinatorics.Chromatic.Shuffle.HNDetectorBasics
+import Combinatorics.Chromatic.Walls.TriangularDirectSum
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.PointEnrichment
+import NumberTheory.GaussianMoat.PointEnrichment
 
 namespace OAI
 

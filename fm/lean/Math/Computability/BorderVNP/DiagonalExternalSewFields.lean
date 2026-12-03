@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalExternalFreePhysical
-import computability.border_vnp.DiagonalExternalSewOrdinal
-import computability.border_vnp.PackedCellAddressPhysical
-import computability.border_vnp.ParseBatchRawWord
+import Computability.BorderVNP.DiagonalExternalFreePhysical
+import Computability.BorderVNP.DiagonalExternalSewOrdinal
+import Computability.BorderVNP.PackedCellAddressPhysical
+import Computability.BorderVNP.ParseBatchRawWord
 
 /-! # Boolean fields of the sewn and grouped terminal pack
 

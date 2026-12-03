@@ -1,6 +1,6 @@
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.local.Local
-import combinatorics.balanced_ryser.probability.LogTail
+import Combinatorics.BalancedRyser.Local.Local
+import Combinatorics.BalancedRyser.Probability.LogTail
 
 namespace OAI
 

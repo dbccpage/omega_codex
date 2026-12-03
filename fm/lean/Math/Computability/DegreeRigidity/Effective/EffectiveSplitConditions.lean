@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.EffectiveSplit
-import computability.degree_rigidity.effective.CodingLocations
+import Computability.DegreeRigidity.Effective.EffectiveSplit
+import Computability.DegreeRigidity.Effective.CodingLocations
 
 namespace OAI
 

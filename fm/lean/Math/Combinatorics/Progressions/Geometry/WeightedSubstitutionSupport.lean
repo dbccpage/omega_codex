@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.MixedWeightedPolynomialRename
+import Combinatorics.Progressions.Polynomial.MixedWeightedPolynomialRename
 
 namespace OAI
 

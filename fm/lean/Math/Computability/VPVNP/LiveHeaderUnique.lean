@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveHeaderProgramRun
-import computability.vpvnp.RAMChoicePrefix
+import Computability.VPVNP.LiveHeaderProgramRun
+import Computability.VPVNP.RAMChoicePrefix
 
 /-!
 # Uniqueness of the native header path

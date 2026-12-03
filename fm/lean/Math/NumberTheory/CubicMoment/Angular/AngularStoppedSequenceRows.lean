@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularStoppedSequenceSW
-import number_theory.cubic_moment.angular.AngularStoppedCharacterRows
+import NumberTheory.CubicMoment.Angular.AngularStoppedSequenceSW
+import NumberTheory.CubicMoment.Angular.AngularStoppedCharacterRows
 
 namespace OAI
 

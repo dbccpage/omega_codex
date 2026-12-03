@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.TensorSheafification
+import AlgebraicGeometry.Picard.Homomorphisms.TensorSheafification
 import Mathlib.Algebra.Category.ModuleCat.Monoidal.Adjunction
 
 /-! # Presheaf Tensor Pullback -/

@@ -1,4 +1,4 @@
-import combinatorics.perfect_matching.ForcedReduction
+import Combinatorics.PerfectMatching.ForcedReduction
 
 namespace OAI
 

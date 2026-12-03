@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.Algebra
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SpaceReindex
-import algebraic_geometry.hilbert_scheme.presentations.relative.AffinePoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.Algebra
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SpaceReindex
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.AffinePoints
 
 /-! # Standard Projective Chart Over -/
 

@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.AnalyticAffineCharts
-import arithmetic_geometry.descent.cm_variety.AnalyticSchemeFamilies
-import algebraic_geometry.complex_points.analytic.AffineOpenDifferential
+import ArithmeticGeometry.Descent.CMVariety.AnalyticAffineCharts
+import ArithmeticGeometry.Descent.CMVariety.AnalyticSchemeFamilies
+import AlgebraicGeometry.ComplexPoints.Analytic.AffineOpenDifferential
 
 /-! # Analytic Intrinsic Charts -/
 

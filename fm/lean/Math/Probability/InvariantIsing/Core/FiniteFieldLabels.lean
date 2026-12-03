@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityCanonicalMass
-import probability.invariant_ising.cavity.ConsecutiveGroupProfile
+import Probability.InvariantIsing.Cavity.CavityCanonicalMass
+import Probability.InvariantIsing.Cavity.ConsecutiveGroupProfile
 
 namespace OAI
 

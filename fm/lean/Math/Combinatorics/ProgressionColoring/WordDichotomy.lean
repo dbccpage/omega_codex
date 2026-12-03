@@ -1,4 +1,4 @@
-import combinatorics.progression_coloring.OuterPatternColoring
+import Combinatorics.ProgressionColoring.OuterPatternColoring
 
 namespace OAI
 

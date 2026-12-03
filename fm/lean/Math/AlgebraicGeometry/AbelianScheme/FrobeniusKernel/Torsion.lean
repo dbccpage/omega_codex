@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FiniteTorsion
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Action
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FiniteOverField
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Assembly
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryBlocks
-import algebraic_geometry.picard.poincare_bundle.kernel.Scheme
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FiniteTorsion
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Action
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FiniteOverField
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Assembly
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryBlocks
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Scheme
 
 /-! # Torsion -/
 

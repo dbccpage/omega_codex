@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.GaussianLine
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.GaussianLine
 
 namespace OAI
 

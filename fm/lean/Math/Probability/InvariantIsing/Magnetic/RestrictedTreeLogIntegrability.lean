@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedTreeLogMeasurability
-import probability.invariant_ising.magnetic.RestrictedCanonicalLogIntegrability
+import Probability.InvariantIsing.Magnetic.RestrictedTreeLogMeasurability
+import Probability.InvariantIsing.Magnetic.RestrictedCanonicalLogIntegrability
 
 namespace OAI
 

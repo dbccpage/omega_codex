@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.optimization.RootTolerance
-import analysis.matrix_signing.realization.RootRealization
-import analysis.matrix_signing.realization.ValueQueryRealization
+import Analysis.MatrixSigning.Optimization.RootTolerance
+import Analysis.MatrixSigning.Realization.RootRealization
+import Analysis.MatrixSigning.Realization.ValueQueryRealization
 
 namespace OAI
 

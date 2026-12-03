@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.MarkingAction
-import algebraic_geometry.abelian_scheme.tate_comparison.PELTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.MarkingAction
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELTransport
 
 /-! # Marking Fiber Transport -/
 

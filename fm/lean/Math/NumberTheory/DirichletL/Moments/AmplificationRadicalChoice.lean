@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.AmplificationRadicalFamily
-import number_theory.dirichlet_l.moments.AmplifiedRetainedRadius
+import NumberTheory.DirichletL.Moments.AmplificationRadicalFamily
+import NumberTheory.DirichletL.Moments.AmplifiedRetainedRadius
 
 namespace OAI
 

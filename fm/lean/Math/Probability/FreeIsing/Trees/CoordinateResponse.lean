@@ -1,4 +1,4 @@
-import probability.free_ising.trees.PathResponse
+import Probability.FreeIsing.Trees.PathResponse
 
 namespace OAI
 

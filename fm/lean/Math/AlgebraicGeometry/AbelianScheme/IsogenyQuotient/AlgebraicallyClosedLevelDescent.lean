@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AlgebraicallyClosedFinitePoints
-import algebraic_geometry.abelian_moduli.reference_family.frame.Factorization
-import algebraic_geometry.abelian_moduli.reference_family.level.IsoCalculus
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AlgebraicallyClosedFinitePoints
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Frame.Factorization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Level.IsoCalculus
 
 /-! # Algebraically Closed Level Descent -/
 

@@ -1,6 +1,6 @@
-import analysis.modular_theory.CompressedCorners
-import analysis.operator_algebra.GNSHilbertStructure
-import analysis.pure_infiniteness.NormalizedCornerVector
+import Analysis.ModularTheory.CompressedCorners
+import Analysis.OperatorAlgebra.GNSHilbertStructure
+import Analysis.PureInfiniteness.NormalizedCornerVector
 
 namespace OAI
 

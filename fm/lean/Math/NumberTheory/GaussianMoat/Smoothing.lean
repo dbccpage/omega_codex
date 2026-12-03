@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.BatchParameters
+import NumberTheory.GaussianMoat.BatchParameters
 
 namespace OAI
 

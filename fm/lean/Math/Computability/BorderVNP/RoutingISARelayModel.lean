@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISARelayLoops
-import computability.border_vnp.RoutingISATableAddressImage
+import Computability.BorderVNP.RoutingISARelayLoops
+import Computability.BorderVNP.RoutingISATableAddressImage
 
 /-!
 # Typed meaning and cost of the physical relay checks

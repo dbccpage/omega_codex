@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.HalaszLogBands
-import number_theory.two_point_correlations.HalaszPrimePolynomial
+import NumberTheory.TwoPointCorrelations.HalaszLogBands
+import NumberTheory.TwoPointCorrelations.HalaszPrimePolynomial
 
 namespace OAI
 

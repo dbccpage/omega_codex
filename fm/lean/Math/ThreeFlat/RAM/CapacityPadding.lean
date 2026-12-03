@@ -1,5 +1,5 @@
-import three_flat.ram.NativeRelocate
-import three_flat.ram.ProgramValue
+import ThreeFlat.RAM.NativeRelocate
+import ThreeFlat.RAM.ProgramValue
 
 namespace OAI
 /-! # Padding a native RAM to common public program and register capacities -/

@@ -1,6 +1,6 @@
-import hierarchy.DescentResetRecordedPrimary
-import hierarchy.DescentPublicOperandDisjoint
-import hierarchy.DescentRetainedTargetPlacementRead
+import Hierarchy.DescentResetRecordedPrimary
+import Hierarchy.DescentPublicOperandDisjoint
+import Hierarchy.DescentRetainedTargetPlacementRead
 
 namespace OAI
 /-! # Scalar disjointness and the packed no-carry bound for issued range fields -/

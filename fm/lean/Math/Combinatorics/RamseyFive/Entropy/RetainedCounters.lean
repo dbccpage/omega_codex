@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.OrientedTreeCost
+import Combinatorics.RamseyFive.Entropy.OrientedTreeCost
 
 namespace OAI
 

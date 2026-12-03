@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.TAPGauge
-import probability.sk_gap.entropy.RootBadMeasurable
+import Probability.SKGap.Localization.TAPGauge
+import Probability.SKGap.Entropy.RootBadMeasurable
 
 namespace OAI
 

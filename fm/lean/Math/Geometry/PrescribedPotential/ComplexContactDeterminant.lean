@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.GradientJacobian
+import Geometry.PrescribedPotential.GradientJacobian
 
 namespace OAI
 

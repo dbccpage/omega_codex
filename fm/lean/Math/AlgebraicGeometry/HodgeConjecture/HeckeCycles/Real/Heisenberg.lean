@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.real.SchwartzComparison
-import representation_theory.weil.local.FourierEquivalence
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Real.SchwartzComparison
+import RepresentationTheory.Weil.Local.FourierEquivalence
 
 /-! # Heisenberg -/
 

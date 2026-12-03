@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.local.FactorCycle
-import algebraic_geometry.intersection_theory.projection_formula.local.SumCongruence
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.FactorCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.SumCongruence
 
 /-! # Factor Order -/
 

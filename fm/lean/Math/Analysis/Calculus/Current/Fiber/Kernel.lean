@@ -1,4 +1,4 @@
-import analysis.calculus.current.Fiber
+import Analysis.Calculus.Current.Fiber
 
 namespace OAI.Analysis.Calculus.Current
 

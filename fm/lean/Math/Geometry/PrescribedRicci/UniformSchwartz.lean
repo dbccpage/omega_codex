@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.ChartParametrix
-import geometry.prescribed_ricci.JetSobolev
-import geometry.prescribed_ricci.UniformLocalH2
+import Geometry.PrescribedPotential.ChartParametrix
+import Geometry.PrescribedRicci.JetSobolev
+import Geometry.PrescribedRicci.UniformLocalH2
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.FrequencyTreeNodes
+import NumberTheory.Ostmann.Arithmetic.FrequencyTreeNodes
 
 namespace OAI
 

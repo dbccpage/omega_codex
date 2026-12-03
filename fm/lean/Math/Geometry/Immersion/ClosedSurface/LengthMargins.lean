@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.WeightMargins
+import Geometry.Immersion.ClosedSurface.WeightMargins
 
 namespace OAI
 

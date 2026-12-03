@@ -1,4 +1,4 @@
-import probability.thorp_routing.RegularTrace
+import Probability.ThorpRouting.RegularTrace
 
 namespace OAI
 

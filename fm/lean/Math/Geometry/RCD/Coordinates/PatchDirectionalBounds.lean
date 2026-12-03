@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.FrozenNorms
-import geometry.rcd.coordinates.FieldEstimates
+import Geometry.RCD.Coordinates.FrozenNorms
+import Geometry.RCD.Coordinates.FieldEstimates
 
 namespace OAI
 

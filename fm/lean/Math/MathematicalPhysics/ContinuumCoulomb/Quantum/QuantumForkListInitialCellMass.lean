@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListCellMass
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListInitialCells
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkInitialCells
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListCellMass
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListInitialCells
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkInitialCells
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
-import algebraic_geometry.crystalline.cohomology.ScalarRestricted
+import AlgebraicGeometry.Crystalline.Cohomology.ScalarRestricted
 
 /-! # Scalar Square Evaluation -/
 

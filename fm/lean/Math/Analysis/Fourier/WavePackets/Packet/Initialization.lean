@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.packet.Fields
-import analysis.pde.schauder.calculus.LatticeJets
+import Analysis.Fourier.WavePackets.Packet.Fields
+import Analysis.PDE.Schauder.Calculus.LatticeJets
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

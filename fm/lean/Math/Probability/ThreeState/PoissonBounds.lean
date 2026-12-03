@@ -1,6 +1,6 @@
 import Mathlib
-import probability.three_state.PoissonCalculus
-import probability.three_state.RegularCritical
+import Probability.ThreeState.PoissonCalculus
+import Probability.ThreeState.RegularCritical
 
 namespace OAI
 

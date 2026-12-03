@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.FamilyForcing
+import Analysis.PDE.Dirichlet.FamilyForcing
 
 open Set Filter Metric
 open scoped Topology Matrix ComplexOrder MatrixOrder InnerProductSpace

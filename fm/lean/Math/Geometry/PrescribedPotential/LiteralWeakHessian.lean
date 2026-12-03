@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalHessian
-import geometry.prescribed_potential.GlobalStrongEmbedding
-import geometry.prescribed_potential.StrongDerivatives
+import Geometry.PrescribedPotential.GlobalHessian
+import Geometry.PrescribedPotential.GlobalStrongEmbedding
+import Geometry.PrescribedPotential.StrongDerivatives
 
 namespace OAI
 

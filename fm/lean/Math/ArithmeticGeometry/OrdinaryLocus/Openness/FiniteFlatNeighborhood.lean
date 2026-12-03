@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.MultiplicationFlat
-import arithmetic_geometry.ordinary_locus.openness.GeometricPointCount
+import ArithmeticGeometry.OrdinaryLocus.Openness.MultiplicationFlat
+import ArithmeticGeometry.OrdinaryLocus.Openness.GeometricPointCount
 
 /-! # Finite Flat Neighborhood -/
 

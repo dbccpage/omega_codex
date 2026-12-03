@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.optimization.OptimizationBitBound
-import combinatorics.k_median.compression.RationalOperationHeight
+import Combinatorics.KMedian.Optimization.OptimizationBitBound
+import Combinatorics.KMedian.Compression.RationalOperationHeight
 
 namespace OAI
 

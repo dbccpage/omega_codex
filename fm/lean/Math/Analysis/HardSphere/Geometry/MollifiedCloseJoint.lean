@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.form_domain.CoordDerivativeParticleLocality
+import Analysis.HardSphere.FormDomain.CoordDerivativeParticleLocality
 
 namespace OAI
 

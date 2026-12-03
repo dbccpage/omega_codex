@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityScalarSpin
-import probability.invariant_ising.fields.FieldSpinProduct
+import Probability.InvariantIsing.Cavity.CavityScalarSpin
+import Probability.InvariantIsing.Fields.FieldSpinProduct
 
 namespace OAI
 

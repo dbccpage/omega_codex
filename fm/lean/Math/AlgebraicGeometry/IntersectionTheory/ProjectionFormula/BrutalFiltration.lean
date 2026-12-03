@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.tensor.SpectralObject
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.SpectralObject
 
 /-! # Brutal Filtration -/
 

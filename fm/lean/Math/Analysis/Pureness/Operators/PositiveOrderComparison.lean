@@ -1,5 +1,5 @@
-import analysis.pureness.cuntz.CuntzPolar
-import analysis.pureness.cuntz.CuntzRankMonotone
+import Analysis.Pureness.Cuntz.CuntzPolar
+import Analysis.Pureness.Cuntz.CuntzRankMonotone
 
 namespace OAI
 namespace CuntzPureness

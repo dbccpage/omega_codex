@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.PrimeToDegreeTorsion
-import algebraic_geometry.pel_moduli.cm_points.FlattenTorsionFactors
+import AlgebraicGeometry.PELModuli.CMPoints.PrimeToDegreeTorsion
+import AlgebraicGeometry.PELModuli.CMPoints.FlattenTorsionFactors
 
 /-! # Torsion Factor Iso -/
 

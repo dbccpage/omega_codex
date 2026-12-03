@@ -1,7 +1,7 @@
 import Mathlib.LinearAlgebra.Dual.Lemmas
-import computability.perfect_completeness.algebra.BilinearGramCompressionLemmas
-import computability.perfect_completeness.algebra.MatrixInverseConstantsLemmas
-import computability.perfect_completeness.foundations.PartialTableInverse
+import Computability.PerfectCompleteness.Algebra.BilinearGramCompressionLemmas
+import Computability.PerfectCompleteness.Algebra.MatrixInverseConstantsLemmas
+import Computability.PerfectCompleteness.Foundations.PartialTableInverse
 
 namespace OAI
 

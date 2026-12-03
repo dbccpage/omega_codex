@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.learning.PublicDecoderCover
-import combinatorics.sharp_ramsey.planar.PlanarRow
+import Combinatorics.SharpRamsey.Learning.PublicDecoderCover
+import Combinatorics.SharpRamsey.Planar.PlanarRow
 
 namespace OAI
 

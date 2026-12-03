@@ -1,4 +1,4 @@
-import model_theory.choiceless.TableMachine
+import ModelTheory.Choiceless.TableMachine
 
 namespace OAI
 

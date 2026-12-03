@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceRowPackets
-import three_flat.diagonal.TraceCircuitPad
-import three_flat.diagonal.TracePacketArray
+import ThreeFlat.Diagonal.TraceRowPackets
+import ThreeFlat.Diagonal.TraceCircuitPad
+import ThreeFlat.Diagonal.TracePacketArray
 
 namespace OAI
 /-! # Assembling the paired-row RAM verifier into an addressed trivalent network -/

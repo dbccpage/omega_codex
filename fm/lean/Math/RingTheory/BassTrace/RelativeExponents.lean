@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.PfaffianDetector
+import RingTheory.BassTrace.PfaffianDetector
 
 namespace OAI
 

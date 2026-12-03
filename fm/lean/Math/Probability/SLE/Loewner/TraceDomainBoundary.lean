@@ -1,4 +1,4 @@
-import probability.sle.geometry.FiniteTraceTopology
+import Probability.SLE.Geometry.FiniteTraceTopology
 
 namespace OAI
 

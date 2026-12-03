@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.LinearCutoff
-import combinatorics.progressions.estimates.UniformProductAccuracy
+import Combinatorics.Progressions.Estimates.LinearCutoff
+import Combinatorics.Progressions.Estimates.UniformProductAccuracy
 
 namespace OAI
 

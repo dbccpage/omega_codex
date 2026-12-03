@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.estimates.PiolaCancellation
+import Geometry.SmoothYau.Estimates.PiolaCancellation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.planar_packing.Grid
-import analysis.planar_packing.certificate.MomentPowers10
+import Analysis.PlanarPacking.Grid
+import Analysis.PlanarPacking.Certificate.MomentPowers10
 
 namespace OAI
 

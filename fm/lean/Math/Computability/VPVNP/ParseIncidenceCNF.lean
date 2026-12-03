@@ -1,5 +1,5 @@
-import computability.vpvnp.ParseIncidenceDefs
-import computability.vpvnp.HardnessCNF
+import Computability.VPVNP.ParseIncidenceDefs
+import Computability.VPVNP.HardnessCNF
 
 /-! # Boolean clauses for the local incidence of an ordered parse
 

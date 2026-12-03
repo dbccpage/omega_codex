@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanInverseCoefficients
-import group_theory.polycyclic_recognition.algebra.PairCharts
+import GroupTheory.PolycyclicRecognition.Geometry.CartanInverseCoefficients
+import GroupTheory.PolycyclicRecognition.Algebra.PairCharts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.EndpointMidscaleCover
-import measure_theory.falconer.geometry.FullChartRegularGain
+import MeasureTheory.Falconer.Geometry.EndpointMidscaleCover
+import MeasureTheory.Falconer.Geometry.FullChartRegularGain
 
 namespace OAI
 

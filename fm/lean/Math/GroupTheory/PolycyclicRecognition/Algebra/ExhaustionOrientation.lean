@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.ExhaustiveCharacter
-import group_theory.polycyclic_recognition.finiteness.TopHomologyCharacter
-import group_theory.polycyclic_recognition.algebra.NilpotentExhaustionDimension
+import GroupTheory.PolycyclicRecognition.Algebra.ExhaustiveCharacter
+import GroupTheory.PolycyclicRecognition.Finiteness.TopHomologyCharacter
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentExhaustionDimension
 
 namespace OAI
 

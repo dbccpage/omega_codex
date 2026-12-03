@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealConvexifiedPhase
+import Geometry.NodalSets.Elliptic.RealConvexifiedPhase
 
 namespace OAI
 

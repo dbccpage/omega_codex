@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.IsoConjugateSquare
-import algebraic_geometry.picard.poincare_bundle.GlobalFrameNaturality
-import algebraic_geometry.picard.poincare_bundle.line.FiberIsomorphisms
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.IsoConjugateSquare
+import AlgebraicGeometry.Picard.PoincareBundle.GlobalFrameNaturality
+import AlgebraicGeometry.Picard.PoincareBundle.Line.FiberIsomorphisms
 
 /-! # Global Fiber Iso Transport -/
 

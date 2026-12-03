@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.rough.packet.SmoothGluing
-import analysis.fourier.wave_packets.rough.packet.GluedSolution
+import Analysis.Fourier.WavePackets.Rough.Packet.SmoothGluing
+import Analysis.Fourier.WavePackets.Rough.Packet.GluedSolution
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

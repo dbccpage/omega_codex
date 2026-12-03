@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.GridPreparation
-import analysis.circle_domains.transfer.RegularCore
+import Analysis.CircleDomains.Transfer.GridPreparation
+import Analysis.CircleDomains.Transfer.RegularCore
 
 namespace OAI
 

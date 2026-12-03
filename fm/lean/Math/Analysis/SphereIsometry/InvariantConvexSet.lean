@@ -1,4 +1,4 @@
-import analysis.sphere_isometry.PositiveScheduling
+import Analysis.SphereIsometry.PositiveScheduling
 import Mathlib.Data.Fin.Tuple.Basic
 
 namespace OAI

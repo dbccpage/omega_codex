@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.OccurrenceIndex
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.OccurrenceIndex
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

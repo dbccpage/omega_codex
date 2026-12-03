@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.FixedOrderThreshold
-import geometry.immersion.closed_surface.AtlasPartition
+import Geometry.SurfaceImmersion.Geometry.FixedOrderThreshold
+import Geometry.Immersion.ClosedSurface.AtlasPartition
 
 namespace OAI
 

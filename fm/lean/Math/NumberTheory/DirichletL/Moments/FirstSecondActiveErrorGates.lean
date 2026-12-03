@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstSecondInputGates
-import number_theory.dirichlet_l.moments.FirstAnnularActiveInput
+import NumberTheory.DirichletL.Moments.FirstSecondInputGates
+import NumberTheory.DirichletL.Moments.FirstAnnularActiveInput
 
 namespace OAI
 

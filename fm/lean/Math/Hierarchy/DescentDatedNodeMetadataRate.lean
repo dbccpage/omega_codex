@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedNodeMetadataChart
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentDatedNodeMetadataChart
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! # Public scalar bounds on the node metadata checkpoint -/

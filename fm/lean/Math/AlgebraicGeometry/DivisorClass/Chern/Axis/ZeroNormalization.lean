@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.axis.HalfChartNaturality
-import algebraic_geometry.divisor_class.chern.PointCrossNormalization
+import AlgebraicGeometry.DivisorClass.Chern.Axis.HalfChartNaturality
+import AlgebraicGeometry.DivisorClass.Chern.PointCrossNormalization
 
 /-! # Zero Normalization -/
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine_principal.Diagram
-import number_theory.padic_hodge.integral_comparison.affine_principal.Sections
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.Diagram
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.Sections
 import Mathlib.Algebra.Category.CommAlgCat.Basic
 
 /-! # Section Presheaf -/

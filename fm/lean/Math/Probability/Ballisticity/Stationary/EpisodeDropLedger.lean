@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.stationary.EpisodeGlobalRetention
-import probability.ballisticity.stationary.EpisodeCounterChain
-import probability.ballisticity.stationary.EpisodeNumber
+import Probability.Ballisticity.Stationary.EpisodeGlobalRetention
+import Probability.Ballisticity.Stationary.EpisodeCounterChain
+import Probability.Ballisticity.Stationary.EpisodeNumber
 
 namespace OAI
 

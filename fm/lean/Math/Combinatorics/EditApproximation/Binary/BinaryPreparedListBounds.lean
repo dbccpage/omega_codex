@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryPreparedLocalKernel
-import combinatorics.edit_approximation.binary.BinaryLocalRepresentativeWork
-import combinatorics.edit_approximation.geometry.LocalGroupBudget
+import Combinatorics.EditApproximation.Binary.BinaryPreparedLocalKernel
+import Combinatorics.EditApproximation.Binary.BinaryLocalRepresentativeWork
+import Combinatorics.EditApproximation.Geometry.LocalGroupBudget
 
 namespace OAI
 

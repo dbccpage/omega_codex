@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.flows.NearProbabilityBound
-import geometry.cannon.flows.FlowPatternSetup
+import Geometry.Cannon.Flows.NearProbabilityBound
+import Geometry.Cannon.Flows.FlowPatternSetup
 
 namespace OAI
 

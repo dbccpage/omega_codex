@@ -1,5 +1,5 @@
 import Mathlib.Tactic.Positivity
-import number_theory.ostmann.arithmetic.ScaleBudget
+import NumberTheory.Ostmann.Arithmetic.ScaleBudget
 
 namespace OAI
 

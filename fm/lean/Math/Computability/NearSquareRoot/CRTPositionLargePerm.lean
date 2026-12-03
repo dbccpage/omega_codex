@@ -1,7 +1,7 @@
-import computability.near_square_root.CRTControlledReserveFourRun
-import computability.near_square_root.CRTControlledReserveCutoff
-import computability.near_square_root.CRTPositionClock
-import computability.near_square_root.CRTPositionWindowKernel
+import Computability.NearSquareRoot.CRTControlledReserveFourRun
+import Computability.NearSquareRoot.CRTControlledReserveCutoff
+import Computability.NearSquareRoot.CRTPositionClock
+import Computability.NearSquareRoot.CRTPositionWindowKernel
 
 /-! # Four reserved passes for an arbitrary physical position table -/
 

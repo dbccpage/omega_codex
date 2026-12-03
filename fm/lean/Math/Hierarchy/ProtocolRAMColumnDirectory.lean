@@ -1,6 +1,6 @@
-import hierarchy.ProbeSiteAddress
-import hierarchy.ProtocolRAMBinarySpan
-import hierarchy.ProtocolRAMScan
+import Hierarchy.ProbeSiteAddress
+import Hierarchy.ProtocolRAMBinarySpan
+import Hierarchy.ProtocolRAMScan
 
 namespace OAI
 /-! # Public conversion from physical sites and exterior ports to global columns -/

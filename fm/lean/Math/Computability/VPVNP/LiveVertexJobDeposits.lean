@@ -1,6 +1,6 @@
-import computability.vpvnp.PairVertexAscendingPaths
-import computability.vpvnp.PairSimulationTraceJobs
-import computability.vpvnp.LiveVirtualPairJobCounters
+import Computability.VPVNP.PairVertexAscendingPaths
+import Computability.VPVNP.PairSimulationTraceJobs
+import Computability.VPVNP.LiveVirtualPairJobCounters
 
 /-!
 # Equality of native vertex deposits and local job increments

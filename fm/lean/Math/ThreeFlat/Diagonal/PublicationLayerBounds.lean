@@ -1,5 +1,5 @@
-import three_flat.diagonal.NavigationNodeArchive
-import three_flat.diagonal.PhysicalRegisterSpace
+import ThreeFlat.Diagonal.NavigationNodeArchive
+import ThreeFlat.Diagonal.PhysicalRegisterSpace
 
 namespace OAI
 /-! # Owner, child, and chronological header bounds for the physical node publisher -/

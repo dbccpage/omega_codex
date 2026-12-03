@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.PolygonPositionalMonoidal
-import group_theory.simple_amenable.simplicial.IntervalExtension
-import group_theory.simple_amenable.simplicial.IntervalFunctor
+import GroupTheory.SimpleAmenable.Simplicial.PolygonPositionalMonoidal
+import GroupTheory.SimpleAmenable.Simplicial.IntervalExtension
+import GroupTheory.SimpleAmenable.Simplicial.IntervalFunctor
 
 namespace OAI
 

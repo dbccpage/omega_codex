@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.charts.LocalMatrixOperator
-import geometry.taming_compatibility.charts.ChartLift
+import Geometry.TamingCompatibility.Charts.LocalMatrixOperator
+import Geometry.TamingCompatibility.Charts.ChartLift
 
 namespace OAI
 

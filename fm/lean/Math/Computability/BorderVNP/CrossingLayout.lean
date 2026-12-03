@@ -1,5 +1,5 @@
-import computability.border_vnp.CrossingGeometry
-import computability.border_vnp.CrossingBudget
+import Computability.BorderVNP.CrossingGeometry
+import Computability.BorderVNP.CrossingBudget
 import Mathlib.Data.Finset.Sort
 import Mathlib.Data.Finset.Sum
 

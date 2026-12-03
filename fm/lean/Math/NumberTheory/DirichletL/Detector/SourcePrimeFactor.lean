@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.SourcePrime
+import NumberTheory.DirichletL.Detector.SourcePrime
 
 namespace OAI
 

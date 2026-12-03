@@ -1,4 +1,4 @@
-import probability.free_ising.energy.NoisyLocalCovariance
+import Probability.FreeIsing.Energy.NoisyLocalCovariance
 
 namespace OAI
 

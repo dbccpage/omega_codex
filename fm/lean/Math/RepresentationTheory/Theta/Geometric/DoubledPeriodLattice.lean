@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.torus.Data
-import geometry.complex_torus.riemann_projectivity.ProjectivityCriterion
+import RepresentationTheory.Theta.Geometric.Torus.Data
+import Geometry.ComplexTorus.RiemannProjectivity.ProjectivityCriterion
 
 /-! # Doubled Period Lattice -/
 

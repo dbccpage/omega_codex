@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective.PositiveWeightCoefficient
-import algebraic_geometry.comparison.betti.PositiveAnalyticMonomial
+import AlgebraicGeometry.Comparison.Betti.Projective.PositiveWeightCoefficient
+import AlgebraicGeometry.Comparison.Betti.PositiveAnalyticMonomial
 
 /-! # Positive Assembly Coefficient -/
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.picard.homomorphisms.CanonicalDualData
-import algebraic_geometry.picard.homomorphisms.UnbundledPolarization
-import algebraic_geometry.picard.homomorphisms.AbelianSchemes
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.LineBundles
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.ProductSheaf
+import AlgebraicGeometry.Picard.Homomorphisms.CanonicalDualData
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledPolarization
+import AlgebraicGeometry.Picard.Homomorphisms.AbelianSchemes
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.LineBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.ProductSheaf
 
 /-! # Polarizations -/
 

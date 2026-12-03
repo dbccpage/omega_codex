@@ -1,4 +1,4 @@
-import computability.star_height.ShiftTable
+import Computability.StarHeight.ShiftTable
 
 namespace OAI
 

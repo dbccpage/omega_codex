@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.stationary.StationaryMonotone
+import Probability.Ballisticity.Stationary.StationaryMonotone
 
 namespace OAI
 

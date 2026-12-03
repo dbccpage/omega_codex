@@ -1,4 +1,4 @@
-import probability.entangled_games.RepeatedModel
+import Probability.EntangledGames.RepeatedModel
 
 namespace OAI
 

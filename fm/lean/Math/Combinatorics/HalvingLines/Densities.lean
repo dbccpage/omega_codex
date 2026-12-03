@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.Continuity
+import Combinatorics.HalvingLines.Continuity
 
 namespace OAI
 

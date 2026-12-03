@@ -1,8 +1,8 @@
-import representation_theory.foulkes_howe.FirstLabels
-import representation_theory.foulkes_howe.FlattenedForm
-import representation_theory.foulkes_howe.MultilinearPolynomial
-import representation_theory.foulkes_howe.EncodingHomogeneous
-import representation_theory.foulkes_howe.BlockWeight
+import RepresentationTheory.FoulkesHowe.FirstLabels
+import RepresentationTheory.FoulkesHowe.FlattenedForm
+import RepresentationTheory.FoulkesHowe.MultilinearPolynomial
+import RepresentationTheory.FoulkesHowe.EncodingHomogeneous
+import RepresentationTheory.FoulkesHowe.BlockWeight
 
 namespace OAI
 

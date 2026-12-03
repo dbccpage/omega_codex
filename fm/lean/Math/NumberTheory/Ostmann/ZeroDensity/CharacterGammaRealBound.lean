@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.CharacterCompletedDivergence
+import NumberTheory.Ostmann.Characters.CharacterCompletedDivergence
 
 namespace OAI
 

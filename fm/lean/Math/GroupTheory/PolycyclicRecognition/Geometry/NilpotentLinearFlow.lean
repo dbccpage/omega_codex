@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialCoordinateOperations
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialCoordinateOperations
 import Mathlib.RingTheory.Nilpotent.Exp
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Calculus.Deriv.Add

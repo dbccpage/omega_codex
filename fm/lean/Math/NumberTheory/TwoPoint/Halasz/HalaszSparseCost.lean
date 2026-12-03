@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszSmallPrimeSamples
+import NumberTheory.TwoPoint.Halasz.HalaszSmallPrimeSamples
 
 namespace OAI
 

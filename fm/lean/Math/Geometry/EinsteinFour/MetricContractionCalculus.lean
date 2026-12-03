@@ -1,4 +1,4 @@
-import geometry.einstein_four.MetricInverseCalculus
+import Geometry.EinsteinFour.MetricInverseCalculus
 
 namespace OAI
 

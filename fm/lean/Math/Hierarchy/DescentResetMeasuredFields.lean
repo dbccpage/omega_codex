@@ -1,5 +1,5 @@
-import hierarchy.DescentResetIssuedStencil
-import hierarchy.DescentResetContactRoster
+import Hierarchy.DescentResetIssuedStencil
+import Hierarchy.DescentResetContactRoster
 
 namespace OAI
 /-! # Finite fields of a stencil assembled from the original measured columns -/

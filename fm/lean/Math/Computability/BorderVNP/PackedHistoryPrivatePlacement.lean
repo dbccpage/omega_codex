@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryRoutingControls
-import computability.border_vnp.PackedHistoryRoutingFrame
-import computability.border_vnp.PackedRoutingPrefix
+import Computability.BorderVNP.PackedHistoryRoutingControls
+import Computability.BorderVNP.PackedHistoryRoutingFrame
+import Computability.BorderVNP.PackedRoutingPrefix
 
 /-! # The next native placement pass on each actual profile return
 

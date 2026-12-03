@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.HalaszGroupedBounds
-import number_theory.two_point_correlations.ModFivePsiDecay
+import NumberTheory.TwoPointCorrelations.HalaszGroupedBounds
+import NumberTheory.TwoPointCorrelations.ModFivePsiDecay
 
 namespace OAI
 

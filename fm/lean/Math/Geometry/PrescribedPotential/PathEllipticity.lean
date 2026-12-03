@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.PathTraceBound
-import geometry.prescribed_potential.TraceEllipticity
-import geometry.prescribed_potential.VolumeDeterminantBounds
+import Geometry.PrescribedPotential.PathTraceBound
+import Geometry.PrescribedPotential.TraceEllipticity
+import Geometry.PrescribedPotential.VolumeDeterminantBounds
 
 namespace OAI
 

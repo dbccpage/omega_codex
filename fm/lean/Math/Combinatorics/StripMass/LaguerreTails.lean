@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.TailIntegrals
+import Combinatorics.StripMass.TailIntegrals
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.AlbaneseProjectivity
-import algebraic_geometry.abelian_scheme.tate_comparison.AlbaneseReference
+import AlgebraicGeometry.AbelianScheme.TateComparison.AlbaneseProjectivity
+import AlgebraicGeometry.AbelianScheme.TateComparison.AlbaneseReference
 
 /-! # Concrete Albanese Factor -/
 

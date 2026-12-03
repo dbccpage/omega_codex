@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.geometry.SuccessfulAverageTubeTransfer
-import probability.ballisticity.coupling.QuenchedConditionalProbability
+import Probability.Ballisticity.Geometry.SuccessfulAverageTubeTransfer
+import Probability.Ballisticity.Coupling.QuenchedConditionalProbability
 
 namespace OAI
 

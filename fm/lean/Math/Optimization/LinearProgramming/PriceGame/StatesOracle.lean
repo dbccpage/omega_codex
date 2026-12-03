@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.Model
-import optimization.linear_programming.price_game.States
-import optimization.linear_programming.price_game.StatesMass
+import Optimization.LinearProgramming.PriceGame.Model
+import Optimization.LinearProgramming.PriceGame.States
+import Optimization.LinearProgramming.PriceGame.StatesMass
 
 /-! Connect the sign-independent path algorithm to the actual partial-support price
 oracle, including the price encodings and the optional query used for feedback. -/

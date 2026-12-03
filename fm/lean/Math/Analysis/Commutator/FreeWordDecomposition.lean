@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.BicommutantOrbit
-import analysis.commutator.FreeWordTensor
+import Analysis.Commutator.BicommutantOrbit
+import Analysis.Commutator.FreeWordTensor
 
 namespace OAI
 

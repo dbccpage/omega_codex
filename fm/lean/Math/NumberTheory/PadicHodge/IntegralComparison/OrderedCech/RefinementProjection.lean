@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.ordered_cech.Refinement
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.Refinement
 
 /-! # Refinement Projection -/
 

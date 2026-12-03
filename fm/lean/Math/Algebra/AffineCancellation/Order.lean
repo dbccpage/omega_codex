@@ -1,4 +1,4 @@
-import algebra.affine_cancellation.Kernel
+import Algebra.AffineCancellation.Kernel
 
 namespace OAI
 

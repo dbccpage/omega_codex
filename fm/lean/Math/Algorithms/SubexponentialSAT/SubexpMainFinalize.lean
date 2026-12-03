@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainDecode
-import algorithms.subexponential_sat.SubexpProcedureCompose
-import algorithms.subexponential_sat.WorkspaceCleanupProgram
-import algorithms.subexponential_sat.BitProgramSelectedSpace
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainDecode
+import Algorithms.SubexponentialSAT.SubexpProcedureCompose
+import Algorithms.SubexponentialSAT.WorkspaceCleanupProgram
+import Algorithms.SubexponentialSAT.BitProgramSelectedSpace
 
 namespace OAI.Algorithms
 

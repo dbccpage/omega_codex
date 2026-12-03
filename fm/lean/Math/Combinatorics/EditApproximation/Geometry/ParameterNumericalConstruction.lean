@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.ParameterConstruction
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.ParameterConstruction
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

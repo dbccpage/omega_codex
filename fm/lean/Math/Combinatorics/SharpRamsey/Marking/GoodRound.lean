@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.GoodIndices
+import Combinatorics.SharpRamsey.Marking.GoodIndices
 
 namespace OAI
 

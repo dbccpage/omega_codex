@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricKernel
-import algebraic_geometry.abelian_scheme.tate_comparison.LatticeDetermination
-import algebraic_geometry.abelian_scheme.central_action.GeometricQuotients
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricKernel
+import AlgebraicGeometry.AbelianScheme.TateComparison.LatticeDetermination
+import AlgebraicGeometry.AbelianScheme.CentralAction.GeometricQuotients
 
 /-! # Kernel Determination -/
 

@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.CoefficientCases
+import Analysis.LienardCycles.CoefficientCases
 
 namespace OAI
 

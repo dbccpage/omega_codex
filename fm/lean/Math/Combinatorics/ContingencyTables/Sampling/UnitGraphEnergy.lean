@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.MetropolisChain
+import Combinatorics.ContingencyTables.Transport.MetropolisChain
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.hecke.Primitive
-import number_theory.dirichlet_l.hecke.Strip
-import number_theory.dirichlet_l.hecke.ReciprocalBound
+import NumberTheory.DirichletL.Hecke.Primitive
+import NumberTheory.DirichletL.Hecke.Strip
+import NumberTheory.DirichletL.Hecke.ReciprocalBound
 
 namespace OAI
 

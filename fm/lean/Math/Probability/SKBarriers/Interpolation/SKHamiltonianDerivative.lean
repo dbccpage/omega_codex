@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.BlockFieldDerivative
-import probability.sk_barriers.hierarchy.HierarchyEdgeVariation
-import probability.sk_barriers.hierarchy.BlockDisorderDerivative
-import probability.sk_barriers.interpolation.SKBlockCoordinates
+import Probability.SKBarriers.Hierarchy.BlockFieldDerivative
+import Probability.SKBarriers.Hierarchy.HierarchyEdgeVariation
+import Probability.SKBarriers.Hierarchy.BlockDisorderDerivative
+import Probability.SKBarriers.Interpolation.SKBlockCoordinates
 
 namespace OAI
 

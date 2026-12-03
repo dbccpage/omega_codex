@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.QuadraticEnergyHighModes
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticEnergyHighModes
 
 namespace OAI
 

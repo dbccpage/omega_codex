@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.SpanningFamilyBasis
+import AlgebraicGeometry.Comparison.Betti.SpanningFamilyBasis
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 
 /-! # Spanning Subfamily -/

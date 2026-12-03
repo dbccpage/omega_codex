@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.PrimeDefectCRT
+import NumberTheory.TwoPoint.Bounds.PrimeDefectCRT
 import Mathlib.Topology.Algebra.InfiniteSum.Real
 
 namespace OAI

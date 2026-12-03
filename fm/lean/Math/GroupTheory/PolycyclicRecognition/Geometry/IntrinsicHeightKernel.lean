@@ -1,8 +1,8 @@
-import group_theory.polycyclic_recognition.geometry.HeightKernelModel
-import group_theory.polycyclic_recognition.algebra.NilpotentModelIntegration
-import group_theory.polycyclic_recognition.geometry.ExponentialBasisSection
-import group_theory.polycyclic_recognition.algebra.KernelProductCoordinates
-import group_theory.polycyclic_recognition.algebra.SplitKernelCoordinates
+import GroupTheory.PolycyclicRecognition.Geometry.HeightKernelModel
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentModelIntegration
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialBasisSection
+import GroupTheory.PolycyclicRecognition.Algebra.KernelProductCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.SplitKernelCoordinates
 
 namespace OAI
 

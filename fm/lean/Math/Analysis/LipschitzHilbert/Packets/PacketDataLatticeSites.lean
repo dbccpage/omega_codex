@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketLatticeData
-import analysis.lipschitz_hilbert.estimates.ShearedLatticePeriodization
+import Analysis.LipschitzHilbert.Packets.PacketLatticeData
+import Analysis.LipschitzHilbert.Estimates.ShearedLatticePeriodization
 
 namespace OAI
 

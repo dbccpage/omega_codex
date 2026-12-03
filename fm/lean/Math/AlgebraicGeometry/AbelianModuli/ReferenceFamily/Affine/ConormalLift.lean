@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.ChartCoefficientConormal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.ChartCoefficientConormal
 
 /-! # Conormal Lift -/
 

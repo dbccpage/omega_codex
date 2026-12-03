@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.evans.CommonPoint
+import Analysis.PDE.Elliptic.Evans.CommonPoint
 
 open Set _root_.MeasureTheory
 open scoped ENNReal

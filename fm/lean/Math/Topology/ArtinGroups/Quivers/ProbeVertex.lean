@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.quivers.OffDiagonalVertexZero
+import Topology.ArtinGroups.Quivers.OffDiagonalVertexZero
 
 namespace OAI
 

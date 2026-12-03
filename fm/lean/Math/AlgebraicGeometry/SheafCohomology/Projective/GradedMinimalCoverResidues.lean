@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.GradedMinimalFreeCover
+import AlgebraicGeometry.SheafCohomology.Projective.GradedMinimalFreeCover
 
 /-! # Graded Minimal Cover Residues -/
 

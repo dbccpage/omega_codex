@@ -1,6 +1,6 @@
 import Mathlib
-import probability.spherical_field.sphere.Polar
-import probability.spherical_field.cascade.Concentration
+import Probability.SphericalField.Sphere.Polar
+import Probability.SphericalField.Cascade.Concentration
 
 namespace OAI
 

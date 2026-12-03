@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.FiniteHopfPresentation
-import algebraic_geometry.abelian_scheme.frobenius_kernel.HeightOne
+import AlgebraicGeometry.Picard.Homomorphisms.FiniteHopfPresentation
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.HeightOne
 
 /-! # Finite Frobenius Torsion -/
 

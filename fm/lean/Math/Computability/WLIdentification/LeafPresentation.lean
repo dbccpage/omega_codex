@@ -1,4 +1,4 @@
-import computability.wl_identification.LocalPresentation
+import Computability.WLIdentification.LocalPresentation
 
 namespace OAI
 

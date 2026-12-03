@@ -1,5 +1,5 @@
-import hierarchy.DescentResetOriginalSlots
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentResetOriginalSlots
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # Old host and local shape of each compact numbered reset actor -/

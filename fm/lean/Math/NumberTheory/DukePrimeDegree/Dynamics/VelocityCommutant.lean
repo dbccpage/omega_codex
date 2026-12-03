@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.BlockRootGroup
-import number_theory.duke_prime_degree.dynamics.RootVelocityRecovery
+import NumberTheory.DukePrimeDegree.Dynamics.BlockRootGroup
+import NumberTheory.DukePrimeDegree.Dynamics.RootVelocityRecovery
 
 namespace OAI
 

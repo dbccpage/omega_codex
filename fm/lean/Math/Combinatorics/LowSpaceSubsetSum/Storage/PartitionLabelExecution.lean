@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.CanonicalPartition
-import combinatorics.low_space_subset_sum.storage.PermutationDigitsExecution
+import Combinatorics.LowSpaceSubsetSum.Storage.CanonicalPartition
+import Combinatorics.LowSpaceSubsetSum.Storage.PermutationDigitsExecution
 
 namespace OAI
 

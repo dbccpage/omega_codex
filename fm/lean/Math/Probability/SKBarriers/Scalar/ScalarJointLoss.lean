@@ -1,9 +1,9 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarListBounds
-import probability.sk_barriers.hierarchy.ConstantWeightStats
-import probability.sk_barriers.scalar.ScalarHessianFloor
-import probability.sk_barriers.scalar.ScalarCompactAverage
-import probability.sk_barriers.scalar.ScalarHessianLoss
+import Probability.SKBarriers.Scalar.ScalarListBounds
+import Probability.SKBarriers.Hierarchy.ConstantWeightStats
+import Probability.SKBarriers.Scalar.ScalarHessianFloor
+import Probability.SKBarriers.Scalar.ScalarCompactAverage
+import Probability.SKBarriers.Scalar.ScalarHessianLoss
 
 namespace OAI
 

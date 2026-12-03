@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.SliceNormalization
+import MeasureTheory.Falconer.Slicing.SliceNormalization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.coefficient.ComponentIndependence
-import algebraic_geometry.resolution.blowups.coefficient.ComponentBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.ComponentIndependence
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.ComponentBaseChange
 import Mathlib.RingTheory.Unramified.LocalStructure
 
 /-! # Component Independence -/

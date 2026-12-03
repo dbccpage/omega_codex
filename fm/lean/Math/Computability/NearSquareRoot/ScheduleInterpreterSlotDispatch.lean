@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeSplitCompose
+import Computability.NearSquareRoot.InterchangeSplitCompose
 
 /-!
 # Conditional phase dispatch for a physical scheduler slot

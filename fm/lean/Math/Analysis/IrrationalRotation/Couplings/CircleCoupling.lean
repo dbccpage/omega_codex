@@ -1,3 +1,3 @@
-import analysis.irrational_rotation.couplings.CircleConditionalLabels
+import Analysis.IrrationalRotation.Couplings.CircleConditionalLabels
 
 

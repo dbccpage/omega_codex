@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairHomogeneousPoincare
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairLocalUniversalClass
-import algebraic_geometry.pel_moduli.integral_model.PairPicardRepresentationDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairHomogeneousPoincare
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairLocalUniversalClass
+import AlgebraicGeometry.PELModuli.IntegralModel.PairPicardRepresentationDescent
 
 /-! # Pair Dual Representable -/
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.ShortCanonicalNormalization
-import number_theory.dirichlet_l.inversion.ReflectedShortPowerUniformDegree
+import NumberTheory.DirichletL.Inversion.ShortCanonicalNormalization
+import NumberTheory.DirichletL.Inversion.ReflectedShortPowerUniformDegree
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.PositiveMatrixTraceBound
+import Analysis.AffineBernstein.PositiveMatrixTraceBound
 
 namespace OAI
 

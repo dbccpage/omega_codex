@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.cauchy.GreenFormula
-import geometry.ball_packing.necessity.KernelMoments
+import Geometry.BallPacking.Cauchy.GreenFormula
+import Geometry.BallPacking.Necessity.KernelMoments
 
 namespace OAI
 

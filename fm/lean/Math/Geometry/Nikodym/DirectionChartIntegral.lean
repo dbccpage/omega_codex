@@ -1,6 +1,6 @@
-import geometry.nikodym.CoordinateMeasure
-import geometry.nikodym.RadialDirectionIntegral
-import geometry.nikodym.Cone
+import Geometry.Nikodym.CoordinateMeasure
+import Geometry.Nikodym.RadialDirectionIntegral
+import Geometry.Nikodym.Cone
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,4 +1,4 @@
-import analysis.mahler.SpecialMassHypotheses
+import Analysis.Mahler.SpecialMassHypotheses
 import Mathlib.Analysis.Matrix.PosDef
 
 namespace OAI

@@ -1,4 +1,4 @@
-import probability.directional_walk.Records
+import Probability.DirectionalWalk.Records
 
 namespace OAI
 

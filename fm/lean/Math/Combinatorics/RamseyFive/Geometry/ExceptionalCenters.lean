@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.SubspacePointsEquiv
-import combinatorics.ramsey_five.geometry.PlaneCommonNeighbors
+import Combinatorics.RamseyFive.Geometry.SubspacePointsEquiv
+import Combinatorics.RamseyFive.Geometry.PlaneCommonNeighbors
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.process.RoundWithCount
-import combinatorics.k_median.process.AdaptiveCount
-import combinatorics.k_median.reduction.CompletionEndpoint
+import Combinatorics.KMedian.Process.RoundWithCount
+import Combinatorics.KMedian.Process.AdaptiveCount
+import Combinatorics.KMedian.Reduction.CompletionEndpoint
 
 namespace OAI
 

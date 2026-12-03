@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedMatchedDonor
-import hierarchy.DescentIssuedPublicDonorRoom
-import hierarchy.DescentIssuedPublicCounterRoom
+import Hierarchy.DescentNamedMatchedDonor
+import Hierarchy.DescentIssuedPublicDonorRoom
+import Hierarchy.DescentIssuedPublicCounterRoom
 
 namespace OAI
 /-! # Static donor and counter bounds on the same named chronological cut -/

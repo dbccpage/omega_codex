@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedSeedInputText
-import hierarchy.DescentDatedSeedPublicCode
-import hierarchy.DescentDatedSeedBounds
-import hierarchy.DescentExteriorCountedTape
+import Hierarchy.DescentDatedSeedInputText
+import Hierarchy.DescentDatedSeedPublicCode
+import Hierarchy.DescentDatedSeedBounds
+import Hierarchy.DescentExteriorCountedTape
 
 namespace OAI
 /-! # Native seed initialization on the original private bit proposal -/

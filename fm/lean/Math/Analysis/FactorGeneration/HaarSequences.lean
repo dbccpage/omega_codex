@@ -1,4 +1,4 @@
-import analysis.factor_generation.RepresentedFreeness
+import Analysis.FactorGeneration.RepresentedFreeness
 
 namespace OAI
 

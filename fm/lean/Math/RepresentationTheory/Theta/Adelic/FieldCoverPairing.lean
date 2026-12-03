@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.FieldCoverPullback
-import representation_theory.theta.adelic.FieldMeasures
+import RepresentationTheory.Theta.Adelic.FieldCoverPullback
+import RepresentationTheory.Theta.Adelic.FieldMeasures
 
 /-! # Field Cover Pairing -/
 

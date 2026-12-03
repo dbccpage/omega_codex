@@ -1,4 +1,4 @@
-import probability.free_ising.martingales.InnovationMartingale
+import Probability.FreeIsing.Martingales.InnovationMartingale
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.ActualAmplitude
-import number_theory.ostmann.construction.FavorableGiant
-import number_theory.ostmann.construction.FiniteCRTPoisson
-import number_theory.ostmann.construction.HalfTransform
+import NumberTheory.Ostmann.Construction.ActualAmplitude
+import NumberTheory.Ostmann.Construction.FavorableGiant
+import NumberTheory.Ostmann.Construction.FiniteCRTPoisson
+import NumberTheory.Ostmann.Construction.HalfTransform
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PositiveConePowersStormer
-import analysis.kadison_kastler.PositiveUnitaryTransport
-import analysis.kadison_kastler.CentralDefectStateBound
+import Analysis.KadisonKastler.PositiveConePowersStormer
+import Analysis.KadisonKastler.PositiveUnitaryTransport
+import Analysis.KadisonKastler.CentralDefectStateBound
 
 namespace OAI
 

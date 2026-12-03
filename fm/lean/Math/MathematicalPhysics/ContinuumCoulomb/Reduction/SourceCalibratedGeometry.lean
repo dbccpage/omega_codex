@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.ContactCalibration
-import mathematical_physics.continuum_coulomb.reduction.SourceGeometryBounds
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactCalibration
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceGeometryBounds
 
 namespace OAI
 

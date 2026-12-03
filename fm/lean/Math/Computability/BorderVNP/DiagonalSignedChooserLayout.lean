@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSignedPublishedMeanRows
-import computability.border_vnp.RoutingISASignedPrepRange
-import computability.border_vnp.CubeRouteExteriorOwners
+import Computability.BorderVNP.DiagonalSignedPublishedMeanRows
+import Computability.BorderVNP.RoutingISASignedPrepRange
+import Computability.BorderVNP.CubeRouteExteriorOwners
 
 /-! # A common physical interval layout on all native returns of the signed history -/
 

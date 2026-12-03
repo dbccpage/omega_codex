@@ -1,6 +1,6 @@
-import computability.border_vnp.CubePhysicalDeclaredPaths
-import computability.border_vnp.CubeScatterLayout
-import computability.border_vnp.CubeScatterSingletonRun
+import Computability.BorderVNP.CubePhysicalDeclaredPaths
+import Computability.BorderVNP.CubeScatterLayout
+import Computability.BorderVNP.CubeScatterSingletonRun
 
 /-! # Assigning each physical packet bit to exactly one common list or private owner
 

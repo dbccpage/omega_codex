@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularOrdinaryStoppedTail
-import number_theory.cubic_moment.estimates.ScaleFirstTailLowDecomposition
-import number_theory.cubic_moment.angular.AngularNoStopNegligible
+import NumberTheory.CubicMoment.Angular.AngularOrdinaryStoppedTail
+import NumberTheory.CubicMoment.Estimates.ScaleFirstTailLowDecomposition
+import NumberTheory.CubicMoment.Angular.AngularNoStopNegligible
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.waves.FiniteWaveDerivativeBounds
-import geometry.nodal_sets.waves.GaussianPairMoments
+import Geometry.NodalSets.Waves.FiniteWaveDerivativeBounds
+import Geometry.NodalSets.Waves.GaussianPairMoments
 
 namespace OAI
 

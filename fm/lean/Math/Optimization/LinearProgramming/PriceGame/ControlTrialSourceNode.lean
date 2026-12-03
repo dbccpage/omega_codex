@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.ControlTrialRefinement
+import Optimization.LinearProgramming.PriceGame.ControlTrialRefinement
 
 /-! A proof-only description of a genuine recursive trial node and its certified
 chronological call prefixes. These witnesses never enter the compiled machine. -/

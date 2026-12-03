@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ArchFrame
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ArchFrame
 
 /-! # Global Frame -/
 

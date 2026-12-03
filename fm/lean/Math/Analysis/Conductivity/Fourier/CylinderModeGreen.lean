@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.fourier.EndPoissonJets
-import analysis.conductivity.flux.CylinderGreen
+import Analysis.Conductivity.Fourier.EndPoissonJets
+import Analysis.Conductivity.Flux.CylinderGreen
 
 namespace OAI
 

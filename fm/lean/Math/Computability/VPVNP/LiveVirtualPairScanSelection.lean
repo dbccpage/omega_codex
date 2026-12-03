@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveVirtualPairScanCapacity
-import computability.vpvnp.CompressorCanonicalWorkerInputs
+import Computability.VPVNP.LiveVirtualPairScanCapacity
+import Computability.VPVNP.CompressorCanonicalWorkerInputs
 
 /-! # Selecting all finite ordinal and payload data at an exceptional length -/
 

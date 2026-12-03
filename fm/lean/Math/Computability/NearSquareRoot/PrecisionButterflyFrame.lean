@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionButterflyTask
-import computability.near_square_root.PrecisionBoundedMap
+import Computability.NearSquareRoot.PrecisionButterflyTask
+import Computability.NearSquareRoot.PrecisionBoundedMap
 
 /-! # Framed execution of the normalized odd-bit layer -/
 

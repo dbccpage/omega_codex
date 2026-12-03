@@ -1,4 +1,4 @@
-import algebraic_topology.cw_complex.CellularPaths
+import AlgebraicTopology.CWComplex.CellularPaths
 import Mathlib.Topology.Covering.Deck
 
 namespace OAI

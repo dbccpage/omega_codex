@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.specht.ThreeRowPieri
-import representation_theory.universal_square.specht.ThreeRowDensity
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Specht.ThreeRowPieri
+import RepresentationTheory.UniversalSquare.Specht.ThreeRowDensity
 
 namespace OAI
 

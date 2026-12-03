@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.SourceTupleData
-import computability.unique_games.machines.MachineDrainManyLemmas
+import Computability.PerfectCompleteness.Foundations.SourceTupleData
+import Computability.UniqueGames.Machines.MachineDrainManyLemmas
 
 namespace OAI
 

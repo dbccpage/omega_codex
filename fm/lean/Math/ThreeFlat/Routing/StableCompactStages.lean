@@ -1,6 +1,6 @@
-import three_flat.routing.SortStagesBridge
-import three_flat.routing.StableCompactionOrder
-import computability.vpvnp.RAMTapeSortReplaySlot
+import ThreeFlat.Routing.SortStagesBridge
+import ThreeFlat.Routing.StableCompactionOrder
+import Computability.VPVNP.RAMTapeSortReplaySlot
 
 namespace OAI
 /-! # Unique site-by-site comparator histories for stable compaction -/

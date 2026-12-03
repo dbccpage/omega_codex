@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.BallMass
+import RingTheory.BassTrace.BallMass
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TomitaResolventEndpoints
+import Analysis.KadisonKastler.TomitaResolventEndpoints
 import Mathlib.Analysis.Normed.Operator.Extend
 import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
 

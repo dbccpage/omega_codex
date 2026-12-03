@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.compress.Rent
+import Analysis.FourierLLogL.Compress.Rent
 /-! # Data processing for contextual cost -/
 
 open Set Function Filter

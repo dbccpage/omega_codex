@@ -1,7 +1,7 @@
-import geometry.rcd.transport.OptimalSubplanSplice
-import geometry.rcd.transport.SubpathMeasureSub
-import geometry.rcd.transport.LengthReplacementSeparation
-import geometry.rcd.coordinates.RenyiNormalizedComparison
+import Geometry.RCD.Transport.OptimalSubplanSplice
+import Geometry.RCD.Transport.SubpathMeasureSub
+import Geometry.RCD.Transport.LengthReplacementSeparation
+import Geometry.RCD.Coordinates.RenyiNormalizedComparison
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.RationalExpressionHeight
-import analysis.matrix_signing.matrices.MatrixWriteBridge
+import Analysis.MatrixSigning.Arithmetic.RationalExpressionHeight
+import Analysis.MatrixSigning.Matrices.MatrixWriteBridge
 
 namespace OAI
 

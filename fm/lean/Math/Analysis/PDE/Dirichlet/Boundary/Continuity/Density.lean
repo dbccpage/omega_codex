@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.periodic.HigherJet
-import analysis.normed.function.holder.C2HolderLattice
-import analysis.pde.dirichlet.DensityPath
+import Analysis.PDE.Dirichlet.Periodic.HigherJet
+import Analysis.Normed.Function.Holder.C2HolderLattice
+import Analysis.PDE.Dirichlet.DensityPath
 
 noncomputable section
 open Set Filter Module

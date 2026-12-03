@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.BitonicNetwork
+import LinearAlgebra.SpectralBooks.BitonicNetwork
 import Mathlib.Data.Fin.Tuple.Sort
 
 namespace OAI

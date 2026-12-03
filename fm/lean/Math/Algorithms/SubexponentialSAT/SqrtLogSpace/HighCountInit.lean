@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighQuerySpace
-import algorithms.subexponential_sat.sqrt_log_space.CopySpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQuerySpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CopySpace
 
 /-! Paid entry to one disjoint high-assignment count. Internal empty binary
 words represent zero; the final CanonicalHigh routine emits canonical [false].

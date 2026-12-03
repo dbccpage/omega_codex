@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.HighPairVariance
-import combinatorics.ramsey_five.marking.MarkingClassDomains
-import combinatorics.ramsey_five.entropy.HighEndpointCutoffs
+import Combinatorics.RamseyFive.Geometry.HighPairVariance
+import Combinatorics.RamseyFive.Marking.MarkingClassDomains
+import Combinatorics.RamseyFive.Entropy.HighEndpointCutoffs
 
 namespace OAI
 

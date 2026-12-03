@@ -1,4 +1,4 @@
-import hierarchy.DescentHostDirectory
+import Hierarchy.DescentHostDirectory
 
 namespace OAI
 /-! # Saturated hub colonies and the native contact of a merged hub -/

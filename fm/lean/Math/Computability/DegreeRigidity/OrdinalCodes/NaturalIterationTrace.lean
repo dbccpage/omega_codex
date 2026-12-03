@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.FiniteNaturalGraph
-import computability.degree_rigidity.effective.TupleFormula
+import Computability.DegreeRigidity.Effective.FiniteNaturalGraph
+import Computability.DegreeRigidity.Effective.TupleFormula
 
 namespace OAI
 

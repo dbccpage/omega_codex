@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AnisotropicCanonicalDensity
+import Combinatorics.Progressions.Probability.AnisotropicCanonicalDensity
 
 namespace OAI
 

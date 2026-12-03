@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.GroundNormalizedRefinementOutputs
-import set_theory.partition_principle.geometry.GroundRefinementCoarseVisibility
+import SetTheory.PartitionPrinciple.Geometry.GroundNormalizedRefinementOutputs
+import SetTheory.PartitionPrinciple.Geometry.GroundRefinementCoarseVisibility
 
 namespace OAI
 

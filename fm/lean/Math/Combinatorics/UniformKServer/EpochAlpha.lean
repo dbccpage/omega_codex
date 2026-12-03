@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.AdaptiveAlpha
-import combinatorics.uniform_k_server.EpochParameters
+import Combinatorics.UniformKServer.AdaptiveAlpha
+import Combinatorics.UniformKServer.EpochParameters
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialPolarRegularity
-import mathematical_physics.defocusing_nls.profile.RadialStationaryField
-import mathematical_physics.defocusing_nls.profile.RadialInnerSlopeContinuity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPolarRegularity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialStationaryField
+import MathematicalPhysics.DefocusingNLS.Profile.RadialInnerSlopeContinuity
 
 namespace OAI
 

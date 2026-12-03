@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.SectorAssembly
+import Analysis.Fourier.WavePackets.SectorAssembly
 
 namespace OAI.Analysis.Fourier.WavePackets
 

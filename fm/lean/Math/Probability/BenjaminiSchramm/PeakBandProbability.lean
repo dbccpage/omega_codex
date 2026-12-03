@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.NormalizedPeakSurgery
-import probability.benjamini_schramm.BandMomentSummability
+import Probability.BenjaminiSchramm.NormalizedPeakSurgery
+import Probability.BenjaminiSchramm.BandMomentSummability
 
 namespace OAI
 

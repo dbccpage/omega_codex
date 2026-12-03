@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMLocalCharge
-import hierarchy.ProtocolRAMStockPortPlan
+import Hierarchy.ProtocolRAMLocalCharge
+import Hierarchy.ProtocolRAMStockPortPlan
 
 namespace OAI
 /-! # Installed and consumed bits at an admitted packet port -/

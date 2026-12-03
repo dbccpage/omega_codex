@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.QuadraticModelResidualFiber
-import analysis.symmetric_domains.ScalarTubeInvolution
+import Analysis.SymmetricDomains.QuadraticModelResidualFiber
+import Analysis.SymmetricDomains.ScalarTubeInvolution
 
 namespace OAI
 

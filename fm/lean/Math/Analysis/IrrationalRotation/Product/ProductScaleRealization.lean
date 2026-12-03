@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.product.ProductScaleConstruction
-import analysis.irrational_rotation.product.ProductScaleConsequences
-import analysis.irrational_rotation.spectral.PhaseBlockQuasinilpotent
+import Analysis.IrrationalRotation.Product.ProductScaleConstruction
+import Analysis.IrrationalRotation.Product.ProductScaleConsequences
+import Analysis.IrrationalRotation.Spectral.PhaseBlockQuasinilpotent
 
 namespace OAI
 

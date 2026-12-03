@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.ordered.EdgeCoefficient
-import number_theory.padic_hodge.integral_comparison.functor.HomologySquare
+import NumberTheory.PadicHodge.IntegralComparison.Ordered.EdgeCoefficient
+import NumberTheory.PadicHodge.IntegralComparison.Functor.HomologySquare
 
 /-! # Edge Coefficient Homology -/
 

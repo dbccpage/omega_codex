@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.SupportedPrimitiveGeometry
-import geometry.surface_immersion.atlas.UniformMetricPhaseGeometry
-import geometry.surface_immersion.primitive.AtlasPrimitiveNormal
+import Geometry.SurfaceImmersion.Primitive.SupportedPrimitiveGeometry
+import Geometry.SurfaceImmersion.Atlas.UniformMetricPhaseGeometry
+import Geometry.SurfaceImmersion.Primitive.AtlasPrimitiveNormal
 
 namespace OAI
 

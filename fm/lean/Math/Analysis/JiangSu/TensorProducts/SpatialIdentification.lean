@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.matrix_algebras.SharedMatrixBridge
-import analysis.jiang_su.tensor_products.SpatialCompactTensor
-import analysis.jiang_su.matrix_algebras.MatrixUnitCorners
-import analysis.jiang_su.c_star_algebras.FaithfulGNS
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.MatrixAlgebras.SharedMatrixBridge
+import Analysis.JiangSu.TensorProducts.SpatialCompactTensor
+import Analysis.JiangSu.MatrixAlgebras.MatrixUnitCorners
+import Analysis.JiangSu.CStarAlgebras.FaithfulGNS
 
 namespace OAI
 

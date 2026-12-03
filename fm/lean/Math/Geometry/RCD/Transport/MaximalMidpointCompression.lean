@@ -1,4 +1,4 @@
-import geometry.rcd.transport.MaximalScalarMidpoint
+import Geometry.RCD.Transport.MaximalScalarMidpoint
 
 namespace OAI
 

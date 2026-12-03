@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.couplings.CircleCouplingDisintegration
-import analysis.irrational_rotation.couplings.CircleCouplingNonterminal
-import analysis.irrational_rotation.couplings.ConditionalObservationTransport
-import analysis.irrational_rotation.sampling.MixedRadixTransport
+import Analysis.IrrationalRotation.Couplings.CircleCouplingDisintegration
+import Analysis.IrrationalRotation.Couplings.CircleCouplingNonterminal
+import Analysis.IrrationalRotation.Couplings.ConditionalObservationTransport
+import Analysis.IrrationalRotation.Sampling.MixedRadixTransport
 
 namespace OAI
 

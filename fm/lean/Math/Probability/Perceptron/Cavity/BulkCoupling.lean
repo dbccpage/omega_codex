@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.GaussianCovarianceDerivative
-import probability.perceptron.cavity.BulkConcentration
+import Probability.Perceptron.Variational.GaussianCovarianceDerivative
+import Probability.Perceptron.Cavity.BulkConcentration
 
 namespace OAI
 

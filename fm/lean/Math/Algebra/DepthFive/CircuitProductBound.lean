@@ -1,6 +1,6 @@
-import algebra.depth_five.CircuitFactorForms
-import algebra.depth_five.CircuitStructure
-import algebra.depth_five.CircuitRankAssembly
+import Algebra.DepthFive.CircuitFactorForms
+import Algebra.DepthFive.CircuitStructure
+import Algebra.DepthFive.CircuitRankAssembly
 
 namespace OAI
 

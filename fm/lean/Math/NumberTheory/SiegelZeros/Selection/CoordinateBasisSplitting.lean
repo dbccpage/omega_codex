@@ -1,6 +1,6 @@
 import Mathlib.Logic.Equiv.Sum
-import number_theory.siegel_zeros.local_algebra.AffineClosedPointLocalization
-import number_theory.siegel_zeros.local_algebra.PrimeResidueAlgebraEquiv
+import NumberTheory.SiegelZeros.LocalAlgebra.AffineClosedPointLocalization
+import NumberTheory.SiegelZeros.LocalAlgebra.PrimeResidueAlgebraEquiv
 
 namespace OAI
 

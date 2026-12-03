@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ZeroComplexHomologyMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.BaseChangeComplex
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.ComplexRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ZeroComplexHomologyMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.BaseChangeComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.ComplexRigidity
 
 /-! # Cohomology Rigidity -/
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Loops
+import Optimization.LinearProgramming.RAM.Loops
 import Mathlib.Data.Rat.Lemmas
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum

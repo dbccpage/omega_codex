@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarIssuedRankInputs
-import computability.border_vnp.DiagonalCalendarIssuedPlacement
-import computability.border_vnp.DiagonalCalendarPlannerTask
-import computability.border_vnp.DiagonalCalendarReturnedMarkers
+import Computability.BorderVNP.DiagonalCalendarIssuedRankInputs
+import Computability.BorderVNP.DiagonalCalendarIssuedPlacement
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalCalendarReturnedMarkers
 
 /-! # The six ranked report fields at the planner's installed control address -/
 

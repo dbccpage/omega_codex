@@ -1,8 +1,8 @@
-import algebraic_geometry.divisor_class.chern.LocalThomSupportEquality
-import algebraic_geometry.divisor_class.chern.CompactThomRestriction
-import algebraic_geometry.hodge_conjecture.degree_two.RegularNormalThomComparison
-import algebraic_geometry.hodge_conjecture.degree_two.OpenExtensionComposition
-import algebraic_geometry.hodge_conjecture.degree_two.OpenEmbeddingExtension
+import AlgebraicGeometry.DivisorClass.Chern.LocalThomSupportEquality
+import AlgebraicGeometry.DivisorClass.Chern.CompactThomRestriction
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RegularNormalThomComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.OpenExtensionComposition
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.OpenEmbeddingExtension
 
 /-! # Normal Thom Stage -/
 

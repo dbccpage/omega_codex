@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.multiplication_character.Euler
-import algebraic_geometry.abelian_moduli.hilbert_construction.multiplication_character.TensorDecomposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.PushforwardEuler
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.CohomologyEulerBiproduct
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MultiplicationCharacter.Euler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MultiplicationCharacter.TensorDecomposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.PushforwardEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.CohomologyEulerBiproduct
 
 /-! # Euler -/
 

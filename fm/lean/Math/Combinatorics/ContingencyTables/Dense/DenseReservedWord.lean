@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.DenseCanonicalSemantics
-import combinatorics.contingency_tables.machines.FiniteWordPadding
+import Combinatorics.ContingencyTables.Dense.DenseCanonicalSemantics
+import Combinatorics.ContingencyTables.Machines.FiniteWordPadding
 
 namespace OAI
 

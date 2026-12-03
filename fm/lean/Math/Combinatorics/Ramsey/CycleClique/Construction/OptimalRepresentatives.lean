@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.RepresentativeBallGrowth
-import combinatorics.ramsey.cycle_clique.construction.OptimalPathSystem
+import Combinatorics.Ramsey.CycleClique.Construction.RepresentativeBallGrowth
+import Combinatorics.Ramsey.CycleClique.Construction.OptimalPathSystem
 
 namespace OAI
 

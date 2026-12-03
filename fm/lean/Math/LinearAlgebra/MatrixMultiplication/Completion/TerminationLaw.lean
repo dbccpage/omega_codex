@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.completion.ColorEntropy
-import linear_algebra.matrix_multiplication.completion.Entropy
-import linear_algebra.matrix_multiplication.entropy.IndependentConditioning
+import LinearAlgebra.MatrixMultiplication.Completion.ColorEntropy
+import LinearAlgebra.MatrixMultiplication.Completion.Entropy
+import LinearAlgebra.MatrixMultiplication.Entropy.IndependentConditioning
 
 namespace OAI
 

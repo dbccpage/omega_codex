@@ -1,6 +1,6 @@
-import probability.signed_sweeps.WordUpper
-import probability.signed_sweeps.PairWordTypes
-import probability.signed_sweeps.TensorMultiplicity
+import Probability.SignedSweeps.WordUpper
+import Probability.SignedSweeps.PairWordTypes
+import Probability.SignedSweeps.TensorMultiplicity
 
 namespace OAI
 

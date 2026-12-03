@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.Frobenius
+import AlgebraicGeometry.Picard.Homomorphisms.Frobenius
 import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-! # Geometric Points -/

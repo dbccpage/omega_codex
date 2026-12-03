@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bilinear.Sheaves
-import algebraic_geometry.abelian_moduli.hilbert_construction.CompatibleSheaf
-import algebraic_geometry.abelian_moduli.hilbert_construction.InverseFrameTransitions
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.GlobalTuples
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bilinear.Sheaves
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CompatibleSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.InverseFrameTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.GlobalTuples
 
 /-! # Frame Coefficient Tuples -/
 

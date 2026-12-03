@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.MixedAffineSieve
+import NumberTheory.JointDickman.Arithmetic.MixedAffineSieve
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.hirsch.Straightening
+import Geometry.Hirsch.Straightening
 
 noncomputable section
 

@@ -1,4 +1,4 @@
-import combinatorics.expectation_threshold.Model
+import Combinatorics.ExpectationThreshold.Model
 
 namespace OAI
 

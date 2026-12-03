@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.OperatorMixedJetApproximation
-import algebraic_geometry.comparison.betti.ExpandingParametricPrimitives
+import AlgebraicGeometry.Comparison.Betti.OperatorMixedJetApproximation
+import AlgebraicGeometry.Comparison.Betti.ExpandingParametricPrimitives
 
 /-! # Parametric Correction Orders -/
 

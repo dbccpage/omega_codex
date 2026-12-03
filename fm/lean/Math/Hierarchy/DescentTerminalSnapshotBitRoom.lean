@@ -1,4 +1,4 @@
-import hierarchy.DescentNativeSocketScale
+import Hierarchy.DescentNativeSocketScale
 
 namespace OAI
 /-! # Width of the frozen terminal cohort list at the calibrated physical word -/

@@ -1,6 +1,6 @@
-import information_theory.entanglement.TraceClassModel
-import information_theory.entanglement.HilbertMeasure
-import information_theory.entanglement.LocalMemoryKernels
+import InformationTheory.Entanglement.TraceClassModel
+import InformationTheory.Entanglement.HilbertMeasure
+import InformationTheory.Entanglement.LocalMemoryKernels
 
 namespace OAI
 

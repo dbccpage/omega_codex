@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.StableWeightedContinuity
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StableWeightedContinuity
 
 namespace OAI
 

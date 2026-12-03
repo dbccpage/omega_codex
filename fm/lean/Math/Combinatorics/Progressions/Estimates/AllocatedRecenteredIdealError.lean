@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.AllocatedMaskedChartProduct
-import combinatorics.progressions.probability.AllocatedReconstructedCutoffMass
+import Combinatorics.Progressions.Geometry.AllocatedMaskedChartProduct
+import Combinatorics.Progressions.Probability.AllocatedReconstructedCutoffMass
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.OpenChartDegree
-import algebraic_geometry.seshadri.divisors.IntegralSectionIdeal
+import AlgebraicGeometry.Seshadri.Intersection.OpenChartDegree
+import AlgebraicGeometry.Seshadri.Divisors.IntegralSectionIdeal
 
 namespace OAI
 

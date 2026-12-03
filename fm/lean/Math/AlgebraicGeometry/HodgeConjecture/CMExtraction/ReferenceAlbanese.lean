@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.Base
-import algebraic_geometry.pel_moduli.integral_model.Total
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.Base
+import AlgebraicGeometry.PELModuli.IntegralModel.Total
 
 /-! # Reference Albanese -/
 

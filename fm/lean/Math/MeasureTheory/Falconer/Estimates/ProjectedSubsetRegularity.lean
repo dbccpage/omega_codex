@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.GoodProjectionDirections
+import MeasureTheory.Falconer.Angular.GoodProjectionDirections
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstFrequency
-import number_theory.dirichlet_l.moments.Scale
+import NumberTheory.DirichletL.Moments.FirstFrequency
+import NumberTheory.DirichletL.Moments.Scale
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
-import linear_algebra.spectral_books.GroupedSlices
-import linear_algebra.spectral_books.PermutationStretch
-import linear_algebra.spectral_books.SliceRestriction
+import LinearAlgebra.SpectralBooks.GroupedSlices
+import LinearAlgebra.SpectralBooks.PermutationStretch
+import LinearAlgebra.SpectralBooks.SliceRestriction
 
 /-!
 # Private slice restrictions with individual sites

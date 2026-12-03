@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SpecialEndEvaluation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PointEvaluation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.MappedNeighborFormula
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SpecialEndEvaluation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PointEvaluation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.MappedNeighborFormula
 
 /-! # Transported Special Equation -/
 

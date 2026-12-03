@@ -1,4 +1,4 @@
-import combinatorics.clique_free.Optimizer
+import Combinatorics.CliqueFree.Optimizer
 
 namespace OAI
 

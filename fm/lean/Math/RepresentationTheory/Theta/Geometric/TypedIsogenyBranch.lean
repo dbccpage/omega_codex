@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.ConcreteBranchLatticeEquiv
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricLatticeTargets
+import AlgebraicGeometry.AbelianScheme.TateComparison.ConcreteBranchLatticeEquiv
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricLatticeTargets
 
 /-! # Typed Isogeny Branch -/
 

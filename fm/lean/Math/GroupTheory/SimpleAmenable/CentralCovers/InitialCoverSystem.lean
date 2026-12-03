@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.random_fields.AlignedCovariance
+import GroupTheory.SimpleAmenable.RandomFields.AlignedCovariance
 
 namespace OAI
 

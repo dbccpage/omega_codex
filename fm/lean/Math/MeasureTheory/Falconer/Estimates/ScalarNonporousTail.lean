@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarPorousEndpoints
+import MeasureTheory.Falconer.Estimates.ScalarPorousEndpoints
 
 namespace OAI
 

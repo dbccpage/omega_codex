@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.entropy.FiniteEntropy
-import geometry.weak_hessian.entropy.RenyiKernel
+import Geometry.WeakHessian.Entropy.FiniteEntropy
+import Geometry.WeakHessian.Entropy.RenyiKernel
 
 namespace OAI
 

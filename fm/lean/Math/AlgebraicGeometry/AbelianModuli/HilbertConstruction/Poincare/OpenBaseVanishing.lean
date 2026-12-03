@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.BaseCoverVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.CartesianCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.BaseCoverVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.CartesianCohomology
 
 /-! # Open Base Vanishing -/
 

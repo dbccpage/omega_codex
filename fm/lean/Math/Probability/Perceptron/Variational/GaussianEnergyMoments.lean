@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.GaussianBoltzmann
-import probability.perceptron.brownian.GaussianFieldAlgebra
+import Probability.Perceptron.Variational.GaussianBoltzmann
+import Probability.Perceptron.Brownian.GaussianFieldAlgebra
 
 namespace OAI
 

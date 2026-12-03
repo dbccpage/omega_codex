@@ -1,5 +1,5 @@
-import three_flat.ram.CheckRowsLoop
-import three_flat.ram.PhysicalScanLink
+import ThreeFlat.RAM.CheckRowsLoop
+import ThreeFlat.RAM.PhysicalScanLink
 
 namespace OAI
 /-! # Linking a read-only row check with an external success continuation -/

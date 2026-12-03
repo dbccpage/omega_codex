@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CubeFrequencies
+import NumberTheory.CubicMoment.Estimates.CubeFrequencies
 
 namespace OAI
 

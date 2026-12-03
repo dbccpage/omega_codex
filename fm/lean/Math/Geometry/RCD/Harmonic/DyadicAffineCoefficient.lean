@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.AffineCoefficientEnergy
-import geometry.rcd.coordinates.DyadicCovectorGrowth
+import Geometry.RCD.Sobolev.AffineCoefficientEnergy
+import Geometry.RCD.Coordinates.DyadicCovectorGrowth
 
 namespace OAI
 

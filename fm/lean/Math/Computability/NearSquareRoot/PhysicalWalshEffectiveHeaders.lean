@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshParamHeader
-import computability.near_square_root.PhysicalWalshParamLiterals
-import computability.near_square_root.PhysicalWalshPieceHeaders
+import Computability.NearSquareRoot.PhysicalWalshParamHeader
+import Computability.NearSquareRoot.PhysicalWalshParamLiterals
+import Computability.NearSquareRoot.PhysicalWalshPieceHeaders
 
 /-! # Effective source family for selected-Walsh piece headers
 

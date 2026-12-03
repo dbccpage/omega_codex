@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.point.SupportRegularFunction
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportRegularFunction
 
 /-! # Generic Dimension -/
 

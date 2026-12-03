@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.geometry.PhysicalCollarBand
-import analysis.conductivity.fourier.PoissonTraceRate
-import analysis.conductivity.fourier.AttachedEndPoisson
+import Analysis.Conductivity.Geometry.PhysicalCollarBand
+import Analysis.Conductivity.Fourier.PoissonTraceRate
+import Analysis.Conductivity.Fourier.AttachedEndPoisson
 
 namespace OAI
 

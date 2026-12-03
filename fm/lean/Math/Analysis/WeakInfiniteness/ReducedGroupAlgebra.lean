@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.CStarClosedRange
-import analysis.weak_infiniteness.FullGroupAlgebra
-import analysis.weak_infiniteness.GroupRegular
+import Analysis.WeakInfiniteness.CStarClosedRange
+import Analysis.WeakInfiniteness.FullGroupAlgebra
+import Analysis.WeakInfiniteness.GroupRegular
 
 namespace OAI
 

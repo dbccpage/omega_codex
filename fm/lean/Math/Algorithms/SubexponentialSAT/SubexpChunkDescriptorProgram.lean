@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.UnaryForPrograms
-import algorithms.subexponential_sat.CounterConversions
-import algorithms.subexponential_sat.ChunkPartition
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.UnaryForPrograms
+import Algorithms.SubexponentialSAT.CounterConversions
+import Algorithms.SubexponentialSAT.ChunkPartition
 
 namespace OAI.Algorithms
 

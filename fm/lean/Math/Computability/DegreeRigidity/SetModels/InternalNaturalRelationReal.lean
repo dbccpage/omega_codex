@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.ColumnSetFormula
-import computability.degree_rigidity.representation.SourceTDependentChoice
+import Computability.DegreeRigidity.SetModels.ColumnSetFormula
+import Computability.DegreeRigidity.Representation.SourceTDependentChoice
 
 namespace OAI
 

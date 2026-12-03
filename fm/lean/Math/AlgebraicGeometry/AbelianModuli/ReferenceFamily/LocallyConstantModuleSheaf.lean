@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.Augmentation
+import AlgebraicTopology.Cohomology.Singular.Augmentation
 import Mathlib.Topology.Sheaves.LocalPredicate
 import Mathlib.Topology.Sheaves.Forget
 

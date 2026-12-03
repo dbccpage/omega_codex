@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.MetricBounds
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.MetricBounds
 import Mathlib.Topology.Instances.Rat
 import Mathlib.Topology.NhdsWithin
 

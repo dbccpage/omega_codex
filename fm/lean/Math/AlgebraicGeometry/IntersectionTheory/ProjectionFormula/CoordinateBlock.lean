@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.CoordinateBlockForms
-import algebraic_geometry.intersection_theory.projection_formula.projection.PointIdeal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CoordinateBlockForms
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.PointIdeal
 
 /-! # Coordinate Block -/
 

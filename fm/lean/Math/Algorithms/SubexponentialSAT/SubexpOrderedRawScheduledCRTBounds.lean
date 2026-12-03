@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainMomentCRTBounds
-import algorithms.subexponential_sat.SubexpOrderedRawMomentExecution
-import algorithms.subexponential_sat.SubexpMainLayoutOutputBounds
-import algorithms.subexponential_sat.SubexpOrderedRawLayoutInitialBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainMomentCRTBounds
+import Algorithms.SubexponentialSAT.SubexpOrderedRawMomentExecution
+import Algorithms.SubexponentialSAT.SubexpMainLayoutOutputBounds
+import Algorithms.SubexponentialSAT.SubexpOrderedRawLayoutInitialBounds
 
 namespace OAI.Algorithms
 

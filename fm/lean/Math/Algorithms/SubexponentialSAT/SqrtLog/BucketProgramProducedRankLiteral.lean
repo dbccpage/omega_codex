@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.BucketProgramProducedRankFiber
-import algorithms.subexponential_sat.sqrt_log.BucketProgramProducedRankTables
-import algorithms.subexponential_sat.sqrt_log.LayoutProducedMatrixNatural
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.BucketProgramProducedRankFiber
+import Algorithms.SubexponentialSAT.SqrtLog.BucketProgramProducedRankTables
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProducedMatrixNatural
 
 namespace OAI.Algorithms
 

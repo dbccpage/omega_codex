@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.module.IdealQuotient
+import NumberTheory.PadicHodge.IntegralComparison.Module.IdealQuotient
 
 /-! # Ideal Quotient Transition -/
 

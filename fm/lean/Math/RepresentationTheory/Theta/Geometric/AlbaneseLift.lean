@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.period.AlbaneseMap
-import representation_theory.theta.geometric.AlbaneseClosedFormLift
-import representation_theory.theta.geometric.PeriodClosed
-import algebraic_geometry.abelian_scheme.tate_comparison.FormConstants
+import RepresentationTheory.Theta.Geometric.Period.AlbaneseMap
+import RepresentationTheory.Theta.Geometric.AlbaneseClosedFormLift
+import RepresentationTheory.Theta.Geometric.PeriodClosed
+import AlgebraicGeometry.AbelianScheme.TateComparison.FormConstants
 
 /-! # Albanese Lift -/
 

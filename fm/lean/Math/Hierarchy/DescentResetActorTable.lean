@@ -1,5 +1,5 @@
-import hierarchy.DescentResetActorLookup
-import hierarchy.DescentIssuedFallbackOrdinal
+import Hierarchy.DescentResetActorLookup
+import Hierarchy.DescentIssuedFallbackOrdinal
 
 namespace OAI
 /-! # Terminal occupancy and tree height read from the measured reset source -/

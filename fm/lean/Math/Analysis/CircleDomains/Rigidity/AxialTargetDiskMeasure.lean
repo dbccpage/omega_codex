@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.SelectedCoordinateTest
-import analysis.circle_domains.rigidity.MatchedRoundDisks
-import analysis.circle_domains.sobolev.RealCoordinateLines
+import Analysis.CircleDomains.Selection.SelectedCoordinateTest
+import Analysis.CircleDomains.Rigidity.MatchedRoundDisks
+import Analysis.CircleDomains.Sobolev.RealCoordinateLines
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral.SpanningBaseChange
-import algebraic_geometry.abelian_moduli.reference_family.UniversalLevel
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.SpanningBaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.UniversalLevel
 
 /-! # Universal Level -/
 

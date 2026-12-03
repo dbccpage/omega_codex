@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedStageCensus
-import hierarchy.DescentGrainMeasurements
-import hierarchy.DescentPackedResetSource
+import Hierarchy.DescentPackedStageCensus
+import Hierarchy.DescentGrainMeasurements
+import Hierarchy.DescentPackedResetSource
 
 namespace OAI
 /-! # Identify the old packed site-load histogram with the actual reset weight -/

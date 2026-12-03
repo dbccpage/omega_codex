@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.BoundaryMatchingExclusion
+import MathematicalPhysics.DefocusingNLS.Certificates.BoundaryMatchingExclusion
 
 namespace OAI
 

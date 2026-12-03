@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.ArithmeticSpectatorHistory
-import number_theory.ostmann.construction.FullAtomTransferWeight
+import NumberTheory.Ostmann.Arithmetic.ArithmeticSpectatorHistory
+import NumberTheory.Ostmann.Construction.FullAtomTransferWeight
 
 namespace OAI
 

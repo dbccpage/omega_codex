@@ -1,4 +1,4 @@
-import analysis.laughlin.operators.PhysicalFockGap
+import Analysis.Laughlin.Operators.PhysicalFockGap
 
 namespace OAI
 

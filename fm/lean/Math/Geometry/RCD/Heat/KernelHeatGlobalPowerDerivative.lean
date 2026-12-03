@@ -1,6 +1,6 @@
-import geometry.rcd.heat.KernelHeatWindowBounds
-import geometry.rcd.heat.DominatedProductPowerDerivative
-import geometry.rcd.heat.KernelHeatProductDerivative
+import Geometry.RCD.Heat.KernelHeatWindowBounds
+import Geometry.RCD.Heat.DominatedProductPowerDerivative
+import Geometry.RCD.Heat.KernelHeatProductDerivative
 
 namespace OAI
 

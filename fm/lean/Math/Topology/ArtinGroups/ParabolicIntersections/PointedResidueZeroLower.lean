@@ -1,7 +1,7 @@
-import topology.artin_groups.parabolic_intersections.PointedStrictResidue
-import topology.artin_groups.parabolic_intersections.PointedResidueHeightZero
+import Topology.ArtinGroups.ParabolicIntersections.PointedStrictResidue
+import Topology.ArtinGroups.ParabolicIntersections.PointedResidueHeightZero
 import Mathlib
-import topology.artin_groups.realizations.DeligneRankBound
+import Topology.ArtinGroups.Realizations.DeligneRankBound
 
 namespace OAI
 

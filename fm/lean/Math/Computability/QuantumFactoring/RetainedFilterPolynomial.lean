@@ -1,8 +1,8 @@
 import Mathlib
-import computability.quantum_factoring.RetainedListDummy
-import computability.quantum_factoring.OrderDecoderPolynomial
-import computability.quantum_factoring.RetainedFavorablePolynomial
-import computability.quantum_factoring.CompletionFilterPolynomial
+import Computability.QuantumFactoring.RetainedListDummy
+import Computability.QuantumFactoring.OrderDecoderPolynomial
+import Computability.QuantumFactoring.RetainedFavorablePolynomial
+import Computability.QuantumFactoring.CompletionFilterPolynomial
 
 namespace OAI
 

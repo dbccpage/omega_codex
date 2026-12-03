@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.DegreeSetFormula
+import Computability.DegreeRigidity.SetModels.DegreeSetFormula
 
 namespace OAI
 

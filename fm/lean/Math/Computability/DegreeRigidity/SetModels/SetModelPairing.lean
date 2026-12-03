@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.SetModelMultiplication
-import computability.degree_rigidity.set_models.SetModelSequences
+import Computability.DegreeRigidity.SetModels.SetModelMultiplication
+import Computability.DegreeRigidity.SetModels.SetModelSequences
 
 namespace OAI
 

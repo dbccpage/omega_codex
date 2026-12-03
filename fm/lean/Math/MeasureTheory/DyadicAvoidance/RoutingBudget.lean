@@ -1,5 +1,5 @@
-import measure_theory.dyadic_avoidance.WindowBudgets
-import measure_theory.dyadic_avoidance.MonotoneRepresentatives
+import MeasureTheory.DyadicAvoidance.WindowBudgets
+import MeasureTheory.DyadicAvoidance.MonotoneRepresentatives
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.pel.Has
-import algebraic_geometry.abelian_scheme.frobenius_kernel.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.BaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.Has
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.BaseChange
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-! # Integral -/

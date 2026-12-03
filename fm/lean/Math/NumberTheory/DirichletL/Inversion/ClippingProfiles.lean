@@ -1,8 +1,8 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import number_theory.dirichlet_l.inversion.KernelSourceUniform
-import number_theory.dirichlet_l.CompactProfileFamily
-import number_theory.dirichlet_l.descent.ActualProfiles
-import number_theory.dirichlet_l.descent.DescentHeight
+import NumberTheory.DirichletL.Inversion.KernelSourceUniform
+import NumberTheory.DirichletL.CompactProfileFamily
+import NumberTheory.DirichletL.Descent.ActualProfiles
+import NumberTheory.DirichletL.Descent.DescentHeight
 
 namespace OAI
 

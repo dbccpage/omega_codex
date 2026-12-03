@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.ManyUnlitDecay
-import number_theory.two_point.bounds.DivisorWordMajorant
+import NumberTheory.TwoPoint.Walks.ManyUnlitDecay
+import NumberTheory.TwoPoint.Bounds.DivisorWordMajorant
 
 namespace OAI
 

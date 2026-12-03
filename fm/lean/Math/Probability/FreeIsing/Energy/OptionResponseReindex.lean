@@ -1,4 +1,4 @@
-import probability.free_ising.cavity.MomentTransport
+import Probability.FreeIsing.Cavity.MomentTransport
 
 namespace OAI
 

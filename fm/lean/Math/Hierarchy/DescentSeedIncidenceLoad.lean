@@ -1,4 +1,4 @@
-import hierarchy.DescentInitialHost
+import Hierarchy.DescentInitialHost
 
 namespace OAI
 /-! Initial directed incidence weights on sites and exterior hubs. -/

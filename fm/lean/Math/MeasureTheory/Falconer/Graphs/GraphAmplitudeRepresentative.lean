@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphCompleteWeightSupport
-import measure_theory.falconer.graphs.GraphAmplitudeSupport
+import MeasureTheory.Falconer.Graphs.GraphCompleteWeightSupport
+import MeasureTheory.Falconer.Graphs.GraphAmplitudeSupport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.open.IdealSheafBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Open.IdealSheafBaseChange
 
 /-! # Open Ideal Sheaf Gluing -/
 

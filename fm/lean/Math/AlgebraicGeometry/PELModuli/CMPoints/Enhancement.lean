@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.pel.Classifying
-import arithmetic_geometry.descent.cm_variety.ModuliObjects
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.Classifying
+import ArithmeticGeometry.Descent.CMVariety.ModuliObjects
 import Mathlib.CategoryTheory.Subfunctor.Image
 
 /-! # Enhancement -/

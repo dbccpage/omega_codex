@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.selection.UniversalTables
-import combinatorics.sharp_ramsey.learning.RegularPreparationBounds
-import combinatorics.sharp_ramsey.planar.PlanePencils
+import Combinatorics.SharpRamsey.Selection.UniversalTables
+import Combinatorics.SharpRamsey.Learning.RegularPreparationBounds
+import Combinatorics.SharpRamsey.Planar.PlanePencils
 
 namespace OAI
 

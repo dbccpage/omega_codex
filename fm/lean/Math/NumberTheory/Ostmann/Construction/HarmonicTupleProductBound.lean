@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.HarmonicTuplePointBound
+import NumberTheory.Ostmann.Construction.HarmonicTuplePointBound
 
 namespace OAI
 

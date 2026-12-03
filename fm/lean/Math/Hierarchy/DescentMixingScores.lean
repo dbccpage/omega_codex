@@ -1,6 +1,6 @@
-import hierarchy.DescentLinearLayouts
-import hierarchy.DescentBaseOverload
-import hierarchy.DescentRowScore
+import Hierarchy.DescentLinearLayouts
+import Hierarchy.DescentBaseOverload
+import Hierarchy.DescentRowScore
 
 namespace OAI
 /-! # The actual Walsh scoring coefficients of the exceptional-base estimator -/

@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.amplification.NativeOrientedEvent
-import number_theory.joint_dickman.probability.ConditionalCoinSupport
-import number_theory.joint_dickman.probability.TwoSiteCoinLaw
-import number_theory.joint_dickman.probability.SplitOrientationCover
+import NumberTheory.JointDickman.Amplification.NativeOrientedEvent
+import NumberTheory.JointDickman.Probability.ConditionalCoinSupport
+import NumberTheory.JointDickman.Probability.TwoSiteCoinLaw
+import NumberTheory.JointDickman.Probability.SplitOrientationCover
 
 namespace OAI
 

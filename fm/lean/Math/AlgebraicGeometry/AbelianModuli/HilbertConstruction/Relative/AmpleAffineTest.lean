@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.AmpleAffineFactor
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.AffineOpenCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.AmpleAffineFactor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.AffineOpenCover
 
 /-! # Ample Affine Test -/
 

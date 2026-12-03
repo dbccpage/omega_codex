@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.PrescribedAction
-import algebraic_geometry.abelian_moduli.reference_family.reference.AmbientAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PrescribedAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.AmbientAction
 
 /-! # Period Action -/
 

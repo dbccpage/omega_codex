@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatPointwiseDisplacement
-import geometry.rcd.sobolev.GoodCutoffFromResolvent
+import Geometry.RCD.Heat.HeatPointwiseDisplacement
+import Geometry.RCD.Sobolev.GoodCutoffFromResolvent
 
 namespace OAI
 

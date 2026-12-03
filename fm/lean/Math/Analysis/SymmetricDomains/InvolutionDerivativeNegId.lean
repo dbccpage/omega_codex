@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.CompactFaithfulIsotropy
-import analysis.symmetric_domains.HolomorphicIdSmallIterates
+import Analysis.SymmetricDomains.CompactFaithfulIsotropy
+import Analysis.SymmetricDomains.HolomorphicIdSmallIterates
 
 namespace OAI
 

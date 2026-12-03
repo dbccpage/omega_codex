@@ -1,6 +1,6 @@
 import Mathlib.Algebra.MvPolynomial.Rename
-import combinatorics.progressions.estimates.RealSymbolGradedCoefficientBound
-import combinatorics.progressions.lattices.IntegerFrozenChart
+import Combinatorics.Progressions.Estimates.RealSymbolGradedCoefficientBound
+import Combinatorics.Progressions.Lattices.IntegerFrozenChart
 
 namespace OAI
 

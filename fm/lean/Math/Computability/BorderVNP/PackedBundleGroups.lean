@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBundleSort
+import Computability.BorderVNP.PackedBundleSort
 import Mathlib.Data.List.NodupEquivFin
 
 /-! # Stable per-cell directory of bottom-bundle headers

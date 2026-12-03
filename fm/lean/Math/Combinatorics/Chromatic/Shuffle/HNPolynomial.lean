@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.CutoffGrid
+import Combinatorics.Chromatic.Shuffle.CutoffGrid
 
 namespace OAI
 

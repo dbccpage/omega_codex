@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.pcp.SpectralCut
-import computability.vertex_cover.analysis.IntegralUpdate
-import computability.vertex_cover.analysis.VariancePi
+import Computability.VertexCover.PCP.SpectralCut
+import Computability.VertexCover.Analysis.IntegralUpdate
+import Computability.VertexCover.Analysis.VariancePi
 
 namespace OAI
 

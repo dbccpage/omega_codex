@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.Maps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.Maps
 
 /-! # Linear Descent -/
 

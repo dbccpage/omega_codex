@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.heat.ScaledGaussianTail
-import geometry.rcd.coordinates.UniformPolarizedError
-import geometry.rcd.heat.HeatRegimeBridges
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Heat.ScaledGaussianTail
+import Geometry.RCD.Coordinates.UniformPolarizedError
+import Geometry.RCD.Heat.HeatRegimeBridges
 
 namespace OAI
 

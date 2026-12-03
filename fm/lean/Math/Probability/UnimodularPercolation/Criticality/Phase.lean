@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.criticality.ClusterCount
+import Probability.UnimodularPercolation.Criticality.ClusterCount
 
 namespace OAI
 

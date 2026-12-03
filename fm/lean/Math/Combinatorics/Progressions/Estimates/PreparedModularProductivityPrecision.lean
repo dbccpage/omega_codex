@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.ShiftedMatrixCountError
+import Combinatorics.Progressions.Linear.ShiftedMatrixCountError
 
 namespace OAI
 

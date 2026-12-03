@@ -14,10 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_geometry.cycle.SupportEq
-import algebraic_geometry.cycle.ComponentDimension
-import algebraic_geometry.smooth.DimensionFormula
-import category_theory.concrete_category.Notation
+import AlgebraicGeometry.Cycle.SupportEq
+import AlgebraicGeometry.Cycle.ComponentDimension
+import AlgebraicGeometry.Smooth.DimensionFormula
+import CategoryTheory.ConcreteCategory.Notation
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 import Mathlib.Analysis.Complex.Polynomial.Basic
 

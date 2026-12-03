@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.Ambient
-import number_theory.quaternion.arithmetic.Closure
+import NumberTheory.Quaternion.Arithmetic.Ambient
+import NumberTheory.Quaternion.Arithmetic.Closure
 
 /-! # Single Place Nondiscrete -/
 

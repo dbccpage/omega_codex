@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.AlgebraCovariance
+import RepresentationTheory.VertexAlgebra.AlgebraCovariance
 
 namespace OAI
 

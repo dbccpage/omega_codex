@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MatrixCentralProjection
-import analysis.kadison_kastler.PositiveMatrixAveraging
+import Analysis.KadisonKastler.MatrixCentralProjection
+import Analysis.KadisonKastler.PositiveMatrixAveraging
 
 namespace OAI
 

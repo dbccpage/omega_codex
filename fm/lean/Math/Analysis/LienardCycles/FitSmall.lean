@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.CubicVariation
+import Analysis.LienardCycles.CubicVariation
 
 namespace OAI
 

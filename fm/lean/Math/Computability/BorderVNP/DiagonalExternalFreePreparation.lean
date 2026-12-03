@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalExternalFreeReceived
-import computability.border_vnp.PackedDirectoryProgram
-import computability.border_vnp.PrivatePlacementImage
-import computability.border_vnp.TransmissionRouteBank
-import computability.border_vnp.PackedHistoryGeometryExecute
+import Computability.BorderVNP.DiagonalExternalFreeReceived
+import Computability.BorderVNP.PackedDirectoryProgram
+import Computability.BorderVNP.PrivatePlacementImage
+import Computability.BorderVNP.TransmissionRouteBank
+import Computability.BorderVNP.PackedHistoryGeometryExecute
 
 /-! # Recovering the one substituted index across all native team routes
 

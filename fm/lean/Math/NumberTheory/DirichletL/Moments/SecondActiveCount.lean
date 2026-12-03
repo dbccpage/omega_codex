@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.ActiveSource
-import number_theory.dirichlet_l.moments.RankinScale
-import number_theory.dirichlet_l.moments.SecondSourceMask
+import NumberTheory.DirichletL.Moments.ActiveSource
+import NumberTheory.DirichletL.Moments.RankinScale
+import NumberTheory.DirichletL.Moments.SecondSourceMask
 
 namespace OAI
 

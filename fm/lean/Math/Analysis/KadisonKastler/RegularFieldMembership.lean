@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.SpatialFieldPeriods
-import analysis.kadison_kastler.StrongCommutantTests
-import analysis.kadison_kastler.RegularCoreAlgebra
-import analysis.kadison_kastler.UnitBallClosure
+import Analysis.KadisonKastler.SpatialFieldPeriods
+import Analysis.KadisonKastler.StrongCommutantTests
+import Analysis.KadisonKastler.RegularCoreAlgebra
+import Analysis.KadisonKastler.UnitBallClosure
 
 namespace OAI
 

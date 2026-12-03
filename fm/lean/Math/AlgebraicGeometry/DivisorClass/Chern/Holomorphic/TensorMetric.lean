@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.Data
-import algebraic_geometry.divisor_class.chern.holomorphic.TensorGaugeTransitions
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.Data
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.TensorGaugeTransitions
 
 /-! # Tensor Metric -/
 

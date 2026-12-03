@@ -1,5 +1,5 @@
-import geometry.relativity.cks.HeatTensor
-import geometry.relativity.cks.HeatGenerated
+import Geometry.Relativity.CKS.HeatTensor
+import Geometry.Relativity.CKS.HeatGenerated
 
 namespace OAI
 

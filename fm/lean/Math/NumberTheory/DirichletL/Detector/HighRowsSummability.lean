@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.HighRowsSeries
-import number_theory.dirichlet_l.detector.HighRowsDiagonal
+import NumberTheory.DirichletL.Detector.HighRowsSeries
+import NumberTheory.DirichletL.Detector.HighRowsDiagonal
 
 namespace OAI
 

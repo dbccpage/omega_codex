@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.WUCFunctions
+import Analysis.LipschitzEquivalence.WUCFunctions
 
 namespace OAI
 

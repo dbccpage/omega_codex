@@ -1,6 +1,6 @@
 import Mathlib.LinearAlgebra.Matrix.PosDef
-import geometry.nodal_sets.charts.MetricCoercivity
-import geometry.nodal_sets.elliptic.CoordinateNorm
+import Geometry.NodalSets.Charts.MetricCoercivity
+import Geometry.NodalSets.Elliptic.CoordinateNorm
 
 namespace OAI
 

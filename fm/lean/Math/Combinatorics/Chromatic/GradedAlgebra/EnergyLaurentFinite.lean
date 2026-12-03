@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.EnergyLaurentSeries
+import Combinatorics.Chromatic.GradedAlgebra.EnergyLaurentSeries
 
 namespace OAI
 

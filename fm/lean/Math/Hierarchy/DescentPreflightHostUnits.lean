@@ -1,5 +1,5 @@
-import hierarchy.DescentNativeSocketScale
-import hierarchy.DescentTerminalHostInvoice
+import Hierarchy.DescentNativeSocketScale
+import Hierarchy.DescentTerminalHostInvoice
 
 namespace OAI
 /-! # Fixed terminal scan passes paid by the original terminal host reserve -/

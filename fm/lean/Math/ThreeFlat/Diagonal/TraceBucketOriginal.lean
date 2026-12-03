@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceBucketGeometry
-import three_flat.diagonal.TraceBucketMetadata
-import three_flat.ram.TraceBucketFields
+import ThreeFlat.Diagonal.TraceBucketGeometry
+import ThreeFlat.Diagonal.TraceBucketMetadata
+import ThreeFlat.RAM.TraceBucketFields
 
 namespace OAI
 /-! # Native numeric addresses of the actual incoming original-cell legs -/

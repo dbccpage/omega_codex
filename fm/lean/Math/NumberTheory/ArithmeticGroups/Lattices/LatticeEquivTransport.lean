@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.OpenHomQuotient
-import number_theory.arithmetic_groups.lattices.finite.KernelDiscrete
+import NumberTheory.ArithmeticGroups.Lattices.OpenHomQuotient
+import NumberTheory.ArithmeticGroups.Lattices.Finite.KernelDiscrete
 
 /-! # Lattice Equiv Transport -/
 

@@ -1,4 +1,4 @@
-import representation_theory.restricted_tilting.BoundedOriginTarget
+import RepresentationTheory.RestrictedTilting.BoundedOriginTarget
 
 namespace OAI
 

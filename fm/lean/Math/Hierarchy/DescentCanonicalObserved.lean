@@ -1,5 +1,5 @@
-import hierarchy.DescentCanonicalPorts
-import hierarchy.DescentObservedReservations
+import Hierarchy.DescentCanonicalPorts
+import Hierarchy.DescentObservedReservations
 
 namespace OAI
 /-! # Extend all occupied contacts to the block-independent good rotor port template -/

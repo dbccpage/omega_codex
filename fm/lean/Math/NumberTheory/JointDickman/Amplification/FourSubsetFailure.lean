@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.FairSplitPairRegularity
-import number_theory.joint_dickman.counting.SelectedCoefficientRegularity
+import NumberTheory.JointDickman.Probability.FairSplitPairRegularity
+import NumberTheory.JointDickman.Counting.SelectedCoefficientRegularity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.ConditionalInformation
-import number_theory.duke_prime_degree.entropy.CountableObservationInformation
+import NumberTheory.DukePrimeDegree.Entropy.ConditionalInformation
+import NumberTheory.DukePrimeDegree.Entropy.CountableObservationInformation
 
 namespace OAI
 

@@ -1,18 +1,18 @@
-import hierarchy.TaggedWireNativeReport
-import hierarchy.TaggedWireWidePaidGroups
-import hierarchy.ProbeFixedWidePaidReadout
-import hierarchy.TaggedWideWindowWidthCap
-import hierarchy.ProbeFixedMeasuredBudget
-import hierarchy.TaggedWideMaskWord
-import hierarchy.TaggedWideWindowMask
-import hierarchy.TaggedWideFullGates
-import hierarchy.TaggedWidePrunePrices
-import hierarchy.ProtocolRAMPruneActive
-import hierarchy.TaggedWideEmissionFrame
-import hierarchy.TaggedWideWindowRejected
-import hierarchy.TaggedWideWindowReady
-import hierarchy.TaggedWideWindowCutImage
-import hierarchy.TaggedWidePrintedStage
+import Hierarchy.TaggedWireNativeReport
+import Hierarchy.TaggedWireWidePaidGroups
+import Hierarchy.ProbeFixedWidePaidReadout
+import Hierarchy.TaggedWideWindowWidthCap
+import Hierarchy.ProbeFixedMeasuredBudget
+import Hierarchy.TaggedWideMaskWord
+import Hierarchy.TaggedWideWindowMask
+import Hierarchy.TaggedWideFullGates
+import Hierarchy.TaggedWidePrunePrices
+import Hierarchy.ProtocolRAMPruneActive
+import Hierarchy.TaggedWideEmissionFrame
+import Hierarchy.TaggedWideWindowRejected
+import Hierarchy.TaggedWideWindowReady
+import Hierarchy.TaggedWideWindowCutImage
+import Hierarchy.TaggedWidePrintedStage
 
 namespace OAI
 /-! # Positive cuts on the original funded terminal report -/

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.ListedDenseDraw
-import combinatorics.contingency_tables.transport.CompletionDecisionReindex
+import Combinatorics.ContingencyTables.Transport.ListedDenseDraw
+import Combinatorics.ContingencyTables.Transport.CompletionDecisionReindex
 
 namespace OAI
 

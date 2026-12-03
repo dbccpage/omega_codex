@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityFourierProduct
+import NumberTheory.Ostmann.ZeroDensity.DensityFourierProduct
 
 namespace OAI
 

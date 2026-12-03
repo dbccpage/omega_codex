@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.ProfileGeometryBudget
+import MeasureTheory.Falconer.Recursion.ProfileGeometryBudget
 
 namespace OAI
 

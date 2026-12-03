@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialFreeDecay
-import mathematical_physics.defocusing_nls.profile.RadialFreeSlowJet
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeDecay
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeSlowJet
 
 namespace OAI
 

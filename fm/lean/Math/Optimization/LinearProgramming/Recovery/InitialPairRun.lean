@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.InitialPairShared
-import optimization.linear_programming.recovery.PairBuilder
+import Optimization.LinearProgramming.Recovery.InitialPairShared
+import Optimization.LinearProgramming.Recovery.PairBuilder
 
 /-! Specialize the physical row/complement ROM to the first public LP tableau. The
 stored column and kernel bases describe both branches of the original decision. -/

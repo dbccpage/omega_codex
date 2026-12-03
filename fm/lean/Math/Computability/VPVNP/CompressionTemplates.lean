@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressionSchedule
-import computability.vpvnp.ShrinkMotif
-import computability.vpvnp.DegreeRefreshPass
+import Computability.VPVNP.CompressionSchedule
+import Computability.VPVNP.ShrinkMotif
+import Computability.VPVNP.DegreeRefreshPass
 import Mathlib.Algebra.MvPolynomial.Rename
 
 /-!

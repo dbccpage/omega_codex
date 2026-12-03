@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveRowInflationDyadic
+import NumberTheory.Ostmann.QuadraticSieveRowInflationDyadic
 
 namespace OAI
 

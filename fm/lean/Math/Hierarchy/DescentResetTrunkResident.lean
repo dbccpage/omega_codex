@@ -1,5 +1,5 @@
-import hierarchy.DescentResetTrunkPalette
-import hierarchy.DescentResetTrunkHostPointer
+import Hierarchy.DescentResetTrunkPalette
+import Hierarchy.DescentResetTrunkHostPointer
 
 namespace OAI
 /-! # A vacant receiver cannot borrow a populated relay stem -/

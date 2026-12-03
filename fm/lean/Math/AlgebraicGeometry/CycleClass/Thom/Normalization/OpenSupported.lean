@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.normalization_affine.DivisorCommonProjection
-import algebraic_geometry.cycle_class.thom.normalization.OpenPrincipal
-import algebraic_geometry.cycle_class.thom.open.SupportedLift
+import AlgebraicGeometry.CycleClass.Thom.NormalizationAffine.DivisorCommonProjection
+import AlgebraicGeometry.CycleClass.Thom.Normalization.OpenPrincipal
+import AlgebraicGeometry.CycleClass.Thom.Open.SupportedLift
 
 /-! # Open Supported -/
 

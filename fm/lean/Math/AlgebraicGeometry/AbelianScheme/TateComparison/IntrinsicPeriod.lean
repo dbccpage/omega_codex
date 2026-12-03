@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PeriodCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.Maps
+import AlgebraicGeometry.AbelianScheme.TateComparison.PeriodCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.Maps
 
 /-! # Intrinsic Period -/
 

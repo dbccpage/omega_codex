@@ -1,6 +1,6 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.RipsPartition
-import topology.coarse_assembly.SpatialLocalization
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.RipsPartition
+import Topology.CoarseAssembly.SpatialLocalization
 
 namespace OAI
 

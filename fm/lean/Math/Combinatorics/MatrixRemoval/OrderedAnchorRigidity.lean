@@ -1,6 +1,6 @@
-import combinatorics.matrix_removal.HostAnchorPinning
-import combinatorics.matrix_removal.SelectedAnchorSparsity
-import combinatorics.matrix_removal.OrderedAnchorGroups
+import Combinatorics.MatrixRemoval.HostAnchorPinning
+import Combinatorics.MatrixRemoval.SelectedAnchorSparsity
+import Combinatorics.MatrixRemoval.OrderedAnchorGroups
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.affine.DualizingAdjunction
-import number_theory.padic_hodge.integral_comparison.projective.AmbientAdjunction
-import number_theory.padic_hodge.integral_comparison.projective.LocalDualLine
-import number_theory.padic_hodge.integral_comparison.intrinsic.ClosedFormSections
-import number_theory.padic_hodge.integral_comparison.smooth.FormCoherence
+import NumberTheory.PadicHodge.IntegralComparison.Affine.DualizingAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.Projective.AmbientAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.Projective.LocalDualLine
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.ClosedFormSections
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.FormCoherence
 
 /-! # Local Adjunction -/
 

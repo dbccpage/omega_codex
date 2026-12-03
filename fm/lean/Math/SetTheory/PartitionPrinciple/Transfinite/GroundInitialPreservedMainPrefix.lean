@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.MainPrefixValidityFormulas
-import set_theory.partition_principle.transfinite.GroundSmallFamilyRangeRanks
-import set_theory.partition_principle.transfinite.MainPrefixHistoryUnionRecognition
+import SetTheory.PartitionPrinciple.Definability.MainPrefixValidityFormulas
+import SetTheory.PartitionPrinciple.Transfinite.GroundSmallFamilyRangeRanks
+import SetTheory.PartitionPrinciple.Transfinite.MainPrefixHistoryUnionRecognition
 
 namespace OAI
 

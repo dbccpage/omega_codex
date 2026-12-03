@@ -1,4 +1,4 @@
-import number_theory.cubic_gram.PeriodicPoisson
+import NumberTheory.CubicGram.PeriodicPoisson
 
 namespace OAI
 

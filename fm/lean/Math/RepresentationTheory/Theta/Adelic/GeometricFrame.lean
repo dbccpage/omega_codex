@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.BallGeometryData
+import RepresentationTheory.Theta.Adelic.BallGeometryData
 
 /-! # Geometric Frame -/
 

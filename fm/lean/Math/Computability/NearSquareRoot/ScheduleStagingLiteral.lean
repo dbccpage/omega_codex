@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleStagingReject
-import computability.near_square_root.ScheduleGeneratorSyntaxDigitLiteral
+import Computability.NearSquareRoot.ScheduleStagingReject
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxDigitLiteral
 
 /-! # Applying the common fenced controller to the effective literal digit family -/
 

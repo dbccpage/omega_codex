@@ -1,6 +1,6 @@
-import hierarchy.DescentGoodBase
-import hierarchy.DescentRotorHost
-import hierarchy.DescentRotorROM
+import Hierarchy.DescentGoodBase
+import Hierarchy.DescentRotorHost
+import Hierarchy.DescentRotorROM
 
 namespace OAI
 /-! # Retaining the fixed permutation-menu selector at every active rotor layer -/

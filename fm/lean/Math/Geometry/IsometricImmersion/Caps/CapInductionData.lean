@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.caps.NestedCapRectangles
-import geometry.isometric_immersion.caps.AllOrderPhysicalCap
+import Geometry.IsometricImmersion.Caps.NestedCapRectangles
+import Geometry.IsometricImmersion.Caps.AllOrderPhysicalCap
 
 namespace OAI
 

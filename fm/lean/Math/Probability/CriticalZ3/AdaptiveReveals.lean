@@ -1,4 +1,4 @@
-import probability.critical_z3.Coarse
+import Probability.CriticalZ3.Coarse
 
 namespace OAI
 

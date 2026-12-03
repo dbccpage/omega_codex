@@ -1,6 +1,6 @@
-import probability.sle.mass.RadonProcessUniqueness
-import probability.sle.mass.RationalTraceMassLocalVariation
-import probability.sle.mass.LocallyFiniteMeasureSubtract
+import Probability.SLE.Mass.RadonProcessUniqueness
+import Probability.SLE.Mass.RationalTraceMassLocalVariation
+import Probability.SLE.Mass.LocallyFiniteMeasureSubtract
 
 namespace OAI
 

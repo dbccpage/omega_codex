@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.JointBooleanGoodWeight
+import Combinatorics.Progressions.Estimates.JointBooleanGoodWeight
 
 namespace OAI
 

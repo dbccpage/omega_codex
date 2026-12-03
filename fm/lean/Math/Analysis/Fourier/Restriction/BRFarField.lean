@@ -1,6 +1,6 @@
-import analysis.fourier.restriction.TwoRadiusNorm
-import analysis.fourier.restriction.RateAlgebra
-import analysis.fourier.bochner_riesz.CompactInput
+import Analysis.Fourier.Restriction.TwoRadiusNorm
+import Analysis.Fourier.Restriction.RateAlgebra
+import Analysis.Fourier.BochnerRiesz.CompactInput
 
 open OAI.Analysis.Fourier.Wave
 

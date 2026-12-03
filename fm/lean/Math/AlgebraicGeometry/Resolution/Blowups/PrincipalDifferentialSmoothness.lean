@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.relative.DifferentialBlowup
-import algebraic_geometry.resolution.blowups.DifferentialHypersurfaceNeighborhood
-import algebraic_geometry.resolution.blowups.LocalizedCenterSmoothness
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialBlowup
+import AlgebraicGeometry.Resolution.Blowups.DifferentialHypersurfaceNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.LocalizedCenterSmoothness
 
 /-! # Principal Differential Smoothness -/
 

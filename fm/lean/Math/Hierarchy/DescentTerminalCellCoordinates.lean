@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalCohortSize
-import hierarchy.DescentSIMDEncodedPin
-import hierarchy.ProtocolRAMScan
+import Hierarchy.DescentTerminalCohortSize
+import Hierarchy.DescentSIMDEncodedPin
+import Hierarchy.ProtocolRAMScan
 
 namespace OAI
 /-! # Reading fields of a terminal row from the measured block and family banks -/

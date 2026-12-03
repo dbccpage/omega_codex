@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.ControlledFiniteChains
-import group_theory.polycyclic_recognition.finiteness.CoarseGroupRingCohomology
+import GroupTheory.PolycyclicRecognition.Analysis.ControlledFiniteChains
+import GroupTheory.PolycyclicRecognition.Finiteness.CoarseGroupRingCohomology
 
 namespace OAI
 

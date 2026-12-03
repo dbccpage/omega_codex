@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.sobolev.VoltageJetCompletion
-import analysis.conductivity.variational.CompactBridge
-import analysis.conductivity.variational.WholeBallJet
+import Analysis.Conductivity.Sobolev.VoltageJetCompletion
+import Analysis.Conductivity.Variational.CompactBridge
+import Analysis.Conductivity.Variational.WholeBallJet
 
 namespace OAI
 

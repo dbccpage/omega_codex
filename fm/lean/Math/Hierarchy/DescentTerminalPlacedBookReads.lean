@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalScalarLiterals
-import hierarchy.DescentTerminalHeaderScatter
+import Hierarchy.DescentTerminalScalarLiterals
+import Hierarchy.DescentTerminalHeaderScatter
 
 namespace OAI
 /-! # All four concrete scalar table receipts in the routed terminal RAM image -/

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.StageAverage
+import Analysis.Commutator.StageAverage
 
 namespace OAI
 

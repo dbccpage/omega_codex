@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.InitialCones
-import combinatorics.edit_approximation.geometry.Grid
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.InitialCones
+import Combinatorics.EditApproximation.Geometry.Grid
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

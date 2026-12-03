@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.lattices.RealActionIntegerLattice
+import GroupTheory.PolycyclicRecognition.Lattices.RealActionIntegerLattice
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.picard.theta_construction.PeriodModel
-import algebraic_geometry.picard.theta_construction.PolarizationFactor
-import representation_theory.theta.geometric.AntiholomorphicPotential
-import algebraic_geometry.divisor_class.chern.manifold.DolbeaultComparison
-import algebraic_geometry.divisor_class.chern.SmoothScalarForm
+import AlgebraicGeometry.Picard.ThetaConstruction.PeriodModel
+import AlgebraicGeometry.Picard.ThetaConstruction.PolarizationFactor
+import RepresentationTheory.Theta.Geometric.AntiholomorphicPotential
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.DolbeaultComparison
+import AlgebraicGeometry.DivisorClass.Chern.SmoothScalarForm
 
 /-! # Period Lift Displacements -/
 

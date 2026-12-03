@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.LargeNonNormalValues
-import number_theory.totient_asymptotic.SmallPrimeValueCount
+import NumberTheory.TotientAsymptotic.LargeNonNormalValues
+import NumberTheory.TotientAsymptotic.SmallPrimeValueCount
 
 namespace OAI
 

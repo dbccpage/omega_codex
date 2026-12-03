@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.SourceCost
+import NumberTheory.DirichletL.Reflection.SourceCost
 
 namespace OAI
 

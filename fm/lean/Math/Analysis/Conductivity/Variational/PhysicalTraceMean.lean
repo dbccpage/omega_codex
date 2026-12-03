@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.PhysicalRealTrace
+import Analysis.Conductivity.Variational.PhysicalRealTrace
 
 namespace OAI
 

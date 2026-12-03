@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.Amplitude
-import analysis.fourier.wave.AngularTransform
+import Analysis.Fourier.Restriction.Amplitude
+import Analysis.Fourier.Wave.AngularTransform
 
 open OAI.Analysis.Fourier.Wave
 

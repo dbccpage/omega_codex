@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.Evaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.Evaluation
 
 /-! # Fractions -/
 

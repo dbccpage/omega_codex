@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SmoothCurveImage
-import analysis.circle_domains.modulus.HausdorffPayment
+import Analysis.CircleDomains.Sobolev.SmoothCurveImage
+import Analysis.CircleDomains.Modulus.HausdorffPayment
 
 namespace OAI
 

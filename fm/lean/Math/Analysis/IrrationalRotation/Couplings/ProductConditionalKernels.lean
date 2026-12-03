@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.product.IndependentKernelProduct
-import analysis.irrational_rotation.couplings.OneCoordinateConditional
-import analysis.irrational_rotation.couplings.ProductCoupling
+import Analysis.IrrationalRotation.Product.IndependentKernelProduct
+import Analysis.IrrationalRotation.Couplings.OneCoordinateConditional
+import Analysis.IrrationalRotation.Couplings.ProductCoupling
 
 namespace OAI
 

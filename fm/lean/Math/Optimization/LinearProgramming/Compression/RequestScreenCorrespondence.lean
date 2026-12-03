@@ -1,7 +1,7 @@
 import Mathlib.Data.List.FinRange
 import Mathlib.Data.List.OfFn
-import optimization.linear_programming.compression.RequestScreenData
-import optimization.linear_programming.compression.RequestBasis
+import Optimization.LinearProgramming.Compression.RequestScreenData
+import Optimization.LinearProgramming.Compression.RequestBasis
 
 /-! The native flag scan selects the same first lattice row as the mathematical request. -/
 namespace OAI

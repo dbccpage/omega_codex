@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.positive_twist.CechLinearFactors
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered.CoefficientCechDifferentialValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PositiveTwist.CechLinearFactors
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ordered.CoefficientCechDifferentialValues
 
 /-! # Cech Differential Values -/
 

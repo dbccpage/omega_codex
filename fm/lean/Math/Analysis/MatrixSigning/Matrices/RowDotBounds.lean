@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.machines.FixedDotBounds
-import analysis.matrix_signing.matrices.RowDotMachine
+import Analysis.MatrixSigning.Machines.FixedDotBounds
+import Analysis.MatrixSigning.Matrices.RowDotMachine
 
 namespace OAI
 

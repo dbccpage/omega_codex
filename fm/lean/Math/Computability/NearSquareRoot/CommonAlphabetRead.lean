@@ -1,4 +1,4 @@
-import computability.near_square_root.CommonAlphabetSweep
+import Computability.NearSquareRoot.CommonAlphabetSweep
 
 /-! # Reading a fixed-width code block
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyRAMStage
+import Computability.BorderVNP.DiagonalTallyRAMStage
 
 /-!
 # Returning from the tally validator forces the claimed row

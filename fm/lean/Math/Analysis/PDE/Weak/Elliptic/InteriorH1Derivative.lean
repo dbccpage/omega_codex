@@ -1,6 +1,6 @@
-import analysis.pde.weak.elliptic.InteriorH2
-import analysis.pde.weak.elliptic.H1CutoffDerivative
-import analysis.pde.weak.elliptic.SmoothGradient
+import Analysis.PDE.Weak.Elliptic.InteriorH2
+import Analysis.PDE.Weak.Elliptic.H1CutoffDerivative
+import Analysis.PDE.Weak.Elliptic.SmoothGradient
 
 noncomputable section
 open Set _root_.MeasureTheory Filter InnerProductSpace

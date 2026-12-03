@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedOrdinaryTicketAdmission
-import hierarchy.DescentNamedSignedDate
+import Hierarchy.DescentNamedOrdinaryTicketAdmission
+import Hierarchy.DescentNamedSignedDate
 
 namespace OAI
 /-! The actual ordinary ticket's resource certificate on a cut of the named epoch. -/

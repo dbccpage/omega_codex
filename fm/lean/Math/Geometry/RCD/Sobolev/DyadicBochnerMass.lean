@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.PositiveBilinearMeasure
+import Geometry.RCD.Coordinates.PositiveBilinearMeasure
 
 namespace OAI
 

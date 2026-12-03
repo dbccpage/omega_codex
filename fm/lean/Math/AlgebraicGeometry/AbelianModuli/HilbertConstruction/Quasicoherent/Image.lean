@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.TargetQuasicoherentImage
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.QuasicoherenceLocality
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.RestrictionPushforward
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.TargetQuasicoherentImage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.QuasicoherenceLocality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.RestrictionPushforward
 
 /-! # Image -/
 

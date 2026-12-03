@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.CountableEnhancedFiberImages
-import algebraic_geometry.pel_moduli.cm_points.Enhancement
+import AlgebraicGeometry.PELModuli.CMPoints.CountableEnhancedFiberImages
+import AlgebraicGeometry.PELModuli.CMPoints.Enhancement
 
 /-! # Countable Group Fibers -/
 

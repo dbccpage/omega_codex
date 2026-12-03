@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTAdditiveWindows
+import NumberTheory.TwoPoint.ShortIntervals.MRTAdditiveWindows
 
 namespace OAI
 

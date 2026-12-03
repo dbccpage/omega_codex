@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.HubbardBottomBounds
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedHubbardForm
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.HubbardBottomBounds
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedHubbardForm
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.simplicial.LabelRegion
+import Geometry.Borsuk.Simplicial.LabelRegion
 
 namespace OAI
 

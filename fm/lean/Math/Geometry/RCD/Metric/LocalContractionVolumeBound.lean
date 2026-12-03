@@ -1,5 +1,5 @@
-import geometry.rcd.metric.BallMassFubini
-import geometry.rcd.metric.MetricLimitLocalContraction
+import Geometry.RCD.Metric.BallMassFubini
+import Geometry.RCD.Metric.MetricLimitLocalContraction
 
 namespace OAI
 

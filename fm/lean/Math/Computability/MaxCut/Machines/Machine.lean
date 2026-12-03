@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.machines.Runtime
-import computability.max_cut.encoding.Serialization
+import Computability.MaxCut.Machines.Runtime
+import Computability.MaxCut.Encoding.Serialization
 
 namespace OAI
 

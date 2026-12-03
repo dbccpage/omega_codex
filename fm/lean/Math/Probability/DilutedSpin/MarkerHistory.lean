@@ -1,4 +1,4 @@
-import probability.diluted_spin.FullRegularSelection
+import Probability.DilutedSpin.FullRegularSelection
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.linear_groups.ArchimedeanDetection
-import probability.critical_percolation.linear_groups.PadicDetection
+import Probability.CriticalPercolation.LinearGroups.ArchimedeanDetection
+import Probability.CriticalPercolation.LinearGroups.PadicDetection
 
 namespace OAI
 

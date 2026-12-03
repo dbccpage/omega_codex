@@ -1,7 +1,7 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_geometry.cycle_class.geometric.BarycentricSimplex
-import algebraic_geometry.cycle_class.geometric.LocalHomology
-import algebraic_topology.cohomology.singular.ContinuousFormulas
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicGeometry.CycleClass.Geometric.BarycentricSimplex
+import AlgebraicGeometry.CycleClass.Geometric.LocalHomology
+import AlgebraicTopology.Cohomology.Singular.ContinuousFormulas
 import Mathlib.GroupTheory.Perm.Sign
 
 /-! # Subdivision Signs -/

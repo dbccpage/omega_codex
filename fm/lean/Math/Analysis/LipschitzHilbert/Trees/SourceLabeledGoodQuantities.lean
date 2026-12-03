@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledMainTail
-import analysis.lipschitz_hilbert.trees.SourceLabeledErrorPhysicalTail
+import Analysis.LipschitzHilbert.Trees.SourceLabeledMainTail
+import Analysis.LipschitzHilbert.Trees.SourceLabeledErrorPhysicalTail
 
 namespace OAI
 

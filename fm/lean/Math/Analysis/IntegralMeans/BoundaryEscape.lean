@@ -1,4 +1,4 @@
-import analysis.integral_means.TraceIdentity
+import Analysis.IntegralMeans.TraceIdentity
 
 namespace OAI
 

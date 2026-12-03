@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.SecondIdealBlockBound
-import number_theory.dirichlet_l.moments.SecondMaskedWindow
-import number_theory.dirichlet_l.moments.SecondRadicalColumns
-import number_theory.dirichlet_l.moments.SecondWindowBudget
+import NumberTheory.DirichletL.Moments.SecondIdealBlockBound
+import NumberTheory.DirichletL.Moments.SecondMaskedWindow
+import NumberTheory.DirichletL.Moments.SecondRadicalColumns
+import NumberTheory.DirichletL.Moments.SecondWindowBudget
 
 namespace OAI
 

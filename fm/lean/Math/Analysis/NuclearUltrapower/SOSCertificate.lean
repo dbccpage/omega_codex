@@ -1,5 +1,5 @@
-import analysis.nuclear_ultrapower.SOSSemantics
-import analysis.nuclear_ultrapower.IntegerMatrices
+import Analysis.NuclearUltrapower.SOSSemantics
+import Analysis.NuclearUltrapower.IntegerMatrices
 
 namespace OAI
 

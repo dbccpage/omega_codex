@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.ChartPointLift
-import mathematical_physics.boltzmann.branching.RedundantPlaneIntegral
-import mathematical_physics.boltzmann.compactness.NormalizedKernelAction
-import mathematical_physics.boltzmann.jets.ThermalPointBounds
+import MathematicalPhysics.Boltzmann.Branching.ChartPointLift
+import MathematicalPhysics.Boltzmann.Branching.RedundantPlaneIntegral
+import MathematicalPhysics.Boltzmann.Compactness.NormalizedKernelAction
+import MathematicalPhysics.Boltzmann.Jets.ThermalPointBounds
 
 namespace OAI
 

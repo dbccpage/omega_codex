@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.SkolemOperations
+import Computability.DegreeRigidity.SetModels.SkolemOperations
 
 namespace OAI
 

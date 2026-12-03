@@ -1,6 +1,6 @@
-import set_theory.partition_principle.forcing.GroundActionFilterImages
-import set_theory.partition_principle.forcing.GroundActionPostcomposition
-import set_theory.partition_principle.forcing.TaskTransportCodes
+import SetTheory.PartitionPrinciple.Forcing.GroundActionFilterImages
+import SetTheory.PartitionPrinciple.Forcing.GroundActionPostcomposition
+import SetTheory.PartitionPrinciple.Forcing.TaskTransportCodes
 
 namespace OAI
 

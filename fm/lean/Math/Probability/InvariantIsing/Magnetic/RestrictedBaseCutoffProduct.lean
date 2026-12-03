@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.RestrictedBaseCutoffLaw
-import probability.invariant_ising.magnetic.RestrictedRotationProbability
-import probability.invariant_ising.magnetic.RestrictedOriginalCutoff
+import Probability.InvariantIsing.Magnetic.RestrictedBaseCutoffLaw
+import Probability.InvariantIsing.Magnetic.RestrictedRotationProbability
+import Probability.InvariantIsing.Magnetic.RestrictedOriginalCutoff
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.ising.SpinCorrelation
-import probability.ising.Marginals
+import Probability.Ising.SpinCorrelation
+import Probability.Ising.Marginals
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamGuard
-import computability.vpvnp.StructuredStackClock
+import Computability.BorderVNP.TeamGuard
+import Computability.VPVNP.StructuredStackClock
 import Mathlib.Tactic.DeriveFintype
 
 /-! # Elementary private instructions for the cell validator

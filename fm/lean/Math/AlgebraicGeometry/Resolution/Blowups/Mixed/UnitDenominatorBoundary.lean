@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.UnitDenominatorBoundaryModel
-import algebraic_geometry.resolution.blowups.mixed_boundary.Equations
+import AlgebraicGeometry.Resolution.Blowups.UnitDenominatorBoundaryModel
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.Equations
 
 /-! # Unit Denominator Boundary -/
 

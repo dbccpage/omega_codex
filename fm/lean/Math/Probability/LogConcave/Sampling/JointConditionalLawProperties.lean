@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.sampling.MaterialScalar
+import Probability.LogConcave.Sampling.MaterialScalar
 
 namespace OAI
 

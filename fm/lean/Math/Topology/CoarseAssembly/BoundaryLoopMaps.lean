@@ -1,12 +1,12 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.BoundaryComponents
-import topology.coarse_assembly.HexagonSides
-import topology.coarse_assembly.RipsMapCalculus
-import topology.coarse_assembly.FamilyFilling
-import topology.coarse_assembly.FiberedPersistence
-import topology.coarse_assembly.KazhdanInput
-import topology.coarse_assembly.ConcretePersistence
-import topology.coarse_assembly.RipsRealClass
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.BoundaryComponents
+import Topology.CoarseAssembly.HexagonSides
+import Topology.CoarseAssembly.RipsMapCalculus
+import Topology.CoarseAssembly.FamilyFilling
+import Topology.CoarseAssembly.FiberedPersistence
+import Topology.CoarseAssembly.KazhdanInput
+import Topology.CoarseAssembly.ConcretePersistence
+import Topology.CoarseAssembly.RipsRealClass
 
 namespace OAI
 

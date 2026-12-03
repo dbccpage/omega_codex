@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalSheetRoom
-import hierarchy.DescentNamedResetDateInputs
-import hierarchy.DescentResetPeerCorrectionRoom
+import Hierarchy.DescentPhysicalSheetRoom
+import Hierarchy.DescentNamedResetDateInputs
+import Hierarchy.DescentResetPeerCorrectionRoom
 
 namespace OAI
 /-! # Space for the named reset candidate and ranking phases -/

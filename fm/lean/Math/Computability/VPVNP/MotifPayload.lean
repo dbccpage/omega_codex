@@ -1,4 +1,4 @@
-import computability.vpvnp.MotifLocalSelectors
+import Computability.VPVNP.MotifLocalSelectors
 import Mathlib.Algebra.BigOperators.Fin
 
 /-!

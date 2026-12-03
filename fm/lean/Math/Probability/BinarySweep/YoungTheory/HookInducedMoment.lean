@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.young_theory.CutBranching
-import probability.binary_sweep.young_theory.CoindFibers
+import Probability.BinarySweep.YoungTheory.CutBranching
+import Probability.BinarySweep.YoungTheory.CoindFibers
 
 namespace OAI
 

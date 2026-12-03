@@ -1,6 +1,6 @@
 import Mathlib.FieldTheory.Minpoly.IsIntegrallyClosed
 import Mathlib.RingTheory.Polynomial.Resultant.Basic
-import number_theory.siegel_zeros.structure.GaussFixedField
+import NumberTheory.SiegelZeros.Structure.GaussFixedField
 
 namespace OAI
 

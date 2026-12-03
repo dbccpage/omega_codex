@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorCurrentGraph
+import Computability.VPVNP.CompressorCurrentGraph
 
 /-! # Retaining the original cursor frame at all selected boundaries -/
 

@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.BallGeometryData
+import RepresentationTheory.Theta.Adelic.BallGeometryData
 import Mathlib.Analysis.Convex.Contractible
 import Mathlib.Analysis.Complex.BranchLogRoot
 import Mathlib.Analysis.Calculus.FDeriv.OfCompLeft

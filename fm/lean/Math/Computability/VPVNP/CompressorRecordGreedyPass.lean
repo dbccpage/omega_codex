@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordGreedyDirectory
+import Computability.VPVNP.CompressorRecordGreedyDirectory
 
 /-!
 # Preparing and reading the current compressor level

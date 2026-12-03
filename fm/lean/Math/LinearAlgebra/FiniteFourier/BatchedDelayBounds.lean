@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.BatchedRepetition
+import LinearAlgebra.FiniteFourier.BatchedRepetition
 
 /-! # A single choice of delay length and error fractions for every batch size -/
 

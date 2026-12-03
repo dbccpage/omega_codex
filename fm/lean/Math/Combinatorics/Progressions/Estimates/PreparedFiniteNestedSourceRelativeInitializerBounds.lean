@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.PreparedBadProductInputBudget
-import combinatorics.progressions.estimates.PreparedRelativeEndpointSourceBounds
+import Combinatorics.Progressions.Dynamics.PreparedBadProductInputBudget
+import Combinatorics.Progressions.Estimates.PreparedRelativeEndpointSourceBounds
 
 namespace OAI
 

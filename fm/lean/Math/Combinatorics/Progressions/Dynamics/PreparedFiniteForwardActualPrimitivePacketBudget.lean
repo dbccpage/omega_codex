@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.PreparedRelativeEndpointForecastBudget
+import Combinatorics.Progressions.Sampling.PreparedRelativeEndpointForecastBudget
 
 namespace OAI
 

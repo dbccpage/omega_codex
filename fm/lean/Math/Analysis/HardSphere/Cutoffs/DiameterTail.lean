@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.cutoffs.CubicMoment
+import Analysis.HardSphere.Cutoffs.CubicMoment
 
 namespace OAI
 

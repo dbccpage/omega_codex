@@ -1,5 +1,5 @@
-import three_flat.ram.TickMachineMounted
-import three_flat.ram.TickAdmittedTransfer
+import ThreeFlat.RAM.TickMachineMounted
+import ThreeFlat.RAM.TickAdmittedTransfer
 
 namespace OAI
 /-! # One physical tick from mounted input through native admission and contraction -/

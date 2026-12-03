@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.currents.PlaneTest
-import geometry.taming_compatibility.differential_forms.PlaneConvolution
+import Geometry.TamingCompatibility.Currents.PlaneTest
+import Geometry.TamingCompatibility.DifferentialForms.PlaneConvolution
 
 namespace OAI
 

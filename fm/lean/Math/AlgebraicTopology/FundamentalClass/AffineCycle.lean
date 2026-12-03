@@ -1,6 +1,6 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_topology.fundamental_class.AffineOrientation
-import algebraic_topology.fundamental_class.SimplexCycles
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicTopology.FundamentalClass.AffineOrientation
+import AlgebraicTopology.FundamentalClass.SimplexCycles
 
 /-! # Affine Cycle -/
 

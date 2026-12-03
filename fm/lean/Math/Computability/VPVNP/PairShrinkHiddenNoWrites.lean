@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkHiddenGuess
-import computability.vpvnp.PairShrinkHiddenSetupNoWrites
-import computability.vpvnp.CompressorFlowFootprint
+import Computability.VPVNP.PairShrinkHiddenGuess
+import Computability.VPVNP.PairShrinkHiddenSetupNoWrites
+import Computability.VPVNP.CompressorFlowFootprint
 
 /-!
 # External memory through a shrinking hidden-field scan

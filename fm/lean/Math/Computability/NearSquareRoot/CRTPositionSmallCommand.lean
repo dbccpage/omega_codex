@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledReserveCutoff
-import computability.near_square_root.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.CRTControlledReserveCutoff
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
 
 /-! # One named position-routing fallback for every cutoff -/
 

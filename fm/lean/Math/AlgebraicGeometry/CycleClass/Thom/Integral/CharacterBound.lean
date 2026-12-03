@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.IntegralClosure.IsIntegral.Basic
-import algebraic_geometry.cycle_class.thom.affine.CharacterClosed
+import AlgebraicGeometry.CycleClass.Thom.Affine.CharacterClosed
 import Mathlib.Analysis.Polynomial.CauchyBound
 import Mathlib.Topology.Order.Compact
 import Mathlib.Topology.Order.Lattice

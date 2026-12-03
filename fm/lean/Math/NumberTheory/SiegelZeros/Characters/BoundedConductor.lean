@@ -1,5 +1,5 @@
-import number_theory.siegel_zeros.estimates.ContrarySequence
-import number_theory.siegel_zeros.local_algebra.LocalGap
+import NumberTheory.SiegelZeros.Estimates.ContrarySequence
+import NumberTheory.SiegelZeros.LocalAlgebra.LocalGap
 
 namespace OAI
 

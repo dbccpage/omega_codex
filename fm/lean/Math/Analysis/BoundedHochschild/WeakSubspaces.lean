@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.bounded_hochschild.SeparablePrimitives
+import Analysis.BoundedHochschild.SeparablePrimitives
 
 namespace OAI
 

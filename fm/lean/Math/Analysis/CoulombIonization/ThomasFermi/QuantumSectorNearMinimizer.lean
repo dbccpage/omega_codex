@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.ionization.IntegratedStability
-import analysis.coulomb_ionization.fermionic.MultiplierError
-import analysis.coulomb_ionization.variational.SpinJoinEquiv
+import Analysis.CoulombIonization.Ionization.IntegratedStability
+import Analysis.CoulombIonization.Fermionic.MultiplierError
+import Analysis.CoulombIonization.Variational.SpinJoinEquiv
 
 namespace OAI
 

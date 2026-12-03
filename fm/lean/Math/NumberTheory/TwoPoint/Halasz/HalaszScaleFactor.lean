@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszClassicalStep
+import NumberTheory.TwoPoint.Halasz.HalaszClassicalStep
 
 namespace OAI
 

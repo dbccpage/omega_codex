@@ -1,8 +1,8 @@
-import category_theory.thomason.gray.DirectedGlobeFaces
-import category_theory.thomason.gray.PosetPrismEndpoints
-import category_theory.thomason.gray.SimplexCylinderGeneration
-import category_theory.thomason.simplicial.LoopDimensionShift
-import category_theory.thomason.simplicial.SimplicialSpanFactorization
+import CategoryTheory.Thomason.Gray.DirectedGlobeFaces
+import CategoryTheory.Thomason.Gray.PosetPrismEndpoints
+import CategoryTheory.Thomason.Gray.SimplexCylinderGeneration
+import CategoryTheory.Thomason.Simplicial.LoopDimensionShift
+import CategoryTheory.Thomason.Simplicial.SimplicialSpanFactorization
 import Mathlib.AlgebraicTopology.SimplicialSet.SubcomplexColimits
 
 namespace OAI

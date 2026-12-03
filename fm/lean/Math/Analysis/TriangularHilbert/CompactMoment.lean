@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.ContinuumMesh
+import Analysis.TriangularHilbert.ContinuumMesh
 
 namespace OAI
 

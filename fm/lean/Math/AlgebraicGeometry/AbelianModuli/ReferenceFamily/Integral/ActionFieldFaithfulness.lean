@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral.ActionScheme
-import algebraic_geometry.abelian_moduli.hilbert_construction.CompositeFieldHomFaithfulness
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.ActionScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CompositeFieldHomFaithfulness
 
 /-! # Action Field Faithfulness -/
 

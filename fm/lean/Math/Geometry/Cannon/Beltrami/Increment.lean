@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.beltrami.Mollifier
+import Geometry.Cannon.Beltrami.Mollifier
 
 namespace OAI
 

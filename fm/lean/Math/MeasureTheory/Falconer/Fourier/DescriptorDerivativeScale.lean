@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.GlobalDescriptorBounds
-import measure_theory.falconer.measures.MaskProductBudget
-import measure_theory.falconer.recursion.FrostmanProfiles
+import MeasureTheory.Falconer.Estimates.GlobalDescriptorBounds
+import MeasureTheory.Falconer.Measures.MaskProductBudget
+import MeasureTheory.Falconer.Recursion.FrostmanProfiles
 
 namespace OAI
 

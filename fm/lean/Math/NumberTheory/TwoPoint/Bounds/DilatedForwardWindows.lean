@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.DilatedMRTScale
+import NumberTheory.TwoPoint.Bounds.DilatedMRTScale
 
 namespace OAI
 

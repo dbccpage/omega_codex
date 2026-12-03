@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.ConditionalMixing
+import Dynamics.ConditionalShuffle.ConditionalMixing
 
 namespace OAI
 

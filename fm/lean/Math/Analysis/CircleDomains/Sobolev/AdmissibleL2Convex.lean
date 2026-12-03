@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.MeasureFamilyDominatedLimit
+import Analysis.CircleDomains.Probability.MeasureFamilyDominatedLimit
 import Mathlib.Analysis.Convex.Basic
 
 namespace OAI

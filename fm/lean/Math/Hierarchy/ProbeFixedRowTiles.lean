@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedRowPages
-import hierarchy.ProbePurchasedOccurrence
-import hierarchy.ProbeFixedStripCounts
+import Hierarchy.ProbeFixedRowPages
+import Hierarchy.ProbePurchasedOccurrence
+import Hierarchy.ProbeFixedStripCounts
 
 namespace OAI
 /-! # The guard, audit and commit read the same signed stock slots on the recorded DFS tiles -/

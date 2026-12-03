@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryCapturePathRead
-import hierarchy.DescentDatedTicketRank
+import Hierarchy.DescentOrdinaryCapturePathRead
+import Hierarchy.DescentDatedTicketRank
 
 namespace OAI
 /-! # True left and right physical owner paths at every raw ordinary occurrence -/

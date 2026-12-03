@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.MainParameters
-import mathematical_physics.boltzmann.approximation.CapUniformFiniteHorizon
-import mathematical_physics.boltzmann.compactness.StrongCompactPairTests
-import mathematical_physics.boltzmann.compactness.ContinuationAdmissibility
+import MathematicalPhysics.Boltzmann.Branching.MainParameters
+import MathematicalPhysics.Boltzmann.Approximation.CapUniformFiniteHorizon
+import MathematicalPhysics.Boltzmann.Compactness.StrongCompactPairTests
+import MathematicalPhysics.Boltzmann.Compactness.ContinuationAdmissibility
 
 namespace OAI
 

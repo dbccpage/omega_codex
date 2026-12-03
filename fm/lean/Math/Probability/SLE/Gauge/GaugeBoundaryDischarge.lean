@@ -1,5 +1,5 @@
-import probability.sle.gauge.GaugeConformalReduction
-import probability.sle.geometry.ActualFiniteBoundaryExtension
+import Probability.SLE.Gauge.GaugeConformalReduction
+import Probability.SLE.Geometry.ActualFiniteBoundaryExtension
 
 namespace OAI
 

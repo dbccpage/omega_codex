@@ -1,4 +1,4 @@
-import computability.border_vnp.CellEmitAddress
+import Computability.BorderVNP.CellEmitAddress
 
 /-! # Physically printing sparse statement constructors -/
 

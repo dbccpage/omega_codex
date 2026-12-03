@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.EmbeddedGroupOpenness
-import number_theory.quaternion.arithmetic.RegularMatrixEmbedding
-import number_theory.quaternion.arithmetic.MatrixScalarRestriction
+import NumberTheory.Quaternion.Arithmetic.EmbeddedGroupOpenness
+import NumberTheory.Quaternion.Arithmetic.RegularMatrixEmbedding
+import NumberTheory.Quaternion.Arithmetic.MatrixScalarRestriction
 
 /-! # Represented Group Openness -/
 

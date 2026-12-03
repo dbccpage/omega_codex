@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed.ScalarGroupOperations
-import algebraic_geometry.pel_moduli.integral_model.prescribed.ZeroDescent
-import algebraic_geometry.pel_moduli.integral_model.prescribed.InverseDescent
-import algebraic_geometry.pel_moduli.integral_model.prescribed.MultiplicationDescent
-import algebraic_geometry.pel_moduli.integral_model.cartesian.GroupPair
+import AlgebraicGeometry.PELModuli.IntegralModel.Prescribed.ScalarGroupOperations
+import AlgebraicGeometry.PELModuli.IntegralModel.Prescribed.ZeroDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Prescribed.InverseDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Prescribed.MultiplicationDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Cartesian.GroupPair
 
 /-! # Group Descent -/
 

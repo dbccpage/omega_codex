@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.CurveNormalFrame
+import Geometry.SurfaceImmersion.Geometry.CurveNormalFrame
 
 namespace OAI
 

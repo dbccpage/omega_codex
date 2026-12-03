@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.geometry.CurveContactSum
-import number_theory.pi_exponent.jets.DVRBranchJet
-import number_theory.pi_exponent.jets.OrdinaryDVRBranchJet
-import number_theory.pi_exponent.polynomials.WeightedPolynomialPole
+import NumberTheory.PiExponent.Geometry.CurveContactSum
+import NumberTheory.PiExponent.Jets.DVRBranchJet
+import NumberTheory.PiExponent.Jets.OrdinaryDVRBranchJet
+import NumberTheory.PiExponent.Polynomials.WeightedPolynomialPole
 
 namespace OAI
 

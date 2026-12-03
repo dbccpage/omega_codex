@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.layers.LayerBallEmbedding
+import Geometry.BallPacking.Layers.LayerBallEmbedding
 
 namespace OAI
 

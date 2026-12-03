@@ -1,5 +1,5 @@
-import analysis.pureness.states.FiniteFamilyBaseCarrier
-import analysis.pureness.quasitrace.QuasitraceNormalization
+import Analysis.Pureness.States.FiniteFamilyBaseCarrier
+import Analysis.Pureness.Quasitrace.QuasitraceNormalization
 
 namespace OAI
 noncomputable section

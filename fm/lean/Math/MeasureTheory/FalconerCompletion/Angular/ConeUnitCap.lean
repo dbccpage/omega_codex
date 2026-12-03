@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.fourier.FourierPolynomialSmoothing
+import MeasureTheory.FalconerCompletion.Fourier.FourierPolynomialSmoothing
 
 namespace OAI
 

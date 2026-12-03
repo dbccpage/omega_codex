@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.nearby_lagrangian.NearIdentity
+import Geometry.NearbyLagrangian.NearIdentity
 
 namespace OAI
 

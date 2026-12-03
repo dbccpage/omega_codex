@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finite_tensor.AdicSystems
+import Algebra.FiniteTensor.AdicSystems
 
 namespace OAI
 

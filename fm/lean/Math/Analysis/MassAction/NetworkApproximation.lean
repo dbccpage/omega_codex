@@ -1,5 +1,5 @@
-import analysis.mass_action.NetworkBarrier
-import analysis.mass_action.FixedMinimum
+import Analysis.MassAction.NetworkBarrier
+import Analysis.MassAction.FixedMinimum
 
 namespace OAI
 

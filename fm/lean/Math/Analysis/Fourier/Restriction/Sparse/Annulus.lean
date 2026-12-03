@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.sparse.Reconstruction
-import analysis.fourier.restriction.ThinLocal
+import Analysis.Fourier.Restriction.Sparse.Reconstruction
+import Analysis.Fourier.Restriction.ThinLocal
 
 open OAI.Analysis.Fourier.Wave
 

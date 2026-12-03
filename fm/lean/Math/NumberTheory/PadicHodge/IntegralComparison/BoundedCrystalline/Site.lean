@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.incoming.Subsite
-import number_theory.padic_hodge.integral_comparison.crystalline.ExactRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Incoming.Subsite
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.ExactRestriction
 
 /-! # Site -/
 

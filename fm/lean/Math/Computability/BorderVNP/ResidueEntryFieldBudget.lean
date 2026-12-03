@@ -1,4 +1,4 @@
-import computability.border_vnp.ResidueEntryFieldGuess
+import Computability.BorderVNP.ResidueEntryFieldGuess
 
 /-! # Bit budget of residue-field arithmetic
 

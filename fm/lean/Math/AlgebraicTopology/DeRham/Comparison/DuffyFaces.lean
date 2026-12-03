@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.DuffyCoordinates
-import algebraic_topology.de_rham.comparison.CubicalSupport
+import AlgebraicTopology.DeRham.Comparison.DuffyCoordinates
+import AlgebraicTopology.DeRham.Comparison.CubicalSupport
 import Mathlib.Tactic.FinCases
 
 /-! # Duffy Faces -/

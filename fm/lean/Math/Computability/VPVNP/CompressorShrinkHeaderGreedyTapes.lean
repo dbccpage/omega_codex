@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorBlockHeaderRun
-import computability.vpvnp.CompressorSourceGroups
-import computability.vpvnp.CompressorRecordsShrinkGreedy
+import Computability.VPVNP.CompressorBlockHeaderRun
+import Computability.VPVNP.CompressorSourceGroups
+import Computability.VPVNP.CompressorRecordsShrinkGreedy
 
 /-!
 # Branch tapes in the shrinking header and greedy visits

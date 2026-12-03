@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.GlobalArithmeticGenericProgram
-import computability.degree_rigidity.cohen_forcing.InternalCohenRequirements
+import Computability.DegreeRigidity.Representation.GlobalArithmeticGenericProgram
+import Computability.DegreeRigidity.CohenForcing.InternalCohenRequirements
 
 namespace OAI
 

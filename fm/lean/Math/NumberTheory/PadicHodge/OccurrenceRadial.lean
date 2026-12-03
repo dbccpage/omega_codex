@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.ThetaRadial
-import representation_theory.hecke.OccurrenceRadial
+import NumberTheory.PadicHodge.ThetaRadial
+import RepresentationTheory.Hecke.OccurrenceRadial
 
 /-! # Occurrence Radial -/
 

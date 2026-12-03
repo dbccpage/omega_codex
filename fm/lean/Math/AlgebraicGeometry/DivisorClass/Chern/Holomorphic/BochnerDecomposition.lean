@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.BaseCurvatureAction
-import algebraic_geometry.divisor_class.chern.holomorphic.RoughLaplacian
+import AlgebraicGeometry.DivisorClass.Chern.BaseCurvatureAction
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.RoughLaplacian
 
 /-! # Bochner Decomposition -/
 

@@ -5,8 +5,8 @@ Authors: AINTLIB ModularCurves project
 This file has been modified.
 -/
 import Mathlib.RingTheory.Noetherian.Basic
-import algebraic_geometry.sheaf_cohomology.projective.CechSupportContraction
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseCech
+import AlgebraicGeometry.SheafCohomology.Projective.CechSupportContraction
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseCech
 
 /-! # Ordered Cech Support Contraction -/
 

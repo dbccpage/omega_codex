@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarPathCenters
-import measure_theory.falconer.estimates.ScalarInitialDyadic
+import MeasureTheory.Falconer.Estimates.ScalarPathCenters
+import MeasureTheory.Falconer.Estimates.ScalarInitialDyadic
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszLogConvolution
+import NumberTheory.TwoPoint.Halasz.HalaszLogConvolution
 
 namespace OAI
 

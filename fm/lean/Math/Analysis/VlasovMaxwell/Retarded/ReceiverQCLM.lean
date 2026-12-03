@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.maxwell.ElectricBoundaryField
-import analysis.vlasov_maxwell.flow.PhaseTimePullback
+import Analysis.VlasovMaxwell.Maxwell.ElectricBoundaryField
+import Analysis.VlasovMaxwell.Flow.PhaseTimePullback
 
 namespace OAI
 

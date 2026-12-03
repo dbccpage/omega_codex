@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.CriticalManifoldSobolev
-import geometry.taming_compatibility.differential_forms.CriticalHolder
+import Geometry.TamingCompatibility.Elliptic.CriticalManifoldSobolev
+import Geometry.TamingCompatibility.DifferentialForms.CriticalHolder
 
 namespace OAI
 

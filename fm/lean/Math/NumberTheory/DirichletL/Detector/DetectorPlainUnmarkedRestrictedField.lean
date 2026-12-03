@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.DetectorPlainUnmarkedField
+import NumberTheory.DirichletL.Detector.DetectorPlainUnmarkedField
 
 namespace OAI
 

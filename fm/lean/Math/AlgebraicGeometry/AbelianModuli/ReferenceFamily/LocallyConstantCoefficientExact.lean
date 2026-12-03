@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.IntegerSingularSheafComparison
-import algebraic_geometry.divisor_class.chern.abelian.SheafLocalExact
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntegerSingularSheafComparison
+import AlgebraicGeometry.DivisorClass.Chern.Abelian.SheafLocalExact
 
 /-! # Locally Constant Coefficient Exact -/
 

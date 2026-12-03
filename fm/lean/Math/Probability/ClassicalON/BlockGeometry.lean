@@ -1,4 +1,4 @@
-import probability.classical_on.OrthogonalAverage
+import Probability.ClassicalON.OrthogonalAverage
 
 namespace OAI
 

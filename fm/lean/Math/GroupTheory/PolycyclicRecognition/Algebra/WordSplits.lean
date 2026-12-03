@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.RationalWordEvaluation
+import GroupTheory.PolycyclicRecognition.Algebra.RationalWordEvaluation
 import Mathlib.Data.List.TakeDrop
 
 namespace OAI

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.rooted.RootedHistoryStep
+import Combinatorics.ContingencyTables.Rooted.RootedHistoryStep
 
 namespace OAI
 

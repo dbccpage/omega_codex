@@ -1,7 +1,7 @@
-import algebraic_geometry.plane_curves.GaussianBounds
-import algebraic_geometry.plane_curves.NormalizedExponents
-import algebraic_geometry.plane_curves.QuotientSections
-import algebraic_geometry.plane_curves.ThetaProducts
+import AlgebraicGeometry.PlaneCurves.GaussianBounds
+import AlgebraicGeometry.PlaneCurves.NormalizedExponents
+import AlgebraicGeometry.PlaneCurves.QuotientSections
+import AlgebraicGeometry.PlaneCurves.ThetaProducts
 
 namespace OAI
 

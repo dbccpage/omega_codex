@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.coarse.CoarseIndexedRootCost
-import combinatorics.edit_approximation.coarse.CoarseWeightSimulation
+import Combinatorics.EditApproximation.Coarse.CoarseIndexedRootCost
+import Combinatorics.EditApproximation.Coarse.CoarseWeightSimulation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.markov_type.MarkedChains
+import Analysis.MarkovType.MarkedChains
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Analysis.Normed.Module.Basic
 import Mathlib.Tactic.NormNum

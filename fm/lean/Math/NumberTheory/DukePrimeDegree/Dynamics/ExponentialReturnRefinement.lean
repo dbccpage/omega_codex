@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.FiniteTransverseCode
-import number_theory.duke_prime_degree.entropy.RefinedReturnPartition
+import NumberTheory.DukePrimeDegree.Geometry.FiniteTransverseCode
+import NumberTheory.DukePrimeDegree.Entropy.RefinedReturnPartition
 
 namespace OAI
 

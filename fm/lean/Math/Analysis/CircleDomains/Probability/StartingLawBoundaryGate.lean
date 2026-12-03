@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.ArcBoundaryMeasure
-import analysis.circle_domains.topology.CompactArcBoundary
+import Analysis.CircleDomains.Probability.ArcBoundaryMeasure
+import Analysis.CircleDomains.Topology.CompactArcBoundary
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.contingency.DenseRegularity
+import Probability.Contingency.DenseRegularity
 
 namespace OAI
 

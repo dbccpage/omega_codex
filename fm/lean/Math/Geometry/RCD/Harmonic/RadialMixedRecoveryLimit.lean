@@ -1,8 +1,8 @@
-import geometry.rcd.coordinates.NormalizedRecoveryRadialSwap
-import geometry.rcd.harmonic.CompactRecoveryCoefficient
-import geometry.rcd.harmonic.CompactHarmonicTransfer
-import geometry.rcd.sobolev.CompactRecoveryMixedEnergy
-import geometry.rcd.harmonic.CompactRadialPairingIdentity
+import Geometry.RCD.Coordinates.NormalizedRecoveryRadialSwap
+import Geometry.RCD.Harmonic.CompactRecoveryCoefficient
+import Geometry.RCD.Harmonic.CompactHarmonicTransfer
+import Geometry.RCD.Sobolev.CompactRecoveryMixedEnergy
+import Geometry.RCD.Harmonic.CompactRadialPairingIdentity
 
 namespace OAI
 

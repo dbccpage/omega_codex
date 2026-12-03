@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.cech.TermModules
-import algebraic_geometry.abelian_moduli.reference_family.ModuleHomOf
-import algebraic_geometry.sheaf_cohomology.cech.SheafDifferential
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.TermModules
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ModuleHomOf
+import AlgebraicGeometry.SheafCohomology.Cech.SheafDifferential
 
 /-! # Module Differential -/
 

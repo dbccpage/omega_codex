@@ -1,6 +1,6 @@
-import hierarchy.DescentResetSourceTicketRAM
-import hierarchy.DescentResetSourceTicketStream
-import hierarchy.DescentResetWindowTicketCount
+import Hierarchy.DescentResetSourceTicketRAM
+import Hierarchy.DescentResetSourceTicketStream
+import Hierarchy.DescentResetWindowTicketCount
 
 namespace OAI
 /-! # A streamed short count reads the precise source-ticket shown by the raw prior tape -/

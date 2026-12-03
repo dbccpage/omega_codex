@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingCompensationGeometry
+import NumberTheory.Ostmann.Arithmetic.MovingCompensationGeometry
 
 namespace OAI
 

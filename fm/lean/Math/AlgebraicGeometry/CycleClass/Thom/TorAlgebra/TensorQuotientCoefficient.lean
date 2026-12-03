@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.DoubleTensorRepresentation
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.DoubleTensorRepresentation
 import Mathlib.RingTheory.TensorProduct.Quotient
 
 /-! # Tensor Quotient Coefficient -/

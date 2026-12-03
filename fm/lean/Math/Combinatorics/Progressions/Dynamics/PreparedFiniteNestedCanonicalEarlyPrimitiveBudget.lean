@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedFiniteNestedSourceArrays
+import Combinatorics.Progressions.Estimates.PreparedFiniteNestedSourceArrays
 
 namespace OAI
 

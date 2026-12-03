@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.SupportedProbeSelection
+import GroupTheory.PolycyclicRecognition.Analysis.SupportedProbeSelection
 
 namespace OAI
 

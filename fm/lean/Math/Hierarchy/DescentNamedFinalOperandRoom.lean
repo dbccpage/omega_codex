@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedPreflightFormat
-import hierarchy.DescentTerminalPrimitivePrivateFields
+import Hierarchy.DescentNamedPreflightFormat
+import Hierarchy.DescentTerminalPrimitivePrivateFields
 
 namespace OAI
 /-! # The three packed operand widths on the original terminal schedule -/

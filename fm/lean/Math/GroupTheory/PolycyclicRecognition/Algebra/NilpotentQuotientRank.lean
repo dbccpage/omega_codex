@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentGeneratorRank
-import group_theory.polycyclic_recognition.algebra.NilpotentAbelianQuotientRank
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentGeneratorRank
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentAbelianQuotientRank
 
 namespace OAI
 

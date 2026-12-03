@@ -1,7 +1,7 @@
-import hierarchy.DescentFrontEarlierRoot
-import hierarchy.DescentPreparedSenderRoom
-import hierarchy.DescentResetPrefixRoom
-import hierarchy.DescentPhysicalResetActors
+import Hierarchy.DescentFrontEarlierRoot
+import Hierarchy.DescentPreparedSenderRoom
+import Hierarchy.DescentResetPrefixRoom
+import Hierarchy.DescentPhysicalResetActors
 
 namespace OAI
 /-! # Numeric bounds of the original operands at the beginning of a reset's peer scans -/

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SieveMobius
-import number_theory.cubic_moment.estimates.PrimeReciprocal
+import NumberTheory.CubicMoment.Estimates.SieveMobius
+import NumberTheory.CubicMoment.Estimates.PrimeReciprocal
 
 namespace OAI
 

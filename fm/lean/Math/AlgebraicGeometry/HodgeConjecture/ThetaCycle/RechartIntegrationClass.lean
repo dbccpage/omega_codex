@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.RealModelForms
-import algebraic_topology.de_rham.comparison.SimplexIntegrationCochain
-import algebraic_topology.cohomology.singular.ManifoldSmoothFunctor
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RealModelForms
+import AlgebraicTopology.DeRham.Comparison.SimplexIntegrationCochain
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothFunctor
 
 /-! # Rechart Integration Class -/
 

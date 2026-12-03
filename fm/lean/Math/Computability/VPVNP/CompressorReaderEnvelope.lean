@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorUniformEvaluator
-import computability.vpvnp.CompressorSliceReader
+import Computability.VPVNP.CompressorUniformEvaluator
+import Computability.VPVNP.CompressorSliceReader
 
 /-! # Uniform envelope of the physical compressor-coordinate readers
 

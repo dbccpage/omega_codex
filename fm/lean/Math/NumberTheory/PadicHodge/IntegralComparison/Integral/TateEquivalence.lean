@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.integral.TatePairing
-import number_theory.padic_hodge.integral_comparison.integral.FiniteLimit
+import NumberTheory.PadicHodge.IntegralComparison.Integral.TatePairing
+import NumberTheory.PadicHodge.IntegralComparison.Integral.FiniteLimit
 
 /-! # Tate Equivalence -/
 

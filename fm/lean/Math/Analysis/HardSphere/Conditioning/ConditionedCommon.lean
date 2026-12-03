@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.comparison.FiberNormalize
-import analysis.hard_sphere.conditioning.RouteObservation
+import Analysis.HardSphere.Comparison.FiberNormalize
+import Analysis.HardSphere.Conditioning.RouteObservation
 
 namespace OAI
 

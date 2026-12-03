@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.Projectivity
-import algebraic_geometry.sheaf_cohomology.projective.TwistCechFinite
-import algebraic_geometry.sheaf_cohomology.projective.BaseFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.Projectivity
+import AlgebraicGeometry.SheafCohomology.Projective.TwistCechFinite
+import AlgebraicGeometry.SheafCohomology.Projective.BaseFiniteness
 
 /-! # Coherent Finiteness -/
 

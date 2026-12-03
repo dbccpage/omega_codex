@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourcePacketShortSum
-import analysis.lipschitz_hilbert.trees.SourceWhitneySummation
+import Analysis.LipschitzHilbert.Packets.SourcePacketShortSum
+import Analysis.LipschitzHilbert.Trees.SourceWhitneySummation
 
 namespace OAI
 

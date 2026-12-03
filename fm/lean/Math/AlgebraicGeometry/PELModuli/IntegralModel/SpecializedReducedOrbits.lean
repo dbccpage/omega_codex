@@ -1,10 +1,10 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.AffineOrbits
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.RelabelReduction
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.ComparisonBaseChange
-import algebraic_geometry.pel_moduli.integral_model.integral_added.PELId
-import algebraic_geometry.pel_moduli.integral_model.integral_added.FineBaseChange
-import algebraic_geometry.pel_moduli.integral_model.integral_prescribed.RigidityScalarChange
-import algebraic_geometry.pel_moduli.integral_model.integral_prescribed.RigidityPullback
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.AffineOrbits
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.RelabelReduction
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.ComparisonBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.PELId
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.FineBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPrescribed.RigidityScalarChange
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPrescribed.RigidityPullback
 
 /-! # Specialized Reduced Orbits -/
 

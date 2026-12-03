@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.CommutativeCoefficientAlgebra
-import analysis.nuclearity.FourPositiveParts
+import Analysis.PureInfiniteness.CommutativeCoefficientAlgebra
+import Analysis.Nuclearity.FourPositiveParts
 
 namespace OAI
 

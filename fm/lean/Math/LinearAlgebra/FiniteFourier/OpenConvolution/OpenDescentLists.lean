@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.IntegralOpenDescent
-import linear_algebra.finite_fourier.OpenConvolutionCompile
+import LinearAlgebra.FiniteFourier.IntegralOpenDescent
+import LinearAlgebra.FiniteFourier.OpenConvolutionCompile
 
 /-! # Costs of the assembled localized convolution lists
 

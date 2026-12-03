@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRouteProgram
-import computability.quantum_factoring.BitStackBoundedUnary
-import computability.quantum_factoring.BitStackTabulate
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRouteProgram
+import Computability.QuantumFactoring.BitStackBoundedUnary
+import Computability.QuantumFactoring.BitStackTabulate
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticDilationPrimes
+import NumberTheory.Ostmann.Quadratic.QuadraticDilationPrimes
 
 namespace OAI
 

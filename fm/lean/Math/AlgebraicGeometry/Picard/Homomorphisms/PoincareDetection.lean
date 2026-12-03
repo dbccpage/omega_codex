@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.SheafMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.Data
+import AlgebraicGeometry.Picard.Homomorphisms.SheafMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.Data
 
 /-! # Poincare Detection -/
 

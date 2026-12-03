@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.path_bounds.InteractingVisits
+import Analysis.HardSphere.PathBounds.InteractingVisits
 
 namespace OAI
 

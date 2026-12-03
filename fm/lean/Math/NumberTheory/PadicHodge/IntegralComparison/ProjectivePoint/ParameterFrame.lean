@@ -1,10 +1,10 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.PointParameterData
-import number_theory.padic_hodge.integral_comparison.affine.ParameterFrameNeighborhood
-import number_theory.padic_hodge.integral_comparison.principal.ConormalBasis
-import number_theory.padic_hodge.integral_comparison.principal.QuotientBasis
-import number_theory.padic_hodge.integral_comparison.affine.EtaleCoordinateRestriction
-import number_theory.padic_hodge.integral_comparison.projective.SpaceSmooth
-import number_theory.padic_hodge.integral_comparison.koszul_point.Ideal
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.PointParameterData
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ParameterFrameNeighborhood
+import NumberTheory.PadicHodge.IntegralComparison.Principal.ConormalBasis
+import NumberTheory.PadicHodge.IntegralComparison.Principal.QuotientBasis
+import NumberTheory.PadicHodge.IntegralComparison.Affine.EtaleCoordinateRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Projective.SpaceSmooth
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPoint.Ideal
 
 /-! # Parameter Frame -/
 

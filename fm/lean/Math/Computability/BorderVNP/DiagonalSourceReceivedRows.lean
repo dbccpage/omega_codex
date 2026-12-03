@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPositiveReportMap
-import computability.border_vnp.DiagonalRoutedSourceReports
+import Computability.BorderVNP.DiagonalPositiveReportMap
+import Computability.BorderVNP.DiagonalRoutedSourceReports
 import Mathlib.Data.List.NodupEquivFin
 
 /-! # Global cell order of the report rows fixed by a routed cube -/

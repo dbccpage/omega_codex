@@ -1,5 +1,5 @@
-import hierarchy.ProbeTreeBroadcast
-import linear_algebra.spectral_books.RawTiledTables
+import Hierarchy.ProbeTreeBroadcast
+import LinearAlgebra.SpectralBooks.RawTiledTables
 
 namespace OAI
 /-! # The value transported by the actual installed selector chords -/

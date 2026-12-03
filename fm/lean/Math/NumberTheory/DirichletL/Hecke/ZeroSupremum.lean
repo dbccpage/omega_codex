@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.Euler
-import number_theory.dirichlet_l.Supremum
+import NumberTheory.DirichletL.Hecke.Euler
+import NumberTheory.DirichletL.Supremum
 
 namespace OAI
 

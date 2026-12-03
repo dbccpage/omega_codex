@@ -1,5 +1,5 @@
-import hierarchy.DescentPrimaryOriginalRole
-import hierarchy.DescentCalendarMatrixDigits
+import Hierarchy.DescentPrimaryOriginalRole
+import Hierarchy.DescentCalendarMatrixDigits
 
 namespace OAI
 /-! # Occupancy and values of the predecessor's complete packed primitive page -/

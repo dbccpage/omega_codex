@@ -1,5 +1,5 @@
-import algebra.finitistic.localization.NativeArrowBridge
-import algebra.finitistic.rectification.VertexHomotopyEquivalence
+import Algebra.Finitistic.Localization.NativeArrowBridge
+import Algebra.Finitistic.Rectification.VertexHomotopyEquivalence
 
 namespace OAI
 noncomputable section

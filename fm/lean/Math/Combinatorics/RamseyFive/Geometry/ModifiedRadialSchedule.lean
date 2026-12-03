@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.geometry.OwnQuery
-import combinatorics.ramsey_five.entropy.OriginalUniformWeightedScoreMoment
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Geometry.OwnQuery
+import Combinatorics.RamseyFive.Entropy.OriginalUniformWeightedScoreMoment
 
 namespace OAI
 

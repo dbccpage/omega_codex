@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.footprints.CertificatesDefinitions
-import geometry.ruled_covering.Model
+import Geometry.CylinderCovering.Footprints.CertificatesDefinitions
+import Geometry.RuledCovering.Model
 
 namespace OAI
 

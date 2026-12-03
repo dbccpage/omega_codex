@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.BoundedRegionTests
-import analysis.riesz_rectifiability.projections.ProjectionSingularLimit
+import Analysis.RieszRectifiability.Kernel.BoundedRegionTests
+import Analysis.RieszRectifiability.Projections.ProjectionSingularLimit
 
 namespace OAI
 

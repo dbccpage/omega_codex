@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.AngularChart
+import Analysis.Fourier.WavePackets.AngularChart
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 
 open OAI.Analysis.Fourier.Wave

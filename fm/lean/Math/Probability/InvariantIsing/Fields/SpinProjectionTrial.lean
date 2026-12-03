@@ -1,4 +1,4 @@
-import probability.invariant_ising.core.FiniteProjectionTrial
+import Probability.InvariantIsing.Core.FiniteProjectionTrial
 
 namespace OAI
 

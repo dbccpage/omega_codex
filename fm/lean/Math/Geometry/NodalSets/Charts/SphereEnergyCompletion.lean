@@ -1,5 +1,5 @@
 import Mathlib.Analysis.InnerProductSpace.Completion
-import geometry.nodal_sets.charts.SphereEnergyInnerProduct
+import Geometry.NodalSets.Charts.SphereEnergyInnerProduct
 
 namespace OAI
 

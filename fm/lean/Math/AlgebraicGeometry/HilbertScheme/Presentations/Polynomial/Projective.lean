@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.ChartPresentation
-import algebraic_geometry.hilbert_scheme.presentations.projective.Properness
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.ChartPresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.Properness
 
 /-! # Projective -/
 

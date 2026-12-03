@@ -1,4 +1,4 @@
-import geometry.einstein_four.DirichletMatrix
+import Geometry.EinsteinFour.DirichletMatrix
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 namespace OAI

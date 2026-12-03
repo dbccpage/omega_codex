@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.RegularNormalThomStage
-import algebraic_geometry.hodge_conjecture.degree_two.NormalRetractionCup
-import algebraic_geometry.hodge_conjecture.degree_two.NormalRetractionSplit
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RegularNormalThomStage
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalRetractionCup
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalRetractionSplit
 
 /-! # Regular Normal Thom Comparison -/
 

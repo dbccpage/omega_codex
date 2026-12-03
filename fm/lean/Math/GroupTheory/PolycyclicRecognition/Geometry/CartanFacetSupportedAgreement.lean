@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanSheetAgreement
-import group_theory.polycyclic_recognition.algebra.FacetPivotBridgeRate
-import group_theory.polycyclic_recognition.analysis.WordChartPivot
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSheetAgreement
+import GroupTheory.PolycyclicRecognition.Algebra.FacetPivotBridgeRate
+import GroupTheory.PolycyclicRecognition.Analysis.WordChartPivot
 
 namespace OAI
 

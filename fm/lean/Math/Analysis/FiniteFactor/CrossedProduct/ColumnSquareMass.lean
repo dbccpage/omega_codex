@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.ProjectionColumns
-import analysis.finite_factor.TailEstimate
+import Analysis.FiniteFactor.CrossedProduct.ProjectionColumns
+import Analysis.FiniteFactor.TailEstimate
 
 namespace OAI
 

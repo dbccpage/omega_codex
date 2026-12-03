@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverHeckeCorrespondence
+import Computability.BorderVNP.CoverHeckeCorrespondence
 import Mathlib.MeasureTheory.Group.FundamentalDomain
 import Mathlib.MeasureTheory.Group.Measure
 import Mathlib.Tactic

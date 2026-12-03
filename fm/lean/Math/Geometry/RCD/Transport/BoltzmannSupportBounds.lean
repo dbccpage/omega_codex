@@ -1,5 +1,5 @@
-import geometry.rcd.transport.BoltzmannDisjointAdditivity
-import analysis.rcd_heat.ExistingAnalytic
+import Geometry.RCD.Transport.BoltzmannDisjointAdditivity
+import Analysis.RCDHeat.ExistingAnalytic
 
 namespace OAI
 

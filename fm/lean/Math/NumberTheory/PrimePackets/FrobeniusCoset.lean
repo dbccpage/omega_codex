@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.FrobeniusOrder
+import NumberTheory.PrimePackets.FrobeniusOrder
 
 namespace OAI
 

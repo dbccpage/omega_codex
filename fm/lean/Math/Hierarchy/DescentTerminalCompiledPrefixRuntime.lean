@@ -1,12 +1,12 @@
-import hierarchy.DescentTerminalSuffixData
-import hierarchy.DescentTerminalPacketSort
-import hierarchy.DescentTerminalRowOwner
-import hierarchy.DescentTerminalSiteOffsets
-import hierarchy.DescentTerminalPositionGather
-import hierarchy.DescentTerminalEmittedAdmission
-import hierarchy.DescentTerminalEmittedCutoff
-import hierarchy.DescentTerminalEmitterPrice
-import hierarchy.DescentPackedExponentCheap
+import Hierarchy.DescentTerminalSuffixData
+import Hierarchy.DescentTerminalPacketSort
+import Hierarchy.DescentTerminalRowOwner
+import Hierarchy.DescentTerminalSiteOffsets
+import Hierarchy.DescentTerminalPositionGather
+import Hierarchy.DescentTerminalEmittedAdmission
+import Hierarchy.DescentTerminalEmittedCutoff
+import Hierarchy.DescentTerminalEmitterPrice
+import Hierarchy.DescentPackedExponentCheap
 
 namespace OAI
 /-! # One fixed native program from short archived terminal geometry to the actual bit-plane checks -/

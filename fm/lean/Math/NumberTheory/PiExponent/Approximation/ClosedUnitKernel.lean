@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.ClosedSectionLifting
-import number_theory.pi_exponent.approximation.ProjectionFormula
-import number_theory.pi_exponent.approximation.SerrePowerDescent
+import NumberTheory.PiExponent.Approximation.ClosedSectionLifting
+import NumberTheory.PiExponent.Approximation.ProjectionFormula
+import NumberTheory.PiExponent.Approximation.SerrePowerDescent
 
 namespace OAI
 

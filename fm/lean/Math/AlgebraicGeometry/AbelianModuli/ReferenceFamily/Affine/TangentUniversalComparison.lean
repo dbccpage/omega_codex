@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.TangentClassifyingMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.TangentClassifyingMaps
 
 /-! # Tangent Universal Comparison -/
 

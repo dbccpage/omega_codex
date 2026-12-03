@@ -1,7 +1,7 @@
-import hierarchy.DescentSeedSiteGeometry
-import hierarchy.DescentSeedSharedCountBank
-import hierarchy.DescentSeedNativeCells
-import hierarchy.DescentSeedSiteIndex
+import Hierarchy.DescentSeedSiteGeometry
+import Hierarchy.DescentSeedSharedCountBank
+import Hierarchy.DescentSeedNativeCells
+import Hierarchy.DescentSeedSiteIndex
 
 namespace OAI
 /-! # The original host roster, occupancy and history-count words -/

@@ -1,7 +1,7 @@
-import algebraic_topology.de_rham.comparison.CubicalDegeneracyOperators
+import AlgebraicTopology.DeRham.Comparison.CubicalDegeneracyOperators
 import Mathlib.LinearAlgebra.Finsupp.Defs
 import Mathlib.LinearAlgebra.Quotient.Basic
-import algebraic_topology.de_rham.comparison.StokesF
+import AlgebraicTopology.DeRham.Comparison.StokesF
 
 /-! # Cubical Degenerate Q -/
 

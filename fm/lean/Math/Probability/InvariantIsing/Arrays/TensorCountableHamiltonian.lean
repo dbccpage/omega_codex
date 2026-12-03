@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorWardMeasurability
-import probability.invariant_ising.arrays.NSpinTensorFrozenCGF
+import Probability.InvariantIsing.Arrays.TensorWardMeasurability
+import Probability.InvariantIsing.Arrays.NSpinTensorFrozenCGF
 
 namespace OAI
 

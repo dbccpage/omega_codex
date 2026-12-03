@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.TypicalMellinLowFrequency
-import number_theory.two_point_correlations.MRTRestrictedEnergy
+import NumberTheory.JointDickman.Analysis.TypicalMellinLowFrequency
+import NumberTheory.TwoPointCorrelations.MRTRestrictedEnergy
 
 namespace OAI
 

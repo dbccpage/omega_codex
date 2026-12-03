@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.PullbackTotal
-import number_theory.padic_hodge.geometric_comparison.intrinsic.ResolvedDeRham
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.TruncatedSections
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.PullbackTotal
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.ResolvedDeRham
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.TruncatedSections
 
 /-! # Naturality -/
 

@@ -1,7 +1,7 @@
-import number_theory.ostmann.quadratic_center.OuterDivisorParameters
-import number_theory.ostmann.quadratic_center.OuterKernelFamily
-import number_theory.ostmann.zero_density.PrincipalFourierGrid
-import number_theory.ostmann.preliminaries.FiniteMaximumTransfer
+import NumberTheory.Ostmann.QuadraticCenter.OuterDivisorParameters
+import NumberTheory.Ostmann.QuadraticCenter.OuterKernelFamily
+import NumberTheory.Ostmann.ZeroDensity.PrincipalFourierGrid
+import NumberTheory.Ostmann.Preliminaries.FiniteMaximumTransfer
 
 namespace OAI
 

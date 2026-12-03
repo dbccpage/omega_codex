@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.projective_bochner.AllOrders
-import algebraic_geometry.divisor_class.chern.projective_bochner.OpenTests
-import algebraic_geometry.divisor_class.chern.holomorphic.ForcingSobolev
-import algebraic_geometry.divisor_class.chern.holomorphic_green.Bochner
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveBochner.AllOrders
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveBochner.OpenTests
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ForcingSobolev
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicGreen.Bochner
 
 /-! # All Orders -/
 

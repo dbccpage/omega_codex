@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.RegularLimitBallMass
-import geometry.rcd.metric.MeasurablePointedSequence
-import geometry.rcd.metric.MetricBallLawCompactness
-import geometry.rcd.metric.ApproximationRestriction
+import Geometry.RCD.Coordinates.RegularLimitBallMass
+import Geometry.RCD.Metric.MeasurablePointedSequence
+import Geometry.RCD.Metric.MetricBallLawCompactness
+import Geometry.RCD.Metric.ApproximationRestriction
 
 namespace OAI
 

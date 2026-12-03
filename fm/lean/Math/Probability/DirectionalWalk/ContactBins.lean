@@ -1,4 +1,4 @@
-import probability.directional_walk.FreshPaths
+import Probability.DirectionalWalk.FreshPaths
 
 namespace OAI
 

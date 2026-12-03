@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.finite_type.SequentialLimit
-import group_theory.finite_type.StageConstruction
+import GroupTheory.FiniteType.SequentialLimit
+import GroupTheory.FiniteType.StageConstruction
 
 namespace OAI
 

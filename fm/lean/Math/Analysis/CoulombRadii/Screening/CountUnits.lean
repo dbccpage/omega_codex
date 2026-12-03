@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.screening.CountMoments
-import analysis.coulomb_radii.packets.AtomicMesh
-import analysis.coulomb_radii.screening.ScreenUnits
+import Analysis.CoulombRadii.Screening.CountMoments
+import Analysis.CoulombRadii.Packets.AtomicMesh
+import Analysis.CoulombRadii.Screening.ScreenUnits
 
 namespace OAI
 

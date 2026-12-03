@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.ReconstructionNative
-import algorithms.subexponential_sat.sqrt_log.ProgramTapeReplayFootprint
+import Algorithms.SubexponentialSAT.SqrtLogSpace.ReconstructionNative
+import Algorithms.SubexponentialSAT.SqrtLog.ProgramTapeReplayFootprint
 
 /-! The actual CRT, canonical whole-word reader and paid cleanup never inspect
 or modify the marked-record cursor320 or accumulated mass322. This syntactic

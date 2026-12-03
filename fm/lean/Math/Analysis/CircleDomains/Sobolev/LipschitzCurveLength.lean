@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.DifferentiableCurveLength
+import Analysis.CircleDomains.Sobolev.DifferentiableCurveLength
 import Mathlib.Analysis.Calculus.Rademacher
 
 namespace OAI

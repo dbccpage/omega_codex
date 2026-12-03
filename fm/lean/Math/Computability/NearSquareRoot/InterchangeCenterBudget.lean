@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeOuterReserves
-import computability.near_square_root.InterchangeBQuestBank
+import Computability.NearSquareRoot.InterchangeOuterReserves
+import Computability.NearSquareRoot.InterchangeBQuestBank
 
 /-! # Local costs at the boundary between the two families of children -/
 

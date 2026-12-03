@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.witt.Crystalline
-import number_theory.padic_hodge.integral_comparison.EnvelopeFunctor
-import number_theory.padic_hodge.integral_comparison.EnvelopeResidue
+import NumberTheory.PadicHodge.IntegralComparison.Witt.Crystalline
+import NumberTheory.PadicHodge.IntegralComparison.EnvelopeFunctor
+import NumberTheory.PadicHodge.IntegralComparison.EnvelopeResidue
 
 /-! # Frobenius -/
 

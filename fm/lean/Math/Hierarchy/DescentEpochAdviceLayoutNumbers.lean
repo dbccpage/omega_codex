@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalEpochBits
-import hierarchy.ProtocolRAMScan
+import Hierarchy.DescentTerminalEpochBits
+import Hierarchy.ProtocolRAMScan
 
 namespace OAI
 /-! # Address interval for the shared epoch validity lookup -/

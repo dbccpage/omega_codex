@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.UpperFunction
+import Analysis.DiamondDistortion.UpperFunction
 
 namespace OAI
 

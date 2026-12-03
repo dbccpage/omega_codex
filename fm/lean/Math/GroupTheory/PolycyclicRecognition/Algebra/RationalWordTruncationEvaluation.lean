@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.UniversalLogarithmWordCoefficients
+import GroupTheory.PolycyclicRecognition.Algebra.UniversalLogarithmWordCoefficients
 
 namespace OAI
 

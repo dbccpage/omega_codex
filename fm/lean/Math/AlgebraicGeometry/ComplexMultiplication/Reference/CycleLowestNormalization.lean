@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.OpenRestrictedSectionNormalization
-import algebraic_geometry.complex_multiplication.InjectiveSupportSheafNormalization
+import AlgebraicGeometry.ComplexMultiplication.OpenRestrictedSectionNormalization
+import AlgebraicGeometry.ComplexMultiplication.InjectiveSupportSheafNormalization
 
 /-! # Cycle Lowest Normalization -/
 

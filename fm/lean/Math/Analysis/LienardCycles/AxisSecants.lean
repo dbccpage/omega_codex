@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.SecantIntegral
+import Analysis.LienardCycles.SecantIntegral
 
 namespace OAI
 

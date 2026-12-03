@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.DiagonalModule
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.DiagonalModule
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-! # Algebra Diagonal Quotient -/

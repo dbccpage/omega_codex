@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.renewal.RawHitRegeneration
+import NumberTheory.Jacobsthal.Renewal.RawHitRegeneration
 
 namespace OAI
 

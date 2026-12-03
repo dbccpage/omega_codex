@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.physical.UnitEdgeFootprintsDefinitions
-import geometry.cylinder_covering.radial.Projection
-import geometry.cylinder_covering.footprints.Containment
-import geometry.cylinder_covering.radial.Riemann
+import Geometry.CylinderCovering.Physical.UnitEdgeFootprintsDefinitions
+import Geometry.CylinderCovering.Radial.Projection
+import Geometry.CylinderCovering.Footprints.Containment
+import Geometry.CylinderCovering.Radial.Riemann
 
 namespace OAI
 

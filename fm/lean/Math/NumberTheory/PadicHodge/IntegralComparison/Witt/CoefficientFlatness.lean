@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.witt.Crystalline
+import NumberTheory.PadicHodge.IntegralComparison.Witt.Crystalline
 import Mathlib.RingTheory.Flat.TorsionFree
 import Mathlib.RingTheory.Flat.Stability
 

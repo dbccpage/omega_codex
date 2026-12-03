@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundOutsideRowNames
+import SetTheory.PartitionPrinciple.Forcing.GroundOutsideRowNames
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.complex_torus.riemann_projectivity.ProjectivityCriterion
+import Geometry.ComplexTorus.RiemannProjectivity.ProjectivityCriterion
 
 /-! # Interpolation -/
 

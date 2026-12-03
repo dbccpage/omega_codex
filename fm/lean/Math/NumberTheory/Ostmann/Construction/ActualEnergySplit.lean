@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.RemainingDiagonal
+import NumberTheory.Ostmann.Construction.RemainingDiagonal
 
 namespace OAI
 

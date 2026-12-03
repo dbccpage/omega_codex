@@ -1,4 +1,4 @@
-import geometry.rcd.transport.ReducedDistortionRecurrence
+import Geometry.RCD.Transport.ReducedDistortionRecurrence
 
 namespace OAI
 

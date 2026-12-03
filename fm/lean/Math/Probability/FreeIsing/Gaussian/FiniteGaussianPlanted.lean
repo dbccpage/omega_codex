@@ -1,5 +1,5 @@
-import probability.free_ising.conditioning.FiniteBayesCondExp
-import probability.free_ising.gaussian.FiniteGaussianPosterior
+import Probability.FreeIsing.Conditioning.FiniteBayesCondExp
+import Probability.FreeIsing.Gaussian.FiniteGaussianPosterior
 
 namespace OAI
 

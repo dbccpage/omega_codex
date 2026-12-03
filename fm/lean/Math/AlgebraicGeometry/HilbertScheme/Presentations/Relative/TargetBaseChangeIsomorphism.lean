@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.relative.SourceIsomorphismTransport
-import algebraic_geometry.hilbert_scheme.presentations.IteratedPullbackIsomorphism
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.SourceIsomorphismTransport
+import AlgebraicGeometry.HilbertScheme.Presentations.IteratedPullbackIsomorphism
 
 /-! # Target Base Change Isomorphism -/
 

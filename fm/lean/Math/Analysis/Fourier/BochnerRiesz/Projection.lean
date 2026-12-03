@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.shell.Bound
+import Analysis.Fourier.BochnerRiesz.Shell.Bound
 import Mathlib.Analysis.Distribution.FourierMultiplier
 
 open OAI.Analysis.Fourier.Wave

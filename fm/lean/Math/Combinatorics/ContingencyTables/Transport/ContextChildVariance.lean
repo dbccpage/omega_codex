@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.ContextAdjacentTransport
-import combinatorics.contingency_tables.transport.FiniteExposureVariance
+import Combinatorics.ContingencyTables.Transport.ContextAdjacentTransport
+import Combinatorics.ContingencyTables.Transport.FiniteExposureVariance
 
 namespace OAI
 

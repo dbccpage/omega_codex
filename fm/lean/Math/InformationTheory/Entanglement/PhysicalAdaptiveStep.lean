@@ -1,4 +1,4 @@
-import information_theory.entanglement.PhysicalVersion
+import InformationTheory.Entanglement.PhysicalVersion
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.FiniteExponentialLogarithm
+import GroupTheory.PolycyclicRecognition.Geometry.FiniteExponentialLogarithm
 
 namespace OAI
 

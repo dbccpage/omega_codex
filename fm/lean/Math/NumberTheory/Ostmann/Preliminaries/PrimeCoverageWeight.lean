@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.SummandTails
-import number_theory.ostmann.construction.SmoothPrimeMeanTest
+import NumberTheory.Ostmann.Preliminaries.SummandTails
+import NumberTheory.Ostmann.Construction.SmoothPrimeMeanTest
 
 namespace OAI
 

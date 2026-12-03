@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.ProxyRangeMachine
-import optimization.linear_programming.compression.ProxyRangeBits
-import optimization.linear_programming.compression.ProxyBoundedRun
+import Optimization.LinearProgramming.Compression.ProxyRangeMachine
+import Optimization.LinearProgramming.Compression.ProxyRangeBits
+import Optimization.LinearProgramming.Compression.ProxyBoundedRun
 
 /-! Size bounds for the actual scan and unwind instructions in Section 3.4. -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.SmoothPrincipalPartialSummation
+import NumberTheory.Ostmann.ZeroDensity.SmoothPrincipalPartialSummation
 
 namespace OAI
 

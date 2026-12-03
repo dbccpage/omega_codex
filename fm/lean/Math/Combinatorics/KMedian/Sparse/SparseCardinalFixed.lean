@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseCardinalRounding
-import combinatorics.k_median.sparse.SparseSupport
-import combinatorics.k_median.sparse.SparseNonnegativeSupport
+import Combinatorics.KMedian.Sparse.SparseCardinalRounding
+import Combinatorics.KMedian.Sparse.SparseSupport
+import Combinatorics.KMedian.Sparse.SparseNonnegativeSupport
 
 namespace OAI
 

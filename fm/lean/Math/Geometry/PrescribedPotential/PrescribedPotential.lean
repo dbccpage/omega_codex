@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.BoundedPathContinuation
-import geometry.prescribed_potential.UniformPathSobolev
+import Geometry.PrescribedPotential.BoundedPathContinuation
+import Geometry.PrescribedPotential.UniformPathSobolev
 
 namespace OAI
 

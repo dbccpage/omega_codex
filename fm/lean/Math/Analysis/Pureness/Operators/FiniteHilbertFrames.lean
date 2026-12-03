@@ -1,4 +1,4 @@
-import analysis.pureness.stabilization.CompactMatrixUnits
+import Analysis.Pureness.Stabilization.CompactMatrixUnits
 import Mathlib.Analysis.InnerProductSpace.Orthonormal
 
 namespace OAI

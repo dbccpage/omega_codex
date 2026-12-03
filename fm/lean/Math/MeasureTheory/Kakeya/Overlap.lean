@@ -1,4 +1,4 @@
-import measure_theory.kakeya.Restriction
+import MeasureTheory.Kakeya.Restriction
 
 open OAI.Analysis.Fourier.Wave
 

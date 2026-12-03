@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleChunkPhases
-import computability.near_square_root.ScheduleChunkCalleeSpace
+import Computability.NearSquareRoot.ScheduleChunkPhases
+import Computability.NearSquareRoot.ScheduleChunkCalleeSpace
 
 /-! # Raw digit-call interface for the fenced multiplier
 

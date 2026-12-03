@@ -1,13 +1,13 @@
 import Mathlib.Algebra.MvPolynomial.Rename
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
-import combinatorics.progressions.estimates.RectangularCellGeometry
-import combinatorics.progressions.estimates.SymmetricCubeSublevel
-import combinatorics.progressions.estimates.SymmetricCubeVolume
-import combinatorics.progressions.geometry.CoordinateDeterminant
-import combinatorics.progressions.polynomial.PolynomialDilation
-import combinatorics.progressions.polynomial.PolynomialValueCoefficient
-import combinatorics.progressions.probability.FiniteConditionedMass
+import Combinatorics.Progressions.Estimates.RectangularCellGeometry
+import Combinatorics.Progressions.Estimates.SymmetricCubeSublevel
+import Combinatorics.Progressions.Estimates.SymmetricCubeVolume
+import Combinatorics.Progressions.Geometry.CoordinateDeterminant
+import Combinatorics.Progressions.Polynomial.PolynomialDilation
+import Combinatorics.Progressions.Polynomial.PolynomialValueCoefficient
+import Combinatorics.Progressions.Probability.FiniteConditionedMass
 
 namespace OAI
 

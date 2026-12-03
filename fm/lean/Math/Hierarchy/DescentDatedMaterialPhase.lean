@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOrdinaryMaterial
-import hierarchy.DescentMaterialProgram
+import Hierarchy.DescentDatedOrdinaryMaterial
+import Hierarchy.DescentMaterialProgram
 
 namespace OAI
 /-! The ordinary cross-rack observations run between the original donor and the successor signed banks. -/

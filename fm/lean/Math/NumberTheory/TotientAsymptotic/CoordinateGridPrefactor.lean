@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CoordinateEnlargement
-import number_theory.totient_asymptotic.UnbandedGridVolume
+import NumberTheory.TotientAsymptotic.CoordinateEnlargement
+import NumberTheory.TotientAsymptotic.UnbandedGridVolume
 
 namespace OAI
 

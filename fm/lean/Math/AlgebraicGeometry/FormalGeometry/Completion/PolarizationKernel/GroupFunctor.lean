@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.polarization_kernel.GroupCondition
-import algebraic_geometry.formal_geometry.completion.polarization_kernel.OverRepresentation
+import AlgebraicGeometry.FormalGeometry.Completion.PolarizationKernel.GroupCondition
+import AlgebraicGeometry.FormalGeometry.Completion.PolarizationKernel.OverRepresentation
 
 /-! # Group Functor -/
 

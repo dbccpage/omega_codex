@@ -1,4 +1,4 @@
-import hierarchy.DescentContactDonorCargo
+import Hierarchy.DescentContactDonorCargo
 
 namespace OAI
 /-! # One catalog of contact lookups for all reset blocks -/

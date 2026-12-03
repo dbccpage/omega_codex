@@ -1,4 +1,4 @@
-import hierarchy.DescentPhysicalDateHistory
+import Hierarchy.DescentPhysicalDateHistory
 
 namespace OAI
 /-! # A single fixed instruction sequence on all named cuts of every ballot -/

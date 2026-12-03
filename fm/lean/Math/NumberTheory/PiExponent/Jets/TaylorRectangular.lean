@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.geometry.CurveContact
-import number_theory.pi_exponent.jets.CommutingTaylor
-import number_theory.pi_exponent.jets.TransverseMultiplicity
+import NumberTheory.PiExponent.Geometry.CurveContact
+import NumberTheory.PiExponent.Jets.CommutingTaylor
+import NumberTheory.PiExponent.Jets.TransverseMultiplicity
 
 namespace OAI
 

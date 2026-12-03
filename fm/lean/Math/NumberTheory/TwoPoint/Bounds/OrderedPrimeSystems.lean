@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.OrderedElimination
-import number_theory.two_point.bounds.PrimeReciprocalLaw
+import NumberTheory.TwoPoint.Bounds.OrderedElimination
+import NumberTheory.TwoPoint.Bounds.PrimeReciprocalLaw
 
 namespace OAI
 

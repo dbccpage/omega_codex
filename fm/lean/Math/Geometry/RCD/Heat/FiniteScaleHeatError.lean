@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.FiniteScaleCutoffBudget
+import Geometry.RCD.Sobolev.FiniteScaleCutoffBudget
 
 namespace OAI
 

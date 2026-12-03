@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalFrozenPinnedArgumentData
-import computability.border_vnp.DiagonalBootLookupOwnership
+import Computability.BorderVNP.DiagonalFrozenPinnedArgumentData
+import Computability.BorderVNP.DiagonalBootLookupOwnership
 
 /-! # The native sparse argument window on a returned ownership handoff -/
 

@@ -1,8 +1,8 @@
-import analysis.lipschitz_hilbert.packets.SourceSelectorDerivative
-import analysis.lipschitz_hilbert.packets.SourceSupportedWeightedDerivative
-import analysis.lipschitz_hilbert.packets.SourceSupportedLabeledGeometry
-import analysis.lipschitz_hilbert.packets.SourceSelectorCoefficientNorm
-import analysis.lipschitz_hilbert.trees.SourceLabeledDerivative
+import Analysis.LipschitzHilbert.Packets.SourceSelectorDerivative
+import Analysis.LipschitzHilbert.Packets.SourceSupportedWeightedDerivative
+import Analysis.LipschitzHilbert.Packets.SourceSupportedLabeledGeometry
+import Analysis.LipschitzHilbert.Packets.SourceSelectorCoefficientNorm
+import Analysis.LipschitzHilbert.Trees.SourceLabeledDerivative
 
 namespace OAI
 

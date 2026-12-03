@@ -1,7 +1,7 @@
-import geometry.rcd.heat.CompactHeatUniformDensity
-import geometry.rcd.heat.CompactHeatDensityGaussianTail
-import geometry.rcd.heat.GaussianValueIntegrable
-import geometry.rcd.metric.FiniteDensityMeasure
+import Geometry.RCD.Heat.CompactHeatUniformDensity
+import Geometry.RCD.Heat.CompactHeatDensityGaussianTail
+import Geometry.RCD.Heat.GaussianValueIntegrable
+import Geometry.RCD.Metric.FiniteDensityMeasure
 import Mathlib.MeasureTheory.Measure.Prokhorov
 
 namespace OAI

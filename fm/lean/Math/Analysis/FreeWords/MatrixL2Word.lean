@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.MatrixL2Closure
-import analysis.free_words.MatrixL2WordDefinitions
+import Analysis.FreeWords.MatrixL2Closure
+import Analysis.FreeWords.MatrixL2WordDefinitions
 
 namespace OAI
 

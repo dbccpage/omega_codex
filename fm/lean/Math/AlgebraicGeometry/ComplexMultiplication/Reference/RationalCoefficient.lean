@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.coefficient.ConcreteRationalNaturality
-import algebraic_geometry.complex_multiplication.SingularPresheafConstants
-import algebraic_geometry.complex_multiplication.CMComparisonTo
+import AlgebraicGeometry.ComplexMultiplication.Coefficient.ConcreteRationalNaturality
+import AlgebraicGeometry.ComplexMultiplication.SingularPresheafConstants
+import AlgebraicGeometry.ComplexMultiplication.CMComparisonTo
 
 /-! # Rational Coefficient -/
 

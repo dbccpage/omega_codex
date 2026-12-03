@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.principal.BaseForms
+import NumberTheory.PadicHodge.IntegralComparison.Principal.BaseForms
 
 /-! # Base Form Coordinates -/
 

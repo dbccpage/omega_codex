@@ -1,5 +1,5 @@
 import Mathlib.Algebra.BigOperators.Intervals
-import computability.perfect_completeness.sampling.RecordSeedSamplingLemmas
+import Computability.PerfectCompleteness.Sampling.RecordSeedSamplingLemmas
 
 namespace OAI
 

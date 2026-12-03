@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.FinalParameters
+import Computability.MaxCut.Games.FinalParameters
 
 namespace OAI
 

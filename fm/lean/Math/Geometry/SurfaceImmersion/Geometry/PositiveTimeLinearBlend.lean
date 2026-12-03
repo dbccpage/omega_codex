@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.TimeCoordinateTransition
+import Geometry.SurfaceImmersion.Atlas.TimeCoordinateTransition
 
 namespace OAI
 

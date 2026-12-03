@@ -1,6 +1,6 @@
-import analysis.pureness.states.FiniteFamilyUltraproduct
-import analysis.pureness.quasitrace.QuasitraceQuotientIteration
-import analysis.pureness.cuntz.FinOneMatrixTransport
+import Analysis.Pureness.States.FiniteFamilyUltraproduct
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientIteration
+import Analysis.Pureness.Cuntz.FinOneMatrixTransport
 
 namespace OAI
 noncomputable section

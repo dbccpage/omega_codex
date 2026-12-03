@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.SubdivisionConsequences
-import probability.benjamini_schramm.SubdivisionOperator
+import Probability.BenjaminiSchramm.SubdivisionConsequences
+import Probability.BenjaminiSchramm.SubdivisionOperator
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.AppendRegister
-import computability.quantum_factoring.FactorGuess
-import computability.quantum_factoring.RecordedHistory
+import Computability.QuantumFactoring.AppendRegister
+import Computability.QuantumFactoring.FactorGuess
+import Computability.QuantumFactoring.RecordedHistory
 
 namespace OAI
 

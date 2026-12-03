@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.MPAngularCoordinates
+import Probability.InvariantIsing.Gaussian.MPAngularCoordinates
 
 namespace OAI
 

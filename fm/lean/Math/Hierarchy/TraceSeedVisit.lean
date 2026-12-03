@@ -1,7 +1,7 @@
-import hierarchy.TraceSeedDirectories
-import hierarchy.TraceSeedLayerWords
-import hierarchy.TraceIterationTerminalRoom
-import hierarchy.TraceSeedPlacement
+import Hierarchy.TraceSeedDirectories
+import Hierarchy.TraceSeedLayerWords
+import Hierarchy.TraceIterationTerminalRoom
+import Hierarchy.TraceSeedPlacement
 
 namespace OAI
 /-! # Executable initialization of the counted repeated-stage visitor -/

@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorTermWorker
-import computability.vpvnp.CompressorTermWorkerFuel
+import Computability.VPVNP.CompressorTermWorker
+import Computability.VPVNP.CompressorTermWorkerFuel
 
 /-!
 # Native execution of a complete term-descriptor visit

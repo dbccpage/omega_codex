@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.SelectableMeanLaw
-import analysis.circle_domains.selection.RecursiveMeanExclusion
+import Analysis.CircleDomains.Probability.SelectableMeanLaw
+import Analysis.CircleDomains.Selection.RecursiveMeanExclusion
 
 namespace OAI
 

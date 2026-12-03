@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.constructed.FiniteMeasure
-import representation_theory.theta.AdelicTopology
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Constructed.FiniteMeasure
+import RepresentationTheory.Theta.AdelicTopology
 
 /-! # Lattice Volumes -/
 

@@ -2,8 +2,8 @@ import Mathlib.Analysis.SpecialFunctions.Gamma.Deligne
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
-import number_theory.siegel_zeros.determinants.NormalizedCompletion
-import number_theory.siegel_zeros.entire_functions.GammaBound
+import NumberTheory.SiegelZeros.Determinants.NormalizedCompletion
+import NumberTheory.SiegelZeros.EntireFunctions.GammaBound
 
 namespace OAI
 

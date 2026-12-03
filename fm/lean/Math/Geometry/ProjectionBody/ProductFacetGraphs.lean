@@ -1,5 +1,5 @@
-import geometry.projection_body.ProductFacetCharts
-import geometry.projection_body.ProductFacetIndices
+import Geometry.ProjectionBody.ProductFacetCharts
+import Geometry.ProjectionBody.ProductFacetIndices
 
 namespace OAI
 

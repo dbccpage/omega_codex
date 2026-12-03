@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.GeneralPosition
+import Algebra.GroupRing.GeneralPosition
 
 namespace OAI
 

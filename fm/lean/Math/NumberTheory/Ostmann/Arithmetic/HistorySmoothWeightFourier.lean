@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Complex.RealDeriv
 import Mathlib.Analysis.Distribution.SchwartzSpace.Deriv
-import number_theory.ostmann.arithmetic.HistorySmoothWeightLeaf
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightLeaf
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.ChainRepresentatives
-import algebraic_topology.cohomology.singular.ChainDual
+import AlgebraicTopology.Cohomology.Singular.ChainRepresentatives
+import AlgebraicTopology.Cohomology.Singular.ChainDual
 
 /-! # Evaluation -/
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.probability.PathImageOccupation
-import analysis.circle_domains.modulus.PartialSimpleArcLength
-import analysis.circle_domains.probability.SimplePhysicalArcOccupation
+import Analysis.CircleDomains.Probability.PathImageOccupation
+import Analysis.CircleDomains.Modulus.PartialSimpleArcLength
+import Analysis.CircleDomains.Probability.SimplePhysicalArcOccupation
 
 namespace OAI
 

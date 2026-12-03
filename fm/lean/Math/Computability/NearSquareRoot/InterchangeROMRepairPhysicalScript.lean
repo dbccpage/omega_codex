@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairPhysical
-import computability.near_square_root.InterchangeROMProgram
+import Computability.NearSquareRoot.InterchangeROMRepairPhysical
+import Computability.NearSquareRoot.InterchangeROMProgram
 
 /-! # The shared finite bank script for selected ground-field repair
 

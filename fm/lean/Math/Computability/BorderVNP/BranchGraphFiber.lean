@@ -1,6 +1,6 @@
-import computability.border_vnp.BranchRationalDegree
-import computability.border_vnp.BranchCurveGraphDimension
-import computability.border_vnp.BranchFiberPins
+import Computability.BorderVNP.BranchRationalDegree
+import Computability.BorderVNP.BranchCurveGraphDimension
+import Computability.BorderVNP.BranchFiberPins
 
 /-!
 # A finite cut of the graph fiber with short coefficients

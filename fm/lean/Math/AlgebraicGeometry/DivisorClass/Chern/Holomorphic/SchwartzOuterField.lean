@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_compact.ChartField
-import algebraic_geometry.divisor_class.chern.holomorphic.OuterCutoffNeighborhood
-import algebraic_geometry.divisor_class.chern.holomorphic.SchwartzTestIntegral
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicCompact.ChartField
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.OuterCutoffNeighborhood
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.SchwartzTestIntegral
 
 /-! # Schwartz Outer Field -/
 

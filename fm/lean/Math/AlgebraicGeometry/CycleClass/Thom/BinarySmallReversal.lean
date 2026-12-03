@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.BinarySmallEndomorphism
-import algebraic_topology.products.RelativeReversal
+import AlgebraicGeometry.CycleClass.Thom.BinarySmallEndomorphism
+import AlgebraicTopology.Products.RelativeReversal
 
 /-! # Binary Small Reversal -/
 

@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.modules.TrivialInduction
-import algebra.auslander_reiten.tensor.BalancedTensorCategory
+import Algebra.AuslanderReiten.Modules.TrivialInduction
+import Algebra.AuslanderReiten.Tensor.BalancedTensorCategory
 import Mathlib.Algebra.Homology.DerivedCategory.ShortExact
 
 namespace OAI

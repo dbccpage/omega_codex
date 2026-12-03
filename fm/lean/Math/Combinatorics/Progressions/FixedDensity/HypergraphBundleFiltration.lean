@@ -1,4 +1,4 @@
-import combinatorics.progressions.fixed_density.BundleCountingRecurrence
+import Combinatorics.Progressions.FixedDensity.BundleCountingRecurrence
 
 namespace OAI
 

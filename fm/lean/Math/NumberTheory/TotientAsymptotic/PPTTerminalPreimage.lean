@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.PPTTerminalSelection
-import number_theory.totient_asymptotic.PPTPreimageTerminal
-import number_theory.totient_asymptotic.ActualComparisonCutoffs
+import NumberTheory.TotientAsymptotic.PPTTerminalSelection
+import NumberTheory.TotientAsymptotic.PPTPreimageTerminal
+import NumberTheory.TotientAsymptotic.ActualComparisonCutoffs
 
 namespace OAI
 

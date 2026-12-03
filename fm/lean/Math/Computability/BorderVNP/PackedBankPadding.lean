@@ -1,4 +1,4 @@
-import computability.border_vnp.CrossingCellProfileBank
+import Computability.BorderVNP.CrossingCellProfileBank
 
 /-! # Canonical zero padding of sparse profile banks
 

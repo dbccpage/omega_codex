@@ -1,4 +1,4 @@
-import algebraic_geometry.stable_coordinate.WeightedInitialKernel
+import AlgebraicGeometry.StableCoordinate.WeightedInitialKernel
 import Mathlib.RingTheory.Ideal.Span
 
 namespace OAI

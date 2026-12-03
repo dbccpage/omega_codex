@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CoordinateProfileFlow
-import group_theory.polycyclic_recognition.geometry.ProfileHeightIdentity
+import GroupTheory.PolycyclicRecognition.Geometry.CoordinateProfileFlow
+import GroupTheory.PolycyclicRecognition.Geometry.ProfileHeightIdentity
 
 namespace OAI
 

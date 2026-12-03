@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Ring.Finset
-import number_theory.ostmann.arithmetic.ArithmeticPrecision
-import number_theory.ostmann.arithmetic.ArithmeticSplitTreeSupport
+import NumberTheory.Ostmann.Arithmetic.ArithmeticPrecision
+import NumberTheory.Ostmann.Arithmetic.ArithmeticSplitTreeSupport
 
 namespace OAI
 

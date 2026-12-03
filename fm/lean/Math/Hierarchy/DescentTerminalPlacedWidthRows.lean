@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPlacedHeaderRoom
-import hierarchy.DescentTerminalNativeHeaderField
-import hierarchy.DescentTerminalExecUnique
+import Hierarchy.DescentTerminalPlacedHeaderRoom
+import Hierarchy.DescentTerminalNativeHeaderField
+import Hierarchy.DescentTerminalExecUnique
 
 namespace OAI
 /-! # The two paid width tables through both terminal sparse scatters -/

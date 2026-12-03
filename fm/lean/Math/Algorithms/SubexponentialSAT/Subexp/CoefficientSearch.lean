@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.BinomialInterpolation
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.BinomialInterpolation
 
 namespace OAI.Algorithms
 

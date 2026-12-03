@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisteredOrdinaryBody
-import hierarchy.DescentNamedRegisteredPrograms
-import hierarchy.DescentRegisteredOrdinaryStep
+import Hierarchy.DescentRegisteredOrdinaryBody
+import Hierarchy.DescentNamedRegisteredPrograms
+import Hierarchy.DescentRegisteredOrdinaryStep
 
 namespace OAI
 /-! # The ordinary machine selected by the calendar and the previous register bank -/

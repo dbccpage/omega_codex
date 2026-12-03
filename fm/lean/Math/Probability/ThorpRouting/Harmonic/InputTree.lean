@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.harmonic.PalindromeFamilyCost
+import Probability.ThorpRouting.Harmonic.PalindromeFamilyCost
 
 namespace OAI
 

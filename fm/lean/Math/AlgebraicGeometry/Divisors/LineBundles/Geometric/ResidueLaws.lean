@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.normal.PointResidue
+import AlgebraicGeometry.Divisors.LineBundles.Normal.PointResidue
 
 /-! # Residue Laws -/
 

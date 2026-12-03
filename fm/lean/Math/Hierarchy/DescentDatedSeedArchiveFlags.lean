@@ -1,10 +1,10 @@
-import hierarchy.DescentSeedTokenRun
-import hierarchy.DescentDatedSeedSlotGeometry
-import hierarchy.DescentDatedSeedOriginalNode
-import hierarchy.DescentArchiveRegisterFlag
-import hierarchy.DescentSeedCompleteImage
-import hierarchy.DescentSeedRegisterPorts
-import hierarchy.DescentOriginalPaddedNodes
+import Hierarchy.DescentSeedTokenRun
+import Hierarchy.DescentDatedSeedSlotGeometry
+import Hierarchy.DescentDatedSeedOriginalNode
+import Hierarchy.DescentArchiveRegisterFlag
+import Hierarchy.DescentSeedCompleteImage
+import Hierarchy.DescentSeedRegisterPorts
+import Hierarchy.DescentOriginalPaddedNodes
 
 namespace OAI
 /-! # Initial occupancy and original flattened arity in the physical register pages -/

@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SphericalAreaLocalization
+import Analysis.CircleDomains.Sobolev.SphericalAreaLocalization
 import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
 
 namespace OAI

@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.pi_exponent.analysis.CollisionGeometricSum
+import NumberTheory.PiExponent.Analysis.CollisionGeometricSum
 
 namespace OAI
 

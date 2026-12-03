@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRegularPhysicalBasis
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRegularPhysicalBasis
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
 namespace OAI

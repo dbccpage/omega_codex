@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairSquareProbabilityActual
-import number_theory.ostmann.arithmetic.HistorySignedResidueFactorizationB
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSquareProbabilityActual
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResidueFactorizationB
 
 namespace OAI
 

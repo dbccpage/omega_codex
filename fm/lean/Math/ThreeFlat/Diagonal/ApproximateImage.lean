@@ -1,6 +1,6 @@
-import three_flat.diagonal.ApproximatePort
-import three_flat.diagonal.TickPins
-import three_flat.FoldInput
+import ThreeFlat.Diagonal.ApproximatePort
+import ThreeFlat.Diagonal.TickPins
+import ThreeFlat.FoldInput
 
 namespace OAI
 /-! # Uniform input bits for the collapsed block trace

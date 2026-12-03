@@ -1,4 +1,4 @@
-import geometry.kahler.HartogsTransfer
+import Geometry.Kahler.HartogsTransfer
 
 namespace OAI
 

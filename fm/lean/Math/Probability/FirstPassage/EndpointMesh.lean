@@ -1,4 +1,4 @@
-import probability.first_passage.GridMeshes
+import Probability.FirstPassage.GridMeshes
 
 namespace OAI
 

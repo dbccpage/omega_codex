@@ -1,4 +1,4 @@
-import geometry.translative_covering.EntropyRates
+import Geometry.TranslativeCovering.EntropyRates
 
 namespace OAI
 

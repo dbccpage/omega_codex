@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.estimates.PathExtension
+import Geometry.SmoothYau.Estimates.PathExtension
 
 namespace OAI
 

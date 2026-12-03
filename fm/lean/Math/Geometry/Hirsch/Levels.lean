@@ -1,4 +1,4 @@
-import geometry.hirsch.Leaves
+import Geometry.Hirsch.Leaves
 
 noncomputable section
 

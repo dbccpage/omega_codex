@@ -1,4 +1,4 @@
-import geometry.relativity.cks.HeatSymbols
+import Geometry.Relativity.CKS.HeatSymbols
 
 namespace OAI
 

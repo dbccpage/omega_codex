@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.LocalToken
+import NumberTheory.OrdinaryCorrelations.HighTrace.LocalToken
 
 namespace OAI
 

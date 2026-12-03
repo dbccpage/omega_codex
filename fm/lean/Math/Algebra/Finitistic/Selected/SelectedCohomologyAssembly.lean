@@ -1,5 +1,5 @@
-import algebra.finitistic.selected.SelectedTensor
-import algebra.finitistic.rectification.VertexCategoricalAssembly
+import Algebra.Finitistic.Selected.SelectedTensor
+import Algebra.Finitistic.Rectification.VertexCategoricalAssembly
 
 namespace OAI
 noncomputable section

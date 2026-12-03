@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateHistoryUnaryConjugate
+import NumberTheory.Ostmann.Characters.TemplateHistoryUnaryConjugate
 
 namespace OAI
 

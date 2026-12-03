@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityCompressionFactors
-import probability.invariant_ising.cavity.CavitySpecialPythagoras
+import Probability.InvariantIsing.Cavity.CavityCompressionFactors
+import Probability.InvariantIsing.Cavity.CavitySpecialPythagoras
 
 namespace OAI
 

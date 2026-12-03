@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.TypeIInjectivity
-import analysis.kadison_kastler.FiniteOperatorAlgebra
-import analysis.kadison_kastler.PublishedFiniteType
-import analysis.kadison_kastler.TypeIFactorStability
+import Analysis.KadisonKastler.TypeIInjectivity
+import Analysis.KadisonKastler.FiniteOperatorAlgebra
+import Analysis.KadisonKastler.PublishedFiniteType
+import Analysis.KadisonKastler.TypeIFactorStability
 
 namespace OAI
 

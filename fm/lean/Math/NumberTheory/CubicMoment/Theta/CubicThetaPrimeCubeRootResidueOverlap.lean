@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootTraceNormalized
-import number_theory.cubic_moment.theta.CubicThetaResidueSourceOrbit
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootTraceNormalized
+import NumberTheory.CubicMoment.Theta.CubicThetaResidueSourceOrbit
 
 namespace OAI
 

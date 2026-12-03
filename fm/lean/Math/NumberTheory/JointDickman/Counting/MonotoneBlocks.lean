@@ -1,1 +1,1 @@
-import number_theory.egyptian_fractions.MonotoneBlocks
+import NumberTheory.EgyptianFractions.MonotoneBlocks

@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.SecondaryLayer
+import Topology.ArtinGroups.Complexes.SecondaryLayer
 
 namespace OAI
 

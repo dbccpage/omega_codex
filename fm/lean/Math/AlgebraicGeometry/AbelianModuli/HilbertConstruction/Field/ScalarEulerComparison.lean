@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ProjectiveFiberEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ProjectiveFiberEuler
 
 /-! # Scalar Euler Comparison -/
 

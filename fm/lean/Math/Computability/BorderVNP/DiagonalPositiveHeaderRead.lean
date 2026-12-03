@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeTimedModes
-import computability.border_vnp.CubeScatterTransmissionHeader
+import Computability.BorderVNP.DiagonalNativeTimedModes
+import Computability.BorderVNP.CubeScatterTransmissionHeader
 
 /-! # All common-header coordinates of a nonzero physical evaluation product -/
 

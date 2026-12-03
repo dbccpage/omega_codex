@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.Koszul
-import number_theory.padic_hodge.integral_comparison.principal_reference.Concentration
+import NumberTheory.PadicHodge.IntegralComparison.Principal.Koszul
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalReference.Concentration
 
 /-! # Intrinsic Dual Coordinates -/
 

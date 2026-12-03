@@ -1,4 +1,4 @@
-import probability.sle.gauge.RibbonLimitPassageGeometry
+import Probability.SLE.Gauge.RibbonLimitPassageGeometry
 
 namespace OAI
 

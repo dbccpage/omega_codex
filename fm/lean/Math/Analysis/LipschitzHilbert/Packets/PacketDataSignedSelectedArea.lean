@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.PacketDataSignedSelectedSynthesis
-import analysis.lipschitz_hilbert.packets.PacketDataSelectedArea
-import analysis.lipschitz_hilbert.packets.PacketDataSelectedCoefficientBound
+import Analysis.LipschitzHilbert.Packets.PacketDataSignedSelectedSynthesis
+import Analysis.LipschitzHilbert.Packets.PacketDataSelectedArea
+import Analysis.LipschitzHilbert.Packets.PacketDataSelectedCoefficientBound
 
 namespace OAI
 

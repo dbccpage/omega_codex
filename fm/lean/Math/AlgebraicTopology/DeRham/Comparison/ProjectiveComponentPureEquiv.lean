@@ -1,4 +1,4 @@
-import algebraic_geometry.betti.ProjectiveComponentForms
+import AlgebraicGeometry.Betti.ProjectiveComponentForms
 
 /-! # Projective Component Pure Equiv -/
 

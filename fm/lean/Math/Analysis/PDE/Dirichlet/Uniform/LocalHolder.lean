@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.periodic.LocalHolder
+import Analysis.PDE.Dirichlet.Periodic.LocalHolder
 
 open Set Metric Module
 open scoped BoundedContinuousFunction

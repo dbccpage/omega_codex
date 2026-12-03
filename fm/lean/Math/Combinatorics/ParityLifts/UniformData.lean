@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.UniformTags
+import Combinatorics.ParityLifts.UniformTags
 
 namespace OAI
 

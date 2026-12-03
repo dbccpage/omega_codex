@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationTerminalBlocks
+import Computability.VPVNP.PairSimulationTerminalBlocks
 
 /-! # Single-worker frames at native terminal burst boundaries -/
 

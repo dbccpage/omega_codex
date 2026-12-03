@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.FiniteLineGrid
-import analysis.lipschitz_hilbert.phase.GraphPredictionFactor
-import analysis.lipschitz_hilbert.fourier.FourierAveragingConvolution
+import Analysis.LipschitzHilbert.Trees.FiniteLineGrid
+import Analysis.LipschitzHilbert.Phase.GraphPredictionFactor
+import Analysis.LipschitzHilbert.Fourier.FourierAveragingConvolution
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.TwoTerminalHitBound
-import analysis.circle_domains.probability.CountableLawRestriction
+import Analysis.CircleDomains.Selection.TwoTerminalHitBound
+import Analysis.CircleDomains.Probability.CountableLawRestriction
 
 namespace OAI
 

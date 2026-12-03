@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.relative_frame.ComplexMap
-import number_theory.padic_hodge.integral_comparison.relative_crystalline.Product
-import number_theory.padic_hodge.integral_comparison.crystalline.CoefficientPairing
+import NumberTheory.PadicHodge.IntegralComparison.RelativeFrame.ComplexMap
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCrystalline.Product
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.CoefficientPairing
 
 /-! # Product -/
 

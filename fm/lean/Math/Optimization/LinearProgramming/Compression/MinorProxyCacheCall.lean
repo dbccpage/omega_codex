@@ -1,6 +1,6 @@
-import optimization.linear_programming.ram.CallableControl
-import optimization.linear_programming.ram.CallableReturn
-import optimization.linear_programming.compression.ProxyRelocation
+import Optimization.LinearProgramming.RAM.CallableControl
+import Optimization.LinearProgramming.RAM.CallableReturn
+import Optimization.LinearProgramming.Compression.ProxyRelocation
 
 /-! In-place calling convention for a native arithmetic program whose caller
 retains data outside the callee's published scratch registers. -/

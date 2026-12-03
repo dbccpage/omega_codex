@@ -1,6 +1,6 @@
-import computability.border_vnp.CrossingShortening
-import computability.border_vnp.CrossingRebundle
-import computability.border_vnp.CrossingJunctionSites
+import Computability.BorderVNP.CrossingShortening
+import Computability.BorderVNP.CrossingRebundle
+import Computability.BorderVNP.CrossingJunctionSites
 
 /-!
 # The antipodal identity supplied by border interpolation

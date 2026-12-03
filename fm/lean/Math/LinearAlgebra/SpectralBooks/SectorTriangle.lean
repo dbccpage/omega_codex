@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.Sector
-import linear_algebra.spectral_books.SectorTriangleSeminorm
+import LinearAlgebra.SpectralBooks.Sector
+import LinearAlgebra.SpectralBooks.SectorTriangleSeminorm
 
 /-! # The seminorm on the parameter triangle of a bounded sector -/
 

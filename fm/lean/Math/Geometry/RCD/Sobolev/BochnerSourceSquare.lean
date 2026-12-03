@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.BochnerMixedRecovery
-import geometry.rcd.sobolev.BochnerTestForm
+import Geometry.RCD.Sobolev.BochnerMixedRecovery
+import Geometry.RCD.Sobolev.BochnerTestForm
 
 namespace OAI
 

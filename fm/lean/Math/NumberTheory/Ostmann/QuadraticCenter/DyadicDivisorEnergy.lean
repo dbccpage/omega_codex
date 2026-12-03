@@ -1,5 +1,5 @@
 import Mathlib.Algebra.BigOperators.Intervals
-import number_theory.ostmann.quadratic_center.HighWeightDivisorEnergy
+import NumberTheory.Ostmann.QuadraticCenter.HighWeightDivisorEnergy
 
 namespace OAI
 

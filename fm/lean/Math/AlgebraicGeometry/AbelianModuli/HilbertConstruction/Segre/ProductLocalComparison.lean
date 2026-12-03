@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.ProductChartScheme
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.ProjectionPreimages
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.ProductChartScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.ProjectionPreimages
 
 /-! # Product Local Comparison -/
 

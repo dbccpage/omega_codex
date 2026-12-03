@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.cubic_gram.NormRecurrence
-import number_theory.cubic_gram.LatticeCounts
+import NumberTheory.CubicGram.NormRecurrence
+import NumberTheory.CubicGram.LatticeCounts
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.LivePairStageTag
+import Computability.VPVNP.LivePairStageTag
 
 /-!
 # Full path semantics of the pair tag-address calculation

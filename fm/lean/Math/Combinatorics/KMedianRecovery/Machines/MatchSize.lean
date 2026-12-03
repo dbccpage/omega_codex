@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.PlanResult
-import combinatorics.k_median_recovery.machines.MatchFold
+import Combinatorics.KMedianRecovery.Recovery.PlanResult
+import Combinatorics.KMedianRecovery.Machines.MatchFold
 
 namespace OAI
 

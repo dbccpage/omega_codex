@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedWeightLimit
-import mathematical_physics.defocusing_nls.profile.RadialUniformExteriorPressure
-import mathematical_physics.defocusing_nls.profile.RadialMatchedEvenProfile
-import mathematical_physics.defocusing_nls.profile.RadialStationaryDerivativeBound
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedWeightLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformExteriorPressure
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedEvenProfile
+import MathematicalPhysics.DefocusingNLS.Profile.RadialStationaryDerivativeBound
 
 namespace OAI
 

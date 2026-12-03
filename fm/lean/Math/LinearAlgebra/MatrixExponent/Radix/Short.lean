@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.radix.Defs
-import linear_algebra.matrix_exponent.lookup.Scan
-import linear_algebra.matrix_exponent.tagged.Array
-import linear_algebra.matrix_exponent.diagram.Permute
-import linear_algebra.matrix_exponent.radix.WideTag
-import linear_algebra.matrix_exponent.tagged.SortOne
-import linear_algebra.matrix_exponent.radix.Protocol
-import linear_algebra.matrix_exponent.network.Dense
+import LinearAlgebra.MatrixExponent.Radix.Defs
+import LinearAlgebra.MatrixExponent.Lookup.Scan
+import LinearAlgebra.MatrixExponent.Tagged.Array
+import LinearAlgebra.MatrixExponent.Diagram.Permute
+import LinearAlgebra.MatrixExponent.Radix.WideTag
+import LinearAlgebra.MatrixExponent.Tagged.SortOne
+import LinearAlgebra.MatrixExponent.Radix.Protocol
+import LinearAlgebra.MatrixExponent.Network.Dense
 
 section
 /-!

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ResiduePrime
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.ExtensionSectionDimension
-import algebraic_geometry.abelian_moduli.hilbert_construction.FiberEulerGroundField
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ResiduePrime
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.ExtensionSectionDimension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiberEulerGroundField
 import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 
 /-! # Module Residue Rank -/

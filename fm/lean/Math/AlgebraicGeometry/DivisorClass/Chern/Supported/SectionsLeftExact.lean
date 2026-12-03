@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.supported.DerivedComparison
+import AlgebraicGeometry.DivisorClass.Chern.Supported.DerivedComparison
 
 /-! # Sections Left Exact -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedCenteredShortJointBadProduct
+import Combinatorics.Progressions.Estimates.PreparedCenteredShortJointBadProduct
 
 namespace OAI
 

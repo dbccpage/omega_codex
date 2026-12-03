@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialSliceGrowth
-import group_theory.polycyclic_recognition.analysis.SequencePolynomialImage
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponentialOperations
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialSliceGrowth
+import GroupTheory.PolycyclicRecognition.Analysis.SequencePolynomialImage
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponentialOperations
 
 namespace OAI
 

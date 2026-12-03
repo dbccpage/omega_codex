@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.rcd_heat.HeatH1
-import analysis.rcd_heat.SlopeMeasurability
+import Analysis.RCDHeat.HeatH1
+import Analysis.RCDHeat.SlopeMeasurability
 
 namespace OAI
 

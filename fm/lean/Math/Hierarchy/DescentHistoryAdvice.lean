@@ -1,4 +1,4 @@
-import hierarchy.DescentKernelHistory
+import Hierarchy.DescentKernelHistory
 
 namespace OAI
 /-! # One shared bounded key for the scalar of any retained local history -/

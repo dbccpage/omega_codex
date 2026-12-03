@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RepCofiber
-import group_theory.polycyclic_recognition.algebra.FiniteInduction
+import GroupTheory.PolycyclicRecognition.Algebra.RepCofiber
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteInduction
 import Mathlib.Algebra.Category.ModuleCat.Biproducts
 
 namespace OAI

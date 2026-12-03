@@ -1,5 +1,5 @@
-import analysis.sphere_isometry.SubdivisionRestriction
-import analysis.sphere_isometry.IteratedPoints
+import Analysis.SphereIsometry.SubdivisionRestriction
+import Analysis.SphereIsometry.IteratedPoints
 
 namespace OAI
 

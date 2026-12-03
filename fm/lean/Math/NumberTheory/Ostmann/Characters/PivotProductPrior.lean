@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Associated
-import number_theory.ostmann.construction.DistinctTupleProducts
-import number_theory.ostmann.construction.HarmonicWordPriors
+import NumberTheory.Ostmann.Construction.DistinctTupleProducts
+import NumberTheory.Ostmann.Construction.HarmonicWordPriors
 
 namespace OAI
 

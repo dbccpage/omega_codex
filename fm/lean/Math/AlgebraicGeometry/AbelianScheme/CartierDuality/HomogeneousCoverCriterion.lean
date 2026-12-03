@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.FppfCoverDetection
-import algebraic_geometry.picard.homomorphisms.UnbundledHomogeneousBaseChange
+import AlgebraicGeometry.AbelianScheme.CartierDuality.FppfCoverDetection
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledHomogeneousBaseChange
 
 /-! # Homogeneous Cover Criterion -/
 

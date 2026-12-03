@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.LocalCharacterLieLocus
-import algebraic_geometry.pel_moduli.integral_model.SchemeCharacterLiePredicate
-import algebraic_geometry.pel_moduli.integral_model.OverLocusClassification
+import AlgebraicGeometry.PELModuli.IntegralModel.LocalCharacterLieLocus
+import AlgebraicGeometry.PELModuli.IntegralModel.SchemeCharacterLiePredicate
+import AlgebraicGeometry.PELModuli.IntegralModel.OverLocusClassification
 
 /-! # Scheme Character Lie Locus -/
 

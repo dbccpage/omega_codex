@@ -1,4 +1,4 @@
-import probability.continuum_transition.OccupationProducts
+import Probability.ContinuumTransition.OccupationProducts
 
 namespace OAI
 

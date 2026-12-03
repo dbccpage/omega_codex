@@ -1,4 +1,4 @@
-import computability.vpvnp.MacaulaySliceBasis
+import Computability.VPVNP.MacaulaySliceBasis
 
 /-!
 # Coefficient queries after prime reduction and affine slicing

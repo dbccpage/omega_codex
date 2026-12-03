@@ -1,5 +1,5 @@
 import Mathlib
-import computability.deterministic_sum.PaddedMaps
+import Computability.DeterministicSum.PaddedMaps
 
 namespace OAI
 

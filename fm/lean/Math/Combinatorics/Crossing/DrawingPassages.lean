@@ -1,6 +1,6 @@
-import combinatorics.crossing.DrawingDiskIsolation
-import combinatorics.crossing.SortedMarkedParameters
-import combinatorics.crossing.OrderedPassages
+import Combinatorics.Crossing.DrawingDiskIsolation
+import Combinatorics.Crossing.SortedMarkedParameters
+import Combinatorics.Crossing.OrderedPassages
 
 namespace OAI
 

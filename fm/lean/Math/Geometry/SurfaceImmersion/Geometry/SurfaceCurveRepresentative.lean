@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.SurfaceCurveCoordinates
+import Geometry.SurfaceImmersion.Atlas.SurfaceCurveCoordinates
 
 namespace OAI
 

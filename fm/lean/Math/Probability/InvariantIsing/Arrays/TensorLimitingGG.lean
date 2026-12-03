@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.TensorMinimizerArrayGG
+import Probability.InvariantIsing.Arrays.TensorMinimizerArrayGG
 
 namespace OAI
 

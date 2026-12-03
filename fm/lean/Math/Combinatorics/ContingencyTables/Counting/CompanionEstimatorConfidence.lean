@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.counting.CompanionOracleEstimator
+import Combinatorics.ContingencyTables.Counting.CompanionOracleEstimator
 
 namespace OAI
 

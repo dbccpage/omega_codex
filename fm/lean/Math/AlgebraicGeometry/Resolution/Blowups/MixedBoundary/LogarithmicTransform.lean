@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.mixed_boundary.Equations
-import algebraic_geometry.resolution.blowups.relative.LogarithmicTransform
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.Equations
+import AlgebraicGeometry.Resolution.Blowups.Relative.LogarithmicTransform
 
 /-! # Logarithmic Transform -/
 

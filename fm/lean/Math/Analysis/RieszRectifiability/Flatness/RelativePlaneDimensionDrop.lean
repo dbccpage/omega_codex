@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.SubspaceTangentSupport
-import analysis.riesz_rectifiability.flatness.NonflatAnnularHyperplaneTangent
+import Analysis.RieszRectifiability.Foundations.SubspaceTangentSupport
+import Analysis.RieszRectifiability.Flatness.NonflatAnnularHyperplaneTangent
 
 namespace OAI
 

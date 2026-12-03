@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTallyAllocatedReportFrame
-import computability.border_vnp.DiagonalTallyAlignedEvaluation
-import computability.border_vnp.DiagonalTallyReportResident
+import Computability.BorderVNP.DiagonalTallyAllocatedReportFrame
+import Computability.BorderVNP.DiagonalTallyAlignedEvaluation
+import Computability.BorderVNP.DiagonalTallyReportResident
 
 /-! # Materializer inputs after the selected cube ID suffix is appended -/
 

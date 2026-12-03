@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TracialSequenceState
-import analysis.pureness.completion.ClosedStarIdealQuotientCStar
+import Analysis.KadisonKastler.TracialSequenceState
+import Analysis.Pureness.Completion.ClosedStarIdealQuotientCStar
 
 namespace OAI
 

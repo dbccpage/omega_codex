@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.DetectorDictionaryUniformTests
-import number_theory.dirichlet_l.moments.NaturalFixedRaySourceDegree
+import NumberTheory.DirichletL.Moments.DetectorDictionaryUniformTests
+import NumberTheory.DirichletL.Moments.NaturalFixedRaySourceDegree
 
 namespace OAI
 

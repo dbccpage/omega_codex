@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.MixtureSmallMassProbability
-import probability.ballisticity.crossings.FirstLayerHitRecordPrefix
+import Probability.Ballisticity.Estimates.MixtureSmallMassProbability
+import Probability.Ballisticity.Crossings.FirstLayerHitRecordPrefix
 
 namespace OAI
 

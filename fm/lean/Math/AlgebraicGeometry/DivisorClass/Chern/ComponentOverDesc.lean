@@ -1,4 +1,4 @@
-import algebraic_geometry.betti.ProjectivePresentationCohomology
+import AlgebraicGeometry.Betti.ProjectivePresentationCohomology
 
 /-! # Component Over Desc -/
 

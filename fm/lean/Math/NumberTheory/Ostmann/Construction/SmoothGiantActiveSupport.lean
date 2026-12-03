@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.SmoothGiantSupport
+import NumberTheory.Ostmann.Construction.SmoothGiantSupport
 
 namespace OAI
 

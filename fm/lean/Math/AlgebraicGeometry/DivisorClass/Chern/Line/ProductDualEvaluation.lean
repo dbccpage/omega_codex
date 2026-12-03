@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.NamedLocalCrossGenerator
-import algebraic_geometry.cycle_class.geometric.RelativeUniversalCoefficientNaturality
+import AlgebraicGeometry.DivisorClass.Chern.NamedLocalCrossGenerator
+import AlgebraicGeometry.CycleClass.Geometric.RelativeUniversalCoefficientNaturality
 
 /-! # Product Dual Evaluation -/
 

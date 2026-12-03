@@ -1,10 +1,10 @@
-import analysis.irrational_rotation.model.CircleOrderedCoupling
-import analysis.irrational_rotation.couplings.CircleCouplingOrder
-import analysis.irrational_rotation.sampling.CircleDigitMarginalLaws
-import analysis.irrational_rotation.analysis.L2UniformAbsoluteContinuity
-import analysis.irrational_rotation.analysis.UniformAbsoluteContinuity
-import analysis.irrational_rotation.rotation.ParameterCircleCocycle
-import analysis.irrational_rotation.analysis.InfiniteRatioCaps
+import Analysis.IrrationalRotation.Model.CircleOrderedCoupling
+import Analysis.IrrationalRotation.Couplings.CircleCouplingOrder
+import Analysis.IrrationalRotation.Sampling.CircleDigitMarginalLaws
+import Analysis.IrrationalRotation.Analysis.L2UniformAbsoluteContinuity
+import Analysis.IrrationalRotation.Analysis.UniformAbsoluteContinuity
+import Analysis.IrrationalRotation.Rotation.ParameterCircleCocycle
+import Analysis.IrrationalRotation.Analysis.InfiniteRatioCaps
 
 namespace OAI
 

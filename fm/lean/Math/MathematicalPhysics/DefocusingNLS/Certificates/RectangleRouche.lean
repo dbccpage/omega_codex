@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.RectangleContourDegree
+import MathematicalPhysics.DefocusingNLS.Certificates.RectangleContourDegree
 
 namespace OAI
 

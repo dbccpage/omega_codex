@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.StalkFlatness
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.GeneratorsBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.StalkFlatness
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.GeneratorsBaseChange
 
 /-! # Degree Flatness -/
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedPlacedPermutation
-import computability.near_square_root.SynchronizedFixedSemantics
-import computability.near_square_root.SynchronizedHalfAddressTape
+import Computability.NearSquareRoot.SynchronizedPlacedPermutation
+import Computability.NearSquareRoot.SynchronizedFixedSemantics
+import Computability.NearSquareRoot.SynchronizedHalfAddressTape
 
 /-! # Numerical source queries for the two routed permutation opcodes -/
 

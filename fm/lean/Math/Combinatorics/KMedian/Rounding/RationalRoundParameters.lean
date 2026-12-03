@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.process.RoundParameters
+import Combinatorics.KMedian.Process.RoundParameters
 
 namespace OAI
 

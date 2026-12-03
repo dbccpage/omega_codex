@@ -1,7 +1,7 @@
-import combinatorics.ramsey.cycle_clique.construction.TerminalContradiction
-import combinatorics.ramsey.cycle_clique.construction.FullLargeClique
-import combinatorics.ramsey.cycle_clique.construction.RamseyMainReduction
-import combinatorics.ramsey.cycle_clique.construction.LowerBound
+import Combinatorics.Ramsey.CycleClique.Construction.TerminalContradiction
+import Combinatorics.Ramsey.CycleClique.Construction.FullLargeClique
+import Combinatorics.Ramsey.CycleClique.Construction.RamseyMainReduction
+import Combinatorics.Ramsey.CycleClique.Construction.LowerBound
 
 namespace OAI
 

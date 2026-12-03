@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryPhysicalFamilies
-import three_flat.diagonal.ProgramDirectory
+import ThreeFlat.RAM.HistoryPhysicalFamilies
+import ThreeFlat.Diagonal.ProgramDirectory
 
 namespace OAI
 /-! # The finite native history dispatcher at an actual seed, shrink, or refresh row -/

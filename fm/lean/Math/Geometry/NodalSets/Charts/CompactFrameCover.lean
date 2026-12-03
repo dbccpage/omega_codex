@@ -1,5 +1,5 @@
 import Mathlib.Topology.Compactness.LocallyCompact
-import geometry.nodal_sets.charts.LocalFrameTriple
+import Geometry.NodalSets.Charts.LocalFrameTriple
 
 namespace OAI
 

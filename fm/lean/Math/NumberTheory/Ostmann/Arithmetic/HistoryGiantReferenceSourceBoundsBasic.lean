@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceMeanMetadata
-import number_theory.ostmann.arithmetic.HistoryGiantSourceBoundsBasic
-import number_theory.ostmann.arithmetic.HistoryGiantSourceBoundsPair
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceMeanMetadata
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantSourceBoundsBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantSourceBoundsPair
 
 namespace OAI
 

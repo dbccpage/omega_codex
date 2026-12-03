@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalCalibratedRowArithmetic
-import hierarchy.DescentNormalizedEpochs
-import hierarchy.DescentTerminalGraphPurchase
+import Hierarchy.DescentTerminalCalibratedRowArithmetic
+import Hierarchy.DescentNormalizedEpochs
+import Hierarchy.DescentTerminalGraphPurchase
 
 namespace OAI
 /-! # A branch-independent row pool from the normalized run's actual terminal bound -/

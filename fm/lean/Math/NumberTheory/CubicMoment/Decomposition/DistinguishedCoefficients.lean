@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedCoefficientBounds
-import number_theory.cubic_moment.estimates.PrimeConvolutionBounds
+import NumberTheory.CubicMoment.Decomposition.StoppedCoefficientBounds
+import NumberTheory.CubicMoment.Estimates.PrimeConvolutionBounds
 
 namespace OAI
 

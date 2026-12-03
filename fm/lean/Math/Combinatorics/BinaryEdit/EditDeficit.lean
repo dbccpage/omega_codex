@@ -1,5 +1,5 @@
-import combinatorics.binary_edit.LCSEditUpper
-import combinatorics.binary_edit.EditLCSLower
+import Combinatorics.BinaryEdit.LCSEditUpper
+import Combinatorics.BinaryEdit.EditLCSLower
 
 namespace OAI
 

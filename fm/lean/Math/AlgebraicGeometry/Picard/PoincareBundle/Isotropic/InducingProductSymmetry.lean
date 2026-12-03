@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.RestrictedBilinearEquivariance
-import algebraic_geometry.picard.poincare_bundle.kernel.IntersectionFrameExchange
-import algebraic_geometry.picard.poincare_bundle.InducingFormulaFieldSymmetry
+import AlgebraicGeometry.Picard.PoincareBundle.RestrictedBilinearEquivariance
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.IntersectionFrameExchange
+import AlgebraicGeometry.Picard.PoincareBundle.InducingFormulaFieldSymmetry
 
 /-! # Inducing Product Symmetry -/
 

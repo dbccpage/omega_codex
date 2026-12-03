@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.SiteTwistCommonModulus
+import Combinatorics.Progressions.Estimates.SiteTwistCommonModulus
 
 namespace OAI
 

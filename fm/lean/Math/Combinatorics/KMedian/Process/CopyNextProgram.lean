@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.CopyGraphProgram
-import combinatorics.k_median.process.ActionTransitionList
+import Combinatorics.KMedian.Process.CopyGraphProgram
+import Combinatorics.KMedian.Process.ActionTransitionList
 
 namespace OAI
 

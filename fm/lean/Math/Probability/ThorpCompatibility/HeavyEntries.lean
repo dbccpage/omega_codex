@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_compatibility.ClumpCost
+import Probability.ThorpCompatibility.ClumpCost
 
 namespace OAI
 

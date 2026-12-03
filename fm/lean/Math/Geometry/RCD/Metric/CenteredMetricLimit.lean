@@ -1,4 +1,4 @@
-import geometry.rcd.metric.MovingPointedLimitApproximation
+import Geometry.RCD.Metric.MovingPointedLimitApproximation
 
 namespace OAI
 

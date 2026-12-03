@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.EndpointTestScale
+import NumberTheory.Ostmann.Construction.EndpointTestScale
 
 namespace OAI
 

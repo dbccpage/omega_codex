@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeTeamOwnedCanonicalPrefix
+import Computability.BorderVNP.CubeTeamOwnedCanonicalPrefix
 
 /-! # Accepted group capacities on each real return from label selection -/
 

@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarStripTrees
+import Hierarchy.ProtocolRAMCalendarStripTrees
 
 namespace OAI
 /-! # Exact space and native word bounds for both real tree traversal pages -/

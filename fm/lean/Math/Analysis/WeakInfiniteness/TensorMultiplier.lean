@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.ApproximateCut
-import analysis.weak_infiniteness.TensorInjectivity
+import Analysis.WeakInfiniteness.ApproximateCut
+import Analysis.WeakInfiniteness.TensorInjectivity
 
 namespace OAI
 

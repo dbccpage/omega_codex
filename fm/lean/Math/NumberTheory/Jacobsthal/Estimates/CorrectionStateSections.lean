@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.analysis.CorrectionWeightedIntegral
+import NumberTheory.Jacobsthal.Analysis.CorrectionWeightedIntegral
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.RotatingStages
+import Analysis.LipschitzEquivalence.RotatingStages
 
 namespace OAI
 

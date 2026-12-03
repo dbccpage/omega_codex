@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.OrderedInterpolationRadius
+import GroupTheory.PolycyclicRecognition.Algebra.OrderedInterpolationRadius
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.ProjectedChartCommonCOne
+import Analysis.SymmetricDomains.ProjectedChartCommonCOne
 
 namespace OAI
 

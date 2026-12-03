@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.Counters
-import algorithms.subexponential_sat.sqrt_log_space.StreamResources
+import Algorithms.SubexponentialSAT.SqrtLogSpace.Counters
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StreamResources
 
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.Enumerators
 

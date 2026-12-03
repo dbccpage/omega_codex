@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.FunctionFieldRestrictions
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.FunctionFieldRestrictions
 import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Basic
 
 /-! # Function Field Point -/

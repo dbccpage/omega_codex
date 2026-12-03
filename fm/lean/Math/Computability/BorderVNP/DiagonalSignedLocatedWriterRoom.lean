@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSelectedRawWriterRoom
-import computability.border_vnp.DiagonalSignedBundleBankRoom
+import Computability.BorderVNP.DiagonalSelectedRawWriterRoom
+import Computability.BorderVNP.DiagonalSignedBundleBankRoom
 
 /-! # Writer address bounds for the selected seven-word directory and signed packet -/
 

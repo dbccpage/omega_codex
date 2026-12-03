@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.gaussian.ExponentialPrefix
-import probability.sk_barriers.hierarchy.HierarchyProjectedCovariance
-import probability.sk_barriers.hierarchy.WeightedCovarianceAt
+import Probability.SKBarriers.Gaussian.ExponentialPrefix
+import Probability.SKBarriers.Hierarchy.HierarchyProjectedCovariance
+import Probability.SKBarriers.Hierarchy.WeightedCovarianceAt
 
 namespace OAI
 

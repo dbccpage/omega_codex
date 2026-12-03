@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.unit.GlobalGraphPowerParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.GraphPowerStructureRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.TranslationKernelOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.ProjectiveRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Unit.GlobalGraphPowerParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.GraphPowerStructureRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.TranslationKernelOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.ProjectiveRestriction
 
 /-! # Graph Power Locus Factory -/
 

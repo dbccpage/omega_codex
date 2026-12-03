@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.affine.IntrinsicGluing
-import algebraic_geometry.picard.poincare_bundle.intrinsic.CechCocycle
-import algebraic_geometry.picard.poincare_bundle.geometric.CocycleDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.IntrinsicGluing
+import AlgebraicGeometry.Picard.PoincareBundle.Intrinsic.CechCocycle
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.CocycleDescent
 
 /-! # Affine Descent -/
 

@@ -1,4 +1,4 @@
-import probability.critical_z3.ProductCylinder
+import Probability.CriticalZ3.ProductCylinder
 
 namespace OAI
 

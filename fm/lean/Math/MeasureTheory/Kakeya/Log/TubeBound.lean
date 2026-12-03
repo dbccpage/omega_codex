@@ -1,6 +1,6 @@
-import measure_theory.kakeya.log.Extension
-import measure_theory.kakeya.log.VolumeExtension
-import analysis.fourier.restriction.CriticalInput
+import MeasureTheory.Kakeya.Log.Extension
+import MeasureTheory.Kakeya.Log.VolumeExtension
+import Analysis.Fourier.Restriction.CriticalInput
 
 open OAI.Analysis.Fourier.Wave
 

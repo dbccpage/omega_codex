@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.OneFormRealization
+import AlgebraicGeometry.Comparison.Betti.OneFormRealization
 
 /-! # Kaehler Equivalence -/
 

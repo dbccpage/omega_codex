@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.rigidity.AngularPoles
+import Geometry.BallPacking.Rigidity.AngularPoles
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.LocalFactors
+import NumberTheory.TwoPointCorrelations.LocalFactors
 import Mathlib.NumberTheory.Divisors
 
 namespace OAI

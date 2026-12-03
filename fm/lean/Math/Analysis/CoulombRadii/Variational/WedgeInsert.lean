@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.variational.ConfigurationSplit
+import Analysis.CoulombRadii.Variational.ConfigurationSplit
 
 namespace OAI
 

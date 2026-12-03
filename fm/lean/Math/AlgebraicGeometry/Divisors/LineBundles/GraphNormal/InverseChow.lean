@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.graph_normal.PointPreimage
-import algebraic_geometry.divisors.line_bundles.projective_chow.DimensionDetection
+import AlgebraicGeometry.Divisors.LineBundles.GraphNormal.PointPreimage
+import AlgebraicGeometry.Divisors.LineBundles.ProjectiveChow.DimensionDetection
 
 /-! # Inverse Chow -/
 

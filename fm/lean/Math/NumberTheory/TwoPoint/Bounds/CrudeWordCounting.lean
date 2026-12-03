@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.ColumnRepresentatives
-import number_theory.two_point.bounds.FiniteProbability
+import NumberTheory.TwoPoint.Walks.ColumnRepresentatives
+import NumberTheory.TwoPoint.Bounds.FiniteProbability
 import Mathlib.SetTheory.Cardinal.Finite
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 

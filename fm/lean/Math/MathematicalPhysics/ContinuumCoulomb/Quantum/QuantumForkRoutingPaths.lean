@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkRoutingData
-import mathematical_physics.continuum_coulomb.quantum.QuantumPortChainActual
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkRoutingData
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPortChainActual
 
 namespace OAI
 

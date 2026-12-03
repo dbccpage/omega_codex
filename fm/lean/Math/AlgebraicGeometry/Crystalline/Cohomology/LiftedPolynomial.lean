@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.LiftedCoefficientLarge
-import algebraic_geometry.crystalline.cohomology.witt_polynomial.PolynomialFrameFrobenius
-import algebraic_geometry.crystalline.cohomology.affine.Comparison
+import AlgebraicGeometry.Crystalline.Cohomology.LiftedCoefficientLarge
+import AlgebraicGeometry.Crystalline.Cohomology.WittPolynomial.PolynomialFrameFrobenius
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.Comparison
 
 /-! # Lifted Polynomial -/
 

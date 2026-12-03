@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceGoodPathSet
-import analysis.lipschitz_hilbert.trees.SourceBadEventUnion
+import Analysis.LipschitzHilbert.Trees.SourceGoodPathSet
+import Analysis.LipschitzHilbert.Trees.SourceBadEventUnion
 
 namespace OAI
 

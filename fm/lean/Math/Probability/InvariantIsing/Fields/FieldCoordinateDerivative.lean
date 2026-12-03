@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldScalarComposition
-import probability.invariant_ising.fields.FieldTerminalOrder
+import Probability.InvariantIsing.Fields.FieldScalarComposition
+import Probability.InvariantIsing.Fields.FieldTerminalOrder
 
 namespace OAI
 

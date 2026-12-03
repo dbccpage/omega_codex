@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.gaussian.GaussianGrowth
-import probability.sk_barriers.gaussian.GaussianIntegration
-import probability.sk_barriers.scalar.GrowthOperations
+import Probability.SKBarriers.Gaussian.GaussianGrowth
+import Probability.SKBarriers.Gaussian.GaussianIntegration
+import Probability.SKBarriers.Scalar.GrowthOperations
 
 namespace OAI
 

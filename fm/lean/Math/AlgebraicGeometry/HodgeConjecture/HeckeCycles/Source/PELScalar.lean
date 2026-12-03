@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.QuadraticForms
-import algebraic_geometry.hodge_conjecture.cm_extraction.QuadraticTensorStar
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.UnitaryDet
-import algebraic_geometry.hodge_conjecture.cm_extraction.UnitaryLinear
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.QuadraticForms
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.QuadraticTensorStar
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.UnitaryDet
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.UnitaryLinear
 
 /-! # PEL Scalar -/
 

@@ -1,5 +1,5 @@
-import analysis.mahler.PlanarDensity
-import analysis.mahler.CompactIntegral
+import Analysis.Mahler.PlanarDensity
+import Analysis.Mahler.CompactIntegral
 
 namespace OAI
 

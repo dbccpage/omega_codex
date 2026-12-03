@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.TupleMassApproximation
-import number_theory.totient_asymptotic.MassVolumeApproximation
+import NumberTheory.TotientAsymptotic.TupleMassApproximation
+import NumberTheory.TotientAsymptotic.MassVolumeApproximation
 
 namespace OAI
 

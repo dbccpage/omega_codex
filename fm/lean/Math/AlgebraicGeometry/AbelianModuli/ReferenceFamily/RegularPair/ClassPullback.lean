@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.PullbackCech
-import algebraic_geometry.abelian_moduli.reference_family.StructureCechRefinedPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.PullbackCech
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.StructureCechRefinedPullback
 
 /-! # Class Pullback -/
 

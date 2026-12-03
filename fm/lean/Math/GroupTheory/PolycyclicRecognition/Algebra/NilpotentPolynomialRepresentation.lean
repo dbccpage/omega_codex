@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialRepresentationCurves
-import group_theory.polycyclic_recognition.algebra.PolynomialOneParameterNilpotent
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialRepresentationCurves
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialOneParameterNilpotent
 
 namespace OAI
 

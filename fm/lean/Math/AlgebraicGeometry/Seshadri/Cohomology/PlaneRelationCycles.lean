@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.TripleComplex
-import algebraic_geometry.seshadri.cohomology.PlanePairToric
-import algebraic_geometry.seshadri.cohomology.TripleEvaluation
+import AlgebraicGeometry.Seshadri.Cohomology.TripleComplex
+import AlgebraicGeometry.Seshadri.Cohomology.PlanePairToric
+import AlgebraicGeometry.Seshadri.Cohomology.TripleEvaluation
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.FiniteMixedPermutation
-import combinatorics.progressions.probability.FinitePointMassLp
-import combinatorics.progressions.probability.FiniteProductMass
-import combinatorics.progressions.probability.FiniteSectionWeightMass
+import Combinatorics.Progressions.Estimates.FiniteMixedPermutation
+import Combinatorics.Progressions.Probability.FinitePointMassLp
+import Combinatorics.Progressions.Probability.FiniteProductMass
+import Combinatorics.Progressions.Probability.FiniteSectionWeightMass
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FirstThreeCrystalline
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SmallQuotientLevel
-import number_theory.padic_hodge.geometric_comparison.AffineQuotientCechLevel
-import number_theory.padic_hodge.geometric_comparison.CochainQuotientTransitionCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FirstThreeCrystalline
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SmallQuotientLevel
+import NumberTheory.PadicHodge.GeometricComparison.AffineQuotientCechLevel
+import NumberTheory.PadicHodge.GeometricComparison.CochainQuotientTransitionCoordinates
 
 /-! # First Three Source Level -/
 

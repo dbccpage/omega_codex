@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalFraction
-import number_theory.padic_hodge.integral_comparison.truncated_model.ResidueClass
-import number_theory.padic_hodge.integral_comparison.augmented_cech.WeightedIso
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalFraction
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.ResidueClass
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.WeightedIso
 
 /-! # Principal Fraction Class -/
 

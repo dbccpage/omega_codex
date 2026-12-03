@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.PrefixViolationSum
+import NumberTheory.JointDickman.Amplification.PrefixViolationSum
 
 namespace OAI
 

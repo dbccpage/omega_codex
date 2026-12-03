@@ -1,4 +1,4 @@
-import topology.coarse_assembly.CocycleCircleMap
+import Topology.CoarseAssembly.CocycleCircleMap
 import Mathlib.Topology.Compactness.Compact
 
 namespace OAI

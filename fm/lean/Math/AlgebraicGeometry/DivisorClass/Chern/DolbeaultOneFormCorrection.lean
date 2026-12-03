@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.ScalarDolbeaultCommutation
+import AlgebraicGeometry.DivisorClass.Chern.ScalarDolbeaultCommutation
 
 /-! # Dolbeault One Form Correction -/
 

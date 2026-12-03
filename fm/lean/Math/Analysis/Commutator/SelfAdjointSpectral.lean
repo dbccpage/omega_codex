@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.DyadicSpectral
+import Analysis.Commutator.DyadicSpectral
 
 namespace OAI
 

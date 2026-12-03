@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.CallClock
-import computability.vpvnp.RAMChain
+import Computability.MultitapeWeakETH.CallClock
+import Computability.VPVNP.RAMChain
 
 /-! # Successive descriptor calls on one external write log -/
 

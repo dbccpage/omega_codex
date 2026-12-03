@@ -3,12 +3,12 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebra.homology.Notation
-import algebraic_geometry.cycle.ComponentSmoothCoe
-import algebraic_geometry.cycle.SmoothPairOpenTransport
-import algebraic_geometry.cycle.TransportCohomologySection
-import algebraic_topology.sheaf.OpenRestrictedLowestCohomology
-import algebraic_geometry.smooth.DimensionFormula
+import Algebra.Homology.Notation
+import AlgebraicGeometry.Cycle.ComponentSmoothCoe
+import AlgebraicGeometry.Cycle.SmoothPairOpenTransport
+import AlgebraicGeometry.Cycle.TransportCohomologySection
+import AlgebraicTopology.Sheaf.OpenRestrictedLowestCohomology
+import AlgebraicGeometry.Smooth.DimensionFormula
 
 /-! # Component Smooth Support Purity -/
 

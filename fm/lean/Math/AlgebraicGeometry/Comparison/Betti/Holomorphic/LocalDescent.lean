@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.open.IntrinsicPurity
-import algebraic_geometry.comparison.betti.holomorphic.DeRhamComplex
-import algebraic_geometry.comparison.betti.holomorphic.PresheafInclusion
+import AlgebraicGeometry.Comparison.Betti.Open.IntrinsicPurity
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.DeRhamComplex
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.PresheafInclusion
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 
 /-! # Local Descent -/

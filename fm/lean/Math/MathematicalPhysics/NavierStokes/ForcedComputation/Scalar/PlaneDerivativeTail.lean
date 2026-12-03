@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneLineDerivatives
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneTailShift
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneLineDerivatives
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneTailShift
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ReferenceActiveWeil
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.UnitaryProjectionTopology
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SymplecticActionContinuity
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ReferenceActiveWeil
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.UnitaryProjectionTopology
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SymplecticActionContinuity
 
 /-! # Projection Topology -/
 

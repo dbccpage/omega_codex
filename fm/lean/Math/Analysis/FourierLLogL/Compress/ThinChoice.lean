@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.compress.Select
+import Analysis.FourierLLogL.Compress.Select
 /-! # Thinning to exact row marginals -/
 open Set Function Filter
 open scoped BigOperators

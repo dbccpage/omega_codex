@@ -1,7 +1,7 @@
-import set_theory.partition_principle.definability.GroundCompositionFamilyFormulas
-import set_theory.partition_principle.definability.GroundSeparatorFamilyFormulas
-import set_theory.partition_principle.geometry.GroundCompressionStampBounds
-import set_theory.partition_principle.geometry.InitialCompressionAccounting
+import SetTheory.PartitionPrinciple.Definability.GroundCompositionFamilyFormulas
+import SetTheory.PartitionPrinciple.Definability.GroundSeparatorFamilyFormulas
+import SetTheory.PartitionPrinciple.Geometry.GroundCompressionStampBounds
+import SetTheory.PartitionPrinciple.Geometry.InitialCompressionAccounting
 
 namespace OAI
 

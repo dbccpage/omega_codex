@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedCanonicalExclusion
-import mathematical_physics.defocusing_nls.profile.RadialSpectralMode
-import mathematical_physics.defocusing_nls.linear.HomogeneousMatchedOutgoing
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedCanonicalExclusion
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpectralMode
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousMatchedOutgoing
 
 namespace OAI
 

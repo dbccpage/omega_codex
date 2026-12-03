@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.section.CupPrincipalGeneral
-import algebraic_geometry.cycle_class.thom.BaseImageEnlargement
-import algebraic_geometry.cycle_class.thom.open.SupportedEnlargement
+import AlgebraicGeometry.CycleClass.Thom.Section.CupPrincipalGeneral
+import AlgebraicGeometry.CycleClass.Thom.BaseImageEnlargement
+import AlgebraicGeometry.CycleClass.Thom.Open.SupportedEnlargement
 
 /-! # Step -/
 

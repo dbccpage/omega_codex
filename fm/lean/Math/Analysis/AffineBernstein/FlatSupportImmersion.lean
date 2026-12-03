@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.FlatTubePositive
+import Analysis.AffineBernstein.FlatTubePositive
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.square_zero.Ideal
+import RepresentationTheory.Theta.Geometric.SquareZero.Ideal
 import Mathlib.AlgebraicGeometry.Morphisms.UnderlyingMap
 import Mathlib.RingTheory.Spectrum.Prime.Topology
 

@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireTurnMatrix
-import hierarchy.TaggedWireTurnHeader
-import hierarchy.TaggedWireExitCheck
-import hierarchy.TaggedWirePhysicalTerm
+import Hierarchy.TaggedWireTurnMatrix
+import Hierarchy.TaggedWireTurnHeader
+import Hierarchy.TaggedWireExitCheck
+import Hierarchy.TaggedWirePhysicalTerm
 
 namespace OAI
 /-! # The finite terminal shelf at the actual reported edge words -/

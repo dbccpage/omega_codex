@@ -1,8 +1,8 @@
-import analysis.planar_packing.NodeIntervals
-import analysis.planar_packing.certificate.DMoments1
-import analysis.planar_packing.certificate.DMoments3
-import analysis.planar_packing.certificate.DMoments4
-import analysis.planar_packing.Indices
+import Analysis.PlanarPacking.NodeIntervals
+import Analysis.PlanarPacking.Certificate.DMoments1
+import Analysis.PlanarPacking.Certificate.DMoments3
+import Analysis.PlanarPacking.Certificate.DMoments4
+import Analysis.PlanarPacking.Indices
 
 namespace OAI
 

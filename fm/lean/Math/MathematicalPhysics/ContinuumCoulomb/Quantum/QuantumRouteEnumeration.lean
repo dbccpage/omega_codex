@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCellRouteCatalog
-import mathematical_physics.continuum_coulomb.quantum.QuantumPortCellPositive
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCellRouteCatalog
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPortCellPositive
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.localization.CutCombinatorics
-import analysis.coulomb_radii.random_fields.CutJensen
+import Analysis.CoulombRadii.Localization.CutCombinatorics
+import Analysis.CoulombRadii.RandomFields.CutJensen
 
 namespace OAI
 

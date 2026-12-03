@@ -1,5 +1,5 @@
-import hierarchy.DescentResetCoefficient
-import hierarchy.DescentCompilerIteration
+import Hierarchy.DescentResetCoefficient
+import Hierarchy.DescentCompilerIteration
 
 namespace OAI
 /-! # Paying both endpoint-table cables before choosing the shrink count -/

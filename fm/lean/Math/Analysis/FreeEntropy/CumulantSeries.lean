@@ -1,4 +1,4 @@
-import analysis.free_entropy.WordSeries
+import Analysis.FreeEntropy.WordSeries
 
 namespace OAI
 

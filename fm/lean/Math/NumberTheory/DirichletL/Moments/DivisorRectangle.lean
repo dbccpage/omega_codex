@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.DivisorSlots
+import NumberTheory.DirichletL.Moments.DivisorSlots
 
 namespace OAI
 

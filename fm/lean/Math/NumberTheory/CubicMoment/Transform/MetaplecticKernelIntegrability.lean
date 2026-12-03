@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticTransformContour
-import number_theory.cubic_moment.estimates.GammaQuotientGrowth
+import NumberTheory.CubicMoment.Transform.MetaplecticTransformContour
+import NumberTheory.CubicMoment.Estimates.GammaQuotientGrowth
 
 namespace OAI
 

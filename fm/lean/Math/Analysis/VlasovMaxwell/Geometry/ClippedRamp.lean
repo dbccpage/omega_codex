@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.regularity.AbsolutelyContinuousIntervalContinuousDerivative
+import Analysis.VlasovMaxwell.Regularity.AbsolutelyContinuousIntervalContinuousDerivative
 
 namespace OAI
 

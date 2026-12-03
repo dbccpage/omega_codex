@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.AllocatedNestedDegreeInduction
+import Combinatorics.Progressions.Polynomial.AllocatedNestedDegreeInduction
 
 namespace OAI
 

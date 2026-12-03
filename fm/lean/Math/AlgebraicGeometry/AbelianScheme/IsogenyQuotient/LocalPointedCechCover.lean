@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PointedFiniteCechCover
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PointedFiniteCechCover
 import Mathlib.AlgebraicGeometry.Stalk
 
 /-! # Local Pointed Cech Cover -/

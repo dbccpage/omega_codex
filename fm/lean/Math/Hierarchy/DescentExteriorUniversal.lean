@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorRejectWord
-import hierarchy.DescentExteriorMachine
+import Hierarchy.DescentExteriorRejectWord
+import Hierarchy.DescentExteriorMachine
 
 namespace OAI
 /-! # Executing every exterior proposal, including malformed histories and matrices -/

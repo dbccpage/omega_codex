@@ -1,9 +1,9 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_geometric.ThetaOrdinaryParameters
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ArithmeticFromValues
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceGeometric.ThetaOrdinaryParameters
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ArithmeticFromValues
 import Lean.LibrarySuggestions.Basic
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReferenceComparisonPlace
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TateComparison
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReferenceDatum
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReferenceComparisonPlace
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TateComparison
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReferenceDatum
 
 /-! # Theta Arithmetic -/
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.ordered_cech.Homotopy
-import number_theory.padic_hodge.integral_comparison.ordered_cech.Functor
-import number_theory.padic_hodge.integral_comparison.cech.TupleRestrictionNaturality
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.Homotopy
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.Functor
+import NumberTheory.PadicHodge.IntegralComparison.Cech.TupleRestrictionNaturality
 
 /-! # Naturality -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.TensorImmersion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.TensorImmersion
 import Mathlib.RingTheory.Finiteness.Subalgebra
 
 /-! # Coefficient Immersion Flattening -/

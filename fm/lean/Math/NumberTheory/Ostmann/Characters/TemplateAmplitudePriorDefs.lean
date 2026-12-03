@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.CharacterRepeatedTuplesPrior
-import number_theory.ostmann.characters.TemplateAmplitudePriorBasic
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceStates
+import NumberTheory.Ostmann.Characters.CharacterRepeatedTuplesPrior
+import NumberTheory.Ostmann.Characters.TemplateAmplitudePriorBasic
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceStates
 
 namespace OAI
 

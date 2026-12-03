@@ -1,7 +1,7 @@
 import Mathlib.GroupTheory.Index
 import Mathlib.GroupTheory.QuotientGroup.Basic
-import combinatorics.progressions.estimates.PowerSubgroup
-import combinatorics.progressions.linear.OrderedBasisCoordinates
+import Combinatorics.Progressions.Estimates.PowerSubgroup
+import Combinatorics.Progressions.Linear.OrderedBasisCoordinates
 
 namespace OAI
 

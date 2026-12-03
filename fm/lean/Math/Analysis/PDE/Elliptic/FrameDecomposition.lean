@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.FrameSums
+import Analysis.PDE.Elliptic.FrameSums
 
 open InnerProductSpace
 noncomputable section

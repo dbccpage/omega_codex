@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.QuantumTorus
-import combinatorics.chromatic.shuffle.DimensionGrid
+import Combinatorics.Chromatic.QuantumTorus.QuantumTorus
+import Combinatorics.Chromatic.Shuffle.DimensionGrid
 
 namespace OAI
 

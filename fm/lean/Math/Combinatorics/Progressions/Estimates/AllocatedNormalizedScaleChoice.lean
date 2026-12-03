@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.AllocatedNormalizedScaleBudget
-import combinatorics.progressions.geometry.SpatialNumericEnvelopeFunctoriality
+import Combinatorics.Progressions.Dynamics.AllocatedNormalizedScaleBudget
+import Combinatorics.Progressions.Geometry.SpatialNumericEnvelopeFunctoriality
 
 namespace OAI
 

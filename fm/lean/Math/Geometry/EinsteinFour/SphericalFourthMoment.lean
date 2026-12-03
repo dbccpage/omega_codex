@@ -1,4 +1,4 @@
-import geometry.einstein_four.SphericalPairMix
+import Geometry.EinsteinFour.SphericalPairMix
 
 namespace OAI
 

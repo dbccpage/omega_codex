@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationTerminalCall
+import Computability.VPVNP.PairSimulationTerminalCall
 
 /-!
 # Exact call sequences of the terminal controller

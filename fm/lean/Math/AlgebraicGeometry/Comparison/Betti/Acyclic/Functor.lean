@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.acyclic.FunctorNaturality
+import AlgebraicGeometry.Comparison.Betti.Acyclic.FunctorNaturality
 
 /-! # Functor -/
 

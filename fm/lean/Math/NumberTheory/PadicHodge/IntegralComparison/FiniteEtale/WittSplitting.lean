@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.witt.BaseChangeNaturality
-import number_theory.padic_hodge.integral_comparison.witt.AlgebraEquivalence
-import number_theory.padic_hodge.integral_comparison.witt.Products
-import number_theory.padic_hodge.period_invariants.FiniteEtaleWittModule
+import NumberTheory.PadicHodge.IntegralComparison.Witt.BaseChangeNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Witt.AlgebraEquivalence
+import NumberTheory.PadicHodge.IntegralComparison.Witt.Products
+import NumberTheory.PadicHodge.PeriodInvariants.FiniteEtaleWittModule
 import Mathlib.RingTheory.Etale.Field
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 

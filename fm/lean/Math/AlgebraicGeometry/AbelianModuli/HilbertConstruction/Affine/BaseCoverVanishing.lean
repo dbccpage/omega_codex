@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.AcyclicCoverTotalVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CechIntersections
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.PushforwardZariskiComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AcyclicCoverTotalVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CechIntersections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.PushforwardZariskiComparison
 
 /-! # Base Cover Vanishing -/
 

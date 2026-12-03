@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.PredictionClassBounds
+import Combinatorics.HadwigerCounterexample.PredictionClassBounds
 
 namespace OAI
 

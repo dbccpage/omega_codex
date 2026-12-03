@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceJournalWordRecoveryCore
+import ThreeFlat.Diagonal.TraceJournalWordRecoveryCore
 
 namespace OAI
 /-! # Recovering the recorded refresh word from its selected RAM stage -/

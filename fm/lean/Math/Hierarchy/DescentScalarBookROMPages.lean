@@ -1,5 +1,5 @@
-import hierarchy.DescentAtomBookCompactor
-import hierarchy.DescentStaticTablePages
+import Hierarchy.DescentAtomBookCompactor
+import Hierarchy.DescentStaticTablePages
 
 namespace OAI
 /-! The literal compactor and field insertion pages are shared by all destination books. -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.foundations.scheme.SmoothLocalDomain
+import AlgebraicGeometry.Foundations.Scheme.SmoothLocalDomain
 
 /-! # Smooth Normal -/
 

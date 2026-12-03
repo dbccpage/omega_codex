@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Exp
 import Mathlib.Algebra.BigOperators.Ring.Finset
-import number_theory.ostmann.characters.SquarefreeBonami
+import NumberTheory.Ostmann.Characters.SquarefreeBonami
 
 namespace OAI
 

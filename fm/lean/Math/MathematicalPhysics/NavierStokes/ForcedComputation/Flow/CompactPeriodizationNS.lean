@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.CompactPeriodizationDerivatives
-import mathematical_physics.navier_stokes.forced_computation.programs.CompactRapidDifferential
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.CompactPeriodizationDerivatives
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.CompactRapidDifferential
 
 namespace OAI
 

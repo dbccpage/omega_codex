@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.CoherentDensity
-import analysis.coulomb_ionization.localization.RadialPacket
-import analysis.coulomb_ionization.radial_bounds.FermiMeasure
+import Analysis.CoulombIonization.Variational.CoherentDensity
+import Analysis.CoulombIonization.Localization.RadialPacket
+import Analysis.CoulombIonization.RadialBounds.FermiMeasure
 
 namespace OAI
 

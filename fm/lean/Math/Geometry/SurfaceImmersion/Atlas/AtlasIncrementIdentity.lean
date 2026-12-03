@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.AtlasFreeMetricSplit
+import Geometry.SurfaceImmersion.Correction.AtlasFreeMetricSplit
 
 namespace OAI
 

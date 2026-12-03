@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingReducedOuterFactor
+import NumberTheory.Ostmann.Arithmetic.MovingReducedOuterFactor
 
 namespace OAI
 

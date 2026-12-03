@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryBimoduleCoefficients
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleCoefficients
 
 namespace OAI
 noncomputable section

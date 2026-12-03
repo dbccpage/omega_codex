@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.flat.BoundedComplex
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.BoundedComplex
 
 /-! # Tensor Bounded Complex -/
 

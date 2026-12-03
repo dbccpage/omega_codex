@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.LargestPrimeReindex
+import NumberTheory.CubicMoment.Estimates.LargestPrimeReindex
 
 namespace OAI
 

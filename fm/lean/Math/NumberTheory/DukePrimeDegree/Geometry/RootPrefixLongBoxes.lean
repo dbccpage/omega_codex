@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RootPrefixRestrictions
-import number_theory.duke_prime_degree.geometry.UpperRootLeafMeasure
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixRestrictions
+import NumberTheory.DukePrimeDegree.Geometry.UpperRootLeafMeasure
 
 namespace OAI
 

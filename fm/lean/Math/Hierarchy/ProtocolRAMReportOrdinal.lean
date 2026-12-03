@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMPortRanks
-import hierarchy.ProtocolRAMEmit
-import hierarchy.TaggedShorterFields
+import Hierarchy.ProtocolRAMPortRanks
+import Hierarchy.ProtocolRAMEmit
+import Hierarchy.TaggedShorterFields
 
 namespace OAI
 /-! # Enumerating actual reported occurrences at both sides of a shorter board -/

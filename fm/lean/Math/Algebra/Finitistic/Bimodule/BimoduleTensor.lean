@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.Balanced
+import Algebra.Finitistic.Bar.Balanced
 
 namespace OAI
 open scoped TensorProduct

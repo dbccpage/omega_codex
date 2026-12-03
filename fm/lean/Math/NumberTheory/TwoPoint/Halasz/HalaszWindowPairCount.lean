@@ -1,6 +1,6 @@
-import number_theory.two_point.halasz.HalaszIntegerWindow
-import number_theory.two_point.halasz.HalaszDifferenceCount
-import number_theory.two_point.halasz.HalaszScaledFrequency
+import NumberTheory.TwoPoint.Halasz.HalaszIntegerWindow
+import NumberTheory.TwoPoint.Halasz.HalaszDifferenceCount
+import NumberTheory.TwoPoint.Halasz.HalaszScaledFrequency
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.DualSmoothZeroLeft
-import number_theory.ordinary_correlations.absolute_defect.GlobalPacket
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.DualSmoothZeroLeft
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.GlobalPacket
 
 namespace OAI
 

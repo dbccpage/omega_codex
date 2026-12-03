@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.StrongRefiltrationRealPolynomialLift
-import combinatorics.progressions.sampling.MarkedKernelProjectionScoreRestoration
+import Combinatorics.Progressions.Polynomial.StrongRefiltrationRealPolynomialLift
+import Combinatorics.Progressions.Sampling.MarkedKernelProjectionScoreRestoration
 
 namespace OAI
 

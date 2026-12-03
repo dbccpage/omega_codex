@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.PriceBlowup
-import linear_algebra.spectral_books.MetricLimitPrice
+import LinearAlgebra.SpectralBooks.PriceBlowup
+import LinearAlgebra.SpectralBooks.MetricLimitPrice
 
 /-! # Spectral structure on the pointed ultralimit of varying spectral spaces
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.PaidChainJumpRemoval
-import analysis.circle_domains.selection.SafeDustCover
+import Analysis.CircleDomains.Selection.PaidChainJumpRemoval
+import Analysis.CircleDomains.Selection.SafeDustCover
 
 namespace OAI
 

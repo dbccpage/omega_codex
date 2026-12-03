@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.DyadicRadialFits
-import geometry.rcd.coordinates.NormalizedDirichletError
+import Geometry.RCD.Coordinates.DyadicRadialFits
+import Geometry.RCD.Coordinates.NormalizedDirichletError
 
 namespace OAI
 

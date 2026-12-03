@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.SmoothDirichletIntegral
-import number_theory.ostmann.zero_density.DirichletLogDerivativeBound
+import NumberTheory.Ostmann.ZeroDensity.SmoothDirichletIntegral
+import NumberTheory.Ostmann.ZeroDensity.DirichletLogDerivativeBound
 
 namespace OAI
 

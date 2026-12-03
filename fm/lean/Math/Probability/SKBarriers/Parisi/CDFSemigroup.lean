@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFAtomicRepresentation
-import probability.sk_barriers.parisi.CDFUniformQuantiles
-import probability.sk_barriers.parisi.CDFDerivativeConvergence
+import Probability.SKBarriers.Parisi.CDFAtomicRepresentation
+import Probability.SKBarriers.Parisi.CDFUniformQuantiles
+import Probability.SKBarriers.Parisi.CDFDerivativeConvergence
 
 namespace OAI
 

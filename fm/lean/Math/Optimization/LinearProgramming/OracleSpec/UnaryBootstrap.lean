@@ -1,5 +1,5 @@
-import optimization.linear_programming.oracle_spec.ArithmeticEncoding
-import optimization.linear_programming.oracle_spec.PriceEncoding
+import Optimization.LinearProgramming.OracleSpec.ArithmeticEncoding
+import Optimization.LinearProgramming.OracleSpec.PriceEncoding
 
 /-! The public dimension is binary, while the allowed clock is polynomial in its *value*.
 The work tape is padded using explicit bit-stack instructions before invoking any program

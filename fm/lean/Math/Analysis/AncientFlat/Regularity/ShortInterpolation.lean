@@ -1,6 +1,6 @@
-import analysis.ancient_flat.evolution.ShortWithin
-import analysis.ancient_flat.spectral.ShortPowers
-import analysis.ancient_flat.regularity.ShortHolder
+import Analysis.AncientFlat.Evolution.ShortWithin
+import Analysis.AncientFlat.Spectral.ShortPowers
+import Analysis.AncientFlat.Regularity.ShortHolder
 
 namespace OAI
 noncomputable section

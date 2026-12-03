@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.HeavyLabelParks
-import combinatorics.uniform_k_server.AnchorPotential
+import Combinatorics.UniformKServer.HeavyLabelParks
+import Combinatorics.UniformKServer.AnchorPotential
 
 namespace OAI
 

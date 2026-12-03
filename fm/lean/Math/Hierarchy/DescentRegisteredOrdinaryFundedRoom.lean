@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedFundedCompactRoom
-import hierarchy.DescentRegisteredOrdinaryStep
+import Hierarchy.DescentDatedFundedCompactRoom
+import Hierarchy.DescentRegisteredOrdinaryStep
 
 namespace OAI
 /-! # The calendar issuer supplies the funded room of the literal ordinary CPU -/

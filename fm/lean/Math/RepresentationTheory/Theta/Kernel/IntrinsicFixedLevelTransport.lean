@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicArchimedeanIndependence
-import representation_theory.theta.kernel.IntrinsicSecondAction
+import RepresentationTheory.Theta.Kernel.IntrinsicArchimedeanIndependence
+import RepresentationTheory.Theta.Kernel.IntrinsicSecondAction
 
 /-! # Intrinsic Fixed Level Transport -/
 

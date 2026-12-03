@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.relative.ChartX
-import algebraic_geometry.intersection_theory.projection_formula.polynomial.ScalarPullback
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.ChartX
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Polynomial.ScalarPullback
 
 /-! # Chart Pullback -/
 

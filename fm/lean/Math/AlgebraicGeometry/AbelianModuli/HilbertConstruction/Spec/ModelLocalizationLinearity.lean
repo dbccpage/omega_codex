@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.spec.ModelCohomologyLinearity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Spec.ModelCohomologyLinearity
 import Mathlib.RingTheory.Localization.Module
 
 /-! # Model Localization Linearity -/

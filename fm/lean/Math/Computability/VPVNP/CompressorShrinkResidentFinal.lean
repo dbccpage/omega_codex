@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkResidentRun
-import computability.vpvnp.CompressorShrinkResidentHeaders
-import computability.vpvnp.CompressorShrinkResidentCosts
+import Computability.VPVNP.CompressorShrinkResidentRun
+import Computability.VPVNP.CompressorShrinkResidentHeaders
+import Computability.VPVNP.CompressorShrinkResidentCosts
 
 /-! # Resident directories in the memory after publication of all six heads -/
 

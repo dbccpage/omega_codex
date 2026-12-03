@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszGroupedBounds
-import number_theory.two_point.fourier.ModFivePsiDecay
+import NumberTheory.TwoPoint.Halasz.HalaszGroupedBounds
+import NumberTheory.TwoPoint.Fourier.ModFivePsiDecay
 
 namespace OAI
 

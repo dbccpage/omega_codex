@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedSourcePathDirectory
-import hierarchy.DescentSortedRoster
-import hierarchy.DescentSharedCableSerial
+import Hierarchy.DescentDatedSourcePathDirectory
+import Hierarchy.DescentSortedRoster
+import Hierarchy.DescentSharedCableSerial
 
 namespace OAI
 /-! # Dense original halo rank on a physical, deduplicated raw endpoint bank -/

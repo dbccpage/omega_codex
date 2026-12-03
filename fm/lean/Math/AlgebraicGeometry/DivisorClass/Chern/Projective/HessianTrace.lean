@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.line.HessianMixedTrace
-import algebraic_geometry.divisor_class.chern.holomorphic.RoughLaplacian
+import AlgebraicGeometry.DivisorClass.Chern.Line.HessianMixedTrace
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.RoughLaplacian
 
 /-! # Hessian Trace -/
 

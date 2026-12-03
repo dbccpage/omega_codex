@@ -1,5 +1,5 @@
-import hierarchy.DescentResetSelectedPrimaryRange
-import hierarchy.DescentRetainedAssignedDigits
+import Hierarchy.DescentResetSelectedPrimaryRange
+import Hierarchy.DescentRetainedAssignedDigits
 
 namespace OAI
 /-! # Reading a zero range digit from the physical request for a retained actor -/

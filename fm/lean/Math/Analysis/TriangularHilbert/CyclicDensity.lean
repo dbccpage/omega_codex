@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.CubicLimit
+import Analysis.TriangularHilbert.CubicLimit
 
 namespace OAI
 

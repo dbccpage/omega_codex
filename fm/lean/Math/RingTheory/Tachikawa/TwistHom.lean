@@ -1,4 +1,4 @@
-import ring_theory.tachikawa.Coresolution
+import RingTheory.Tachikawa.Coresolution
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeStageWords
-import computability.near_square_root.InterchangeBatch
+import Computability.NearSquareRoot.InterchangeStageWords
+import Computability.NearSquareRoot.InterchangeBatch
 
 /-!
 # Recursive price of the concrete Hamming address instructions

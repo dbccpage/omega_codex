@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeHostScatterLayout
-import computability.border_vnp.TransmissionDataSlabs
-import computability.border_vnp.RoutingISACompactWriteLoop
+import Computability.BorderVNP.CubeHostScatterLayout
+import Computability.BorderVNP.TransmissionDataSlabs
+import Computability.BorderVNP.RoutingISACompactWriteLoop
 
 /-! # Reading back the bits scattered into each owned cell's exterior bank
 

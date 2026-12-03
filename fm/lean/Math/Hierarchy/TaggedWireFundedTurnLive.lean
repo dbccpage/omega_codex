@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireWideTurnLive
-import hierarchy.TaggedWireFundedTurnCounters
-import hierarchy.TaggedWireLastPaidWidth
-import hierarchy.TaggedWireTurnOperandRoom
+import Hierarchy.TaggedWireWideTurnLive
+import Hierarchy.TaggedWireFundedTurnCounters
+import Hierarchy.TaggedWireLastPaidWidth
+import Hierarchy.TaggedWireTurnOperandRoom
 
 namespace OAI
 /-! # The actual eleven live turn words of the funded wide CPU -/

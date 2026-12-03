@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchNeighborOrder
-import hierarchy.DescentPackedMatchShape
+import Hierarchy.DescentPackedMatchNeighborOrder
+import Hierarchy.DescentPackedMatchShape
 
 namespace OAI
 /-! # Actual accepted units at each live packed source before profiles -/

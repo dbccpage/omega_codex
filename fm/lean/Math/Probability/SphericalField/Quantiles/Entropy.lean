@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.quantiles.Distribution
+import Probability.SphericalField.Quantiles.Distribution
 
 namespace OAI
 

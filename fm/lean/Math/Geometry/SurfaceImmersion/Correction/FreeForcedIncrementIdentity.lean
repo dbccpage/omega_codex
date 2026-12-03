@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.QuadraticInteraction
-import geometry.immersion.closed_surface.ForcedSolve
+import Geometry.SurfaceImmersion.Geometry.QuadraticInteraction
+import Geometry.Immersion.ClosedSurface.ForcedSolve
 
 namespace OAI
 

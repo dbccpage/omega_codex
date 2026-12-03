@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.HitsState
-import combinatorics.k_median_recovery.sampling.SamplerLaw
+import Combinatorics.KMedianRecovery.Recovery.HitsState
+import Combinatorics.KMedianRecovery.Sampling.SamplerLaw
 
 namespace OAI
 

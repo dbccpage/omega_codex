@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.kurosh.WordGrowth
+import RingTheory.Kurosh.WordGrowth
 
 namespace OAI
 

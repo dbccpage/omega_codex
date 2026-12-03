@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.SquarefreeEulerAtOne
-import number_theory.joint_dickman.analysis.ZetaPoleFactor
+import NumberTheory.JointDickman.Arithmetic.SquarefreeEulerAtOne
+import NumberTheory.JointDickman.Analysis.ZetaPoleFactor
 import Mathlib.Analysis.SpecialFunctions.Complex.Analytic
 
 namespace OAI

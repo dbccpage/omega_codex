@@ -1,5 +1,5 @@
-import topology.artin_groups.harmonic.PositivePrefixMulLeft
-import topology.artin_groups.harmonic.PositiveDegreeSublevelFinite
+import Topology.ArtinGroups.Harmonic.PositivePrefixMulLeft
+import Topology.ArtinGroups.Harmonic.PositiveDegreeSublevelFinite
 
 namespace OAI
 

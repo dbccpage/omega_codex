@@ -1,4 +1,4 @@
-import computability.perfect_completeness.foundations.ReducedDomains
+import Computability.PerfectCompleteness.Foundations.ReducedDomains
 
 namespace OAI
 

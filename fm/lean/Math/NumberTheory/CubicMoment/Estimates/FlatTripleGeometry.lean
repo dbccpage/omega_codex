@@ -1,8 +1,8 @@
-import number_theory.cubic_moment.estimates.LargeTupleFlatCount
-import number_theory.cubic_moment.estimates.LargeTupleRoughScales
-import number_theory.cubic_moment.estimates.FixedScalePowers
-import number_theory.cubic_moment.estimates.LargeTupleWeightLengths
-import number_theory.cubic_moment.estimates.OverlapScale
+import NumberTheory.CubicMoment.Estimates.LargeTupleFlatCount
+import NumberTheory.CubicMoment.Estimates.LargeTupleRoughScales
+import NumberTheory.CubicMoment.Estimates.FixedScalePowers
+import NumberTheory.CubicMoment.Estimates.LargeTupleWeightLengths
+import NumberTheory.CubicMoment.Estimates.OverlapScale
 
 namespace OAI
 

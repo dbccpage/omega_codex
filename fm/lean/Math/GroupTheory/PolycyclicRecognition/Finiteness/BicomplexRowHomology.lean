@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.SingleRowsTotal
+import GroupTheory.PolycyclicRecognition.Algebra.SingleRowsTotal
 
 namespace OAI
 

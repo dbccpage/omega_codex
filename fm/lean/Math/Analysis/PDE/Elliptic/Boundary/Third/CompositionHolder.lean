@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.third.ChainRule
-import analysis.pde.elliptic.boundary.CommutatorHolder
+import Analysis.PDE.Elliptic.Boundary.Third.ChainRule
+import Analysis.PDE.Elliptic.Boundary.CommutatorHolder
 
 /-! Hölder control of the exact third-order coordinate-change formula. -/
 

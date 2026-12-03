@@ -1,6 +1,6 @@
-import number_theory.two_point.walks.ColumnHarmonicSum
-import number_theory.two_point.walks.ColumnCodeUniverse
-import number_theory.two_point.bounds.OccurrenceCounts
+import NumberTheory.TwoPoint.Walks.ColumnHarmonicSum
+import NumberTheory.TwoPoint.Walks.ColumnCodeUniverse
+import NumberTheory.TwoPoint.Bounds.OccurrenceCounts
 
 namespace OAI
 

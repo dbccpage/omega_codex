@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CharacterSourceMap
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterLineBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CharacterSourceMap
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterLineBaseChange
 
 /-! # Character Line Source Square -/
 

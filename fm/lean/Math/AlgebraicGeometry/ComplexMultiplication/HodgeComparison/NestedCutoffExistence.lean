@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.VarietyInteriorRegularity
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.VarietyInteriorRegularity
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 
 /-! # Nested Cutoff Existence -/

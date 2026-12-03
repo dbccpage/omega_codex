@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.TaylorControl
-import geometry.rcd.harmonic.AffineProjection
+import Geometry.RCD.Coordinates.TaylorControl
+import Geometry.RCD.Harmonic.AffineProjection
 
 namespace OAI
 

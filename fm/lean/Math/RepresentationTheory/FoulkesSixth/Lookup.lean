@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.foulkes_sixth.CompleteNewton
-import representation_theory.foulkes_sixth.SignedStrips
+import RepresentationTheory.FoulkesSixth.CompleteNewton
+import RepresentationTheory.FoulkesSixth.SignedStrips
 
 namespace OAI
 

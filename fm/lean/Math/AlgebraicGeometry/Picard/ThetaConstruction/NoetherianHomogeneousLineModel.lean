@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.FiniteCoefficientLineModel
-import algebraic_geometry.picard.theta_construction.GenericFiniteHomogeneityDescent
+import AlgebraicGeometry.Picard.ThetaConstruction.FiniteCoefficientLineModel
+import AlgebraicGeometry.Picard.ThetaConstruction.GenericFiniteHomogeneityDescent
 
 /-! # Noetherian Homogeneous Line Model -/
 

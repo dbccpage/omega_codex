@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.GraphClassifierNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.GraphClassifierNaturality
 
 /-! # Embedded Morphism Representation -/
 

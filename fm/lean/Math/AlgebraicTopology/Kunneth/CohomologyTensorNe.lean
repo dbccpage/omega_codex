@@ -1,5 +1,5 @@
-import algebraic_topology.kunneth.ComparisonLow
-import algebraic_topology.kunneth.ProjectiveFinitenessLe
+import AlgebraicTopology.Kunneth.ComparisonLow
+import AlgebraicTopology.Kunneth.ProjectiveFinitenessLe
 import Mathlib.LinearAlgebra.Contraction
 
 /-! # Cohomology Tensor Ne -/

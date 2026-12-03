@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.normalized_dual.OpenProductData
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedDual.OpenProductData
 
 /-! # Local Triangle -/
 

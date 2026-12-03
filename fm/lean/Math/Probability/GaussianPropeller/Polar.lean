@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.SpanReduction
+import Probability.GaussianPropeller.SpanReduction
 
 namespace OAI
 

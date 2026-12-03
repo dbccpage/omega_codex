@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.bridge.BridgePrimitiveMass
-import combinatorics.polynomial_vacuum.bridge.PrimitiveCounterexample
+import Combinatorics.PolynomialVacuum.Bridge.BridgePrimitiveMass
+import Combinatorics.PolynomialVacuum.Bridge.PrimitiveCounterexample
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.TorusCompactWeightIntegral
-import mathematical_physics.defocusing_nls.nonlinear.UnitTorusPhysical
+import MathematicalPhysics.DefocusingNLS.Linear.TorusCompactWeightIntegral
+import MathematicalPhysics.DefocusingNLS.Nonlinear.UnitTorusPhysical
 
 namespace OAI
 

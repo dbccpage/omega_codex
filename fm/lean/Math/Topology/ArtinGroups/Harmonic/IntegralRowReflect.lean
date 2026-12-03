@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.RowReflect
-import topology.artin_groups.harmonic.IntegralQuadratic
+import Topology.ArtinGroups.Harmonic.RowReflect
+import Topology.ArtinGroups.Harmonic.IntegralQuadratic
 
 namespace OAI
 

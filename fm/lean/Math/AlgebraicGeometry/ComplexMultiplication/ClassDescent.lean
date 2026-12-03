@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.CohomologyBaseChange
-import algebraic_geometry.complex_multiplication.CMCore
+import AlgebraicGeometry.ComplexMultiplication.CohomologyBaseChange
+import AlgebraicGeometry.ComplexMultiplication.CMCore
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 
 /-! # Class Descent -/

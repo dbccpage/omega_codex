@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.PathTolls
-import analysis.circle_domains.probability.IntervalPaymentNullImage
+import Analysis.CircleDomains.Topology.PathTolls
+import Analysis.CircleDomains.Probability.IntervalPaymentNullImage
 import Mathlib.MeasureTheory.Measure.WithDensity
 
 namespace OAI

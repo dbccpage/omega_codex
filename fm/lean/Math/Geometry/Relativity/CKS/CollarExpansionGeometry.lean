@@ -1,5 +1,5 @@
-import geometry.relativity.cks.AngularWeighted
-import geometry.relativity.cks.CollarExpansionJet
+import Geometry.Relativity.CKS.AngularWeighted
+import Geometry.Relativity.CKS.CollarExpansionJet
 
 namespace OAI
 

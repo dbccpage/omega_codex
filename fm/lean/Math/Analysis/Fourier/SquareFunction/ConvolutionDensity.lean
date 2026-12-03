@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.VectorYoung
+import Analysis.Fourier.SquareFunction.VectorYoung
 import Mathlib.Analysis.Normed.Lp.SmoothApprox
 import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
 

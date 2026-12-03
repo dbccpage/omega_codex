@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.LechLevel
+import RingTheory.Multiplicity.LechLevel
 
 namespace OAI
 

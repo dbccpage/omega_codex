@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_intrinsic.Marking
-import algebraic_geometry.abelian_moduli.reference_family.reference.FixedBasis
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.LiftDifferential
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.IntegralMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceIntrinsic.Marking
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.FixedBasis
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.LiftDifferential
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.IntegralMaps
 
 /-! # Marked Action -/
 

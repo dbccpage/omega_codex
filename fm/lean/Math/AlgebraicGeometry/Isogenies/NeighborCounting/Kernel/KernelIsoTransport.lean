@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Prescribed
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Prescribed
 
 /-! # Kernel Iso Transport -/
 

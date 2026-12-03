@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.finite_tensor.AlgebraicDescent
-import algebra.finite_tensor.JetSystems
+import Algebra.FiniteTensor.AlgebraicDescent
+import Algebra.FiniteTensor.JetSystems
 
 namespace OAI
 

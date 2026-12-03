@@ -1,8 +1,8 @@
-import computability.vpvnp.PairRefreshResidentDispatch
-import computability.vpvnp.PairSimulationMapHandlerImage
-import computability.vpvnp.PairSimulationMapInvocationClock
-import computability.vpvnp.CompressorRefreshDiagonalFrame
-import computability.vpvnp.CompressorRefreshMapWorkspace
+import Computability.VPVNP.PairRefreshResidentDispatch
+import Computability.VPVNP.PairSimulationMapHandlerImage
+import Computability.VPVNP.PairSimulationMapInvocationClock
+import Computability.VPVNP.CompressorRefreshDiagonalFrame
+import Computability.VPVNP.CompressorRefreshMapWorkspace
 
 /-!
 # The diagonal, dispatch and motif rows of a refresh vertex

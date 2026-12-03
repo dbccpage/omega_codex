@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeRetainedTargetCubeIntervals
+import Combinatorics.Progressions.Estimates.NativeRetainedTargetCubeIntervals
 
 namespace OAI
 

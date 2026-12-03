@@ -14,9 +14,9 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.singular.RelativePairExcision
-import algebraic_topology.local_homology.FundamentalClassGenerator
-import algebraic_topology.local_homology.PuncturedEuclidean
+import AlgebraicTopology.Singular.RelativePairExcision
+import AlgebraicTopology.LocalHomology.FundamentalClassGenerator
+import AlgebraicTopology.LocalHomology.PuncturedEuclidean
 
 /-! # Chart Fundamental Class Generator -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenSeedIntervals
-import computability.border_vnp.ShortenBundleCost
+import Computability.BorderVNP.ShortenSeedIntervals
+import Computability.BorderVNP.ShortenBundleCost
 
 /-!
 # The common matched ordinals and actual seed bundles

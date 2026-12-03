@@ -1,7 +1,7 @@
-import geometry.surface_immersion.correction.AdaptedSmoothingAtlas
-import geometry.immersion.closed_surface.PhasePatches
-import geometry.immersion.closed_surface.PhaseStock
-import geometry.surface_immersion.geometry.VectorReadDifferential
+import Geometry.SurfaceImmersion.Correction.AdaptedSmoothingAtlas
+import Geometry.Immersion.ClosedSurface.PhasePatches
+import Geometry.Immersion.ClosedSurface.PhaseStock
+import Geometry.SurfaceImmersion.Geometry.VectorReadDifferential
 
 namespace OAI
 

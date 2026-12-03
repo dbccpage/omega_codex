@@ -1,9 +1,9 @@
-import computability.vpvnp.CompressorBlockMetadataPackets
-import computability.vpvnp.CompressorPublishedHeadsRun
-import computability.vpvnp.PairShrinkPartyNative
-import computability.vpvnp.PairShrinkCallFamily
-import computability.vpvnp.PairSimulationLeafScalarStartup
-import computability.vpvnp.PairTerminalLayout
+import Computability.VPVNP.CompressorBlockMetadataPackets
+import Computability.VPVNP.CompressorPublishedHeadsRun
+import Computability.VPVNP.PairShrinkPartyNative
+import Computability.VPVNP.PairShrinkCallFamily
+import Computability.VPVNP.PairSimulationLeafScalarStartup
+import Computability.VPVNP.PairTerminalLayout
 
 /-!
 # Register operands of a selected shrinking map

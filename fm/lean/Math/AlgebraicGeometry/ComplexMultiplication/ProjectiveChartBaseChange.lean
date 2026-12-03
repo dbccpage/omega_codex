@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.ProjectiveChartNaturality
+import AlgebraicGeometry.ComplexMultiplication.ProjectiveChartNaturality
 import Mathlib.AlgebraicGeometry.Pullbacks
 import Mathlib.RingTheory.TensorProduct.MvPolynomial
 

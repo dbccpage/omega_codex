@@ -1,4 +1,4 @@
-import group_theory.artin_cat0.Model
+import GroupTheory.ArtinCAT0.Model
 
 namespace OAI
 

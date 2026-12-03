@@ -1,10 +1,10 @@
-import three_flat.ram.HistoryPhysicalLibrary
-import three_flat.ram.HistoryStageBody
-import three_flat.ram.HistoryPartySpecialization
-import three_flat.diagonal.PhysicalBlockSchedule
-import three_flat.diagonal.ShrinkSiteTree
-import three_flat.diagonal.RefreshSiteTree
-import three_flat.diagonal.ShrinkTableOrdinal
+import ThreeFlat.RAM.HistoryPhysicalLibrary
+import ThreeFlat.RAM.HistoryStageBody
+import ThreeFlat.RAM.HistoryPartySpecialization
+import ThreeFlat.Diagonal.PhysicalBlockSchedule
+import ThreeFlat.Diagonal.ShrinkSiteTree
+import ThreeFlat.Diagonal.RefreshSiteTree
+import ThreeFlat.Diagonal.ShrinkTableOrdinal
 
 namespace OAI
 /-! # Immutable party tables of the finite physical shrink and refresh program -/

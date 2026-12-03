@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpSunflowerProgram
-import algorithms.subexponential_sat.RecordMappedPrograms
-import algorithms.subexponential_sat.ProgramStateFrames
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpSunflowerProgram
+import Algorithms.SubexponentialSAT.RecordMappedPrograms
+import Algorithms.SubexponentialSAT.ProgramStateFrames
 
 namespace OAI.Algorithms
 

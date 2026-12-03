@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.ManifoldSmoothFunctor
-import algebraic_topology.cohomology.singular.SmoothOpen
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothFunctor
+import AlgebraicTopology.Cohomology.Singular.SmoothOpen
 import Mathlib.Analysis.Calculus.ContDiff.Comp
 
 /-! # Manifold Smooth Simplex Composition -/

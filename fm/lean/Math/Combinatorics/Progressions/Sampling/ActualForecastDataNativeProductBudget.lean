@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.NormalizedTwistProductBudget
-import combinatorics.progressions.estimates.NormalizedNativeFamilyMonotone
-import combinatorics.progressions.estimates.NormalizedTwistNativeMembership
-import combinatorics.progressions.sampling.AveragedNormalizedTwistForecastJointModel
+import Combinatorics.Progressions.Dynamics.NormalizedTwistProductBudget
+import Combinatorics.Progressions.Estimates.NormalizedNativeFamilyMonotone
+import Combinatorics.Progressions.Estimates.NormalizedTwistNativeMembership
+import Combinatorics.Progressions.Sampling.AveragedNormalizedTwistForecastJointModel
 
 namespace OAI
 

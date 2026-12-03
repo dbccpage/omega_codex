@@ -1,15 +1,15 @@
-import linear_algebra.matrix_exponent.rectangle.Rows
-import linear_algebra.matrix_exponent.rectangle.profile.Scale
+import LinearAlgebra.MatrixExponent.Rectangle.Rows
+import LinearAlgebra.MatrixExponent.Rectangle.Profile.Scale
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
-import linear_algebra.matrix_exponent.rectangle.profile.Pairing
-import linear_algebra.matrix_exponent.prices.Fields
+import LinearAlgebra.MatrixExponent.Rectangle.Profile.Pairing
+import LinearAlgebra.MatrixExponent.Prices.Fields
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
-import linear_algebra.matrix_exponent.UpperBound
-import linear_algebra.matrix_exponent.rectangle.face.Contact
-import linear_algebra.matrix_exponent.rectangle.profile.Arms
-import linear_algebra.matrix_exponent.rectangle.multi.Count
+import LinearAlgebra.MatrixExponent.UpperBound
+import LinearAlgebra.MatrixExponent.Rectangle.Face.Contact
+import LinearAlgebra.MatrixExponent.Rectangle.Profile.Arms
+import LinearAlgebra.MatrixExponent.Rectangle.Multi.Count
 
 section
 /-! # Passing discrete concavity and tripling to a continuum profile -/

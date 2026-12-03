@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.HuxleyPhase
+import NumberTheory.CubicMoment.Estimates.HuxleyPhase
 
 namespace OAI
 

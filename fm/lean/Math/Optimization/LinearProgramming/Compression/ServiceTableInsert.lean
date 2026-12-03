@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ServiceTableInsertMoves
-import optimization.linear_programming.compression.GeneratorInsertState
+import Optimization.LinearProgramming.Compression.ServiceTableInsertMoves
+import Optimization.LinearProgramming.Compression.GeneratorInsertState
 
 namespace OAI
 namespace Optimization

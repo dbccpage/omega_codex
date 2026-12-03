@@ -1,4 +1,4 @@
-import analysis.strict_means.EqualityBarrier
+import Analysis.StrictMeans.EqualityBarrier
 
 namespace OAI
 

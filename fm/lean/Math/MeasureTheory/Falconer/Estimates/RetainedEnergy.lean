@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.EligibleDyadicGraph
-import measure_theory.falconer.estimates.EnergySplitting
+import MeasureTheory.Falconer.Graphs.EligibleDyadicGraph
+import MeasureTheory.Falconer.Estimates.EnergySplitting
 
 namespace OAI
 

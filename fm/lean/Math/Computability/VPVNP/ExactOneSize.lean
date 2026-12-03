@@ -1,5 +1,5 @@
-import computability.vpvnp.ExactOneClauses
-import computability.vpvnp.PolynomialBounds
+import Computability.VPVNP.ExactOneClauses
+import Computability.VPVNP.PolynomialBounds
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Algebra.Order.BigOperators.Group.Finset

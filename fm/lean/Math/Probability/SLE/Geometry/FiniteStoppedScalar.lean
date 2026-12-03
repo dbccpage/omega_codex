@@ -1,5 +1,5 @@
-import probability.sle.stochastic.ProgressiveStoppedTime
-import probability.sle.geometry.ExtendedStopLocalization
+import Probability.SLE.Stochastic.ProgressiveStoppedTime
+import Probability.SLE.Geometry.ExtendedStopLocalization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.packing.DyadicFittingFrameLimit
+import Analysis.RieszRectifiability.Packing.DyadicFittingFrameLimit
 
 namespace OAI
 

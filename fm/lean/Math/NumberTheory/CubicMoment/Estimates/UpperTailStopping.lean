@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.ActiveRoughStopping
-import number_theory.cubic_moment.estimates.ScaleFirstTailDecompositionRows
-import number_theory.cubic_moment.estimates.HeightNoStopBound
+import NumberTheory.CubicMoment.Estimates.ActiveRoughStopping
+import NumberTheory.CubicMoment.Estimates.ScaleFirstTailDecompositionRows
+import NumberTheory.CubicMoment.Estimates.HeightNoStopBound
 
 namespace OAI
 

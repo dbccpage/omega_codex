@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.AlternatingBarEndpoints
-import group_theory.polycyclic_recognition.finiteness.AbelianMultilinearHomology
+import GroupTheory.PolycyclicRecognition.Analysis.AlternatingBarEndpoints
+import GroupTheory.PolycyclicRecognition.Finiteness.AbelianMultilinearHomology
 
 namespace OAI
 

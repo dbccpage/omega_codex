@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.SplitMinimizingAction
-import analysis.biholder_transport.cost_geometry.CostSmooth
-import analysis.biholder_transport.coordinates.ManifoldMinimum
+import Analysis.BiholderTransport.Geodesics.SplitMinimizingAction
+import Analysis.BiholderTransport.CostGeometry.CostSmooth
+import Analysis.BiholderTransport.Coordinates.ManifoldMinimum
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedSewnFragmentMaximal
-import computability.border_vnp.PackedSewnFragmentPairSpec
-import computability.border_vnp.PackedSewnFragmentProjection
-import computability.border_vnp.PackedSewnFragmentSort
+import Computability.BorderVNP.PackedSewnFragmentMaximal
+import Computability.BorderVNP.PackedSewnFragmentPairSpec
+import Computability.BorderVNP.PackedSewnFragmentProjection
+import Computability.BorderVNP.PackedSewnFragmentSort
 
 /-! # Attained owners and exclusive address bounds of the sparse sewing stream
 

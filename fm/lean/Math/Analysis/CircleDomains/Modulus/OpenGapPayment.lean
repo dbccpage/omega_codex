@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.IntervalTraceExtension
+import Analysis.CircleDomains.Rigidity.IntervalTraceExtension
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 namespace OAI

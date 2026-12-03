@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.TierParameters
+import Combinatorics.UniformKServer.TierParameters
 
 namespace OAI
 

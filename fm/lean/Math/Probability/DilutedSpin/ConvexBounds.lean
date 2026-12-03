@@ -1,4 +1,4 @@
-import probability.diluted_spin.MixtureMeasures
+import Probability.DilutedSpin.MixtureMeasures
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.variations.FirstVariation
-import geometry.weak_mtw.geodesics.InitialScaling
+import Geometry.WeakMTW.Variations.FirstVariation
+import Geometry.WeakMTW.Geodesics.InitialScaling
 
 namespace OAI
 

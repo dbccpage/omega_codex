@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.IteratedProjectiveChowDegree
-import algebraic_geometry.divisors.line_bundles.cartier.CurveDegreeBaseChange
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.DegreeBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.IteratedProjectiveChowDegree
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.CurveDegreeBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.DegreeBaseChange
 
 /-! # Projective Degree Base Change -/
 

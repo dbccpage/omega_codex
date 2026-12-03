@@ -1,6 +1,6 @@
-import computability.degree_rigidity.constructibility.UniformDefinitionSymmetry
-import computability.degree_rigidity.cohen_forcing.InternalCohenHomogeneity
-import computability.degree_rigidity.cohen_forcing.CohenNiceNameConstruction
+import Computability.DegreeRigidity.Constructibility.UniformDefinitionSymmetry
+import Computability.DegreeRigidity.CohenForcing.InternalCohenHomogeneity
+import Computability.DegreeRigidity.CohenForcing.CohenNiceNameConstruction
 
 namespace OAI
 

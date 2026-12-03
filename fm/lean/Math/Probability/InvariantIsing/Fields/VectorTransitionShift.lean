@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.VectorGaussianTransition
+import Probability.InvariantIsing.Fields.VectorGaussianTransition
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.CompactParameterConvergence
+import MathematicalPhysics.Boltzmann.Branching.CompactParameterConvergence
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.Topology.UrysohnsLemma
 

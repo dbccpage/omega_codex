@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.Bridge
-import algebraic_geometry.hodge_conjecture.cm_reduction.BridgeTopIdentity
-import algebraic_geometry.hodge_conjecture.cm_reduction.PackedEliminate
-import algebraic_geometry.hodge_conjecture.cm_reduction.Connected
+import AlgebraicGeometry.HodgeConjecture.CMReduction.Bridge
+import AlgebraicGeometry.HodgeConjecture.CMReduction.BridgeTopIdentity
+import AlgebraicGeometry.HodgeConjecture.CMReduction.PackedEliminate
+import AlgebraicGeometry.HodgeConjecture.CMReduction.Connected
 
 /-! # Local Regroup With Ample -/
 

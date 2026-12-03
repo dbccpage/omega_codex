@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.geometric.RelativeCohomologySections
-import algebraic_geometry.cycle_class.geometric.SupportedCohomologySections
-import algebraic_topology.cohomology.singular.SupportedStalk
-import algebraic_topology.cohomology.singular.SheafSectionGerm
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCohomologySections
+import AlgebraicGeometry.CycleClass.Geometric.SupportedCohomologySections
+import AlgebraicTopology.Cohomology.Singular.SupportedStalk
+import AlgebraicTopology.Cohomology.Singular.SheafSectionGerm
 
 /-! # Normal Germ Compatibility -/
 

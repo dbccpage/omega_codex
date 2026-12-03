@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.MorphismCoefficients
-import algebraic_geometry.abelian_moduli.reference_family.dual.CechCoefficient
-import algebraic_geometry.abelian_moduli.reference_family.StructureCechRefinedPullback
-import algebraic_geometry.abelian_moduli.reference_family.affine.PresentationSectionMorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.MorphismCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.CechCoefficient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.StructureCechRefinedPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.PresentationSectionMorphism
 
 /-! # Cech Morphism Coefficients -/
 

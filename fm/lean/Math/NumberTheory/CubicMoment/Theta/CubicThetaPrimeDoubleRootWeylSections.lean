@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeDoubleRootWeyl
-import number_theory.cubic_moment.theta.CubicThetaPrimeDoubleRootSections
-import number_theory.cubic_moment.theta.CubicThetaComplexPointMeasure
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeDoubleRootWeyl
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeDoubleRootSections
+import NumberTheory.CubicMoment.Theta.CubicThetaComplexPointMeasure
 
 namespace OAI
 

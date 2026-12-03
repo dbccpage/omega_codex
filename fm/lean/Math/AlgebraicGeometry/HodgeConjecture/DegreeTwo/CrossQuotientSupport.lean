@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeCrossSupport
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeCrossSupport
 
 /-! # Cross Quotient Support -/
 

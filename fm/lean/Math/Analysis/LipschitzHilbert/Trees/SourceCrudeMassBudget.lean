@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceCrudeMomentAE
+import Analysis.LipschitzHilbert.Trees.SourceCrudeMomentAE
 
 namespace OAI
 

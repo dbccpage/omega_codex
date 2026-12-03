@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.DisjointJetBounds
-import geometry.surface_immersion.atlas.AtlasWeightedBounds
+import Geometry.SurfaceImmersion.Geometry.DisjointJetBounds
+import Geometry.SurfaceImmersion.Atlas.AtlasWeightedBounds
 
 namespace OAI
 

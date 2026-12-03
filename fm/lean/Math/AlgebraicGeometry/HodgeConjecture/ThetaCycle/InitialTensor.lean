@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.Slots
-import algebraic_geometry.hodge_conjecture.theta_cycle.BlockPeriod
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicAnalysis
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Slots
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BlockPeriod
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicAnalysis
 
 /-! # Initial Tensor -/
 

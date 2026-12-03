@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ReducedDeRhamMap
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.EtaleCoordinates
-import number_theory.padic_hodge.geometric_comparison.smooth.WittCoefficientReductionIso
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ReducedDeRhamMap
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.EtaleCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.Smooth.WittCoefficientReductionIso
 
 /-! # Reduced De Rham Iso -/
 

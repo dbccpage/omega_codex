@@ -1,6 +1,6 @@
-import hierarchy.ProbeStrip
-import hierarchy.ProbePayload
-import hierarchy.ProbeExcess
+import Hierarchy.ProbeStrip
+import Hierarchy.ProbePayload
+import Hierarchy.ProbeExcess
 
 namespace OAI
 /-! # Recovering a payload price from its own physical strip of signed altimeters -/

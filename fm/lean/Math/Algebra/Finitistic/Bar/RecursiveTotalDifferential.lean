@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.RecursiveTotalFlatten
+import Algebra.Finitistic.Bar.RecursiveTotalFlatten
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits CategoryTheory.Preadditive

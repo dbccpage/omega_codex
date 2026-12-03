@@ -1,5 +1,5 @@
-import hierarchy.TaggedWirePaidWork
-import hierarchy.TaggedWireOriginalSocketExpr
+import Hierarchy.TaggedWirePaidWork
+import Hierarchy.TaggedWireOriginalSocketExpr
 
 namespace OAI
 /-! # Uniform instruction bounds for the complete original signed role expressions -/

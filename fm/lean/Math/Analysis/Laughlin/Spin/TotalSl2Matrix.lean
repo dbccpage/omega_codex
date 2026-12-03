@@ -1,7 +1,7 @@
 import Mathlib.Tactic.Abel
-import analysis.laughlin.spin.Sl2Matrix
-import analysis.laughlin.spin.TripleLadderIntertwining
-import analysis.laughlin.spin.WeightSlice
+import Analysis.Laughlin.Spin.Sl2Matrix
+import Analysis.Laughlin.Spin.TripleLadderIntertwining
+import Analysis.Laughlin.Spin.WeightSlice
 
 namespace OAI
 

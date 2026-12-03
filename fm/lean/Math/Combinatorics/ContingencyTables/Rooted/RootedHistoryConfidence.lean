@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedHistoryStep
-import combinatorics.contingency_tables.transport.FiniteUniformHistory
+import Combinatorics.ContingencyTables.Rooted.RootedHistoryStep
+import Combinatorics.ContingencyTables.Transport.FiniteUniformHistory
 
 namespace OAI
 

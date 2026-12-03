@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.Exposure
+import Combinatorics.Sidorenko.Exposure
 
 namespace OAI
 

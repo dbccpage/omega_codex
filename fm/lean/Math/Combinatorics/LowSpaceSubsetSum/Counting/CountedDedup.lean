@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.streams.CountedSort
-import combinatorics.low_space_subset_sum.compression.CompressionDictionary
+import Combinatorics.LowSpaceSubsetSum.Streams.CountedSort
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionDictionary
 import Mathlib.Data.List.Destutter
 
 namespace OAI

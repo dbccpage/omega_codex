@@ -1,5 +1,5 @@
-import analysis.laughlin.charge.FiniteGap
-import analysis.laughlin.charge.Comparison
+import Analysis.Laughlin.Charge.FiniteGap
+import Analysis.Laughlin.Charge.Comparison
 
 namespace OAI
 

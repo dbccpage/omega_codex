@@ -1,4 +1,4 @@
-import analysis.pde.concentration.lattice.Current
+import Analysis.PDE.Concentration.Lattice.Current
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

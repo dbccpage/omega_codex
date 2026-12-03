@@ -1,6 +1,6 @@
-import hierarchy.DescentContactMaskShape
-import hierarchy.DescentContactDonorFront
-import hierarchy.DescentContactSenderMass
+import Hierarchy.DescentContactMaskShape
+import Hierarchy.DescentContactDonorFront
+import Hierarchy.DescentContactSenderMass
 
 namespace OAI
 /-! # Recovering true contact grain counts after the compact trunk, from saved original donors -/

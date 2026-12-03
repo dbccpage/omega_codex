@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaGramCubeTermScaling
+import NumberTheory.CubicMoment.Theta.CubicThetaGramCubeTermScaling
 
 namespace OAI
 

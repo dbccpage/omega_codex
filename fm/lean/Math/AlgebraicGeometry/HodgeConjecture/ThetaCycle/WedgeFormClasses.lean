@@ -1,9 +1,9 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallForms
-import algebraic_geometry.hodge_conjecture.theta_cycle.CoverPullback
-import algebraic_geometry.hodge_conjecture.theta_cycle.Cm
-import algebraic_topology.kunneth.ProjectiveCupPurity
-import algebraic_geometry.complex_multiplication.hodge_comparison.Powers
-import algebraic_geometry.complex_multiplication.hodge_comparison.BettiConjugation
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallForms
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CoverPullback
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Cm
+import AlgebraicTopology.Kunneth.ProjectiveCupPurity
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Powers
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.BettiConjugation
 
 /-! # Wedge Form Classes -/
 

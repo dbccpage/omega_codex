@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.NormalTwoStateState
-import analysis.kadison_kastler.ModularConjugationData
-import analysis.kadison_kastler.RightBoundedVector
+import Analysis.KadisonKastler.NormalTwoStateState
+import Analysis.KadisonKastler.ModularConjugationData
+import Analysis.KadisonKastler.RightBoundedVector
 
 namespace OAI
 

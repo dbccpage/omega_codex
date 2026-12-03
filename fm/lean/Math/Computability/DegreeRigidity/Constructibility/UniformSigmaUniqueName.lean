@@ -1,6 +1,6 @@
-import computability.degree_rigidity.constructibility.UniformExtensionWitnessCover
-import computability.degree_rigidity.constructibility.UniformSigmaSeparationName
-import computability.degree_rigidity.representation.SourceTheory
+import Computability.DegreeRigidity.Constructibility.UniformExtensionWitnessCover
+import Computability.DegreeRigidity.Constructibility.UniformSigmaSeparationName
+import Computability.DegreeRigidity.Representation.SourceTheory
 
 namespace OAI
 

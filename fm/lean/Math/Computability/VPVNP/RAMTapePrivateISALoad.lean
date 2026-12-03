@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapePrivateISAKernels
-import computability.vpvnp.RAMTapeISAOperand
+import Computability.VPVNP.RAMTapePrivateISAKernels
+import Computability.VPVNP.RAMTapeISAOperand
 
 /-!
 # Lowering the private-load opcode to finite stack control

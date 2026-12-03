@@ -1,8 +1,8 @@
-import geometry.cylinder_covering.beams.Midsection
-import geometry.cylinder_covering.beams.ExplicitTriangles
-import geometry.cylinder_covering.beams.SectorGeometry
-import geometry.cylinder_covering.beams.Core
-import geometry.cylinder_covering.beams.NeighborhoodIntrinsic
+import Geometry.CylinderCovering.Beams.Midsection
+import Geometry.CylinderCovering.Beams.ExplicitTriangles
+import Geometry.CylinderCovering.Beams.SectorGeometry
+import Geometry.CylinderCovering.Beams.Core
+import Geometry.CylinderCovering.Beams.NeighborhoodIntrinsic
 
 namespace OAI
 

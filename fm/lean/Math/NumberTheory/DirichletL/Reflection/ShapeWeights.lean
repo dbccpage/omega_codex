@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.Shape
-import number_theory.dirichlet_l.cubic_sieve.Ideal
+import NumberTheory.DirichletL.Reflection.Shape
+import NumberTheory.DirichletL.CubicSieve.Ideal
 
 namespace OAI
 

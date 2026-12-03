@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.projection.ProductTable
+import Combinatorics.KMedian.Projection.ProductTable
 
 namespace OAI
 

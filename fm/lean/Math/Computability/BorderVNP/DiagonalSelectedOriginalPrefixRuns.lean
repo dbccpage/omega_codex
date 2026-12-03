@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalSelectedIssuedExecution
-import computability.border_vnp.DiagonalSelectedReportPass
-import computability.border_vnp.DiagonalSelectedReturnedFinish
-import computability.border_vnp.DiagonalOriginalPrefixRuns
-import computability.border_vnp.DiagonalRoutedCoreReportReadback
-import computability.border_vnp.RoutingISASignedPhysicalRoomParameters
+import Computability.BorderVNP.DiagonalSelectedIssuedExecution
+import Computability.BorderVNP.DiagonalSelectedReportPass
+import Computability.BorderVNP.DiagonalSelectedReturnedFinish
+import Computability.BorderVNP.DiagonalOriginalPrefixRuns
+import Computability.BorderVNP.DiagonalRoutedCoreReportReadback
+import Computability.BorderVNP.RoutingISASignedPhysicalRoomParameters
 
 /-! # Native prefix runs of the candidate selected by the original issued cells -/
 

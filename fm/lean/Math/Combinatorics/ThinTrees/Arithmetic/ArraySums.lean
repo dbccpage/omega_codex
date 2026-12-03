@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.thin_trees.metric.CenteredMatrices
+import Combinatorics.ThinTrees.Metric.CenteredMatrices
 
 namespace OAI
 

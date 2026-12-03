@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.CodeSearchProgramCandidatePrepare
-import algorithms.subexponential_sat.sqrt_log.CodeSearchProgramRecordBounds
-import algorithms.subexponential_sat.subexp.SequentialProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.CodeSearchProgramCandidatePrepare
+import Algorithms.SubexponentialSAT.SqrtLog.CodeSearchProgramRecordBounds
+import Algorithms.SubexponentialSAT.Subexp.SequentialProgram
 
 namespace OAI.Algorithms
 

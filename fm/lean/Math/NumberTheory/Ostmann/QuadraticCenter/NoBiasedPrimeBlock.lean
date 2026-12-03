@@ -1,8 +1,8 @@
-import number_theory.ostmann.quadratic_center.ActualBiasedPopulations
-import number_theory.ostmann.quadratic_center.ActualKernelSieveBound
-import number_theory.ostmann.quadratic_center.CommonCenterMultiplierScale
-import number_theory.ostmann.quadratic_center.NumericKernelPopulationsActual
-import number_theory.ostmann.quadratic_center.RootCollisionContradiction
+import NumberTheory.Ostmann.QuadraticCenter.ActualBiasedPopulations
+import NumberTheory.Ostmann.QuadraticCenter.ActualKernelSieveBound
+import NumberTheory.Ostmann.QuadraticCenter.CommonCenterMultiplierScale
+import NumberTheory.Ostmann.QuadraticCenter.NumericKernelPopulationsActual
+import NumberTheory.Ostmann.QuadraticCenter.RootCollisionContradiction
 
 namespace OAI
 

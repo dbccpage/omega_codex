@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.PersistentLocality
-import computability.degree_rigidity.computability.JumpProperties
+import Computability.DegreeRigidity.Constructibility.PersistentLocality
+import Computability.DegreeRigidity.Computability.JumpProperties
 
 namespace OAI
 

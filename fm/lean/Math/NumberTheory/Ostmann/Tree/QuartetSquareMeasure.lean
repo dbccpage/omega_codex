@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.DensityDomination
+import NumberTheory.Ostmann.Tree.DensityDomination
 
 namespace OAI
 

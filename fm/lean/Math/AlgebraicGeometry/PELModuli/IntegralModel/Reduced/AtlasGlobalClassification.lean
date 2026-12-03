@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.reduced.RepresentationAtlas
-import algebraic_geometry.pel_moduli.integral_model.OverOpenCoverGluing
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.RepresentationAtlas
+import AlgebraicGeometry.PELModuli.IntegralModel.OverOpenCoverGluing
 
 /-! # Atlas Global Classification -/
 

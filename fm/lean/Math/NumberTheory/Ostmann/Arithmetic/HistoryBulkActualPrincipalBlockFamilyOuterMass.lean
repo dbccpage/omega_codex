@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalBlockFamilyOuter
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalBlockFamilyOuter
 
 namespace OAI
 

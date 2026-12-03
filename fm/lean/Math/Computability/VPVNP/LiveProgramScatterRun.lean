@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveLinkedEvaluatorFrame
-import computability.vpvnp.LiveProgramAdviceRun
-import computability.vpvnp.LiveEvaluatorRAMImage
-import computability.vpvnp.LiveEvaluatorReindexSweep
+import Computability.VPVNP.LiveLinkedEvaluatorFrame
+import Computability.VPVNP.LiveProgramAdviceRun
+import Computability.VPVNP.LiveEvaluatorRAMImage
+import Computability.VPVNP.LiveEvaluatorReindexSweep
 
 /-!
 # Permuting the exponent bits in the linked evaluator

@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.primes.PrimeGridGeometry
-import number_theory.jacobsthal.probability.CemeteryHistoryLaw
+import NumberTheory.Jacobsthal.Primes.PrimeGridGeometry
+import NumberTheory.Jacobsthal.Probability.CemeteryHistoryLaw
 
 namespace OAI
 

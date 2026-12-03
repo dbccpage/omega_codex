@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.evolution.HeatContinuity
-import probability.sk_value.equations.JetAlgebra
+import Probability.SKValue.Evolution.HeatContinuity
+import Probability.SKValue.Equations.JetAlgebra
 
 namespace OAI
 

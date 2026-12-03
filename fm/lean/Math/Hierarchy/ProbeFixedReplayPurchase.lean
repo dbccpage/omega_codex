@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedFeedWordRoom
-import hierarchy.ProbeFixedReplayFeed
-import hierarchy.ProbeFixedPurchaseEntry
-import hierarchy.ProbeFixedStockWindow
+import Hierarchy.ProbeFixedFeedWordRoom
+import Hierarchy.ProbeFixedReplayFeed
+import Hierarchy.ProbeFixedPurchaseEntry
+import Hierarchy.ProbeFixedStockWindow
 
 namespace OAI
 /-! # Reserve feed acquired by the actual parent purchase and its common boot page -/

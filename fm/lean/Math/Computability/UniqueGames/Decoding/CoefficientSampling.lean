@@ -1,7 +1,7 @@
 import Mathlib.Tactic.FinCases
-import computability.unique_games.foundations.SamplingLemmas
-import computability.unique_games.soundness.SubsetIntersectionLemmas
-import computability.unique_games.soundness.ZeroInformationLemmas
+import Computability.UniqueGames.Foundations.SamplingLemmas
+import Computability.UniqueGames.Soundness.SubsetIntersectionLemmas
+import Computability.UniqueGames.Soundness.ZeroInformationLemmas
 
 namespace OAI
 

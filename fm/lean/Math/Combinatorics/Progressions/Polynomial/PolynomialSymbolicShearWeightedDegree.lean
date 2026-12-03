@@ -1,6 +1,6 @@
 import Mathlib.Algebra.MvPolynomial.Funext
-import combinatorics.progressions.estimates.WeightedAxisScaling
-import combinatorics.progressions.polynomial.PolynomialShearAffineExponential
+import Combinatorics.Progressions.Estimates.WeightedAxisScaling
+import Combinatorics.Progressions.Polynomial.PolynomialShearAffineExponential
 
 namespace OAI
 

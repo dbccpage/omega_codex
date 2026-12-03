@@ -1,7 +1,7 @@
-import geometry.surface_immersion.correction.SmoothSpanSolve
-import geometry.surface_immersion.correction.SmoothPeriodicCalculus
-import geometry.surface_immersion.geometry.IntegratedCovariance
-import geometry.surface_immersion.primitive.PeriodicVanishing
+import Geometry.SurfaceImmersion.Correction.SmoothSpanSolve
+import Geometry.SurfaceImmersion.Correction.SmoothPeriodicCalculus
+import Geometry.SurfaceImmersion.Geometry.IntegratedCovariance
+import Geometry.SurfaceImmersion.Primitive.PeriodicVanishing
 
 namespace OAI
 

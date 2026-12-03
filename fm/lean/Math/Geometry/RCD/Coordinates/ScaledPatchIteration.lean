@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularPatchIteration
-import geometry.rcd.coordinates.ScaledSelectedCumulative
+import Geometry.RCD.Coordinates.RegularPatchIteration
+import Geometry.RCD.Coordinates.ScaledSelectedCumulative
 
 namespace OAI
 

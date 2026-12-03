@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceShiftedCellMotion
-import analysis.lipschitz_hilbert.trees.SourceMarkingParameters
-import analysis.lipschitz_hilbert.trees.SourceShiftedScales
+import Analysis.LipschitzHilbert.Trees.SourceShiftedCellMotion
+import Analysis.LipschitzHilbert.Trees.SourceMarkingParameters
+import Analysis.LipschitzHilbert.Trees.SourceShiftedScales
 
 namespace OAI
 

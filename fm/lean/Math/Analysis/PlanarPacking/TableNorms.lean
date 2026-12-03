@@ -1,4 +1,4 @@
-import analysis.planar_packing.certificate.TableList
+import Analysis.PlanarPacking.Certificate.TableList
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import category_theory.globular.DiskComparison
+import CategoryTheory.Globular.DiskComparison
 
 namespace OAI
 

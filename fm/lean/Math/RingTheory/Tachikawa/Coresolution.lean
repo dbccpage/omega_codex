@@ -1,4 +1,4 @@
-import ring_theory.tachikawa.Twisting
+import RingTheory.Tachikawa.Twisting
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.DegreeReplacement
-import combinatorics.independent_sets.expansion.ZigzagSpectral
+import Combinatorics.IndependentSets.Expansion.DegreeReplacement
+import Combinatorics.IndependentSets.Expansion.ZigzagSpectral
 
 namespace OAI
 

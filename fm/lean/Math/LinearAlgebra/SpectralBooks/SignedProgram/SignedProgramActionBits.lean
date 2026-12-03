@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.signed_program.SignedProgramLookup
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramLookup
 
 /-! # One-hot tests for the table key and action fields -/
 

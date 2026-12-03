@@ -1,6 +1,6 @@
-import measure_theory.falconer.radial.HeavyPacketCells
-import measure_theory.falconer.incidence.CoarseCellPencils
-import measure_theory.falconer.incidence.OriginalCoarsePackets
+import MeasureTheory.Falconer.Radial.HeavyPacketCells
+import MeasureTheory.Falconer.Incidence.CoarseCellPencils
+import MeasureTheory.Falconer.Incidence.OriginalCoarsePackets
 
 namespace OAI
 

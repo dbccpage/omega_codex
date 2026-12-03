@@ -1,4 +1,4 @@
-import analysis.pureness.stabilization.MatrixMasks
+import Analysis.Pureness.Stabilization.MatrixMasks
 
 namespace OAI
 noncomputable section

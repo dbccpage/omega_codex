@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.procedure.Fork
-import analysis.fourier_l_log_l.finite.Signal
+import Analysis.FourierLLogL.Procedure.Fork
+import Analysis.FourierLLogL.Finite.Signal
 
 /-! # Conditional entropy on a fork with a fixed input signal -/
 open Function Set Filter

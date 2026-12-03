@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.TruncatedProductMoment
-import number_theory.cubic_moment.estimates.ShortProductSize
-import number_theory.cubic_moment.estimates.MellinMomentPowers
+import NumberTheory.CubicMoment.Estimates.TruncatedProductMoment
+import NumberTheory.CubicMoment.Estimates.ShortProductSize
+import NumberTheory.CubicMoment.Estimates.MellinMomentPowers
 
 namespace OAI
 

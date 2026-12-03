@@ -1,4 +1,4 @@
-import dynamics.standard_map.LocalMidpointGrid
+import Dynamics.StandardMap.LocalMidpointGrid
 
 namespace OAI
 

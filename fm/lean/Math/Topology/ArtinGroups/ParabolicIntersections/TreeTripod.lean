@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.TreePaths
-import topology.artin_groups.parabolic_intersections.TreePathMetric
+import Topology.ArtinGroups.ParabolicIntersections.TreePaths
+import Topology.ArtinGroups.ParabolicIntersections.TreePathMetric
 
 namespace OAI
 

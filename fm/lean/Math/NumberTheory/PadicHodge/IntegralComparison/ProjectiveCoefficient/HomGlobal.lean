@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective_coefficient.HomRestriction
-import number_theory.padic_hodge.integral_comparison.principal.BasisGluingNormalization
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveCoefficient.HomRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Principal.BasisGluingNormalization
 
 /-! # Hom Global -/
 

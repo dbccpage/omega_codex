@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.relative.NormalizationStalkFields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.NormalizationStalkFields
 
 /-! # Normalization Norm -/
 

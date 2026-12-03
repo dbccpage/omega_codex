@@ -1,5 +1,5 @@
-import computability.vpvnp.PairNativeFramePrelude
-import computability.vpvnp.PairNativeFrameStore
+import Computability.VPVNP.PairNativeFramePrelude
+import Computability.VPVNP.PairNativeFrameStore
 
 /-! # Executing the terminal vertex's private geometry installation
 

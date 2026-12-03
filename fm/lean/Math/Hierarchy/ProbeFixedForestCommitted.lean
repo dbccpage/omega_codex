@@ -1,11 +1,11 @@
-import hierarchy.ProbeFixedBroadcastPages
-import hierarchy.ProbeFixedGuardPages
-import hierarchy.ProbeFixedPaidDirectCells
-import hierarchy.ProtocolRAMCalendarCommitPrice
+import Hierarchy.ProbeFixedBroadcastPages
+import Hierarchy.ProbeFixedGuardPages
+import Hierarchy.ProbeFixedPaidDirectCells
+import Hierarchy.ProtocolRAMCalendarCommitPrice
 
-import hierarchy.ProbeFixedCatalystDateFrames
-import hierarchy.ProbeFixedCatalystMask
-import hierarchy.ProtocolRAMCatalystPurchasedOrigin
+import Hierarchy.ProbeFixedCatalystDateFrames
+import Hierarchy.ProbeFixedCatalystMask
+import Hierarchy.ProtocolRAMCatalystPurchasedOrigin
 
 namespace OAI
 /-! # What the chronological price commit actually writes to its broadcast bank -/

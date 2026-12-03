@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.AngularOriginalIntegrability
-import measure_theory.falconer.angular.AngularLengthIntegralPartition
-import measure_theory.falconer.graphs.GraphFourMassBound
+import MeasureTheory.Falconer.Angular.AngularOriginalIntegrability
+import MeasureTheory.Falconer.Angular.AngularLengthIntegralPartition
+import MeasureTheory.Falconer.Graphs.GraphFourMassBound
 
 namespace OAI
 

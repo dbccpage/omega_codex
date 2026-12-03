@@ -1,4 +1,4 @@
-import algebraic_topology.integral_homology.Subdivision
+import AlgebraicTopology.IntegralHomology.Subdivision
 import Mathlib.Algebra.Homology.QuasiIso
 
 namespace OAI

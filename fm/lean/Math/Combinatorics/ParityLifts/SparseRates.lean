@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.ExpBounds
+import Combinatorics.ParityLifts.ExpBounds
 
 namespace OAI
 

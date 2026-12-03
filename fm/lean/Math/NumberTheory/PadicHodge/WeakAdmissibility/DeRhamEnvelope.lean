@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.DeRham
-import number_theory.padic_hodge.period_invariants.AdicEstimates
+import NumberTheory.PadicHodge.WeakAdmissibility.DeRham
+import NumberTheory.PadicHodge.PeriodInvariants.AdicEstimates
 
 /-! # De Rham Envelope -/
 

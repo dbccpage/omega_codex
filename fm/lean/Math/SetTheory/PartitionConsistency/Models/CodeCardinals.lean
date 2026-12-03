@@ -1,5 +1,5 @@
 import Mathlib
-import set_theory.partition_consistency.models.AssignedGraphs
+import SetTheory.PartitionConsistency.Models.AssignedGraphs
 
 namespace OAI
 

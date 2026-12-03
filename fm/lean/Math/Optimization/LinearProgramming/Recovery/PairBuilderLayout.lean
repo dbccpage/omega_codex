@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Code
+import Optimization.LinearProgramming.RAM.Code
 
 /-! Actual low-bank arguments of the complementary-basis and witness-table callers. -/
 namespace OAI

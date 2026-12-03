@@ -1,4 +1,4 @@
-import analysis.integral_means.Spectrum
+import Analysis.IntegralMeans.Spectrum
 
 namespace OAI
 

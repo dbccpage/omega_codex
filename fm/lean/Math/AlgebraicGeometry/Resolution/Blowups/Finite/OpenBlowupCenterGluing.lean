@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.finite.OpenIdealSheafGluing
-import algebraic_geometry.resolution.blowups.global.PointedSmoothCenter
-import algebraic_geometry.resolution.blowups.global_blowup.OpenComparison
+import AlgebraicGeometry.Resolution.Blowups.Finite.OpenIdealSheafGluing
+import AlgebraicGeometry.Resolution.Blowups.Global.PointedSmoothCenter
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.OpenComparison
 
 /-! # Open Blowup Center Gluing -/
 

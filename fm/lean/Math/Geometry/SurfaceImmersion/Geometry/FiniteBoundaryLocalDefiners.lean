@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.FiniteCurveLocalDefiners
+import Geometry.SurfaceImmersion.Geometry.FiniteCurveLocalDefiners
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import category_theory.functors.FunctorReturnIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SpaceBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.ProjectivePresentation
+import CategoryTheory.Functors.FunctorReturnIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SpaceBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.ProjectivePresentation
 
 /-! # Presentation Base Change -/
 

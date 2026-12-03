@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.PairBuilderProgram
-import optimization.linear_programming.ram.CallableScopedAccess
+import Optimization.LinearProgramming.Recovery.PairBuilderProgram
+import Optimization.LinearProgramming.RAM.CallableScopedAccess
 
 /-! The pair builder's isolated normal calls and actual leaf blocks have fixed access operands. -/
 namespace OAI

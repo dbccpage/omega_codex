@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.FinitePELHomeomorph
-import algebraic_geometry.abelian_moduli.reference_family.AdelicContainment
-import algebraic_geometry.hodge_conjecture.cm_extraction.OpenLevelTransport
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.FinitePELHomeomorph
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AdelicContainment
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OpenLevelTransport
 
 /-! # CMPEL Level Transport -/
 

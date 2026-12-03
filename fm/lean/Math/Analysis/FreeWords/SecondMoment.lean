@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.HaarMoment
+import Analysis.FreeWords.HaarMoment
 
 namespace OAI
 

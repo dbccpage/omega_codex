@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.ConeNaturality
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.RefinedHomotopy
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.ConeNaturality
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.RefinedHomotopy
 
 /-! # Cohomology Naturality -/
 

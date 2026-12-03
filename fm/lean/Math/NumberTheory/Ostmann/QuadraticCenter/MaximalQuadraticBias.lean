@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticBiasSmallness
+import NumberTheory.Ostmann.Quadratic.QuadraticBiasSmallness
 
 namespace OAI
 

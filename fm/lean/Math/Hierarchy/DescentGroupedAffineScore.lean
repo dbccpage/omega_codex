@@ -1,6 +1,6 @@
-import hierarchy.DescentGroupedColonyScore
-import hierarchy.DescentWinningRows
-import hierarchy.DescentAffineColors
+import Hierarchy.DescentGroupedColonyScore
+import Hierarchy.DescentWinningRows
+import Hierarchy.DescentAffineColors
 
 namespace OAI
 /-! # Affine scores are preserved by collecting the disconnected host components

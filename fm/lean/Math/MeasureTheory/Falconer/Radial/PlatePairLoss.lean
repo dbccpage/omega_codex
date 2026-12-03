@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.LatePlateFiber
-import measure_theory.falconer.measures.ExceptionalFiberMass
+import MeasureTheory.Falconer.Radial.LatePlateFiber
+import MeasureTheory.Falconer.Measures.ExceptionalFiberMass
 
 namespace OAI
 

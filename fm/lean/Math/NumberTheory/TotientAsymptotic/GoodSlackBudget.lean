@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.GoodTuples
-import number_theory.totient_asymptotic.CollisionGridScale
+import NumberTheory.TotientAsymptotic.GoodTuples
+import NumberTheory.TotientAsymptotic.CollisionGridScale
 
 namespace OAI
 

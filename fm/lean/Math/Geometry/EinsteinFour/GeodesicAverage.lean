@@ -1,4 +1,4 @@
-import geometry.einstein_four.SineAverage
+import Geometry.EinsteinFour.SineAverage
 import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.MeasureTheory.Function.LpSpace.ContinuousFunctions
 

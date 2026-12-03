@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.local.IntegralDetection
+import RepresentationTheory.Theta.Geometric.Local.IntegralDetection
 
 /-! # Local Basis -/
 

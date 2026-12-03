@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.Tensor
-import linear_algebra.spectral_books.MatrixMinors
+import LinearAlgebra.SpectralBooks.Tensor
+import LinearAlgebra.SpectralBooks.MatrixMinors
 
 /-! # Flattening lower bounds in finite rectangular formats
 

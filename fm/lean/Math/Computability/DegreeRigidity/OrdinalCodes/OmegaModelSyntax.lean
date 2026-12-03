@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.OmegaModelCoreClosure
+import Computability.DegreeRigidity.OrdinalCodes.OmegaModelCoreClosure
 
 namespace OAI
 

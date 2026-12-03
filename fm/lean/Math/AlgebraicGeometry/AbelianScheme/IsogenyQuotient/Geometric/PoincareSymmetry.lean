@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.MultipleSymmetry
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.TorsionAlternation
-import algebraic_geometry.abelian_scheme.isogeny_quotient.reference.PoincareLine
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.BaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.MultipleSymmetry
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.TorsionAlternation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Reference.PoincareLine
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.BaseChange
 
 /-! # Poincare Symmetry -/
 

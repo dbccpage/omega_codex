@@ -1,5 +1,5 @@
-import probability.spanning_forest.GlobalWiener
-import probability.spanning_forest.UniformSampler
+import Probability.SpanningForest.GlobalWiener
+import Probability.SpanningForest.UniformSampler
 
 namespace OAI
 

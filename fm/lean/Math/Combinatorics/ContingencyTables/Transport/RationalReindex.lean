@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.FirstSuccess
+import Combinatorics.ContingencyTables.Transport.FirstSuccess
 
 namespace OAI
 

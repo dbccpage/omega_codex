@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.GroupReflection
-import algebraic_geometry.pel_moduli.integral_model.DescentCocycleChange
+import ArithmeticGeometry.Models.SpreadingOut.GroupReflection
+import AlgebraicGeometry.PELModuli.IntegralModel.DescentCocycleChange
 
 /-! # Family Morphism Comparison -/
 

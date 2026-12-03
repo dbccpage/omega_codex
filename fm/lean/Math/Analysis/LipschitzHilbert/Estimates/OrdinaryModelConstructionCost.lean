@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.OrdinaryModelConstruction
-import analysis.lipschitz_hilbert.packets.PacketDataModelCostPolynomial
-import analysis.lipschitz_hilbert.packets.PacketDataReverseCost
+import Analysis.LipschitzHilbert.Estimates.OrdinaryModelConstruction
+import Analysis.LipschitzHilbert.Packets.PacketDataModelCostPolynomial
+import Analysis.LipschitzHilbert.Packets.PacketDataReverseCost
 
 namespace OAI
 

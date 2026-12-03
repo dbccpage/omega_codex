@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective_bochner.CoefficientPair
-import algebraic_geometry.divisor_class.chern.RealFluxRearrangement
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveBochner.CoefficientPair
+import AlgebraicGeometry.DivisorClass.Chern.RealFluxRearrangement
 
 /-! # Flux Test -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffFourierDefect
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffFourierDefect
 
 namespace OAI
 

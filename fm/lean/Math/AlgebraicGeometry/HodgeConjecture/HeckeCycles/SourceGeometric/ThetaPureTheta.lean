@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.geometric.ThetaPureForms
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_geometric.ThetaManifoldTheta
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TransportPeriodForm
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Geometric.ThetaPureForms
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceGeometric.ThetaManifoldTheta
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TransportPeriodForm
 
 /-! # Theta Pure Theta -/
 

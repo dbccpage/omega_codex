@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.SectionDimensionFieldExtension
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.EulerFormula
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.FieldEulerPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.polynomial.EventualGrid
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.SectionDimensionFieldExtension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.EulerFormula
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.FieldEulerPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polynomial.EventualGrid
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-! # Field Euler Formula -/

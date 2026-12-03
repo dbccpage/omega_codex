@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.UnitProgressionBinShort
+import NumberTheory.JointDickman.Counting.UnitProgressionBinShort
 
 namespace OAI
 

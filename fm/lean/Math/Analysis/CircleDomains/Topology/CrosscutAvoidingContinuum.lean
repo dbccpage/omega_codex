@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.ThickenedContinuumDisk
-import analysis.circle_domains.topology.SimpleArcsProof
-import analysis.circle_domains.topology.CrosscutSeparationInput
+import Analysis.CircleDomains.Topology.ThickenedContinuumDisk
+import Analysis.CircleDomains.Topology.SimpleArcsProof
+import Analysis.CircleDomains.Topology.CrosscutSeparationInput
 import Mathlib.Analysis.Convex.PathConnected
 
 namespace OAI

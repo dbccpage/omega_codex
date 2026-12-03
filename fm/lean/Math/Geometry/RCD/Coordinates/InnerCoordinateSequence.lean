@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.CoordinateTargetNorm
-import geometry.rcd.harmonic.FirstOrderLocalization
+import Geometry.RCD.Coordinates.CoordinateTargetNorm
+import Geometry.RCD.Harmonic.FirstOrderLocalization
 
 namespace OAI
 

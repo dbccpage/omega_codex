@@ -1,6 +1,6 @@
-import hierarchy.DescentPaidSweepBill
-import hierarchy.DescentPaidSweepLayout
-import hierarchy.DescentReachedCountRepackBill
+import Hierarchy.DescentPaidSweepBill
+import Hierarchy.DescentPaidSweepLayout
+import Hierarchy.DescentReachedCountRepackBill
 
 namespace OAI
 /-! # The sum of the census pitch transfer and both final archive scans -/

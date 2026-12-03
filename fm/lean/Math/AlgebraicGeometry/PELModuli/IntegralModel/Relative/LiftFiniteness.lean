@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.LiftDerivations
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.LiftDerivations
 import Mathlib.RingTheory.TensorProduct.Basic
 import Mathlib.RingTheory.Noetherian.Basic
 import Mathlib.RingTheory.TensorProduct.Finite

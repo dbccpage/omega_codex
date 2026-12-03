@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.RationalEstimator
+import Combinatorics.MatchingCount.Algorithm.RationalEstimator
 
 namespace OAI
 

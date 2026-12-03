@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMBinaryHaloRun
-import computability.near_square_root.InterchangeROMBinaryHaloNative
+import Computability.NearSquareRoot.InterchangeROMBinaryHaloRun
+import Computability.NearSquareRoot.InterchangeROMBinaryHaloNative
 
 /-! # Physical extension and cropping in compatible mixed-radix tape orders -/
 

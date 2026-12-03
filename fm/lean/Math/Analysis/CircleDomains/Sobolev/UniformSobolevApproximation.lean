@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.LocalSobolevSmoothing
-import analysis.circle_domains.sobolev.UniformLocalMollification
+import Analysis.CircleDomains.Sobolev.LocalSobolevSmoothing
+import Analysis.CircleDomains.Sobolev.UniformLocalMollification
 
 namespace OAI
 

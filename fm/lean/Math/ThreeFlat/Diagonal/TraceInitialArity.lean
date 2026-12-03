@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalBlockSchedule
-import three_flat.diagonal.LaneCursorEnergy
+import ThreeFlat.Diagonal.PhysicalBlockSchedule
+import ThreeFlat.Diagonal.LaneCursorEnergy
 
 namespace OAI
 /-! # Fitting an initially thickened binary cursor to the first physical shrink -/

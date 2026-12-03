@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.AllocatedCanonicalBudget
-import combinatorics.progressions.linear.AllocatedSupportedSlicedGoodKernelSource
+import Combinatorics.Progressions.Dynamics.AllocatedCanonicalBudget
+import Combinatorics.Progressions.Linear.AllocatedSupportedSlicedGoodKernelSource
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstBlockEnergy
-import number_theory.dirichlet_l.descent.FirstFreshEnergy
+import NumberTheory.DirichletL.Descent.FirstBlockEnergy
+import NumberTheory.DirichletL.Descent.FirstFreshEnergy
 
 namespace OAI
 

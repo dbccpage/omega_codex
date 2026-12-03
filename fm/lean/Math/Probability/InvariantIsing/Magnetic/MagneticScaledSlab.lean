@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticSlabClosedDerivatives
-import probability.invariant_ising.fields.FieldScalarScaling
+import Probability.InvariantIsing.Magnetic.MagneticSlabClosedDerivatives
+import Probability.InvariantIsing.Fields.FieldScalarScaling
 
 namespace OAI
 

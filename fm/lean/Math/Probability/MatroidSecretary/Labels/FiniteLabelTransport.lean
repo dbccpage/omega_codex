@@ -1,5 +1,5 @@
-import probability.matroid_secretary.labels.FiniteLabelingModel
-import probability.matroid_prophet.Main
+import Probability.MatroidSecretary.Labels.FiniteLabelingModel
+import Probability.MatroidProphet.Main
 
 namespace OAI
 

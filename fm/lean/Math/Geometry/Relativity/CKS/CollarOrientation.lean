@@ -1,5 +1,5 @@
-import geometry.relativity.cks.CollarFieldRegion
-import geometry.relativity.cks.SourcePhysicalTensor
+import Geometry.Relativity.CKS.CollarFieldRegion
+import Geometry.Relativity.CKS.SourcePhysicalTensor
 
 namespace OAI
 

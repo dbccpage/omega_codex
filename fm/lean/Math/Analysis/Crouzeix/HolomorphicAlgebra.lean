@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.DiskHolomorphic
+import Analysis.Crouzeix.DiskHolomorphic
 
 namespace OAI
 

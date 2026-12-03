@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.deformation.AtTwoBlockProduct
-import linear_algebra.finite_fourier.deformation.AtTwoPrimeAxis
-import linear_algebra.finite_fourier.convolution_grid.AtTwoGridProduct
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoBlockProduct
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoPrimeAxis
+import LinearAlgebra.FiniteFourier.ConvolutionGrid.AtTwoGridProduct
 
 /-! # The actual active prime blocks over the two-local cyclotomic jets
 

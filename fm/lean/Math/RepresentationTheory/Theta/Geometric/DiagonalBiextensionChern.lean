@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.intrinsic.ChernPullbackLaws
+import RepresentationTheory.Theta.Geometric.Intrinsic.ChernPullbackLaws
 
 /-! # Diagonal Biextension Chern -/
 

@@ -1,7 +1,7 @@
-import analysis.mutually_unbiased.gram_assembly.Block5
-import analysis.mutually_unbiased.gram_assembly.Block5Reindex
-import analysis.mutually_unbiased.gram_entries.Block5
-import analysis.mutually_unbiased.certificate.GramNonnegative
+import Analysis.MutuallyUnbiased.GramAssembly.Block5
+import Analysis.MutuallyUnbiased.GramAssembly.Block5Reindex
+import Analysis.MutuallyUnbiased.GramEntries.Block5
+import Analysis.MutuallyUnbiased.Certificate.GramNonnegative
 
 namespace OAI
 

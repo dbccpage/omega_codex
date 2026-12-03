@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.regular.LineSections
-import algebraic_geometry.divisor_class.chern.regular.FunctionGluing
+import AlgebraicGeometry.DivisorClass.Chern.Regular.LineSections
+import AlgebraicGeometry.DivisorClass.Chern.Regular.FunctionGluing
 
 /-! # Line Gluing -/
 

@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.ScalarBochnerConstruction
-import geometry.rcd.coordinates.ScalarBochnerCoordinates
-import geometry.rcd.metric.LowerCurvatureVolume
+import Geometry.RCD.Sobolev.ScalarBochnerConstruction
+import Geometry.RCD.Coordinates.ScalarBochnerCoordinates
+import Geometry.RCD.Metric.LowerCurvatureVolume
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.FiniteNormalGeneration
-import group_theory.polycyclic_recognition.algebra.CharacteristicQuotientAction
-import group_theory.polycyclic_recognition.algebra.MonoidRingOrbitSpan
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteNormalGeneration
+import GroupTheory.PolycyclicRecognition.Algebra.CharacteristicQuotientAction
+import GroupTheory.PolycyclicRecognition.Algebra.MonoidRingOrbitSpan
 import Mathlib.RepresentationTheory.Basic
 
 namespace OAI

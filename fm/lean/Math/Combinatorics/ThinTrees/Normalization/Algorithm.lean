@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.complexity.StoredBits
-import combinatorics.thin_trees.normalization.Packing
+import Analysis.MatrixSigning.Complexity.StoredBits
+import Combinatorics.ThinTrees.Normalization.Packing
 
 namespace OAI
 

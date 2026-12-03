@@ -1,6 +1,6 @@
-import algebra.finitistic.ordinary.OrdinaryBimoduleCoefficients
-import algebra.finitistic.ordinary.OrdinaryLeftTensorCongruence
-import algebra.finitistic.ordinary.OrdinaryBimoduleTensorTerms
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleCoefficients
+import Algebra.Finitistic.Ordinary.OrdinaryLeftTensorCongruence
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleTensorTerms
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import analysis.backward_intertwiners.HaarBase
+import Analysis.BackwardIntertwiners.HaarBase
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.free_ising.conditioning.CopyVariance
-import probability.free_ising.conditioning.KernelConditionalExpectation
+import Probability.FreeIsing.Conditioning.CopyVariance
+import Probability.FreeIsing.Conditioning.KernelConditionalExpectation
 
 namespace OAI
 

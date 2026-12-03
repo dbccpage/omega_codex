@@ -1,5 +1,5 @@
-import geometry.relativity.cks.CollarConstraintBounded
-import geometry.relativity.cks.CollarAngularWeighted
+import Geometry.Relativity.CKS.CollarConstraintBounded
+import Geometry.Relativity.CKS.CollarAngularWeighted
 
 namespace OAI
 

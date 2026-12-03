@@ -1,6 +1,6 @@
-import computability.border_vnp.CoverDeckChildFrames
-import computability.border_vnp.CoverDeckFrameOperations
-import computability.border_vnp.CrossingParallelFrame
+import Computability.BorderVNP.CoverDeckChildFrames
+import Computability.BorderVNP.CoverDeckFrameOperations
+import Computability.BorderVNP.CrossingParallelFrame
 
 /-!
 # Translated lookup keys for a digit of a product deck motion

@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.ContinuityCoboundary
+import Analysis.IrrationalRotation.Model.ContinuityCoboundary
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import Mathlib.Tactic
 

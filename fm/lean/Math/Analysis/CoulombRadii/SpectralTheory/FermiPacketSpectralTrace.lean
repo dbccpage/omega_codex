@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.packets.PacketStateJointSquareIntegrable
-import analysis.coulomb_radii.form_domain.SpaceFourierL2
-import analysis.coulomb_radii.form_domain.ThomasFermiKineticConstant
+import Analysis.CoulombRadii.Packets.PacketStateJointSquareIntegrable
+import Analysis.CoulombRadii.FormDomain.SpaceFourierL2
+import Analysis.CoulombRadii.FormDomain.ThomasFermiKineticConstant
 
 namespace OAI
 

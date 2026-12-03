@@ -1,4 +1,4 @@
-import model_theory.choiceless.Counting
+import ModelTheory.Choiceless.Counting
 
 namespace OAI
 

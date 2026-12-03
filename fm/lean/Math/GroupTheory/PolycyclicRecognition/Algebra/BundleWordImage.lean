@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.BundleWordRank
-import group_theory.polycyclic_recognition.analysis.GrowingEventualPolynomialImage
+import GroupTheory.PolycyclicRecognition.Algebra.BundleWordRank
+import GroupTheory.PolycyclicRecognition.Analysis.GrowingEventualPolynomialImage
 
 namespace OAI
 

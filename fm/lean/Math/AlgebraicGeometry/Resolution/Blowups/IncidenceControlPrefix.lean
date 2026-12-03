@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.finite.DisjointControlPrefix
-import algebraic_geometry.resolution.blowups.boundary.BinaryIncidence
+import AlgebraicGeometry.Resolution.Blowups.Finite.DisjointControlPrefix
+import AlgebraicGeometry.Resolution.Blowups.Boundary.BinaryIncidence
 
 /-! # Incidence Control Prefix -/
 

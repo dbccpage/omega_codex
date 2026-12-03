@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.coverage.PressureGapProbability
-import probability.sk_barriers.dynamics.ClockEndpoint
+import Probability.SKBarriers.Coverage.PressureGapProbability
+import Probability.SKBarriers.Dynamics.ClockEndpoint
 
 namespace OAI
 

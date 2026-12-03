@@ -1,4 +1,4 @@
-import dynamics.standard_map.CompactRelabeling
+import Dynamics.StandardMap.CompactRelabeling
 
 namespace OAI
 

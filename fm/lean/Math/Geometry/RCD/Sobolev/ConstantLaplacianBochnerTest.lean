@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.ConstantSourceCancellation
+import Geometry.RCD.Sobolev.ConstantSourceCancellation
 
 namespace OAI
 

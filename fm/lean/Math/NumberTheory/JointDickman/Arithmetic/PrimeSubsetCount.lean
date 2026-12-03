@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeGeneratingMean
-import number_theory.joint_dickman.arithmetic.PrimeTupleBounds
+import NumberTheory.JointDickman.Arithmetic.PrimeGeneratingMean
+import NumberTheory.JointDickman.Arithmetic.PrimeTupleBounds
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

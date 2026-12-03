@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.FrameCoordinatePolynomials
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.FrameCoordinatePolynomials
 import Mathlib.RingTheory.GradedAlgebra.HomogeneousLocalization
 
 /-! # Frame Chart Coordinates -/

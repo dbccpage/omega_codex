@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ActiveLocalLift
-import algebraic_geometry.hodge_conjecture.cm_extraction.radial.Action
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ActiveLocalLift
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Radial.Action
 
 /-! # Active Local Hecke -/
 

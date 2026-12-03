@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.foundation.FlagGalleries
+import AlgebraicGeometry.CharacterVarieties.Foundation.FlagGalleries
 
 namespace OAI
 

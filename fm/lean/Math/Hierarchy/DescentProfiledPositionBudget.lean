@@ -1,8 +1,8 @@
-import hierarchy.DescentRegisteredPaddedIncrements
-import hierarchy.DescentRegisteredProfileMenu
-import hierarchy.DescentRegisteredGeometry
-import hierarchy.DescentMaximumDegreeQuota
-import hierarchy.DescentRegisteredReceiverWidth
+import Hierarchy.DescentRegisteredPaddedIncrements
+import Hierarchy.DescentRegisteredProfileMenu
+import Hierarchy.DescentRegisteredGeometry
+import Hierarchy.DescentMaximumDegreeQuota
+import Hierarchy.DescentRegisteredReceiverWidth
 
 namespace OAI
 /-! # Public positions offered to the selected machine at a given height -/

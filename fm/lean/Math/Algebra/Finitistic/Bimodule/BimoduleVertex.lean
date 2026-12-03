@@ -1,6 +1,6 @@
-import algebra.finitistic.rectification.VertexFunctor
-import algebra.finitistic.rectification.CornerTensor
-import algebra.finitistic.rectification.ColumnComplex
+import Algebra.Finitistic.Rectification.VertexFunctor
+import Algebra.Finitistic.Rectification.CornerTensor
+import Algebra.Finitistic.Rectification.ColumnComplex
 
 namespace OAI
 noncomputable section

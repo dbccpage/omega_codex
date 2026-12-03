@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.machines.OldSelectSteps
+import Combinatorics.IndependentSets.Machines.OldSelectSteps
 
 namespace OAI
 

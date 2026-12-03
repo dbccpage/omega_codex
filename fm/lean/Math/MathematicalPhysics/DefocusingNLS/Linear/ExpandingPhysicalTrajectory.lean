@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingPhysicalEquation
-import mathematical_physics.defocusing_nls.linear.SobolevForwardMaximal
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPhysicalEquation
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevForwardMaximal
 
 namespace OAI
 

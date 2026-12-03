@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.modules.CoinducedBimodule
+import Algebra.AuslanderReiten.Modules.CoinducedBimodule
 import Mathlib.Algebra.Module.Opposite
 
 namespace OAI

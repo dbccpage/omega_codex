@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.CellVars
-import combinatorics.chromatic.walls.Pack
+import Combinatorics.Chromatic.Shuffle.CellVars
+import Combinatorics.Chromatic.Walls.Pack
 
 namespace OAI
 

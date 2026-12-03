@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.RangedComplexityBudget
-import number_theory.ostmann.construction.WordFourierBudgetBounds
-import number_theory.ostmann.arithmetic.PrimePairDecay
-import number_theory.ostmann.construction.DyadicShellBudget
+import NumberTheory.Ostmann.Arithmetic.RangedComplexityBudget
+import NumberTheory.Ostmann.Construction.WordFourierBudgetBounds
+import NumberTheory.Ostmann.Arithmetic.PrimePairDecay
+import NumberTheory.Ostmann.Construction.DyadicShellBudget
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.SupportedCancellation
+import Geometry.Immersion.ClosedSurface.SupportedCancellation
 
 namespace OAI
 

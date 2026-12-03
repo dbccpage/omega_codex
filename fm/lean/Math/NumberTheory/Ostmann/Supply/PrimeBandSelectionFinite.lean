@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.LogLogPrimeBandSupport
-import number_theory.ostmann.supply.PrimeBandSelectionBudget
+import NumberTheory.Ostmann.Construction.LogLogPrimeBandSupport
+import NumberTheory.Ostmann.Supply.PrimeBandSelectionBudget
 
 namespace OAI
 

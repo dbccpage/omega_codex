@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_points.analytic.AffineOpenDifferential
+import AlgebraicGeometry.ComplexPoints.Analytic.AffineOpenDifferential
 
 /-! # Open Chart Dimension -/
 

@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.evaluation.EvaluatedTopConnecting
+import Algebra.AuslanderReiten.Evaluation.EvaluatedTopConnecting
 
 namespace OAI
 

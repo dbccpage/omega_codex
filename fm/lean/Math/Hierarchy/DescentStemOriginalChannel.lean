@@ -1,11 +1,11 @@
-import hierarchy.DescentStemProjectedRegister
-import hierarchy.DescentResetStemSignedInput
-import hierarchy.DescentResetStemRackGeometry
-import hierarchy.DescentResetStemComplete
-import hierarchy.DescentResetStemIssuedDeck
-import hierarchy.DescentResetStemTemplateScene
-import hierarchy.DescentResetStemProjected
-import hierarchy.DescentResetStemIssuedWindows
+import Hierarchy.DescentStemProjectedRegister
+import Hierarchy.DescentResetStemSignedInput
+import Hierarchy.DescentResetStemRackGeometry
+import Hierarchy.DescentResetStemComplete
+import Hierarchy.DescentResetStemIssuedDeck
+import Hierarchy.DescentResetStemTemplateScene
+import Hierarchy.DescentResetStemProjected
+import Hierarchy.DescentResetStemIssuedWindows
 
 namespace OAI
 /-! # The measured public stem template resolves to the physical row emitted at every occupied host -/

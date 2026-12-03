@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TypeIInjectivity
-import analysis.kadison_kastler.IncreasingGroupEmbedding
+import Analysis.KadisonKastler.TypeIInjectivity
+import Analysis.KadisonKastler.IncreasingGroupEmbedding
 
 namespace OAI
 

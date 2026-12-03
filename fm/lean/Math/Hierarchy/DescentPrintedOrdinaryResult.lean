@@ -1,9 +1,9 @@
-import hierarchy.DescentOrdinaryProgramBlocks
-import hierarchy.DescentOrdinaryFundedProgram
-import hierarchy.DescentDatedPrimitiveCode
-import hierarchy.DescentOrdinaryArgumentPhaseUnique
-import hierarchy.DescentSignedPublicPrefix
-import hierarchy.DescentOrdinaryResultSteps
+import Hierarchy.DescentOrdinaryProgramBlocks
+import Hierarchy.DescentOrdinaryFundedProgram
+import Hierarchy.DescentDatedPrimitiveCode
+import Hierarchy.DescentOrdinaryArgumentPhaseUnique
+import Hierarchy.DescentSignedPublicPrefix
+import Hierarchy.DescentOrdinaryResultSteps
 
 namespace OAI
 /-! # Numeric representation of all six consecutive parts of a real ordinary successor -/

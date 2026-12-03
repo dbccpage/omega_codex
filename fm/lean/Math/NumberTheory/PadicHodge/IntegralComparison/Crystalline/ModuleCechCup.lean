@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.CechCup
-import number_theory.padic_hodge.integral_comparison.cosimplicial.ModuleCupAlgebra
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.CechCup
+import NumberTheory.PadicHodge.IntegralComparison.Cosimplicial.ModuleCupAlgebra
 import Mathlib.Algebra.Category.AlgCat.Limits
 
 /-! # Module Cech Cup -/

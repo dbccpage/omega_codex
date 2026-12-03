@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPaddedLabelData
-import mathematical_physics.continuum_coulomb.quantum.QuantumPaddedSampling
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedLabelFamily
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPaddedLabelData
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPaddedSampling
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedLabelFamily
 
 namespace OAI
 

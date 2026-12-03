@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.CanonicalRealOneForms
-import algebraic_geometry.complex_multiplication.hodge_comparison.PeriodCoordinateDuality
-import algebraic_geometry.complex_multiplication.CohomologyBaseChange
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CanonicalRealOneForms
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PeriodCoordinateDuality
+import AlgebraicGeometry.ComplexMultiplication.CohomologyBaseChange
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 
 /-! # Rational Coordinates -/

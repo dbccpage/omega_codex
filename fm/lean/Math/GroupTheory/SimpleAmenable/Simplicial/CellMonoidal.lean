@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.FiniteSetMonoidal
-import group_theory.simple_amenable.configurations.CellFunctor
+import GroupTheory.SimpleAmenable.Simplicial.FiniteSetMonoidal
+import GroupTheory.SimpleAmenable.Configurations.CellFunctor
 
 namespace OAI
 

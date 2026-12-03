@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStemProject
-import hierarchy.DescentResetRosterFunctions
+import Hierarchy.DescentResetStemProject
+import Hierarchy.DescentResetRosterFunctions
 
 namespace OAI
 /-! # Static allocation of the private endpoint/width dictionaries and their successor rows -/

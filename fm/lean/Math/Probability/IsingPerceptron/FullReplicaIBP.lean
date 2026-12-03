@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.DeviationRate
+import Probability.IsingPerceptron.DeviationRate
 
 namespace OAI
 

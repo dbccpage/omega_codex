@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.PrincipalReflectionDefect
+import Analysis.CircleDomains.Reflection.PrincipalReflectionDefect
 
 namespace OAI
 

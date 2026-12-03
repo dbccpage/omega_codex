@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.ExceptionalCurveDegree
-import number_theory.pi_exponent.geometry.AdmissibleCurveModel
+import NumberTheory.PiExponent.Ampleness.ExceptionalCurveDegree
+import NumberTheory.PiExponent.Geometry.AdmissibleCurveModel
 
 namespace OAI
 

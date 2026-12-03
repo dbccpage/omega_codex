@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.screening.CoreScreenedField
-import analysis.coulomb_radii.random_fields.ConditionalEnergy
+import Analysis.CoulombRadii.Screening.CoreScreenedField
+import Analysis.CoulombRadii.RandomFields.ConditionalEnergy
 
 namespace OAI
 

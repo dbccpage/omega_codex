@@ -1,6 +1,6 @@
-import hierarchy.ProbePaidStripHits
-import hierarchy.ProtocolRAMCatalystArchiveChronology
-import hierarchy.ProtocolRAMCalendarOccurrenceFormat
+import Hierarchy.ProbePaidStripHits
+import Hierarchy.ProtocolRAMCatalystArchiveChronology
+import Hierarchy.ProtocolRAMCalendarOccurrenceFormat
 
 namespace OAI
 /-! # Native width bounds for the direct, second-radius and selector slices -/

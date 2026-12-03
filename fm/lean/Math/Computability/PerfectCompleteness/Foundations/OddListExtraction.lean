@@ -2,8 +2,8 @@ import Mathlib.LinearAlgebra.BilinearMap
 import Mathlib.LinearAlgebra.Dimension.Finite
 import Mathlib.LinearAlgebra.Dual.Defs
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
-import computability.perfect_completeness.construction.TreeSourceSpaces
-import computability.perfect_completeness.foundations.OddLists
+import Computability.PerfectCompleteness.Construction.TreeSourceSpaces
+import Computability.PerfectCompleteness.Foundations.OddLists
 
 namespace OAI
 

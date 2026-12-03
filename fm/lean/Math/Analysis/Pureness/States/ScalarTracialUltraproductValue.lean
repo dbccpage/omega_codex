@@ -1,4 +1,4 @@
-import analysis.pureness.states.ScalarTracialUltraproductTrace
+import Analysis.Pureness.States.ScalarTracialUltraproductTrace
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.NonquadraticZeroFree
+import NumberTheory.Jacobsthal.Estimates.NonquadraticZeroFree
 
 namespace OAI
 

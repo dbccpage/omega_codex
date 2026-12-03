@@ -1,11 +1,11 @@
 import Mathlib
-import analysis.irrational_rotation.model.PhaseFailure
-import analysis.irrational_rotation.sampling.PhaseFailureSummability
-import analysis.irrational_rotation.sampling.IntegerPhaseWindow
-import analysis.irrational_rotation.product.IndependentMissBounds
-import analysis.irrational_rotation.product.IndependentAngles
-import analysis.irrational_rotation.analysis.ModuloIntervalMeasure
-import analysis.irrational_rotation.sampling.PhaseRanges
+import Analysis.IrrationalRotation.Model.PhaseFailure
+import Analysis.IrrationalRotation.Sampling.PhaseFailureSummability
+import Analysis.IrrationalRotation.Sampling.IntegerPhaseWindow
+import Analysis.IrrationalRotation.Product.IndependentMissBounds
+import Analysis.IrrationalRotation.Product.IndependentAngles
+import Analysis.IrrationalRotation.Analysis.ModuloIntervalMeasure
+import Analysis.IrrationalRotation.Sampling.PhaseRanges
 import Mathlib.Probability.Independence.InfinitePi
 
 namespace OAI

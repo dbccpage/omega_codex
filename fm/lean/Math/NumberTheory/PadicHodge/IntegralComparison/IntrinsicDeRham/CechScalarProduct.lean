@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.ScalarProduct
-import number_theory.padic_hodge.integral_comparison.cech_coefficient.MorphismCohomologyCup
-import number_theory.padic_hodge.integral_comparison.cech.BaseChangeTotalCup
-import algebraic_geometry.crystalline.cohomology.base.IntrinsicCechScalarBicomplex
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.ScalarProduct
+import NumberTheory.PadicHodge.IntegralComparison.CechCoefficient.MorphismCohomologyCup
+import NumberTheory.PadicHodge.IntegralComparison.Cech.BaseChangeTotalCup
+import AlgebraicGeometry.Crystalline.Cohomology.Base.IntrinsicCechScalarBicomplex
 
 /-! # Cech Scalar Product -/
 

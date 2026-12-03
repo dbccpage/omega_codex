@@ -1,4 +1,4 @@
-import computability.vpvnp.LinearNormalizationLine
+import Computability.VPVNP.LinearNormalizationLine
 import Mathlib.RingTheory.IntegralClosure.IsIntegral.Basic
 
 /-!

@@ -1,4 +1,4 @@
-import analysis.kls.Model
+import Analysis.KLS.Model
 import Mathlib.Analysis.Calculus.ContDiff.Basic
 import Mathlib.Analysis.Calculus.FDeriv.Const
 import Mathlib.MeasureTheory.Function.LocallyIntegrable

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.FiniteBandMultiplier
+import Analysis.LipschitzHilbert.Fourier.FiniteBandMultiplier
 
 namespace OAI
 

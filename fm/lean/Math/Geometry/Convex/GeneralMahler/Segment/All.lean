@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.segment.Positive
-import geometry.convex.general_mahler.middle.Tiles
+import Geometry.Convex.GeneralMahler.Segment.Positive
+import Geometry.Convex.GeneralMahler.Middle.Tiles
 
 namespace OAI
 open Set Filter MeasureTheory Real

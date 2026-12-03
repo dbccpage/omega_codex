@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.LocalOrbitIsolation
-import number_theory.duke_prime_degree.geometry.QuotientNeighborhoods
+import NumberTheory.DukePrimeDegree.Dynamics.LocalOrbitIsolation
+import NumberTheory.DukePrimeDegree.Geometry.QuotientNeighborhoods
 
 namespace OAI
 

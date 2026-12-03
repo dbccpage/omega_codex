@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.WeightedPolynomialRoots
-import number_theory.ostmann.preliminaries.PrimeDivisors
+import NumberTheory.Ostmann.Arithmetic.WeightedPolynomialRoots
+import NumberTheory.Ostmann.Preliminaries.PrimeDivisors
 
 namespace OAI
 

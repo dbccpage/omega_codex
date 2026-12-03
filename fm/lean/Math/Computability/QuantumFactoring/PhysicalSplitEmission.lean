@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalListOutputEmission
-import computability.quantum_factoring.PhysicalOrderEmission
+import Computability.QuantumFactoring.PhysicalListOutputEmission
+import Computability.QuantumFactoring.PhysicalOrderEmission
 
 namespace OAI
 

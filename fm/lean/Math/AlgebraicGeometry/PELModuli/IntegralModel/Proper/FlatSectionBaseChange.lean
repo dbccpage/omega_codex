@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.proper.FlatCech
-import algebraic_geometry.pel_moduli.integral_model.FiberKernelBaseChange
-import algebraic_geometry.pel_moduli.integral_model.SectionBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.Frames
+import AlgebraicGeometry.PELModuli.IntegralModel.Proper.FlatCech
+import AlgebraicGeometry.PELModuli.IntegralModel.FiberKernelBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.SectionBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.Frames
 
 /-! # Flat Section Base Change -/
 

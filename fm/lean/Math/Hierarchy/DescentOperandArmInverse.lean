@@ -1,5 +1,5 @@
-import hierarchy.DescentOperandRouteRAM
-import hierarchy.DescentVenueRAM
+import Hierarchy.DescentOperandRouteRAM
+import Hierarchy.DescentVenueRAM
 
 namespace OAI
 /-! # The inverse dictionary from a selected old cable to its demand arm -/

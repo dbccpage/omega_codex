@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.GraphBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.GraphBaseChange
 
 /-! # Graph Hilbert Base Change -/
 

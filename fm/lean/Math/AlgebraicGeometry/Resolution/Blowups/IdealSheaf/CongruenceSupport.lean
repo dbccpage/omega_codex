@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ideal_sheaf.CongruenceLocal
-import algebraic_geometry.resolution.blowups.ControlledIdealKernel
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.CongruenceLocal
+import AlgebraicGeometry.Resolution.Blowups.ControlledIdealKernel
 
 /-! # Congruence Support -/
 

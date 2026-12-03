@@ -1,6 +1,6 @@
-import algebra.depth_five.BlockCircuitValue
-import algebra.depth_five.BlockPartition
-import algebra.depth_five.CeilArithmetic
+import Algebra.DepthFive.BlockCircuitValue
+import Algebra.DepthFive.BlockPartition
+import Algebra.DepthFive.CeilArithmetic
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.CountModel
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.CountModel
 import Mathlib.Data.Finset.Powerset
 
 /-!

@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTMixedMoment
+import NumberTheory.TwoPointCorrelations.MRTMixedMoment
 
 namespace OAI
 

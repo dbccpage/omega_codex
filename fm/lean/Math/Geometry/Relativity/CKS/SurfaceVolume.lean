@@ -1,6 +1,6 @@
-import geometry.relativity.cks.ComparatorDefinitions
-import geometry.relativity.cks.VolumeUnique
-import geometry.relativity.cks.EmbeddingDerivative
+import Geometry.Relativity.CKS.ComparatorDefinitions
+import Geometry.Relativity.CKS.VolumeUnique
+import Geometry.Relativity.CKS.EmbeddingDerivative
 
 namespace OAI
 

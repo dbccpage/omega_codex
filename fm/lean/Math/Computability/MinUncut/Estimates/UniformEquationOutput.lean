@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.estimates.UniformOutput
-import computability.min_uncut.graphs.CanonicalSamplerGraph
-import computability.min_uncut.estimates.BlocksEffectivity
+import Computability.MinUncut.Estimates.UniformOutput
+import Computability.MinUncut.Graphs.CanonicalSamplerGraph
+import Computability.MinUncut.Estimates.BlocksEffectivity
 
 namespace OAI
 

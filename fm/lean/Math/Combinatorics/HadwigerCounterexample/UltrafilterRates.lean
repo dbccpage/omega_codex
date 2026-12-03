@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.ExponentialRates
+import Combinatorics.HadwigerCounterexample.ExponentialRates
 import Mathlib.Order.Filter.Ultrafilter.Basic
 
 namespace OAI

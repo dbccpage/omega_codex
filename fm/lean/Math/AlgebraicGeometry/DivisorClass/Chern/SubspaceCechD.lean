@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.ConnectingRepresentative
-import algebraic_geometry.divisor_class.chern.supported.Winding
-import algebraic_geometry.divisor_class.chern.rational.Cech
-import algebraic_geometry.divisor_class.chern.rational.CechComparison
+import AlgebraicGeometry.DivisorClass.Chern.ConnectingRepresentative
+import AlgebraicGeometry.DivisorClass.Chern.Supported.Winding
+import AlgebraicGeometry.DivisorClass.Chern.Rational.Cech
+import AlgebraicGeometry.DivisorClass.Chern.Rational.CechComparison
 
 /-! # Subspace Cech D -/
 

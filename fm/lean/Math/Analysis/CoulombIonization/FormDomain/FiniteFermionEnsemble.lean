@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.OccupationPairDensity
-import analysis.coulomb_ionization.variational.OccupationTraces
+import Analysis.CoulombIonization.Fermionic.OccupationPairDensity
+import Analysis.CoulombIonization.Variational.OccupationTraces
 
 namespace OAI
 

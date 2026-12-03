@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PolarizedTorsionCharacters
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AllTorsionCoordinates
-import algebraic_geometry.cartier_duality.PolarizedTorsion
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PolarizedTorsionCharacters
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AllTorsionCoordinates
+import AlgebraicGeometry.CartierDuality.PolarizedTorsion
 
 /-! # Polarized Cartier Representative -/
 

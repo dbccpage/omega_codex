@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.PointParameterData
-import number_theory.padic_hodge.integral_comparison.projective_point.ResidueClass
-import number_theory.padic_hodge.integral_comparison.projective_point.CoefficientLocalClass
-import number_theory.padic_hodge.integral_comparison.projective.ResidueTotalAdjunctionApply
-import number_theory.padic_hodge.integral_comparison.smooth.ProjectivePointTransfer
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.PointParameterData
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ResidueClass
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.CoefficientLocalClass
+import NumberTheory.PadicHodge.IntegralComparison.Projective.ResidueTotalAdjunctionApply
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ProjectivePointTransfer
 
 /-! # Residue Data -/
 

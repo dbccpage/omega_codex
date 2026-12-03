@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPencilFluxSystem
-import mathematical_physics.defocusing_nls.profile.RadialMatchedTransportSmoothness
-import mathematical_physics.defocusing_nls.profile.RadialMatchedCoreBoundary
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPencilFluxSystem
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedTransportSmoothness
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedCoreBoundary
 
 namespace OAI
 

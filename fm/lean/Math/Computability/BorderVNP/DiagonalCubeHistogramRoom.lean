@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCubeSelectedWorkspace
+import Computability.BorderVNP.DiagonalCubeSelectedWorkspace
 
 /-! # Word room for every candidate histogram on the selected geometry -/
 

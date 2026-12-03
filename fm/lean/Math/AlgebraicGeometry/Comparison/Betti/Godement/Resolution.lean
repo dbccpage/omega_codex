@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.FunctorialResolution
-import algebraic_geometry.comparison.betti.godement.Locality
+import AlgebraicGeometry.Comparison.Betti.FunctorialResolution
+import AlgebraicGeometry.Comparison.Betti.Godement.Locality
 
 /-! # Resolution -/
 

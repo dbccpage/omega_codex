@@ -1,9 +1,9 @@
-import linear_algebra.spectral_books.SpectralMetricLimit
-import three_flat.CrossingEscape
-import three_flat.Scale
-import three_flat.EscapingLines
-import hyperbolic_obstruction.ParallelSpace
-import three_flat.ProductFlat
+import LinearAlgebra.SpectralBooks.SpectralMetricLimit
+import ThreeFlat.CrossingEscape
+import ThreeFlat.Scale
+import ThreeFlat.EscapingLines
+import HyperbolicObstruction.ParallelSpace
+import ThreeFlat.ProductFlat
 
 namespace OAI
 /-! # The six-terminal catalytic crossing comparison

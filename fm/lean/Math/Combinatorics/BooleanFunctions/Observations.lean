@@ -1,5 +1,5 @@
-import combinatorics.boolean_functions.Projection
-import combinatorics.boolean_functions.FiniteCLT
+import Combinatorics.BooleanFunctions.Projection
+import Combinatorics.BooleanFunctions.FiniteCLT
 
 namespace OAI
 

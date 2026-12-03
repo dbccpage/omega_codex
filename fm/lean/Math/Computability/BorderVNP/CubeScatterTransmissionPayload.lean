@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeScatterTransmissionViews
-import computability.border_vnp.CubeScatterCommonDecoder
-import computability.border_vnp.CubePhysicalGreedyTally
+import Computability.BorderVNP.CubeScatterTransmissionViews
+import Computability.BorderVNP.CubeScatterCommonDecoder
+import Computability.BorderVNP.CubePhysicalGreedyTally
 
 /-! # Decoding the actual transmitted words of the cube declaration -/
 

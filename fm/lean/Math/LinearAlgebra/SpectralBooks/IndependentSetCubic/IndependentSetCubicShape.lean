@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.independent_set_cubic.IndependentSetCubicPorts
+import LinearAlgebra.SpectralBooks.IndependentSetCubic.IndependentSetCubicPorts
 
 /-! # The graph of degree at most three obtained by splitting every vertex -/
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorSelectedTerms
-import computability.vpvnp.CompressorTermWorkerScan
-import computability.vpvnp.PairSimulationScanTrace
+import Computability.VPVNP.CompressorSelectedTerms
+import Computability.VPVNP.CompressorTermWorkerScan
+import Computability.VPVNP.PairSimulationScanTrace
 
 /-!
 # Full-word native term tapes and compact semantic selectors

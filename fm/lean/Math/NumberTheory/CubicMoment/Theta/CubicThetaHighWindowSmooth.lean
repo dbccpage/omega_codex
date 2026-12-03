@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaHighWindowSeries
+import NumberTheory.CubicMoment.Theta.CubicThetaHighWindowSeries
 
 namespace OAI
 

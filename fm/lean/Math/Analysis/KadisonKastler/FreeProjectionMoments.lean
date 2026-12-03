@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.BoundedSequence
+import Analysis.KadisonKastler.BoundedSequence
 
 namespace OAI
 

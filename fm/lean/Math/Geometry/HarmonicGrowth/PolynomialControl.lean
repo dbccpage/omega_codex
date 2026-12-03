@@ -1,4 +1,4 @@
-import geometry.harmonic_growth.Berger
+import Geometry.HarmonicGrowth.Berger
 
 namespace OAI
 

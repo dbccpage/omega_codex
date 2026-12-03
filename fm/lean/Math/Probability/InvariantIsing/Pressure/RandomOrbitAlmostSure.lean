@@ -1,6 +1,6 @@
-import probability.invariant_ising.pressure.RandomOrbitTail
-import probability.invariant_ising.pressure.RandomSpectralBound
-import probability.invariant_ising.pressure.LocalizedAlmostSure
+import Probability.InvariantIsing.Pressure.RandomOrbitTail
+import Probability.InvariantIsing.Pressure.RandomSpectralBound
+import Probability.InvariantIsing.Pressure.LocalizedAlmostSure
 
 namespace OAI
 

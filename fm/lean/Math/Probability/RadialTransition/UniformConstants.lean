@@ -1,4 +1,4 @@
-import probability.radial_transition.ScaleBudgets
+import Probability.RadialTransition.ScaleBudgets
 
 namespace OAI
 

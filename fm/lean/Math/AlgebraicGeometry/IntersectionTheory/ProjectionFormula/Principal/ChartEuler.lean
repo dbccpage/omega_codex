@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.principal.ChartDifference
-import algebraic_geometry.intersection_theory.projection_formula.CoveredPrincipalExpansion
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.ChartDifference
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CoveredPrincipalExpansion
 
 /-! # Chart Euler -/
 

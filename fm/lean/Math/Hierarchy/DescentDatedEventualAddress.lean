@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 namespace Hierarchy.DescentDatedAddressBook.Bounded

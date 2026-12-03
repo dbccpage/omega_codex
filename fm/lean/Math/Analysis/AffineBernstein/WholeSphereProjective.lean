@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.ActualProjectiveInverse
-import analysis.affine_bernstein.ProjectiveNormalized
-import analysis.affine_bernstein.ProductEquator
+import Analysis.AffineBernstein.ActualProjectiveInverse
+import Analysis.AffineBernstein.ProjectiveNormalized
+import Analysis.AffineBernstein.ProductEquator
 
 namespace OAI
 

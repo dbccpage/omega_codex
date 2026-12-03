@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.PartialLaurentTotalDegree
+import RingTheory.Multiplicity.PartialLaurentTotalDegree
 
 namespace OAI
 

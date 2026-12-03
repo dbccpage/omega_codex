@@ -1,8 +1,8 @@
-import representation_theory.weil.adelic_splitting.RationalLevi
-import representation_theory.weil.adelic_splitting.NonarchimedeanIntertwiner
-import representation_theory.weil.adelic_splitting.ArchimedeanCharacters
-import representation_theory.weil.adelic_splitting.FieldTransport
-import representation_theory.weil.adelic_splitting.UnramifiedCharacter
+import RepresentationTheory.Weil.AdelicSplitting.RationalLevi
+import RepresentationTheory.Weil.AdelicSplitting.NonarchimedeanIntertwiner
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanCharacters
+import RepresentationTheory.Weil.AdelicSplitting.FieldTransport
+import RepresentationTheory.Weil.AdelicSplitting.UnramifiedCharacter
 
 /-! # Quadratic Generators -/
 

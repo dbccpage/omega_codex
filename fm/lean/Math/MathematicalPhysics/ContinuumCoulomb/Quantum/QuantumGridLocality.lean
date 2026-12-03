@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRowStageSupport
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRowStageSupport
 
 namespace OAI
 

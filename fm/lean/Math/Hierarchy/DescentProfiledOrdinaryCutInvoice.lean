@@ -1,7 +1,7 @@
-import hierarchy.DescentProfiledFundedLedger
-import hierarchy.DescentProfiledOfferInvoice
-import hierarchy.DescentNamedProfiledOffer
-import hierarchy.DescentNamedProfileRoom
+import Hierarchy.DescentProfiledFundedLedger
+import Hierarchy.DescentProfiledOfferInvoice
+import Hierarchy.DescentNamedProfiledOffer
+import Hierarchy.DescentNamedProfileRoom
 
 namespace OAI
 /-! The ordinary invoice uses the signed ticket, register and packed profile at its actual cut. -/

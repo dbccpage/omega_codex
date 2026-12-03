@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.ConditionalBadTripleBound
-import geometry.heilbronn_triangle.DigitBadTripleAverage
+import Geometry.HeilbronnTriangle.ConditionalBadTripleBound
+import Geometry.HeilbronnTriangle.DigitBadTripleAverage
 
 namespace OAI
 

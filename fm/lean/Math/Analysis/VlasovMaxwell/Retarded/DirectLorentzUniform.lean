@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.vlasov_maxwell.flow.BranchIntegral
-import analysis.vlasov_maxwell.geometry.UpperTimeCut
-import analysis.vlasov_maxwell.continuation.PrefixMomentumForce
-import analysis.vlasov_maxwell.retarded.DirectMixedCover
+import Analysis.VlasovMaxwell.Flow.BranchIntegral
+import Analysis.VlasovMaxwell.Geometry.UpperTimeCut
+import Analysis.VlasovMaxwell.Continuation.PrefixMomentumForce
+import Analysis.VlasovMaxwell.Retarded.DirectMixedCover
 
 namespace OAI
 

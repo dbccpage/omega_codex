@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedRoutingImage
-import computability.border_vnp.GeometryAdviceAllocation
+import Computability.BorderVNP.PackedRoutingImage
+import Computability.BorderVNP.GeometryAdviceAllocation
 
 /-! # Native execution exporting the routing and placement arrays
 

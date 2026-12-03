@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.regularity.HopfApproximation
-import analysis.biholder_transport.regularity.ActualParameter
+import Analysis.BiholderTransport.Regularity.HopfApproximation
+import Analysis.BiholderTransport.Regularity.ActualParameter
 
 namespace OAI
 

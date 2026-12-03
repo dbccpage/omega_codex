@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.FiniteEncodedHistory
-import combinatorics.contingency_tables.counting.CompanionPhaseTrajectory
+import Combinatorics.ContingencyTables.Machines.FiniteEncodedHistory
+import Combinatorics.ContingencyTables.Counting.CompanionPhaseTrajectory
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideInstalledLayout
-import hierarchy.ProtocolRAMFrozenWindowText
-import hierarchy.TaggedWideProgramRates
-import hierarchy.TaggedWidePruneText
+import Hierarchy.TaggedWideInstalledLayout
+import Hierarchy.ProtocolRAMFrozenWindowText
+import Hierarchy.TaggedWideProgramRates
+import Hierarchy.TaggedWidePruneText
 
 namespace OAI
 /-! # Installed format modules contribute a fixed amount of native code per width class -/

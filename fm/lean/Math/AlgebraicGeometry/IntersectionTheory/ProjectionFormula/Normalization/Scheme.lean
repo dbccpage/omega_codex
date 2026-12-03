@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.support.Normalization
-import algebraic_geometry.intersection_theory.projection_formula.principal.ClosedSectionCycle
-import algebraic_geometry.foundations.scheme.AffineSectionFiniteType
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.Normalization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.ClosedSectionCycle
+import AlgebraicGeometry.Foundations.Scheme.AffineSectionFiniteType
 import Mathlib.AlgebraicGeometry.Normalization
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
 import Mathlib.RingTheory.KrullDimension.Field

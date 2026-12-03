@@ -1,5 +1,5 @@
-import computability.quantum_factoring.BitStackIntegers
-import computability.quantum_factoring.BitStackListCode
+import Computability.QuantumFactoring.BitStackIntegers
+import Computability.QuantumFactoring.BitStackListCode
 
 /-! The two row-major signed matrix codecs used by the whole bit-machine chain.
 They are independent of a native LLL state or an ambient real geometry. -/

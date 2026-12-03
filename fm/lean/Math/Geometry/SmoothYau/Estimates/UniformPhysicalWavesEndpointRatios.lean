@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.CenteredNormalInverseFderiv
-import geometry.smooth_yau.smoothness.FrameInverseApply
+import Geometry.SmoothYau.Smoothness.CenteredNormalInverseFderiv
+import Geometry.SmoothYau.Smoothness.FrameInverseApply
 
 namespace OAI
 

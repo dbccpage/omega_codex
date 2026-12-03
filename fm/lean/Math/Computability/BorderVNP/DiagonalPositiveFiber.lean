@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeChosenEntry
-import computability.border_vnp.RoutingWireSnapshots
+import Computability.BorderVNP.DiagonalNativeChosenEntry
+import Computability.BorderVNP.RoutingWireSnapshots
 
 /-! # Summing the true positive-mode exterior fibers and the independent pin guess -/
 

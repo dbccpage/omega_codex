@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.process.OrientedEdges
+import Combinatorics.TriangleRemoval.Process.OrientedEdges
 
 namespace OAI
 

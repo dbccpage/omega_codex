@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.SparseCertificate
+import Combinatorics.ParityLifts.SparseCertificate
 
 namespace OAI
 

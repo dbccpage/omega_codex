@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.realizations.CellDeligne
-import topology.artin_groups.cancellation.SphericalPositiveCancelMonoid
+import Topology.ArtinGroups.Realizations.CellDeligne
+import Topology.ArtinGroups.Cancellation.SphericalPositiveCancelMonoid
 
 namespace OAI
 

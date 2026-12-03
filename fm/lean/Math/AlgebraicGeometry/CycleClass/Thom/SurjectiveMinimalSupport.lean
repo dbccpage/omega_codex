@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.MinimalSupportPrimes
+import AlgebraicGeometry.CycleClass.Thom.MinimalSupportPrimes
 import Mathlib.RingTheory.Ideal.MinimalPrime.Localization
 import Mathlib.RingTheory.Spectrum.Prime.Topology
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedCounterChronologySlots
-import computability.vpvnp.PrimedCounterSiteLoop
-import computability.vpvnp.PrimedInputRAMLayoutExecution
+import Computability.VPVNP.PrimedCounterChronologySlots
+import Computability.VPVNP.PrimedCounterSiteLoop
+import Computability.VPVNP.PrimedInputRAMLayoutExecution
 
 /-!
 # Exact coefficient count of chronological pair-counter tapes

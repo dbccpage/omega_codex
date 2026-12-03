@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.TreeTranslationSegment
-import topology.artin_groups.parabolic_intersections.TreeShortcutMetric
-import topology.artin_groups.parabolic_intersections.TreeShortcutHyperbolic
+import Topology.ArtinGroups.ParabolicIntersections.TreeTranslationSegment
+import Topology.ArtinGroups.ParabolicIntersections.TreeShortcutMetric
+import Topology.ArtinGroups.ParabolicIntersections.TreeShortcutHyperbolic
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.CoefficientBounds
+import Analysis.TracialSplitting.CoefficientBounds
 
 namespace OAI
 

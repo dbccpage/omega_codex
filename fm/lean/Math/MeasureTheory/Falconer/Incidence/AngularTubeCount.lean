@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularTubes
+import MeasureTheory.Falconer.Angular.AngularTubes
 import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
 
 namespace OAI

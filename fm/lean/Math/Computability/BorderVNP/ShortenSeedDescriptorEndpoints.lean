@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenSeedDescriptorPorts
+import Computability.BorderVNP.ShortenSeedDescriptorPorts
 
 /-!
 # Names of the two endpoint records of a matched segment

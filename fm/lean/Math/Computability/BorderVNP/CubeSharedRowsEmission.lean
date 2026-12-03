@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeSharedRowsSetup
+import Computability.BorderVNP.CubeSharedRowsSetup
 
 /-! # Complete native shared-row emission, including the public record count -/
 

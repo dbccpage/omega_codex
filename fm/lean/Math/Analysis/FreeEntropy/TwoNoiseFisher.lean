@@ -1,4 +1,4 @@
-import analysis.free_entropy.CumulantResidual
+import Analysis.FreeEntropy.CumulantResidual
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.sampling.AllSmallChain
-import combinatorics.contingency_tables.sampling.FirstPaperProposal
-import combinatorics.contingency_tables.transport.FiniteProposalStay
-import combinatorics.contingency_tables.transport.RationalChainMixing
+import Combinatorics.ContingencyTables.Sampling.AllSmallChain
+import Combinatorics.ContingencyTables.Sampling.FirstPaperProposal
+import Combinatorics.ContingencyTables.Transport.FiniteProposalStay
+import Combinatorics.ContingencyTables.Transport.RationalChainMixing
 
 namespace OAI
 

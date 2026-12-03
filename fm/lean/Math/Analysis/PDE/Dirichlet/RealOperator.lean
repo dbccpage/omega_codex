@@ -1,8 +1,8 @@
-import analysis.pde.elliptic.TraceDual
-import analysis.pde.elliptic.TraceCoercivity
-import analysis.pde.dirichlet.EllipticData
-import analysis.pde.dirichlet.HessianMapNorm
-import analysis.pde.dirichlet.SecondDerivative
+import Analysis.PDE.Elliptic.TraceDual
+import Analysis.PDE.Elliptic.TraceCoercivity
+import Analysis.PDE.Dirichlet.EllipticData
+import Analysis.PDE.Dirichlet.HessianMapNorm
+import Analysis.PDE.Dirichlet.SecondDerivative
 
 open InnerProductSpace
 open scoped Matrix

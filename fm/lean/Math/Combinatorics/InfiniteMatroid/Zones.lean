@@ -1,5 +1,5 @@
-import combinatorics.infinite_matroid.Reservations
-import combinatorics.infinite_matroid.BasisExtension
+import Combinatorics.InfiniteMatroid.Reservations
+import Combinatorics.InfiniteMatroid.BasisExtension
 
 namespace OAI
 

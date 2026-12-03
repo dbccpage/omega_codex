@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.MatchedInnerCircleFlux
-import analysis.circle_domains.selection.FinitePositiveMinimum
+import Analysis.CircleDomains.Rigidity.MatchedInnerCircleFlux
+import Analysis.CircleDomains.Selection.FinitePositiveMinimum
 
 namespace OAI
 

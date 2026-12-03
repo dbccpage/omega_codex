@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SobolevCapacityBallCover
-import analysis.circle_domains.selection.GraphCylinderCover
+import Analysis.CircleDomains.Sobolev.SobolevCapacityBallCover
+import Analysis.CircleDomains.Selection.GraphCylinderCover
 
 namespace OAI
 

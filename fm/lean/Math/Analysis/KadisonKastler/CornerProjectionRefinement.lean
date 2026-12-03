@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PositiveVectorPinching
+import Analysis.KadisonKastler.PositiveVectorPinching
 
 namespace OAI
 

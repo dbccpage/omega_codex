@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.LocalRegularReciprocalMass
-import number_theory.totient_asymptotic.LocalFullCandidateCount
+import NumberTheory.TotientAsymptotic.LocalRegularReciprocalMass
+import NumberTheory.TotientAsymptotic.LocalFullCandidateCount
 
 namespace OAI
 

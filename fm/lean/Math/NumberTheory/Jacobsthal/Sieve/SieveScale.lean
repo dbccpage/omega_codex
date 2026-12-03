@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import number_theory.jacobsthal.primes.PrimeProductOmissions
+import NumberTheory.Jacobsthal.Primes.PrimeProductOmissions
 
 namespace OAI
 

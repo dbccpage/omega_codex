@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.ExteriorAlgebraBaseChange
+import NumberTheory.PadicHodge.GeometricComparison.ExteriorAlgebraBaseChange
 import Mathlib.LinearAlgebra.ExteriorPower.Basic
 import Mathlib.RingTheory.Flat.Basic
 

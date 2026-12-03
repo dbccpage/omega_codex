@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeRootAutomorphism
-import number_theory.cubic_moment.theta.CubicThetaFundamentalDomain
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeRootAutomorphism
+import NumberTheory.CubicMoment.Theta.CubicThetaFundamentalDomain
 import Mathlib.GroupTheory.Complement
 
 namespace OAI

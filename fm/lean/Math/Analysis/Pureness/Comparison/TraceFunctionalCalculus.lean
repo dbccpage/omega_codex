@@ -1,4 +1,4 @@
-import analysis.pureness.comparison.TraceBounds
+import Analysis.Pureness.Comparison.TraceBounds
 import Mathlib.Topology.ContinuousMap.Weierstrass
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Isometric
 

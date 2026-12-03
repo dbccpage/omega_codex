@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealFiniteJetSquare
+import Geometry.NodalSets.Elliptic.RealFiniteJetSquare
 
 namespace OAI
 

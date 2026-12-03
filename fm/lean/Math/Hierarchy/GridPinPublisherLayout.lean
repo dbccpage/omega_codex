@@ -1,4 +1,4 @@
-import hierarchy.GridReceiverHeader
+import Hierarchy.GridReceiverHeader
 
 namespace OAI
 /-! # Numeric memory layout shared by the native publisher and its room estimates -/

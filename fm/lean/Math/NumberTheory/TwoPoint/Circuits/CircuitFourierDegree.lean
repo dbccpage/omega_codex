@@ -1,4 +1,4 @@
-import number_theory.two_point.circuits.CircuitFourierSwitching
+import NumberTheory.TwoPoint.Circuits.CircuitFourierSwitching
 
 namespace OAI
 

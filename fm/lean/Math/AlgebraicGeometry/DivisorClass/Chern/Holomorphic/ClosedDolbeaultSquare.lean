@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.ClosedDolbeaultOne
-import algebraic_geometry.divisor_class.chern.holomorphic.DolbeaultGraphType
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ClosedDolbeaultOne
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.DolbeaultGraphType
 
 /-! # Closed Dolbeault Square -/
 

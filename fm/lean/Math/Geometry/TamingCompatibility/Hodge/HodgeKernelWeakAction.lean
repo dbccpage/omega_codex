@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeGlobalKernelContinuity
+import Geometry.TamingCompatibility.Hodge.HodgeGlobalKernelContinuity
 
 namespace OAI
 

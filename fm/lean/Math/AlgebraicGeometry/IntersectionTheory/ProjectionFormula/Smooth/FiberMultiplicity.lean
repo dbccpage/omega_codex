@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.FiberSupport
-import algebraic_geometry.intersection_theory.projection_formula.support.Stalk
-import algebraic_geometry.intersection_theory.projection_formula.flat.TransverseEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.FiberSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.Stalk
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Flat.TransverseEuler
 
 /-! # Fiber Multiplicity -/
 

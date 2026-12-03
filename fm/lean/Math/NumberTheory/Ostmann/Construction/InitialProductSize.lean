@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.FillerTargetScale
-import number_theory.ostmann.construction.PrimeWordProduct
+import NumberTheory.Ostmann.Construction.FillerTargetScale
+import NumberTheory.Ostmann.Construction.PrimeWordProduct
 
 namespace OAI
 

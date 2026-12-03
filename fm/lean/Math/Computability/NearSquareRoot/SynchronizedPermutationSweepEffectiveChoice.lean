@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationSweepExecute
-import computability.near_square_root.SynchronizedPermutationSweepEffectiveConjugate
+import Computability.NearSquareRoot.SynchronizedPermutationSweepExecute
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffectiveConjugate
 
 /-! # Literal position tables and control vectors for the emitted Fourier batch -/
 

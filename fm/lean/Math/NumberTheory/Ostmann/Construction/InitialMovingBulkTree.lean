@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.InitialMovingBulkLists
+import NumberTheory.Ostmann.Construction.InitialMovingBulkLists
 
 namespace OAI
 

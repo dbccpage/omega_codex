@@ -1,4 +1,4 @@
-import combinatorics.progression_coloring.CyclicModel
+import Combinatorics.ProgressionColoring.CyclicModel
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Algebra.Order.Floor.Semiring

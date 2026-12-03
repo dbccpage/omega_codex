@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.GiantReciprocalFactor
-import number_theory.ostmann.characters.PolynomialWeightPair
+import NumberTheory.Ostmann.Construction.GiantReciprocalFactor
+import NumberTheory.Ostmann.Characters.PolynomialWeightPair
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.weak_admissibility.Comparison
+import NumberTheory.PadicHodge.WeakAdmissibility.Comparison
 
 /-! # De Rham Log -/
 

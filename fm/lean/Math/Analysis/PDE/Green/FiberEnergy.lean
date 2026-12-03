@@ -1,6 +1,6 @@
-import analysis.pde.green.ActualSmooth
-import analysis.pde.energy.CellComparison
-import analysis.pde.green.FiberHessian
+import Analysis.PDE.Green.ActualSmooth
+import Analysis.PDE.Energy.CellComparison
+import Analysis.PDE.Green.FiberHessian
 
 /-! Identification of the full-coordinate combined energy with the spatial
 determinant-segment energy to which periodic-cell Green's identity applies. -/

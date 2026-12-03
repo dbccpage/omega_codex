@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HistoryFrequencyBudgetAbsorption
-import number_theory.ostmann.characters.HistoryFrequencyBudgetEnvelope
+import NumberTheory.Ostmann.Characters.HistoryFrequencyBudgetAbsorption
+import NumberTheory.Ostmann.Characters.HistoryFrequencyBudgetEnvelope
 
 namespace OAI
 

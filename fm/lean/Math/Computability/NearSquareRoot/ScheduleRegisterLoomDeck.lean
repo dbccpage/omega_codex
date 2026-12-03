@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleRegisterSelect
-import computability.near_square_root.BoundedBranch
+import Computability.NearSquareRoot.ScheduleRegisterSelect
+import Computability.NearSquareRoot.BoundedBranch
 
 /-!
 # Transport of a bounded-deck clock to arbitrary parked decks

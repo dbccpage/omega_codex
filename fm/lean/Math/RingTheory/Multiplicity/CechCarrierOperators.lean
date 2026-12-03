@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.CarrierOperators
-import ring_theory.multiplicity.CechNormalizationRows
+import RingTheory.Multiplicity.CarrierOperators
+import RingTheory.Multiplicity.CechNormalizationRows
 
 namespace OAI
 

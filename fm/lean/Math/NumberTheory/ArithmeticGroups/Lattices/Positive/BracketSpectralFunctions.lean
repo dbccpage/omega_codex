@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.BasisSpectralOperator
+import NumberTheory.ArithmeticGroups.Lattices.BasisSpectralOperator
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-! # Bracket Spectral Functions -/

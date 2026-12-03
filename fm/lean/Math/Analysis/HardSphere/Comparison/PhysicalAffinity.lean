@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.comparison.CellAffinity
-import analysis.hard_sphere.allocation.AllocatedLinearity
+import Analysis.HardSphere.Comparison.CellAffinity
+import Analysis.HardSphere.Allocation.AllocatedLinearity
 
 namespace OAI
 

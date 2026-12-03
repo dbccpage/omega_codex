@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalChosenAnnihilatorPoints
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalIntrinsicPairing
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalChosenAnnihilatorPoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalIntrinsicPairing
 
 /-! # Chosen Annihilator At Level -/
 

@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.harmonic.MapPacket
-import topology.artin_groups.harmonic.PlacementLevelFiberSum
-import topology.artin_groups.harmonic.ProbeActionLevelExterior
-import topology.artin_groups.complexes.ProbeHomDimensionGenerator
+import Topology.ArtinGroups.Harmonic.MapPacket
+import Topology.ArtinGroups.Harmonic.PlacementLevelFiberSum
+import Topology.ArtinGroups.Harmonic.ProbeActionLevelExterior
+import Topology.ArtinGroups.Complexes.ProbeHomDimensionGenerator
 
 namespace OAI
 

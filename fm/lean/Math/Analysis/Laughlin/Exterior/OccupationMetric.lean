@@ -1,5 +1,5 @@
-import analysis.laughlin.asymptotics.LocalDiagonalLimit
-import analysis.laughlin.exterior.OccupationDiagonal
+import Analysis.Laughlin.Asymptotics.LocalDiagonalLimit
+import Analysis.Laughlin.Exterior.OccupationDiagonal
 
 namespace OAI
 

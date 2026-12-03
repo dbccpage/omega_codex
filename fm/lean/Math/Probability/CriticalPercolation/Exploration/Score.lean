@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.exploration.SearchTree
-import probability.critical_percolation.graph_geometry.PhaseStepCharge
-import probability.critical_percolation.product_measure.Delta
+import Probability.CriticalPercolation.Exploration.SearchTree
+import Probability.CriticalPercolation.GraphGeometry.PhaseStepCharge
+import Probability.CriticalPercolation.ProductMeasure.Delta
 
 namespace OAI
 

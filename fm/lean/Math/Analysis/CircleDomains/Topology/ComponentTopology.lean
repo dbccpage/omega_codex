@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.ComponentControl
+import Analysis.CircleDomains.Topology.ComponentControl
 import Mathlib.Topology.Connected.TotallyDisconnected
 import Mathlib.Topology.Bases
 

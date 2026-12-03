@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.RecursiveInduction
+import Combinatorics.ListHadwiger.RecursiveInduction
 
 namespace OAI
 

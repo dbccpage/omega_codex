@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.CountableCoding
+import SetTheory.PartitionPrinciple.Transfinite.CountableCoding
 
 namespace OAI
 

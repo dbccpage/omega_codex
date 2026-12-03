@@ -1,5 +1,5 @@
-import probability.diluted_spin.ReservoirShapeLimit
-import probability.diluted_spin.RootLogComparison
+import Probability.DilutedSpin.ReservoirShapeLimit
+import Probability.DilutedSpin.RootLogComparison
 
 namespace OAI
 

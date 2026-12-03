@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.LowestEigenvalue
+import Analysis.LiebThirring.LowestEigenvalue
 
 namespace OAI
 

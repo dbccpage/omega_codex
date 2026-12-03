@@ -1,4 +1,4 @@
-import probability.lattice_passage.BoundedEfronStein
+import Probability.LatticePassage.BoundedEfronStein
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

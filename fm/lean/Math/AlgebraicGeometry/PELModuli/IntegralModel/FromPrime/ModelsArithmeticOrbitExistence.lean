@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.from_prime.ArithmeticComplexCoveredExistence
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.ReducedOrbit
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.RelabelBaseChange
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.AffineOrbits
+import AlgebraicGeometry.PELModuli.IntegralModel.FromPrime.ArithmeticComplexCoveredExistence
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.ReducedOrbit
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.RelabelBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.AffineOrbits
 
 /-! # Models Arithmetic Orbit Existence -/
 

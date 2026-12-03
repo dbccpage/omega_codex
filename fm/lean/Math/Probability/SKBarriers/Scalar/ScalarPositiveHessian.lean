@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarPathMoment
+import Probability.SKBarriers.Scalar.ScalarPathMoment
 
 namespace OAI
 

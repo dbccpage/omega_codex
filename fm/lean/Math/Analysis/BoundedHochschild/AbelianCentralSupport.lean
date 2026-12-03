@@ -1,6 +1,6 @@
-import analysis.bounded_hochschild.TraceFreeComparison
-import analysis.bounded_hochschild.AbelianComparison
-import analysis.bounded_hochschild.TypeIICharacterization
+import Analysis.BoundedHochschild.TraceFreeComparison
+import Analysis.BoundedHochschild.AbelianComparison
+import Analysis.BoundedHochschild.TypeIICharacterization
 
 namespace OAI
 

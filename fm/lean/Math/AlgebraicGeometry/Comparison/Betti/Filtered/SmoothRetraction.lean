@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.open.ChartEvaluation
-import algebraic_geometry.comparison.betti.filtered.SmoothComplex
+import AlgebraicGeometry.Comparison.Betti.Open.ChartEvaluation
+import AlgebraicGeometry.Comparison.Betti.Filtered.SmoothComplex
 
 /-! # Smooth Retraction -/
 

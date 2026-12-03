@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.path_selection.PositiveCharts
+import Analysis.PathSelection.PositiveCharts
 
 namespace OAI
 

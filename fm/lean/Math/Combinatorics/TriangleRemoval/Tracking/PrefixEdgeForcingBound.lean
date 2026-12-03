@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.PrefixTriangleRadius
+import Combinatorics.TriangleRemoval.Tracking.PrefixTriangleRadius
 
 namespace OAI
 

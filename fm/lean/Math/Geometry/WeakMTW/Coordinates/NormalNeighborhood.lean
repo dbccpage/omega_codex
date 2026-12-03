@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.analysis.SmoothFlow
-import geometry.weak_mtw.coordinates.NormalCoordinates
+import Geometry.WeakMTW.Analysis.SmoothFlow
+import Geometry.WeakMTW.Coordinates.NormalCoordinates
 
 namespace OAI
 

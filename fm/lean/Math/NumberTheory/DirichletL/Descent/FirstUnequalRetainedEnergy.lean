@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstUnequalMovingEnergy
-import number_theory.dirichlet_l.descent.FirstActualSecondEnergy
+import NumberTheory.DirichletL.Descent.FirstUnequalMovingEnergy
+import NumberTheory.DirichletL.Descent.FirstActualSecondEnergy
 
 namespace OAI
 

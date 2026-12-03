@@ -1,4 +1,4 @@
-import hierarchy.DescentColonyLayout
+import Hierarchy.DescentColonyLayout
 
 namespace OAI
 /-! # The low and high fields of the reset's dyadic coordinate -/

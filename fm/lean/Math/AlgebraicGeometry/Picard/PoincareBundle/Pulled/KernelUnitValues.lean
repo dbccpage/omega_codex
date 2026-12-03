@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.scalar.PullbackKernelFrames
+import AlgebraicGeometry.Picard.PoincareBundle.Scalar.PullbackKernelFrames
 
 /-! # Kernel Unit Values -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NestedProgressionReindex
-import combinatorics.progressions.probability.ProductSliceAxisDensity
+import Combinatorics.Progressions.Estimates.NestedProgressionReindex
+import Combinatorics.Progressions.Probability.ProductSliceAxisDensity
 
 namespace OAI
 

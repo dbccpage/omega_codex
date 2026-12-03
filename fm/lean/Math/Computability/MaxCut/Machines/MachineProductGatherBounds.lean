@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.Product
-import computability.max_cut.machines.MachineHorner
+import Computability.MaxCut.Games.Product
+import Computability.MaxCut.Machines.MachineHorner
 
 namespace OAI
 

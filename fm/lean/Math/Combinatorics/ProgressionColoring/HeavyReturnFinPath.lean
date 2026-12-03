@@ -1,4 +1,4 @@
-import combinatorics.progression_coloring.HeavyLabelReturn
+import Combinatorics.ProgressionColoring.HeavyLabelReturn
 
 namespace OAI
 

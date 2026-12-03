@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.regularity.ActiveDifference
-import analysis.biholder_transport.regularity.ActualLevels
+import Analysis.BiholderTransport.Regularity.ActiveDifference
+import Analysis.BiholderTransport.Regularity.ActualLevels
 
 namespace OAI
 

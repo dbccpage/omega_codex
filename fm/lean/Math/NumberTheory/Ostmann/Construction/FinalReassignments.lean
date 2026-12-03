@@ -1,5 +1,5 @@
 import Mathlib.Data.Fintype.Sum
-import number_theory.ostmann.construction.FinalParityPaths
+import NumberTheory.Ostmann.Construction.FinalParityPaths
 
 namespace OAI
 

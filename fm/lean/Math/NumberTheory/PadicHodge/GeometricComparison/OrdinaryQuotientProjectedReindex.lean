@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.IndexedOrdinaryComplexHom
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.ReindexComposition
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
+import NumberTheory.PadicHodge.GeometricComparison.IndexedOrdinaryComplexHom
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.ReindexComposition
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
 
 /-! # Ordinary Quotient Projected Reindex -/
 

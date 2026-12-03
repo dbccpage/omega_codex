@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.ClassKernel
-import algebraic_geometry.abelian_moduli.reference_family.dual.Scalars
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.ClassKernel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.Scalars
 
 /-! # Kernel Scalar Pullback -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.control_prefix.AuxiliaryHistoryOpen
-import algebraic_geometry.resolution.blowups.control_prefix.TransformNaturality
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.AuxiliaryHistoryOpen
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.TransformNaturality
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 
 /-! # Complement Etale Pullback -/

@@ -1,4 +1,4 @@
-import analysis.finite_factor.Polynomial
+import Analysis.FiniteFactor.Polynomial
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Analysis.SpecialFunctions.Exp

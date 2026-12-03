@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.contact.CompactMinty
+import Analysis.BiholderTransport.Contact.CompactMinty
 
 namespace OAI
 

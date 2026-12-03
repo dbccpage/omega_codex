@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedOwnerWord
-import hierarchy.DescentPackedCensusRAM
-import hierarchy.DescentMaskedLookupBook
-import hierarchy.DescentPackedZip
+import Hierarchy.DescentPackedOwnerWord
+import Hierarchy.DescentPackedCensusRAM
+import Hierarchy.DescentMaskedLookupBook
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 /-! # The resolved old actor venue array from the actual chosen register expression -/

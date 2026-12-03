@@ -1,7 +1,7 @@
-import hierarchy.DescentGroupStage
-import hierarchy.DescentGroupedAffineScore
-import hierarchy.DescentRosterMeasured
-import hierarchy.DescentScheduledBitHistory
+import Hierarchy.DescentGroupStage
+import Hierarchy.DescentGroupedAffineScore
+import Hierarchy.DescentRosterMeasured
+import Hierarchy.DescentScheduledBitHistory
 
 namespace OAI
 /-! # The canonical ordinary shrink over many groups sharing a single host -/

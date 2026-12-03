@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.OmegaCertificateCollection
+import Computability.DegreeRigidity.OrdinalCodes.OmegaCertificateCollection
 
 namespace OAI
 

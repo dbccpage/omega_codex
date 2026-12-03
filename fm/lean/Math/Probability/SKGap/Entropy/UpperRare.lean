@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.localization.ResidualRecipe
-import probability.sk_gap.gaussian.AdaptiveInnovationSquareTails
-import probability.sk_gap.entropy.ProdFst
+import Probability.SKGap.Localization.ResidualRecipe
+import Probability.SKGap.Gaussian.AdaptiveInnovationSquareTails
+import Probability.SKGap.Entropy.ProdFst
 
 namespace OAI
 

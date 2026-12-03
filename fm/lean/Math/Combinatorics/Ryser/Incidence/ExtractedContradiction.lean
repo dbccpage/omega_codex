@@ -1,4 +1,4 @@
-import combinatorics.ryser.incidence.NoApproximateSubfield
+import Combinatorics.Ryser.Incidence.NoApproximateSubfield
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.Positivity
 

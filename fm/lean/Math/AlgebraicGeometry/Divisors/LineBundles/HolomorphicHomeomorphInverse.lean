@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_points.analytic.ImmersionChartDerivative
+import AlgebraicGeometry.ComplexPoints.Analytic.ImmersionChartDerivative
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import Mathlib.Analysis.Complex.Basic

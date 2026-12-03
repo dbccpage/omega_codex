@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.Continuity
+import Analysis.PDE.Dirichlet.Continuity
 import Mathlib.Analysis.Calculus.UniformLimitsDeriv
 
 open Set Filter

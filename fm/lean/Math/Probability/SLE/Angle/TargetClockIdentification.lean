@@ -1,5 +1,5 @@
-import probability.sle.angle.TargetFlowIdentification
-import probability.sle.multipoint.MultipointRegulatorTransport
+import Probability.SLE.Angle.TargetFlowIdentification
+import Probability.SLE.Multipoint.MultipointRegulatorTransport
 
 namespace OAI
 

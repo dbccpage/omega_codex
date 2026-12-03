@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleRegisterLoomZip
-import computability.near_square_root.ScheduleRegisterLoomMap
-import computability.near_square_root.InterchangeROMProgramEffective
+import Computability.NearSquareRoot.ScheduleRegisterLoomZip
+import Computability.NearSquareRoot.ScheduleRegisterLoomMap
+import Computability.NearSquareRoot.InterchangeROMProgramEffective
 
 /-! # Broadcasting a numerical sign mask over packed payloads
 

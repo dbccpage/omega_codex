@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PointedPowerOperators
-import analysis.kadison_kastler.PointedLocalMatrix
-import analysis.kadison_kastler.PreparedPairCorrection
+import Analysis.KadisonKastler.PointedPowerOperators
+import Analysis.KadisonKastler.PointedLocalMatrix
+import Analysis.KadisonKastler.PreparedPairCorrection
 import Mathlib.Algebra.Group.Finsupp
 
 namespace OAI

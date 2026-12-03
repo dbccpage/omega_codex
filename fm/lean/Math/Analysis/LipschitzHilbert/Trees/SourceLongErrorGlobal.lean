@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceLongTreeSplit
+import Analysis.LipschitzHilbert.Trees.SourceLongTreeSplit
 
 namespace OAI
 

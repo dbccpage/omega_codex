@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.stalk.DivisorSupport
-import algebraic_geometry.intersection_theory.projection_formula.Supports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.DivisorSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Supports
 
 /-! # Prime Component -/
 

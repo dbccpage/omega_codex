@@ -1,4 +1,4 @@
-import probability.radial_transition.ClusterConvolution
+import Probability.RadialTransition.ClusterConvolution
 
 namespace OAI
 

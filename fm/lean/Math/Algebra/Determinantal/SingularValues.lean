@@ -1,4 +1,4 @@
-import algebra.determinantal.HalfPolynomials
+import Algebra.Determinantal.HalfPolynomials
 
 namespace OAI
 namespace PermanentBorder.CurveFamily

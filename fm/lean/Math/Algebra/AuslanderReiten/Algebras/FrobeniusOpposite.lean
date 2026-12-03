@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.algebras.TensorFrobenius
+import Algebra.AuslanderReiten.Algebras.TensorFrobenius
 
 namespace OAI
 

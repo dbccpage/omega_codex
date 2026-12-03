@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.Consumer
+import Computability.WeisfeilerLeman.Consumer
 
 namespace OAI
 

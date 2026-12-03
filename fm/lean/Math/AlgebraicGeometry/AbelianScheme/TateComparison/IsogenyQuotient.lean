@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Data
-import algebraic_geometry.abelian_scheme.tate_comparison.Subgroups
-import algebraic_geometry.abelian_scheme.tate_comparison.BaseChangeCoherence
+import AlgebraicGeometry.AbelianScheme.TateComparison.Data
+import AlgebraicGeometry.AbelianScheme.TateComparison.Subgroups
+import AlgebraicGeometry.AbelianScheme.TateComparison.BaseChangeCoherence
 
 /-! # Isogeny Quotient -/
 

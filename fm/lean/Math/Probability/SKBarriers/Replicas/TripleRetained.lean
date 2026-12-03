@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.replicas.TripleSchedule
-import probability.sk_barriers.replicas.TripleRecursiveExpansion
+import Probability.SKBarriers.Replicas.TripleSchedule
+import Probability.SKBarriers.Replicas.TripleRecursiveExpansion
 
 namespace OAI
 

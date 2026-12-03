@@ -1,7 +1,7 @@
-import hierarchy.GridApproximationAdvice
-import hierarchy.GridOrderedNetworkRAM
-import hierarchy.GridDescription
-import hierarchy.GridThroughOrdered
+import Hierarchy.GridApproximationAdvice
+import Hierarchy.GridOrderedNetworkRAM
+import Hierarchy.GridDescription
+import Hierarchy.GridThroughOrdered
 
 namespace OAI
 /-! # Publishing the expanded contraction from one compact approximation

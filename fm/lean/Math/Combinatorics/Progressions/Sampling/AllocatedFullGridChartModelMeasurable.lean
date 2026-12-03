@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedProductSiteSupport
+import Combinatorics.Progressions.Geometry.AllocatedProductSiteSupport
 
 namespace OAI
 

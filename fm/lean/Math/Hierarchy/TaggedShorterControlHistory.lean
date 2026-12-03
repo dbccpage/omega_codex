@@ -1,6 +1,6 @@
-import hierarchy.TaggedShorterChronoArray
-import hierarchy.TaggedShorterHistorySort
-import hierarchy.TaggedShorterClock
+import Hierarchy.TaggedShorterChronoArray
+import Hierarchy.TaggedShorterHistorySort
+import Hierarchy.TaggedShorterClock
 
 namespace OAI
 /-! # Physical controller cut with observed final-memory output words

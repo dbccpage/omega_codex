@@ -1,4 +1,4 @@
-import hierarchy.DescentIssuedChronology
+import Hierarchy.DescentIssuedChronology
 
 namespace OAI
 /-! # Recover the precise ordinary degree from the public capacity-calendar digit -/

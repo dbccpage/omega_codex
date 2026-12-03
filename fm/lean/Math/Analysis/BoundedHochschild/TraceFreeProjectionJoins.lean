@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.FiniteIncreasingComparison
+import Analysis.BoundedHochschild.FiniteIncreasingComparison
 
 namespace OAI
 

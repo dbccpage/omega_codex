@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityOrbitAverage
-import probability.invariant_ising.cavity.CavityGroupedCoordinates
-import probability.invariant_ising.cavity.CavityFrameLogBound
+import Probability.InvariantIsing.Cavity.CavityOrbitAverage
+import Probability.InvariantIsing.Cavity.CavityGroupedCoordinates
+import Probability.InvariantIsing.Cavity.CavityFrameLogBound
 
 namespace OAI
 

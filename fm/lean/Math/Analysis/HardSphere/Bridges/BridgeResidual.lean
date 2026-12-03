@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.bridges.PrefixMap
-import analysis.hard_sphere.bridges.WienerGaussian
-import analysis.hard_sphere.geometry.ConfigurationPath
+import Analysis.HardSphere.Bridges.PrefixMap
+import Analysis.HardSphere.Bridges.WienerGaussian
+import Analysis.HardSphere.Geometry.ConfigurationPath
 
 namespace OAI
 

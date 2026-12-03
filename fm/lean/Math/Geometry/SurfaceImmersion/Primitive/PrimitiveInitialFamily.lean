@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.PrimitiveSeedBounds
-import geometry.surface_immersion.primitive.PrimitiveSlowScales
+import Geometry.SurfaceImmersion.Primitive.PrimitiveSeedBounds
+import Geometry.SurfaceImmersion.Primitive.PrimitiveSlowScales
 
 namespace OAI
 

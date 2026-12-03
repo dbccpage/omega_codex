@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PairedAmplification
-import analysis.kadison_kastler.StarEquivTraceTransport
-import analysis.factor_generation.TraceTransport
+import Analysis.KadisonKastler.PairedAmplification
+import Analysis.KadisonKastler.StarEquivTraceTransport
+import Analysis.FactorGeneration.TraceTransport
 
 namespace OAI
 

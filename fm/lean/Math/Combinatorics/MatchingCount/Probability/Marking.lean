@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.probability.AdaptiveLaw
-import combinatorics.matching_count.graphs.LabelOrder
-import combinatorics.matching_count.sampling.TableMarking
+import Combinatorics.MatchingCount.Probability.AdaptiveLaw
+import Combinatorics.MatchingCount.Graphs.LabelOrder
+import Combinatorics.MatchingCount.Sampling.TableMarking
 
 namespace OAI
 

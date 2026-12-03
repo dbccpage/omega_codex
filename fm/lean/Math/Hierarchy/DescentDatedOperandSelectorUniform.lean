@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOperandHeadUniform
-import hierarchy.DescentDatedOperandNativePreparation
+import Hierarchy.DescentDatedOperandHeadUniform
+import Hierarchy.DescentDatedOperandNativePreparation
 
 namespace OAI
 /-! # The complete original operand program and its output ports from the public date layout -/

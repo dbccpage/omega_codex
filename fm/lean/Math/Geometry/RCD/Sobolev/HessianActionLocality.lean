@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.HessianPotentialSquare
+import Geometry.RCD.Sobolev.HessianPotentialSquare
 
 namespace OAI
 

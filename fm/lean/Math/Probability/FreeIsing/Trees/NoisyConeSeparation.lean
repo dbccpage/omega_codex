@@ -1,5 +1,5 @@
-import probability.free_ising.posterior.BranchObservationRegression
-import probability.free_ising.trees.PathSideReroot
+import Probability.FreeIsing.Posterior.BranchObservationRegression
+import Probability.FreeIsing.Trees.PathSideReroot
 
 namespace OAI
 

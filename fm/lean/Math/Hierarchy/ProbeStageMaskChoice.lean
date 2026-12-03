@@ -1,5 +1,5 @@
-import hierarchy.ProbeStagePackedMasks
-import hierarchy.ProbeStageLeast
+import Hierarchy.ProbeStagePackedMasks
+import Hierarchy.ProbeStageLeast
 
 namespace OAI
 /-! # Consecutive packed chunks return the actual least free candidate position -/

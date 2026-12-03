@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.PicardFaithfullyFlat
-import algebraic_geometry.formal_geometry.completion.FppfPairLift
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.PicardFaithfullyFlat
+import AlgebraicGeometry.FormalGeometry.Completion.FppfPairLift
 
 /-! # Fpqc Homogeneous Picard -/
 

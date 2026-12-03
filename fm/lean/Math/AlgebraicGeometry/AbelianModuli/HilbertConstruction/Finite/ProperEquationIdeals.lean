@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.MorphismEqualityIdeal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.MorphismEqualityIdeal
 
 /-! # Proper Equation Ideals -/
 

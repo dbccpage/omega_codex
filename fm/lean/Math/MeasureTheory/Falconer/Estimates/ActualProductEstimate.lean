@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.ActualProductChildEnergy
-import measure_theory.falconer.graphs.ProductEnergyMaximum
+import MeasureTheory.Falconer.Graphs.ActualProductChildEnergy
+import MeasureTheory.Falconer.Graphs.ProductEnergyMaximum
 
 namespace OAI
 

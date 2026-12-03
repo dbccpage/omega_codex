@@ -1,6 +1,6 @@
-import hierarchy.DescentMatcherRateNumbers
-import hierarchy.DescentPackedPhaseResident
-import hierarchy.DescentPackedPayloadBudget
+import Hierarchy.DescentMatcherRateNumbers
+import Hierarchy.DescentPackedPhaseResident
+import Hierarchy.DescentPackedPayloadBudget
 
 namespace OAI
 /-! # Literal header, scratch and final matching aperture at unequal word widths -/

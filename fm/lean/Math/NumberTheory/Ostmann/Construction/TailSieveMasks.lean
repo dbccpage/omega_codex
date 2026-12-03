@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.TailDensityMask
-import number_theory.ostmann.characters.SparsePairEnergyBudget
+import NumberTheory.Ostmann.ZeroDensity.TailDensityMask
+import NumberTheory.Ostmann.Characters.SparsePairEnergyBudget
 
 namespace OAI
 

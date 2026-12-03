@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.machines.StackTransferSpecs
-import analysis.matrix_signing.machines.FixedCopyRestore
-import analysis.matrix_signing.machines.FixedRun
+import Analysis.MatrixSigning.Machines.StackTransferSpecs
+import Analysis.MatrixSigning.Machines.FixedCopyRestore
+import Analysis.MatrixSigning.Machines.FixedRun
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationMapRow
-import computability.vpvnp.PairSimulationMapDriverFrame
+import Computability.VPVNP.PairSimulationMapRow
+import Computability.VPVNP.PairSimulationMapDriverFrame
 
 /-!
 # Resident motif rows throughout the private selector loop

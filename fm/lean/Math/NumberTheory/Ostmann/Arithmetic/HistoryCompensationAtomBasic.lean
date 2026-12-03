@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryCompensationMomentBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryCompensationMomentBasic
 
 namespace OAI
 

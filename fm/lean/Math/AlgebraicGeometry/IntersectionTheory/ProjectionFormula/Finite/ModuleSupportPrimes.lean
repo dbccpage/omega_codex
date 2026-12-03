@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.finite.ClosedComponents
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.ClosedComponents
 import Mathlib.RingTheory.Spectrum.Prime.Module
 
 /-! # Module Support Primes -/

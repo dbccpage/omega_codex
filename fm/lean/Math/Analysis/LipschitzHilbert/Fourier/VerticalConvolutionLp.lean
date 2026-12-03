@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.VerticalConvolutionL2
-import analysis.lipschitz_hilbert.trees.SourceL2Gram
+import Analysis.LipschitzHilbert.Fourier.VerticalConvolutionL2
+import Analysis.LipschitzHilbert.Trees.SourceL2Gram
 
 namespace OAI
 

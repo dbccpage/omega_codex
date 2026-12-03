@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.ResidualEvaluation
+import Combinatorics.StripMass.ResidualEvaluation
 
 namespace OAI
 

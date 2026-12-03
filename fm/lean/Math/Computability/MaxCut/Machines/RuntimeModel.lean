@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.DescriptorEmission
-import computability.max_cut.pcp.ContextPrepare
+import Computability.MaxCut.PCP.DescriptorEmission
+import Computability.MaxCut.PCP.ContextPrepare
 
 namespace OAI
 

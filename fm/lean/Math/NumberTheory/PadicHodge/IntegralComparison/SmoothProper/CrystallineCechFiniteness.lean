@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.CechHomology
-import number_theory.padic_hodge.integral_comparison.module.TotalSecondReferenceFiniteness
-import number_theory.padic_hodge.integral_comparison.witt.CoefficientNoetherian
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.CechHomology
+import NumberTheory.PadicHodge.IntegralComparison.Module.TotalSecondReferenceFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.Witt.CoefficientNoetherian
 
 /-! # Crystalline Cech Finiteness -/
 

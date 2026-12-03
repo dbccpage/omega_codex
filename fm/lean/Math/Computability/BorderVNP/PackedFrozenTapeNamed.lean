@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenTapeAssembly
-import computability.border_vnp.DiagonalEnrichedNamedRowStep
+import Computability.BorderVNP.PackedFrozenTapeAssembly
+import Computability.BorderVNP.DiagonalEnrichedNamedRowStep
 
 /-! # Immutable rows on the actual named histogram successor
 

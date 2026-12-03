@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.sobolev.CentralNeighborhoodCompletion
-import analysis.conductivity.variational.WholeBallJetFormula
-import analysis.conductivity.sobolev.PhysicalProductJet
+import Analysis.Conductivity.Sobolev.CentralNeighborhoodCompletion
+import Analysis.Conductivity.Variational.WholeBallJetFormula
+import Analysis.Conductivity.Sobolev.PhysicalProductJet
 
 namespace OAI
 

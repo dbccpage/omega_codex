@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.EquivalentPresheafSections
-import number_theory.padic_hodge.integral_comparison.bounded.GeometricResolution
-import number_theory.padic_hodge.integral_comparison.bounded_open.Resolution
+import NumberTheory.PadicHodge.IntegralComparison.EquivalentPresheafSections
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.GeometricResolution
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.Resolution
 
 /-! # Geometric Open Sections -/
 

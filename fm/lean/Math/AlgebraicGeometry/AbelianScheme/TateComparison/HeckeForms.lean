@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FormsPrimitive
-import algebraic_geometry.abelian_scheme.tate_comparison.TraceBaseChange
-import algebraic_geometry.abelian_scheme.tate_comparison.ComplexComponentCover
-import algebraic_geometry.abelian_scheme.tate_comparison.FormsAffineLocality
-import algebraic_geometry.abelian_scheme.tate_comparison.HeckeEndPoints
+import AlgebraicGeometry.AbelianScheme.TateComparison.FormsPrimitive
+import AlgebraicGeometry.AbelianScheme.TateComparison.TraceBaseChange
+import AlgebraicGeometry.AbelianScheme.TateComparison.ComplexComponentCover
+import AlgebraicGeometry.AbelianScheme.TateComparison.FormsAffineLocality
+import AlgebraicGeometry.AbelianScheme.TateComparison.HeckeEndPoints
 
 /-! # Hecke Forms -/
 

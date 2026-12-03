@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.CentralRepeatedProduct
-import number_theory.dirichlet_l.prime_rows.RowPartition
+import NumberTheory.DirichletL.Detector.CentralRepeatedProduct
+import NumberTheory.DirichletL.PrimeRows.RowPartition
 
 namespace OAI
 

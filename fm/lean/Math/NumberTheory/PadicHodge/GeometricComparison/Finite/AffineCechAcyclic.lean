@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.affine.OpenPushforwardAcyclic
-import number_theory.padic_hodge.geometric_comparison.finite.ExtVanishing
-import number_theory.padic_hodge.geometric_comparison.cech.TermsAreSheaves
-import algebraic_geometry.sheaf_cohomology.cech.Cochains
+import NumberTheory.PadicHodge.GeometricComparison.Affine.OpenPushforwardAcyclic
+import NumberTheory.PadicHodge.GeometricComparison.Finite.ExtVanishing
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TermsAreSheaves
+import AlgebraicGeometry.SheafCohomology.Cech.Cochains
 
 /-! # Affine Cech Acyclic -/
 

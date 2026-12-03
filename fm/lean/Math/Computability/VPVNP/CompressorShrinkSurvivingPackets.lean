@@ -1,9 +1,9 @@
-import computability.vpvnp.CompressorShrinkAllocatedTables
-import computability.vpvnp.CompressorShrinkSlotPacketSpace
-import computability.vpvnp.CompressorShrinkABSliceWindow
-import computability.vpvnp.CompressorShrinkPreparationAccess
-import computability.vpvnp.CompressorSourceScanned
-import computability.vpvnp.CompressorShrinkSurvivingOperands
+import Computability.VPVNP.CompressorShrinkAllocatedTables
+import Computability.VPVNP.CompressorShrinkSlotPacketSpace
+import Computability.VPVNP.CompressorShrinkABSliceWindow
+import Computability.VPVNP.CompressorShrinkPreparationAccess
+import Computability.VPVNP.CompressorSourceScanned
+import Computability.VPVNP.CompressorShrinkSurvivingOperands
 
 /-!
 # The four surviving-width packets in a shrinking block

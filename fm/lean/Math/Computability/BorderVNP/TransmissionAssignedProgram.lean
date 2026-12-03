@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionAssignedReturns
+import Computability.BorderVNP.TransmissionAssignedReturns
 
 /-! # Forward routing from the populated pre-scheduler RAM -/
 

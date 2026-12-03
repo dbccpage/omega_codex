@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.NoCentralizerOrbit
+import NumberTheory.DukePrimeDegree.Dynamics.NoCentralizerOrbit
 
 namespace OAI
 

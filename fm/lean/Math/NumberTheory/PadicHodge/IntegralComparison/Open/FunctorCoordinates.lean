@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.principal.PresheafFunctorCongruence
+import NumberTheory.PadicHodge.IntegralComparison.Principal.PresheafFunctorCongruence
 
 /-! # Functor Coordinates -/
 

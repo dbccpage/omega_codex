@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.DualHomologyTransport
+import NumberTheory.PadicHodge.IntegralComparison.DualHomologyTransport
 
 /-! # Dual Transport Naturality -/
 

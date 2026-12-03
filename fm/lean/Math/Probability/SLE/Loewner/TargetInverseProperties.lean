@@ -1,4 +1,4 @@
-import probability.sle.loewner.TargetInverseExistence
+import Probability.SLE.Loewner.TargetInverseExistence
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.CountableSumVanishing
+import GroupTheory.PolycyclicRecognition.Finiteness.CountableSumVanishing
 import Mathlib.Data.Finsupp.ToDFinsupp
 
 namespace OAI

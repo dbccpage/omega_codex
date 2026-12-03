@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.projective.LinearChartBasis
-import algebraic_geometry.divisors.line_bundles.projective.PrincipalSectionKernel
+import AlgebraicGeometry.Divisors.LineBundles.Projective.LinearChartBasis
+import AlgebraicGeometry.Divisors.LineBundles.Projective.PrincipalSectionKernel
 
 /-! # Linear Chart Kernel -/
 

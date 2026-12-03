@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalRoutedIssuedInputs
+import Computability.BorderVNP.DiagonalRoutedIssuedInputs
 
 /-! # The physical header of the restored source tuple -/
 

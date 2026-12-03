@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.FiniteLocalExtension
+import AlgebraicGeometry.Isogenies.NeighborCounting.FiniteLocalExtension
 import Mathlib.RingTheory.DedekindDomain.IntegralClosure
 import Mathlib.RingTheory.DedekindDomain.Dvr
 import Mathlib.FieldTheory.IsAlgClosed.Basic

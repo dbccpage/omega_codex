@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.DescentSquareComponents
-import algebraic_geometry.picard.poincare_bundle.recovered.OverSquare
+import AlgebraicGeometry.Picard.PoincareBundle.DescentSquareComponents
+import AlgebraicGeometry.Picard.PoincareBundle.Recovered.OverSquare
 
 /-! # Recovery Components -/
 

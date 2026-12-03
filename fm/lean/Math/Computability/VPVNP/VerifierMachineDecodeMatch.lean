@@ -1,5 +1,5 @@
-import computability.bin_packing.cook_levin.ConfigIndex
-import computability.vpvnp.UniversalMachine
+import Computability.BinPacking.CookLevin.ConfigIndex
+import Computability.VPVNP.UniversalMachine
 
 /-!
 # Literal substring tests for the universal machine

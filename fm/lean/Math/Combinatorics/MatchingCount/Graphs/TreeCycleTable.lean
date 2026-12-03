@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.tapes.TreeSparseComponents
-import combinatorics.matching_count.sampling.TreeOptionsFinite
+import Combinatorics.MatchingCount.Tapes.TreeSparseComponents
+import Combinatorics.MatchingCount.Sampling.TreeOptionsFinite
 
 namespace OAI
 

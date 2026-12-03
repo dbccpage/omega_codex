@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireLiveVisits
-import hierarchy.TaggedWireRoleTableROM
+import Hierarchy.TaggedWireLiveVisits
+import Hierarchy.TaggedWireRoleTableROM
 
 namespace OAI
 /-! # Numeric local seat words for the terminal's native sparse write -/

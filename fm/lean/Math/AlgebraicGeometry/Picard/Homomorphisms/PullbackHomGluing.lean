@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.ModuleHomGluing
+import AlgebraicGeometry.Picard.Homomorphisms.ModuleHomGluing
 
 /-! # Pullback Hom Gluing -/
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.MatrixMomentNorm
-import number_theory.two_point.bounds.SpectralTransfer
+import NumberTheory.TwoPoint.Bounds.MatrixMomentNorm
+import NumberTheory.TwoPoint.Bounds.SpectralTransfer
 
 namespace OAI
 

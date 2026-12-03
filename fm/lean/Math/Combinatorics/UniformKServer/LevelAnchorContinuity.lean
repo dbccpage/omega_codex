@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.ActualAnchorTravel
+import Combinatorics.UniformKServer.ActualAnchorTravel
 
 namespace OAI
 

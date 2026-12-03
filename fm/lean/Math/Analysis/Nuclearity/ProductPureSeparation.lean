@@ -1,5 +1,5 @@
-import analysis.nuclearity.ProductStateIdealExcision
-import analysis.nuclearity.ElementaryGeneratedIdeal
+import Analysis.Nuclearity.ProductStateIdealExcision
+import Analysis.Nuclearity.ElementaryGeneratedIdeal
 
 namespace OAI
 

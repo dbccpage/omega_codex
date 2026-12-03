@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.SmallLineSumProgram
-import combinatorics.contingency_tables.sampling.SmallPatternProgram
+import Combinatorics.ContingencyTables.Sampling.SmallLineSumProgram
+import Combinatorics.ContingencyTables.Sampling.SmallPatternProgram
 
 namespace OAI
 

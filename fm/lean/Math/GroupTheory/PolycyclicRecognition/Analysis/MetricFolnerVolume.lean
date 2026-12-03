@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.RightFolnerExpansion
-import group_theory.polycyclic_recognition.analysis.LowerPacking
-import group_theory.polycyclic_recognition.analysis.CoarseMultiplicity
+import GroupTheory.PolycyclicRecognition.Analysis.RightFolnerExpansion
+import GroupTheory.PolycyclicRecognition.Analysis.LowerPacking
+import GroupTheory.PolycyclicRecognition.Analysis.CoarseMultiplicity
 import Mathlib.Topology.MetricSpace.Thickening
 
 namespace OAI

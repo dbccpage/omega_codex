@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorReplay
-import hierarchy.DescentOrdinaryPinStep
+import Hierarchy.DescentExteriorReplay
+import Hierarchy.DescentOrdinaryPinStep
 
 namespace OAI
 /-! # A remixed exterior digit selects the actual numbered child of an ordinary subround -/

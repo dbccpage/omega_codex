@@ -1,4 +1,4 @@
-import probability.posterior_replicas.geometry.LabelEllipsoids
+import Probability.PosteriorReplicas.Geometry.LabelEllipsoids
 
 namespace OAI
 

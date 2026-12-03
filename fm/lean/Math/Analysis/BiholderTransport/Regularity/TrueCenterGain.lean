@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.volume.UniformJacobian
-import analysis.biholder_transport.cost_geometry.UniformReverseGain
+import Analysis.BiholderTransport.Volume.UniformJacobian
+import Analysis.BiholderTransport.CostGeometry.UniformReverseGain
 
 namespace OAI
 

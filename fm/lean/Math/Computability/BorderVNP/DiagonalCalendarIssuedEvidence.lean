@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarIssuingRoutes
-import computability.border_vnp.DiagonalRoutedRosterIssuance
-import computability.border_vnp.DiagonalCalendarSparsePlacementEvidence
+import Computability.BorderVNP.DiagonalCalendarIssuingRoutes
+import Computability.BorderVNP.DiagonalRoutedRosterIssuance
+import Computability.BorderVNP.DiagonalCalendarSparsePlacementEvidence
 
 /-! # Native candidate issuance on the frozen calendar's original route -/
 

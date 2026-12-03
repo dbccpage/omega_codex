@@ -1,5 +1,5 @@
-import computability.vpvnp.CoordinateQueries
-import computability.vpvnp.RankQueryStackInterpretation
+import Computability.VPVNP.CoordinateQueries
+import Computability.VPVNP.RankQueryStackInterpretation
 
 /-!
 # Transport of greedy coordinate queries across the advised field isomorphism

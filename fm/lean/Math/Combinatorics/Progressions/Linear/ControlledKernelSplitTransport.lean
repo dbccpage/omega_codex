@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RealSubspaceIntersectionCorrections
+import Combinatorics.Progressions.Estimates.RealSubspaceIntersectionCorrections
 
 namespace OAI
 

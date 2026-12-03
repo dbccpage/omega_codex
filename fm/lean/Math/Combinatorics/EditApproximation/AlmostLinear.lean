@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.AlmostLinearConditional
-import combinatorics.edit_approximation.probability.BernsteinFinite
+import Combinatorics.EditApproximation.AlmostLinearConditional
+import Combinatorics.EditApproximation.Probability.BernsteinFinite
 
 namespace OAI
 

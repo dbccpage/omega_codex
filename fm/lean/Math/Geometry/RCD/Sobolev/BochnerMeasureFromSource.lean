@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.BochnerGramSource
+import Geometry.RCD.Sobolev.BochnerGramSource
 
 namespace OAI
 

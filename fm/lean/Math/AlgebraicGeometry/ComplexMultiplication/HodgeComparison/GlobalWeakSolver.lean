@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.GlobalRellich
-import algebraic_geometry.complex_multiplication.hodge_comparison.GlobalMetricCoefficient
-import algebraic_geometry.complex_multiplication.hodge_comparison.CoerciveKernelSolver
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GlobalRellich
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GlobalMetricCoefficient
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CoerciveKernelSolver
 
 /-! # Global Weak Solver -/
 

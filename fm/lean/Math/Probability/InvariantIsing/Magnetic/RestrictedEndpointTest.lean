@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.RestrictedFieldPublishedInput
-import probability.invariant_ising.magnetic.RestrictedPairRecursion
-import probability.invariant_ising.fields.FieldPublishedEvaluation
+import Probability.InvariantIsing.Magnetic.RestrictedFieldPublishedInput
+import Probability.InvariantIsing.Magnetic.RestrictedPairRecursion
+import Probability.InvariantIsing.Fields.FieldPublishedEvaluation
 
 namespace OAI
 

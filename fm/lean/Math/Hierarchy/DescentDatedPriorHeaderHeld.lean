@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedPriorHeaderPorts
+import Hierarchy.DescentDatedPriorHeaderPorts
 
 namespace OAI
 /-! Every rooted path, rank, and sparse-access row lies strictly below the geometry boundary. -/

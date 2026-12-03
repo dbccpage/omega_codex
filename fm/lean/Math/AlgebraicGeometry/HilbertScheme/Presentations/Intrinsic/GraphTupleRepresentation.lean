@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.GraphTupleOpen
-import algebraic_geometry.hilbert_scheme.presentations.SubfunctorRepresentations
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.GraphTupleOpen
+import AlgebraicGeometry.HilbertScheme.Presentations.SubfunctorRepresentations
 
 /-! # Graph Tuple Representation -/
 

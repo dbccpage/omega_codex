@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global_coefficient.CoefficientSheaf
-import algebraic_geometry.resolution.blowups.relative.CoefficientIdeal
-import algebraic_geometry.resolution.blowups.DifferentialUnitGluing
-import algebraic_geometry.resolution.blowups.global_coefficient.ComponentGluing
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.CoefficientSheaf
+import AlgebraicGeometry.Resolution.Blowups.Relative.CoefficientIdeal
+import AlgebraicGeometry.Resolution.Blowups.DifferentialUnitGluing
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.ComponentGluing
 
 /-! # Affine Charts -/
 

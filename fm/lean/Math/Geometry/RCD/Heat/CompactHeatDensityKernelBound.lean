@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactHeatScalingDensity
-import geometry.rcd.heat.ScalingKernelProductBound
+import Geometry.RCD.Heat.CompactHeatScalingDensity
+import Geometry.RCD.Heat.ScalingKernelProductBound
 
 namespace OAI
 

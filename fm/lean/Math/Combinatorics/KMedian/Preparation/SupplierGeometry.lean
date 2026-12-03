@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.preparation.RepresentativeBundles
-import combinatorics.k_median.preparation.PreparationCostGeometry
-import combinatorics.k_median.preparation.SupplierMap
-import combinatorics.k_median.preparation.SupplierCharges
+import Combinatorics.KMedian.Preparation.RepresentativeBundles
+import Combinatorics.KMedian.Preparation.PreparationCostGeometry
+import Combinatorics.KMedian.Preparation.SupplierMap
+import Combinatorics.KMedian.Preparation.SupplierCharges
 
 namespace OAI
 

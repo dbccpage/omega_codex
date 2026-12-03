@@ -1,4 +1,4 @@
-import combinatorics.ryser.incidence.Parameters
+import Combinatorics.Ryser.Incidence.Parameters
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Positivity
 

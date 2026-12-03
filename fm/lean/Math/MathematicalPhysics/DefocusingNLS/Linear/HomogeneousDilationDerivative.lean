@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousDilationContinuity
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalDifferentiation
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalC2
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousDilationContinuity
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalDifferentiation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalC2
 
 namespace OAI
 

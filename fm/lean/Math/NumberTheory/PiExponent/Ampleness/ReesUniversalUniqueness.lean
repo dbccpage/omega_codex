@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.BlowupSchemeExt
-import number_theory.pi_exponent.ampleness.ReesExceptional
+import NumberTheory.PiExponent.Ampleness.BlowupSchemeExt
+import NumberTheory.PiExponent.Ampleness.ReesExceptional
 
 namespace OAI
 

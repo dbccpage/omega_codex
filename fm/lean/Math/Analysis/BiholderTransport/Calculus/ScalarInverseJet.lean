@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.calculus.SecondFderivScalarComp
+import Analysis.BiholderTransport.Calculus.SecondFderivScalarComp
 
 namespace OAI
 

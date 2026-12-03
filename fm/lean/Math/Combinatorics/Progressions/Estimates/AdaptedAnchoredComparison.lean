@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.ResidueEventOrDescent
+import Combinatorics.Progressions.Lattices.ResidueEventOrDescent
 
 namespace OAI
 

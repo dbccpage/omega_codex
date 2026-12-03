@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseAlgorithm
-import combinatorics.k_median.sparse.SparseMarginalTools
-import combinatorics.k_median.rounding.RationalWeightedInvariants
+import Combinatorics.KMedian.Sparse.SparseAlgorithm
+import Combinatorics.KMedian.Sparse.SparseMarginalTools
+import Combinatorics.KMedian.Rounding.RationalWeightedInvariants
 
 namespace OAI
 

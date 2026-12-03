@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.MixedMaskBounds
+import MeasureTheory.Falconer.Estimates.MixedMaskBounds
 
 namespace OAI
 

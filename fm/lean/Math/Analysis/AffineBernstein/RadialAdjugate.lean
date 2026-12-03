@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.BlockNewton
+import Analysis.AffineBernstein.BlockNewton
 
 namespace OAI
 

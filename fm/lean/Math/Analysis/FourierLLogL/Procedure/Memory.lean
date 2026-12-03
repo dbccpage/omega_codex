@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.procedure.Road
-import analysis.fourier_l_log_l.thermal.True
+import Analysis.FourierLLogL.Procedure.Road
+import Analysis.FourierLLogL.Thermal.True
 
 /-! # Observation records in the comparison proof -/
 open Function Set Filter

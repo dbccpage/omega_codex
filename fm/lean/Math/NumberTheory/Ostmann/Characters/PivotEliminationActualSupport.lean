@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.PivotEliminationRange
-import number_theory.ostmann.characters.PivotProductFibers
+import NumberTheory.Ostmann.Characters.PivotEliminationRange
+import NumberTheory.Ostmann.Characters.PivotProductFibers
 
 namespace OAI
 

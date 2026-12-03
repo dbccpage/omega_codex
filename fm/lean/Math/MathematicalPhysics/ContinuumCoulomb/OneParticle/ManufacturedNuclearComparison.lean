@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedNuclearTensorLower
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedTensorCoercivity
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedNuclearTensorLower
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedTensorCoercivity
 
 namespace OAI
 

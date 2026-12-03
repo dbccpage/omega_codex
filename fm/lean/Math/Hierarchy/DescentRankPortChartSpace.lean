@@ -1,5 +1,5 @@
-import hierarchy.DescentScalarHaloPortROM
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentScalarHaloPortROM
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! # Space for the compact actor port directory used to rank reset windows -/

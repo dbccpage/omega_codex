@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereWeightedL2Infinite
-import geometry.nodal_sets.spectral.FiniteEigenframeMinMax
-import geometry.nodal_sets.spectral.SphereEigenGlobalNormalization
+import Geometry.NodalSets.Charts.SphereWeightedL2Infinite
+import Geometry.NodalSets.Spectral.FiniteEigenframeMinMax
+import Geometry.NodalSets.Spectral.SphereEigenGlobalNormalization
 
 namespace OAI
 

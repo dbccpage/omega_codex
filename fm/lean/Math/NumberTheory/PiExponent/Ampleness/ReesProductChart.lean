@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.ampleness.ReesLocalizedIntersections
+import NumberTheory.PiExponent.Ampleness.ReesLocalizedIntersections
 
 namespace OAI
 

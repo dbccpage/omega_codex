@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedStackRAMChildren
-import computability.vpvnp.PrimedCounterGuessFlow
-import computability.vpvnp.PrimedInputRAMFlowLinks
+import Computability.VPVNP.PrimedStackRAMChildren
+import Computability.VPVNP.PrimedCounterGuessFlow
+import Computability.VPVNP.PrimedInputRAMFlowLinks
 
 /-!
 # Fixed word-RAM table for a node of the primed counter

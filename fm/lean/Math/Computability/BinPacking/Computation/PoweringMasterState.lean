@@ -1,7 +1,7 @@
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Data.List.Range
-import computability.bin_packing.computation.MachineUnaryEqualityBit
-import computability.bin_packing.information.SourceFieldArray
+import Computability.BinPacking.Computation.MachineUnaryEqualityBit
+import Computability.BinPacking.Information.SourceFieldArray
 
 namespace OAI
 

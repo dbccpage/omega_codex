@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.intersection.SupportClasses
-import algebraic_geometry.cycle_class.thom.BilinearSupportSum
+import AlgebraicGeometry.CycleClass.Thom.Intersection.SupportClasses
+import AlgebraicGeometry.CycleClass.Thom.BilinearSupportSum
 
 /-! # Proper Intersection Class -/
 

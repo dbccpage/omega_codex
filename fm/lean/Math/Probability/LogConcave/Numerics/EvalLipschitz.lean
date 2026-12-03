@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.numerics.Picard
-import probability.log_concave.sampling.PrimitiveExpectedFieldLipschitz
+import Probability.LogConcave.Numerics.Picard
+import Probability.LogConcave.Sampling.PrimitiveExpectedFieldLipschitz
 
 namespace OAI
 

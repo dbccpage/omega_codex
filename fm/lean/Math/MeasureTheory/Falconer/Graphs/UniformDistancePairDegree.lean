@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.DistanceCandidateWidth
-import measure_theory.falconer.graphs.DistancePairDegree
+import MeasureTheory.Falconer.Estimates.DistanceCandidateWidth
+import MeasureTheory.Falconer.Graphs.DistancePairDegree
 
 namespace OAI
 

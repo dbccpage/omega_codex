@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.CounterForPrograms
-import algorithms.subexponential_sat.ProgramStateFrames
-import algorithms.subexponential_sat.subexp.CandidateScoreProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.CounterForPrograms
+import Algorithms.SubexponentialSAT.ProgramStateFrames
+import Algorithms.SubexponentialSAT.Subexp.CandidateScoreProgram
 
 namespace OAI.Algorithms
 

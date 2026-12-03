@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalOriginalPreparationOnPrefix
-import computability.border_vnp.DiagonalSameReportIntervals
+import Computability.BorderVNP.DiagonalOriginalPreparationOnPrefix
+import Computability.BorderVNP.DiagonalSameReportIntervals
 
 /-! # Physical rows of the exact registered returned report -/
 

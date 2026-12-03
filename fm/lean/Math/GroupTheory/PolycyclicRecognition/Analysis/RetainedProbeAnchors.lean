@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.ProbeImageTileCover
+import GroupTheory.PolycyclicRecognition.Analysis.ProbeImageTileCover
 import Mathlib.Analysis.Normed.Group.Basic
 import Mathlib.Order.Filter.AtTopBot.Basic
 

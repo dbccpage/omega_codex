@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.closed.ComplexImmersion
-import algebraic_geometry.cycle_class.thom.HolomorphicHomeomorph
-import algebraic_geometry.cycle_class.thom.AmbientNaturality
+import AlgebraicGeometry.CycleClass.Thom.Closed.ComplexImmersion
+import AlgebraicGeometry.CycleClass.Thom.HolomorphicHomeomorph
+import AlgebraicGeometry.CycleClass.Thom.AmbientNaturality
 
 /-! # Immersion Ambient Transport -/
 

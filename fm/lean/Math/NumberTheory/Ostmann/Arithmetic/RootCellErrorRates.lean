@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.WeightedProgressionRates
-import number_theory.ostmann.arithmetic.RootCellPrimeComparison
+import NumberTheory.Ostmann.ZeroDensity.WeightedProgressionRates
+import NumberTheory.Ostmann.Arithmetic.RootCellPrimeComparison
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.ClippedUniform
-import number_theory.dirichlet_l.descent.SecondCellPhysical
-import number_theory.dirichlet_l.inversion.AmbientProfileTower
+import NumberTheory.DirichletL.Descent.ClippedUniform
+import NumberTheory.DirichletL.Descent.SecondCellPhysical
+import NumberTheory.DirichletL.Inversion.AmbientProfileTower
 
 namespace OAI
 

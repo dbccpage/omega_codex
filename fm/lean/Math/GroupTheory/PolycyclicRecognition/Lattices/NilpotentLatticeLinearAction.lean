@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.lattices.NilpotentLatticeAutomorphisms
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentLatticeAutomorphisms
 import Mathlib.LinearAlgebra.Matrix.ToLin
 
 namespace OAI

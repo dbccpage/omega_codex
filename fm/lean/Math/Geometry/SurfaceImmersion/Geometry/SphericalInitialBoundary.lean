@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.ConstantNormBoundaryGeometry
-import geometry.surface_immersion.geometry.UniformStartingFamily
+import Geometry.SurfaceImmersion.Geometry.ConstantNormBoundaryGeometry
+import Geometry.SurfaceImmersion.Geometry.UniformStartingFamily
 
 namespace OAI
 

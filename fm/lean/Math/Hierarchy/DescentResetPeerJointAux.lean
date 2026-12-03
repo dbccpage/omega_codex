@@ -1,6 +1,6 @@
-import hierarchy.DescentResetPeerJointPacked
-import hierarchy.DescentResetPeerMissingSelf
-import hierarchy.DescentResetPeerOldCorrection
+import Hierarchy.DescentResetPeerJointPacked
+import Hierarchy.DescentResetPeerMissingSelf
+import Hierarchy.DescentResetPeerOldCorrection
 
 namespace OAI
 /-! # Current compact self halo, joint self rank and original three-port absence -/

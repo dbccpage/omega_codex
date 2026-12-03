@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.GradedCupTransport
-import number_theory.padic_hodge.integral_comparison.GradedCupDetection
-import number_theory.padic_hodge.integral_comparison.ScalarCupAlgebra
+import NumberTheory.PadicHodge.IntegralComparison.GradedCupTransport
+import NumberTheory.PadicHodge.IntegralComparison.GradedCupDetection
+import NumberTheory.PadicHodge.IntegralComparison.ScalarCupAlgebra
 
 /-! # Graded Cup Unit -/
 

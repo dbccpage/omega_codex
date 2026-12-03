@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.FiberCardAmbientSheets
+import Analysis.SymmetricDomains.FiberCardAmbientSheets
 
 namespace OAI
 

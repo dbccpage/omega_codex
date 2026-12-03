@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.currents.CycleFTC
-import geometry.cat0_fillings.prism.TimeAction
+import Geometry.CAT0Fillings.Currents.CycleFTC
+import Geometry.CAT0Fillings.Prism.TimeAction
 
 namespace OAI
 

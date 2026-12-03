@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedCandidateFront
-import hierarchy.DescentResetParentDate
-import hierarchy.DescentResetStemProjected
+import Hierarchy.DescentDatedCandidateFront
+import Hierarchy.DescentResetParentDate
+import Hierarchy.DescentResetStemProjected
 
 namespace OAI
 /-! # One parent directory and all stem lookups on a fixed reset's actual address book -/

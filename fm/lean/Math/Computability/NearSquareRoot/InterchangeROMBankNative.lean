@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMBankWires
-import computability.near_square_root.InterchangeBatchFrame
+import Computability.NearSquareRoot.InterchangeROMBankWires
+import Computability.NearSquareRoot.InterchangeBatchFrame
 
 /-! # Native batch-frame calls to the compiled bank and unbank commands
 

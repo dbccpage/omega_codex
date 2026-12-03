@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.compress.Context
+import Analysis.FourierLLogL.Compress.Context
 
 open Set Function Filter
 open scoped BigOperators

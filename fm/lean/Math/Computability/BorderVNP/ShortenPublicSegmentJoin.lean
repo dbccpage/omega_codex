@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPublicSegmentLabels
-import computability.border_vnp.ShortenPublicEndpointSemantics
+import Computability.BorderVNP.ShortenPublicSegmentLabels
+import Computability.BorderVNP.ShortenPublicEndpointSemantics
 
 /-!
 # Sparse reconstruction of charged cable rows from stable site pointers

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.AffineCechComparison
-import algebraic_geometry.abelian_moduli.reference_family.affine.IsoSpecSections
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.AffineCechComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.IsoSpecSections
 
 /-! # Open Sections -/
 

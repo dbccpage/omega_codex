@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorRecordsOnline
-import computability.vpvnp.CompressorRecordsPhaseRecipe
-import computability.vpvnp.CompressorRecordsLevelFields
-import computability.vpvnp.LiveAuxiliaryHeaders
+import Computability.VPVNP.CompressorRecordsOnline
+import Computability.VPVNP.CompressorRecordsPhaseRecipe
+import Computability.VPVNP.CompressorRecordsLevelFields
+import Computability.VPVNP.LiveAuxiliaryHeaders
 
 /-!
 # Compiling a finite block of native scans

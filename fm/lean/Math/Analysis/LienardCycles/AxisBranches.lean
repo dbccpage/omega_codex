@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.BoundaryGerm
+import Analysis.LienardCycles.BoundaryGerm
 
 namespace OAI
 

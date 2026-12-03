@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.functors.LayerIndexEquiv
-import topology.artin_groups.complexes.LowerTruncation
+import Topology.ArtinGroups.Functors.LayerIndexEquiv
+import Topology.ArtinGroups.Complexes.LowerTruncation
 
 namespace OAI
 

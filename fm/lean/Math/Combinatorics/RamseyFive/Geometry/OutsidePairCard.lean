@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.geometry.LocalLines
-import combinatorics.ramsey_five.entropy.HighExceptions
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Geometry.LocalLines
+import Combinatorics.RamseyFive.Entropy.HighExceptions
 
 namespace OAI
 

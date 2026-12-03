@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.machines.MachineLazyRows
-import computability.max_cut.pcp.PreprocessingOverlayWords
+import Computability.MaxCut.Machines.MachineLazyRows
+import Computability.MaxCut.PCP.PreprocessingOverlayWords
 
 namespace OAI
 

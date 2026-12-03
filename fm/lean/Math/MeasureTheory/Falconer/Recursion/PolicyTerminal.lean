@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.PolicyJetChildren
-import measure_theory.falconer.fourier.JetStateNear
+import MeasureTheory.Falconer.Fourier.PolicyJetChildren
+import MeasureTheory.Falconer.Fourier.JetStateNear
 
 namespace OAI
 

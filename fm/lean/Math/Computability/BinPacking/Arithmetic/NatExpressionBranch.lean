@@ -1,7 +1,7 @@
-import computability.bin_packing.arithmetic.BinaryPowerMachine
-import computability.bin_packing.arithmetic.NatExpression
-import computability.bin_packing.arithmetic.PackingRegisterFrame
-import computability.bin_packing.computation.MachineCanonicalOutput
+import Computability.BinPacking.Arithmetic.BinaryPowerMachine
+import Computability.BinPacking.Arithmetic.NatExpression
+import Computability.BinPacking.Arithmetic.PackingRegisterFrame
+import Computability.BinPacking.Computation.MachineCanonicalOutput
 
 namespace OAI
 

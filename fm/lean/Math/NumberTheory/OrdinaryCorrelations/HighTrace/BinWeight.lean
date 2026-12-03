@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.CardPrimesLe
+import NumberTheory.OrdinaryCorrelations.HighTrace.CardPrimesLe
 
 namespace OAI
 

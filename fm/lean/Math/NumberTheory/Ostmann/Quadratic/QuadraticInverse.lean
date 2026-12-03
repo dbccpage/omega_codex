@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticWeylBound
+import NumberTheory.Ostmann.Quadratic.QuadraticWeylBound
 
 namespace OAI
 

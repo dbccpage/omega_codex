@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.finite_tensor.CohomologyReduction
-import algebra.finite_tensor.OddTensors
+import Algebra.FiniteTensor.CohomologyReduction
+import Algebra.FiniteTensor.OddTensors
 
 namespace OAI
 

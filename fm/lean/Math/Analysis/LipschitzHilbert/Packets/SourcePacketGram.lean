@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.SourceFarGramReduction
+import Analysis.LipschitzHilbert.Geometry.SourceFarGramReduction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteConsistencyRows
+import Computability.BorderVNP.TeamSiteConsistencyRows
 
 /-! # Word bounds and slot capacity of the interleaved processor rows
 

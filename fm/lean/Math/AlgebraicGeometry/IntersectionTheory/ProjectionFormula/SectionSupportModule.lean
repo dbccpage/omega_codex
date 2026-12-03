@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.support.ModuleSquare
-import algebraic_geometry.intersection_theory.projection_formula.closed.ImmersionSupport
-import algebraic_geometry.intersection_theory.projection_formula.smooth.SmoothSectionGeometry
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.ModuleSquare
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.ImmersionSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.SmoothSectionGeometry
 
 /-! # Section Support Module -/
 

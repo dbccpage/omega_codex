@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.closed_immersion.StalkBaseChange
+import AlgebraicGeometry.Comparison.Betti.ClosedImmersion.StalkBaseChange
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-! # Module Base Change Iso -/

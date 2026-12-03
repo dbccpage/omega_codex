@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalClippedFields
-import hierarchy.DescentRestrictedPrivateCount
+import Hierarchy.DescentTerminalClippedFields
+import Hierarchy.DescentRestrictedPrivateCount
 
-import hierarchy.DescentTerminalPrivateOccurrences
+import Hierarchy.DescentTerminalPrivateOccurrences
 
 namespace OAI
 /-! # The private-reference census on a clipped terminal panel -/

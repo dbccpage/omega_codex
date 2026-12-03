@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normalization.Scheme
-import algebraic_geometry.cycle_class.thom.proper_image.ResidueDegree
+import AlgebraicGeometry.CycleClass.Thom.Normalization.Scheme
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.ResidueDegree
 
 /-! # Fields -/
 

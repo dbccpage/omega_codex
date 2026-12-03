@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.free_relative.CoordinateSymbols
-import algebraic_geometry.crystalline.cohomology.koszul.ScalarRestriction
-import algebraic_geometry.crystalline.cohomology.ExteriorBase
+import AlgebraicGeometry.Crystalline.Cohomology.FreeRelative.CoordinateSymbols
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.ScalarRestriction
+import AlgebraicGeometry.Crystalline.Cohomology.ExteriorBase
 
 /-! # Scalar Comparison -/
 

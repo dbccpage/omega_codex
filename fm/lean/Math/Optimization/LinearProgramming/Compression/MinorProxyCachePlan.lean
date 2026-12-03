@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.RAMIndex
+import Optimization.LinearProgramming.RAM.RAMIndex
 import Mathlib.Data.Fin.VecNotation
 
 /-! The cache's address descriptor and its exact affine instruction budget. -/

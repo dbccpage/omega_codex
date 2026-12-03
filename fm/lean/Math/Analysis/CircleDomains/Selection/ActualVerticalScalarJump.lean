@@ -1,7 +1,7 @@
-import analysis.circle_domains.transfer.VerticalFilledJump
-import analysis.circle_domains.sobolev.LocalGradientMajorant
-import analysis.circle_domains.transfer.FilledScalarLineData
-import analysis.circle_domains.sobolev.FilledScalarTestIntegrals
+import Analysis.CircleDomains.Transfer.VerticalFilledJump
+import Analysis.CircleDomains.Sobolev.LocalGradientMajorant
+import Analysis.CircleDomains.Transfer.FilledScalarLineData
+import Analysis.CircleDomains.Sobolev.FilledScalarTestIntegrals
 
 namespace OAI
 

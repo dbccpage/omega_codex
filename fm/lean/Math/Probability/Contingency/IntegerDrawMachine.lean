@@ -1,5 +1,5 @@
 import Mathlib
-import probability.contingency.IntegerDraw
+import Probability.Contingency.IntegerDraw
 
 namespace OAI
 

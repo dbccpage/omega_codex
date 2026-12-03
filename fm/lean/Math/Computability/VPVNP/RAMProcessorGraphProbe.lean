@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMProcessorGraphRuns
+import Computability.VPVNP.RAMProcessorGraphRuns
 
 /-!
 # Native graph transfers for reads, writes and call returns

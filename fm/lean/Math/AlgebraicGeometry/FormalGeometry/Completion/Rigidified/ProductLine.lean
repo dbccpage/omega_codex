@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.rigidified.LineIsomorphisms
-import algebraic_geometry.formal_geometry.completion.rigidified.IsoPullback
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.LineIsomorphisms
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.IsoPullback
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 
 /-! # Product Line -/

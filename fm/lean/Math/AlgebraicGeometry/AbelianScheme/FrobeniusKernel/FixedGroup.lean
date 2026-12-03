@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FixedGroupCover
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryBlocks
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FixedGroupCover
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryBlocks
 
 /-! # Fixed Group -/
 

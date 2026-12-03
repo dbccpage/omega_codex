@@ -1,11 +1,11 @@
-import three_flat.diagonal.PhysicalRefreshWordPrice
-import three_flat.diagonal.HistorySelectedChronology
-import three_flat.diagonal.PhysicalLocalTariff
-import three_flat.diagonal.PhysicalTreeResources
-import three_flat.diagonal.PhysicalRunCharges
-import three_flat.diagonal.PhysicalBlockSchedule
-import three_flat.diagonal.PhysicalRefreshAssembly
-import three_flat.diagonal.HistoryPhysicalStages
+import ThreeFlat.Diagonal.PhysicalRefreshWordPrice
+import ThreeFlat.Diagonal.HistorySelectedChronology
+import ThreeFlat.Diagonal.PhysicalLocalTariff
+import ThreeFlat.Diagonal.PhysicalTreeResources
+import ThreeFlat.Diagonal.PhysicalRunCharges
+import ThreeFlat.Diagonal.PhysicalBlockSchedule
+import ThreeFlat.Diagonal.PhysicalRefreshAssembly
+import ThreeFlat.Diagonal.HistoryPhysicalStages
 
 namespace OAI
 /-! # Finite tile prices and the typed resources of a selected refresh -/

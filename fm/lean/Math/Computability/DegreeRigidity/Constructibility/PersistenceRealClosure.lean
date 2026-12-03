@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.JumpIdealPresentation
+import Computability.DegreeRigidity.Computability.JumpIdealPresentation
 
 namespace OAI
 

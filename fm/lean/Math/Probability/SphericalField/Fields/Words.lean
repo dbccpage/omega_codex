@@ -1,7 +1,7 @@
 import Mathlib
-import probability.spherical_field.cascade.HeatWord
-import probability.spherical_field.heat.Grid
-import probability.spherical_field.sphere.FiniteUniform
+import Probability.SphericalField.Cascade.HeatWord
+import Probability.SphericalField.Heat.Grid
+import Probability.SphericalField.Sphere.FiniteUniform
 
 namespace OAI
 

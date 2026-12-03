@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.NormalizedFreeRepresentation
+import GroupTheory.PolycyclicRecognition.Algebra.NormalizedFreeRepresentation
 import Mathlib.RepresentationTheory.Homological.GroupCohomology.LongExactSequence
 
 namespace OAI

@@ -1,10 +1,10 @@
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
 import Mathlib.MeasureTheory.Integral.Pi
-import number_theory.catalan.determinants.RealRowAmplitude
-import number_theory.catalan.estimates.RealEnergyDiagonal
-import number_theory.catalan.polynomial.MixedPolynomial
-import number_theory.catalan.polynomial.ZetaPolynomial
+import NumberTheory.Catalan.Determinants.RealRowAmplitude
+import NumberTheory.Catalan.Estimates.RealEnergyDiagonal
+import NumberTheory.Catalan.Polynomial.MixedPolynomial
+import NumberTheory.Catalan.Polynomial.ZetaPolynomial
 
 namespace OAI
 

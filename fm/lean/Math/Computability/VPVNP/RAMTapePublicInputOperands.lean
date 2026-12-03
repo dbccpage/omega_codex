@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveProgramPieces
-import computability.vpvnp.RAMTapePublicExprVector
-import computability.vpvnp.RAMTapeRoutinePorts
+import Computability.VPVNP.LiveProgramPieces
+import Computability.VPVNP.RAMTapePublicExprVector
+import Computability.VPVNP.RAMTapeRoutinePorts
 
 /-!
 # Loading a fixed operand vector from geometry and a parsed program prefix

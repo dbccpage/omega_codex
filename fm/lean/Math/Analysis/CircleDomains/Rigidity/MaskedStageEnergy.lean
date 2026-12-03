@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.MaskedCoordinateStage
-import analysis.circle_domains.sobolev.EnergyTransportIntegrability
-import analysis.circle_domains.sobolev.ComplexCovectorEnergy
+import Analysis.CircleDomains.Rigidity.MaskedCoordinateStage
+import Analysis.CircleDomains.Sobolev.EnergyTransportIntegrability
+import Analysis.CircleDomains.Sobolev.ComplexCovectorEnergy
 
 namespace OAI
 

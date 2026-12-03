@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SemiprimeGaussTailWindows
-import number_theory.cubic_moment.estimates.SemiprimePolynomialBounds
+import NumberTheory.CubicMoment.Estimates.SemiprimeGaussTailWindows
+import NumberTheory.CubicMoment.Estimates.SemiprimePolynomialBounds
 
 namespace OAI
 

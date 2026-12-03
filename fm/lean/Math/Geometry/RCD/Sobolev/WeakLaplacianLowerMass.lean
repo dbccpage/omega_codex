@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.WeakLaplacianFluxIdentity
+import Geometry.RCD.Sobolev.WeakLaplacianFluxIdentity
 
 namespace OAI
 

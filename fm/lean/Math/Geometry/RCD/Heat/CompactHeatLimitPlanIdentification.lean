@@ -1,6 +1,6 @@
-import geometry.rcd.transport.OptimalTripletCompletion
-import geometry.rcd.heat.CompactHeatLimitOptimalTriplets
-import geometry.rcd.transport.CompressedFiniteUnique
+import Geometry.RCD.Transport.OptimalTripletCompletion
+import Geometry.RCD.Heat.CompactHeatLimitOptimalTriplets
+import Geometry.RCD.Transport.CompressedFiniteUnique
 
 namespace OAI
 

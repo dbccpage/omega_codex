@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.potential.Pair
-import analysis.matrix_signing.potential.NormalizedMinimizer
+import Analysis.MatrixSigning.Potential.Pair
+import Analysis.MatrixSigning.Potential.NormalizedMinimizer
 
 namespace OAI
 

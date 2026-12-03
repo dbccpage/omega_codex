@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSourceOwnedVisit
+import Computability.BorderVNP.DiagonalSourceOwnedVisit
 
 /-! # The public arguments and complete ownership return of a prepared source -/
 

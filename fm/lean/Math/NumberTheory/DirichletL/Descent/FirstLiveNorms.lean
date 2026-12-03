@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstLiveCaps
-import number_theory.dirichlet_l.inversion.FirstGlobalCaps
+import NumberTheory.DirichletL.Descent.FirstLiveCaps
+import NumberTheory.DirichletL.Inversion.FirstGlobalCaps
 
 namespace OAI
 

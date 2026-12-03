@@ -1,6 +1,6 @@
-import mathematical_physics.transonic.exterior.Polynomial
-import mathematical_physics.transonic.exterior.Range
-import mathematical_physics.transonic.exterior.Step
+import MathematicalPhysics.Transonic.Exterior.Polynomial
+import MathematicalPhysics.Transonic.Exterior.Range
+import MathematicalPhysics.Transonic.Exterior.Step
 
 namespace OAI
 

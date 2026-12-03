@@ -1,8 +1,8 @@
-import hierarchy.DescentSeedOperandStamp
-import hierarchy.DescentSeedSiteOrdinals
-import hierarchy.DescentSeedRegisterLayout
-import hierarchy.DescentPackedSeedLegs
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentSeedOperandStamp
+import Hierarchy.DescentSeedSiteOrdinals
+import Hierarchy.DescentSeedRegisterLayout
+import Hierarchy.DescentPackedSeedLegs
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! Read-only local names for the three original operand sockets at each seed vertex. -/

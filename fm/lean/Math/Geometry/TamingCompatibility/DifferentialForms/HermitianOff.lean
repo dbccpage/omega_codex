@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.functional.CorrectedDdcOffCompact
+import Geometry.TamingCompatibility.Functional.CorrectedDdcOffCompact
 
 namespace OAI
 

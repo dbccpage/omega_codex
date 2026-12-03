@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalNativeValue
-import computability.border_vnp.DiagonalResidueRAMLeadSum
-import computability.border_vnp.TransmissionPinsComplete
-import computability.border_vnp.RoutingISABlockAppend
+import Computability.BorderVNP.DiagonalNativeValue
+import Computability.BorderVNP.DiagonalResidueRAMLeadSum
+import Computability.BorderVNP.TransmissionPinsComplete
+import Computability.BorderVNP.RoutingISABlockAppend
 
 /-! # Signed path decomposition of the complete native evaluation branch
 

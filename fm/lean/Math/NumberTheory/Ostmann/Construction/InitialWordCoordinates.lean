@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SignedAtomSchedule
-import number_theory.ostmann.construction.WordCopyCoordinates
+import NumberTheory.Ostmann.Construction.SignedAtomSchedule
+import NumberTheory.Ostmann.Construction.WordCopyCoordinates
 
 namespace OAI
 

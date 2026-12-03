@@ -1,4 +1,4 @@
-import computability.border_vnp.CrossingNetwork
+import Computability.BorderVNP.CrossingNetwork
 
 /-! # Contracting site boxes on a public grid
 

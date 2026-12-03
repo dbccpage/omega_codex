@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.DiagonalFrame
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.DiagonalFrame
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 
 /-! # Diagonal Normalization -/

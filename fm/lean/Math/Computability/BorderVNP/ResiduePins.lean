@@ -1,5 +1,5 @@
-import computability.border_vnp.ResiduePinsEval
-import computability.border_vnp.ResidueLaurent
+import Computability.BorderVNP.ResiduePinsEval
+import Computability.BorderVNP.ResidueLaurent
 import Mathlib.Algebra.Module.ZMod
 
 /-!

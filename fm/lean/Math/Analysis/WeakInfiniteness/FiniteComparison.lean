@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.LocalConnection
-import analysis.weak_infiniteness.LocalFamily
-import analysis.weak_infiniteness.RectangularComparison
+import Analysis.WeakInfiniteness.LocalConnection
+import Analysis.WeakInfiniteness.LocalFamily
+import Analysis.WeakInfiniteness.RectangularComparison
 
 namespace OAI
 

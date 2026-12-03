@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.MorphismSectionNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.MorphismSectionNaturality
 import Mathlib.CategoryTheory.Sites.Over
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 import Mathlib.CategoryTheory.Sites.SubcanonicalOver

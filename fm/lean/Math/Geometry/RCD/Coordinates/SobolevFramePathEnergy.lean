@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.SobolevFramePlanVariation
-import geometry.rcd.transport.CompressedSegmentIntegral
+import Geometry.RCD.Coordinates.SobolevFramePlanVariation
+import Geometry.RCD.Transport.CompressedSegmentIntegral
 
 namespace OAI
 

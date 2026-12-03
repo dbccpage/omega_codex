@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.SobolevConvolution
-import mathematical_physics.defocusing_nls.linear.TorusDerivatives
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevConvolution
+import MathematicalPhysics.DefocusingNLS.Linear.TorusDerivatives
 import Mathlib.Analysis.Normed.Operator.Bilinear
 
 namespace OAI

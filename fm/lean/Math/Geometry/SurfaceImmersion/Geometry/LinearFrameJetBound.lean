@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.LinearPhaseTwoJetBounds
-import geometry.surface_immersion.atlas.PhaseFrameMargins
+import Geometry.SurfaceImmersion.Atlas.LinearPhaseTwoJetBounds
+import Geometry.SurfaceImmersion.Atlas.PhaseFrameMargins
 
 namespace OAI
 

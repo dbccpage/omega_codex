@@ -1,7 +1,7 @@
-import number_theory.catalan.analysis.ManuscriptRealLogScaling
-import number_theory.catalan.first_barrier.BarrierCaseOnePointLogInputs
-import number_theory.catalan.second_barrier.BarrierCaseTwoBracketHeight
-import number_theory.catalan.second_barrier.BarrierCaseTwoPointData
+import NumberTheory.Catalan.Analysis.ManuscriptRealLogScaling
+import NumberTheory.Catalan.FirstBarrier.BarrierCaseOnePointLogInputs
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoBracketHeight
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoPointData
 
 namespace OAI
 

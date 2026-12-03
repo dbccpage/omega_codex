@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.reduction.Soundness
-import computability.vertex_cover.machines.DenseParse
-import computability.vertex_cover.machines.ParseFormula
+import Computability.VertexCover.Reduction.Soundness
+import Computability.VertexCover.Machines.DenseParse
+import Computability.VertexCover.Machines.ParseFormula
 
 namespace OAI
 

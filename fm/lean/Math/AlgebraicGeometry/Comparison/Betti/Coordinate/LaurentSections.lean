@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.holomorphic.CoordinateSplit
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.CoordinateSplit
 
 /-! # Laurent Sections -/
 

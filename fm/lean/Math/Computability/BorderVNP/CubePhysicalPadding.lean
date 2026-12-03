@@ -1,6 +1,6 @@
-import computability.border_vnp.CubePhysicalPaddingBalance
-import computability.border_vnp.CubePhysicalHost
-import computability.border_vnp.CubePhysicalPaddingZeros
+import Computability.BorderVNP.CubePhysicalPaddingBalance
+import Computability.BorderVNP.CubePhysicalHost
+import Computability.BorderVNP.CubePhysicalPaddingZeros
 
 /-! # Embedding a profile's actual crossing cables into the padded packet layout
 

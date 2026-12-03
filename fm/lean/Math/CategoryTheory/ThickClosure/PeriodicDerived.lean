@@ -1,4 +1,4 @@
-import category_theory.thick_closure.PeriodicSplitting
+import CategoryTheory.ThickClosure.PeriodicSplitting
 
 namespace OAI
 

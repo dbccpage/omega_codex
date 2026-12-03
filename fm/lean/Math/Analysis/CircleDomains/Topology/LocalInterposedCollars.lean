@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.InterposedWeightedCollars
+import Analysis.CircleDomains.Modulus.InterposedWeightedCollars
 
 namespace OAI
 

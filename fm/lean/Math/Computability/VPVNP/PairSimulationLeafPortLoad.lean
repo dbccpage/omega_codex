@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationLeafRegisterBank
-import computability.vpvnp.PairSimulationLeafFieldStage
+import Computability.VPVNP.PairSimulationLeafRegisterBank
+import Computability.VPVNP.PairSimulationLeafFieldStage
 
 /-! # Linking the operand staging and scalar loops at each virtual-validator port -/
 

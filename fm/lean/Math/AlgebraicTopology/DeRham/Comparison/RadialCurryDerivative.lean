@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.RadialOne
+import AlgebraicTopology.DeRham.Comparison.RadialOne
 import Mathlib.Analysis.Calculus.FDeriv.CompCLM
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 

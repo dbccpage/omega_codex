@@ -1,6 +1,6 @@
-import computability.border_vnp.CubePhysicalContraction
-import computability.border_vnp.CubePhysicalDeclarationWords
-import computability.border_vnp.CubePhysicalScheduleBudget
+import Computability.BorderVNP.CubePhysicalContraction
+import Computability.BorderVNP.CubePhysicalDeclarationWords
+import Computability.BorderVNP.CubePhysicalScheduleBudget
 
 /-! # Broadcast length declarations on the actual cube contraction paths
 

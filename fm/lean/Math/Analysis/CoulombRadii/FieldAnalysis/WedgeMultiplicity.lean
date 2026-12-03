@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.NormSqSumCosets
+import Analysis.CoulombRadii.FieldAnalysis.NormSqSumCosets
 
 namespace OAI
 

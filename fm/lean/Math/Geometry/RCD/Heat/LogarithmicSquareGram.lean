@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HessianLogarithmicDirections
+import Geometry.RCD.Heat.HessianLogarithmicDirections
 
 namespace OAI
 

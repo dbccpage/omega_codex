@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.VerticalSamplingDifference
+import Analysis.LipschitzHilbert.Fourier.VerticalSamplingDifference
 
 namespace OAI
 

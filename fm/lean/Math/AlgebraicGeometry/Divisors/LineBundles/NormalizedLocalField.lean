@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.normal.BranchPushforward
-import algebraic_geometry.divisors.line_bundles.GenericFieldComposition
+import AlgebraicGeometry.Divisors.LineBundles.Normal.BranchPushforward
+import AlgebraicGeometry.Divisors.LineBundles.GenericFieldComposition
 
 /-! # Normalized Local Field -/
 

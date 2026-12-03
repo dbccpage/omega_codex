@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.MetricCoefficientDivergence
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.MetricCoefficientDivergence
 import Mathlib.Analysis.Calculus.FDeriv.Star
 
 /-! # Antiholomorphic Divergence -/

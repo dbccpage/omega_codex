@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CountingAmplifiedSourceLaw
-import combinatorics.contingency_tables.counting.CountingPublicAccuracy
+import Combinatorics.ContingencyTables.Counting.CountingAmplifiedSourceLaw
+import Combinatorics.ContingencyTables.Counting.CountingPublicAccuracy
 
 namespace OAI
 

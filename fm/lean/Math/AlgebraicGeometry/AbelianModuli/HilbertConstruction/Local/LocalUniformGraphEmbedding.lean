@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.UniformGraphEmbedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.power_embedding.Sections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.UniformGraphEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PowerEmbedding.Sections
 
 /-! # Local Uniform Graph Embedding -/
 

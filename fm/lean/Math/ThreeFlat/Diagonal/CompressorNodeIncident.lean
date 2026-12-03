@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorUniformRows
-import three_flat.diagonal.ShrinkLayout
+import ThreeFlat.Diagonal.CompressorUniformRows
+import ThreeFlat.Diagonal.ShrinkLayout
 
 namespace OAI
 /-! # Compact incident motif records for a chronological shrinking site

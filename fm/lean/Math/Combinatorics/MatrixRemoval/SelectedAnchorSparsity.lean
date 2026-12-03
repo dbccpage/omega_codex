@@ -1,4 +1,4 @@
-import combinatorics.matrix_removal.HostModeIncidence
+import Combinatorics.MatrixRemoval.HostModeIncidence
 
 namespace OAI
 

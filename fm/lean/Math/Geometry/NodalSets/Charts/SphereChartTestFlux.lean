@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereEnergyCompletion
-import geometry.nodal_sets.elliptic.CompactFluxGreen
-import geometry.nodal_sets.elliptic.IntrinsicRealCoordinates
+import Geometry.NodalSets.Charts.SphereEnergyCompletion
+import Geometry.NodalSets.Elliptic.CompactFluxGreen
+import Geometry.NodalSets.Elliptic.IntrinsicRealCoordinates
 
 namespace OAI
 

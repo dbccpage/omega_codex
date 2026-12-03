@@ -1,5 +1,5 @@
-import algebra.finitistic.bar.SplitProjectiveTail
-import algebra.finitistic.iteration.FiniteIntegerIterate
+import Algebra.Finitistic.Bar.SplitProjectiveTail
+import Algebra.Finitistic.Iteration.FiniteIntegerIterate
 
 namespace OAI
 noncomputable section

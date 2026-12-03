@@ -1,5 +1,5 @@
-import computability.vpvnp.RankCursorLoop
-import computability.vpvnp.RoutineSpace
+import Computability.VPVNP.RankCursorLoop
+import Computability.VPVNP.RoutineSpace
 
 /-!
 # Bounded stack space across the descending rank scan

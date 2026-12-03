@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FamilyCharacterEqualityOpen
-import algebraic_geometry.abelian_scheme.isogeny_quotient.CartierCharacterRecoveryOpen
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FamilyCharacterEqualityOpen
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CartierCharacterRecoveryOpen
 
 /-! # Family Cartier Recovery Open -/
 

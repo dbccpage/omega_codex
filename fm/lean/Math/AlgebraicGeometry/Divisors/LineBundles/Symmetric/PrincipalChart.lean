@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.symmetric.LocalizationLift
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.LocalizationLift
 import Mathlib.AlgebraicGeometry.Pullbacks
 
 /-! # Principal Chart -/

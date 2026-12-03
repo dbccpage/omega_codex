@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationLeafScalarTable
+import Computability.VPVNP.PairSimulationLeafScalarTable
 
 /-!
 # Initializing all scalar stacks of the actual auxiliary RAM

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.EuclideanGradient
-import algebraic_geometry.complex_multiplication.hodge_comparison.SobolevDifferential
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.EuclideanGradient
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SobolevDifferential
 
 /-! # Schwartz Gradient -/
 

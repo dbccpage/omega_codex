@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.SmallProjectedLE
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.RefinedReindex
+import AlgebraicGeometry.Crystalline.Cohomology.SmallProjectedLE
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.RefinedReindex
 
 /-! # Projected Cech Complex Pullback -/
 

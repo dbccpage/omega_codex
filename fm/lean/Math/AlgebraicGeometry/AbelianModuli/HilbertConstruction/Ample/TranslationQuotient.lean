@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.TranslationKernelFinite
-import algebraic_geometry.abelian_scheme.isogeny_quotient.finite.EtaleGroup
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.TranslationKernelFinite
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Finite.EtaleGroup
 
 /-! # Translation Quotient -/
 

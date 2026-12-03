@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cascade.WeightedTotalBiasedLaw
+import Probability.Perceptron.Cascade.WeightedTotalBiasedLaw
 
 namespace OAI
 

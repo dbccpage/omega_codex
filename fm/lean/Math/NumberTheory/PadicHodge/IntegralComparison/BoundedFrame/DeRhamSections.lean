@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.relative_frame.ComplexMap
-import number_theory.padic_hodge.integral_comparison.constant_section.ComplexMap
-import number_theory.padic_hodge.integral_comparison.bounded_frame.Symbols
-import number_theory.padic_hodge.integral_comparison.bounded.RelativeSheafComplex
-import number_theory.padic_hodge.integral_comparison.acyclic.Resolution
+import NumberTheory.PadicHodge.IntegralComparison.RelativeFrame.ComplexMap
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.ComplexMap
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.Symbols
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.RelativeSheafComplex
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.Resolution
 
 /-! # De Rham Sections -/
 

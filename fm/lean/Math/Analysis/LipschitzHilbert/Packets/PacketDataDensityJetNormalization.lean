@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.PacketDataMaskedValue
-import analysis.lipschitz_hilbert.packets.PacketDataDensityForest
-import analysis.lipschitz_hilbert.packets.PacketDataJetBudget
+import Analysis.LipschitzHilbert.Packets.PacketDataMaskedValue
+import Analysis.LipschitzHilbert.Packets.PacketDataDensityForest
+import Analysis.LipschitzHilbert.Packets.PacketDataJetBudget
 
 namespace OAI
 

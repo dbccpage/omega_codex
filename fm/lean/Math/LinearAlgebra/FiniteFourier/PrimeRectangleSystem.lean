@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeRectangleWeights
-import linear_algebra.finite_fourier.PrimeRectangleCounts
+import LinearAlgebra.FiniteFourier.PrimeRectangleWeights
+import LinearAlgebra.FiniteFourier.PrimeRectangleCounts
 
 /-! # Weighted rectangles realizing identity routing in the prime Fourier kernel
 

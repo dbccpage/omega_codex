@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed.GroupDescent
-import algebraic_geometry.pel_moduli.integral_model.EtaleRelativeDimension
+import AlgebraicGeometry.PELModuli.IntegralModel.Prescribed.GroupDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.EtaleRelativeDimension
 
 /-! # Scheme Descent Comparison -/
 

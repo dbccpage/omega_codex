@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointData
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PolarizationComparison
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Prescribed
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointData
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PolarizationComparison
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Prescribed
 
 /-! # Quotient Witness Construction -/
 

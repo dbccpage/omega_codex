@@ -1,5 +1,5 @@
-import computability.perfect_completeness.construction.SourceChildKernelLemmas
-import computability.perfect_completeness.construction.SourceQuestionPositionSplit
+import Computability.PerfectCompleteness.Construction.SourceChildKernelLemmas
+import Computability.PerfectCompleteness.Construction.SourceQuestionPositionSplit
 
 namespace OAI
 

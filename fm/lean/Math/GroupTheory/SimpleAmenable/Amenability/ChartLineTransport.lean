@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.amenability.BarrierChartRefinement
-import group_theory.simple_amenable.amenability.LocalBarrierTransport
-import group_theory.simple_amenable.polygon_geometry.ChartBoundaryEndpoints
+import GroupTheory.SimpleAmenable.Amenability.BarrierChartRefinement
+import GroupTheory.SimpleAmenable.Amenability.LocalBarrierTransport
+import GroupTheory.SimpleAmenable.PolygonGeometry.ChartBoundaryEndpoints
 
 namespace OAI
 

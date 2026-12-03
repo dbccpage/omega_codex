@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSelectedRunWithSourceFacts
-import computability.border_vnp.DiagonalCalendarOriginalSourceFacts
-import computability.border_vnp.DiagonalCalendarOriginalRunConstructor
+import Computability.BorderVNP.DiagonalSelectedRunWithSourceFacts
+import Computability.BorderVNP.DiagonalCalendarOriginalSourceFacts
+import Computability.BorderVNP.DiagonalCalendarOriginalRunConstructor
 
 /-! # Original report runs on a family of supported calendar teams -/
 

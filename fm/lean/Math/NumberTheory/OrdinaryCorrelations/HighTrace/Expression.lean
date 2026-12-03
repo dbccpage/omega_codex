@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.GapPathCode
+import NumberTheory.OrdinaryCorrelations.HighTrace.GapPathCode
 
 namespace OAI
 

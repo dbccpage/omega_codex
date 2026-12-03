@@ -1,8 +1,8 @@
 import Mathlib
-import computability.quantum_factoring.SplitCandidate
-import computability.quantum_factoring.PrimePowerLevels
-import computability.quantum_factoring.PrimeComponentCircuit
-import computability.quantum_factoring.TwoAdicCircuit
+import Computability.QuantumFactoring.SplitCandidate
+import Computability.QuantumFactoring.PrimePowerLevels
+import Computability.QuantumFactoring.PrimeComponentCircuit
+import Computability.QuantumFactoring.TwoAdicCircuit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.SmoothSuffix
+import NumberTheory.TotientAsymptotic.SmoothSuffix
 
 namespace OAI
 

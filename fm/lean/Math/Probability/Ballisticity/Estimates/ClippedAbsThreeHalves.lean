@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.PrefixVariation
-import probability.ballisticity.crossings.GaussianBadCutoff
+import Probability.Ballisticity.Estimates.PrefixVariation
+import Probability.Ballisticity.Crossings.GaussianBadCutoff
 
 namespace OAI
 

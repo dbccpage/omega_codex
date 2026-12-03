@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.gauss_sum.GaussianFiberMass
+import NumberTheory.DirichletL.GaussSum.GaussianFiberMass
 
 namespace OAI
 

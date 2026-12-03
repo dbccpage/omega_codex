@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TreeComparison
+import NumberTheory.Ostmann.Characters.TreeComparison
 
 namespace OAI
 

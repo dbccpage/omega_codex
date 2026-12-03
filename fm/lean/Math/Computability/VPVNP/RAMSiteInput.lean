@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMBitLocality
-import computability.vpvnp.UniversalMachine
+import Computability.VPVNP.RAMBitLocality
+import Computability.VPVNP.UniversalMachine
 
 /-!
 # Input string of a live or primed site

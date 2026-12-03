@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.PositiveDistanceGoodSet
+import MeasureTheory.Falconer.Estimates.PositiveDistanceGoodSet
 import Mathlib.MeasureTheory.Measure.Prod
 
 namespace OAI

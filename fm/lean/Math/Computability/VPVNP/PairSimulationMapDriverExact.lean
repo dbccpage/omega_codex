@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationMapRowLoop
+import Computability.VPVNP.PairSimulationMapRowLoop
 
 /-!
 # Exact ticks of the successful row driver

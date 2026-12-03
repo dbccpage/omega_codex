@@ -1,8 +1,8 @@
 import Mathlib
-import measure_theory.falconer_completion.estimates.OriginalDistanceMonotoneLimit
-import measure_theory.falconer_completion.estimates.OriginalMassRestoration
-import measure_theory.falconer_completion.measures.CompletionPolynomialSubpower
-import measure_theory.falconer_completion.shells.ApproximatingDistanceShellDecay
+import MeasureTheory.FalconerCompletion.Estimates.OriginalDistanceMonotoneLimit
+import MeasureTheory.FalconerCompletion.Estimates.OriginalMassRestoration
+import MeasureTheory.FalconerCompletion.Measures.CompletionPolynomialSubpower
+import MeasureTheory.FalconerCompletion.Shells.ApproximatingDistanceShellDecay
 
 namespace OAI
 

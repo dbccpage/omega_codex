@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.NonreducedTrace
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.BaseChange
+import AlgebraicGeometry.AbelianScheme.TateComparison.NonreducedTrace
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.BaseChange
 
 /-! # Branch Base Change -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionDataLastWrite
-import computability.border_vnp.PackedDirectoryProgram
+import Computability.BorderVNP.TransmissionDataLastWrite
+import Computability.BorderVNP.PackedDirectoryProgram
 
 /-! # Correspondence of the two native seven-column encodings -/
 

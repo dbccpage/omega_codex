@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.weight.RaisingExponential
-import number_theory.arithmetic_groups.lattices.OperatorWeightMatrix
-import number_theory.arithmetic_groups.lattices.ContinuousEndMatrixEquiv
+import NumberTheory.ArithmeticGroups.Lattices.Weight.RaisingExponential
+import NumberTheory.ArithmeticGroups.Lattices.OperatorWeightMatrix
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousEndMatrixEquiv
 
 /-! # Transitive Matrix Support -/
 

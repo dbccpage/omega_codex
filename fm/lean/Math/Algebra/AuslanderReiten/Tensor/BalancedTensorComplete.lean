@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.tensor.BalancedTensorCokernel
-import algebra.auslander_reiten.complete.CompleteShiftDual
+import Algebra.AuslanderReiten.Tensor.BalancedTensorCokernel
+import Algebra.AuslanderReiten.Complete.CompleteShiftDual
 
 namespace OAI
 

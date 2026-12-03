@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CoordinateErrorBudget
-import number_theory.totient_asymptotic.BootstrapCutoffs
+import NumberTheory.TotientAsymptotic.CoordinateErrorBudget
+import NumberTheory.TotientAsymptotic.BootstrapCutoffs
 
 namespace OAI
 

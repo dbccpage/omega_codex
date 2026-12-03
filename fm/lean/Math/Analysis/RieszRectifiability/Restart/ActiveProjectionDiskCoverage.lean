@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveProjectionLocalGraph
-import analysis.riesz_rectifiability.surfaces.PerturbedBallCoverage
+import Analysis.RieszRectifiability.Restart.ActiveProjectionLocalGraph
+import Analysis.RieszRectifiability.Surfaces.PerturbedBallCoverage
 
 namespace OAI
 

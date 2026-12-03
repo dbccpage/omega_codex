@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.PurePullback
+import Analysis.DifferentialForms.Manifold.PurePullback
 
 /-! # Tangent Maps -/
 

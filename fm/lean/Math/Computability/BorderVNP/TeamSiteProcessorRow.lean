@@ -1,10 +1,10 @@
-import computability.border_vnp.TeamSiteProcessorPrelude
-import computability.border_vnp.TeamSiteProcessorBudget
-import computability.border_vnp.TeamSiteProcessorSortReplay
-import computability.border_vnp.TeamSiteConsistencyExits
-import computability.border_vnp.TeamSiteInverse
-import computability.border_vnp.TeamSiteEndpointLive
-import computability.border_vnp.TeamSiteEndpointHalt
+import Computability.BorderVNP.TeamSiteProcessorPrelude
+import Computability.BorderVNP.TeamSiteProcessorBudget
+import Computability.BorderVNP.TeamSiteProcessorSortReplay
+import Computability.BorderVNP.TeamSiteConsistencyExits
+import Computability.BorderVNP.TeamSiteInverse
+import Computability.BorderVNP.TeamSiteEndpointLive
+import Computability.BorderVNP.TeamSiteEndpointHalt
 
 /-! # Exact physical replay of a processor row
 

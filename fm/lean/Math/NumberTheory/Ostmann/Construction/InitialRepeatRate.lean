@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.RepeatFactorBounds
+import NumberTheory.Ostmann.Construction.RepeatFactorBounds
 
 namespace OAI
 

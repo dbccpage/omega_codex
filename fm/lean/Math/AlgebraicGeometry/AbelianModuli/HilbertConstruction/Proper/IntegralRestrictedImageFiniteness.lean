@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.IntegralAffineImageFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.LineBundleImage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.IntegralAffineImageFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.LineBundleImage
 
 /-! # Integral Restricted Image Finiteness -/
 

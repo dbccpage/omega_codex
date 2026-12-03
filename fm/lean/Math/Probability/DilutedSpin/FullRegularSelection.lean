@@ -1,4 +1,4 @@
-import probability.diluted_spin.RegularCovarianceConvergence
+import Probability.DilutedSpin.RegularCovarianceConvergence
 
 namespace OAI
 

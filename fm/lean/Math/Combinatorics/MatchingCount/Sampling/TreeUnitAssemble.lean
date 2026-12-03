@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.sampling.TreeUnitBranch
+import Combinatorics.MatchingCount.Sampling.TreeUnitBranch
 
 namespace OAI
 

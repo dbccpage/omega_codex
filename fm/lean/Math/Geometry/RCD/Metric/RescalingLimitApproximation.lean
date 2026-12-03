@@ -1,5 +1,5 @@
-import geometry.rcd.metric.RescalingLimitProper
-import geometry.rcd.coordinates.RegularTangents
+import Geometry.RCD.Metric.RescalingLimitProper
+import Geometry.RCD.Coordinates.RegularTangents
 
 namespace OAI
 

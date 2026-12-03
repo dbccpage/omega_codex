@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTBandEuler
+import NumberTheory.TwoPoint.ShortIntervals.MRTBandEuler
 
 namespace OAI
 

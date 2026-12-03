@@ -1,13 +1,13 @@
-import measure_theory.falconer.radial.NonendpointSourceMiddle
-import measure_theory.falconer.radial.SourceClassOuterRadial
-import measure_theory.falconer.recursion.SourceClassIntervals
-import measure_theory.falconer.estimates.RelativePairCore
-import measure_theory.falconer.angular.ReverseCapsAllRadii
-import measure_theory.falconer.geometry.UniformMiddleGeometry
-import measure_theory.falconer.recursion.ThreeIntervalDyadicGain
-import measure_theory.falconer.recursion.ThreeIntervalCost
-import measure_theory.falconer.recursion.ThreeIntervalShift
-import measure_theory.falconer.geometry.OneScaleGeometry
+import MeasureTheory.Falconer.Radial.NonendpointSourceMiddle
+import MeasureTheory.Falconer.Radial.SourceClassOuterRadial
+import MeasureTheory.Falconer.Recursion.SourceClassIntervals
+import MeasureTheory.Falconer.Estimates.RelativePairCore
+import MeasureTheory.Falconer.Angular.ReverseCapsAllRadii
+import MeasureTheory.Falconer.Geometry.UniformMiddleGeometry
+import MeasureTheory.Falconer.Recursion.ThreeIntervalDyadicGain
+import MeasureTheory.Falconer.Recursion.ThreeIntervalCost
+import MeasureTheory.Falconer.Recursion.ThreeIntervalShift
+import MeasureTheory.Falconer.Geometry.OneScaleGeometry
 
 namespace OAI
 

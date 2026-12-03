@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.PrimeBandSelection
+import NumberTheory.Ostmann.Supply.PrimeBandSelection
 
 namespace OAI
 

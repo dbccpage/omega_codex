@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.Bump
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Bump
 
 namespace OAI
 

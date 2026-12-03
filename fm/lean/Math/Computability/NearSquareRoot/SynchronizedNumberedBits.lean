@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionGridSplitRank
-import computability.near_square_root.SynchronizedBlockCardinality
-import computability.near_square_root.SynchronizedPhysicalFiber
+import Computability.NearSquareRoot.PrecisionGridSplitRank
+import Computability.NearSquareRoot.SynchronizedBlockCardinality
+import Computability.NearSquareRoot.SynchronizedPhysicalFiber
 
 /-! # The fixed Walsh bit and the rank of its spectators
 

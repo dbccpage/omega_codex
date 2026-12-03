@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.NormalizationStalkMap
-import algebraic_geometry.intersection_theory.projection_formula.stalk.ResidueDegree
+import AlgebraicGeometry.Divisors.LineBundles.NormalizationStalkMap
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.ResidueDegree
 
 /-! # Normalization Fiber -/
 

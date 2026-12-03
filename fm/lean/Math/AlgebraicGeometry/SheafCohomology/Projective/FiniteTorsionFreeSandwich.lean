@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.FiniteModuleSandwich
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiniteModuleSandwich
 import Mathlib.Algebra.Module.Torsion.Free
 
 /-! # Finite Torsion Free Sandwich -/

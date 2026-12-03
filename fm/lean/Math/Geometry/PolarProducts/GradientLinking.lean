@@ -1,4 +1,4 @@
-import geometry.polar_products.FiniteDescent
+import Geometry.PolarProducts.FiniteDescent
 
 namespace OAI
 

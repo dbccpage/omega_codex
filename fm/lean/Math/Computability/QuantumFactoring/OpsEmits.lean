@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.EmissionBoundedRecursion
-import computability.quantum_factoring.EmissionLengthBounds
-import computability.quantum_factoring.CircuitRecursionEmission
+import Computability.QuantumFactoring.EmissionBoundedRecursion
+import Computability.QuantumFactoring.EmissionLengthBounds
+import Computability.QuantumFactoring.CircuitRecursionEmission
 
 namespace OAI
 

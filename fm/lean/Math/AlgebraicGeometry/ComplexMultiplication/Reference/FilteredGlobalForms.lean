@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.reference.FilteredSmoothMap
-import algebraic_geometry.complex_multiplication.ReferenceCanonicalClosedForms
-import algebraic_geometry.comparison.betti.GlobalFilteredSections
+import AlgebraicGeometry.ComplexMultiplication.Reference.FilteredSmoothMap
+import AlgebraicGeometry.ComplexMultiplication.ReferenceCanonicalClosedForms
+import AlgebraicGeometry.Comparison.Betti.GlobalFilteredSections
 
 /-! # Filtered Global Forms -/
 

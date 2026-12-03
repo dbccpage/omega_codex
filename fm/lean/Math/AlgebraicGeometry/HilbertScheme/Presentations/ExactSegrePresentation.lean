@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.segre.PresentationTargetRatio
-import algebraic_geometry.hilbert_scheme.presentations.segre.OpenRatioPullback
+import AlgebraicGeometry.HilbertScheme.Presentations.Segre.PresentationTargetRatio
+import AlgebraicGeometry.HilbertScheme.Presentations.Segre.OpenRatioPullback
 
 /-! # Exact Segre Presentation -/
 

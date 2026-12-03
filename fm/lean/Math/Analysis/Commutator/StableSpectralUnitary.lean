@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.CyclicSpectralUnitary
-import analysis.commutator.InfiniteUnitary
-import analysis.commutator.L2InfiniteSumCoordinates
+import Analysis.Commutator.CyclicSpectralUnitary
+import Analysis.Commutator.InfiniteUnitary
+import Analysis.Commutator.L2InfiniteSumCoordinates
 
 namespace OAI
 

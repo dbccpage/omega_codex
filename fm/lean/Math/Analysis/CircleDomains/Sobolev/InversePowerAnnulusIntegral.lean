@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.ExteriorAnnulusEnergy
+import Analysis.CircleDomains.Sobolev.ExteriorAnnulusEnergy
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 namespace OAI

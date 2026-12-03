@@ -1,4 +1,4 @@
-import geometry.unit_distances.Scores
+import Geometry.UnitDistances.Scores
 
 namespace OAI
 

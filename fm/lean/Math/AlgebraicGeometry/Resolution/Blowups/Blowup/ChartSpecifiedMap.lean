@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.etale.BlowupChart
-import algebraic_geometry.resolution.blowups.ControlledTransformMap
-import algebraic_geometry.resolution.blowups.blowup.ChartOpenBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Etale.BlowupChart
+import AlgebraicGeometry.Resolution.Blowups.ControlledTransformMap
+import AlgebraicGeometry.Resolution.Blowups.Blowup.ChartOpenBaseChange
 
 /-! # Chart Specified Map -/
 

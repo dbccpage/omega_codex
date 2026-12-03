@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightScale
-import number_theory.ostmann.construction.SourceAssignmentSupportCenters
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightScale
+import NumberTheory.Ostmann.Construction.SourceAssignmentSupportCenters
 
 namespace OAI
 

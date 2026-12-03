@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.SiteSourcePrimitiveBudget
-import combinatorics.progressions.sampling.AllocatedFixedSamplingCover
+import Combinatorics.Progressions.Dynamics.SiteSourcePrimitiveBudget
+import Combinatorics.Progressions.Sampling.AllocatedFixedSamplingCover
 
 namespace OAI
 

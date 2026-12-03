@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedPhysicalIncrement
-import probability.invariant_ising.magnetic.RestrictedProjectorPartition
+import Probability.InvariantIsing.Magnetic.RestrictedPhysicalIncrement
+import Probability.InvariantIsing.Magnetic.RestrictedProjectorPartition
 
 namespace OAI
 

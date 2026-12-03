@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.canonical.CoefficientPerfection
-import algebraic_geometry.isogenies.neighbor_counting.CartierNondegeneracy
+import AlgebraicGeometry.Isogenies.NeighborCounting.Canonical.CoefficientPerfection
+import AlgebraicGeometry.Isogenies.NeighborCounting.CartierNondegeneracy
 
 /-! # Nondegeneracy -/
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarCash
-import hierarchy.ProbeCalendarBoundary
+import Hierarchy.ProtocolRAMCalendarCash
+import Hierarchy.ProbeCalendarBoundary
 
 namespace OAI
 /-! # Price of spilled whole-bit stock at an executed calendar feed -/

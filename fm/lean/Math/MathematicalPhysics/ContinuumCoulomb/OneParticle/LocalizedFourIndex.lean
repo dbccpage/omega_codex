@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedTransition
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedTransition
 
 namespace OAI
 

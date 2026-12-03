@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalProgramLaw
-import combinatorics.edit_approximation.refinement.PhysicalConditionalNode
+import Combinatorics.EditApproximation.Refinement.PhysicalProgramLaw
+import Combinatorics.EditApproximation.Refinement.PhysicalConditionalNode
 
 namespace OAI
 

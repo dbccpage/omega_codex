@@ -1,5 +1,5 @@
-import combinatorics.progressions.nilpotent.LocalMajorDenseSliceNiltest
-import combinatorics.progressions.nilpotent.NiltestVerticalBounds
+import Combinatorics.Progressions.Nilpotent.LocalMajorDenseSliceNiltest
+import Combinatorics.Progressions.Nilpotent.NiltestVerticalBounds
 
 namespace OAI
 

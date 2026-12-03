@@ -1,7 +1,7 @@
-import hierarchy.DescentResetWalshCutoff
-import hierarchy.DescentBaseDepthRAM
-import hierarchy.DescentBaseDepthBill
-import hierarchy.DescentMeasuredBaseGeometry
+import Hierarchy.DescentResetWalshCutoff
+import Hierarchy.DescentBaseDepthRAM
+import Hierarchy.DescentBaseDepthBill
+import Hierarchy.DescentMeasuredBaseGeometry
 
 namespace OAI
 /-! # Feed the true zero Walsh mode to the native depth program using one weight word per site -/

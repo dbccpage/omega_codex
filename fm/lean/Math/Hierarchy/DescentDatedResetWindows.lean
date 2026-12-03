@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedResetRate
-import hierarchy.DescentResetRootAllocator
+import Hierarchy.DescentDatedResetRate
+import Hierarchy.DescentResetRootAllocator
 
 namespace OAI
 /-! # Actual selected matrix, packed slice and every private root window of a reset -/

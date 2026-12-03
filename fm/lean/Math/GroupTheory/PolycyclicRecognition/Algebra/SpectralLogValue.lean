@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.SpectralUnitGroup
+import GroupTheory.PolycyclicRecognition.Algebra.SpectralUnitGroup
 
 namespace OAI
 

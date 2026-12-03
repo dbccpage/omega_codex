@@ -1,4 +1,4 @@
-import computability.near_square_root.PrecisionGridStreamTask
+import Computability.NearSquareRoot.PrecisionGridStreamTask
 
 /-! # From raw local coefficient tables to the phase-extension input
 

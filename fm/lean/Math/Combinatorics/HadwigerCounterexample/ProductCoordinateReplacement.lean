@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.PairedRankBounds
+import Combinatorics.HadwigerCounterexample.PairedRankBounds
 
 namespace OAI
 

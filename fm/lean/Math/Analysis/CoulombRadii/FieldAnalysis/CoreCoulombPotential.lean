@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.UnitNucleus
+import Analysis.CoulombRadii.FieldAnalysis.UnitNucleus
 
 namespace OAI
 

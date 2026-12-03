@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ProfileExcess
-import measure_theory.falconer.recursion.Entry
+import MeasureTheory.Falconer.Recursion.ProfileExcess
+import MeasureTheory.Falconer.Recursion.Entry
 
 namespace OAI
 

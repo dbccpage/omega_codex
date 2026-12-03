@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.algebraic.Forms
+import AlgebraicGeometry.Comparison.Betti.Algebraic.Forms
 
 /-! # One Form Realization -/
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshNodeHeader
+import Computability.NearSquareRoot.PhysicalWalshNodeHeader
 
 /-! # Computing a child descriptor with literal arity, batch and axis inputs
 

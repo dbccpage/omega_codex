@@ -1,4 +1,4 @@
-import computability.bin_packing.inventory.PackingConstantPool
+import Computability.BinPacking.Inventory.PackingConstantPool
 
 namespace OAI
 

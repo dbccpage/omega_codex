@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.blowup.Charts
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Charts
 import Mathlib.Algebra.Regular.Basic
 
 /-! # Exceptional Ideal -/

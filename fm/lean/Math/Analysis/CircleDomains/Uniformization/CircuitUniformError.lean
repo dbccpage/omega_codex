@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.RetainedJordanConvergence
-import analysis.circle_domains.topology.PhysicalCollarCoordinates
+import Analysis.CircleDomains.Topology.RetainedJordanConvergence
+import Analysis.CircleDomains.Topology.PhysicalCollarCoordinates
 
 namespace OAI
 

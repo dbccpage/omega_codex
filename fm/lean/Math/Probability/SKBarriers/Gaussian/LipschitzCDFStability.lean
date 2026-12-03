@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFTiltedStability
-import probability.sk_barriers.gaussian.LipschitzChainRepresentation
+import Probability.SKBarriers.Parisi.CDFTiltedStability
+import Probability.SKBarriers.Gaussian.LipschitzChainRepresentation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import category_theory.thick_closure.PeriodicDerived
+import CategoryTheory.ThickClosure.PeriodicDerived
 
 namespace OAI
 

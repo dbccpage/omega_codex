@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.ConstructedPrimitiveSupport
+import Geometry.SurfaceImmersion.Primitive.ConstructedPrimitiveSupport
 
 namespace OAI
 

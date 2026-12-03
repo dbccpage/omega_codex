@@ -1,4 +1,4 @@
-import hierarchy.GridPinPublisher
+import Hierarchy.GridPinPublisher
 
 namespace OAI
 /-! # Composing the two final native writes with the original immutable reads -/

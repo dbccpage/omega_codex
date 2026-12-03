@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.SieveModel
+import NumberTheory.TwoPoint.Bounds.SieveModel
 import Mathlib.Data.Nat.Choose.Bounds
 
 namespace OAI

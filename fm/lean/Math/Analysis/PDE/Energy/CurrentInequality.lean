@@ -1,5 +1,5 @@
-import linear_algebra.moore.Schur
-import analysis.pde.energy.Comparison
+import LinearAlgebra.Moore.Schur
+import Analysis.PDE.Energy.Comparison
 
 /-! The source's pointwise current/determinant inequality for actual Hessians. -/
 

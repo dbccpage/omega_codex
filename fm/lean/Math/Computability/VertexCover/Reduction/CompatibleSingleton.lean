@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.pcp.ZigzagSpectral
-import computability.vertex_cover.pcp.NameCompaction
-import computability.vertex_cover.repetition.CompletedSampling
+import Computability.VertexCover.PCP.ZigzagSpectral
+import Computability.VertexCover.PCP.NameCompaction
+import Computability.VertexCover.Repetition.CompletedSampling
 
 namespace OAI
 

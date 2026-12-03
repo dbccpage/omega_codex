@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.FiniteVariation
+import Analysis.LipschitzHilbert.Estimates.FiniteVariation
 import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
 
 namespace OAI

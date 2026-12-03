@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.End
-import algebraic_geometry.formal_geometry.completion.Endomorphisms
+import AlgebraicGeometry.AbelianScheme.TateComparison.End
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphisms
 
 /-! # Tate Endomorphism Transport -/
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataCoefficient
-import analysis.lipschitz_hilbert.geometry.PacketDataReferenceSelection
+import Analysis.LipschitzHilbert.Packets.PacketDataCoefficient
+import Analysis.LipschitzHilbert.Geometry.PacketDataReferenceSelection
 
 namespace OAI
 

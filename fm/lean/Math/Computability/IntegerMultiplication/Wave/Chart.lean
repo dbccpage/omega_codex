@@ -1,6 +1,6 @@
-import computability.integer_multiplication.wave.Terminal
-import computability.integer_multiplication.well.Stretch
-import computability.integer_multiplication.cap.Straw
+import Computability.IntegerMultiplication.Wave.Terminal
+import Computability.IntegerMultiplication.Well.Stretch
+import Computability.IntegerMultiplication.Cap.Straw
 
 namespace OAI
 namespace Computability

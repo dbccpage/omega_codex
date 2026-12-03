@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.hamiltonian.CartesianMomentSlices
+import Geometry.BallPacking.Hamiltonian.CartesianMomentSlices
 
 namespace OAI
 

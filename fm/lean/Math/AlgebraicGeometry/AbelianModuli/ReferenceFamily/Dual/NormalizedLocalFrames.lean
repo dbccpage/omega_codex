@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.Product
-import algebraic_geometry.abelian_moduli.reference_family.SplitFrameReduction
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.Frames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.Product
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SplitFrameReduction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.Frames
 
 /-! # Normalized Local Frames -/
 

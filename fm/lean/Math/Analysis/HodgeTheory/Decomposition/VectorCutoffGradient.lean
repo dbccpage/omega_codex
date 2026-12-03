@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.VectorCutoffDifferential
-import analysis.hodge_theory.decomposition.VectorGradient
+import Analysis.HodgeTheory.Decomposition.VectorCutoffDifferential
+import Analysis.HodgeTheory.Decomposition.VectorGradient
 
 /-! # Vector Cutoff Gradient -/
 

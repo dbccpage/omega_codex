@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.CountableLipschitzCompactness
-import geometry.rcd.metric.PointedFunctionTransfer
+import Geometry.RCD.Sobolev.CountableLipschitzCompactness
+import Geometry.RCD.Metric.PointedFunctionTransfer
 
 namespace OAI
 

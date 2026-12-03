@@ -1,5 +1,5 @@
-import geometry.harmonic_growth.GlobalControl
-import geometry.harmonic_growth.SpectralSelection
+import Geometry.HarmonicGrowth.GlobalControl
+import Geometry.HarmonicGrowth.SpectralSelection
 
 namespace OAI
 

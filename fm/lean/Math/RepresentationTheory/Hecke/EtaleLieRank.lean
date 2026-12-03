@@ -1,5 +1,5 @@
-import representation_theory.hecke.LieRankZero
-import algebraic_geometry.abelian_scheme.isogeny_quotient.InfinitesimalLifting
+import RepresentationTheory.Hecke.LieRankZero
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.InfinitesimalLifting
 
 /-! # Etale Lie Rank -/
 

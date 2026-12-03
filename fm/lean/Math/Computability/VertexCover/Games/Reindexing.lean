@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.games.Stochastic
-import computability.vertex_cover.games.Conditioning
+import Computability.VertexCover.Games.Stochastic
+import Computability.VertexCover.Games.Conditioning
 
 namespace OAI
 

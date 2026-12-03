@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.WeakRestriction
-import analysis.riesz_rectifiability.kernel.BoundedRegionTests
+import Analysis.RieszRectifiability.Limits.WeakRestriction
+import Analysis.RieszRectifiability.Kernel.BoundedRegionTests
 
 namespace OAI
 

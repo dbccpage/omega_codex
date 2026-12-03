@@ -1,5 +1,5 @@
-import computability.vpvnp.CertificateReduction
-import computability.vpvnp.MacaulayRelations
+import Computability.VPVNP.CertificateReduction
+import Computability.VPVNP.MacaulayRelations
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-!

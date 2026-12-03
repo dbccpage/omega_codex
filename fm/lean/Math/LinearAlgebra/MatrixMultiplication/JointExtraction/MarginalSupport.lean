@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.joint_extraction.AmbientDegree
+import LinearAlgebra.MatrixMultiplication.JointExtraction.AmbientDegree
 
 namespace OAI
 

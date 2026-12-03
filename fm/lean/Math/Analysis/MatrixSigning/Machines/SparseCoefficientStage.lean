@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.CleanRationalCompare
-import analysis.matrix_signing.arithmetic.SparseScalarNodes
+import Analysis.MatrixSigning.Arithmetic.CleanRationalCompare
+import Analysis.MatrixSigning.Arithmetic.SparseScalarNodes
 
 namespace OAI
 

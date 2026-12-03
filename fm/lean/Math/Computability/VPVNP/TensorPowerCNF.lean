@@ -1,5 +1,5 @@
-import computability.vpvnp.MatchClauses
-import computability.vpvnp.HardnessWeights
+import Computability.VPVNP.MatchClauses
+import Computability.VPVNP.HardnessWeights
 
 /-! # Weighted literal encoding of a tensor power
 

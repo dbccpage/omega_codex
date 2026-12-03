@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.GraphMomentBounds
-import analysis.kadison_kastler.FiniteMomentSelection
+import Analysis.KadisonKastler.GraphMomentBounds
+import Analysis.KadisonKastler.FiniteMomentSelection
 
 namespace OAI
 

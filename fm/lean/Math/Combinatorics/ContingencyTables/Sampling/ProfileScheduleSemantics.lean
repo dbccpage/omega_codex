@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.ProfileSamplingProgram
-import combinatorics.contingency_tables.sampling.ProfileRetrySemantics
-import combinatorics.contingency_tables.sampling.FirstPaperFiniteSampler
+import Combinatorics.ContingencyTables.Sampling.ProfileSamplingProgram
+import Combinatorics.ContingencyTables.Sampling.ProfileRetrySemantics
+import Combinatorics.ContingencyTables.Sampling.FirstPaperFiniteSampler
 
 namespace OAI
 

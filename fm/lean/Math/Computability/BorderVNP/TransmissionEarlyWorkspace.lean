@@ -1,6 +1,6 @@
-import computability.border_vnp.TransmissionStartupRate
-import computability.border_vnp.TransmissionJointGeometry
-import computability.border_vnp.GeometryAdviceAllocation
+import Computability.BorderVNP.TransmissionStartupRate
+import Computability.BorderVNP.TransmissionJointGeometry
+import Computability.BorderVNP.GeometryAdviceAllocation
 
 /-! # The actual demand directory before the geometry output and cell-placement tables -/
 

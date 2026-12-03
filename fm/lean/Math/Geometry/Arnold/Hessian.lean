@@ -1,4 +1,4 @@
-import geometry.arnold.Sphere
+import Geometry.Arnold.Sphere
 
 namespace OAI
 

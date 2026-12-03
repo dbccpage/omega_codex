@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstCommonColumns
-import number_theory.dirichlet_l.descent.DensityAssembly
+import NumberTheory.DirichletL.Descent.FirstCommonColumns
+import NumberTheory.DirichletL.Descent.DensityAssembly
 
 namespace OAI
 

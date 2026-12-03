@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Constructions.Pi
-import number_theory.catalan.analysis.RealFactoredIntegral
+import NumberTheory.Catalan.Analysis.RealFactoredIntegral
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbePublicPrices
-import hierarchy.ProbePurchasedOccurrence
+import Hierarchy.ProbePublicPrices
+import Hierarchy.ProbePurchasedOccurrence
 
 namespace OAI
 /-! # Every actual native purchased tile met the analytic signed-price threshold -/

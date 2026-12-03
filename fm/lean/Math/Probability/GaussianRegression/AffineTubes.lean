@@ -1,5 +1,5 @@
-import probability.gaussian_regression.Nets
-import probability.gaussian_regression.InverseMoments
+import Probability.GaussianRegression.Nets
+import Probability.GaussianRegression.InverseMoments
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.TripleBarMaps
-import group_theory.simple_amenable.simplicial.StageTripleHomology
+import GroupTheory.SimpleAmenable.Simplicial.TripleBarMaps
+import GroupTheory.SimpleAmenable.Simplicial.StageTripleHomology
 
 namespace OAI
 

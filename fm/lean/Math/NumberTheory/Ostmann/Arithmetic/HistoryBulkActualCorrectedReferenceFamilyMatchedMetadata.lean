@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualCorrectedReferenceFamilyMatchedReference
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceSourceBoundsBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualCorrectedReferenceFamilyMatchedReference
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceSourceBoundsBasic
 
 namespace OAI
 

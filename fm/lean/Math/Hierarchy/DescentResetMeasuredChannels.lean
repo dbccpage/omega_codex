@@ -1,5 +1,5 @@
-import hierarchy.DescentResetFieldSources
-import hierarchy.DescentResetFieldReturn
+import Hierarchy.DescentResetFieldSources
+import Hierarchy.DescentResetFieldReturn
 
 namespace OAI
 /-! # One measured reset for all original channels and coordinate planes -/

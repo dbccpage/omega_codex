@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.koszul.SuccessiveHomotopy
-import algebraic_geometry.crystalline.cohomology.multivariable.Constants
-import algebraic_geometry.crystalline.cohomology.TensorDegree
-import algebraic_geometry.crystalline.cohomology.SingleRetraction
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.SuccessiveHomotopy
+import AlgebraicGeometry.Crystalline.Cohomology.Multivariable.Constants
+import AlgebraicGeometry.Crystalline.Cohomology.TensorDegree
+import AlgebraicGeometry.Crystalline.Cohomology.SingleRetraction
 import Mathlib.Algebra.Homology.QuasiIso
 
 /-! # Koszul Homotopy -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.SchemePointPicardPairing
+import AlgebraicGeometry.FormalGeometry.Completion.SchemePointPicardPairing
 
 /-! # Family -/
 

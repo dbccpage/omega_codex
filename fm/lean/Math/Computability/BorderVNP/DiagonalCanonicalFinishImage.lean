@@ -1,4 +1,4 @@
-import computability.border_vnp.CubePhysicalFinishReceipt
+import Computability.BorderVNP.CubePhysicalFinishReceipt
 
 /-! # Concrete signed finish receipts for canonical common fields -/
 

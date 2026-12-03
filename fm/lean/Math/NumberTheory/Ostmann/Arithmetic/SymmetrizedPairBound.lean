@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkSymmetrization
-import number_theory.ostmann.tree.BadArrangementFraction
+import NumberTheory.Ostmann.Arithmetic.BulkSymmetrization
+import NumberTheory.Ostmann.Tree.BadArrangementFraction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PhysicalCubeWindowReindex
+import Combinatorics.Progressions.Estimates.PhysicalCubeWindowReindex
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalFrozenRawLabelEnvelope
-import computability.border_vnp.DiagonalSignedSewnCellLoads
-import computability.border_vnp.DiagonalSignedOriginalBankCapacity
-import computability.border_vnp.PackedCellCapacity
+import Computability.BorderVNP.DiagonalFrozenRawLabelEnvelope
+import Computability.BorderVNP.DiagonalSignedSewnCellLoads
+import Computability.BorderVNP.DiagonalSignedOriginalBankCapacity
+import Computability.BorderVNP.PackedCellCapacity
 
 /-! # The real sewn port bank and all original opaque rows fit the selected cell stride -/
 

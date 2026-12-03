@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.ExteriorJetNormalControl
-import geometry.surface_immersion.primitive.BoundaryJetCrossings
+import Geometry.SurfaceImmersion.Geometry.ExteriorJetNormalControl
+import Geometry.SurfaceImmersion.Primitive.BoundaryJetCrossings
 
 namespace OAI
 

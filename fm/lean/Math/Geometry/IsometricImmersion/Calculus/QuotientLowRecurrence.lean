@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.metrics.MetricLocality
-import geometry.isometric_immersion.calculus.QuotientCalculus
-import geometry.isometric_immersion.calculus.HessianCommutator
+import Geometry.IsometricImmersion.Metrics.MetricLocality
+import Geometry.IsometricImmersion.Calculus.QuotientCalculus
+import Geometry.IsometricImmersion.Calculus.HessianCommutator
 import Mathlib.Tactic.Linarith
 
 namespace OAI

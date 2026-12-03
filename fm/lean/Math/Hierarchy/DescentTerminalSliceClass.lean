@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalSliceRuns
-import hierarchy.DescentPrimitivePaletteLabels
-import hierarchy.DescentSliceFields
-import hierarchy.DescentFreshRoleHeaderData
+import Hierarchy.DescentTerminalSliceRuns
+import Hierarchy.DescentPrimitivePaletteLabels
+import Hierarchy.DescentSliceFields
+import Hierarchy.DescentFreshRoleHeaderData
 
 namespace OAI
 /-! # Select the recorded operand partition by its physical primitive token -/

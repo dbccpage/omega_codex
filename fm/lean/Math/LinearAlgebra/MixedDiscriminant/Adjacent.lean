@@ -1,4 +1,4 @@
-import linear_algebra.moore.rank.mixed.Definition
+import LinearAlgebra.Moore.Rank.Mixed.Definition
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.LinearAlgebra.Multilinear.Curry
 

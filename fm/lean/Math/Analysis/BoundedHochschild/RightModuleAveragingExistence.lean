@@ -1,7 +1,7 @@
-import analysis.bounded_hochschild.ProjectionDefectRigidity
-import analysis.bounded_hochschild.ProjectionModuleMaps
-import analysis.bounded_hochschild.LiftedOrbitRealization
-import analysis.bounded_hochschild.RightModuleFixedPoints
+import Analysis.BoundedHochschild.ProjectionDefectRigidity
+import Analysis.BoundedHochschild.ProjectionModuleMaps
+import Analysis.BoundedHochschild.LiftedOrbitRealization
+import Analysis.BoundedHochschild.RightModuleFixedPoints
 
 namespace OAI
 

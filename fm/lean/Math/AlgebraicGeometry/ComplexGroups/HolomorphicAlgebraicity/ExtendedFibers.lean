@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.CoefficientExtension
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.GenericFibers
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.CoefficientExtension
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.GenericFibers
 
 /-! # Extended Fibers -/
 

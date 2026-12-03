@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.CofiberResolution
-import group_theory.polycyclic_recognition.algebra.FiniteCofiber
+import GroupTheory.PolycyclicRecognition.Finiteness.CofiberResolution
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteCofiber
 
 namespace OAI
 

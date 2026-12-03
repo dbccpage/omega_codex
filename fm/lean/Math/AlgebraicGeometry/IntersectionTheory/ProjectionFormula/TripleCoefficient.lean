@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.TripleExpansion
-import algebraic_geometry.intersection_theory.projection_formula.finite.MultiplicitySum
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.TripleExpansion
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.MultiplicitySum
 
 /-! # Triple Coefficient -/
 

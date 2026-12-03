@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.MultiplicityBound
+import Algebra.GroupRing.MultiplicityBound
 
 namespace OAI
 

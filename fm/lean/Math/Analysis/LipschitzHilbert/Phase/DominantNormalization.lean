@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.HomogeneousFourthMoment
-import analysis.lipschitz_hilbert.estimates.SequenceExponents
+import Analysis.LipschitzHilbert.Phase.HomogeneousFourthMoment
+import Analysis.LipschitzHilbert.Estimates.SequenceExponents
 
 namespace OAI
 

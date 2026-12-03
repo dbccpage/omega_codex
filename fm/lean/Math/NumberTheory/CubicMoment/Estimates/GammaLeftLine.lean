@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.HeckeFunctionalEquation
+import NumberTheory.CubicMoment.Estimates.HeckeFunctionalEquation
 
 namespace OAI
 

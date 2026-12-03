@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumDescriptorSites
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryBitProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumDescriptorSites
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryBitProgram
 
 namespace OAI
 

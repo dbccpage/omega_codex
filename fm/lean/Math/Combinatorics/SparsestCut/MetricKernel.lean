@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.Profiles
+import Combinatorics.SparsestCut.Profiles
 
 namespace OAI
 

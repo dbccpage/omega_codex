@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.criticality.WitnessEvents
-import probability.critical_percolation.modular.UnimodularAverages
+import Probability.CriticalPercolation.Criticality.WitnessEvents
+import Probability.CriticalPercolation.Modular.UnimodularAverages
 
 namespace OAI
 

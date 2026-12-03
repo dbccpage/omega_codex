@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.DifferentialHullInvariant
-import number_theory.arithmetic_groups.lattices.SolvableLiePreservers
+import NumberTheory.ArithmeticGroups.Lattices.DifferentialHullInvariant
+import NumberTheory.ArithmeticGroups.Lattices.SolvableLiePreservers
 
 /-! # Differential Hull Solvable -/
 

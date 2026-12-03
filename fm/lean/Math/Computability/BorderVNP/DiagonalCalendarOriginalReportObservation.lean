@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSelectedAdmittedFrameObservation
-import computability.border_vnp.DiagonalCalendarRoutedInputs
-import computability.border_vnp.DiagonalCalendarIssuedHistory
-import computability.border_vnp.DiagonalCalendarCommonFrame
+import Computability.BorderVNP.DiagonalSelectedAdmittedFrameObservation
+import Computability.BorderVNP.DiagonalCalendarRoutedInputs
+import Computability.BorderVNP.DiagonalCalendarIssuedHistory
+import Computability.BorderVNP.DiagonalCalendarCommonFrame
 
 /-! # The original report cut on the admitted calendar route
 

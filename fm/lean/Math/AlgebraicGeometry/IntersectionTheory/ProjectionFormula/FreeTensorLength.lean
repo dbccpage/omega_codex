@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.ExactLength
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ExactLength
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.RingTheory.FiniteType
 

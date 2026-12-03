@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.Geometry
-import analysis.coulomb_ionization.radial_bounds.RetainedNeighborhoodBarrier
+import Analysis.CoulombIonization.RadialBounds.Geometry
+import Analysis.CoulombIonization.RadialBounds.RetainedNeighborhoodBarrier
 
 namespace OAI
 

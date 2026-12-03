@@ -1,4 +1,4 @@
-import hierarchy.GridLens
+import Hierarchy.GridLens
 
 namespace OAI
 /-! # Mounted grid cells, translated ports, and rail segments -/

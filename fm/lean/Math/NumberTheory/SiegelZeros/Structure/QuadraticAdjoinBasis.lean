@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.characters.IntegerCharacter
-import number_theory.siegel_zeros.determinants.SqrtPairFrobeniusDirections
+import NumberTheory.SiegelZeros.Characters.IntegerCharacter
+import NumberTheory.SiegelZeros.Determinants.SqrtPairFrobeniusDirections
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.FlatSuccessorConditions
-import set_theory.partition_principle.geometry.GroundRowAssignmentProjections
+import SetTheory.PartitionPrinciple.Forcing.FlatSuccessorConditions
+import SetTheory.PartitionPrinciple.Geometry.GroundRowAssignmentProjections
 
 namespace OAI
 

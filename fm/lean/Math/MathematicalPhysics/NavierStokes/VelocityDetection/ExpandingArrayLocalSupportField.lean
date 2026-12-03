@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.velocity_detection.ArrayTrajectories
-import mathematical_physics.navier_stokes.velocity_detection.CylinderDLift
-import mathematical_physics.navier_stokes.velocity_detection.CompactTails
+import MathematicalPhysics.NavierStokes.VelocityDetection.ArrayTrajectories
+import MathematicalPhysics.NavierStokes.VelocityDetection.CylinderDLift
+import MathematicalPhysics.NavierStokes.VelocityDetection.CompactTails
 
 namespace OAI
 

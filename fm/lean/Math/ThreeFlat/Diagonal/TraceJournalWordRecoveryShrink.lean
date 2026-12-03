@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceJournalWordRecoveryCore
+import ThreeFlat.Diagonal.TraceJournalWordRecoveryCore
 
 namespace OAI
 /-! # Recovering the recorded shrink word from its selected RAM stage -/

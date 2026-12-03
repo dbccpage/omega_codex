@@ -1,7 +1,7 @@
-import hierarchy.TraceDistributionScale
-import three_flat.diagonal.NativeTrace
-import three_flat.diagonal.TraceStaticCost
-import three_flat.diagonal.TracePortCardinality
+import Hierarchy.TraceDistributionScale
+import ThreeFlat.Diagonal.NativeTrace
+import ThreeFlat.Diagonal.TraceStaticCost
+import ThreeFlat.Diagonal.TracePortCardinality
 
 namespace OAI
 /-! # A universal programmed tick chosen before its instructions

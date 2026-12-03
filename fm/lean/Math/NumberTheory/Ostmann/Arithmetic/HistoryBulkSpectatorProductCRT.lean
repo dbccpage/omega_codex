@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSpectatorDiagramAverage
-import number_theory.ostmann.arithmetic.HistoryCRTProjection
-import number_theory.ostmann.arithmetic.HistorySignedSpectatorDiagramAverageBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSpectatorDiagramAverage
+import NumberTheory.Ostmann.Arithmetic.HistoryCRTProjection
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSpectatorDiagramAverageBasic
 
 namespace OAI
 

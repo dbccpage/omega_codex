@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredAcquiredNumerals
-import hierarchy.DescentNamedCutResolverKeys
+import Hierarchy.DescentRegisteredAcquiredNumerals
+import Hierarchy.DescentNamedCutResolverKeys
 
 namespace OAI
 /-! All six components of the actual registered W at each preceding header page. -/

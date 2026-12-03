@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.maxwell.WaveGradient
-import analysis.vlasov_maxwell.retarded.PhysicalElectricKernel
+import Analysis.VlasovMaxwell.Maxwell.WaveGradient
+import Analysis.VlasovMaxwell.Retarded.PhysicalElectricKernel
 
 namespace OAI
 

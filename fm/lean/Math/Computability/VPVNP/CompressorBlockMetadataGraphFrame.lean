@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorBlockMetadataPackets
-import computability.vpvnp.CompressorCurrentGraphFrame
+import Computability.VPVNP.CompressorBlockMetadataPackets
+import Computability.VPVNP.CompressorCurrentGraphFrame
 
 /-! # Current-graph and startup cells preserved by the DFS metadata -/
 

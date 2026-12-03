@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.CoordinateTransport
-import analysis.pde.dirichlet.periodic.Calculus
+import Analysis.PDE.Dirichlet.CoordinateTransport
+import Analysis.PDE.Dirichlet.Periodic.Calculus
 
 /-! Fixed linear coordinate changes for the periodic global Schauder estimate. -/
 

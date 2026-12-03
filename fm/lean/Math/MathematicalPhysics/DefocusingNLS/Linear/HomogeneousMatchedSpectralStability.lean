@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousFixedRadialModes
-import mathematical_physics.defocusing_nls.profile.RadialSpectralNoJordan
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFixedRadialModes
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpectralNoJordan
 
 namespace OAI
 

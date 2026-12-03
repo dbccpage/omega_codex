@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.differential_eq.ExistsMetricSignQuasimodesSubregions
-import geometry.smooth_yau.geometry.BoxProfileIntegralPos
+import Geometry.SmoothYau.DifferentialEq.ExistsMetricSignQuasimodesSubregions
+import Geometry.SmoothYau.Geometry.BoxProfileIntegralPos
 
 namespace OAI
 

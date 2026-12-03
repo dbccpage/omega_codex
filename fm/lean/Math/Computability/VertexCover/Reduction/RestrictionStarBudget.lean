@@ -1,8 +1,8 @@
 import Mathlib
-import computability.vertex_cover.analysis.WeightEnergyBudget
-import computability.vertex_cover.analysis.ErasedSeedSeparatorAverage
-import computability.vertex_cover.reduction.ConditionNested
-import computability.vertex_cover.reduction.IntegralCoe
+import Computability.VertexCover.Analysis.WeightEnergyBudget
+import Computability.VertexCover.Analysis.ErasedSeedSeparatorAverage
+import Computability.VertexCover.Reduction.ConditionNested
+import Computability.VertexCover.Reduction.IntegralCoe
 
 namespace OAI
 

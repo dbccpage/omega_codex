@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.StoppedDistinguishedRow
+import NumberTheory.CubicMoment.Decomposition.StoppedDistinguishedRow
 
 namespace OAI
 

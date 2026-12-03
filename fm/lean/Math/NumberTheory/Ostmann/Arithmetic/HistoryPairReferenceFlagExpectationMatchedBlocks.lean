@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryPairReferenceSourceTransportActual
-import number_theory.ostmann.arithmetic.HistoryPairSourceFlagMatchedBudget
-import number_theory.ostmann.arithmetic.HistoryPairSourceLawsBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceSourceTransportActual
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceFlagMatchedBudget
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceLawsBounds
 
 namespace OAI
 

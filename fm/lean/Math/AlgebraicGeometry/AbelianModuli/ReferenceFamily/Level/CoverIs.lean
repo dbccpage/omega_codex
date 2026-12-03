@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.frame.Factorization
-import algebraic_geometry.abelian_moduli.reference_family.complex.ComplexLevel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Frame.Factorization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.ComplexLevel
 
 /-! # Cover Is -/
 

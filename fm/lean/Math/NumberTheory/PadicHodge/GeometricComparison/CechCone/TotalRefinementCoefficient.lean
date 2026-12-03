@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.RefinementCoefficient
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalRefinement
-import number_theory.padic_hodge.geometric_comparison.cech_cone.CoefficientNaturality
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.RefinementCoefficient
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalRefinement
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.CoefficientNaturality
 
 /-! # Total Refinement Coefficient -/
 

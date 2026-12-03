@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.SystemParts
+import Combinatorics.PolynomialVacuum.Cylinder.SystemParts
 
 namespace OAI
 

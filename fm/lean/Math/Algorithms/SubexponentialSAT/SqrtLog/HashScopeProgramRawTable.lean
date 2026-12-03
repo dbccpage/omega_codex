@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.HashScopeProgramRawLoop
-import algorithms.subexponential_sat.SubexpNormalizeProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.HashScopeProgramRawLoop
+import Algorithms.SubexponentialSAT.SubexpNormalizeProgram
 
 namespace OAI.Algorithms
 

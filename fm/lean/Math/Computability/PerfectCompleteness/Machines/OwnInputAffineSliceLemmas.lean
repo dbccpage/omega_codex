@@ -1,7 +1,7 @@
-import computability.perfect_completeness.algebra.TensorAffineHeavyWitness
-import computability.perfect_completeness.algebra.TensorBucketEvaluationLemmas
-import computability.perfect_completeness.foundations.HierarchicalPrediction
-import computability.perfect_completeness.machines.OwnInputReferenceLemmas
+import Computability.PerfectCompleteness.Algebra.TensorAffineHeavyWitness
+import Computability.PerfectCompleteness.Algebra.TensorBucketEvaluationLemmas
+import Computability.PerfectCompleteness.Foundations.HierarchicalPrediction
+import Computability.PerfectCompleteness.Machines.OwnInputReferenceLemmas
 
 namespace OAI
 

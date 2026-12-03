@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.ReturnNeighborhood
+import Analysis.LienardCycles.ReturnNeighborhood
 
 namespace OAI
 

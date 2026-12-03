@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.GeometricEuler
-import algebraic_geometry.intersection_theory.projection_formula.finite.ClosedComponents
-import algebraic_geometry.intersection_theory.projection_formula.TotalTorCoefficient
-import algebraic_geometry.intersection_theory.projection_formula.IsolatedGeometricComponents
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.GeometricEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.ClosedComponents
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.TotalTorCoefficient
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IsolatedGeometricComponents
 
 /-! # Serre Vanishing -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentResetActorTable
-import hierarchy.DescentResetPackedStencil
-import hierarchy.DescentResetLocalRows
+import Hierarchy.DescentResetActorTable
+import Hierarchy.DescentResetPackedStencil
+import Hierarchy.DescentResetLocalRows
 
 namespace OAI
 /-! # Searching the original terminal roster from one remixed low-coordinate window -/

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalKernelStageCorrectedDefs
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalKernelStageCorrectedMeanScalarDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalKernelStageCorrectedDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalKernelStageCorrectedMeanScalarDefs
 
 namespace OAI
 

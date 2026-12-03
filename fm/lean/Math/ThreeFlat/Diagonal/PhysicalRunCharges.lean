@@ -1,9 +1,9 @@
-import three_flat.diagonal.PhysicalHistogramRows
-import three_flat.diagonal.PhysicalChargeArray
-import three_flat.diagonal.PhysicalHistoryWidths
-import three_flat.diagonal.ProgramDirectory
-import three_flat.diagonal.PhysicalShrinkCharges
-import three_flat.diagonal.PhysicalRefreshCharge
+import ThreeFlat.Diagonal.PhysicalHistogramRows
+import ThreeFlat.Diagonal.PhysicalChargeArray
+import ThreeFlat.Diagonal.PhysicalHistoryWidths
+import ThreeFlat.Diagonal.ProgramDirectory
+import ThreeFlat.Diagonal.PhysicalShrinkCharges
+import ThreeFlat.Diagonal.PhysicalRefreshCharge
 
 namespace OAI
 /-! # Chronological root charges on an actual admitted history -/

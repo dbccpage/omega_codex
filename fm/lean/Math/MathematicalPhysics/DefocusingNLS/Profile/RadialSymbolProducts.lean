@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedSymbol
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedSymbol
 
 namespace OAI
 

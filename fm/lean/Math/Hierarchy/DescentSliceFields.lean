@@ -1,4 +1,4 @@
-import hierarchy.DescentBundleTerminal
+import Hierarchy.DescentBundleTerminal
 
 namespace OAI
 /-! # The original affine slice descriptors of a typed gate -/

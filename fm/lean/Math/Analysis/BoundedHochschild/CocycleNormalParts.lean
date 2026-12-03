@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.bounded_hochschild.BarDifferential
-import analysis.bounded_hochschild.NormalOperators
+import Analysis.BoundedHochschild.BarDifferential
+import Analysis.BoundedHochschild.NormalOperators
 
 namespace OAI
 

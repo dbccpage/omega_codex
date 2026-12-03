@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenEpochGeodesic
-import computability.border_vnp.CoverFrameCoordinates
+import Computability.BorderVNP.ShortenEpochGeodesic
+import Computability.BorderVNP.CoverFrameCoordinates
 
 /-!
 # Transport of both endpoints by an actual arithmetic frame motion

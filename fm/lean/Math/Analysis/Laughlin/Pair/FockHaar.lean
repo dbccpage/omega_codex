@@ -1,6 +1,6 @@
-import analysis.laughlin.fock.EnergyRotation
-import analysis.laughlin.fock.HaarQuadratic
-import analysis.laughlin.spin.Schur
+import Analysis.Laughlin.Fock.EnergyRotation
+import Analysis.Laughlin.Fock.HaarQuadratic
+import Analysis.Laughlin.Spin.Schur
 
 namespace OAI
 

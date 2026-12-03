@@ -1,6 +1,6 @@
-import geometry.convex.general_mahler.scalar.RealJ
-import geometry.convex.general_mahler.scalar.LapBox
-import geometry.convex.general_mahler.scalar.HBox
+import Geometry.Convex.GeneralMahler.Scalar.RealJ
+import Geometry.Convex.GeneralMahler.Scalar.LapBox
+import Geometry.Convex.GeneralMahler.Scalar.HBox
 
 namespace OAI
 /-! Interval enclosures for profile derivative towers from hyperbolic coordinates

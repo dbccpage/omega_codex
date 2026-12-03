@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.SubsetCoordinateBlowup
-import algebraic_geometry.resolution.blowups.smooth.CoordinateBlowup
+import AlgebraicGeometry.Resolution.Blowups.SubsetCoordinateBlowup
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CoordinateBlowup
 
 /-! # Subset Coordinate Blowup -/
 

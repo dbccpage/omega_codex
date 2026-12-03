@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalEpochHeader
+import Hierarchy.DescentTerminalEpochHeader
 
 namespace OAI
 /-! # Physical profile/seed/exterior admission of the reached history -/

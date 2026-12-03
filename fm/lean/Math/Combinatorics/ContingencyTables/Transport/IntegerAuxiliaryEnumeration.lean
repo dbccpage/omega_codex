@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.IntegerTruncatedTransport
+import Combinatorics.ContingencyTables.Transport.IntegerTruncatedTransport
 
 namespace OAI
 

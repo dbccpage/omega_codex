@@ -1,4 +1,4 @@
-import probability.sle.gauge.ExperimentChangeOfLaw
+import Probability.SLE.Gauge.ExperimentChangeOfLaw
 
 namespace OAI
 

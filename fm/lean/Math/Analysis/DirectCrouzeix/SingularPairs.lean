@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.HilbertSchmidt
+import Analysis.DirectCrouzeix.HilbertSchmidt
 
 namespace OAI
 

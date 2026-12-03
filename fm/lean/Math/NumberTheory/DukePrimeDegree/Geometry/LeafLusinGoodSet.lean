@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.LeafPairSelection
+import NumberTheory.DukePrimeDegree.Geometry.LeafPairSelection
 
 namespace OAI
 

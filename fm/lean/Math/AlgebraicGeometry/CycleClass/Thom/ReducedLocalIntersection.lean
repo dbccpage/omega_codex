@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.local.Intersection
-import algebraic_geometry.cycle_class.thom.tor_algebra.QuotientBaseChange
+import AlgebraicGeometry.CycleClass.Thom.Local.Intersection
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.QuotientBaseChange
 
 /-! # Reduced Local Intersection -/
 

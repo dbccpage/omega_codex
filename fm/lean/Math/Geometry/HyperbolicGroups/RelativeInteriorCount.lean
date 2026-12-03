@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.RelativePartitionEstimate
+import Geometry.HyperbolicGroups.RelativePartitionEstimate
 
 namespace OAI
 

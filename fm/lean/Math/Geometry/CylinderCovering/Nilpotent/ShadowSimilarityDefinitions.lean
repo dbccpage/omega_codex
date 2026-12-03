@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.nilpotent.SimilarityDefinitions
-import geometry.cylinder_covering.convexity.GlobalDefinitions
+import Geometry.CylinderCovering.Nilpotent.SimilarityDefinitions
+import Geometry.CylinderCovering.Convexity.GlobalDefinitions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismNewFrameHomology
-import number_theory.padic_hodge.integral_comparison.witt.RefinedCechMapCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismNewFrameHomology
+import NumberTheory.PadicHodge.IntegralComparison.Witt.RefinedCechMapCoordinates
 
 /-! # Morphism Raw Eq -/
 

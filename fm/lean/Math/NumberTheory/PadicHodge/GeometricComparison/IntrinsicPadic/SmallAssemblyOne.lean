@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SmallCoefficientOne
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SectionRefinementData
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SmallCoefficientOne
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SectionRefinementData
 
 /-! # Small Assembly One -/
 

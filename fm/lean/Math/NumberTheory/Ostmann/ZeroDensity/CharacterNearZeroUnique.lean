@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.FullHeightRegionComparison
+import NumberTheory.Ostmann.ZeroDensity.FullHeightRegionComparison
 
 namespace OAI
 

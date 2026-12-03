@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.NormalBandAllocation
-import number_theory.totient_asymptotic.ResidualFactorCount
+import NumberTheory.TotientAsymptotic.NormalBandAllocation
+import NumberTheory.TotientAsymptotic.ResidualFactorCount
 
 namespace OAI
 

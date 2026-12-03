@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.GoodPhaseNeighborhood
+import Geometry.SurfaceImmersion.Atlas.GoodPhaseNeighborhood
 
 namespace OAI
 

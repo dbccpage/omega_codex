@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaFiniteFourierParseval
+import NumberTheory.CubicMoment.Theta.CubicThetaFiniteFourierParseval
 
 namespace OAI
 

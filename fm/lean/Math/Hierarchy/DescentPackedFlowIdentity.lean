@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedMatchRoster
-import hierarchy.DescentFlattenGroups
-import hierarchy.DescentGrainMeasurements
-import hierarchy.DescentSharedCableSiblings
+import Hierarchy.DescentPackedMatchRoster
+import Hierarchy.DescentFlattenGroups
+import Hierarchy.DescentGrainMeasurements
+import Hierarchy.DescentSharedCableSiblings
 
 namespace OAI
 /-! # Old signed neighbor slots count the actual two-sided reset core mass -/

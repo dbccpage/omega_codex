@@ -1,4 +1,4 @@
-import category_theory.globular.CriticalJoint
+import CategoryTheory.Globular.CriticalJoint
 
 namespace OAI
 

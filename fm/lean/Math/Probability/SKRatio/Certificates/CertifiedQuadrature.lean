@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.certificates.CertifiedJet
+import Probability.SKRatio.Certificates.CertifiedJet
 
 namespace OAI
 

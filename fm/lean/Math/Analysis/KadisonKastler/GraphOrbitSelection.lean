@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.MatrixGraphMomentBounds
-import analysis.kadison_kastler.GraphSignalSelection
-import analysis.kadison_kastler.RescaledGraphAction
+import Analysis.KadisonKastler.MatrixGraphMomentBounds
+import Analysis.KadisonKastler.GraphSignalSelection
+import Analysis.KadisonKastler.RescaledGraphAction
 
 namespace OAI
 

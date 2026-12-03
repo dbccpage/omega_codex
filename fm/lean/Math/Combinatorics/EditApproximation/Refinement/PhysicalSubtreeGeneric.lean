@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.refinement.PhysicalGenericRegret
-import combinatorics.edit_approximation.refinement.PhysicalSubtreeRegret
-import combinatorics.edit_approximation.refinement.PhysicalTreeGeneric
-import combinatorics.edit_approximation.refinement.PhysicalSubtreeBad
+import Combinatorics.EditApproximation.Refinement.PhysicalGenericRegret
+import Combinatorics.EditApproximation.Refinement.PhysicalSubtreeRegret
+import Combinatorics.EditApproximation.Refinement.PhysicalTreeGeneric
+import Combinatorics.EditApproximation.Refinement.PhysicalSubtreeBad
 
 namespace OAI
 

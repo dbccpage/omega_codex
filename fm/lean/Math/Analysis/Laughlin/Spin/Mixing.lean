@@ -1,4 +1,4 @@
-import analysis.laughlin.spin.Torus
+import Analysis.Laughlin.Spin.Torus
 
 namespace OAI
 

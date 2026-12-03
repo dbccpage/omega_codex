@@ -1,4 +1,4 @@
-import geometry.relativity.cks.CKSMassFields
+import Geometry.Relativity.CKS.CKSMassFields
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.SetupPrimitives
-import algorithms.subexponential_sat.ArithmeticCalls
-import algorithms.subexponential_sat.ArithmeticExpressionSupport
-import algorithms.subexponential_sat.SubexpGuardProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.SetupPrimitives
+import Algorithms.SubexponentialSAT.ArithmeticCalls
+import Algorithms.SubexponentialSAT.ArithmeticExpressionSupport
+import Algorithms.SubexponentialSAT.SubexpGuardProgram
 
 namespace OAI.Algorithms
 

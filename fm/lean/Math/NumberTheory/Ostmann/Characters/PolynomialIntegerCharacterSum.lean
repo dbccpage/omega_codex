@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.SupportedPolynomialCharacterSum
+import NumberTheory.Ostmann.Arithmetic.SupportedPolynomialCharacterSum
 
 namespace OAI
 

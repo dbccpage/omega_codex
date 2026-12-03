@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import number_theory.ostmann.quadratic.CommonCenterProbability
+import NumberTheory.Ostmann.Quadratic.CommonCenterProbability
 
 namespace OAI
 

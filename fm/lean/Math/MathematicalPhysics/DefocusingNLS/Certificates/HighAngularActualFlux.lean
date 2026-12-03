@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.certificates.HighAngularFluxDerivative
-import mathematical_physics.defocusing_nls.certificates.HighAngularCorrections
-import mathematical_physics.defocusing_nls.certificates.HighAngularPathEquation
+import MathematicalPhysics.DefocusingNLS.Certificates.HighAngularFluxDerivative
+import MathematicalPhysics.DefocusingNLS.Certificates.HighAngularCorrections
+import MathematicalPhysics.DefocusingNLS.Certificates.HighAngularPathEquation
 
 namespace OAI
 

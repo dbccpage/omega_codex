@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.BooleanVector
-import computability.quantum_factoring.BitNumbers
-import computability.quantum_factoring.TriangularAlgebra
+import Computability.QuantumFactoring.BooleanVector
+import Computability.QuantumFactoring.BitNumbers
+import Computability.QuantumFactoring.TriangularAlgebra
 
 namespace OAI
 

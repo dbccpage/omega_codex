@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QubitPhase
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitPhase
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.cuntz_semigroup.MatrixRanks
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.CuntzSemigroup.MatrixRanks
 
 namespace OAI
 

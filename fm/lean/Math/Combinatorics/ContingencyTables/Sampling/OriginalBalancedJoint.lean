@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.BalancedJointConstruction
-import combinatorics.contingency_tables.sampling.FirstPaperSmallChain
+import Combinatorics.ContingencyTables.Transport.BalancedJointConstruction
+import Combinatorics.ContingencyTables.Sampling.FirstPaperSmallChain
 
 namespace OAI
 

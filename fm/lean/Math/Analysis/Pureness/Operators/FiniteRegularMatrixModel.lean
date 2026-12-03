@@ -1,5 +1,5 @@
-import analysis.pureness.group_algebra.ResidualFiniteQuotientSequence
-import analysis.pureness.states.ScalarMatrixTrace
+import Analysis.Pureness.GroupAlgebra.ResidualFiniteQuotientSequence
+import Analysis.Pureness.States.ScalarMatrixTrace
 import Mathlib.LinearAlgebra.Matrix.Permutation
 
 namespace OAI

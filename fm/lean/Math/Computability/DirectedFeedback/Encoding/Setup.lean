@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.encoding.TableIteration
+import Computability.DirectedFeedback.Encoding.TableIteration
 
 namespace OAI
 

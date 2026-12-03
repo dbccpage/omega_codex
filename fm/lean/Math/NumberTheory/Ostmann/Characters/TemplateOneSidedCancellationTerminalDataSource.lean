@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.InitialCharacterStatisticScaleBasic
-import number_theory.ostmann.characters.SourceTemplateDefs
-import number_theory.ostmann.characters.TemplateOneSidedCancellationTerminalDataBudget
+import NumberTheory.Ostmann.Characters.InitialCharacterStatisticScaleBasic
+import NumberTheory.Ostmann.Characters.SourceTemplateDefs
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationTerminalDataBudget
 
 namespace OAI
 

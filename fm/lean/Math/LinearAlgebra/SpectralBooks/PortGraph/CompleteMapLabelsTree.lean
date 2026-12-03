@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.CompleteMapLabelsTreeDistance
-import linear_algebra.spectral_books.port_graph.CompleteMapLabelsTreeChildren
+import LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsTreeDistance
+import LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsTreeChildren
 
 /-! # Local verification of subtree sums and preorder names
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.divided_power.PushoutResidue
-import number_theory.padic_hodge.integral_comparison.divided_power.Enlargement
+import NumberTheory.PadicHodge.IntegralComparison.DividedPower.PushoutResidue
+import NumberTheory.PadicHodge.IntegralComparison.DividedPower.Enlargement
 
 /-! # Prescribed Pushout -/
 

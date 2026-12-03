@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.probability.CountingJointLaw
-import combinatorics.balanced_ryser.probability.ScheduledCountingExposure
+import Combinatorics.BalancedRyser.Probability.CountingJointLaw
+import Combinatorics.BalancedRyser.Probability.ScheduledCountingExposure
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.canonical_poincare.VerticalProduct
-import algebraic_geometry.picard.poincare_bundle.vertical.ParameterRecovery
+import AlgebraicGeometry.Picard.PoincareBundle.CanonicalPoincare.VerticalProduct
+import AlgebraicGeometry.Picard.PoincareBundle.Vertical.ParameterRecovery
 
 /-! # Vertical Fibers -/
 

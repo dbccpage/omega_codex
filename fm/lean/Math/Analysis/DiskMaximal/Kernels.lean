@@ -1,4 +1,4 @@
-import analysis.disk_maximal.ScalarTrees
+import Analysis.DiskMaximal.ScalarTrees
 
 namespace OAI
 

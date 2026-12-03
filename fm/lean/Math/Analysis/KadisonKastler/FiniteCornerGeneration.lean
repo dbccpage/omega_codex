@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.FiniteCornerRefinement
-import analysis.kadison_kastler.MatrixAveraging
-import analysis.kadison_kastler.FullMatrixInjectivity
+import Analysis.KadisonKastler.FiniteCornerRefinement
+import Analysis.KadisonKastler.MatrixAveraging
+import Analysis.KadisonKastler.FullMatrixInjectivity
 
 namespace OAI
 

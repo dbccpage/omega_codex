@@ -1,4 +1,4 @@
-import computability.integer_multiplication.strip.Fleet
+import Computability.IntegerMultiplication.Strip.Fleet
 
 namespace OAI
 namespace Computability

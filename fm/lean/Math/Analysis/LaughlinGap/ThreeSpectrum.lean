@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.laughlin_gap.HighestRatios
-import analysis.laughlin_gap.PairEndpoints
-import analysis.laughlin_gap.ThreeSpin
+import Analysis.LaughlinGap.HighestRatios
+import Analysis.LaughlinGap.PairEndpoints
+import Analysis.LaughlinGap.ThreeSpin
 
 namespace OAI
 

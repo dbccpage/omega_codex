@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.FlatSourceLocalizations
+import RepresentationTheory.Theta.Geometric.FlatSourceLocalizations
 import Mathlib.AlgebraicGeometry.Morphisms.FlatMono
 
 /-! # Mono Stalk Sections -/

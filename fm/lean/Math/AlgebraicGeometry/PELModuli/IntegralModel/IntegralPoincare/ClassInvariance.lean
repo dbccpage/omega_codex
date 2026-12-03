@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.Relation
-import algebraic_geometry.pel_moduli.integral_model.family.PointPairs
-import algebraic_geometry.pel_moduli.integral_model.PoincareTransportClass
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.Relation
+import AlgebraicGeometry.PELModuli.IntegralModel.Family.PointPairs
+import AlgebraicGeometry.PELModuli.IntegralModel.PoincareTransportClass
 
 /-! # Class Invariance -/
 

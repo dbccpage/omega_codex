@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.Satake
-import algebraic_geometry.hodge_conjecture.cm_extraction.Degree
-import algebraic_geometry.hodge_conjecture.cm_extraction.SatakeBaseChange
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Satake
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Degree
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SatakeBaseChange
 
 /-! # Torus Characters -/
 

@@ -1,7 +1,7 @@
-import representation_theory.weil.adelic_splitting.ArchimedeanPhasePlancherel
-import representation_theory.weil.adelic_splitting.ArchimedeanWeylEnergy
-import representation_theory.weil.adelic_splitting.CorrectedWeakAnalysis
-import representation_theory.weil.unitary_splitting.WeakCayleyCoefficients
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanPhasePlancherel
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanWeylEnergy
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedWeakAnalysis
+import RepresentationTheory.Weil.UnitarySplitting.WeakCayleyCoefficients
 
 /-! # Archimedean Cayley Energy -/
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ProductOccupiedSum
-import measure_theory.falconer.estimates.ProductWeightSum
+import MeasureTheory.Falconer.Estimates.ProductOccupiedSum
+import MeasureTheory.Falconer.Estimates.ProductWeightSum
 
 namespace OAI
 

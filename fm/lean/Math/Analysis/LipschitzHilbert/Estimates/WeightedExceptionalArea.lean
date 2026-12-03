@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.NeighborhoodGeometric
-import analysis.lipschitz_hilbert.estimates.GlobalExceptionalArea
+import Analysis.LipschitzHilbert.Estimates.NeighborhoodGeometric
+import Analysis.LipschitzHilbert.Estimates.GlobalExceptionalArea
 
 namespace OAI
 

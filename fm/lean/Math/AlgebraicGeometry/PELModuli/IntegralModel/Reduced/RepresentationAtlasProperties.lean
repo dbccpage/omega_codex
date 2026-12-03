@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.reduced.RepresentationAtlas
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.RepresentationAtlas
 import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 import Mathlib.AlgebraicGeometry.Noetherian

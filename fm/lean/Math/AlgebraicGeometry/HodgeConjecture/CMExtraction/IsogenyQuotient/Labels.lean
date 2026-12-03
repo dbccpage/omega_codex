@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.HeckeModel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ChoiceKernel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.HeckeModel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ChoiceKernel
 
 /-! # Labels -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.IdealEquivalence
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.LocalizationFlat
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.IdealEquivalence
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.LocalizationFlat
 import Mathlib.RingTheory.Localization.Away.Basic
 
 /-! # Chart Presentation -/

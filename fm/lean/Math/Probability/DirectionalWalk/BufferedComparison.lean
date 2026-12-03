@@ -1,4 +1,4 @@
-import probability.directional_walk.BufferEntropy
+import Probability.DirectionalWalk.BufferEntropy
 
 namespace OAI
 

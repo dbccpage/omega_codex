@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CubicMomentGram
+import NumberTheory.CubicMoment.Estimates.CubicMomentGram
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.plane_topology.BoundaryControlledEmbeddedArcs
-import geometry.cannon.plane_topology.SeparatedArcColoring
+import Geometry.Cannon.PlaneTopology.BoundaryControlledEmbeddedArcs
+import Geometry.Cannon.PlaneTopology.SeparatedArcColoring
 
 namespace OAI
 

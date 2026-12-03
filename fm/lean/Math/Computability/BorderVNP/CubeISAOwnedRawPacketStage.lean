@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAOwnedRawPacketLoop
+import Computability.BorderVNP.CubeISAOwnedRawPacketLoop
 
 /-! # Raw selector observations from the actual packet-stage entry frame -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.CanonicalFrame
-import number_theory.ostmann.construction.HistoryGiantGuard
+import NumberTheory.Ostmann.Construction.CanonicalFrame
+import NumberTheory.Ostmann.Construction.HistoryGiantGuard
 
 namespace OAI
 

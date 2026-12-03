@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.cycle.OpenProjectionSupport
-import algebraic_geometry.cycle_class.thom.cycle.GoodOpenMap
-import algebraic_geometry.cycle_class.thom.product.SmallerOpenProjection
-import algebraic_geometry.cycle_class.thom.proper_image.Open
+import AlgebraicGeometry.CycleClass.Thom.Cycle.OpenProjectionSupport
+import AlgebraicGeometry.CycleClass.Thom.Cycle.GoodOpenMap
+import AlgebraicGeometry.CycleClass.Thom.Product.SmallerOpenProjection
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.Open
 
 /-! # Generic Graph -/
 

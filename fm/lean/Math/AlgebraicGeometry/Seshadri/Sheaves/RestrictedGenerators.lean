@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.AmpleEmbedding
-import algebraic_geometry.seshadri.divisors.SectionNaturality
+import AlgebraicGeometry.Seshadri.Projective.AmpleEmbedding
+import AlgebraicGeometry.Seshadri.Divisors.SectionNaturality
 
 namespace OAI
 

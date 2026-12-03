@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.Network
+import LinearAlgebra.MatrixExponent.Network
 
 /-!
 # Networks representing graphs of functions

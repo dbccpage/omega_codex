@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.TensorCompositionUnits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.TensorCompositionUnits
 
 /-! # Unit Composite Injectivity -/
 

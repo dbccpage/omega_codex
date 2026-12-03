@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.oracle_programs.TvPre
-import probability.log_concave.sampling.PosteriorJointIntegral
-import probability.log_concave.dynamics.IntegralLipschitz
+import Probability.LogConcave.OraclePrograms.TvPre
+import Probability.LogConcave.Sampling.PosteriorJointIntegral
+import Probability.LogConcave.Dynamics.IntegralLipschitz
 
 namespace OAI
 

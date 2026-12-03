@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.flows.FlowInverse
+import Geometry.IsometricImmersion.Flows.FlowInverse
 import Mathlib.Topology.IsLocalHomeomorph
 
 namespace OAI

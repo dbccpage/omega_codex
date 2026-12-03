@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.SourceDuhamel
-import analysis.ancient_flat.evolution.MovingEvaluation
+import Analysis.AncientFlat.Evolution.SourceDuhamel
+import Analysis.AncientFlat.Evolution.MovingEvaluation
 
 namespace OAI
 noncomputable section

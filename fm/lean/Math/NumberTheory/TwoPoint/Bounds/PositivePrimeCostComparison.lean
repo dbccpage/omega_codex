@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PositiveWeightComparison
-import number_theory.two_point.bounds.PrimeCoordinates
+import NumberTheory.TwoPoint.Bounds.PositiveWeightComparison
+import NumberTheory.TwoPoint.Bounds.PrimeCoordinates
 
 namespace OAI
 

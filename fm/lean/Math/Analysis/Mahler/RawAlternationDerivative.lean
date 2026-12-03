@@ -1,4 +1,4 @@
-import analysis.mahler.RawCoefficientDerivative
+import Analysis.Mahler.RawCoefficientDerivative
 import Mathlib.Analysis.Calculus.DifferentialForm.Basic
 
 namespace OAI

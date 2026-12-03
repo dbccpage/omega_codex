@@ -1,5 +1,5 @@
-import probability.sle.gauge.SerpentineMarkedRouteClearance
-import probability.sle.gauge.RibbonGoodPrefix
+import Probability.SLE.Gauge.SerpentineMarkedRouteClearance
+import Probability.SLE.Gauge.RibbonGoodPrefix
 
 namespace OAI
 

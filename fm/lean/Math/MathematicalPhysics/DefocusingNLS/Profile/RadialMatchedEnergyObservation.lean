@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedCutoffPointwise
-import mathematical_physics.defocusing_nls.profile.RadialMatchedCutoffCompact
-import mathematical_physics.defocusing_nls.linear.ExpandingEnergyObservation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedCutoffPointwise
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedCutoffCompact
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingEnergyObservation
 
 namespace OAI
 

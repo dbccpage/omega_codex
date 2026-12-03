@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.conditioning.PairCloseLabels
-import analysis.hard_sphere.geometry.MicroPeriod
-import analysis.hard_sphere.geometry.BadGraph
+import Analysis.HardSphere.Conditioning.PairCloseLabels
+import Analysis.HardSphere.Geometry.MicroPeriod
+import Analysis.HardSphere.Geometry.BadGraph
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import measure_theory.falconer.shells.TwoRootApproximations
-import measure_theory.falconer.estimates.SourceAssemblyParameters
-import measure_theory.falconer.frostman.NormalizedRootSetup
-import measure_theory.falconer.shells.ShellReconstruction
+import MeasureTheory.Falconer.Shells.TwoRootApproximations
+import MeasureTheory.Falconer.Estimates.SourceAssemblyParameters
+import MeasureTheory.Falconer.Frostman.NormalizedRootSetup
+import MeasureTheory.Falconer.Shells.ShellReconstruction
 
 namespace OAI
 

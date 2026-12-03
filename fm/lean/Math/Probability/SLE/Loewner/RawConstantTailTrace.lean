@@ -1,6 +1,6 @@
-import probability.sle.loewner.RawConstantTailInverse
-import probability.sle.loewner.SmoothRawTraceInterior
-import probability.sle.loewner.SmoothRawTrace
+import Probability.SLE.Loewner.RawConstantTailInverse
+import Probability.SLE.Loewner.SmoothRawTraceInterior
+import Probability.SLE.Loewner.SmoothRawTrace
 
 namespace OAI
 

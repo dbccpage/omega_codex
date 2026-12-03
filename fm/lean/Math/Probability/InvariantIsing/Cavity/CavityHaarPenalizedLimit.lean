@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityHaarVariablePenalty
+import Probability.InvariantIsing.Cavity.CavityHaarVariablePenalty
 
 namespace OAI
 

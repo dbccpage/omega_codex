@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternHalfLogGoodSharp
-import number_theory.ostmann.arithmetic.WholeShellArithmeticCells
-import number_theory.ostmann.construction.FrozenPrimeDeletions
+import NumberTheory.Ostmann.Arithmetic.MovingPatternHalfLogGoodSharp
+import NumberTheory.Ostmann.Arithmetic.WholeShellArithmeticCells
+import NumberTheory.Ostmann.Construction.FrozenPrimeDeletions
 
 namespace OAI
 

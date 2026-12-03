@@ -1,7 +1,7 @@
-import computability.border_vnp.CoverLorentzSubdivisionCounts
-import computability.border_vnp.PackedSubdivision
-import computability.border_vnp.ShortenNetworkHistory
-import computability.border_vnp.ShortenNetworkHost
+import Computability.BorderVNP.CoverLorentzSubdivisionCounts
+import Computability.BorderVNP.PackedSubdivision
+import Computability.BorderVNP.ShortenNetworkHistory
+import Computability.BorderVNP.ShortenNetworkHost
 
 /-!
 # Subdividing the charged cables of a site pack

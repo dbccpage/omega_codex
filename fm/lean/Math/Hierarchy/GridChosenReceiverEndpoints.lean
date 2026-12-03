@@ -1,6 +1,6 @@
-import hierarchy.GridChosenReceiverWires
-import hierarchy.TraceReceiverElectedRoot
-import three_flat.ram.TickTerminalRootGeometry
+import Hierarchy.GridChosenReceiverWires
+import Hierarchy.TraceReceiverElectedRoot
+import ThreeFlat.RAM.TickTerminalRootGeometry
 
 namespace OAI
 /-! # Terminal external pin addresses from their registered S13 origins -/

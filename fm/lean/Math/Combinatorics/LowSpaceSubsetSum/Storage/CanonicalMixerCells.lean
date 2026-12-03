@@ -1,7 +1,7 @@
-import combinatorics.low_space_subset_sum.storage.IntervalDomainCells
-import combinatorics.low_space_subset_sum.storage.MixerPreparationCells
-import combinatorics.low_space_subset_sum.storage.MixerParameterCells
-import combinatorics.low_space_subset_sum.representation.RepresentationParameterPreparation
+import Combinatorics.LowSpaceSubsetSum.Storage.IntervalDomainCells
+import Combinatorics.LowSpaceSubsetSum.Storage.MixerPreparationCells
+import Combinatorics.LowSpaceSubsetSum.Storage.MixerParameterCells
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationParameterPreparation
 
 namespace OAI
 

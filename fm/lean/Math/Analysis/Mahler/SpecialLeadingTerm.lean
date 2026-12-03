@@ -1,4 +1,4 @@
-import analysis.mahler.ComplexStripMap
+import Analysis.Mahler.ComplexStripMap
 import Mathlib.Analysis.Analytic.IsolatedZeros
 import Mathlib.Analysis.Normed.Operator.Asymptotics
 import Mathlib.RingTheory.MvPolynomial.Homogeneous

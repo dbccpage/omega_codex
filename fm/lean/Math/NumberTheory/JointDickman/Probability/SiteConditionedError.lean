@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.SiteConditionedRootProduct
-import number_theory.joint_dickman.amplification.ActualCandidateProduct
+import NumberTheory.JointDickman.Probability.SiteConditionedRootProduct
+import NumberTheory.JointDickman.Amplification.ActualCandidateProduct
 
 namespace OAI
 

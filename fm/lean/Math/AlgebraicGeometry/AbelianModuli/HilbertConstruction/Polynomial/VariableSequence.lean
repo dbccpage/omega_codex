@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polynomial.VariableRegularity
-import algebraic_geometry.abelian_moduli.hilbert_construction.regular.SequenceBasic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polynomial.VariableRegularity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Regular.SequenceBasic
 import Mathlib.Data.List.Nodup
 
 /-! # Variable Sequence -/

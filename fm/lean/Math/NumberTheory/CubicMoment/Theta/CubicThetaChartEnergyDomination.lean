@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaGlobalEnergy
-import number_theory.cubic_moment.theta.CubicThetaLocalQuotientMeasure
-import number_theory.cubic_moment.theta.CubicThetaCutoffEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaGlobalEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaLocalQuotientMeasure
+import NumberTheory.CubicMoment.Theta.CubicThetaCutoffEnergy
 
 namespace OAI
 

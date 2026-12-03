@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.FiniteSchur
+import RepresentationTheory.Hecke.RadialDilation.FiniteSchur
 
 /-! # Padic Ext -/
 

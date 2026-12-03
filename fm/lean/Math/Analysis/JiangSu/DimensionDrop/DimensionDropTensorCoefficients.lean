@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.tensor_products.FaithfulTensorCrossNorm
-import analysis.jiang_su.nuclearity.CompletelyPositiveOperations
-import analysis.jiang_su.nonunital.Regularization
-import analysis.jiang_su.dimension_drop.DimensionDrop
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.TensorProducts.FaithfulTensorCrossNorm
+import Analysis.JiangSu.Nuclearity.CompletelyPositiveOperations
+import Analysis.JiangSu.Nonunital.Regularization
+import Analysis.JiangSu.DimensionDrop.DimensionDrop
 
 namespace OAI
 

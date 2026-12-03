@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.relative.RosatiActionScheme
-import algebraic_geometry.abelian_moduli.reference_family.relative.LieActionCutdown
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Relative.RosatiActionScheme
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Relative.LieActionCutdown
 
 /-! # PEL Action Scheme -/
 

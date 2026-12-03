@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMPacked
-import hierarchy.ProtocolRAMCheapCode
-import hierarchy.ProtocolRAMAddEmit
+import Hierarchy.ProtocolRAMPacked
+import Hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProtocolRAMAddEmit
 
 namespace OAI
 /-! # Reporting the endpoints and current local gate choice of a native run -/

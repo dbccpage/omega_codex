@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GradedLinearCoordinateIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SpaceReindex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GradedLinearCoordinateIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SpaceReindex
 
 /-! # Linear Coordinate Isomorphism -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.BundleSectionBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.TensorSectionValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.SectionValueAdditive
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.BundleSectionBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.TensorSectionValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.SectionValueAdditive
 import Mathlib.LinearAlgebra.TensorProduct.Finiteness
 
 /-! # Field Section Spanning -/

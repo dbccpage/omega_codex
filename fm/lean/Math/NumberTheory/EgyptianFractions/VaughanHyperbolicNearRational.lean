@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.HyperbolaTypeII
-import number_theory.egyptian_fractions.VaughanNearRational
+import NumberTheory.EgyptianFractions.HyperbolaTypeII
+import NumberTheory.EgyptianFractions.VaughanNearRational
 
 namespace OAI
 noncomputable section

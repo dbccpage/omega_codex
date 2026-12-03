@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.probability.WithoutReplacementCoupling
+import Combinatorics.BalancedRyser.Probability.WithoutReplacementCoupling
 
 namespace OAI
 

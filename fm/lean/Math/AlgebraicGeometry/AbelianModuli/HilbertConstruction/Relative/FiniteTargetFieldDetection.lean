@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.CompositePointedCancellation
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.UniversalPointedFieldDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.UniversalGlobalFunctions
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.Products
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.CompositePointedCancellation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.UniversalPointedFieldDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.UniversalGlobalFunctions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.Products
 
 /-! # Finite Target Field Detection -/
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.PhaseNormalTripleMargin
-import geometry.surface_immersion.primitive.AtlasPrimitiveNormal
+import Geometry.SurfaceImmersion.Atlas.PhaseNormalTripleMargin
+import Geometry.SurfaceImmersion.Primitive.AtlasPrimitiveNormal
 
 namespace OAI
 

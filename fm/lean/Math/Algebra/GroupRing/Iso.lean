@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.PatternUniform
+import Algebra.GroupRing.PatternUniform
 
 namespace OAI
 

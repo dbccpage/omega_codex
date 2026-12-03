@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalProfileCodes
-import hierarchy.DescentPackedMatchedInput
+import Hierarchy.DescentTerminalProfileCodes
+import Hierarchy.DescentPackedMatchedInput
 
 namespace OAI
 namespace Hierarchy.DescentPacking.PackedMatch.Local.Stage

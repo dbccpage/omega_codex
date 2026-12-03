@@ -1,4 +1,4 @@
-import analysis.lipschitz_free.BlockObstruction
+import Analysis.LipschitzFree.BlockObstruction
 
 namespace OAI
 

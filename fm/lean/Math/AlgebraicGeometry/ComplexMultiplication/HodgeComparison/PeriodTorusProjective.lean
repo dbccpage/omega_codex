@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.PolarizedPeriod
-import algebraic_geometry.hodge_conjecture.cm_variety.ProjectiveTorusData
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PolarizedPeriod
+import AlgebraicGeometry.HodgeConjecture.CMVariety.ProjectiveTorusData
 
 /-! # Period Torus Projective -/
 

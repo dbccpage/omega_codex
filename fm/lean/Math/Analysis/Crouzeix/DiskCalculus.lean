@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.crouzeix.Fourier
-import analysis.crouzeix.Resolvent
-import analysis.crouzeix.SteinMetric
+import Analysis.Crouzeix.Fourier
+import Analysis.Crouzeix.Resolvent
+import Analysis.Crouzeix.SteinMetric
 
 namespace OAI
 

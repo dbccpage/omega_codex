@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.principal.CartierSelfIntersection
-import algebraic_geometry.divisors.line_bundles.CycleLocalization
+import AlgebraicGeometry.Divisors.LineBundles.Principal.CartierSelfIntersection
+import AlgebraicGeometry.Divisors.LineBundles.CycleLocalization
 
 /-! # Fiber Specialization -/
 

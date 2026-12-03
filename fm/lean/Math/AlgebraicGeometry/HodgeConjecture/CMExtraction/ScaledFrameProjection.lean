@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.FrameProjection
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.FrameProjection
 
 /-! # Scaled Frame Projection -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialUniformExteriorPressure
-import mathematical_physics.defocusing_nls.profile.RadialPhysicalAsymptotic
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformExteriorPressure
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPhysicalAsymptotic
 
 namespace OAI
 

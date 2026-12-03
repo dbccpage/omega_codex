@@ -1,4 +1,4 @@
-import combinatorics.square_difference.PowerParameters
+import Combinatorics.SquareDifference.PowerParameters
 
 namespace OAI
 

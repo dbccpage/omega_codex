@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ChosenKernels
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.PolarizationUniqueness
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ChosenKernels
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.PolarizationUniqueness
 
 /-! # Realization -/
 

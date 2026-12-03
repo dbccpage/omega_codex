@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.UnitCoefficientSourceMarginal
-import combinatorics.progressions.sampling.MixedOutputGrid
+import Combinatorics.Progressions.Estimates.UnitCoefficientSourceMarginal
+import Combinatorics.Progressions.Sampling.MixedOutputGrid
 
 namespace OAI
 

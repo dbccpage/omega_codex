@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.MertensScale
+import NumberTheory.TwoPoint.Bounds.MertensScale
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

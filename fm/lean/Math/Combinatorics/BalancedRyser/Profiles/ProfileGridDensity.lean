@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.profiles.ProfileGridProducts
-import combinatorics.balanced_ryser.profiles.ProfileParameterLaw
+import Combinatorics.BalancedRyser.Profiles.ProfileGridProducts
+import Combinatorics.BalancedRyser.Profiles.ProfileParameterLaw
 
 namespace OAI
 

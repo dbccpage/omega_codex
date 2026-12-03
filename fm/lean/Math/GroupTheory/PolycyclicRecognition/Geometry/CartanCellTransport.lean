@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanCellProbability
-import group_theory.polycyclic_recognition.analysis.CellProbabilityTransport
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCellProbability
+import GroupTheory.PolycyclicRecognition.Analysis.CellProbabilityTransport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ResampledWitnesses
+import NumberTheory.TwoPoint.Bounds.ResampledWitnesses
 
 namespace OAI
 

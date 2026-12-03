@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.FiniteWordMapCodes
+import SetTheory.PartitionPrinciple.Definability.FiniteWordMapCodes
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkResidentLayout
-import computability.vpvnp.CompressorShrinkResidentOwners
+import Computability.VPVNP.CompressorShrinkResidentLayout
+import Computability.VPVNP.CompressorShrinkResidentOwners
 
 /-!
 # Native planner rows for the six-party resident directories

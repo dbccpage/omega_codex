@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationTieStepCells
-import combinatorics.low_space_subset_sum.storage.BudgetedOuterCells
-import combinatorics.low_space_subset_sum.counting.ParentLiveBounds
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationTieStepCells
+import Combinatorics.LowSpaceSubsetSum.Storage.BudgetedOuterCells
+import Combinatorics.LowSpaceSubsetSum.Counting.ParentLiveBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.loop_matching.LiteralChoices
-import computability.loop_matching.SmallBoundary
-import computability.loop_matching.Main
+import Computability.LoopMatching.LiteralChoices
+import Computability.LoopMatching.SmallBoundary
+import Computability.LoopMatching.Main
 
 namespace OAI
 

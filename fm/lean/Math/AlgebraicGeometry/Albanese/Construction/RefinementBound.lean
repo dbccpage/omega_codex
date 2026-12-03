@@ -1,4 +1,4 @@
-import algebraic_geometry.albanese.construction.FiniteRefinements
+import AlgebraicGeometry.Albanese.Construction.FiniteRefinements
 
 /-! # Refinement Bound -/
 

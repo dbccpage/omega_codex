@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.polynomial.CoordinateCone
-import algebraic_geometry.divisors.line_bundles.SpecialFiber
+import AlgebraicGeometry.Divisors.LineBundles.Polynomial.CoordinateCone
+import AlgebraicGeometry.Divisors.LineBundles.SpecialFiber
 
 /-! # Coordinate Deformation -/
 

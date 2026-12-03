@@ -1,8 +1,8 @@
 import Mathlib
-import computability.quantum_factoring.FactorVerifier
-import computability.quantum_factoring.FactorController
-import computability.quantum_factoring.SplitCandidate
-import computability.quantum_factoring.BoundedStack
+import Computability.QuantumFactoring.FactorVerifier
+import Computability.QuantumFactoring.FactorController
+import Computability.QuantumFactoring.SplitCandidate
+import Computability.QuantumFactoring.BoundedStack
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleStagingOffer
-import computability.near_square_root.ScheduleStagingCall
-import computability.near_square_root.ScheduleStagingPrivate
+import Computability.NearSquareRoot.ScheduleStagingOffer
+import Computability.NearSquareRoot.ScheduleStagingCall
+import Computability.NearSquareRoot.ScheduleStagingPrivate
 
 /-!
 # The reusable physical digit stage

@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.MeasurePreservation
+import Dynamics.TriangleBilliards.MeasurePreservation
 
 namespace OAI
 

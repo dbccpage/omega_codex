@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.Abelian
+import GroupTheory.PolycyclicRecognition.Algebra.Abelian
 import Mathlib.GroupTheory.Solvable
 
 namespace OAI

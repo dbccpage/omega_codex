@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.OrderOfVanishing.Noetherian
-import number_theory.pi_exponent.local_algebra.CyclicPrimeFactor
-import number_theory.pi_exponent.local_algebra.SubquotientLength
+import NumberTheory.PiExponent.LocalAlgebra.CyclicPrimeFactor
+import NumberTheory.PiExponent.LocalAlgebra.SubquotientLength
 
 namespace OAI
 

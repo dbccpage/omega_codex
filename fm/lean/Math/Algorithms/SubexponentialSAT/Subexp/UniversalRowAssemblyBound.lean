@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.UniversalRowSourceBound
-import algorithms.subexponential_sat.subexp.UniversalRowWorkspaceBound
-import algorithms.subexponential_sat.subexp.UniversalRowMismatchBound
-import algorithms.subexponential_sat.subexp.MatrixExtendedEntryBound
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.UniversalRowSourceBound
+import Algorithms.SubexponentialSAT.Subexp.UniversalRowWorkspaceBound
+import Algorithms.SubexponentialSAT.Subexp.UniversalRowMismatchBound
+import Algorithms.SubexponentialSAT.Subexp.MatrixExtendedEntryBound
 
 namespace OAI.Algorithms
 

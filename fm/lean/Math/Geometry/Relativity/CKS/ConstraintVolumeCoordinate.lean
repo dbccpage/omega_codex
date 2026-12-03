@@ -1,4 +1,4 @@
-import geometry.relativity.cks.VolumeCoordinate
+import Geometry.Relativity.CKS.VolumeCoordinate
 
 namespace OAI
 

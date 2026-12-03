@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.symmetric_domains.HolQuadraticSmul
-import analysis.symmetric_domains.StrictModelSupports
-import analysis.symmetric_domains.QuadraticDomainConnectedComponent
-import analysis.symmetric_domains.SupportedWeightedLimit
+import Analysis.SymmetricDomains.HolQuadraticSmul
+import Analysis.SymmetricDomains.StrictModelSupports
+import Analysis.SymmetricDomains.QuadraticDomainConnectedComponent
+import Analysis.SymmetricDomains.SupportedWeightedLimit
 
 namespace OAI
 

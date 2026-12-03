@@ -1,4 +1,4 @@
-import analysis.operator_algebra.AntiunitaryCPConjugation
+import Analysis.OperatorAlgebra.AntiunitaryCPConjugation
 
 namespace OAI
 

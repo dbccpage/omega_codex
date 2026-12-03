@@ -1,5 +1,5 @@
-import geometry.projection_volume.SimplexGeometry
-import geometry.projection_volume.SimplexCoordinates
+import Geometry.ProjectionVolume.SimplexGeometry
+import Geometry.ProjectionVolume.SimplexCoordinates
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.Ring

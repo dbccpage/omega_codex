@@ -1,13 +1,13 @@
-import hierarchy.DescentRangePage
-import hierarchy.DescentArchiveRegisterCoordinates
-import hierarchy.DescentDatedNodeMetadataChart
-import hierarchy.DescentPreviousOperandLayout
-import hierarchy.DescentPackedPorts
-import hierarchy.DescentOperandStateCodec
-import hierarchy.DescentArchiveWorldShape
-import hierarchy.DescentPrimitivePaletteToken
-import hierarchy.DescentInitialRolePages
-import hierarchy.DescentOriginalRangeSlots
+import Hierarchy.DescentRangePage
+import Hierarchy.DescentArchiveRegisterCoordinates
+import Hierarchy.DescentDatedNodeMetadataChart
+import Hierarchy.DescentPreviousOperandLayout
+import Hierarchy.DescentPackedPorts
+import Hierarchy.DescentOperandStateCodec
+import Hierarchy.DescentArchiveWorldShape
+import Hierarchy.DescentPrimitivePaletteToken
+import Hierarchy.DescentInitialRolePages
+import Hierarchy.DescentOriginalRangeSlots
 
 namespace OAI
 /-! # Positive reads of the archived operand, node and primitive pages -/

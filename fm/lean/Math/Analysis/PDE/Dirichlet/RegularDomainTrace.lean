@@ -1,7 +1,7 @@
-import analysis.pde.dirichlet.ChartDerivativeTrace
-import analysis.pde.elliptic.boundary.chart.Constants
-import analysis.pde.elliptic.boundary.Density
-import analysis.pde.elliptic.PeriodicChartCoverage
+import Analysis.PDE.Dirichlet.ChartDerivativeTrace
+import Analysis.PDE.Elliptic.Boundary.Chart.Constants
+import Analysis.PDE.Elliptic.Boundary.Density
+import Analysis.PDE.Elliptic.PeriodicChartCoverage
 
 open Set Filter InnerProductSpace
 open scoped Topology

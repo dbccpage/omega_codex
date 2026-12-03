@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.CubePoisson
-import number_theory.cubic_moment.estimates.CubeAsymptotic
-import number_theory.cubic_moment.estimates.CubeRoughness
-import number_theory.cubic_moment.estimates.CubeRiesz
+import NumberTheory.CubicMoment.Estimates.CubePoisson
+import NumberTheory.CubicMoment.Estimates.CubeAsymptotic
+import NumberTheory.CubicMoment.Estimates.CubeRoughness
+import NumberTheory.CubicMoment.Estimates.CubeRiesz
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.rcd.metric.LocalDensityOrder
-import geometry.rcd.sobolev.CompactLipschitzTests
-import geometry.rcd.sobolev.SupportedEnergyLocality
-import geometry.rcd.sobolev.ContinuousSobolevPairingBound
+import Geometry.RCD.Metric.LocalDensityOrder
+import Geometry.RCD.Sobolev.CompactLipschitzTests
+import Geometry.RCD.Sobolev.SupportedEnergyLocality
+import Geometry.RCD.Sobolev.ContinuousSobolevPairingBound
 
 namespace OAI
 

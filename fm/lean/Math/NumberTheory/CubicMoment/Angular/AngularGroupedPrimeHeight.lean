@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.PrimeProductBilinear
-import number_theory.cubic_moment.angular.AngularHeightBilinearScale
+import NumberTheory.CubicMoment.Decomposition.PrimeProductBilinear
+import NumberTheory.CubicMoment.Angular.AngularHeightBilinearScale
 
 namespace OAI
 

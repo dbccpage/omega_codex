@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.entropy.EntropyRealContinuousSupport
+import Geometry.WeakHessian.Entropy.EntropyRealContinuousSupport
 
 namespace OAI
 

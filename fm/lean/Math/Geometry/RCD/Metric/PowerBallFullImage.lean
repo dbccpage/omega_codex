@@ -1,4 +1,4 @@
-import geometry.rcd.metric.PowerBallDimension
+import Geometry.RCD.Metric.PowerBallDimension
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.PreparedPointCoordinates
-import geometry.surface_immersion.atlas.RadialFormCoordinateTransfer
-import geometry.surface_immersion.primitive.LocalIntrinsicCrossing
+import Geometry.SurfaceImmersion.Atlas.PreparedPointCoordinates
+import Geometry.SurfaceImmersion.Atlas.RadialFormCoordinateTransfer
+import Geometry.SurfaceImmersion.Primitive.LocalIntrinsicCrossing
 
 namespace OAI
 

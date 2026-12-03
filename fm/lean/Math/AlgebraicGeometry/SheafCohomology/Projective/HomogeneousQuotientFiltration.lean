@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.HomogeneousFilteredImage
+import AlgebraicGeometry.SheafCohomology.Projective.HomogeneousFilteredImage
 
 /-! # Homogeneous Quotient Filtration -/
 

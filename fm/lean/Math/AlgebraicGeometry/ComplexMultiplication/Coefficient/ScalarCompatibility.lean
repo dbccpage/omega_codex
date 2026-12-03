@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.coefficient.Scalars
-import algebra.homology.Notation
+import AlgebraicGeometry.ComplexMultiplication.Coefficient.Scalars
+import Algebra.Homology.Notation
 
 /-! # Scalar Compatibility -/
 

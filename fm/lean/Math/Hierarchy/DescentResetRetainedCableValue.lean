@@ -1,5 +1,5 @@
-import hierarchy.DescentResetRetainedCableLaw
-import hierarchy.DescentResetOperandComponents
+import Hierarchy.DescentResetRetainedCableLaw
+import Hierarchy.DescentResetOperandComponents
 
 namespace OAI
 /-! The actual retained-operand lookup laws evaluated on a signed slot of the original donor. -/

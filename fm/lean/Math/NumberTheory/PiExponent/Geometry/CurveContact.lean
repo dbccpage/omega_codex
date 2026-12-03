@@ -1,7 +1,7 @@
 import Mathlib.RingTheory.Ideal.Span
 import Mathlib.Tactic.Linarith
-import number_theory.pi_exponent.approximation.PersistentComponents
-import number_theory.pi_exponent.polynomials.PolynomialFrame
+import NumberTheory.PiExponent.Approximation.PersistentComponents
+import NumberTheory.PiExponent.Polynomials.PolynomialFrame
 
 namespace OAI
 

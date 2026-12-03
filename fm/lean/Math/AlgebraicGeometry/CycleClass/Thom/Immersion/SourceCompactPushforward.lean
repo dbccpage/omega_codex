@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.closed.ComplexImmersion
-import algebraic_geometry.cycle_class.thom.immersion.CompactStageNaturality
+import AlgebraicGeometry.CycleClass.Thom.Closed.ComplexImmersion
+import AlgebraicGeometry.CycleClass.Thom.Immersion.CompactStageNaturality
 
 /-! # Source Compact Pushforward -/
 

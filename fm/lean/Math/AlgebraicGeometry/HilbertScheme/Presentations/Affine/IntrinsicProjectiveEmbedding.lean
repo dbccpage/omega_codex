@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.IntrinsicHomogeneousCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.IntrinsicHomogeneousCoordinates
 
 /-! # Intrinsic Projective Embedding -/
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.ProfileGraph
-import measure_theory.falconer.graphs.GraphEnergyEstimate
+import MeasureTheory.Falconer.Graphs.ProfileGraph
+import MeasureTheory.Falconer.Graphs.GraphEnergyEstimate
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RowEnergyBounds
-import analysis.kadison_kastler.WeakRowAction
+import Analysis.KadisonKastler.RowEnergyBounds
+import Analysis.KadisonKastler.WeakRowAction
 
 namespace OAI
 

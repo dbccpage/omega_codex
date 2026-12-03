@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.FiniteClopenRefinement
+import Analysis.CircleDomains.Topology.FiniteClopenRefinement
 import Mathlib.Topology.Separation.Regular
 
 namespace OAI

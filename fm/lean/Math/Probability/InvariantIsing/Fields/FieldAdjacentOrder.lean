@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.FieldSpatialParameterOrder
-import probability.invariant_ising.fields.FieldTangentOrder
-import probability.invariant_ising.fields.FieldAffineShape
+import Probability.InvariantIsing.Fields.FieldSpatialParameterOrder
+import Probability.InvariantIsing.Fields.FieldTangentOrder
+import Probability.InvariantIsing.Fields.FieldAffineShape
 
 namespace OAI
 

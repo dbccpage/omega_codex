@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.KernelDifferencePairing
+import Analysis.LipschitzHilbert.Fourier.KernelDifferencePairing
 
 namespace OAI
 

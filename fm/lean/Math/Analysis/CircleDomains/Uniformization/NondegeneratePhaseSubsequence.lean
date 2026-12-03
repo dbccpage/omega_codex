@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.InjectivePhaseLimit
-import analysis.circle_domains.selection.CyclicSelectedSubsequence
+import Analysis.CircleDomains.Uniformization.InjectivePhaseLimit
+import Analysis.CircleDomains.Selection.CyclicSelectedSubsequence
 
 namespace OAI
 

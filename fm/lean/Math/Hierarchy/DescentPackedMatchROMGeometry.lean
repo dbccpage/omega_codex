@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedMatchROM
+import Hierarchy.DescentPackedMatchROM
 
 namespace OAI
 /-! # Consecutive memory banks for the installed matcher and the two-word window -/

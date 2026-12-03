@@ -1,4 +1,4 @@
-import geometry.rcd.heat.GaussianBridgeTail
+import Geometry.RCD.Heat.GaussianBridgeTail
 
 namespace OAI
 

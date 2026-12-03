@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.CertifiedFullChartAffineTerminal
+import Combinatorics.Progressions.Lattices.CertifiedFullChartAffineTerminal
 
 namespace OAI
 

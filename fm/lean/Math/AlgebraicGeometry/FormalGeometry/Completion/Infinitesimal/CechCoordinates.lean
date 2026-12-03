@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.infinitesimal.CechTerms
+import AlgebraicGeometry.FormalGeometry.Completion.Infinitesimal.CechTerms
 
 /-! # Cech Coordinates -/
 

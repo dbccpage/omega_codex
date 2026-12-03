@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.MaskedProgramCode
-import optimization.linear_programming.recovery.MaskedLayout
+import Optimization.LinearProgramming.Recovery.MaskedProgramCode
+import Optimization.LinearProgramming.Recovery.MaskedLayout
 
 /-! Fixed preprocessing of the normal, reentrant support query. The protected
 caller supplies only the immutable opposite basis and the current scalar flags. -/

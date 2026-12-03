@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteStop
-import computability.border_vnp.TeamSiteWitness
+import Computability.BorderVNP.TeamSiteStop
+import Computability.BorderVNP.TeamSiteWitness
 
 /-! # Exact correspondence between local RAM chunks and physical close witnesses
 

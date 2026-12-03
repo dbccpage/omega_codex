@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.PrefixListing
+import Combinatorics.VariableWL.PrefixListing
 
 namespace OAI
 

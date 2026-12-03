@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.CanonicalDegree
-import algebraic_geometry.pel_moduli.integral_model.GeometricAbelianDimension
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionScheme
+import AlgebraicGeometry.PELModuli.IntegralModel.CanonicalDegree
+import AlgebraicGeometry.PELModuli.IntegralModel.GeometricAbelianDimension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionScheme
 
 /-! # Geometric Torsion Rank -/
 

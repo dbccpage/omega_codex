@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TwoRatioReindex
+import Analysis.KadisonKastler.TwoRatioReindex
 import Mathlib.Data.List.Range
 import Mathlib.Data.List.Nodup
 

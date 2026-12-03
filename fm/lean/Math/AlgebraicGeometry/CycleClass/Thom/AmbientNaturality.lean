@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.normal_pair.TransportRestriction
-import algebraic_geometry.cycle_class.thom.normal_pair.TransportDifferentiable
-import algebraic_geometry.cycle_class.thom.Degree
+import AlgebraicGeometry.CycleClass.Thom.NormalPair.TransportRestriction
+import AlgebraicGeometry.CycleClass.Thom.NormalPair.TransportDifferentiable
+import AlgebraicGeometry.CycleClass.Thom.Degree
 
 /-! # Ambient Naturality -/
 

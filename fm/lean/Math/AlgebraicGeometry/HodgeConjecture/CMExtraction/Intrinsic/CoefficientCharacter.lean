@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.CharacterRefinement
-import algebraic_geometry.hodge_conjecture.cm_extraction.ChosenOccurrence
-import number_theory.padic_hodge.IntrinsicModel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CharacterRefinement
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ChosenOccurrence
+import NumberTheory.PadicHodge.IntrinsicModel
 
 /-! # Coefficient Character -/
 

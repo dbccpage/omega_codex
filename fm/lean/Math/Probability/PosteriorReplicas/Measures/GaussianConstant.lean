@@ -1,4 +1,4 @@
-import probability.posterior_replicas.measures.GaussianDifferentiation
+import Probability.PosteriorReplicas.Measures.GaussianDifferentiation
 
 namespace OAI
 

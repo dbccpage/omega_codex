@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpQuarticFlatData
-import algorithms.subexponential_sat.BankRoutines
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpQuarticFlatData
+import Algorithms.SubexponentialSAT.BankRoutines
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalHomeFormat
-import hierarchy.DescentTerminalCohortSize
+import Hierarchy.DescentTerminalHomeFormat
+import Hierarchy.DescentTerminalCohortSize
 
 namespace OAI
 /-! # Fixed dimensions of the nine measured terminal channel widths -/

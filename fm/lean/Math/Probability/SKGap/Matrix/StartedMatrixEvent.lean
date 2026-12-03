@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.gaussian.GaussianRecipeEvent
-import probability.sk_gap.matrix.StartedWordClosure
+import Probability.SKGap.Gaussian.GaussianRecipeEvent
+import Probability.SKGap.Matrix.StartedWordClosure
 
 namespace OAI
 

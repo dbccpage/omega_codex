@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.RetractionSupport
-import algebraic_geometry.cycle_class.thom.normal.IntersectionCup
-import algebraic_geometry.hodge_conjecture.degree_two.NormalSupportRelative
+import AlgebraicGeometry.CycleClass.Thom.RetractionSupport
+import AlgebraicGeometry.CycleClass.Thom.Normal.IntersectionCup
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalSupportRelative
 
 /-! # Retraction Zero Locus -/
 

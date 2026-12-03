@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.NativeMarkedKernelFreezing
-import combinatorics.progressions.polynomial.RefilteredPolynomialProjection
+import Combinatorics.Progressions.Linear.NativeMarkedKernelFreezing
+import Combinatorics.Progressions.Polynomial.RefilteredPolynomialProjection
 
 namespace OAI
 

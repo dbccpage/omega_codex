@@ -1,4 +1,4 @@
-import probability.sle.gauge.SerpentinePhysicalMass
+import Probability.SLE.Gauge.SerpentinePhysicalMass
 
 namespace OAI
 

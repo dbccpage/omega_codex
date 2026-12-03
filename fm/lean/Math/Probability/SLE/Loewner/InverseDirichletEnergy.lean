@@ -1,5 +1,5 @@
-import probability.sle.loewner.InverseBoundaryBound
-import probability.sle.gauge.ConformalSausageTransfer
+import Probability.SLE.Loewner.InverseBoundaryBound
+import Probability.SLE.Gauge.ConformalSausageTransfer
 
 namespace OAI
 

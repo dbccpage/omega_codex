@@ -1,8 +1,8 @@
-import number_theory.ostmann.quadratic_sieve.PrimeJacobiCharacter
-import number_theory.ostmann.quadratic_center.StableBiasOrientation
-import number_theory.ostmann.preliminaries.TailStability
-import number_theory.ostmann.preliminaries.SummandTails
-import number_theory.ostmann.construction.PhysicalAmplification
+import NumberTheory.Ostmann.QuadraticSieve.PrimeJacobiCharacter
+import NumberTheory.Ostmann.QuadraticCenter.StableBiasOrientation
+import NumberTheory.Ostmann.Preliminaries.TailStability
+import NumberTheory.Ostmann.Preliminaries.SummandTails
+import NumberTheory.Ostmann.Construction.PhysicalAmplification
 
 namespace OAI
 

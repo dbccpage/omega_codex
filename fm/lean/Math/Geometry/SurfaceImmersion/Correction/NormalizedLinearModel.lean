@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.AxisDefectJet
+import Geometry.SurfaceImmersion.Geometry.AxisDefectJet
 
 namespace OAI
 

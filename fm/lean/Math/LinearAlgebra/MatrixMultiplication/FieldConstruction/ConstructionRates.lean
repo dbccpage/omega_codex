@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.field_construction.ConstructionLabels
-import linear_algebra.matrix_multiplication.field_history.RecoveryBudget
-import linear_algebra.matrix_multiplication.field_construction.SourceRates
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.ConstructionLabels
+import LinearAlgebra.MatrixMultiplication.FieldHistory.RecoveryBudget
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.SourceRates
 
 namespace OAI
 

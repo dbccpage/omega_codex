@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.FiniteRetainedCellMean
-import combinatorics.progressions.estimates.PhysicalZeroExtension
-import combinatorics.progressions.estimates.RetainedPhysicalDifference
-import combinatorics.progressions.lattices.ConcreteAffineMeshBoundary
+import Combinatorics.Progressions.Estimates.FiniteRetainedCellMean
+import Combinatorics.Progressions.Estimates.PhysicalZeroExtension
+import Combinatorics.Progressions.Estimates.RetainedPhysicalDifference
+import Combinatorics.Progressions.Lattices.ConcreteAffineMeshBoundary
 
 namespace OAI
 

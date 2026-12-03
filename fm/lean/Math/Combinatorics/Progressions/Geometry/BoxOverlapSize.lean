@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.OverlapCubeWeights
+import Combinatorics.Progressions.Estimates.OverlapCubeWeights
 
 namespace OAI
 

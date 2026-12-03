@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Subgroups
+import AlgebraicGeometry.AbelianScheme.TateComparison.Subgroups
 
 /-! # Kernel Choice Indices -/
 

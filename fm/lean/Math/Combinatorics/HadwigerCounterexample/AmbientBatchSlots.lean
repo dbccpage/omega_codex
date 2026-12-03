@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.TesterSummaryMass
-import combinatorics.hadwiger_counterexample.ChannelFrameLaws
+import Combinatorics.HadwigerCounterexample.TesterSummaryMass
+import Combinatorics.HadwigerCounterexample.ChannelFrameLaws
 
 namespace OAI
 

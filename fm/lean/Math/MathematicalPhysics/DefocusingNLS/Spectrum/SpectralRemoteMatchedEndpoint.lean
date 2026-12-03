@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteNaturalRadius
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteNaturalRadius
 
 namespace OAI
 

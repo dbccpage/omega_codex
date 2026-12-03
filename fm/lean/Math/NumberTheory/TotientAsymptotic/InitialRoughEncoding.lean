@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FordBandSupports
-import number_theory.totient_asymptotic.SquarefreeRoughMass
+import NumberTheory.TotientAsymptotic.FordBandSupports
+import NumberTheory.TotientAsymptotic.SquarefreeRoughMass
 
 namespace OAI
 

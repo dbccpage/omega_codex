@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.CanonicalAffineCenter
-import geometry.rcd.harmonic.CanonicalAffineDifference
-import geometry.rcd.coordinates.DyadicCenterDecay
+import Geometry.RCD.Harmonic.CanonicalAffineCenter
+import Geometry.RCD.Harmonic.CanonicalAffineDifference
+import Geometry.RCD.Coordinates.DyadicCenterDecay
 
 namespace OAI
 

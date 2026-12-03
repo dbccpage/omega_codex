@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.analysis.ProposalLog
-import probability.log_concave.analysis.EulerDrift
+import Probability.LogConcave.Analysis.ProposalLog
+import Probability.LogConcave.Analysis.EulerDrift
 
 namespace OAI
 

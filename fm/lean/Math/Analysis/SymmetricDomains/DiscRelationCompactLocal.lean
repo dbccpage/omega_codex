@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.ZeroLocusPolynomialSmooth
+import Analysis.SymmetricDomains.ZeroLocusPolynomialSmooth
 
 namespace OAI
 

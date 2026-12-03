@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.RowReplication
-import analysis.kadison_kastler.RectangularOperator
-import analysis.kadison_kastler.CompleteWeakLimits
+import Analysis.KadisonKastler.RowReplication
+import Analysis.KadisonKastler.RectangularOperator
+import Analysis.KadisonKastler.CompleteWeakLimits
 
 namespace OAI
 

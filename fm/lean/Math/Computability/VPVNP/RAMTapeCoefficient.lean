@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeStackClock
-import computability.vpvnp.RAMSiteInput
+import Computability.VPVNP.RAMTapeStackClock
+import Computability.VPVNP.RAMSiteInput
 import Mathlib.Data.Fin.Tuple.Basic
 
 /-!

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.PrescribedPlaneCoordinate
+import Analysis.CircleDomains.Topology.PrescribedPlaneCoordinate
 
 namespace OAI
 

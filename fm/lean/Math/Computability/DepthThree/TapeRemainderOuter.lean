@@ -1,5 +1,5 @@
-import computability.depth_three.TapeRemainderSetup
-import computability.depth_three.TapeCancel
+import Computability.DepthThree.TapeRemainderSetup
+import Computability.DepthThree.TapeCancel
 import Mathlib.Tactic.Linarith
 
 namespace OAI

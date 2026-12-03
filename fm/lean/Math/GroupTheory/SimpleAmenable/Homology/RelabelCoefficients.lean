@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.homology.PointFiberHomology
-import group_theory.simple_amenable.configurations.CellRelabel
+import GroupTheory.SimpleAmenable.Homology.PointFiberHomology
+import GroupTheory.SimpleAmenable.Configurations.CellRelabel
 
 namespace OAI
 

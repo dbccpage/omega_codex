@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.principal.ChartRestrictedCoefficient
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.ChartRestrictedCoefficient
 
 /-! # Cover Units -/
 

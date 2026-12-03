@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedWordGeometry
-import hierarchy.DescentResetControlCuts
-import hierarchy.DescentReachedOriginalInputs
+import Hierarchy.DescentNamedWordGeometry
+import Hierarchy.DescentResetControlCuts
+import Hierarchy.DescentReachedOriginalInputs
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.ClosedReset.Window

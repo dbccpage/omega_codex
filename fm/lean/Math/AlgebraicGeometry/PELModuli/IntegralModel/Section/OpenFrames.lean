@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.SectionRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.PullbackCoherence
-import algebraic_geometry.sheaf_cohomology.projective.OverScalarRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.SectionRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.PullbackCoherence
+import AlgebraicGeometry.SheafCohomology.Projective.OverScalarRestriction
 
 /-! # Open Frames -/
 

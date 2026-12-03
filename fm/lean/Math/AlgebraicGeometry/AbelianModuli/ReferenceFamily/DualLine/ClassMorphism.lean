@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.normalized_dual.FrameClassMorphism
-import algebraic_geometry.abelian_moduli.reference_family.dual.MorphismFrameCover
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.ClassKernel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedDual.FrameClassMorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.MorphismFrameCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.ClassKernel
 
 /-! # Class Morphism -/
 

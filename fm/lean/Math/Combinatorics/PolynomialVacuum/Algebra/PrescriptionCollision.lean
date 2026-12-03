@@ -1,6 +1,6 @@
-import combinatorics.polynomial_vacuum.algebra.PrescriptionEvaluation
-import combinatorics.polynomial_vacuum.algebra.PolynomialGenericity
-import combinatorics.polynomial_vacuum.algebra.Candidate
+import Combinatorics.PolynomialVacuum.Algebra.PrescriptionEvaluation
+import Combinatorics.PolynomialVacuum.Algebra.PolynomialGenericity
+import Combinatorics.PolynomialVacuum.Algebra.Candidate
 
 namespace OAI
 

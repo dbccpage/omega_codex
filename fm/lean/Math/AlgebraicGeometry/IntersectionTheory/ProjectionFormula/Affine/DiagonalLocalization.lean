@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.tensor.LocalizationSpectrum
-import algebraic_geometry.intersection_theory.projection_formula.local.DiagonalVanishing
-import algebraic_geometry.intersection_theory.projection_formula.affine.SpectrumRank
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.LocalizationSpectrum
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.DiagonalVanishing
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.SpectrumRank
 
 /-! # Diagonal Localization -/
 

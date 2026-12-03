@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.probability.LocalVariance
-import combinatorics.matching_count.sampling.Certify
+import Combinatorics.MatchingCount.Probability.LocalVariance
+import Combinatorics.MatchingCount.Sampling.Certify
 
 namespace OAI
 

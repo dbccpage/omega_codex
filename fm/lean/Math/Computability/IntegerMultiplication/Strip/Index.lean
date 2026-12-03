@@ -1,4 +1,4 @@
-import computability.integer_multiplication.packed.Prob
+import Computability.IntegerMultiplication.Packed.Prob
 
 namespace OAI
 namespace Computability

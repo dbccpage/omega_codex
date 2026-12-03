@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.Fiber
-import representation_theory.theta.geometric.torus.Manifold
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.Fiber
+import RepresentationTheory.Theta.Geometric.Torus.Manifold
 
 /-! # Action -/
 

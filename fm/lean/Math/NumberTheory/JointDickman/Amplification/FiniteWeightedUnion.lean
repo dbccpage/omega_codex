@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.FiniteEventUnion
+import NumberTheory.JointDickman.Amplification.FiniteEventUnion
 
 namespace OAI
 

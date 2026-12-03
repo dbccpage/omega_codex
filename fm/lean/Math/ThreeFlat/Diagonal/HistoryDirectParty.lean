@@ -1,4 +1,4 @@
-import three_flat.diagonal.HistoryPartyTrees
+import ThreeFlat.Diagonal.HistoryPartyTrees
 
 namespace OAI
 /-! # A rooted party with its two real boundary source maps -/

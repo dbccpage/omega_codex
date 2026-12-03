@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphMixedComposition
-import measure_theory.falconer.angular.ActualStationaryAmplitude
+import MeasureTheory.Falconer.Graphs.GraphMixedComposition
+import MeasureTheory.Falconer.Angular.ActualStationaryAmplitude
 
 namespace OAI
 

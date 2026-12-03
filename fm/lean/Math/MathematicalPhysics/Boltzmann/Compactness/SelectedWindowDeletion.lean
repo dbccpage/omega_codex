@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.compactness.FiniteEntryPhaseBound
+import MathematicalPhysics.Boltzmann.Compactness.FiniteEntryPhaseBound
 
 namespace OAI
 

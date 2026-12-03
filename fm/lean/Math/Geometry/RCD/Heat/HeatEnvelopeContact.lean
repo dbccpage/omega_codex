@@ -1,5 +1,5 @@
-import geometry.rcd.heat.FixedHeatEnvelope
-import geometry.rcd.transport.CompactQuadraticContact
+import Geometry.RCD.Heat.FixedHeatEnvelope
+import Geometry.RCD.Transport.CompactQuadraticContact
 
 namespace OAI
 

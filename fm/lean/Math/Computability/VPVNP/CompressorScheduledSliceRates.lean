@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorSlotPhaseCosts
-import computability.vpvnp.CompressorFlatRowWorker
-import computability.vpvnp.CompressorShrinkABSliceVisits
-import computability.vpvnp.CompressorSurvivingNative
-import computability.vpvnp.CompressorSourceWalk
+import Computability.VPVNP.CompressorSlotPhaseCosts
+import Computability.VPVNP.CompressorFlatRowWorker
+import Computability.VPVNP.CompressorShrinkABSliceVisits
+import Computability.VPVNP.CompressorSurvivingNative
+import Computability.VPVNP.CompressorSourceWalk
 
 /-!
 # Traffic of the flattened slice workers

@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.PrincipalCoefficientOrder
-import representation_theory.theta.adelic.SubringCongruence
+import RepresentationTheory.Theta.Adelic.PrincipalCoefficientOrder
+import RepresentationTheory.Theta.Adelic.SubringCongruence
 
 /-! # Principal Subgroup -/
 

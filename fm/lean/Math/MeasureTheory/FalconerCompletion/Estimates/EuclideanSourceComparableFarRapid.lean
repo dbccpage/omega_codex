@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.recursion.EuclideanFarKernelOccupiedIntegrable
+import MeasureTheory.FalconerCompletion.Recursion.EuclideanFarKernelOccupiedIntegrable
 
 namespace OAI
 

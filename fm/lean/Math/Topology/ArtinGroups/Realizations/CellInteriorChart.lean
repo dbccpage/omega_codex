@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.CharacteristicSaturatedInterior
-import topology.artin_groups.realizations.CellIndex
-import topology.artin_groups.realizations.PartialEquivContinuousSymm
+import Topology.ArtinGroups.Harmonic.CharacteristicSaturatedInterior
+import Topology.ArtinGroups.Realizations.CellIndex
+import Topology.ArtinGroups.Realizations.PartialEquivContinuousSymm
 
 namespace OAI
 

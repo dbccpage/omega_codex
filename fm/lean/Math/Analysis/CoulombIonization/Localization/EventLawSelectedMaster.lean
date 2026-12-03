@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.SelectedMasterComparison
-import analysis.coulomb_ionization.localization.OrdinaryDensity
+import Analysis.CoulombIonization.Variational.SelectedMasterComparison
+import Analysis.CoulombIonization.Localization.OrdinaryDensity
 
 namespace OAI
 

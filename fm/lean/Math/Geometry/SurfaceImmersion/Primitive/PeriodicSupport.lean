@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.PeriodicMetricRemainder
-import geometry.surface_immersion.primitive.PeriodicFiniteAnsatz
-import geometry.surface_immersion.geometry.FlatExtension
+import Geometry.SurfaceImmersion.Primitive.PeriodicMetricRemainder
+import Geometry.SurfaceImmersion.Primitive.PeriodicFiniteAnsatz
+import Geometry.SurfaceImmersion.Geometry.FlatExtension
 
 namespace OAI
 

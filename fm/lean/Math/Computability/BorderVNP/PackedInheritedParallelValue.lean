@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedParallelOrder
+import Computability.BorderVNP.PackedInheritedParallelOrder
 
 /-! # Parallel composition of persistent private site programs
 

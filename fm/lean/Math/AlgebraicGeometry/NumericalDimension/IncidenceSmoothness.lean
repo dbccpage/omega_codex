@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.SectionCoordinates
+import AlgebraicGeometry.NumericalDimension.SectionCoordinates
 
 namespace OAI
 

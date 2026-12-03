@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryGatherOnly
-import hierarchy.DescentOrdinaryMeasureCut
-import hierarchy.DescentDatedOperandBanks
+import Hierarchy.DescentOrdinaryGatherOnly
+import Hierarchy.DescentOrdinaryMeasureCut
+import Hierarchy.DescentDatedOperandBanks
 
 namespace OAI
 /-! Read the node array on every real gathered argument page, including its padding. -/

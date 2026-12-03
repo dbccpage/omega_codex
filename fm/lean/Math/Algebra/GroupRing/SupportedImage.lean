@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.TypedDiameter
+import Algebra.GroupRing.TypedDiameter
 
 namespace OAI
 

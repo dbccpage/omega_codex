@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.LogEnergy
+import Analysis.LipschitzHilbert.Estimates.LogEnergy
 import Mathlib.Analysis.Normed.Module.Basic
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 

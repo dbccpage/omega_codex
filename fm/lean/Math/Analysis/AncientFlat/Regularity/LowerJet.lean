@@ -1,4 +1,4 @@
-import analysis.ancient_flat.regularity.BallInterpolation
+import Analysis.AncientFlat.Regularity.BallInterpolation
 
 namespace OAI
 noncomputable section

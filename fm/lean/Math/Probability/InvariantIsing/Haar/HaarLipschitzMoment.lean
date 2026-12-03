@@ -1,7 +1,7 @@
-import probability.invariant_ising.haar.HaarKernelApproximation
-import probability.invariant_ising.haar.HaarLipschitzGradient
-import probability.invariant_ising.haar.HaarUniformMomentLimit
-import probability.invariant_ising.haar.HaarPolynomialMomentShift
+import Probability.InvariantIsing.Haar.HaarKernelApproximation
+import Probability.InvariantIsing.Haar.HaarLipschitzGradient
+import Probability.InvariantIsing.Haar.HaarUniformMomentLimit
+import Probability.InvariantIsing.Haar.HaarPolynomialMomentShift
 
 namespace OAI
 

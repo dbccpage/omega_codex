@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.CompatibleQadicChoice
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ParameterValuations
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CompatibleQadicChoice
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ParameterValuations
 
 /-! # Opposite Parameters -/
 

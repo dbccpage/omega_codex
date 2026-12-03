@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.LocalSlopeEventualBound
+import Geometry.RCD.Sobolev.LocalSlopeEventualBound
 
 namespace OAI
 

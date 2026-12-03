@@ -1,4 +1,4 @@
-import geometry.arnold.CriticalLifts
+import Geometry.Arnold.CriticalLifts
 
 namespace OAI
 

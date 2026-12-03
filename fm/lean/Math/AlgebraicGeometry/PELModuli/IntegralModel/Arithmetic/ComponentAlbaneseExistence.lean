@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.ComponentPrecomparison
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.ComponentIdentification
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.ComponentPrecomparison
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.ComponentIdentification
 
 /-! # Component Albanese Existence -/
 

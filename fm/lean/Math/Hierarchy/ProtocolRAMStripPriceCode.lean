@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMStripEdgeSupport
-import hierarchy.ProtocolRAMReportedChargeKeys
-import hierarchy.ProbeCoreCode
+import Hierarchy.ProtocolRAMStripEdgeSupport
+import Hierarchy.ProtocolRAMReportedChargeKeys
+import Hierarchy.ProbeCoreCode
 
 namespace OAI
 /-! # The link label written by a native strip and the price of its two catalyst radii -/

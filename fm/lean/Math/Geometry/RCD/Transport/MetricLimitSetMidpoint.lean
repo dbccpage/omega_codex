@@ -1,7 +1,7 @@
-import geometry.rcd.transport.MetricSetMidpointLaw
-import geometry.rcd.transport.MetricLimitMidpointContraction
-import geometry.rcd.sobolev.WeakMinMass
-import geometry.rcd.transport.MidpointMinCoefficientLimit
+import Geometry.RCD.Transport.MetricSetMidpointLaw
+import Geometry.RCD.Transport.MetricLimitMidpointContraction
+import Geometry.RCD.Sobolev.WeakMinMass
+import Geometry.RCD.Transport.MidpointMinCoefficientLimit
 
 namespace OAI
 

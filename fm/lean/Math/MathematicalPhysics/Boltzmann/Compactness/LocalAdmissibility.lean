@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.approximation.CapHotTransportBalance
-import mathematical_physics.boltzmann.approximation.MildRenormalizedBalance
-import mathematical_physics.boltzmann.collision.VelocityCutoffEntropyError
-import mathematical_physics.boltzmann.compactness.PhysicalFrequencyWindow
-import mathematical_physics.boltzmann.compactness.WeakCapOuterBound
+import MathematicalPhysics.Boltzmann.Approximation.CapHotTransportBalance
+import MathematicalPhysics.Boltzmann.Approximation.MildRenormalizedBalance
+import MathematicalPhysics.Boltzmann.Collision.VelocityCutoffEntropyError
+import MathematicalPhysics.Boltzmann.Compactness.PhysicalFrequencyWindow
+import MathematicalPhysics.Boltzmann.Compactness.WeakCapOuterBound
 
 namespace OAI
 

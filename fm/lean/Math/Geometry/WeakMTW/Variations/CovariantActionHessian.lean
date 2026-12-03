@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.variations.RadialHessianCalculus
+import Geometry.WeakMTW.Variations.RadialHessianCalculus
 
 namespace OAI
 

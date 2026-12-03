@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingFreeDuality
-import mathematical_physics.defocusing_nls.linear.ExpandingDuhamel
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingFreeDuality
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingDuhamel
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.GridPinHeaderSource
-import three_flat.ram.PhysicalPinsNat
-import three_flat.ram.HeaderScanProcedure
-import three_flat.ram.PhysicalInputPhases
+import Hierarchy.GridPinHeaderSource
+import ThreeFlat.RAM.PhysicalPinsNat
+import ThreeFlat.RAM.HeaderScanProcedure
+import ThreeFlat.RAM.PhysicalInputPhases
 
 namespace OAI
 /-! # Initializing every receiver's real program header and zero padding -/

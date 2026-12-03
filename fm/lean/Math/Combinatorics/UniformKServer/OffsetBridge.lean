@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.uniform_k_server.OffsetLP
-import combinatorics.uniform_k_server.PublicFlow
-import combinatorics.uniform_k_server.RealFlowBounds
-import combinatorics.uniform_k_server.RealFlowConvex
+import Combinatorics.UniformKServer.OffsetLP
+import Combinatorics.UniformKServer.PublicFlow
+import Combinatorics.UniformKServer.RealFlowBounds
+import Combinatorics.UniformKServer.RealFlowConvex
 
 namespace OAI
 

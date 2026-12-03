@@ -1,6 +1,6 @@
-import number_theory.two_point.fourier.MajorArcGCD
-import number_theory.two_point.fourier.MajorArcRational
-import number_theory.two_point.short_intervals.MRTCharacterFourier
+import NumberTheory.TwoPoint.Fourier.MajorArcGCD
+import NumberTheory.TwoPoint.Fourier.MajorArcRational
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterFourier
 
 namespace OAI
 

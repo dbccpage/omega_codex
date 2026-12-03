@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeISAPorts
+import Computability.VPVNP.RAMTapeISAPorts
 
 /-!
 # Taking one external read guess on bit stacks

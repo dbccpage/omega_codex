@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.EulerApproximation
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.EulerApproximation
 
 namespace OAI
 

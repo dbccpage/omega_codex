@@ -1,4 +1,4 @@
-import probability.invariant_ising.core.FiniteGaussianMaximum
+import Probability.InvariantIsing.Core.FiniteGaussianMaximum
 import Mathlib.Topology.Order.MonotoneConvergence
 import Mathlib.Topology.DenseEmbedding
 

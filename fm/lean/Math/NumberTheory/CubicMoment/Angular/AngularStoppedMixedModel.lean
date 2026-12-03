@@ -1,10 +1,10 @@
-import number_theory.cubic_moment.angular.AngularStoppedCharacterRows
-import number_theory.cubic_moment.angular.AngularStoppedCoefficient
-import number_theory.cubic_moment.decomposition.StoppedMixedModel
-import number_theory.cubic_moment.decomposition.StoppedModelNorm
-import number_theory.cubic_moment.decomposition.StoppedCubeRoughness
-import number_theory.cubic_moment.estimates.MixedModelCoprime
-import number_theory.cubic_moment.estimates.UniformCoreBlockMoment
+import NumberTheory.CubicMoment.Angular.AngularStoppedCharacterRows
+import NumberTheory.CubicMoment.Angular.AngularStoppedCoefficient
+import NumberTheory.CubicMoment.Decomposition.StoppedMixedModel
+import NumberTheory.CubicMoment.Decomposition.StoppedModelNorm
+import NumberTheory.CubicMoment.Decomposition.StoppedCubeRoughness
+import NumberTheory.CubicMoment.Estimates.MixedModelCoprime
+import NumberTheory.CubicMoment.Estimates.UniformCoreBlockMoment
 
 namespace OAI
 

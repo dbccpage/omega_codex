@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.LowCompensation
+import NumberTheory.DirichletL.Detector.LowCompensation
 
 namespace OAI
 

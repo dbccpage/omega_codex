@@ -1,4 +1,4 @@
-import geometry.rcd.metric.MetricSequentialCauchy
+import Geometry.RCD.Metric.MetricSequentialCauchy
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 namespace OAI

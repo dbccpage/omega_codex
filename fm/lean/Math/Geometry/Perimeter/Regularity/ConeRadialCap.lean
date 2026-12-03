@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.SmulMemPhaseSupport
+import Geometry.Perimeter.Regularity.SmulMemPhaseSupport
 
 namespace OAI
 

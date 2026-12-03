@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.AffineSmoothSpread
-import algebraic_geometry.foundations.scheme.SpecScalarTransport
+import ArithmeticGeometry.Descent.CMVariety.AffineSmoothSpread
+import AlgebraicGeometry.Foundations.Scheme.SpecScalarTransport
 
 /-! # Smooth Arithmetic -/
 

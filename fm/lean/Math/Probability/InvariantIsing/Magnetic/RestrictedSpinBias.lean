@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedSpinKernel
-import probability.invariant_ising.magnetic.ConstrainedBlockBias
+import Probability.InvariantIsing.Magnetic.RestrictedSpinKernel
+import Probability.InvariantIsing.Magnetic.ConstrainedBlockBias
 
 namespace OAI
 

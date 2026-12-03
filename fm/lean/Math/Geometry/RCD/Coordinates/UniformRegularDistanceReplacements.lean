@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularDistanceReplacements
+import Geometry.RCD.Coordinates.RegularDistanceReplacements
 
 namespace OAI
 

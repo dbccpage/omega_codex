@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.DualMapFaithfulness
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.Isomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.DualMapFaithfulness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.Isomorphisms
 
 /-! # Isomorphism Dual Determination -/
 

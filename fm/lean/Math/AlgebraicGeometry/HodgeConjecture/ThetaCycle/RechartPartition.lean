@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.RealModelForms
-import analysis.hodge_theory.Integration
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RealModelForms
+import Analysis.HodgeTheory.Integration
 
 /-! # Rechart Partition -/
 

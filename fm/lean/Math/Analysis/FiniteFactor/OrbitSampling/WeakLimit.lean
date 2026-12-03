@@ -1,5 +1,5 @@
-import analysis.finite_factor.orbit_sampling.CylinderBasis
-import analysis.finite_factor.FiniteMeasureCylinderCriterion
+import Analysis.FiniteFactor.OrbitSampling.CylinderBasis
+import Analysis.FiniteFactor.FiniteMeasureCylinderCriterion
 
 namespace OAI
 

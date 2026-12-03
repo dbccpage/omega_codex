@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedCanvasRun
-import hierarchy.DescentPackedCanvasProgram
-import hierarchy.DescentPackedCanvasCopy
+import Hierarchy.DescentPackedCanvasRun
+import Hierarchy.DescentPackedCanvasProgram
+import Hierarchy.DescentPackedCanvasCopy
 
 namespace OAI
 /-! # Discharge every address aperture of the chosen reset producer at its concrete dates -/

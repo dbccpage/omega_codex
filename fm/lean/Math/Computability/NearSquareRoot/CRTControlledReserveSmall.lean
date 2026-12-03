@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTControlledReserveShort
-import computability.near_square_root.CRTControlledReserveSmallTape
-import computability.near_square_root.CRTControlledFlatSwapKey
+import Computability.NearSquareRoot.CRTControlledReserveShort
+import Computability.NearSquareRoot.CRTControlledReserveSmallTape
+import Computability.NearSquareRoot.CRTControlledFlatSwapKey
 
 /-! # Position exchanges for a permutation of bounded width -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenAdaptiveTree
-import computability.border_vnp.ShortenStageBounds
+import Computability.BorderVNP.ShortenAdaptiveTree
+import Computability.BorderVNP.ShortenStageBounds
 
 /-!
 # Restricting the physical batch to its actual input leaves

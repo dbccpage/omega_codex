@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteProfileSlottedNetwork
-import computability.border_vnp.CubeRouteJointPacket
-import computability.border_vnp.RoutingISASignedFrame
+import Computability.BorderVNP.FiniteProfileSlottedNetwork
+import Computability.BorderVNP.CubeRouteJointPacket
+import Computability.BorderVNP.RoutingISASignedFrame
 
 /-! # The finite candidate's common routing, geometry and cube frame -/
 

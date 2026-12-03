@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.geometry.KilledEigenvector
-import analysis.hard_sphere.geometry.GroundPositionLaw
-import analysis.hard_sphere.cutoffs.Regularize
+import Analysis.HardSphere.Geometry.KilledEigenvector
+import Analysis.HardSphere.Geometry.GroundPositionLaw
+import Analysis.HardSphere.Cutoffs.Regularize
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicCore
-import representation_theory.theta.kernel.IntrinsicFixedConstruction
+import RepresentationTheory.Theta.Kernel.IntrinsicCore
+import RepresentationTheory.Theta.Kernel.IntrinsicFixedConstruction
 
 /-! # Intrinsic -/
 

@@ -1,15 +1,15 @@
-import three_flat.diagonal.TraceEndpointInterval
-import three_flat.diagonal.SchedulingBounds
-import three_flat.diagonal.InitialSeedVisit
-import three_flat.diagonal.PhysicalNodeArchiveBounds
-import three_flat.diagonal.NavigationTraversal
-import three_flat.diagonal.TraceVolumePins
-import three_flat.diagonal.TickScheduledInput
-import three_flat.ram.TickScanHydration
-import three_flat.diagonal.PhysicalIndividualCharge
-import three_flat.diagonal.NavigationRootBranches
-import three_flat.ram.HistoryBucketPack
-import three_flat.ram.TerminalWireArchive
+import ThreeFlat.Diagonal.TraceEndpointInterval
+import ThreeFlat.Diagonal.SchedulingBounds
+import ThreeFlat.Diagonal.InitialSeedVisit
+import ThreeFlat.Diagonal.PhysicalNodeArchiveBounds
+import ThreeFlat.Diagonal.NavigationTraversal
+import ThreeFlat.Diagonal.TraceVolumePins
+import ThreeFlat.Diagonal.TickScheduledInput
+import ThreeFlat.RAM.TickScanHydration
+import ThreeFlat.Diagonal.PhysicalIndividualCharge
+import ThreeFlat.Diagonal.NavigationRootBranches
+import ThreeFlat.RAM.HistoryBucketPack
+import ThreeFlat.RAM.TerminalWireArchive
 
 namespace OAI
 set_option maxErrors 600

@@ -1,5 +1,5 @@
-import analysis.pde.concentration.ActualEnergy
-import analysis.pde.concentration.lattice.EnergySmooth
+import Analysis.PDE.Concentration.ActualEnergy
+import Analysis.PDE.Concentration.Lattice.EnergySmooth
 
 namespace OAI.Analysis.PDE.Concentration
 

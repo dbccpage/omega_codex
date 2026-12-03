@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.thin_trees.continuation.Realization
-import combinatorics.thin_trees.continuation.BitBound
-import combinatorics.thin_trees.sparsification.Step
+import Combinatorics.ThinTrees.Continuation.Realization
+import Combinatorics.ThinTrees.Continuation.BitBound
+import Combinatorics.ThinTrees.Sparsification.Step
 
 namespace OAI
 

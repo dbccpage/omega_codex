@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite_intersection.ModelArrows
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.DiagramComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiniteIntersection.ModelArrows
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.DiagramComparison
 
 /-! # Cartesian Arrows -/
 

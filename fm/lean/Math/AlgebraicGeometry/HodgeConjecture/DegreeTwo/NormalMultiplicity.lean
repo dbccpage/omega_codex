@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.NormalResidue
-import algebraic_geometry.divisor_class.chern.WindingCech
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalResidue
+import AlgebraicGeometry.DivisorClass.Chern.WindingCech
 
 /-! # Normal Multiplicity -/
 

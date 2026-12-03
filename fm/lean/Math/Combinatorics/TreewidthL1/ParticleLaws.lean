@@ -1,4 +1,4 @@
-import combinatorics.treewidth_l1.BagLabels
+import Combinatorics.TreewidthL1.BagLabels
 
 namespace OAI
 

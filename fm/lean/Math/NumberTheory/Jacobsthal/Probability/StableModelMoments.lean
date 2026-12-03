@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.UniformJointModel
+import NumberTheory.Jacobsthal.Estimates.UniformJointModel
 
 namespace OAI
 

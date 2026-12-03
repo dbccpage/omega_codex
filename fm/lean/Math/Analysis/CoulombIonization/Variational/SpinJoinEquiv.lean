@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.Slices
+import Analysis.CoulombIonization.Variational.Slices
 
 namespace OAI
 

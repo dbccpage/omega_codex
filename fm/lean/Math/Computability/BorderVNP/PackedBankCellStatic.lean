@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankSortedCell
-import computability.border_vnp.DiagonalTallyCellReports
+import Computability.BorderVNP.PackedBankSortedCell
+import Computability.BorderVNP.DiagonalTallyCellReports
 
 /-! # Static private-cell compiler premises for the actual sorted packet
 

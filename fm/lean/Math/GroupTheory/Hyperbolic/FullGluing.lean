@@ -1,4 +1,4 @@
-import group_theory.hyperbolic.FullFilling
+import GroupTheory.Hyperbolic.FullFilling
 
 namespace OAI
 

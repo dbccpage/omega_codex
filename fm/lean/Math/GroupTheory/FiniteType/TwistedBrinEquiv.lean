@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.OrderChainsExactSubtypeOfExactSet
+import GroupTheory.FiniteType.OrderChainsExactSubtypeOfExactSet
 
 namespace OAI
 

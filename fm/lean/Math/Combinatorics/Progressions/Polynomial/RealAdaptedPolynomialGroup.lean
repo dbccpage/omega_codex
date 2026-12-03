@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PetalComparisonTree
-import combinatorics.progressions.estimates.RealSymbolRepresentativeSplitting
+import Combinatorics.Progressions.Estimates.PetalComparisonTree
+import Combinatorics.Progressions.Estimates.RealSymbolRepresentativeSplitting
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.EmbeddingDecomposition
-import algebraic_geometry.complex_multiplication.ScalarDescent
+import AlgebraicGeometry.ComplexMultiplication.EmbeddingDecomposition
+import AlgebraicGeometry.ComplexMultiplication.ScalarDescent
 
 /-! # Embedding Coefficient Field -/
 

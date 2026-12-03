@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionPinSlots
-import computability.border_vnp.TeamTapeInputLayout
+import Computability.BorderVNP.TransmissionPinSlots
+import Computability.BorderVNP.TeamTapeInputLayout
 
 /-! # Parsing the signed processor words into the actual RAM initialization rows -/
 

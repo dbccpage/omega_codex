@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.RetainedPairMasks
+import MeasureTheory.Falconer.Recursion.RetainedPairMasks
 
 namespace OAI
 

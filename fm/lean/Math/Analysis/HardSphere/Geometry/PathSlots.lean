@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.SimplePath
-import analysis.hard_sphere.conditioning.RoutePartition
+import Analysis.HardSphere.Geometry.SimplePath
+import Analysis.HardSphere.Conditioning.RoutePartition
 
 namespace OAI
 

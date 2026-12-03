@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.finite.DisjointIncidenceTrace
-import algebraic_geometry.resolution.blowups.IncidenceControlPrefix
+import AlgebraicGeometry.Resolution.Blowups.Finite.DisjointIncidenceTrace
+import AlgebraicGeometry.Resolution.Blowups.IncidenceControlPrefix
 
 /-! # Ordered Incidence Trace -/
 

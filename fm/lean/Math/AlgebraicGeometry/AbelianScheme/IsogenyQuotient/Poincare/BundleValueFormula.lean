@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.KernelFrameRatio
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.BundleSecondFrameComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.KernelFrameRatio
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.BundleSecondFrameComparison
 
 /-! # Bundle Value Formula -/
 

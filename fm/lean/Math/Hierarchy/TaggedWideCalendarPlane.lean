@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideLeafContraction
-import hierarchy.TaggedWideControlBoard
+import Hierarchy.TaggedWideLeafContraction
+import Hierarchy.TaggedWideControlBoard
 
 namespace OAI
 /-! # The decoded output plane on the fixed shared physical pin ordering -/

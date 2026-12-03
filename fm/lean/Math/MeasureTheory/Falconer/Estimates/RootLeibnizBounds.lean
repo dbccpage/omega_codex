@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.RootLeibniz
-import measure_theory.falconer.shells.HighShellNormalization
-import measure_theory.falconer.fourier.GraphKernelBounds
+import MeasureTheory.Falconer.Estimates.RootLeibniz
+import MeasureTheory.Falconer.Shells.HighShellNormalization
+import MeasureTheory.Falconer.Fourier.GraphKernelBounds
 
 namespace OAI
 

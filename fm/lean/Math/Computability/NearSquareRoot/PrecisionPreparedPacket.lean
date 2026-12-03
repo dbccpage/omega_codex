@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionPreparedGrid
-import computability.near_square_root.PrecisionGridTableInput
-import computability.near_square_root.PrecisionGridAddressLookup
+import Computability.NearSquareRoot.PrecisionPreparedGrid
+import Computability.NearSquareRoot.PrecisionGridTableInput
+import Computability.NearSquareRoot.PrecisionGridAddressLookup
 
 /-! # Preparing every local phase row and both unary rulers for a synchronized pass -/
 

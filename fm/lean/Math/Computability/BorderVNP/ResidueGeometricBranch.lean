@@ -1,6 +1,6 @@
-import computability.border_vnp.ResidueBranchDiagonal
-import computability.border_vnp.BranchCurveEvaluation
-import computability.border_vnp.BranchParseFamily
+import Computability.BorderVNP.ResidueBranchDiagonal
+import Computability.BorderVNP.BranchCurveEvaluation
+import Computability.BorderVNP.BranchParseFamily
 
 /-!
 # Applying the residue diagonal to the geometric branch of Proposition 9.2

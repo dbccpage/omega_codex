@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.FiniteAtlasFreeMetric
-import geometry.surface_immersion.correction.GridMeanReconstruction
-import geometry.surface_immersion.atlas.TensorPlaneWeight
+import Geometry.SurfaceImmersion.Correction.FiniteAtlasFreeMetric
+import Geometry.SurfaceImmersion.Correction.GridMeanReconstruction
+import Geometry.SurfaceImmersion.Atlas.TensorPlaneWeight
 
 namespace OAI
 

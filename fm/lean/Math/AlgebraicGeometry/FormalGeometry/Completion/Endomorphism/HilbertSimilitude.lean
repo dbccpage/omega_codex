@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.LineBundlePowerHilbert
-import algebraic_geometry.formal_geometry.completion.endomorphism.HilbertDifference
-import algebraic_geometry.quotients.finite_descent.TensorPullback
+import AlgebraicGeometry.FormalGeometry.Completion.LineBundlePowerHilbert
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphism.HilbertDifference
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorPullback
 
 /-! # Hilbert Similitude -/
 

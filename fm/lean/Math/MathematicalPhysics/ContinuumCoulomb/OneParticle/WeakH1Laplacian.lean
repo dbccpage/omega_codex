@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.WeakH1Pairing
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.WeakH1Pairing
 
 namespace OAI
 

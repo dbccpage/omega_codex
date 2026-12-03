@@ -1,10 +1,10 @@
-import hierarchy.DescentDatedRegisterState
-import hierarchy.DescentOrdinaryTicketChart
-import hierarchy.DescentDatedPrimitivePitch
-import hierarchy.DescentDatedOperandRootSize
-import hierarchy.DescentDatedOriginMouth
-import hierarchy.DescentResetRetainedCalendarWidths
-import hierarchy.DescentDatedOrdinaryRasterExtent
+import Hierarchy.DescentDatedRegisterState
+import Hierarchy.DescentOrdinaryTicketChart
+import Hierarchy.DescentDatedPrimitivePitch
+import Hierarchy.DescentDatedOperandRootSize
+import Hierarchy.DescentDatedOriginMouth
+import Hierarchy.DescentResetRetainedCalendarWidths
+import Hierarchy.DescentDatedOrdinaryRasterExtent
 
 namespace OAI
 /-! # Public operand, newborn and metadata layouts on the ordinary calendar -/

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.SignedRemainderError
-import number_theory.joint_dickman.amplification.RemainderFailureWeight
+import NumberTheory.JointDickman.Amplification.SignedRemainderError
+import NumberTheory.JointDickman.Amplification.RemainderFailureWeight
 
 namespace OAI
 

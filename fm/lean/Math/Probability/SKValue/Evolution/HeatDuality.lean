@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.gaussian.DensityDerivative
+import Probability.SKValue.Gaussian.DensityDerivative
 
 namespace OAI
 

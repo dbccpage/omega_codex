@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.incidence.PencilReuseEndpoint
-import combinatorics.balanced_ryser.local.LocalEndpointAssembly
+import Combinatorics.BalancedRyser.Incidence.PencilReuseEndpoint
+import Combinatorics.BalancedRyser.Local.LocalEndpointAssembly
 
 namespace OAI
 

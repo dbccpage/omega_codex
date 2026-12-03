@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.rational.DictionaryCoefficientsDefinitions
-import geometry.cylinder_covering.rational.DictionaryCost
-import geometry.cylinder_covering.rational.EnergyIntegral
-import geometry.cylinder_covering.rational.CeilingIntegral
+import Geometry.CylinderCovering.Rational.DictionaryCoefficientsDefinitions
+import Geometry.CylinderCovering.Rational.DictionaryCost
+import Geometry.CylinderCovering.Rational.EnergyIntegral
+import Geometry.CylinderCovering.Rational.CeilingIntegral
 
 namespace OAI
 

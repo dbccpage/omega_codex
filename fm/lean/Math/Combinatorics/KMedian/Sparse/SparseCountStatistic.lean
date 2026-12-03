@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.CountVariance
-import combinatorics.k_median.probability.BernoulliRealTransfer
+import Combinatorics.KMedian.Process.CountVariance
+import Combinatorics.KMedian.Probability.BernoulliRealTransfer
 
 namespace OAI
 

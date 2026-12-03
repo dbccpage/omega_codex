@@ -1,4 +1,4 @@
-import analysis.pde.concentration.SpatialL2
+import Analysis.PDE.Concentration.SpatialL2
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

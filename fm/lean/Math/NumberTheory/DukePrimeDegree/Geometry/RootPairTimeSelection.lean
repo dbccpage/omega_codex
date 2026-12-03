@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.ShearingTimeCovariance
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingTimeCovariance
 
 namespace OAI
 

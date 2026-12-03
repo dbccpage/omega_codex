@@ -1,7 +1,7 @@
-import hierarchy.DescentResetOriginalDonorMeasured
-import hierarchy.DescentOriginalDonorDenseRead
-import hierarchy.DescentDensePhysicalOrder
-import hierarchy.DescentResetSignedAll
+import Hierarchy.DescentResetOriginalDonorMeasured
+import Hierarchy.DescentOriginalDonorDenseRead
+import Hierarchy.DescentDensePhysicalOrder
+import Hierarchy.DescentResetSignedAll
 
 namespace OAI
 /-! # Actual numbered donor words at the occupied dense recipient -/

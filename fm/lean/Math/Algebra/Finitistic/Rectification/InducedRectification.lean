@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Category.ModuleCat.Biproducts
-import algebra.finitistic.rectification.InducedDiagram
-import algebra.finitistic.rectification.ColumnProperties
-import algebra.finitistic.rectification.RectificationTotal
+import Algebra.Finitistic.Rectification.InducedDiagram
+import Algebra.Finitistic.Rectification.ColumnProperties
+import Algebra.Finitistic.Rectification.RectificationTotal
 
 namespace OAI
 noncomputable section

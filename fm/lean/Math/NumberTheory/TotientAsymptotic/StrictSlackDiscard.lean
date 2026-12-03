@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.StrictSlackEnclosure
-import number_theory.totient_asymptotic.NormalizedStrictSlack
-import number_theory.totient_asymptotic.RestrictedPrimeGrid
-import number_theory.totient_asymptotic.RestrictedWitnessCount
+import NumberTheory.TotientAsymptotic.StrictSlackEnclosure
+import NumberTheory.TotientAsymptotic.NormalizedStrictSlack
+import NumberTheory.TotientAsymptotic.RestrictedPrimeGrid
+import NumberTheory.TotientAsymptotic.RestrictedWitnessCount
 
 namespace OAI
 

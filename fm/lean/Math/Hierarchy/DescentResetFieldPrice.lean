@@ -1,5 +1,5 @@
-import hierarchy.DescentResetFieldReturn
-import hierarchy.DescentGLPackedScale
+import Hierarchy.DescentResetFieldReturn
+import Hierarchy.DescentGLPackedScale
 
 namespace OAI
 /-! # Bit cost of the original-field gather and the issued basis circuit -/

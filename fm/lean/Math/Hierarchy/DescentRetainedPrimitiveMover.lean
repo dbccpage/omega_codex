@@ -1,7 +1,7 @@
-import hierarchy.DescentPrimitiveMoverLayout
-import hierarchy.DescentResetRetainedIssue
-import hierarchy.DescentResetRetainedPlacementRead
-import hierarchy.DescentOperandFamilyBook
+import Hierarchy.DescentPrimitiveMoverLayout
+import Hierarchy.DescentResetRetainedIssue
+import Hierarchy.DescentResetRetainedPlacementRead
+import Hierarchy.DescentOperandFamilyBook
 
 namespace OAI
 /-! # Move genuine one-based global role digits through the elected reset basis -/

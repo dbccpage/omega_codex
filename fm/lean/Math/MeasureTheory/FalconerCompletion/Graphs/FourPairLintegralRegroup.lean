@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.recursion.ClassConditional
+import MeasureTheory.FalconerCompletion.Recursion.ClassConditional
 
 namespace OAI
 

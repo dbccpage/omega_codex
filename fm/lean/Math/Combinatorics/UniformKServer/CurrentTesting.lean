@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.HiddenTesting
+import Combinatorics.UniformKServer.HiddenTesting
 
 namespace OAI
 

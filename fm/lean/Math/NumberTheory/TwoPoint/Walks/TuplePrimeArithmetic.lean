@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.TupleColumnWords
-import number_theory.two_point.bounds.PrimeFamilyWeights
+import NumberTheory.TwoPoint.Walks.TupleColumnWords
+import NumberTheory.TwoPoint.Bounds.PrimeFamilyWeights
 
 namespace OAI
 

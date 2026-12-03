@@ -1,4 +1,4 @@
-import computability.fourier_circuit.Triangular
+import Computability.FourierCircuit.Triangular
 import Mathlib.RingTheory.PowerSeries.Inverse
 import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots
 import Mathlib.Tactic

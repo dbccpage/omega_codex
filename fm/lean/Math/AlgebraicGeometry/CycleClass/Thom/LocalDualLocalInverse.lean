@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.CanonicalLocalDualCoordinates
-import algebraic_geometry.cycle_class.thom.proper_image.OpenFundamental
+import AlgebraicGeometry.CycleClass.Thom.CanonicalLocalDualCoordinates
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.OpenFundamental
 
 /-! # Local Dual Local Inverse -/
 

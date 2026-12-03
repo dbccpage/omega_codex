@@ -1,6 +1,6 @@
-import computability.integer_multiplication.Goal
-import computability.integer_multiplication.code.Task
-import computability.integer_multiplication.prog.Compile
+import Computability.IntegerMultiplication.Goal
+import Computability.IntegerMultiplication.Code.Task
+import Computability.IntegerMultiplication.Prog.Compile
 import Mathlib.Tactic.DeriveFintype
 
 namespace OAI

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.SmoothingLocalSections
-import geometry.surface_immersion.correction.ManifoldSmoothing
+import Geometry.SurfaceImmersion.Correction.SmoothingLocalSections
+import Geometry.SurfaceImmersion.Correction.ManifoldSmoothing
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.perfect_completeness.machines.TupleEnumerationMachine
-import computability.perfect_completeness.machines.TupleInitializationMachine
-import computability.unique_games.machines.MachineDrainManyLemmas
+import Computability.PerfectCompleteness.Machines.TupleEnumerationMachine
+import Computability.PerfectCompleteness.Machines.TupleInitializationMachine
+import Computability.UniqueGames.Machines.MachineDrainManyLemmas
 
 namespace OAI
 

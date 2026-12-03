@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.NodalEmpty
+import Combinatorics.StripMass.NodalEmpty
 
 namespace OAI
 

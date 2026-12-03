@@ -1,4 +1,4 @@
-import analysis.henon_emden.SphereCaps
+import Analysis.HenonEmden.SphereCaps
 
 namespace OAI
 

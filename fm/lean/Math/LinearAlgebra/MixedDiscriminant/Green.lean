@@ -1,5 +1,5 @@
-import linear_algebra.mixed_discriminant.GreenHessian
-import linear_algebra.mixed_discriminant.GreenCurrent
+import LinearAlgebra.MixedDiscriminant.GreenHessian
+import LinearAlgebra.MixedDiscriminant.GreenCurrent
 
 noncomputable section
 open Set Matrix _root_.MeasureTheory

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.Saturation
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.Saturation
 
 /-! # Chart Ideals -/
 

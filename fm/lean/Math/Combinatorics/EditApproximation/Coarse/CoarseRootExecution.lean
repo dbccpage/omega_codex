@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.coarse.CoarseBinaryCorrectness
-import combinatorics.edit_approximation.coarse.CoarseBinaryRead
-import combinatorics.edit_approximation.coarse.CoarseDenominatorArithmetic
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Coarse.CoarseBinaryCorrectness
+import Combinatorics.EditApproximation.Coarse.CoarseBinaryRead
+import Combinatorics.EditApproximation.Coarse.CoarseDenominatorArithmetic
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

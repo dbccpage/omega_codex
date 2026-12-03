@@ -1,4 +1,4 @@
-import combinatorics.crossing.AssembledContinuousDrawing
+import Combinatorics.Crossing.AssembledContinuousDrawing
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.unique_games.machines.MachineRegularFamily
-import computability.unique_games.machines.MachineRegularLift
-import computability.unique_games.machines.MachineRegularMetadata
-import computability.unique_games.machines.MachineRegularVertexBlock
-import computability.unique_games.pcp.PreprocessingRegularTablesLemmas
+import Computability.UniqueGames.Machines.MachineRegularFamily
+import Computability.UniqueGames.Machines.MachineRegularLift
+import Computability.UniqueGames.Machines.MachineRegularMetadata
+import Computability.UniqueGames.Machines.MachineRegularVertexBlock
+import Computability.UniqueGames.PCP.PreprocessingRegularTablesLemmas
 
 namespace OAI
 

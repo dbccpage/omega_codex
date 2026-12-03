@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.entropy.TauDensityLinearLower
+import Geometry.WeakHessian.Entropy.TauDensityLinearLower
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedCancellationSourceRowsPair
-import number_theory.ostmann.characters.TemplateOneSidedCancellationSurvivingExpressions
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationSourceRowsPair
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationSurvivingExpressions
 
 namespace OAI
 

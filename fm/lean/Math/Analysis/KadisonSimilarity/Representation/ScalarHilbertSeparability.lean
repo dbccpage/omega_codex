@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.L2HilbertSum
+import Analysis.KadisonSimilarity.Representation.L2HilbertSum
 import Mathlib.Topology.Algebra.Module.Basic
 
 namespace OAI

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.PlaneProductCharts
-import algebraic_geometry.divisor_class.chern.OrthantSphereEquator
-import algebraic_geometry.cycle_class.geometric.NormalNormChange
+import AlgebraicGeometry.DivisorClass.Chern.PlaneProductCharts
+import AlgebraicGeometry.DivisorClass.Chern.OrthantSphereEquator
+import AlgebraicGeometry.CycleClass.Geometric.NormalNormChange
 
 /-! # Product Equator -/
 

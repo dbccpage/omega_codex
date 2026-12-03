@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSpectatorGiantIndependenceBasic
-import number_theory.ostmann.arithmetic.HistoryPairBulkTransportAssigned
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSpectatorGiantIndependenceBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryPairBulkTransportAssigned
 
 namespace OAI
 

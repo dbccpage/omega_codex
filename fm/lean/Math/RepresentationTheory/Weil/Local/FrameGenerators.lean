@@ -1,4 +1,4 @@
-import representation_theory.weil.local.SiegelGaussian
+import RepresentationTheory.Weil.Local.SiegelGaussian
 
 /-! # Frame Generators -/
 

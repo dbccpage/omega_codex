@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.OddPreparedPair
+import MeasureTheory.Falconer.Estimates.OddPreparedPair
 
 namespace OAI
 

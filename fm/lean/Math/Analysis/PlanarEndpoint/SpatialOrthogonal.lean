@@ -1,6 +1,6 @@
-import analysis.planar_endpoint.AlmostOrthogonal
-import analysis.planar_endpoint.Fourier
-import analysis.planar_endpoint.GraphDual
+import Analysis.PlanarEndpoint.AlmostOrthogonal
+import Analysis.PlanarEndpoint.Fourier
+import Analysis.PlanarEndpoint.GraphDual
 
 namespace OAI
 

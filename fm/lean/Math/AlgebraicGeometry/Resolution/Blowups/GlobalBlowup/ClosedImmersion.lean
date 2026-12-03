@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_blowup.FunctorialMap
-import algebraic_geometry.resolution.blowups.blowup.ClosedMap
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.FunctorialMap
+import AlgebraicGeometry.Resolution.Blowups.Blowup.ClosedMap
 
 /-! # Closed Immersion -/
 

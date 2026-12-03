@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.CartierModule
+import AlgebraicGeometry.Seshadri.Sheaves.CartierModule
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CommonMatrixPreparation
-import analysis.kadison_kastler.PublishedProperInfiniteProjection
+import Analysis.KadisonKastler.CommonMatrixPreparation
+import Analysis.KadisonKastler.PublishedProperInfiniteProjection
 
 namespace OAI
 

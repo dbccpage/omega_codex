@@ -1,7 +1,7 @@
-import probability.invariant_ising.magnetic.MagneticFieldLevels
-import probability.invariant_ising.magnetic.MagneticFieldHeightDerivative
-import probability.invariant_ising.fields.FieldHeightGradient
-import probability.invariant_ising.fields.FieldHeightLists
+import Probability.InvariantIsing.Magnetic.MagneticFieldLevels
+import Probability.InvariantIsing.Magnetic.MagneticFieldHeightDerivative
+import Probability.InvariantIsing.Fields.FieldHeightGradient
+import Probability.InvariantIsing.Fields.FieldHeightLists
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.SourceLiveAllocation
+import NumberTheory.DirichletL.Moments.SourceLiveAllocation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.proper_image.SupportFields
-import algebraic_geometry.foundations.scheme.ImmersionComplexPoints
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.SupportFields
+import AlgebraicGeometry.Foundations.Scheme.ImmersionComplexPoints
 
 /-! # Residue Degree -/
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.QuadraticFieldFrame
-import representation_theory.theta.adelic.CircleCoordinates
+import RepresentationTheory.Theta.Adelic.QuadraticFieldFrame
+import RepresentationTheory.Theta.Adelic.CircleCoordinates
 
 /-! # Quadratic Field Action -/
 

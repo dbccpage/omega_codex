@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.UniqueLinearLift
-import representation_theory.theta.geometric.intrinsic.Action
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.UniqueLinearLift
+import RepresentationTheory.Theta.Geometric.Intrinsic.Action
 
 /-! # Canonical Relations -/
 

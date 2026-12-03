@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshXorInteriorHeader
-import computability.near_square_root.PhysicalWalshXorInteriorBuffer
-import computability.near_square_root.PhysicalWalshXorDusk
-import computability.near_square_root.PhysicalWalshXorThreshold
+import Computability.NearSquareRoot.PhysicalWalshXorInteriorHeader
+import Computability.NearSquareRoot.PhysicalWalshXorInteriorBuffer
+import Computability.NearSquareRoot.PhysicalWalshXorDusk
+import Computability.NearSquareRoot.PhysicalWalshXorThreshold
 
 /-! # The canonical interior Walsh XOR on one physical lane
 

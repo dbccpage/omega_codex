@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.CanonicalNode
-import number_theory.ostmann.construction.TemplateLabels
+import NumberTheory.Ostmann.Construction.CanonicalNode
+import NumberTheory.Ostmann.Construction.TemplateLabels
 
 namespace OAI
 

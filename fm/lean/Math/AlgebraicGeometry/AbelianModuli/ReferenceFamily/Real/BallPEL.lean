@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.real.ChangedPELModel
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.BallCoordinateData
-import algebraic_geometry.abelian_moduli.reference_family.marked.Scheme
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Real.ChangedPELModel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.BallCoordinateData
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Marked.Scheme
 
 /-! # Ball PEL -/
 

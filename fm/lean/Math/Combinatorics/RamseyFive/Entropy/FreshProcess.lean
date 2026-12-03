@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.CapDecoder
-import combinatorics.ramsey_five.entropy.SubsetMixture
+import Combinatorics.RamseyFive.Entropy.CapDecoder
+import Combinatorics.RamseyFive.Entropy.SubsetMixture
 
 namespace OAI
 

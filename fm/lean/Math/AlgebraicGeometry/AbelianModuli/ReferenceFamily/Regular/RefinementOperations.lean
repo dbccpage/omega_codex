@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular.CupRefinement
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.CupRefinement
 
 /-! # Refinement Operations -/
 

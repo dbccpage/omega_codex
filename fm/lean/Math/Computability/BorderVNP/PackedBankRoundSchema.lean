@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankRoundSites
-import computability.border_vnp.PackedBankProfileWidths
+import Computability.BorderVNP.PackedBankRoundSites
+import Computability.BorderVNP.PackedBankProfileWidths
 
 /-! # Local box references and selector widths throughout a physical round
 

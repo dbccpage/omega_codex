@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.CovariantAdjointIntegral
-import algebraic_geometry.divisor_class.chern.holomorphic.CovariantAntiPair
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.PairSeparation
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CovariantAdjointIntegral
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CovariantAntiPair
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.PairSeparation
 
 /-! # Global Covariant Adjoint -/
 

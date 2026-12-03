@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPackedPermutation
-import computability.near_square_root.SynchronizedBitAddress
+import Computability.NearSquareRoot.SynchronizedPackedPermutation
+import Computability.NearSquareRoot.SynchronizedBitAddress
 
 /-! # Absolute address-bit location of every physical Beneš port -/
 

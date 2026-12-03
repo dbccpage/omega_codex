@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalRouteLiteralFrames
-import hierarchy.DescentTerminalRouteTablesRead
-import hierarchy.DescentTerminalScalarLiterals
+import Hierarchy.DescentTerminalRouteLiteralFrames
+import Hierarchy.DescentTerminalRouteTablesRead
+import Hierarchy.DescentTerminalScalarLiterals
 import Mathlib.Tactic.FinCases
 
 namespace OAI

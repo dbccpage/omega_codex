@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.CoefficientModels
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.EmbeddingBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.CoefficientModels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.EmbeddingBaseChange
 
 /-! # Family Embedding Iso -/
 

@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.FiberTrivialityBaseChange
-import arithmetic_geometry.ordinary_locus.openness.ResidueFieldPointLift
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiberTrivialityBaseChange
+import ArithmeticGeometry.OrdinaryLocus.Openness.ResidueFieldPointLift
 
 /-! # Triviality From Base Change -/
 

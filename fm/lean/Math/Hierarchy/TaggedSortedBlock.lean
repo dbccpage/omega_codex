@@ -1,6 +1,6 @@
-import hierarchy.TaggedBlockRecords
-import hierarchy.TaggedSortedKeys
-import hierarchy.TaggedAlignmentData
+import Hierarchy.TaggedBlockRecords
+import Hierarchy.TaggedSortedKeys
+import Hierarchy.TaggedAlignmentData
 import Mathlib.Data.Fin.Tuple.Sort
 
 namespace OAI

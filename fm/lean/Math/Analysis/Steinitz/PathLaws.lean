@@ -1,4 +1,4 @@
-import analysis.steinitz.HeatL2
+import Analysis.Steinitz.HeatL2
 
 namespace OAI
 

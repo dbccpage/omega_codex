@@ -1,7 +1,7 @@
 import Mathlib.Data.List.GetD
 import Mathlib.Topology.Algebra.InfiniteSum.Basic
-import number_theory.catalan.energy.BarrierChebyshevUSeries
-import number_theory.catalan.first_barrier.BarrierCaseOneDescartesX0
+import NumberTheory.Catalan.Energy.BarrierChebyshevUSeries
+import NumberTheory.Catalan.FirstBarrier.BarrierCaseOneDescartesX0
 
 namespace OAI
 

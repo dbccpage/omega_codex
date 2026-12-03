@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.FirstProduct
-import number_theory.dirichlet_l.detector.HighRowsFirstHolomorphic
+import NumberTheory.DirichletL.PrimeRows.FirstProduct
+import NumberTheory.DirichletL.Detector.HighRowsFirstHolomorphic
 
 namespace OAI
 

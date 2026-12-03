@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.cone.LocalMultiplicity
-import algebraic_geometry.intersection_theory.projection_formula.projective.Dimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Cone.LocalMultiplicity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.Dimension
 
 /-! # Multiplicity -/
 

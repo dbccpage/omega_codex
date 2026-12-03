@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.fixed_dimension.GroupGlobalParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.GroupConnectedRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FixedDimension.GroupGlobalParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.GroupConnectedRepresentation
 
 /-! # Abelian Parameters -/
 

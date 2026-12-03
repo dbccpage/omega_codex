@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ActualRows
-import number_theory.ostmann.construction.RowCongruence
+import NumberTheory.Ostmann.Construction.ActualRows
+import NumberTheory.Ostmann.Construction.RowCongruence
 
 namespace OAI
 

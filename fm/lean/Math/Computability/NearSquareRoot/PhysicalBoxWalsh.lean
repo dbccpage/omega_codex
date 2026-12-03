@@ -1,9 +1,9 @@
-import computability.near_square_root.PhysicalBoxPhase
-import computability.near_square_root.PrecisionWalshTicketAdapter
-import computability.near_square_root.PrecisionActualWalshRow
-import computability.near_square_root.PrecisionWalshMaskBudget
-import computability.near_square_root.PhysicalWalshSelectedPass
-import computability.near_square_root.SynchronizedSelectedMask
+import Computability.NearSquareRoot.PhysicalBoxPhase
+import Computability.NearSquareRoot.PrecisionWalshTicketAdapter
+import Computability.NearSquareRoot.PrecisionActualWalshRow
+import Computability.NearSquareRoot.PrecisionWalshMaskBudget
+import Computability.NearSquareRoot.PhysicalWalshSelectedPass
+import Computability.NearSquareRoot.SynchronizedSelectedMask
 
 /-! # The synchronized Walsh branch with its real ticket and operand frame
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.PatchTopNetBudget
+import Combinatorics.Progressions.Dynamics.PatchTopNetBudget
 
 namespace OAI
 

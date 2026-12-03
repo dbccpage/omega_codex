@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryEquiv
-import computability.border_vnp.CrossingParallelFrame
-import computability.border_vnp.ParseBatchVerifierConjunction
+import Computability.BorderVNP.PackedHistoryEquiv
+import Computability.BorderVNP.CrossingParallelFrame
+import Computability.BorderVNP.ParseBatchVerifierConjunction
 
 /-! # One shared bottom-up circuit node of an adaptive public history -/
 

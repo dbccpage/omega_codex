@@ -1,4 +1,4 @@
-import probability.continuum_transition.PairMoments
+import Probability.ContinuumTransition.PairMoments
 
 namespace OAI
 

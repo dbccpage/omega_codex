@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.FinitePairingCancellation
-import analysis.riesz_rectifiability.rigidity.FractionalNearSpatialDecay
-import analysis.riesz_rectifiability.rigidity.FractionalFarSpatialDecay
-import analysis.riesz_rectifiability.rigidity.FractionalSchwartzContinuity
+import Analysis.RieszRectifiability.Nets.FinitePairingCancellation
+import Analysis.RieszRectifiability.Rigidity.FractionalNearSpatialDecay
+import Analysis.RieszRectifiability.Rigidity.FractionalFarSpatialDecay
+import Analysis.RieszRectifiability.Rigidity.FractionalSchwartzContinuity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
-import geometry.nodal_sets.elliptic.LocalSpatialJet
+import Geometry.NodalSets.Elliptic.LocalSpatialJet
 
 namespace OAI
 

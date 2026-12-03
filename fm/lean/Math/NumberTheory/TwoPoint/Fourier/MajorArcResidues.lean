@@ -1,6 +1,6 @@
-import number_theory.two_point.fourier.MajorArcCharacters
-import number_theory.two_point.bounds.ResidueExpansion
-import number_theory.two_point.bounds.DilatedWindows
+import NumberTheory.TwoPoint.Fourier.MajorArcCharacters
+import NumberTheory.TwoPoint.Bounds.ResidueExpansion
+import NumberTheory.TwoPoint.Bounds.DilatedWindows
 
 namespace OAI
 

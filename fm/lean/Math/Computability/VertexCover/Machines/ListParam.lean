@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.machines.ListMore
+import Computability.VertexCover.Machines.ListMore
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.FiniteProbability
+import NumberTheory.TwoPointCorrelations.FiniteProbability
 import Mathlib.Data.Nat.Choose.Sum
 
 namespace OAI

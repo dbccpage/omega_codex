@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.IdealLift
-import computability.degree_rigidity.set_models.EnumerationDecoding
+import Computability.DegreeRigidity.SetModels.IdealLift
+import Computability.DegreeRigidity.SetModels.EnumerationDecoding
 
 namespace OAI
 

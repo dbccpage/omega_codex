@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.local_algebra.SplitCoordinateClosedPoint
+import NumberTheory.PiExponent.LocalAlgebra.SplitCoordinateClosedPoint
 
 namespace OAI
 

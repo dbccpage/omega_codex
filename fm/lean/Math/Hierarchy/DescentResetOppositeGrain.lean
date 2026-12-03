@@ -1,5 +1,5 @@
-import hierarchy.DescentResetOppositePayload
-import hierarchy.DescentFallbackSignedPeer
+import Hierarchy.DescentResetOppositePayload
+import Hierarchy.DescentFallbackSignedPeer
 
 namespace OAI
 /-! # The source payload selected by a signed incoming old cable grain -/

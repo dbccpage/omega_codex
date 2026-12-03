@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceParameters
-import analysis.lipschitz_hilbert.estimates.ShortTimeParameters
+import Analysis.LipschitzHilbert.Trees.SourceParameters
+import Analysis.LipschitzHilbert.Estimates.ShortTimeParameters
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.AlgebraicGeometry.AffineTransitionLimit
-import arithmetic_geometry.descent.cm_variety.FiniteCoefficientFst
+import ArithmeticGeometry.Descent.CMVariety.FiniteCoefficientFst
 
 /-! # Clopen Finite Coefficient Descent -/
 

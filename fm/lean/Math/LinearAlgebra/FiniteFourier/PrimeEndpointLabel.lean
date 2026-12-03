@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.PrimeEndpointAuxiliary
-import linear_algebra.finite_fourier.PrimeAuxiliarySlice
-import linear_algebra.finite_fourier.PrimeCommonCoordinates
+import LinearAlgebra.FiniteFourier.PrimeEndpointAuxiliary
+import LinearAlgebra.FiniteFourier.PrimeAuxiliarySlice
+import LinearAlgebra.FiniteFourier.PrimeCommonCoordinates
 
 /-! # The full local endpoint of a routing label
 

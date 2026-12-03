@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.Degree
+import AlgebraicGeometry.CycleClass.Thom.Degree
 
 /-! # Pair Pullback -/
 

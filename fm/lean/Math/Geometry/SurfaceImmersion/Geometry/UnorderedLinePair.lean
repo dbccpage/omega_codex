@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.UnorderedSurfacePairs
+import Geometry.SurfaceImmersion.Whitney.UnorderedSurfacePairs
 
 namespace OAI
 

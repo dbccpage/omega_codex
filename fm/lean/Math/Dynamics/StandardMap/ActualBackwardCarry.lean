@@ -1,4 +1,4 @@
-import dynamics.standard_map.TransverseSweep
+import Dynamics.StandardMap.TransverseSweep
 
 namespace OAI
 

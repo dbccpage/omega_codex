@@ -1,4 +1,4 @@
-import group_theory.hyperbolic.CayleyMetric
+import GroupTheory.Hyperbolic.CayleyMetric
 
 namespace OAI
 

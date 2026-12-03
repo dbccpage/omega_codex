@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.finite.TensorInverseLimit
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.TensorInverseLimit
 import Mathlib.LinearAlgebra.TensorProduct.Tower
 
 /-! # Scalar Inverse Limit -/

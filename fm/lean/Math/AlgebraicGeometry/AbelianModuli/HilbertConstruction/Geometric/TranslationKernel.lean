@@ -1,10 +1,10 @@
-import algebraic_geometry.picard.theta_construction.RelativeDifferenceGroup
-import algebraic_geometry.picard.theta_construction.ReducedLocalDifferenceHomogeneity
-import algebraic_geometry.picard.theta_construction.RelativeFiniteType
-import algebraic_geometry.formal_geometry.completion.polarization_kernel.Finite
-import algebraic_geometry.formal_geometry.completion.finite.GroupAnnihilator
-import algebraic_geometry.abelian_scheme.isogeny_quotient.KilledGroupEtale
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Unit
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeDifferenceGroup
+import AlgebraicGeometry.Picard.ThetaConstruction.ReducedLocalDifferenceHomogeneity
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeFiniteType
+import AlgebraicGeometry.FormalGeometry.Completion.PolarizationKernel.Finite
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.GroupAnnihilator
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.KilledGroupEtale
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Unit
 
 /-! # Translation Kernel -/
 

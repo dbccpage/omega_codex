@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.TotalComplexZeroCoordinates
-import algebraic_geometry.sheaf_cohomology.cech.UpNatHorizontalEdge
+import AlgebraicGeometry.Comparison.Betti.TotalComplexZeroCoordinates
+import AlgebraicGeometry.SheafCohomology.Cech.UpNatHorizontalEdge
 import Mathlib.Algebra.Homology.QuasiIso
 
 /-! # Total Complex Degree Zero -/

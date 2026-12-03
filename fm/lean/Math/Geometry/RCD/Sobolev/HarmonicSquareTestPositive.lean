@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.EuclideanHarmonicSquare
+import Geometry.RCD.Harmonic.EuclideanHarmonicSquare
 
 namespace OAI
 

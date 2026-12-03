@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.IntegerVertexMask
+import NumberTheory.TwoPoint.Bounds.IntegerVertexMask
 
 namespace OAI
 

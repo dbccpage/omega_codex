@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.FiniteBallBounds
-import combinatorics.ramsey.cycle_clique.construction.PackingOptions
+import Combinatorics.Ramsey.CycleClique.Construction.FiniteBallBounds
+import Combinatorics.Ramsey.CycleClique.Construction.PackingOptions
 
 namespace OAI
 

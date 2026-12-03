@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationLeafSuccessorMask
-import computability.vpvnp.PrimedCounterGuessWord
+import Computability.VPVNP.PairSimulationLeafSuccessorMask
+import Computability.VPVNP.PrimedCounterGuessWord
 
 /-!
 # Native successor-class selection

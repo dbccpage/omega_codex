@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.PolynomialMatrixCurves
-import number_theory.quaternion.arithmetic.PolynomialGaloisNorm
+import NumberTheory.Quaternion.Arithmetic.PolynomialMatrixCurves
+import NumberTheory.Quaternion.Arithmetic.PolynomialGaloisNorm
 
 /-! # Polynomial Curve Group Points -/
 

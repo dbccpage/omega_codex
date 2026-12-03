@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.SurfaceCurveRepresentative
-import geometry.surface_immersion.geometry.CommonCurveGraphs
+import Geometry.SurfaceImmersion.Geometry.SurfaceCurveRepresentative
+import Geometry.SurfaceImmersion.Geometry.CommonCurveGraphs
 
 namespace OAI
 

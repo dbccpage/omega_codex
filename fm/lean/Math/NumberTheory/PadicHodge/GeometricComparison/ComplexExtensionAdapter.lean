@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.complex.Extension
-import algebraic_geometry.comparison.betti.complex.Adjunction
+import AlgebraicGeometry.Comparison.Betti.Complex.Extension
+import AlgebraicGeometry.Comparison.Betti.Complex.Adjunction
 
 /-! # Complex Extension Adapter -/
 

@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.MinorArcLogWindow
-import number_theory.egyptian_fractions.VaughanEstimate
+import NumberTheory.EgyptianFractions.MinorArcLogWindow
+import NumberTheory.EgyptianFractions.VaughanEstimate
 
 namespace OAI
 noncomputable section

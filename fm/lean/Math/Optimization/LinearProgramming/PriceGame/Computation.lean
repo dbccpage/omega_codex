@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.Model
+import Optimization.LinearProgramming.PriceGame.Model
 import Mathlib.Data.List.Forall2
 
 /-! Finite computations with designated, history-dependent queries. -/

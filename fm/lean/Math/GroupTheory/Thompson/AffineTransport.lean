@@ -1,5 +1,5 @@
-import group_theory.thompson.DyadicGapPartition
-import group_theory.thompson.OrderedPLInterpolation
+import GroupTheory.Thompson.DyadicGapPartition
+import GroupTheory.Thompson.OrderedPLInterpolation
 import Mathlib.Data.List.Forall2
 
 namespace OAI

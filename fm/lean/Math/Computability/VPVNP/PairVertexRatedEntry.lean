@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTerminalPackedPrefix
+import Computability.VPVNP.PairTerminalPackedPrefix
 
 /-! # The final ordinal stored by the actual selected terminal prefix -/
 

@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularShiftedCentralMass
+import Geometry.RCD.Coordinates.RegularShiftedCentralMass
 
 namespace OAI
 

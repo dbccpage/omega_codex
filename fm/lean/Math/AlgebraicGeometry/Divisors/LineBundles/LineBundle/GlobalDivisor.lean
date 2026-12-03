@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.GlobalCoordinate
-import algebraic_geometry.divisors.line_bundles.line_bundle.DivisorChow
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.GlobalCoordinate
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.DivisorChow
 
 /-! # Global Divisor -/
 

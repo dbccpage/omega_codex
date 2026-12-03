@@ -1,8 +1,8 @@
-import hierarchy.DescentDatedOriginPlan
-import hierarchy.DescentDatedGrainBank
-import hierarchy.DescentPackedColumnHardware
-import hierarchy.DescentPackedChunkWork
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentDatedOriginPlan
+import Hierarchy.DescentDatedGrainBank
+import Hierarchy.DescentPackedColumnHardware
+import Hierarchy.DescentPackedChunkWork
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # The public grain scan and all eight actual source-expression rasters -/

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.lattices.UniformLatticeEmbedding
+import GroupTheory.PolycyclicRecognition.Lattices.UniformLatticeEmbedding
 
 namespace OAI
 

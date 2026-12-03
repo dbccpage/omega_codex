@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.projections.NonemptyAffineProjection
+import Analysis.RieszRectifiability.Projections.NonemptyAffineProjection
 
 namespace OAI
 

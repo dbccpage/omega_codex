@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.open.SectionAlgebraIso
-import number_theory.padic_hodge.integral_comparison.SheafificationUnitRestriction
-import number_theory.padic_hodge.integral_comparison.SheafificationUnitIso
-import number_theory.padic_hodge.integral_comparison.affine.FrobeniusSheafificationUnit
+import NumberTheory.PadicHodge.IntegralComparison.Open.SectionAlgebraIso
+import NumberTheory.PadicHodge.IntegralComparison.SheafificationUnitRestriction
+import NumberTheory.PadicHodge.IntegralComparison.SheafificationUnitIso
+import NumberTheory.PadicHodge.IntegralComparison.Affine.FrobeniusSheafificationUnit
 
 /-! # De Rham Open Sheafification Unit -/
 

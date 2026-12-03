@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sobolev.SobolevSmoothTests
-import analysis.conductivity.variational.L2TranslationAverage
+import Analysis.Conductivity.Sobolev.SobolevSmoothTests
+import Analysis.Conductivity.Variational.L2TranslationAverage
 
 namespace OAI
 

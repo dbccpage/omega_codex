@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.sampling.ProductInfiniteSamplingMoments
-import analysis.irrational_rotation.model.ProductSampling
+import Analysis.IrrationalRotation.Sampling.ProductInfiniteSamplingMoments
+import Analysis.IrrationalRotation.Model.ProductSampling
 
 namespace OAI
 

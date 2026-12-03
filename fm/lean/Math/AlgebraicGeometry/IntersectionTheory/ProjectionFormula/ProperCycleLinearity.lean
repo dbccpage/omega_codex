@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.IntersectionGeometry
+import AlgebraicGeometry.CycleClass.Thom.IntersectionGeometry
 import Mathlib.AlgebraicGeometry.ResidueField
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 

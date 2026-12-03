@@ -1,4 +1,4 @@
-import probability.diluted_spin.ProperChildScheduleContinuity
+import Probability.DilutedSpin.ProperChildScheduleContinuity
 
 namespace OAI
 

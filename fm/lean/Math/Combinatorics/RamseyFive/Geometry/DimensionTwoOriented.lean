@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.BaseSmallLaw
-import combinatorics.ramsey_five.geometry.ReverseAfterCapture
-import combinatorics.ramsey_five.decoding.ReverseParameters
+import Combinatorics.RamseyFive.Geometry.BaseSmallLaw
+import Combinatorics.RamseyFive.Geometry.ReverseAfterCapture
+import Combinatorics.RamseyFive.Decoding.ReverseParameters
 
 namespace OAI
 

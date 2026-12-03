@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.ExistsTangentialGradientBallBound
+import Geometry.Perimeter.Regularity.ExistsTangentialGradientBallBound
 
 namespace OAI
 

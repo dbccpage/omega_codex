@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.relative_cech.Intersections
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.Intersections
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 import Mathlib.SetTheory.Cardinal.Order

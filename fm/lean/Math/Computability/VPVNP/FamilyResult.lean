@@ -1,4 +1,4 @@
-import computability.vpvnp.Hardness
+import Computability.VPVNP.Hardness
 
 /-! # The explicit complete family in Theorem 1.1 -/
 

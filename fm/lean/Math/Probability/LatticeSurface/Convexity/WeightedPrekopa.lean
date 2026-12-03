@@ -1,6 +1,6 @@
 import Mathlib
-import probability.lattice_surface.convexity.QuantileTransport
-import probability.lattice_surface.dynamics.DisplacementInequality
+import Probability.LatticeSurface.Convexity.QuantileTransport
+import Probability.LatticeSurface.Dynamics.DisplacementInequality
 
 namespace OAI
 

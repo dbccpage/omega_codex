@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.AllocatedOriginalSourceProjection
+import Combinatorics.Progressions.Linear.AllocatedOriginalSourceProjection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatReferenceEVI
-import geometry.rcd.metric.DimensionalEvolution
+import Geometry.RCD.Heat.HeatReferenceEVI
+import Geometry.RCD.Metric.DimensionalEvolution
 
 namespace OAI
 

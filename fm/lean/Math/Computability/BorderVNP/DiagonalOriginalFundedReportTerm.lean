@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarFundedPrefixAt
-import computability.border_vnp.DiagonalFundedEmittedReport
-import computability.border_vnp.DiagonalCalendarFundedReportAddresses
-import computability.border_vnp.DiagonalCalendarFundedOriginalDemandRows
+import Computability.BorderVNP.DiagonalCalendarFundedPrefixAt
+import Computability.BorderVNP.DiagonalFundedEmittedReport
+import Computability.BorderVNP.DiagonalCalendarFundedReportAddresses
+import Computability.BorderVNP.DiagonalCalendarFundedOriginalDemandRows
 
 /-! # Returning the original funded report
 

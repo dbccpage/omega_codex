@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalDatedScanBefore
-import hierarchy.DescentResetVenueSourceLower
+import Hierarchy.DescentTerminalDatedScanBefore
+import Hierarchy.DescentResetVenueSourceLower
 
 namespace OAI
 /-! Lower addresses of the last reset's counted, compact and normalized input banks. -/

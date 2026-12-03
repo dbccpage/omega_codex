@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.PeakFiniteEnergy
-import probability.critical_percolation.product_measure.MonotoneIndicatorUpper
-import probability.critical_percolation.product_measure.MeasurableSetRestrict
+import Probability.BenjaminiSchramm.PeakFiniteEnergy
+import Probability.CriticalPercolation.ProductMeasure.MonotoneIndicatorUpper
+import Probability.CriticalPercolation.ProductMeasure.MeasurableSetRestrict
 
 namespace OAI
 

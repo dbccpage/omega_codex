@@ -1,5 +1,5 @@
-import analysis.pureness.tensor.SpatialPartialTranslations
-import analysis.pureness.operators.AbstractPartialNormBounds
+import Analysis.Pureness.Tensor.SpatialPartialTranslations
+import Analysis.Pureness.Operators.AbstractPartialNormBounds
 
 namespace OAI
 noncomputable section

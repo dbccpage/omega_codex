@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.CoordinateLipschitz
+import Probability.SKGap.Localization.CoordinateLipschitz
 
 namespace OAI
 

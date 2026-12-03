@@ -1,5 +1,5 @@
-import hierarchy.FactorSchedule
-import hierarchy.GridBandwidth
+import Hierarchy.FactorSchedule
+import Hierarchy.GridBandwidth
 
 namespace OAI
 /-! # Work and pin capacity of the actual lists allocated to the universal ticks -/

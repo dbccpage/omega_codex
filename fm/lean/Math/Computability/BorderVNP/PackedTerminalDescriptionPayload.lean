@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedOriginalDescriptionRows
-import computability.border_vnp.DiagonalEnrichedOriginalRowOuter
-import computability.border_vnp.PackedTerminalRoutingFields
+import Computability.BorderVNP.PackedOriginalDescriptionRows
+import Computability.BorderVNP.DiagonalEnrichedOriginalRowOuter
+import Computability.BorderVNP.PackedTerminalRoutingFields
 
 /-! # Compiled private selectors charge the payload of the actual retained box
 

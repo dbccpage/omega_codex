@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.PortWiring
-import linear_algebra.spectral_books.CrossingWireClass
-import linear_algebra.spectral_books.DiagonalProduct
+import LinearAlgebra.SpectralBooks.PortWiring
+import LinearAlgebra.SpectralBooks.CrossingWireClass
+import LinearAlgebra.SpectralBooks.DiagonalProduct
 
 /-! # The tensor class of an arbitrary finite port wiring -/
 

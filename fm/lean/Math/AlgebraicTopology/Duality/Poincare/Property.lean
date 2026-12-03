@@ -1,4 +1,4 @@
-import algebraic_topology.duality.poincare.ComplexManifoldCap
+import AlgebraicTopology.Duality.Poincare.ComplexManifoldCap
 
 /-! # Property -/
 

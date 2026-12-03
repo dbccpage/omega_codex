@@ -1,4 +1,4 @@
-import probability.sle.multipoint.MultipointCutoffSuccess
+import Probability.SLE.Multipoint.MultipointCutoffSuccess
 
 namespace OAI
 

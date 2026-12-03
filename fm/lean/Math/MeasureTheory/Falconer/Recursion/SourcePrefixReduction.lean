@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.PrefixBandAssembly
-import measure_theory.falconer.angular.AngularUniformAbsorption
+import MeasureTheory.Falconer.Recursion.PrefixBandAssembly
+import MeasureTheory.Falconer.Angular.AngularUniformAbsorption
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryPairRepresentatives
-import number_theory.ostmann.arithmetic.HistorySignedNumeratorsAncestorsPair
-import number_theory.ostmann.arithmetic.HistorySupportReductionLocal
+import NumberTheory.Ostmann.Arithmetic.HistoryPairRepresentatives
+import NumberTheory.Ostmann.Arithmetic.HistorySignedNumeratorsAncestorsPair
+import NumberTheory.Ostmann.Arithmetic.HistorySupportReductionLocal
 
 namespace OAI
 

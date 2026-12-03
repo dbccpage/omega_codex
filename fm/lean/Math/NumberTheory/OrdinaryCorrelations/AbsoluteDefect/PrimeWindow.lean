@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.Grid
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Grid
 
 namespace OAI
 

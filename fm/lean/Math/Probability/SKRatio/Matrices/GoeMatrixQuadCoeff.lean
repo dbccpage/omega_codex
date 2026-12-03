@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.matrices.DiagonalTMemLp
-import probability.sk_ratio.matrices.MatrixQuad
+import Probability.SKRatio.Matrices.DiagonalTMemLp
+import Probability.SKRatio.Matrices.MatrixQuad
 
 namespace OAI
 

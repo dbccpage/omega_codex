@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.module.QuasiIsoCycleLifts
+import NumberTheory.PadicHodge.GeometricComparison.Module.QuasiIsoCycleLifts
 import Mathlib.Algebra.Homology.QuasiIso
 
 /-! # Cochain Low -/

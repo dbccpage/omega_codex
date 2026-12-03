@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.LowJetAmbientReconstruction
+import Combinatorics.Progressions.Estimates.LowJetAmbientReconstruction
 
 namespace OAI
 

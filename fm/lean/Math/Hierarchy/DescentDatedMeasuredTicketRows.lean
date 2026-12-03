@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedTicketWords
-import hierarchy.DescentRegisteredOperandSource
+import Hierarchy.DescentDatedTicketWords
+import Hierarchy.DescentRegisteredOperandSource
 
 namespace OAI
 /-! The four scalar side flags and three selector fields read from each physical eight-word ticket. -/

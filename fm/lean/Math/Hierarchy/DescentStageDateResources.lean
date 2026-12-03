@@ -1,10 +1,10 @@
-import hierarchy.DescentMatcherRoomCalendar
-import hierarchy.DescentNamedSignedUnit
-import hierarchy.DescentNamedPrimitiveCharge
-import hierarchy.DescentProfiledSnapshotWordRoom
-import hierarchy.DescentChosenGrainRoom
-import hierarchy.DescentChosenExteriorHeadWidths
-import hierarchy.DescentSenderBoardHeight
+import Hierarchy.DescentMatcherRoomCalendar
+import Hierarchy.DescentNamedSignedUnit
+import Hierarchy.DescentNamedPrimitiveCharge
+import Hierarchy.DescentProfiledSnapshotWordRoom
+import Hierarchy.DescentChosenGrainRoom
+import Hierarchy.DescentChosenExteriorHeadWidths
+import Hierarchy.DescentSenderBoardHeight
 
 namespace OAI
 /-! # Simultaneous operand and snapshot widths on the selected original register -/

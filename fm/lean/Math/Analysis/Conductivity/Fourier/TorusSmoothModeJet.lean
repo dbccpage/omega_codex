@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sources.AngularGraph
-import analysis.conductivity.fourier.AngularPeriodization
+import Analysis.Conductivity.Sources.AngularGraph
+import Analysis.Conductivity.Fourier.AngularPeriodization
 
 namespace OAI
 

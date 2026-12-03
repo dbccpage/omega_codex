@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalRegisteredNativeReportGeometry
-import computability.border_vnp.DiagonalAttainedReportOperands
-import computability.border_vnp.DiagonalSelectedLookupSites
-import computability.border_vnp.DiagonalCalendarPlannerReportGeometryInputs
+import Computability.BorderVNP.DiagonalRegisteredNativeReportGeometry
+import Computability.BorderVNP.DiagonalAttainedReportOperands
+import Computability.BorderVNP.DiagonalSelectedLookupSites
+import Computability.BorderVNP.DiagonalCalendarPlannerReportGeometryInputs
 
 /-! # Geometry on the calendar's original returned candidate -/
 

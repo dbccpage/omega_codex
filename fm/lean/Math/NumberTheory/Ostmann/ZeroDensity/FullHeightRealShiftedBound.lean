@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.VonMangoldtLogarithmicBound
-import number_theory.ostmann.zero_density.NonquadraticZeroBound
+import NumberTheory.Ostmann.ZeroDensity.VonMangoldtLogarithmicBound
+import NumberTheory.Ostmann.ZeroDensity.NonquadraticZeroBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstNonexceptionalWeightSum
-import number_theory.dirichlet_l.moments.FirstPhysicalSourceFixedFamily
+import NumberTheory.DirichletL.Moments.FirstNonexceptionalWeightSum
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourceFixedFamily
 
 namespace OAI
 

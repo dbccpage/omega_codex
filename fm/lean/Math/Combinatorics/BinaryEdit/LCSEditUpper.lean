@@ -1,5 +1,5 @@
-import combinatorics.binary_edit.Model
-import combinatorics.tree_edit.EditMetric
+import Combinatorics.BinaryEdit.Model
+import Combinatorics.TreeEdit.EditMetric
 import Mathlib.Tactic
 
 namespace OAI

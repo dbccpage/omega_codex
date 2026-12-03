@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.regularity.LogSingularBound
-import analysis.vlasov_maxwell.geometry.PhysicalDivision
+import Analysis.VlasovMaxwell.Regularity.LogSingularBound
+import Analysis.VlasovMaxwell.Geometry.PhysicalDivision
 
 namespace OAI
 

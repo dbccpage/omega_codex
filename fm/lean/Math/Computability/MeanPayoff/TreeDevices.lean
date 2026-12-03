@@ -1,4 +1,4 @@
-import computability.mean_payoff.Comparison
+import Computability.MeanPayoff.Comparison
 
 namespace OAI
 

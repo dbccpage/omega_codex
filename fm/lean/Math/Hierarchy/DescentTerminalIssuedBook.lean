@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalRecipeRows
-import hierarchy.DescentTerminalLocalPortBook
+import Hierarchy.DescentTerminalRecipeRows
+import Hierarchy.DescentTerminalLocalPortBook
 
 namespace OAI
 /-! # Readback from true chronological bundle lists in the local port record -/

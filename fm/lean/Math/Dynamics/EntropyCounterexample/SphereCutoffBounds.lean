@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.SphereCutoffsAffine
+import Dynamics.EntropyCounterexample.SphereCutoffsAffine
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.DensityGradientHolder
-import analysis.pde.dirichlet.periodic.HigherJet
+import Analysis.PDE.Schauder.Calculus.DensityGradientHolder
+import Analysis.PDE.Dirichlet.Periodic.HigherJet
 
 noncomputable section
 open Set Module

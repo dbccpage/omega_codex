@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.PictureEuler
+import Geometry.HyperbolicGroups.PictureEuler
 
 namespace OAI
 

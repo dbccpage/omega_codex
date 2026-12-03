@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionEffectiveBudget
-import computability.near_square_root.PrecisionEffectiveExtent
-import computability.near_square_root.PrecisionGroupedAccuracy
+import Computability.NearSquareRoot.PrecisionEffectiveBudget
+import Computability.NearSquareRoot.PrecisionEffectiveExtent
+import Computability.NearSquareRoot.PrecisionGroupedAccuracy
 
 /-! # Effective admissibility and accuracy of the grouped Walsh transform
 

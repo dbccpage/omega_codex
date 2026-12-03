@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.PhysicalGridCorrelation
+import Combinatorics.Progressions.Sampling.PhysicalGridCorrelation
 
 namespace OAI
 

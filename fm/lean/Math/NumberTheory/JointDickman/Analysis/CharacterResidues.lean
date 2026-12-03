@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.CharacterAuxiliaryBound
+import NumberTheory.JointDickman.Analysis.CharacterAuxiliaryBound
 import Mathlib.NumberTheory.DirichletCharacter.Orthogonality
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 import Mathlib.Analysis.Complex.Polynomial.Basic

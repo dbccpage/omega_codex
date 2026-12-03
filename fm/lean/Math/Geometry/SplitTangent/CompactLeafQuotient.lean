@@ -1,11 +1,11 @@
 import Mathlib
-import geometry.split_tangent.CompactSetLimits
-import geometry.split_tangent.FoliationLeaves
-import geometry.split_tangent.LeafJetAtlas
-import geometry.split_tangent.Basic
-import geometry.split_tangent.LeafPlaques
-import geometry.split_tangent.LeafCompactLimits
-import geometry.split_tangent.LeafLimitsSinglePlaque
+import Geometry.SplitTangent.CompactSetLimits
+import Geometry.SplitTangent.FoliationLeaves
+import Geometry.SplitTangent.LeafJetAtlas
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.LeafPlaques
+import Geometry.SplitTangent.LeafCompactLimits
+import Geometry.SplitTangent.LeafLimitsSinglePlaque
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.mass_action.SmallParameter
+import Analysis.MassAction.SmallParameter
 
 namespace OAI
 

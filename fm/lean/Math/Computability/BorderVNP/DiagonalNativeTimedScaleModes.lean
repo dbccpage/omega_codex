@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeTimedModes
-import computability.border_vnp.TeamSiteTimedScaleData
+import Computability.BorderVNP.DiagonalNativeTimedModes
+import Computability.BorderVNP.TeamSiteTimedScaleData
 
 /-! # Broadcast-mode decomposition at the diagonal's actual resource scales -/
 

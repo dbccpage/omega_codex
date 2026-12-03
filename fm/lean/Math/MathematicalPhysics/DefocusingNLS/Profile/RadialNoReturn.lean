@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialMinimumPrinciple
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMinimumPrinciple
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalHomePrefix
-import hierarchy.DescentPrivateExponentRAM
-import hierarchy.ProtocolRAMStaticSlotCheap
+import Hierarchy.DescentTerminalHomePrefix
+import Hierarchy.DescentPrivateExponentRAM
+import Hierarchy.ProtocolRAMStaticSlotCheap
 
 namespace OAI
 /-! # Resolve the terminal field exponent from the measured home and path counts -/

@@ -1,9 +1,9 @@
-import number_theory.dirichlet_l.reflection.LowMemberGeometry
-import number_theory.dirichlet_l.reflection.LowCaps
-import number_theory.dirichlet_l.reflection.CompletedCanonicalEnergy
-import number_theory.dirichlet_l.reflection.SourceScaleCaps
-import number_theory.dirichlet_l.reflection.ActualSizeCaps
-import number_theory.dirichlet_l.reflection.OriginalCellBounds
+import NumberTheory.DirichletL.Reflection.LowMemberGeometry
+import NumberTheory.DirichletL.Reflection.LowCaps
+import NumberTheory.DirichletL.Reflection.CompletedCanonicalEnergy
+import NumberTheory.DirichletL.Reflection.SourceScaleCaps
+import NumberTheory.DirichletL.Reflection.ActualSizeCaps
+import NumberTheory.DirichletL.Reflection.OriginalCellBounds
 
 namespace OAI
 

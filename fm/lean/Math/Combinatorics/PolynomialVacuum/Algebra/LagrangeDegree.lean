@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.LagrangeClearing
+import Combinatorics.PolynomialVacuum.Algebra.LagrangeClearing
 
 namespace OAI
 

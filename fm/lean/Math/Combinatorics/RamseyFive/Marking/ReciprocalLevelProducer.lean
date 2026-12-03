@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.ProjectiveExpectedLevelLoss
-import combinatorics.ramsey_five.entropy.OrderedReciprocalLaw
-import combinatorics.ramsey_five.entropy.ReciprocalSupports
+import Combinatorics.RamseyFive.Geometry.ProjectiveExpectedLevelLoss
+import Combinatorics.RamseyFive.Entropy.OrderedReciprocalLaw
+import Combinatorics.RamseyFive.Entropy.ReciprocalSupports
 
 namespace OAI
 

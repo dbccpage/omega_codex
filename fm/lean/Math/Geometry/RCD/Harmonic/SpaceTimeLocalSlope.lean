@@ -1,5 +1,5 @@
-import geometry.rcd.heat.SpaceTimeIncrement
-import geometry.rcd.harmonic.QuadraticRateOptimization
+import Geometry.RCD.Heat.SpaceTimeIncrement
+import Geometry.RCD.Harmonic.QuadraticRateOptimization
 
 namespace OAI
 

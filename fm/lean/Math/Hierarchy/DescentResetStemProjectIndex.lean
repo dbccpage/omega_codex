@@ -1,6 +1,6 @@
-import hierarchy.DescentResetStemClosedWindow
-import hierarchy.DescentScalarBookReshape
-import hierarchy.DescentOperandStemSlot
+import Hierarchy.DescentResetStemClosedWindow
+import Hierarchy.DescentScalarBookReshape
+import Hierarchy.DescentOperandStemSlot
 
 namespace OAI
 /-! # Projecting genuine old reset-window keys to each new group and block -/

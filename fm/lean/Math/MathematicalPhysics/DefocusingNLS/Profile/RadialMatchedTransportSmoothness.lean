@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialFreeExteriorSmoothness
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeExteriorSmoothness
 
 namespace OAI
 

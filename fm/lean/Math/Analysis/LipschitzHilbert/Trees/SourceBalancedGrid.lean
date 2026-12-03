@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.SourcePredictionValues
-import analysis.lipschitz_hilbert.packets.SourceSupportedGrid
+import Analysis.LipschitzHilbert.Phase.SourcePredictionValues
+import Analysis.LipschitzHilbert.Packets.SourceSupportedGrid
 
 namespace OAI
 

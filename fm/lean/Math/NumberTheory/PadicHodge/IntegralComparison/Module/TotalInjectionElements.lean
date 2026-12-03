@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.module.TotalCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Module.TotalCoordinates
 
 /-! # Total Injection Elements -/
 

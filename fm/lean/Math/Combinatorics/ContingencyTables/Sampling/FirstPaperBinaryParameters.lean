@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.FirstPaperSmallMixing
-import combinatorics.contingency_tables.sampling.FirstPaperOuterBudget
+import Combinatorics.ContingencyTables.Sampling.FirstPaperSmallMixing
+import Combinatorics.ContingencyTables.Sampling.FirstPaperOuterBudget
 
 namespace OAI
 

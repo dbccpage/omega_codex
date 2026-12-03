@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.pure.CovectorCoordinates
-import algebraic_geometry.comparison.betti.holomorphic.ScalarCoefficients
+import AlgebraicGeometry.Comparison.Betti.Pure.CovectorCoordinates
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.ScalarCoefficients
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 /-! # Covector Reconstruction -/

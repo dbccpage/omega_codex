@@ -1,12 +1,12 @@
-import mathematical_physics.boltzmann.approximation.ColoredSourceDifferenceAE
-import mathematical_physics.boltzmann.approximation.PositiveIntegralPasting
-import mathematical_physics.boltzmann.branching.ClippedColdFiniteLimit
-import mathematical_physics.boltzmann.branching.HotCanonicalFamily
-import mathematical_physics.boltzmann.branching.SpaceTimeEssSup
-import mathematical_physics.boltzmann.branching.WeightedJetSolutions
-import mathematical_physics.boltzmann.branching.WeightedNetLoss
-import mathematical_physics.boltzmann.jets.JetCoreMomentBound
-import mathematical_physics.boltzmann.jets.JetBarriers
+import MathematicalPhysics.Boltzmann.Approximation.ColoredSourceDifferenceAE
+import MathematicalPhysics.Boltzmann.Approximation.PositiveIntegralPasting
+import MathematicalPhysics.Boltzmann.Branching.ClippedColdFiniteLimit
+import MathematicalPhysics.Boltzmann.Branching.HotCanonicalFamily
+import MathematicalPhysics.Boltzmann.Branching.SpaceTimeEssSup
+import MathematicalPhysics.Boltzmann.Branching.WeightedJetSolutions
+import MathematicalPhysics.Boltzmann.Branching.WeightedNetLoss
+import MathematicalPhysics.Boltzmann.Jets.JetCoreMomentBound
+import MathematicalPhysics.Boltzmann.Jets.JetBarriers
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 
 namespace OAI

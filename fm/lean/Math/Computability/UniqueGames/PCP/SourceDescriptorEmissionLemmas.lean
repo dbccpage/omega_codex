@@ -1,16 +1,16 @@
 import Mathlib.Data.Fin.Rev
 import Mathlib.Data.List.FinRange
-import computability.unique_games.machines.GraphCounterStartLemmas
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.machines.MachineDrainManyLemmas
-import computability.unique_games.machines.MachineFiniteTable
-import computability.unique_games.machines.MachineRadixStepLemmas
-import computability.unique_games.machines.MachineSubroutineLemmas
-import computability.unique_games.pcp.ClauseVerifierLemmas
-import computability.unique_games.pcp.SourceAddressArithmeticLemmas
-import computability.unique_games.pcp.SourceContextLoad
-import computability.unique_games.pcp.SourceHonestLemmas
-import computability.unique_games.pcp.SourceOccurrences
+import Computability.UniqueGames.Machines.GraphCounterStartLemmas
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.Machines.MachineDrainManyLemmas
+import Computability.UniqueGames.Machines.MachineFiniteTable
+import Computability.UniqueGames.Machines.MachineRadixStepLemmas
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
+import Computability.UniqueGames.PCP.ClauseVerifierLemmas
+import Computability.UniqueGames.PCP.SourceAddressArithmeticLemmas
+import Computability.UniqueGames.PCP.SourceContextLoad
+import Computability.UniqueGames.PCP.SourceHonestLemmas
+import Computability.UniqueGames.PCP.SourceOccurrences
 
 namespace OAI
 

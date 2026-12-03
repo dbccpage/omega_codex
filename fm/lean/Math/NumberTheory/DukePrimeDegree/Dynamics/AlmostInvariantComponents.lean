@@ -1,4 +1,4 @@
-import number_theory.prime_packets.ErgodicDecomposition
+import NumberTheory.PrimePackets.ErgodicDecomposition
 
 namespace OAI
 

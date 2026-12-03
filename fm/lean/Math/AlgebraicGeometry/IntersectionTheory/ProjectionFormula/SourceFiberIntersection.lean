@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.SourceFiberContributing
-import algebraic_geometry.intersection_theory.projection_formula.finite.MultiplicitySum
-import algebraic_geometry.intersection_theory.projection_formula.Supports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SourceFiberContributing
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.MultiplicitySum
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Supports
 
 /-! # Source Fiber Intersection -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.VaryingDualReduction
-import algebraic_geometry.abelian_moduli.reference_family.normalized.SmoothAffineDualProduct
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.VaryingDualReduction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Normalized.SmoothAffineDualProduct
 import Mathlib.Analysis.Complex.Basic
 
 /-! # Complex Dual Tests -/

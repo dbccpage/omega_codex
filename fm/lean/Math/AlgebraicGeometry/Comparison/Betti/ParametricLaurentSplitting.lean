@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.ParametricPositiveLaurent
-import algebraic_geometry.comparison.betti.InvertedCauchyCircle
-import algebraic_geometry.comparison.betti.holomorphic.LaurentSplitting
+import AlgebraicGeometry.Comparison.Betti.ParametricPositiveLaurent
+import AlgebraicGeometry.Comparison.Betti.InvertedCauchyCircle
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.LaurentSplitting
 
 /-! # Parametric Laurent Splitting -/
 

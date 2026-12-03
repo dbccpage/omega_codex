@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.DistancePoissonFamily
-import geometry.rcd.sobolev.HarmonicGradientConstruction
+import Geometry.RCD.Sobolev.DistancePoissonFamily
+import Geometry.RCD.Sobolev.HarmonicGradientConstruction
 
 namespace OAI
 

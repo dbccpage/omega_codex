@@ -1,6 +1,6 @@
 import Mathlib.LinearAlgebra.Matrix.Block
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-import combinatorics.progressions.polynomial.PolynomialPatchProductBudget
+import Combinatorics.Progressions.Polynomial.PolynomialPatchProductBudget
 
 namespace OAI
 

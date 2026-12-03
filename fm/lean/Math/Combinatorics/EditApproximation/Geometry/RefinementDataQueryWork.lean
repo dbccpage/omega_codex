@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.RefinementDataQuery
-import combinatorics.edit_approximation.geometry.LocalRefinementQueryWork
+import Combinatorics.EditApproximation.Geometry.RefinementDataQuery
+import Combinatorics.EditApproximation.Geometry.LocalRefinementQueryWork
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.Conductor
-import number_theory.dirichlet_l.hecke.LocalRamification
+import NumberTheory.DirichletL.PrimeRows.Conductor
+import NumberTheory.DirichletL.Hecke.LocalRamification
 
 namespace OAI
 

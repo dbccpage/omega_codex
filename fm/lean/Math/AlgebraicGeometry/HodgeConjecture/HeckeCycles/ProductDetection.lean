@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ProductPoints
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.Detection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ProductPoints
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.Detection
 
 /-! # Product Detection -/
 

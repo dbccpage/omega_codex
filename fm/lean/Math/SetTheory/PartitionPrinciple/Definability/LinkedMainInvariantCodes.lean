@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundMainStageInvariant
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainStageInvariant
 
 namespace OAI
 

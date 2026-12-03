@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.Trace
-import analysis.finite_factor.Model
+import Analysis.FiniteFactor.CrossedProduct.Trace
+import Analysis.FiniteFactor.Model
 
 namespace OAI
 

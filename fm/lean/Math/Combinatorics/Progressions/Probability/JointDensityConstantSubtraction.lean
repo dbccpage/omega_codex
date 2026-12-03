@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ConstantCenterUniformLifts
-import combinatorics.progressions.estimates.SelectedJointLifts
+import Combinatorics.Progressions.Estimates.ConstantCenterUniformLifts
+import Combinatorics.Progressions.Estimates.SelectedJointLifts
 
 namespace OAI
 

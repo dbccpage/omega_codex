@@ -1,4 +1,4 @@
-import probability.classical_on.AnnulusCut
+import Probability.ClassicalON.AnnulusCut
 
 namespace OAI
 

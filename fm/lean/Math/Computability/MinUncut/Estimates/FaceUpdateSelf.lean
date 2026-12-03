@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.analysis.FaceCorrelation
-import computability.min_uncut.estimates.SelectedProject
-import computability.min_uncut.graphs.Vertex
+import Computability.MinUncut.Analysis.FaceCorrelation
+import Computability.MinUncut.Estimates.SelectedProject
+import Computability.MinUncut.Graphs.Vertex
 
 namespace OAI
 

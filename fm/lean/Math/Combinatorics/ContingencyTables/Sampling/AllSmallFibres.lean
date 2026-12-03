@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.FirstPaperJointLaw
+import Combinatorics.ContingencyTables.Sampling.FirstPaperJointLaw
 
 namespace OAI
 

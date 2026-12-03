@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.orbitals.Chi2
-import analysis.hard_sphere.geometry.RealComp
+import Analysis.HardSphere.Orbitals.Chi2
+import Analysis.HardSphere.Geometry.RealComp
 
 namespace OAI
 

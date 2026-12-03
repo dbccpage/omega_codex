@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.packets.WindowCoulomb
-import analysis.coulomb_radii.packets.FineKernelShiftCoulombIntegrable
-import analysis.coulomb_radii.localization.DeletedLabels
+import Analysis.CoulombRadii.Packets.WindowCoulomb
+import Analysis.CoulombRadii.Packets.FineKernelShiftCoulombIntegrable
+import Analysis.CoulombRadii.Localization.DeletedLabels
 
 namespace OAI
 

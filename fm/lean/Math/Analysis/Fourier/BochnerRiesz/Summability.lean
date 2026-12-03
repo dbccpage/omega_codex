@@ -1,7 +1,7 @@
-import analysis.fourier.bochner_riesz.L1Strong
-import analysis.fourier.bochner_riesz.TopExtension
-import analysis.fourier.bochner_riesz.FullSummability
-import analysis.fourier.bochner_riesz.ExtensionUnique
+import Analysis.Fourier.BochnerRiesz.L1Strong
+import Analysis.Fourier.BochnerRiesz.TopExtension
+import Analysis.Fourier.BochnerRiesz.FullSummability
+import Analysis.Fourier.BochnerRiesz.ExtensionUnique
 
 open OAI.Analysis.Fourier.Wave
 

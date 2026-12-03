@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Isomorphisms
-import combinatorics.progressions.polynomial.ExtendedPolynomialValues
+import Combinatorics.Progressions.Polynomial.ExtendedPolynomialValues
 
 namespace OAI
 

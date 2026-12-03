@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.cubic_gram.ResidueCharacters
-import number_theory.cubic_gram.PrimeFactors
+import NumberTheory.CubicGram.ResidueCharacters
+import NumberTheory.CubicGram.PrimeFactors
 
 namespace OAI
 

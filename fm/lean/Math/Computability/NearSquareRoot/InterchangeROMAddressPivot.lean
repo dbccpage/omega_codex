@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMAddressOpcode
+import Computability.NearSquareRoot.InterchangeROMAddressOpcode
 
 /-! # The actual singleton callback for a numerical pivot -/
 

@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CanonicalHeatTimeRatio
-import geometry.rcd.heat.CompactHeatFactors
+import Geometry.RCD.Heat.CanonicalHeatTimeRatio
+import Geometry.RCD.Heat.CompactHeatFactors
 
 namespace OAI
 

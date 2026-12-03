@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.estimates.ContinuousFamilyEventuallyTest
-import geometry.smooth_yau.estimates.SphericalPinFormNorm
-import geometry.smooth_yau.geometry.SourceRoundChartMetricUpper
+import Geometry.SmoothYau.Estimates.ContinuousFamilyEventuallyTest
+import Geometry.SmoothYau.Estimates.SphericalPinFormNorm
+import Geometry.SmoothYau.Geometry.SourceRoundChartMetricUpper
 
 namespace OAI
 

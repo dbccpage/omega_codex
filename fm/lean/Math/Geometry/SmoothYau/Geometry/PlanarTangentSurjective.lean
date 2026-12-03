@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.spectrum.SphereProjection
+import Geometry.SmoothYau.Spectrum.SphereProjection
 
 namespace OAI
 

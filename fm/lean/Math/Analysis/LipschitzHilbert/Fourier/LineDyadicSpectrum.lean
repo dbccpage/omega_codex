@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.LineProductSpectrum
-import analysis.lipschitz_hilbert.fourier.DyadicCommutatorCutoff
+import Analysis.LipschitzHilbert.Fourier.LineProductSpectrum
+import Analysis.LipschitzHilbert.Fourier.DyadicCommutatorCutoff
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.KernelActualSource
-import number_theory.dirichlet_l.reflection.WeightedSourceSum
+import NumberTheory.DirichletL.Reflection.KernelActualSource
+import NumberTheory.DirichletL.Reflection.WeightedSourceSum
 
 namespace OAI
 

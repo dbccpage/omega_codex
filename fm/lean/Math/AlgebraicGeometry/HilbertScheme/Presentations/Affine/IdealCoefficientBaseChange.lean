@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.IdealCoefficientTests
-import algebraic_geometry.hilbert_scheme.presentations.ideal.PullbackVanishing
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.IdealCoefficientTests
+import AlgebraicGeometry.HilbertScheme.Presentations.Ideal.PullbackVanishing
 
 /-! # Ideal Coefficient Base Change -/
 

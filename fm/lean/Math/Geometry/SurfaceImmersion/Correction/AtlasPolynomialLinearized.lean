@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.AtlasRestoredPolynomialDirection
-import geometry.surface_immersion.correction.AtlasPolynomialLinearity
+import Geometry.SurfaceImmersion.Correction.AtlasRestoredPolynomialDirection
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialLinearity
 
 namespace OAI
 

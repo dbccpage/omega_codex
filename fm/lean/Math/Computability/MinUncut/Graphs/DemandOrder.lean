@@ -1,8 +1,8 @@
 import Mathlib
-import computability.min_uncut.graphs.CanonicalSamplerGraph
-import computability.min_uncut.estimates.LocalBodyEffectivity
-import computability.min_uncut.search.EnumerationPlain
-import computability.min_uncut.estimates.UniformSets
+import Computability.MinUncut.Graphs.CanonicalSamplerGraph
+import Computability.MinUncut.Estimates.LocalBodyEffectivity
+import Computability.MinUncut.Search.EnumerationPlain
+import Computability.MinUncut.Estimates.UniformSets
 
 namespace OAI
 

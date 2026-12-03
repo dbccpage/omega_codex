@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.WalkGeometry
+import NumberTheory.GaussianMoat.WalkGeometry
 
 namespace OAI
 

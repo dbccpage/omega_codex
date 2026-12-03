@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterLineFaithfulness
-import algebraic_geometry.picard.homomorphisms.Kernel
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterLineFaithfulness
+import AlgebraicGeometry.Picard.Homomorphisms.Kernel
 
 /-! # Relative Proper Functions -/
 

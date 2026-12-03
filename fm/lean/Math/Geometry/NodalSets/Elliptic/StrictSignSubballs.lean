@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Calculus.MeanValue
-import geometry.nodal_sets.charts.BallGeometry
+import Geometry.NodalSets.Charts.BallGeometry
 
 namespace OAI
 

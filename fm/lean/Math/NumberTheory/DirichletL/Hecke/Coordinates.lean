@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.Family
+import NumberTheory.DirichletL.Hecke.Family
 import Mathlib.Data.ZMod.Basic
 
 namespace OAI

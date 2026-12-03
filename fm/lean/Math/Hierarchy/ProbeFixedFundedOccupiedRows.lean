@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedFundedPartyTag
-import hierarchy.TaggedWireFundedElectedEntry
-import hierarchy.ProbeFixedWideSparseBallot
-import hierarchy.ProbeSparsePrintedRows
+import Hierarchy.ProbeFixedFundedPartyTag
+import Hierarchy.TaggedWireFundedElectedEntry
+import Hierarchy.ProbeFixedWideSparseBallot
+import Hierarchy.ProbeSparsePrintedRows
 
 namespace OAI
 /-! # The printed original candidates and the signed parties at a funded attempt -/

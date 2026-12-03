@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.realizations.FullSphericalCell
-import topology.artin_groups.harmonic.PositiveEarlierLinkUpper
+import Topology.ArtinGroups.Realizations.FullSphericalCell
+import Topology.ArtinGroups.Harmonic.PositiveEarlierLinkUpper
 
 namespace OAI
 

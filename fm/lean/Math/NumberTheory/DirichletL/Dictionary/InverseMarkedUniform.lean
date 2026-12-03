@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.dictionary.InverseRawUniform
-import number_theory.dirichlet_l.dictionary.InverseRawFiberSource
-import number_theory.dirichlet_l.dictionary.InverseMarkedPadding
+import NumberTheory.DirichletL.Dictionary.InverseRawUniform
+import NumberTheory.DirichletL.Dictionary.InverseRawFiberSource
+import NumberTheory.DirichletL.Dictionary.InverseMarkedPadding
 
 namespace OAI
 

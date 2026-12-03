@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.PackingProgramStreamBounds
-import algorithms.subexponential_sat.SubexpInputZip
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.PackingProgramStreamBounds
+import Algorithms.SubexponentialSAT.SubexpInputZip
 
 namespace OAI.Algorithms
 

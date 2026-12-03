@@ -1,4 +1,4 @@
-import analysis.modular_theory.WeightFaithful
+import Analysis.ModularTheory.WeightFaithful
 
 namespace OAI
 

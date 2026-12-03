@@ -1,6 +1,6 @@
-import number_theory.egyptian_fractions.VaughanDyadicEstimate
-import number_theory.egyptian_fractions.TypeIIBlockScalar
-import number_theory.egyptian_fractions.HyperbolaDyadicBridge
+import NumberTheory.EgyptianFractions.VaughanDyadicEstimate
+import NumberTheory.EgyptianFractions.TypeIIBlockScalar
+import NumberTheory.EgyptianFractions.HyperbolaDyadicBridge
 
 namespace OAI
 noncomputable section

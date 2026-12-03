@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.CyclicNorm
+import Analysis.TriangularHilbert.CyclicNorm
 
 namespace OAI
 

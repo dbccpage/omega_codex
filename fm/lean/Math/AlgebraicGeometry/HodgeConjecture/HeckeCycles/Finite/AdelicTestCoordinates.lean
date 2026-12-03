@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.IntegralAdelicCoordinates
-import representation_theory.theta.adelic.CompactSupport
-import representation_theory.theta.PoissonAutomorphyNormalizationData
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IntegralAdelicCoordinates
+import RepresentationTheory.Theta.Adelic.CompactSupport
+import RepresentationTheory.Theta.PoissonAutomorphyNormalizationData
 
 /-! # Adelic Test Coordinates -/
 

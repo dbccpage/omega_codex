@@ -1,4 +1,4 @@
-import probability.sle.stochastic.PlanarLogLifting
+import Probability.SLE.Stochastic.PlanarLogLifting
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.rcd.transport.AmbientOptimalDualSaturation
-import geometry.rcd.heat.HeatEnvelopeSegments
-import geometry.rcd.heat.ContinuousKernelSaturation
+import Geometry.RCD.Transport.AmbientOptimalDualSaturation
+import Geometry.RCD.Heat.HeatEnvelopeSegments
+import Geometry.RCD.Heat.ContinuousKernelSaturation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireDatedPass
-import hierarchy.TaggedWireFeedRebase
+import Hierarchy.TaggedWireDatedPass
+import Hierarchy.TaggedWireFeedRebase
 
 namespace OAI
 /-! # An elected packet date on chronological widths with changing purchased records -/

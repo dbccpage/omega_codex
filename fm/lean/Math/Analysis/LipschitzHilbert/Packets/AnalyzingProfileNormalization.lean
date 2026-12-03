@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.ScaledFrequencyWindows
+import Analysis.LipschitzHilbert.Fourier.ScaledFrequencyWindows
 
 namespace OAI
 

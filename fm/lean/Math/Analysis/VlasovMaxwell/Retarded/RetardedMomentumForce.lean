@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.InitialPuncturedCone
-import analysis.vlasov_maxwell.geometry.ClippedRamp
-import analysis.vlasov_maxwell.continuation.PrefixMomentumForce
+import Analysis.VlasovMaxwell.Retarded.InitialPuncturedCone
+import Analysis.VlasovMaxwell.Geometry.ClippedRamp
+import Analysis.VlasovMaxwell.Continuation.PrefixMomentumForce
 
 namespace OAI
 

@@ -1,10 +1,10 @@
 import Mathlib
-import linear_algebra.matrix_fields.arithmetic.MatrixMapDecidable
-import linear_algebra.matrix_fields.construction.FinalState
-import linear_algebra.matrix_fields.construction.ZeroFinish
-import linear_algebra.matrix_fields.entropy.ConstructionRates
-import linear_algebra.matrix_fields.entropy.RateLimit
-import linear_algebra.matrix_fields.histories.HistoryIteration
+import LinearAlgebra.MatrixFields.Arithmetic.MatrixMapDecidable
+import LinearAlgebra.MatrixFields.Construction.FinalState
+import LinearAlgebra.MatrixFields.Construction.ZeroFinish
+import LinearAlgebra.MatrixFields.Entropy.ConstructionRates
+import LinearAlgebra.MatrixFields.Entropy.RateLimit
+import LinearAlgebra.MatrixFields.Histories.HistoryIteration
 
 namespace OAI
 

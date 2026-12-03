@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.BudgetLoss
-import probability.ballisticity.estimates.CappedLoss
+import Probability.Ballisticity.Estimates.BudgetLoss
+import Probability.Ballisticity.Estimates.CappedLoss
 
 namespace OAI
 

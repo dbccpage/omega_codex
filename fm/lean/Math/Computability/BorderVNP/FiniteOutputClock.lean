@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteOutputStack
-import computability.border_vnp.FiniteOutputWriter
+import Computability.BorderVNP.FiniteOutputStack
+import Computability.BorderVNP.FiniteOutputWriter
 
 /-! # Running a fixed field-valued stack validator on its own literal prefix
 

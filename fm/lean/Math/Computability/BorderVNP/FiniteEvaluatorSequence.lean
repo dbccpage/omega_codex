@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorLink
-import computability.border_vnp.DiagonalNativeSequence
+import Computability.BorderVNP.FiniteEvaluatorLink
+import Computability.BorderVNP.DiagonalNativeSequence
 
 /-! # Composing finite-field returns of the real emitted program
 

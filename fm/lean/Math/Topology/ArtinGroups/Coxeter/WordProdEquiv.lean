@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.geometry.RestrictionLength
+import Topology.ArtinGroups.Geometry.RestrictionLength
 
 namespace OAI
 

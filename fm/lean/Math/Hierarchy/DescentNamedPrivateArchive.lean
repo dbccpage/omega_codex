@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedSeedLocalNodes
-import hierarchy.DescentNamedEpochs
-import hierarchy.DescentPrivateCounterRoom
-import hierarchy.DescentPrivatePathRegister
-import hierarchy.DescentReachedLocalNodes
+import Hierarchy.DescentNamedSeedLocalNodes
+import Hierarchy.DescentNamedEpochs
+import Hierarchy.DescentPrivateCounterRoom
+import Hierarchy.DescentPrivatePathRegister
+import Hierarchy.DescentReachedLocalNodes
 
 namespace OAI
 /-! # The native private counter and vertex order on the physically named seed trajectory -/

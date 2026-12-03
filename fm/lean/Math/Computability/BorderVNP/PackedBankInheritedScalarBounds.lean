@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedInheritedLayerEmit
-import computability.border_vnp.PackedBankInheritedScalarCapacity
-import computability.border_vnp.PackedBankPacketFields
+import Computability.BorderVNP.PackedInheritedLayerEmit
+import Computability.BorderVNP.PackedBankInheritedScalarCapacity
+import Computability.BorderVNP.PackedBankPacketFields
 
 /-! # Scalar word bounds for retained interval records
 

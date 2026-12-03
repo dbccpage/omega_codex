@@ -1,4 +1,4 @@
-import group_theory.finite_index.Extension
+import GroupTheory.FiniteIndex.Extension
 
 namespace OAI
 

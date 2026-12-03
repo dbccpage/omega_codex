@@ -1,5 +1,5 @@
-import computability.perfect_completeness.construction.SourcePhysicalTaggedChildren
-import computability.perfect_completeness.decoding.SourceQuestionProjectionWitness
+import Computability.PerfectCompleteness.Construction.SourcePhysicalTaggedChildren
+import Computability.PerfectCompleteness.Decoding.SourceQuestionProjectionWitness
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.MarkedTensor
+import Computability.VPVNP.MarkedTensor
 
 /-!
 # Splitting a marked tensor times an identity wire

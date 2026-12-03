@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.regular.SequenceTailChange
-import algebraic_geometry.cycle_class.thom.PrimeAvoidanceCoset
+import AlgebraicGeometry.CycleClass.Thom.Regular.SequenceTailChange
+import AlgebraicGeometry.CycleClass.Thom.PrimeAvoidanceCoset
 import Mathlib.RingTheory.KrullDimension.Regular
 
 /-! # Equation Dimension Drop -/

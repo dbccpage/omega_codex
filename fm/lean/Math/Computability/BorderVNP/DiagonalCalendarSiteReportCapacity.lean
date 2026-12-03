@@ -1,10 +1,10 @@
-import computability.border_vnp.DiagonalCalendarFrozenReportK
-import computability.border_vnp.DiagonalCalendarPlannerTask
-import computability.border_vnp.DiagonalFrozenExecutionRange
-import computability.border_vnp.DiagonalSelectedReplayReportCapacity
-import computability.border_vnp.DiagonalCalendarPrivateFunding
-import computability.border_vnp.DiagonalCalendarReportGeometryRep
-import computability.border_vnp.DiagonalCalendarFeasiblePost
+import Computability.BorderVNP.DiagonalCalendarFrozenReportK
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalFrozenExecutionRange
+import Computability.BorderVNP.DiagonalSelectedReplayReportCapacity
+import Computability.BorderVNP.DiagonalCalendarPrivateFunding
+import Computability.BorderVNP.DiagonalCalendarReportGeometryRep
+import Computability.BorderVNP.DiagonalCalendarFeasiblePost
 
 /-! # Capacity of the report processor reached by an admitted calendar site -/
 

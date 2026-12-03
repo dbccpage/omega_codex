@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.FlatRankOneDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FlatRankOneDescent
 
 /-! # Rank One Local Basis -/
 

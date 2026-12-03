@@ -1,8 +1,8 @@
-import hierarchy.DescentSeedOperandStamp
-import hierarchy.DescentSeedRegisterLayout
-import hierarchy.DescentPackedSeedLegs
-import hierarchy.DescentSeedWorld
-import hierarchy.DescentDatedImage
+import Hierarchy.DescentSeedOperandStamp
+import Hierarchy.DescentSeedRegisterLayout
+import Hierarchy.DescentPackedSeedLegs
+import Hierarchy.DescentSeedWorld
+import Hierarchy.DescentDatedImage
 
 namespace OAI
 /-! # The actual initial copy stamp for an exterior pin, shared by every original vertex -/

@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredHeaderFrames
-import hierarchy.DescentDatedOrdinaryRegisteredOperand
+import Hierarchy.DescentRegisteredHeaderFrames
+import Hierarchy.DescentDatedOrdinaryRegisteredOperand
 
 namespace OAI
 /-! # Both node-metadata pages lie beyond the actual ordinary counter -/

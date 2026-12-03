@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.joint_extraction.AmbientDegree
-import linear_algebra.matrix_multiplication.joint_extraction.ExtractionRates
+import LinearAlgebra.MatrixMultiplication.JointExtraction.AmbientDegree
+import LinearAlgebra.MatrixMultiplication.JointExtraction.ExtractionRates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.perfect_completeness.machines.HierarchicalLowerMatrixInput
-import computability.perfect_completeness.reduction.FixedRows
+import Computability.PerfectCompleteness.Machines.HierarchicalLowerMatrixInput
+import Computability.PerfectCompleteness.Reduction.FixedRows
 
 namespace OAI
 

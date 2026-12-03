@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszLogOscillation
+import NumberTheory.TwoPoint.Halasz.HalaszLogOscillation
 
 namespace OAI
 

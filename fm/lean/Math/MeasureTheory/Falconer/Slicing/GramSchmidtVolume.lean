@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GramSchmidtSlab
+import MeasureTheory.Falconer.Slicing.GramSchmidtSlab
 
 namespace OAI
 

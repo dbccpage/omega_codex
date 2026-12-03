@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedMeter
-import hierarchy.DescentPublicMeterAny
-import hierarchy.DescentOrdinaryAfterMeter
+import Hierarchy.DescentDatedMeter
+import Hierarchy.DescentPublicMeterAny
+import Hierarchy.DescentOrdinaryAfterMeter
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology

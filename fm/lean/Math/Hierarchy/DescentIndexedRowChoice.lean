@@ -1,6 +1,6 @@
-import hierarchy.DescentGLSpanBitmap
-import hierarchy.DescentIntegerRowScan
-import hierarchy.DescentWalshRowTable
+import Hierarchy.DescentGLSpanBitmap
+import Hierarchy.DescentIntegerRowScan
+import Hierarchy.DescentWalshRowTable
 
 namespace OAI
 /-! # Computing the specified row from its integer Walsh scores and span bitmap -/

@@ -1,5 +1,5 @@
-import hierarchy.DescentSubwordHeader
-import hierarchy.DescentGLPackedScale
+import Hierarchy.DescentSubwordHeader
+import Hierarchy.DescentGLPackedScale
 
 namespace OAI
 /-! # Complete measured repacking from a wide dyadic bank to a narrower one -/

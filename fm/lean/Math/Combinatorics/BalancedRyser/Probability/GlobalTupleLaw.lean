@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.Candidates
-import combinatorics.balanced_ryser.probability.UniformRestriction
+import Combinatorics.BalancedRyser.Candidates.Candidates
+import Combinatorics.BalancedRyser.Probability.UniformRestriction
 
 namespace OAI
 

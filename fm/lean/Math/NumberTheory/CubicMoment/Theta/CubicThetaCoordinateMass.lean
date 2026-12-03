@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaFarCoordinateTail
-import number_theory.cubic_moment.theta.CubicThetaFiniteCoordinateBox
+import NumberTheory.CubicMoment.Theta.CubicThetaFarCoordinateTail
+import NumberTheory.CubicMoment.Theta.CubicThetaFiniteCoordinateBox
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.CenteredPlanarIncidence
+import MeasureTheory.Falconer.Incidence.CenteredPlanarIncidence
 
 namespace OAI
 

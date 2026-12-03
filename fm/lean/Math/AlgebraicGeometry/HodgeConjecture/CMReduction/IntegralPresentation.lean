@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.ProjectivePresentation
-import algebraic_geometry.cycle_class.geometric.ImageNaturality
+import AlgebraicGeometry.CycleClass.Geometric.ProjectivePresentation
+import AlgebraicGeometry.CycleClass.Geometric.ImageNaturality
 
 /-! # Integral Presentation -/
 

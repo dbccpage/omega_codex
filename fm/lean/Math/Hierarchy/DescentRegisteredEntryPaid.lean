@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisteredEntryCharge
-import hierarchy.DescentRegisteredOriginMouthFee
-import hierarchy.DescentChosenRegisteredDate
+import Hierarchy.DescentRegisteredEntryCharge
+import Hierarchy.DescentRegisteredOriginMouthFee
+import Hierarchy.DescentChosenRegisteredDate
 
 namespace OAI
 /-! # All twelve registered ordinary argument phases on the single authentic ticket program -/

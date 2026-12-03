@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SpatialRightSlice
-import analysis.kadison_kastler.PublishedCentralDecomposition
+import Analysis.KadisonKastler.SpatialRightSlice
+import Analysis.KadisonKastler.PublishedCentralDecomposition
 
 namespace OAI
 

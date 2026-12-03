@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.LocalValueNormality
-import number_theory.totient_asymptotic.ResidualDyadicMass
+import NumberTheory.TotientAsymptotic.LocalValueNormality
+import NumberTheory.TotientAsymptotic.ResidualDyadicMass
 
 namespace OAI
 

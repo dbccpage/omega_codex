@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.GradedHorizontalStructure
-import group_theory.polycyclic_recognition.analysis.CoordinateChartSampling
-import group_theory.polycyclic_recognition.algebra.PolynomialCoordinateTopology
+import GroupTheory.PolycyclicRecognition.Algebra.GradedHorizontalStructure
+import GroupTheory.PolycyclicRecognition.Analysis.CoordinateChartSampling
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialCoordinateTopology
 
 namespace OAI
 

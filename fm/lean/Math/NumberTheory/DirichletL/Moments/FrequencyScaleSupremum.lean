@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.ScaleSupremum
+import NumberTheory.DirichletL.Moments.ScaleSupremum
 
 namespace OAI
 

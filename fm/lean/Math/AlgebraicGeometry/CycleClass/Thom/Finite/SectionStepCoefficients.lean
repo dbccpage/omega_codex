@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.finite.CycleSectionClass
+import AlgebraicGeometry.CycleClass.Thom.Finite.CycleSectionClass
 
 /-! # Section Step Coefficients -/
 

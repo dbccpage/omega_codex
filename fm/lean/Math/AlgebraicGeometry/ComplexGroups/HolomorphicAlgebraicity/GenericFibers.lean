@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.SquarefreeFamilies
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.PolynomialFibers
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.MonicRoots
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.SquarefreeFamilies
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.PolynomialFibers
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.MonicRoots
 
 /-! # Generic Fibers -/
 

@@ -1,7 +1,7 @@
-import analysis.circle_domains.modulus.SimpleArcPayment
-import analysis.circle_domains.topology.FullIntervalTag
-import analysis.circle_domains.modulus.ArcBoundaryPayment
-import analysis.circle_domains.selection.AffineTagRestriction
+import Analysis.CircleDomains.Modulus.SimpleArcPayment
+import Analysis.CircleDomains.Topology.FullIntervalTag
+import Analysis.CircleDomains.Modulus.ArcBoundaryPayment
+import Analysis.CircleDomains.Selection.AffineTagRestriction
 
 namespace OAI
 

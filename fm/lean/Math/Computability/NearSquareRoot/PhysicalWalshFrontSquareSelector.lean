@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshFrontSelectorNamed
+import Computability.NearSquareRoot.PhysicalWalshFrontSelectorNamed
 
 /-! # A Walsh front selector with a reserve computed from the current header -/
 

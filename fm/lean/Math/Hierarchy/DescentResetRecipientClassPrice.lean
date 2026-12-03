@@ -1,5 +1,5 @@
-import hierarchy.DescentResetSelectedPrimitivePrice
-import hierarchy.DescentResetQuantityFunded
+import Hierarchy.DescentResetSelectedPrimitivePrice
+import Hierarchy.DescentResetQuantityFunded
 
 namespace OAI
 /-! # The native classification of all attained reset recipients -/

@@ -1,5 +1,5 @@
-import analysis.normed.function.holder.C2HolderIsometry
-import analysis.normed.function.holder.C2HolderConstruct
+import Analysis.Normed.Function.Holder.C2HolderIsometry
+import Analysis.Normed.Function.Holder.C2HolderConstruct
 
 open Set
 open scoped ContDiff BoundedContinuousFunction

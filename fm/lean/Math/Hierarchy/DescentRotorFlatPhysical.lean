@@ -1,5 +1,5 @@
-import hierarchy.DescentRotorFlatFields
-import hierarchy.DescentBundleTerminal
+import Hierarchy.DescentRotorFlatFields
+import Hierarchy.DescentBundleTerminal
 
 namespace OAI
 /-! # Readback of flattened private rotor words on their actual circuit operands -/

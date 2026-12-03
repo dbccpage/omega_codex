@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.SamplingTests
-import analysis.irrational_rotation.sampling.ScalarSamplingContinuity
-import analysis.irrational_rotation.sampling.CircleSamplingLp
-import analysis.irrational_rotation.rotation.CircleRepresentative
+import Analysis.IrrationalRotation.Model.SamplingTests
+import Analysis.IrrationalRotation.Sampling.ScalarSamplingContinuity
+import Analysis.IrrationalRotation.Sampling.CircleSamplingLp
+import Analysis.IrrationalRotation.Rotation.CircleRepresentative
 
 namespace OAI
 

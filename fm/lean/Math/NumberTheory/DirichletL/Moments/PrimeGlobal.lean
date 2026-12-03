@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.PrimeRay
-import number_theory.dirichlet_l.hecke.ZeroSupremum
+import NumberTheory.DirichletL.Hecke.PrimeRay
+import NumberTheory.DirichletL.Hecke.ZeroSupremum
 
 namespace OAI
 

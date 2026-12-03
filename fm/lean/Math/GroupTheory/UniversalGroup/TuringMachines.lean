@@ -1,4 +1,4 @@
-import group_theory.universal_group.StackPrograms
+import GroupTheory.UniversalGroup.StackPrograms
 
 namespace OAI
 

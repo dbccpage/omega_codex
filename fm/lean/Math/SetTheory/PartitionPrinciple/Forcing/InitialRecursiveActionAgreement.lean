@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.RecursiveActionRealization
-import set_theory.partition_principle.transfinite.InitialRecursiveTaskLaws
+import SetTheory.PartitionPrinciple.Definability.RecursiveActionRealization
+import SetTheory.PartitionPrinciple.Transfinite.InitialRecursiveTaskLaws
 
 namespace OAI
 

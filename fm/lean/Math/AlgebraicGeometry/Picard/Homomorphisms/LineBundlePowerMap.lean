@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.Frobenius
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.Powers
+import AlgebraicGeometry.Picard.Homomorphisms.Frobenius
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.Powers
 import Mathlib.Topology.Sheaves.Sheaf
 
 /-! # Line Bundle Power Map -/

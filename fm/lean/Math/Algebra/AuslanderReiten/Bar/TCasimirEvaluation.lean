@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.bar.TCasimirAugmentation
-import algebra.auslander_reiten.cocycles.CocycleDetector
+import Algebra.AuslanderReiten.Bar.TCasimirAugmentation
+import Algebra.AuslanderReiten.Cocycles.CocycleDetector
 
 namespace OAI
 

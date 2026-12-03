@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.ForestPhysicalCompletion
-import combinatorics.contingency_tables.transport.EqualitySoftening
-import combinatorics.contingency_tables.transport.RowColumnPenalties
+import Combinatorics.ContingencyTables.Rooted.ForestPhysicalCompletion
+import Combinatorics.ContingencyTables.Transport.EqualitySoftening
+import Combinatorics.ContingencyTables.Transport.RowColumnPenalties
 
 namespace OAI
 

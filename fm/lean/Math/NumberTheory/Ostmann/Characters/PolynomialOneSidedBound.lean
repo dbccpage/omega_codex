@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.PolynomialWeightPair
-import number_theory.ostmann.construction.OneSidedCauchy
+import NumberTheory.Ostmann.Characters.PolynomialWeightPair
+import NumberTheory.Ostmann.Construction.OneSidedCauchy
 
 namespace OAI
 

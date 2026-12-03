@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationReplayCells
-import combinatorics.low_space_subset_sum.representation.RepresentationSnapshotCells
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationReplayCells
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationSnapshotCells
 
 namespace OAI
 

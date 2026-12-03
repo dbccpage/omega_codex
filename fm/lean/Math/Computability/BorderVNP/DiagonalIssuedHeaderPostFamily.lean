@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalIssuedHeaderAssertions
-import computability.border_vnp.DiagonalIssuedChargeDomains
+import Computability.BorderVNP.DiagonalIssuedHeaderAssertions
+import Computability.BorderVNP.DiagonalIssuedChargeDomains
 
 /-! # The measured post-call assertion on the issued roster -/
 

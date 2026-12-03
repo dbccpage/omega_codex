@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.GroupAveragedRepresentative
+import GroupTheory.PolycyclicRecognition.Algebra.GroupAveragedRepresentative
 import Mathlib.MeasureTheory.Measure.Haar.Basic
 import Mathlib.MeasureTheory.Group.Action
 

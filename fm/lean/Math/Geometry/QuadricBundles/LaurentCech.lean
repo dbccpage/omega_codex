@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.BinaryForms
+import Geometry.QuadricBundles.BinaryForms
 
 namespace OAI
 

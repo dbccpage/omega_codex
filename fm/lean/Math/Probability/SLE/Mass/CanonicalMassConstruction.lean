@@ -1,5 +1,5 @@
-import probability.sle.mass.CanonicalMassStoppingKernel
-import probability.sle.mass.CanonicalMassExhaustion
+import Probability.SLE.Mass.CanonicalMassStoppingKernel
+import Probability.SLE.Mass.CanonicalMassExhaustion
 
 namespace OAI
 

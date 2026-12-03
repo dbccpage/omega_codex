@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.Cm
-import number_theory.arithmetic_groups.Levels
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Cm
+import NumberTheory.ArithmeticGroups.Levels
 
 /-! # Torsion -/
 

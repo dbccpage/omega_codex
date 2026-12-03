@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.OverlapTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.FamilyTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.OverlapTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.FamilyTransport
 
 /-! # Family Base Change -/
 

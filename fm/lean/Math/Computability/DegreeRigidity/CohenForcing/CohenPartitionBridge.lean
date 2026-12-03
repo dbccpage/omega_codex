@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.InternalCohenFactor
-import computability.degree_rigidity.cohen_forcing.TaggedProductGeneric
+import Computability.DegreeRigidity.CohenForcing.InternalCohenFactor
+import Computability.DegreeRigidity.CohenForcing.TaggedProductGeneric
 
 namespace OAI
 

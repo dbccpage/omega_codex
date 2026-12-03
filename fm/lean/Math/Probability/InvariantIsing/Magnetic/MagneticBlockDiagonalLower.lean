@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticDiagonalSelection
-import probability.invariant_ising.magnetic.MagneticBlockTrialLower
+import Probability.InvariantIsing.Magnetic.MagneticDiagonalSelection
+import Probability.InvariantIsing.Magnetic.MagneticBlockTrialLower
 
 namespace OAI
 

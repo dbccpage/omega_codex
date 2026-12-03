@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.CbDerivation
-import analysis.commutator.CyclicCbUnconditional
+import Analysis.Commutator.CbDerivation
+import Analysis.Commutator.CyclicCbUnconditional
 
 namespace OAI
 

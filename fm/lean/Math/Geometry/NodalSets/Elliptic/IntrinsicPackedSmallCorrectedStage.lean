@@ -1,6 +1,6 @@
-import geometry.nodal_sets.coefficients.IntrinsicCorrectionSize
-import geometry.nodal_sets.elliptic.IntrinsicPackedSelectedStage
-import geometry.nodal_sets.elliptic.LiteralSeededFieldBounds
+import Geometry.NodalSets.Coefficients.IntrinsicCorrectionSize
+import Geometry.NodalSets.Elliptic.IntrinsicPackedSelectedStage
+import Geometry.NodalSets.Elliptic.LiteralSeededFieldBounds
 
 namespace OAI
 

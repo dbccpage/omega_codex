@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideSideScan
-import hierarchy.TaggedWideDatedRows
-import hierarchy.TaggedWireOriginalRead
+import Hierarchy.TaggedWideSideScan
+import Hierarchy.TaggedWideDatedRows
+import Hierarchy.TaggedWireOriginalRead
 
 namespace OAI
 

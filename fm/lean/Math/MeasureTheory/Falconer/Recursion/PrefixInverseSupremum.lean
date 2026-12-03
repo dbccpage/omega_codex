@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.PrefixGraphSpecialization
-import measure_theory.falconer.recursion.PrefixChildDropping
-import measure_theory.falconer.shells.HighShellSupremum
+import MeasureTheory.Falconer.Graphs.PrefixGraphSpecialization
+import MeasureTheory.Falconer.Recursion.PrefixChildDropping
+import MeasureTheory.Falconer.Shells.HighShellSupremum
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.quadratic_sieve.AnnularLifting
-import number_theory.dirichlet_l.quadratic_sieve.PoissonConstants
+import NumberTheory.DirichletL.QuadraticSieve.AnnularLifting
+import NumberTheory.DirichletL.QuadraticSieve.PoissonConstants
 
 namespace OAI
 

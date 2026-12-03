@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.IntegralResidues
-import computability.integer_multiplication.carry.Figure
+import Computability.MultitapeWeakETH.IntegralResidues
+import Computability.IntegerMultiplication.Carry.Figure
 
 /-! # Reading the exact sparse model count from the bounded integral accumulator -/
 

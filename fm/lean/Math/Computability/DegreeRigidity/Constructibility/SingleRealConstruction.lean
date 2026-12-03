@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.RealProjectionSyntax
+import Computability.DegreeRigidity.Computability.RealProjectionSyntax
 
 namespace OAI
 

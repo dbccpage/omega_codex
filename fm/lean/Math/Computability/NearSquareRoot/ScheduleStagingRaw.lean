@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleStagingPhases
-import computability.near_square_root.ScheduleChunkWhole
+import Computability.NearSquareRoot.ScheduleStagingPhases
+import Computability.NearSquareRoot.ScheduleChunkWhole
 
 namespace OAI
 namespace Computability

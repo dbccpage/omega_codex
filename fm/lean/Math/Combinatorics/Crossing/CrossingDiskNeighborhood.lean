@@ -1,4 +1,4 @@
-import combinatorics.crossing.AssembledNoTriples
+import Combinatorics.Crossing.AssembledNoTriples
 
 namespace OAI
 

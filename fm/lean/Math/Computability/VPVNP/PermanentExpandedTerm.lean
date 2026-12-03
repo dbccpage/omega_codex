@@ -1,4 +1,4 @@
-import computability.vpvnp.PermanentGraph
+import Computability.VPVNP.PermanentGraph
 
 /-!
 # Expanding the rows outside the equality gadgets

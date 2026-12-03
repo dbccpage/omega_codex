@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedRetainedPeer
-import hierarchy.DescentDatedSignedGate
+import Hierarchy.DescentDatedRetainedPeer
+import Hierarchy.DescentDatedSignedGate
 
 namespace OAI
 /-! # Physical dated ordinary signed publication on the real two-sided cable geometry -/

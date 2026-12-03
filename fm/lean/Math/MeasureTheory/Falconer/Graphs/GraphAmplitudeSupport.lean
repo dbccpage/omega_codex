@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphAmplitudeDerivatives
-import measure_theory.falconer.fourier.GraphActualFrequencySupport
+import MeasureTheory.Falconer.Graphs.GraphAmplitudeDerivatives
+import MeasureTheory.Falconer.Fourier.GraphActualFrequencySupport
 
 namespace OAI
 

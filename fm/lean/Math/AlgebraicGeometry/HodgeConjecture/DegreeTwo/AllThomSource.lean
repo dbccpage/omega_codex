@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.FlasqueDerivedComparison
-import algebraic_geometry.hodge_conjecture.degree_two.ThomSource
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.FlasqueDerivedComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ThomSource
 
 /-! # All Thom Source -/
 

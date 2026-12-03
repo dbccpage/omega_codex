@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.relative_crystalline.Product
-import number_theory.padic_hodge.integral_comparison.presheaf.CohomologyProduct
-import number_theory.padic_hodge.integral_comparison.presheaf.AugmentationProduct
-import number_theory.padic_hodge.integral_comparison.presheaf.AugmentationCohomology
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCrystalline.Product
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.CohomologyProduct
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.AugmentationProduct
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.AugmentationCohomology
 import Mathlib.Algebra.Algebra.Bilinear
 
 /-! # Cech Product -/

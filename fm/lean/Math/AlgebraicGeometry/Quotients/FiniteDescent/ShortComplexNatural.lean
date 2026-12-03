@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.CechBoundary
+import AlgebraicGeometry.Quotients.FiniteDescent.CechBoundary
 
 /-! # Short Complex Natural -/
 

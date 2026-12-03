@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.CircleParameters
-import analysis.irrational_rotation.model.CharacterLaw
+import Analysis.IrrationalRotation.Model.CircleParameters
+import Analysis.IrrationalRotation.Model.CharacterLaw
 
 namespace OAI
 

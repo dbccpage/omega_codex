@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.PlanarCovariantJet
-import analysis.lipschitz_hilbert.estimates.PolynomialEnvelope
+import Analysis.LipschitzHilbert.Fourier.PlanarCovariantJet
+import Analysis.LipschitzHilbert.Estimates.PolynomialEnvelope
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.ProjectiveLower
-import analysis.hodge_theory.decomposition.ProjectiveFluxSobolev
-import algebraic_geometry.complex_multiplication.hodge_comparison.CoerciveKernelSolver
+import Analysis.HodgeTheory.Decomposition.ProjectiveLower
+import Analysis.HodgeTheory.Decomposition.ProjectiveFluxSobolev
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CoerciveKernelSolver
 
 /-! # Local Energy -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.proper_image.ClosedSupportPurity
-import algebraic_topology.duality.poincare.CompactTraceEvaluation
-import algebraic_topology.duality.poincare.CompactSupportAnd
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.ClosedSupportPurity
+import AlgebraicTopology.Duality.Poincare.CompactTraceEvaluation
+import AlgebraicTopology.Duality.Poincare.CompactSupportAnd
 
 /-! # Compact Projection -/
 

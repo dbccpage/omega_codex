@@ -1,4 +1,4 @@
-import hierarchy.DescentCableDonorNames
+import Hierarchy.DescentCableDonorNames
 
 namespace OAI
 /-! # Comparing sparse reset ordinals by their actually issued component digits -/

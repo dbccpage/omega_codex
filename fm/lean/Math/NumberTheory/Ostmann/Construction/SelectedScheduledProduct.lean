@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ScheduledSelectedGaps
-import number_theory.ostmann.construction.SelectedInitialProductWindow
-import number_theory.ostmann.arithmetic.MovingProductFrequency
+import NumberTheory.Ostmann.Construction.ScheduledSelectedGaps
+import NumberTheory.Ostmann.Construction.SelectedInitialProductWindow
+import NumberTheory.Ostmann.Arithmetic.MovingProductFrequency
 
 namespace OAI
 

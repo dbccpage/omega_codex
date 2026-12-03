@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.EventualPolynomialImage
-import group_theory.polycyclic_recognition.algebra.GrowingPositiveParameters
-import group_theory.polycyclic_recognition.analysis.GrowingSubmersivePolynomialImage
+import GroupTheory.PolycyclicRecognition.Analysis.EventualPolynomialImage
+import GroupTheory.PolycyclicRecognition.Algebra.GrowingPositiveParameters
+import GroupTheory.PolycyclicRecognition.Analysis.GrowingSubmersivePolynomialImage
 
 namespace OAI
 

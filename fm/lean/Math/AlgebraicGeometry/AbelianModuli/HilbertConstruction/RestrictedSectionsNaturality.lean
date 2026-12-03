@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.InjectiveOpenSectionsCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.AcyclicResolutionNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.InjectiveOpenSectionsCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AcyclicResolutionNaturality
 
 /-! # Restricted Sections Naturality -/
 

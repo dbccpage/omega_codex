@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialSubalgebraGroup
-import group_theory.polycyclic_recognition.algebra.DynkinFiniteDifference
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialSubalgebraGroup
+import GroupTheory.PolycyclicRecognition.Algebra.DynkinFiniteDifference
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.SquarePolynomialCoordinates
+import Combinatorics.Progressions.Polynomial.SquarePolynomialCoordinates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionModel
+import Computability.BorderVNP.TransmissionModel
 
 /-! # Uniform time constants for reading public ranges and their incident bits -/
 

@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.probability.SourceIsolatedProbability
-import number_theory.jacobsthal.probability.UncappedCompactEvent
+import NumberTheory.Jacobsthal.Probability.SourceIsolatedProbability
+import NumberTheory.Jacobsthal.Probability.UncappedCompactEvent
 
 namespace OAI
 

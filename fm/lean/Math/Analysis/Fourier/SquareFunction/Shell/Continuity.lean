@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.shell.Formula
+import Analysis.Fourier.BochnerRiesz.Shell.Formula
 
 open OAI.Analysis.Fourier.Wave
 

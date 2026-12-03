@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.projective.LogPointCurvature
-import algebraic_geometry.divisor_class.chern.ScalarCurvatureZero
-import algebraic_geometry.divisor_class.chern.RealChartExtension
+import AlgebraicGeometry.DivisorClass.Chern.Projective.LogPointCurvature
+import AlgebraicGeometry.DivisorClass.Chern.ScalarCurvatureZero
+import AlgebraicGeometry.DivisorClass.Chern.RealChartExtension
 
 /-! # Log Curvature Support -/
 

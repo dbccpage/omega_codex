@@ -1,4 +1,4 @@
-import probability.diluted_spin.ExternalFreshLaw
+import Probability.DilutedSpin.ExternalFreshLaw
 
 namespace OAI
 

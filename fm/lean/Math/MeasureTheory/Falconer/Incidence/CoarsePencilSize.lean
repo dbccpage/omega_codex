@@ -1,6 +1,6 @@
-import measure_theory.falconer.incidence.FrozenPacketSelection
-import measure_theory.falconer.incidence.VariableBaselineIncidence
-import measure_theory.falconer.geometry.ProjectionSampleBudget
+import MeasureTheory.Falconer.Incidence.FrozenPacketSelection
+import MeasureTheory.Falconer.Incidence.VariableBaselineIncidence
+import MeasureTheory.Falconer.Geometry.ProjectionSampleBudget
 
 namespace OAI
 

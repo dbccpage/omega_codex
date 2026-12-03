@@ -1,4 +1,4 @@
-import computability.vpvnp.CursorBranchBudget
+import Computability.VPVNP.CursorBranchBudget
 
 /-!
 # Slack for linking a pair stage inside the live call

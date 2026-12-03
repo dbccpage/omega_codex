@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.WeilReindexBare
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaSmoothExtension
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_finite.ProjectionTopology
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.WeilReindexBare
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaSmoothExtension
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceFinite.ProjectionTopology
 
 /-! # Rational Oscillator -/
 

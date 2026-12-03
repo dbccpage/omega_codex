@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.HaagerupWeakLimits
-import analysis.kadison_kastler.RowCochainResidual
-import analysis.kadison_kastler.CochainStarBounds
+import Analysis.KadisonKastler.HaagerupWeakLimits
+import Analysis.KadisonKastler.RowCochainResidual
+import Analysis.KadisonKastler.CochainStarBounds
 
 namespace OAI
 

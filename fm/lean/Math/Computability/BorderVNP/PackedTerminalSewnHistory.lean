@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedTerminalHistoryFields
-import computability.border_vnp.PackedTerminalRoutingReturn
-import computability.border_vnp.PackedRoutingSewn
+import Computability.BorderVNP.PackedTerminalHistoryFields
+import Computability.BorderVNP.PackedTerminalRoutingReturn
+import Computability.BorderVNP.PackedRoutingSewn
 
 /-! # Sewn geometry arrays on the native accepted histogram
 

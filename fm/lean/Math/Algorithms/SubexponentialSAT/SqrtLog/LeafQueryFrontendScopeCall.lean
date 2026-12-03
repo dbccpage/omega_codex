@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafQueryFrontendCalls
-import algorithms.subexponential_sat.sqrt_log.HashScopeProgramMarkedTable
-import algorithms.subexponential_sat.sqrt_log.HashScopeProgramScopeOnly
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafQueryFrontendCalls
+import Algorithms.SubexponentialSAT.SqrtLog.HashScopeProgramMarkedTable
+import Algorithms.SubexponentialSAT.SqrtLog.HashScopeProgramScopeOnly
 
 namespace OAI.Algorithms
 

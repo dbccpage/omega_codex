@@ -1,4 +1,4 @@
-import category_theory.globular.OneSidedPresentation
+import CategoryTheory.Globular.OneSidedPresentation
 
 namespace OAI
 

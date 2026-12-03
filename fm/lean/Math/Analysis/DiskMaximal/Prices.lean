@@ -1,4 +1,4 @@
-import analysis.disk_maximal.DirectionEstimates
+import Analysis.DiskMaximal.DirectionEstimates
 
 namespace OAI
 

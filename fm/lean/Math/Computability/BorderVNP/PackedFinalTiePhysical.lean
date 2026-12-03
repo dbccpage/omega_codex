@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFinalTieFrame
-import computability.border_vnp.PackedSubdivisionGatePhysical
-import computability.border_vnp.PackedInheritedTieFields
+import Computability.BorderVNP.PackedFinalTieFrame
+import Computability.BorderVNP.PackedSubdivisionGatePhysical
+import Computability.BorderVNP.PackedInheritedTieFields
 
 /-! # Final binding operands on a real sparse terminal network
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.UpperSieveInput
-import number_theory.joint_dickman.arithmetic.SieveDimension
+import NumberTheory.JointDickman.Arithmetic.UpperSieveInput
+import NumberTheory.JointDickman.Arithmetic.SieveDimension
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import geometry.nodal_sets.charts.SphereInteriorChartWeakDerivative
-import geometry.nodal_sets.charts.SphereInteriorJetBound
-import geometry.nodal_sets.elliptic.RealInteriorWeakRestrictionLemmas
-import geometry.nodal_sets.spectral.SphereEigenInteriorH4
-import geometry.nodal_sets.spectral.SphereInteriorResolventEquation
+import Geometry.NodalSets.Charts.SphereInteriorChartWeakDerivative
+import Geometry.NodalSets.Charts.SphereInteriorJetBound
+import Geometry.NodalSets.Elliptic.RealInteriorWeakRestrictionLemmas
+import Geometry.NodalSets.Spectral.SphereEigenInteriorH4
+import Geometry.NodalSets.Spectral.SphereInteriorResolventEquation
 
 namespace OAI
 

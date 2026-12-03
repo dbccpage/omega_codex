@@ -1,6 +1,6 @@
 import Mathlib
-import probability.contingency.ChildLogConcavity
-import probability.contingency.SafeBins
+import Probability.Contingency.ChildLogConcavity
+import Probability.Contingency.SafeBins
 
 namespace OAI
 

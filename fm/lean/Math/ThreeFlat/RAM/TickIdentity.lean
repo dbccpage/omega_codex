@@ -1,6 +1,6 @@
-import three_flat.ram.TickCheckSetup
-import three_flat.ram.ScanLoop
-import three_flat.ram.ContinuationLink
+import ThreeFlat.RAM.TickCheckSetup
+import ThreeFlat.RAM.ScanLoop
+import ThreeFlat.RAM.ContinuationLink
 
 namespace OAI
 /-! # A complete native identity branch of the physical tick -/

@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.rough.packet.DescendedSlice
-import analysis.pde.concentration.FullSplit
+import Analysis.Fourier.WavePackets.Rough.Packet.DescendedSlice
+import Analysis.PDE.Concentration.FullSplit
 
 noncomputable section
 open Set Filter Module

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.Book
-import geometry.hyperbolic_groups.MetricProduct
+import LinearAlgebra.SpectralBooks.Book
+import Geometry.HyperbolicGroups.MetricProduct
 
 /-!
 # Blowing up a bounded three-page book

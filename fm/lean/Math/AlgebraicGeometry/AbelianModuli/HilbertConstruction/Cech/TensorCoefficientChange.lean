@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.SectionTensorModelCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.TensorCoefficientChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.TensorComparisonNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.SectionTensorModelCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.TensorCoefficientChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.TensorComparisonNaturality
 
 /-! # Tensor Coefficient Change -/
 

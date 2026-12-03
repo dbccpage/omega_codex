@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.ParametricLaurentSplitting
-import algebraic_geometry.comparison.betti.EntireMonomialDivision
+import AlgebraicGeometry.Comparison.Betti.ParametricLaurentSplitting
+import AlgebraicGeometry.Comparison.Betti.EntireMonomialDivision
 
 /-! # Twisted Laurent Splitting -/
 

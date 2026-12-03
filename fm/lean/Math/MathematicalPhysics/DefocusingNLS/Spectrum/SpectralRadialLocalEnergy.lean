@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialIntervalKernel
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialIntervalKernel
 
 namespace OAI
 

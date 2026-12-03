@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.ArbitraryPhasePolynomial
+import Geometry.SurfaceImmersion.Correction.ArbitraryPhasePolynomial
 
 namespace OAI
 

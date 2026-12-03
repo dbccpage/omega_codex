@@ -1,4 +1,4 @@
-import probability.diluted_spin.MarkerVariance
+import Probability.DilutedSpin.MarkerVariance
 
 namespace OAI
 

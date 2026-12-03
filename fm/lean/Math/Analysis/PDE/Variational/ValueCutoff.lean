@@ -1,4 +1,4 @@
-import analysis.pde.variational.CellL2
+import Analysis.PDE.Variational.CellL2
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 
 open Set Filter _root_.MeasureTheory Metric

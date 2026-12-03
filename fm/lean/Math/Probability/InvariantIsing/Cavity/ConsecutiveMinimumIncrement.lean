@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.ConsecutiveBlockTransport
-import probability.invariant_ising.fields.PriorMinimumIncrement
-import probability.invariant_ising.magnetic.RestrictedZeroTreeArrayLaw
+import Probability.InvariantIsing.Cavity.ConsecutiveBlockTransport
+import Probability.InvariantIsing.Fields.PriorMinimumIncrement
+import Probability.InvariantIsing.Magnetic.RestrictedZeroTreeArrayLaw
 
 namespace OAI
 

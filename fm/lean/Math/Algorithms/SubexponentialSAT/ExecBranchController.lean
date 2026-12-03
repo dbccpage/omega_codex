@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecBranchControllerSupport
-import algorithms.subexponential_sat.ExecPetalChildProgram
-import algorithms.subexponential_sat.RegisterResetProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecBranchControllerSupport
+import Algorithms.SubexponentialSAT.ExecPetalChildProgram
+import Algorithms.SubexponentialSAT.RegisterResetProgram
 
 namespace OAI.Algorithms
 

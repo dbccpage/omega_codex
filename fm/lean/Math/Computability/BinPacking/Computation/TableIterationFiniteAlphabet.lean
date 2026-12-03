@@ -1,8 +1,8 @@
 import Mathlib.Data.List.FinRange
 import Mathlib.Tactic.Ring
-import computability.bin_packing.computation.FinalCNFCleanup
-import computability.bin_packing.computation.GraphIterationBounds
-import computability.bin_packing.pcp.MachineRawInitialTable
+import Computability.BinPacking.Computation.FinalCNFCleanup
+import Computability.BinPacking.Computation.GraphIterationBounds
+import Computability.BinPacking.PCP.MachineRawInitialTable
 
 namespace OAI
 

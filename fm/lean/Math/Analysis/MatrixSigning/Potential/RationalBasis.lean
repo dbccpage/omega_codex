@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.potential.IteratedDerivCompScale
+import Analysis.MatrixSigning.Potential.IteratedDerivCompScale
 
 namespace OAI
 

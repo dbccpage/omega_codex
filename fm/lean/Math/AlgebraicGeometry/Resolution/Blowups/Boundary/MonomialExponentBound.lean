@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.modeled.LocalComponentFactors
-import algebraic_geometry.resolution.blowups.LabelledBoundaryMonomialTransform
-import algebraic_geometry.resolution.blowups.LocalBoundaryProperty
-import algebraic_geometry.resolution.blowups.PointOverClosedPoint
+import AlgebraicGeometry.Resolution.Blowups.Modeled.LocalComponentFactors
+import AlgebraicGeometry.Resolution.Blowups.LabelledBoundaryMonomialTransform
+import AlgebraicGeometry.Resolution.Blowups.LocalBoundaryProperty
+import AlgebraicGeometry.Resolution.Blowups.PointOverClosedPoint
 
 /-! # Monomial Exponent Bound -/
 

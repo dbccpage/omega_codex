@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective.AdjunctionCharts
-import number_theory.padic_hodge.integral_comparison.koszul_partial.Resolution
+import NumberTheory.PadicHodge.IntegralComparison.Projective.AdjunctionCharts
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPartial.Resolution
 
 /-! # Point Parameter Data -/
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.DiagonalLocalVectors
-import analysis.kadison_kastler.VectorCoreField
+import Analysis.KadisonKastler.DiagonalLocalVectors
+import Analysis.KadisonKastler.VectorCoreField
 
 namespace OAI
 

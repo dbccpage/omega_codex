@@ -1,5 +1,5 @@
-import hierarchy.TaggedShorterCommonScan
-import hierarchy.ProtocolRAMReportOrdinal
+import Hierarchy.TaggedShorterCommonScan
+import Hierarchy.ProtocolRAMReportOrdinal
 
 namespace OAI
 /-! # Weighted stable order of a chronological word counter -/

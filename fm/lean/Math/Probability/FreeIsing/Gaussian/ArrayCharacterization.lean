@@ -1,6 +1,6 @@
-import probability.free_ising.brownian.ArrayLaw
-import probability.free_ising.brownian.Characterization
-import probability.free_ising.conditioning.GaussianVector
+import Probability.FreeIsing.Brownian.ArrayLaw
+import Probability.FreeIsing.Brownian.Characterization
+import Probability.FreeIsing.Conditioning.GaussianVector
 
 namespace OAI
 

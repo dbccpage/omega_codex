@@ -1,5 +1,5 @@
-import probability.fk_maps.LadderCuts
-import probability.fk_maps.StationaryCuts
+import Probability.FKMaps.LadderCuts
+import Probability.FKMaps.StationaryCuts
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.partial_permutation.CompleteKernels
-import representation_theory.partial_permutation.ComponentGeometry
+import RepresentationTheory.PartialPermutation.CompleteKernels
+import RepresentationTheory.PartialPermutation.ComponentGeometry
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.ConditionalFlags
+import Combinatorics.HadwigerCounterexample.ConditionalFlags
 
 namespace OAI
 

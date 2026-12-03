@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.OccupationMicrosteps
+import GroupTheory.PolycyclicRecognition.Algebra.OccupationMicrosteps
 import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 
 namespace OAI

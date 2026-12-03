@@ -1,4 +1,4 @@
-import combinatorics.matching_entropy.Degenerate
+import Combinatorics.MatchingEntropy.Degenerate
 
 namespace OAI
 

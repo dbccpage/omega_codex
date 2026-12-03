@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.TripleFrameBound
-import measure_theory.falconer.radial.PhysicalTubeCover
+import MeasureTheory.Falconer.Geometry.TripleFrameBound
+import MeasureTheory.Falconer.Radial.PhysicalTubeCover
 
 namespace OAI
 

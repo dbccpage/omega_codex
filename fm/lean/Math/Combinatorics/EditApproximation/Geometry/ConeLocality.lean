@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.InitialCones
+import Combinatorics.EditApproximation.Geometry.InitialCones
 
 namespace OAI
 

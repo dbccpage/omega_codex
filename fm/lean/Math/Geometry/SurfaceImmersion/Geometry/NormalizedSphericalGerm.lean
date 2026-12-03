@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.SphericalJetGerms
+import Geometry.SurfaceImmersion.Geometry.SphericalJetGerms
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.SharpBandHighAll
-import analysis.lipschitz_hilbert.estimates.SharpTimeParameters
+import Analysis.LipschitzHilbert.Fourier.SharpBandHighAll
+import Analysis.LipschitzHilbert.Estimates.SharpTimeParameters
 
 namespace OAI
 

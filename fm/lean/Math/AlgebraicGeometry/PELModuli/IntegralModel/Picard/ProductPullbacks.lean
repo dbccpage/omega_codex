@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.picard.ProductOpenCover
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.ProductOpenCover
 
 /-! # Product Pullbacks -/
 

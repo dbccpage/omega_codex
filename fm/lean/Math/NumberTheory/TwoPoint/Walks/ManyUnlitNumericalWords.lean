@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.FiniteDesignationSum
-import number_theory.two_point.bounds.CrudeTraceCatalog
+import NumberTheory.TwoPoint.Bounds.FiniteDesignationSum
+import NumberTheory.TwoPoint.Bounds.CrudeTraceCatalog
 
 namespace OAI
 

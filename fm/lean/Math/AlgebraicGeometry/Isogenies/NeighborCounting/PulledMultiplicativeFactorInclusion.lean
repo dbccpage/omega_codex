@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.GroupProductFactorMaps
-import algebraic_geometry.abelian_scheme.frobenius_kernel.GroupPullbackComposition
+import AlgebraicGeometry.Isogenies.NeighborCounting.GroupProductFactorMaps
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.GroupPullbackComposition
 
 /-! # Pulled Multiplicative Factor Inclusion -/
 

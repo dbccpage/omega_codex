@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective.GlobalFunctionsFinite
-import number_theory.padic_hodge.integral_comparison.finite.ReducedEtale
-import algebraic_geometry.quotients.finite_descent.SchemeSmooth
+import NumberTheory.PadicHodge.IntegralComparison.Projective.GlobalFunctionsFinite
+import NumberTheory.PadicHodge.IntegralComparison.Finite.ReducedEtale
+import AlgebraicGeometry.Quotients.FiniteDescent.SchemeSmooth
 
 /-! # Global Function Algebra -/
 

@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.ControlPrepareWeightsMachine
-import optimization.linear_programming.price_game.ControlPrepareBudget
-import optimization.linear_programming.price_game.ControlPrepareBids
-import optimization.linear_programming.price_game.ControlTrialStepWire
+import Optimization.LinearProgramming.PriceGame.ControlPrepareWeightsMachine
+import Optimization.LinearProgramming.PriceGame.ControlPrepareBudget
+import Optimization.LinearProgramming.PriceGame.ControlPrepareBids
+import Optimization.LinearProgramming.PriceGame.ControlTrialStepWire
 
 /-! Charged reconstruction of row weights and score fuel from the suspended trial. -/
 set_option exponentiation.threshold 2048

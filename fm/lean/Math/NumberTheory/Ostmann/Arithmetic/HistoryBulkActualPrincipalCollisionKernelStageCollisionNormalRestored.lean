@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalCollisionKernelStageCollisionNormal
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalCollisionKernelStageCollisionNormal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.MixedComposition
-import measure_theory.falconer.geometry.QuadraticChart
+import MeasureTheory.Falconer.Estimates.MixedComposition
+import MeasureTheory.Falconer.Geometry.QuadraticChart
 
 namespace OAI
 

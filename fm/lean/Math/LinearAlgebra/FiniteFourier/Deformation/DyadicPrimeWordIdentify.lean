@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.deformation.DyadicPrimeAxis
-import linear_algebra.finite_fourier.deformation.DyadicPrimeWordMatrix
-import linear_algebra.finite_fourier.DyadicPrimeWordReindex
+import LinearAlgebra.FiniteFourier.Deformation.DyadicPrimeAxis
+import LinearAlgebra.FiniteFourier.Deformation.DyadicPrimeWordMatrix
+import LinearAlgebra.FiniteFourier.DyadicPrimeWordReindex
 
 /-! # The Rader matrix in the binomial deformation basis -/
 

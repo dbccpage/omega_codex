@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.RetardedWeightedIntegralBound
-import analysis.vlasov_maxwell.regularity.ContinuousIntegralSphere
-import analysis.vlasov_maxwell.local_pde.VlasovConstruction
+import Analysis.VlasovMaxwell.Population.RetardedWeightedIntegralBound
+import Analysis.VlasovMaxwell.Regularity.ContinuousIntegralSphere
+import Analysis.VlasovMaxwell.LocalPDE.VlasovConstruction
 
 namespace OAI
 

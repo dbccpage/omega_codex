@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionHeaderFields
-import computability.border_vnp.TransmissionHeaderNative
+import Computability.BorderVNP.TransmissionHeaderFields
+import Computability.BorderVNP.TransmissionHeaderNative
 
 /-! # The copied public branch, auxiliary and tally fields on the native evaluator -/
 

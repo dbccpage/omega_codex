@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.ext.ExtBridge
-import algebra.auslander_reiten.base_change.ScalarExtensionComplete
+import Algebra.AuslanderReiten.Ext.ExtBridge
+import Algebra.AuslanderReiten.BaseChange.ScalarExtensionComplete
 
 namespace OAI
 

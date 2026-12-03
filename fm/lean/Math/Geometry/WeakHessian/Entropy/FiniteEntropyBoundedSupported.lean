@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.transport.LimitPlanEntropyBound
+import Geometry.WeakHessian.Transport.LimitPlanEntropyBound
 
 namespace OAI
 

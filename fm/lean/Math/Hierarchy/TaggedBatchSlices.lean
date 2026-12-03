@@ -1,5 +1,5 @@
-import hierarchy.TaggedSlices
-import hierarchy.TaggedBatchSliceData
+import Hierarchy.TaggedSlices
+import Hierarchy.TaggedBatchSliceData
 
 namespace OAI
 /-! # Payload slicing across entire amplified batches -/

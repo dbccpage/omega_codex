@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.FlatExcess
+import Geometry.Perimeter.Regularity.FlatExcess
 
 namespace OAI
 

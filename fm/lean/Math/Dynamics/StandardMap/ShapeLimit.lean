@@ -1,4 +1,4 @@
-import dynamics.standard_map.ShapeClassification
+import Dynamics.StandardMap.ShapeClassification
 
 namespace OAI
 

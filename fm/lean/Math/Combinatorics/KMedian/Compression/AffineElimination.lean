@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.compression.RationalCompression
+import Combinatorics.KMedian.Compression.RationalCompression
 
 namespace OAI
 

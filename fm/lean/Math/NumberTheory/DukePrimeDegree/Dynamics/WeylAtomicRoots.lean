@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.WeylEntropy
-import number_theory.duke_prime_degree.geometry.RootAtomicTransversal
+import NumberTheory.DukePrimeDegree.Entropy.WeylEntropy
+import NumberTheory.DukePrimeDegree.Geometry.RootAtomicTransversal
 
 namespace OAI
 

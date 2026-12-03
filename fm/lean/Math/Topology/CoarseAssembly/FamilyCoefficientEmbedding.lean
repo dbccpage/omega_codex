@@ -1,6 +1,6 @@
-import topology.coarse_assembly.CoefficientIsometry
-import topology.coarse_assembly.SeparatedFamilyBoundary
-import topology.coarse_assembly.EmbeddingBoundaryComparison
+import Topology.CoarseAssembly.CoefficientIsometry
+import Topology.CoarseAssembly.SeparatedFamilyBoundary
+import Topology.CoarseAssembly.EmbeddingBoundaryComparison
 
 namespace OAI
 

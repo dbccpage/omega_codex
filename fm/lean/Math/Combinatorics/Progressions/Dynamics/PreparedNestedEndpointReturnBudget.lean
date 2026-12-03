@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.CandidateNestedDegreeNetSchedule
+import Combinatorics.Progressions.Polynomial.CandidateNestedDegreeNetSchedule
 
 namespace OAI
 

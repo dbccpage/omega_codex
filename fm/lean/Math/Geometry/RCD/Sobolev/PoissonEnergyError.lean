@@ -1,4 +1,4 @@
-import geometry.rcd.metric.PositiveSourceMeasure
+import Geometry.RCD.Metric.PositiveSourceMeasure
 
 namespace OAI
 

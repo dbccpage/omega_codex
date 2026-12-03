@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.LimitRieszInteriorOscillation
+import Analysis.RieszRectifiability.Limits.LimitRieszInteriorOscillation
 
 namespace OAI
 

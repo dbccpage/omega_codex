@@ -1,4 +1,4 @@
-import three_flat.ram.ContractionMemory
+import ThreeFlat.RAM.ContractionMemory
 
 namespace OAI
 /-! # Shared coefficient tables for trivalent weighted factors -/

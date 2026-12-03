@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicTransport
-import mathematical_physics.defocusing_nls.linear.HomogeneousInhomogeneousChannels
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicTransport
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousInhomogeneousChannels
 
 namespace OAI
 

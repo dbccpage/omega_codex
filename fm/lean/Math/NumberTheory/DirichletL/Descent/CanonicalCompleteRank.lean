@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.CanonicalCompleteChildren
-import number_theory.dirichlet_l.descent.CanonicalLiveBinRank
+import NumberTheory.DirichletL.Descent.CanonicalCompleteChildren
+import NumberTheory.DirichletL.Descent.CanonicalLiveBinRank
 
 namespace OAI
 

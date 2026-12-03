@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingProductDifference
-import mathematical_physics.defocusing_nls.linear.ExpandingPolynomial
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProductDifference
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPolynomial
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.GuardedNetwork
-import three_flat.diagonal.TraceCircuitPad
+import ThreeFlat.Diagonal.GuardedNetwork
+import ThreeFlat.Diagonal.TraceCircuitPad
 
 namespace OAI
 /-! # Row assembly with an empty family of guards -/

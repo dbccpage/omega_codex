@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.cech.UnitTensorComparison
-import algebraic_geometry.abelian_moduli.reference_family.tensor.CoefficientEquivalence
-import algebraic_geometry.quotients.finite_descent.FiberScalar
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.UnitTensorComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Tensor.CoefficientEquivalence
+import AlgebraicGeometry.Quotients.FiniteDescent.FiberScalar
 import Mathlib.Algebra.Algebra.Equiv
 
 /-! # Residue Unit Exactness -/

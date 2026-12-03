@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.CrudeWordCounting
-import number_theory.two_point.walks.ProhibitedWords
+import NumberTheory.TwoPoint.Bounds.CrudeWordCounting
+import NumberTheory.TwoPoint.Walks.ProhibitedWords
 
 namespace OAI
 

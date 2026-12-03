@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.MomentsAssemblyProgramReachableSupports
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsAssemblyProgramReachableSupports
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.QuadrilinearCompositionPullback
-import algebraic_geometry.abelian_scheme.isogeny_quotient.LineHomRigidity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.QuadrilinearCompositionPullback
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.LineHomRigidity
 
 /-! # Quadrilinear Rigidity -/
 

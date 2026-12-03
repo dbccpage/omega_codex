@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.Rosati
-import algebraic_geometry.abelian_moduli.reference_family.reference.PrescribedRanks
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.Rosati
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PrescribedRanks
 
 /-! # PEL Object -/
 

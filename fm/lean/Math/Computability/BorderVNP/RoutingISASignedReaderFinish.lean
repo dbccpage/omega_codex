@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedReaderRoom
-import computability.border_vnp.RoutingISASignedReaderKeepActual
+import Computability.BorderVNP.RoutingISASignedReaderRoom
+import Computability.BorderVNP.RoutingISASignedReaderKeepActual
 
 /-! # Addressed reader sources on the chosen positive team's native finish -/
 

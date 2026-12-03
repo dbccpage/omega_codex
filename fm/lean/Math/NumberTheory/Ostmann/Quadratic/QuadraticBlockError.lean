@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Order.Chebyshev
-import number_theory.ostmann.quadratic.QuadraticSecondError
+import NumberTheory.Ostmann.Quadratic.QuadraticSecondError
 
 namespace OAI
 

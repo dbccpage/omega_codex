@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_ricci.GlobalKahlerEnergy
-import geometry.prescribed_ricci.GlobalKahlerIntegral
-import geometry.prescribed_ricci.KahlerEnergyChain
-import geometry.prescribed_ricci.MongeAmpereEnergy
+import Geometry.PrescribedRicci.GlobalKahlerEnergy
+import Geometry.PrescribedRicci.GlobalKahlerIntegral
+import Geometry.PrescribedRicci.KahlerEnergyChain
+import Geometry.PrescribedRicci.MongeAmpereEnergy
 
 namespace OAI
 

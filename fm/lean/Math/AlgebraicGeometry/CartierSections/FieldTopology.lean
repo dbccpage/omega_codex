@@ -3,8 +3,8 @@ Copyright (c) 2026 OpenAI. All rights reserved.
 Released under Apache 2.0 license.
 Authors: OpenAI
 -/
-import algebraic_geometry.cartier_sections.ConeTopology
-import algebraic_geometry.cartier_sections.FractionValuation
+import AlgebraicGeometry.CartierSections.ConeTopology
+import AlgebraicGeometry.CartierSections.FractionValuation
 import Mathlib.Topology.Instances.ENNReal.Lemmas
 import Mathlib.Topology.Order.WithTop
 

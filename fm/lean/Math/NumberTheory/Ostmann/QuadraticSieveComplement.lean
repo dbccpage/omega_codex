@@ -1,6 +1,6 @@
-import number_theory.ostmann.QuadraticSieve
-import number_theory.ostmann.QuadraticSieveSquareLattice
-import number_theory.ostmann.QuadraticSieveSquarefreeReindex
+import NumberTheory.Ostmann.QuadraticSieve
+import NumberTheory.Ostmann.QuadraticSieveSquareLattice
+import NumberTheory.Ostmann.QuadraticSieveSquarefreeReindex
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalPeerCounterSockets
+import Hierarchy.DescentTerminalPeerCounterSockets
 
 namespace OAI
 /-! # Identifying a purchased sorted roster slot with the signed stage neighbor -/

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.BoundaryForms
+import Analysis.Crouzeix.BoundaryForms
 
 namespace OAI
 

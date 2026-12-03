@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.CompactSchwartzApproximation
-import analysis.riesz_rectifiability.rigidity.FourierMeanZeroTests
+import Analysis.RieszRectifiability.Limits.CompactSchwartzApproximation
+import Analysis.RieszRectifiability.Rigidity.FourierMeanZeroTests
 
 namespace OAI
 

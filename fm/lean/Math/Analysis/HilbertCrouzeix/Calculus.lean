@@ -1,4 +1,4 @@
-import analysis.hilbert_crouzeix.Spectrum
+import Analysis.HilbertCrouzeix.Spectrum
 
 namespace OAI
 

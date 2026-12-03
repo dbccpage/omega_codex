@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimeDigitAverages
+import NumberTheory.JointDickman.Arithmetic.PrimeDigitAverages
 
 namespace OAI
 

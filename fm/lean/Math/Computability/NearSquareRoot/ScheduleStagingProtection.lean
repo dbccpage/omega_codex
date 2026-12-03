@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleStagingReach
-import computability.near_square_root.ScheduleChunkWholeOutput
+import Computability.NearSquareRoot.ScheduleStagingReach
+import Computability.NearSquareRoot.ScheduleChunkWholeOutput
 
 /-! # An unconditional outer space bound for staged candidate attempts
 

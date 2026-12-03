@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.ConstrainedBlockMagneticEstimate
-import probability.invariant_ising.magnetic.MagneticFieldParameter
+import Probability.InvariantIsing.Magnetic.ConstrainedBlockMagneticEstimate
+import Probability.InvariantIsing.Magnetic.MagneticFieldParameter
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

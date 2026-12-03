@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.NativeFixedVerticalPower
-import combinatorics.progressions.estimates.WeightedTranslationCentralTop
-import combinatorics.progressions.nilpotent.WeightedTranslationTwistedNiltest
+import Combinatorics.Progressions.Estimates.NativeFixedVerticalPower
+import Combinatorics.Progressions.Estimates.WeightedTranslationCentralTop
+import Combinatorics.Progressions.Nilpotent.WeightedTranslationTwistedNiltest
 
 namespace OAI
 

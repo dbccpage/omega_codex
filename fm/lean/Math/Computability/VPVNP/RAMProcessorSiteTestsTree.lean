@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMProcessorSiteTestsWord
+import Computability.VPVNP.RAMProcessorSiteTestsWord
 
 /-!
 # Finite decision trees on decoded site fields

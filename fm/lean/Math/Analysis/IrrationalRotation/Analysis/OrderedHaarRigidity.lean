@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.ProductBase
+import Analysis.IrrationalRotation.Model.ProductBase
 import Mathlib
 
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaAngularConvergence
+import NumberTheory.CubicMoment.Theta.CubicThetaAngularConvergence
 
 namespace OAI
 

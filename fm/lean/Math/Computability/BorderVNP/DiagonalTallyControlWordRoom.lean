@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyReportAllocation
+import Computability.BorderVNP.DiagonalTallyReportAllocation
 
 /-! # Word bounds for the native report controls -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite_support.AffineGraphClass
-import algebraic_geometry.cycle_class.thom.integral.IntrinsicFiniteSurjective
+import AlgebraicGeometry.Divisors.LineBundles.FiniteSupport.AffineGraphClass
+import AlgebraicGeometry.CycleClass.Thom.Integral.IntrinsicFiniteSurjective
 
 /-! # Graph Base Range -/
 

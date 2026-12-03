@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.complete.CompleteShift
+import Algebra.AuslanderReiten.Complete.CompleteShift
 
 namespace OAI
 

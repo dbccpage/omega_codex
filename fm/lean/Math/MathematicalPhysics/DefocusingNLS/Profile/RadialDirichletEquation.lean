@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialDirichletKernel
+import MathematicalPhysics.DefocusingNLS.Profile.RadialDirichletKernel
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 

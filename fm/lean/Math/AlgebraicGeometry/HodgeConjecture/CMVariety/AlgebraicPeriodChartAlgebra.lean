@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicPeriodChartSmoothness
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicCone
-import algebraic_geometry.hodge_conjecture.cm_variety.TorusManifold
-import geometry.complex_torus.riemann_projectivity.ChartPeriodSmoothness
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicPeriodChartSmoothness
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicCone
+import AlgebraicGeometry.HodgeConjecture.CMVariety.TorusManifold
+import Geometry.ComplexTorus.RiemannProjectivity.ChartPeriodSmoothness
 
 /-! # Algebraic Period Chart Algebra -/
 

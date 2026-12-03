@@ -1,7 +1,7 @@
-import algebra.finitistic.selected.SelectedPDResidueProjection
-import algebra.finitistic.selected.SelectedOrdinaryDimension
-import algebra.finitistic.dimension.PDResidueBaseBar
-import algebra.finitistic.selected.SelectedCountPDConsumer
+import Algebra.Finitistic.Selected.SelectedPDResidueProjection
+import Algebra.Finitistic.Selected.SelectedOrdinaryDimension
+import Algebra.Finitistic.Dimension.PDResidueBaseBar
+import Algebra.Finitistic.Selected.SelectedCountPDConsumer
 
 namespace OAI
 noncomputable section

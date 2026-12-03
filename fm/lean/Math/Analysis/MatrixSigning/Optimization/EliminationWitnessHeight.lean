@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.matrices.EliminationCallBounds
-import analysis.matrix_signing.machines.CommonDenominatorLift
-import analysis.matrix_signing.optimization.TerminalWitnessBounds
+import Analysis.MatrixSigning.Matrices.EliminationCallBounds
+import Analysis.MatrixSigning.Machines.CommonDenominatorLift
+import Analysis.MatrixSigning.Optimization.TerminalWitnessBounds
 
 namespace OAI
 

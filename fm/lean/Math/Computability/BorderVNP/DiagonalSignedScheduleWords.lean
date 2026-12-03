@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSignedPublicationFields
-import computability.border_vnp.CubeISALocalRowDecoderRoom
-import computability.border_vnp.CubeRouteProfileInputs
+import Computability.BorderVNP.DiagonalSignedPublicationFields
+import Computability.BorderVNP.CubeISALocalRowDecoderRoom
+import Computability.BorderVNP.CubeRouteProfileInputs
 
 /-! # Schedule parameters read from the real published signed directory -/
 

@@ -1,8 +1,8 @@
-import geometry.surface_immersion.atlas.GoodPhaseC2Stability
-import geometry.surface_immersion.atlas.GoodPhaseCover
-import geometry.surface_immersion.geometry.CompactRealJetNeighborhood
-import geometry.immersion.closed_surface.CoordinateBounds
-import geometry.surface_immersion.geometry.CompactLocalBounds
+import Geometry.SurfaceImmersion.Atlas.GoodPhaseC2Stability
+import Geometry.SurfaceImmersion.Atlas.GoodPhaseCover
+import Geometry.SurfaceImmersion.Geometry.CompactRealJetNeighborhood
+import Geometry.Immersion.ClosedSurface.CoordinateBounds
+import Geometry.SurfaceImmersion.Geometry.CompactLocalBounds
 
 namespace OAI
 

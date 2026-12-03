@@ -1,9 +1,9 @@
-import hierarchy.TaggedPruneOpen
-import hierarchy.TaggedPruneBudget
-import hierarchy.ProbePlacedTerm
-import hierarchy.CorrectionFrame
-import hierarchy.CorrectionProducts
-import hierarchy.GridSum
+import Hierarchy.TaggedPruneOpen
+import Hierarchy.TaggedPruneBudget
+import Hierarchy.ProbePlacedTerm
+import Hierarchy.CorrectionFrame
+import Hierarchy.CorrectionProducts
+import Hierarchy.GridSum
 
 namespace OAI
 /-! # Pruning exposed tagged routing identities

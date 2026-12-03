@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.entropy.ConditionalRateBridge
+import LinearAlgebra.MatrixFields.Entropy.ConditionalRateBridge
 
 namespace OAI
 

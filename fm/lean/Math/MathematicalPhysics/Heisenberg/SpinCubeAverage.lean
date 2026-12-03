@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.FiniteAverage
+import MathematicalPhysics.Heisenberg.FiniteAverage
 
 namespace OAI
 

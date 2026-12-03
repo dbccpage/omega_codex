@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.scheme.PrimeSectionPair
-import algebraic_geometry.cycle_class.thom.scheme.RationalComplementVanishing
-import algebraic_geometry.cycle_class.thom.scheme.OpenComplementPurity
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeLocalDetection
+import AlgebraicGeometry.CycleClass.Thom.Scheme.PrimeSectionPair
+import AlgebraicGeometry.CycleClass.Thom.Scheme.RationalComplementVanishing
+import AlgebraicGeometry.CycleClass.Thom.Scheme.OpenComplementPurity
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeLocalDetection
 
 /-! # Rational Divisor Neighborhood -/
 

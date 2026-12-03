@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.NormalizedDensityLaw
+import Geometry.RCD.Coordinates.NormalizedDensityLaw
 
 namespace OAI
 

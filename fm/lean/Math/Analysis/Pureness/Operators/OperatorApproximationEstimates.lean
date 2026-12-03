@@ -1,4 +1,4 @@
-import analysis.pureness.operators.OperatorSeriesEigenvector
+import Analysis.Pureness.Operators.OperatorSeriesEigenvector
 
 namespace OAI
 noncomputable section

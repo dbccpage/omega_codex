@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.SpinMatrixTrace
+import MathematicalPhysics.Heisenberg.SpinMatrixTrace
 
 namespace OAI
 

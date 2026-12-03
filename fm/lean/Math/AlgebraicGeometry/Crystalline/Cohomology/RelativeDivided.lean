@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.AugmentedRelative
-import algebraic_geometry.crystalline.cohomology.divided.AlgebraQuotientEquivalence
+import AlgebraicGeometry.Crystalline.Cohomology.AugmentedRelative
+import AlgebraicGeometry.Crystalline.Cohomology.Divided.AlgebraQuotientEquivalence
 
 /-! # Relative Divided -/
 

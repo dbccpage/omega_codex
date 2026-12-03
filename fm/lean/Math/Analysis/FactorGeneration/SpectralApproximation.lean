@@ -1,4 +1,4 @@
-import analysis.factor_generation.SpectralPinching
+import Analysis.FactorGeneration.SpectralPinching
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalStage
+import ThreeFlat.Diagonal.PhysicalStage
 
 namespace OAI
 /-! # Largest individual width of a physical state -/

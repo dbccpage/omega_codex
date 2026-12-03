@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.UniformRegularizedProfileComparison
-import combinatorics.progressions.polynomial.RawAffinePolynomialJet
+import Combinatorics.Progressions.Estimates.UniformRegularizedProfileComparison
+import Combinatorics.Progressions.Polynomial.RawAffinePolynomialJet
 
 namespace OAI
 

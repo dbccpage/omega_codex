@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.FreeBlockFourier
+import Combinatorics.HadwigerCounterexample.FreeBlockFourier
 
 namespace OAI
 

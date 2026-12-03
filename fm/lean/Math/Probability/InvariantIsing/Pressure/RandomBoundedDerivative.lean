@@ -1,5 +1,5 @@
-import probability.invariant_ising.core.BoundedObservableMinimum
-import probability.ising_perceptron.EnrichedCGF
+import Probability.InvariantIsing.Core.BoundedObservableMinimum
+import Probability.IsingPerceptron.EnrichedCGF
 
 namespace OAI
 

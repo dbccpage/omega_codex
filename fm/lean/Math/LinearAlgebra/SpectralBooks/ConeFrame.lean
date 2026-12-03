@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.SignedTranslate
+import LinearAlgebra.SpectralBooks.SignedTranslate
 
 namespace OAI
 /-! # Gram matrices of compatible cone axes

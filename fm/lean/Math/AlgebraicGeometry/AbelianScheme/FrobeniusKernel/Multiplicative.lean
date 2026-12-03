@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryBlocks
-import algebraic_geometry.picard.homomorphisms.Diagonalizable
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryBlocks
+import AlgebraicGeometry.Picard.Homomorphisms.Diagonalizable
 
 /-! # Multiplicative -/
 

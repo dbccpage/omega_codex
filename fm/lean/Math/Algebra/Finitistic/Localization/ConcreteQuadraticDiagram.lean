@@ -1,5 +1,5 @@
-import algebra.finitistic.encoding.RelationBasisCoefficients
-import algebra.finitistic.rectification.InducedDiagram
+import Algebra.Finitistic.Encoding.RelationBasisCoefficients
+import Algebra.Finitistic.Rectification.InducedDiagram
 
 namespace OAI
 noncomputable section

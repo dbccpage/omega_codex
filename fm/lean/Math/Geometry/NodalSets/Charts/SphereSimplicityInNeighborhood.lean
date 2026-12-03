@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereSimplicity
-import geometry.nodal_sets.elliptic.SmallRoundComparisonNeighborhood
+import Geometry.NodalSets.Charts.SphereSimplicity
+import Geometry.NodalSets.Elliptic.SmallRoundComparisonNeighborhood
 
 namespace OAI
 

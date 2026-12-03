@@ -1,4 +1,4 @@
-import analysis.pde.concentration.PeriodicNorm
+import Analysis.PDE.Concentration.PeriodicNorm
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

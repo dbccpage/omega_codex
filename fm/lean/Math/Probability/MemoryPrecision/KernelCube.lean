@@ -1,10 +1,10 @@
 import Mathlib
-import probability.gaussian_regression.Main
-import probability.memory_precision.KernelCaps
-import probability.memory_precision.KernelIntegral
-import probability.memory_precision.KernelVersion
-import probability.memory_precision.SeedAverage
-import probability.memory_precision.StochasticMass
+import Probability.GaussianRegression.Main
+import Probability.MemoryPrecision.KernelCaps
+import Probability.MemoryPrecision.KernelIntegral
+import Probability.MemoryPrecision.KernelVersion
+import Probability.MemoryPrecision.SeedAverage
+import Probability.MemoryPrecision.StochasticMass
 
 namespace OAI
 

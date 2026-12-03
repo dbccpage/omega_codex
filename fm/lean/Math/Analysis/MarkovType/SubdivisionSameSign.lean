@@ -1,5 +1,5 @@
-import analysis.markov_type.SubdivisionInvariantBlocks
-import analysis.markov_type.SubdivisionMergeConvex
+import Analysis.MarkovType.SubdivisionInvariantBlocks
+import Analysis.MarkovType.SubdivisionMergeConvex
 import Mathlib.Algebra.Order.Floor.Semiring
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 

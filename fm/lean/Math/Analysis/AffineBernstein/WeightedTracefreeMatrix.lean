@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.TracefreeMatrix
+import Analysis.AffineBernstein.TracefreeMatrix
 
 namespace OAI
 

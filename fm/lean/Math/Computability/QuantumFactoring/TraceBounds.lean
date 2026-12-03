@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.AuxiliaryProducer
+import Computability.QuantumFactoring.AuxiliaryProducer
 
 namespace OAI
 

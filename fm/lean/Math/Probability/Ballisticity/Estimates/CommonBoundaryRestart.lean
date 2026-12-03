@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.CommonOffset
-import probability.ballisticity.estimates.RecordPairFuture
+import Probability.Ballisticity.Estimates.CommonOffset
+import Probability.Ballisticity.Estimates.RecordPairFuture
 
 namespace OAI
 

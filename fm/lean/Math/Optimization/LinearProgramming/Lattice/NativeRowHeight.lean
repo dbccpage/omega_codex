@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.LLLNative
-import optimization.linear_programming.lattice.LLLRowHeight
+import Optimization.LinearProgramming.Lattice.LLLNative
+import Optimization.LinearProgramming.Lattice.LLLRowHeight
 
 /-! Consecutive stored Gram determinants bound the Euclidean lengths used inside
 the native size-reduction loop. -/

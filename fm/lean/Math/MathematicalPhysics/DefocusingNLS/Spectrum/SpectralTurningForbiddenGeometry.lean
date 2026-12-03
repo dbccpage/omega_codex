@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningFrequencyGrowth
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningGeometry
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningFrequencyGrowth
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningGeometry
 
 namespace OAI
 

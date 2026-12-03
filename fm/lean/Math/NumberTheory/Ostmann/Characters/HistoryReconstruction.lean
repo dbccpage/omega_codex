@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.HistoryUniquenessRange
+import NumberTheory.Ostmann.Characters.HistoryUniquenessRange
 
 namespace OAI
 

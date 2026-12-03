@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.cook_levin.TM2Response
-import combinatorics.k_median.cook_levin.TableauRows
+import Combinatorics.KMedian.CookLevin.TM2Response
+import Combinatorics.KMedian.CookLevin.TableauRows
 
 namespace OAI
 

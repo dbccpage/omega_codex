@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.SequenceScaleExtraction
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceScaleExtraction
 import Mathlib.Topology.MetricSpace.Basic
 
 namespace OAI

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.TfInfiniteField
-import analysis.coulomb_ionization.field_analysis.LaplacianCompDilation
+import Analysis.CoulombIonization.ThomasFermi.TfInfiniteField
+import Analysis.CoulombIonization.FieldAnalysis.LaplacianCompDilation
 
 namespace OAI
 

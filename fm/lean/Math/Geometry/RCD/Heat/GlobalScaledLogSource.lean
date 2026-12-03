@@ -1,4 +1,4 @@
-import geometry.rcd.heat.LocalScaledLogSource
+import Geometry.RCD.Heat.LocalScaledLogSource
 
 namespace OAI
 

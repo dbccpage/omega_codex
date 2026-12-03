@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.ActualPatternCoordinates
+import NumberTheory.Jacobsthal.Partitions.ActualPatternCoordinates
 
 namespace OAI
 

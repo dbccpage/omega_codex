@@ -1,8 +1,8 @@
-import hierarchy.DescentClosedStemRoster
-import hierarchy.DescentInstalledPublicHeader
-import hierarchy.DescentPackedTicketChronology
-import hierarchy.DescentIssuedChronology
-import hierarchy.DescentResetStemCompactOrder
+import Hierarchy.DescentClosedStemRoster
+import Hierarchy.DescentInstalledPublicHeader
+import Hierarchy.DescentPackedTicketChronology
+import Hierarchy.DescentIssuedChronology
+import Hierarchy.DescentResetStemCompactOrder
 
 namespace OAI
 /-! # Authentic chronological order on two same-polarity old reset stems -/

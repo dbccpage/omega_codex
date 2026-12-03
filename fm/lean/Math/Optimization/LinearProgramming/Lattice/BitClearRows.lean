@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitSelectorConstants
-import optimization.linear_programming.lattice.OracleRows
+import Optimization.LinearProgramming.Lattice.BitSelectorConstants
+import Optimization.LinearProgramming.Lattice.OracleRows
 
 /-! A denominator-clearing program shared by the rational projector and the graph basis. -/
 namespace OAI

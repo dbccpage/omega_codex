@@ -1,8 +1,8 @@
-import geometry.relativity.cks.ComparatorDefinitions
-import geometry.relativity.cks.SourceExteriorDefinitions
-import geometry.relativity.cks.SourceTopology
-import geometry.relativity.cks.SourceReplacementDefinitions
-import geometry.relativity.cks.SchwarzschildHorizonExclusionDefinitions
+import Geometry.Relativity.CKS.ComparatorDefinitions
+import Geometry.Relativity.CKS.SourceExteriorDefinitions
+import Geometry.Relativity.CKS.SourceTopology
+import Geometry.Relativity.CKS.SourceReplacementDefinitions
+import Geometry.Relativity.CKS.SchwarzschildHorizonExclusionDefinitions
 
 namespace OAI
 

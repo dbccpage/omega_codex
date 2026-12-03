@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.GeneratorNonposMax
-import probability.sk_gap.gaussian.SampledInnerTailScaled
+import Probability.SKGap.Localization.GeneratorNonposMax
+import Probability.SKGap.Gaussian.SampledInnerTailScaled
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.PrefixTests
+import Probability.ThorpShuffle.PrefixTests
 
 namespace OAI
 

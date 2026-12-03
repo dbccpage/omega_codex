@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective.AdjunctionRestriction
-import number_theory.padic_hodge.integral_comparison.projective.ComplementRestriction
-import number_theory.padic_hodge.integral_comparison.principal.BasisGluingNormalization
+import NumberTheory.PadicHodge.IntegralComparison.Projective.AdjunctionRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Projective.ComplementRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Principal.BasisGluingNormalization
 
 /-! # Adjunction Gluing -/
 

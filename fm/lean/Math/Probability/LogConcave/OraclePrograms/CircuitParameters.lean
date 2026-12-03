@@ -1,8 +1,8 @@
 import Mathlib
-import probability.log_concave.oracle_programs.RoutineKind
-import probability.log_concave.numerics.CompileDeclaredRootShift
-import probability.log_concave.oracle_programs.TerminalMeanProgram
-import probability.log_concave.sampling.SampleCorrelation
+import Probability.LogConcave.OraclePrograms.RoutineKind
+import Probability.LogConcave.Numerics.CompileDeclaredRootShift
+import Probability.LogConcave.OraclePrograms.TerminalMeanProgram
+import Probability.LogConcave.Sampling.SampleCorrelation
 
 namespace OAI
 

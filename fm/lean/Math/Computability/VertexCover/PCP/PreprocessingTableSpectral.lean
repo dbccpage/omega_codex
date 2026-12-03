@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.pcp.PreprocessingOverlayTables
-import computability.vertex_cover.pcp.LazySpectral
+import Computability.VertexCover.PCP.PreprocessingOverlayTables
+import Computability.VertexCover.PCP.LazySpectral
 
 namespace OAI
 

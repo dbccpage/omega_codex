@@ -1,5 +1,5 @@
-import three_flat.ram.HistorySelectedSweep
-import three_flat.ram.PhysicalProcedure
+import ThreeFlat.RAM.HistorySelectedSweep
+import ThreeFlat.RAM.PhysicalProcedure
 
 namespace OAI
 /-! # A chronological selected-node sweep over an arbitrary native preparation procedure -/

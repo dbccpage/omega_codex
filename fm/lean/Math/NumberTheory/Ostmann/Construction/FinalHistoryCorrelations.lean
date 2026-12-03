@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.TransferHistoryEnergy
-import number_theory.ostmann.construction.DirectedPrimePhase
-import number_theory.ostmann.construction.FinalActualPrior
+import NumberTheory.Ostmann.Construction.TransferHistoryEnergy
+import NumberTheory.Ostmann.Construction.DirectedPrimePhase
+import NumberTheory.Ostmann.Construction.FinalActualPrior
 
 namespace OAI
 

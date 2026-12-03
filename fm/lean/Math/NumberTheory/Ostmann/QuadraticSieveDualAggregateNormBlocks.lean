@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveDualAggregateNorm
+import NumberTheory.Ostmann.QuadraticSieveDualAggregateNorm
 
 namespace OAI
 

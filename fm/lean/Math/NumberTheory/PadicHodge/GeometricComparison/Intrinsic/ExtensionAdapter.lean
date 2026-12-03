@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.SheafAdapterNaturality
-import number_theory.padic_hodge.geometric_comparison.ComplexExtensionAdapter
+import NumberTheory.PadicHodge.GeometricComparison.SheafAdapterNaturality
+import NumberTheory.PadicHodge.GeometricComparison.ComplexExtensionAdapter
 
 /-! # Extension Adapter -/
 

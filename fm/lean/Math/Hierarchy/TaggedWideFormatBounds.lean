@@ -1,5 +1,5 @@
-import hierarchy.TaggedWidthSlices
-import hierarchy.TaggedWidthSliceLimit
+import Hierarchy.TaggedWidthSlices
+import Hierarchy.TaggedWidthSliceLimit
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 namespace OAI

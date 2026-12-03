@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.AngleLaw
-import analysis.finite_factor.PeriodizedUniform
+import Analysis.FiniteFactor.CrossedProduct.AngleLaw
+import Analysis.FiniteFactor.PeriodizedUniform
 
 namespace OAI
 

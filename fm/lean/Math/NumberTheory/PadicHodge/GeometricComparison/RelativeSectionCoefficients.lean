@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.affine.SectionCoefficients
-import number_theory.padic_hodge.geometric_comparison.ScalarFormsChange
+import NumberTheory.PadicHodge.GeometricComparison.Affine.SectionCoefficients
+import NumberTheory.PadicHodge.GeometricComparison.ScalarFormsChange
 
 /-! # Relative Section Coefficients -/
 

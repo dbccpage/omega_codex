@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.bar.ExternalBarEvaluation
-import algebra.auslander_reiten.bar.ExternalBarTotalFree
-import algebra.auslander_reiten.ext.ExternalEvaluationComparison
+import Algebra.AuslanderReiten.Bar.ExternalBarEvaluation
+import Algebra.AuslanderReiten.Bar.ExternalBarTotalFree
+import Algebra.AuslanderReiten.Ext.ExternalEvaluationComparison
 
 namespace OAI
 

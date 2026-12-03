@@ -1,7 +1,7 @@
-import analysis.fourier.square_function.BoundaryConvergence
-import analysis.fourier.square_function.BoundaryEnvelope
-import analysis.fourier.square_function.radius.Synthesis
-import analysis.fourier.square_function.radius.Dyadic
+import Analysis.Fourier.SquareFunction.BoundaryConvergence
+import Analysis.Fourier.SquareFunction.BoundaryEnvelope
+import Analysis.Fourier.SquareFunction.Radius.Synthesis
+import Analysis.Fourier.SquareFunction.Radius.Dyadic
 
 open OAI.Analysis.Fourier.Wave
 

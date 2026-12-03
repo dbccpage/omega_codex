@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.central_sequences.CentralMatrix
-import analysis.jiang_su.central_sequences.SigmaOrderZeroLift
-import analysis.jiang_su.central_sequences.CentralGeneralizedLargeness
-import analysis.jiang_su.cuntz_semigroup.CompletedOrthogonalRanks
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.CentralSequences.CentralMatrix
+import Analysis.JiangSu.CentralSequences.SigmaOrderZeroLift
+import Analysis.JiangSu.CentralSequences.CentralGeneralizedLargeness
+import Analysis.JiangSu.CuntzSemigroup.CompletedOrthogonalRanks
 
 namespace OAI
 

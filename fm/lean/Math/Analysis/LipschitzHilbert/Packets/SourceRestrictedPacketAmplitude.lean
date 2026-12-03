@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourceLabeledPacketRestriction
-import analysis.lipschitz_hilbert.phase.AngularSourceAmplitude
+import Analysis.LipschitzHilbert.Packets.SourceLabeledPacketRestriction
+import Analysis.LipschitzHilbert.Phase.AngularSourceAmplitude
 
 namespace OAI
 

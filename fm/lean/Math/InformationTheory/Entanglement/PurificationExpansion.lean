@@ -1,5 +1,5 @@
-import information_theory.entanglement.PurificationSupport
-import information_theory.entanglement.HilbertEmbeddingOrder
+import InformationTheory.Entanglement.PurificationSupport
+import InformationTheory.Entanglement.HilbertEmbeddingOrder
 
 namespace OAI
 

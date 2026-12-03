@@ -1,6 +1,6 @@
-import group_theory.thompson.DisplacementEstimate
-import group_theory.thompson.CorrelationVariance
-import group_theory.thompson.BoundaryAlgebra
+import GroupTheory.Thompson.DisplacementEstimate
+import GroupTheory.Thompson.CorrelationVariance
+import GroupTheory.Thompson.BoundaryAlgebra
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
 

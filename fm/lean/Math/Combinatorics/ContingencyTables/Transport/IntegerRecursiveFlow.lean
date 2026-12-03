@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.IntegerExposure
-import combinatorics.contingency_tables.transport.IntegerPairRecursion
-import combinatorics.contingency_tables.transport.IntegerLeafTransport
+import Combinatorics.ContingencyTables.Transport.IntegerExposure
+import Combinatorics.ContingencyTables.Transport.IntegerPairRecursion
+import Combinatorics.ContingencyTables.Transport.IntegerLeafTransport
 
 namespace OAI
 

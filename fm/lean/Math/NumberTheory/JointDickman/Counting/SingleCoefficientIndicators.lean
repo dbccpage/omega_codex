@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.SingleCoefficientTilt
-import number_theory.joint_dickman.amplification.TailViolationSum
+import NumberTheory.JointDickman.Counting.SingleCoefficientTilt
+import NumberTheory.JointDickman.Amplification.TailViolationSum
 
 namespace OAI
 

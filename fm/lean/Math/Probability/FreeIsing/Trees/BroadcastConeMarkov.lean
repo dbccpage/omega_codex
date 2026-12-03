@@ -1,6 +1,6 @@
-import probability.free_ising.trees.BroadcastBlockIndependence
-import probability.free_ising.trees.BroadcastConeLocality
-import probability.free_ising.trees.BroadcastOutsideCone
+import Probability.FreeIsing.Trees.BroadcastBlockIndependence
+import Probability.FreeIsing.Trees.BroadcastConeLocality
+import Probability.FreeIsing.Trees.BroadcastOutsideCone
 
 namespace OAI
 

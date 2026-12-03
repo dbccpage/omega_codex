@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.SummablePartitionBoundaries
+import NumberTheory.DukePrimeDegree.Entropy.SummablePartitionBoundaries
 
 namespace OAI
 

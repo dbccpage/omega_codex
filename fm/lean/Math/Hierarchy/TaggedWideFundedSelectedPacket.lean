@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideFundedBallotSnapshots
-import hierarchy.TaggedWideFundedIndexedReplay
-import hierarchy.ProbeFixedFundedPartyTag
-import hierarchy.ProbeFixedFundedOccupiedRows
+import Hierarchy.TaggedWideFundedBallotSnapshots
+import Hierarchy.TaggedWideFundedIndexedReplay
+import Hierarchy.ProbeFixedFundedPartyTag
+import Hierarchy.ProbeFixedFundedOccupiedRows
 
 namespace OAI
 /-! # The selected vote is read from its own native processing snapshot -/

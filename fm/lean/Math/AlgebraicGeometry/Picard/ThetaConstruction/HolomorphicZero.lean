@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.theta_construction.DolbeaultSurjection
+import AlgebraicGeometry.Picard.ThetaConstruction.DolbeaultSurjection
 
 /-! # Holomorphic Zero -/
 

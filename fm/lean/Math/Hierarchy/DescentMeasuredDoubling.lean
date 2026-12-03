@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCheapCode
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # A cheap-code multiplier by the actual dyadic depth of each row -/

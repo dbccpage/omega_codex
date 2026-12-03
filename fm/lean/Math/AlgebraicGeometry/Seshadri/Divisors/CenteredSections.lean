@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.divisors.SectionChart
-import algebraic_geometry.seshadri.projective.ProjectiveTranslate
-import algebraic_geometry.seshadri.projective.ProjectiveMapEvaluation
+import AlgebraicGeometry.Seshadri.Divisors.SectionChart
+import AlgebraicGeometry.Seshadri.Projective.ProjectiveTranslate
+import AlgebraicGeometry.Seshadri.Projective.ProjectiveMapEvaluation
 
 namespace OAI
 

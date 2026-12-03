@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.AtlasPolynomialVariationRepresentation
-import geometry.surface_immersion.atlas.AtlasMetricRead
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialVariationRepresentation
+import Geometry.SurfaceImmersion.Atlas.AtlasMetricRead
 
 namespace OAI
 

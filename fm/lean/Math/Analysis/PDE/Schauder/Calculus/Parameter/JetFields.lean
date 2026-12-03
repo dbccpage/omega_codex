@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.periodic.ParameterSmooth
-import analysis.pde.schauder.calculus.HolderPeriodicity
+import Analysis.PDE.Schauder.Calculus.Periodic.ParameterSmooth
+import Analysis.PDE.Schauder.Calculus.HolderPeriodicity
 
 open Set Module
 open scoped ContDiff

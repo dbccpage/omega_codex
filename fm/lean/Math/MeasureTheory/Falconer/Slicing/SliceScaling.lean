@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.OrientedSlice
+import MeasureTheory.Falconer.Slicing.OrientedSlice
 
 namespace OAI
 

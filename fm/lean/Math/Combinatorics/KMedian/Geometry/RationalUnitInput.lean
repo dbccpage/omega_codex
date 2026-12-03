@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.preparation.RationalRepresentatives
+import Combinatorics.KMedian.Preparation.RationalRepresentatives
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.markov_type.TriangularCompletion
-import analysis.markov_type.TriangularNonreflexivity
+import Analysis.MarkovType.TriangularCompletion
+import Analysis.MarkovType.TriangularNonreflexivity
 import Mathlib.Tactic.Push
 
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.CountErrorRemainder
+import NumberTheory.Jacobsthal.Estimates.CountErrorRemainder
 
 namespace OAI
 

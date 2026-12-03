@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.etale.CoefficientFamilyCenter
-import algebraic_geometry.resolution.blowups.pointed.EtaleIdealSheafContainment
-import algebraic_geometry.resolution.blowups.ControlledIdealKernel
+import AlgebraicGeometry.Resolution.Blowups.Etale.CoefficientFamilyCenter
+import AlgebraicGeometry.Resolution.Blowups.Pointed.EtaleIdealSheafContainment
+import AlgebraicGeometry.Resolution.Blowups.ControlledIdealKernel
 
 /-! # Family Charts -/
 

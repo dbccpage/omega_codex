@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.LogDerivativeDiskBound
+import NumberTheory.Ostmann.ZeroDensity.LogDerivativeDiskBound
 
 namespace OAI
 

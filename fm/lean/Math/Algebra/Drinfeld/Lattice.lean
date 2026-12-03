@@ -1,4 +1,4 @@
-import algebra.drinfeld.Descent
+import Algebra.Drinfeld.Descent
 
 namespace OAI
 

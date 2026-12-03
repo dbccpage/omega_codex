@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.symmetric.MultiplicativeFrames
-import algebraic_geometry.picard.poincare_bundle.kernel.FramesTransverseTransport
-import algebraic_geometry.picard.poincare_bundle.biextension.Compatibility
+import AlgebraicGeometry.Picard.PoincareBundle.Symmetric.MultiplicativeFrames
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.FramesTransverseTransport
+import AlgebraicGeometry.Picard.PoincareBundle.Biextension.Compatibility
 
 /-! # Transverse Frames -/
 

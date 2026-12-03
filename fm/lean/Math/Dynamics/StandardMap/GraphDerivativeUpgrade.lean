@@ -1,4 +1,4 @@
-import dynamics.standard_map.JointGraphFamily
+import Dynamics.StandardMap.JointGraphFamily
 
 namespace OAI
 

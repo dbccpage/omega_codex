@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeAtkinIntegral
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeDegree
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeAtkinIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeDegree
 
 namespace OAI
 

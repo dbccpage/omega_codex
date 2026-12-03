@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExteriorPrefixBanks
-import computability.border_vnp.DiagonalPositiveCoreReports
+import Computability.BorderVNP.DiagonalExteriorPrefixBanks
+import Computability.BorderVNP.DiagonalPositiveCoreReports
 
 /-! # Installing the original native prefix and private bits in the report and claim checks -/
 

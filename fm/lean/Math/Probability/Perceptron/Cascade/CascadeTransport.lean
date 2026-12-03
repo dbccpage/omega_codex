@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cascade.DecoratedWeightedTotal
+import Probability.Perceptron.Cascade.DecoratedWeightedTotal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.bit_network.PinMap
-import computability.vpvnp.LiveHeaderBits
+import ThreeFlat.BitNetwork.PinMap
+import Computability.VPVNP.LiveHeaderBits
 
 namespace OAI
 /-! # One open bit per initialized RAM word -/

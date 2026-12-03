@@ -1,6 +1,6 @@
-import category_theory.thomason.chains.FinalPositiveSimplexSupport
-import category_theory.thomason.gray.OrderedAtomGrouping
-import category_theory.thomason.strict.StrictCompositeListReplacement
+import CategoryTheory.Thomason.Chains.FinalPositiveSimplexSupport
+import CategoryTheory.Thomason.Gray.OrderedAtomGrouping
+import CategoryTheory.Thomason.Strict.StrictCompositeListReplacement
 import Mathlib.Algebra.Order.BigOperators.Group.List
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 import Mathlib.Tactic

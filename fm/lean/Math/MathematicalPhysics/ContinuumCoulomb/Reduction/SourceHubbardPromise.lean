@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.SourceHubbardEnergy
-import mathematical_physics.continuum_coulomb.reduction.SourcePromiseBudget
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceHubbardEnergy
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourcePromiseBudget
 
 namespace OAI
 

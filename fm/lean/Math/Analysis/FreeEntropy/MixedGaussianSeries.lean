@@ -1,4 +1,4 @@
-import analysis.free_entropy.ActualTuple
+import Analysis.FreeEntropy.ActualTuple
 
 namespace OAI
 

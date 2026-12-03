@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.BicommutantRange
-import analysis.commutator.HilbertBiprodProjections
+import Analysis.Commutator.BicommutantRange
+import Analysis.Commutator.HilbertBiprodProjections
 
 namespace OAI
 

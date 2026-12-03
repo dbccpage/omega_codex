@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingOriginalMatchedCorrelation
-import number_theory.ostmann.construction.SelectedBulkPermutation
-import number_theory.ostmann.preliminaries.WeightedNormTriangle
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalMatchedCorrelation
+import NumberTheory.Ostmann.Construction.SelectedBulkPermutation
+import NumberTheory.Ostmann.Preliminaries.WeightedNormTriangle
 
 namespace OAI
 

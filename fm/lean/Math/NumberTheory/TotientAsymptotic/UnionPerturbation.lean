@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.PerturbationRemoval
-import number_theory.totient_asymptotic.WitnessUnionLoss
-import number_theory.totient_asymptotic.BandGrid
+import NumberTheory.TotientAsymptotic.PerturbationRemoval
+import NumberTheory.TotientAsymptotic.WitnessUnionLoss
+import NumberTheory.TotientAsymptotic.BandGrid
 
 namespace OAI
 

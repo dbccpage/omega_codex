@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.IsogenyQuotient
-import algebraic_geometry.abelian_scheme.tate_comparison.Rational
-import algebraic_geometry.abelian_scheme.tate_comparison.Duality
+import AlgebraicGeometry.AbelianScheme.TateComparison.IsogenyQuotient
+import AlgebraicGeometry.AbelianScheme.TateComparison.Rational
+import AlgebraicGeometry.AbelianScheme.TateComparison.Duality
 
 /-! # Geometric Flags -/
 

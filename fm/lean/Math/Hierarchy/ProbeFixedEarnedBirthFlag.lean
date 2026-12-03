@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedEarnedStamp
-import hierarchy.ProbeFixedBoughtFlagRead
-import hierarchy.ProbeFixedWidePaidRows
-import hierarchy.ProtocolRAMBoughtCatalogueSupport
+import Hierarchy.ProbeFixedEarnedStamp
+import Hierarchy.ProbeFixedBoughtFlagRead
+import Hierarchy.ProbeFixedWidePaidRows
+import Hierarchy.ProtocolRAMBoughtCatalogueSupport
 
 namespace OAI
 /-! # The parent purchase word at an elected inner ballot's own DFS ordinal -/

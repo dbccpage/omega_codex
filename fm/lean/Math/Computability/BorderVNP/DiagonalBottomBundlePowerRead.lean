@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalOuterPowerRead
-import computability.border_vnp.DiagonalBottomSubstitution
-import computability.border_vnp.PackedGridSelectedRead
+import Computability.BorderVNP.DiagonalOuterPowerRead
+import Computability.BorderVNP.DiagonalBottomSubstitution
+import Computability.BorderVNP.PackedGridSelectedRead
 
 /-! # The individual power flag in a surviving bottom bundle
 

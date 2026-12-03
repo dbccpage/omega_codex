@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.ResidualRecipe
-import probability.sk_gap.localization.PhiResponse
+import Probability.SKGap.Localization.ResidualRecipe
+import Probability.SKGap.Localization.PhiResponse
 
 namespace OAI
 

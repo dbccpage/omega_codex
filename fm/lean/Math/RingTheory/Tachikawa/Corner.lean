@@ -1,4 +1,4 @@
-import ring_theory.tachikawa.Nakayama
+import RingTheory.Tachikawa.Nakayama
 
 namespace OAI
 

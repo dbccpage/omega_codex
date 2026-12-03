@@ -1,4 +1,4 @@
-import probability.switch_chain.DisjointRealization
+import Probability.SwitchChain.DisjointRealization
 
 namespace OAI
 

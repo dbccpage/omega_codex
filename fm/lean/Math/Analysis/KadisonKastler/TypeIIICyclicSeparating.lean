@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.CyclicOrbitRestriction
-import analysis.kadison_kastler.TypeIIISeparatingVector
-import analysis.kadison_kastler.TypeIIIMatrixCorner
-import analysis.kadison_kastler.ModularSpectralConstruction
-import analysis.kadison_kastler.FactorSpatialSplit
+import Analysis.KadisonKastler.CyclicOrbitRestriction
+import Analysis.KadisonKastler.TypeIIISeparatingVector
+import Analysis.KadisonKastler.TypeIIIMatrixCorner
+import Analysis.KadisonKastler.ModularSpectralConstruction
+import Analysis.KadisonKastler.FactorSpatialSplit
 
 namespace OAI
 

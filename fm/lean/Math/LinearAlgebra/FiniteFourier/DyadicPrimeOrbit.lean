@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.CyclicOrbitBasis
-import linear_algebra.finite_fourier.PrimeAxisAction
-import linear_algebra.finite_fourier.PrimeAxisMonomials
+import LinearAlgebra.FiniteFourier.CyclicOrbitBasis
+import LinearAlgebra.FiniteFourier.PrimeAxisAction
+import LinearAlgebra.FiniteFourier.PrimeAxisMonomials
 
 /-! # Rader coordinates on the full orbit of nonzero residues
 

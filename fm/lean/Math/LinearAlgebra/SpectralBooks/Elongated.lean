@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.Rank
+import LinearAlgebra.SpectralBooks.Rank
 
 /-! The exact threshold of the radical test for weights `(1,1,t)` (Section 6). -/
 

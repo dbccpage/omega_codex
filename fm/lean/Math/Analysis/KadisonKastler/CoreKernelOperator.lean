@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ScalarOperatorKernel
-import analysis.kadison_kastler.RationalCoreExtension
+import Analysis.KadisonKastler.ScalarOperatorKernel
+import Analysis.KadisonKastler.RationalCoreExtension
 import Mathlib.Analysis.InnerProductSpace.Dual
 import Mathlib.Algebra.Module.LinearMap.Rat
 

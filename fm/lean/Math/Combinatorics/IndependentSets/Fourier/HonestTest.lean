@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.fourier.Folding
-import combinatorics.independent_sets.reduction.FiniteNoise
+import Combinatorics.IndependentSets.Fourier.Folding
+import Combinatorics.IndependentSets.Reduction.FiniteNoise
 
 namespace OAI
 

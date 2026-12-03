@@ -1,9 +1,9 @@
 import Mathlib
-import computability.quantum_factoring.RetainedListFilter
-import computability.quantum_factoring.RetainedOrderFilter
-import computability.quantum_factoring.RetentionExpressionResources
-import computability.quantum_factoring.RationalHeightResources
-import computability.quantum_factoring.ExpressionAt
+import Computability.QuantumFactoring.RetainedListFilter
+import Computability.QuantumFactoring.RetainedOrderFilter
+import Computability.QuantumFactoring.RetentionExpressionResources
+import Computability.QuantumFactoring.RationalHeightResources
+import Computability.QuantumFactoring.ExpressionAt
 
 namespace OAI
 

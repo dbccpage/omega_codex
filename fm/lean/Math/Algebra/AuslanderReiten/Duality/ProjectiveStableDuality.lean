@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.duality.ProjectiveTraceDuality
-import algebra.auslander_reiten.cones.CokernelSyzygy
-import algebra.auslander_reiten.stable.StableHomEquiv
-import algebra.auslander_reiten.hom_complex.FullHomLinear
+import Algebra.AuslanderReiten.Duality.ProjectiveTraceDuality
+import Algebra.AuslanderReiten.Cones.CokernelSyzygy
+import Algebra.AuslanderReiten.Stable.StableHomEquiv
+import Algebra.AuslanderReiten.HomComplex.FullHomLinear
 
 namespace OAI
 

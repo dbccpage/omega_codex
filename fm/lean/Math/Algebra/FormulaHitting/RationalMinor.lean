@@ -1,5 +1,5 @@
-import algebra.formula_hitting.RationalTransfer
-import algebra.formula_hitting.Minors
+import Algebra.FormulaHitting.RationalTransfer
+import Algebra.FormulaHitting.Minors
 import Mathlib.LinearAlgebra.Matrix.ToLin
 
 namespace OAI

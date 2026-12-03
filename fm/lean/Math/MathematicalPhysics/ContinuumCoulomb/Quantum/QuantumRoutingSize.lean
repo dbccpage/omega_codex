@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingsGraph
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathsGraph
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingsGraph
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathsGraph
 
 namespace OAI
 

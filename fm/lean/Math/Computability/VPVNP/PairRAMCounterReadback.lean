@@ -1,6 +1,6 @@
-import computability.vpvnp.PairRAMDegreeBudget
-import computability.vpvnp.PairSimulationAssembly
-import computability.vpvnp.PairSimulationCounters
+import Computability.VPVNP.PairRAMDegreeBudget
+import Computability.VPVNP.PairSimulationAssembly
+import Computability.VPVNP.PairSimulationCounters
 
 /-!
 # Reading the complete compressed pair's exponent array

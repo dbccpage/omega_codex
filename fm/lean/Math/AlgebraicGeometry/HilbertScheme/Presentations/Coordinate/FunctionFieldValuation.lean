@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.DegreeValuation
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.DegreeValuation
 import Mathlib.RingTheory.Localization.FractionRing
 
 /-! # Function Field Valuation -/

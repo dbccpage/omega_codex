@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.FarTestKernelBounds
+import Analysis.RieszRectifiability.Kernel.FarTestKernelBounds
 
 namespace OAI
 

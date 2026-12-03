@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.PositiveReverseHom
-import topology.artin_groups.cancellation.SphericalPositiveCancelMonoid
+import Topology.ArtinGroups.Harmonic.PositiveReverseHom
+import Topology.ArtinGroups.Cancellation.SphericalPositiveCancelMonoid
 
 namespace OAI
 

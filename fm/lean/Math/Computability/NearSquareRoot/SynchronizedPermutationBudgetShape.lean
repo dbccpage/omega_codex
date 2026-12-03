@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedNumberedBits
-import computability.near_square_root.CoprimeBox
+import Computability.NearSquareRoot.SynchronizedNumberedBits
+import Computability.NearSquareRoot.CoprimeBox
 
 /-! # The physical block widths used by the synchronized permutation schedule
 

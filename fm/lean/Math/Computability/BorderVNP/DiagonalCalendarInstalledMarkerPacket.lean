@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarIssuedFullReturnMarkers
-import computability.border_vnp.DiagonalFrozenReturnInputs
+import Computability.BorderVNP.DiagonalCalendarIssuedFullReturnMarkers
+import Computability.BorderVNP.DiagonalFrozenReturnInputs
 
 /-! # Descriptor markers and ranks at an installed geometry return -/
 

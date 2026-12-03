@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.HolomorphicBallPeriods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.HolomorphicBallPeriods
 
 /-! # Ball Periods -/
 

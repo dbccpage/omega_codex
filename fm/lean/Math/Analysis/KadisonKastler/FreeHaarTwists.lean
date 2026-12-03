@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FreeHaarTwist
+import Analysis.KadisonKastler.FreeHaarTwist
 
 namespace OAI
 

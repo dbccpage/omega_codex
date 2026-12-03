@@ -1,6 +1,6 @@
 import Mathlib.Tactic.Ring
-import computability.perfect_completeness.foundations.WholeArraySubtreeSplit
-import computability.perfect_completeness.sampling.WholeArrayHiddenLaw
+import Computability.PerfectCompleteness.Foundations.WholeArraySubtreeSplit
+import Computability.PerfectCompleteness.Sampling.WholeArrayHiddenLaw
 
 namespace OAI
 

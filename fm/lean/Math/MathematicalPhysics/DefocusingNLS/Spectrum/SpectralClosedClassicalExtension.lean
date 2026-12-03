@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralClosedC1
-import mathematical_physics.defocusing_nls.spectrum.SpectralClosedSource
-import mathematical_physics.defocusing_nls.spectrum.SpectralSecondClassicalFlux
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralClosedC1
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralClosedSource
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralSecondClassicalFlux
 
 namespace OAI
 

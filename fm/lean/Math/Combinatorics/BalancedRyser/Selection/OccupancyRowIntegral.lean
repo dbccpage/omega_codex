@@ -1,7 +1,7 @@
 import Mathlib.MeasureTheory.Group.Arithmetic
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
-import combinatorics.balanced_ryser.profiles.ProfileMeans
-import combinatorics.balanced_ryser.selection.OccupancyVisibility
+import Combinatorics.BalancedRyser.Profiles.ProfileMeans
+import Combinatorics.BalancedRyser.Selection.OccupancyVisibility
 
 namespace OAI
 

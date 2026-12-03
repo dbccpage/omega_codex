@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.proper.RelativeAmpleRestrictionVanishing
-import algebraic_geometry.sheaf_cohomology.cech.VerticalComparison
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.RelativeAmpleRestrictionVanishing
+import AlgebraicGeometry.SheafCohomology.Cech.VerticalComparison
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-! # Finite Cover Ample Vanishing -/

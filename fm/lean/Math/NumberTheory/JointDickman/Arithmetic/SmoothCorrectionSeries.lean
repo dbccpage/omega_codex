@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.ConvolutionTail
-import number_theory.joint_dickman.amplification.LogProductBounds
+import NumberTheory.JointDickman.Counting.ConvolutionTail
+import NumberTheory.JointDickman.Amplification.LogProductBounds
 import Mathlib.NumberTheory.EulerProduct.Basic
 import Mathlib.Analysis.SpecificLimits.Normed
 

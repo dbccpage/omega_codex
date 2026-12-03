@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ScalarGroupReverseGeometry
+import MeasureTheory.Falconer.Geometry.ScalarGroupReverseGeometry
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.clique_free.Splitting
-import combinatorics.clique_free.WalkCoupling
-import combinatorics.clique_free.FiniteCoupling
+import Combinatorics.CliqueFree.Splitting
+import Combinatorics.CliqueFree.WalkCoupling
+import Combinatorics.CliqueFree.FiniteCoupling
 
 namespace OAI
 

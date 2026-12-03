@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.charts.LocalDDStarEstimate
-import geometry.taming_compatibility.heat_flow.HodgeClosedResolvent
-import geometry.taming_compatibility.hodge.HodgeHarmonicSmooth
+import Geometry.TamingCompatibility.Charts.LocalDDStarEstimate
+import Geometry.TamingCompatibility.HeatFlow.HodgeClosedResolvent
+import Geometry.TamingCompatibility.Hodge.HodgeHarmonicSmooth
 
 namespace OAI
 

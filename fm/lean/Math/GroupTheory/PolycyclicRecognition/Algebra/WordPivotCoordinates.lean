@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.GradedHeight
+import GroupTheory.PolycyclicRecognition.Geometry.GradedHeight
 import Mathlib.Topology.Compactness.LocallyCompact
 
 namespace OAI

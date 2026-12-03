@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.ConvexMicrosteps
-import group_theory.polycyclic_recognition.analysis.PairMeanControl
+import GroupTheory.PolycyclicRecognition.Analysis.ConvexMicrosteps
+import GroupTheory.PolycyclicRecognition.Analysis.PairMeanControl
 
 namespace OAI
 

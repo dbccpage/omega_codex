@@ -1,7 +1,7 @@
-import computability.vpvnp.PackingLanes
-import computability.vpvnp.PackingPreimages
-import computability.vpvnp.RegularizedMotifs
-import computability.vpvnp.SlotIdentifierOrder
+import Computability.VPVNP.PackingLanes
+import Computability.VPVNP.PackingPreimages
+import Computability.VPVNP.RegularizedMotifs
+import Computability.VPVNP.SlotIdentifierOrder
 import Mathlib.Algebra.Module.Pi
 
 /-!

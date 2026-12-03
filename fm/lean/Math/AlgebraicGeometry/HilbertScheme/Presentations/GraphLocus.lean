@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.HomFunctor
+import AlgebraicGeometry.HilbertScheme.Presentations.HomFunctor
 
 /-! # Graph Locus -/
 

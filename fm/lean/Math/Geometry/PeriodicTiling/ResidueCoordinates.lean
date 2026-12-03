@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.TilingBasic
+import Geometry.PeriodicTiling.TilingBasic
 import Mathlib.Data.ZMod.Basic
 import Mathlib.Data.Int.Interval
 import Mathlib.Data.Fintype.BigOperators

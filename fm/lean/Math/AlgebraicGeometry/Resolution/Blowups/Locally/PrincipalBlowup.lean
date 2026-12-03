@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.PrincipalBlowup
-import algebraic_geometry.resolution.blowups.blowup.FlatBaseChange
-import algebraic_geometry.resolution.blowups.blowup.Localization
-import algebraic_geometry.resolution.blowups.IdempotentQuotientCenter
+import AlgebraicGeometry.Resolution.Blowups.PrincipalBlowup
+import AlgebraicGeometry.Resolution.Blowups.Blowup.FlatBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Localization
+import AlgebraicGeometry.Resolution.Blowups.IdempotentQuotientCenter
 import Mathlib.AlgebraicGeometry.Morphisms.IsIso
 
 /-! # Principal Blowup -/

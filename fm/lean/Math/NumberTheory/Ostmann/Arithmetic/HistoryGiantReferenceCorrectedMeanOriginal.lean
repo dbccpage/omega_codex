@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceCorrectedMeanLaws
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceCorrectedMeanLaws
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.complex_multiplication.SymplecticThetaCompletion
+import AlgebraicGeometry.ComplexMultiplication.SymplecticThetaCompletion
 import Lean.Util.CollectAxioms
 
 /-! # Poisson Automorphy Normalization Data -/

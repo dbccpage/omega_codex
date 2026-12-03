@@ -1,5 +1,5 @@
 import Mathlib.Order.Interval.Set.Union
-import number_theory.ostmann.construction.PrimeCellPartitionConstruction
+import NumberTheory.Ostmann.Construction.PrimeCellPartitionConstruction
 
 namespace OAI
 

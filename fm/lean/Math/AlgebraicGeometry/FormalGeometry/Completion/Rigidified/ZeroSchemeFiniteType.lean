@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.rigidified.ProductZeroScheme
-import algebraic_geometry.formal_geometry.completion.RepresentedSubfunctorCharts
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.ProductZeroScheme
+import AlgebraicGeometry.FormalGeometry.Completion.RepresentedSubfunctorCharts
 
 /-! # Zero Scheme Finite Type -/
 

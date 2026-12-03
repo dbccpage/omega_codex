@@ -1,5 +1,5 @@
-import analysis.finite_factor.OperatorTracialRepresentation
-import analysis.finite_factor.crossed_product.FiniteAlgebra
+import Analysis.FiniteFactor.OperatorTracialRepresentation
+import Analysis.FiniteFactor.CrossedProduct.FiniteAlgebra
 
 namespace OAI
 

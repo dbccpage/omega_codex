@@ -1,6 +1,6 @@
-import number_theory.ostmann.supply.ActualKernelAverage
-import number_theory.ostmann.supply.ActualWindowSizes
-import number_theory.ostmann.supply.NaturalWeight
+import NumberTheory.Ostmann.Supply.ActualKernelAverage
+import NumberTheory.Ostmann.Supply.ActualWindowSizes
+import NumberTheory.Ostmann.Supply.NaturalWeight
 
 namespace OAI
 

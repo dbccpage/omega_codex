@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.InitialPointwiseTable
-import group_theory.simple_amenable.polygon_geometry.AlignedGroups
+import GroupTheory.SimpleAmenable.PolygonGeometry.InitialPointwiseTable
+import GroupTheory.SimpleAmenable.PolygonGeometry.AlignedGroups
 
 namespace OAI
 

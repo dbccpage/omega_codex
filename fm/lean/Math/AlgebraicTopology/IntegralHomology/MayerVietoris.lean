@@ -1,5 +1,5 @@
-import algebraic_topology.integral_homology.SmallExcision
-import algebraic_topology.integral_homology.Smallness
+import AlgebraicTopology.IntegralHomology.SmallExcision
+import AlgebraicTopology.IntegralHomology.Smallness
 import Mathlib.Algebra.Homology.Additive
 import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 

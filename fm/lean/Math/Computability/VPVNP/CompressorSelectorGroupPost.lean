@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorDeterministicGroup
+import Computability.VPVNP.CompressorDeterministicGroup
 
 /-! # Identifying the selected physical branch with its source packet
 

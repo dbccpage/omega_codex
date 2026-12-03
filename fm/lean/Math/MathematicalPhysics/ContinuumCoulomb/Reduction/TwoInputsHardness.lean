@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.ThreeInputsHardness
-import mathematical_physics.continuum_coulomb.one_particle.PlanarGroundUniqueness
+import MathematicalPhysics.ContinuumCoulomb.Reduction.ThreeInputsHardness
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarGroundUniqueness
 
 namespace OAI
 

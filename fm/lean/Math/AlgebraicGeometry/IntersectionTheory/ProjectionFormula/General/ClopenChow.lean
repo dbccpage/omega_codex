@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.general.ClopenCycles
-import algebraic_geometry.intersection_theory.projection_formula.clopen.Embedding
-import algebraic_geometry.intersection_theory.projection_formula.general.ChowAssociativity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.ClopenCycles
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Clopen.Embedding
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.ChowAssociativity
 
 /-! # Clopen Chow -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.variation.BVColumnMismatchMeasure
+import Geometry.CubicTorus.Variation.BVColumnMismatchMeasure
 
 namespace OAI
 

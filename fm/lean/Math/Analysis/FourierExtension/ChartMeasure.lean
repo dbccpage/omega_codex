@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.fourier_extension.L2Fourier
+import Analysis.FourierExtension.L2Fourier
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.HeadPrimeCount
-import number_theory.totient_asymptotic.OrderedPrimeProduct
-import number_theory.totient_asymptotic.PPTComparisonBridge
+import NumberTheory.TotientAsymptotic.HeadPrimeCount
+import NumberTheory.TotientAsymptotic.OrderedPrimeProduct
+import NumberTheory.TotientAsymptotic.PPTComparisonBridge
 import Mathlib.Order.Fin.Tuple
 
 namespace OAI

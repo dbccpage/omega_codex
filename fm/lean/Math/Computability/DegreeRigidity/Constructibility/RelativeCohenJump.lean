@@ -1,4 +1,4 @@
-import computability.degree_rigidity.cohen_forcing.CohenLowness
+import Computability.DegreeRigidity.CohenForcing.CohenLowness
 
 namespace OAI
 

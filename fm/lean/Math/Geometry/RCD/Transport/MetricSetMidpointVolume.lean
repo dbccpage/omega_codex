@@ -1,6 +1,6 @@
-import geometry.rcd.transport.PointedMidpointSets
-import geometry.rcd.transport.MetricLocalMidpointVolume
-import geometry.rcd.transport.MidpointMinMass
+import Geometry.RCD.Transport.PointedMidpointSets
+import Geometry.RCD.Transport.MetricLocalMidpointVolume
+import Geometry.RCD.Transport.MidpointMinMass
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaArithmeticModelTorus
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticModelTorus
 
 namespace OAI
 

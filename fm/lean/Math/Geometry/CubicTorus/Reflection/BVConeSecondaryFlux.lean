@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.BVOneDimensionalHat
+import Geometry.CubicTorus.Estimates.BVOneDimensionalHat
 
 namespace OAI
 

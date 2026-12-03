@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.optimization.FinRealify
+import Analysis.MatrixSigning.Optimization.FinRealify
 
 namespace OAI
 

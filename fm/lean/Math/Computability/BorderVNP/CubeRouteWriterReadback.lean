@@ -1,8 +1,8 @@
-import computability.border_vnp.CubeRouteNativePlacement
-import computability.border_vnp.CubeRoutePinnedFrame
-import computability.border_vnp.CubeRouteProfileInputs
-import computability.border_vnp.CubeScatterSharedArenaLayout
-import computability.border_vnp.RoutingISACubeArenaPreserveGroups
+import Computability.BorderVNP.CubeRouteNativePlacement
+import Computability.BorderVNP.CubeRoutePinnedFrame
+import Computability.BorderVNP.CubeRouteProfileInputs
+import Computability.BorderVNP.CubeScatterSharedArenaLayout
+import Computability.BorderVNP.RoutingISACubeArenaPreserveGroups
 
 /-! # True physical inputs and scheduler fields at the native writer return -/
 

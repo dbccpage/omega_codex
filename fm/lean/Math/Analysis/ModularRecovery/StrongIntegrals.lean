@@ -1,4 +1,4 @@
-import analysis.modular_recovery.KernelContinuity
+import Analysis.ModularRecovery.KernelContinuity
 
 namespace OAI
 

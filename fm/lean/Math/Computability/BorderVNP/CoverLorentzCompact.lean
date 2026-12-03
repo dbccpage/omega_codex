@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverLorentzMinkowski
+import Computability.BorderVNP.CoverLorentzMinkowski
 
 /-!
 # Compact reduction for the congruence groups

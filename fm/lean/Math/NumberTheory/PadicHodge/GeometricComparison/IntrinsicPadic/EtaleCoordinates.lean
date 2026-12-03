@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.integral.EtaleAffineCover
-import number_theory.padic_hodge.geometric_comparison.EtaleCoordinate
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.AffineFrame
+import NumberTheory.PadicHodge.GeometricComparison.Integral.EtaleAffineCover
+import NumberTheory.PadicHodge.GeometricComparison.EtaleCoordinate
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.AffineFrame
 
 /-! # Etale Coordinates -/
 

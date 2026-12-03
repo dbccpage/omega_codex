@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GramEnergyNonzero
-import number_theory.dirichlet_l.detector.GramWindowGcd
+import NumberTheory.DirichletL.Detector.GramEnergyNonzero
+import NumberTheory.DirichletL.Detector.GramWindowGcd
 
 namespace OAI
 

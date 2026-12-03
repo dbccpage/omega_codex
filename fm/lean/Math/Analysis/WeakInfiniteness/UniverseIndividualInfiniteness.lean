@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.IndividualInfiniteness
-import analysis.weak_infiniteness.UniverseSquareZero
+import Analysis.WeakInfiniteness.IndividualInfiniteness
+import Analysis.WeakInfiniteness.UniverseSquareZero
 
 namespace OAI
 

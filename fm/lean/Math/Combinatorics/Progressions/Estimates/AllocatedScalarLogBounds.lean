@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.AllocatedQuotientSupport
-import combinatorics.progressions.lattices.IntegerInterpolationExpBounds
+import Combinatorics.Progressions.Geometry.AllocatedQuotientSupport
+import Combinatorics.Progressions.Lattices.IntegerInterpolationExpBounds
 
 namespace OAI
 

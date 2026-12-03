@@ -1,4 +1,4 @@
-import geometry.nikodym.MeasureTransport
+import Geometry.Nikodym.MeasureTransport
 
 noncomputable section
 open _root_.MeasureTheory Set Module

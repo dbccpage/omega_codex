@@ -1,5 +1,5 @@
-import hierarchy.DescentSharedBookFields
-import hierarchy.DescentSignedCableFields
+import Hierarchy.DescentSharedBookFields
+import Hierarchy.DescentSignedCableFields
 
 namespace OAI
 /-! # The signed source packet and packed ranks at a predecessor host -/

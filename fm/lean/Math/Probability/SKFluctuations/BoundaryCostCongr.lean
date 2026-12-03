@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.PositiveMass
+import Probability.SKFluctuations.PositiveMass
 
 namespace OAI
 

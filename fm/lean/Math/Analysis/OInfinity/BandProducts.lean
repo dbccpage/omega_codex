@@ -1,5 +1,5 @@
-import analysis.o_infinity.BandOperators
-import analysis.o_infinity.IteratedBandTransport
+import Analysis.OInfinity.BandOperators
+import Analysis.OInfinity.IteratedBandTransport
 
 namespace OAI
 

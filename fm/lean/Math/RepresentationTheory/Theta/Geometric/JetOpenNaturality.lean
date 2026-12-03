@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.ChartJets
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothSchemeMaps
+import RepresentationTheory.Theta.Geometric.ChartJets
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothSchemeMaps
 
 /-! # Jet Open Naturality -/
 

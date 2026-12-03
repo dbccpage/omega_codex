@@ -1,7 +1,7 @@
-import hierarchy.DescentFixedMenu
-import hierarchy.DescentRotorAlphabet
-import hierarchy.DescentResetRateNumbers
-import hierarchy.DescentResetPublicDepth
+import Hierarchy.DescentFixedMenu
+import Hierarchy.DescentRotorAlphabet
+import Hierarchy.DescentResetRateNumbers
+import Hierarchy.DescentResetPublicDepth
 
 namespace OAI
 /-! # Choosing one powered gadget and one physical rotor from the prime's spectral family -/

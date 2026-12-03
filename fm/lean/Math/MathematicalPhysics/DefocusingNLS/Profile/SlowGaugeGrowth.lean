@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.SlowGaugedEquation
-import mathematical_physics.defocusing_nls.profile.SlowGrowth
+import MathematicalPhysics.DefocusingNLS.Profile.SlowGaugedEquation
+import MathematicalPhysics.DefocusingNLS.Profile.SlowGrowth
 
 namespace OAI
 

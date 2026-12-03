@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.smooth.DualChartDifferences
-import algebraic_geometry.abelian_moduli.reference_family.dual.TensorDerivationGauges
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Smooth.DualChartDifferences
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TensorDerivationGauges
 
 /-! # Dual Chart Gauges -/
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.QuadraticSieveGaussNorm
-import number_theory.ostmann.QuadraticSieveNormReciprocity
-import number_theory.ostmann.SharpSieve
+import NumberTheory.Ostmann.QuadraticSieveGaussNorm
+import NumberTheory.Ostmann.QuadraticSieveNormReciprocity
+import NumberTheory.Ostmann.SharpSieve
 
 namespace OAI
 

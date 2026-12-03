@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.TranslationPrimitiveLinear
-import algebraic_geometry.abelian_moduli.reference_family.DolbeaultTransition
-import representation_theory.theta.geometric.DolbeaultQuotient
+import AlgebraicGeometry.Picard.ThetaConstruction.TranslationPrimitiveLinear
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DolbeaultTransition
+import RepresentationTheory.Theta.Geometric.DolbeaultQuotient
 
 /-! # Translation Dolbeault Linear -/
 

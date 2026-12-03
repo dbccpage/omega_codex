@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.OrdinaryKernelFamilies
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ChosenFamilyProperties
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.KernelLabels
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.AllKernelComponents
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.OrdinaryKernelFamilies
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ChosenFamilyProperties
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.KernelLabels
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.AllKernelComponents
 
 /-! # One Step Kernel Recovery -/
 

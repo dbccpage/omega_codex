@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.HalfspaceFractionalRecurrence
-import probability.benjamini_schramm.LayerMonotoneLimit
-import probability.benjamini_schramm.GeometricIncrement
+import Probability.BenjaminiSchramm.HalfspaceFractionalRecurrence
+import Probability.BenjaminiSchramm.LayerMonotoneLimit
+import Probability.BenjaminiSchramm.GeometricIncrement
 
 namespace OAI
 

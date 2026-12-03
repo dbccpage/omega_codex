@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedSampledOperandValues
-import hierarchy.DescentDatedOperandNativePreparation
-import hierarchy.DescentDatedOperandPipelineObserved
-import hierarchy.DescentDatedOperandHostPrefix
+import Hierarchy.DescentDatedSampledOperandValues
+import Hierarchy.DescentDatedOperandNativePreparation
+import Hierarchy.DescentDatedOperandPipelineObserved
+import Hierarchy.DescentDatedOperandHostPrefix
 
 namespace OAI
 /-! # Typed original dated words become the native eight operand expressions -/

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetWalshScale
-import hierarchy.DescentGlobalControlRoom
+import Hierarchy.DescentResetWalshScale
+import Hierarchy.DescentGlobalControlRoom
 
 namespace OAI
 /-! # Common height for the signed-basis matrix and the depth, level, and load header -/

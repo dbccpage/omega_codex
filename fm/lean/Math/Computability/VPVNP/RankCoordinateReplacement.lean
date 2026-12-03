@@ -1,5 +1,5 @@
-import computability.vpvnp.RankCoordinateMinor
-import computability.vpvnp.RankCoordinateSubmatrix
+import Computability.VPVNP.RankCoordinateMinor
+import Computability.VPVNP.RankCoordinateSubmatrix
 
 /-!
 # The numerator reader for a Cramer minor

@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalPlacedWidthReads
+import Hierarchy.DescentTerminalPlacedWidthReads
 
 namespace OAI
 /-! # Width-source retention from the original preflight into the row publishers -/

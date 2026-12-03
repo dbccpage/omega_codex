@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.FixedCharacterTargetCells
-import number_theory.ostmann.characters.CharacterCellIntervals
+import NumberTheory.Ostmann.Construction.FixedCharacterTargetCells
+import NumberTheory.Ostmann.Characters.CharacterCellIntervals
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.CoordinateSquare
-import number_theory.padic_hodge.integral_comparison.cochain.HomologyTripleNaturality
+import NumberTheory.PadicHodge.IntegralComparison.CoordinateSquare
+import NumberTheory.PadicHodge.IntegralComparison.Cochain.HomologyTripleNaturality
 
 /-! # Inverse Coordinate Homology -/
 

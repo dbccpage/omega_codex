@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.JoinedPairQuotientRefiltration
-import combinatorics.progressions.linear.ActualOrdinaryPointwiseSpanning
-import combinatorics.progressions.polynomial.ProductPolynomialMaps
+import Combinatorics.Progressions.Estimates.JoinedPairQuotientRefiltration
+import Combinatorics.Progressions.Linear.ActualOrdinaryPointwiseSpanning
+import Combinatorics.Progressions.Polynomial.ProductPolynomialMaps
 
 namespace OAI
 

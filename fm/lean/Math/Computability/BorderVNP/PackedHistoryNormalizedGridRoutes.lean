@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryNormalizedBoundary
-import computability.border_vnp.PackedSeedCellRecords
-import computability.border_vnp.ShortenPublicBottomFrame
+import Computability.BorderVNP.PackedHistoryNormalizedBoundary
+import Computability.BorderVNP.PackedSeedCellRecords
+import Computability.BorderVNP.ShortenPublicBottomFrame
 
 /-! # Physical routes of the grouped initial deck grid -/
 

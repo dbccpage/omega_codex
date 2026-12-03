@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveVirtualPairHistograms
-import computability.vpvnp.LiveCompressedPairOccurrence
+import Computability.VPVNP.LiveVirtualPairHistograms
+import Computability.VPVNP.LiveCompressedPairOccurrence
 
 /-! # From source tapes and histogram visits to the fixed program's compressed call
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.RationalPositionCoordinates
-import representation_theory.theta.adelic.DataTheta
-import representation_theory.theta.geometric.LinearTheta
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.RationalPositionCoordinates
+import RepresentationTheory.Theta.Adelic.DataTheta
+import RepresentationTheory.Theta.Geometric.LinearTheta
 
 /-! # Theta Theta Coordinates -/
 

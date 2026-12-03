@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.RectangularAtlas
-import group_theory.simple_amenable.homology.UniformConcurrentMesh
-import group_theory.simple_amenable.polygon_geometry.VertexMargins
+import GroupTheory.SimpleAmenable.CentralCovers.RectangularAtlas
+import GroupTheory.SimpleAmenable.Homology.UniformConcurrentMesh
+import GroupTheory.SimpleAmenable.PolygonGeometry.VertexMargins
 
 namespace OAI
 

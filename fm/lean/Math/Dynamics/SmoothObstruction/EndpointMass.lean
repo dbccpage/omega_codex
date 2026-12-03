@@ -1,5 +1,5 @@
-import dynamics.smooth_obstruction.SwitchRecovery
-import dynamics.smooth_obstruction.EndpointFrames
+import Dynamics.SmoothObstruction.SwitchRecovery
+import Dynamics.SmoothObstruction.EndpointFrames
 
 namespace OAI
 

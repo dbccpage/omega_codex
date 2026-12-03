@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.QuadraticCoordinates
+import Analysis.LienardCycles.QuadraticCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityHaarSides
-import probability.invariant_ising.pressure.Concentration
+import Probability.InvariantIsing.Cavity.CavityHaarSides
+import Probability.InvariantIsing.Pressure.Concentration
 
 namespace OAI
 

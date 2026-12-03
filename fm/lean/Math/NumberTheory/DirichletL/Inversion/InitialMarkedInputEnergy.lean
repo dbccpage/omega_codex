@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.inversion.InitialOverlapEnergy
+import NumberTheory.DirichletL.Inversion.InitialOverlapEnergy
 
 namespace OAI
 

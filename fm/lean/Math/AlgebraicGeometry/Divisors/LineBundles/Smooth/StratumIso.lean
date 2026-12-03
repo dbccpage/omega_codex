@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.regular.ProductProjections
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
+import AlgebraicGeometry.CycleClass.Thom.Regular.ProductProjections
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
 
 /-! # Stratum Iso -/
 

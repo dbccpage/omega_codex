@@ -1,4 +1,4 @@
-import computability.wl_identification.StableColors
+import Computability.WLIdentification.StableColors
 
 namespace OAI
 

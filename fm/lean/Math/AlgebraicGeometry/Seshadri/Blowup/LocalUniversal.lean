@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.blowup.LocalEquations
+import AlgebraicGeometry.Seshadri.Blowup.LocalEquations
 
 namespace OAI
 

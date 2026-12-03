@@ -1,4 +1,4 @@
-import computability.border_vnp.CellEmitWord
+import Computability.BorderVNP.CellEmitWord
 
 /-! # Printing native arithmetic-address layouts on private stacks -/
 

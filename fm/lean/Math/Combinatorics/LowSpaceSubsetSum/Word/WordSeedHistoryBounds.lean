@@ -1,9 +1,9 @@
-import combinatorics.low_space_subset_sum.word.WordSeedAdditiveBudget
-import combinatorics.low_space_subset_sum.word.WordSeedPreparedBounds
-import combinatorics.low_space_subset_sum.word.WordSeedStructuralBounds
-import combinatorics.low_space_subset_sum.word.WordSeedFiniteBounds
-import combinatorics.low_space_subset_sum.word.WordSeedFamilyBounds
-import combinatorics.low_space_subset_sum.word.WordSeedBucketExecution
+import Combinatorics.LowSpaceSubsetSum.Word.WordSeedAdditiveBudget
+import Combinatorics.LowSpaceSubsetSum.Word.WordSeedPreparedBounds
+import Combinatorics.LowSpaceSubsetSum.Word.WordSeedStructuralBounds
+import Combinatorics.LowSpaceSubsetSum.Word.WordSeedFiniteBounds
+import Combinatorics.LowSpaceSubsetSum.Word.WordSeedFamilyBounds
+import Combinatorics.LowSpaceSubsetSum.Word.WordSeedBucketExecution
 
 namespace OAI
 

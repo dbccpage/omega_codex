@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.AssociatedGradedReduction
-import ring_theory.multiplicity.LinearNormalizationDimension
+import RingTheory.Multiplicity.AssociatedGradedReduction
+import RingTheory.Multiplicity.LinearNormalizationDimension
 
 namespace OAI
 

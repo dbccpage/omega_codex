@@ -1,4 +1,4 @@
-import analysis.disk_maximal.Envelopes
+import Analysis.DiskMaximal.Envelopes
 
 namespace OAI
 

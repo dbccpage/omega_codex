@@ -1,5 +1,5 @@
-import analysis.mass_action.AffineGlobalAssembly
-import analysis.mass_action.AffineCertificates
+import Analysis.MassAction.AffineGlobalAssembly
+import Analysis.MassAction.AffineCertificates
 
 namespace OAI
 

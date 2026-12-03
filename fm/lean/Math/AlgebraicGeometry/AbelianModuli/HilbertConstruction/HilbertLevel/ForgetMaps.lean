@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.fixed_dimension.LevelParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FixedDimension.LevelParameters
 
 /-! # Forget Maps -/
 

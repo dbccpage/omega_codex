@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCoverBorel
-import number_theory.cubic_moment.theta.CubicThetaPrimeSectionNorm
-import number_theory.cubic_moment.theta.CubicThetaRadialEnergyNorm
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCoverBorel
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeSectionNorm
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialEnergyNorm
 
 namespace OAI
 

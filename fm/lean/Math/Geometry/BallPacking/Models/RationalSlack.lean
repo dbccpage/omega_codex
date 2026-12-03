@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.models.SurfaceComparison
-import geometry.ball_packing.models.EqualNormalModelConvergence
+import Geometry.BallPacking.Models.SurfaceComparison
+import Geometry.BallPacking.Models.EqualNormalModelConvergence
 
 namespace OAI
 

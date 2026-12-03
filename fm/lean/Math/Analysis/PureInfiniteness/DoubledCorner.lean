@@ -1,6 +1,6 @@
-import analysis.pure_infiniteness.OneStepContraction
-import analysis.weak_infiniteness.ElementaryCP
-import analysis.weak_infiniteness.MatrixTensorExact
+import Analysis.PureInfiniteness.OneStepContraction
+import Analysis.WeakInfiniteness.ElementaryCP
+import Analysis.WeakInfiniteness.MatrixTensorExact
 
 namespace OAI
 

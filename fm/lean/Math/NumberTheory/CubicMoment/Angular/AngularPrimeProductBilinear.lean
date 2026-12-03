@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.angular.AngularCenteredPrimeBilinear
+import NumberTheory.CubicMoment.Angular.AngularCenteredPrimeBilinear
 
 namespace OAI
 

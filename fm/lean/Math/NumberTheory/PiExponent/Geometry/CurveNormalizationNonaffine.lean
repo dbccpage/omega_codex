@@ -1,6 +1,6 @@
 import Mathlib.AlgebraicGeometry.Artinian
-import number_theory.pi_exponent.geometry.CurveNormalizationDimension
-import number_theory.pi_exponent.geometry.CurveNormalizationProper
+import NumberTheory.PiExponent.Geometry.CurveNormalizationDimension
+import NumberTheory.PiExponent.Geometry.CurveNormalizationProper
 
 namespace OAI
 

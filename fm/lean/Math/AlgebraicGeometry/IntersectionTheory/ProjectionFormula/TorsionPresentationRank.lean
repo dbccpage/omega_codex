@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.generic.FreeSubmodule
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Generic.FreeSubmodule
 import Mathlib.LinearAlgebra.Isomorphisms
 
 /-! # Torsion Presentation Rank -/

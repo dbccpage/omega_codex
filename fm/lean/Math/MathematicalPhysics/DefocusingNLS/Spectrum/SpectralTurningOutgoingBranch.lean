@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleOutgoingBranch
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningPositiveError
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleOutgoingBranch
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningPositiveError
 
 namespace OAI
 

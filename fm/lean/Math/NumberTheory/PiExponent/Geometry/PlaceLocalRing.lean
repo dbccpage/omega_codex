@@ -1,8 +1,8 @@
-import number_theory.pi_exponent.geometry.CurveParameterFinite
-import number_theory.pi_exponent.geometry.PlaceParameterModel
-import number_theory.pi_exponent.geometry.PlaceValuationRing
-import number_theory.pi_exponent.jets.DVRBranch
-import number_theory.pi_exponent.local_algebra.ParameterResidueField
+import NumberTheory.PiExponent.Geometry.CurveParameterFinite
+import NumberTheory.PiExponent.Geometry.PlaceParameterModel
+import NumberTheory.PiExponent.Geometry.PlaceValuationRing
+import NumberTheory.PiExponent.Jets.DVRBranch
+import NumberTheory.PiExponent.LocalAlgebra.ParameterResidueField
 
 namespace OAI
 

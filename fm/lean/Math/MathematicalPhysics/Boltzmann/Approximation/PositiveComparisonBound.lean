@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.approximation.PositiveSourceFormula
-import mathematical_physics.boltzmann.branching.BoundedEntropyProduction
-import mathematical_physics.boltzmann.branching.LinearCharacteristicBalance
-import mathematical_physics.boltzmann.compactness.StrongPairMoment
-import mathematical_physics.boltzmann.compactness.UniformIntegrability
+import MathematicalPhysics.Boltzmann.Approximation.PositiveSourceFormula
+import MathematicalPhysics.Boltzmann.Branching.BoundedEntropyProduction
+import MathematicalPhysics.Boltzmann.Branching.LinearCharacteristicBalance
+import MathematicalPhysics.Boltzmann.Compactness.StrongPairMoment
+import MathematicalPhysics.Boltzmann.Compactness.UniformIntegrability
 import Mathlib.Analysis.Calculus.Deriv.Inv
 
 namespace OAI

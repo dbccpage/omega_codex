@@ -1,4 +1,4 @@
-import probability.continuum_transition.GrandPerturbation
+import Probability.ContinuumTransition.GrandPerturbation
 
 namespace OAI
 

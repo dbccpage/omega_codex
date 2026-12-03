@@ -1,6 +1,6 @@
-import hierarchy.DescentIndexedEarlierPlacement
-import hierarchy.DescentNamedCalendarRootPacket
-import hierarchy.DescentDatedRetainedRootFrame
+import Hierarchy.DescentIndexedEarlierPlacement
+import Hierarchy.DescentNamedCalendarRootPacket
+import Hierarchy.DescentDatedRetainedRootFrame
 
 namespace OAI
 /-! # Recovered matrix and signed donor words at the original seven-way mover -/

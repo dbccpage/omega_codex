@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenTapeRows
-import computability.border_vnp.CellPacketGeometryBankPlaced
+import Computability.BorderVNP.PackedFrozenTapeRows
+import Computability.BorderVNP.CellPacketGeometryBankPlaced
 
 /-! # Recovering the immutable public row format from its relocation tags -/
 

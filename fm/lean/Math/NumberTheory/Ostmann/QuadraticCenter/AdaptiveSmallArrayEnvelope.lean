@@ -1,7 +1,7 @@
-import number_theory.ostmann.quadratic_center.AdaptiveArray
-import number_theory.ostmann.quadratic_center.PositiveFrequencyEnvelope
-import number_theory.ostmann.quadratic_center.QuadraticEnergyArray
-import number_theory.ostmann.quadratic_center.QuadraticSmallSum
+import NumberTheory.Ostmann.QuadraticCenter.AdaptiveArray
+import NumberTheory.Ostmann.QuadraticCenter.PositiveFrequencyEnvelope
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticEnergyArray
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticSmallSum
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.SharedRepresentation
-import algebraic_geometry.picard.poincare_bundle.DualMaps
-import algebraic_geometry.picard.homomorphisms.UnbundledDualPullback
+import AlgebraicGeometry.Picard.PoincareBundle.SharedRepresentation
+import AlgebraicGeometry.Picard.PoincareBundle.DualMaps
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualPullback
 
 /-! # Bundle Picard Pullback Comparison -/
 

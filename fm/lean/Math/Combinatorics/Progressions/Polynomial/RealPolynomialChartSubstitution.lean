@@ -1,7 +1,7 @@
 import Mathlib.Algebra.MvPolynomial.PDeriv
-import combinatorics.progressions.linear.DualDerivativeRemoval
-import combinatorics.progressions.polynomial.AdaptedPolynomialSubstitution
-import combinatorics.progressions.polynomial.NormalizedRealPolynomialChart
+import Combinatorics.Progressions.Linear.DualDerivativeRemoval
+import Combinatorics.Progressions.Polynomial.AdaptedPolynomialSubstitution
+import Combinatorics.Progressions.Polynomial.NormalizedRealPolynomialChart
 
 namespace OAI
 

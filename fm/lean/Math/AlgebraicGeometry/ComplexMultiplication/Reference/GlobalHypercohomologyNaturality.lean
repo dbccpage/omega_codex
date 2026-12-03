@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.GlobalPullback
-import algebraic_geometry.complex_multiplication.reference.HypercohomologyClassNaturality
+import AlgebraicGeometry.ComplexMultiplication.Reference.GlobalPullback
+import AlgebraicGeometry.ComplexMultiplication.Reference.HypercohomologyClassNaturality
 
 /-! # Global Hypercohomology Naturality -/
 

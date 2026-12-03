@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMNativeReserveSink
-import hierarchy.ProtocolRAMCalendarVerdict
-import hierarchy.ProtocolRAMPaidWidthCore
+import Hierarchy.ProtocolRAMNativeReserveSink
+import Hierarchy.ProtocolRAMCalendarVerdict
+import Hierarchy.ProtocolRAMPaidWidthCore
 
 namespace OAI
 /-! # Native sequence for the priced calendar and the reserve reporter -/

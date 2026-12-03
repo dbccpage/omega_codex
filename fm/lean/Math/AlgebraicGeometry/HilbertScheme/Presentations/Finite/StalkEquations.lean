@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.OpenUnitLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.OpenUnitLocus
 
 /-! # Stalk Equations -/
 

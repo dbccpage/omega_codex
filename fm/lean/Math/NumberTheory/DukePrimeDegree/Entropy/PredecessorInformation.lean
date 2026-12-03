@@ -1,7 +1,7 @@
-import number_theory.duke_prime_degree.entropy.PredecessorSymbols
-import number_theory.duke_prime_degree.entropy.FiniteFactorInformation
-import number_theory.duke_prime_degree.entropy.BilateralConditionalSupport
-import number_theory.duke_prime_degree.entropy.CountableBoundaryEntropy
+import NumberTheory.DukePrimeDegree.Entropy.PredecessorSymbols
+import NumberTheory.DukePrimeDegree.Entropy.FiniteFactorInformation
+import NumberTheory.DukePrimeDegree.Entropy.BilateralConditionalSupport
+import NumberTheory.DukePrimeDegree.Entropy.CountableBoundaryEntropy
 
 namespace OAI
 

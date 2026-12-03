@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.rough.boundary.ClosedExtraction
+import Analysis.PDE.Dirichlet.Rough.Boundary.ClosedExtraction
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 
 noncomputable section

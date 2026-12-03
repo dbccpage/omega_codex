@@ -1,4 +1,4 @@
-import analysis.laughlin.three_body.PhysicalMatrix
+import Analysis.Laughlin.ThreeBody.PhysicalMatrix
 
 namespace OAI
 

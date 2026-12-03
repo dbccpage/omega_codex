@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.TensorPlaneWeight
-import geometry.surface_immersion.correction.ChartedMeanData
+import Geometry.SurfaceImmersion.Atlas.TensorPlaneWeight
+import Geometry.SurfaceImmersion.Correction.ChartedMeanData
 
 namespace OAI
 

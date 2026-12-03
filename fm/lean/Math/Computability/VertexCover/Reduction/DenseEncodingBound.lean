@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.encoding.BinaryFormula
-import computability.vertex_cover.pcp.NameCompaction
-import computability.vertex_cover.reduction.GridBudget
+import Computability.VertexCover.Encoding.BinaryFormula
+import Computability.VertexCover.PCP.NameCompaction
+import Computability.VertexCover.Reduction.GridBudget
 
 namespace OAI
 

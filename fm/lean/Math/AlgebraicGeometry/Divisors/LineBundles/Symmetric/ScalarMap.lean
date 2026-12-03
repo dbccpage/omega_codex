@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.symmetric.Extension
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.Extension
 
 /-! # Scalar Map -/
 

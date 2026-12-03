@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.square.ExtensionRadius
+import Analysis.Fourier.SquareFunction.Square.ExtensionRadius
 
 open OAI.Analysis.Fourier.Wave
 

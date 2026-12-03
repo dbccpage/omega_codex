@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.ProjectiveConditional
-import number_theory.padic_hodge.integral_comparison.zero.Dimensional
-import number_theory.padic_hodge.integral_comparison.smooth.ThickeningCohomologyBound
+import NumberTheory.PadicHodge.GeometricComparison.ProjectiveConditional
+import NumberTheory.PadicHodge.IntegralComparison.Zero.Dimensional
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ThickeningCohomologyBound
 
 /-! # Zero Dimensional -/
 

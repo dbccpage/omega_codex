@@ -1,7 +1,7 @@
-import hierarchy.DescentResetTrunkOperandCore
-import hierarchy.DescentResetTrunkGathered
-import hierarchy.DescentResetTrunkStemTables
-import hierarchy.DescentPhysicalTrunkHeader
+import Hierarchy.DescentResetTrunkOperandCore
+import Hierarchy.DescentResetTrunkGathered
+import Hierarchy.DescentResetTrunkStemTables
+import Hierarchy.DescentPhysicalTrunkHeader
 
 namespace OAI
 /-! # The dated trunk operand uses only the public dimensions and the original memory -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.IntegerGeneratorPullback
-import algebraic_geometry.formal_geometry.completion.finite.CoefficientPullbackIso
+import AlgebraicGeometry.FormalGeometry.Completion.IntegerGeneratorPullback
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.CoefficientPullbackIso
 
 /-! # Pro Etale Pullback Sections -/
 

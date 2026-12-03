@@ -1,4 +1,4 @@
-import analysis.pureness.stabilization.Idempotents
+import Analysis.Pureness.Stabilization.Idempotents
 
 namespace OAI
 noncomputable section

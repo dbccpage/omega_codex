@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.PhysicalRootRectangles
+import NumberTheory.DukePrimeDegree.Geometry.PhysicalRootRectangles
 
 namespace OAI
 

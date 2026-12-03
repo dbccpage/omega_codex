@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.LatticeCentralizer
-import number_theory.duke_prime_degree.geometry.MatrixConjugationDensity
+import NumberTheory.DukePrimeDegree.Dynamics.LatticeCentralizer
+import NumberTheory.DukePrimeDegree.Geometry.MatrixConjugationDensity
 
 namespace OAI
 

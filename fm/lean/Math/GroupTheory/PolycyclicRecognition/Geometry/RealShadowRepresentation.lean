@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.RealShadowSplit
-import group_theory.polycyclic_recognition.geometry.PositiveSizeTriangularRepresentation
+import GroupTheory.PolycyclicRecognition.Geometry.RealShadowSplit
+import GroupTheory.PolycyclicRecognition.Geometry.PositiveSizeTriangularRepresentation
 
 namespace OAI
 

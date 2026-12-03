@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.AdaptedMatrixRefinement
+import Analysis.KadisonKastler.AdaptedMatrixRefinement
 import Mathlib.Analysis.CStarAlgebra.Matrix
 
 namespace OAI

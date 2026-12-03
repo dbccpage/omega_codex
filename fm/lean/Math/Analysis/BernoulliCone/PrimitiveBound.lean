@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.ClampedGraphBound
+import Analysis.BernoulliCone.ClampedGraphBound
 
 namespace OAI
 

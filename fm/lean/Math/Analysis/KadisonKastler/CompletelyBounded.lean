@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.Multiplication
-import analysis.kadison_kastler.CorrectionBounds
+import Analysis.KadisonKastler.Multiplication
+import Analysis.KadisonKastler.CorrectionBounds
 import Mathlib.Analysis.CStarAlgebra.CStarMatrix
 
 namespace OAI

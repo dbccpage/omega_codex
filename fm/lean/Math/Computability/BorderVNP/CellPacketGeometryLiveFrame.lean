@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryLiveTemplate
-import computability.border_vnp.CellPacketGeometryGateBudget
+import Computability.BorderVNP.CellPacketGeometryLiveTemplate
+import Computability.BorderVNP.CellPacketGeometryGateBudget
 
 /-! # The record and scalar pin frame for the native sparse packet initializer
 

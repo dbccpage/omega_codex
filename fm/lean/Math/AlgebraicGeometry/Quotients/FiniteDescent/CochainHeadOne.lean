@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.CochainHeadD
-import algebraic_geometry.quotients.finite_descent.CompletionAdjacent
+import AlgebraicGeometry.Quotients.FiniteDescent.CochainHeadD
+import AlgebraicGeometry.Quotients.FiniteDescent.CompletionAdjacent
 
 /-! # Cochain Head One -/
 

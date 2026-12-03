@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.CompactQuotientProjection
+import NumberTheory.Quaternion.Arithmetic.CompactQuotientProjection
 
 /-! # Nondiscrete Projection -/
 

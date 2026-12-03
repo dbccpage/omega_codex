@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.PolarizationMetric
-import representation_theory.theta.geometric.QuotientIndexedFrames
-import representation_theory.theta.geometric.GaugeOpens
+import AlgebraicGeometry.Picard.ThetaConstruction.PolarizationMetric
+import RepresentationTheory.Theta.Geometric.QuotientIndexedFrames
+import RepresentationTheory.Theta.Geometric.GaugeOpens
 
 /-! # Metric -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.transonic.shooting.SourceFamilyEulerSeed
-import mathematical_physics.transonic.shooting.RegularGlobalControl
+import MathematicalPhysics.Transonic.Shooting.SourceFamilyEulerSeed
+import MathematicalPhysics.Transonic.Shooting.RegularGlobalControl
 
 namespace OAI
 

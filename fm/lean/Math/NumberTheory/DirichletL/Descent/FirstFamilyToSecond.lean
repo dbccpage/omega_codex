@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.FirstFamilyEnergy
-import number_theory.dirichlet_l.descent.FirstOldEnergy
-import number_theory.dirichlet_l.descent.FirstToSecond
+import NumberTheory.DirichletL.Descent.FirstFamilyEnergy
+import NumberTheory.DirichletL.Descent.FirstOldEnergy
+import NumberTheory.DirichletL.Descent.FirstToSecond
 
 namespace OAI
 

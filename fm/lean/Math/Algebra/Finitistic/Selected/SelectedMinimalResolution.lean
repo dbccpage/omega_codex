@@ -1,5 +1,5 @@
-import algebra.finitistic.selected.SelectedOrdinaryModules
-import algebra.finitistic.dimension.PDDimension
+import Algebra.Finitistic.Selected.SelectedOrdinaryModules
+import Algebra.Finitistic.Dimension.PDDimension
 
 namespace OAI
 noncomputable section

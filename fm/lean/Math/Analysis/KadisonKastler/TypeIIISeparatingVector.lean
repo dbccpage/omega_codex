@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.SymmetricSupportTransfer
+import Analysis.KadisonKastler.SymmetricSupportTransfer
 import Mathlib.Analysis.Normed.Module.RCLike.Real
 
 namespace OAI

@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.compactness.StrongMassClip
-import mathematical_physics.boltzmann.compactness.KineticWindowL1
-import mathematical_physics.boltzmann.branching.TimeSourceCumulative
+import MathematicalPhysics.Boltzmann.Compactness.StrongMassClip
+import MathematicalPhysics.Boltzmann.Compactness.KineticWindowL1
+import MathematicalPhysics.Boltzmann.Branching.TimeSourceCumulative
 
 namespace OAI
 

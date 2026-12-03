@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.NodeProgress
-import computability.quantum_factoring.NodeStateFailure
+import Computability.QuantumFactoring.NodeProgress
+import Computability.QuantumFactoring.NodeStateFailure
 
 namespace OAI
 

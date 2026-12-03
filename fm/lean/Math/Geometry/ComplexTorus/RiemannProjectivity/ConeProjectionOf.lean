@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.GenericProjectionOn
-import geometry.complex_torus.riemann_projectivity.ConeImage
+import Geometry.ComplexTorus.RiemannProjectivity.GenericProjectionOn
+import Geometry.ComplexTorus.RiemannProjectivity.ConeImage
 
 /-! # Cone Projection Of -/
 

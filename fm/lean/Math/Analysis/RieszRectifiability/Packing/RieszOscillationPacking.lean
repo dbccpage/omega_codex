@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.packing.CoarseLevelPacking
-import analysis.riesz_rectifiability.packing.UniformSmallScalePacking
+import Analysis.RieszRectifiability.Packing.CoarseLevelPacking
+import Analysis.RieszRectifiability.Packing.UniformSmallScalePacking
 
 namespace OAI
 

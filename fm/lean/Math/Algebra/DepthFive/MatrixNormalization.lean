@@ -1,4 +1,4 @@
-import algebra.depth_five.TraceRank
+import Algebra.DepthFive.TraceRank
 
 namespace OAI
 

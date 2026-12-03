@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.angular.EndpointDefinitions
-import geometry.cylinder_covering.angular.Sampling
+import Geometry.CylinderCovering.Angular.EndpointDefinitions
+import Geometry.CylinderCovering.Angular.Sampling
 
 namespace OAI
 

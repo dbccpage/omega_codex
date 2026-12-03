@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.sampling.RankOrder
-import combinatorics.matching_count.machines.TreeLookup
+import Combinatorics.MatchingCount.Sampling.RankOrder
+import Combinatorics.MatchingCount.Machines.TreeLookup
 
 namespace OAI
 

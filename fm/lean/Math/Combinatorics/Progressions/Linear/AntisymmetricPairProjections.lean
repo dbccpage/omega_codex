@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.AntisymmetricPairPolynomial
-import combinatorics.progressions.polynomial.ProductPolynomialMaps
+import Combinatorics.Progressions.Polynomial.AntisymmetricPairPolynomial
+import Combinatorics.Progressions.Polynomial.ProductPolynomialMaps
 
 namespace OAI
 

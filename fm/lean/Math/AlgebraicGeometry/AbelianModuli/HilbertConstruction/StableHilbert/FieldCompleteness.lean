@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.LinearCompleteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.PolynomialSectionEvaluation
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.DegreeRank
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.LinearCompleteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.PolynomialSectionEvaluation
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.DegreeRank
 
 /-! # Field Completeness -/
 

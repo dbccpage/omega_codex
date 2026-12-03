@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.SpectralDiagonalPerturbation
+import Probability.InvariantIsing.Spectral.SpectralDiagonalPerturbation
 
 namespace OAI
 

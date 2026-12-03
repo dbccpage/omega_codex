@@ -1,8 +1,8 @@
-import algebraic_geometry.quotients.finite_descent.AffineGeometric
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineGeometric
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 import Mathlib.Algebra.Category.Ring.Constructions
 import Mathlib.RingTheory.IsTensorProduct
-import algebraic_geometry.quotients.finite_descent.PushoutModule
+import AlgebraicGeometry.Quotients.FiniteDescent.PushoutModule
 
 /-! # Affine Square -/
 

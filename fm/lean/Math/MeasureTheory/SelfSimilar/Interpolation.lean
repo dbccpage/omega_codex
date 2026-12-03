@@ -1,4 +1,4 @@
-import measure_theory.self_similar.RadiusGrowth
+import MeasureTheory.SelfSimilar.RadiusGrowth
 
 namespace OAI
 

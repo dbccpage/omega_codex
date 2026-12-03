@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.CountableAmplificationNormal
-import analysis.kadison_kastler.ReducingRestriction
-import analysis.kadison_kastler.KaplanskyDensity
-import analysis.kadison_kastler.PublishedStandardRepresentation
+import Analysis.KadisonKastler.CountableAmplificationNormal
+import Analysis.KadisonKastler.ReducingRestriction
+import Analysis.KadisonKastler.KaplanskyDensity
+import Analysis.KadisonKastler.PublishedStandardRepresentation
 
 namespace OAI
 

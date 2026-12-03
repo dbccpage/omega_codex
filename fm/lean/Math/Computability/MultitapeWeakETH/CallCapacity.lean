@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.CallExecution
-import computability.multitape_weak_eth.BoundedIteration
-import computability.vpvnp.RAMPrivateLogRun
+import Computability.MultitapeWeakETH.CallExecution
+import Computability.MultitapeWeakETH.BoundedIteration
+import Computability.VPVNP.RAMPrivateLogRun
 
 /-! # Uniform bounds on every reachable bit representation in native replay -/
 

@@ -1,7 +1,7 @@
-import topology.artin_groups.parabolic_intersections.PointedBoundaryZero
-import topology.artin_groups.parabolic_intersections.RelativeMinimumContainment
-import topology.artin_groups.parabolic_intersections.RelativeTieLower
-import topology.artin_groups.parabolic_intersections.FixedFactor
+import Topology.ArtinGroups.ParabolicIntersections.PointedBoundaryZero
+import Topology.ArtinGroups.ParabolicIntersections.RelativeMinimumContainment
+import Topology.ArtinGroups.ParabolicIntersections.RelativeTieLower
+import Topology.ArtinGroups.ParabolicIntersections.FixedFactor
 
 namespace OAI
 

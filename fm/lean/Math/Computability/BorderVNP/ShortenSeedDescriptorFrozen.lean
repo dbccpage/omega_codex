@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenSeedDescriptor
+import Computability.BorderVNP.ShortenSeedDescriptor
 
 /-!
 # Uncharged cable rows

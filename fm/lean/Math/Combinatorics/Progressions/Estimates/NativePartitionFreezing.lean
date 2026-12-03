@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeOrbitFreezing
+import Combinatorics.Progressions.Estimates.NativeOrbitFreezing
 
 namespace OAI
 

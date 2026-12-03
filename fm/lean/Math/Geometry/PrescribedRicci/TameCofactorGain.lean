@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_ricci.CofactorWeakEquation
-import geometry.prescribed_potential.GlobalCompletion
-import geometry.prescribed_ricci.RoughEllipticGain
+import Geometry.PrescribedRicci.CofactorWeakEquation
+import Geometry.PrescribedPotential.GlobalCompletion
+import Geometry.PrescribedRicci.RoughEllipticGain
 
 namespace OAI
 

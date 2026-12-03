@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.ground_state.PredictableNormalizer
+import Probability.SKValue.GroundState.PredictableNormalizer
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.hirsch.RawBits
+import Geometry.Hirsch.RawBits
 
 noncomputable section
 

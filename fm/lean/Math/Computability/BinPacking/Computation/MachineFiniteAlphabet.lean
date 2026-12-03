@@ -2,7 +2,7 @@ import Mathlib.Computability.TuringMachine.StackTuringMachine
 import Mathlib.Basic.Finite.Sigma
 import Mathlib.Logic.Equiv.Basic
 import Mathlib.Tactic.FinCases
-import computability.bin_packing.computation.MachineUnaryLessAt
+import Computability.BinPacking.Computation.MachineUnaryLessAt
 
 namespace OAI
 

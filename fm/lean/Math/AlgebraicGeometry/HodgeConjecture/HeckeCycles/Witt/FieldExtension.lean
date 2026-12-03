@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.FieldPoint
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AlgebraFieldTest
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.FieldPoint
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AlgebraFieldTest
 
 /-! # Field Extension -/
 

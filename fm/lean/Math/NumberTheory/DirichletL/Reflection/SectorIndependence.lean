@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.Functions
-import number_theory.dirichlet_l.reflection.Family
+import NumberTheory.DirichletL.Reflection.Functions
+import NumberTheory.DirichletL.Reflection.Family
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.homomorphisms.OpenDescentMatching
-import algebraic_geometry.picard.homomorphisms.PullbackHomRestriction
-import algebraic_geometry.picard.homomorphisms.CommonLineFrames
-import algebraic_geometry.picard.homomorphisms.OpenHomEquality
+import AlgebraicGeometry.Picard.Homomorphisms.OpenDescentMatching
+import AlgebraicGeometry.Picard.Homomorphisms.PullbackHomRestriction
+import AlgebraicGeometry.Picard.Homomorphisms.CommonLineFrames
+import AlgebraicGeometry.Picard.Homomorphisms.OpenHomEquality
 
 /-! # Line Morphism Descent -/
 

@@ -1,4 +1,4 @@
-import geometry.rcd.metric.RescalingSampleLimit
+import Geometry.RCD.Metric.RescalingSampleLimit
 
 namespace OAI
 

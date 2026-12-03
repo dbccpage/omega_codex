@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.AnchoredPolynomialOneSiteComparison
-import combinatorics.progressions.sampling.ExplicitSpatialSampler
+import Combinatorics.Progressions.Polynomial.AnchoredPolynomialOneSiteComparison
+import Combinatorics.Progressions.Sampling.ExplicitSpatialSampler
 
 namespace OAI
 

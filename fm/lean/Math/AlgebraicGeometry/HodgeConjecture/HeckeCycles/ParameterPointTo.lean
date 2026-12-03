@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.TestComparison
-import algebraic_geometry.abelian_scheme.tate_comparison.RelativePointSubgroups
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.TestComparison
+import AlgebraicGeometry.AbelianScheme.TateComparison.RelativePointSubgroups
 
 /-! # Parameter Point To -/
 

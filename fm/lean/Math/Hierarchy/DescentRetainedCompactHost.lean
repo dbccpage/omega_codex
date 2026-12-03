@@ -1,8 +1,8 @@
-import hierarchy.DescentPrimaryTokenCoordinates
-import hierarchy.DescentReachedOriginalNumericFields
-import hierarchy.DescentRetainedHomeMoverRead
-import hierarchy.DescentRetainedPhysicalTarget
-import hierarchy.DescentPhysicalBankPrimitive
+import Hierarchy.DescentPrimaryTokenCoordinates
+import Hierarchy.DescentReachedOriginalNumericFields
+import Hierarchy.DescentRetainedHomeMoverRead
+import Hierarchy.DescentRetainedPhysicalTarget
+import Hierarchy.DescentPhysicalBankPrimitive
 
 namespace OAI
 /-! # Predecessor coordinates on every primary row of the actual reset -/

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaFiniteSpectral
-import number_theory.cubic_moment.theta.CubicThetaSpatialRegularity
+import NumberTheory.CubicMoment.Theta.CubicThetaFiniteSpectral
+import NumberTheory.CubicMoment.Theta.CubicThetaSpatialRegularity
 
 namespace OAI
 

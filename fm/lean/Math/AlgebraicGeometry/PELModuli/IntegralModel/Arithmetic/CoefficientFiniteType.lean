@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.Base
-import arithmetic_geometry.models.CoefficientSystem
+import AlgebraicGeometry.PELModuli.IntegralModel.Base
+import ArithmeticGeometry.Models.CoefficientSystem
 import Mathlib.RingTheory.Localization.Away.Basic
 
 /-! # Coefficient Finite Type -/

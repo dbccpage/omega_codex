@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.FixedOrdinaryKernelData
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PositiveNeighborCountingReduction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.RestrictedOrdinaryKernelData
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.CoefficientResidue
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.ReductionFamily
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.FixedOrdinaryKernelData
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PositiveNeighborCountingReduction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.RestrictedOrdinaryKernelData
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.CoefficientResidue
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.ReductionFamily
 
 /-! # Fixed Ordinary Reduction -/
 

@@ -1,4 +1,4 @@
-import computability.perfect_completeness.machines.BinaryLiteralMachine
+import Computability.PerfectCompleteness.Machines.BinaryLiteralMachine
 
 namespace OAI
 

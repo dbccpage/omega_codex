@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.MetricPointEstimate
-import algebraic_geometry.divisor_class.chern.PointLogMetricSolver
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.MetricPointEstimate
+import AlgebraicGeometry.DivisorClass.Chern.PointLogMetricSolver
 
 /-! # Point Log Metric Evaluation -/
 

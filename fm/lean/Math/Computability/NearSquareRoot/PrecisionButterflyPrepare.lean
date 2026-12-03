@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionButterfly
-import computability.near_square_root.PrecisionCartesian
-import computability.near_square_root.PrecisionPairRows
+import Computability.NearSquareRoot.PrecisionButterfly
+import Computability.NearSquareRoot.PrecisionCartesian
+import Computability.NearSquareRoot.PrecisionPairRows
 
 /-! # Preparing fixed-point records for a normalized butterfly
 

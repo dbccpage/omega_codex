@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.PivotCoordinateChange
-import combinatorics.progressions.probability.PairedProductDensity
+import Combinatorics.Progressions.Geometry.PivotCoordinateChange
+import Combinatorics.Progressions.Probability.PairedProductDensity
 
 namespace OAI
 

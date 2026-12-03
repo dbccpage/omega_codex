@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.restricted_tilting.SimpleModules
-import representation_theory.restricted_tilting.BinarySequences
+import RepresentationTheory.RestrictedTilting.SimpleModules
+import RepresentationTheory.RestrictedTilting.BinarySequences
 
 namespace OAI
 

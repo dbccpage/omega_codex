@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CommonMarkedMultidegree
+import Combinatorics.Progressions.Estimates.CommonMarkedMultidegree
 
 namespace OAI
 

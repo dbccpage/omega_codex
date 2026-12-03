@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.DyadicLongScales
+import Analysis.LipschitzHilbert.Estimates.DyadicLongScales
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

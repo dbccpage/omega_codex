@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecCNFSubset
-import algorithms.subexponential_sat.SubexpNormalizeProgram
-import algorithms.subexponential_sat.ListRegisterProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecCNFSubset
+import Algorithms.SubexponentialSAT.SubexpNormalizeProgram
+import Algorithms.SubexponentialSAT.ListRegisterProgram
 
 namespace OAI.Algorithms
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanWordVolume
+import GroupTheory.PolycyclicRecognition.Geometry.CartanWordVolume
 
 namespace OAI
 

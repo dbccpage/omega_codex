@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.SurfaceIntersection
+import AlgebraicGeometry.NumericalDimension.SurfaceIntersection
 
 namespace OAI
 

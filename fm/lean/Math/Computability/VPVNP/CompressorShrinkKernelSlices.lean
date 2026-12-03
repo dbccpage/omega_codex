@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorShrinkSliceArrays
-import computability.vpvnp.CompressorTermRecordScan
-import computability.vpvnp.CompressorSlotOwnerDecode
-import computability.vpvnp.PackedShrinkStep
+import Computability.VPVNP.CompressorShrinkSliceArrays
+import Computability.VPVNP.CompressorTermRecordScan
+import Computability.VPVNP.CompressorSlotOwnerDecode
+import Computability.VPVNP.PackedShrinkStep
 
 /-!
 # Physical slice records of the six-party shrinking kernel

@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.PairDensity
-import number_theory.ostmann.characters.DifferenceMoment
+import NumberTheory.Ostmann.ZeroDensity.PairDensity
+import NumberTheory.Ostmann.Characters.DifferenceMoment
 
 namespace OAI
 

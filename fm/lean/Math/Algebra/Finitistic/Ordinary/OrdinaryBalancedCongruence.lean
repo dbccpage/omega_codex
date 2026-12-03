@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryTensorBimap
+import Algebra.Finitistic.Ordinary.OrdinaryTensorBimap
 
 namespace OAI
 noncomputable section

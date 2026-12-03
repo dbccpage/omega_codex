@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.RelativeBaseChange
-import algebraic_geometry.picard.poincare_bundle.field.Extension
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.BaseChange
+import ArithmeticGeometry.OrdinaryLocus.Openness.RelativeBaseChange
+import AlgebraicGeometry.Picard.PoincareBundle.Field.Extension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.BaseChange
 
 /-! # Polarization Type Descent -/
 

@@ -1,8 +1,8 @@
 import Mathlib
-import computability.vertex_cover.machines.FinCode
-import computability.vertex_cover.machines.Codec
-import computability.vertex_cover.machines.Overlay
-import computability.vertex_cover.machines.FixedOps
+import Computability.VertexCover.Machines.FinCode
+import Computability.VertexCover.Machines.Codec
+import Computability.VertexCover.Machines.Overlay
+import Computability.VertexCover.Machines.FixedOps
 
 namespace OAI
 

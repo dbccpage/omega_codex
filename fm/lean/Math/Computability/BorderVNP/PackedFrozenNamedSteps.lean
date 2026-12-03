@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedFrozenNamedKernel
+import Computability.BorderVNP.PackedFrozenNamedKernel
 
 /-! # Scheduling the complete native tape on the named inner history
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedPassCorrect
-import hierarchy.TaggedDigitSequence
+import Hierarchy.TaggedPassCorrect
+import Hierarchy.TaggedDigitSequence
 
 namespace OAI
 /-! # Least-significant-digit refinement for the actual radix network -/

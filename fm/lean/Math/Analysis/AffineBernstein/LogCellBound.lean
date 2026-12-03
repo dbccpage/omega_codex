@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.UniformLogCells
-import analysis.affine_bernstein.RegularFiberDomain
+import Analysis.AffineBernstein.UniformLogCells
+import Analysis.AffineBernstein.RegularFiberDomain
 
 namespace OAI
 

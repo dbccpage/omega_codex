@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.GlobalSectionUnitEvaluation
-import algebraic_geometry.cycle_class.thom.IntrinsicGraphBaseProjection
-import algebraic_geometry.cycle_class.thom.ImageIntersectionTo
+import AlgebraicGeometry.CycleClass.Thom.GlobalSectionUnitEvaluation
+import AlgebraicGeometry.CycleClass.Thom.IntrinsicGraphBaseProjection
+import AlgebraicGeometry.CycleClass.Thom.ImageIntersectionTo
 
 /-! # Graph Section Equation -/
 

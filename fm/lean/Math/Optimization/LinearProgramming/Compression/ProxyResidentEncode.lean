@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ProxyResidentCode
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.Compression.ProxyResidentCode
+import Optimization.LinearProgramming.RAM.Array
 
 /-! Read one logical cache address and construct its nested physical representation. -/
 

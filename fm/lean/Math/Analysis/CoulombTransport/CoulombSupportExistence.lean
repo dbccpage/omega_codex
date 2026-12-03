@@ -1,7 +1,7 @@
-import analysis.coulomb_transport.CoulombCharts
-import analysis.coulomb_transport.LocalCertificate
-import analysis.coulomb_transport.StateDual
-import analysis.coulomb_transport.StationaryMap
+import Analysis.CoulombTransport.CoulombCharts
+import Analysis.CoulombTransport.LocalCertificate
+import Analysis.CoulombTransport.StateDual
+import Analysis.CoulombTransport.StationaryMap
 
 namespace OAI
 

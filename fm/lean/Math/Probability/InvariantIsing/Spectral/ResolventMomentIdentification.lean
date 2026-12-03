@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.ResolventPowerDerivative
+import Probability.InvariantIsing.Spectral.ResolventPowerDerivative
 
 namespace OAI
 

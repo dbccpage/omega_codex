@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.DynamicMajorantExpressions
-import computability.quantum_factoring.PolynomialTemplateEmission
-import computability.quantum_factoring.ProgressionTemplateEmission
+import Computability.QuantumFactoring.DynamicMajorantExpressions
+import Computability.QuantumFactoring.PolynomialTemplateEmission
+import Computability.QuantumFactoring.ProgressionTemplateEmission
 
 namespace OAI
 

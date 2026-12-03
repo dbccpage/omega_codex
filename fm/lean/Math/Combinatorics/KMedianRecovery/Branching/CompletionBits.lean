@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.RealizationChargingAssignment
-import combinatorics.k_median_recovery.recovery.BallSet
-import combinatorics.k_median_recovery.recovery.SubsetSubtypeRepresentative
+import Combinatorics.KMedianRecovery.Recovery.RealizationChargingAssignment
+import Combinatorics.KMedianRecovery.Recovery.BallSet
+import Combinatorics.KMedianRecovery.Recovery.SubsetSubtypeRepresentative
 
 namespace OAI
 

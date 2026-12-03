@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.dynamics.VariationalField
+import Probability.LogConcave.Dynamics.VariationalField
 
 namespace OAI
 

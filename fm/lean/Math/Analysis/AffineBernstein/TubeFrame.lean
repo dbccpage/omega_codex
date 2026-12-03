@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.TubeSecondForm
+import Analysis.AffineBernstein.TubeSecondForm
 
 namespace OAI
 

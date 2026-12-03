@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.tensor.BalancedTensorFunctor
+import Algebra.AuslanderReiten.Tensor.BalancedTensorFunctor
 import Mathlib.Algebra.Module.Projective
 import Mathlib.RingTheory.Finiteness.Cardinality
 import Mathlib.LinearAlgebra.Pi

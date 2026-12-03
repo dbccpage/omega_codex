@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.integral_first.ThreeCechScalarBicomplex
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.ScalarProjection
+import NumberTheory.PadicHodge.GeometricComparison.IntegralFirst.ThreeCechScalarBicomplex
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.ScalarProjection
 
 /-! # Scalar Projection -/
 

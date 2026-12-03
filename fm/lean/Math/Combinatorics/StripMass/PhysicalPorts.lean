@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.FluxWindow
+import Combinatorics.StripMass.FluxWindow
 
 namespace OAI
 

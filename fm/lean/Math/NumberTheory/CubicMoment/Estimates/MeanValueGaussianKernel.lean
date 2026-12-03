@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.MeanValueLogSpacing
+import NumberTheory.CubicMoment.Estimates.MeanValueLogSpacing
 import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
 
 namespace OAI

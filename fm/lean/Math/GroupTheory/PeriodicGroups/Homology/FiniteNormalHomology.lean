@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.homology.LocallyFiniteActions
+import GroupTheory.PeriodicGroups.Homology.LocallyFiniteActions
 
 namespace OAI
 

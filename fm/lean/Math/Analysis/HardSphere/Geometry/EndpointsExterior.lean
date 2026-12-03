@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.ParentStep
-import analysis.hard_sphere.geometry.AddedSites
+import Analysis.HardSphere.Geometry.ParentStep
+import Analysis.HardSphere.Geometry.AddedSites
 
 namespace OAI
 

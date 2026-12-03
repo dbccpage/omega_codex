@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.witness.HistoryMainWitness
+import Combinatorics.Chromatic.Witness.HistoryMainWitness
 
 namespace OAI
 

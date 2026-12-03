@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.SmallProxy
-import optimization.linear_programming.compression.ProxyPowerOperands
-import optimization.linear_programming.compression.PowerTapeEncoder
-import optimization.linear_programming.compression.PowerTapeRAM
+import Optimization.LinearProgramming.Compression.SmallProxy
+import Optimization.LinearProgramming.Compression.ProxyPowerOperands
+import Optimization.LinearProgramming.Compression.PowerTapeEncoder
+import Optimization.LinearProgramming.Compression.PowerTapeRAM
 import Mathlib.Data.List.FinRange
 
 /-! Deterministic prepared input for the one fixed sign-comparison program.

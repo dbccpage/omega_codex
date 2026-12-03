@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.probability.BernoulliPolynomial
-import combinatorics.k_median.binary.BooleanMonomials
+import Combinatorics.KMedian.Probability.BernoulliPolynomial
+import Combinatorics.KMedian.Binary.BooleanMonomials
 
 namespace OAI
 

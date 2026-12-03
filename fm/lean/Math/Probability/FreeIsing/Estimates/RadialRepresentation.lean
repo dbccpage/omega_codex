@@ -1,4 +1,4 @@
-import probability.free_ising.estimates.RadialWalk
+import Probability.FreeIsing.Estimates.RadialWalk
 
 namespace OAI
 

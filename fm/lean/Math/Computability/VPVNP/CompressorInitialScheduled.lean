@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorInitialPhysical
-import computability.vpvnp.CompressorDeterministicGroup
+import Computability.VPVNP.CompressorInitialPhysical
+import Computability.VPVNP.CompressorDeterministicGroup
 
 /-! # The four initial descriptor rows as one scheduled native interval
 

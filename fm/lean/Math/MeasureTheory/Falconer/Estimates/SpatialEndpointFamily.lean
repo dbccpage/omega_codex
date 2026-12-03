@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.SpatialEndpoint
-import measure_theory.falconer.shells.SpatialSharedShell
+import MeasureTheory.Falconer.Estimates.SpatialEndpoint
+import MeasureTheory.Falconer.Shells.SpatialSharedShell
 
 namespace OAI
 

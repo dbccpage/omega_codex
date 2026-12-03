@@ -1,5 +1,5 @@
-import analysis.markov_type.ReversibleMartingales
-import analysis.markov_type.PowerSmoothness
+import Analysis.MarkovType.ReversibleMartingales
+import Analysis.MarkovType.PowerSmoothness
 import Mathlib.Algebra.Ring.Parity
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum

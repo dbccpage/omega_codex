@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.Heisenberg
+import Algebra.OddKaplansky.Heisenberg
 
 namespace OAI
 

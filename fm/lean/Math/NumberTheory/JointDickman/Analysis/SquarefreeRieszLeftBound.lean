@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.RieszContourBounds
-import number_theory.joint_dickman.analysis.ZetaContourBounds
+import NumberTheory.JointDickman.Analysis.RieszContourBounds
+import NumberTheory.JointDickman.Analysis.ZetaContourBounds
 
 namespace OAI
 

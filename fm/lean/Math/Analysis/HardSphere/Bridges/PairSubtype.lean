@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.bridges.PairedMarginal
-import analysis.hard_sphere.bridges.PhysicalInsertion
-import analysis.hard_sphere.conditioning.SupportedPair
+import Analysis.HardSphere.Bridges.PairedMarginal
+import Analysis.HardSphere.Bridges.PhysicalInsertion
+import Analysis.HardSphere.Conditioning.SupportedPair
 
 namespace OAI
 

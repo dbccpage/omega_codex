@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.profile.RadialInnerLimit
-import mathematical_physics.defocusing_nls.profile.RadialPressureDecay
-import mathematical_physics.defocusing_nls.profile.RadialPotentialConvergence
-import mathematical_physics.defocusing_nls.profile.RadialPotentialLocalContinuity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialInnerLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPressureDecay
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPotentialConvergence
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPotentialLocalContinuity
 import Mathlib.Topology.MetricSpace.Algebra
 
 namespace OAI

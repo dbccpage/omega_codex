@@ -1,4 +1,4 @@
-import algebraic_topology.kunneth.ProductModelsAs
+import AlgebraicTopology.Kunneth.ProductModelsAs
 
 /-! # Models -/
 

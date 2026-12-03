@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.DolbeaultZeroKernelMap
-import algebraic_geometry.divisor_class.chern.holomorphic.Sheaves
-import analysis.differential_forms.manifold.SmoothFormD
+import AlgebraicGeometry.DivisorClass.Chern.DolbeaultZeroKernelMap
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.Sheaves
+import Analysis.DifferentialForms.Manifold.SmoothFormD
 import Mathlib.Topology.Sheaves.AddCommGrpCat
 
 /-! # Dolbeault Sheaf Maps -/

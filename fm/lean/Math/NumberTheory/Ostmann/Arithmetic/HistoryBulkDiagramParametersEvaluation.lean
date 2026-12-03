@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkDiagramParameters
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkDiagramParameters
 
 namespace OAI
 

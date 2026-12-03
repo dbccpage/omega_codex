@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalBlock
+import ThreeFlat.Diagonal.PhysicalBlock
 
 namespace OAI
 /-! # The scalar identity summed over a block's consistent fixings -/

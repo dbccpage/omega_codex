@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.PolylogMultiplicativeSum
+import NumberTheory.JointDickman.Amplification.PolylogMultiplicativeSum
 
 namespace OAI
 

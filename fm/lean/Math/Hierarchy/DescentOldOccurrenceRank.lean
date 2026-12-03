@@ -1,6 +1,6 @@
-import hierarchy.DescentOccurrenceCount
-import hierarchy.DescentTerminalSortLex
-import hierarchy.DescentPackingOrdinals
+import Hierarchy.DescentOccurrenceCount
+import Hierarchy.DescentTerminalSortLex
+import Hierarchy.DescentPackingOrdinals
 
 namespace OAI
 /-! # Exact positions in a stably sorted three-key original-edge stream -/

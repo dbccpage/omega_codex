@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshPaddingHeader
-import computability.near_square_root.PhysicalWalshNodeHeader
-import computability.near_square_root.PhysicalWalshPieceGeometry
+import Computability.NearSquareRoot.PhysicalWalshPaddingHeader
+import Computability.NearSquareRoot.PhysicalWalshNodeHeader
+import Computability.NearSquareRoot.PhysicalWalshPieceGeometry
 
 /-! # Physical descriptor list for the selected even Walsh pieces
 

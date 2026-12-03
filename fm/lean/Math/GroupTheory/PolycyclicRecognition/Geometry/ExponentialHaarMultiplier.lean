@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.NilpotentHaarAutomorphisms
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentHaarAutomorphisms
 
 namespace OAI
 

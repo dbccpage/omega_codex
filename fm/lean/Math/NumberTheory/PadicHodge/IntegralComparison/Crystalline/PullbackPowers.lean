@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.CrystallinePullbackCoherence
+import NumberTheory.PadicHodge.PeriodInvariants.CrystallinePullbackCoherence
 
 /-! # Pullback Powers -/
 

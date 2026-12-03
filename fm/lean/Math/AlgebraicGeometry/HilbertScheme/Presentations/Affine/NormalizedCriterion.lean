@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.NormalizedChartPoint
-import algebraic_geometry.hilbert_scheme.presentations.normalized_hilbert.ChartCriterion
-import algebraic_geometry.hilbert_scheme.presentations.normalized.PolynomialIdealRingMap
-import algebraic_geometry.hilbert_scheme.presentations.QuotientFreeBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.NormalizedChartPoint
+import AlgebraicGeometry.HilbertScheme.Presentations.NormalizedHilbert.ChartCriterion
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.PolynomialIdealRingMap
+import AlgebraicGeometry.HilbertScheme.Presentations.QuotientFreeBaseChange
 
 /-! # Normalized Criterion -/
 

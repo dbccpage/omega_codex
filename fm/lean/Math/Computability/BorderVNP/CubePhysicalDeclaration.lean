@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeDeclaration
-import computability.border_vnp.CubePhysicalVertices
-import computability.border_vnp.DiagonalCubeNetwork
+import Computability.BorderVNP.CubeDeclaration
+import Computability.BorderVNP.CubePhysicalVertices
+import Computability.BorderVNP.DiagonalCubeNetwork
 import Mathlib.Data.Sym.Card
 
 /-! # Declaring the pair rows for the selected physical cube packets

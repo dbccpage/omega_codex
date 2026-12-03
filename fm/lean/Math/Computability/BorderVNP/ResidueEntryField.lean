@@ -1,6 +1,6 @@
-import computability.border_vnp.ResidueEntryFieldTranscript
-import computability.quantum_factoring.WordBlocks
-import computability.quantum_factoring.ModularMultiply
+import Computability.BorderVNP.ResidueEntryFieldTranscript
+import Computability.QuantumFactoring.WordBlocks
+import Computability.QuantumFactoring.ModularMultiply
 
 /-! # Prime-field limbs for the §10.2 residue-entry computation
 

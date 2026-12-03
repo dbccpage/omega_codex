@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey.cycle_clique.Basic
-import combinatorics.ramsey.cycle_clique.Exceptional
+import Combinatorics.Ramsey.CycleClique.Basic
+import Combinatorics.Ramsey.CycleClique.Exceptional
 
 namespace OAI
 

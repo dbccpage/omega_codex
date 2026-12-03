@@ -2,8 +2,8 @@ import Mathlib.Algebra.Algebra.Hom.Rat
 import Mathlib.Algebra.Module.LinearMap.Rat
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
 import Mathlib.NumberTheory.NumberField.Basic
-import number_theory.siegel_zeros.characters.SquarefreeRadicands
-import number_theory.siegel_zeros.determinants.DeterminantComparison
+import NumberTheory.SiegelZeros.Characters.SquarefreeRadicands
+import NumberTheory.SiegelZeros.Determinants.DeterminantComparison
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import number_theory.pi_exponent.approximation.SectionPowerFrames
-import number_theory.pi_exponent.approximation.TensorPowerRestriction
-import number_theory.pi_exponent.geometry.ProjectiveChartOverlaps
-import number_theory.pi_exponent.geometry.ProjectiveChartSections
-import number_theory.pi_exponent.geometry.ProjectiveCoordinateValues
+import NumberTheory.PiExponent.Approximation.SectionPowerFrames
+import NumberTheory.PiExponent.Approximation.TensorPowerRestriction
+import NumberTheory.PiExponent.Geometry.ProjectiveChartOverlaps
+import NumberTheory.PiExponent.Geometry.ProjectiveChartSections
+import NumberTheory.PiExponent.Geometry.ProjectiveCoordinateValues
 
 namespace OAI
 

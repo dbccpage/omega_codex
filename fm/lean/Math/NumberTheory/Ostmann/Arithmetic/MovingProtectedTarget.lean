@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingCompensationGapList
+import NumberTheory.Ostmann.Arithmetic.MovingCompensationGapList
 
 namespace OAI
 

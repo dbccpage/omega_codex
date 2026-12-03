@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.open.EmbeddingComplexChart
-import algebraic_geometry.cycle_class.thom.product.PointCanonical
+import AlgebraicGeometry.CycleClass.Thom.Open.EmbeddingComplexChart
+import AlgebraicGeometry.CycleClass.Thom.Product.PointCanonical
 
 /-! # Embedding Chart Point -/
 

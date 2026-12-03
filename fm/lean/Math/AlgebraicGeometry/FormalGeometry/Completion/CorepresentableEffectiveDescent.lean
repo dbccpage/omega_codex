@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.DescentSectionsTo
+import AlgebraicGeometry.FormalGeometry.Completion.DescentSectionsTo
 
 /-! # Corepresentable Effective Descent -/
 

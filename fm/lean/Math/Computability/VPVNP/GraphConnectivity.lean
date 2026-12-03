@@ -1,6 +1,6 @@
-import computability.vpvnp.LayerWalk
-import computability.vpvnp.RegularArcGraph
-import computability.vpvnp.GraphRounding
+import Computability.VPVNP.LayerWalk
+import Computability.VPVNP.RegularArcGraph
+import Computability.VPVNP.GraphRounding
 import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
 
 /-!

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective_line.SobolevCoefficient
-import algebraic_geometry.divisor_class.chern.positive.CoefficientExtension
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveLine.SobolevCoefficient
+import AlgebraicGeometry.DivisorClass.Chern.Positive.CoefficientExtension
 
 /-! # Sobolev Elliptic Extension -/
 

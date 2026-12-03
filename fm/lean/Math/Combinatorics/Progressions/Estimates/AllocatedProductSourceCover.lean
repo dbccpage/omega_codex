@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.CanonicalSiteBlocks
-import combinatorics.progressions.geometry.AllocatedIdealRowTransport
-import combinatorics.progressions.lattices.AllocatedNormalizedProductResidueCover
-import combinatorics.progressions.sampling.AllocatedFullGridSeparatedRecentered
+import Combinatorics.Progressions.Estimates.CanonicalSiteBlocks
+import Combinatorics.Progressions.Geometry.AllocatedIdealRowTransport
+import Combinatorics.Progressions.Lattices.AllocatedNormalizedProductResidueCover
+import Combinatorics.Progressions.Sampling.AllocatedFullGridSeparatedRecentered
 
 namespace OAI
 

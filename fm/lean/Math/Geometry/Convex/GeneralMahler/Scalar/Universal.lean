@@ -1,6 +1,6 @@
-import geometry.convex.general_mahler.scalar.tail.PassTail
-import geometry.convex.general_mahler.scalar.NodesTbl
-import geometry.convex.general_mahler.scalar.Regular
+import Geometry.Convex.GeneralMahler.Scalar.Tail.PassTail
+import Geometry.Convex.GeneralMahler.Scalar.NodesTbl
+import Geometry.Convex.GeneralMahler.Scalar.Regular
 
 namespace OAI
 /-! Propagate and combine the finite/infinite and reflected ranges. -/

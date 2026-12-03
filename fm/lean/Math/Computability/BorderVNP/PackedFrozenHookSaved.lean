@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedFrozenHookTape
+import Computability.BorderVNP.PackedFrozenHookTape
 
 /-! # Physical image of the frozen hook schema on the actual dense saved run -/
 

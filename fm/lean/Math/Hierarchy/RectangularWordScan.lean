@@ -1,4 +1,4 @@
-import three_flat.ram.OrdinalOpLoop
+import ThreeFlat.RAM.OrdinalOpLoop
 
 namespace OAI
 /-! # Last-write semantics for sequential rectangular word scans -/

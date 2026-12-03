@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.ConfigurationMeasures
-import analysis.circle_domains.selection.MarkedConfigurations
+import Analysis.CircleDomains.Probability.ConfigurationMeasures
+import Analysis.CircleDomains.Selection.MarkedConfigurations
 
 namespace OAI
 

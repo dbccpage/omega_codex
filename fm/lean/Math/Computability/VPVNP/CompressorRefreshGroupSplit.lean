@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRefreshSplitWindows
-import computability.vpvnp.CompressorPublishedHeadWindows
+import Computability.VPVNP.CompressorRefreshSplitWindows
+import Computability.VPVNP.CompressorPublishedHeadWindows
 
 /-!
 # The real refresh group on both sides of its selector

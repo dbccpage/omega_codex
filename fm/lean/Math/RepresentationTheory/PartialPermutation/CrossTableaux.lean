@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.partial_permutation.TableauVectors
+import RepresentationTheory.PartialPermutation.TableauVectors
 
 namespace OAI
 

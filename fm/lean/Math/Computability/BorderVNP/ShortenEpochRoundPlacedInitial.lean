@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPlacedStep
-import computability.border_vnp.ShortenEpochRoundInitial
+import Computability.BorderVNP.ShortenPlacedStep
+import Computability.BorderVNP.ShortenEpochRoundInitial
 
 /-!
 # Starting a physical epoch at the actual subdivided site pack

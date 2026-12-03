@@ -1,9 +1,9 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PadicCharacter
-import representation_theory.hecke.radial_dilation.LocalLiftChoice
-import representation_theory.weil.local.NonarchimedeanBareKernel
-import representation_theory.weil.local.NonarchimedeanNormalization
-import representation_theory.weil.local.NonarchimedeanCover
-import representation_theory.weil.local.FourierEquivalence
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PadicCharacter
+import RepresentationTheory.Hecke.RadialDilation.LocalLiftChoice
+import RepresentationTheory.Weil.Local.NonarchimedeanBareKernel
+import RepresentationTheory.Weil.Local.NonarchimedeanNormalization
+import RepresentationTheory.Weil.Local.NonarchimedeanCover
+import RepresentationTheory.Weil.Local.FourierEquivalence
 
 /-! # Schrodinger -/
 

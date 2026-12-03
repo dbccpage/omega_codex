@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.RegisterControl
-import combinatorics.matching_count.machines.TreeTyped
+import Combinatorics.MatchingCount.Machines.RegisterControl
+import Combinatorics.MatchingCount.Machines.TreeTyped
 
 namespace OAI
 

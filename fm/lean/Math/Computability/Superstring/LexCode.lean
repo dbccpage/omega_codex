@@ -1,4 +1,4 @@
-import computability.superstring.GroupSupply
+import Computability.Superstring.GroupSupply
 
 namespace OAI
 

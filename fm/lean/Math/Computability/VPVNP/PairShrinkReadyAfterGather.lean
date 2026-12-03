@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkJobPrepared
-import computability.vpvnp.PairSimulationMapHandlerFrame
+import Computability.VPVNP.PairShrinkJobPrepared
+import Computability.VPVNP.PairSimulationMapHandlerFrame
 
 /-!
 # The ready continuation of the scheduled shrink row

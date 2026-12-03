@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.LocalAutomorphismODEGroup
+import Analysis.SymmetricDomains.LocalAutomorphismODEGroup
 
 namespace OAI
 

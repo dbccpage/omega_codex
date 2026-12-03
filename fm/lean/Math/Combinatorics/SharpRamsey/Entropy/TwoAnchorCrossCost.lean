@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.PoissonLaw
+import Combinatorics.SharpRamsey.Entropy.PoissonLaw
 
 namespace OAI
 

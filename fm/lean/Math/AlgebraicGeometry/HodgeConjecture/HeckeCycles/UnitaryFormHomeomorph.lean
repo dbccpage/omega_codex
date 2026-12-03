@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.SpecialUnitary
+import RepresentationTheory.Theta.Adelic.SpecialUnitary
 
 /-! # Unitary Form Homeomorph -/
 

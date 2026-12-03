@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.Model
-import geometry.cat0_fillings.charts.DensityPush
-import geometry.cat0_fillings.geometry.Polarization
-import geometry.cat0_fillings.geometry.MatrixRows
+import Geometry.CAT0Fillings.Model
+import Geometry.CAT0Fillings.Charts.DensityPush
+import Geometry.CAT0Fillings.Geometry.Polarization
+import Geometry.CAT0Fillings.Geometry.MatrixRows
 
 namespace OAI
 

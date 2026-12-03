@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.NormSquareBand
-import probability.perceptron.variational.EntropicHeat
+import Probability.Perceptron.Variational.NormSquareBand
+import Probability.Perceptron.Variational.EntropicHeat
 
 namespace OAI
 

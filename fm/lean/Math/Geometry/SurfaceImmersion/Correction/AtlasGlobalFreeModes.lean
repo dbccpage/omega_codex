@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.GlobalOscillatoryModes
-import geometry.surface_immersion.correction.AtlasFreeOscillation
+import Geometry.SurfaceImmersion.Correction.GlobalOscillatoryModes
+import Geometry.SurfaceImmersion.Correction.AtlasFreeOscillation
 
 namespace OAI
 

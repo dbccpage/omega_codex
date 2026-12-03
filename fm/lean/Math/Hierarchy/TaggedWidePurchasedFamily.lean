@@ -1,5 +1,5 @@
-import hierarchy.TaggedWidePurchasedPins
-import hierarchy.TaggedWideProcedurePrice
+import Hierarchy.TaggedWidePurchasedPins
+import Hierarchy.TaggedWideProcedurePrice
 
 namespace OAI
 /-! # Cohort of actual native machines with the common purchased dyadic directory -/

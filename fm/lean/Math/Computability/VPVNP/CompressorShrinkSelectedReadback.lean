@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkSelectedTailPackets
-import computability.vpvnp.CompressorShrinkScoreOperands
-import computability.vpvnp.CompressorShrinkBundleOperandSupport
+import Computability.VPVNP.CompressorShrinkSelectedTailPackets
+import Computability.VPVNP.CompressorShrinkScoreOperands
+import Computability.VPVNP.CompressorShrinkBundleOperandSupport
 
 /-! # Selected placement and child-directory operands from the published shrinking header -/
 

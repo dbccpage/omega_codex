@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ProgressionPartitionComposition
+import Combinatorics.Progressions.Estimates.ProgressionPartitionComposition
 
 namespace OAI
 

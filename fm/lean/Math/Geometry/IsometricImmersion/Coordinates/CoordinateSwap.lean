@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.curvature.AffineCurvature
-import geometry.isometric_immersion.calculus.AffineCovariantHessian
+import Geometry.IsometricImmersion.Curvature.AffineCurvature
+import Geometry.IsometricImmersion.Calculus.AffineCovariantHessian
 
 namespace OAI
 

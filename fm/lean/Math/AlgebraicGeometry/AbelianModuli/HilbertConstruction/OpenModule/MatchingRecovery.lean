@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_module.MatchingSheaf
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.LocalSections
-import algebraic_geometry.picard.poincare_bundle.line.Locality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenModule.MatchingSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.LocalSections
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Locality
 
 /-! # Matching Recovery -/
 

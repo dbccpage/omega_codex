@@ -1,4 +1,4 @@
-import probability.lattice_passage.Environment
+import Probability.LatticePassage.Environment
 import Lean.Elab.Tactic.Omega
 
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.NormalizedFrame
+import NumberTheory.DukePrimeDegree.Geometry.NormalizedFrame
 import Mathlib.LinearAlgebra.Matrix.ToLin
 
 namespace OAI

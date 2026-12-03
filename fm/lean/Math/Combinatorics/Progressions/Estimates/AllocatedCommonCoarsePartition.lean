@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.AllocatedCommonCoarseBudget
+import Combinatorics.Progressions.Dynamics.AllocatedCommonCoarseBudget
 
 namespace OAI
 

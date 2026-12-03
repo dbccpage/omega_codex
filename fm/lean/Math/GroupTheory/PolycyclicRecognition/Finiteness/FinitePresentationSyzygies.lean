@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.StableResolutionLimit
+import GroupTheory.PolycyclicRecognition.Finiteness.StableResolutionLimit
 import Mathlib.Algebra.Module.FinitePresentation
 import Mathlib.Algebra.Category.ModuleCat.Projective
 

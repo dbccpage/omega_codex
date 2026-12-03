@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPositiveProfileGram
-import number_theory.cubic_moment.theta.CubicThetaHorizontalFourierCharacter
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveProfileGram
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalFourierCharacter
 
 namespace OAI
 

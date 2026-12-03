@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.MatchingColumns
+import MathematicalPhysics.DefocusingNLS.Certificates.MatchingColumns
 
 namespace OAI
 

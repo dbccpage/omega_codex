@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.FiniteOrdinalCode
-import computability.degree_rigidity.constructibility.UniformHeightDomains
+import Computability.DegreeRigidity.SetModels.FiniteOrdinalCode
+import Computability.DegreeRigidity.Constructibility.UniformHeightDomains
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.LocalPoissonFullBochnerMeasure
-import geometry.rcd.sobolev.BochnerMeasureIdentity
-import geometry.rcd.sobolev.GoodCutoffFromResolvent
+import Geometry.RCD.Sobolev.LocalPoissonFullBochnerMeasure
+import Geometry.RCD.Sobolev.BochnerMeasureIdentity
+import Geometry.RCD.Sobolev.GoodCutoffFromResolvent
 
 namespace OAI
 

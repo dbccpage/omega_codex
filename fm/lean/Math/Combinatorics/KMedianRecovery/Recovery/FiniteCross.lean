@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.FiniteContinuation
+import Combinatorics.KMedianRecovery.Recovery.FiniteContinuation
 
 namespace OAI
 

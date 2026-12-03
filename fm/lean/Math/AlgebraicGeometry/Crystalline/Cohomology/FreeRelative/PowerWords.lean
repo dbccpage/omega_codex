@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.free_relative.PowerMap
-import algebraic_geometry.crystalline.cohomology.pd.FormPowers
-import algebraic_geometry.crystalline.cohomology.pd.FormTranslations
-import algebraic_geometry.crystalline.cohomology.pd.RelativeScalarSquare
+import AlgebraicGeometry.Crystalline.Cohomology.FreeRelative.PowerMap
+import AlgebraicGeometry.Crystalline.Cohomology.PD.FormPowers
+import AlgebraicGeometry.Crystalline.Cohomology.PD.FormTranslations
+import AlgebraicGeometry.Crystalline.Cohomology.PD.RelativeScalarSquare
 
 /-! # Power Words -/
 

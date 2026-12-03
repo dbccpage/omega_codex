@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.HaarHeatMixing
+import Probability.InvariantIsing.Haar.HaarHeatMixing
 
 namespace OAI
 

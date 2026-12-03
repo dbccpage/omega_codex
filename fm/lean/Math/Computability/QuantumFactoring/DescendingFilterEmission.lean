@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.EmissionGeneralStages
-import computability.quantum_factoring.NetworkListOperationsEmission
-import computability.quantum_factoring.DescendingFilter
+import Computability.QuantumFactoring.EmissionGeneralStages
+import Computability.QuantumFactoring.NetworkListOperationsEmission
+import Computability.QuantumFactoring.DescendingFilter
 
 namespace OAI
 

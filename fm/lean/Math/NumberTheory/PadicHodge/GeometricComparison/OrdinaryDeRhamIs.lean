@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.CoefficientQuotientOf
-import number_theory.padic_hodge.integral_comparison.OrdinaryDeRhamFunctor
+import NumberTheory.PadicHodge.GeometricComparison.CoefficientQuotientOf
+import NumberTheory.PadicHodge.IntegralComparison.OrdinaryDeRhamFunctor
 
 /-! # Ordinary De Rham Is -/
 

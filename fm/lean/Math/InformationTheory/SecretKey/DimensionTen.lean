@@ -1,7 +1,7 @@
-import information_theory.secret_key.Main
-import information_theory.secret_key.ChoiTransferProof
-import analysis.quantum.dimension_ten.Channel
-import information_theory.secret_key.DimensionTenModel
+import InformationTheory.SecretKey.Main
+import InformationTheory.SecretKey.ChoiTransferProof
+import Analysis.Quantum.DimensionTen.Channel
+import InformationTheory.SecretKey.DimensionTenModel
 
 namespace OAI
 

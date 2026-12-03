@@ -1,6 +1,6 @@
 import Mathlib
-import linear_algebra.matrix_fields.construction.JointCanonicalMixed
-import linear_algebra.matrix_fields.histories.GroupOrbitCount
+import LinearAlgebra.MatrixFields.Construction.JointCanonicalMixed
+import LinearAlgebra.MatrixFields.Histories.GroupOrbitCount
 
 namespace OAI
 

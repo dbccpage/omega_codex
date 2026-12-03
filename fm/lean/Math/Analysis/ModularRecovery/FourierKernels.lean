@@ -1,4 +1,4 @@
-import analysis.modular_recovery.GaussianAverages
+import Analysis.ModularRecovery.GaussianAverages
 
 namespace OAI
 

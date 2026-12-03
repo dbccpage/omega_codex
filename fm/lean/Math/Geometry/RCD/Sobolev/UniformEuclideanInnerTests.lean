@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.UniformLocalizedLipschitzTests
-import geometry.rcd.sobolev.MeasuredLawTestBound
-import geometry.rcd.sobolev.EuclideanLawLocalizedTests
+import Geometry.RCD.Sobolev.UniformLocalizedLipschitzTests
+import Geometry.RCD.Sobolev.MeasuredLawTestBound
+import Geometry.RCD.Sobolev.EuclideanLawLocalizedTests
 
 namespace OAI
 

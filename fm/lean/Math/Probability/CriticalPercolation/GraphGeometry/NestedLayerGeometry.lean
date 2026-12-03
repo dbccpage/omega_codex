@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.criticality.ContractingDomains
-import probability.critical_percolation.criticality.MinimalPair
-import probability.critical_percolation.modular.LightSliceFrontier
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.Criticality.ContractingDomains
+import Probability.CriticalPercolation.Criticality.MinimalPair
+import Probability.CriticalPercolation.Modular.LightSliceFrontier
 
 namespace OAI
 

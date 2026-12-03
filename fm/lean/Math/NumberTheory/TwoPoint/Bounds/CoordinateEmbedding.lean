@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.SelectedPairRank
-import number_theory.two_point.bounds.FormalDepartures
+import NumberTheory.TwoPoint.Walks.SelectedPairRank
+import NumberTheory.TwoPoint.Bounds.FormalDepartures
 import Mathlib.LinearAlgebra.Pi
 
 namespace OAI

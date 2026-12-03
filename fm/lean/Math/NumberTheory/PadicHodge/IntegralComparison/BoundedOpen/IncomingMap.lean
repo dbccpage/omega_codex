@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_open.SectionSubsite
-import number_theory.padic_hodge.integral_comparison.incoming.FrameTransport
-import number_theory.padic_hodge.integral_comparison.SectionedIncomingCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.SectionSubsite
+import NumberTheory.PadicHodge.IntegralComparison.Incoming.FrameTransport
+import NumberTheory.PadicHodge.IntegralComparison.SectionedIncomingCoordinates
 
 /-! # Incoming Map -/
 

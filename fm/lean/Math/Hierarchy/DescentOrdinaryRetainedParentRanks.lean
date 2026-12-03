@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinarySignedAll
+import Hierarchy.DescentOrdinarySignedAll
 
 namespace OAI
 /-! # Retained successor peer and first-grain ordinal at the physically rooted parent -/

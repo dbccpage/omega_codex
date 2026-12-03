@@ -1,9 +1,9 @@
-import hierarchy.DescentSeedRejectTable
-import hierarchy.DescentSeedHeaderCharge
-import hierarchy.DescentSeedPackedHeaderNumbers
-import hierarchy.DescentTerminalEpochLoadPins
-import hierarchy.DescentPackedSeedHeader
-import hierarchy.DescentPackedRejection
+import Hierarchy.DescentSeedRejectTable
+import Hierarchy.DescentSeedHeaderCharge
+import Hierarchy.DescentSeedPackedHeaderNumbers
+import Hierarchy.DescentTerminalEpochLoadPins
+import Hierarchy.DescentPackedSeedHeader
+import Hierarchy.DescentPackedRejection
 
 namespace OAI
 /-! # Compact original seed, Boolean epoch shelves, and native one-bit seed admission -/

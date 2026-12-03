@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.Families
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.Families
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-! # Closed Family Pullbacks -/

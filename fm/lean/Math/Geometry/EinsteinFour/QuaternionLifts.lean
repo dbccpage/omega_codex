@@ -1,4 +1,4 @@
-import geometry.einstein_four.QuaternionReflections
+import Geometry.EinsteinFour.QuaternionReflections
 
 namespace OAI
 

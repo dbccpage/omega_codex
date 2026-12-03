@@ -1,5 +1,5 @@
-import analysis.calculus.current.AmplitudeBounds
-import analysis.calculus.current.SourceProperties
+import Analysis.Calculus.Current.AmplitudeBounds
+import Analysis.Calculus.Current.SourceProperties
 
 /-! Quantitative norm bounds retain all Gaussian localization factors. -/
 

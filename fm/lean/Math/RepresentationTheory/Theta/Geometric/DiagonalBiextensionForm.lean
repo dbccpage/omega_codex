@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.DiagonalBiextensionChern
-import representation_theory.theta.geometric.AlgebraicChernPairing
+import RepresentationTheory.Theta.Geometric.DiagonalBiextensionChern
+import RepresentationTheory.Theta.Geometric.AlgebraicChernPairing
 
 /-! # Diagonal Biextension Form -/
 

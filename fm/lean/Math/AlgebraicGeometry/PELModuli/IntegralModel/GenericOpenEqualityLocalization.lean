@@ -1,5 +1,5 @@
 import Mathlib.AlgebraicGeometry.PullbackCarrier
-import algebraic_geometry.pel_moduli.integral_model.NoetherianVerticalImage
+import AlgebraicGeometry.PELModuli.IntegralModel.NoetherianVerticalImage
 import Mathlib.AlgebraicGeometry.Pullbacks
 
 /-! # Generic Open Equality Localization -/

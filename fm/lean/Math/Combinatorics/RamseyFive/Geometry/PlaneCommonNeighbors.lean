@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.CommonNeighborDichotomy
-import combinatorics.ramsey_five.decoding.Nonpairs
+import Combinatorics.RamseyFive.Geometry.CommonNeighborDichotomy
+import Combinatorics.RamseyFive.Decoding.Nonpairs
 
 namespace OAI
 

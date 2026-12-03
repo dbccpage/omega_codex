@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.SelectedBounds
-import number_theory.dirichlet_l.detector.SelectedPrimeIndexed
+import NumberTheory.DirichletL.PrimeRows.SelectedBounds
+import NumberTheory.DirichletL.Detector.SelectedPrimeIndexed
 
 namespace OAI
 

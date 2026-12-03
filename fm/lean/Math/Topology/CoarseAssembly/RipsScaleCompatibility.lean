@@ -1,4 +1,4 @@
-import topology.coarse_assembly.AmpleRipsFamily
+import Topology.CoarseAssembly.AmpleRipsFamily
 
 namespace OAI
 

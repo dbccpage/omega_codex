@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.TwoSided
+import Algebra.Finitistic.Bar.TwoSided
 import Mathlib.Algebra.TrivSqZeroExt.Basic
 
 namespace OAI

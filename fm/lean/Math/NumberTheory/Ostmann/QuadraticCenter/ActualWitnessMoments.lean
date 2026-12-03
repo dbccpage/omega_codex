@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.ActualWitnessMomentsApprox
-import number_theory.ostmann.quadratic_center.ActualWitnessMomentsBudgets
-import number_theory.ostmann.quadratic_center.ActualWitnessMomentsFamilies
+import NumberTheory.Ostmann.QuadraticCenter.ActualWitnessMomentsApprox
+import NumberTheory.Ostmann.QuadraticCenter.ActualWitnessMomentsBudgets
+import NumberTheory.Ostmann.QuadraticCenter.ActualWitnessMomentsFamilies
 
 namespace OAI
 

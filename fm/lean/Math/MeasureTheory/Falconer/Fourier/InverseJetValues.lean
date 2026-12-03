@@ -1,6 +1,6 @@
-import measure_theory.falconer.fourier.InverseJetSymbols
-import measure_theory.falconer.estimates.InverseScalarPullout
-import measure_theory.falconer.fourier.JetStateAmbient
+import MeasureTheory.Falconer.Fourier.InverseJetSymbols
+import MeasureTheory.Falconer.Estimates.InverseScalarPullout
+import MeasureTheory.Falconer.Fourier.JetStateAmbient
 
 namespace OAI
 

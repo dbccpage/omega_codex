@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.LocalSolvableRadical
-import group_theory.polycyclic_recognition.algebra.SolvableSubgroupFiniteExtension
-import group_theory.polycyclic_recognition.geometry.HeightKernelTorsionBound
+import GroupTheory.PolycyclicRecognition.Algebra.LocalSolvableRadical
+import GroupTheory.PolycyclicRecognition.Algebra.SolvableSubgroupFiniteExtension
+import GroupTheory.PolycyclicRecognition.Geometry.HeightKernelTorsionBound
 
 namespace OAI
 

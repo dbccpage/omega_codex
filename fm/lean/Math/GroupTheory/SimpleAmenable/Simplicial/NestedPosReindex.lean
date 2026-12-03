@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.MonoidalCongruence
-import group_theory.simple_amenable.simplicial.DiagramResolutionNatural
+import GroupTheory.SimpleAmenable.Simplicial.MonoidalCongruence
+import GroupTheory.SimpleAmenable.Simplicial.DiagramResolutionNatural
 
 namespace OAI
 

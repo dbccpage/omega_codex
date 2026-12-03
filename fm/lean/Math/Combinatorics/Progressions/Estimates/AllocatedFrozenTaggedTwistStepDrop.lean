@@ -1,8 +1,8 @@
-import combinatorics.progressions.dynamics.NativeTwistedSliceBudget
-import combinatorics.progressions.fourier.AllocatedRecoveredTagTorusVariation
-import combinatorics.progressions.geometry.NarrowSpatialSiteVariation
-import combinatorics.progressions.lattices.NativePairAffineCellStepDrop
-import combinatorics.progressions.probability.AllocatedRecoveredChartMass
+import Combinatorics.Progressions.Dynamics.NativeTwistedSliceBudget
+import Combinatorics.Progressions.Fourier.AllocatedRecoveredTagTorusVariation
+import Combinatorics.Progressions.Geometry.NarrowSpatialSiteVariation
+import Combinatorics.Progressions.Lattices.NativePairAffineCellStepDrop
+import Combinatorics.Progressions.Probability.AllocatedRecoveredChartMass
 
 namespace OAI
 

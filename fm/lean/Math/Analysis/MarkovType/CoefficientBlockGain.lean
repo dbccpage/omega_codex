@@ -1,5 +1,5 @@
-import analysis.markov_type.CoefficientFunctional
-import analysis.markov_type.TriangularBasic
+import Analysis.MarkovType.CoefficientFunctional
+import Analysis.MarkovType.TriangularBasic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Positivity
 

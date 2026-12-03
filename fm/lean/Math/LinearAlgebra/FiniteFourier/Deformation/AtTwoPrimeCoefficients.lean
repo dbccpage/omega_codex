@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.deformation.AtTwoPrimeFactor
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoPrimeFactor
 
 /-! # Coefficients of the prime-axis presentation at two
 

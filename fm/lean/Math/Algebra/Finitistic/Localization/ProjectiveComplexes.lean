@@ -1,4 +1,4 @@
-import algebra.finitistic.localization.BoundedHomotopy
+import Algebra.Finitistic.Localization.BoundedHomotopy
 import Mathlib.Algebra.Category.ModuleCat.Projective
 import Mathlib.Algebra.Category.ModuleCat.Biproducts
 import Mathlib.RingTheory.Finiteness.Prod

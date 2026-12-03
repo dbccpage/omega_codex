@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.BilateralLowerLimit
-import analysis.riesz_rectifiability.foundations.BlowupBilateralCenters
+import Analysis.RieszRectifiability.Limits.BilateralLowerLimit
+import Analysis.RieszRectifiability.Foundations.BlowupBilateralCenters
 
 namespace OAI
 

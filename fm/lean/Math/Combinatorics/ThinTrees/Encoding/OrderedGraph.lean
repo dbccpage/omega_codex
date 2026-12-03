@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.thin_trees.signing.Realization
+import Combinatorics.ThinTrees.Signing.Realization
 
 namespace OAI
 

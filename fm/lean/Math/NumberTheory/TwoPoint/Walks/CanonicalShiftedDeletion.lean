@@ -1,11 +1,11 @@
-import number_theory.two_point.bounds.ShiftedPaddingBound
-import number_theory.two_point.bounds.ShiftedDegreeDeletion
-import number_theory.two_point.bounds.ShiftedVariableRare
-import number_theory.two_point.bounds.SourceDeletionTerms
-import number_theory.two_point.bounds.DeletionNormalization
-import number_theory.two_point.bounds.DeletionErrorScale
-import number_theory.two_point.bounds.PrimeAlphabetSize
-import number_theory.two_point.bounds.ActualPaddingIntegerBounds
+import NumberTheory.TwoPoint.Bounds.ShiftedPaddingBound
+import NumberTheory.TwoPoint.Bounds.ShiftedDegreeDeletion
+import NumberTheory.TwoPoint.Bounds.ShiftedVariableRare
+import NumberTheory.TwoPoint.Bounds.SourceDeletionTerms
+import NumberTheory.TwoPoint.Bounds.DeletionNormalization
+import NumberTheory.TwoPoint.Bounds.DeletionErrorScale
+import NumberTheory.TwoPoint.Bounds.PrimeAlphabetSize
+import NumberTheory.TwoPoint.Bounds.ActualPaddingIntegerBounds
 
 namespace OAI
 

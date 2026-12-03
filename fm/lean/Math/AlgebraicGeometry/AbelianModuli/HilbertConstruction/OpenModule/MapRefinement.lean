@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_pullback.RefinementNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.MapSlicePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenPullback.RefinementNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.MapSlicePullback
 
 /-! # Map Refinement -/
 

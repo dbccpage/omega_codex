@@ -1,12 +1,12 @@
-import analysis.planar_packing.MatrixIntervals
-import analysis.planar_packing.certificate.DEntries
-import analysis.planar_packing.certificate.LMoments7
-import analysis.planar_packing.certificate.LMoments9
-import analysis.planar_packing.certificate.LMoments12
-import analysis.planar_packing.certificate.LMoments13
-import analysis.planar_packing.certificate.LMoments15
-import analysis.planar_packing.certificate.LMoments16
-import analysis.planar_packing.Indices
+import Analysis.PlanarPacking.MatrixIntervals
+import Analysis.PlanarPacking.Certificate.DEntries
+import Analysis.PlanarPacking.Certificate.LMoments7
+import Analysis.PlanarPacking.Certificate.LMoments9
+import Analysis.PlanarPacking.Certificate.LMoments12
+import Analysis.PlanarPacking.Certificate.LMoments13
+import Analysis.PlanarPacking.Certificate.LMoments15
+import Analysis.PlanarPacking.Certificate.LMoments16
+import Analysis.PlanarPacking.Indices
 
 namespace OAI
 

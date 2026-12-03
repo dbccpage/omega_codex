@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.EuclideanPlaneCoordinates
-import analysis.circle_domains.sobolev.PotentialRectangleACL
+import Analysis.CircleDomains.Topology.EuclideanPlaneCoordinates
+import Analysis.CircleDomains.Sobolev.PotentialRectangleACL
 
 namespace OAI
 

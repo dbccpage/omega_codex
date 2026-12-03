@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSelectedSubstantiatedRequest
+import Computability.BorderVNP.DiagonalSelectedSubstantiatedRequest
 
 /-! # Completing an original source with its joint row and frame certificate -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.RawCoulombSample
-import mathematical_physics.continuum_coulomb.one_particle.RationalSixQuadrature
+import MathematicalPhysics.ContinuumCoulomb.Programs.RawCoulombSample
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RationalSixQuadrature
 
 namespace OAI
 

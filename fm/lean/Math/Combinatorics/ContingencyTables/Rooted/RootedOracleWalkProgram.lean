@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedOracleWordProgram
-import combinatorics.contingency_tables.dense.DenseStepGrowth
+import Combinatorics.ContingencyTables.Rooted.RootedOracleWordProgram
+import Combinatorics.ContingencyTables.Dense.DenseStepGrowth
 
 namespace OAI
 

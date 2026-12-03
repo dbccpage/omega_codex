@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedRawDensity
-import mathematical_physics.continuum_coulomb.one_particle.PlanarResolventModulus
-import mathematical_physics.continuum_coulomb.one_particle.HeatKernelModulus
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedRawDensity
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarResolventModulus
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.HeatKernelModulus
 
 namespace OAI
 

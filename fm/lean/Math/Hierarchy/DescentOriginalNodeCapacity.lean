@@ -1,4 +1,4 @@
-import hierarchy.DescentNodeLocalEnumeration
+import Hierarchy.DescentNodeLocalEnumeration
 
 namespace OAI
 /-! # The finite bounds of the original local node order -/

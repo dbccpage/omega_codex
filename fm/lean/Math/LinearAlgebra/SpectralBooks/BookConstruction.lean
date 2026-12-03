@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.BookSlabs
-import linear_algebra.spectral_books.CrossDistance
+import LinearAlgebra.SpectralBooks.BookSlabs
+import LinearAlgebra.SpectralBooks.CrossDistance
 
 /-!
 # A three-page Euclidean book from doubled cubes

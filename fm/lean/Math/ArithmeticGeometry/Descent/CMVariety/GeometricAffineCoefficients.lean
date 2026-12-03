@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.GeometricCoefficientShrink
-import algebraic_geometry.pel_moduli.integral_model.coefficient.Models
+import ArithmeticGeometry.Models.SpreadingOut.GeometricCoefficientShrink
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.Models
 
 /-! # Geometric Affine Coefficients -/
 

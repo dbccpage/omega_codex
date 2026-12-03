@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.PullbackSectionValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.OpenPullbackValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.PullbackSectionValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.OpenPullbackValues
 import Mathlib.LinearAlgebra.TensorProduct.Map
 
 /-! # Tensor Source -/

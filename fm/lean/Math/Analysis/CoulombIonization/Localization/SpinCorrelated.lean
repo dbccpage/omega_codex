@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.Trace
+import Analysis.CoulombIonization.Localization.Trace
 
 namespace OAI
 

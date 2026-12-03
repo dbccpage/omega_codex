@@ -1,6 +1,6 @@
-import analysis.markov_type.WalkLandmarks
-import analysis.markov_type.FiniteCharts
-import analysis.markov_type.IntegerCocycle
+import Analysis.MarkovType.WalkLandmarks
+import Analysis.MarkovType.FiniteCharts
+import Analysis.MarkovType.IntegerCocycle
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring

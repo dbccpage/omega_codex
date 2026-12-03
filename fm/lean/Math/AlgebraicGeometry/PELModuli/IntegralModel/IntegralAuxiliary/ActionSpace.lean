@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.integral.RelativeRelabelMaps
-import algebraic_geometry.pel_moduli.integral_model.finite.EtaleReduced
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ConstantScheme
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.RelativeRelabelMaps
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.EtaleReduced
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ConstantScheme
 
 /-! # Action Space -/
 

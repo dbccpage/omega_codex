@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedInheritedPaidEmit
-import computability.border_vnp.PackedCellCapacity
-import computability.border_vnp.ShortenEpochRoundRecords
+import Computability.BorderVNP.PackedInheritedPaidEmit
+import Computability.BorderVNP.PackedCellCapacity
+import Computability.BorderVNP.ShortenEpochRoundRecords
 
 /-! # Intrinsic seed locations fit in the selected physical tile budget
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.IntersectionGeometry
-import algebraic_geometry.cycle_class.thom.product.SupportScheme
+import AlgebraicGeometry.CycleClass.Thom.IntersectionGeometry
+import AlgebraicGeometry.CycleClass.Thom.Product.SupportScheme
 
 /-! # Reduced Product -/
 

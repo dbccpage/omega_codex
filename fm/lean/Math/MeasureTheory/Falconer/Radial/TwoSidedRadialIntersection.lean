@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.NonendpointOneScale
+import MeasureTheory.Falconer.Estimates.NonendpointOneScale
 
 namespace OAI
 

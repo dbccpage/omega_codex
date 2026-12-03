@@ -1,5 +1,5 @@
-import analysis.pde.concentration.packet.MixedBound
-import analysis.pde.concentration.TorusCoordinates
+import Analysis.PDE.Concentration.Packet.MixedBound
+import Analysis.PDE.Concentration.TorusCoordinates
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.etale.CoordinateFormBasis
+import NumberTheory.PadicHodge.IntegralComparison.Etale.CoordinateFormBasis
 import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 

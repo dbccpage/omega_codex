@@ -1,4 +1,4 @@
-import geometry.relativity.cks.ConstraintGlobalIntegral
+import Geometry.Relativity.CKS.ConstraintGlobalIntegral
 
 namespace OAI
 

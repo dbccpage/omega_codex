@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.GatePenaltyDensity
-import analysis.circle_domains.selection.FiniteGateObstacles
+import Analysis.CircleDomains.Probability.GatePenaltyDensity
+import Analysis.CircleDomains.Selection.FiniteGateObstacles
 
 namespace OAI
 

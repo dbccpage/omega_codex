@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.FormalCircuit
-import linear_algebra.matrix_multiplication.arithmetic.Padding
+import LinearAlgebra.SpectralBooks.FormalCircuit
+import LinearAlgebra.MatrixMultiplication.Arithmetic.Padding
 
 /-! # Zero padding preserves formal matrix identities -/
 

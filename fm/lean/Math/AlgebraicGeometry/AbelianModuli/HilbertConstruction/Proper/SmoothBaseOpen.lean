@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.OpenSourceCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.OpenSourceCriterion
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-! # Smooth Base Open -/

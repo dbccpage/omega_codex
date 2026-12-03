@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedLabelCompile
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedXZEnergy
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedLabelCompile
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedXZEnergy
 
 namespace OAI
 

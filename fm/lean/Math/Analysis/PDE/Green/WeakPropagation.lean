@@ -1,6 +1,6 @@
-import analysis.pde.green.CombinedDensity
-import analysis.pde.green.CurrentTime
-import analysis.pde.green.FiberCutoff
+import Analysis.PDE.Green.CombinedDensity
+import Analysis.PDE.Green.CurrentTime
+import Analysis.PDE.Green.FiberCutoff
 
 /-! Distributional propagation of the actual combined moving-fiber energy. -/
 

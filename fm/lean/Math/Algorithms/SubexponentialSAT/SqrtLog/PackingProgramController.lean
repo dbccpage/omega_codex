@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.PackingProgramCounts
-import algorithms.subexponential_sat.subexp.SequentialStep
-import algorithms.subexponential_sat.subexp.ReadPlan
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.PackingProgramCounts
+import Algorithms.SubexponentialSAT.Subexp.SequentialStep
+import Algorithms.SubexponentialSAT.Subexp.ReadPlan
 
 namespace OAI.Algorithms
 

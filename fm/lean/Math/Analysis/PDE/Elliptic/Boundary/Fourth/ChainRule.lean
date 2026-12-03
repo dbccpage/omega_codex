@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.third.ChainRule
+import Analysis.PDE.Elliptic.Boundary.Third.ChainRule
 
 /-! Fourth derivatives under a fixed nonlinear coordinate change. -/
 

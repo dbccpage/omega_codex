@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszDoubleConvolution
-import number_theory.two_point.halasz.HalaszDenominatorMass
+import NumberTheory.TwoPoint.Halasz.HalaszDoubleConvolution
+import NumberTheory.TwoPoint.Halasz.HalaszDenominatorMass
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentRecordedRotorLayers
-import hierarchy.DescentOccurrenceAllowance
-import hierarchy.DescentResetRootWordPrice
-import hierarchy.DescentPackedResetRotorRoles
+import Hierarchy.DescentRecordedRotorLayers
+import Hierarchy.DescentOccurrenceAllowance
+import Hierarchy.DescentResetRootWordPrice
+import Hierarchy.DescentPackedResetRotorRoles
 
 namespace OAI
 /-! # The real reset root stores one opcode per layer and calendar grain batch -/

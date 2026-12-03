@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.Isotropy
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.Decomposition
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.Isotropy
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.Decomposition
 
 /-! # Pairing -/
 

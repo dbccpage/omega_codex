@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.AllKernelComponents
-import algebraic_geometry.isogenies.neighbor_counting.kernel.Containment
-import algebraic_geometry.isogenies.neighbor_counting.CompactOpposites
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.AllKernelComponents
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.Containment
+import AlgebraicGeometry.Isogenies.NeighborCounting.CompactOpposites
 
 /-! # Compact Kernel Components -/
 

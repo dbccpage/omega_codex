@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.stalk.ScalarMaps
-import algebraic_geometry.foundations.scheme.ProjectiveChart
-import algebraic_geometry.foundations.scheme.ClosedImmersionDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.ScalarMaps
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveChart
+import AlgebraicGeometry.Foundations.Scheme.ClosedImmersionDimension
 
 /-! # Coordinate Algebra -/
 

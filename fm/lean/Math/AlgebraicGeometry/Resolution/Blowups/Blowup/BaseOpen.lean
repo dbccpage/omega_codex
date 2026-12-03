@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.HomogeneousLocalization
+import AlgebraicGeometry.Resolution.Blowups.HomogeneousLocalization
 import Mathlib.AlgebraicGeometry.Morphisms.OpenImmersion
 
 /-! # Base Open -/

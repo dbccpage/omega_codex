@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarMatrixWidth
-import hierarchy.DescentCalendarMatrixDigits
+import Hierarchy.DescentCalendarMatrixWidth
+import Hierarchy.DescentCalendarMatrixDigits
 
 namespace OAI
 /-! # The measured matrix and original root packet on the same physical receiver -/

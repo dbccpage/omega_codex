@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.affine.PolynomialComparison
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.PolynomialComparison
 
 /-! # Polynomial Evaluation -/
 

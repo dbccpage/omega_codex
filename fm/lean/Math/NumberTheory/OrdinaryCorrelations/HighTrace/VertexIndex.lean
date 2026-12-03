@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.Nonempty
-import number_theory.ordinary_correlations.high_trace.TopologyTreeSteps
+import NumberTheory.OrdinaryCorrelations.HighTrace.Nonempty
+import NumberTheory.OrdinaryCorrelations.HighTrace.TopologyTreeSteps
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.GroupLiftOpenCoordinates
-import algebraic_geometry.picard.homomorphisms.ProperGroupFunctions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.GroupLiftOpenCoordinates
+import AlgebraicGeometry.Picard.Homomorphisms.ProperGroupFunctions
 
 /-! # Group Product Lift Rigidity -/
 

@@ -1,4 +1,4 @@
-import analysis.weak_infiniteness.CentralizationEstimates
+import Analysis.WeakInfiniteness.CentralizationEstimates
 
 namespace OAI
 

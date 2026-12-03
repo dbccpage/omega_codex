@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.inverse.Tubes
+import Probability.GaussianInformation.Inverse.Tubes
 
 namespace OAI
 open MeasureTheory Metric

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.ComplexLocalTopHomology
-import algebraic_geometry.cycle_class.geometric.HomologyZeroNaturality
+import AlgebraicGeometry.CycleClass.Geometric.ComplexLocalTopHomology
+import AlgebraicGeometry.CycleClass.Geometric.HomologyZeroNaturality
 
 /-! # Complex Local Vanishing -/
 

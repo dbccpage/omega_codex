@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.ScalarKernelAlgebraNaturality
+import AlgebraicGeometry.FormalGeometry.Completion.ScalarKernelAlgebraNaturality
 import Mathlib.AlgebraicGeometry.AffineScheme
 import Mathlib.Algebra.Category.CommAlgCat.Basic
 

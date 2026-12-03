@@ -1,8 +1,8 @@
-import algebraic_geometry.intersection_theory.projection_formula.projection.LocalCoordinates
-import algebraic_geometry.intersection_theory.projection_formula.stalk.OverScalars
-import algebraic_geometry.intersection_theory.projection_formula.AugmentedResidueMap
-import algebraic_geometry.intersection_theory.projection_formula.FirstOrderUnramified
-import algebraic_geometry.intersection_theory.projection_formula.TangentFinite
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.LocalCoordinates
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.OverScalars
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.AugmentedResidueMap
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.FirstOrderUnramified
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.TangentFinite
 
 /-! # Stalk Unramified -/
 

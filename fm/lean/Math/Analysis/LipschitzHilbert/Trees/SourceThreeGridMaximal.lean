@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceAllDyadicMaximal
-import analysis.lipschitz_hilbert.geometry.SourceThreeGridCover
-import analysis.lipschitz_hilbert.estimates.FiniteEnergySchur
+import Analysis.LipschitzHilbert.Trees.SourceAllDyadicMaximal
+import Analysis.LipschitzHilbert.Geometry.SourceThreeGridCover
+import Analysis.LipschitzHilbert.Estimates.FiniteEnergySchur
 
 namespace OAI
 

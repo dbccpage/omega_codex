@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchCurveBoxOrder
-import computability.border_vnp.ResidueEntryFieldBudget
+import Computability.BorderVNP.BranchCurveBoxOrder
+import Computability.BorderVNP.ResidueEntryFieldBudget
 
 /-!
 # Binary widths on the actual selected residue box

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.HeckeDyadicMoment
+import NumberTheory.CubicMoment.Estimates.HeckeDyadicMoment
 
 namespace OAI
 

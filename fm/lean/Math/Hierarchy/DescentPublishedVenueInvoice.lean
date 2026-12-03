@@ -1,5 +1,5 @@
-import hierarchy.DescentVenueTailWordTariff
-import hierarchy.DescentStageVenueAny
+import Hierarchy.DescentVenueTailWordTariff
+import Hierarchy.DescentStageVenueAny
 
 namespace OAI
 /-! # Joint word charge of three differently packed predecessor quantities and the new venue -/

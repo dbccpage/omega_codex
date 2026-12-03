@@ -1,5 +1,5 @@
-import computability.integer_multiplication.code.Dup
-import computability.near_square_root.PrecisionCarryCost
+import Computability.IntegerMultiplication.Code.Dup
+import Computability.NearSquareRoot.PrecisionCarryCost
 import Mathlib.Tactic.Ring
 
 /-! # Preparing the carry packet on the stacks

@@ -1,7 +1,7 @@
-import geometry.einstein_four.MetricBianchi
-import geometry.einstein_four.FlowGreen
-import geometry.einstein_four.FrameFlow
-import geometry.einstein_four.TensorPairing
+import Geometry.EinsteinFour.MetricBianchi
+import Geometry.EinsteinFour.FlowGreen
+import Geometry.EinsteinFour.FrameFlow
+import Geometry.EinsteinFour.TensorPairing
 
 namespace OAI
 

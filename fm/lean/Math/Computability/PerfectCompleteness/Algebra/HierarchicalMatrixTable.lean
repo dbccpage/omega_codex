@@ -1,5 +1,5 @@
-import computability.perfect_completeness.algebra.CanonicalMatrixTable
-import computability.perfect_completeness.construction.NodeEmbedding
+import Computability.PerfectCompleteness.Algebra.CanonicalMatrixTable
+import Computability.PerfectCompleteness.Construction.NodeEmbedding
 
 namespace OAI
 

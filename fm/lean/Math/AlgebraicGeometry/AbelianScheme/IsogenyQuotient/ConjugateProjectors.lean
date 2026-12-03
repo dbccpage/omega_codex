@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.Labels
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsProjectorSum
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.Labels
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsProjectorSum
 
 /-! # Conjugate Projectors -/
 

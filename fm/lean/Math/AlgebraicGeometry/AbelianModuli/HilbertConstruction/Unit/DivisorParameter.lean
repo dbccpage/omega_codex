@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.ParameterPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.unit.GroupDivisionLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.ParameterPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Unit.GroupDivisionLocus
 
 /-! # Divisor Parameter -/
 

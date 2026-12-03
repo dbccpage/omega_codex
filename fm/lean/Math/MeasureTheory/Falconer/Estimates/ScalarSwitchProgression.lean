@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarIncrementSelection
-import measure_theory.falconer.estimates.ScalarSwitchSums
+import MeasureTheory.Falconer.Estimates.ScalarIncrementSelection
+import MeasureTheory.Falconer.Estimates.ScalarSwitchSums
 
 namespace OAI
 

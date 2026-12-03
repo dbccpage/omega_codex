@@ -1,5 +1,5 @@
-import hierarchy.DescentOperandInputCast
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentOperandInputCast
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! # Shared lane conversions for the original root, coordinate and halo words -/

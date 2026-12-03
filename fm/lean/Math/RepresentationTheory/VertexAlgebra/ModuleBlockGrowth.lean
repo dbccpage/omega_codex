@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.ModuleBlockControl
+import RepresentationTheory.VertexAlgebra.ModuleBlockControl
 
 namespace OAI
 

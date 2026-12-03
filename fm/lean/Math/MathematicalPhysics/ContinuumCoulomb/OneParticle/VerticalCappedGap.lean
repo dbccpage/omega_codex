@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.VerticalCutoffTail
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.VerticalCutoffTail
 
 namespace OAI
 

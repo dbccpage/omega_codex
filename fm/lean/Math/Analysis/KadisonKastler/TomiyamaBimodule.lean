@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TomiyamaProjection
+import Analysis.KadisonKastler.TomiyamaProjection
 
 namespace OAI
 

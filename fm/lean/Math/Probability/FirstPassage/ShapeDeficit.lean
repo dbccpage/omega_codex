@@ -1,4 +1,4 @@
-import probability.first_passage.LocalTravel
+import Probability.FirstPassage.LocalTravel
 
 namespace OAI
 

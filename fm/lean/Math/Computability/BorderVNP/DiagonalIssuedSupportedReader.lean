@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalRoutedIssuedInputs
-import computability.border_vnp.DiagonalChargedPostProjection
+import Computability.BorderVNP.DiagonalRoutedIssuedInputs
+import Computability.BorderVNP.DiagonalChargedPostProjection
 
 /-! # Reader operands on every supported return from a measured source -/
 

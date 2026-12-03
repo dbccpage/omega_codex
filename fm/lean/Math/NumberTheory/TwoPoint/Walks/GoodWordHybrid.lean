@@ -1,7 +1,7 @@
-import number_theory.two_point.walks.SelectedGoodHybrid
-import number_theory.two_point.bounds.CatalogVertexIndicator
-import number_theory.two_point.walks.TuplePerfectRows
-import number_theory.two_point.bounds.MainPaddingTests
+import NumberTheory.TwoPoint.Walks.SelectedGoodHybrid
+import NumberTheory.TwoPoint.Bounds.CatalogVertexIndicator
+import NumberTheory.TwoPoint.Walks.TuplePerfectRows
+import NumberTheory.TwoPoint.Bounds.MainPaddingTests
 
 namespace OAI
 

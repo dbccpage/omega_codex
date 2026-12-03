@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityTreeFullRegular
-import probability.invariant_ising.cavity.CavityFullCutoffSequence
+import Probability.InvariantIsing.Cavity.CavityTreeFullRegular
+import Probability.InvariantIsing.Cavity.CavityFullCutoffSequence
 
 namespace OAI
 

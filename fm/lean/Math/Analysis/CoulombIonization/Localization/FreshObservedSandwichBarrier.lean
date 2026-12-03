@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.ActualMasterCenterComparison
-import analysis.coulomb_ionization.radial_bounds.CoreHistoryCountsBarrier
+import Analysis.CoulombIonization.FormDomain.ActualMasterCenterComparison
+import Analysis.CoulombIonization.RadialBounds.CoreHistoryCountsBarrier
 
 namespace OAI
 

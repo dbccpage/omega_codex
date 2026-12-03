@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialSmoothMellin
-import number_theory.cubic_moment.theta.CubicThetaDualMellinIntegral
-import number_theory.cubic_moment.transform.MetaplecticShiftedVoronoi
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialSmoothMellin
+import NumberTheory.CubicMoment.Theta.CubicThetaDualMellinIntegral
+import NumberTheory.CubicMoment.Transform.MetaplecticShiftedVoronoi
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ProxyResidentControls
-import optimization.linear_programming.compression.ProxyResidentLoop
+import Optimization.LinearProgramming.Compression.ProxyResidentControls
+import Optimization.LinearProgramming.Compression.ProxyResidentLoop
 
 /-! Exact output cells of the same native cache scatter over any ordered field. -/
 namespace OAI

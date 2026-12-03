@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMPurchaseCT
+import Hierarchy.ProtocolRAMPurchaseCT
 
 namespace OAI
 /-! # A fixed public group directory for the native route and all its purchasers -/

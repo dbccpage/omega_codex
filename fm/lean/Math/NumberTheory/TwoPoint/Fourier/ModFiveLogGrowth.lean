@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.ModFiveZeroTerms
+import NumberTheory.TwoPoint.Fourier.ModFiveZeroTerms
 
 namespace OAI
 

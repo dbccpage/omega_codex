@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.reduction.DecodingUpperThreeHalves
-import computability.vertex_cover.analysis.SignAtom
-import computability.vertex_cover.analysis.GridCentralCard
+import Computability.VertexCover.Reduction.DecodingUpperThreeHalves
+import Computability.VertexCover.Analysis.SignAtom
+import Computability.VertexCover.Analysis.GridCentralCard
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.PlanarSquash
-import measure_theory.falconer.estimates.CoarsePlanarRounding
+import MeasureTheory.Falconer.Estimates.PlanarSquash
+import MeasureTheory.Falconer.Estimates.CoarsePlanarRounding
 
 namespace OAI
 

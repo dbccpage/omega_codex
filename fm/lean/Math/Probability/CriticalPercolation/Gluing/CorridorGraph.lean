@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.gluing.CorridorSeparation
-import probability.critical_percolation.gluing.CollarDistance
-import probability.critical_percolation.gluing.OpenTrialBound
-import probability.critical_percolation.graph_geometry.FiniteInduced
+import Probability.CriticalPercolation.Gluing.CorridorSeparation
+import Probability.CriticalPercolation.Gluing.CollarDistance
+import Probability.CriticalPercolation.Gluing.OpenTrialBound
+import Probability.CriticalPercolation.GraphGeometry.FiniteInduced
 
 namespace OAI
 

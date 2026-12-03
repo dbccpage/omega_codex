@@ -1,5 +1,5 @@
-import computability.vpvnp.LivePublicExpr
-import computability.vpvnp.PrimedCounterData
+import Computability.VPVNP.LivePublicExpr
+import Computability.VPVNP.PrimedCounterData
 
 /-!
 # Reconstructing the public words of the primed pair parser

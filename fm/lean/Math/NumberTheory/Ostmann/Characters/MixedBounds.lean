@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.MixedIndicator
+import NumberTheory.Ostmann.Characters.MixedIndicator
 
 namespace OAI
 

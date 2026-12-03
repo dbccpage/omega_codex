@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.DiagonalEstimateChangingBudgetBasic
-import number_theory.ostmann.characters.DiagonalEstimateTotalCountActual
+import NumberTheory.Ostmann.Characters.DiagonalEstimateChangingBudgetBasic
+import NumberTheory.Ostmann.Characters.DiagonalEstimateTotalCountActual
 
 namespace OAI
 

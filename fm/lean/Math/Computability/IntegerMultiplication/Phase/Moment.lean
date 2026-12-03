@@ -1,4 +1,4 @@
-import computability.integer_multiplication.phase.Cam
+import Computability.IntegerMultiplication.Phase.Cam
 
 namespace OAI
 namespace Computability

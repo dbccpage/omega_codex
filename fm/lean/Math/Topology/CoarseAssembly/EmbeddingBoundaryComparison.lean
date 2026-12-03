@@ -1,6 +1,6 @@
-import topology.coarse_assembly.EmbeddingTransition
-import topology.coarse_assembly.RelativePartialIsometry
-import topology.coarse_assembly.MultiplierBoundaryClass
+import Topology.CoarseAssembly.EmbeddingTransition
+import Topology.CoarseAssembly.RelativePartialIsometry
+import Topology.CoarseAssembly.MultiplierBoundaryClass
 
 namespace OAI
 

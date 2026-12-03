@@ -1,5 +1,5 @@
-import topology.coarse_assembly.RelativeTwoConjugation
-import topology.coarse_assembly.PartialIsometryDilation
+import Topology.CoarseAssembly.RelativeTwoConjugation
+import Topology.CoarseAssembly.PartialIsometryDilation
 
 namespace OAI
 

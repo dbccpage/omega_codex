@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.FolnerInvariantMean
+import GroupTheory.PolycyclicRecognition.Analysis.FolnerInvariantMean
 import Mathlib.Order.Filter.AtTopBot.Finset
 import Mathlib.Order.Filter.AtTopBot.Prod
 import Mathlib.Analysis.SpecificLimits.Basic

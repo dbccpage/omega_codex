@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalInstalledReturnMemory
-import computability.border_vnp.DiagonalIssuedEnumerations
-import computability.border_vnp.DiagonalSelectedLookupFrameFields
-import computability.border_vnp.DiagonalCalendarPhysicalLookup
-import computability.border_vnp.DiagonalCalendarInstalledMarkerPacket
+import Computability.BorderVNP.DiagonalInstalledReturnMemory
+import Computability.BorderVNP.DiagonalIssuedEnumerations
+import Computability.BorderVNP.DiagonalSelectedLookupFrameFields
+import Computability.BorderVNP.DiagonalCalendarPhysicalLookup
+import Computability.BorderVNP.DiagonalCalendarInstalledMarkerPacket
 
 /-! # Marker ranks of the actual writer selected by an admitted declaration -/
 

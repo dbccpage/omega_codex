@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.FiniteKernels
-import combinatorics.ramsey_five.streams.SelectedExtraction
+import Combinatorics.RamseyFive.Entropy.FiniteKernels
+import Combinatorics.RamseyFive.Streams.SelectedExtraction
 
 namespace OAI
 

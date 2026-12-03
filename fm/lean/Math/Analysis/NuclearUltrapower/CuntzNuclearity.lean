@@ -1,5 +1,5 @@
-import analysis.nuclear_ultrapower.CuntzIntertwining
-import analysis.nuclear_ultrapower.TensorNorms
+import Analysis.NuclearUltrapower.CuntzIntertwining
+import Analysis.NuclearUltrapower.TensorNorms
 
 namespace OAI
 

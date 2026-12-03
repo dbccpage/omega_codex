@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.MaskedLowBand
+import MeasureTheory.Falconer.Estimates.MaskedLowBand
 
 namespace OAI
 

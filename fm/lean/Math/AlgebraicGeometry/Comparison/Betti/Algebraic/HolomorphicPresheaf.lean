@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.holomorphic.OpenNaturality
-import algebraic_geometry.comparison.betti.holomorphic.PresheafInclusion
-import algebraic_geometry.comparison.betti.analytic.CechIdentification
-import algebraic_geometry.comparison.betti.analytic.De
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.OpenNaturality
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.PresheafInclusion
+import AlgebraicGeometry.Comparison.Betti.Analytic.CechIdentification
+import AlgebraicGeometry.Comparison.Betti.Analytic.De
 
 /-! # Holomorphic Presheaf -/
 

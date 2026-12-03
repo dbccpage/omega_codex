@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.HeightMaximumSlices
-import probability.benjamini_schramm.TruncatedFractionalSummation
+import Probability.BenjaminiSchramm.HeightMaximumSlices
+import Probability.BenjaminiSchramm.TruncatedFractionalSummation
 
 namespace OAI
 

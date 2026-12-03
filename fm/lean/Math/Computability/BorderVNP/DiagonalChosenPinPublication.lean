@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeCanonicalBoot
-import computability.border_vnp.PackedRoutingPublishedRun
+import Computability.BorderVNP.DiagonalNativeCanonicalBoot
+import Computability.BorderVNP.PackedRoutingPublishedRun
 
 /-! # Publishing the reached frozen profile after its own physical pin return -/
 

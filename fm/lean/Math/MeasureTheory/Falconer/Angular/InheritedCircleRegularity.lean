@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.AngularEnergyDropping
-import measure_theory.falconer.fourier.UniformSymbolScale
+import MeasureTheory.Falconer.Angular.AngularEnergyDropping
+import MeasureTheory.Falconer.Fourier.UniformSymbolScale
 import Mathlib.Analysis.Complex.RealDeriv
 
 namespace OAI

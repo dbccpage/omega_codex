@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.RemainderKernel
+import NumberTheory.JointDickman.Probability.RemainderKernel
 
 namespace OAI
 

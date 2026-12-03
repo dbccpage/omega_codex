@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.AtlasLocalization
-import geometry.prescribed_potential.ChartParametrix
-import geometry.prescribed_potential.LocalRegularity
+import Geometry.PrescribedPotential.AtlasLocalization
+import Geometry.PrescribedPotential.ChartParametrix
+import Geometry.PrescribedPotential.LocalRegularity
 
 namespace OAI
 

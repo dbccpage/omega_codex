@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.SmoothModerateBlockBounds
-import combinatorics.progressions.fourier.FourierLawTransport
+import Combinatorics.Progressions.Estimates.SmoothModerateBlockBounds
+import Combinatorics.Progressions.Fourier.FourierLawTransport
 
 namespace OAI
 

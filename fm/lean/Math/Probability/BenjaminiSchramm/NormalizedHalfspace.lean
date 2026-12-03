@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.ModularCrossingRate
-import probability.benjamini_schramm.HeightOrbitConnection
+import Probability.BenjaminiSchramm.ModularCrossingRate
+import Probability.BenjaminiSchramm.HeightOrbitConnection
 
 namespace OAI
 

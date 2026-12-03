@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.LocalIsomorphisms
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.BundleIsoSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.LocalIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.BundleIsoSheaf
 
 /-! # Bundle Picard Class -/
 

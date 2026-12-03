@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.CallableResume
+import Optimization.LinearProgramming.RAM.CallableResume
 
 /-! Evaluate a complete numerical fragment on its persistent native memory. The
 odd VM caller retains its whole heap; only logical scratch address 1 receives tag 0. -/

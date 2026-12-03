@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.AxisNormalizedDefect
+import Geometry.SurfaceImmersion.Geometry.AxisNormalizedDefect
 
 namespace OAI
 

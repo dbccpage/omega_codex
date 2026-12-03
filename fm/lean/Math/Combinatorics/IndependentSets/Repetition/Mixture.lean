@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.repetition.SelectedMarginal
+import Combinatorics.IndependentSets.Repetition.SelectedMarginal
 
 namespace OAI
 

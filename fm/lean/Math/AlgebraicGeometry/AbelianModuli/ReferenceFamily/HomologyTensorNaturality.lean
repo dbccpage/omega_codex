@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.TensorArbitraryRepresentatives
-import algebraic_geometry.divisor_class.chern.TensorBoundary
+import AlgebraicGeometry.DivisorClass.Chern.TensorArbitraryRepresentatives
+import AlgebraicGeometry.DivisorClass.Chern.TensorBoundary
 
 /-! # Homology Tensor Naturality -/
 

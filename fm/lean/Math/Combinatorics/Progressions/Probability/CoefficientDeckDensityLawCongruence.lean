@@ -1,5 +1,5 @@
 import Mathlib.Probability.Distributions.Uniform
-import combinatorics.progressions.estimates.CoefficientDeckImageCongruence
+import Combinatorics.Progressions.Estimates.CoefficientDeckImageCongruence
 
 namespace OAI
 

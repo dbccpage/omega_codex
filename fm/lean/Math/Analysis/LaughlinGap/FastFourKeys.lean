@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_gap.RationalCreatedGram
+import Analysis.LaughlinGap.RationalCreatedGram
 
 namespace OAI
 

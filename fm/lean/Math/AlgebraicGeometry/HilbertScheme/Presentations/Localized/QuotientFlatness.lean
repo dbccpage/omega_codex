@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.ReducedIdealTensorCriterion
-import algebraic_geometry.hilbert_scheme.presentations.ideal_tensor.RingExtension
+import AlgebraicGeometry.HilbertScheme.Presentations.ReducedIdealTensorCriterion
+import AlgebraicGeometry.HilbertScheme.Presentations.IdealTensor.RingExtension
 import Mathlib.RingTheory.Localization.Ideal
 import Mathlib.RingTheory.TensorProduct.Quotient
 import Mathlib.RingTheory.Flat.Localization

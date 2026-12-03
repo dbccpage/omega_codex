@@ -1,5 +1,5 @@
-import probability.sle.geometry.RestartInitialGreenIntegral
-import probability.sle.StochasticIntegrals
+import Probability.SLE.Geometry.RestartInitialGreenIntegral
+import Probability.SLE.StochasticIntegrals
 
 namespace OAI
 

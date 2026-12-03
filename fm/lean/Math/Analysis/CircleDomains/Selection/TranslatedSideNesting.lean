@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.TranslatedRayOrder
+import Analysis.CircleDomains.Selection.TranslatedRayOrder
 
 namespace OAI
 

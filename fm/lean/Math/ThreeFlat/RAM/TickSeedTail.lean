@@ -1,5 +1,5 @@
-import three_flat.ram.TickGenerateTable
-import three_flat.ram.TickClearLink
+import ThreeFlat.RAM.TickGenerateTable
+import ThreeFlat.RAM.TickClearLink
 
 namespace OAI
 /-! # Emitting the field table, register prologue and terminal weighted evaluator -/

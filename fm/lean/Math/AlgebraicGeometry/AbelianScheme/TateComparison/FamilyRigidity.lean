@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PointedFamilyRigidity
-import arithmetic_geometry.ordinary_locus.openness.GroupRigidity
-import arithmetic_geometry.models.spreading_out.GeometricFieldComponents
+import AlgebraicGeometry.AbelianScheme.TateComparison.PointedFamilyRigidity
+import ArithmeticGeometry.OrdinaryLocus.Openness.GroupRigidity
+import ArithmeticGeometry.Models.SpreadingOut.GeometricFieldComponents
 import Mathlib.AlgebraicGeometry.Geometrically.Integral
 
 /-! # Family Rigidity -/

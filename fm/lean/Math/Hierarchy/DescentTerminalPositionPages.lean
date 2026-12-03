@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPositionAlphabet
-import hierarchy.DescentTerminalSiteShelfWords
-import hierarchy.DescentTerminalVertexWord
+import Hierarchy.DescentTerminalPositionAlphabet
+import Hierarchy.DescentTerminalSiteShelfWords
+import Hierarchy.DescentTerminalVertexWord
 
 namespace OAI
 /-! # Direct read of the contributing vertex records from their genuine stored bit ranges -/

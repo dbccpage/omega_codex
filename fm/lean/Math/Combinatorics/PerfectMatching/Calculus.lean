@@ -1,4 +1,4 @@
-import combinatorics.perfect_matching.Duality
+import Combinatorics.PerfectMatching.Duality
 
 namespace OAI
 

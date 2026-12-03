@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.PriorTensorNamespace
-import probability.invariant_ising.arrays.TensorDiagonalCGF
+import Probability.InvariantIsing.Fields.PriorTensorNamespace
+import Probability.InvariantIsing.Arrays.TensorDiagonalCGF
 
 namespace OAI
 

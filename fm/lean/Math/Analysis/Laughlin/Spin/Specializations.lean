@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecificLimits.Normed
-import analysis.laughlin.operators.PhysicalCoupling
-import analysis.laughlin.spin.DescendantNorm
+import Analysis.Laughlin.Operators.PhysicalCoupling
+import Analysis.Laughlin.Spin.DescendantNorm
 
 namespace OAI
 

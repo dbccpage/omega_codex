@@ -1,6 +1,6 @@
-import hierarchy.DescentDonorChipLookup
-import hierarchy.DescentOrdinaryDonorSample
-import hierarchy.DescentPackedActorHeads
+import Hierarchy.DescentDonorChipLookup
+import Hierarchy.DescentOrdinaryDonorSample
+import Hierarchy.DescentPackedActorHeads
 
 namespace OAI
 /-! # Recover the ordinary private-volume donor from the resolved old addresses -/

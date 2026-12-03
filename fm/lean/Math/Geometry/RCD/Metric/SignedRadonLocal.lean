@@ -1,4 +1,4 @@
-import geometry.rcd.metric.SignedWeightedRadon
+import Geometry.RCD.Metric.SignedWeightedRadon
 
 namespace OAI
 

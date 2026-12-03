@@ -1,8 +1,8 @@
-import linear_algebra.finite_fourier.BatchedBorderQuotient
-import linear_algebra.finite_fourier.BatchedEchelon
-import linear_algebra.finite_fourier.BatchedListBlocks
-import linear_algebra.finite_fourier.BatchedListSpecialization
-import linear_algebra.finite_fourier.BatchedListCount
+import LinearAlgebra.FiniteFourier.BatchedBorderQuotient
+import LinearAlgebra.FiniteFourier.BatchedEchelon
+import LinearAlgebra.FiniteFourier.BatchedListBlocks
+import LinearAlgebra.FiniteFourier.BatchedListSpecialization
+import LinearAlgebra.FiniteFourier.BatchedListCount
 
 /-! # A single rank and support budget for independent lists -/
 

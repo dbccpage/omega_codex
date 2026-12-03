@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTrackedPowerHosts
-import computability.border_vnp.PackedInheritedRoundValue
+import Computability.BorderVNP.DiagonalTrackedPowerHosts
+import Computability.BorderVNP.PackedInheritedRoundValue
 
 /-! # Reading an original unary bit through one actual sorted crossing step
 

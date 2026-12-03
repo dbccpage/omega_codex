@@ -1,4 +1,4 @@
-import geometry.rcd.heat.CanonicalMovingLogLower
+import Geometry.RCD.Heat.CanonicalMovingLogLower
 
 namespace OAI
 

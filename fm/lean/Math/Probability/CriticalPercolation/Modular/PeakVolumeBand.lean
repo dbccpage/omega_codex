@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.modular.PeakReturn
-import probability.critical_percolation.modular.WeightedPeakTransport
+import Probability.CriticalPercolation.Modular.PeakReturn
+import Probability.CriticalPercolation.Modular.WeightedPeakTransport
 
 namespace OAI
 

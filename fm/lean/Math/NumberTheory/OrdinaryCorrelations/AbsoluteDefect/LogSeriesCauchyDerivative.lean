@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.CompactUnweightedDerivativeSmall
-import number_theory.ordinary_correlations.absolute_defect.CutoffSeriesEqSum
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.CompactUnweightedDerivativeSmall
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.CutoffSeriesEqSum
 
 namespace OAI
 

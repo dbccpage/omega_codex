@@ -1,5 +1,5 @@
-import hierarchy.DescentCanonicalScalars
-import hierarchy.DescentLanePortMap
+import Hierarchy.DescentCanonicalScalars
+import Hierarchy.DescentLanePortMap
 
 namespace OAI
 /-! # Powered ROM and equality requests with one affine operand per physical lane -/

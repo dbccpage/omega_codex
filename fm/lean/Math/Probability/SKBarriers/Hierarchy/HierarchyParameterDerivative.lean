@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.CascadeBlockLaw
-import probability.sk_barriers.calculus.ParameterRecursion
-import probability.sk_barriers.calculus.ParameterStepDerivative
+import Probability.SKBarriers.Hierarchy.CascadeBlockLaw
+import Probability.SKBarriers.Calculus.ParameterRecursion
+import Probability.SKBarriers.Calculus.ParameterStepDerivative
 
 namespace OAI
 

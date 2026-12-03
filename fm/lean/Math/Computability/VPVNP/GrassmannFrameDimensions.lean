@@ -1,5 +1,5 @@
-import computability.vpvnp.GrassmannFrameValue
-import computability.vpvnp.GrassmannTypes
+import Computability.VPVNP.GrassmannFrameValue
+import Computability.VPVNP.GrassmannTypes
 
 /-!
 # Dimensions of completed frame blocks

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.DiagonalSmallResidueNormActualCRT
-import number_theory.ostmann.construction.DiagonalCounterpartReindexSupport
+import NumberTheory.Ostmann.Arithmetic.DiagonalSmallResidueNormActualCRT
+import NumberTheory.Ostmann.Construction.DiagonalCounterpartReindexSupport
 
 namespace OAI
 

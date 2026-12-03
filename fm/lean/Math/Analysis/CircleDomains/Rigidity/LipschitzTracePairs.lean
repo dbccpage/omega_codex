@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.ScalarFlattening
+import Analysis.CircleDomains.Sobolev.ScalarFlattening
 import Mathlib.MeasureTheory.Measure.Hausdorff
 
 namespace OAI

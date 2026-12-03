@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedNativeDemandPacket
-import computability.border_vnp.CubeLabelNetworkRun
-import computability.border_vnp.PackedRoutingTraffic
+import Computability.BorderVNP.PackedNativeDemandPacket
+import Computability.BorderVNP.CubeLabelNetworkRun
+import Computability.BorderVNP.PackedRoutingTraffic
 
 /-! # The geometry invocation installs the fixed signed packet's balancing inputs -/
 

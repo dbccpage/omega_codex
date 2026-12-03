@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.queries.QueryPhysicalScalarGuards
-import combinatorics.edit_approximation.binary.BitQueryKeys
-import combinatorics.edit_approximation.geometry.MemoCodeWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryPhysicalScalarGuards
+import Combinatorics.EditApproximation.Binary.BitQueryKeys
+import Combinatorics.EditApproximation.Geometry.MemoCodeWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

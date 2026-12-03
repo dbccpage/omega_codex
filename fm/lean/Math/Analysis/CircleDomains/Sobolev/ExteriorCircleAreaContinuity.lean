@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.JordanSignedArea
+import Analysis.CircleDomains.Sobolev.JordanSignedArea
 
 namespace OAI
 

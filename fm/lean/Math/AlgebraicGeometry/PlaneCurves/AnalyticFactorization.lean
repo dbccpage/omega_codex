@@ -5,7 +5,7 @@ import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.Analysis.Normed.Module.Convex
 import Mathlib.Analysis.SpecialFunctions.Complex.Log
 import Mathlib.Tactic.FunProp
-import algebraic_geometry.plane_curves.Automorphic
+import AlgebraicGeometry.PlaneCurves.Automorphic
 
 namespace OAI
 

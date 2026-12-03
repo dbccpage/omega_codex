@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.gaussian.Taylor
+import Probability.SphericalField.Gaussian.Taylor
 
 namespace OAI
 

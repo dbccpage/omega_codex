@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.BoundedPathGrowth
+import GroupTheory.PolycyclicRecognition.Analysis.BoundedPathGrowth
 
 namespace OAI
 

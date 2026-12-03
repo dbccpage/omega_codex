@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.PairedSprinkling
+import Probability.BenjaminiSchramm.PairedSprinkling
 
 namespace OAI
 

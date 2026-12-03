@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.StageExpectation
+import Algebra.GroupRing.StageExpectation
 
 namespace OAI
 

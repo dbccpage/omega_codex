@@ -1,7 +1,7 @@
-import information_theory.boolean_noise.Basic
-import information_theory.boolean_noise.InverseScalars
-import information_theory.boolean_noise.InverseRegularity
-import information_theory.boolean_noise.CurvatureBounds
+import InformationTheory.BooleanNoise.Basic
+import InformationTheory.BooleanNoise.InverseScalars
+import InformationTheory.BooleanNoise.InverseRegularity
+import InformationTheory.BooleanNoise.CurvatureBounds
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 import Mathlib.Analysis.Convex.Deriv
 import Mathlib.Topology.MetricSpace.Lipschitz

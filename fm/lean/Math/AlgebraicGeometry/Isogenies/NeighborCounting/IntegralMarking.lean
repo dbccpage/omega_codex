@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.IntegralComparison
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Power
-import algebraic_geometry.abelian_moduli.reference_family.frame.Labels
+import AlgebraicGeometry.Isogenies.NeighborCounting.IntegralComparison
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Power
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Frame.Labels
 
 /-! # Integral Marking -/
 

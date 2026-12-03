@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.oscillation.SectionOscillation
-import analysis.biholder_transport.contact.IntrinsicCEMS
-import analysis.biholder_transport.linear_algebra.TrueCenterMatrix
+import Analysis.BiholderTransport.Oscillation.SectionOscillation
+import Analysis.BiholderTransport.Contact.IntrinsicCEMS
+import Analysis.BiholderTransport.LinearAlgebra.TrueCenterMatrix
 
 namespace OAI
 

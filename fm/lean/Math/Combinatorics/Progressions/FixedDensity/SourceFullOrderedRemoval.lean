@@ -1,4 +1,4 @@
-import combinatorics.progressions.fixed_density.OrderedFullBoundary
+import Combinatorics.Progressions.FixedDensity.OrderedFullBoundary
 
 namespace OAI
 

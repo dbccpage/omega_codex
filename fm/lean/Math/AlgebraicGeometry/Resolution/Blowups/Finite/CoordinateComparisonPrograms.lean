@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.coordinate.ChartProgramComparison
-import algebraic_geometry.resolution.blowups.finite.UniformControlPrograms
-import algebraic_geometry.resolution.blowups.EmptyBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.ChartProgramComparison
+import AlgebraicGeometry.Resolution.Blowups.Finite.UniformControlPrograms
+import AlgebraicGeometry.Resolution.Blowups.EmptyBoundaryAtlas
 
 /-! # Coordinate Comparison Programs -/
 

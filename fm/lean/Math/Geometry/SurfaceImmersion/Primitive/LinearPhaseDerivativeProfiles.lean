@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.CoordinateQuadraticExpansion
-import geometry.immersion.closed_surface.AtlasPhases
-import geometry.surface_immersion.correction.WeightedPolynomialBounds
+import Geometry.SurfaceImmersion.Atlas.CoordinateQuadraticExpansion
+import Geometry.Immersion.ClosedSurface.AtlasPhases
+import Geometry.SurfaceImmersion.Correction.WeightedPolynomialBounds
 
 namespace OAI
 

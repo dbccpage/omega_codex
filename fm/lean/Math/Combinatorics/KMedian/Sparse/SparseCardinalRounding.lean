@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseWeightedPartial
-import combinatorics.k_median.rounding.RationalLastFraction
+import Combinatorics.KMedian.Sparse.SparseWeightedPartial
+import Combinatorics.KMedian.Rounding.RationalLastFraction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.HausdorffLimits
+import Probability.SLE.HausdorffLimits
 
 namespace OAI
 

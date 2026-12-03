@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.PhysicalSamplingPartition
+import Analysis.CircleDomains.Sobolev.PhysicalSamplingPartition
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentSeedRootRows
-import hierarchy.DescentDensePhysicalOrder
-import hierarchy.DescentNetworkReindex
-import hierarchy.DescentColonies
+import Hierarchy.DescentSeedRootRows
+import Hierarchy.DescentDensePhysicalOrder
+import Hierarchy.DescentNetworkReindex
+import Hierarchy.DescentColonies
 
 namespace OAI
 /-! # Physical site and edge codes of the original named input history -/

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarEventPrices
-import hierarchy.ProbeFinalRoutes
+import Hierarchy.ProtocolRAMCalendarEventPrices
+import Hierarchy.ProbeFinalRoutes
 
 namespace OAI
 /-! # The terminal signed account is the sum of every issued native payment -/

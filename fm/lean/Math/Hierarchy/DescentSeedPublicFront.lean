@@ -1,8 +1,8 @@
-import hierarchy.DescentSeedPackedHeaderNumbers
-import hierarchy.DescentWideSeedCalendarFee
-import hierarchy.DescentPackedEpochShelfLayout
-import hierarchy.DescentEpochAdviceLayoutNumbers
-import hierarchy.DescentExteriorShelfNumbers
+import Hierarchy.DescentSeedPackedHeaderNumbers
+import Hierarchy.DescentWideSeedCalendarFee
+import Hierarchy.DescentPackedEpochShelfLayout
+import Hierarchy.DescentEpochAdviceLayoutNumbers
+import Hierarchy.DescentExteriorShelfNumbers
 
 namespace OAI
 /-! # The physical address of the complete public prefix and of its selector directory -/

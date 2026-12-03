@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ProductIntegralUniqueness
+import Analysis.KadisonKastler.ProductIntegralUniqueness
 import Mathlib.MeasureTheory.Constructions.Cylinders
 import Mathlib.MeasureTheory.Function.ConditionalExpectation.AEMeasurable
 import Mathlib.MeasureTheory.Function.L2Space

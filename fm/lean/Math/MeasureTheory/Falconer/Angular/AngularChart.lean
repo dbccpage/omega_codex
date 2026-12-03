@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.NonstationaryGeometry
+import MeasureTheory.Falconer.Geometry.NonstationaryGeometry
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Analysis.Calculus.Deriv.Inv

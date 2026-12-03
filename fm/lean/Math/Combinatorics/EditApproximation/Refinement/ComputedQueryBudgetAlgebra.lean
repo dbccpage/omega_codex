@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.refinement.ComputedLocalKernelWork
+import Combinatorics.EditApproximation.Refinement.ComputedLocalKernelWork
 
 namespace OAI
 

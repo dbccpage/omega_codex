@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.PowerTraceRelativeAbsLe
+import Probability.SKFluctuations.PowerTraceRelativeAbsLe
 
 namespace OAI
 

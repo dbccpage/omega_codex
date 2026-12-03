@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryRawPublish
-import hierarchy.DescentOrdinaryEdgeTape
+import Hierarchy.DescentOrdinaryRawPublish
+import Hierarchy.DescentOrdinaryEdgeTape
 
 namespace OAI
 /-! # Each physical wire's true source, target, width, retention and subdivision count at the emitted row -/

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.CramerBounds
+import Combinatorics.StripMass.CramerBounds
 
 namespace OAI
 

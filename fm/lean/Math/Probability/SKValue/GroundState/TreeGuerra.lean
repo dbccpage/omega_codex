@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.ground_state.LiteralLower
-import probability.sk_value.ground_state.GaussianTree
+import Probability.SKValue.GroundState.LiteralLower
+import Probability.SKValue.GroundState.GaussianTree
 
 namespace OAI
 

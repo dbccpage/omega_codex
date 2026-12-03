@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.cubic_gauss.InitialBounds
+import NumberTheory.CubicGauss.InitialBounds
 
 namespace OAI
 

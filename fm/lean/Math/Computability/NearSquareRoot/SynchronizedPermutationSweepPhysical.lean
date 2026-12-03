@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedPermutationSweepConjugate
-import computability.near_square_root.SynchronizedPermutationSweepHas
-import computability.near_square_root.SynchronizedPermutationActualPull
+import Computability.NearSquareRoot.SynchronizedPermutationSweepConjugate
+import Computability.NearSquareRoot.SynchronizedPermutationSweepHas
+import Computability.NearSquareRoot.SynchronizedPermutationActualPull
 
 /-! # Execute the compiled batch at the declared Fourier record addresses -/
 

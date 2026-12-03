@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.renewal.SourceCycleDuration
+import NumberTheory.Jacobsthal.Renewal.SourceCycleDuration
 
 namespace OAI
 

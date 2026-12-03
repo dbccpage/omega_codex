@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_mtw.variations.ActionBranch
-import geometry.weak_mtw.support.ActiveSupports
-import geometry.weak_mtw.coordinates.TangentScaling
+import Geometry.WeakMTW.Variations.ActionBranch
+import Geometry.WeakMTW.Support.ActiveSupports
+import Geometry.WeakMTW.Coordinates.TangentScaling
 
 namespace OAI
 

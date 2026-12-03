@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.processes.EulerMemLp
-import probability.sk_value.evolution.MonotoneWeightedGridBound
+import Probability.SKValue.Processes.EulerMemLp
+import Probability.SKValue.Evolution.MonotoneWeightedGridBound
 
 namespace OAI
 

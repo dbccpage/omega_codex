@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.ContinuousAutTransport
+import Analysis.SymmetricDomains.ContinuousAutTransport
 
 namespace OAI
 

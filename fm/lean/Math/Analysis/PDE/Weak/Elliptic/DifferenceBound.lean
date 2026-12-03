@@ -1,4 +1,4 @@
-import analysis.pde.weak.elliptic.Difference
+import Analysis.PDE.Weak.Elliptic.Difference
 
 /-! Uniform difference-quotient estimates from the actual line integral. -/
 

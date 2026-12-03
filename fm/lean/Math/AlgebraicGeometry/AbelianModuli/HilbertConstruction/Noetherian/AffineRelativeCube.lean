@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.RelativeCube
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.StalkFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.IdentityNormalizationBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.RelativeCube
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.StalkFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IdentityNormalizationBaseChange
 
 /-! # Affine Relative Cube -/
 

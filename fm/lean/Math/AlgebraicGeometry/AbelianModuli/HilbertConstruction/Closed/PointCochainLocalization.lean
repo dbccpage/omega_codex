@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.single.PointModuleLocalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.base.ChangeTensorHomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.ModuleTensorHomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Single.PointModuleLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Base.ChangeTensorHomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.ModuleTensorHomology
 import Mathlib.RingTheory.Flat.Localization
 import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
 

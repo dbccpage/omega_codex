@@ -1,6 +1,6 @@
-import geometry.rcd.transport.PointedGeodesicInterpolation
-import geometry.rcd.sobolev.WeakMapPerturbation
-import analysis.rcd_heat.DynamicalPlan
+import Geometry.RCD.Transport.PointedGeodesicInterpolation
+import Geometry.RCD.Sobolev.WeakMapPerturbation
+import Analysis.RCDHeat.DynamicalPlan
 
 namespace OAI
 

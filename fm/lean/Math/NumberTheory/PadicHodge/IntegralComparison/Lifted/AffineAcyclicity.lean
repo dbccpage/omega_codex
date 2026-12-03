@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.ZariskiHomeomorphism
-import number_theory.padic_hodge.integral_comparison.AbelianSheafUniverses
-import algebraic_geometry.sheaf_cohomology.AffineVanishing
-import algebraic_geometry.sheaf_cohomology.ExtNaturality
+import NumberTheory.PadicHodge.IntegralComparison.ZariskiHomeomorphism
+import NumberTheory.PadicHodge.IntegralComparison.AbelianSheafUniverses
+import AlgebraicGeometry.SheafCohomology.AffineVanishing
+import AlgebraicGeometry.SheafCohomology.ExtNaturality
 
 /-! # Affine Acyclicity -/
 

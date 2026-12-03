@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.CoverModule
-import algebraic_geometry.hilbert_scheme.presentations.linear.EndpointSubstitution
-import algebraic_geometry.hilbert_scheme.presentations.linear.CoverPreimage
-import algebraic_geometry.hilbert_scheme.presentations.TopLinearCoverExpansion
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.CoverModule
+import AlgebraicGeometry.HilbertScheme.Presentations.Linear.EndpointSubstitution
+import AlgebraicGeometry.HilbertScheme.Presentations.Linear.CoverPreimage
+import AlgebraicGeometry.HilbertScheme.Presentations.TopLinearCoverExpansion
 import Mathlib.Data.Fintype.WithTopBot
 
 /-! # Cover Expansion -/

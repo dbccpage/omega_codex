@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.recorder_flows.Observation
+import MathematicalPhysics.RecorderFlows.Observation
 
 namespace OAI
 

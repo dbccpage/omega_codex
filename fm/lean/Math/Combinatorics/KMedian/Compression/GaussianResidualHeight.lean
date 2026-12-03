@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.compression.GaussianResidualCertificate
-import combinatorics.k_median.compression.RationalKernelHeightSupport
+import Combinatorics.KMedian.Compression.GaussianResidualCertificate
+import Combinatorics.KMedian.Compression.RationalKernelHeightSupport
 
 namespace OAI
 

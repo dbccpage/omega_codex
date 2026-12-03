@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.pd.EnvelopeDp
-import algebraic_geometry.crystalline.cohomology.SquareZero
+import AlgebraicGeometry.Crystalline.Cohomology.PD.EnvelopeDp
+import AlgebraicGeometry.Crystalline.Cohomology.SquareZero
 import Mathlib.RingTheory.Derivation.Basic
 
 /-! # Envelope Derivations DP -/

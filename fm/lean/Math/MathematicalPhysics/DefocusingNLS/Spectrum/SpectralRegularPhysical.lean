@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRegularState
-import mathematical_physics.defocusing_nls.spectrum.SpectralAngularJet
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalCoupling
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRegularState
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralAngularJet
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalCoupling
 
 namespace OAI
 

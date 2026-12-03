@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.Smooth
-import algebraic_geometry.cycle_class.thom.Intersection
-import algebraic_geometry.cycle_class.thom.supported.Intersection
+import AlgebraicGeometry.CycleClass.Thom.Smooth
+import AlgebraicGeometry.CycleClass.Thom.Intersection
+import AlgebraicGeometry.CycleClass.Thom.Supported.Intersection
 
 /-! # Smooth Intersection -/
 

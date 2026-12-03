@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.UniformBoxResidueMass
-import combinatorics.progressions.linear.SmoothPairKernel
+import Combinatorics.Progressions.Lattices.UniformBoxResidueMass
+import Combinatorics.Progressions.Linear.SmoothPairKernel
 
 namespace OAI
 

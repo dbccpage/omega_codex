@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorSignedRouteValue
-import computability.border_vnp.CubeScatterReturnedOwnedFamily
+import Computability.BorderVNP.FiniteEvaluatorSignedRouteValue
+import Computability.BorderVNP.CubeScatterReturnedOwnedFamily
 
 /-! # The owned-group traversal inside a returned field route
 

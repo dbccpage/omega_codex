@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchVerifierCountRanks
-import computability.border_vnp.ParseBatchSortBounds
+import Computability.BorderVNP.ParseBatchVerifierCountRanks
+import Computability.BorderVNP.ParseBatchSortBounds
 import Mathlib.Data.Fin.Tuple.Sort
 
 /-! # Binary sort keys for use rows and end markers -/

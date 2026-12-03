@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.streams.SelectedLength
-import combinatorics.ramsey_five.entropy.DescriptionClean
+import Combinatorics.RamseyFive.Streams.SelectedLength
+import Combinatorics.RamseyFive.Entropy.DescriptionClean
 
 namespace OAI
 

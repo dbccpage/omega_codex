@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.free_words.HaarEndpointLimits
-import analysis.free_words.MatrixPowerBlockLimitsDefinitions
-import analysis.free_words.MatrixTraceCyclic
+import Analysis.FreeWords.HaarEndpointLimits
+import Analysis.FreeWords.MatrixPowerBlockLimitsDefinitions
+import Analysis.FreeWords.MatrixTraceCyclic
 
 namespace OAI
 

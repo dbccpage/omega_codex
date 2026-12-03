@@ -5,9 +5,9 @@ import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import Mathlib.Tactic
-import number_theory.jacobsthal.estimates.RoughRecursion
-import number_theory.jacobsthal.renewal.LaplaceODE
-import number_theory.jacobsthal.sieve.LinearSieveFunctions
+import NumberTheory.Jacobsthal.Estimates.RoughRecursion
+import NumberTheory.Jacobsthal.Renewal.LaplaceODE
+import NumberTheory.Jacobsthal.Sieve.LinearSieveFunctions
 
 namespace OAI
 

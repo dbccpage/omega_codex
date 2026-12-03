@@ -1,4 +1,4 @@
-import probability.sle.geometry.CanonicalCoefficientIntegrability
+import Probability.SLE.Geometry.CanonicalCoefficientIntegrability
 
 namespace OAI
 

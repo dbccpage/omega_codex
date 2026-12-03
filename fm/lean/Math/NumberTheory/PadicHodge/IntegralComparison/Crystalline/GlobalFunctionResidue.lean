@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.global_function.ResidueEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.GlobalFunction.ResidueEvaluation
 
 /-! # Global Function Residue -/
 

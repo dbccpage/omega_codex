@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.AwayEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.AwayEvaluation
 
 /-! # Chart Evaluation Equality -/
 

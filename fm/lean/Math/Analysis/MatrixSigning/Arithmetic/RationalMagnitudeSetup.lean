@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.machines.FixedPortRunSpec
-import analysis.matrix_signing.complexity.GCDMachinePolynomial
-import analysis.matrix_signing.arithmetic.RationalMagnitudeMachine
+import Analysis.MatrixSigning.Machines.FixedPortRunSpec
+import Analysis.MatrixSigning.Complexity.GCDMachinePolynomial
+import Analysis.MatrixSigning.Arithmetic.RationalMagnitudeMachine
 
 namespace OAI
 

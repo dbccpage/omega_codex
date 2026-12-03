@@ -1,5 +1,5 @@
-import analysis.ancient_flat.geometry.InnerExtensionCore
-import analysis.ancient_flat.weighted.WeightedScaling
+import Analysis.AncientFlat.Geometry.InnerExtensionCore
+import Analysis.AncientFlat.Weighted.WeightedScaling
 
 namespace OAI
 noncomputable section

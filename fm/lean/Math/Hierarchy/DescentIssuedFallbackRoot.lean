@@ -1,5 +1,5 @@
-import hierarchy.DescentRecordedRootBook
-import hierarchy.DescentPreparedFallbackRanks
+import Hierarchy.DescentRecordedRootBook
+import Hierarchy.DescentPreparedFallbackRanks
 
 namespace OAI
 /-! # The official root book consumes the actual remapped previous signed rows -/

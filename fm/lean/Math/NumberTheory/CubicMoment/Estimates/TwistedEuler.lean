@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.TwistedIdealMatch
+import NumberTheory.CubicMoment.Estimates.TwistedIdealMatch
 
 namespace OAI
 

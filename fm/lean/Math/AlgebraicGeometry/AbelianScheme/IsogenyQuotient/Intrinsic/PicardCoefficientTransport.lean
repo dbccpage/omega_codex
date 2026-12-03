@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AffinePicardCoefficients
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AffinePicardCoefficients
 
 /-! # Picard Coefficient Transport -/
 

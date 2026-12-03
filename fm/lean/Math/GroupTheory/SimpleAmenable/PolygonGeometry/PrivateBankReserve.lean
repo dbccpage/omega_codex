@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.DistinctSlotStars
+import GroupTheory.SimpleAmenable.Configurations.DistinctSlotStars
 
 namespace OAI
 

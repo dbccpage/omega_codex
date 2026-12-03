@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.DirectIntegralConjugacy
-import analysis.kadison_kastler.L2LinearFields
+import Analysis.KadisonKastler.DirectIntegralConjugacy
+import Analysis.KadisonKastler.L2LinearFields
 
 namespace OAI
 

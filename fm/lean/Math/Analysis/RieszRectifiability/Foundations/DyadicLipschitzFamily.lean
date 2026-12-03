@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.packing.ADInteractionPacking
+import Analysis.RieszRectifiability.Packing.ADInteractionPacking
 
 namespace OAI
 

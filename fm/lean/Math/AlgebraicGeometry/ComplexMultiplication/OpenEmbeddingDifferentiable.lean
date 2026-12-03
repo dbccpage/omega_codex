@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.HomeomorphInverseDifferentiable
+import AlgebraicGeometry.ComplexMultiplication.HomeomorphInverseDifferentiable
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 
 /-! # Open Embedding Differentiable -/

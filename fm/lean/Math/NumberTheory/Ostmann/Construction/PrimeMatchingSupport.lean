@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ConstituentMatchingEnergy
-import number_theory.ostmann.construction.MatchedCellSupport
-import number_theory.ostmann.tree.PartitionMatching
+import NumberTheory.Ostmann.Construction.ConstituentMatchingEnergy
+import NumberTheory.Ostmann.Construction.MatchedCellSupport
+import NumberTheory.Ostmann.Tree.PartitionMatching
 
 namespace OAI
 

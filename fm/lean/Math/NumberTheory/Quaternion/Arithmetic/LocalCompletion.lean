@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.TangentBracket
+import NumberTheory.Quaternion.Arithmetic.TangentBracket
 
 /-! # Local Completion -/
 

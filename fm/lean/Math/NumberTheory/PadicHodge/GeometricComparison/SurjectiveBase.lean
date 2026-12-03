@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.OrdinaryBaseQuotient
-import number_theory.padic_hodge.integral_comparison.OrdinaryDeRhamFunctor
+import NumberTheory.PadicHodge.IntegralComparison.OrdinaryBaseQuotient
+import NumberTheory.PadicHodge.IntegralComparison.OrdinaryDeRhamFunctor
 
 /-! # Surjective Base -/
 

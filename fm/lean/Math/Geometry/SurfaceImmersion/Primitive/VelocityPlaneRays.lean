@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.VelocityPlaneCoordinates
+import Geometry.SurfaceImmersion.Primitive.VelocityPlaneCoordinates
 
 namespace OAI
 

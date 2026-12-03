@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.ScalarSmallZoomMass
+import MeasureTheory.Falconer.Measures.ScalarSmallZoomMass
 
 namespace OAI
 

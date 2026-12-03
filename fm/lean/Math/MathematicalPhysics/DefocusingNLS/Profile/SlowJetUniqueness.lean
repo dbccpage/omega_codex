@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.SlowHigherDerivatives
+import MathematicalPhysics.DefocusingNLS.Profile.SlowHigherDerivatives
 import Mathlib.Analysis.Analytic.Order
 import Mathlib.Analysis.Complex.Convex
 

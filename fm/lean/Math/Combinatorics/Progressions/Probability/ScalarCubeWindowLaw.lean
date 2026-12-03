@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ScalarCubeWindowDomain
+import Combinatorics.Progressions.Estimates.ScalarCubeWindowDomain
 
 namespace OAI
 

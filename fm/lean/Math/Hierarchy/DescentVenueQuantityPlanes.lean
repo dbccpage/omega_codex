@@ -1,6 +1,6 @@
-import hierarchy.DescentActorRechunk
-import hierarchy.DescentActorDenseRead
-import hierarchy.DescentScalarBookReshape
+import Hierarchy.DescentActorRechunk
+import Hierarchy.DescentActorDenseRead
+import Hierarchy.DescentScalarBookReshape
 
 namespace OAI
 /-! # Compacting the measured multi-bit sheets against the previously issued actor directory -/

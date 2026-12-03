@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedGridSidecar
-import computability.border_vnp.PackedBottomReportInventory
+import Computability.BorderVNP.PackedGridSidecar
+import Computability.BorderVNP.PackedBottomReportInventory
 
 /-! # Exact inventory and distinct native tags of the prewired bottom grid
 

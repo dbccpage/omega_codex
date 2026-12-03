@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.Gauss
-import number_theory.ostmann.tree.CharacterFourth
-import number_theory.ostmann.tree.PairSpectrum
+import NumberTheory.Ostmann.Characters.Gauss
+import NumberTheory.Ostmann.Tree.CharacterFourth
+import NumberTheory.Ostmann.Tree.PairSpectrum
 
 namespace OAI
 

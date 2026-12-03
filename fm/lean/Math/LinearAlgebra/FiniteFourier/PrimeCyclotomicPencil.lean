@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeClockShift
-import linear_algebra.finite_fourier.PrimeCyclotomicExtension
+import LinearAlgebra.FiniteFourier.PrimeClockShift
+import LinearAlgebra.FiniteFourier.PrimeCyclotomicExtension
 
 /-! # Clock pencils over prime-power root extensions
 

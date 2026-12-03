@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.Canonical
-import number_theory.dirichlet_l.descent.SecondEnergy
+import NumberTheory.DirichletL.Descent.Canonical
+import NumberTheory.DirichletL.Descent.SecondEnergy
 
 namespace OAI
 

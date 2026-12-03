@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.tensor.BalancedTensorPi
-import algebra.auslander_reiten.tensor.BalancedTensorUnit
+import Algebra.AuslanderReiten.Tensor.BalancedTensorPi
+import Algebra.AuslanderReiten.Tensor.BalancedTensorUnit
 import Mathlib.Algebra.Module.Projective
 import Mathlib.RingTheory.Finiteness.Cardinality
 

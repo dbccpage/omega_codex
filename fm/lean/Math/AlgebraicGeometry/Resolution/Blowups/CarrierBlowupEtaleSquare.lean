@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_blowup.MapComposition
-import algebraic_geometry.resolution.blowups.global_blowup.EtalePullback
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.MapComposition
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.EtalePullback
 
 /-! # Carrier Blowup Etale Square -/
 

@@ -1,5 +1,5 @@
-import probability.spanning_forest.BrownianCanonicalPosterior
-import probability.spanning_forest.ObservedBrownianMartingale
+import Probability.SpanningForest.BrownianCanonicalPosterior
+import Probability.SpanningForest.ObservedBrownianMartingale
 
 namespace OAI
 

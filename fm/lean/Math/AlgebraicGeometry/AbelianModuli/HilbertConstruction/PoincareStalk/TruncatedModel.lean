@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.ModelCohomologyBound
-import algebraic_geometry.abelian_moduli.hilbert_construction.universal.CochainTruncation
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.MinimalRank
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.ModelCohomologyBound
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Universal.CochainTruncation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.MinimalRank
 
 /-! # Truncated Model -/
 

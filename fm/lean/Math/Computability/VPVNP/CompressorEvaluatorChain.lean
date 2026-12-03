@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorLabelEvaluator
-import computability.vpvnp.PairedChain
+import Computability.VPVNP.CompressorLabelEvaluator
+import Computability.VPVNP.PairedChain
 
 /-!
 # The two coefficient identities used by the diagonal chain

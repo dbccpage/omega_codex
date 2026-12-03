@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.CountingArithmeticCoefficient
-import number_theory.joint_dickman.counting.FiniteForwardLagSum
-import number_theory.joint_dickman.counting.CoarseCountingRows
+import NumberTheory.JointDickman.Counting.CountingArithmeticCoefficient
+import NumberTheory.JointDickman.Counting.FiniteForwardLagSum
+import NumberTheory.JointDickman.Counting.CoarseCountingRows
 
 namespace OAI
 

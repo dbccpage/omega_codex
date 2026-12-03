@@ -1,5 +1,5 @@
-import hierarchy.DescentUniformResetEntrance
-import hierarchy.DescentUniformResetPointSpace
+import Hierarchy.DescentUniformResetEntrance
+import Hierarchy.DescentUniformResetPointSpace
 
 namespace OAI
 /-! # One complete reset-address exponent before both calendar parameters are chosen -/

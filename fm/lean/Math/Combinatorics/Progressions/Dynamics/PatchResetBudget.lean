@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PolynomialPatchDensityIncrement
+import Combinatorics.Progressions.Polynomial.PolynomialPatchDensityIncrement
 
 namespace OAI
 

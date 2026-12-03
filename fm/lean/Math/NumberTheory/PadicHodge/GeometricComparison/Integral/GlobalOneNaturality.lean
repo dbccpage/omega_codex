@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.integral_cech.ScalarNaturality
-import number_theory.padic_hodge.geometric_comparison.integral_cech.Naturality
-import number_theory.padic_hodge.geometric_comparison.ScalarEquivTransportNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntegralCech.ScalarNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntegralCech.Naturality
+import NumberTheory.PadicHodge.GeometricComparison.ScalarEquivTransportNaturality
 
 /-! # Global One Naturality -/
 

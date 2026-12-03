@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISAPaddingProof
-import computability.border_vnp.TeamScales
+import Computability.BorderVNP.RoutingISAPaddingProof
+import Computability.BorderVNP.TeamScales
 
 /-! # The zero suffix after both scheduled legs
 

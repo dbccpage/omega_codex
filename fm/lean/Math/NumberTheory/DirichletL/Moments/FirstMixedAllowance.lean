@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstExceptionalPaidScales
-import number_theory.dirichlet_l.moments.FirstCanonicalAllowance
+import NumberTheory.DirichletL.Moments.FirstExceptionalPaidScales
+import NumberTheory.DirichletL.Moments.FirstCanonicalAllowance
 
 namespace OAI
 

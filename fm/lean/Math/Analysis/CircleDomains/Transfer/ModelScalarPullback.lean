@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.ModelScalarDescent
-import analysis.circle_domains.sobolev.SobolevConformalTransport
+import Analysis.CircleDomains.Transfer.ModelScalarDescent
+import Analysis.CircleDomains.Sobolev.SobolevConformalTransport
 
 namespace OAI
 

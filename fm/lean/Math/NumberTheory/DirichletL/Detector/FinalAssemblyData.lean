@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.ParametersFixedSource
-import number_theory.dirichlet_l.detector.FinalAssemblySource
-import number_theory.dirichlet_l.detector.FinalAssemblyCountParameters
+import NumberTheory.DirichletL.ParametersFixedSource
+import NumberTheory.DirichletL.Detector.FinalAssemblySource
+import NumberTheory.DirichletL.Detector.FinalAssemblyCountParameters
 
 namespace OAI
 

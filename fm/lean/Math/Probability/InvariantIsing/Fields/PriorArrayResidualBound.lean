@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.PriorMinimumBounds
-import probability.invariant_ising.fields.PriorArrayResidual
-import probability.invariant_ising.arrays.TensorGGRate
+import Probability.InvariantIsing.Fields.PriorMinimumBounds
+import Probability.InvariantIsing.Fields.PriorArrayResidual
+import Probability.InvariantIsing.Arrays.TensorGGRate
 
 namespace OAI
 

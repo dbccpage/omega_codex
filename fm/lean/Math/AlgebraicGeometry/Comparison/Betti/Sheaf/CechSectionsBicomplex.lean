@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.sheaf.CechSectionsFunctor
-import algebraic_geometry.comparison.betti.sheaf.CechAugmentation
-import algebraic_geometry.comparison.betti.TotalComplexFunctor
+import AlgebraicGeometry.Comparison.Betti.Sheaf.CechSectionsFunctor
+import AlgebraicGeometry.Comparison.Betti.Sheaf.CechAugmentation
+import AlgebraicGeometry.Comparison.Betti.TotalComplexFunctor
 
 /-! # Cech Sections Bicomplex -/
 

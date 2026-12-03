@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.PhysicalPrefixWindows
-import number_theory.duke_prime_degree.geometry.PhysicalProductRebase
+import NumberTheory.DukePrimeDegree.Geometry.PhysicalPrefixWindows
+import NumberTheory.DukePrimeDegree.Geometry.PhysicalProductRebase
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTPositionOpcodeStage
-import computability.near_square_root.CRTPositionProgramTable
-import computability.near_square_root.CRTPositionNamedBranch
+import Computability.NearSquareRoot.CRTPositionOpcodeStage
+import Computability.NearSquareRoot.CRTPositionProgramTable
+import Computability.NearSquareRoot.CRTPositionNamedBranch
 
 /-! # Canonical physical input for a named position opcode -/
 

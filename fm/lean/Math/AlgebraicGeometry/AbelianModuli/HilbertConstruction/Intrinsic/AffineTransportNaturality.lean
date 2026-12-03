@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.AffineFamilyTransport
-import algebraic_geometry.hilbert_scheme.presentations.affine.ProjectiveAmbientNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.AffineFamilyTransport
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.ProjectiveAmbientNaturality
 
 /-! # Affine Transport Naturality -/
 

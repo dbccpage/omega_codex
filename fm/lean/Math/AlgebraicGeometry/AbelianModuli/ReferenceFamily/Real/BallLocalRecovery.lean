@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.real.BallPEL
-import algebraic_geometry.abelian_moduli.reference_family.ObjectTestFiberMarking
-import algebraic_geometry.abelian_moduli.reference_family.marked.LocalPeriods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Real.BallPEL
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ObjectTestFiberMarking
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Marked.LocalPeriods
 
 /-! # Ball Local Recovery -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.product.RecoverySquares
-import algebraic_geometry.picard.poincare_bundle.recovered.OrdinaryDatum
-import algebraic_geometry.picard.poincare_bundle.bilinear.DescentRecovery
+import AlgebraicGeometry.Picard.PoincareBundle.Product.RecoverySquares
+import AlgebraicGeometry.Picard.PoincareBundle.Recovered.OrdinaryDatum
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.DescentRecovery
 
 /-! # Global Descent -/
 

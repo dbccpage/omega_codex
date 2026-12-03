@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.CharacterGammaFactorialGrowth
+import NumberTheory.Ostmann.ZeroDensity.CharacterGammaFactorialGrowth
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalBranchPrint
+import Hierarchy.DescentTerminalBranchPrint
 
 namespace OAI
 /-! # A common request alphabet for all reached typed terminal networks -/

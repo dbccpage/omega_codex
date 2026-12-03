@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.HeatScalar
+import Analysis.HardSphere.Geometry.HeatScalar
 
 namespace OAI
 

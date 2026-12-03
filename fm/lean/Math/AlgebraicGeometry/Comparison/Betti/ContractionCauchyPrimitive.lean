@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.closed.FormAntiholomorphicDirections
-import algebraic_geometry.comparison.betti.AntiholomorphicContractionAnticommutation
-import algebraic_geometry.comparison.betti.VectorCauchyLocalDirections
-import algebraic_geometry.comparison.betti.pure.VectorCauchy
+import AlgebraicGeometry.Comparison.Betti.Closed.FormAntiholomorphicDirections
+import AlgebraicGeometry.Comparison.Betti.AntiholomorphicContractionAnticommutation
+import AlgebraicGeometry.Comparison.Betti.VectorCauchyLocalDirections
+import AlgebraicGeometry.Comparison.Betti.Pure.VectorCauchy
 
 /-! # Contraction Cauchy Primitive -/
 

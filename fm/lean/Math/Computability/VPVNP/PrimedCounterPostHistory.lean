@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedCounterHistory
-import computability.vpvnp.PrimedCounterItemAgreement
-import computability.vpvnp.PrimedCounterFoldChronology
+import Computability.VPVNP.PrimedCounterHistory
+import Computability.VPVNP.PrimedCounterItemAgreement
+import Computability.VPVNP.PrimedCounterFoldChronology
 
 /-!
 # Execution of the entire native parser after input assembly

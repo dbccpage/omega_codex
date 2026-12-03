@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISATypedTeam
+import Computability.BorderVNP.RoutingISATypedTeam
 
 /-! # Total burst charge of the physically prepared cell rows
 

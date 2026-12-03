@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedAuxiliaryLayout
+import Computability.NearSquareRoot.SynchronizedAuxiliaryLayout
 
 /-! # Numeric addressing of the fifteen borrowing batches
 

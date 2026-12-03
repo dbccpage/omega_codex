@@ -1,6 +1,6 @@
-import combinatorics.polynomial_vacuum.algebra.LastDegrees
-import combinatorics.polynomial_vacuum.algebra.NaturalCandidateEndpoints
-import combinatorics.polynomial_vacuum.algebra.CupSurfaceInterpolation
+import Combinatorics.PolynomialVacuum.Algebra.LastDegrees
+import Combinatorics.PolynomialVacuum.Algebra.NaturalCandidateEndpoints
+import Combinatorics.PolynomialVacuum.Algebra.CupSurfaceInterpolation
 
 namespace OAI
 

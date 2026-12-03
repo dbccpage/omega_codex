@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.ReferenceLowReflection
-import number_theory.dirichlet_l.energy.ReferenceLowError
+import NumberTheory.DirichletL.Energy.ReferenceLowReflection
+import NumberTheory.DirichletL.Energy.ReferenceLowError
 
 namespace OAI
 

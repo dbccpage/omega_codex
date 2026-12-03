@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.Cyclic
-import linear_algebra.finite_fourier.InverseComplexity
+import LinearAlgebra.FiniteFourier.Cyclic
+import LinearAlgebra.FiniteFourier.InverseComplexity
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity

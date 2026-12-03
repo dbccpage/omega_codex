@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.LocalDirection
+import Geometry.NodalSets.Elliptic.LocalDirection
 
 namespace OAI
 

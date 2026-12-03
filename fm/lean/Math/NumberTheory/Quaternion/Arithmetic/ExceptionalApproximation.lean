@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.FiniteIndex
-import number_theory.quaternion.arithmetic.SelectedArithmeticProduct
+import NumberTheory.Quaternion.Arithmetic.FiniteIndex
+import NumberTheory.Quaternion.Arithmetic.SelectedArithmeticProduct
 
 /-! # Exceptional Approximation -/
 

@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.CStarCorner
+import Analysis.KadisonSimilarity.Representation.CStarCorner
 import Mathlib.Analysis.InnerProductSpace.Orthonormal
 
 namespace OAI

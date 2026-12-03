@@ -1,6 +1,6 @@
-import geometry.surface_immersion.whitney.FiniteSingularProjection
-import geometry.surface_immersion.atlas.WeightedProjectionLinearization
-import geometry.surface_immersion.correction.CompactSmoothCutoffs
+import Geometry.SurfaceImmersion.Whitney.FiniteSingularProjection
+import Geometry.SurfaceImmersion.Atlas.WeightedProjectionLinearization
+import Geometry.SurfaceImmersion.Correction.CompactSmoothCutoffs
 
 namespace OAI
 

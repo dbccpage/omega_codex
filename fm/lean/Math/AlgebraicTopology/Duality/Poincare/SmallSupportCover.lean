@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.BinarySmallInclusion
-import algebraic_geometry.cycle_class.geometric.ControlledSmallEquivalence
-import algebraic_topology.cohomology.singular.EvaluationNaturality
+import AlgebraicGeometry.CycleClass.Geometric.BinarySmallInclusion
+import AlgebraicGeometry.CycleClass.Geometric.ControlledSmallEquivalence
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
 
 /-! # Small Support Cover -/
 

@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.PredictionClock
+import Dynamics.EntropyCounterexample.PredictionClock
 
 namespace OAI
 

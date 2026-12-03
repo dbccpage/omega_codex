@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.ConstraintMatrixSemantics
-import algorithms.subexponential_sat.subexp.ConstraintMatrixSizeBasics
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.ConstraintMatrixSemantics
+import Algorithms.SubexponentialSAT.Subexp.ConstraintMatrixSizeBasics
 
 namespace OAI.Algorithms
 

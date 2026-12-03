@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.ProjectiveCoefficientBase
-import algebraic_geometry.foundations.scheme.SmoothProjective
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ProjectiveCoefficientBase
+import AlgebraicGeometry.Foundations.Scheme.SmoothProjective
 import Mathlib.AlgebraicGeometry.AffineScheme
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.Iso
 

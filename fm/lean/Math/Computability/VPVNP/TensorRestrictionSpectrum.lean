@@ -1,5 +1,5 @@
-import computability.vpvnp.TensorRestrictionSemiring
-import computability.vpvnp.WireSpectrum
+import Computability.VPVNP.TensorRestrictionSemiring
+import Computability.VPVNP.WireSpectrum
 
 /-!
 # Spectral points on the semiring of tensor restriction classes

@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.FirstArrivalBarrierPotential
-import analysis.circle_domains.selection.FillRegionBands
+import Analysis.CircleDomains.Modulus.FirstArrivalBarrierPotential
+import Analysis.CircleDomains.Selection.FillRegionBands
 
 namespace OAI
 

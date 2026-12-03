@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedMaterialPhase
-import hierarchy.DescentPhysicalSignedLayout
-import hierarchy.DescentDatedMeter
+import Hierarchy.DescentDatedMaterialPhase
+import Hierarchy.DescentPhysicalSignedLayout
+import Hierarchy.DescentDatedMeter
 
 namespace OAI
 /-! The original return tables use exactly the padded low alphabet of the issued signed rows. -/

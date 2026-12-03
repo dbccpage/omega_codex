@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.RegularizedLogParameterSmooth
-import algebraic_geometry.divisor_class.chern.projective.LogPointCurvature
-import algebraic_geometry.divisor_class.chern.compact.MetricDomination
+import AlgebraicGeometry.DivisorClass.Chern.RegularizedLogParameterSmooth
+import AlgebraicGeometry.DivisorClass.Chern.Projective.LogPointCurvature
+import AlgebraicGeometry.DivisorClass.Chern.Compact.MetricDomination
 
 /-! # Log Transition Bound -/
 

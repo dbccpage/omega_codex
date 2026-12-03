@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.RefreshRecipe
+import Computability.MultitapeWeakETH.RefreshRecipe
 
 /-! # Reconstructing the refresh map input from the two independent node packets -/
 

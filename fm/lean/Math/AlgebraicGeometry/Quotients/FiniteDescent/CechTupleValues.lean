@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.CechTuplePi
+import AlgebraicGeometry.Quotients.FiniteDescent.CechTuplePi
 
 /-! # Cech Tuple Values -/
 

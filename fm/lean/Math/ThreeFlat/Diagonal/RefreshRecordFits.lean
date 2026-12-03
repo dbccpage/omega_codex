@@ -1,6 +1,6 @@
-import three_flat.diagonal.RefreshRecordValues
-import three_flat.diagonal.RefreshWidthFits
-import three_flat.diagonal.RefreshSplitNative
+import ThreeFlat.Diagonal.RefreshRecordValues
+import ThreeFlat.Diagonal.RefreshWidthFits
+import ThreeFlat.Diagonal.RefreshSplitNative
 
 namespace OAI
 /-! # The retained refresh-node formulas execute exactly in native word arithmetic -/

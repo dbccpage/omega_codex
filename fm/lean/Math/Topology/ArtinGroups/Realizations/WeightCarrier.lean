@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.realizations.OrderWeights
+import Topology.ArtinGroups.Realizations.OrderWeights
 
 namespace OAI
 

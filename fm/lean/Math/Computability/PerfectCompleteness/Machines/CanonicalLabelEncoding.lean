@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.KeyFiniteness
-import computability.perfect_completeness.machines.FiniteBlockMachineLemmas
+import Computability.PerfectCompleteness.Foundations.KeyFiniteness
+import Computability.PerfectCompleteness.Machines.FiniteBlockMachineLemmas
 
 namespace OAI
 

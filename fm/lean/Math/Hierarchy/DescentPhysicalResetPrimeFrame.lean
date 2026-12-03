@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalResetPrime
-import hierarchy.DescentEstimatorFrame
+import Hierarchy.DescentPhysicalResetPrime
+import Hierarchy.DescentEstimatorFrame
 
 namespace OAI
 /-! # The exact exterior memory frame of the fixed reset prefix -/

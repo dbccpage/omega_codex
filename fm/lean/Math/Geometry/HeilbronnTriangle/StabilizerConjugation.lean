@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.ZModAnnihilator
+import Geometry.HeilbronnTriangle.ZModAnnihilator
 
 namespace OAI
 

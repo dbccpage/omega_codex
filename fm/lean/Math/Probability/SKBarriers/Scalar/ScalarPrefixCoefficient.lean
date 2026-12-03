@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarEarlyMoment
-import probability.sk_barriers.scalar.ScalarLevelRepresentation
+import Probability.SKBarriers.Scalar.ScalarEarlyMoment
+import Probability.SKBarriers.Scalar.ScalarLevelRepresentation
 
 namespace OAI
 

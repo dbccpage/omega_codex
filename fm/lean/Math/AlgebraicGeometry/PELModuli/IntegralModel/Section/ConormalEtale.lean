@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.section.ConormalMaps
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.ConormalMaps
 import Mathlib.RingTheory.Etale.Kaehler
 import Mathlib.LinearAlgebra.TensorProduct.Tower
 

@@ -1,6 +1,6 @@
-import geometry.rcd.metric.MetricBallLaw
-import geometry.rcd.metric.EuclideanPairCompactness
-import geometry.rcd.transport.PointedPlanSupport
+import Geometry.RCD.Metric.MetricBallLaw
+import Geometry.RCD.Metric.EuclideanPairCompactness
+import Geometry.RCD.Transport.PointedPlanSupport
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.vpvnp.PairTerminalPrefixLinked
-import computability.vpvnp.PairTerminalFootprint
-import computability.vpvnp.PairSimulationPhysicalScanData
-import computability.vpvnp.LiveCompressedPairFrames
-import computability.vpvnp.PairTerminalShadowChronology
+import Computability.VPVNP.PairTerminalPrefixLinked
+import Computability.VPVNP.PairTerminalFootprint
+import Computability.VPVNP.PairSimulationPhysicalScanData
+import Computability.VPVNP.LiveCompressedPairFrames
+import Computability.VPVNP.PairTerminalShadowChronology
 
 /-!
 # Preservation of the low counter addresses before vertex evaluation

@@ -1,4 +1,4 @@
-import representation_theory.weil.local.Coordinates
+import RepresentationTheory.Weil.Local.Coordinates
 
 /-! # Archimedean Norm -/
 

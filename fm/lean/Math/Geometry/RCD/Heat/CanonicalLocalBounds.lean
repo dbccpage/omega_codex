@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatOverlapFinite
-import geometry.rcd.metric.BoundedRegionVolume
+import Geometry.RCD.Heat.HeatOverlapFinite
+import Geometry.RCD.Metric.BoundedRegionVolume
 
 namespace OAI
 

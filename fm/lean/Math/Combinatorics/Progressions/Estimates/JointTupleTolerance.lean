@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedEnormousProfiles
-import combinatorics.progressions.sampling.MixedGridBudget
+import Combinatorics.Progressions.Estimates.AllocatedEnormousProfiles
+import Combinatorics.Progressions.Sampling.MixedGridBudget
 
 namespace OAI
 

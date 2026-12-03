@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CubeUniformError
-import number_theory.cubic_moment.estimates.FullPrimeOverlapEnergy
+import NumberTheory.CubicMoment.Estimates.CubeUniformError
+import NumberTheory.CubicMoment.Estimates.FullPrimeOverlapEnergy
 
 namespace OAI
 

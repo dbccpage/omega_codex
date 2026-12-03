@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ComplexKernelFaithfulness
-import representation_theory.theta.geometric.holomorphic.DimensionBound
-import algebraic_geometry.foundations.scheme.OpenFunctionField
-import algebraic_geometry.foundations.scheme.ComplexPointExistence
-import algebraic_geometry.foundations.scheme.SupportDimension
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ComplexKernelFaithfulness
+import RepresentationTheory.Theta.Geometric.Holomorphic.DimensionBound
+import AlgebraicGeometry.Foundations.Scheme.OpenFunctionField
+import AlgebraicGeometry.Foundations.Scheme.ComplexPointExistence
+import AlgebraicGeometry.Foundations.Scheme.SupportDimension
 
 /-! # Fine PEL Dimension -/
 

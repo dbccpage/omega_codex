@@ -1,5 +1,5 @@
-import probability.sle.mass.LevelCurrentLimit
-import probability.sle.mass.SignedMeasureConvergence
+import Probability.SLE.Mass.LevelCurrentLimit
+import Probability.SLE.Mass.SignedMeasureConvergence
 
 namespace OAI
 

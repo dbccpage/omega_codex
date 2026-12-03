@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.ResidualBounds
+import Probability.GaussianPropeller.ResidualBounds
 
 namespace OAI
 

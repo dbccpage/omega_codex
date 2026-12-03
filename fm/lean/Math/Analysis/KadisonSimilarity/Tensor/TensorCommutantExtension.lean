@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tensor.TensorDiagonalWeights
+import Analysis.KadisonSimilarity.Tensor.TensorDiagonalWeights
 import Mathlib.Analysis.Matrix.Spectrum
 import Mathlib.Algebra.Polynomial.Roots
 import Mathlib.LinearAlgebra.Complex.Module

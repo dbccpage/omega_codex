@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.SubsetSigns
-import algebraic_geometry.hilbert_scheme.presentations.module_cech.Card
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.SubsetSigns
+import AlgebraicGeometry.HilbertScheme.Presentations.ModuleCech.Card
 
 /-! # Graded Cech Differential -/
 

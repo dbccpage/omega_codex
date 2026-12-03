@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.PolynomialSolveFactors
+import Geometry.SurfaceImmersion.Correction.PolynomialSolveFactors
 
 namespace OAI
 

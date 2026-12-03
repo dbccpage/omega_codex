@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.closed.ImmersionAmbientTransport
-import algebraic_geometry.cycle_class.thom.open.SubsetHomeomorph
-import algebraic_geometry.cycle_class.thom.ImageEquality
-import algebraic_geometry.cycle_class.thom.immersion.SheafPurity
+import AlgebraicGeometry.CycleClass.Thom.Closed.ImmersionAmbientTransport
+import AlgebraicGeometry.CycleClass.Thom.Open.SubsetHomeomorph
+import AlgebraicGeometry.CycleClass.Thom.ImageEquality
+import AlgebraicGeometry.CycleClass.Thom.Immersion.SheafPurity
 
 /-! # Smaller Open Detection -/
 

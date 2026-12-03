@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.principal.CartierFiber
-import algebraic_geometry.divisors.line_bundles.proper.ResidueBoundary
+import AlgebraicGeometry.Divisors.LineBundles.Principal.CartierFiber
+import AlgebraicGeometry.Divisors.LineBundles.Proper.ResidueBoundary
 
 /-! # Unit -/
 

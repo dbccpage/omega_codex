@@ -1,4 +1,4 @@
-import analysis.modular_theory.TracialCorners
+import Analysis.ModularTheory.TracialCorners
 
 namespace OAI
 

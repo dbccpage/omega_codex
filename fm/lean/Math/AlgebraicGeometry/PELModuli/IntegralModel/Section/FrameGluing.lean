@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.section.OpenFrames
-import representation_theory.theta.geometric.EqualFrameTransitionGluing
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.OpenFrames
+import RepresentationTheory.Theta.Geometric.EqualFrameTransitionGluing
 
 /-! # Frame Gluing -/
 

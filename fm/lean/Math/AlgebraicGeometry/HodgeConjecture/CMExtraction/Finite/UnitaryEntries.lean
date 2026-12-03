@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.FiniteSchwartz
-import representation_theory.theta.adelic.QuadraticIntegralCoefficients
+import RepresentationTheory.Theta.Adelic.FiniteSchwartz
+import RepresentationTheory.Theta.Adelic.QuadraticIntegralCoefficients
 
 /-! # Unitary Entries -/
 

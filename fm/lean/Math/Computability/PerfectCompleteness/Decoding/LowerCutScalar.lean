@@ -1,4 +1,4 @@
-import computability.perfect_completeness.sampling.CutSamplerKeyLocalityLemmas
+import Computability.PerfectCompleteness.Sampling.CutSamplerKeyLocalityLemmas
 
 namespace OAI
 

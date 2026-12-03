@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.GraphFixedAngularBudget
+import MeasureTheory.FalconerCompletion.Graphs.GraphFixedAngularBudget
 
 namespace OAI
 

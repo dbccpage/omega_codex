@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.foundations.RightGenerator
+import Probability.SKSupport.Foundations.RightGenerator
 
 namespace OAI
 

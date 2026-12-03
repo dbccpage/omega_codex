@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.BoundedGeneralLinearAction
+import NumberTheory.ArithmeticGroups.Lattices.BoundedGeneralLinearAction
 import Mathlib.LinearAlgebra.Eigenspace.Semisimple
 import Mathlib.LinearAlgebra.DirectSum.Finsupp
 

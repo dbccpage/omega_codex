@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.Exponential
-import optimization.linear_programming.geometry.Clipping
+import Optimization.LinearProgramming.Geometry.Exponential
+import Optimization.LinearProgramming.Geometry.Clipping
 
 namespace OAI
 namespace Optimization

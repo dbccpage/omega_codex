@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.LogDerivativeSecondBound
+import NumberTheory.Ostmann.ZeroDensity.LogDerivativeSecondBound
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QubitThirdCalibration
-import mathematical_physics.continuum_coulomb.quantum.QubitThirdHermitian
-import mathematical_physics.continuum_coulomb.quantum.QubitMediatorTargetGround
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitThirdCalibration
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitThirdHermitian
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitMediatorTargetGround
 
 namespace OAI
 

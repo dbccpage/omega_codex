@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.ControlTrialPackets
-import optimization.linear_programming.price_game.ControlAssemblyWire
-import optimization.linear_programming.price_game.ControlScalarMachine
-import optimization.linear_programming.price_game.LearningPackedTestMachine
+import Optimization.LinearProgramming.PriceGame.ControlTrialPackets
+import Optimization.LinearProgramming.PriceGame.ControlAssemblyWire
+import Optimization.LinearProgramming.PriceGame.ControlScalarMachine
+import Optimization.LinearProgramming.PriceGame.LearningPackedTestMachine
 
 /-! # Compiled expert data for price-game transshipment
 

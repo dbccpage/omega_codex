@@ -1,10 +1,10 @@
-import mathematical_physics.boltzmann.branching.CompactCapFamily
-import mathematical_physics.boltzmann.branching.EuclideanKineticMap
-import mathematical_physics.boltzmann.branching.RawPairCompactness
-import mathematical_physics.boltzmann.compactness.PeriodicMildApproximation
-import mathematical_physics.boltzmann.compactness.UniformIntegrability
-import mathematical_physics.boltzmann.compactness.WeakL1Operations
-import mathematical_physics.boltzmann.jets.TorusTransport
+import MathematicalPhysics.Boltzmann.Branching.CompactCapFamily
+import MathematicalPhysics.Boltzmann.Branching.EuclideanKineticMap
+import MathematicalPhysics.Boltzmann.Branching.RawPairCompactness
+import MathematicalPhysics.Boltzmann.Compactness.PeriodicMildApproximation
+import MathematicalPhysics.Boltzmann.Compactness.UniformIntegrability
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1Operations
+import MathematicalPhysics.Boltzmann.Jets.TorusTransport
 
 namespace OAI
 

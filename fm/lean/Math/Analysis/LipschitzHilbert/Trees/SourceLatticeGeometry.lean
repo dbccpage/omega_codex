@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.SourceLatticePacket
+import Analysis.LipschitzHilbert.Packets.SourceLatticePacket
 
 namespace OAI
 

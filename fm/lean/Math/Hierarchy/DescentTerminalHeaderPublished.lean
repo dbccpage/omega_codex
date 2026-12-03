@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalHeaderDraft
-import hierarchy.DescentTerminalPaidHeaderOffsets
+import Hierarchy.DescentTerminalHeaderDraft
+import Hierarchy.DescentTerminalPaidHeaderOffsets
 
 namespace OAI
 /-! # Physical paid-event fields for each reached two-ended port group -/

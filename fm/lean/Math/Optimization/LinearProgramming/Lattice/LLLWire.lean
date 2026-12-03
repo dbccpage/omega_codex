@@ -1,6 +1,6 @@
-import optimization.linear_programming.lattice.QueryWire
-import optimization.linear_programming.lattice.QueryTheorem
-import optimization.linear_programming.lattice.LLLRounding
+import Optimization.LinearProgramming.Lattice.QueryWire
+import Optimization.LinearProgramming.Lattice.QueryTheorem
+import Optimization.LinearProgramming.Lattice.LLLRounding
 
 /-! The concrete native LLL sign-rounding algorithm, with the repository's serialized wire format. -/
 

@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.HierarchicalRawPredictionLemmas
-import computability.perfect_completeness.foundations.TupleIndexEmitterLemmas
+import Computability.PerfectCompleteness.Foundations.HierarchicalRawPredictionLemmas
+import Computability.PerfectCompleteness.Foundations.TupleIndexEmitterLemmas
 
 namespace OAI
 

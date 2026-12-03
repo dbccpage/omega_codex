@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConversePlanIntegerSample
-import number_theory.ostmann.arithmetic.HistoryPairBulkCoordinatesFrozen
-import number_theory.ostmann.arithmetic.HistoryPairBulkTransportAssigned
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConversePlanIntegerSample
+import NumberTheory.Ostmann.Arithmetic.HistoryPairBulkCoordinatesFrozen
+import NumberTheory.Ostmann.Arithmetic.HistoryPairBulkTransportAssigned
 
 namespace OAI
 

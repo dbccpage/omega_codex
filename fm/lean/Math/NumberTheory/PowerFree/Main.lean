@@ -1,4 +1,4 @@
-import number_theory.power_free.RadialFibres
+import NumberTheory.PowerFree.RadialFibres
 
 namespace OAI
 

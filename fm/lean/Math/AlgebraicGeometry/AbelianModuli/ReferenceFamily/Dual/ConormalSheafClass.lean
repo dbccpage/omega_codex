@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.ReducedCechCover
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.Closed
-import algebraic_geometry.abelian_moduli.reference_family.dual.ConormalBasisPrimitives
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ReducedCechCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.Closed
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ConormalBasisPrimitives
 
 /-! # Conormal Sheaf Class -/
 

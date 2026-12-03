@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.LocalSmooth
-import algebraic_geometry.abelian_scheme.torsion_quotient.LocalLifts
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.LocalSmooth
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.LocalLifts
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-! # Smooth Local -/

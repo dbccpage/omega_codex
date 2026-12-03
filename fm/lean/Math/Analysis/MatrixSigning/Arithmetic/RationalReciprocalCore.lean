@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.ArithmeticEncodingSize
-import analysis.matrix_signing.arithmetic.RationalMagnitudeCorrect
-import analysis.matrix_signing.arithmetic.RationalReciprocalSwap
+import Analysis.MatrixSigning.Arithmetic.ArithmeticEncodingSize
+import Analysis.MatrixSigning.Arithmetic.RationalMagnitudeCorrect
+import Analysis.MatrixSigning.Arithmetic.RationalReciprocalSwap
 
 namespace OAI
 

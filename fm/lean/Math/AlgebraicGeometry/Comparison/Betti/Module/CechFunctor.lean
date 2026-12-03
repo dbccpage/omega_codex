@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.module.CechCoordinates
-import algebraic_topology.de_rham.comparison.CechDoubleComplexFunctor
+import AlgebraicGeometry.Comparison.Betti.Module.CechCoordinates
+import AlgebraicTopology.DeRham.Comparison.CechDoubleComplexFunctor
 
 /-! # Cech Functor -/
 

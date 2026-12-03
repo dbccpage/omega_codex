@@ -1,7 +1,7 @@
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 import Mathlib.RingTheory.Localization.AtPrime.Basic
-import number_theory.pi_exponent.local_algebra.LocalizedLengthEquivalence
+import NumberTheory.PiExponent.LocalAlgebra.LocalizedLengthEquivalence
 
 namespace OAI
 

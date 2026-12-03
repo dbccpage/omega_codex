@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.AbelianCesaro
+import Analysis.KadisonKastler.AbelianCesaro
 
 namespace OAI
 

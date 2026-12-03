@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.BlockPatternTranspose
-import number_theory.joint_dickman.counting.ArithmeticCoefficientProbability
-import number_theory.joint_dickman.amplification.ConditionedRootFluctuation
+import NumberTheory.JointDickman.Counting.BlockPatternTranspose
+import NumberTheory.JointDickman.Counting.ArithmeticCoefficientProbability
+import NumberTheory.JointDickman.Amplification.ConditionedRootFluctuation
 
 namespace OAI
 

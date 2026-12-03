@@ -3,11 +3,11 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebra.homology.Notation
-import algebraic_topology.support.FlasqueComparison
-import algebraic_topology.sheaf.OpenInjectiveTo
-import algebraic_topology.sheaf.FlasqueExtendNat
-import algebraic_topology.singular.SheafCochainResolution
+import Algebra.Homology.Notation
+import AlgebraicTopology.Support.FlasqueComparison
+import AlgebraicTopology.Sheaf.OpenInjectiveTo
+import AlgebraicTopology.Sheaf.FlasqueExtendNat
+import AlgebraicTopology.Singular.SheafCochainResolution
 
 /-! # Singular Flasque Model -/
 

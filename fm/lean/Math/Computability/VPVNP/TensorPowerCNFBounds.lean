@@ -1,5 +1,5 @@
-import computability.vpvnp.TensorPowerCNF
-import computability.vpvnp.PaddedQuery
+import Computability.VPVNP.TensorPowerCNF
+import Computability.VPVNP.PaddedQuery
 import Mathlib.Tactic.Ring
 
 /-! # Input lengths for the tensor-power CNF

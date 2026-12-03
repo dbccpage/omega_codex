@@ -1,6 +1,6 @@
 import Mathlib.Tactic.ComputeDegree
-import mathematical_physics.transonic.exterior.Polynomial
-import mathematical_physics.transonic.exterior.SourceTrace
+import MathematicalPhysics.Transonic.Exterior.Polynomial
+import MathematicalPhysics.Transonic.Exterior.SourceTrace
 
 namespace OAI
 

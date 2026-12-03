@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ComplexRawComparison
-import number_theory.two_point.bounds.PhaseSelection
+import NumberTheory.TwoPoint.Bounds.ComplexRawComparison
+import NumberTheory.TwoPoint.Bounds.PhaseSelection
 
 namespace OAI
 

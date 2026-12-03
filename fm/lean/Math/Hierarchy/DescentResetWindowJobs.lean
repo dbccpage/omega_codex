@@ -1,5 +1,5 @@
-import hierarchy.DescentRootWindowRun
-import hierarchy.DescentPrivateInstalledPhase
+import Hierarchy.DescentRootWindowRun
+import Hierarchy.DescentPrivateInstalledPhase
 
 namespace OAI
 /-! # Literal finite-window kernels in the chronological reset schedule -/

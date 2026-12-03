@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.vnp.EpochProfileBudget
+import LinearAlgebra.SpectralBooks.VNP.EpochProfileBudget
 
 /-! # The selector cost of a one-copy crossing identity -/
 

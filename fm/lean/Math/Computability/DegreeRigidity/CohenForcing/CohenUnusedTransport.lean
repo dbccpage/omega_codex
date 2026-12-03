@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.CohenFreshColumn
-import computability.degree_rigidity.set_models.InternalOrderIsoTransport
+import Computability.DegreeRigidity.CohenForcing.CohenFreshColumn
+import Computability.DegreeRigidity.SetModels.InternalOrderIsoTransport
 
 namespace OAI
 

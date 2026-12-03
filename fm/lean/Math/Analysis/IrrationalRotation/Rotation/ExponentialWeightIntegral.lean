@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.ExponentialExtension
-import analysis.irrational_rotation.model.Analytic
+import Analysis.IrrationalRotation.Analysis.ExponentialExtension
+import Analysis.IrrationalRotation.Model.Analytic
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import Mathlib.MeasureTheory.Measure.Typeclasses.NullSingletonClass
 

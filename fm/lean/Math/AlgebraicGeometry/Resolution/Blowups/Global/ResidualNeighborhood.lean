@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global.OrderSequenceExtension
-import algebraic_geometry.resolution.blowups.global.Companion
+import AlgebraicGeometry.Resolution.Blowups.Global.OrderSequenceExtension
+import AlgebraicGeometry.Resolution.Blowups.Global.Companion
 
 /-! # Residual Neighborhood -/
 

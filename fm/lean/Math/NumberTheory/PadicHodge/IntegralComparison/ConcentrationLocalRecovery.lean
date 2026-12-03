@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.functor.ConcentrationSingle
+import NumberTheory.PadicHodge.IntegralComparison.Functor.ConcentrationSingle
 
 /-! # Concentration Local Recovery -/
 

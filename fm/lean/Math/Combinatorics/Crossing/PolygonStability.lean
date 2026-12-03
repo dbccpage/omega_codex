@@ -1,6 +1,6 @@
-import combinatorics.crossing.SegmentContinuity
-import combinatorics.crossing.PolygonalWalks
-import combinatorics.crossing.FiniteSeparation
+import Combinatorics.Crossing.SegmentContinuity
+import Combinatorics.Crossing.PolygonalWalks
+import Combinatorics.Crossing.FiniteSeparation
 
 namespace OAI
 

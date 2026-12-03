@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ModularHaagerupWitnesses
+import Analysis.KadisonKastler.ModularHaagerupWitnesses
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.BoundedTiltAverage
+import Probability.IsingPerceptron.BoundedTiltAverage
 
 namespace OAI
 

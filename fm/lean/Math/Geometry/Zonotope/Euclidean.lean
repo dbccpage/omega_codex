@@ -1,5 +1,5 @@
-import geometry.zonotope.Scaling
-import geometry.zonotope.Body
+import Geometry.Zonotope.Scaling
+import Geometry.Zonotope.Body
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 namespace OAI

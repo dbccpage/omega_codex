@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.LayerMonotoneLimit
-import probability.benjamini_schramm.SlabFractionalRecurrence
+import Probability.BenjaminiSchramm.LayerMonotoneLimit
+import Probability.BenjaminiSchramm.SlabFractionalRecurrence
 
 namespace OAI
 

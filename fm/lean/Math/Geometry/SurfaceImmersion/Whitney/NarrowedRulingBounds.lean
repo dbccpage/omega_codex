@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.TransverseSupport
-import geometry.surface_immersion.atlas.FlatTransverseCutoff
+import Geometry.SurfaceImmersion.Geometry.TransverseSupport
+import Geometry.SurfaceImmersion.Atlas.FlatTransverseCutoff
 
 namespace OAI
 

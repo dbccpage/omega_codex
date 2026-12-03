@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PrincipalMixedComparison
+import Combinatorics.Progressions.Estimates.PrincipalMixedComparison
 
 namespace OAI
 

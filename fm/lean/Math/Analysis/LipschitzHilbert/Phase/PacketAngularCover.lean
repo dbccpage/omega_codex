@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceDensityScaledForest
-import analysis.lipschitz_hilbert.geometry.SourceThreeGridCover
-import analysis.lipschitz_hilbert.fourier.NormalizedBandSymbol
+import Analysis.LipschitzHilbert.Trees.SourceDensityScaledForest
+import Analysis.LipschitzHilbert.Geometry.SourceThreeGridCover
+import Analysis.LipschitzHilbert.Fourier.NormalizedBandSymbol
 
 namespace OAI
 

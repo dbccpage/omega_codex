@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.module_cech.DimensionBound
-import algebraic_geometry.crystalline.cohomology.cech.CoefficientChangeNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.CechNaturality
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.DimensionBound
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CoefficientChangeNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.CechNaturality
 
 /-! # Cohomology Naturality -/
 

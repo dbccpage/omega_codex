@@ -1,8 +1,8 @@
-import computability.border_vnp.CellFactorEmit
-import computability.border_vnp.CellLocalSweep
-import computability.border_vnp.CellEmitBoxCounts
-import computability.border_vnp.CellLocalFinish
-import computability.border_vnp.CellGadgetRows
+import Computability.BorderVNP.CellFactorEmit
+import Computability.BorderVNP.CellLocalSweep
+import Computability.BorderVNP.CellEmitBoxCounts
+import Computability.BorderVNP.CellLocalFinish
+import Computability.BorderVNP.CellGadgetRows
 
 /-! # Compiling all reported gadget subtotals on the private bit stacks
 

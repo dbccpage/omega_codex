@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.abelian.CechUnitContraction
-import algebraic_geometry.abelian_moduli.reference_family.tensor.UnitKernelBasis
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.CechUnitContraction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Tensor.UnitKernelBasis
 
 /-! # Affine Base Change Functions -/
 

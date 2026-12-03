@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundRawPreparedFamilyConditionPersistence
-import set_theory.partition_principle.transfinite.GroundRecursiveRefinementBinaryUnions
+import SetTheory.PartitionPrinciple.Forcing.GroundRawPreparedFamilyConditionPersistence
+import SetTheory.PartitionPrinciple.Transfinite.GroundRecursiveRefinementBinaryUnions
 
 namespace OAI
 

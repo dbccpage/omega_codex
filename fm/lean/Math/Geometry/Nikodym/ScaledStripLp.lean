@@ -1,5 +1,5 @@
-import geometry.nikodym.DilationLp
-import geometry.nikodym.FullStripLp
+import Geometry.Nikodym.DilationLp
+import Geometry.Nikodym.FullStripLp
 
 open OAI.Analysis.Fourier.Wave
 

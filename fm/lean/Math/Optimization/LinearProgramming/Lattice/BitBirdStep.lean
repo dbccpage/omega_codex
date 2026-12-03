@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitMatrixProcedures
-import optimization.linear_programming.compression.DetCircuit
+import Optimization.LinearProgramming.Lattice.BitMatrixProcedures
+import Optimization.LinearProgramming.Compression.DetCircuit
 
 /-! A fixed bit-stack procedure for one division-free determinant pass on signed binary matrices. -/
 namespace OAI

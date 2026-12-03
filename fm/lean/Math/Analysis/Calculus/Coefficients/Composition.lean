@@ -1,5 +1,5 @@
-import analysis.calculus.coefficients.Potential
-import analysis.normed.function.holder.banach.Composition
+import Analysis.Calculus.Coefficients.Potential
+import Analysis.Normed.Function.Holder.Banach.Composition
 
 open Set Filter Metric
 open scoped Topology ContDiff

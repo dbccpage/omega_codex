@@ -1,4 +1,4 @@
-import computability.border_vnp.CubePhysicalDeclaration
+import Computability.BorderVNP.CubePhysicalDeclaration
 
 /-! # Enumerating the singleton slots in a declaration row
 

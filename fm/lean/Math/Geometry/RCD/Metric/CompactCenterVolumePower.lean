@@ -1,4 +1,4 @@
-import geometry.rcd.metric.RescaledBallVolume
+import Geometry.RCD.Metric.RescaledBallVolume
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.control.LabelProfileControl
-import probability.perceptron.cascade.CavityFiniteRPC
+import Probability.Perceptron.Control.LabelProfileControl
+import Probability.Perceptron.Cascade.CavityFiniteRPC
 
 namespace OAI
 

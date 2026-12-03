@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.single.ColumnCoefficientCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Single.ColumnCoefficientCoordinates
 
 /-! # Single Coefficient Change -/
 

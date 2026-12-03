@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.Cech
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.Cech
 import Mathlib.CategoryTheory.Preadditive.FunctorCategory
-import algebraic_geometry.crystalline.cohomology.finite.TotalComparison
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.TotalComparison
 
 /-! # Cech Functor -/
 

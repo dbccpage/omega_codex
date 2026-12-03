@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.CechQuasiIso
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.LevelNaturality
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.CechQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.LevelNaturality
 
 /-! # All Degree Global Level -/
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.MetricConnectionNaturality
-import geometry.surface_immersion.geometry.PreferredJetGeometry
+import Geometry.SurfaceImmersion.Geometry.MetricConnectionNaturality
+import Geometry.SurfaceImmersion.Geometry.PreferredJetGeometry
 
 namespace OAI
 

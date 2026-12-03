@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.SlowMatchingColumns
+import MathematicalPhysics.DefocusingNLS.Profile.SlowMatchingColumns
 
 namespace OAI
 

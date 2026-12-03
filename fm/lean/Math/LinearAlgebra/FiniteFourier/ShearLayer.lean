@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.LayerSynchronization
+import LinearAlgebra.FiniteFourier.LayerSynchronization
 
 /-! # A shear layer is a disjoint sum of cube transforms
 

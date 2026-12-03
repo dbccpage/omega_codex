@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityPrecisionPath
+import Probability.InvariantIsing.Cavity.CavityPrecisionPath
 
 namespace OAI
 

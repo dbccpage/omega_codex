@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkPorts
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkPorts
 
 namespace OAI
 

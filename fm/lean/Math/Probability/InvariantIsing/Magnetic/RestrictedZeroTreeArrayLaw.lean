@@ -1,9 +1,9 @@
-import probability.invariant_ising.magnetic.RestrictedPriorGaussianLaw
-import probability.invariant_ising.cavity.CavityOrientationArrayLaw
-import probability.invariant_ising.magnetic.RestrictedRotationArray
-import probability.invariant_ising.fields.PriorArrayLaw
-import probability.invariant_ising.cavity.CavityBaseAmplitude
-import probability.invariant_ising.fields.PriorLimitingGG
+import Probability.InvariantIsing.Magnetic.RestrictedPriorGaussianLaw
+import Probability.InvariantIsing.Cavity.CavityOrientationArrayLaw
+import Probability.InvariantIsing.Magnetic.RestrictedRotationArray
+import Probability.InvariantIsing.Fields.PriorArrayLaw
+import Probability.InvariantIsing.Cavity.CavityBaseAmplitude
+import Probability.InvariantIsing.Fields.PriorLimitingGG
 
 namespace OAI
 

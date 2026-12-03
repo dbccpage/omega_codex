@@ -1,4 +1,4 @@
-import hierarchy.DescentChosenRotorMenu
+import Hierarchy.DescentChosenRotorMenu
 
 namespace OAI
 /-! # Recovering the common finite reset geometry at every actual cut of the schedule -/

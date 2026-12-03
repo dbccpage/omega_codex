@@ -1,8 +1,8 @@
-import hierarchy.DescentOriginalSocketHeader
-import hierarchy.DescentOriginalSocketHome
-import hierarchy.DescentCapturedRelayRows
-import hierarchy.DescentClosedResetSlotCount
-import hierarchy.DescentResetOriginalOperandSite
+import Hierarchy.DescentOriginalSocketHeader
+import Hierarchy.DescentOriginalSocketHome
+import Hierarchy.DescentCapturedRelayRows
+import Hierarchy.DescentClosedResetSlotCount
+import Hierarchy.DescentResetOriginalOperandSite
 
 namespace OAI
 /-! # The recorded input header of either leg of a fresh relay -/

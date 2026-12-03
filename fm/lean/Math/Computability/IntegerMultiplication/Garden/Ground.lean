@@ -1,4 +1,4 @@
-import computability.integer_multiplication.brief.Signed
+import Computability.IntegerMultiplication.Brief.Signed
 
 namespace OAI
 namespace Computability

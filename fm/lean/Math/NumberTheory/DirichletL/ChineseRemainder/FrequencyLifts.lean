@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cusp.ResiduePhases
+import NumberTheory.DirichletL.Cusp.ResiduePhases
 
 namespace OAI
 

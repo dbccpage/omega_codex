@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.thermodynamics.ScaledJointLowCounts
+import Analysis.HardSphere.Thermodynamics.ScaledJointLowCounts
 
 namespace OAI
 

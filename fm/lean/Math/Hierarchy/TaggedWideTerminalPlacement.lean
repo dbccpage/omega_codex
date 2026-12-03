@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideSparseTerminal
-import hierarchy.TaggedWideBranchEndpointPlacement
+import Hierarchy.TaggedWideSparseTerminal
+import Hierarchy.TaggedWideBranchEndpointPlacement
 
 namespace OAI
 /-! # The literal terminal aperture at the last chronological cursor -/

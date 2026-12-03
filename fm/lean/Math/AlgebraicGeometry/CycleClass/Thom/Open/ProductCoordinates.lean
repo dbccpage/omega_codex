@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.product.SliceDifferential
-import algebraic_geometry.cycle_class.thom.open.InclusionDifferential
-import algebraic_geometry.cycle_class.thom.AnalyticLocalInverseAt
-import algebraic_geometry.hodge_conjecture.degree_two.OpenNormal
+import AlgebraicGeometry.CycleClass.Thom.Product.SliceDifferential
+import AlgebraicGeometry.CycleClass.Thom.Open.InclusionDifferential
+import AlgebraicGeometry.CycleClass.Thom.AnalyticLocalInverseAt
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.OpenNormal
 
 /-! # Product Coordinates -/
 

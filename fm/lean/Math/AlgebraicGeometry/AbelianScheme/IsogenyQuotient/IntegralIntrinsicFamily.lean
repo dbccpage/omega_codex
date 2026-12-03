@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.IntrinsicFamily
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ElementaryModules
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.IntrinsicFamily
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ElementaryModules
 
 /-! # Integral Intrinsic Family -/
 

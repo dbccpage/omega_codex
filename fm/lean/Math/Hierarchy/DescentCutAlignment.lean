@@ -1,4 +1,4 @@
-import hierarchy.DescentNormalize
+import Hierarchy.DescentNormalize
 
 namespace OAI
 /-! # The cut quantum of the actual post-subround normalizer -/

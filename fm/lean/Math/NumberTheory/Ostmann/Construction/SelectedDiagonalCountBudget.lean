@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.DiagonalCountBudget
-import number_theory.ostmann.construction.SelectedDiagonalNormalizer
-import number_theory.ostmann.construction.SelectedDiagonalSplit
+import NumberTheory.Ostmann.Construction.DiagonalCountBudget
+import NumberTheory.Ostmann.Construction.SelectedDiagonalNormalizer
+import NumberTheory.Ostmann.Construction.SelectedDiagonalSplit
 
 namespace OAI
 

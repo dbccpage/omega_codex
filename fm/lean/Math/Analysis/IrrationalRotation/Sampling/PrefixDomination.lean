@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.PrefixDomination
-import analysis.irrational_rotation.product.OneCoordinateDensity
-import analysis.irrational_rotation.product.FiniteProductAbsoluteContinuity
+import Analysis.IrrationalRotation.Model.PrefixDomination
+import Analysis.IrrationalRotation.Product.OneCoordinateDensity
+import Analysis.IrrationalRotation.Product.FiniteProductAbsoluteContinuity
 
 namespace OAI
 

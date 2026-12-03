@@ -1,7 +1,7 @@
-import optimization.linear_programming.geometry.BorderPacketColumns
-import optimization.linear_programming.geometry.BorderPacketHeader
-import optimization.linear_programming.geometry.BorderWire
-import optimization.linear_programming.geometry.PowerRAM
+import Optimization.LinearProgramming.Geometry.BorderPacketColumns
+import Optimization.LinearProgramming.Geometry.BorderPacketHeader
+import Optimization.LinearProgramming.Geometry.BorderWire
+import Optimization.LinearProgramming.Geometry.PowerRAM
 
 /-! Decode what the fixed prefix-minor request writer actually leaves on the request tape. -/
 namespace OAI

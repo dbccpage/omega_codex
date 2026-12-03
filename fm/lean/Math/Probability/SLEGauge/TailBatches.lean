@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sle.MomentGauge
-import probability.sle_gauge.OptionalPastPalm
-import probability.sle_gauge.MomentBatches
+import Probability.SLE.MomentGauge
+import Probability.SLEGauge.OptionalPastPalm
+import Probability.SLEGauge.MomentBatches
 
 namespace OAI
 

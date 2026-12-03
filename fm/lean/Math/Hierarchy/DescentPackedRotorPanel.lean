@@ -1,8 +1,8 @@
-import hierarchy.DescentResetPaletteCode
-import hierarchy.DescentRotorPrivateFields
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.DescentPackedPayloadBudget
-import hierarchy.ProtocolRAMBinarySpan
+import Hierarchy.DescentResetPaletteCode
+import Hierarchy.DescentRotorPrivateFields
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentPackedPayloadBudget
+import Hierarchy.ProtocolRAMBinarySpan
 
 namespace OAI
 /-! # Issuing a packed panel of relative rotor endpoints and integral cable sizes -/

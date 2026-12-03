@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_fluctuations.GaussianRootTransversality
-import probability.sk_fluctuations.ScalarGapFourth
-import probability.sk_fluctuations.TransformedDensityShape
+import Probability.SKFluctuations.GaussianRootTransversality
+import Probability.SKFluctuations.ScalarGapFourth
+import Probability.SKFluctuations.TransformedDensityShape
 
 namespace OAI
 

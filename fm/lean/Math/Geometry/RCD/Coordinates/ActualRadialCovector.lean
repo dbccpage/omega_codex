@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.ActualRadialError
-import geometry.rcd.harmonic.RadialLinearCombination
+import Geometry.RCD.Harmonic.ActualRadialError
+import Geometry.RCD.Harmonic.RadialLinearCombination
 
 namespace OAI
 

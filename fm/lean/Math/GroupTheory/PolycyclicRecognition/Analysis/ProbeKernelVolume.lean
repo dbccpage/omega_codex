@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.ProbeSectionRestrictions
-import group_theory.polycyclic_recognition.analysis.KernelHaarTransport
-import group_theory.polycyclic_recognition.geometry.WeightedHaarVolume
+import GroupTheory.PolycyclicRecognition.Analysis.ProbeSectionRestrictions
+import GroupTheory.PolycyclicRecognition.Analysis.KernelHaarTransport
+import GroupTheory.PolycyclicRecognition.Geometry.WeightedHaarVolume
 
 namespace OAI
 

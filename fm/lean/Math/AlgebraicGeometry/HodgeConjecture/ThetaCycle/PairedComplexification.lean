@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicTensorComplexCoordinates
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicTensorComplexCoordinates
 
 /-! # Paired Complexification -/
 

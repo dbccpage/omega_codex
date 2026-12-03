@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.SupportedFlowLipschitz
-import group_theory.polycyclic_recognition.geometry.CoordinateFlowProfileIdentity
-import group_theory.polycyclic_recognition.geometry.CoarseFlowBounds
+import GroupTheory.PolycyclicRecognition.Geometry.SupportedFlowLipschitz
+import GroupTheory.PolycyclicRecognition.Geometry.CoordinateFlowProfileIdentity
+import GroupTheory.PolycyclicRecognition.Geometry.CoarseFlowBounds
 
 namespace OAI
 

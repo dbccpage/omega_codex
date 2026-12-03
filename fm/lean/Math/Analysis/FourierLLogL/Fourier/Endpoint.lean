@@ -1,4 +1,4 @@
-import analysis.fourier.HeightLayers
+import Analysis.Fourier.HeightLayers
 
 /-! # Deduction of the L log L theorem from a good set estimate -/
 

@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.FrameResidualEnergy
-import geometry.rcd.coordinates.GammaCoordinateForm
+import Geometry.RCD.Coordinates.FrameResidualEnergy
+import Geometry.RCD.Coordinates.GammaCoordinateForm
 
 namespace OAI
 

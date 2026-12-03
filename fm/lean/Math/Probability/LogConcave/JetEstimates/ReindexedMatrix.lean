@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.jet_estimates.ProperSplitCard
-import probability.log_concave.sampling.ScoreSlots
+import Probability.LogConcave.JetEstimates.ProperSplitCard
+import Probability.LogConcave.Sampling.ScoreSlots
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.diffusion.ExpectedFeedbackStep
-import probability.sk_support.control.ControlledGrid
+import Probability.SKSupport.Diffusion.ExpectedFeedbackStep
+import Probability.SKSupport.Control.ControlledGrid
 
 namespace OAI
 

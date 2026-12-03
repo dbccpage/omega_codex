@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.ContinuousSourceProjection
-import analysis.circle_domains.selection.ScalarEndIdentification
+import Analysis.CircleDomains.Transfer.ContinuousSourceProjection
+import Analysis.CircleDomains.Selection.ScalarEndIdentification
 
 namespace OAI
 

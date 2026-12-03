@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.representation.CommonSpectralCommutant
-import analysis.kadison_similarity.representation.ContinuousFieldCommutation
-import analysis.kadison_similarity.representation.SupportedFieldRecovery
+import Analysis.KadisonSimilarity.Representation.CommonSpectralCommutant
+import Analysis.KadisonSimilarity.Representation.ContinuousFieldCommutation
+import Analysis.KadisonSimilarity.Representation.SupportedFieldRecovery
 
 namespace OAI
 

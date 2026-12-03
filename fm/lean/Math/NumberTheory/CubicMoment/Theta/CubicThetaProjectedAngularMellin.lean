@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaProjectedAngular
-import number_theory.cubic_moment.theta.CubicThetaBoundedScaledMellin
-import number_theory.cubic_moment.theta.CubicThetaLevelAngularReciprocity
-import number_theory.cubic_moment.estimates.ThetaMellinAngularFunctional
+import NumberTheory.CubicMoment.Theta.CubicThetaProjectedAngular
+import NumberTheory.CubicMoment.Theta.CubicThetaBoundedScaledMellin
+import NumberTheory.CubicMoment.Theta.CubicThetaLevelAngularReciprocity
+import NumberTheory.CubicMoment.Estimates.ThetaMellinAngularFunctional
 
 namespace OAI
 

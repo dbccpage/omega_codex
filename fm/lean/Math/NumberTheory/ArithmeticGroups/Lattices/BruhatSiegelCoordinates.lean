@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.MatrixBruhatDecomposition
-import number_theory.arithmetic_groups.lattices.PermutationDiagonalFactorization
-import number_theory.arithmetic_groups.lattices.UpperDiagonalConjugation
+import NumberTheory.ArithmeticGroups.Lattices.MatrixBruhatDecomposition
+import NumberTheory.ArithmeticGroups.Lattices.PermutationDiagonalFactorization
+import NumberTheory.ArithmeticGroups.Lattices.UpperDiagonalConjugation
 
 /-! # Bruhat Siegel Coordinates -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.RescalePair
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.Potential
-import algebraic_geometry.divisor_class.chern.projective.GlobalPairCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.RescalePair
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.Potential
+import AlgebraicGeometry.DivisorClass.Chern.Projective.GlobalPairCoordinates
 
 /-! # Potential Chart Pair -/
 

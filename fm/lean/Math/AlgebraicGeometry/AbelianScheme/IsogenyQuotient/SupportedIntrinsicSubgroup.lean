@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.IdentitySubgroup
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.Groups
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SubgroupTransport
-import algebraic_geometry.abelian_scheme.isogeny_quotient.OppositeKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.IdentitySubgroup
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.Groups
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SubgroupTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.OppositeKernel
 
 /-! # Supported Intrinsic Subgroup -/
 

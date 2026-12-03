@@ -1,7 +1,7 @@
-import hierarchy.DescentLateContactDatePrice
-import hierarchy.DescentLateContactControls
-import hierarchy.DescentResetRecipientClassPrice
-import hierarchy.DescentRegisteredResetCharges
+import Hierarchy.DescentLateContactDatePrice
+import Hierarchy.DescentLateContactControls
+import Hierarchy.DescentResetRecipientClassPrice
+import Hierarchy.DescentRegisteredResetCharges
 
 namespace OAI
 /-! # The scheduled contact and recipient charges of a registered reset -/

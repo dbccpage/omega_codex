@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.GroupedCharactersError
+import NumberTheory.Ostmann.Supply.GroupedCharactersError
 
 namespace OAI
 

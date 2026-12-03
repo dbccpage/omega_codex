@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.PositiveDistancePoisson
-import geometry.rcd.harmonic.RadialSquaredDistance
+import Geometry.RCD.Sobolev.PositiveDistancePoisson
+import Geometry.RCD.Harmonic.RadialSquaredDistance
 
 namespace OAI
 

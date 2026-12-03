@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.rectangle.sparse.Law
-import linear_algebra.matrix_exponent.rectangle.Mask
-import linear_algebra.matrix_exponent.rectangle.profile.Pairing
-import linear_algebra.tensor_spectrum.additive.RankAnalysis
-import linear_algebra.matrix_exponent.LocalTensor
-import linear_algebra.matrix_multiplication.tensor.ComplexMatrixTensor
+import LinearAlgebra.MatrixExponent.Rectangle.Sparse.Law
+import LinearAlgebra.MatrixExponent.Rectangle.Mask
+import LinearAlgebra.MatrixExponent.Rectangle.Profile.Pairing
+import LinearAlgebra.TensorSpectrum.Additive.RankAnalysis
+import LinearAlgebra.MatrixExponent.LocalTensor
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexMatrixTensor
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-!

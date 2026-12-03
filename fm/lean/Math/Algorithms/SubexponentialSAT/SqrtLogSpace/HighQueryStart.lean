@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighFrontendState
-import algorithms.subexponential_sat.sqrt_log_space.NativeQueryPreparation
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryLocalBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighFrontendState
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeQueryPreparation
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryLocalBounds
 
 /-! Actual entry to each high-assignment count. The current frontend mask
 survives concrete packing/arithmetic and drives the fixed zero-seed program.

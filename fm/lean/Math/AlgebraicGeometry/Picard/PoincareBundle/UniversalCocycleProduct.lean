@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.affine.CocyclePoints
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.CocyclePoints
 
 /-! # Universal Cocycle Product -/
 

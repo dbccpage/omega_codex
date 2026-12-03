@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.SchwartzCoordinates
+import Analysis.HodgeTheory.Decomposition.SchwartzCoordinates
 
 /-! # Rellich Energy -/
 

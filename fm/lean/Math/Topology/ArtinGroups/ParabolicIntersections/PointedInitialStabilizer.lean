@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.RelativeMinimumContainment
-import topology.artin_groups.parabolic_intersections.InitialMinimum
+import Topology.ArtinGroups.ParabolicIntersections.RelativeMinimumContainment
+import Topology.ArtinGroups.ParabolicIntersections.InitialMinimum
 
 namespace OAI
 

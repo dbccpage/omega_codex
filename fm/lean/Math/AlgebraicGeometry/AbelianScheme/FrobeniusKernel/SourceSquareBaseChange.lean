@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CharacterSourceMap
-import algebraic_geometry.abelian_scheme.cartier_duality.KernelCharacterBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.BaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CharacterSourceMap
+import AlgebraicGeometry.AbelianScheme.CartierDuality.KernelCharacterBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.BaseChange
 
 /-! # Source Square Base Change -/
 

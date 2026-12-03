@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.RoundingChain
-import combinatorics.uniform_k_server.RoundingKernel
-import combinatorics.uniform_k_server.LazyMarkov
+import Combinatorics.UniformKServer.RoundingChain
+import Combinatorics.UniformKServer.RoundingKernel
+import Combinatorics.UniformKServer.LazyMarkov
 
 namespace OAI
 

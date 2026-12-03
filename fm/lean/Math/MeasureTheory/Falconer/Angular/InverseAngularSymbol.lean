@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.SeededInverse
-import measure_theory.falconer.angular.AngularJetSymbol
-import measure_theory.falconer.estimates.QuadraticBudget
+import MeasureTheory.Falconer.Estimates.SeededInverse
+import MeasureTheory.Falconer.Angular.AngularJetSymbol
+import MeasureTheory.Falconer.Estimates.QuadraticBudget
 
 namespace OAI
 

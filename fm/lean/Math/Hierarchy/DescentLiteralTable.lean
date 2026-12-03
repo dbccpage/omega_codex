@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMSchedule
+import Hierarchy.ProtocolRAMSchedule
 
 namespace OAI
 /-! # Fixed literal banks compiled from their entries -/

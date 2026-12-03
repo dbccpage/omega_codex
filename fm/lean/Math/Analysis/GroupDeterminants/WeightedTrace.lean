@@ -1,4 +1,4 @@
-import analysis.group_determinants.IndexedRepresentation
+import Analysis.GroupDeterminants.IndexedRepresentation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ResolutionExtensionSections
-import algebraic_geometry.divisor_class.chern.GammaSectionsComparison
+import AlgebraicGeometry.DivisorClass.Chern.ResolutionExtensionSections
+import AlgebraicGeometry.DivisorClass.Chern.GammaSectionsComparison
 
 /-! # Ext Resolution Coordinates -/
 

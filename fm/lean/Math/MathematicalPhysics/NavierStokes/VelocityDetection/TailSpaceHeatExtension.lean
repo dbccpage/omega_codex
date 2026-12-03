@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.TailSpaceRestrictRestrict
-import mathematical_physics.navier_stokes.velocity_detection.TimeIntegral
+import MathematicalPhysics.NavierStokes.VelocityDetection.TailSpaceRestrictRestrict
+import MathematicalPhysics.NavierStokes.VelocityDetection.TimeIntegral
 
 namespace OAI
 

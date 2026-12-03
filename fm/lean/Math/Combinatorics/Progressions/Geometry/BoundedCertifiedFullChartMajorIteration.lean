@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.CertifiedFullChartDecompositionSource
+import Combinatorics.Progressions.Geometry.CertifiedFullChartDecompositionSource
 
 namespace OAI
 

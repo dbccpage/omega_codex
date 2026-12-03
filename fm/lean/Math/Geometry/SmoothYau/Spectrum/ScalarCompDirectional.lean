@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.smooth_yau.geometry.ConformalMetric
-import geometry.smooth_yau.smoothness.ConstantComplexProductJetBound
-import geometry.smooth_yau.smoothness.SecondDerivNonposLocalMax
-import geometry.smooth_yau.smoothness.SobolevRepresentativeOrderCongr
-import geometry.smooth_yau.spectrum.BilinearCoordinateMatrixPosDef
+import Geometry.SmoothYau.Geometry.ConformalMetric
+import Geometry.SmoothYau.Smoothness.ConstantComplexProductJetBound
+import Geometry.SmoothYau.Smoothness.SecondDerivNonposLocalMax
+import Geometry.SmoothYau.Smoothness.SobolevRepresentativeOrderCongr
+import Geometry.SmoothYau.Spectrum.BilinearCoordinateMatrixPosDef
 
 namespace OAI
 

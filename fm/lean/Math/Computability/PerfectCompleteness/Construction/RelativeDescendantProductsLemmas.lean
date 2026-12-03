@@ -1,5 +1,5 @@
-import computability.perfect_completeness.construction.DescendantSpacesLemmas
-import computability.perfect_completeness.foundations.GeometricPathLemmas
+import Computability.PerfectCompleteness.Construction.DescendantSpacesLemmas
+import Computability.PerfectCompleteness.Foundations.GeometricPathLemmas
 
 namespace OAI
 

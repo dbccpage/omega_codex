@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.BilateralBlockApproximations
-import analysis.kadison_kastler.BilateralHalfSpaces
+import Analysis.KadisonKastler.BilateralBlockApproximations
+import Analysis.KadisonKastler.BilateralHalfSpaces
 
 namespace OAI
 

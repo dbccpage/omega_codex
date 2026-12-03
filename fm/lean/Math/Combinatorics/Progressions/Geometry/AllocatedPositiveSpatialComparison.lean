@@ -1,8 +1,8 @@
-import combinatorics.progressions.lattices.CoveredResidueDensityComparison
-import combinatorics.progressions.linear.AllocatedFixedDensityProjection
-import combinatorics.progressions.linear.AllocatedSpatialProjectionBudget
-import combinatorics.progressions.linear.PositivePhysicalProjectionError
-import combinatorics.progressions.probability.PhysicalDensityNormalization
+import Combinatorics.Progressions.Lattices.CoveredResidueDensityComparison
+import Combinatorics.Progressions.Linear.AllocatedFixedDensityProjection
+import Combinatorics.Progressions.Linear.AllocatedSpatialProjectionBudget
+import Combinatorics.Progressions.Linear.PositivePhysicalProjectionError
+import Combinatorics.Progressions.Probability.PhysicalDensityNormalization
 
 namespace OAI
 

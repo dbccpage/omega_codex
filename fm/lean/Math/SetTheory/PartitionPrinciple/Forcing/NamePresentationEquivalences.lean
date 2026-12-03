@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.NaturalSetCodes
+import SetTheory.PartitionPrinciple.Definability.NaturalSetCodes
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.CoordinateEnergy
-import analysis.circle_domains.uniformization.ConformalMetric
+import Analysis.CircleDomains.Sobolev.CoordinateEnergy
+import Analysis.CircleDomains.Uniformization.ConformalMetric
 
 namespace OAI
 

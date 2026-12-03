@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialFreeAnnulus
-import mathematical_physics.defocusing_nls.profile.RadialExteriorOutgoingContinuation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeAnnulus
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorOutgoingContinuation
 
 namespace OAI
 

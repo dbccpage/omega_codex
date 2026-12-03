@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.product_metric.FourWaveThreeSmul
+import Geometry.SmoothYau.ProductMetric.FourWaveThreeSmul
 
 namespace OAI
 

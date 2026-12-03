@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.CoefficientPeriods
-import algebraic_geometry.hodge_conjecture.theta_cycle.MatrixCalculus
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CoefficientPeriods
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.MatrixCalculus
 
 /-! # Siegel Frames -/
 

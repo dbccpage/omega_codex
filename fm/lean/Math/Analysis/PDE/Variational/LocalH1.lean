@@ -1,5 +1,5 @@
-import analysis.pde.variational.ExtensionMap
-import analysis.pde.weak.elliptic.Cutoff
+import Analysis.PDE.Variational.ExtensionMap
+import Analysis.PDE.Weak.Elliptic.Cutoff
 
 open Set Filter _root_.MeasureTheory
 open scoped ContDiff Topology

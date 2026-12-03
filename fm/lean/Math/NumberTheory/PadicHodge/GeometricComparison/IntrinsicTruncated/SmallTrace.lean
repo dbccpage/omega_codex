@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.Connected
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.TopEdge
-import number_theory.padic_hodge.integral_comparison.module_cech.PositiveCover
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.Connected
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.TopEdge
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.PositiveCover
 
 /-! # Small Trace -/
 

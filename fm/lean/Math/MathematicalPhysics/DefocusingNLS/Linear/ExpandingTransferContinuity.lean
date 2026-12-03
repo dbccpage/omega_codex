@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingWeightContinuity
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingWeightContinuity
 
 namespace OAI
 

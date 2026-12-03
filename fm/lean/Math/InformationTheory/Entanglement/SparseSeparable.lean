@@ -1,9 +1,9 @@
-import analysis.quantum.ppt_square.ChannelModel
-import analysis.quantum.ppt_square.Compression
-import analysis.quantum.ppt_square.TensorModel
-import analysis.quantum.ppt_square.TensorPositivity
-import analysis.quantum.ppt_square.SymmetricVectors
-import analysis.quantum.ppt_square.QuadraticCriterion
+import Analysis.Quantum.PPTSquare.ChannelModel
+import Analysis.Quantum.PPTSquare.Compression
+import Analysis.Quantum.PPTSquare.TensorModel
+import Analysis.Quantum.PPTSquare.TensorPositivity
+import Analysis.Quantum.PPTSquare.SymmetricVectors
+import Analysis.Quantum.PPTSquare.QuadraticCriterion
 
 namespace OAI
 

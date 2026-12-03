@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.probability.FiniteMean
-import combinatorics.triangle_removal.probability.ProductPMF
+import Combinatorics.TriangleRemoval.Probability.FiniteMean
+import Combinatorics.TriangleRemoval.Probability.ProductPMF
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceStartupArithmetic
-import three_flat.ram.RawTickStartup
+import ThreeFlat.Diagonal.TraceStartupArithmetic
+import ThreeFlat.RAM.RawTickStartup
 
 namespace OAI
 /-! # The physical preprocessing machine meets the trace volume and word bounds -/

@@ -1,6 +1,6 @@
-import hierarchy.DescentReentryRadix
-import hierarchy.DescentGroupStage
-import hierarchy.DescentPiecesSiteUnits
+import Hierarchy.DescentReentryRadix
+import Hierarchy.DescentGroupStage
+import Hierarchy.DescentPiecesSiteUnits
 
 namespace OAI
 /-! # A native ordinary group stage from the actual completed reset -/

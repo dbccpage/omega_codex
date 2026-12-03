@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBottomBoxInterpreter
-import computability.border_vnp.PackedInheritedStaging
+import Computability.BorderVNP.PackedBottomBoxInterpreter
+import Computability.BorderVNP.PackedInheritedStaging
 
 /-! # Locality of the original repeated grid boxes
 

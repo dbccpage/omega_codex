@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryVisitorProgram
-import algorithms.subexponential_sat.sqrt_log_space.QueryTupleState
-import algorithms.subexponential_sat.sqrt_log_space.QueryVisitorFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryVisitorProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryTupleState
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryVisitorFrames
 
 /-! Correctness of the fixed concrete two-pass visitor. -/
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.QueryVisitorProgram

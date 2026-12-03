@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularPrimeTupleSize
-import number_theory.cubic_moment.estimates.IndependentMellinMoment
-import number_theory.cubic_moment.estimates.PrimeCoordinatePowers
+import NumberTheory.CubicMoment.Angular.AngularPrimeTupleSize
+import NumberTheory.CubicMoment.Estimates.IndependentMellinMoment
+import NumberTheory.CubicMoment.Estimates.PrimeCoordinatePowers
 
 namespace OAI
 

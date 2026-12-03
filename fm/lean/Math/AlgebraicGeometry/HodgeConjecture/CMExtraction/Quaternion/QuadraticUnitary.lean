@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.SpecialLinear
-import algebraic_geometry.hodge_conjecture.cm_extraction.UnitaryMatrixEquiv
-import geometry.complex_ball.Generation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.SpecialLinear
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.UnitaryMatrixEquiv
+import Geometry.ComplexBall.Generation
 
 /-! # Quadratic Unitary -/
 

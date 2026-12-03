@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.affine.ExteriorQuasicoherent
-import algebraic_geometry.comparison.betti.exterior.ModuleForget
-import algebraic_geometry.sheaf_cohomology.AffineVanishing
+import AlgebraicGeometry.Comparison.Betti.Affine.ExteriorQuasicoherent
+import AlgebraicGeometry.Comparison.Betti.Exterior.ModuleForget
+import AlgebraicGeometry.SheafCohomology.AffineVanishing
 
 /-! # Exterior Acyclicity -/
 

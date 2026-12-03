@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.BinarySmallRightCup
-import algebraic_geometry.hodge_conjecture.degree_two.BinarySmallRelativeComparison
-import algebraic_topology.duality.poincare.SupportConnectingAmbient
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.BinarySmallRightCup
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.BinarySmallRelativeComparison
+import AlgebraicTopology.Duality.Poincare.SupportConnectingAmbient
 
 /-! # Binary Small Swap -/
 

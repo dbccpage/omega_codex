@@ -1,4 +1,4 @@
-import analysis.free_entropy.SeriesSummability
+import Analysis.FreeEntropy.SeriesSummability
 
 namespace OAI
 

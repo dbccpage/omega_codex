@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleSchoolStep
-import computability.near_square_root.ScheduleSchoolIO
+import Computability.NearSquareRoot.ScheduleSchoolStep
+import Computability.NearSquareRoot.ScheduleSchoolIO
 import Mathlib.Tactic
 
 /-! # Linear-cost segments of the polynomial-time schoolbook candidate -/

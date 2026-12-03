@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.RankDecay
-import number_theory.two_point.bounds.CrudeHarmonicMass
+import NumberTheory.TwoPoint.Walks.RankDecay
+import NumberTheory.TwoPoint.Bounds.CrudeHarmonicMass
 
 namespace OAI
 

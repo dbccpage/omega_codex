@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundActedRepresentativeGraphs
-import set_theory.partition_principle.definability.PreparedCertificateCodes
+import SetTheory.PartitionPrinciple.Definability.GroundActedRepresentativeGraphs
+import SetTheory.PartitionPrinciple.Definability.PreparedCertificateCodes
 
 namespace OAI
 

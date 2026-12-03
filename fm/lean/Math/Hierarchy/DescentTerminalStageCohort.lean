@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalCohortInvoice
-import hierarchy.DescentTerminalCohortScale
-import hierarchy.DescentNativeSocketScale
+import Hierarchy.DescentTerminalCohortInvoice
+import Hierarchy.DescentTerminalCohortScale
+import Hierarchy.DescentNativeSocketScale
 
 namespace OAI
 /-! # A common terminal replay price on the same stage and selected dyadic sockets -/

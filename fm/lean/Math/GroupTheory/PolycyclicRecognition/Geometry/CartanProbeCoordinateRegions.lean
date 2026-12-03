@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanFactorLogVolume
-import group_theory.polycyclic_recognition.geometry.CartanKernelRegionVolume
-import group_theory.polycyclic_recognition.analysis.ConeIdealBoxCalculus
-import group_theory.polycyclic_recognition.geometry.CartanFactorModel
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorLogVolume
+import GroupTheory.PolycyclicRecognition.Geometry.CartanKernelRegionVolume
+import GroupTheory.PolycyclicRecognition.Analysis.ConeIdealBoxCalculus
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorModel
 
 namespace OAI
 

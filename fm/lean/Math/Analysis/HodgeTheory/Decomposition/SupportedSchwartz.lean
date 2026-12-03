@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.LocalSchwartzDelta
-import analysis.hodge_theory.decomposition.CodifferentialSupport
+import Analysis.HodgeTheory.Decomposition.LocalSchwartzDelta
+import Analysis.HodgeTheory.Decomposition.CodifferentialSupport
 
 /-! # Supported Schwartz -/
 

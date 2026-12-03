@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.analysis.HaarOrbitAverages
-import group_theory.polycyclic_recognition.algebra.InvariantFactorComponents
-import group_theory.polycyclic_recognition.algebra.InvariantFactorObservables
-import group_theory.polycyclic_recognition.analysis.OrbitAverageErgodicity
+import GroupTheory.PolycyclicRecognition.Analysis.HaarOrbitAverages
+import GroupTheory.PolycyclicRecognition.Algebra.InvariantFactorComponents
+import GroupTheory.PolycyclicRecognition.Algebra.InvariantFactorObservables
+import GroupTheory.PolycyclicRecognition.Analysis.OrbitAverageErgodicity
 
 namespace OAI
 

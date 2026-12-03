@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseSignedBudget
-import combinatorics.k_median.programs.StarActivationProgram
-import combinatorics.k_median.rounding.SignedRoundProgram
-import combinatorics.k_median.programs.MaskBestProgram
+import Combinatorics.KMedian.Sparse.SparseSignedBudget
+import Combinatorics.KMedian.Programs.StarActivationProgram
+import Combinatorics.KMedian.Rounding.SignedRoundProgram
+import Combinatorics.KMedian.Programs.MaskBestProgram
 
 namespace OAI
 

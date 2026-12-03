@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamContractionPhysical
-import computability.border_vnp.TeamSiteProcessorRowIff
+import Computability.BorderVNP.TeamContractionPhysical
+import Computability.BorderVNP.TeamSiteProcessorRowIff
 
 /-! # The unique physical extension of every native team path
 

@@ -1,4 +1,4 @@
-import analysis.free_entropy.NoiseRotation
+import Analysis.FreeEntropy.NoiseRotation
 
 namespace OAI
 

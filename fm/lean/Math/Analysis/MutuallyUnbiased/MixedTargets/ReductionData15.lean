@@ -1,7 +1,7 @@
-import analysis.mutually_unbiased.certificate.MixedTargetBasic
-import analysis.mutually_unbiased.mixed_semantics.Values10
-import analysis.mutually_unbiased.mixed_semantics.Values14
-import analysis.mutually_unbiased.mixed_semantics.Values16
+import Analysis.MutuallyUnbiased.Certificate.MixedTargetBasic
+import Analysis.MutuallyUnbiased.MixedSemantics.Values10
+import Analysis.MutuallyUnbiased.MixedSemantics.Values14
+import Analysis.MutuallyUnbiased.MixedSemantics.Values16
 
 namespace OAI
 

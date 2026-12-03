@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.OrientedDoubleChartArc
-import geometry.surface_immersion.whitney.ArcJoinOrientation
+import Geometry.SurfaceImmersion.Whitney.OrientedDoubleChartArc
+import Geometry.SurfaceImmersion.Whitney.ArcJoinOrientation
 
 namespace OAI
 

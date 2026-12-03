@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRouteLanes
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRouteLanes
 
 namespace OAI
 

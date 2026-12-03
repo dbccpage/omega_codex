@@ -1,5 +1,5 @@
-import analysis.nonexpansive.Anchor
-import analysis.nonexpansive.AdaptiveSelection
+import Analysis.Nonexpansive.Anchor
+import Analysis.Nonexpansive.AdaptiveSelection
 
 namespace OAI
 

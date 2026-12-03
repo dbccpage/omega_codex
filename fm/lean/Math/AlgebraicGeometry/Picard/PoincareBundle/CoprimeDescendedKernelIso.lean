@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.OrthogonalKernelDecomposition
-import algebraic_geometry.picard.poincare_bundle.kernel.DecompositionQuotient
-import algebraic_geometry.picard.poincare_bundle.CoprimeKernelEmbedding
-import algebraic_geometry.picard.poincare_bundle.PullbackKernelContainment
+import AlgebraicGeometry.Picard.PoincareBundle.OrthogonalKernelDecomposition
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.DecompositionQuotient
+import AlgebraicGeometry.Picard.PoincareBundle.CoprimeKernelEmbedding
+import AlgebraicGeometry.Picard.PoincareBundle.PullbackKernelContainment
 
 /-! # Coprime Descended Kernel Iso -/
 

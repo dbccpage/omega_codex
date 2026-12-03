@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.immersion.GoodShift
-import algebraic_geometry.cycle_class.thom.immersion.CupStalk
-import algebraic_geometry.hodge_conjecture.degree_two.LocalStalkQuasiIso
-import algebraic_geometry.hodge_conjecture.degree_two.NormalSourceSheafComparison
-import algebraic_geometry.hodge_conjecture.degree_two.ClosedSourceResolution
+import AlgebraicGeometry.CycleClass.Thom.Immersion.GoodShift
+import AlgebraicGeometry.CycleClass.Thom.Immersion.CupStalk
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LocalStalkQuasiIso
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalSourceSheafComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ClosedSourceResolution
 
 /-! # Source Sheaf -/
 

@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PPTFiniteLabels
+import NumberTheory.TotientAsymptotic.PPTFiniteLabels
 
 namespace OAI
 

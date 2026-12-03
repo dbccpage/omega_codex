@@ -1,5 +1,5 @@
-import geometry.projection_volume.Arithmetic
-import geometry.projection_volume.Basic
+import Geometry.ProjectionVolume.Arithmetic
+import Geometry.ProjectionVolume.Basic
 import Mathlib.Analysis.InnerProductSpace.Projection.Minimal
 
 namespace OAI

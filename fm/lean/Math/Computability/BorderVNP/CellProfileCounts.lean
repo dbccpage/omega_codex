@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPrefixCount
+import Computability.BorderVNP.CellPrefixCount
 
 /-!
 # Prefix flags certify a histogram and the ranks on every routed cable

@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.LogarithmicSpace
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.LogarithmicSpace
 
 namespace OAI
 

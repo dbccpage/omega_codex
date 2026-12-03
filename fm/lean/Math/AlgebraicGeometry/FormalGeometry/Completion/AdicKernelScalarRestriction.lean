@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.AdicAlgebraExactness
-import algebraic_geometry.formal_geometry.completion.CompatibleReducedKernels
+import AlgebraicGeometry.FormalGeometry.Completion.AdicAlgebraExactness
+import AlgebraicGeometry.FormalGeometry.Completion.CompatibleReducedKernels
 
 /-! # Adic Kernel Scalar Restriction -/
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.SignWireAddressEnvelope
-import optimization.linear_programming.compression.SignWireService
-import optimization.linear_programming.compression.SignWirePorts
+import Optimization.LinearProgramming.Compression.SignWireAddressEnvelope
+import Optimization.LinearProgramming.Compression.SignWireService
+import Optimization.LinearProgramming.Compression.SignWirePorts
 
 /-! Reuse a physically initialized finite numeric cache across BitRAM sign
 queries. The public bit packets are disjoint from the entire numeric window. -/

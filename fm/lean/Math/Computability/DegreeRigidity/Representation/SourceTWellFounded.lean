@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.SelectorOrdinalEnumeration
+import Computability.DegreeRigidity.OrdinalCodes.SelectorOrdinalEnumeration
 
 namespace OAI
 

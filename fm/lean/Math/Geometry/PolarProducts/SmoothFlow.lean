@@ -1,4 +1,4 @@
-import geometry.polar_products.CompleteFlow
+import Geometry.PolarProducts.CompleteFlow
 
 namespace OAI
 

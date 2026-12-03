@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.dimension_functions.FiniteSpectralIntegralOrthogonal
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.DimensionFunctions.FiniteSpectralIntegralOrthogonal
 
 namespace OAI
 

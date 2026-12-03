@@ -1,4 +1,4 @@
-import probability.gamma_passage.WitnessSelection
+import Probability.GammaPassage.WitnessSelection
 import Mathlib.Data.Finset.Card
 import Mathlib.Data.Finset.Union
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.PhysicalOriginalResiduals
-import combinatorics.contingency_tables.sampling.FirstPaperInitialization
+import Combinatorics.ContingencyTables.Sampling.PhysicalOriginalResiduals
+import Combinatorics.ContingencyTables.Sampling.FirstPaperInitialization
 
 namespace OAI
 

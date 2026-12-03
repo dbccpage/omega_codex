@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.SmallProfileValidator
+import Combinatorics.ContingencyTables.Sampling.SmallProfileValidator
 
 namespace OAI
 

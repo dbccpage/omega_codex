@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.BoundedNegativeQuotient
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleFinitePresentation
+import AlgebraicGeometry.SheafCohomology.Projective.BoundedNegativeQuotient
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleFinitePresentation
 import Mathlib.Algebra.Homology.ShortComplex.Exact
 
 /-! # Two Stage Presentation -/

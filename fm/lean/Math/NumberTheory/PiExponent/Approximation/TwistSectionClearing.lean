@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.GlobalSectionClearing
-import number_theory.pi_exponent.approximation.SectionOpens
-import number_theory.pi_exponent.approximation.TwistSectionScalars
+import NumberTheory.PiExponent.Approximation.GlobalSectionClearing
+import NumberTheory.PiExponent.Approximation.SectionOpens
+import NumberTheory.PiExponent.Approximation.TwistSectionScalars
 
 namespace OAI
 

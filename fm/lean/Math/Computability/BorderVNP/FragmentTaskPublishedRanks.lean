@@ -1,6 +1,6 @@
-import computability.border_vnp.CellPacketGeometryTaskMarkers
-import computability.border_vnp.RoutingISASignedPhysicalRoomDirectories
-import computability.border_vnp.RoutingISASignedPrepReportAllocation
+import Computability.BorderVNP.CellPacketGeometryTaskMarkers
+import Computability.BorderVNP.RoutingISASignedPhysicalRoomDirectories
+import Computability.BorderVNP.RoutingISASignedPrepReportAllocation
 
 /-! # Physical inverse descriptor ranks at the two task markers
 

@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.functors.ComplexInitial
-import topology.artin_groups.realizations.FusionWeightSplit
-import topology.artin_groups.harmonic.FusionExpressionAction
+import Topology.ArtinGroups.Functors.ComplexInitial
+import Topology.ArtinGroups.Realizations.FusionWeightSplit
+import Topology.ArtinGroups.Harmonic.FusionExpressionAction
 
 namespace OAI
 

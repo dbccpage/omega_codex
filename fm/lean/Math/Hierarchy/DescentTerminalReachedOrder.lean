@@ -1,6 +1,6 @@
-import hierarchy.DescentReachedOccurrence
-import hierarchy.DescentReached
-import hierarchy.DescentTerminalCableOrder
+import Hierarchy.DescentReachedOccurrence
+import Hierarchy.DescentReached
+import Hierarchy.DescentTerminalCableOrder
 
 namespace OAI
 /-! # Fixed common terminal positions and the actual occurrence calendar at a position -/

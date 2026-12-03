@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.PhysicalRestartCode
-import optimization.linear_programming.compression.ServiceCommitGenerator
-import optimization.linear_programming.compression.ServiceInspected
-import optimization.linear_programming.compression.ServiceFrame
+import Optimization.LinearProgramming.Compression.PhysicalRestartCode
+import Optimization.LinearProgramming.Compression.ServiceCommitGenerator
+import Optimization.LinearProgramming.Compression.ServiceInspected
+import Optimization.LinearProgramming.Compression.ServiceFrame
 
 /-! ## Restoring the physical caller state and inserting a generator at a restart -/
 namespace OAI

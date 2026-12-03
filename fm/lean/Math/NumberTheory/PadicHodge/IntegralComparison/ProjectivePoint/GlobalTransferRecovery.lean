@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.GlobalTransferRecovery
-import number_theory.padic_hodge.integral_comparison.projective_point.LocalClass
-import number_theory.padic_hodge.integral_comparison.projective_refinement.AffineTerms
+import NumberTheory.PadicHodge.IntegralComparison.Principal.GlobalTransferRecovery
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.LocalClass
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveRefinement.AffineTerms
 
 /-! # Global Transfer Recovery -/
 

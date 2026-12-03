@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.AxisSplitting
-import group_theory.simple_amenable.polygon_geometry.SeparatedAxisSectors
+import GroupTheory.SimpleAmenable.CentralCovers.AxisSplitting
+import GroupTheory.SimpleAmenable.PolygonGeometry.SeparatedAxisSectors
 
 namespace OAI
 

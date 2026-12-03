@@ -1,4 +1,4 @@
-import analysis.cotype.BConvexQuantitative
+import Analysis.Cotype.BConvexQuantitative
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

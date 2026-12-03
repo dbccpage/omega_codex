@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.PullbackEmbeddingTwisting
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.IntrinsicPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.PullbackEmbeddingTwisting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.IntrinsicPolynomial
 
 /-! # Embedding Field Criterion -/
 

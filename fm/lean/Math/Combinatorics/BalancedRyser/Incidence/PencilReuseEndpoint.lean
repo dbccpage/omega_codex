@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.local.ReusePrefixExtension
-import combinatorics.balanced_ryser.local.ReusePrescriptions
-import combinatorics.balanced_ryser.local.ReuseWeightedBound
+import Combinatorics.BalancedRyser.Local.ReusePrefixExtension
+import Combinatorics.BalancedRyser.Local.ReusePrescriptions
+import Combinatorics.BalancedRyser.Local.ReuseWeightedBound
 
 namespace OAI
 

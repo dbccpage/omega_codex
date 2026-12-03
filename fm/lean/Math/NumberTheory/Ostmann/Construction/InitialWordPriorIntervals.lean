@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialWordAtomIntervals
-import number_theory.ostmann.construction.InitialWordExpectation
+import NumberTheory.Ostmann.Construction.InitialWordAtomIntervals
+import NumberTheory.Ostmann.Construction.InitialWordExpectation
 
 namespace OAI
 

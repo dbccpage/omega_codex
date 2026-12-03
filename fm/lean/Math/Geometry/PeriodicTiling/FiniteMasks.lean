@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.TilingBasic
+import Geometry.PeriodicTiling.TilingBasic
 import Mathlib.Algebra.MonoidAlgebra.Basic
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Basic.Real.Basic

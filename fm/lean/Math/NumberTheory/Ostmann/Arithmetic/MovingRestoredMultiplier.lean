@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingRegularMultiplierIdentity
-import number_theory.ostmann.arithmetic.MovingTransferSlots
+import NumberTheory.Ostmann.Arithmetic.MovingRegularMultiplierIdentity
+import NumberTheory.Ostmann.Arithmetic.MovingTransferSlots
 
 namespace OAI
 

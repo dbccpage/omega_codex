@@ -1,9 +1,9 @@
-import arithmetic_geometry.descent.cm_variety.SectionFiberCharts
-import arithmetic_geometry.descent.cm_variety.FiberGroupLaws
-import arithmetic_geometry.descent.cm_variety.LocalExponentialFamily
-import arithmetic_geometry.descent.cm_variety.IntrinsicFiberLieGroup
-import arithmetic_geometry.descent.cm_variety.ExponentialScaling
-import arithmetic_geometry.descent.cm_variety.FamilyPowerMaps
+import ArithmeticGeometry.Descent.CMVariety.SectionFiberCharts
+import ArithmeticGeometry.Descent.CMVariety.FiberGroupLaws
+import ArithmeticGeometry.Descent.CMVariety.LocalExponentialFamily
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicFiberLieGroup
+import ArithmeticGeometry.Descent.CMVariety.ExponentialScaling
+import ArithmeticGeometry.Descent.CMVariety.FamilyPowerMaps
 
 /-! # Intrinsic Exponential Family -/
 

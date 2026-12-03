@@ -1,6 +1,6 @@
-import hierarchy.DescentOrderedRotorTapRefs
-import hierarchy.DescentCanonicalScalars
-import hierarchy.DescentSubstitutionDegree
+import Hierarchy.DescentOrderedRotorTapRefs
+import Hierarchy.DescentCanonicalScalars
+import Hierarchy.DescentSubstitutionDegree
 
 namespace OAI
 /-! # The fixed ROM and literal bit equalities at each installed ordered rotor site -/

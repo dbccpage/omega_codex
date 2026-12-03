@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.branch.PowerExact
-import algebraic_geometry.divisors.line_bundles.ProductEquationImage
-import algebraic_geometry.divisors.line_bundles.LocalizedEquationImage
+import AlgebraicGeometry.Divisors.LineBundles.Branch.PowerExact
+import AlgebraicGeometry.Divisors.LineBundles.ProductEquationImage
+import AlgebraicGeometry.Divisors.LineBundles.LocalizedEquationImage
 
 /-! # Image Length -/
 

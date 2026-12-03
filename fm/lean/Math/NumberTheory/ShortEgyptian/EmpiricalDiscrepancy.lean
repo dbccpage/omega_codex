@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.WindowDiscrepancy
+import NumberTheory.ShortEgyptian.WindowDiscrepancy
 
 namespace OAI
 

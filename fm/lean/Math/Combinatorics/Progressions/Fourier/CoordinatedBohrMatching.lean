@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.CoordinatedMatchingScale
+import Combinatorics.Progressions.Geometry.CoordinatedMatchingScale
 
 namespace OAI
 

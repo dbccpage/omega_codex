@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstructedCharacterCells
-import number_theory.ostmann.characters.CharacterParameterChoice
+import NumberTheory.Ostmann.Construction.ConstructedCharacterCells
+import NumberTheory.Ostmann.Characters.CharacterParameterChoice
 
 namespace OAI
 

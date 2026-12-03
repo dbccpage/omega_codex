@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.ConcreteAuxiliaryPureModel
-import algebraic_geometry.abelian_moduli.reference_family.ComponentsFromAuxiliaryModel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ConcreteAuxiliaryPureModel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ComponentsFromAuxiliaryModel
 
 /-! # Components -/
 

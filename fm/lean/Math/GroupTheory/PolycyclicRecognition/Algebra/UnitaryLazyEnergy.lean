@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.UnitaryEnergyProjection
+import GroupTheory.PolycyclicRecognition.Algebra.UnitaryEnergyProjection
 
 namespace OAI
 

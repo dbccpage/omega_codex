@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.RankOneAlgebraRetraction
-import algebraic_geometry.abelian_moduli.hilbert_construction.matrix.KernelBaseChangeDimension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RankOneAlgebraRetraction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Matrix.KernelBaseChangeDimension
 
 /-! # Matrix Algebra Model -/
 

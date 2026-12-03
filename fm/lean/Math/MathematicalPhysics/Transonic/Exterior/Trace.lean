@@ -1,5 +1,5 @@
-import mathematical_physics.transonic.exterior.Conv
-import mathematical_physics.transonic.exterior.Interval
+import MathematicalPhysics.Transonic.Exterior.Conv
+import MathematicalPhysics.Transonic.Exterior.Interval
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.QuadrilinearPullback
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TrilinearPullbackDetection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.QuadrilinearPullback
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TrilinearPullbackDetection
 
 /-! # Quadrilinear Composition Pullback -/
 

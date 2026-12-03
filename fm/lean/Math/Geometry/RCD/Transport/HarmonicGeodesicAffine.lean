@@ -1,6 +1,6 @@
-import geometry.rcd.transport.LocalHarmonicBoundedPlan
-import geometry.rcd.coordinates.NormalizedSubplanData
-import geometry.rcd.harmonic.AffinePathMeans
+import Geometry.RCD.Transport.LocalHarmonicBoundedPlan
+import Geometry.RCD.Coordinates.NormalizedSubplanData
+import Geometry.RCD.Harmonic.AffinePathMeans
 
 namespace OAI
 

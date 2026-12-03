@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideCalendarSocket
-import hierarchy.TaggedWidePacketWantedRead
+import Hierarchy.TaggedWideCalendarSocket
+import Hierarchy.TaggedWidePacketWantedRead
 
 namespace OAI
 /-! # Low input bits of the selected party under a gather of the full dated chords -/

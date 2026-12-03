@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideFundedReceiptCuts
-import hierarchy.TaggedWideWindowPorts
+import Hierarchy.TaggedWideFundedReceiptCuts
+import Hierarchy.TaggedWideWindowPorts
 
 namespace OAI
 /-! # Original native slot words at the funded terminal window -/

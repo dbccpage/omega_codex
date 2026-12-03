@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.ProjectionEquivalence
-import analysis.commutator.ProjectionAddition
+import Analysis.Commutator.ProjectionEquivalence
+import Analysis.Commutator.ProjectionAddition
 
 namespace OAI
 

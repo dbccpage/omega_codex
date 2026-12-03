@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.PhysicalFieldPopulationLimit
+import Probability.InvariantIsing.Fields.PhysicalFieldPopulationLimit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.RecursiveEnergyFamily
-import measure_theory.falconer.recursion.WeightedBranchInduction
+import MeasureTheory.Falconer.Graphs.RecursiveEnergyFamily
+import MeasureTheory.Falconer.Recursion.WeightedBranchInduction
 
 namespace OAI
 

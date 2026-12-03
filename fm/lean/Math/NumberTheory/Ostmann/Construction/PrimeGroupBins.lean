@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.FiniteProductBins
-import number_theory.ostmann.construction.HarmonicPriorEvent
+import NumberTheory.Ostmann.Construction.FiniteProductBins
+import NumberTheory.Ostmann.Construction.HarmonicPriorEvent
 
 namespace OAI
 

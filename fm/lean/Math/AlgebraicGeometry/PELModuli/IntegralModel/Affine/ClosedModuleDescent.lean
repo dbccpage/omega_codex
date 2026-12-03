@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.QuotientModuleDescent
-import algebraic_geometry.quotients.finite_descent.AffineGeometric
-import algebraic_geometry.sheaf_cohomology.projective.QuasicoherentAffinePullback
+import AlgebraicGeometry.PELModuli.IntegralModel.QuotientModuleDescent
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineGeometric
+import AlgebraicGeometry.SheafCohomology.Projective.QuasicoherentAffinePullback
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-! # Closed Module Descent -/

@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitTables
-import optimization.linear_programming.lattice.BitArithmetic
+import Optimization.LinearProgramming.Lattice.BitTables
+import Optimization.LinearProgramming.Lattice.BitArithmetic
 
 /-! Entry formulas for one reduction column of the stored integral LLL state. -/
 

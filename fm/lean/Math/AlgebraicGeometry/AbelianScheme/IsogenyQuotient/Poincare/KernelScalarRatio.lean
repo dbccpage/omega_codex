@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.KernelOriginCoordinates
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.FamilyExplicitRatio
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.ParameterScalarProduct
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.ParameterKernelCharacter
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.CocycleOriginScalar
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.KernelOriginCoordinates
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.FamilyExplicitRatio
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.ParameterScalarProduct
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.ParameterKernelCharacter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.CocycleOriginScalar
 
 /-! # Kernel Scalar Ratio -/
 

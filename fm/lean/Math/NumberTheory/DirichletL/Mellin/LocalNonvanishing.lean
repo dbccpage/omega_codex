@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.gauss_sum.ThetaLocalRows
+import NumberTheory.DirichletL.GaussSum.ThetaLocalRows
 
 namespace OAI
 

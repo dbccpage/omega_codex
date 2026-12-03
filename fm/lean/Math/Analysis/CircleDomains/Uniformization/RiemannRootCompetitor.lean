@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.RiemannDiskSeed
-import analysis.circle_domains.topology.DiskFractionalMap
+import Analysis.CircleDomains.Uniformization.RiemannDiskSeed
+import Analysis.CircleDomains.Topology.DiskFractionalMap
 
 namespace OAI
 

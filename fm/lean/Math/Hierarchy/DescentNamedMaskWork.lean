@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalResetDateTariff
-import hierarchy.DescentResetMixedInputWork
+import Hierarchy.DescentPhysicalResetDateTariff
+import Hierarchy.DescentResetMixedInputWork
 
 namespace OAI
 /-! # Instruction counts of the five rank fields and nine candidate-mask fields -/

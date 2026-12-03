@@ -1,7 +1,7 @@
-import geometry.rcd.harmonic.RecoveryHarmonicSwap
-import geometry.rcd.sobolev.SupportedGradientL2Error
-import geometry.rcd.coordinates.CompactRadialPullback
-import geometry.rcd.sobolev.ScaledGradientGammaL2
+import Geometry.RCD.Harmonic.RecoveryHarmonicSwap
+import Geometry.RCD.Sobolev.SupportedGradientL2Error
+import Geometry.RCD.Coordinates.CompactRadialPullback
+import Geometry.RCD.Sobolev.ScaledGradientGammaL2
 
 namespace OAI
 

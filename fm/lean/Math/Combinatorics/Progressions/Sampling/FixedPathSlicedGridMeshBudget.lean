@@ -1,5 +1,5 @@
-import combinatorics.progressions.probability.DensityTestParameter
-import combinatorics.progressions.sampling.ForecastModularCutoff
+import Combinatorics.Progressions.Probability.DensityTestParameter
+import Combinatorics.Progressions.Sampling.ForecastModularCutoff
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.PointedFieldPullbackDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.PullbackMapEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.PointedFieldPullbackDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.PullbackMapEquality
 
 /-! # Bounded Pointed Map Detection -/
 

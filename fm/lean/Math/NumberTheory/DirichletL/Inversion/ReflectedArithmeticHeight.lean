@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.UniformMeasure
-import number_theory.dirichlet_l.reflection.UniformTail
+import NumberTheory.DirichletL.Reflection.UniformMeasure
+import NumberTheory.DirichletL.Reflection.UniformTail
 
 namespace OAI
 

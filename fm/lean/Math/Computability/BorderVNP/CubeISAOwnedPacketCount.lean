@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAOwnedPackets
+import Computability.BorderVNP.CubeISAOwnedPackets
 
 /-! # The closed selector length of a symbol row
 

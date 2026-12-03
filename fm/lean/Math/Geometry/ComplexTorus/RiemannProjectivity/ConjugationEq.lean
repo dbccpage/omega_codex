@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.PurePrimitiveEq
-import algebraic_geometry.complex_multiplication.hodge_comparison.Conjugation
+import Geometry.ComplexTorus.RiemannProjectivity.PurePrimitiveEq
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Conjugation
 
 /-! # Conjugation Eq -/
 

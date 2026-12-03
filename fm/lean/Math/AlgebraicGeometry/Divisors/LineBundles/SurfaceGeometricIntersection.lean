@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine.LocalDivisor
-import algebraic_geometry.divisors.line_bundles.SurfacePrimeCurve
+import AlgebraicGeometry.Divisors.LineBundles.Affine.LocalDivisor
+import AlgebraicGeometry.Divisors.LineBundles.SurfacePrimeCurve
 
 /-! # Surface Geometric Intersection -/
 

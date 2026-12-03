@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.BalancedDenominatorUnit
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.AwayEvaluation
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.ConfigurationChartEvaluation
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.MapOverBase
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.BalancedDenominatorUnit
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.AwayEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.ConfigurationChartEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.MapOverBase
 
 /-! # Balanced Chart Evaluation -/
 

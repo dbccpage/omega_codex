@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryFactorLibrary
-import three_flat.diagonal.TraceCircuitPad
+import ThreeFlat.RAM.HistoryFactorLibrary
+import ThreeFlat.Diagonal.TraceCircuitPad
 
 namespace OAI
 /-! # Padding a history factor stream while retaining shared table IDs -/

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.WeightedColumnBasis
+import GroupTheory.PolycyclicRecognition.Geometry.WeightedColumnBasis
 
 namespace OAI
 

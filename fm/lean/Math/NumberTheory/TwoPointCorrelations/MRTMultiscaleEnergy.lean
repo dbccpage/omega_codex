@@ -1,6 +1,6 @@
-import number_theory.two_point_correlations.MRTTypicalEnergy
-import number_theory.two_point_correlations.MRTCofactorMoment
-import number_theory.two_point_correlations.MRTAmplification
+import NumberTheory.TwoPointCorrelations.MRTTypicalEnergy
+import NumberTheory.TwoPointCorrelations.MRTCofactorMoment
+import NumberTheory.TwoPointCorrelations.MRTAmplification
 
 namespace OAI
 

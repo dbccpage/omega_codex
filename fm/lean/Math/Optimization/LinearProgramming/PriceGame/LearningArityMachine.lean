@@ -1,7 +1,7 @@
-import computability.quantum_factoring.BitStackGCD
-import computability.quantum_factoring.BitStackListIndex
-import computability.quantum_factoring.BitStackListLength
-import computability.quantum_factoring.BitStackTabulate
+import Computability.QuantumFactoring.BitStackGCD
+import Computability.QuantumFactoring.BitStackListIndex
+import Computability.QuantumFactoring.BitStackListLength
+import Computability.QuantumFactoring.BitStackTabulate
 
 /-! # One binary program for any of finitely many compact arities
 

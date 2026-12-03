@@ -1,4 +1,4 @@
-import algebraic_geometry.commuting_derivations.CoordinatePartials
+import AlgebraicGeometry.CommutingDerivations.CoordinatePartials
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.CovectorAction
-import analysis.differential_forms.manifold.ManifoldDegreeTransport
+import Analysis.DifferentialForms.Manifold.CovectorAction
+import Analysis.DifferentialForms.Manifold.ManifoldDegreeTransport
 
 /-! # Dolbeault Characters -/
 

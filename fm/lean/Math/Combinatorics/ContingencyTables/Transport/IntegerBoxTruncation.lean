@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.BalancedBox
-import combinatorics.contingency_tables.transport.ProductIntegerSignature
+import Combinatorics.ContingencyTables.Transport.BalancedBox
+import Combinatorics.ContingencyTables.Transport.ProductIntegerSignature
 
 namespace OAI
 

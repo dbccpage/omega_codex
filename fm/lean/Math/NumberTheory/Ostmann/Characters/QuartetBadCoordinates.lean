@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.QuartetFriendlyCoordinates
-import number_theory.ostmann.tree.PairOrientationValue
+import NumberTheory.Ostmann.Characters.QuartetFriendlyCoordinates
+import NumberTheory.Ostmann.Tree.PairOrientationValue
 
 namespace OAI
 

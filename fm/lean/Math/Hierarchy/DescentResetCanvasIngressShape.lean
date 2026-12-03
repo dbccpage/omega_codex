@@ -1,5 +1,5 @@
-import hierarchy.DescentResetSignedTokenShape
-import hierarchy.DescentResetCanvasAmount
+import Hierarchy.DescentResetSignedTokenShape
+import Hierarchy.DescentResetCanvasAmount
 
 namespace OAI
 /-! # Numeric layout of the reset canvas ingress -/

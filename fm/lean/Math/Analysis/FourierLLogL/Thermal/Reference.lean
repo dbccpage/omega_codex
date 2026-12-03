@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.thermal.Alarm
+import Analysis.FourierLLogL.Thermal.Alarm
 
 /-! # Asymptotic evidence in the comparison experiment -/
 open Set Function Filter

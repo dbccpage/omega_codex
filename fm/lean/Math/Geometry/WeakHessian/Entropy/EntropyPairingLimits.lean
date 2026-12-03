@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.calculus.GammaLimits
-import geometry.weak_hessian.local_bounds.PotentialPairing
+import Geometry.WeakHessian.Calculus.GammaLimits
+import Geometry.WeakHessian.LocalBounds.PotentialPairing
 
 namespace OAI
 

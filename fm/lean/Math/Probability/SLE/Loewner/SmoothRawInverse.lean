@@ -1,6 +1,6 @@
-import probability.sle.loewner.ReverseTrajectoryExistence
-import probability.sle.loewner.SmoothReverseContraction
-import probability.sle.loewner.TargetInverseContinuity
+import Probability.SLE.Loewner.ReverseTrajectoryExistence
+import Probability.SLE.Loewner.SmoothReverseContraction
+import Probability.SLE.Loewner.TargetInverseContinuity
 
 namespace OAI
 

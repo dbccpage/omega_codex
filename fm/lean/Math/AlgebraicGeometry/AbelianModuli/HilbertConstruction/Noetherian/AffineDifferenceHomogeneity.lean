@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.AffineRelativeCube
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.DifferenceHomogeneity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.AffineRelativeCube
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.DifferenceHomogeneity
 
 /-! # Affine Difference Homogeneity -/
 

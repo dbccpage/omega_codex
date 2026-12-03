@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.FieldWeightedShift
-import analysis.irrational_rotation.rotation.FieldDiagonal
-import analysis.irrational_rotation.analysis.ExponentialDecay
-import analysis.irrational_rotation.product.ProductNorm
+import Analysis.IrrationalRotation.Model.FieldWeightedShift
+import Analysis.IrrationalRotation.Rotation.FieldDiagonal
+import Analysis.IrrationalRotation.Analysis.ExponentialDecay
+import Analysis.IrrationalRotation.Product.ProductNorm
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.real.PeriodBilinearExt
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Real.PeriodBilinearExt
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 
 /-! # Real Period Maps -/

@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.SpectralRadius
+import Dynamics.EntropyCounterexample.SpectralRadius
 
 namespace OAI
 

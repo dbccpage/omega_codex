@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.ResidueEquivalenceLift
+import AlgebraicGeometry.Quotients.FiniteDescent.ResidueEquivalenceLift
 
 /-! # Residue Matrix -/
 

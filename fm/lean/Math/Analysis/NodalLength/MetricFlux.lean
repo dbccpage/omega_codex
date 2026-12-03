@@ -1,4 +1,4 @@
-import analysis.nodal_length.MetricFamilies
+import Analysis.NodalLength.MetricFamilies
 
 namespace OAI
 

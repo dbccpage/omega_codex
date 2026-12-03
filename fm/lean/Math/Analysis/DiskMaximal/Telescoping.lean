@@ -1,4 +1,4 @@
-import analysis.disk_maximal.LocalPrices
+import Analysis.DiskMaximal.LocalPrices
 
 namespace OAI
 

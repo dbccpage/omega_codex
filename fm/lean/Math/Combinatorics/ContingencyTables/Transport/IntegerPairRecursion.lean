@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.IntegerFutureSquare
+import Combinatorics.ContingencyTables.Transport.IntegerFutureSquare
 
 namespace OAI
 

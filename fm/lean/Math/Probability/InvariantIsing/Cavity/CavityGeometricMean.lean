@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityGeometricTest
-import probability.invariant_ising.cavity.CavityGeometricTail
-import probability.invariant_ising.cavity.CavityCutoffTotalBound
-import probability.invariant_ising.cavity.CavityOriginalFactor
+import Probability.InvariantIsing.Cavity.CavityGeometricTest
+import Probability.InvariantIsing.Cavity.CavityGeometricTail
+import Probability.InvariantIsing.Cavity.CavityCutoffTotalBound
+import Probability.InvariantIsing.Cavity.CavityOriginalFactor
 
 namespace OAI
 

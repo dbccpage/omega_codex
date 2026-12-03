@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.PeriodEdgesTo
-import algebraic_topology.de_rham.comparison.SmoothSimplexIntegration
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PeriodEdgesTo
+import AlgebraicTopology.DeRham.Comparison.SmoothSimplexIntegration
 
 /-! # Straight Integration Eq -/
 

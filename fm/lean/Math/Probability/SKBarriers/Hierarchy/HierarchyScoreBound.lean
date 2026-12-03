@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.WeightedHierarchyCovariance
-import probability.sk_barriers.scalar.TerminalPathStability
+import Probability.SKBarriers.Hierarchy.WeightedHierarchyCovariance
+import Probability.SKBarriers.Scalar.TerminalPathStability
 
 namespace OAI
 

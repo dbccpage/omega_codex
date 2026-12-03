@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkRoleSelectedEntry
-import computability.vpvnp.PairShrinkRoleBankChild
-import computability.vpvnp.PairVertexStageChildren
+import Computability.VPVNP.PairShrinkRoleSelectedEntry
+import Computability.VPVNP.PairShrinkRoleBankChild
+import Computability.VPVNP.PairVertexStageChildren
 
 /-!
 # Physical child argument scan in the fixed shrinking image

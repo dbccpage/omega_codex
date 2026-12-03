@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularHeatLattice
-import number_theory.cubic_moment.estimates.PublishedAngularHecke
+import NumberTheory.CubicMoment.Angular.AngularHeatLattice
+import NumberTheory.CubicMoment.Estimates.PublishedAngularHecke
 
 namespace OAI
 

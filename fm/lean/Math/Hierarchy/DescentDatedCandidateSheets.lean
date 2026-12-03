@@ -1,14 +1,14 @@
-import hierarchy.DescentResetOriginalDonors
-import hierarchy.DescentResetOriginalZeroHaloPrice
-import hierarchy.DescentStemNumberOperands
-import hierarchy.DescentStemCoordinateBook
-import hierarchy.DescentDatedCandidateFront
-import hierarchy.DescentResetCandidateDate
-import hierarchy.DescentResetPublicOriginalPhase
-import hierarchy.DescentResetOriginalBooks
-import hierarchy.DescentResetCandidatePair
-import hierarchy.DescentUniformSlotOperands
-import hierarchy.DescentOperandPairBook
+import Hierarchy.DescentResetOriginalDonors
+import Hierarchy.DescentResetOriginalZeroHaloPrice
+import Hierarchy.DescentStemNumberOperands
+import Hierarchy.DescentStemCoordinateBook
+import Hierarchy.DescentDatedCandidateFront
+import Hierarchy.DescentResetCandidateDate
+import Hierarchy.DescentResetPublicOriginalPhase
+import Hierarchy.DescentResetOriginalBooks
+import Hierarchy.DescentResetCandidatePair
+import Hierarchy.DescentUniformSlotOperands
+import Hierarchy.DescentOperandPairBook
 
 namespace OAI
 /-! # Compact and original parent numbers at the same physical receiver -/

@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.approximation.CapFiniteBackgroundLimit
-import mathematical_physics.boltzmann.approximation.CapLabelFreeLimit
-import mathematical_physics.boltzmann.approximation.CapColdBounds
-import mathematical_physics.boltzmann.compactness.MeasurableResolvent
-import mathematical_physics.boltzmann.compactness.WeakL1Operations
+import MathematicalPhysics.Boltzmann.Approximation.CapFiniteBackgroundLimit
+import MathematicalPhysics.Boltzmann.Approximation.CapLabelFreeLimit
+import MathematicalPhysics.Boltzmann.Approximation.CapColdBounds
+import MathematicalPhysics.Boltzmann.Compactness.MeasurableResolvent
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1Operations
 
 namespace OAI
 

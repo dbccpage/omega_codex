@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.ArrayGeometry
+import Probability.IsingPerceptron.ArrayGeometry
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.HolomorphicRegularity
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.HolomorphicRegularity
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.Calculus.ImplicitFunction.ProdDomain
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas

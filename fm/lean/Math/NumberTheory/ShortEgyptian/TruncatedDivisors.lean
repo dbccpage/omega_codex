@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.DivisorWeights
+import NumberTheory.ShortEgyptian.DivisorWeights
 
 namespace OAI
 

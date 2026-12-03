@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.arithmetic.Complexity
-import linear_algebra.matrix_multiplication.complex_arithmetic.Exponent
+import LinearAlgebra.MatrixMultiplication.Arithmetic.Complexity
+import LinearAlgebra.MatrixMultiplication.ComplexArithmetic.Exponent
 
 namespace OAI
 

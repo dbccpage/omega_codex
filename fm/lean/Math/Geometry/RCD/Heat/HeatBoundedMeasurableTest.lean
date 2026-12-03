@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatKernelSemigroup
+import Geometry.RCD.Heat.HeatKernelSemigroup
 
 namespace OAI
 

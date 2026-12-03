@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.StageOperator
-import analysis.finite_factor.crossed_product.Rotation
+import Analysis.FiniteFactor.CrossedProduct.StageOperator
+import Analysis.FiniteFactor.CrossedProduct.Rotation
 import Mathlib.Analysis.VonNeumannAlgebra.Basic
 import Mathlib.Algebra.Star.Subalgebra
 

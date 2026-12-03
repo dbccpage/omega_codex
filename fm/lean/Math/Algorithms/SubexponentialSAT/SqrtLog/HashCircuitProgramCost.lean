@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.HashCircuitProgramCostModel
-import algorithms.subexponential_sat.sqrt_log.HashCircuitProgramInterpreter
-import algorithms.subexponential_sat.sqrt_log.HashCircuitProgramWorkBounds
-import algorithms.subexponential_sat.sqrt_log.HashCircuitProgramLookupBounds
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNativeSemantics
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.HashCircuitProgramCostModel
+import Algorithms.SubexponentialSAT.SqrtLog.HashCircuitProgramInterpreter
+import Algorithms.SubexponentialSAT.SqrtLog.HashCircuitProgramWorkBounds
+import Algorithms.SubexponentialSAT.SqrtLog.HashCircuitProgramLookupBounds
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNativeSemantics
 
 namespace OAI.Algorithms
 

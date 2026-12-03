@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.criticality.InfiniteEscapeLowerBound
+import Probability.CriticalPercolation.Criticality.InfiniteEscapeLowerBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.CurveCoordinates
+import AlgebraicGeometry.NumericalDimension.CurveCoordinates
 
 namespace OAI
 

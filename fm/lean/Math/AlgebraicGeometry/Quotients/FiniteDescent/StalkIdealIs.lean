@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.SubmoduleSheafIs
+import AlgebraicGeometry.Quotients.FiniteDescent.SubmoduleSheafIs
 
 /-! # Stalk Ideal Is -/
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.RankQueryStackCodegen
-import computability.vpvnp.RankQueryStackBounds
+import Computability.VPVNP.RankQueryStackCodegen
+import Computability.VPVNP.RankQueryStackBounds
 
 /-!
 # Fixed bit-stack programs for matrix queries

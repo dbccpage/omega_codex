@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.ScalarImplicit
+import Analysis.BernoulliCone.ScalarImplicit
 
 namespace OAI
 

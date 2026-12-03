@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpDotControl
-import algorithms.subexponential_sat.SubexpQuarticFlatMul
-import algorithms.subexponential_sat.SubexpFlatAdd
-import algorithms.subexponential_sat.SubexpSelectedConversions
-import algorithms.subexponential_sat.SubexpFlatLift
-import algorithms.subexponential_sat.SubexpInputZip
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpDotControl
+import Algorithms.SubexponentialSAT.SubexpQuarticFlatMul
+import Algorithms.SubexponentialSAT.SubexpFlatAdd
+import Algorithms.SubexponentialSAT.SubexpSelectedConversions
+import Algorithms.SubexponentialSAT.SubexpFlatLift
+import Algorithms.SubexponentialSAT.SubexpInputZip
 
 namespace OAI.Algorithms
 

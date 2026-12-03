@@ -1,4 +1,4 @@
-import analysis.modular_theory.FiniteProjections
+import Analysis.ModularTheory.FiniteProjections
 
 namespace OAI
 

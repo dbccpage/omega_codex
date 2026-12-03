@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverSeedInstalled
-import hierarchy.TraceReceiverKeyAll
+import Hierarchy.TraceReceiverSeedInstalled
+import Hierarchy.TraceReceiverKeyAll
 
 namespace OAI
 /-! # Every sufficiently large physical receiver admits the genuine selected leaf ROM -/

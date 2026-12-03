@@ -1,6 +1,6 @@
-import computability.vpvnp.SliceArithmeticAccumulatePorts
-import computability.vpvnp.SliceArithmeticMultiplyCall
-import computability.vpvnp.SliceArithmeticAddCall
+import Computability.VPVNP.SliceArithmeticAccumulatePorts
+import Computability.VPVNP.SliceArithmeticMultiplyCall
+import Computability.VPVNP.SliceArithmeticAddCall
 
 /-!
 # A clean multiply-and-add call on extension-field coefficients

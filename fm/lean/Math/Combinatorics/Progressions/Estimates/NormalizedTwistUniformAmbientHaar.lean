@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.NormalizedTwistUniformBoxHaar
+import Combinatorics.Progressions.Geometry.NormalizedTwistUniformBoxHaar
 
 namespace OAI
 

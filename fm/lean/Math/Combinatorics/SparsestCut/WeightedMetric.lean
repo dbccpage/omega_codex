@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.VertexMeasure
+import Combinatorics.SparsestCut.VertexMeasure
 
 namespace OAI
 

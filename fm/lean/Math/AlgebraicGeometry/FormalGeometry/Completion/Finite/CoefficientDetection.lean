@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.ExtInverseLimit
-import algebraic_geometry.formal_geometry.completion.finite.CoefficientTower
+import AlgebraicGeometry.FormalGeometry.Completion.ExtInverseLimit
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.CoefficientTower
 
 /-! # Coefficient Detection -/
 

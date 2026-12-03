@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.finite_laws.SumDite
-import probability.binary_sweep.trajectories.IsolatedCancellation
+import Probability.BinarySweep.FiniteLaws.SumDite
+import Probability.BinarySweep.Trajectories.IsolatedCancellation
 
 namespace OAI
 

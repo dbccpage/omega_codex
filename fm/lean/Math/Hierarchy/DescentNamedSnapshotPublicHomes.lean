@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedSnapshotRoster
-import hierarchy.DescentTerminalPacketHomeInstall
+import Hierarchy.DescentNamedSnapshotRoster
+import Hierarchy.DescentTerminalPacketHomeInstall
 
 namespace OAI
 /-! # Expanding the genuine frozen birth snapshots into terminal public-home rows -/

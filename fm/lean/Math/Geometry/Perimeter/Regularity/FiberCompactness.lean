@@ -1,6 +1,6 @@
-import geometry.perimeter.regularity.FlatExcess
-import geometry.perimeter.regularity.FiberHeight
-import geometry.perimeter.regularity.HalfspaceHorizontal
+import Geometry.Perimeter.Regularity.FlatExcess
+import Geometry.Perimeter.Regularity.FiberHeight
+import Geometry.Perimeter.Regularity.HalfspaceHorizontal
 
 namespace OAI
 

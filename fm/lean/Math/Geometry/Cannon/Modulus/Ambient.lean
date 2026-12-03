@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.boundary.ImageAwayPuncture
-import geometry.cannon.modulus.RadialCellEnergy
-import geometry.cannon.uniformization.AnnulusFamily
+import Geometry.Cannon.Boundary.ImageAwayPuncture
+import Geometry.Cannon.Modulus.RadialCellEnergy
+import Geometry.Cannon.Uniformization.AnnulusFamily
 
 namespace OAI
 

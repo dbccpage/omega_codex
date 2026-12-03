@@ -1,4 +1,4 @@
-import hierarchy.DescentOriginalBoardFields
+import Hierarchy.DescentOriginalBoardFields
 
 namespace OAI
 /-! # Original public operand rows on the reached actor snapshot -/

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.AllUnitaryTests
-import analysis.commutator.FreeCornerFromUnitary
-import analysis.commutator.FreeSequenceUnitary
+import Analysis.Commutator.AllUnitaryTests
+import Analysis.Commutator.FreeCornerFromUnitary
+import Analysis.Commutator.FreeSequenceUnitary
 
 namespace OAI
 

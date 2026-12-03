@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.AlgebraicPowerFrames
+import RepresentationTheory.Theta.Geometric.AlgebraicPowerFrames
 
 /-! # Power Frame Multilinear -/
 

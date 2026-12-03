@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.embeddings.TriangleGrowth
-import combinatorics.triangle_removal.process.PathSuffix
-import combinatorics.triangle_removal.process.RestrictedParent
+import Combinatorics.TriangleRemoval.Embeddings.TriangleGrowth
+import Combinatorics.TriangleRemoval.Process.PathSuffix
+import Combinatorics.TriangleRemoval.Process.RestrictedParent
 
 namespace OAI
 

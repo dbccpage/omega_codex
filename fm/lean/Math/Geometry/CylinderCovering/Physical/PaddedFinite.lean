@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.physical.PaddedFiniteDefinitions
-import geometry.cylinder_covering.physical.CapNormalized
-import geometry.cylinder_covering.physical.PaddedCosts
+import Geometry.CylinderCovering.Physical.PaddedFiniteDefinitions
+import Geometry.CylinderCovering.Physical.CapNormalized
+import Geometry.CylinderCovering.Physical.PaddedCosts
 
 namespace OAI
 

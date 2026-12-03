@@ -1,8 +1,8 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualTotalReplacementOriginalDefs
-import number_theory.ostmann.arithmetic.HistoryBulkFibreGiantErrorAverageIdentities
-import number_theory.ostmann.conclusion.HistorySelectedCovarianceCauchy
-import number_theory.ostmann.conclusion.SelectedCovarianceComplex
-import number_theory.ostmann.construction.DiagonalSingleEnergy
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualTotalReplacementOriginalDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreGiantErrorAverageIdentities
+import NumberTheory.Ostmann.Conclusion.HistorySelectedCovarianceCauchy
+import NumberTheory.Ostmann.Conclusion.SelectedCovarianceComplex
+import NumberTheory.Ostmann.Construction.DiagonalSingleEnergy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.LocalizedFourier
-import algebraic_geometry.complex_multiplication.hodge_comparison.LpLocalization
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.LocalizedFourier
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.LpLocalization
 
 /-! # Sobolev Is -/
 

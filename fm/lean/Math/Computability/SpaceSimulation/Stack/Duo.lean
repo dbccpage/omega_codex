@@ -1,5 +1,5 @@
-import computability.space_simulation.stack.Edit
-import computability.space_simulation.Binary
+import Computability.SpaceSimulation.Stack.Edit
+import Computability.SpaceSimulation.Binary
 
 namespace OAI
 

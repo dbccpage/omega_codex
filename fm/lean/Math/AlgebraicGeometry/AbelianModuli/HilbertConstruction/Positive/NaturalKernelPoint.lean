@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.positive.RationalKernelPoint
-import algebraic_geometry.abelian_moduli.hilbert_construction.positive.RationalCommonDenominator
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Positive.RationalKernelPoint
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Positive.RationalCommonDenominator
 
 /-! # Natural Kernel Point -/
 

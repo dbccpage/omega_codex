@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.finite.ExponentialDerivative
+import NumberTheory.ArithmeticGroups.Lattices.Finite.ExponentialDerivative
 import Mathlib.RingTheory.Nilpotent.Exp
 
 /-! # Commuting Nilpotent Polynomials -/

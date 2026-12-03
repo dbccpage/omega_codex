@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.GoodDesignatedWordSum
-import number_theory.two_point.bounds.WeightedDivisorWord
+import NumberTheory.TwoPoint.Bounds.GoodDesignatedWordSum
+import NumberTheory.TwoPoint.Bounds.WeightedDivisorWord
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.RadiusClocks
+import Probability.SLE.RadiusClocks
 import Mathlib.Analysis.InnerProductSpace.Harmonic.Constructions
 
 namespace OAI

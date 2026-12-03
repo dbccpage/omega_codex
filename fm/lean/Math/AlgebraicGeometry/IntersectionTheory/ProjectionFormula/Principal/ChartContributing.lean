@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.principal.ChartCoefficient
-import algebraic_geometry.intersection_theory.projection_formula.principal.DescentPosition
-import algebraic_geometry.intersection_theory.projection_formula.affine.SupportRepresentative
-import algebraic_geometry.intersection_theory.projection_formula.support.Principal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.ChartCoefficient
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.DescentPosition
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.SupportRepresentative
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.Principal
 
 /-! # Chart Contributing -/
 

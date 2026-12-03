@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.ClosedUnitEvaluation
-import geometry.taming_compatibility.charts.BundleTotalSpaceT2
+import Geometry.TamingCompatibility.DifferentialForms.ClosedUnitEvaluation
+import Geometry.TamingCompatibility.Charts.BundleTotalSpaceT2
 
 namespace OAI
 

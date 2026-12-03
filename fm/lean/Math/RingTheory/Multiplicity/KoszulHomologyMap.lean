@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.SourceGradedThickeningNat
+import RingTheory.Multiplicity.SourceGradedThickeningNat
 
 namespace OAI
 

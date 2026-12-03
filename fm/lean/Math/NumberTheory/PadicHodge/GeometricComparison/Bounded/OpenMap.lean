@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.incoming.SectionFunctorMap
-import number_theory.padic_hodge.integral_comparison.bounded_open.SectionComplex
-import number_theory.padic_hodge.integral_comparison.bounded.PostcomposeTopology
+import NumberTheory.PadicHodge.IntegralComparison.Incoming.SectionFunctorMap
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.SectionComplex
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.PostcomposeTopology
 
 /-! # Open Map -/
 

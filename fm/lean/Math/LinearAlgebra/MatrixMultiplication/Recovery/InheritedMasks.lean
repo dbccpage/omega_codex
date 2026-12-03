@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.separation.ComplexTypeCounting
-import linear_algebra.matrix_multiplication.tensor.ComplexTensor
+import LinearAlgebra.MatrixMultiplication.Separation.ComplexTypeCounting
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensor
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Tactic.Linarith
 

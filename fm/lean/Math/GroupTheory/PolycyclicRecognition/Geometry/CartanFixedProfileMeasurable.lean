@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanActualProbeProfiles
+import GroupTheory.PolycyclicRecognition.Geometry.CartanActualProbeProfiles
 
 namespace OAI
 

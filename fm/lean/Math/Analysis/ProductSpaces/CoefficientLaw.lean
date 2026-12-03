@@ -1,4 +1,4 @@
-import analysis.product_spaces.TailCoefficients
+import Analysis.ProductSpaces.TailCoefficients
 
 namespace OAI
 

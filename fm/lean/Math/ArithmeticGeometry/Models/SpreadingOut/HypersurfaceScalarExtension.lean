@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.AbsoluteIrreducibility
+import ArithmeticGeometry.Models.SpreadingOut.AbsoluteIrreducibility
 import Mathlib.RingTheory.TensorProduct.Quotient
 import Mathlib.RingTheory.TensorProduct.MvPolynomial
 import Mathlib.RingTheory.Ideal.Maximal

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.RelativeOmegaCertificates
-import computability.degree_rigidity.ordinal_codes.OrdinalCodeOperations
+import Computability.DegreeRigidity.Constructibility.RelativeOmegaCertificates
+import Computability.DegreeRigidity.OrdinalCodes.OrdinalCodeOperations
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.ancient_flat.profile.SphereErrorBounds
-import analysis.ancient_flat.profile.SphereScaling
+import Analysis.AncientFlat.Profile.SphereErrorBounds
+import Analysis.AncientFlat.Profile.SphereScaling
 
 namespace OAI
 noncomputable section

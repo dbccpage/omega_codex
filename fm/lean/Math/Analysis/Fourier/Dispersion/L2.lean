@@ -1,5 +1,5 @@
-import analysis.fourier.dispersion.Dyadic
-import analysis.fourier.square_function.ClassicalPlancherel
+import Analysis.Fourier.Dispersion.Dyadic
+import Analysis.Fourier.SquareFunction.ClassicalPlancherel
 
 open OAI.Analysis.Fourier.Wave
 

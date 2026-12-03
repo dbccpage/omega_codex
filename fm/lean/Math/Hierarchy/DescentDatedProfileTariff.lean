@@ -1,5 +1,5 @@
-import hierarchy.DescentProfileRepackTariff
-import hierarchy.DescentDonorMatcherSpace
+import Hierarchy.DescentProfileRepackTariff
+import Hierarchy.DescentDonorMatcherSpace
 
 namespace OAI
 /-! # The genuine matcher raw allocation and common-pitch input cost at a chosen date -/

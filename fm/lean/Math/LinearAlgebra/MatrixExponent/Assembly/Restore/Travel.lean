@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.packing.RestoreCost
-import linear_algebra.matrix_exponent.assembly.restore.Spans
-import linear_algebra.matrix_exponent.rounds.Bins
-import linear_algebra.matrix_exponent.assembly.reset.child.Follow
-import linear_algebra.matrix_exponent.assembly.AppendAddress
+import LinearAlgebra.MatrixExponent.Packing.RestoreCost
+import LinearAlgebra.MatrixExponent.Assembly.Restore.Spans
+import LinearAlgebra.MatrixExponent.Rounds.Bins
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Follow
+import LinearAlgebra.MatrixExponent.Assembly.AppendAddress
 
 /-! # A single path through the full and short trees of a tether -/
 

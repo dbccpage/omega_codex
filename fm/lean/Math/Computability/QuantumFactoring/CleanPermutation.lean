@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.OracleLayout
+import Computability.QuantumFactoring.OracleLayout
 
 namespace OAI
 

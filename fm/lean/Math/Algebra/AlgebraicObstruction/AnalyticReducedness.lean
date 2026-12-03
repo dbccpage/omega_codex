@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.frobenius_obstruction.Obstruction
-import algebra.algebraic_obstruction.SemilocalCompletion
+import Algebra.FrobeniusObstruction.Obstruction
+import Algebra.AlgebraicObstruction.SemilocalCompletion
 
 namespace OAI
 

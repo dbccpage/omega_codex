@@ -1,6 +1,6 @@
-import combinatorics.ryser.construction.DirectionSets
-import combinatorics.ryser.construction.GadgetAlgebra
-import combinatorics.ryser.construction.Intersection
+import Combinatorics.Ryser.Construction.DirectionSets
+import Combinatorics.Ryser.Construction.GadgetAlgebra
+import Combinatorics.Ryser.Construction.Intersection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.PhysicalNuclearProgram
-import mathematical_physics.continuum_coulomb.one_particle.CenteredGaussEquiv
+import MathematicalPhysics.ContinuumCoulomb.Programs.PhysicalNuclearProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CenteredGaussEquiv
 
 namespace OAI
 

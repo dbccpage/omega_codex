@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveHeaderBits
-import three_flat.diagonal.TraceAdjacent
-import three_flat.diagonal.TracePairInputs
+import Computability.VPVNP.LiveHeaderBits
+import ThreeFlat.Diagonal.TraceAdjacent
+import ThreeFlat.Diagonal.TracePairInputs
 
 namespace OAI
 /-! # Reading instruction operands and selectors from the physical word fields -/

@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.ampleness.ClosedAmpleRestriction
-import number_theory.pi_exponent.approximation.ProjectionFormula
-import number_theory.pi_exponent.approximation.TwistPowerSection
-import number_theory.pi_exponent.local_algebra.IdealModule
+import NumberTheory.PiExponent.Ampleness.ClosedAmpleRestriction
+import NumberTheory.PiExponent.Approximation.ProjectionFormula
+import NumberTheory.PiExponent.Approximation.TwistPowerSection
+import NumberTheory.PiExponent.LocalAlgebra.IdealModule
 
 namespace OAI
 

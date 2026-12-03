@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.SourceSpecialEquation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TransportedSpecialEquation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.SourceSpecialEquation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TransportedSpecialEquation
 
 /-! # Equation Images -/
 

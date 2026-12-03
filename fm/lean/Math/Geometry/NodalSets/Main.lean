@@ -1,5 +1,5 @@
-import geometry.nodal_sets.smooth_limit.SphereIterationPositiveLimit
-import geometry.nodal_sets.smooth_limit.SpherePersistentLimitMain
+import Geometry.NodalSets.SmoothLimit.SphereIterationPositiveLimit
+import Geometry.NodalSets.SmoothLimit.SpherePersistentLimitMain
 
 namespace OAI
 

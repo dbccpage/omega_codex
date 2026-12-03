@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.scalar.Grid
+import Geometry.Convex.GeneralMahler.Scalar.Grid
 
 namespace OAI
 /-! Range assertions and combined first derivative assertion for §07.

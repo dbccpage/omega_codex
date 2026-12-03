@@ -1,5 +1,5 @@
-import geometry.riemannian.harmonic_core.ForcedDerivative
-import geometry.riemannian.harmonic_core.EnergyStability
+import Geometry.Riemannian.HarmonicCore.ForcedDerivative
+import Geometry.Riemannian.HarmonicCore.EnergyStability
 
 namespace OAI
 

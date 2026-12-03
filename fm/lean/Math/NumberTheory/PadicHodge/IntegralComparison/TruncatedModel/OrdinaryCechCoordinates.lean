@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.OrdinaryBaseIso
-import number_theory.padic_hodge.integral_comparison.small.OrdinaryCechTotal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.OrdinaryBaseIso
+import NumberTheory.PadicHodge.IntegralComparison.Small.OrdinaryCechTotal
 
 /-! # Ordinary Cech Coordinates -/
 

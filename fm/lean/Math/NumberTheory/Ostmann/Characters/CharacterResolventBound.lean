@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.ComplexCharacterHadamard
-import number_theory.ostmann.zero_density.ActualRealZeroIndices
+import NumberTheory.Ostmann.ZeroDensity.ComplexCharacterHadamard
+import NumberTheory.Ostmann.ZeroDensity.ActualRealZeroIndices
 
 namespace OAI
 

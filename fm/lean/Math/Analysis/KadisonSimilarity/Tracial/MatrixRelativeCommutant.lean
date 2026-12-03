@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.MatrixDiagonalEmbedding
+import Analysis.KadisonSimilarity.Tracial.MatrixDiagonalEmbedding
 import Mathlib.Data.Matrix.Basis
 
 namespace OAI

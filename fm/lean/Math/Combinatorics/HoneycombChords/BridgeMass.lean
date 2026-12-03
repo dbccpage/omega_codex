@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.PhysicalMass
+import Combinatorics.HoneycombChords.PhysicalMass
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.MeshProjectionCutoff
-import topology.artin_groups.parabolic_intersections.MeshMatrixAction
+import Topology.ArtinGroups.ParabolicIntersections.MeshProjectionCutoff
+import Topology.ArtinGroups.ParabolicIntersections.MeshMatrixAction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetFieldAssembler
-import hierarchy.DescentResetSignedScan
+import Hierarchy.DescentResetFieldAssembler
+import Hierarchy.DescentResetSignedScan
 
 namespace OAI
 /-! # The local weighted-prefix input comes from the mixed header and the returned source ticket -/

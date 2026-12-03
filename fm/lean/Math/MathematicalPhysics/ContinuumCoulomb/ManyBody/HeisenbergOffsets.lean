@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.SourceMatrix
-import mathematical_physics.continuum_coulomb.many_body.SuperexchangeSpectrum
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceMatrix
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.SuperexchangeSpectrum
 
 namespace OAI
 

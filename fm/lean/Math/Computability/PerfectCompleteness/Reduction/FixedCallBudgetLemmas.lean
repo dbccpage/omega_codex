@@ -1,6 +1,6 @@
-import computability.perfect_completeness.construction.OriginalChildScalarAssemblyLemmas
-import computability.perfect_completeness.foundations.CommonAccuracy
-import computability.perfect_completeness.foundations.WholeCutCallsLemmas
+import Computability.PerfectCompleteness.Construction.OriginalChildScalarAssemblyLemmas
+import Computability.PerfectCompleteness.Foundations.CommonAccuracy
+import Computability.PerfectCompleteness.Foundations.WholeCutCallsLemmas
 
 namespace OAI
 

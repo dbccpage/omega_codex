@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.footprints.FootprintsDefinitions
-import geometry.cylinder_covering.radial.PairedSweepDefinitions
+import Geometry.CylinderCovering.Footprints.FootprintsDefinitions
+import Geometry.CylinderCovering.Radial.PairedSweepDefinitions
 
 namespace OAI
 

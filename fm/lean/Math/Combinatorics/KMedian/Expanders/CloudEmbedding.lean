@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.amplification.FlexibleCloud
-import combinatorics.k_median.expanders.CloudSpec
+import Combinatorics.KMedian.Amplification.FlexibleCloud
+import Combinatorics.KMedian.Expanders.CloudSpec
 
 namespace OAI
 

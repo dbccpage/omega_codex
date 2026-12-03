@@ -1,4 +1,4 @@
-import geometry.rcd.transport.PointedHopfMinimizer
+import Geometry.RCD.Transport.PointedHopfMinimizer
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.matroid_secretary.selection.CandidateSpecification
-import probability.matroid_secretary.selection.CandidateContracts
+import Probability.MatroidSecretary.Selection.CandidateSpecification
+import Probability.MatroidSecretary.Selection.CandidateContracts
 
 namespace OAI
 

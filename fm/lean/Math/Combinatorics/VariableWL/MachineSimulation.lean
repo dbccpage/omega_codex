@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.MultiStack
+import Combinatorics.VariableWL.MultiStack
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.rcd.heat.BoundedHeatMixedHessianVanishing
-import geometry.rcd.sobolev.HessianDifferencePolarization
-import geometry.rcd.sobolev.HessianActionLocality
+import Geometry.RCD.Heat.BoundedHeatMixedHessianVanishing
+import Geometry.RCD.Sobolev.HessianDifferencePolarization
+import Geometry.RCD.Sobolev.HessianActionLocality
 
 namespace OAI
 

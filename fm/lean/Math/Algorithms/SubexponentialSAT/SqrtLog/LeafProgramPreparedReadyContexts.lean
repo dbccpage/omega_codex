@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramPreparedReadyShapes
-import algorithms.subexponential_sat.sqrt_log.BucketTupleProgramConcreteQueryBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedReadyShapes
+import Algorithms.SubexponentialSAT.SqrtLog.BucketTupleProgramConcreteQueryBounds
 
 namespace OAI.Algorithms
 

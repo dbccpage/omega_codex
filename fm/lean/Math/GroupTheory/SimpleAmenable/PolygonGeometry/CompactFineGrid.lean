@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.ConcurrentGeometry
+import GroupTheory.SimpleAmenable.PolygonGeometry.ConcurrentGeometry
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalEmitter
+import Hierarchy.DescentTerminalEmitter
 
 namespace OAI
 /-! # Every stage of the terminal issuer preserves prior physical records and read-only advice -/

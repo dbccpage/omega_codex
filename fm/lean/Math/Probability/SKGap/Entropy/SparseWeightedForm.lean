@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.SparseQuadratic
+import Probability.SKGap.Localization.SparseQuadratic
 
 namespace OAI
 

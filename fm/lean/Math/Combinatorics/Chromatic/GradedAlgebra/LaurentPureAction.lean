@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.QuantumTorusRaySeries
-import combinatorics.chromatic.quantum_torus.RationalPureAction
-import combinatorics.chromatic.walls.LaurentCompletion
+import Combinatorics.Chromatic.Walls.QuantumTorusRaySeries
+import Combinatorics.Chromatic.QuantumTorus.RationalPureAction
+import Combinatorics.Chromatic.Walls.LaurentCompletion
 
 namespace OAI
 

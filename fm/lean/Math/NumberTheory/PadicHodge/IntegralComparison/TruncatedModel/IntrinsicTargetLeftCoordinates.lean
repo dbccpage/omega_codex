@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.IntrinsicTargetIsoCoordinates
-import number_theory.padic_hodge.integral_comparison.witt.IntrinsicCechComposite
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismTargetReferenceFactors
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.IntrinsicTargetIsoCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Witt.IntrinsicCechComposite
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismTargetReferenceFactors
 
 /-! # Intrinsic Target Left Coordinates -/
 

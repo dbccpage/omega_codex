@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.LineTrace
-import number_theory.padic_hodge.integral_comparison.etale.DeRhamTraceModules
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.LineTrace
+import NumberTheory.PadicHodge.IntegralComparison.Etale.DeRhamTraceModules
 
 /-! # Form Dual Trace -/
 

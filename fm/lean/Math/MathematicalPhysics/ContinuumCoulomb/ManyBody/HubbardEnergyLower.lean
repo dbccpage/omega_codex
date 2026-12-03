@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.FockEnergyError
-import mathematical_physics.continuum_coulomb.many_body.HubbardFermionSpectrum
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FockEnergyError
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.HubbardFermionSpectrum
 
 namespace OAI
 

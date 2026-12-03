@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.collisions.LocalInsertion
+import Analysis.HardSphere.Collisions.LocalInsertion
 
 namespace OAI
 

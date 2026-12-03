@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicFiniteTestReturn
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicReference
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicFiniteTestReturn
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicReference
 
 /-! # Comparison -/
 

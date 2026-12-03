@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.HalfPrimeFactorization
+import NumberTheory.Ostmann.Construction.HalfPrimeFactorization
 
 namespace OAI
 

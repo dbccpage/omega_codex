@@ -1,8 +1,8 @@
-import linear_algebra.matrix_multiplication.field_groups.OrbitData
-import linear_algebra.matrix_multiplication.field_construction.ActiveLaws
-import linear_algebra.matrix_multiplication.field_construction.PairConditionalEntropy
-import linear_algebra.matrix_multiplication.field_parameters.HalfComplement
-import linear_algebra.matrix_multiplication.joint_extraction.EntropyMax
+import LinearAlgebra.MatrixMultiplication.FieldGroups.OrbitData
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.ActiveLaws
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.PairConditionalEntropy
+import LinearAlgebra.MatrixMultiplication.FieldParameters.HalfComplement
+import LinearAlgebra.MatrixMultiplication.JointExtraction.EntropyMax
 
 namespace OAI
 

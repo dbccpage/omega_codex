@@ -1,5 +1,5 @@
-import computability.border_vnp.FragmentRowsSparsePatch
-import computability.border_vnp.FragmentRowsOwnedFit
+import Computability.BorderVNP.FragmentRowsSparsePatch
+import Computability.BorderVNP.FragmentRowsOwnedFit
 
 /-! # Physical sparse inputs through the fragment, task and supplemental stores
 

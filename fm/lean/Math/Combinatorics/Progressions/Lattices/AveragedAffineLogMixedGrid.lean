@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.AveragedAffineGrid
-import combinatorics.progressions.sampling.MixedGridBudget
+import Combinatorics.Progressions.Lattices.AveragedAffineGrid
+import Combinatorics.Progressions.Sampling.MixedGridBudget
 
 namespace OAI
 

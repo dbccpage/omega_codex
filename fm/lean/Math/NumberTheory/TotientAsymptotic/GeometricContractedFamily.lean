@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.NaturalShiftScale
-import number_theory.totient_asymptotic.ScaleVolumeLower
-import number_theory.totient_asymptotic.FixedPrefixLower
-import number_theory.totient_asymptotic.MassMajorant
+import NumberTheory.TotientAsymptotic.NaturalShiftScale
+import NumberTheory.TotientAsymptotic.ScaleVolumeLower
+import NumberTheory.TotientAsymptotic.FixedPrefixLower
+import NumberTheory.TotientAsymptotic.MassMajorant
 
 namespace OAI
 

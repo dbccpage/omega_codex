@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.FiberCutInduction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.FiberCutInduction
 
 /-! # Linear Cut Dimension -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticGcdRangeBridge
-import number_theory.ostmann.quadratic.QuadraticExtraDivisors
+import NumberTheory.Ostmann.Quadratic.QuadraticGcdRangeBridge
+import NumberTheory.Ostmann.Quadratic.QuadraticExtraDivisors
 
 namespace OAI
 

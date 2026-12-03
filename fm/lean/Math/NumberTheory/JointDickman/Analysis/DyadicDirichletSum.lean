@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.CharacterDyadicSum
+import NumberTheory.JointDickman.Analysis.CharacterDyadicSum
 
 namespace OAI
 

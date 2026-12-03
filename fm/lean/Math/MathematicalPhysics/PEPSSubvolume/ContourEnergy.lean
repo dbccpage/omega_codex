@@ -1,8 +1,8 @@
 import Mathlib
-import mathematical_physics.peps_filters.LocalOperators
-import mathematical_physics.peps_subvolume.OptimizerEnergy
-import mathematical_physics.peps_subvolume.TensorDecomposition
-import mathematical_physics.peps_subvolume.NeutralEnergy
+import MathematicalPhysics.PEPSFilters.LocalOperators
+import MathematicalPhysics.PEPSSubvolume.OptimizerEnergy
+import MathematicalPhysics.PEPSSubvolume.TensorDecomposition
+import MathematicalPhysics.PEPSSubvolume.NeutralEnergy
 
 namespace OAI
 

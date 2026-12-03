@@ -1,5 +1,5 @@
-import representation_theory.weil.local.GenerationSymplectic
-import representation_theory.weil.local.OscillatorProjection
+import RepresentationTheory.Weil.Local.GenerationSymplectic
+import RepresentationTheory.Weil.Local.OscillatorProjection
 
 /-! # Real Cover -/
 

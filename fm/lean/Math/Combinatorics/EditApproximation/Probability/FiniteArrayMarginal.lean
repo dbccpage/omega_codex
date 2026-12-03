@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.CommonArrayFinal
+import Combinatorics.EditApproximation.Geometry.CommonArrayFinal
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.depth_five.LocalMomentPairing
+import Algebra.DepthFive.LocalMomentPairing
 
 namespace OAI
 

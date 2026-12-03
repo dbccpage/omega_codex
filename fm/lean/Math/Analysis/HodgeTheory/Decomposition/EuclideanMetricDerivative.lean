@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.MetricDerivative
-import algebraic_geometry.complex_multiplication.hodge_comparison.EuclideanMetric
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.MetricDerivative
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.EuclideanMetric
 
 /-! # Euclidean Metric Derivative -/
 

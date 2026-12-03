@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldCompensatedTangent
+import Probability.InvariantIsing.Fields.FieldCompensatedTangent
 
 namespace OAI
 

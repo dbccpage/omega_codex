@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.graph_geometry.NormalOrbitAction
-import probability.critical_percolation.classification.FaithfulOrbitalModel
-import probability.critical_percolation.nilpotent.StructuredVirtuallyNilpotent
-import probability.critical_percolation.criticality.SubexponentialVolumes
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.GraphGeometry.NormalOrbitAction
+import Probability.CriticalPercolation.Classification.FaithfulOrbitalModel
+import Probability.CriticalPercolation.Nilpotent.StructuredVirtuallyNilpotent
+import Probability.CriticalPercolation.Criticality.SubexponentialVolumes
 
 namespace OAI
 

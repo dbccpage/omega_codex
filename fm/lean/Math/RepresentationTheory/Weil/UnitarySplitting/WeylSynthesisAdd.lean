@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.UltraWeylCoefficients
-import representation_theory.weil.unitary_splitting.FourierUniformBound
+import RepresentationTheory.Weil.UnitarySplitting.UltraWeylCoefficients
+import RepresentationTheory.Weil.UnitarySplitting.FourierUniformBound
 
 /-! # Weyl Synthesis Add -/
 

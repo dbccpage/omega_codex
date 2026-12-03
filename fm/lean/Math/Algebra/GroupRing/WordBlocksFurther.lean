@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.WordBlocks
-import algebra.group_ring.WordCursor
+import Algebra.GroupRing.WordBlocks
+import Algebra.GroupRing.WordCursor
 
 namespace OAI
 

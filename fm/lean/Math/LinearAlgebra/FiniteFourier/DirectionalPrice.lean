@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.ForceSupport
-import linear_algebra.spectral_books.TangentPrice
+import LinearAlgebra.FiniteFourier.ForceSupport
+import LinearAlgebra.SpectralBooks.TangentPrice
 
 /-!
 # Sublinear prices at the origin of the plane

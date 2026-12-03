@@ -1,4 +1,4 @@
-import analysis.group_determinants.ComplexRepresentation
+import Analysis.GroupDeterminants.ComplexRepresentation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.ext.CubicExtAction
-import algebra.auslander_reiten.tensor.ExternalTensorHomCubic
-import algebra.auslander_reiten.tensor.ExternalTensorResolution
+import Algebra.AuslanderReiten.Ext.CubicExtAction
+import Algebra.AuslanderReiten.Tensor.ExternalTensorHomCubic
+import Algebra.AuslanderReiten.Tensor.ExternalTensorResolution
 
 namespace OAI
 

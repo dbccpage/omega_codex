@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.CechShort
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechHomotopyEquiv
-import algebraic_geometry.quotients.finite_descent.HomologyInjective
+import AlgebraicGeometry.Quotients.FiniteDescent.CechShort
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechHomotopyEquiv
+import AlgebraicGeometry.Quotients.FiniteDescent.HomologyInjective
 import Mathlib.Algebra.Homology.QuasiIso
 
 /-! # Ordered Cech Short -/

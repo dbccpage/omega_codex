@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.matrices.LinCLM
-import probability.sk_ratio.matrices.FourierMoment
+import Probability.SKRatio.Matrices.LinCLM
+import Probability.SKRatio.Matrices.FourierMoment
 
 namespace OAI
 

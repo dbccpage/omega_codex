@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.interior.MooreThird
-import analysis.pde.schauder.calculus.ThirdHolderTransport
+import Analysis.PDE.Schauder.Calculus.Interior.MooreThird
+import Analysis.PDE.Schauder.Calculus.ThirdHolderTransport
 
 noncomputable section
 open Set Metric

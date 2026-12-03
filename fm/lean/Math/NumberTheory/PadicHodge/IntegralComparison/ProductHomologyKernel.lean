@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.CountableProductHomology
+import NumberTheory.PadicHodge.IntegralComparison.CountableProductHomology
 
 /-! # Product Homology Kernel -/
 

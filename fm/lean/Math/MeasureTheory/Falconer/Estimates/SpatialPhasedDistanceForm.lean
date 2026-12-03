@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.SpatialPhasedSymbols
-import measure_theory.falconer.fourier.DistanceKernelSplitting
+import MeasureTheory.Falconer.Fourier.SpatialPhasedSymbols
+import MeasureTheory.Falconer.Fourier.DistanceKernelSplitting
 
 namespace OAI
 

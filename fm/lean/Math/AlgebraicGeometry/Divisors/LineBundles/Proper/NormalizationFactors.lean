@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.BirationalFactorTo
+import AlgebraicGeometry.Divisors.LineBundles.BirationalFactorTo
 
 /-! # Normalization Factors -/
 

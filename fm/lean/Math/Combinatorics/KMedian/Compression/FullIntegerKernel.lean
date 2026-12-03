@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.compression.BoundedDependence
+import Combinatorics.KMedian.Compression.BoundedDependence
 
 namespace OAI
 

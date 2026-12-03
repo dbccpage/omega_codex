@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.DeletionLoss
+import Probability.BenjaminiSchramm.DeletionLoss
 
 namespace OAI
 

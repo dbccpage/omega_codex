@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.diagram.Normalize
-import linear_algebra.matrix_exponent.CompareExchange
-import linear_algebra.matrix_exponent.diagram.Replacement
+import LinearAlgebra.MatrixExponent.Diagram.Normalize
+import LinearAlgebra.MatrixExponent.CompareExchange
+import LinearAlgebra.MatrixExponent.Diagram.Replacement
 
 /-!
 # Canonical port shapes

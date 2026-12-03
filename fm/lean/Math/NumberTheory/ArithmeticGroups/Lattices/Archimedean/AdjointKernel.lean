@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.AdjointKernelFieldFinite
-import number_theory.arithmetic_groups.lattices.archimedean.Lie
+import NumberTheory.ArithmeticGroups.Lattices.AdjointKernelFieldFinite
+import NumberTheory.ArithmeticGroups.Lattices.Archimedean.Lie
 
 /-! # Adjoint Kernel -/
 

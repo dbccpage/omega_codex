@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledBudget
-import computability.near_square_root.CRTControlledSpace
+import Computability.NearSquareRoot.CRTControlledBudget
+import Computability.NearSquareRoot.CRTControlledSpace
 
 /-! # Time and linear workspace for independent packed rows
 

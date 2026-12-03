@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.CenteredProjection
-import number_theory.ostmann.supply.Fourier
+import NumberTheory.Ostmann.Supply.CenteredProjection
+import NumberTheory.Ostmann.Supply.Fourier
 
 namespace OAI
 

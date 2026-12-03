@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.PacketLogBounds
-import measure_theory.falconer.estimates.UniformScaleCombination
+import MeasureTheory.Falconer.Estimates.PacketLogBounds
+import MeasureTheory.Falconer.Estimates.UniformScaleCombination
 
 namespace OAI
 

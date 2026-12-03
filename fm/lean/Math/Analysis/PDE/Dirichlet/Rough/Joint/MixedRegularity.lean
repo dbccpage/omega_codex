@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.joint.BoundaryExtraction
-import analysis.pde.dirichlet.rough.joint.FamilyGerms
+import Analysis.PDE.Dirichlet.Rough.Joint.BoundaryExtraction
+import Analysis.PDE.Dirichlet.Rough.Joint.FamilyGerms
 
 noncomputable section
 open Set Filter

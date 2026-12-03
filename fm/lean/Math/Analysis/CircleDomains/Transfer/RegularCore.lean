@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CoreCutoff
-import analysis.circle_domains.sobolev.SmoothContours
+import Analysis.CircleDomains.Topology.CoreCutoff
+import Analysis.CircleDomains.Sobolev.SmoothContours
 
 namespace OAI
 

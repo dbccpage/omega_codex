@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.proper_image.EtaleFiberDegree
-import algebraic_geometry.foundations.scheme.AffineComplexPoints
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.EtaleFiberDegree
+import AlgebraicGeometry.Foundations.Scheme.AffineComplexPoints
 import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 

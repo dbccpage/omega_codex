@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaFullGaussian
-import number_theory.cubic_moment.estimates.RieszHeatKernel
+import NumberTheory.CubicMoment.Theta.CubicThetaFullGaussian
+import NumberTheory.CubicMoment.Estimates.RieszHeatKernel
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.TrialRecursiveWeightBounds
-import optimization.linear_programming.price_game.FixedShareActualAllReplies
-import optimization.linear_programming.price_game.WeightCapPolynomial
+import Optimization.LinearProgramming.PriceGame.TrialRecursiveWeightBounds
+import Optimization.LinearProgramming.PriceGame.FixedShareActualAllReplies
+import Optimization.LinearProgramming.PriceGame.WeightCapPolynomial
 
 namespace OAI
 namespace Optimization

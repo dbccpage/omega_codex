@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.ProEtaleStructure
-import algebraic_geometry.formal_geometry.completion.ConstantCoherence
+import NumberTheory.PadicHodge.GeometricComparison.ProEtaleStructure
+import AlgebraicGeometry.FormalGeometry.Completion.ConstantCoherence
 
 /-! # Pro Etale Transport -/
 

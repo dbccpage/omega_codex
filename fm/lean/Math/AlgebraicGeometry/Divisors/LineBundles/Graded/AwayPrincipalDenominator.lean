@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.graded.AwayIs
+import AlgebraicGeometry.Divisors.LineBundles.Graded.AwayIs
 
 /-! # Away Principal Denominator -/
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMScan
-import hierarchy.DescentIndexedRowChoice
+import Hierarchy.ProtocolRAMScan
+import Hierarchy.DescentIndexedRowChoice
 
 namespace OAI
 /-! # Writing the canonical next mixing row from the physical score and span columns -/

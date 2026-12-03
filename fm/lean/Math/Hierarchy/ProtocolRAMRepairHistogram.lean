@@ -1,11 +1,11 @@
-import hierarchy.ProtocolRAMRepairScatter
-import hierarchy.ProbeRepairHistogramAccount
-import hierarchy.ProtocolRAMStockAccounts
-import hierarchy.ProtocolRAMWeightedScatter
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.ProtocolRAMPacked
-import hierarchy.ProtocolConflictPack
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProtocolRAMRepairScatter
+import Hierarchy.ProbeRepairHistogramAccount
+import Hierarchy.ProtocolRAMStockAccounts
+import Hierarchy.ProtocolRAMWeightedScatter
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProtocolRAMPacked
+import Hierarchy.ProtocolConflictPack
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Updating one genuinely shared commodity bank from all local histogram occurrences -/

@@ -1,7 +1,7 @@
-import computability.border_vnp.RoutingISASignedReaderSources
-import computability.border_vnp.RoutingISASignedReaderKeep
-import computability.border_vnp.DiagonalJointReaderValue
-import computability.border_vnp.DiagonalTallyRAMValues
+import Computability.BorderVNP.RoutingISASignedReaderSources
+import Computability.BorderVNP.RoutingISASignedReaderKeep
+import Computability.BorderVNP.DiagonalJointReaderValue
+import Computability.BorderVNP.DiagonalTallyRAMValues
 
 /-! # The chosen chart reader on the real signed post-tally memory -/
 

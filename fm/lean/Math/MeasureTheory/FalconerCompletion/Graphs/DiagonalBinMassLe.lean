@@ -1,8 +1,8 @@
 import Mathlib
-import measure_theory.falconer.fourier.BinKernel
-import measure_theory.falconer.geometry.BinOffsets
-import measure_theory.falconer.geometry.Bins
-import measure_theory.falconer_completion.sphere.SphereAmbient
+import MeasureTheory.Falconer.Fourier.BinKernel
+import MeasureTheory.Falconer.Geometry.BinOffsets
+import MeasureTheory.Falconer.Geometry.Bins
+import MeasureTheory.FalconerCompletion.Sphere.SphereAmbient
 
 namespace OAI
 

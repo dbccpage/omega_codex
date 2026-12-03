@@ -1,4 +1,4 @@
-import three_flat.ram.TraceAddressExpr
+import ThreeFlat.RAM.TraceAddressExpr
 
 namespace OAI
 /-! # Uniform native reader of address records stored outside a trace

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCuspStripMeasure
-import number_theory.cubic_moment.theta.CubicThetaHorizontalCompact
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspStripMeasure
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalCompact
 
 namespace OAI
 

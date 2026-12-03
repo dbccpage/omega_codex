@@ -1,6 +1,6 @@
-import hierarchy.DescentWalshPrecisionNumbers
-import hierarchy.DescentPackedWalshLanes
-import hierarchy.DescentGlobalControlRoom
+import Hierarchy.DescentWalshPrecisionNumbers
+import Hierarchy.DescentPackedWalshLanes
+import Hierarchy.DescentGlobalControlRoom
 
 namespace OAI
 /-! # Scalar bounds for the dyadic Walsh packing word -/

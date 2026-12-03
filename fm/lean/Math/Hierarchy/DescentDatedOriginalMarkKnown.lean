@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOriginalMeasuredShelf
-import hierarchy.DescentOrdinaryPaidMarkHosts
+import Hierarchy.DescentDatedOriginalMeasuredShelf
+import Hierarchy.DescentOrdinaryPaidMarkHosts
 
 namespace OAI
 /-! # The previous signed wire supplies the mark on the actual measured parent roster. -/

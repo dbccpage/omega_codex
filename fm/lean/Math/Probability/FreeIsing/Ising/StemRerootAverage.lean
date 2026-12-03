@@ -1,5 +1,5 @@
-import probability.free_ising.ising.OrientedPathWeights
-import probability.free_ising.trees.StemRerootAverage
+import Probability.FreeIsing.Ising.OrientedPathWeights
+import Probability.FreeIsing.Trees.StemRerootAverage
 
 namespace OAI
 

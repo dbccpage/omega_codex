@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.LocalPadic
-import algebraic_geometry.pel_moduli.cm_points.GoodReduction
-import algebraic_geometry.pel_moduli.cm_points.SplitCoordinates
+import AlgebraicGeometry.PELModuli.CMPoints.LocalPadic
+import AlgebraicGeometry.PELModuli.CMPoints.GoodReduction
+import AlgebraicGeometry.PELModuli.CMPoints.SplitCoordinates
 
 /-! # Prime Choice -/
 

@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.coordinates.TensorNormalizedTop
-import algebra.auslander_reiten.resolutions.FiniteResolutionEvaluation
-import algebra.auslander_reiten.cones.ConcreteTwoConeEvaluation
+import Algebra.AuslanderReiten.Coordinates.TensorNormalizedTop
+import Algebra.AuslanderReiten.Resolutions.FiniteResolutionEvaluation
+import Algebra.AuslanderReiten.Cones.ConcreteTwoConeEvaluation
 
 namespace OAI
 

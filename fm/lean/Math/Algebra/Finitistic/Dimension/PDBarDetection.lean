@@ -1,6 +1,6 @@
-import algebra.finitistic.dimension.PDAllSimples
-import algebra.finitistic.dimension.PDResolutionDetection
-import algebra.finitistic.bar.Bar
+import Algebra.Finitistic.Dimension.PDAllSimples
+import Algebra.Finitistic.Dimension.PDResolutionDetection
+import Algebra.Finitistic.Bar.Bar
 
 namespace OAI
 noncomputable section

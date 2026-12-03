@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.geometric.OrdinaryCoordinates
-import algebraic_geometry.isogenies.neighbor_counting.EtaleBaseChangeNaturality
+import AlgebraicGeometry.Isogenies.NeighborCounting.Geometric.OrdinaryCoordinates
+import AlgebraicGeometry.Isogenies.NeighborCounting.EtaleBaseChangeNaturality
 
 /-! # Etale Line Inclusion -/
 

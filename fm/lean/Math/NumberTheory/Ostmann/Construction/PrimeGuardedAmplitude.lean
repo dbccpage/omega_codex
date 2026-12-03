@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ScheduledCurrentAmplitude
-import number_theory.ostmann.construction.PrimeTupleSupport
-import number_theory.ostmann.construction.ScheduledPriorFubini
+import NumberTheory.Ostmann.Construction.ScheduledCurrentAmplitude
+import NumberTheory.Ostmann.Construction.PrimeTupleSupport
+import NumberTheory.Ostmann.Construction.ScheduledPriorFubini
 
 namespace OAI
 

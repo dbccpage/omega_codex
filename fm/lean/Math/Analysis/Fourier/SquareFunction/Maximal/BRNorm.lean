@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.maximal.BREnvelope
+import Analysis.Fourier.SquareFunction.Maximal.BREnvelope
 
 open OAI.Analysis.Fourier.Wave
 

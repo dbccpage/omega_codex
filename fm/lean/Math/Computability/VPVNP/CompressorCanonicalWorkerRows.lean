@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorSelectedTermWorker
+import Computability.VPVNP.CompressorSelectedTermWorker
 
 /-!
 # A fixed dense representation of the demand rows of a semantic pass

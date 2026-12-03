@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.VelocityPlaneRays
+import Geometry.SurfaceImmersion.Primitive.VelocityPlaneRays
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.DeterminantVariation
-import analysis.affine_bernstein.ParametricAffineArea
+import Analysis.AffineBernstein.DeterminantVariation
+import Analysis.AffineBernstein.ParametricAffineArea
 
 namespace OAI
 

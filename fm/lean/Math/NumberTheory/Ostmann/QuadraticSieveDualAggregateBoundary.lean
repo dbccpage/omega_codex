@@ -1,7 +1,7 @@
-import number_theory.ostmann.QuadraticSieveDualAggregateScale
-import number_theory.ostmann.QuadraticSieveDualAggregateWeighted
-import number_theory.ostmann.QuadraticSieveGaussBoundary
-import number_theory.ostmann.QuadraticSieveMainRemainderRows
+import NumberTheory.Ostmann.QuadraticSieveDualAggregateScale
+import NumberTheory.Ostmann.QuadraticSieveDualAggregateWeighted
+import NumberTheory.Ostmann.QuadraticSieveGaussBoundary
+import NumberTheory.Ostmann.QuadraticSieveMainRemainderRows
 
 namespace OAI
 

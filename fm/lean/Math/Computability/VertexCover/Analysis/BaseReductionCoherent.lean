@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.pcp.TableGapReduction
-import computability.vertex_cover.reduction.SimpleParallel
+import Computability.VertexCover.PCP.TableGapReduction
+import Computability.VertexCover.Reduction.SimpleParallel
 
 namespace OAI
 

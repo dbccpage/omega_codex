@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.harmonic.WeightedAnomalyConvergence
-import number_theory.jacobsthal.sieve.ReferenceEulerRecurrence
+import NumberTheory.Jacobsthal.Harmonic.WeightedAnomalyConvergence
+import NumberTheory.Jacobsthal.Sieve.ReferenceEulerRecurrence
 
 namespace OAI
 

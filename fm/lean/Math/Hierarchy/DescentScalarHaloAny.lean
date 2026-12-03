@@ -1,4 +1,4 @@
-import hierarchy.DescentScalarHaloProgram
+import Hierarchy.DescentScalarHaloProgram
 
 namespace OAI
 namespace Hierarchy.DescentScalarHaloProgram

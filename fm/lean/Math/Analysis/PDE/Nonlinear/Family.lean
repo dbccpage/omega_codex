@@ -1,7 +1,7 @@
-import analysis.pde.nonlinear.SegmentHolder
-import analysis.pde.nonlinear.ShiftedAverage
-import analysis.pde.nonlinear.Difference
-import analysis.pde.nonlinear.FamilyFreeze
+import Analysis.PDE.Nonlinear.SegmentHolder
+import Analysis.PDE.Nonlinear.ShiftedAverage
+import Analysis.PDE.Nonlinear.Difference
+import Analysis.PDE.Nonlinear.FamilyFreeze
 
 /-! The actual uniformly Hölder family linearizing a C²,α Moore solution. -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.EtaleQuotient
+import AlgebraicGeometry.Crystalline.Cohomology.EtaleQuotient
 import Mathlib.RingTheory.TensorProduct.MvPolynomial
 import Mathlib.RingTheory.Etale.Basic
 

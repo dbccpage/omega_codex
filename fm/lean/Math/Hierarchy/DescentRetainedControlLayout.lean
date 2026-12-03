@@ -1,8 +1,8 @@
-import hierarchy.DescentResetRetainedChart
-import hierarchy.DescentRetainedControlChart
-import hierarchy.DescentDatedRetainedPlacementRate
-import hierarchy.DescentRotorWindowArchive
-import hierarchy.DescentResetRetileStrip
+import Hierarchy.DescentResetRetainedChart
+import Hierarchy.DescentRetainedControlChart
+import Hierarchy.DescentDatedRetainedPlacementRate
+import Hierarchy.DescentRotorWindowArchive
+import Hierarchy.DescentResetRetileStrip
 
 namespace OAI
 /-! # Address chart for the original-window donor selection and its two genuine pitches -/

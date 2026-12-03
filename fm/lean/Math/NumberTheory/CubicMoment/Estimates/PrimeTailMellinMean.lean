@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.HeightConvolutionBound
-import number_theory.cubic_moment.estimates.ZeroMellinDecay
+import NumberTheory.CubicMoment.Estimates.HeightConvolutionBound
+import NumberTheory.CubicMoment.Estimates.ZeroMellinDecay
 
 namespace OAI
 

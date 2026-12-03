@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.LatticeCoordinates
-import representation_theory.theta.PoissonAutomorphyFiniteFourier
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LatticeCoordinates
+import RepresentationTheory.Theta.PoissonAutomorphyFiniteFourier
 
 /-! # Lattice Topology -/
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SecondSourceSeededPowerDescent
-import number_theory.dirichlet_l.moments.SecondNonexceptionalScalar
+import NumberTheory.DirichletL.Moments.SecondSourceSeededPowerDescent
+import NumberTheory.DirichletL.Moments.SecondNonexceptionalScalar
 
 namespace OAI
 

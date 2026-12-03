@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.clusters.ComponentSelf
-import probability.critical_percolation.clusters.ClusterObject
-import probability.critical_percolation.exploration.SearchTree
+import Probability.CriticalPercolation.Clusters.ComponentSelf
+import Probability.CriticalPercolation.Clusters.ClusterObject
+import Probability.CriticalPercolation.Exploration.SearchTree
 
 namespace OAI
 

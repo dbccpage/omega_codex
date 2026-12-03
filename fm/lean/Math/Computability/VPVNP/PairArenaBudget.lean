@@ -1,8 +1,8 @@
-import computability.vpvnp.PairTraversalArena
-import computability.vpvnp.CompressorDescriptorSquare
-import computability.vpvnp.PairLinkSlack
-import computability.vpvnp.CursorBranchCommunication
-import computability.vpvnp.RAMFinite
+import Computability.VPVNP.PairTraversalArena
+import Computability.VPVNP.CompressorDescriptorSquare
+import Computability.VPVNP.PairLinkSlack
+import Computability.VPVNP.CursorBranchCommunication
+import Computability.VPVNP.RAMFinite
 
 /-!
 # Native construction of the selected pair's DFS arena

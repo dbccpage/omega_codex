@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.CorrectedTraceProjector
-import representation_theory.theta.geometric.rational.Projector
-import representation_theory.theta.geometric.Complexify
-import representation_theory.theta.geometric.active.Cartan
+import RepresentationTheory.Theta.Geometric.CorrectedTraceProjector
+import RepresentationTheory.Theta.Geometric.Rational.Projector
+import RepresentationTheory.Theta.Geometric.Complexify
+import RepresentationTheory.Theta.Geometric.Active.Cartan
 
 /-! # Projector Commutation -/
 

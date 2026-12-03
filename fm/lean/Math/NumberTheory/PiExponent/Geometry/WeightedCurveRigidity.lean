@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.approximation.PersistentWeightComparison
+import NumberTheory.PiExponent.Approximation.PersistentWeightComparison
 
 namespace OAI
 

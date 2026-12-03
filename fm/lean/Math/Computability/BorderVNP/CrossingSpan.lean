@@ -1,4 +1,4 @@
-import computability.border_vnp.Model
+import Computability.BorderVNP.Model
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Sym.Card
 import Mathlib.LinearAlgebra.Dimension.Constructions

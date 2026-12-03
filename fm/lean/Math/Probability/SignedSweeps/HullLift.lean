@@ -1,4 +1,4 @@
-import probability.signed_sweeps.ConvexTwirl
+import Probability.SignedSweeps.ConvexTwirl
 
 namespace OAI
 

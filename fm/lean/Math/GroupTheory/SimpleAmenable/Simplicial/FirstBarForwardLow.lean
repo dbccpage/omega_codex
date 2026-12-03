@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.FirstBarDegreeTwoFinite
+import GroupTheory.SimpleAmenable.Simplicial.FirstBarDegreeTwoFinite
 
 namespace OAI
 

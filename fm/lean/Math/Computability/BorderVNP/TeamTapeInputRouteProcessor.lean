@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamTapeInputRouteVerify
+import Computability.BorderVNP.TeamTapeInputRouteVerify
 
 /-! # One closed sorter from the physical owner streams and emitted record array -/
 

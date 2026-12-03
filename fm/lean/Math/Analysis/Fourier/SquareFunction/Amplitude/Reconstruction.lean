@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.amplitude.Separation
+import Analysis.Fourier.SquareFunction.Amplitude.Separation
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallFrameMatrices
-import algebraic_geometry.hodge_conjecture.cm_extraction.ProjectiveCotangent
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallFrameMatrices
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ProjectiveCotangent
 
 /-! # Ball Projective Cotangent -/
 

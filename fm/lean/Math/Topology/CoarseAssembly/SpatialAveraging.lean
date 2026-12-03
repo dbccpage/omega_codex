@@ -1,5 +1,5 @@
-import topology.coarse_assembly.ProjectionBlocks
-import topology.coarse_assembly.ConcreteTransfer
+import Topology.CoarseAssembly.ProjectionBlocks
+import Topology.CoarseAssembly.ConcreteTransfer
 
 namespace OAI
 

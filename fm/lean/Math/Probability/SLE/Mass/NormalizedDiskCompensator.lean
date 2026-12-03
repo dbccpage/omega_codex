@@ -1,5 +1,5 @@
-import probability.sle.geometry.CanonicalNormalizedPotential
-import probability.sle.mass.CanonicalMassCompensator
+import Probability.SLE.Geometry.CanonicalNormalizedPotential
+import Probability.SLE.Mass.CanonicalMassCompensator
 
 namespace OAI
 

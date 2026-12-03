@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.NakaiBasepointFree
-import number_theory.pi_exponent.approximation.GeneratorsSectionCover
-import number_theory.pi_exponent.cohomology.NoetherianAmpleSerreVanishing
+import NumberTheory.PiExponent.Ampleness.NakaiBasepointFree
+import NumberTheory.PiExponent.Approximation.GeneratorsSectionCover
+import NumberTheory.PiExponent.Cohomology.NoetherianAmpleSerreVanishing
 
 namespace OAI
 

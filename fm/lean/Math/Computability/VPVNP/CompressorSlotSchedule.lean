@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorSlotAddresses
-import computability.vpvnp.CompressorRecordPlacement
-import computability.vpvnp.CompressorSlotScatter
-import computability.vpvnp.CompressorSlotFrames
+import Computability.VPVNP.CompressorSlotAddresses
+import Computability.VPVNP.CompressorRecordPlacement
+import Computability.VPVNP.CompressorSlotScatter
+import Computability.VPVNP.CompressorSlotFrames
 
 /-!
 # Filling the local slot arrays in address order

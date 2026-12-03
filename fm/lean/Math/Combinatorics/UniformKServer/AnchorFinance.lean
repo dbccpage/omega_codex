@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.ActualAnchorTravel
-import combinatorics.uniform_k_server.ActualAllocationBudget
+import Combinatorics.UniformKServer.ActualAnchorTravel
+import Combinatorics.UniformKServer.ActualAllocationBudget
 
 namespace OAI
 

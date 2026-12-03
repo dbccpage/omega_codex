@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedCancellationProfileBudget
-import number_theory.ostmann.characters.TemplateOneSidedCancellationTerminalData
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationProfileBudget
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationTerminalData
 
 namespace OAI
 

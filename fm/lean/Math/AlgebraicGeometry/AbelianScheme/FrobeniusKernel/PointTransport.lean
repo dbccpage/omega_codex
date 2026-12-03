@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointChosenSourceSquares
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PolarizedTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointChosenSourceSquares
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PolarizedTransport
 
 /-! # Point Transport -/
 

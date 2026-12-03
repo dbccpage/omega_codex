@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenPreparedChildren
-import computability.border_vnp.ShortenEpochRoundRecords
-import computability.border_vnp.ShortenCubeEnumeration
+import Computability.BorderVNP.ShortenPreparedChildren
+import Computability.BorderVNP.ShortenEpochRoundRecords
+import Computability.BorderVNP.ShortenCubeEnumeration
 
 /-!
 # Retained records of moved child packs

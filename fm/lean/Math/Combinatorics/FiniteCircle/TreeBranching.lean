@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.MaskBranching
+import Combinatorics.FiniteCircle.MaskBranching
 
 namespace OAI
 

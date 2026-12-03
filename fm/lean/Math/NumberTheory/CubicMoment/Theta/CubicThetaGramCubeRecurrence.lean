@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaGramCubePrimeCorrection
-import number_theory.cubic_moment.theta.CubicThetaGramIdentityScaling
+import NumberTheory.CubicMoment.Theta.CubicThetaGramCubePrimeCorrection
+import NumberTheory.CubicMoment.Theta.CubicThetaGramIdentityScaling
 
 namespace OAI
 

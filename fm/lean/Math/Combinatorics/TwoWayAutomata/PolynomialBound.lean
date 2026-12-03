@@ -1,4 +1,4 @@
-import combinatorics.two_way_automata.ExplicitFamily
+import Combinatorics.TwoWayAutomata.ExplicitFamily
 
 namespace OAI
 

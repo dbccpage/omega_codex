@@ -1,4 +1,4 @@
-import probability.free_ising.conditioning.FiniteBayes
+import Probability.FreeIsing.Conditioning.FiniteBayes
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.sat_computability.CandidateProcess
-import probability.sat_computability.CandidateEncoding
-import probability.sat_computability.DeletionIncrement
+import Probability.SATComputability.CandidateProcess
+import Probability.SATComputability.CandidateEncoding
+import Probability.SATComputability.DeletionIncrement
 
 namespace OAI
 

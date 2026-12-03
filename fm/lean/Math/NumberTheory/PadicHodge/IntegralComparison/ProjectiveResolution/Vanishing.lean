@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.projective.NegativeResolution
-import number_theory.padic_hodge.integral_comparison.intrinsic.NegativeTwistVanishing
-import number_theory.padic_hodge.integral_comparison.finite.CoproductVanishing
-import number_theory.padic_hodge.integral_comparison.TopCechRightExact
+import NumberTheory.PadicHodge.IntegralComparison.Projective.NegativeResolution
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.NegativeTwistVanishing
+import NumberTheory.PadicHodge.IntegralComparison.Finite.CoproductVanishing
+import NumberTheory.PadicHodge.IntegralComparison.TopCechRightExact
 
 /-! # Vanishing -/
 

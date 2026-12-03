@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.sampling.CharacterSamplingBlocks
-import analysis.irrational_rotation.sampling.PhaseRanges
-import analysis.irrational_rotation.model.CircleSamplingStage
+import Analysis.IrrationalRotation.Sampling.CharacterSamplingBlocks
+import Analysis.IrrationalRotation.Sampling.PhaseRanges
+import Analysis.IrrationalRotation.Model.CircleSamplingStage
 
 namespace OAI
 

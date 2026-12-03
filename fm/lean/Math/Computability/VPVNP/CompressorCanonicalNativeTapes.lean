@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationSelectorReindex
-import computability.vpvnp.CompressorShrinkTermOnline
-import computability.vpvnp.CompressorRefreshCorePackets
+import Computability.VPVNP.PairSimulationSelectorReindex
+import Computability.VPVNP.CompressorShrinkTermOnline
+import Computability.VPVNP.CompressorRefreshCorePackets
 
 /-!
 # Canonical tapes and the physical term packets

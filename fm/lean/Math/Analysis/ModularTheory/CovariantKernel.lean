@@ -1,6 +1,6 @@
-import analysis.modular_theory.CovariantSlices
-import analysis.operator_algebra.ScalarSliceContinuity
-import analysis.modular_theory.CoreIntegrals
+import Analysis.ModularTheory.CovariantSlices
+import Analysis.OperatorAlgebra.ScalarSliceContinuity
+import Analysis.ModularTheory.CoreIntegrals
 
 namespace OAI
 

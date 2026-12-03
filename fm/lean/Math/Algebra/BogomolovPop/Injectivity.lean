@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.bogomolov_pop.Kummer
+import Algebra.BogomolovPop.Kummer
 
 namespace OAI
 

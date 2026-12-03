@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialWeightedIntegral
-import mathematical_physics.defocusing_nls.profile.RadialPotentialConvergence
-import mathematical_physics.defocusing_nls.profile.RadialPotentialLocalContinuity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialWeightedIntegral
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPotentialConvergence
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPotentialLocalContinuity
 import Mathlib.Topology.MetricSpace.Algebra
 
 namespace OAI

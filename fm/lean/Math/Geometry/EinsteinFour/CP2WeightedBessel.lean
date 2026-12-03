@@ -1,4 +1,4 @@
-import geometry.einstein_four.CP2Overlap
+import Geometry.EinsteinFour.CP2Overlap
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavitySpectralHaarLimit
-import probability.invariant_ising.cavity.CavityRecalculatedGaussian
+import Probability.InvariantIsing.Cavity.CavitySpectralHaarLimit
+import Probability.InvariantIsing.Cavity.CavityRecalculatedGaussian
 
 namespace OAI
 

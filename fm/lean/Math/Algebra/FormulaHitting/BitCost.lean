@@ -1,5 +1,5 @@
-import algebra.formula_hitting.GeneratorCost
-import algebra.formula_hitting.BitRefinement
+import Algebra.FormulaHitting.GeneratorCost
+import Algebra.FormulaHitting.BitRefinement
 
 namespace OAI
 

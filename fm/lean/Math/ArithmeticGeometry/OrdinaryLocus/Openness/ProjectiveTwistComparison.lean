@@ -1,7 +1,7 @@
-import arithmetic_geometry.ordinary_locus.openness.TensorPowerComparison
-import arithmetic_geometry.ordinary_locus.openness.LineBundleTensorPullback
-import algebraic_geometry.quotients.finite_descent.ProjectiveCoordinatesApp
-import algebraic_geometry.sheaf_cohomology.projective.TwistPowers
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorPowerComparison
+import ArithmeticGeometry.OrdinaryLocus.Openness.LineBundleTensorPullback
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectiveCoordinatesApp
+import AlgebraicGeometry.SheafCohomology.Projective.TwistPowers
 
 /-! # Projective Twist Comparison -/
 

@@ -1,4 +1,4 @@
-import dynamics.three_torus.Transmission
+import Dynamics.ThreeTorus.Transmission
 
 namespace OAI
 

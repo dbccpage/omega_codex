@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedOrdinaryExecution
-import hierarchy.DescentNamedDonorPairBudget
+import Hierarchy.DescentNamedOrdinaryExecution
+import Hierarchy.DescentNamedDonorPairBudget
 
 namespace OAI
 /-! # The true installed donor's extent on the public ordinary ticket -/

@@ -1,4 +1,4 @@
-import probability.invariant_ising.core.CubeOperatorNorm
+import Probability.InvariantIsing.Core.CubeOperatorNorm
 
 namespace OAI
 

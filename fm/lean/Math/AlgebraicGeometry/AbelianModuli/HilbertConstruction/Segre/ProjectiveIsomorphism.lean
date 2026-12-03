@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.ProductLocalComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.ProductLocalComparison
 
 /-! # Projective Isomorphism -/
 

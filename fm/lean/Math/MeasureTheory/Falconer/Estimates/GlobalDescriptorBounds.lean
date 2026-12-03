@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.GlobalCapBounds
-import measure_theory.falconer.measures.AmbientProduct
-import measure_theory.falconer.measures.AmbientMaskProductBudget
+import MeasureTheory.Falconer.Angular.GlobalCapBounds
+import MeasureTheory.Falconer.Measures.AmbientProduct
+import MeasureTheory.Falconer.Measures.AmbientMaskProductBudget
 
 namespace OAI
 

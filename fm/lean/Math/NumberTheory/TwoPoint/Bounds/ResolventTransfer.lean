@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.Nonbacktracking
-import number_theory.two_point.bounds.SelfAdjointPath
+import NumberTheory.TwoPoint.Bounds.Nonbacktracking
+import NumberTheory.TwoPoint.Bounds.SelfAdjointPath
 import Mathlib.Analysis.InnerProductSpace.StarOrder
 import Mathlib.Analysis.Normed.Ring.Units
 import Mathlib.Analysis.Normed.Algebra.Spectrum

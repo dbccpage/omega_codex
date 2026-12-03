@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.BundlePicardPullbackComparison
-import algebraic_geometry.abelian_scheme.frobenius_kernel.UnbundledPicardComparison
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.BundlePicardPullbackComparison
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.UnbundledPicardComparison
 
 /-! # Bundle Intrinsic Dual Map -/
 

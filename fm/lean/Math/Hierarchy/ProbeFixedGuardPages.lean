@@ -1,12 +1,12 @@
-import hierarchy.ProbeFixedElectionPages
-import hierarchy.ProbeFixedNativeStockRun
-import hierarchy.ProbeFixedActivationParent
-import hierarchy.ProbeFixedPostings
-import hierarchy.ProbeFixedQuoteFrames
-import hierarchy.ProbeFixedRepairBuffers
-import hierarchy.ProtocolRAMCalendarEconomicPrices
-import hierarchy.ProtocolRAMCalendarEconomicBootFrame
-import hierarchy.ProtocolRAMCatalystArchiveMaster
+import Hierarchy.ProbeFixedElectionPages
+import Hierarchy.ProbeFixedNativeStockRun
+import Hierarchy.ProbeFixedActivationParent
+import Hierarchy.ProbeFixedPostings
+import Hierarchy.ProbeFixedQuoteFrames
+import Hierarchy.ProbeFixedRepairBuffers
+import Hierarchy.ProtocolRAMCalendarEconomicPrices
+import Hierarchy.ProtocolRAMCalendarEconomicBootFrame
+import Hierarchy.ProtocolRAMCatalystArchiveMaster
 
 namespace OAI
 /-! # The real boot memory supplies the score and catalogue pages at every guarded ballot -/

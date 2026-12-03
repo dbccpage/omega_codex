@@ -1,4 +1,4 @@
-import analysis.hot_spots.Reciprocal
+import Analysis.HotSpots.Reciprocal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPaddedLabelMeaning
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedSourceIndex
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPaddedLabelMeaning
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedSourceIndex
 
 namespace OAI
 

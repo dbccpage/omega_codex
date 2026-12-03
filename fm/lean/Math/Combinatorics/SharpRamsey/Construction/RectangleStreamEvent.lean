@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.construction.InitialRectangles
-import combinatorics.sharp_ramsey.construction.FiniteStreamTail
+import Combinatorics.SharpRamsey.Construction.InitialRectangles
+import Combinatorics.SharpRamsey.Construction.FiniteStreamTail
 
 namespace OAI
 

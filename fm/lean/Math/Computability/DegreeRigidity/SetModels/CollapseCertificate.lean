@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.InternalRelationCollapse
+import Computability.DegreeRigidity.SetModels.InternalRelationCollapse
 
 namespace OAI
 

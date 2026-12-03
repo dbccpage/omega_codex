@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.paths.Admissible
-import analysis.hard_sphere.allocation.PhysicalGroupComparison
+import Analysis.HardSphere.Paths.Admissible
+import Analysis.HardSphere.Allocation.PhysicalGroupComparison
 
 namespace OAI
 

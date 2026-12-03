@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityKernelHeightPacking
+import NumberTheory.Ostmann.ZeroDensity.DensityKernelHeightPacking
 
 namespace OAI
 

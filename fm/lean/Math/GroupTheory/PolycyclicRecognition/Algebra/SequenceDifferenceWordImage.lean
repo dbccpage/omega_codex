@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.DifferenceAmplitudeWord
-import group_theory.polycyclic_recognition.analysis.SequenceSubmersivePolynomialImage
+import GroupTheory.PolycyclicRecognition.Algebra.DifferenceAmplitudeWord
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceSubmersivePolynomialImage
 
 namespace OAI
 

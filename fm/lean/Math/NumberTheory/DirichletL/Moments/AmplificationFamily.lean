@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.AmplificationSourceError
-import number_theory.dirichlet_l.moments.SecondChildProfile
-import number_theory.dirichlet_l.moments.FirstTailAggregate
+import NumberTheory.DirichletL.Moments.AmplificationSourceError
+import NumberTheory.DirichletL.Moments.SecondChildProfile
+import NumberTheory.DirichletL.Moments.FirstTailAggregate
 
 namespace OAI
 

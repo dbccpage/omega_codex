@@ -1,7 +1,7 @@
-import computability.border_vnp.TeamTapeSortingRecords
-import computability.vpvnp.RAMTapeSitePostClock
-import computability.vpvnp.RAMTapeRoutineTotalPorts
-import computability.vpvnp.EvaluatorRoutineFrame
+import Computability.BorderVNP.TeamTapeSortingRecords
+import Computability.VPVNP.RAMTapeSitePostClock
+import Computability.VPVNP.RAMTapeRoutineTotalPorts
+import Computability.VPVNP.EvaluatorRoutineFrame
 
 /-! # Raw exchange assignments for the team memory sort
 

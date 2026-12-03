@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.semilattice.CechContraction
-import number_theory.padic_hodge.geometric_comparison.semilattice.MeetRestriction
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.BaseChange
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.CechContraction
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.MeetRestriction
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.BaseChange
 
 /-! # Local Cech Contraction -/
 

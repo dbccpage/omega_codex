@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryTupleState
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryTupleState
 
 /-! The signed finite-difference term is committed to the actual node word.
 The pair product and the node sum use the same stored dictionaries as their

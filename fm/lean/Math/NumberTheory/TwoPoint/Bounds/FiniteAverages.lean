@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.CRTComparison
+import NumberTheory.TwoPoint.Bounds.CRTComparison
 import Mathlib.Logic.Equiv.Prod
 
 namespace OAI

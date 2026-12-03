@@ -1,7 +1,7 @@
-import representation_theory.weil.unitary_splitting.RealChartTestSpace
-import representation_theory.weil.unitary_splitting.LocalTest
-import representation_theory.weil.local.Analytic
-import representation_theory.weil.unitary_splitting.UltraMultiplier
+import RepresentationTheory.Weil.UnitarySplitting.RealChartTestSpace
+import RepresentationTheory.Weil.UnitarySplitting.LocalTest
+import RepresentationTheory.Weil.Local.Analytic
+import RepresentationTheory.Weil.UnitarySplitting.UltraMultiplier
 
 /-! # Shifted Test Product -/
 

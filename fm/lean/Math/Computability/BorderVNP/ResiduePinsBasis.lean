@@ -1,4 +1,4 @@
-import computability.border_vnp.ResidueBoxIndex
+import Computability.BorderVNP.ResidueBoxIndex
 import Mathlib.LinearAlgebra.Basis.Defs
 import Mathlib.Data.Matrix.Basic
 import Mathlib.Algebra.MonoidAlgebra.Module

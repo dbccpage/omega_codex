@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.StructureOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered.BaseCechCoefficientCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.SchemeTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.BaseChangeCoherence
-import algebraic_geometry.picard.theta_construction.RelativeStalkParameters
-import representation_theory.theta.geometric.CechDimensionComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.StructureOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ordered.BaseCechCoefficientCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.SchemeTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.BaseChangeCoherence
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeStalkParameters
+import RepresentationTheory.Theta.Geometric.CechDimensionComparison
 
 /-! # Structure Picard Bound -/
 

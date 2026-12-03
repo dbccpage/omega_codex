@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.LocalizedSquareMass
-import analysis.circle_domains.probability.CodeLawMeasures
+import Analysis.CircleDomains.Probability.LocalizedSquareMass
+import Analysis.CircleDomains.Probability.CodeLawMeasures
 
 namespace OAI
 

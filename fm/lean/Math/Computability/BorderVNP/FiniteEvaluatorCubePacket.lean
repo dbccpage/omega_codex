@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorCubeWord
-import computability.border_vnp.FiniteEvaluatorCubeScan
-import computability.border_vnp.DiagonalTallyPacketResult
+import Computability.BorderVNP.FiniteEvaluatorCubeWord
+import Computability.BorderVNP.FiniteEvaluatorCubeScan
+import Computability.BorderVNP.DiagonalTallyPacketResult
 
 /-! # Native cube table lookup and field multiplication
 

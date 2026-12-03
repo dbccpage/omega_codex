@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISALocalRowGroupLayout
-import computability.border_vnp.CubeISALocalRowLabelArena
-import computability.border_vnp.CubeScatterArenaAllocation
+import Computability.BorderVNP.CubeISALocalRowGroupLayout
+import Computability.BorderVNP.CubeISALocalRowLabelArena
+import Computability.BorderVNP.CubeScatterArenaAllocation
 
 /-! # Reading all three group-scheduling frames after the actual declaration bootstrap -/
 

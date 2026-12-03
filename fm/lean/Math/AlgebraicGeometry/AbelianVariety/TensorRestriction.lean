@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_variety.SimplexWedge
-import algebraic_topology.products.Cup
-import algebraic_topology.kunneth.TensorSimplicialForms
+import AlgebraicGeometry.AbelianVariety.SimplexWedge
+import AlgebraicTopology.Products.Cup
+import AlgebraicTopology.Kunneth.TensorSimplicialForms
 
 /-! # Tensor Restriction -/
 

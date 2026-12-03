@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.Homogenize
-import number_theory.jacobsthal.siegel.PolynomialBox
+import NumberTheory.Jacobsthal.Siegel.Homogenize
+import NumberTheory.Jacobsthal.Siegel.PolynomialBox
 
 namespace OAI
 

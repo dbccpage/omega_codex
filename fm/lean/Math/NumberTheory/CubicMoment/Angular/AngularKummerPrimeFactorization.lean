@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.FullPrimeFactorization
-import number_theory.cubic_moment.estimates.KummerPrimeFactorization
-import number_theory.cubic_moment.angular.AngularFullPrimeConvolution
-import number_theory.cubic_moment.estimates.PublishedAngularKummerPrime
+import NumberTheory.CubicMoment.Estimates.FullPrimeFactorization
+import NumberTheory.CubicMoment.Estimates.KummerPrimeFactorization
+import NumberTheory.CubicMoment.Angular.AngularFullPrimeConvolution
+import NumberTheory.CubicMoment.Estimates.PublishedAngularKummerPrime
 
 namespace OAI
 

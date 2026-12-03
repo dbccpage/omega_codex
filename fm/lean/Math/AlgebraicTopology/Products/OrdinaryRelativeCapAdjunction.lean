@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.RelativeCupCapAdjunction
-import algebraic_geometry.cycle_class.geometric.RelativeChainD
-import algebraic_topology.duality.poincare.LocallyFiniteCapTrace
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCupCapAdjunction
+import AlgebraicGeometry.CycleClass.Geometric.RelativeChainD
+import AlgebraicTopology.Duality.Poincare.LocallyFiniteCapTrace
 
 /-! # Ordinary Relative Cap Adjunction -/
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.Model
-import combinatorics.contingency_tables.transport.EdmondsKarpAlgorithm
+import Combinatorics.ContingencyTables.Model
+import Combinatorics.ContingencyTables.Transport.EdmondsKarpAlgorithm
 import Mathlib.Data.Fintype.Sum
 import Mathlib.Tactic.Positivity
 

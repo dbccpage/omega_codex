@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.screening.AtomicMasterRelative
+import Analysis.CoulombRadii.Screening.AtomicMasterRelative
 
 namespace OAI
 

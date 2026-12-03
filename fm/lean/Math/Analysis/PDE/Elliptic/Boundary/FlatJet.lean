@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.chart.Fields
+import Analysis.PDE.Elliptic.Boundary.Chart.Fields
 
 /-! Vanishing boundary values annihilate the tangential first and second jets
 in actual flat coordinates, not merely in a supplied boundary chart model. -/

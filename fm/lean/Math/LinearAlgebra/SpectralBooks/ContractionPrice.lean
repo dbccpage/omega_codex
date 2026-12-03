@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.ConcreteSpectrum
-import linear_algebra.spectral_books.ClassComparison
-import linear_algebra.spectral_books.PriceOrdinary
-import linear_algebra.spectral_books.RawLogPrice
+import LinearAlgebra.SpectralBooks.ConcreteSpectrum
+import LinearAlgebra.SpectralBooks.ClassComparison
+import LinearAlgebra.SpectralBooks.PriceOrdinary
+import LinearAlgebra.SpectralBooks.RawLogPrice
 
 /-!
 # Old tensor prices after contracting a new party

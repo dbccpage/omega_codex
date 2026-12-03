@@ -1,5 +1,5 @@
-import three_flat.ram.TickSlotWrites
-import three_flat.ram.PhysicalProcedure
+import ThreeFlat.RAM.TickSlotWrites
+import ThreeFlat.RAM.PhysicalProcedure
 
 namespace OAI
 /-! # Loading root ownership metadata and publishing the selected-root counters -/

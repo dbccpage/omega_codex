@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.AtlasQuadraticBounds
-import geometry.surface_immersion.geometry.QuadraticOverlapSupports
-import geometry.surface_immersion.correction.PolynomialInputNorm
+import Geometry.SurfaceImmersion.Atlas.AtlasQuadraticBounds
+import Geometry.SurfaceImmersion.Geometry.QuadraticOverlapSupports
+import Geometry.SurfaceImmersion.Correction.PolynomialInputNorm
 
 namespace OAI
 

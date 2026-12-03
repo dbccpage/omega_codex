@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.ComplexResolutionCokernel
-import algebraic_geometry.sheaf_cohomology.projective.GradedResolutionTermination
-import algebraic_geometry.sheaf_cohomology.projective.GradedPolynomialZero
+import AlgebraicGeometry.SheafCohomology.Projective.ComplexResolutionCokernel
+import AlgebraicGeometry.SheafCohomology.Projective.GradedResolutionTermination
+import AlgebraicGeometry.SheafCohomology.Projective.GradedPolynomialZero
 
 /-! # Complex Resolution Terminal -/
 

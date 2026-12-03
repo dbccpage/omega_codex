@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.analysis.MellinShortLimit
-import number_theory.joint_dickman.analysis.CenteredMellinEnergy
-import number_theory.joint_dickman.counting.TypicalShortEnergy
+import NumberTheory.JointDickman.Analysis.MellinShortLimit
+import NumberTheory.JointDickman.Analysis.CenteredMellinEnergy
+import NumberTheory.JointDickman.Counting.TypicalShortEnergy
 
 namespace OAI
 

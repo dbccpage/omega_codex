@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.FiniteLevelAssembly
+import Analysis.CircleDomains.Selection.FiniteLevelAssembly
 
 namespace OAI
 

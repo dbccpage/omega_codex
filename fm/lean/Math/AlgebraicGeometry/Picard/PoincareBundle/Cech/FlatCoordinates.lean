@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.cech.ThirdModel
-import algebraic_geometry.picard.poincare_bundle.ModuleBaseChangeCoordinates
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.ThirdModel
+import AlgebraicGeometry.Picard.PoincareBundle.ModuleBaseChangeCoordinates
 
 /-! # Flat Coordinates -/
 

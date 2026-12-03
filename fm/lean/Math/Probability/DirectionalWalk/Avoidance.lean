@@ -1,4 +1,4 @@
-import probability.directional_walk.Shifts
+import Probability.DirectionalWalk.Shifts
 
 namespace OAI
 

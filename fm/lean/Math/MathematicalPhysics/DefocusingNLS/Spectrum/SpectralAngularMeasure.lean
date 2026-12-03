@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialPressureMeasure
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPressureMeasure
 
 namespace OAI
 

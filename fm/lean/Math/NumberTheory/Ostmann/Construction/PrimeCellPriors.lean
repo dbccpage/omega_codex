@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.WeightedPrimeIntervals
-import number_theory.ostmann.zero_density.UniformPrimeProgressions
-import number_theory.ostmann.construction.FiniteCellPrior
+import NumberTheory.Ostmann.Arithmetic.WeightedPrimeIntervals
+import NumberTheory.Ostmann.ZeroDensity.UniformPrimeProgressions
+import NumberTheory.Ostmann.Construction.FiniteCellPrior
 
 namespace OAI
 

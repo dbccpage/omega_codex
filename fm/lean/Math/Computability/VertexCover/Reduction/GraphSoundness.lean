@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.analysis.DenseSeparatorData
-import computability.vertex_cover.reduction.RestrictionFrozen
+import Computability.VertexCover.Analysis.DenseSeparatorData
+import Computability.VertexCover.Reduction.RestrictionFrozen
 
 namespace OAI
 

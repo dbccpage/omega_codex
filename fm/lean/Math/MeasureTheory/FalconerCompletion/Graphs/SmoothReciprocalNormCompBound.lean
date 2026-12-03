@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.angular.CompactContDiffOnDerivativeBound
-import measure_theory.falconer_completion.estimates.SmoothReciprocal
+import MeasureTheory.FalconerCompletion.Angular.CompactContDiffOnDerivativeBound
+import MeasureTheory.FalconerCompletion.Estimates.SmoothReciprocal
 
 namespace OAI
 

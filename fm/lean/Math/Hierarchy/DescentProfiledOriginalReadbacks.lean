@@ -1,8 +1,8 @@
-import hierarchy.DescentProfiledOrdinaryObservations
-import hierarchy.DescentProfiledObservationScalars
-import hierarchy.DescentRegisterObservedPath
-import hierarchy.DescentNamedProfiledNumbers
-import hierarchy.DescentNamedProfiledExecution
+import Hierarchy.DescentProfiledOrdinaryObservations
+import Hierarchy.DescentProfiledObservationScalars
+import Hierarchy.DescentRegisterObservedPath
+import Hierarchy.DescentNamedProfiledNumbers
+import Hierarchy.DescentNamedProfiledExecution
 
 namespace OAI
 /-! # Reading back the actual recorded selector counts and rotations on the common processor -/

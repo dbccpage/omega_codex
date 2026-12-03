@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireEarnedTender
-import hierarchy.TaggedWidePacketPhysicalFields
+import Hierarchy.TaggedWireEarnedTender
+import Hierarchy.TaggedWidePacketPhysicalFields
 
 namespace OAI
 /-! # Dated ballot columns on the fixed installation of the actual elected packet -/

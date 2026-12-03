@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarPinnedWriterInputs
-import computability.border_vnp.DiagonalCalendarRoutedAt
-import computability.border_vnp.DiagonalSelectedReportRows
+import Computability.BorderVNP.DiagonalCalendarPinnedWriterInputs
+import Computability.BorderVNP.DiagonalCalendarRoutedAt
+import Computability.BorderVNP.DiagonalSelectedReportRows
 
 /-! # Native declaration checks on the calendar's original issued row list -/
 

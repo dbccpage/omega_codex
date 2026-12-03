@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RelativePatchPositivePowerInduction
-import combinatorics.progressions.probability.RelativeSourceDensityParameter
+import Combinatorics.Progressions.Estimates.RelativePatchPositivePowerInduction
+import Combinatorics.Progressions.Probability.RelativeSourceDensityParameter
 
 namespace OAI
 

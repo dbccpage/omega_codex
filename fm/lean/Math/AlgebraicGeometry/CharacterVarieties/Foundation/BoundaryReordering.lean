@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.foundation.CornerGauge
+import AlgebraicGeometry.CharacterVarieties.Foundation.CornerGauge
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.unique_games.machines.MachineCanonicalOutputLemmas
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.machines.MachineLookupLemmas
-import computability.unique_games.machines.PoweringMachineRow
-import computability.unique_games.pcp.PreprocessingRegularTablesLemmas
+import Computability.UniqueGames.Machines.MachineCanonicalOutputLemmas
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.Machines.MachineLookupLemmas
+import Computability.UniqueGames.Machines.PoweringMachineRow
+import Computability.UniqueGames.PCP.PreprocessingRegularTablesLemmas
 
 namespace OAI
 

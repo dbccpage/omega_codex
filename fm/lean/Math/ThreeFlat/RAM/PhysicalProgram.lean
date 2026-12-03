@@ -1,5 +1,5 @@
-import three_flat.ram.PhysicalReaders
-import three_flat.ram.ExpressionRowWords
+import ThreeFlat.RAM.PhysicalReaders
+import ThreeFlat.RAM.ExpressionRowWords
 
 namespace OAI
 /-! # Fixed native descriptor program for all physical blocks -/

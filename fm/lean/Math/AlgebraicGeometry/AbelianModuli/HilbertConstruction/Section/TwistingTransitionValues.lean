@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.QuotientCoordinatePullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.TwistPullbackValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.QuotientCoordinatePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.TwistPullbackValues
 
 /-! # Twisting Transition Values -/
 

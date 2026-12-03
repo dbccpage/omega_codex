@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.MinimalNormalizedSections
+import RepresentationTheory.Theta.Geometric.MinimalNormalizedSections
 import Mathlib.RingTheory.LocalRing.RingHom.Basic
 
 /-! # Normalization Unit -/

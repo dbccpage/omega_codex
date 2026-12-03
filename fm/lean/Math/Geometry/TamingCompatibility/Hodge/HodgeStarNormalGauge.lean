@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.concentration.HodgeCompactResidual
-import geometry.taming_compatibility.hodge.HodgeApproximateIdentity
-import geometry.taming_compatibility.hodge.HodgeStarGeometry
+import Geometry.TamingCompatibility.Concentration.HodgeCompactResidual
+import Geometry.TamingCompatibility.Hodge.HodgeApproximateIdentity
+import Geometry.TamingCompatibility.Hodge.HodgeStarGeometry
 
 namespace OAI
 

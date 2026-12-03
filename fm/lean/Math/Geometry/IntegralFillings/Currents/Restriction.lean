@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.integral_fillings.currents.CanonicalMass
-import geometry.integral_fillings.currents.WeightedAction
+import Geometry.IntegralFillings.Currents.CanonicalMass
+import Geometry.IntegralFillings.Currents.WeightedAction
 
 namespace OAI
 

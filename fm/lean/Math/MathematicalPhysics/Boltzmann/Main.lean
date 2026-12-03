@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.UnconditionalMainProof
+import MathematicalPhysics.Boltzmann.UnconditionalMainProof
 
 namespace OAI
 

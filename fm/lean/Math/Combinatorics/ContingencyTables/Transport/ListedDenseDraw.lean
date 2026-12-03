@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.ListedCompletion
-import combinatorics.contingency_tables.transport.ReferenceDrawBounds
-import combinatorics.contingency_tables.machines.ResidualDenseProgram
+import Combinatorics.ContingencyTables.Transport.ListedCompletion
+import Combinatorics.ContingencyTables.Transport.ReferenceDrawBounds
+import Combinatorics.ContingencyTables.Machines.ResidualDenseProgram
 
 namespace OAI
 

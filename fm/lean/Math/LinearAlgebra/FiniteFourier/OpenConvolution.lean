@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.Circuit
+import LinearAlgebra.FiniteFourier.Circuit
 
 /-! # Linear reductions with open convolution gates
 

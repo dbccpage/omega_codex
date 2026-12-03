@@ -1,6 +1,6 @@
-import measure_theory.falconer.shells.OriginalShellIntegral
-import measure_theory.falconer.angular.FiniteAngularSquare
-import measure_theory.falconer.graphs.GraphFourTransformExpansion
+import MeasureTheory.Falconer.Shells.OriginalShellIntegral
+import MeasureTheory.Falconer.Angular.FiniteAngularSquare
+import MeasureTheory.Falconer.Graphs.GraphFourTransformExpansion
 
 namespace OAI
 

@@ -1,13 +1,13 @@
 import Mathlib.Tactic.Ring
-import computability.bin_packing.computation.MachineLazyTableRuntime
-import computability.bin_packing.computation.MachinePaddedOverlayRuntime
-import computability.bin_packing.computation.MachineRegularTableRuntime
-import computability.bin_packing.computation.PoweringMachineRuntime
-import computability.bin_packing.computation.TableIterationFiniteAlphabet
-import computability.bin_packing.cook_levin.Completeness
-import computability.bin_packing.pcp.Initialization
-import computability.bin_packing.pcp.NormalizationMachine
-import computability.bin_packing.reductions.BinaryInputReduction
+import Computability.BinPacking.Computation.MachineLazyTableRuntime
+import Computability.BinPacking.Computation.MachinePaddedOverlayRuntime
+import Computability.BinPacking.Computation.MachineRegularTableRuntime
+import Computability.BinPacking.Computation.PoweringMachineRuntime
+import Computability.BinPacking.Computation.TableIterationFiniteAlphabet
+import Computability.BinPacking.CookLevin.Completeness
+import Computability.BinPacking.PCP.Initialization
+import Computability.BinPacking.PCP.NormalizationMachine
+import Computability.BinPacking.Reductions.BinaryInputReduction
 
 namespace OAI
 

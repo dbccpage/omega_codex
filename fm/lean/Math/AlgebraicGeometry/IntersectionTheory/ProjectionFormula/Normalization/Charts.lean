@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.normalization.Fields
-import algebraic_geometry.intersection_theory.projection_formula.divisor.DivisorRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.Fields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.DivisorRestriction
 
 /-! # Charts -/
 

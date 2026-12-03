@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSourceOwnedVisit
-import computability.border_vnp.CubeScatterReturnedOwnedFamily
+import Computability.BorderVNP.DiagonalSourceOwnedVisit
+import Computability.BorderVNP.CubeScatterReturnedOwnedFamily
 
 /-! # Identifying the physically recovered ownership receipt at the exact source route -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.SplitBlockPullback
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.Quotients
+import AlgebraicGeometry.Isogenies.NeighborCounting.SplitBlockPullback
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.Quotients
 
 /-! # Residue Ordinary Splitting -/
 

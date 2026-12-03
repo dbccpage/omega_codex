@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkABResident
-import computability.vpvnp.CompressorRecordsShrinkBranch
+import Computability.VPVNP.CompressorShrinkABResident
+import Computability.VPVNP.CompressorRecordsShrinkBranch
 
 /-! # The resident shrink tables on a legal term branch
 

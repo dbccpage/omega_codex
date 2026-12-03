@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.calculus.PathCalculus
-import analysis.biholder_transport.regularity.UnitTime
-import analysis.biholder_transport.calculus.ImplicitNeighborhood
+import Analysis.BiholderTransport.Calculus.PathCalculus
+import Analysis.BiholderTransport.Regularity.UnitTime
+import Analysis.BiholderTransport.Calculus.ImplicitNeighborhood
 
 namespace OAI
 

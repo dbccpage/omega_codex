@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.ScalarBunchProducts
+import MeasureTheory.Falconer.Measures.ScalarBunchProducts
 
 namespace OAI
 

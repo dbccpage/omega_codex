@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SeedChartOperator
-import geometry.nodal_sets.charts.SphereChartTransition
+import Geometry.NodalSets.Charts.SeedChartOperator
+import Geometry.NodalSets.Charts.SphereChartTransition
 
 namespace OAI
 

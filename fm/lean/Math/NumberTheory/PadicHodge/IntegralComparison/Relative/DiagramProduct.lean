@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.relative.DiagramComplexMap
-import number_theory.padic_hodge.integral_comparison.relative_crystalline.Product
+import NumberTheory.PadicHodge.IntegralComparison.Relative.DiagramComplexMap
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCrystalline.Product
 
 /-! # Diagram Product -/
 

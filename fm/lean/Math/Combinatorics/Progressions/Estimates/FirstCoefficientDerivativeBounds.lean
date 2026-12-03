@@ -1,8 +1,8 @@
-import combinatorics.progressions.estimates.WeightedLinearBounds
-import combinatorics.progressions.geometry.CoordinateDerivativeBounds
-import combinatorics.progressions.geometry.SupportedQuotientSection
-import combinatorics.progressions.polynomial.PolynomialDerivativeDifferences
-import combinatorics.progressions.polynomial.RealCoefficientPolynomialProjection
+import Combinatorics.Progressions.Estimates.WeightedLinearBounds
+import Combinatorics.Progressions.Geometry.CoordinateDerivativeBounds
+import Combinatorics.Progressions.Geometry.SupportedQuotientSection
+import Combinatorics.Progressions.Polynomial.PolynomialDerivativeDifferences
+import Combinatorics.Progressions.Polynomial.RealCoefficientPolynomialProjection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.Table
-import combinatorics.polynomial_vacuum.algebra.Ring
+import Combinatorics.PolynomialVacuum.Algebra.Table
+import Combinatorics.PolynomialVacuum.Algebra.Ring
 
 namespace OAI
 

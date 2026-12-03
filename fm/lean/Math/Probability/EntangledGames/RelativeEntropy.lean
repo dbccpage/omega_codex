@@ -1,4 +1,4 @@
-import probability.entangled_games.FiniteProbability
+import Probability.EntangledGames.FiniteProbability
 
 namespace OAI
 

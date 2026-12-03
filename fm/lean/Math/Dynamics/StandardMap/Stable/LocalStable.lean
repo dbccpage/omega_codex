@@ -1,5 +1,5 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.stable.SmoothRemainder
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Stable.SmoothRemainder
 
 namespace OAI
 

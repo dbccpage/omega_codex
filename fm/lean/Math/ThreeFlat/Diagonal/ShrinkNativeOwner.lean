@@ -1,5 +1,5 @@
-import three_flat.diagonal.ShrinkPublishedHalves
-import three_flat.diagonal.CompressorChildBits
+import ThreeFlat.Diagonal.ShrinkPublishedHalves
+import ThreeFlat.Diagonal.CompressorChildBits
 
 namespace OAI
 /-! # Old site numbering and the persisted physical parent map -/

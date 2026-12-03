@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.TensorPhaseDifferential
-import geometry.surface_immersion.primitive.SpatialLoopAmplitude
-import geometry.surface_immersion.atlas.AtlasSupportedWeights
+import Geometry.SurfaceImmersion.Atlas.TensorPhaseDifferential
+import Geometry.SurfaceImmersion.Primitive.SpatialLoopAmplitude
+import Geometry.SurfaceImmersion.Atlas.AtlasSupportedWeights
 
 namespace OAI
 

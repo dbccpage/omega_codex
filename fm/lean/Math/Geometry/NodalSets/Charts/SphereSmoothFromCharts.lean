@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereChartOpenMap
-import geometry.nodal_sets.charts.SphereDifferentialCoordinates
+import Geometry.NodalSets.Charts.SphereChartOpenMap
+import Geometry.NodalSets.Charts.SphereDifferentialCoordinates
 
 namespace OAI
 

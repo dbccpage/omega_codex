@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.scalarization.GeneralModeEndingScalarization
-import analysis.conductivity.fourier.TorusLeadingRealMode
+import Analysis.Conductivity.Scalarization.GeneralModeEndingScalarization
+import Analysis.Conductivity.Fourier.TorusLeadingRealMode
 
 namespace OAI
 

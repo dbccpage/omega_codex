@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_fluctuations.CenteredMonotoneIntegral
-import probability.sk_fluctuations.ScalarPlantedEnergy
+import Probability.SKFluctuations.CenteredMonotoneIntegral
+import Probability.SKFluctuations.ScalarPlantedEnergy
 
 namespace OAI
 

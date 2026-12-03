@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle.StochasticFubini
-import probability.sle.WindowTails
+import Probability.SLE.StochasticFubini
+import Probability.SLE.WindowTails
 
 namespace OAI
 

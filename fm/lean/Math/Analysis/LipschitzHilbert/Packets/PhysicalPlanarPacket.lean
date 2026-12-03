@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.PlanarModulatedJet
+import Analysis.LipschitzHilbert.Fourier.PlanarModulatedJet
 
 namespace OAI
 

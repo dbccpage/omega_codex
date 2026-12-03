@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.product_measure.RelayProbability
-import probability.critical_percolation.graph_geometry.CoordinateScheme
-import probability.critical_percolation.criticality.GrowthEstimate
-import probability.critical_percolation.product_measure.SourceMissLaw
-import probability.critical_percolation.gluing.ProspectiveCorridor
+import Probability.CriticalPercolation.ProductMeasure.RelayProbability
+import Probability.CriticalPercolation.GraphGeometry.CoordinateScheme
+import Probability.CriticalPercolation.Criticality.GrowthEstimate
+import Probability.CriticalPercolation.ProductMeasure.SourceMissLaw
+import Probability.CriticalPercolation.Gluing.ProspectiveCorridor
 
 namespace OAI
 

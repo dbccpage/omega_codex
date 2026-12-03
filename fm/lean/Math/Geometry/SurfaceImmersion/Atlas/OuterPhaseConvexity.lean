@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.OuterPhaseGeometry
+import Geometry.SurfaceImmersion.Atlas.OuterPhaseGeometry
 
 namespace OAI
 

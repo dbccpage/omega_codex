@@ -1,6 +1,6 @@
-import hierarchy.DescentZipBook
-import hierarchy.DescentPackedFlowPublication
-import hierarchy.ProtocolRAMPrefixAgreement
+import Hierarchy.DescentZipBook
+import Hierarchy.DescentPackedFlowPublication
+import Hierarchy.ProtocolRAMPrefixAgreement
 
 namespace OAI
 /-! # The public tables for directed and reciprocal packed flow

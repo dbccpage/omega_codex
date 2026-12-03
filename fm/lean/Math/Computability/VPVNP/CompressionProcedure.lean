@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressionState
+import Computability.VPVNP.CompressionState
 
 /-!
 # Composing exact compressor procedures

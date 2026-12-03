@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.etale.PowerOrder
+import AlgebraicGeometry.Resolution.Blowups.Etale.PowerOrder
 import Mathlib.Data.Nat.Factorial.Basic
 
 /-! # Weighted Coefficient Ideal -/

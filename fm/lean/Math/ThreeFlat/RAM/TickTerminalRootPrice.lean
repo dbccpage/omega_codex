@@ -1,5 +1,5 @@
-import three_flat.ram.TickTerminalRootRun
-import three_flat.ram.TickTerminalPrimitiveSize
+import ThreeFlat.RAM.TickTerminalRootRun
+import ThreeFlat.RAM.TickTerminalPrimitiveSize
 
 namespace OAI
 /-! # Native instruction cost of selected-root replay -/

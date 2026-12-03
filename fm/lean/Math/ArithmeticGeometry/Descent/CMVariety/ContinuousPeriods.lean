@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.MarkedRigidity
-import arithmetic_geometry.descent.cm_variety.PeriodTransversality
+import ArithmeticGeometry.Descent.CMVariety.MarkedRigidity
+import ArithmeticGeometry.Descent.CMVariety.PeriodTransversality
 
 /-! # Continuous Periods -/
 

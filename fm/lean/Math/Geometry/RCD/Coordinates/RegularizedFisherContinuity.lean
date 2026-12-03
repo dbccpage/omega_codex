@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.ComposedGammaContinuity
-import geometry.rcd.coordinates.RegularizedFisherInterpolation
-import geometry.rcd.heat.HeatCutoffIntegral
+import Geometry.RCD.Sobolev.ComposedGammaContinuity
+import Geometry.RCD.Coordinates.RegularizedFisherInterpolation
+import Geometry.RCD.Heat.HeatCutoffIntegral
 
 namespace OAI
 

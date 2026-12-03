@@ -1,5 +1,5 @@
 import Mathlib.Analysis.InnerProductSpace.Projection.Basic
-import combinatorics.progressions.linear.GramBasisChange
+import Combinatorics.Progressions.Linear.GramBasisChange
 
 namespace OAI
 

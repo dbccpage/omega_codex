@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.MatrixProjectionDiagonal
+import Analysis.Commutator.MatrixProjectionDiagonal
 
 namespace OAI
 

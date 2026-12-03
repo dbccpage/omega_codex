@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.DihedralPolynomialMoments
+import Analysis.KadisonSimilarity.FreeProduct.DihedralPolynomialMoments
 
 namespace OAI
 

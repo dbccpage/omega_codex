@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMStockCommitProgram
-import hierarchy.ProtocolRAMBinarySpan
-import hierarchy.ProtocolRAMRouteSettlement
+import Hierarchy.ProtocolRAMStockCommitProgram
+import Hierarchy.ProtocolRAMBinarySpan
+import Hierarchy.ProtocolRAMRouteSettlement
 
 namespace OAI
 /-! # Reading the signed debit from the physical stock commit -/

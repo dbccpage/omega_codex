@@ -1,7 +1,7 @@
-import analysis.circle_domains.probability.CompactProbabilityBorel
-import analysis.circle_domains.probability.ProbabilityMeasureEmbedding
-import analysis.circle_domains.probability.StandardBorelEmbedding
-import analysis.circle_domains.probability.PublishedProbabilityTopology
+import Analysis.CircleDomains.Probability.CompactProbabilityBorel
+import Analysis.CircleDomains.Probability.ProbabilityMeasureEmbedding
+import Analysis.CircleDomains.Probability.StandardBorelEmbedding
+import Analysis.CircleDomains.Probability.PublishedProbabilityTopology
 
 namespace OAI
 

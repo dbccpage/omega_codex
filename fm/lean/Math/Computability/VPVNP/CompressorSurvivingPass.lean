@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorSurvivingImage
-import computability.vpvnp.PrimedScheduleRAM
-import computability.vpvnp.CompressorRecordsOrdinalFootprint
+import Computability.VPVNP.CompressorSurvivingImage
+import Computability.VPVNP.PrimedScheduleRAM
+import Computability.VPVNP.CompressorRecordsOrdinalFootprint
 
 /-!
 # Native scans of surviving wire subdivisions

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.FibreNonfocal
-import geometry.weak_mtw.coordinates.PairExpCoordinates
+import Geometry.WeakMTW.Geodesics.FibreNonfocal
+import Geometry.WeakMTW.Coordinates.PairExpCoordinates
 
 namespace OAI
 

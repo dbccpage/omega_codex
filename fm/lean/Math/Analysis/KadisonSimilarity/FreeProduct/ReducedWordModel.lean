@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.free_product.BaseSymmetry
-import analysis.kadison_similarity.free_product.WordBaseCoordinates
-import analysis.kadison_similarity.free_product.FreeExpectation
+import Analysis.KadisonSimilarity.FreeProduct.BaseSymmetry
+import Analysis.KadisonSimilarity.FreeProduct.WordBaseCoordinates
+import Analysis.KadisonSimilarity.FreeProduct.FreeExpectation
 
 namespace OAI
 

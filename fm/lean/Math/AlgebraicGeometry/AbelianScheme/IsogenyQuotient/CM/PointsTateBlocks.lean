@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SplitCompletion
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsProjectorSum
-import algebraic_geometry.abelian_scheme.tate_comparison.TorsionBlockSubgroups
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SplitCompletion
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsProjectorSum
+import AlgebraicGeometry.AbelianScheme.TateComparison.TorsionBlockSubgroups
 
 /-! # Points Tate Blocks -/
 

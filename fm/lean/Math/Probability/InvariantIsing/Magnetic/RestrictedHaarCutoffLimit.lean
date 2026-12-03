@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.RestrictedHaarCoefficients
-import probability.invariant_ising.magnetic.RestrictedHaarCutoffComparison
-import probability.invariant_ising.cavity.CavityTestLimit
+import Probability.InvariantIsing.Magnetic.RestrictedHaarCoefficients
+import Probability.InvariantIsing.Magnetic.RestrictedHaarCutoffComparison
+import Probability.InvariantIsing.Cavity.CavityTestLimit
 
 namespace OAI
 

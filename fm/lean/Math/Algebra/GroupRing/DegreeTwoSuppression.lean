@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.WeightedPortMoore
+import Algebra.GroupRing.WeightedPortMoore
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.concentration.Kernel
-import analysis.calculus.current.Kernel
+import Analysis.PDE.Concentration.Kernel
+import Analysis.Calculus.Current.Kernel
 
 namespace OAI.Analysis.PDE.Concentration
 

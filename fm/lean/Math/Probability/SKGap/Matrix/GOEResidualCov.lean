@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.matrix.GOERegression
-import probability.sk_gap.matrix.GOEBilinearCov
-import probability.sk_gap.gaussian.RegressionMoments
+import Probability.SKGap.Matrix.GOERegression
+import Probability.SKGap.Matrix.GOEBilinearCov
+import Probability.SKGap.Gaussian.RegressionMoments
 
 namespace OAI
 

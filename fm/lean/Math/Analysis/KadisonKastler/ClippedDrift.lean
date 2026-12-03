@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SupportColumn
-import analysis.kadison_kastler.SupportBounds
+import Analysis.KadisonKastler.SupportColumn
+import Analysis.KadisonKastler.SupportBounds
 
 namespace OAI
 

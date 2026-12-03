@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationJoinLedger
-import combinatorics.low_space_subset_sum.representation.RepresentationRuntimeFavorable
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationJoinLedger
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationRuntimeFavorable
 
 namespace OAI
 

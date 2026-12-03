@@ -1,4 +1,4 @@
-import probability.free_ising.estimates.ContinuousModification
+import Probability.FreeIsing.Estimates.ContinuousModification
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.ram.InitialRelayWidth
-import three_flat.diagonal.SlotImage
+import ThreeFlat.RAM.InitialRelayWidth
+import ThreeFlat.Diagonal.SlotImage
 
 namespace OAI
 /-! # The six graph columns and the first width sweep form a stored lifted graph -/

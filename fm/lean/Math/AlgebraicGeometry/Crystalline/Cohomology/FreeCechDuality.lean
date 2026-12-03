@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.free.YonedaAddEquiv
-import algebraic_geometry.crystalline.cohomology.FreeCechExact
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.SheafCech
+import AlgebraicGeometry.Crystalline.Cohomology.Free.YonedaAddEquiv
+import AlgebraicGeometry.Crystalline.Cohomology.FreeCechExact
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.SheafCech
 
 /-! # Free Cech Duality -/
 

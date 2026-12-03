@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.QuartetBlockFamily
-import number_theory.ostmann.tree.QuartetBlockRoot
+import NumberTheory.Ostmann.Tree.QuartetBlockFamily
+import NumberTheory.Ostmann.Tree.QuartetBlockRoot
 
 namespace OAI
 

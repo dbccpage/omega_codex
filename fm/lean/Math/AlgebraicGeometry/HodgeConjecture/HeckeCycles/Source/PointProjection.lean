@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.SquareProjection
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BaseChangeEvaluation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.SquareProjection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BaseChangeEvaluation
 
 /-! # Point Projection -/
 

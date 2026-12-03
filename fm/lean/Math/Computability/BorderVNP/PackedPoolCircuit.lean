@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedDivision
-import computability.border_vnp.PackedWordCircuit
-import computability.border_vnp.ShortenSeedDescriptor
+import Computability.BorderVNP.PackedDivision
+import Computability.BorderVNP.PackedWordCircuit
+import Computability.BorderVNP.ShortenSeedDescriptor
 
 /-! # Computing simultaneous seed pool sizes
 

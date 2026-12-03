@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.LocalIntegralFactorization
-import representation_theory.theta.adelic.IntegralOpenCellVacuum
-import representation_theory.theta.adelic.IntegralTensor
+import RepresentationTheory.Theta.Adelic.LocalIntegralFactorization
+import RepresentationTheory.Theta.Adelic.IntegralOpenCellVacuum
+import RepresentationTheory.Theta.Adelic.IntegralTensor
 
 /-! # All Integral Vacuum -/
 

@@ -1,10 +1,10 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.CoverProjectivity
-import algebraic_geometry.pel_moduli.integral_model.projective.PartitionPresentation
-import algebraic_geometry.pel_moduli.integral_model.presentations.Parameter
-import arithmetic_geometry.models.spreading_out.SmoothComponents
-import arithmetic_geometry.models.spreading_out.OpenPartitionIso
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ProjectiveAdapter
-import algebraic_geometry.pel_moduli.integral_model.DisjointOpenCoverFinite
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.CoverProjectivity
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.PartitionPresentation
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.Parameter
+import ArithmeticGeometry.Models.SpreadingOut.SmoothComponents
+import ArithmeticGeometry.Models.SpreadingOut.OpenPartitionIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ProjectiveAdapter
+import AlgebraicGeometry.PELModuli.IntegralModel.DisjointOpenCoverFinite
 
 /-! # Cover Complex Projectivity -/
 

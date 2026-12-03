@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.scheme.OpenSupportedCycle
-import algebraic_geometry.divisors.line_bundles.scheme.GradedOpenClass
-import algebraic_geometry.divisors.line_bundles.scheme_cycle.PreimageSupport
-import algebraic_geometry.cycle_class.thom.ThomOpenRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.OpenSupportedCycle
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.GradedOpenClass
+import AlgebraicGeometry.Divisors.LineBundles.SchemeCycle.PreimageSupport
+import AlgebraicGeometry.CycleClass.Thom.ThomOpenRestriction
 
 /-! # Closed Class Pullback Generator -/
 

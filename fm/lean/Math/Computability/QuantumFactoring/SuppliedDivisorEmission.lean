@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.FirstProperEmission
+import Computability.QuantumFactoring.FirstProperEmission
 
 namespace OAI
 

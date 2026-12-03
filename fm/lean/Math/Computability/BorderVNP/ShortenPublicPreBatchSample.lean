@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenPublicPreBatch
-import computability.border_vnp.ShortenPreparedCatalog
-import computability.border_vnp.ShortenPreparedDeckTransport
+import Computability.BorderVNP.ShortenPublicPreBatch
+import Computability.BorderVNP.ShortenPreparedCatalog
+import Computability.BorderVNP.ShortenPreparedDeckTransport
 
 /-!
 # Site reconstruction for the same selected geometric sample as the histogram

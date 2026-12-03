@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GenericBundleMapSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.TensorBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GenericBundleMapSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.TensorBaseChange
 import Mathlib.RingTheory.Noetherian.Basic
 
 /-! # Section Multiplication -/

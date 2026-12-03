@@ -1,6 +1,6 @@
-import analysis.triangular.signs.SineGridAnalytic
-import analysis.triangular.signs.SineGridChecks
-import analysis.triangular.signs.SineGridCover
+import Analysis.Triangular.Signs.SineGridAnalytic
+import Analysis.Triangular.Signs.SineGridChecks
+import Analysis.Triangular.Signs.SineGridCover
 
 namespace OAI
 

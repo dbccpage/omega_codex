@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.machines.FixedCardinalityFold
-import combinatorics.contingency_tables.machines.FixedCardinalityMixture
-import combinatorics.contingency_tables.machines.BooleanChunkProgram
+import Combinatorics.ContingencyTables.Machines.FixedCardinalityFold
+import Combinatorics.ContingencyTables.Machines.FixedCardinalityMixture
+import Combinatorics.ContingencyTables.Machines.BooleanChunkProgram
 
 namespace OAI
 

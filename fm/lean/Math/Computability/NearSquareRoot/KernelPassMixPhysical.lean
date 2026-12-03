@@ -1,6 +1,6 @@
-import computability.near_square_root.KernelPassMix
-import computability.near_square_root.KernelPassMixNorm
-import computability.near_square_root.KernelPassMixBanks
+import Computability.NearSquareRoot.KernelPassMix
+import Computability.NearSquareRoot.KernelPassMixNorm
+import Computability.NearSquareRoot.KernelPassMixBanks
 
 /-! # A physical fixed-coefficient pass on complete banks of complex dyadics
 

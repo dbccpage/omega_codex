@@ -1,5 +1,5 @@
-import hierarchy.DescentCommonHostEdges
-import hierarchy.DescentResetAtomLedger
+import Hierarchy.DescentCommonHostEdges
+import Hierarchy.DescentResetAtomLedger
 
 namespace OAI
 /-! # Every post-reset physical edge reads a common degree-three host edge -/

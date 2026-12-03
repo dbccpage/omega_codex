@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.HashCircuitProgramConstant
-import algorithms.subexponential_sat.SubexpSetupStorage
-import algorithms.subexponential_sat.SubexpSetupStorageCost
-import algorithms.subexponential_sat.BankRoutines
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.HashCircuitProgramConstant
+import Algorithms.SubexponentialSAT.SubexpSetupStorage
+import Algorithms.SubexponentialSAT.SubexpSetupStorageCost
+import Algorithms.SubexponentialSAT.BankRoutines
 
 namespace OAI.Algorithms
 

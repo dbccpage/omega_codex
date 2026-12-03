@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Measure.Real
-import number_theory.jacobsthal.probability.ActualCouplingUpdates
+import NumberTheory.Jacobsthal.Probability.ActualCouplingUpdates
 
 namespace OAI
 

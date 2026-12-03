@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.CompleteTailGiantMean
-import number_theory.ostmann.construction.GiantMeanGap
+import NumberTheory.Ostmann.Construction.CompleteTailGiantMean
+import NumberTheory.Ostmann.Construction.GiantMeanGap
 
 namespace OAI
 

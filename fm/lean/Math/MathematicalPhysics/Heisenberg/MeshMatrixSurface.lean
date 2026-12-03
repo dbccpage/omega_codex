@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.ColorClockLimit
+import MathematicalPhysics.Heisenberg.ColorClockLimit
 
 namespace OAI
 

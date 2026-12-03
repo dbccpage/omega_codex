@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.reflection.LowDyads
-import number_theory.dirichlet_l.reflection.DyadBudget
-import number_theory.dirichlet_l.reflection.MemberChoiceTransport
+import NumberTheory.DirichletL.Reflection.LowDyads
+import NumberTheory.DirichletL.Reflection.DyadBudget
+import NumberTheory.DirichletL.Reflection.MemberChoiceTransport
 
 namespace OAI
 

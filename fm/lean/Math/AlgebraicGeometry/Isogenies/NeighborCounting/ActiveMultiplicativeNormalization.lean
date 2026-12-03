@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.GroupProductFactorMaps
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FiniteCartierSubgroupTransport
+import AlgebraicGeometry.Isogenies.NeighborCounting.GroupProductFactorMaps
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FiniteCartierSubgroupTransport
 
 /-! # Active Multiplicative Normalization -/
 

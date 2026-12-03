@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.primes.PrimePartitionCounts
+import NumberTheory.Jacobsthal.Primes.PrimePartitionCounts
 
 namespace OAI
 

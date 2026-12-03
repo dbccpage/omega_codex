@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.queries.TreeBind
-import combinatorics.triangle_removal.stability.GeometricVolterraIdentity
+import Combinatorics.TriangleRemoval.Queries.TreeBind
+import Combinatorics.TriangleRemoval.Stability.GeometricVolterraIdentity
 
 namespace OAI
 

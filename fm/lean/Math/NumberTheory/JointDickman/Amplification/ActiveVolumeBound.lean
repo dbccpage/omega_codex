@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.ActiveVolumeMajorant
+import NumberTheory.JointDickman.Amplification.ActiveVolumeMajorant
 
 namespace OAI
 

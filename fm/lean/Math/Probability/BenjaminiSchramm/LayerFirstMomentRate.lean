@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.LayerFirstMomentSubmultiplicative
-import probability.benjamini_schramm.LayerFirstMomentPositivity
-import probability.benjamini_schramm.LayerMomentFekete
+import Probability.BenjaminiSchramm.LayerFirstMomentSubmultiplicative
+import Probability.BenjaminiSchramm.LayerFirstMomentPositivity
+import Probability.BenjaminiSchramm.LayerMomentFekete
 
 namespace OAI
 

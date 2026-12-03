@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingMovingCutoff
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingMovingCutoff
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

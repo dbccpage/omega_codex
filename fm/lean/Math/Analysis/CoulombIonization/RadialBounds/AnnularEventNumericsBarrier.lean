@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.ActualSimultaneousCapBarrier
+import Analysis.CoulombIonization.RadialBounds.ActualSimultaneousCapBarrier
 
 namespace OAI
 

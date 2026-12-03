@@ -1,4 +1,4 @@
-import computability.vpvnp.MacaulayEntryPhase
+import Computability.VPVNP.MacaulayEntryPhase
 
 /-! # Execution of the shifted and powered coefficient arms
 

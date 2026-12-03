@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.frame_cech.RefinementExt
-import number_theory.padic_hodge.integral_comparison.balanced.ResolutionRefinement
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.RefinementExt
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.ResolutionRefinement
 
 /-! # Frame Refinement -/
 

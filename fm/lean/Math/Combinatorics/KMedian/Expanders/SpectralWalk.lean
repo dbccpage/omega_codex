@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.expanders.PortWalk
-import combinatorics.k_median.pcp.FiniteTest
+import Combinatorics.KMedian.Expanders.PortWalk
+import Combinatorics.KMedian.PCP.FiniteTest
 
 namespace OAI
 

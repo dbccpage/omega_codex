@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
-import combinatorics.progressions.estimates.QuantitativeNoninjectivity
+import Combinatorics.Progressions.Estimates.QuantitativeNoninjectivity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.ryser.incidence.Pruning
-import combinatorics.ryser.incidence.PrunedContradiction
+import Combinatorics.Ryser.Incidence.Pruning
+import Combinatorics.Ryser.Incidence.PrunedContradiction
 
 namespace OAI
 

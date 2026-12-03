@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeCalls
-import computability.near_square_root.InterchangeStarPhysical
+import Computability.NearSquareRoot.InterchangeCalls
+import Computability.NearSquareRoot.InterchangeStarPhysical
 
 /-!
 # Compiled matrix calls with an invariant on recursive payloads

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.geometry.RegularPatch
-import analysis.conductivity.flux.AntisymmetricFlux
-import analysis.conductivity.fourier.AngularPeriodization
+import Analysis.Conductivity.Geometry.RegularPatch
+import Analysis.Conductivity.Flux.AntisymmetricFlux
+import Analysis.Conductivity.Fourier.AngularPeriodization
 
 namespace OAI
 

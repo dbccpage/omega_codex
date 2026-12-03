@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.SigmaSeparationName
+import Computability.DegreeRigidity.Syntax.SigmaSeparationName
 
 namespace OAI
 

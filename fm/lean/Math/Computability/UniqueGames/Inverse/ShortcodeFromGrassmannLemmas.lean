@@ -1,8 +1,8 @@
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
-import computability.unique_games.inverse.MatrixChartIntervalsLemmas
-import computability.unique_games.inverse.ShortcodeFiberConditioning
-import computability.unique_games.inverse.ShortcodeFiberLemmas
-import computability.unique_games.inverse.ShortcodeInterfaceLemmas
+import Computability.UniqueGames.Inverse.MatrixChartIntervalsLemmas
+import Computability.UniqueGames.Inverse.ShortcodeFiberConditioning
+import Computability.UniqueGames.Inverse.ShortcodeFiberLemmas
+import Computability.UniqueGames.Inverse.ShortcodeInterfaceLemmas
 
 namespace OAI
 

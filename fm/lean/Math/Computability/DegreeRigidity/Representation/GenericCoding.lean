@@ -1,6 +1,6 @@
-import computability.degree_rigidity.computability.BinaryMachine
-import computability.degree_rigidity.computability.BranchFrequency
-import computability.degree_rigidity.effective.ProgramSelection
+import Computability.DegreeRigidity.Computability.BinaryMachine
+import Computability.DegreeRigidity.Computability.BranchFrequency
+import Computability.DegreeRigidity.Effective.ProgramSelection
 import Mathlib.Order.Interval.Finset.Basic
 
 namespace OAI

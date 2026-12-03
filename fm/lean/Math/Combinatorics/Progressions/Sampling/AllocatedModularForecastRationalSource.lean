@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.FixedSpatialKernelNativeForecastSource
+import Combinatorics.Progressions.Sampling.FixedSpatialKernelNativeForecastSource
 
 namespace OAI
 

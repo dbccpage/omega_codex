@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpNodePorts
-import algorithms.subexponential_sat.ProgramEmbeddingComposition
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpNodePorts
+import Algorithms.SubexponentialSAT.ProgramEmbeddingComposition
 
 namespace OAI.Algorithms
 

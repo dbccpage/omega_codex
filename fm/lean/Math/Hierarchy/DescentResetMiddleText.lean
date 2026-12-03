@@ -1,5 +1,5 @@
-import hierarchy.DescentResetMiddleAny
-import hierarchy.DescentResetStencilText
+import Hierarchy.DescentResetMiddleAny
+import Hierarchy.DescentResetStencilText
 
 namespace OAI
 /-! # Labels, operand slots, registers and clock of the selected old-coordinate transformations -/

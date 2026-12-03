@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.negative.ProjectiveTwistingBundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.NegativeChartFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.SectionCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_frame.ChartValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Negative.ProjectiveTwistingBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.NegativeChartFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.SectionCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveFrame.ChartValues
 
 /-! # Chart Sections -/
 

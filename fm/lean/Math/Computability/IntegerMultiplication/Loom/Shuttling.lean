@@ -1,5 +1,5 @@
-import computability.integer_multiplication.loom.Thread
-import computability.integer_multiplication.port.Lag
+import Computability.IntegerMultiplication.Loom.Thread
+import Computability.IntegerMultiplication.Port.Lag
 
 namespace OAI
 namespace Computability

@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.coarse.CoarseThresholdArithmetic
-import combinatorics.edit_approximation.coarse.CoarseTransforms
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Coarse.CoarseThresholdArithmetic
+import Combinatorics.EditApproximation.Coarse.CoarseTransforms
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,6 +1,6 @@
-import three_flat.bit_network.OrderedGlue
-import three_flat.ram.HistoryFactorLibrary
-import three_flat.ram.HistoryFactorPadding
+import ThreeFlat.BitNetwork.OrderedGlue
+import ThreeFlat.RAM.HistoryFactorLibrary
+import ThreeFlat.RAM.HistoryFactorPadding
 
 namespace OAI
 /-! # A single weighted contraction for every cell assigned to a physical slot -/

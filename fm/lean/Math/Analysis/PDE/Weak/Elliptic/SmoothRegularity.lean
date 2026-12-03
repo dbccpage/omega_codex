@@ -1,6 +1,6 @@
-import analysis.pde.weak.elliptic.Regularity
-import analysis.pde.weak.elliptic.SmoothBounded
-import analysis.pde.green.GreenReal
+import Analysis.PDE.Weak.Elliptic.Regularity
+import Analysis.PDE.Weak.Elliptic.SmoothBounded
+import Analysis.PDE.Green.GreenReal
 
 noncomputable section
 open Set _root_.MeasureTheory Filter InnerProductSpace

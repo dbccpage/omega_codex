@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.EndpointWindowIdentity
-import number_theory.joint_dickman.probability.HistogramProductError
+import NumberTheory.JointDickman.Counting.EndpointWindowIdentity
+import NumberTheory.JointDickman.Probability.HistogramProductError
 
 namespace OAI
 

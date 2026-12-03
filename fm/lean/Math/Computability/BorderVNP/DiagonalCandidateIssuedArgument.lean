@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalReturnedArgumentWindow
-import computability.border_vnp.DiagonalCandidateArgumentPublication
-import computability.border_vnp.DiagonalFrozenPostReportWords
-import computability.border_vnp.FragmentRowsSparseReadback
+import Computability.BorderVNP.DiagonalReturnedArgumentWindow
+import Computability.BorderVNP.DiagonalCandidateArgumentPublication
+import Computability.BorderVNP.DiagonalFrozenPostReportWords
+import Computability.BorderVNP.FragmentRowsSparseReadback
 
 /-! # The argument window on the retained native candidate and ownership route -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.GeometricQuotient
-import arithmetic_geometry.ordinary_locus.openness.SmoothDimensionCharts
-import arithmetic_geometry.ordinary_locus.openness.IntegralDimension
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.GeometricQuotient
+import ArithmeticGeometry.OrdinaryLocus.Openness.SmoothDimensionCharts
+import ArithmeticGeometry.OrdinaryLocus.Openness.IntegralDimension
 
 /-! # Quotient Dimension -/
 

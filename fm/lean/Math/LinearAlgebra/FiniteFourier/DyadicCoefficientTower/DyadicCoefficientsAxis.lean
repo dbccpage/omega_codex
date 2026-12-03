@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.DyadicCoefficientsPacking
-import linear_algebra.finite_fourier.deformation.DyadicPrimeAxis
+import LinearAlgebra.FiniteFourier.DyadicCoefficientsPacking
+import LinearAlgebra.FiniteFourier.Deformation.DyadicPrimeAxis
 
 /-! # The concrete prime-axis presentations of a protected dyadic list -/
 

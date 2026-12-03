@@ -1,7 +1,7 @@
-import algebraic_topology.de_rham.comparison.ConvexManifoldResolution
-import algebraic_topology.de_rham.comparison.ManifoldSmoothAugmentation
-import algebraic_topology.de_rham.comparison.SmoothSimplexAugmentation
-import algebraic_topology.de_rham.comparison.SingleZeroNormalization
+import AlgebraicTopology.DeRham.Comparison.ConvexManifoldResolution
+import AlgebraicTopology.DeRham.Comparison.ManifoldSmoothAugmentation
+import AlgebraicTopology.DeRham.Comparison.SmoothSimplexAugmentation
+import AlgebraicTopology.DeRham.Comparison.SingleZeroNormalization
 
 /-! # Convex Simplex Criterion -/
 

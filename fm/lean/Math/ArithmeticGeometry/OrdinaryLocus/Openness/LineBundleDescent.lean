@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.LineBundlePullbackUnit
+import ArithmeticGeometry.OrdinaryLocus.Openness.LineBundlePullbackUnit
 
 /-! # Line Bundle Descent -/
 

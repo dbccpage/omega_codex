@@ -1,9 +1,9 @@
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicPeriodMatrixFiber
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicFamilyCharts
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicFamilyPeriodMatrices
-import algebraic_geometry.pel_moduli.cm_points.FamilyClassifying
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicFiber
-import algebraic_geometry.pel_moduli.integral_model.pel.Has
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicPeriodMatrixFiber
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicFamilyCharts
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicFamilyPeriodMatrices
+import AlgebraicGeometry.PELModuli.CMPoints.FamilyClassifying
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicFiber
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.Has
 
 /-! # Established Component -/
 

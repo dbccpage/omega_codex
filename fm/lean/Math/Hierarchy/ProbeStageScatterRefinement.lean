@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageMaskUpdate
-import hierarchy.ProbeStagePackedMasks
+import Hierarchy.ProbeStageMaskUpdate
+import Hierarchy.ProbeStagePackedMasks
 
 namespace OAI
 /-! # The native scatter preserves its descriptors and updates exactly the packed bits -/

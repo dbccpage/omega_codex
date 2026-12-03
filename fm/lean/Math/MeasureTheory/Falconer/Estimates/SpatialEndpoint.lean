@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.SpatialSymbols
-import measure_theory.falconer.fourier.OscillatoryExpansion
+import MeasureTheory.Falconer.Fourier.SpatialSymbols
+import MeasureTheory.Falconer.Fourier.OscillatoryExpansion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.operator_algebra.ScalarTranslationConvolution
-import analysis.modular_theory.CovariantKernel
+import Analysis.OperatorAlgebra.ScalarTranslationConvolution
+import Analysis.ModularTheory.CovariantKernel
 
 namespace OAI
 

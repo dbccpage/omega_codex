@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.HalfGaussianMoment
+import MathematicalPhysics.Boltzmann.Branching.HalfGaussianMoment
 
 namespace OAI
 

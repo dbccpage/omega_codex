@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.CircularPrimitiveFamily
-import geometry.surface_immersion.primitive.PreparedCircularPhaseCurves
+import Geometry.SurfaceImmersion.Primitive.CircularPrimitiveFamily
+import Geometry.SurfaceImmersion.Primitive.PreparedCircularPhaseCurves
 
 namespace OAI
 

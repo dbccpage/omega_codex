@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.PageKernelExclusion
+import NumberTheory.Ostmann.QuadraticCenter.PageKernelExclusion
 
 namespace OAI
 

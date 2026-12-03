@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryArithmetic
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryWidthArithmetic
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryDegreeRing
-import algorithms.subexponential_sat.BitProgramSelectedSpace
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryArithmetic
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryWidthArithmetic
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryDegreeRing
+import Algorithms.SubexponentialSAT.BitProgramSelectedSpace
 
 /-! Actual query arithmetic with fixed ordinary polynomial time and space. -/
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.NativeQueryPreparation

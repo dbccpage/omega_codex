@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.ModuleTensorComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.CoverTensorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.ModuleTensorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.CoverTensorComparison
 
 /-! # Tensor Finite Cover -/
 

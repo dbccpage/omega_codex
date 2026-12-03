@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTPrimeSquareMean
+import NumberTheory.TwoPoint.ShortIntervals.MRTPrimeSquareMean
 import Mathlib.Analysis.PSeries
 
 namespace OAI

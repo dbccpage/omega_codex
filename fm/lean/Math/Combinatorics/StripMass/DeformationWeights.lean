@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.strip_mass.HoneycombDictionary
-import combinatorics.strip_mass.MonicPositive
-import combinatorics.strip_mass.AugmentedColumn
+import Combinatorics.StripMass.HoneycombDictionary
+import Combinatorics.StripMass.MonicPositive
+import Combinatorics.StripMass.AugmentedColumn
 
 namespace OAI
 

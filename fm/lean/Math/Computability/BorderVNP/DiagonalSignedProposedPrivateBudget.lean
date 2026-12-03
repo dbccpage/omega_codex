@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalReceivedSparseCall
-import computability.border_vnp.DiagonalPublishedSparseCell
-import computability.border_vnp.DiagonalNativeReportBindings
-import computability.border_vnp.CellSparseExteriorTeamCost
+import Computability.BorderVNP.DiagonalReceivedSparseCall
+import Computability.BorderVNP.DiagonalPublishedSparseCell
+import Computability.BorderVNP.DiagonalNativeReportBindings
+import Computability.BorderVNP.CellSparseExteriorTeamCost
 
 /-! # Funding the scanner before constructing any sparse argument row -/
 

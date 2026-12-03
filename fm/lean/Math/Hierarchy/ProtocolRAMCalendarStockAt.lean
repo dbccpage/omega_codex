@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarFeedLayout
+import Hierarchy.ProtocolRAMCalendarFeedLayout
 
 namespace OAI
 /-! # Chronological stock addresses at actual trials and virtual boundary endpoints -/

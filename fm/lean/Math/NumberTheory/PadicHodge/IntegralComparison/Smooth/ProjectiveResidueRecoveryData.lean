@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.LocalSectionCoordinatesData
-import number_theory.padic_hodge.integral_comparison.projective_point.ResidueData
-import number_theory.padic_hodge.integral_comparison.projective.PureClassDegreeTransport
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.LocalSectionCoordinatesData
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ResidueData
+import NumberTheory.PadicHodge.IntegralComparison.Projective.PureClassDegreeTransport
 
 /-! # Projective Residue Recovery Data -/
 

@@ -1,4 +1,4 @@
-import probability.lattice_passage.PassageRegularity
+import Probability.LatticePassage.PassageRegularity
 
 namespace OAI
 

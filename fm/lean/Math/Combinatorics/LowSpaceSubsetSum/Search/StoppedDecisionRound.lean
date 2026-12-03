@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.compression.CompressionStoppedAcceptance
-import combinatorics.low_space_subset_sum.search.BudgetedRepresentationTrial
-import combinatorics.low_space_subset_sum.search.DecisionRound
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionStoppedAcceptance
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedRepresentationTrial
+import Combinatorics.LowSpaceSubsetSum.Search.DecisionRound
 
 namespace OAI
 

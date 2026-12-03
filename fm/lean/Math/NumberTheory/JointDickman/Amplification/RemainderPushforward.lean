@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.FairSplitPairRegularity
-import number_theory.joint_dickman.probability.SignedChannelMass
+import NumberTheory.JointDickman.Probability.FairSplitPairRegularity
+import NumberTheory.JointDickman.Probability.SignedChannelMass
 
 namespace OAI
 

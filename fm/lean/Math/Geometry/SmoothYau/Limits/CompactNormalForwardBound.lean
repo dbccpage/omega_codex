@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.UniformJetBoundsFiberComp
+import Geometry.SmoothYau.Smoothness.UniformJetBoundsFiberComp
 
 namespace OAI
 

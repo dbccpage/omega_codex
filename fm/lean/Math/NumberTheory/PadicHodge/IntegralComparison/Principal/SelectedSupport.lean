@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.InjectiveIntegerRows
-import number_theory.padic_hodge.integral_comparison.supported.CechSelectedComplement
+import NumberTheory.PadicHodge.IntegralComparison.Principal.InjectiveIntegerRows
+import NumberTheory.PadicHodge.IntegralComparison.Supported.CechSelectedComplement
 
 /-! # Selected Support -/
 

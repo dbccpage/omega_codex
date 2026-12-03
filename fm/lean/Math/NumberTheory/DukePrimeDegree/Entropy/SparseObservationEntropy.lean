@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.SmallReturnRefinement
-import number_theory.duke_prime_degree.entropy.LastActiveObservation
+import NumberTheory.DukePrimeDegree.Dynamics.SmallReturnRefinement
+import NumberTheory.DukePrimeDegree.Entropy.LastActiveObservation
 import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog
 
 namespace OAI

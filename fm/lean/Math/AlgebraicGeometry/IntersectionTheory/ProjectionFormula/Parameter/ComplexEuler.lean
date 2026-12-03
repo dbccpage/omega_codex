@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.parameter.TorKernel
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.TorKernel
 
 /-! # Complex Euler -/
 

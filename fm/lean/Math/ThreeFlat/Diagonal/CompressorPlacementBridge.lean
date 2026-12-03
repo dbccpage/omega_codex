@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorOwnerRows
-import three_flat.diagonal.CompressorNativePlacement
-import three_flat.diagonal.CompressorWordEncoding
+import ThreeFlat.Diagonal.CompressorOwnerRows
+import ThreeFlat.Diagonal.CompressorNativePlacement
+import ThreeFlat.Diagonal.CompressorWordEncoding
 
 namespace OAI
 /-! # The native site and child records encode the actual compressor placement -/

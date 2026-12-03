@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.CofinalPowers
-import group_theory.simple_amenable.configurations.PolygonComponentStable
-import group_theory.simple_amenable.simplicial.FirstBarStableH1
+import GroupTheory.SimpleAmenable.Configurations.CofinalPowers
+import GroupTheory.SimpleAmenable.Configurations.PolygonComponentStable
+import GroupTheory.SimpleAmenable.Simplicial.FirstBarStableH1
 
 namespace OAI
 

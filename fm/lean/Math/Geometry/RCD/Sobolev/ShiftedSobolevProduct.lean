@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.BoundedScalarProduct
+import Geometry.RCD.Harmonic.BoundedScalarProduct
 
 namespace OAI
 

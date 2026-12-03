@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialClampedPhase
+import MathematicalPhysics.DefocusingNLS.Profile.RadialClampedPhase
 
 namespace OAI
 

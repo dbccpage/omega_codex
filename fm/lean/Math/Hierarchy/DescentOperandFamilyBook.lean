@@ -1,4 +1,4 @@
-import hierarchy.DescentOperandPairBook
+import Hierarchy.DescentOperandPairBook
 
 namespace OAI
 /-! # One printed book for a family of finite laws over measured packed operands -/

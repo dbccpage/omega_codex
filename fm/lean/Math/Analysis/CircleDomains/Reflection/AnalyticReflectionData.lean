@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.ReflectionPrincipalSolution
-import analysis.circle_domains.selection.FiniteRoundComparison
+import Analysis.CircleDomains.Reflection.ReflectionPrincipalSolution
+import Analysis.CircleDomains.Selection.FiniteRoundComparison
 
 namespace OAI
 

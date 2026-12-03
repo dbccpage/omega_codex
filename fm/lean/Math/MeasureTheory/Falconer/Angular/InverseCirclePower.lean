@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.InverseCircleAssembly
+import MeasureTheory.Falconer.Angular.InverseCircleAssembly
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Green
+import Analysis.PDE.Schauder.Calculus.Schauder.Green
 
 /-! Translation and reflection identities for actual Fréchet derivatives. -/
 

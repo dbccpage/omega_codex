@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.module_cech.CoverRefinement
-import number_theory.padic_hodge.integral_comparison.cech.CoverRefinementQuasiIso
-import algebraic_geometry.sheaf_cohomology.cech.SchemeModuleBaseBasic
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.CoverRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Cech.CoverRefinementQuasiIso
+import AlgebraicGeometry.SheafCohomology.Cech.SchemeModuleBaseBasic
 
 /-! # Base Cech Cover Refinement -/
 

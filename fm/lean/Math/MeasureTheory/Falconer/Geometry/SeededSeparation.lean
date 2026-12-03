@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.SeededInverse
-import measure_theory.falconer.fourier.MaskJetSeparation
+import MeasureTheory.Falconer.Estimates.SeededInverse
+import MeasureTheory.Falconer.Fourier.MaskJetSeparation
 
 namespace OAI
 

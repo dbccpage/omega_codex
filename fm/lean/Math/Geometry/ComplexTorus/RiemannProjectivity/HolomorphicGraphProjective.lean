@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.HolomorphicGraphAt
-import algebraic_geometry.complex_points.analytic.ProjectiveVarietyCompactness
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicGraphAt
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveVarietyCompactness
 
 /-! # Holomorphic Graph Projective -/
 

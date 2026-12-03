@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral.FrameLocus
-import algebraic_geometry.abelian_moduli.reference_family.SpanningBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.FrameLocus
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SpanningBaseChange
 
 /-! # Spanning Base Change -/
 

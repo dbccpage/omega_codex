@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.ParameterLineNaturality
+import AlgebraicGeometry.AbelianScheme.CartierDuality.ParameterLineNaturality
 
 /-! # Pullback Square -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedDemandLabels
-import computability.border_vnp.DiagonalNativeDemandAdmission
+import Computability.BorderVNP.DiagonalSignedDemandLabels
+import Computability.BorderVNP.DiagonalNativeDemandAdmission
 
 /-! # Eligible cube headers on the calibrated signed histories -/
 

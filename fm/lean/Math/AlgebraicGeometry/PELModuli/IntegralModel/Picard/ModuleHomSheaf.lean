@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.picard.GlobalFunctions
-import arithmetic_geometry.ordinary_locus.openness.LineBundle
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.GlobalFunctions
+import ArithmeticGeometry.OrdinaryLocus.Openness.LineBundle
 import Mathlib.AlgebraicGeometry.Modules.Sheaf
 import Mathlib.CategoryTheory.Sites.SheafHom
 import Mathlib.CategoryTheory.Sites.Subsheaf

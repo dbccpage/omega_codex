@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalMeterSuffix
-import hierarchy.DescentTerminalEmitterFrames
-import hierarchy.DescentTerminalFixedHeaders
+import Hierarchy.DescentTerminalMeterSuffix
+import Hierarchy.DescentTerminalEmitterFrames
+import Hierarchy.DescentTerminalFixedHeaders
 
 namespace OAI
 /-! # The final mask program reports the actual number of cable-assignment bits -/

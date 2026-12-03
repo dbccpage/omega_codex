@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianShellEnergy
+import MeasureTheory.Falconer.Slicing.GaussianShellEnergy
 
 namespace OAI
 

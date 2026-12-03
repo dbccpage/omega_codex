@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationLeafLoadedBank
+import Computability.VPVNP.PairSimulationLeafLoadedBank
 
 /-!
 # The pending DFS stack after leaf initialization

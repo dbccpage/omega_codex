@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.free_divided.Derivation
-import algebraic_geometry.crystalline.cohomology.free_divided.Basis
-import algebraic_geometry.crystalline.cohomology.multivariable.Primitive
+import AlgebraicGeometry.Crystalline.Cohomology.FreeDivided.Derivation
+import AlgebraicGeometry.Crystalline.Cohomology.FreeDivided.Basis
+import AlgebraicGeometry.Crystalline.Cohomology.Multivariable.Primitive
 
 /-! # Primitive -/
 

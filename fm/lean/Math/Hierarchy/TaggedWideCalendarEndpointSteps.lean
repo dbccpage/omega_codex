@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideCalendarAttemptVote
-import hierarchy.TaggedWideCalendarAttemptSpill
-import hierarchy.ProbeFixedFundedCalendarFeedDay
+import Hierarchy.TaggedWideCalendarAttemptVote
+import Hierarchy.TaggedWideCalendarAttemptSpill
+import Hierarchy.ProbeFixedFundedCalendarFeedDay
 
 namespace OAI
 /-! # Native site coefficient at every date of the purchased original path -/

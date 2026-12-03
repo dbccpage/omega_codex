@@ -1,5 +1,5 @@
-import hierarchy.DescentNativeInput
-import hierarchy.DescentSeedRawBallot
+import Hierarchy.DescentNativeInput
+import Hierarchy.DescentSeedRawBallot
 
 namespace OAI
 /-! # Bit selectors of the physical initial-group choice and their exact inverse -/

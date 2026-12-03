@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.queries.QueryCoordinateSpace
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryCoordinateSpace
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

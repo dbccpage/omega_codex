@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.PrincipalRieszBound
-import number_theory.ostmann.zero_density.ZetaZeroFreeLogDerivative
+import NumberTheory.Ostmann.ZeroDensity.PrincipalRieszBound
+import NumberTheory.Ostmann.ZeroDensity.ZetaZeroFreeLogDerivative
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.ancient_flat.regularity.UniformSourceCorrection
-import analysis.ancient_flat.regularity.GammaCorrection
+import Analysis.AncientFlat.Regularity.UniformSourceCorrection
+import Analysis.AncientFlat.Regularity.GammaCorrection
 
 namespace OAI
 noncomputable section

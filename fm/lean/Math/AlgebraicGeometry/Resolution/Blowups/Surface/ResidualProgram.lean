@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.surface.ResidualSchedule
-import algebraic_geometry.resolution.blowups.TraceCompanionResidualDrop
+import AlgebraicGeometry.Resolution.Blowups.Surface.ResidualSchedule
+import AlgebraicGeometry.Resolution.Blowups.TraceCompanionResidualDrop
 
 /-! # Residual Program -/
 

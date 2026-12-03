@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.TomitaAdjointCoordinates
-import analysis.kadison_kastler.TomitaAdjointCore
-import analysis.kadison_kastler.ModularGraphApproximation
+import Analysis.KadisonKastler.TomitaAdjointCoordinates
+import Analysis.KadisonKastler.TomitaAdjointCore
+import Analysis.KadisonKastler.ModularGraphApproximation
 
 namespace OAI
 

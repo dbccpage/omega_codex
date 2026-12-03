@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.smooth.CochainNaturality
+import AlgebraicGeometry.Comparison.Betti.Smooth.CochainNaturality
 
 /-! # Global Smooth Cochain -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.FiberwiseQuotientTransport
-import algebraic_geometry.picard.poincare_bundle.RectangularTransport
+import AlgebraicGeometry.Picard.PoincareBundle.FiberwiseQuotientTransport
+import AlgebraicGeometry.Picard.PoincareBundle.RectangularTransport
 
 /-! # Axis Data -/
 

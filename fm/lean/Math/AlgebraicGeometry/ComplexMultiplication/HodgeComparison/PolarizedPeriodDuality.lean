@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.PolarizationFromPositiveForm
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PolarizationFromPositiveForm
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.LinearAlgebra.Dual.Lemmas
 

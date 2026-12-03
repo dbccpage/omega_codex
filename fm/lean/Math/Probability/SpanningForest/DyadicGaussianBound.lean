@@ -1,5 +1,5 @@
-import probability.spanning_forest.CountableBrownian
-import probability.spanning_forest.SchauderTail
+import Probability.SpanningForest.CountableBrownian
+import Probability.SpanningForest.SchauderTail
 
 namespace OAI
 

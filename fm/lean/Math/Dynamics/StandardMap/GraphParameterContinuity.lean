@@ -1,4 +1,4 @@
-import dynamics.standard_map.ScaledContraction
+import Dynamics.StandardMap.ScaledContraction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_open.SectionSheaf
-import number_theory.padic_hodge.integral_comparison.bounded_open.SectionGlobal
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.SectionSheaf
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.SectionGlobal
 import Mathlib.Topology.Sheaves.Flasque
 
 /-! # Flasque Complex -/

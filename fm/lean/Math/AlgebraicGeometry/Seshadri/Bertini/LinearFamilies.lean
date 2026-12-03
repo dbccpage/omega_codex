@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.bertini.DifferentialFrames
+import AlgebraicGeometry.Seshadri.Bertini.DifferentialFrames
 
 namespace OAI
 

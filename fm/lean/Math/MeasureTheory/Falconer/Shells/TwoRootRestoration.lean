@@ -1,6 +1,6 @@
-import measure_theory.falconer.shells.TwoRootMaskCoverage
-import measure_theory.falconer.shells.TwoRootCandidates
-import measure_theory.falconer.shells.ActualRestorationBound
+import MeasureTheory.Falconer.Shells.TwoRootMaskCoverage
+import MeasureTheory.Falconer.Shells.TwoRootCandidates
+import MeasureTheory.Falconer.Shells.ActualRestorationBound
 
 namespace OAI
 

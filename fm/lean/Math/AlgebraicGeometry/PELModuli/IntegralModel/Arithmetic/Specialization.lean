@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.Parameters
-import algebraic_geometry.pel_moduli.integral_model.SurjectiveLocus
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.Parameters
+import AlgebraicGeometry.PELModuli.IntegralModel.SurjectiveLocus
 import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-! # Specialization -/

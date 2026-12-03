@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.DiagonalConjugatorNormalization
+import NumberTheory.ArithmeticGroups.Lattices.DiagonalConjugatorNormalization
 import Mathlib.RingTheory.Localization.Integer
 import Mathlib.RingTheory.Localization.Rat
 

@@ -1,7 +1,7 @@
 import Mathlib.Data.Finset.Lattice.Fold
-import computability.unique_games.machines.GraphCounterStartLemmas
-import computability.unique_games.reduction.MachineReverse
-import computability.unique_games.reduction.MachineSubstitution
+import Computability.UniqueGames.Machines.GraphCounterStartLemmas
+import Computability.UniqueGames.Reduction.MachineReverse
+import Computability.UniqueGames.Reduction.MachineSubstitution
 
 namespace OAI
 

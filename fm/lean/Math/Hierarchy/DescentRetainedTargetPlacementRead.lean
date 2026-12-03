@@ -1,6 +1,6 @@
-import hierarchy.DescentRetainedCompactBounds
-import hierarchy.DescentRetainedTargetPlacementRun
-import hierarchy.DescentResetRetainedPlacementRead
+import Hierarchy.DescentRetainedCompactBounds
+import Hierarchy.DescentRetainedTargetPlacementRun
+import Hierarchy.DescentResetRetainedPlacementRead
 
 namespace OAI
 namespace Hierarchy.DescentRetainedTargetPlacement.Chart

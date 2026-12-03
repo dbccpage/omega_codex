@@ -1,4 +1,4 @@
-import game_theory.snaky_twenty_one.Model
+import GameTheory.SnakyTwentyOne.Model
 
 namespace OAI
 

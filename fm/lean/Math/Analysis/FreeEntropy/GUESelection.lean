@@ -1,4 +1,4 @@
-import analysis.free_entropy.GUEFock
+import Analysis.FreeEntropy.GUEFock
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.CountableWardFunctional
+import Probability.InvariantIsing.Arrays.CountableWardFunctional
 
 namespace OAI
 

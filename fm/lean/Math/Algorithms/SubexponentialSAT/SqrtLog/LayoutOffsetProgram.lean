@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpBlockParameterProgram
-import algorithms.subexponential_sat.RegisterResetProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpBlockParameterProgram
+import Algorithms.SubexponentialSAT.RegisterResetProgram
 
 namespace OAI.Algorithms
 

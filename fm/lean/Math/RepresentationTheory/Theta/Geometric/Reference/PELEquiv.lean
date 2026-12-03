@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.PELIsometryChern
-import representation_theory.theta.geometric.rational.CMLinearity
-import algebraic_geometry.abelian_moduli.reference_family.reference_intrinsic.MarkedAction
-import number_theory.arithmetic_groups.Trace
+import RepresentationTheory.Theta.Geometric.PELIsometryChern
+import RepresentationTheory.Theta.Geometric.Rational.CMLinearity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceIntrinsic.MarkedAction
+import NumberTheory.ArithmeticGroups.Trace
 
 /-! # PEL Equiv -/
 

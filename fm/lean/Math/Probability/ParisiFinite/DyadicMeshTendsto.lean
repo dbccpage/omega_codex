@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.OverlapDiscountMono
+import Probability.ParisiFinite.OverlapDiscountMono
 
 namespace OAI
 

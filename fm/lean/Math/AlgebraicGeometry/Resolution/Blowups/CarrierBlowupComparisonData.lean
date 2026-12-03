@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.CarrierCenterBaseChange
-import algebraic_geometry.resolution.blowups.CarrierBlowupEtaleSquare
-import algebraic_geometry.resolution.blowups.global_blowup.EtaleBoundary
+import AlgebraicGeometry.Resolution.Blowups.CarrierCenterBaseChange
+import AlgebraicGeometry.Resolution.Blowups.CarrierBlowupEtaleSquare
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.EtaleBoundary
 
 /-! # Carrier Blowup Comparison Data -/
 

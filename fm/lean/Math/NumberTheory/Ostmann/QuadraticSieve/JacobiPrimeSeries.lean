@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.RealPrimeSeries
-import number_theory.ostmann.quadratic_sieve.SignedKernelCharacter
+import NumberTheory.Ostmann.ZeroDensity.RealPrimeSeries
+import NumberTheory.Ostmann.QuadraticSieve.SignedKernelCharacter
 
 namespace OAI
 

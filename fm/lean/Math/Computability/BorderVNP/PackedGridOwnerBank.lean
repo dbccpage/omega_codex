@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedGridWitnessUse
+import Computability.BorderVNP.PackedGridWitnessUse
 
 /-! # Physical private bank addresses of the chosen grid term's fine assignments -/
 

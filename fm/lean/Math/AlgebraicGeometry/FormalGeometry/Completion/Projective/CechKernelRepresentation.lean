@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.CochainKernelAlgebraNaturality
-import algebraic_geometry.formal_geometry.completion.SymmetricAlgebraFiniteType
-import algebraic_geometry.quotients.finite_descent.ProjectiveBaseRingModel
+import AlgebraicGeometry.FormalGeometry.Completion.CochainKernelAlgebraNaturality
+import AlgebraicGeometry.FormalGeometry.Completion.SymmetricAlgebraFiniteType
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectiveBaseRingModel
 import Mathlib.Algebra.Category.CommAlgCat.Basic
 
 /-! # Cech Kernel Representation -/

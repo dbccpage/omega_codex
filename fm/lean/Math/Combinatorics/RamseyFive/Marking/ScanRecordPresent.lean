@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.marking.ScanRecord
-import combinatorics.ramsey_five.entropy.EntropyCrossEntropy
+import Combinatorics.RamseyFive.Marking.ScanRecord
+import Combinatorics.RamseyFive.Entropy.EntropyCrossEntropy
 
 namespace OAI
 

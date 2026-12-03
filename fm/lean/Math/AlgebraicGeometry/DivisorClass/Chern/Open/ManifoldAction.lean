@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.CovectorAction
-import analysis.differential_forms.manifold.ChartEquiv
+import Analysis.DifferentialForms.Manifold.CovectorAction
+import Analysis.DifferentialForms.Manifold.ChartEquiv
 
 /-! # Manifold Action -/
 

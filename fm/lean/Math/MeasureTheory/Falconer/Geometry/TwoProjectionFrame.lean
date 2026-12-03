@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.TwoProjectionCubes
-import measure_theory.falconer.estimates.DilationNoncharging
+import MeasureTheory.Falconer.Geometry.TwoProjectionCubes
+import MeasureTheory.Falconer.Estimates.DilationNoncharging
 
 namespace OAI
 

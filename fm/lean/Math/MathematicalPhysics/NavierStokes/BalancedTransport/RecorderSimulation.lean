@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.balanced_transport.BoxCoding
+import MathematicalPhysics.NavierStokes.BalancedTransport.BoxCoding
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.PredictionSeries
-import dynamics.entropy_counterexample.InputSeries
+import Dynamics.EntropyCounterexample.PredictionSeries
+import Dynamics.EntropyCounterexample.InputSeries
 
 namespace OAI
 

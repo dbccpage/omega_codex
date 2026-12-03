@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalBootedJointClock
-import computability.border_vnp.DiagonalSignedReferenceFrame
+import Computability.BorderVNP.DiagonalBootedJointClock
+import Computability.BorderVNP.DiagonalSignedReferenceFrame
 
 /-! # The reference writer on the physical profile of a joint signed return -/
 

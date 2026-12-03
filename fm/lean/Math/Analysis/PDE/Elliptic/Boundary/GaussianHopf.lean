@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.Comparison
-import analysis.pde.elliptic.GaussianBarrier
+import Analysis.PDE.Elliptic.Boundary.Comparison
+import Analysis.PDE.Elliptic.GaussianBarrier
 
 /-! A quantitative Hopf barrier with an explicit bounded-forcing correction.
 This is a real elliptic comparison argument, valid for variable coefficients. -/

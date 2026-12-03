@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.ArithmeticProfilePreservation
-import number_theory.joint_dickman.probability.ResidueProfileLimits
+import NumberTheory.JointDickman.Amplification.ArithmeticProfilePreservation
+import NumberTheory.JointDickman.Probability.ResidueProfileLimits
 
 namespace OAI
 

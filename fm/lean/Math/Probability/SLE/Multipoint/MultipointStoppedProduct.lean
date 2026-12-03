@@ -1,5 +1,5 @@
-import probability.sle.multipoint.MultipointDiscountProcess
-import probability.sle.stochastic.BrownianOptionalIntervals
+import Probability.SLE.Multipoint.MultipointDiscountProcess
+import Probability.SLE.Stochastic.BrownianOptionalIntervals
 
 namespace OAI
 

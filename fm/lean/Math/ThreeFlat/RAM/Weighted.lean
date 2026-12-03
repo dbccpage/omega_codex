@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMProgram
+import Computability.VPVNP.RAMProgram
 import Mathlib.Algebra.BigOperators.Group.List.Basic
 import Mathlib.Algebra.Ring.Defs
 import Mathlib.Data.Fintype.EquivFin

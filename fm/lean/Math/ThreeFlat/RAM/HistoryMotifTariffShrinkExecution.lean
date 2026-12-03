@@ -1,7 +1,7 @@
-import three_flat.diagonal.HistoryMotifTariffGather
-import three_flat.ram.HistoryMotifTariffShrinkParty
-import three_flat.ram.HistorySelectedFrame
-import three_flat.diagonal.ShrinkWordRoot
+import ThreeFlat.Diagonal.HistoryMotifTariffGather
+import ThreeFlat.RAM.HistoryMotifTariffShrinkParty
+import ThreeFlat.RAM.HistorySelectedFrame
+import ThreeFlat.Diagonal.ShrinkWordRoot
 
 namespace OAI
 /-! # Native shrink execution for the physical motif tariff -/

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.TailEnergyBudget
-import number_theory.dirichlet_l.reflection.PoolArithmetic
+import NumberTheory.DirichletL.Reflection.TailEnergyBudget
+import NumberTheory.DirichletL.Reflection.PoolArithmetic
 
 namespace OAI
 

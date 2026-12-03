@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.SignedMomentConvergence
-import analysis.riesz_rectifiability.kernel.TestStepApproximation
+import Analysis.RieszRectifiability.Limits.SignedMomentConvergence
+import Analysis.RieszRectifiability.Kernel.TestStepApproximation
 
 namespace OAI
 

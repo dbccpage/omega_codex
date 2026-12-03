@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialQuadraticFamilyBounds
-import geometry.surface_immersion.geometry.TensorPerturbationOperator
+import Geometry.SurfaceImmersion.Correction.PolynomialQuadraticFamilyBounds
+import Geometry.SurfaceImmersion.Geometry.TensorPerturbationOperator
 
 namespace OAI
 

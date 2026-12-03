@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.LowCoreMellinIntegral
+import NumberTheory.CubicMoment.Estimates.LowCoreMellinIntegral
 
 namespace OAI
 

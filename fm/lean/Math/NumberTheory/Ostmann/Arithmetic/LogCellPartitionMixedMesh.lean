@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.LogCellPartitionMesh
-import number_theory.ostmann.arithmetic.LogCellPartitionMixed
+import NumberTheory.Ostmann.Arithmetic.LogCellPartitionMesh
+import NumberTheory.Ostmann.Arithmetic.LogCellPartitionMixed
 
 namespace OAI
 

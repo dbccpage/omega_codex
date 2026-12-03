@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.DyadicPoissonValueError
-import geometry.rcd.metric.DistanceSourceBudget
+import Geometry.RCD.Sobolev.DyadicPoissonValueError
+import Geometry.RCD.Metric.DistanceSourceBudget
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationMapEntry
-import computability.vpvnp.PairSimulationMapSelectorClock
-import computability.vpvnp.PairSimulationMapFinishExact
+import Computability.VPVNP.PairSimulationMapEntry
+import Computability.VPVNP.PairSimulationMapSelectorClock
+import Computability.VPVNP.PairSimulationMapFinishExact
 
 /-!
 # Successful grouped map calls have an exact clock and private state

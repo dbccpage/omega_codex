@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalSewPortIndex
-import computability.border_vnp.DiagonalExternalSewPortReads
+import Computability.BorderVNP.DiagonalExternalSewPortIndex
+import Computability.BorderVNP.DiagonalExternalSewPortReads
 
 /-! # The literal, exterior and pin slots of a physical public port
 

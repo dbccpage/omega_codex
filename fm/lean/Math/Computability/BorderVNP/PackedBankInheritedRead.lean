@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTaggedRound
-import computability.border_vnp.PackedCellWireView
-import computability.border_vnp.ShortenStaticRowsAccess
+import Computability.BorderVNP.DiagonalTaggedRound
+import Computability.BorderVNP.PackedCellWireView
+import Computability.BorderVNP.ShortenStaticRowsAccess
 
 /-! # Exact prior site reads after a public combining step
 

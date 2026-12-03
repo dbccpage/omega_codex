@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.DyadicGaussianSmall
-import number_theory.ordinary_correlations.absolute_defect.ScaledWindow
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.DyadicGaussianSmall
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ScaledWindow
 
 namespace OAI
 

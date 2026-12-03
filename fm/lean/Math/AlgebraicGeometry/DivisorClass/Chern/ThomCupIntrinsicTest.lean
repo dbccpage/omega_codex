@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.SupportedThomFunctorModel
-import algebraic_geometry.divisor_class.chern.supported.CupCocycles
+import AlgebraicGeometry.DivisorClass.Chern.SupportedThomFunctorModel
+import AlgebraicGeometry.DivisorClass.Chern.Supported.CupCocycles
 
 /-! # Thom Cup Intrinsic Test -/
 

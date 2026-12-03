@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.ReindexedFourierSupport
+import Combinatorics.HadwigerCounterexample.ReindexedFourierSupport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.Windows
+import Combinatorics.FiniteCircle.Windows
 
 namespace OAI
 

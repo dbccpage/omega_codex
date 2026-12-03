@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.SmoothingTailBounds
-import geometry.surface_immersion.correction.CorrectionMetricBounds
+import Geometry.SurfaceImmersion.Correction.SmoothingTailBounds
+import Geometry.SurfaceImmersion.Correction.CorrectionMetricBounds
 
 namespace OAI
 

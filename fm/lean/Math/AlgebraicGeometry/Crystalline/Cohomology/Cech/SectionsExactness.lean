@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.cech.AugmentationRestriction
-import algebraic_geometry.crystalline.cohomology.LocalizedComplex
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.AugmentationRestriction
+import AlgebraicGeometry.Crystalline.Cohomology.LocalizedComplex
 import Mathlib.Algebra.Homology.SingleHomology
 
 /-! # Sections Exactness -/

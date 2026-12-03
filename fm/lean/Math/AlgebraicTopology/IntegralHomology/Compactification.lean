@@ -1,5 +1,5 @@
-import algebraic_topology.integral_homology.Excision
-import algebraic_topology.integral_homology.Thom
+import AlgebraicTopology.IntegralHomology.Excision
+import AlgebraicTopology.IntegralHomology.Thom
 
 namespace OAI
 

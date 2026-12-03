@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialModeMatchingZero
-import mathematical_physics.defocusing_nls.spectrum.SpectralMatchingAnalytic
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalAnalytic
+import MathematicalPhysics.DefocusingNLS.Profile.RadialModeMatchingZero
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralMatchingAnalytic
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalAnalytic
 
 namespace OAI
 

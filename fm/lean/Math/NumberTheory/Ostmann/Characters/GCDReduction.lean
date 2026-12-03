@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.FrequencyMultiplicity
-import number_theory.ostmann.characters.SquareCongruence
+import NumberTheory.Ostmann.Arithmetic.FrequencyMultiplicity
+import NumberTheory.Ostmann.Characters.SquareCongruence
 
 namespace OAI
 

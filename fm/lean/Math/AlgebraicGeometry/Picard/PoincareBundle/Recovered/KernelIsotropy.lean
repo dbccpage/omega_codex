@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.pulled.KernelFrameIsotropy
-import algebraic_geometry.picard.poincare_bundle.IsomorphicBiextensionIsotropy
+import AlgebraicGeometry.Picard.PoincareBundle.Pulled.KernelFrameIsotropy
+import AlgebraicGeometry.Picard.PoincareBundle.IsomorphicBiextensionIsotropy
 
 /-! # Kernel Isotropy -/
 

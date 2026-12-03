@@ -1,7 +1,7 @@
-import computability.border_vnp.ShortenExecutedEpoch
-import computability.border_vnp.PackedGridRepeat
-import computability.border_vnp.PackedHistoryBounds
-import computability.border_vnp.PackedCoverScale
+import Computability.BorderVNP.ShortenExecutedEpoch
+import Computability.BorderVNP.PackedGridRepeat
+import Computability.BorderVNP.PackedHistoryBounds
+import Computability.BorderVNP.PackedCoverScale
 
 /-!
 # Repeated physical shortening at decreasing cover depths

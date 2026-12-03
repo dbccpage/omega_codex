@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.NearlyFullCornerWitness
-import analysis.kadison_kastler.PinchingRefinementInvariants
+import Analysis.KadisonKastler.NearlyFullCornerWitness
+import Analysis.KadisonKastler.PinchingRefinementInvariants
 
 namespace OAI
 

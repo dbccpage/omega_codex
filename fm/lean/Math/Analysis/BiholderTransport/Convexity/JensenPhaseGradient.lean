@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.convexity.JensenAt
-import analysis.biholder_transport.regularity.ModifiedPhase
+import Analysis.BiholderTransport.Convexity.JensenAt
+import Analysis.BiholderTransport.Regularity.ModifiedPhase
 
 namespace OAI
 

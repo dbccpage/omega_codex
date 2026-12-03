@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.NormalFluxError
-import geometry.perimeter.regularity.ActualFiberFirstMoment
+import Geometry.Perimeter.Regularity.NormalFluxError
+import Geometry.Perimeter.Regularity.ActualFiberFirstMoment
 
 namespace OAI
 

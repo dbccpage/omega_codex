@@ -1,6 +1,6 @@
-import combinatorics.crossing.CrossingDiskNeighborhood
-import combinatorics.crossing.ProperSegmentCrossing
-import combinatorics.crossing.ProperCrossingLocality
+import Combinatorics.Crossing.CrossingDiskNeighborhood
+import Combinatorics.Crossing.ProperSegmentCrossing
+import Combinatorics.Crossing.ProperCrossingLocality
 
 namespace OAI
 

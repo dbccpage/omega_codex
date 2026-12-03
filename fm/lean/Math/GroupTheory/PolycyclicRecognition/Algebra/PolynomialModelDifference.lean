@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.BasisPolynomialMaps
-import group_theory.polycyclic_recognition.algebra.PolynomialBilinearWords
-import group_theory.polycyclic_recognition.geometry.PolynomialExponentialCoordinates
-import group_theory.polycyclic_recognition.geometry.NilpotentDifferenceDerivative
+import GroupTheory.PolycyclicRecognition.Algebra.BasisPolynomialMaps
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialBilinearWords
+import GroupTheory.PolycyclicRecognition.Geometry.PolynomialExponentialCoordinates
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentDifferenceDerivative
 
 namespace OAI
 

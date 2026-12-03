@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankMergedLoad
-import computability.border_vnp.PackedBankInheritedDenseCharges
-import computability.border_vnp.ShortenEpochRoundRecords
+import Computability.BorderVNP.PackedBankMergedLoad
+import Computability.BorderVNP.PackedBankInheritedDenseCharges
+import Computability.BorderVNP.ShortenEpochRoundRecords
 
 /-! # Source record caps for the computed permanent work and extent words
 

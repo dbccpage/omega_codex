@@ -1,7 +1,7 @@
-import analysis.circle_domains.topology.SubarcIntersectionCount
-import analysis.circle_domains.probability.CodePathLaws
-import analysis.circle_domains.topology.PathGates
-import analysis.circle_domains.topology.TerminalArcSet
+import Analysis.CircleDomains.Topology.SubarcIntersectionCount
+import Analysis.CircleDomains.Probability.CodePathLaws
+import Analysis.CircleDomains.Topology.PathGates
+import Analysis.CircleDomains.Topology.TerminalArcSet
 
 namespace OAI
 

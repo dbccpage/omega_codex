@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.ACAffinePairing
-import geometry.rcd.coordinates.CoordinatePathVelocity
+import Geometry.RCD.Harmonic.ACAffinePairing
+import Geometry.RCD.Coordinates.CoordinatePathVelocity
 
 namespace OAI
 

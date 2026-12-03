@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.PresentationComponentSupportClass
-import algebraic_geometry.divisors.line_bundles.Chow
-import algebraic_geometry.divisors.line_bundles.point.ChowTransport
+import AlgebraicGeometry.Divisors.LineBundles.PresentationComponentSupportClass
+import AlgebraicGeometry.Divisors.LineBundles.Chow
+import AlgebraicGeometry.Divisors.LineBundles.Point.ChowTransport
 
 /-! # Presentation Graded Cycle -/
 

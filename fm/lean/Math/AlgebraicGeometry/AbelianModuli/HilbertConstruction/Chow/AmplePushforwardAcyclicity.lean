@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.CoverRelativeAmpleAcyclicity
-import algebraic_geometry.abelian_moduli.hilbert_construction.AcyclicPushforwardCohomologyComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.chow.AmpleLine
-import algebraic_geometry.abelian_moduli.hilbert_construction.chow.LineQuasicoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.CoverRelativeAmpleAcyclicity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AcyclicPushforwardCohomologyComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chow.AmpleLine
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chow.LineQuasicoherence
 
 /-! # Ample Pushforward Acyclicity -/
 

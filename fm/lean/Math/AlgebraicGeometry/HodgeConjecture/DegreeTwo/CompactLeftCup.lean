@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.CompactCohomologyCup
-import algebraic_geometry.hodge_conjecture.degree_two.CompactCupAssociativity
-import algebraic_topology.products.RelativeCupGradedCommutativity
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactCohomologyCup
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactCupAssociativity
+import AlgebraicTopology.Products.RelativeCupGradedCommutativity
 
 /-! # Compact Left Cup -/
 

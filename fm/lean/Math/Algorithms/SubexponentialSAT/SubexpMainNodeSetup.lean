@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainNodePreclear
-import algorithms.subexponential_sat.SubexpMainNodeHeader
-import algorithms.subexponential_sat.SubexpMainNodeReduction
-import algorithms.subexponential_sat.SubexpMainNodeInitialization
-import algorithms.subexponential_sat.SubexpProcedureCompose
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainNodePreclear
+import Algorithms.SubexponentialSAT.SubexpMainNodeHeader
+import Algorithms.SubexponentialSAT.SubexpMainNodeReduction
+import Algorithms.SubexponentialSAT.SubexpMainNodeInitialization
+import Algorithms.SubexponentialSAT.SubexpProcedureCompose
 
 namespace OAI.Algorithms
 

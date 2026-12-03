@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.RationalRankOneAction
+import GroupTheory.PolycyclicRecognition.Algebra.RationalRankOneAction
 import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
 
 namespace OAI

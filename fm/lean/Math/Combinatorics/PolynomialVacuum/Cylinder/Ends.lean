@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.cylinder.Lift
-import combinatorics.polynomial_vacuum.cylinder.Indicator
+import Combinatorics.PolynomialVacuum.Cylinder.Lift
+import Combinatorics.PolynomialVacuum.Cylinder.Indicator
 
 namespace OAI
 

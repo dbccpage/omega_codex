@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.FirstActualPriorityEnergy
-import number_theory.dirichlet_l.descent.SecondAssignedSum
-import number_theory.dirichlet_l.descent.SecondParentAssembly
+import NumberTheory.DirichletL.Descent.FirstActualPriorityEnergy
+import NumberTheory.DirichletL.Descent.SecondAssignedSum
+import NumberTheory.DirichletL.Descent.SecondParentAssembly
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.traces.NormAnnihilatorTraceKernel
-import analysis.jiang_su.excision.ExcisionFullnessError
-import analysis.jiang_su.nonunital.Essentiality
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Traces.NormAnnihilatorTraceKernel
+import Analysis.JiangSu.Excision.ExcisionFullnessError
+import Analysis.JiangSu.Nonunital.Essentiality
 
 namespace OAI
 

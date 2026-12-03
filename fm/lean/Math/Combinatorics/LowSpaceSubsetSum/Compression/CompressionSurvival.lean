@@ -1,8 +1,8 @@
-import combinatorics.low_space_subset_sum.compression.CompressionConcentration
-import combinatorics.low_space_subset_sum.counting.FixedBuckets
-import combinatorics.low_space_subset_sum.counting.FiniteKernels
-import combinatorics.low_space_subset_sum.counting.Magnitudes
-import combinatorics.low_space_subset_sum.representation.RepresentationResidues
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionConcentration
+import Combinatorics.LowSpaceSubsetSum.Counting.FixedBuckets
+import Combinatorics.LowSpaceSubsetSum.Counting.FiniteKernels
+import Combinatorics.LowSpaceSubsetSum.Counting.Magnitudes
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationResidues
 
 namespace OAI
 

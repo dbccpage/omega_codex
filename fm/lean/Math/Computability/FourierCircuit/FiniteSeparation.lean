@@ -1,4 +1,4 @@
-import computability.fourier_circuit.InventoryValidity
+import Computability.FourierCircuit.InventoryValidity
 
 namespace OAI
 

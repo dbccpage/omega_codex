@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.Coefficients
-import algebraic_geometry.hodge_conjecture.Intersections
-import algebraic_geometry.foundations.scheme.IntegralComponent
-import algebraic_geometry.cycle_class.geometric.ImageNaturality
+import AlgebraicGeometry.HodgeConjecture.Coefficients
+import AlgebraicGeometry.HodgeConjecture.Intersections
+import AlgebraicGeometry.Foundations.Scheme.IntegralComponent
+import AlgebraicGeometry.CycleClass.Geometric.ImageNaturality
 
 /-! # Presentation Bridge -/
 

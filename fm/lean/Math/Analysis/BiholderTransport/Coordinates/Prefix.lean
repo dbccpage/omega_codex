@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.SplitPairing
-import analysis.biholder_transport.calculus.SecondTaylorComposition
-import analysis.biholder_transport.linear_algebra.MovingSplit
+import Analysis.BiholderTransport.Coordinates.SplitPairing
+import Analysis.BiholderTransport.Calculus.SecondTaylorComposition
+import Analysis.BiholderTransport.LinearAlgebra.MovingSplit
 
 namespace OAI
 

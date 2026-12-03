@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ReindexedTheta
-import representation_theory.hecke.radial_dilation.SiegelFrame
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ReindexedTheta
+import RepresentationTheory.Hecke.RadialDilation.SiegelFrame
 
 /-! # Reindexed Frame Gradient -/
 

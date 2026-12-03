@@ -1,4 +1,4 @@
-import computability.depth_three.TapeMultiProgram
+import Computability.DepthThree.TapeMultiProgram
 
 namespace OAI
 

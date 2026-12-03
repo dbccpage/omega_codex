@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.HeadProjections
+import Analysis.DiamondDistortion.HeadProjections
 
 namespace OAI
 

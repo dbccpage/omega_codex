@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSelectedReportRows
-import computability.border_vnp.DiagonalReceivedPrivateGap
-import computability.border_vnp.PackedReportPrivateSlotBound
+import Computability.BorderVNP.DiagonalSelectedReportRows
+import Computability.BorderVNP.DiagonalReceivedPrivateGap
+import Computability.BorderVNP.PackedReportPrivateSlotBound
 
 /-! # Physical descriptor intervals and complete word bounds of the frozen source -/
 

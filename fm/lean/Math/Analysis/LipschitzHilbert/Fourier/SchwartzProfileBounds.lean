@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.SharpKernelComparison
+import Analysis.LipschitzHilbert.Fourier.SharpKernelComparison
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

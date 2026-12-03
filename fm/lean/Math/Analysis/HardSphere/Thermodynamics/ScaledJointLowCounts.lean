@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.orbitals.JointEmptyScalar
-import analysis.hard_sphere.geometry.PointFin
+import Analysis.HardSphere.Orbitals.JointEmptyScalar
+import Analysis.HardSphere.Geometry.PointFin
 
 namespace OAI
 

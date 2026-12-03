@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.SourceClassOriginalLaws
-import measure_theory.falconer.radial.RadialSphereBounds
+import MeasureTheory.Falconer.Estimates.SourceClassOriginalLaws
+import MeasureTheory.Falconer.Radial.RadialSphereBounds
 
 namespace OAI
 

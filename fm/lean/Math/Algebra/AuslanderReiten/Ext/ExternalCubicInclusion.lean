@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.tensor.ExternalTensorCubicDifferential
+import Algebra.AuslanderReiten.Tensor.ExternalTensorCubicDifferential
 
 namespace OAI
 

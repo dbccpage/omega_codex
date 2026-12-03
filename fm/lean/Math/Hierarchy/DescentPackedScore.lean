@@ -1,5 +1,5 @@
-import hierarchy.DescentSIMDLookup
-import hierarchy.ProtocolRAMSumScores
+import Hierarchy.DescentSIMDLookup
+import Hierarchy.ProtocolRAMSumScores
 
 namespace OAI
 /-! # A single packed-word lookup and native addition per chunk of occurrence scores -/

@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedCounterTranscriptCount
-import computability.vpvnp.PrimedCounterResourcesData
-import computability.vpvnp.RAMApplications
+import Computability.VPVNP.PrimedCounterTranscriptCount
+import Computability.VPVNP.PrimedCounterResourcesData
+import Computability.VPVNP.RAMApplications
 
 /-!
 # One coefficient-counting RAM for all sufficiently large primed pairs

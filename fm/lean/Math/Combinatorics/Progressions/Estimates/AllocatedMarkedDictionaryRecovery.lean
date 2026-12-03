@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.NativeOptionProductBudget
-import combinatorics.progressions.estimates.NativeSquareRecovery
-import combinatorics.progressions.linear.FrozenDiagramKernelInvariance
+import Combinatorics.Progressions.Dynamics.NativeOptionProductBudget
+import Combinatorics.Progressions.Estimates.NativeSquareRecovery
+import Combinatorics.Progressions.Linear.FrozenDiagramKernelInvariance
 
 namespace OAI
 

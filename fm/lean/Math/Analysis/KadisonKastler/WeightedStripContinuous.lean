@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.WeightedStripKernel
-import analysis.kadison_kastler.ContinuousMapHolomorphic
+import Analysis.KadisonKastler.WeightedStripKernel
+import Analysis.KadisonKastler.ContinuousMapHolomorphic
 
 namespace OAI
 

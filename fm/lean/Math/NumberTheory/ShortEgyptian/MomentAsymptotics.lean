@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.MomentDecay
+import NumberTheory.ShortEgyptian.MomentDecay
 
 namespace OAI
 

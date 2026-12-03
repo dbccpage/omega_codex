@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.field_history.Tensors
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Tensors
 
 namespace OAI
 

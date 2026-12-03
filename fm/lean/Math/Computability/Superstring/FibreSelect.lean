@@ -1,4 +1,4 @@
-import computability.superstring.UpperController
+import Computability.Superstring.UpperController
 
 namespace OAI
 

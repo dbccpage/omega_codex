@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianIncidenceTail
-import measure_theory.falconer.slicing.GaussianPruningSets
+import MeasureTheory.Falconer.Slicing.GaussianIncidenceTail
+import MeasureTheory.Falconer.Slicing.GaussianPruningSets
 
 namespace OAI
 

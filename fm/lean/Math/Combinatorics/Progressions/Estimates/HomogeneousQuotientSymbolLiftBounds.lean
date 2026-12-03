@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.GradedPolynomialSymbolInverse
+import Combinatorics.Progressions.Polynomial.GradedPolynomialSymbolInverse
 
 namespace OAI
 

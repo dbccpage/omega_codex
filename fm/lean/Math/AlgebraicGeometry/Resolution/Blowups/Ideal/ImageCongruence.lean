@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.relative.DifferentialEquiv
-import algebraic_geometry.resolution.blowups.UnramifiedCongruenceNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialEquiv
+import AlgebraicGeometry.Resolution.Blowups.UnramifiedCongruenceNeighborhood
 
 /-! # Image Congruence -/
 

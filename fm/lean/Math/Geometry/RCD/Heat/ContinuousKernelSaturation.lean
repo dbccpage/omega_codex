@@ -1,6 +1,6 @@
-import geometry.rcd.transport.ContinuousDensityCoupling
-import geometry.rcd.metric.LogDensitySlack
-import geometry.rcd.transport.CompactCouplingSlack
+import Geometry.RCD.Transport.ContinuousDensityCoupling
+import Geometry.RCD.Metric.LogDensitySlack
+import Geometry.RCD.Transport.CompactCouplingSlack
 
 namespace OAI
 

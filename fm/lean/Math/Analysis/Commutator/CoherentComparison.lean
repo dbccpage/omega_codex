@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.DyadicDimensionComparison
+import Analysis.Commutator.DyadicDimensionComparison
 
 namespace OAI
 

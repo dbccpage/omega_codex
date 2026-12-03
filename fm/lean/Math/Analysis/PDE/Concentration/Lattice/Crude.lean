@@ -1,5 +1,5 @@
-import analysis.pde.concentration.lattice.Flux
-import analysis.calculus.current.Crude
+import Analysis.PDE.Concentration.Lattice.Flux
+import Analysis.Calculus.Current.Crude
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

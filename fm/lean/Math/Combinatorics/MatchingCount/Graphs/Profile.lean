@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.graphs.SumLiftMate
+import Combinatorics.MatchingCount.Graphs.SumLiftMate
 
 namespace OAI
 

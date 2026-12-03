@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.chart.OverlapMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.Coordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chart.OverlapMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.Coordinates
 
 /-! # Projective Maps -/
 

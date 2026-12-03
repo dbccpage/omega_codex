@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.disjoint.FactorControlledTransform
-import algebraic_geometry.resolution.blowups.ColonDisjointBlowupPullback
-import algebraic_geometry.resolution.blowups.ideal_sheaf.IteratedColon
+import AlgebraicGeometry.Resolution.Blowups.Disjoint.FactorControlledTransform
+import AlgebraicGeometry.Resolution.Blowups.ColonDisjointBlowupPullback
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.IteratedColon
 
 /-! # Factor Transform -/
 

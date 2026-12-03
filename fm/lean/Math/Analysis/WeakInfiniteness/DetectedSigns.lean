@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.HereditaryDeletion
-import analysis.weak_infiniteness.SecondCoupling
-import analysis.weak_infiniteness.SquareZero4
+import Analysis.WeakInfiniteness.HereditaryDeletion
+import Analysis.WeakInfiniteness.SecondCoupling
+import Analysis.WeakInfiniteness.SquareZero4
 
 namespace OAI
 

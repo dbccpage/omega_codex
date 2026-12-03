@@ -1,4 +1,4 @@
-import combinatorics.binary_edit.Model
+import Combinatorics.BinaryEdit.Model
 import Mathlib.Data.Fintype.Vector
 import Mathlib.Basic.Finite.Sigma
 import Mathlib.Tactic

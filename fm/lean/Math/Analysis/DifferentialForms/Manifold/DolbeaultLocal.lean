@@ -1,6 +1,6 @@
-import analysis.differential_forms.manifold.ComplexDerivativeParts
-import analysis.differential_forms.manifold.DolbeaultCoefficientType
-import analysis.differential_forms.manifold.ExteriorDerivativeSmooth
+import Analysis.DifferentialForms.Manifold.ComplexDerivativeParts
+import Analysis.DifferentialForms.Manifold.DolbeaultCoefficientType
+import Analysis.DifferentialForms.Manifold.ExteriorDerivativeSmooth
 
 /-! # Dolbeault Local -/
 

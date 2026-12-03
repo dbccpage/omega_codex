@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedProductivePaddedRelativeInitialization
+import Combinatorics.Progressions.Estimates.AllocatedProductivePaddedRelativeInitialization
 
 namespace OAI
 

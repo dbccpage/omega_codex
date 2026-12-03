@@ -1,4 +1,4 @@
-import combinatorics.progressions.fixed_density.OrderedAtomEnergy
+import Combinatorics.Progressions.FixedDensity.OrderedAtomEnergy
 
 namespace OAI
 

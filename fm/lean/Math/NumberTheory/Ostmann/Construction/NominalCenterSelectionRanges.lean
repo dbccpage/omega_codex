@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.NominalCenterSelection
-import number_theory.ostmann.construction.SourcePriors
+import NumberTheory.Ostmann.Construction.NominalCenterSelection
+import NumberTheory.Ostmann.Construction.SourcePriors
 
 namespace OAI
 

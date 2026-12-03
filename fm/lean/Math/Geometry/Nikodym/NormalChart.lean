@@ -1,5 +1,5 @@
-import geometry.nikodym.NormalEndpoint
-import geometry.nikodym.ExponentialChart
+import Geometry.Nikodym.NormalEndpoint
+import Geometry.Nikodym.ExponentialChart
 
 noncomputable section
 namespace OAI.Geometry.Nikodym.LocalGeodesicFlow

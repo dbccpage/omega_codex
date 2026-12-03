@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.SingletonDecay
+import NumberTheory.TwoPoint.Bounds.SingletonDecay
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import mathematical_physics.peps_filters.LocalOperators
-import mathematical_physics.peps_subvolume.PinnedEntropy
-import mathematical_physics.peps_subvolume.SSARegularized
+import MathematicalPhysics.PEPSFilters.LocalOperators
+import MathematicalPhysics.PEPSSubvolume.PinnedEntropy
+import MathematicalPhysics.PEPSSubvolume.SSARegularized
 
 namespace OAI
 

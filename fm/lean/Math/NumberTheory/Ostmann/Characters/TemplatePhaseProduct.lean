@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.TemplateInitialPhase
-import number_theory.ostmann.characters.TemplatePhaseTransport
-import number_theory.ostmann.characters.TemplatePrimeCharacterTransport
-import number_theory.ostmann.characters.TemplateSharedCharacterTransport
+import NumberTheory.Ostmann.Characters.TemplateInitialPhase
+import NumberTheory.Ostmann.Characters.TemplatePhaseTransport
+import NumberTheory.Ostmann.Characters.TemplatePrimeCharacterTransport
+import NumberTheory.Ostmann.Characters.TemplateSharedCharacterTransport
 
 namespace OAI
 

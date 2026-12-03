@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.ProfileCompactness
+import GroupTheory.PolycyclicRecognition.Analysis.ProfileCompactness
 import Mathlib.Topology.UniformSpace.CompactConvergence
 
 namespace OAI

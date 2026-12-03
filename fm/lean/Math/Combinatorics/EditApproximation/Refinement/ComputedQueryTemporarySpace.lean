@@ -1,9 +1,9 @@
-import combinatorics.edit_approximation.binary.BitMemoHeap
-import combinatorics.edit_approximation.refinement.ComputedQueryHeap
-import combinatorics.edit_approximation.refinement.ComputedQueryStorage
-import combinatorics.edit_approximation.refinement.ComputedBaseStorage
-import combinatorics.edit_approximation.refinement.ComputedQueryWork
-import combinatorics.edit_approximation.geometry.MemoCodeWork
+import Combinatorics.EditApproximation.Binary.BitMemoHeap
+import Combinatorics.EditApproximation.Refinement.ComputedQueryHeap
+import Combinatorics.EditApproximation.Refinement.ComputedQueryStorage
+import Combinatorics.EditApproximation.Refinement.ComputedBaseStorage
+import Combinatorics.EditApproximation.Refinement.ComputedQueryWork
+import Combinatorics.EditApproximation.Geometry.MemoCodeWork
 
 namespace OAI
 

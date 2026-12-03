@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.uniform.ProjectiveAugmentation
-import algebraic_geometry.hilbert_scheme.presentations.SaturatedCechAugmentation
-import algebraic_geometry.hilbert_scheme.presentations.relative.Coordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Uniform.ProjectiveAugmentation
+import AlgebraicGeometry.HilbertScheme.Presentations.SaturatedCechAugmentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.Coordinates
 
 /-! # Saturated Coordinates -/
 

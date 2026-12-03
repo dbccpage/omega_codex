@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedPacketRankEntry
-import hierarchy.DescentNamedMatrixPorts
-import hierarchy.DescentNamedResetRootPagesFit
-import hierarchy.DescentNamedSceneStemRoom
+import Hierarchy.DescentNamedPacketRankEntry
+import Hierarchy.DescentNamedMatrixPorts
+import Hierarchy.DescentNamedResetRootPagesFit
+import Hierarchy.DescentNamedSceneStemRoom
 
 namespace OAI
 /-! # Physical ID, venue and address reads on entry to original packet ranking -/

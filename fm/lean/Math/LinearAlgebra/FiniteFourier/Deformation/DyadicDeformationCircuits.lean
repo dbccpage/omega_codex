@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.deformation.DyadicDeformationStages
+import LinearAlgebra.FiniteFourier.Deformation.DyadicDeformationStages
 
 /-! # The common dyadic block encoder and decoder
 

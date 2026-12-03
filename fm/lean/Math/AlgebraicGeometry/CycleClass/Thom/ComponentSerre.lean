@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.ComponentIntersection
-import algebraic_geometry.cycle_class.thom.proper.Intersection
-import algebraic_geometry.cycle_class.thom.supported.ProjectiveSupportIsolation
-import algebraic_geometry.cycle_class.geometric.ProjectiveComponentCycles
+import AlgebraicGeometry.CycleClass.Thom.ComponentIntersection
+import AlgebraicGeometry.CycleClass.Thom.Proper.Intersection
+import AlgebraicGeometry.CycleClass.Thom.Supported.ProjectiveSupportIsolation
+import AlgebraicGeometry.CycleClass.Geometric.ProjectiveComponentCycles
 
 /-! # Component Serre -/
 

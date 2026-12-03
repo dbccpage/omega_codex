@@ -1,4 +1,4 @@
-import computability.border_vnp.ParseBatchWiredWitness
+import Computability.BorderVNP.ParseBatchWiredWitness
 
 /-! # Contractions of the actual routed witness before the literal installation -/
 

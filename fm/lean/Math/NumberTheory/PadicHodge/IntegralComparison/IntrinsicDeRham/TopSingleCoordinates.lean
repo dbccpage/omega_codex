@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.TopSingle
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.TopSingle
 
 /-! # Top Single Coordinates -/
 

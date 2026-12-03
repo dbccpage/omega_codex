@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.HomEquality
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.ImagePairingTransport
-import algebraic_geometry.abelian_scheme.isogeny_quotient.CartierIsoPairing
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.BundleSelfAnnihilator
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ComplementKernelCartierDual
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.HomEquality
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.ImagePairingTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CartierIsoPairing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.BundleSelfAnnihilator
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ComplementKernelCartierDual
 
 /-! # Complement Torsion Pairing -/
 

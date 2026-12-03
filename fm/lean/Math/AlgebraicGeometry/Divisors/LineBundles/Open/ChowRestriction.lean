@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.open.CycleRestriction
-import algebraic_geometry.divisors.line_bundles.open.PrincipalRestriction
-import algebraic_geometry.divisors.line_bundles.DimensionChow
+import AlgebraicGeometry.Divisors.LineBundles.Open.CycleRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Open.PrincipalRestriction
+import AlgebraicGeometry.Divisors.LineBundles.DimensionChow
 
 /-! # Chow Restriction -/
 

@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.modules.CoinducedBimodule
-import algebra.auslander_reiten.tensor.BalancedTensorProjective
+import Algebra.AuslanderReiten.Modules.CoinducedBimodule
+import Algebra.AuslanderReiten.Tensor.BalancedTensorProjective
 import Mathlib.Algebra.Module.Opposite
 
 namespace OAI

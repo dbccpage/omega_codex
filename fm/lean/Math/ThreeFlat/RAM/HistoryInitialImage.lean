@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryInitialRetained
-import three_flat.ram.HistoryNodeValue
+import ThreeFlat.RAM.HistoryInitialRetained
+import ThreeFlat.RAM.HistoryNodeValue
 
 namespace OAI
 /-! # The seed's physical row, endpoint and six-word result readbacks -/

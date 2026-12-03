@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.SplitTopForm
-import number_theory.padic_hodge.integral_comparison.TopExteriorCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.SplitTopForm
+import NumberTheory.PadicHodge.IntegralComparison.TopExteriorCoordinates
 
 /-! # Split Exterior Adjunction -/
 

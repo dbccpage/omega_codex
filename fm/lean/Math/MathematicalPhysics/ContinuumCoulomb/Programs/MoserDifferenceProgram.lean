@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.nuclei.MoserDifferenceBudget
-import mathematical_physics.continuum_coulomb.programs.PiProgram
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserDifferenceBudget
+import MathematicalPhysics.ContinuumCoulomb.Programs.PiProgram
 
 namespace OAI
 

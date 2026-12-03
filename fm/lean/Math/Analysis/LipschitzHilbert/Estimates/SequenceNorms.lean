@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.SequenceExponents
+import Analysis.LipschitzHilbert.Estimates.SequenceExponents
 import Mathlib.Analysis.MeanInequalitiesPow
 
 namespace OAI

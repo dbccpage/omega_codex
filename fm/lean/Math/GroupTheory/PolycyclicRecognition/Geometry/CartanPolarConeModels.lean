@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanMeasuredConeRealization
+import GroupTheory.PolycyclicRecognition.Geometry.CartanMeasuredConeRealization
 
 namespace OAI
 

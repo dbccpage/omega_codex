@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.godement.Cech
-import algebraic_geometry.comparison.betti.affine.CechForms
-import algebraic_geometry.comparison.betti.algebraic.AdditiveComplexExtension
+import AlgebraicGeometry.Comparison.Betti.Godement.Cech
+import AlgebraicGeometry.Comparison.Betti.Affine.CechForms
+import AlgebraicGeometry.Comparison.Betti.Algebraic.AdditiveComplexExtension
 
 /-! # Godement Cech Acyclicity -/
 

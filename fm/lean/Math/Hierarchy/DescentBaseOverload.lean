@@ -1,4 +1,4 @@
-import hierarchy.DescentBaseVariance
+import Hierarchy.DescentBaseVariance
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 namespace OAI

@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeRepairProgram
-import computability.near_square_root.InterchangeBankRun
-import computability.near_square_root.InterchangePayloadBank
+import Computability.NearSquareRoot.InterchangeRepairProgram
+import Computability.NearSquareRoot.InterchangeBankRun
+import Computability.NearSquareRoot.InterchangePayloadBank
 
 /-!
 # Charged bank execution of the interchange repair

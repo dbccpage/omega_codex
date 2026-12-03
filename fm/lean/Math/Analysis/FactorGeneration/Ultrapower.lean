@@ -2,7 +2,7 @@ import Mathlib.Order.Filter.Ultrafilter.Basic
 import Mathlib.RingTheory.Congruence.Basic
 import Mathlib.Tactic.NoncommRing
 import Mathlib.Topology.MetricSpace.ProperSpace
-import analysis.factor_generation.GroupTrace
+import Analysis.FactorGeneration.GroupTrace
 
 namespace OAI
 

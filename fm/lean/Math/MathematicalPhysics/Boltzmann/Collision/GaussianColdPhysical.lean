@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.jets.ColdGaussianFamily
-import mathematical_physics.boltzmann.collision.GaussianLocalExistence
-import mathematical_physics.boltzmann.jets.JetPeriodicDatum
+import MathematicalPhysics.Boltzmann.Jets.ColdGaussianFamily
+import MathematicalPhysics.Boltzmann.Collision.GaussianLocalExistence
+import MathematicalPhysics.Boltzmann.Jets.JetPeriodicDatum
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.PointResidue
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.FiberIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.PointResidue
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.FiberIsomorphism
 
 /-! # Fiber Isomorphism -/
 

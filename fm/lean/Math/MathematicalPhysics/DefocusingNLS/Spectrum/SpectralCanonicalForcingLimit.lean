@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralForcingLimit
-import mathematical_physics.defocusing_nls.profile.RadialExteriorBoundedRemainder
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralForcingLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorBoundedRemainder
 
 namespace OAI
 

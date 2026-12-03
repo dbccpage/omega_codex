@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer_completion.graphs.LawProbability
-import measure_theory.falconer_completion.measures.AssemblyPositiveEnergy
+import MeasureTheory.Falconer.Model
+import MeasureTheory.FalconerCompletion.Graphs.LawProbability
+import MeasureTheory.FalconerCompletion.Measures.AssemblyPositiveEnergy
 
 namespace OAI
 

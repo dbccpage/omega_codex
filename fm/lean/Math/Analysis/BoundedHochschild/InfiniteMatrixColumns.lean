@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.ProperlyInfiniteIsometries
-import analysis.bounded_hochschild.IsometryAbsorption
+import Analysis.BoundedHochschild.ProperlyInfiniteIsometries
+import Analysis.BoundedHochschild.IsometryAbsorption
 
 namespace OAI
 

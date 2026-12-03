@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalMinimumOwnedEquiv
-import computability.border_vnp.DiagonalReplaySignedBuilder
-import computability.border_vnp.DiagonalSignedWriterDictionary
+import Computability.BorderVNP.DiagonalMinimumOwnedEquiv
+import Computability.BorderVNP.DiagonalReplaySignedBuilder
+import Computability.BorderVNP.DiagonalSignedWriterDictionary
 
 /-! # The signed owned scanner chosen by the checked public declaration -/
 

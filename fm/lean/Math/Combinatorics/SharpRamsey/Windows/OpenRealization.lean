@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.GoodRealization
-import combinatorics.sharp_ramsey.reciprocal.PreparedReciprocal
-import combinatorics.sharp_ramsey.reciprocal.ReciprocalProduct
+import Combinatorics.SharpRamsey.Marking.GoodRealization
+import Combinatorics.SharpRamsey.Reciprocal.PreparedReciprocal
+import Combinatorics.SharpRamsey.Reciprocal.ReciprocalProduct
 
 namespace OAI
 

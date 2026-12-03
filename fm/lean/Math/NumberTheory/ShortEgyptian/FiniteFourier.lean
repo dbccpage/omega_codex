@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.LowerBound
+import NumberTheory.ShortEgyptian.LowerBound
 
 namespace OAI
 

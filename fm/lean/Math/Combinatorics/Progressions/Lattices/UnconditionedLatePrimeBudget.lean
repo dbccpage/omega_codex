@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Exp
-import combinatorics.progressions.dynamics.UnconditionedWidthExponentialBudget
-import combinatorics.progressions.lattices.ComparableScalarPrimeParameters
+import Combinatorics.Progressions.Dynamics.UnconditionedWidthExponentialBudget
+import Combinatorics.Progressions.Lattices.ComparableScalarPrimeParameters
 
 namespace OAI
 

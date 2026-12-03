@@ -1,6 +1,6 @@
-import measure_theory.falconer.radial.HeavyMaximal
-import measure_theory.falconer.radial.TwoSlabSingleScale
-import measure_theory.falconer.radial.PublishedHeavyPlates
+import MeasureTheory.Falconer.Radial.HeavyMaximal
+import MeasureTheory.Falconer.Radial.TwoSlabSingleScale
+import MeasureTheory.Falconer.Radial.PublishedHeavyPlates
 
 namespace OAI
 

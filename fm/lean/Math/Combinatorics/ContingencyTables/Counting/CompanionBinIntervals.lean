@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionOracleJointLaw
-import combinatorics.contingency_tables.transport.FiniteScaledDraw
-import combinatorics.contingency_tables.transport.RationalMapProducts
+import Combinatorics.ContingencyTables.Counting.CompanionOracleJointLaw
+import Combinatorics.ContingencyTables.Transport.FiniteScaledDraw
+import Combinatorics.ContingencyTables.Transport.RationalMapProducts
 
 namespace OAI
 

@@ -14,9 +14,9 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_geometry.complex_point.Basic
-import category_theory.concrete_category.Notation
-import topology.algebra.IsOpenUnits
+import AlgebraicGeometry.ComplexPoint.Basic
+import CategoryTheory.ConcreteCategory.Notation
+import Topology.Algebra.IsOpenUnits
 
 /-! # Basic Ne -/
 

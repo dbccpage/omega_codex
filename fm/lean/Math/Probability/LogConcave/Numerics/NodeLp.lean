@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.numerics.Correction
+import Probability.LogConcave.Numerics.Correction
 
 namespace OAI
 

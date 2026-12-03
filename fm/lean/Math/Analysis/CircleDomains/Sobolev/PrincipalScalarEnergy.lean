@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.PrincipalScalarSolver
-import analysis.circle_domains.rigidity.ConductivityEnergy
+import Analysis.CircleDomains.Rigidity.PrincipalScalarSolver
+import Analysis.CircleDomains.Rigidity.ConductivityEnergy
 
 namespace OAI
 

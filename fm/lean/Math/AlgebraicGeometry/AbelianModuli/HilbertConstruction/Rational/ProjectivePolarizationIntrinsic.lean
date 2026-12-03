@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.ProjectivePolarizationParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.InducingHom
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.CanonicalDualTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.EnhancementBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.ProjectivePolarizationParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.InducingHom
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.CanonicalDualTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.EnhancementBaseChange
 
 /-! # Projective Polarization Intrinsic -/
 

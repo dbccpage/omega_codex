@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeRepairProgram
-import computability.near_square_root.InterchangeBQuestRepairBank
+import Computability.NearSquareRoot.InterchangeRepairProgram
+import Computability.NearSquareRoot.InterchangeBQuestRepairBank
 
 /-!
 # Bounded execution of the four predictors and spectral corrections

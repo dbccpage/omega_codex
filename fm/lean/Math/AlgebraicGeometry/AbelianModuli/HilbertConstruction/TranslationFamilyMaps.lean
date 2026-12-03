@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.FamilySheafMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.FamilySheafMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.BaseChange
 
 /-! # Translation Family Maps -/
 

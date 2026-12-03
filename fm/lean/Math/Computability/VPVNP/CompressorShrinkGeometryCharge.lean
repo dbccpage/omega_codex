@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorGroupCost
-import computability.vpvnp.CompressorShrinkSelectedGroup
-import computability.vpvnp.CompressorShrinkResidentCosts
-import computability.vpvnp.CompressorShrinkLevelSpace
+import Computability.VPVNP.CompressorGroupCost
+import Computability.VPVNP.CompressorShrinkSelectedGroup
+import Computability.VPVNP.CompressorShrinkResidentCosts
+import Computability.VPVNP.CompressorShrinkLevelSpace
 
 /-! # Calls and probes of installed selected shrinking geometry -/
 

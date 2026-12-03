@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.NaturalTensorSurjectionDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.DependentTensorCoefficients
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NaturalTensorSurjectionDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DependentTensorCoefficients
 import Mathlib.Basic.Finite.Sigma
 
 /-! # Tensor Surjection Descent -/

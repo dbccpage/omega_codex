@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedResetPreflight
-import hierarchy.DescentNamedOperandComplete
-import hierarchy.DescentNamedOperandSetupRoom
-import hierarchy.DescentNamedResetControlsRoom
-import hierarchy.DescentNamedEnteredProgram
+import Hierarchy.DescentNamedResetPreflight
+import Hierarchy.DescentNamedOperandComplete
+import Hierarchy.DescentNamedOperandSetupRoom
+import Hierarchy.DescentNamedResetControlsRoom
+import Hierarchy.DescentNamedEnteredProgram
 
 namespace OAI
 /-! Native address bounds for the complete named reset, from the preceding physical venue. -/

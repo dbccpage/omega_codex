@@ -1,6 +1,6 @@
-import analysis.nonexpansive.TailMapSemigroup
-import analysis.nonexpansive.WeakNestedConvexHull
-import analysis.nonexpansive.WeakCompactness
+import Analysis.Nonexpansive.TailMapSemigroup
+import Analysis.Nonexpansive.WeakNestedConvexHull
+import Analysis.Nonexpansive.WeakCompactness
 
 namespace OAI
 

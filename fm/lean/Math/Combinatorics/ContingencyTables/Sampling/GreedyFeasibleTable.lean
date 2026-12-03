@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.Model
+import Combinatorics.ContingencyTables.Model
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.Algebra.BigOperators.Fin
 

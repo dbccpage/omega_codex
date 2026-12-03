@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationLeafPortWalk
-import computability.vpvnp.LivePublicCounterOperands
-import computability.vpvnp.LivePublicVirtualSites
+import Computability.VPVNP.PairSimulationLeafPortWalk
+import Computability.VPVNP.LivePublicCounterOperands
+import Computability.VPVNP.LivePublicVirtualSites
 
 /-!
 # Loading the fixed public register vector of an auxiliary leaf

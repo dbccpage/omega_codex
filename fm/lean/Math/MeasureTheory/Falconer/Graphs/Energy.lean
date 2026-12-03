@@ -1,4 +1,4 @@
-import measure_theory.falconer.frostman.Frostman
+import MeasureTheory.Falconer.Frostman.Frostman
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.MeasureTheory.Integral.Lebesgue.Add
 

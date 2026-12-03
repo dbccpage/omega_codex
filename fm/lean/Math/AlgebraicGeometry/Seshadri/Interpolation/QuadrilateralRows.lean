@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.lattice.NodePolygon
-import algebraic_geometry.seshadri.interpolation.LaurentJets
+import AlgebraicGeometry.Seshadri.Lattice.NodePolygon
+import AlgebraicGeometry.Seshadri.Interpolation.LaurentJets
 
 namespace OAI
 

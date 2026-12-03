@@ -1,5 +1,5 @@
-import hierarchy.TaggedData
-import three_flat.routing.SwitchPad
+import Hierarchy.TaggedData
+import ThreeFlat.Routing.SwitchPad
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 
 namespace OAI

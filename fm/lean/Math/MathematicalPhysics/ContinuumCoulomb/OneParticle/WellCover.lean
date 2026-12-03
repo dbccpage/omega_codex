@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedWellField
-import mathematical_physics.continuum_coulomb.one_particle.CubeGeometry
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedWellField
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CubeGeometry
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFEndpoint
-import probability.sk_barriers.parisi.CDFPotential
-import probability.sk_barriers.gaussian.GaussianHeatVariance
-import probability.sk_barriers.gaussian.GaussianPoincare
+import Probability.SKBarriers.Parisi.CDFEndpoint
+import Probability.SKBarriers.Parisi.CDFPotential
+import Probability.SKBarriers.Gaussian.GaussianHeatVariance
+import Probability.SKBarriers.Gaussian.GaussianPoincare
 
 namespace OAI
 

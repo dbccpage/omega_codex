@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import Mathlib.Tactic
-import number_theory.jacobsthal.paths.FiniteHistorySupport
+import NumberTheory.Jacobsthal.Paths.FiniteHistorySupport
 
 namespace OAI
 

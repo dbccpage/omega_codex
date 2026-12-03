@@ -1,4 +1,4 @@
-import information_theory.secret_key.Gap
+import InformationTheory.SecretKey.Gap
 
 namespace OAI
 

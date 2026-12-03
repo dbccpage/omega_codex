@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.ModuleScalar
+import AlgebraicGeometry.Isogenies.NeighborCounting.ModuleScalar
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 
 /-! # Line Endomorphisms -/

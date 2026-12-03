@@ -1,9 +1,9 @@
-import algebra.affine_cancellation.Kernel
-import algebra.affine_cancellation.GradedLND
-import algebra.affine_cancellation.QuotientGrading
-import algebra.affine_cancellation.QuotientDerivation
-import algebra.affine_cancellation.HighestWeight
-import algebra.affine_cancellation.Determinant
+import Algebra.AffineCancellation.Kernel
+import Algebra.AffineCancellation.GradedLND
+import Algebra.AffineCancellation.QuotientGrading
+import Algebra.AffineCancellation.QuotientDerivation
+import Algebra.AffineCancellation.HighestWeight
+import Algebra.AffineCancellation.Determinant
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.InverseClassExpansion
+import MeasureTheory.Falconer.Estimates.InverseClassExpansion
 
 namespace OAI
 

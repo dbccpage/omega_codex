@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.mixed_data.Expression
+import Analysis.MutuallyUnbiased.MixedData.Expression
 
 namespace OAI
 

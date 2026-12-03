@@ -1,7 +1,7 @@
-import computability.near_square_root.SynchronizedPermutationSweepEffectiveBranch
-import computability.near_square_root.SynchronizedPermutationSweepEffectiveKernel
-import computability.near_square_root.SynchronizedPermutationSweepEffectiveTicket
-import computability.near_square_root.SynchronizedPermutationSweepDispatch
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffectiveBranch
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffectiveKernel
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffectiveTicket
+import Computability.NearSquareRoot.SynchronizedPermutationSweepDispatch
 
 /-! # The generated Fourier opcode from one placed-batch command family -/
 

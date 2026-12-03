@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ProjectionSemifiniteness
+import Analysis.KadisonKastler.ProjectionSemifiniteness
 
 namespace OAI
 

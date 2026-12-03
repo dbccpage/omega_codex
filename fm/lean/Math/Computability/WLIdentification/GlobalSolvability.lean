@@ -1,4 +1,4 @@
-import computability.wl_identification.ScalarExtension
+import Computability.WLIdentification.ScalarExtension
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.grid.Faith
+import Computability.IntegerMultiplication.Grid.Faith
 
 /-! # Rounding a common-denominator complex accumulator
 

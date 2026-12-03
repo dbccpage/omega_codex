@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.Borel
-import algebraic_geometry.hodge_conjecture.cm_extraction.radial.Cyclicity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Borel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Radial.Cyclicity
 
 /-! # Satake Parameters -/
 

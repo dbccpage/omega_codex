@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathEmbedding
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathPieces
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathEmbedding
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathPieces
 
 namespace OAI
 

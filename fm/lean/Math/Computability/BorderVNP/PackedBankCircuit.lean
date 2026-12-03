@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedPoolCircuit
-import computability.border_vnp.ShortenStaticRowsAccess
+import Computability.BorderVNP.PackedPoolCircuit
+import Computability.BorderVNP.ShortenStaticRowsAccess
 
 /-! # Writing the public cable rectangle for each paid profile bank
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.LineKernelScaling
-import analysis.lipschitz_hilbert.fourier.LineProjectionKernel
+import Analysis.LipschitzHilbert.Fourier.LineKernelScaling
+import Analysis.LipschitzHilbert.Fourier.LineProjectionKernel
 
 namespace OAI
 

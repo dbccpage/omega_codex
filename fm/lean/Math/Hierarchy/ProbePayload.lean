@@ -1,4 +1,4 @@
-import hierarchy.ProbeDensity
+import Hierarchy.ProbeDensity
 
 namespace OAI
 /-! # Detecting high excess on the payload paths

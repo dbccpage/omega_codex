@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCoreCatalogueBoot
-import hierarchy.ProtocolRAMCalendarPaidReporter
-import hierarchy.ProtocolRAMCalendarMarketFrame
+import Hierarchy.ProtocolRAMCoreCatalogueBoot
+import Hierarchy.ProtocolRAMCalendarPaidReporter
+import Hierarchy.ProtocolRAMCalendarMarketFrame
 
 namespace OAI
 /-! # The boot's core geometry is the final paid serializer's geometry -/

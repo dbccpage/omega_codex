@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.ModelAppendedTests
-import analysis.circle_domains.transfer.ModelFlattenedSelection
+import Analysis.CircleDomains.Transfer.ModelAppendedTests
+import Analysis.CircleDomains.Transfer.ModelFlattenedSelection
 
 namespace OAI
 

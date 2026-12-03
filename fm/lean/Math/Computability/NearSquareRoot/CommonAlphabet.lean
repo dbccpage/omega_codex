@@ -1,5 +1,5 @@
-import computability.near_square_root.CommonAlphabetSimulation
-import computability.near_square_root.CommonAlphabetLoaded
+import Computability.NearSquareRoot.CommonAlphabetSimulation
+import Computability.NearSquareRoot.CommonAlphabetLoaded
 
 /-!
 # Common-alphabet execution of a fixed-tape candidate

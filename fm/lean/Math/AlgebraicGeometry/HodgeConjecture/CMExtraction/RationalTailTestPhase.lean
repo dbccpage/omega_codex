@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.TailTopology
-import representation_theory.hecke.radial_dilation.RationalAgreementTail
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.TailTopology
+import RepresentationTheory.Hecke.RadialDilation.RationalAgreementTail
 
 /-! # Rational Tail Test Phase -/
 

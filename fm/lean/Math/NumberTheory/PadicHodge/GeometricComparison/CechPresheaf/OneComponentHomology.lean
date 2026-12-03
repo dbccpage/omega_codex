@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.RefinedHomotopy
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.ComponentHomology
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.RefinedHomotopy
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.ComponentHomology
 
 /-! # One Component Homology -/
 

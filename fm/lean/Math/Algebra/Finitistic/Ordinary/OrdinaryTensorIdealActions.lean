@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryTensorIdeal
+import Algebra.Finitistic.Ordinary.OrdinaryTensorIdeal
 
 namespace OAI
 noncomputable section

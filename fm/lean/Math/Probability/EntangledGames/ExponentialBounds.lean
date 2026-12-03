@@ -1,4 +1,4 @@
-import probability.entangled_games.TestExtraction
+import Probability.EntangledGames.TestExtraction
 
 namespace OAI
 

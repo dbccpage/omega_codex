@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.ConjugateProfiles
+import NumberTheory.DirichletL.CubicSieve.ConjugateProfiles
 
 namespace OAI
 

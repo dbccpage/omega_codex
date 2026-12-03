@@ -1,6 +1,6 @@
-import geometry.einstein_four.OrientationCoverPathLift
-import geometry.einstein_four.OrientationCoverDeckMetric
-import geometry.einstein_four.MetricDoubleCover
+import Geometry.EinsteinFour.OrientationCoverPathLift
+import Geometry.EinsteinFour.OrientationCoverDeckMetric
+import Geometry.EinsteinFour.MetricDoubleCover
 
 namespace OAI
 

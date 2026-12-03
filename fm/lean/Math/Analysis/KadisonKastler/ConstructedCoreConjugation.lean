@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RegularCoreStandardConjugation
-import analysis.kadison_kastler.ModularSpectralConstruction
+import Analysis.KadisonKastler.RegularCoreStandardConjugation
+import Analysis.KadisonKastler.ModularSpectralConstruction
 
 namespace OAI
 

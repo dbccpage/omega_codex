@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.ClosedWalkNormalization
-import number_theory.two_point.bounds.PaddingSum
+import NumberTheory.TwoPoint.Walks.ClosedWalkNormalization
+import NumberTheory.TwoPoint.Bounds.PaddingSum
 
 namespace OAI
 

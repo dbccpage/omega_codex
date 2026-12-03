@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.BohrNiltestBudget
-import combinatorics.progressions.lattices.CircleResiduePartition
+import Combinatorics.Progressions.Fourier.BohrNiltestBudget
+import Combinatorics.Progressions.Lattices.CircleResiduePartition
 
 namespace OAI
 

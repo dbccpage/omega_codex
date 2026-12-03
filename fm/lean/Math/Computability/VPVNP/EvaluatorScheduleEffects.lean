@@ -1,6 +1,6 @@
-import computability.vpvnp.EvaluatorStreamCount
-import computability.vpvnp.EvaluatorRadixRows
-import computability.vpvnp.EvaluatorRepeatedEffect
+import Computability.VPVNP.EvaluatorStreamCount
+import Computability.VPVNP.EvaluatorRadixRows
+import Computability.VPVNP.EvaluatorRepeatedEffect
 
 /-!
 # Counting the matrix steps of the nested digit loops

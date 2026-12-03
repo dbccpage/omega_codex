@@ -1,5 +1,5 @@
-import computability.integer_multiplication.curtain.Reflection
-import computability.integer_multiplication.curtain.Produce
+import Computability.IntegerMultiplication.Curtain.Reflection
+import Computability.IntegerMultiplication.Curtain.Produce
 
 namespace OAI
 namespace Computability

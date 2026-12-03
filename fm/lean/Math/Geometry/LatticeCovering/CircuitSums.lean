@@ -1,4 +1,4 @@
-import geometry.lattice_covering.CircuitLattices
+import Geometry.LatticeCovering.CircuitLattices
 
 namespace OAI
 

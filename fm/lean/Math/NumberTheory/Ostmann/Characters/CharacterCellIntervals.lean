@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.PrimeCellProductIntervals
+import NumberTheory.Ostmann.Construction.PrimeCellProductIntervals
 
 namespace OAI
 

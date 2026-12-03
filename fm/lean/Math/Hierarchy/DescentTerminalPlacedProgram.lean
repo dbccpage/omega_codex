@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalMeterAdmission
-import hierarchy.DescentTerminalFullAddress
-import hierarchy.DescentTerminalEmitterFront
+import Hierarchy.DescentTerminalMeterAdmission
+import Hierarchy.DescentTerminalFullAddress
+import Hierarchy.DescentTerminalEmitterFront
 
 namespace OAI
 /-! # A placed terminal uses its own native two-word parity initialization -/

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.fourier.Fourier
+import Combinatorics.IndependentSets.Fourier.Fourier
 
 namespace OAI
 

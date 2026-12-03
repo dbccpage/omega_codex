@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ShiftedRareDeletion
+import NumberTheory.TwoPoint.Bounds.ShiftedRareDeletion
 
 namespace OAI
 

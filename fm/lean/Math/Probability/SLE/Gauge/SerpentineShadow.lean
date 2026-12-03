@@ -1,4 +1,4 @@
-import probability.sle.gauge.SerpentineLayout
+import Probability.SLE.Gauge.SerpentineLayout
 
 namespace OAI
 

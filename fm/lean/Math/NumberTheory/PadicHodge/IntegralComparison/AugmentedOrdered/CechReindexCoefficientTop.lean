@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechCoefficientTop
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechReindexTopTotal
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechForgetNaturality
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechCoefficientTop
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechReindexTopTotal
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechForgetNaturality
 
 /-! # Cech Reindex Coefficient Top -/
 

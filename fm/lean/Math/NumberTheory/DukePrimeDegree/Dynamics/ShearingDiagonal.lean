@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.DiagonalTwoTargets
-import number_theory.duke_prime_degree.dynamics.ShearingAnnulus
+import NumberTheory.DukePrimeDegree.Geometry.DiagonalTwoTargets
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingAnnulus
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.PrimedCounterInputPrefixReset
-import computability.vpvnp.PrimedCounterData
-import computability.vpvnp.PrimedCounterDispatchRun
-import computability.vpvnp.PrimedInputRAMOpcodeExecutionPrefix
+import Computability.VPVNP.PrimedCounterInputPrefixReset
+import Computability.VPVNP.PrimedCounterData
+import Computability.VPVNP.PrimedCounterDispatchRun
+import Computability.VPVNP.PrimedInputRAMOpcodeExecutionPrefix
 
 /-!
 # Input cells in the combined pair-counter table

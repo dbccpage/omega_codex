@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalSewAncestry
-import computability.border_vnp.DiagonalSpecializedDense
+import Computability.BorderVNP.DiagonalExternalSewAncestry
+import Computability.BorderVNP.DiagonalSpecializedDense
 
 /-! # Host retention when sorting the incoming cables before every cut -/
 

@@ -1,5 +1,5 @@
-import probability.diluted_spin.FunctionalContinuity
-import probability.sat_computability.RationalExponents
+import Probability.DilutedSpin.FunctionalContinuity
+import Probability.SATComputability.RationalExponents
 
 namespace OAI
 

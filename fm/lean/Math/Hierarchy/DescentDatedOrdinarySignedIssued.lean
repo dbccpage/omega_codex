@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedOrdinarySignedPhase
+import Hierarchy.DescentDatedOrdinarySignedPhase
 
 namespace OAI
 /-! Pointwise join of the immutable donor provenance to the one public

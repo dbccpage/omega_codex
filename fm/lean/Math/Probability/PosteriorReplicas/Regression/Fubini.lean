@@ -1,4 +1,4 @@
-import probability.posterior_replicas.regression.SphereGeometry
+import Probability.PosteriorReplicas.Regression.SphereGeometry
 
 namespace OAI
 

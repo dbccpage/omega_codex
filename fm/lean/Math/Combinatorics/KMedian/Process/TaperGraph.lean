@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.TaperData
-import combinatorics.k_median.process.SourceDriftLaw
+import Combinatorics.KMedian.Process.TaperData
+import Combinatorics.KMedian.Process.SourceDriftLaw
 
 namespace OAI
 

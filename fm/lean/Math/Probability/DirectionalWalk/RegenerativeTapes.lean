@@ -1,4 +1,4 @@
-import probability.directional_walk.CommonBlocks
+import Probability.DirectionalWalk.CommonBlocks
 
 namespace OAI
 

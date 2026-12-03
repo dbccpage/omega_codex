@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalOriginalScalarFrame
-import hierarchy.DescentCapturedRankChannels
-import hierarchy.DescentResetOriginalJointDigits
+import Hierarchy.DescentPhysicalOriginalScalarFrame
+import Hierarchy.DescentCapturedRankChannels
+import Hierarchy.DescentResetOriginalJointDigits
 
 namespace OAI
 /-! # The numbered reset digits on the actual post-coordinate memory of the date -/

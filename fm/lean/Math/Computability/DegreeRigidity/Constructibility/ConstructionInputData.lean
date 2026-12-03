@@ -1,4 +1,4 @@
-import computability.degree_rigidity.constructibility.ConstructionInlining
+import Computability.DegreeRigidity.Constructibility.ConstructionInlining
 
 namespace OAI
 

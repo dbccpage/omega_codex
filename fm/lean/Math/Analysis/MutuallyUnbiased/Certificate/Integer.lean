@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.certificate.Algebra
+import Analysis.MutuallyUnbiased.Certificate.Algebra
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.boundary.BoundaryUniformCirclePacking
-import geometry.cannon.plane_topology.BoundaryRadiusControl
+import Geometry.Cannon.Boundary.BoundaryUniformCirclePacking
+import Geometry.Cannon.PlaneTopology.BoundaryRadiusControl
 
 namespace OAI
 

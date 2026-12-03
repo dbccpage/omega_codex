@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereChartConformal
-import geometry.nodal_sets.coefficients.GlobalCorrection
-import geometry.nodal_sets.elliptic.SeedCoordinateField
+import Geometry.NodalSets.Charts.SphereChartConformal
+import Geometry.NodalSets.Coefficients.GlobalCorrection
+import Geometry.NodalSets.Elliptic.SeedCoordinateField
 
 namespace OAI
 

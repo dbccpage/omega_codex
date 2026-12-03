@@ -1,4 +1,4 @@
-import probability.first_passage.GridConnectionGeometry
+import Probability.FirstPassage.GridConnectionGeometry
 
 namespace OAI
 

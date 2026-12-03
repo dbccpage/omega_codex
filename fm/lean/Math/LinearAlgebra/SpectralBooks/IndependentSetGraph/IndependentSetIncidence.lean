@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.independent_set_graph.IndependentSetPolynomial
+import LinearAlgebra.SpectralBooks.IndependentSetGraph.IndependentSetPolynomial
 import Mathlib.Logic.Equiv.Bool
 import Mathlib.Tactic
 

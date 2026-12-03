@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.machines.SignedFloorModel
+import Analysis.MatrixSigning.Machines.SignedFloorModel
 
 namespace OAI
 

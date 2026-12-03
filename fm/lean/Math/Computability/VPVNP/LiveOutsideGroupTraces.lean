@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveOutsidePairStages
-import computability.vpvnp.LiveOutsideTailStages
-import computability.vpvnp.LiveProgramPairCount
+import Computability.VPVNP.LiveOutsidePairStages
+import Computability.VPVNP.LiveOutsideTailStages
+import Computability.VPVNP.LiveProgramPairCount
 
 /-!
 # Resource caps for the physical unit and paired group traces

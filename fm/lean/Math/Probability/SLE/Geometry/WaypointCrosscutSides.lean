@@ -1,5 +1,5 @@
-import probability.sle.gauge.WaypointBrownianPassages
-import probability.sle.geometry.FirstDomainExit
+import Probability.SLE.Gauge.WaypointBrownianPassages
+import Probability.SLE.Geometry.FirstDomainExit
 
 namespace OAI
 

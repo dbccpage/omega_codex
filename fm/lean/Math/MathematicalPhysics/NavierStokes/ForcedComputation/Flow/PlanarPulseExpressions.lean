@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarPulse
-import mathematical_physics.navier_stokes.forced_computation.flow.SuspensionExpressions
-import mathematical_physics.navier_stokes.shear_flows.ExpressionCompiler
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarPulse
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.SuspensionExpressions
+import MathematicalPhysics.NavierStokes.ShearFlows.ExpressionCompiler
 
 namespace OAI
 

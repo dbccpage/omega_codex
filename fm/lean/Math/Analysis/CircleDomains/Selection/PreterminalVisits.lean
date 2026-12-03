@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.VisitCardinality
-import analysis.circle_domains.topology.PathEndpoints
+import Analysis.CircleDomains.Selection.VisitCardinality
+import Analysis.CircleDomains.Topology.PathEndpoints
 
 namespace OAI
 

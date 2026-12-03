@@ -1,4 +1,4 @@
-import geometry.hirsch.PairWeight
+import Geometry.Hirsch.PairWeight
 
 noncomputable section
 

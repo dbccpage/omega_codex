@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateMeterNumbers
-import hierarchy.DescentPrivateStageBudget
+import Hierarchy.DescentPrivateMeterNumbers
+import Hierarchy.DescentPrivateStageBudget
 
 namespace OAI
 /-! # Each ordinary private-counter increment is paid directly by the pre-transition block inventory -/

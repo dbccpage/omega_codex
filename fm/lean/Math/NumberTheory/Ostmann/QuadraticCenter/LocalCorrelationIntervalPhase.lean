@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.InverseWeylBins
-import number_theory.ostmann.quadratic_center.InverseWeylRational
-import number_theory.ostmann.quadratic_center.LocalCorrelationDefs
+import NumberTheory.Ostmann.QuadraticCenter.InverseWeylBins
+import NumberTheory.Ostmann.QuadraticCenter.InverseWeylRational
+import NumberTheory.Ostmann.QuadraticCenter.LocalCorrelationDefs
 
 namespace OAI
 

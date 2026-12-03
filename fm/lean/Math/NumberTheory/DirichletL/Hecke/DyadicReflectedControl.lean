@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.DyadicReflectedFamily
+import NumberTheory.DirichletL.Hecke.DyadicReflectedFamily
 
 namespace OAI
 

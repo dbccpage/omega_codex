@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.PositivePolynomialBounds
+import Geometry.SurfaceImmersion.Correction.PositivePolynomialBounds
 
 namespace OAI
 

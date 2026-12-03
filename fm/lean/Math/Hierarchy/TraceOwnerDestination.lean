@@ -1,6 +1,6 @@
-import hierarchy.TraceParentScanner
-import hierarchy.TraceIntervalScanner
-import hierarchy.TraceReceiverArchive
+import Hierarchy.TraceParentScanner
+import Hierarchy.TraceIntervalScanner
+import Hierarchy.TraceReceiverArchive
 
 namespace OAI
 /-! # The destination array of a decoded physical trace -/

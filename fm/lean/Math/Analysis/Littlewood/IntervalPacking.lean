@@ -1,4 +1,4 @@
-import analysis.littlewood.SlotParameters
+import Analysis.Littlewood.SlotParameters
 
 namespace OAI
 

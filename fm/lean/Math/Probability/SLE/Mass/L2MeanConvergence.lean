@@ -1,4 +1,4 @@
-import probability.sle.mass.L2ConvexTails
+import Probability.SLE.Mass.L2ConvexTails
 
 namespace OAI
 

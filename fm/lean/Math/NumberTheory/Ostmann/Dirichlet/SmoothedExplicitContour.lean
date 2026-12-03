@@ -1,5 +1,5 @@
-import number_theory.ostmann.dirichlet.SmoothedExplicitIntegrand
-import number_theory.ostmann.dirichlet.SmoothedExplicitRectangle
+import NumberTheory.Ostmann.Dirichlet.SmoothedExplicitIntegrand
+import NumberTheory.Ostmann.Dirichlet.SmoothedExplicitRectangle
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PreparedPairIrreducibility
-import analysis.kadison_kastler.AmenableEmbedding
-import analysis.kadison_kastler.Normalizer
+import Analysis.KadisonKastler.PreparedPairIrreducibility
+import Analysis.KadisonKastler.AmenableEmbedding
+import Analysis.KadisonKastler.Normalizer
 
 namespace OAI
 

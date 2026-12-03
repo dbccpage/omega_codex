@@ -1,5 +1,5 @@
-import hierarchy.ProbeReportSockets
-import hierarchy.TaggedWideStagePool
+import Hierarchy.ProbeReportSockets
+import Hierarchy.TaggedWideStagePool
 
 namespace OAI
 /-! # Paying for the transport subslots of the fixed positive port directory -/

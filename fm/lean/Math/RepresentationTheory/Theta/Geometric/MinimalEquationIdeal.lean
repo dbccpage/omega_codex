@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.MinimalNormalizedSections
-import representation_theory.theta.geometric.RankOneFiberGenerators
+import RepresentationTheory.Theta.Geometric.MinimalNormalizedSections
+import RepresentationTheory.Theta.Geometric.RankOneFiberGenerators
 import Mathlib.RingTheory.LocalRing.Quotient
 
 /-! # Minimal Equation Ideal -/

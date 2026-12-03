@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.probability.FiniteUniformFibers
+import Combinatorics.BalancedRyser.Probability.FiniteUniformFibers
 
 namespace OAI
 

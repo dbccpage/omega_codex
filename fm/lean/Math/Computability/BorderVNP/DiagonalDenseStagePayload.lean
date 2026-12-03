@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPayloadBound
-import computability.border_vnp.DiagonalSpecializedDenseStep
-import computability.border_vnp.ShortenEpochRoundDenseRecords
+import Computability.BorderVNP.DiagonalPayloadBound
+import Computability.BorderVNP.DiagonalSpecializedDenseStep
+import Computability.BorderVNP.ShortenEpochRoundDenseRecords
 
 /-!
 # Scalar multiplicities in a field-specialized dense crossing

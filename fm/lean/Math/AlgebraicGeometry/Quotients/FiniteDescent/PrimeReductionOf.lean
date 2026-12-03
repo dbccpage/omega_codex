@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.CharacteristicZeroIs
+import AlgebraicGeometry.Quotients.FiniteDescent.CharacteristicZeroIs
 import Mathlib.Data.Nat.Factorization.Induction
 
 /-! # Prime Reduction Of -/

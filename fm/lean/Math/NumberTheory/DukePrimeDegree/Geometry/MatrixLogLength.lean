@@ -1,4 +1,4 @@
-import number_theory.prime_packets.PacketAlgebra
+import NumberTheory.PrimePackets.PacketAlgebra
 
 namespace OAI
 

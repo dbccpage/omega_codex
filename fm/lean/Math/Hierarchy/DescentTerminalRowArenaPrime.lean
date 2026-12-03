@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalRowArena
+import Hierarchy.DescentTerminalRowArena
 
 namespace OAI
 /-! # Native priming of the parity and half-index arrays at the reached word address -/

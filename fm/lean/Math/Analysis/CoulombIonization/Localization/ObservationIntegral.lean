@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.SqrtMultiplier
+import Analysis.CoulombIonization.Localization.SqrtMultiplier
 
 namespace OAI
 

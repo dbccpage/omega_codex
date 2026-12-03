@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.IndexedAncestry
-import probability.perceptron.interpolation.CountableGaussianReplicaIBP
+import Probability.Perceptron.Variational.IndexedAncestry
+import Probability.Perceptron.Interpolation.CountableGaussianReplicaIBP
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.projection_moments.RieszPotential
+import Probability.ProjectionMoments.RieszPotential
 
 namespace OAI
 

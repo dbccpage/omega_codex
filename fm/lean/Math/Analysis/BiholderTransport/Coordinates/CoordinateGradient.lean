@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.IntrinsicGradient
+import Analysis.BiholderTransport.Coordinates.IntrinsicGradient
 
 namespace OAI
 

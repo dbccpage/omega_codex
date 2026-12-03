@@ -1,4 +1,4 @@
-import geometry.nodal_sets.waves.RescaledGaussianField
+import Geometry.NodalSets.Waves.RescaledGaussianField
 
 namespace OAI
 

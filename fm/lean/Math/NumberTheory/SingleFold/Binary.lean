@@ -1,4 +1,4 @@
-import number_theory.single_fold.Power
+import NumberTheory.SingleFold.Power
 
 namespace OAI
 

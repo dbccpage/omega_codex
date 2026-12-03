@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.holomorphic.LogUnitClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Holomorphic.LogUnitClass
 import Mathlib.Geometry.Manifold.Algebra.LieGroup
 
 /-! # Nowhere Zero Unit -/

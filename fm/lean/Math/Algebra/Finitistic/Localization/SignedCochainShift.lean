@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryShiftSign
+import Algebra.Finitistic.Ordinary.OrdinaryShiftSign
 import Mathlib.CategoryTheory.Preadditive.FunctorCategory
 
 namespace OAI

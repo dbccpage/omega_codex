@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousMatchedHarmonic
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousMatchedHarmonic
 
 namespace OAI
 

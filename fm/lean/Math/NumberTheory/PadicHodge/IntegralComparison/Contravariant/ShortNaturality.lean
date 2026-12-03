@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.contravariant.HomologyNaturality
-import number_theory.padic_hodge.integral_comparison.contravariant.ShiftNaturality
-import number_theory.padic_hodge.integral_comparison.contravariant.Resolution
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.HomologyNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.ShiftNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.Resolution
 
 /-! # Short Naturality -/
 

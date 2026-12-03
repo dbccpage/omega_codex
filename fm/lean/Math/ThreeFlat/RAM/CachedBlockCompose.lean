@@ -1,4 +1,4 @@
-import three_flat.ram.CachedBlock
+import ThreeFlat.RAM.CachedBlock
 
 namespace OAI
 /-! # Operand relocation of linked public-word blocks -/

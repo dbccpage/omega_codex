@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStemPackedIssue
-import hierarchy.DescentResetStemWindowIssuer
+import Hierarchy.DescentResetStemPackedIssue
+import Hierarchy.DescentResetStemWindowIssuer
 
 namespace OAI
 /-! # The actual signed window issues one physical metadata column for each reset stem -/

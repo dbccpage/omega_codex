@@ -1,4 +1,4 @@
-import computability.depth_three.AlgebraBits
+import Computability.DepthThree.AlgebraBits
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Data.Fintype.BigOperators
 import Lean.Elab.Tactic.Omega

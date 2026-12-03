@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalIssuedObservedFields
-import computability.border_vnp.DiagonalCalendarIssuingRoutes
+import Computability.BorderVNP.DiagonalIssuedObservedFields
+import Computability.BorderVNP.DiagonalCalendarIssuingRoutes
 
 /-! # The observed header of every issued calendar field -/
 

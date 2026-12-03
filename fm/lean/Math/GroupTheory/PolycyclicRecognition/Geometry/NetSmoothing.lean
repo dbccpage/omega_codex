@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.FiniteSupportInterpolation
-import group_theory.polycyclic_recognition.algebra.UnitNetPartition
-import group_theory.polycyclic_recognition.analysis.LocalLipschitzMinimizing
+import GroupTheory.PolycyclicRecognition.Analysis.FiniteSupportInterpolation
+import GroupTheory.PolycyclicRecognition.Algebra.UnitNetPartition
+import GroupTheory.PolycyclicRecognition.Analysis.LocalLipschitzMinimizing
 
 namespace OAI
 

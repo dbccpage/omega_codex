@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.TypedCechPullback
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.HomologyMaps
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CechHomotopy
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.GlobalRefinementMaps
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.RefinedHomotopy
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.OneComponentHomology
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.TypedCechPullback
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.HomologyMaps
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CechHomotopy
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.GlobalRefinementMaps
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.RefinedHomotopy
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.OneComponentHomology
 
 /-! # Typed Refinement -/
 

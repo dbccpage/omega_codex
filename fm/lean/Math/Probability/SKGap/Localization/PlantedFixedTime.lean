@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.stability.PositiveRootStability
-import probability.sk_gap.stability.SmallRootStability
+import Probability.SKGap.Stability.PositiveRootStability
+import Probability.SKGap.Stability.SmallRootStability
 
 namespace OAI
 

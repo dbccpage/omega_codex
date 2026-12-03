@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.SharpHilbertThreeHalves
+import Analysis.LipschitzHilbert.Estimates.SharpHilbertThreeHalves
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalHeaderEventLiterals
-import hierarchy.DescentTerminalPriorNames
-import hierarchy.DescentTerminalPublicWidthTape
+import Hierarchy.DescentTerminalHeaderEventLiterals
+import Hierarchy.DescentTerminalPriorNames
+import Hierarchy.DescentTerminalPublicWidthTape
 
 namespace OAI
 /-! # Clock and static word invoice for the actual paid-header checkpoint and its predecessors -/

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.representations.FiniteUnitaryAverage
+import Probability.BinarySweep.Representations.FiniteUnitaryAverage
 
 namespace OAI
 

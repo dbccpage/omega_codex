@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.AffineComparison
+import AlgebraicGeometry.SheafCohomology.AffineComparison
 
 /-! # Scalars -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalReceivedReportExtent
-import computability.border_vnp.PackedScheduledPlacedCall
+import Computability.BorderVNP.DiagonalReceivedReportExtent
+import Computability.BorderVNP.PackedScheduledPlacedCall
 
 /-! # The pre-call resource certificate on every received report proposal -/
 

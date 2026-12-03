@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TomitaPolarConjugation
+import Analysis.KadisonKastler.TomitaPolarConjugation
 
 namespace OAI
 

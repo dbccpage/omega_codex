@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.lattices.KernelCompletionHeight
+import GroupTheory.PolycyclicRecognition.Lattices.KernelCompletionHeight
 
 namespace OAI
 

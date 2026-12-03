@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.BifunctorDiagonalEq
-import number_theory.padic_hodge.geometric_comparison.semilattice.LocalConeNaturality
-import algebraic_geometry.crystalline.cohomology.ComplexAssemblyQuasi
+import NumberTheory.PadicHodge.GeometricComparison.BifunctorDiagonalEq
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.LocalConeNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.ComplexAssemblyQuasi
 
 /-! # Diagonal Cone -/
 

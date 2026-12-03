@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedRetainedProfileImage
-import computability.border_vnp.CellPacketGeometryTerminalReturn
-import computability.border_vnp.CellPacketGeometryNativePlaces
-import computability.border_vnp.FiniteEvaluatorGeometryFieldRuntime
-import computability.border_vnp.FiniteEvaluatorReturnedRowOperands
+import Computability.BorderVNP.PackedRetainedProfileImage
+import Computability.BorderVNP.CellPacketGeometryTerminalReturn
+import Computability.BorderVNP.CellPacketGeometryNativePlaces
+import Computability.BorderVNP.FiniteEvaluatorGeometryFieldRuntime
+import Computability.BorderVNP.FiniteEvaluatorReturnedRowOperands
 
 /-! # Field-valued private operands from a returning native terminal -/
 

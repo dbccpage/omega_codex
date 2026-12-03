@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.BulkStein
+import Probability.Perceptron.Cavity.BulkStein
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.ProductProjectionSmallFactor
+import Geometry.RCD.Harmonic.ProductProjectionSmallFactor
 
 namespace OAI
 

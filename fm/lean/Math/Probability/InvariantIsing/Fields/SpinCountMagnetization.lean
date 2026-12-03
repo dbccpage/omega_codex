@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticRoundedCount
+import Probability.InvariantIsing.Magnetic.MagneticRoundedCount
 
 namespace OAI
 

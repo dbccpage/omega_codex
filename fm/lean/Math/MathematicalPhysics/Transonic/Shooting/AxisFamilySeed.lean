@@ -1,5 +1,5 @@
-import mathematical_physics.transonic.shooting.AxisFamilyGerm
-import mathematical_physics.transonic.shooting.ShootingBounds
+import MathematicalPhysics.Transonic.Shooting.AxisFamilyGerm
+import MathematicalPhysics.Transonic.Shooting.ShootingBounds
 
 namespace OAI
 

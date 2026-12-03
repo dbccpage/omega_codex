@@ -1,7 +1,7 @@
-import computability.vpvnp.PairRefreshHookSite
-import computability.vpvnp.PairRefreshVertexReads
-import computability.vpvnp.PairRefreshTraversalBounds
-import computability.vpvnp.PairRefreshTraversalQuiet
+import Computability.VPVNP.PairRefreshHookSite
+import Computability.VPVNP.PairRefreshVertexReads
+import Computability.VPVNP.PairRefreshTraversalBounds
+import Computability.VPVNP.PairRefreshTraversalQuiet
 
 /-!
 # External reads of an accepted refresh hook

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.SpecialLinearSquares
-import algebraic_geometry.hodge_conjecture.cm_extraction.CoordinateLocalHecke
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SpecialLinearSquares
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CoordinateLocalHecke
 
 /-! # Sl -/
 

@@ -1,7 +1,7 @@
-import computability.near_square_root.ProductReindex
-import computability.near_square_root.SynchronizedBoxWord
-import computability.near_square_root.SynchronizedStageUnitary
-import computability.near_square_root.SynchronizedRecovery
+import Computability.NearSquareRoot.ProductReindex
+import Computability.NearSquareRoot.SynchronizedBoxWord
+import Computability.NearSquareRoot.SynchronizedStageUnitary
+import Computability.NearSquareRoot.SynchronizedRecovery
 
 /-! # Rounded programs for the synchronized words on a valid coprime box -/
 

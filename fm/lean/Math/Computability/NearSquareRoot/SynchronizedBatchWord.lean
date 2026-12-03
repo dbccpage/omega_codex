@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedLowerProgram
+import Computability.NearSquareRoot.SynchronizedLowerProgram
 
 /-! # Generating the fifteen borrowed-fiber batches for every axis of a block
 

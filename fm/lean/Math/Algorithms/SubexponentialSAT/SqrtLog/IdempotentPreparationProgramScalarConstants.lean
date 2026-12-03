@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.IdempotentPreparationProgramScalarCore
-import algorithms.subexponential_sat.sqrt_log.IdempotentPreparationProgramMetadata
-import algorithms.subexponential_sat.CounterForPrograms
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.IdempotentPreparationProgramScalarCore
+import Algorithms.SubexponentialSAT.SqrtLog.IdempotentPreparationProgramMetadata
+import Algorithms.SubexponentialSAT.CounterForPrograms
 
 namespace OAI.Algorithms
 

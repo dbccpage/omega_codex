@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.tensor.BalancedTensorMapEquiv
-import algebra.auslander_reiten.tensor.ExternalTensorScalar
+import Algebra.AuslanderReiten.Tensor.BalancedTensorMapEquiv
+import Algebra.AuslanderReiten.Tensor.ExternalTensorScalar
 
 namespace OAI
 

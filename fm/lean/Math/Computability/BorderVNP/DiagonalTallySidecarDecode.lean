@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTallySidecar
-import computability.border_vnp.DiagonalTallyRAMTrace
-import computability.border_vnp.RoutingISANatural
+import Computability.BorderVNP.DiagonalTallySidecar
+import Computability.BorderVNP.DiagonalTallyRAMTrace
+import Computability.BorderVNP.RoutingISANatural
 
 /-! # Native decoding of the delivered weighted-site directory -/
 

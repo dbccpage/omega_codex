@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.geometry.RationalLaw
+import Combinatorics.IndependentSets.Geometry.RationalLaw
 
 namespace OAI
 

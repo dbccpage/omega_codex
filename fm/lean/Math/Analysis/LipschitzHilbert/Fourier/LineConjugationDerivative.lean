@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.LineSamplingL2Path
-import analysis.lipschitz_hilbert.estimates.StrongOperatorDerivative
+import Analysis.LipschitzHilbert.Trees.LineSamplingL2Path
+import Analysis.LipschitzHilbert.Estimates.StrongOperatorDerivative
 
 namespace OAI
 

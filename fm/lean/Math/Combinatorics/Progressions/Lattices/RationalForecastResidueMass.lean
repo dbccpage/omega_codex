@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.RationalForecastCoefficientPeriod
+import Combinatorics.Progressions.Sampling.RationalForecastCoefficientPeriod
 
 namespace OAI
 

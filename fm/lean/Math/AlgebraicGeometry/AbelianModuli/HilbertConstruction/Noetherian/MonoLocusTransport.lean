@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.AffineCoverLifts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.AffineCoverLifts
 import Mathlib.AlgebraicGeometry.Pullbacks
 import Mathlib.AlgebraicGeometry.Noetherian
 

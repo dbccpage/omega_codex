@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.ForwardHermitianForm
+import MathematicalPhysics.DefocusingNLS.Certificates.ForwardHermitianForm
 
 namespace OAI
 

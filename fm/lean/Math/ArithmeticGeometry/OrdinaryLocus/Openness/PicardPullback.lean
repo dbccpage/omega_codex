@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.PicardEq
+import ArithmeticGeometry.OrdinaryLocus.Openness.PicardEq
 
 /-! # Picard Pullback -/
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.AtlasNormalProjectionBounds
-import geometry.surface_immersion.correction.NormalizedJetCorrection
+import Geometry.SurfaceImmersion.Atlas.AtlasNormalProjectionBounds
+import Geometry.SurfaceImmersion.Correction.NormalizedJetCorrection
 
 namespace OAI
 

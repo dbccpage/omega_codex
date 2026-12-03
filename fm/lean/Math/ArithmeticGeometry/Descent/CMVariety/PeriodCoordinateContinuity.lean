@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.IntegralMarkedMaps
-import arithmetic_geometry.descent.cm_variety.MarkedActions
+import ArithmeticGeometry.Descent.CMVariety.IntegralMarkedMaps
+import ArithmeticGeometry.Descent.CMVariety.MarkedActions
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 
 /-! # Period Coordinate Continuity -/

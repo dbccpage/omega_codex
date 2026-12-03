@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.FiniteImageProducts
-import combinatorics.progressions.estimates.InactiveFiberProductComparison
-import combinatorics.progressions.lattices.MixedSmoothUniformBadPrimeProduct
+import Combinatorics.Progressions.Estimates.FiniteImageProducts
+import Combinatorics.Progressions.Estimates.InactiveFiberProductComparison
+import Combinatorics.Progressions.Lattices.MixedSmoothUniformBadPrimeProduct
 
 namespace OAI
 

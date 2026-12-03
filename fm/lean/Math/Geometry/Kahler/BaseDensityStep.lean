@@ -1,4 +1,4 @@
-import geometry.kahler.BaseDensityPatchEstimates
+import Geometry.Kahler.BaseDensityPatchEstimates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.EnumerationConstruction
-import computability.degree_rigidity.representation.GlobalLocality
+import Computability.DegreeRigidity.SetModels.EnumerationConstruction
+import Computability.DegreeRigidity.Representation.GlobalLocality
 
 namespace OAI
 

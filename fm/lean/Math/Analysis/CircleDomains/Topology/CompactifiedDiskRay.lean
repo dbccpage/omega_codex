@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.DiskRayClosed
-import analysis.circle_domains.topology.HalfPlaneDisk
+import Analysis.CircleDomains.Topology.DiskRayClosed
+import Analysis.CircleDomains.Topology.HalfPlaneDisk
 
 namespace OAI
 

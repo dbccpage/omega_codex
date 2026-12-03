@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityLogCap
+import Probability.InvariantIsing.Cavity.CavityLogCap
 
 namespace OAI
 

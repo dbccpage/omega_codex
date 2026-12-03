@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.AugmentationIdeal
+import AlgebraicGeometry.Crystalline.Cohomology.AugmentationIdeal
 
 /-! # Augmentation Coefficient -/
 

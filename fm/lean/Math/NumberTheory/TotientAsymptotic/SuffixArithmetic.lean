@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.TupleSuffix
-import number_theory.totient_asymptotic.PrefixSize
-import number_theory.totient_asymptotic.SurvivingBlockSize
+import NumberTheory.TotientAsymptotic.TupleSuffix
+import NumberTheory.TotientAsymptotic.PrefixSize
+import NumberTheory.TotientAsymptotic.SurvivingBlockSize
 
 namespace OAI
 

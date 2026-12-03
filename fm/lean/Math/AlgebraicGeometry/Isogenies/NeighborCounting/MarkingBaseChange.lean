@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.IntegralMarking
-import algebraic_geometry.abelian_scheme.tate_comparison.PELBaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.IntegralMarking
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELBaseChange
 
 /-! # Marking Base Change -/
 

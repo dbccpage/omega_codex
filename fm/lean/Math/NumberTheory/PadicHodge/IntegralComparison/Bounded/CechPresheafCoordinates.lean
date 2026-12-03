@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.ZariskiCechPresheafCoordinates
-import number_theory.padic_hodge.integral_comparison.bounded.CechResolution
+import NumberTheory.PadicHodge.IntegralComparison.ZariskiCechPresheafCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.CechResolution
 
 /-! # Cech Presheaf Coordinates -/
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.balanced_bounded.GeometricResolution
-import number_theory.padic_hodge.integral_comparison.bounded.GeometricCupNaturality
+import NumberTheory.PadicHodge.IntegralComparison.BalancedBounded.GeometricResolution
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.GeometricCupNaturality
 
 /-! # Geometric Cup -/
 

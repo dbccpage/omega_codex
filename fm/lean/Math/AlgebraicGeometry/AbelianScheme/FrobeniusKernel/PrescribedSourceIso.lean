@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedSourcePoints
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalPairingIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.Transport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedSourcePoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalPairingIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.Transport
 
 /-! # Prescribed Source Iso -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.RepresentedSubfunctor
-import algebraic_geometry.formal_geometry.completion.MonomorphismPullbackCriterion
+import AlgebraicGeometry.FormalGeometry.Completion.RepresentedSubfunctor
+import AlgebraicGeometry.FormalGeometry.Completion.MonomorphismPullbackCriterion
 import Mathlib.AlgebraicGeometry.Morphisms.Basic
 
 /-! # Represented Subfunctor Charts -/

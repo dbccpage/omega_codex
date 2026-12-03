@@ -1,9 +1,9 @@
-import hierarchy.TaggedWireFundedAttemptRows
-import hierarchy.TaggedWireFundedEarnedCredits
-import hierarchy.TaggedWireMeasuredOutput
-import hierarchy.TaggedWireElectedLoop
-import hierarchy.ProbeFixedWideBroadcastBits
-import hierarchy.TaggedWireEarnedGraphTransport
+import Hierarchy.TaggedWireFundedAttemptRows
+import Hierarchy.TaggedWireFundedEarnedCredits
+import Hierarchy.TaggedWireMeasuredOutput
+import Hierarchy.TaggedWireElectedLoop
+import Hierarchy.ProbeFixedWideBroadcastBits
+import Hierarchy.TaggedWireEarnedGraphTransport
 
 namespace OAI
 /-! # Exact stock and bought-edge width produced by each branch of the funded election -/

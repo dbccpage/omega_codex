@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedProgram
-import computability.border_vnp.FiniteEvaluatorCubeWord
+import Computability.BorderVNP.RoutingISASignedProgram
+import Computability.BorderVNP.FiniteEvaluatorCubeWord
 
 /-! # Shared geometry and scalar packet preparation of the finite-field evaluator
 

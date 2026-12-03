@@ -1,5 +1,5 @@
-import combinatorics.two_way_automata.Source
-import combinatorics.automata.Model
+import Combinatorics.TwoWayAutomata.Source
+import Combinatorics.Automata.Model
 
 namespace OAI
 

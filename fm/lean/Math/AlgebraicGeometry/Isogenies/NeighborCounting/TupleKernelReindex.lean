@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.TupleKernelPoints
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ChoiceKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.TupleKernelPoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ChoiceKernel
 
 /-! # Tuple Kernel Reindex -/
 

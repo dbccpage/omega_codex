@@ -1,6 +1,6 @@
-import computability.border_vnp.TransmissionAssignedPayload
-import computability.border_vnp.TransmissionRouteFactory
-import computability.border_vnp.DiagonalNativeSenderAssignments
+import Computability.BorderVNP.TransmissionAssignedPayload
+import Computability.BorderVNP.TransmissionRouteFactory
+import Computability.BorderVNP.DiagonalNativeSenderAssignments
 
 /-! # The genuine exterior coordinate compared by a native data sender -/
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTControlledRowStreams
-import computability.near_square_root.CRTControlledRowSpace
-import computability.near_square_root.CRTControlledRowControls
+import Computability.NearSquareRoot.CRTControlledRowStreams
+import Computability.NearSquareRoot.CRTControlledRowSpace
+import Computability.NearSquareRoot.CRTControlledRowControls
 
 /-! # Bounded physical execution from a single header and a flat array
 

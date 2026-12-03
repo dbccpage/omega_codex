@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.SmoothCechDoubleComplex
+import AlgebraicTopology.DeRham.Comparison.SmoothCechDoubleComplex
 
 /-! # Smooth Cech Refinement -/
 

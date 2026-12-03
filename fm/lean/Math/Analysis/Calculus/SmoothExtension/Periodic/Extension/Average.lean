@@ -1,4 +1,4 @@
-import analysis.calculus.smooth_extension.periodic.extension.Sum
+import Analysis.Calculus.SmoothExtension.Periodic.Extension.Sum
 
 open Set Filter
 open scoped Topology ContDiff

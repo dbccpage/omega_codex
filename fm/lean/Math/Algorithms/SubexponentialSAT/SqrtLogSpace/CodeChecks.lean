@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log.CodeSearchProgramCallback
-import algorithms.subexponential_sat.sqrt_log.CodeSearchProgramGraphCallback
-import algorithms.subexponential_sat.sqrt_log_space.CodeCandidateProgram
+import Algorithms.SubexponentialSAT.SqrtLog.CodeSearchProgramCallback
+import Algorithms.SubexponentialSAT.SqrtLog.CodeSearchProgramGraphCallback
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CodeCandidateProgram
 
 /-!
 # Space of the concrete sparse-code predicates

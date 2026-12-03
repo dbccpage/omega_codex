@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.IntrinsicPrincipalExpansion
-import algebraic_geometry.intersection_theory.projection_formula.affine.PrincipalIsolation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IntrinsicPrincipalExpansion
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.PrincipalIsolation
 
 /-! # Covered Principal Expansion -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.TM0FiniteCoding
-import mathematical_physics.navier_stokes.forced_computation.programs.TuringInputEncoding
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.TM0FiniteCoding
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.TuringInputEncoding
 import Mathlib.Computability.Halting
 
 namespace OAI

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.machines.MachineCloudPadding
-import computability.max_cut.pcp.PreprocessingPaddingOffsets
+import Computability.MaxCut.Machines.MachineCloudPadding
+import Computability.MaxCut.PCP.PreprocessingPaddingOffsets
 
 namespace OAI
 

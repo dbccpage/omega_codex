@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsSelectedFinish
-import computability.vpvnp.PairTraversalLevelDirectories
+import Computability.VPVNP.CompressorRecordsSelectedFinish
+import Computability.VPVNP.PairTraversalLevelDirectories
 
 /-!
 # The completed shrinking scan as a level of the actual DFS history

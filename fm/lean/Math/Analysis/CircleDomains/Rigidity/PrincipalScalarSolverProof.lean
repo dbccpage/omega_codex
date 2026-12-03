@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.PrincipalScalarSolver
-import analysis.circle_domains.selection.PrincipalScalarZeroSet
-import analysis.circle_domains.rigidity.PrincipalRealBeltramiProof
+import Analysis.CircleDomains.Rigidity.PrincipalScalarSolver
+import Analysis.CircleDomains.Selection.PrincipalScalarZeroSet
+import Analysis.CircleDomains.Rigidity.PrincipalRealBeltramiProof
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.CartesianMixedProduct
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.Transport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CartesianMixedProduct
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.Transport
 
 /-! # Cartesian Polarized Level Recovery -/
 

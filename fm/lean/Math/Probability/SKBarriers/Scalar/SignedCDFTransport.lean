@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.parisi.QuantileTransport
+import Probability.SKBarriers.Parisi.QuantileTransport
 
 namespace OAI
 

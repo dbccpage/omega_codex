@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.frobenius_obstruction.ChartPairing
+import Algebra.FrobeniusObstruction.ChartPairing
 
 namespace OAI
 

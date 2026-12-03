@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveLevelWeightStability
-import analysis.riesz_rectifiability.projections.NonemptyAffineProjection
-import analysis.riesz_rectifiability.projections.FiniteProjectionAveraging
-import analysis.riesz_rectifiability.flatness.BilateralBetaWitnesses
+import Analysis.RieszRectifiability.Restart.ActiveLevelWeightStability
+import Analysis.RieszRectifiability.Projections.NonemptyAffineProjection
+import Analysis.RieszRectifiability.Projections.FiniteProjectionAveraging
+import Analysis.RieszRectifiability.Flatness.BilateralBetaWitnesses
 
 namespace OAI
 

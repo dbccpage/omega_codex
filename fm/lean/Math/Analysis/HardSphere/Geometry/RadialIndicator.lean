@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.capacity.IntegralMulSq
-import analysis.hard_sphere.geometry.Point
+import Analysis.HardSphere.Capacity.IntegralMulSq
+import Analysis.HardSphere.Geometry.Point
 
 namespace OAI
 

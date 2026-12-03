@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarClosestScale
+import MeasureTheory.Falconer.Estimates.ScalarClosestScale
 
 namespace OAI
 

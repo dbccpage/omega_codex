@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.AcyclicSheafResolution
-import algebraic_geometry.abelian_moduli.hilbert_construction.TopologicalSheafRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AcyclicSheafResolution
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TopologicalSheafRestriction
 import Mathlib.Algebra.Homology.ShortComplex.ExactFunctor
 
 /-! # Injective Resolution Section Exactness -/

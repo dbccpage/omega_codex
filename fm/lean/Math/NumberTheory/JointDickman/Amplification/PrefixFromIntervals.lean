@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.ScaledIntervalCover
+import NumberTheory.JointDickman.Amplification.ScaledIntervalCover
 
 namespace OAI
 

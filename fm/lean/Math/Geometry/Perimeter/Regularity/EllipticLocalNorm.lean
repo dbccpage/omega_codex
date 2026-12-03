@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.EllipticHodge
+import Geometry.Perimeter.Regularity.EllipticHodge
 
 namespace OAI
 

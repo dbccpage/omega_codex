@@ -1,6 +1,6 @@
-import computability.degree_rigidity.representation.PrescribedArithmeticGenericProgram
-import computability.degree_rigidity.representation.PrescribedFirstUncountable
-import computability.degree_rigidity.cohen_forcing.CohenGroundGeneric
+import Computability.DegreeRigidity.Representation.PrescribedArithmeticGenericProgram
+import Computability.DegreeRigidity.Representation.PrescribedFirstUncountable
+import Computability.DegreeRigidity.CohenForcing.CohenGroundGeneric
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.SlotGraph
-import three_flat.PortArcBound
+import Computability.VPVNP.SlotGraph
+import ThreeFlat.PortArcBound
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveLargeGcdBasic
-import number_theory.ostmann.QuadraticSieveWeightedNorm
+import NumberTheory.Ostmann.QuadraticSieveLargeGcdBasic
+import NumberTheory.Ostmann.QuadraticSieveWeightedNorm
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.FixedBasis
-import algebraic_geometry.abelian_moduli.reference_family.Groups
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.FixedBasis
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Groups
 
 /-! # Fixed Label Congruence -/
 

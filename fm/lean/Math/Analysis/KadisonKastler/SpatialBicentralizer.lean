@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.SpatialStateHomogeneity
+import Analysis.KadisonKastler.SpatialStateHomogeneity
 
 namespace OAI
 

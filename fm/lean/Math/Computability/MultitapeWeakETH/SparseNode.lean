@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.SparsePreparation
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseDFSInvariantSpace
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseSelectorRefinement
+import Computability.MultitapeWeakETH.SparsePreparation
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseDFSInvariantSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseSelectorRefinement
 
 /-! # A polynomial tape call identifying a sparse leaf or producing both disjoint children -/
 

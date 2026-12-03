@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialCompactSubsequence
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCompactSubsequence
 import Mathlib.Topology.MetricSpace.UniformConvergence
 import Mathlib.Topology.UniformSpace.UniformApproximation
 

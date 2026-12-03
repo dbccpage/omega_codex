@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.CentralizerContraction
+import NumberTheory.DukePrimeDegree.Dynamics.CentralizerContraction
 
 namespace OAI
 

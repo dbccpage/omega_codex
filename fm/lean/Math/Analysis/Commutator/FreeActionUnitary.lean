@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.FreeActionGroup
+import Analysis.Commutator.FreeActionGroup
 
 namespace OAI
 

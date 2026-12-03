@@ -1,4 +1,4 @@
-import computability.integer_multiplication.code.Padding
+import Computability.IntegerMultiplication.Code.Padding
 
 /-! # Affine changes of a unary width ruler -/
 

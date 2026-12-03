@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.AnnularCauchyFormula
-import algebraic_geometry.comparison.betti.InvertedCauchyCircle
+import AlgebraicGeometry.Comparison.Betti.AnnularCauchyFormula
+import AlgebraicGeometry.Comparison.Betti.InvertedCauchyCircle
 
 /-! # Laurent Splitting -/
 

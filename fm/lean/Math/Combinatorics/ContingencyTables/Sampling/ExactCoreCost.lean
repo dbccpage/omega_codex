@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.ExactCoreProgram
+import Combinatorics.ContingencyTables.Sampling.ExactCoreProgram
 
 namespace OAI
 

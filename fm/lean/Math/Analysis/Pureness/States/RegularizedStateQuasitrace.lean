@@ -1,4 +1,4 @@
-import analysis.pureness.projections.FiniteSpectralTwoQuasitrace
+import Analysis.Pureness.Projections.FiniteSpectralTwoQuasitrace
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsShrinkGreedyLayout
-import computability.vpvnp.CompressorGreedyRelocated
+import Computability.VPVNP.CompressorRecordsShrinkGreedyLayout
+import Computability.VPVNP.CompressorGreedyRelocated
 
 /-! # External state transfer between the shrinking assignment passes -/
 

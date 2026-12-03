@@ -1,4 +1,4 @@
-import computability.vpvnp.CutSchedule
+import Computability.VPVNP.CutSchedule
 
 /-!
 # Computing the cut lengths from the distributed group index

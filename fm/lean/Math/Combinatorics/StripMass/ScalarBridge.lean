@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.strip_mass.PairCoordinates
-import combinatorics.strip_mass.ArchRoots
+import Combinatorics.StripMass.PairCoordinates
+import Combinatorics.StripMass.ArchRoots
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.EuclideanDerivativeCovolume
+import Combinatorics.Progressions.Estimates.EuclideanDerivativeCovolume
 
 namespace OAI
 

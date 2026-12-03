@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryGeometryExecute
-import computability.border_vnp.PackedRoutingCompiled
+import Computability.BorderVNP.PackedHistoryGeometryExecute
+import Computability.BorderVNP.PackedRoutingCompiled
 
 /-! # Routing and delivery arrays at the end of a native history evaluation
 

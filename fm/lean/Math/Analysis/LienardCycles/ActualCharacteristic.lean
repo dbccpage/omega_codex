@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.PositiveBase
+import Analysis.LienardCycles.PositiveBase
 
 namespace OAI
 

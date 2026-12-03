@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.counting.MixerHalfLists
-import combinatorics.low_space_subset_sum.compression.CompressionDomains
-import combinatorics.low_space_subset_sum.representation.RepresentationProgram
+import Combinatorics.LowSpaceSubsetSum.Counting.MixerHalfLists
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionDomains
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationProgram
 
 namespace OAI
 

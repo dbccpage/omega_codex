@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.CompletionFibreEquiv
-import combinatorics.contingency_tables.sampling.FirstPaperRationalMixing
-import combinatorics.contingency_tables.transport.FiniteDependentLaw
+import Combinatorics.ContingencyTables.Transport.CompletionFibreEquiv
+import Combinatorics.ContingencyTables.Sampling.FirstPaperRationalMixing
+import Combinatorics.ContingencyTables.Transport.FiniteDependentLaw
 
 namespace OAI
 

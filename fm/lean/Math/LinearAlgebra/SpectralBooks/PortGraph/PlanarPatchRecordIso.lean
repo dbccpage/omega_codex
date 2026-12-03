@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.PlanarPatchRecordChecks
-import linear_algebra.spectral_books.uniform_decorations.UniformDecorations
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarPatchRecordChecks
+import LinearAlgebra.SpectralBooks.UniformDecorations.UniformDecorations
 
 /-! # Equality of canonically sorted patch records -/
 

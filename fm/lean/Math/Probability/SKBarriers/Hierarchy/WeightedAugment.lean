@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.WeightedListBridge
-import probability.sk_barriers.hierarchy.WeightedListResponse
+import Probability.SKBarriers.Hierarchy.WeightedListBridge
+import Probability.SKBarriers.Hierarchy.WeightedListResponse
 
 namespace OAI
 

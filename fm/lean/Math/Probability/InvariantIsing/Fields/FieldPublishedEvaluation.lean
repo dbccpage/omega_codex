@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldPublishedPairInput
+import Probability.InvariantIsing.Fields.FieldPublishedPairInput
 
 namespace OAI
 

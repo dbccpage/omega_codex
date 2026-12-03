@@ -1,5 +1,5 @@
-import computability.depth_three.RestrictionClause
-import computability.depth_three.RestrictionExpansion
+import Computability.DepthThree.RestrictionClause
+import Computability.DepthThree.RestrictionExpansion
 
 namespace OAI
 

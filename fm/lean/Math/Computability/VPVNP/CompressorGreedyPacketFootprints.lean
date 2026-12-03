@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorGreedyPrepareScanAccess
-import computability.vpvnp.CompressorGreedyProjectionAccess
-import computability.vpvnp.CompressorGreedyReaderAccess
-import computability.vpvnp.CompressorGreedyVisitWalk
+import Computability.VPVNP.CompressorGreedyPrepareScanAccess
+import Computability.VPVNP.CompressorGreedyProjectionAccess
+import Computability.VPVNP.CompressorGreedyReaderAccess
+import Computability.VPVNP.CompressorGreedyVisitWalk
 
 /-!
 # Physical memory bounds for the six greedy packets

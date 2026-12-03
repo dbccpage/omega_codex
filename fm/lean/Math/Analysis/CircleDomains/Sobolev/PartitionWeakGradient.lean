@@ -1,7 +1,7 @@
-import analysis.circle_domains.sobolev.WeakPartialLocality
-import analysis.circle_domains.sobolev.PartitionGradientBound
-import analysis.circle_domains.sobolev.LocalWeakGradientEnergy
-import analysis.circle_domains.sobolev.SobolevRepresentative
+import Analysis.CircleDomains.Sobolev.WeakPartialLocality
+import Analysis.CircleDomains.Sobolev.PartitionGradientBound
+import Analysis.CircleDomains.Sobolev.LocalWeakGradientEnergy
+import Analysis.CircleDomains.Sobolev.SobolevRepresentative
 
 namespace OAI
 

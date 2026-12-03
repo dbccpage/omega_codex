@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.AngularPair
-import measure_theory.falconer.angular.SphereFrequency
-import measure_theory.falconer.angular.SphereNormalization
+import MeasureTheory.Falconer.Angular.AngularPair
+import MeasureTheory.Falconer.Angular.SphereFrequency
+import MeasureTheory.Falconer.Angular.SphereNormalization
 
 namespace OAI
 

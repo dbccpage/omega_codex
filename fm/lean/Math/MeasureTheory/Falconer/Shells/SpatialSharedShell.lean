@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.SpatialSharedBound
-import measure_theory.falconer.fourier.AllDimensionalSpatialFourierSeparation
+import MeasureTheory.Falconer.Estimates.SpatialSharedBound
+import MeasureTheory.Falconer.Fourier.AllDimensionalSpatialFourierSeparation
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.k_median.preparation.SupplierGeometry
-import combinatorics.k_median.preparation.PreparationAssignments
-import combinatorics.k_median.preparation.CoupledGeometry
-import combinatorics.k_median.preparation.NearestAssignmentGeometry
-import combinatorics.k_median.preparation.PreparationParameters
+import Combinatorics.KMedian.Preparation.SupplierGeometry
+import Combinatorics.KMedian.Preparation.PreparationAssignments
+import Combinatorics.KMedian.Preparation.CoupledGeometry
+import Combinatorics.KMedian.Preparation.NearestAssignmentGeometry
+import Combinatorics.KMedian.Preparation.PreparationParameters
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import representation_theory.theta.geometric.DifferenceKernelLinearization
-import representation_theory.theta.geometric.QuotientDifferenceNormalization
-import algebraic_geometry.picard.poincare_bundle.UnderlyingDescent
-import algebraic_geometry.picard.poincare_bundle.ordinary.GlobalLineDescent
-import algebraic_geometry.picard.poincare_bundle.product.Covers
+import RepresentationTheory.Theta.Geometric.DifferenceKernelLinearization
+import RepresentationTheory.Theta.Geometric.QuotientDifferenceNormalization
+import AlgebraicGeometry.Picard.PoincareBundle.UnderlyingDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.GlobalLineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Product.Covers
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Descended Difference Bundle -/

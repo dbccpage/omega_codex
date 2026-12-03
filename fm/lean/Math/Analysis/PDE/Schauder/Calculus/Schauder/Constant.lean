@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.Linear
-import analysis.pde.schauder.calculus.schauder.Perturbation
+import Analysis.PDE.Schauder.Calculus.Schauder.Linear
+import Analysis.PDE.Schauder.Calculus.Schauder.Perturbation
 
 /-! Sharp Schauder estimates for every elliptic constant matrix given by its real factor. -/
 

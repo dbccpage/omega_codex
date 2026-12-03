@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.IntegralPolynomialLeadingCover
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.FieldCoverTransfer
+import AlgebraicGeometry.HilbertScheme.Presentations.IntegralPolynomialLeadingCover
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.FieldCoverTransfer
 import Mathlib.RingTheory.Localization.Away.Basic
 
 /-! # Generic Polynomial Quotient Free -/

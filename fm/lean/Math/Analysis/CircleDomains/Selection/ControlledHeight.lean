@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.NearExtremalHeight
-import analysis.circle_domains.uniformization.UniformHeightCloseness
-import analysis.circle_domains.topology.HeightLevelContinuum
+import Analysis.CircleDomains.Selection.NearExtremalHeight
+import Analysis.CircleDomains.Uniformization.UniformHeightCloseness
+import Analysis.CircleDomains.Topology.HeightLevelContinuum
 
 namespace OAI
 

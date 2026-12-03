@@ -1,5 +1,5 @@
-import probability.sle.geometry.PublishedConformalCompactness
-import probability.sle.geometry.GuideTipCollapse
+import Probability.SLE.Geometry.PublishedConformalCompactness
+import Probability.SLE.Geometry.GuideTipCollapse
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.StandardCover
-import number_theory.padic_hodge.integral_comparison.witt.StandardEtaleLift
-import number_theory.padic_hodge.integral_comparison.open.SmoothWittFrame
-import number_theory.padic_hodge.integral_comparison.smooth_witt.FrameFlatness
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.StandardCover
+import NumberTheory.PadicHodge.IntegralComparison.Witt.StandardEtaleLift
+import NumberTheory.PadicHodge.IntegralComparison.Open.SmoothWittFrame
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.FrameFlatness
 
 /-! # Witt Frame Family -/
 

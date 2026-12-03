@@ -1,6 +1,6 @@
-import computability.space_simulation.register.Scale
-import computability.space_simulation.stack.Edit
-import computability.space_simulation.stack.Lift
+import Computability.SpaceSimulation.Register.Scale
+import Computability.SpaceSimulation.Stack.Edit
+import Computability.SpaceSimulation.Stack.Lift
 
 namespace OAI
 

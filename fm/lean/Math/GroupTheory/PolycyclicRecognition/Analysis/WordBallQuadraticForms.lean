@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.CayleyBallCutoff
+import GroupTheory.PolycyclicRecognition.Analysis.CayleyBallCutoff
 import Mathlib.RingTheory.Artinian.Module
 import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 import Mathlib.LinearAlgebra.QuadraticForm.Basic

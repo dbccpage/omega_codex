@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.SelectedConstituentWord
-import number_theory.ostmann.construction.ScaledWordLeaves
-import number_theory.ostmann.construction.HarmonicWordPriors
+import NumberTheory.Ostmann.Construction.SelectedConstituentWord
+import NumberTheory.Ostmann.Construction.ScaledWordLeaves
+import NumberTheory.Ostmann.Construction.HarmonicWordPriors
 
 namespace OAI
 

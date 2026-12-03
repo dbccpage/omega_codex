@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CubicAntisymmetricTransfer
+import Combinatorics.Progressions.Estimates.CubicAntisymmetricTransfer
 
 namespace OAI
 

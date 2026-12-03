@@ -1,5 +1,5 @@
 import Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup
-import analysis.pureness.cuntz.SemigroupComparisonArithmetic
+import Analysis.Pureness.Cuntz.SemigroupComparisonArithmetic
 import Mathlib.Tactic.Abel
 
 namespace OAI

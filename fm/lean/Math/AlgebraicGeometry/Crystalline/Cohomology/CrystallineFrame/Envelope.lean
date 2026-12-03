@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.Functor
-import algebraic_geometry.crystalline.cohomology.ShiftedPolynomialEval
-import algebraic_geometry.crystalline.cohomology.ShiftedPolynomialComplex
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.Functor
+import AlgebraicGeometry.Crystalline.Cohomology.ShiftedPolynomialEval
+import AlgebraicGeometry.Crystalline.Cohomology.ShiftedPolynomialComplex
 
 /-! # Envelope -/
 

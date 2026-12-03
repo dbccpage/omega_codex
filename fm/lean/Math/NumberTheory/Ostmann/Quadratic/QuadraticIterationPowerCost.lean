@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticDescentCutoff
-import number_theory.ostmann.quadratic.QuadraticDyadicCount
+import NumberTheory.Ostmann.Quadratic.QuadraticDescentCutoff
+import NumberTheory.Ostmann.Quadratic.QuadraticDyadicCount
 
 namespace OAI
 

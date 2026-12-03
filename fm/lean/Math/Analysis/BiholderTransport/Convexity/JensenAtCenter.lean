@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.contact.CenterSupportFamily
-import analysis.biholder_transport.convexity.JensenAt
+import Analysis.BiholderTransport.Contact.CenterSupportFamily
+import Analysis.BiholderTransport.Convexity.JensenAt
 
 namespace OAI
 

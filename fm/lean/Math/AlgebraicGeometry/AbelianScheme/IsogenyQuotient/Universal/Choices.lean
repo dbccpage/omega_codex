@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.Products
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.Products
 
 /-! # Choices -/
 

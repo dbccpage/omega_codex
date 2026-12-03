@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.minimizers.CriticalEnergy
-import geometry.cat0_fillings.chord.Bubble
+import Geometry.CAT0Fillings.Minimizers.CriticalEnergy
+import Geometry.CAT0Fillings.Chord.Bubble
 
 namespace OAI
 

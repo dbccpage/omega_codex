@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.cech.PresentationSheafAugmentation
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PresentationSheafAugmentation
 
 /-! # Presentation Sheaf Augmentation Naturality -/
 

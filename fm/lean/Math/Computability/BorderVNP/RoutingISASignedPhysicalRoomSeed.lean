@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCubeSelectedWorkspace
-import computability.border_vnp.PackedHistorySeedPlan
-import computability.border_vnp.TeamProcessorLiteralScale
+import Computability.BorderVNP.DiagonalCubeSelectedWorkspace
+import Computability.BorderVNP.PackedHistorySeedPlan
+import Computability.BorderVNP.TeamProcessorLiteralScale
 
 /-! # Concrete original-site roster and one-copy sidecar capacity -/
 

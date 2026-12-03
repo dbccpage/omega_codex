@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.HolomorphicLocallyUniformLimit
-import analysis.symmetric_domains.CartanUniqueness
+import Analysis.SymmetricDomains.HolomorphicLocallyUniformLimit
+import Analysis.SymmetricDomains.CartanUniqueness
 
 namespace OAI
 

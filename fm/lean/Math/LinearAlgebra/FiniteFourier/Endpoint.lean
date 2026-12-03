@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.Swap
+import LinearAlgebra.FiniteFourier.Swap
 import Mathlib.LinearAlgebra.Matrix.Rank
-import linear_algebra.matrix_multiplication.tensor.ComplexTensor
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensor
 
 /-! # The two collapsed rectangles of a controlled phase
 

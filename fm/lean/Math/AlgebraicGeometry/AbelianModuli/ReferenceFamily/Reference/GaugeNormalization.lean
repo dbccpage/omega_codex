@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.InfinitesimalGauge
-import representation_theory.theta.geometric.dual.CoefficientHolomorphic
-import representation_theory.theta.geometric.UnitaryAutomorphyRigidity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.InfinitesimalGauge
+import RepresentationTheory.Theta.Geometric.Dual.CoefficientHolomorphic
+import RepresentationTheory.Theta.Geometric.UnitaryAutomorphyRigidity
 
 /-! # Gauge Normalization -/
 

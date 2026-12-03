@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.poincare.IntrinsicPairing
-import algebraic_geometry.picard.poincare_bundle.poincare.PointComposition
-import algebraic_geometry.picard.poincare_bundle.canonical.ScalarLineIso
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.IntrinsicPairing
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.PointComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.ScalarLineIso
 
 /-! # Kernel Point Pairing -/
 

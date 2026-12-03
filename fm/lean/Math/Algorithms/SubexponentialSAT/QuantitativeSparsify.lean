@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.QuantitativeBranchTree
-import algorithms.subexponential_sat.SparsificationBudget
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.QuantitativeBranchTree
+import Algorithms.SubexponentialSAT.SparsificationBudget
 
 namespace OAI.Algorithms
 

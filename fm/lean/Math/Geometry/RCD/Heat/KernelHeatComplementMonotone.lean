@@ -1,5 +1,5 @@
-import geometry.rcd.heat.BoundedHeatComplement
-import geometry.rcd.heat.KernelHeatTimeMonotone
+import Geometry.RCD.Heat.BoundedHeatComplement
+import Geometry.RCD.Heat.KernelHeatTimeMonotone
 
 namespace OAI
 

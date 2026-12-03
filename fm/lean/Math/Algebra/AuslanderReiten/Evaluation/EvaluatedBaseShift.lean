@@ -1,8 +1,8 @@
-import algebra.auslander_reiten.cones.ConcreteTwoConeEvaluation
-import algebra.auslander_reiten.tensor.EnvelopingBalancedEquiv
-import algebra.auslander_reiten.bar.AugmentedBarEvaluation
-import algebra.auslander_reiten.resolutions.FiniteResolutionIso
-import algebra.auslander_reiten.coordinates.ShiftedObjectCoordinates
+import Algebra.AuslanderReiten.Cones.ConcreteTwoConeEvaluation
+import Algebra.AuslanderReiten.Tensor.EnvelopingBalancedEquiv
+import Algebra.AuslanderReiten.Bar.AugmentedBarEvaluation
+import Algebra.AuslanderReiten.Resolutions.FiniteResolutionIso
+import Algebra.AuslanderReiten.Coordinates.ShiftedObjectCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.angle.AnglePolynomialLogField
-import probability.sle.angle.AngleEigenPolynomials
+import Probability.SLE.Angle.AnglePolynomialLogField
+import Probability.SLE.Angle.AngleEigenPolynomials
 
 namespace OAI
 

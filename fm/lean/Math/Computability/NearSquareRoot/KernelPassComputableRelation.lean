@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelPassComputableSyntax
+import Computability.NearSquareRoot.KernelPassComputableSyntax
 import Mathlib.Data.List.Forall2
 
 /-! # Relational correctness of the numerical prefix interpreter -/

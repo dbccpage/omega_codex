@@ -1,5 +1,5 @@
-import geometry.rcd.metric.CompactCenterVolumePower
-import geometry.rcd.heat.CanonicalHeatTimeRatio
+import Geometry.RCD.Metric.CompactCenterVolumePower
+import Geometry.RCD.Heat.CanonicalHeatTimeRatio
 
 namespace OAI
 

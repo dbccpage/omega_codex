@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideCalendarPartyPins
-import hierarchy.ProbeFixedWidePacketBody
-import hierarchy.TaggedWireStripTender
-import hierarchy.ProbeBroadcastReadout
+import Hierarchy.TaggedWideCalendarPartyPins
+import Hierarchy.ProbeFixedWidePacketBody
+import Hierarchy.TaggedWireStripTender
+import Hierarchy.ProbeBroadcastReadout
 
 namespace OAI
 /-! # The two actual fixed menus of signed party circuits -/

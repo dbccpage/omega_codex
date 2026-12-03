@@ -1,4 +1,4 @@
-import analysis.numerical_range.ConvexBarrier
+import Analysis.NumericalRange.ConvexBarrier
 
 namespace OAI
 

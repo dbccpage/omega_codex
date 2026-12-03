@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryCompensationMomentSelected
-import number_theory.ostmann.arithmetic.HistoryCompensationPatternBudget
+import NumberTheory.Ostmann.Arithmetic.HistoryCompensationMomentSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryCompensationPatternBudget
 
 namespace OAI
 

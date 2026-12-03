@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.GroundMainFinalSeparatedActors
-import set_theory.partition_principle.transfinite.GroundMainPrefixLimitCoverageConstruction
+import SetTheory.PartitionPrinciple.Geometry.GroundMainFinalSeparatedActors
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainPrefixLimitCoverageConstruction
 
 namespace OAI
 

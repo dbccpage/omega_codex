@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.FiniteTerminalDisks
-import analysis.circle_domains.modulus.VerticalCirclePayment
-import analysis.circle_domains.sobolev.TransportedRealEnergy
+import Analysis.CircleDomains.Topology.FiniteTerminalDisks
+import Analysis.CircleDomains.Modulus.VerticalCirclePayment
+import Analysis.CircleDomains.Sobolev.TransportedRealEnergy
 
 namespace OAI
 

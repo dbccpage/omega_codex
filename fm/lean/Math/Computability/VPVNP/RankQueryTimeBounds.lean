@@ -1,4 +1,4 @@
-import computability.vpvnp.RankQueryExecution
+import Computability.VPVNP.RankQueryExecution
 
 /-!
 # A uniform singly exponential clock for the physical rank scan

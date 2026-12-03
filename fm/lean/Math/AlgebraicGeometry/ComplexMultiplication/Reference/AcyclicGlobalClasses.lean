@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.LowestDegreeClasses
-import algebraic_geometry.comparison.betti.acyclic.DerivedRepresentatives
+import AlgebraicGeometry.ComplexMultiplication.Reference.LowestDegreeClasses
+import AlgebraicGeometry.Comparison.Betti.Acyclic.DerivedRepresentatives
 
 /-! # Acyclic Global Classes -/
 

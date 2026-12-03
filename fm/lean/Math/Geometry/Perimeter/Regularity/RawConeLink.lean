@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.EllipticLocality
-import geometry.perimeter.regularity.SphericalFrankel
+import Geometry.Perimeter.Regularity.EllipticLocality
+import Geometry.Perimeter.Regularity.SphericalFrankel
 
 namespace OAI
 

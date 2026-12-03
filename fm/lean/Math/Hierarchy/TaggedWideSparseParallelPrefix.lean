@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMWeightedOrder
+import Hierarchy.ProtocolRAMWeightedOrder
 
 namespace OAI
 /-! # Relative weighted offsets in two lists of live parallel records -/

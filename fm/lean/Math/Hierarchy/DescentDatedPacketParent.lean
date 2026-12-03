@@ -1,6 +1,6 @@
-import hierarchy.DescentResetParentDirectoryRead
-import hierarchy.DescentPhysicalResetStemEntry
-import hierarchy.DescentPhysicalResetTrunkScene
+import Hierarchy.DescentResetParentDirectoryRead
+import Hierarchy.DescentPhysicalResetStemEntry
+import Hierarchy.DescentPhysicalResetTrunkScene
 
 namespace OAI
 /-! # The actual compact parent IDs of the relocated reset packets -/

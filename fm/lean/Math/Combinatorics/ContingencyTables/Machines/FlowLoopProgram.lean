@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.FlowMatrixBounds
+import Combinatorics.ContingencyTables.Transport.FlowMatrixBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbeStripMenuDebitFields
-import hierarchy.ProbeColumnAccounts
+import Hierarchy.ProbeStripMenuDebitFields
+import Hierarchy.ProbeColumnAccounts
 
 namespace OAI
 /-! # The catalyst debit selected by a finite strip catalogue

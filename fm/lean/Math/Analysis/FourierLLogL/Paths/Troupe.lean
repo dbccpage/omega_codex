@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.paths.Checkpoint
-import analysis.fourier_l_log_l.paths.Frost
+import Analysis.FourierLLogL.Paths.Checkpoint
+import Analysis.FourierLLogL.Paths.Frost
 /-! # The uniform output path -/
 
 open Function Set Filter

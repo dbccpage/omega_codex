@@ -1,5 +1,5 @@
 import Mathlib.Data.Int.ModEq
-import number_theory.ostmann.arithmetic.ArithmeticSupport
+import NumberTheory.Ostmann.Arithmetic.ArithmeticSupport
 
 namespace OAI
 

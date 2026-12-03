@@ -1,13 +1,13 @@
-import algebraic_geometry.pel_moduli.integral_model.pel.Has
-import algebraic_geometry.pel_moduli.integral_model.Components
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TateComparison
-import analysis.hodge_theory.decomposition.Core
-import number_theory.padic_hodge.geometric_comparison.PeriodInvariants
-import number_theory.padic_hodge.geometric_comparison.cohomology.Good
-import number_theory.padic_hodge.geometric_comparison.WeakAdmissibility
-import number_theory.padic_hodge.geometric_comparison.Completion
-import number_theory.padic_hodge.geometric_comparison.integral.Shared
-import number_theory.padic_hodge.geometric_comparison.Betti
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.Has
+import AlgebraicGeometry.PELModuli.IntegralModel.Components
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TateComparison
+import Analysis.HodgeTheory.Decomposition.Core
+import NumberTheory.PadicHodge.GeometricComparison.PeriodInvariants
+import NumberTheory.PadicHodge.GeometricComparison.Cohomology.Good
+import NumberTheory.PadicHodge.GeometricComparison.WeakAdmissibility
+import NumberTheory.PadicHodge.GeometricComparison.Completion
+import NumberTheory.PadicHodge.GeometricComparison.Integral.Shared
+import NumberTheory.PadicHodge.GeometricComparison.Betti
 
 /-! # Graph Prerequisite -/
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.GlobalDeRhamCoordinate
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.ScalarTotalNaturality
-import number_theory.padic_hodge.geometric_comparison.ScalarEquivTransportNaturality
+import NumberTheory.PadicHodge.GeometricComparison.GlobalDeRhamCoordinate
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.ScalarTotalNaturality
+import NumberTheory.PadicHodge.GeometricComparison.ScalarEquivTransportNaturality
 
 /-! # Global De Rham Scalar Naturality -/
 

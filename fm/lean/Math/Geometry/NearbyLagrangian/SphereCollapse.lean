@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.CotangentModel
-import geometry.nearby_lagrangian.RelativeApproximation
+import Geometry.NearbyLagrangian.CotangentModel
+import Geometry.NearbyLagrangian.RelativeApproximation
 
 namespace OAI
 

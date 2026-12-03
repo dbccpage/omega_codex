@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.TripleComposition
-import group_theory.simple_amenable.simplicial.RestrictedTripleDegree
+import GroupTheory.SimpleAmenable.Simplicial.TripleComposition
+import GroupTheory.SimpleAmenable.Simplicial.RestrictedTripleDegree
 
 namespace OAI
 

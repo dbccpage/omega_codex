@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingScheduledLeafCongruence
-import number_theory.ostmann.arithmetic.MovingWeightedMatchedCorrelation
-import number_theory.ostmann.arithmetic.MovingTemplateCoefficient
+import NumberTheory.Ostmann.Arithmetic.MovingScheduledLeafCongruence
+import NumberTheory.Ostmann.Arithmetic.MovingWeightedMatchedCorrelation
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateCoefficient
 
 namespace OAI
 

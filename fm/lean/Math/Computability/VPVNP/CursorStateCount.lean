@@ -1,6 +1,6 @@
-import computability.vpvnp.CursorValidatorContraction
-import computability.vpvnp.CursorState
-import computability.vpvnp.NetworkFactorIso
+import Computability.VPVNP.CursorValidatorContraction
+import Computability.VPVNP.CursorState
+import Computability.VPVNP.NetworkFactorIso
 
 /-!
 # Expanded RAM path counts in compressor coordinates

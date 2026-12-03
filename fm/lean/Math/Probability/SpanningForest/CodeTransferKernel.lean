@@ -1,4 +1,4 @@
-import probability.spanning_forest.ReducedCycleKernel
+import Probability.SpanningForest.ReducedCycleKernel
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.RemainingIntrinsicProduct
+import NumberTheory.DukePrimeDegree.Geometry.RemainingIntrinsicProduct
 
 namespace OAI
 

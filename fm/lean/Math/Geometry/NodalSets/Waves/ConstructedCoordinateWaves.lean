@@ -1,4 +1,4 @@
-import geometry.nodal_sets.coefficients.CoefficientCutoffRemoval
+import Geometry.NodalSets.Coefficients.CoefficientCutoffRemoval
 
 namespace OAI
 

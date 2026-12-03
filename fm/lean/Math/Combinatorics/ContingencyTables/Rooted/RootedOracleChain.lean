@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.RootedOracleCut
-import combinatorics.contingency_tables.rooted.RootedOracleCorrection
-import combinatorics.contingency_tables.counting.CompanionOracleChain
+import Combinatorics.ContingencyTables.Rooted.RootedOracleCut
+import Combinatorics.ContingencyTables.Rooted.RootedOracleCorrection
+import Combinatorics.ContingencyTables.Counting.CompanionOracleChain
 
 namespace OAI
 

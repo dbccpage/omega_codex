@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.PlaneTestExtensions
-import analysis.riesz_rectifiability.flatness.PlanePairingPullback
+import Analysis.RieszRectifiability.Flatness.PlaneTestExtensions
+import Analysis.RieszRectifiability.Flatness.PlanePairingPullback
 
 namespace OAI
 

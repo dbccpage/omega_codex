@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeAddressLogPhases
+import Computability.VPVNP.RAMTapeAddressLogPhases
 
 /-!
 # Rewinding the private write log

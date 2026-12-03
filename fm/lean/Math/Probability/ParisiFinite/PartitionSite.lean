@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.LogMean
+import Probability.ParisiFinite.LogMean
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.finitistic.bar.RecursiveTotalFlatten
-import algebra.finitistic.bar.BlockIndexEquiv
+import Algebra.Finitistic.Bar.RecursiveTotalFlatten
+import Algebra.Finitistic.Bar.BlockIndexEquiv
 
 namespace OAI
 noncomputable section

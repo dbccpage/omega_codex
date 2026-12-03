@@ -1,4 +1,4 @@
-import computability.border_vnp.ResidueEntryField
+import Computability.BorderVNP.ResidueEntryField
 
 /-! # Compile field straight-line evaluations on a residue branch
 

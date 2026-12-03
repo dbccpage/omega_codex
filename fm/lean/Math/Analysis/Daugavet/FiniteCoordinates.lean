@@ -1,4 +1,4 @@
-import analysis.daugavet.Recovery
+import Analysis.Daugavet.Recovery
 
 namespace OAI
 

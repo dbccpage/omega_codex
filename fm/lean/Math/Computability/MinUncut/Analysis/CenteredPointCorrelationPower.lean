@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.estimates.PointField
+import Computability.MinUncut.Estimates.PointField
 
 namespace OAI
 

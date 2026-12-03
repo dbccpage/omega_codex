@@ -1,7 +1,7 @@
-import computability.near_square_root.CRTPositionCommand
-import computability.near_square_root.CRTPositionFourCommandTotal
-import computability.near_square_root.CRTPositionFourCommandCutoffRaw
-import computability.near_square_root.FixedCandidateBoxCutoff
+import Computability.NearSquareRoot.CRTPositionCommand
+import Computability.NearSquareRoot.CRTPositionFourCommandTotal
+import Computability.NearSquareRoot.CRTPositionFourCommandCutoffRaw
+import Computability.NearSquareRoot.FixedCandidateBoxCutoff
 
 /-! # Correctness of every candidate position permutation -/
 

@@ -1,7 +1,7 @@
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.List.OfFn
-import computability.unique_games.machines.MachineLemmas
-import computability.unique_games.machines.MachineUnaryAddAt
+import Computability.UniqueGames.Machines.MachineLemmas
+import Computability.UniqueGames.Machines.MachineUnaryAddAt
 
 namespace OAI
 

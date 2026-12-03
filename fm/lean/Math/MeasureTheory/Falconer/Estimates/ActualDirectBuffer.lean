@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ActualFarBuffer
-import measure_theory.falconer.recursion.PrefixPolicyGeometry
+import MeasureTheory.Falconer.Estimates.ActualFarBuffer
+import MeasureTheory.Falconer.Recursion.PrefixPolicyGeometry
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.AffineScalarSectionCover
-import algebraic_geometry.sheaf_cohomology.projective.EpiSectionFamily
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.Frames
+import AlgebraicGeometry.SheafCohomology.Projective.AffineScalarSectionCover
+import AlgebraicGeometry.SheafCohomology.Projective.EpiSectionFamily
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.Frames
 
 /-! # Line Bundle Section Cover -/
 

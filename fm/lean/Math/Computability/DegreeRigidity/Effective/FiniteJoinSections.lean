@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.ArithmeticPrefixForcing
+import Computability.DegreeRigidity.Computability.ArithmeticPrefixForcing
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.functional.CriticalNormalized
-import geometry.taming_compatibility.charts.CriticalLocalJet
+import Geometry.TamingCompatibility.Functional.CriticalNormalized
+import Geometry.TamingCompatibility.Charts.CriticalLocalJet
 
 namespace OAI
 

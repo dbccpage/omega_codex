@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkProductMixtures
-import number_theory.ostmann.arithmetic.BulkCoordinateEnumeration
+import NumberTheory.Ostmann.Arithmetic.BulkProductMixtures
+import NumberTheory.Ostmann.Arithmetic.BulkCoordinateEnumeration
 
 namespace OAI
 

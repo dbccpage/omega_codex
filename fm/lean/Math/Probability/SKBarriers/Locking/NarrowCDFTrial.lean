@@ -1,9 +1,9 @@
 import Mathlib
-import probability.sk_barriers.locking.NarrowScheduleEndpoint
-import probability.sk_barriers.locking.NarrowTimeQuadratic
-import probability.sk_barriers.locking.NarrowFiniteExpansion
-import probability.sk_barriers.locking.NarrowBlockPenalty
-import probability.sk_barriers.locking.NarrowTimeAnalytic
+import Probability.SKBarriers.Locking.NarrowScheduleEndpoint
+import Probability.SKBarriers.Locking.NarrowTimeQuadratic
+import Probability.SKBarriers.Locking.NarrowFiniteExpansion
+import Probability.SKBarriers.Locking.NarrowBlockPenalty
+import Probability.SKBarriers.Locking.NarrowTimeAnalytic
 
 namespace OAI
 

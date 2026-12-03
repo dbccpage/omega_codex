@@ -1,4 +1,4 @@
-import geometry.hirsch.Emissions
+import Geometry.Hirsch.Emissions
 import Mathlib.LinearAlgebra.Vandermonde
 
 noncomputable section

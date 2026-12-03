@@ -7,7 +7,7 @@ This file has been modified.
 import Mathlib.LinearAlgebra.Dual.Defs
 import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
 import Mathlib.RingTheory.TensorProduct.IsBaseChangeFree
-import algebraic_geometry.abelian_moduli.hilbert_construction.linear.MapBaseChangeHom
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Linear.MapBaseChangeHom
 
 /-! # Free Dual Base Change -/
 

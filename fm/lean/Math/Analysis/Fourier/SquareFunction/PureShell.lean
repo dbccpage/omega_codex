@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.shell.Profile
-import analysis.fourier.square_function.Cutoff
+import Analysis.Fourier.SquareFunction.Shell.Profile
+import Analysis.Fourier.SquareFunction.Cutoff
 
 open OAI.Analysis.Fourier.Wave
 

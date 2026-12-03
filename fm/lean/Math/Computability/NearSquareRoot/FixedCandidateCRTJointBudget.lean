@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedCandidateCRTJoint
-import computability.near_square_root.SelectedKernelProfiles
+import Computability.NearSquareRoot.FixedCandidateCRTJoint
+import Computability.NearSquareRoot.SelectedKernelProfiles
 
 /-! # Resource profiles of the jointly enumerated CRT procedures -/
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.PairShrinkFirstMapMemory
-import computability.vpvnp.PairShrinkPackedPackets
-import computability.vpvnp.PairShrinkSiteBank
-import computability.vpvnp.PairShrinkRoleChildTyped
+import Computability.VPVNP.PairShrinkFirstMapMemory
+import Computability.VPVNP.PairShrinkPackedPackets
+import Computability.VPVNP.PairShrinkSiteBank
+import Computability.VPVNP.PairShrinkRoleChildTyped
 
 /-!
 # Resident operands after the shrinking site's two field scans

@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.complete.FullTateModel
-import algebra.auslander_reiten.ext.ExtIsoCongr
+import Algebra.AuslanderReiten.Complete.FullTateModel
+import Algebra.AuslanderReiten.Ext.ExtIsoCongr
 
 namespace OAI
 

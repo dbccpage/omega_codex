@@ -1,4 +1,4 @@
-import information_theory.boolean_noise.Rearrangement
+import InformationTheory.BooleanNoise.Rearrangement
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Tactic

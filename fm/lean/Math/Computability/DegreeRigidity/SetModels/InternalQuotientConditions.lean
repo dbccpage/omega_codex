@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.InternalBooleanTop
+import Computability.DegreeRigidity.SetModels.InternalBooleanTop
 
 namespace OAI
 

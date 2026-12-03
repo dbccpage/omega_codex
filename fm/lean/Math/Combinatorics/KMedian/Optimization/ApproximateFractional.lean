@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.optimization.TruncatedOptimization
-import combinatorics.k_median.optimization.TruncatedRepair
+import Combinatorics.KMedian.Optimization.TruncatedOptimization
+import Combinatorics.KMedian.Optimization.TruncatedRepair
 
 namespace OAI
 

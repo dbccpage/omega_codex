@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.concentration.HodgeResidualFamily
+import Geometry.TamingCompatibility.Concentration.HodgeResidualFamily
 
 namespace OAI
 

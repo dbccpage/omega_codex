@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkStateNextMatrix
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkStateNextMatrix
 
 namespace OAI
 

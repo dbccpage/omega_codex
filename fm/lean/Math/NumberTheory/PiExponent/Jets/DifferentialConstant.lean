@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.analysis.AlgebraicLogarithmicObstruction
+import NumberTheory.PiExponent.Analysis.AlgebraicLogarithmicObstruction
 
 namespace OAI
 

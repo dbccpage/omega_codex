@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.ProjectiveTriviality
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectiveTriviality
 import Mathlib.AlgebraicGeometry.Morphisms.OpenImmersion
 
 /-! # Open Frame -/

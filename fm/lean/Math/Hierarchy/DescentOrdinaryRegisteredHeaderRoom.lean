@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredOrdinaryStep
-import hierarchy.DescentOrdinaryRegisteredWordRoom
+import Hierarchy.DescentRegisteredOrdinaryStep
+import Hierarchy.DescentOrdinaryRegisteredWordRoom
 
 namespace OAI
 /-! Both numerical bounds for an ordinary output pointer at the original dated step. -/

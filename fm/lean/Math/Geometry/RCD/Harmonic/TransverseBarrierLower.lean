@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.FirstOrderTransverseBarrier
+import Geometry.RCD.Harmonic.FirstOrderTransverseBarrier
 
 namespace OAI
 

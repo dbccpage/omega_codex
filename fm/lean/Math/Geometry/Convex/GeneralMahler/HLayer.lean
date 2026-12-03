@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Field
+import Geometry.Convex.GeneralMahler.Field
 
 namespace OAI
 /-! Equation (6): projection integration by parts; derivative

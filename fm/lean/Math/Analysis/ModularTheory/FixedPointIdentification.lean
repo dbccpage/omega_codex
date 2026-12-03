@@ -1,7 +1,7 @@
-import analysis.modular_theory.KernelIdentification
-import analysis.operator_algebra.GaussianConvolutionApproximation
-import analysis.operator_algebra.VonNeumannWeakConvergence
-import analysis.modular_theory.FixedPointExpectation
+import Analysis.ModularTheory.KernelIdentification
+import Analysis.OperatorAlgebra.GaussianConvolutionApproximation
+import Analysis.OperatorAlgebra.VonNeumannWeakConvergence
+import Analysis.ModularTheory.FixedPointExpectation
 
 namespace OAI
 

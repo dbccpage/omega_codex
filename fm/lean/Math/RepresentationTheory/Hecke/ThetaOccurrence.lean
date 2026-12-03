@@ -1,5 +1,5 @@
-import representation_theory.hecke.ThetaNonvanishing
-import representation_theory.hecke.ThetaCentral
+import RepresentationTheory.Hecke.ThetaNonvanishing
+import RepresentationTheory.Hecke.ThetaCentral
 
 /-! # Theta Occurrence -/
 

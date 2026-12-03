@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.cascade.Bias
+import Probability.SphericalField.Cascade.Bias
 
 namespace OAI
 

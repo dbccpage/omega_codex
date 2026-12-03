@@ -1,7 +1,7 @@
-import probability.invariant_ising.arrays.NSpinCascade
-import probability.invariant_ising.fields.SpinFactorization
-import probability.invariant_ising.fields.CascadeTilt
-import probability.invariant_ising.fields.FieldCascade
+import Probability.InvariantIsing.Arrays.NSpinCascade
+import Probability.InvariantIsing.Fields.SpinFactorization
+import Probability.InvariantIsing.Fields.CascadeTilt
+import Probability.InvariantIsing.Fields.FieldCascade
 
 namespace OAI
 

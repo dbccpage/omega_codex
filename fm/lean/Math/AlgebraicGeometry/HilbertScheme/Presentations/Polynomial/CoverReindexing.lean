@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.CoverModule
-import algebraic_geometry.hilbert_scheme.presentations.OrderedCechReindexing
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.CoverModule
+import AlgebraicGeometry.HilbertScheme.Presentations.OrderedCechReindexing
 
 /-! # Cover Reindexing -/
 

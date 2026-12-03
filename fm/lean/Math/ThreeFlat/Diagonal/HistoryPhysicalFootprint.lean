@@ -1,6 +1,6 @@
-import three_flat.diagonal.HistoryPhysicalTariff
-import three_flat.diagonal.ShrinkSiteTree
-import three_flat.diagonal.RefreshSiteTree
+import ThreeFlat.Diagonal.HistoryPhysicalTariff
+import ThreeFlat.Diagonal.ShrinkSiteTree
+import ThreeFlat.Diagonal.RefreshSiteTree
 
 namespace OAI
 /-! # Resources charged by the physical shrink and refresh history-site constructors -/

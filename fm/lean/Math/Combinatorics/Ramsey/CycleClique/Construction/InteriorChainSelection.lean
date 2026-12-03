@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.AssignedUniqueness
-import combinatorics.ramsey.cycle_clique.construction.AssignedProfileOperations
+import Combinatorics.Ramsey.CycleClique.Construction.AssignedUniqueness
+import Combinatorics.Ramsey.CycleClique.Construction.AssignedProfileOperations
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.InverseBudgetScaleBarrier
-import analysis.coulomb_ionization.localization.InverseObservationScaleBarrier
-import analysis.coulomb_ionization.radial_bounds.InverseThresholdMarginsBarrier
+import Analysis.CoulombIonization.RadialBounds.InverseBudgetScaleBarrier
+import Analysis.CoulombIonization.Localization.InverseObservationScaleBarrier
+import Analysis.CoulombIonization.RadialBounds.InverseThresholdMarginsBarrier
 
 namespace OAI
 

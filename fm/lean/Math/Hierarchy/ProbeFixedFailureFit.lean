@@ -1,7 +1,7 @@
-import hierarchy.ProbeMarketStockBounds
-import hierarchy.ProbeFixedMarketFootprint
-import hierarchy.ProbeFixedElectionPages
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProbeMarketStockBounds
+import Hierarchy.ProbeFixedMarketFootprint
+import Hierarchy.ProbeFixedElectionPages
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # The actual failed-purchase procedure fits the machine at each dated slot -/

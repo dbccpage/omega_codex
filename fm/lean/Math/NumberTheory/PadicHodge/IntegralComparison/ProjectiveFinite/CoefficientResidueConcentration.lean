@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.projective_finite.CoefficientResidueDimensionData
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveFinite.CoefficientResidueDimensionData
 
 /-! # Coefficient Residue Concentration -/
 

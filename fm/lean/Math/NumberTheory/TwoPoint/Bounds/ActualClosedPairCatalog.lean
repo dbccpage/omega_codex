@@ -1,7 +1,7 @@
-import number_theory.two_point.bounds.ResidueMatrixMoment
-import number_theory.two_point.walks.ClosedTraceSummation
-import number_theory.two_point.bounds.PrimeMatrixResidues
-import number_theory.two_point.bounds.PhysicalPathSupport
+import NumberTheory.TwoPoint.Bounds.ResidueMatrixMoment
+import NumberTheory.TwoPoint.Walks.ClosedTraceSummation
+import NumberTheory.TwoPoint.Bounds.PrimeMatrixResidues
+import NumberTheory.TwoPoint.Bounds.PhysicalPathSupport
 
 namespace OAI
 

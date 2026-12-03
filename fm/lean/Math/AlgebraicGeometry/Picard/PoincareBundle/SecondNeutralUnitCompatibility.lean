@@ -1,8 +1,8 @@
-import algebraic_geometry.picard.poincare_bundle.SecondNeutralTotalTransport
-import algebraic_geometry.picard.poincare_bundle.SecondNeutralParameterScheme
-import algebraic_geometry.picard.poincare_bundle.FiberSectionGluing
-import algebraic_geometry.picard.poincare_bundle.SectionDescentCompatibility
-import algebraic_geometry.picard.poincare_bundle.product.SquareTransport
+import AlgebraicGeometry.Picard.PoincareBundle.SecondNeutralTotalTransport
+import AlgebraicGeometry.Picard.PoincareBundle.SecondNeutralParameterScheme
+import AlgebraicGeometry.Picard.PoincareBundle.FiberSectionGluing
+import AlgebraicGeometry.Picard.PoincareBundle.SectionDescentCompatibility
+import AlgebraicGeometry.Picard.PoincareBundle.Product.SquareTransport
 
 /-! # Second Neutral Unit Compatibility -/
 

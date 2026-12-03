@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.CappedCoulombKernel
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CappedCoulombKernel
 
 namespace OAI
 

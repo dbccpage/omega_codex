@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.FirstPaperSmallKernel
-import combinatorics.contingency_tables.transport.CompletionKernelIdentification
+import Combinatorics.ContingencyTables.Sampling.FirstPaperSmallKernel
+import Combinatorics.ContingencyTables.Transport.CompletionKernelIdentification
 
 namespace OAI
 

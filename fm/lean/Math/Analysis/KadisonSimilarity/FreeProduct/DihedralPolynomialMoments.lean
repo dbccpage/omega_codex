@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.ArcFourier
+import Analysis.KadisonSimilarity.FreeProduct.ArcFourier
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.RealImaginaryPart
 
 namespace OAI

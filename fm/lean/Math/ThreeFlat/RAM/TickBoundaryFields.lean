@@ -1,5 +1,5 @@
-import three_flat.ram.TickReadFields
-import three_flat.ram.TickBitRelation
+import ThreeFlat.RAM.TickReadFields
+import ThreeFlat.RAM.TickBitRelation
 
 namespace OAI
 /-! # Reading the four boundary vectors of a physical tick -/

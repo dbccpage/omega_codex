@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.ChartBumps
+import MeasureTheory.Falconer.Fourier.ChartBumps
 
 namespace OAI
 

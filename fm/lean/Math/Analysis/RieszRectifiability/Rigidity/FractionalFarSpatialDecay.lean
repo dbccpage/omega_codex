@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.MeanZeroFarTestEstimate
-import analysis.riesz_rectifiability.kernel.TranslatedFarTestIntegral
+import Analysis.RieszRectifiability.Kernel.MeanZeroFarTestEstimate
+import Analysis.RieszRectifiability.Kernel.TranslatedFarTestIntegral
 
 namespace OAI
 

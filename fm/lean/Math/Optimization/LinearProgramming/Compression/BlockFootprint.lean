@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.Array
-import optimization.linear_programming.ram.Footprint
+import Optimization.LinearProgramming.RAM.Array
+import Optimization.LinearProgramming.RAM.Footprint
 
 /-! Finite scalar and address support after the measured execution of a RAM block. -/
 

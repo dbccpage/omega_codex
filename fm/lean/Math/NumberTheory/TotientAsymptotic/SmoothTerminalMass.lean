@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.SmoothTerminalEncoding
+import NumberTheory.TotientAsymptotic.SmoothTerminalEncoding
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.BiextensionTranslationLineKernel
-import algebraic_geometry.abelian_moduli.reference_family.polarization.Biextension
-import algebraic_geometry.abelian_moduli.reference_family.polarized.TangentEquiv
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.BiextensionTranslationLineKernel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarization.Biextension
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.TangentEquiv
 
 /-! # Translation Kernel -/
 

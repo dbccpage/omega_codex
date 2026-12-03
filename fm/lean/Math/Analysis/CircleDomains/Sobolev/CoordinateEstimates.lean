@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.OriginalDomainMetric
-import analysis.circle_domains.sobolev.SmoothFiniteTransfer
-import analysis.circle_domains.sobolev.EnergyLocalization
+import Analysis.CircleDomains.Sobolev.OriginalDomainMetric
+import Analysis.CircleDomains.Sobolev.SmoothFiniteTransfer
+import Analysis.CircleDomains.Sobolev.EnergyLocalization
 
 namespace OAI
 

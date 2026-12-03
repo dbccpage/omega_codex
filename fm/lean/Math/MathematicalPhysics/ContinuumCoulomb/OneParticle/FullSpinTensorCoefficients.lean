@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.many_body.FiniteTensorProjection
-import analysis.coulomb_radii.form_domain.SmoothCompact
-import analysis.coulomb_radii.field_analysis.WedgeMultiplicity
-import analysis.coulomb_radii.field_analysis.PairRegroup
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FiniteTensorProjection
+import Analysis.CoulombRadii.FormDomain.SmoothCompact
+import Analysis.CoulombRadii.FieldAnalysis.WedgeMultiplicity
+import Analysis.CoulombRadii.FieldAnalysis.PairRegroup
 
 namespace OAI
 

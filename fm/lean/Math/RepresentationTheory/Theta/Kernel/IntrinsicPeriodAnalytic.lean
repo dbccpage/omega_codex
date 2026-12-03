@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicGeometricPolynomial
-import representation_theory.theta.kernel.IntrinsicMatrixAnalytic
-import representation_theory.theta.kernel.IntrinsicParameterGraph
+import RepresentationTheory.Theta.Kernel.IntrinsicGeometricPolynomial
+import RepresentationTheory.Theta.Kernel.IntrinsicMatrixAnalytic
+import RepresentationTheory.Theta.Kernel.IntrinsicParameterGraph
 
 /-! # Intrinsic Period Analytic -/
 

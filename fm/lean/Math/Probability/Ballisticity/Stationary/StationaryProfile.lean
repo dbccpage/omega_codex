@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.DensityTransfer
+import Probability.Ballisticity.Estimates.DensityTransfer
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CompactFlowSegments
-import group_theory.polycyclic_recognition.algebra.JointDirectionLabels
+import GroupTheory.PolycyclicRecognition.Geometry.CompactFlowSegments
+import GroupTheory.PolycyclicRecognition.Algebra.JointDirectionLabels
 
 namespace OAI
 

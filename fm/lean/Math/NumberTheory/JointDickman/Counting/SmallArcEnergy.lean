@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.RealMajorIntegrals
-import number_theory.joint_dickman.counting.IntervalEnergyError
+import NumberTheory.JointDickman.Amplification.RealMajorIntegrals
+import NumberTheory.JointDickman.Counting.IntervalEnergyError
 
 namespace OAI
 

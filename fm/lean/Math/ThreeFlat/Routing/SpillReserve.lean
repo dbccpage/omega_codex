@@ -1,5 +1,5 @@
-import three_flat.routing.LocalChecks
-import three_flat.concentrator.Peeling
+import ThreeFlat.Routing.LocalChecks
+import ThreeFlat.Concentrator.Peeling
 import Mathlib.Data.Fin.VecNotation
 
 namespace OAI

@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMStageSelectTape
-import computability.near_square_root.InterchangeROMStageVerifySelected
-import computability.near_square_root.InterchangeROMRepairPhysicalSweepBankNative
+import Computability.NearSquareRoot.InterchangeROMStageSelectTape
+import Computability.NearSquareRoot.InterchangeROMStageVerifySelected
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSweepBankNative
 
 /-! # Selected grouped-stage packets in the repair leaf ABI -/
 

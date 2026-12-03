@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinarySignedGeometry
-import hierarchy.DescentIssuedChartAgreement
-import hierarchy.DescentIssuedChronology
+import Hierarchy.DescentOrdinarySignedGeometry
+import Hierarchy.DescentIssuedChartAgreement
+import Hierarchy.DescentIssuedChronology
 
 namespace OAI
 /-! The original geometric presentation of an issued ordinary successor, including the physical permutations. -/

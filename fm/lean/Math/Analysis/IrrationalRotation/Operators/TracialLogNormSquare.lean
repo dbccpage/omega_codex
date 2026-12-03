@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.operators.TracialLogDerivative
-import analysis.irrational_rotation.operators.TracialNormSquareDerivative
-import analysis.irrational_rotation.analysis.StrictlyPositiveNormalization
+import Analysis.IrrationalRotation.Operators.TracialLogDerivative
+import Analysis.IrrationalRotation.Operators.TracialNormSquareDerivative
+import Analysis.IrrationalRotation.Analysis.StrictlyPositiveNormalization
 
 namespace OAI
 

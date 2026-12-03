@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.zariski.CohomologyFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.zariski.CohomologyDegreeZero
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.ModuleSectionIdentity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Zariski.CohomologyFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Zariski.CohomologyDegreeZero
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.ModuleSectionIdentity
 
 /-! # Degree Zero -/
 

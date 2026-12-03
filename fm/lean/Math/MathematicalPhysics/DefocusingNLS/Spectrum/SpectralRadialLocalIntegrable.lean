@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialPrimitiveIntegral
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialPrimitiveIntegral
 
 namespace OAI
 

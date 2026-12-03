@@ -1,7 +1,7 @@
-import probability.free_ising.estimates.FiniteComponentGeometry
-import probability.free_ising.estimates.FiniteIsingSplit
-import probability.free_ising.posterior.ComponentPosteriorStationarity
-import probability.free_ising.posterior.SelectedPosteriorLimit
+import Probability.FreeIsing.Estimates.FiniteComponentGeometry
+import Probability.FreeIsing.Estimates.FiniteIsingSplit
+import Probability.FreeIsing.Posterior.ComponentPosteriorStationarity
+import Probability.FreeIsing.Posterior.SelectedPosteriorLimit
 
 namespace OAI
 

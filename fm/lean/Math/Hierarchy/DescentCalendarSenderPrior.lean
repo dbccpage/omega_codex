@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarPeerRegisters
-import hierarchy.DescentCalendarSenderFrame
+import Hierarchy.DescentCalendarPeerRegisters
+import Hierarchy.DescentCalendarSenderFrame
 
 namespace OAI
 /-! # The actual pre-reset donor board survives into the native contact scan -/

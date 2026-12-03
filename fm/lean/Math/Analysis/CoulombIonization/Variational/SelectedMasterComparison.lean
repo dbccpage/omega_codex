@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.SelectedPatchBudget
-import analysis.coulomb_ionization.form_domain.ActualMasterCenterComparison
+import Analysis.CoulombIonization.Variational.SelectedPatchBudget
+import Analysis.CoulombIonization.FormDomain.ActualMasterCenterComparison
 
 namespace OAI
 

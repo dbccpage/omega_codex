@@ -1,5 +1,5 @@
-import computability.vpvnp.GradedMonomialIndex
-import computability.vpvnp.MacaulayCoordinates
+import Computability.VPVNP.GradedMonomialIndex
+import Computability.VPVNP.MacaulayCoordinates
 
 /-!
 # Entrywise queries in the finite-slice coefficient matrix

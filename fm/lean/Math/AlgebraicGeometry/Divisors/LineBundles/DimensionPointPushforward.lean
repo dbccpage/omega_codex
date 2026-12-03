@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite.GenericDimension
-import algebraic_geometry.divisors.line_bundles.finite.ChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.Finite.GenericDimension
+import AlgebraicGeometry.Divisors.LineBundles.Finite.ChowPointClass
 
 /-! # Dimension Point Pushforward -/
 

@@ -6,7 +6,7 @@ import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Order.Filter.AtTopBot.Prod
 import Mathlib.Topology.Algebra.Module.Basic
 import Mathlib.Topology.Instances.Complex
-import analysis.factor_generation.Target
+import Analysis.FactorGeneration.Target
 
 namespace OAI
 

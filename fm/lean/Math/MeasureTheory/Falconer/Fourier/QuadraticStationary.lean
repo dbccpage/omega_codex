@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.QuadraticIntegral
-import measure_theory.falconer.fourier.PublishedQuadraticStationary
+import MeasureTheory.Falconer.Fourier.QuadraticIntegral
+import MeasureTheory.Falconer.Fourier.PublishedQuadraticStationary
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 
 namespace OAI

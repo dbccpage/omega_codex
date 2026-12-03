@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.ConormalDeformedPullback
-import algebraic_geometry.abelian_moduli.reference_family.constructed.ConormalCongruence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.ConormalDeformedPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Constructed.ConormalCongruence
 
 /-! # Conormal Deformed Square -/
 

@@ -1,5 +1,5 @@
-import analysis.ancient_flat.weighted.WeightedLocalCore
-import analysis.ancient_flat.profile.AnnularProfileCore
+import Analysis.AncientFlat.Weighted.WeightedLocalCore
+import Analysis.AncientFlat.Profile.AnnularProfileCore
 
 namespace OAI
 noncomputable section

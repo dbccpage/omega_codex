@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.nonlinear.GaussianMoments
-import mathematical_physics.defocusing_nls.nonlinear.RandomSeries
-import mathematical_physics.defocusing_nls.linear.SobolevWeights
+import MathematicalPhysics.DefocusingNLS.Nonlinear.GaussianMoments
+import MathematicalPhysics.DefocusingNLS.Nonlinear.RandomSeries
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevWeights
 import Mathlib.Analysis.Normed.Lp.lpSpace
 import Mathlib.Probability.ProductMeasure
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceBoundedDuality
-import analysis.lipschitz_hilbert.phase.DampedSimplexInterpolation
+import Analysis.LipschitzHilbert.Trees.SourceBoundedDuality
+import Analysis.LipschitzHilbert.Phase.DampedSimplexInterpolation
 import Mathlib.MeasureTheory.Function.SpecialFunctions.Inner
 
 namespace OAI

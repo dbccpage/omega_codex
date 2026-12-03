@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.packets.AtomicSmallPatch
+import Analysis.CoulombRadii.Packets.AtomicSmallPatch
 
 namespace OAI
 

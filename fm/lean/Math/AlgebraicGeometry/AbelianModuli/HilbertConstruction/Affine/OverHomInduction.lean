@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.ProjectiveAmbientNaturality
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.ProjectiveAmbientNaturality
 
 /-! # Over Hom Induction -/
 

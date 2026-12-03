@@ -1,5 +1,5 @@
-import representation_theory.theta.PoissonAutomorphyNormalizationData
-import algebraic_geometry.hodge_conjecture.cm_extraction.LinearActionMatrices
+import RepresentationTheory.Theta.PoissonAutomorphyNormalizationData
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LinearActionMatrices
 
 /-! # Symplectic Conjugate Vector -/
 

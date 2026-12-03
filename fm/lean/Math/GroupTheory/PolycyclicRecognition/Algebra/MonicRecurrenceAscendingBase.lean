@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.FiniteOrbitAscendingBase
-import group_theory.polycyclic_recognition.algebra.AbelianByFiniteContractor
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteOrbitAscendingBase
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianByFiniteContractor
 
 namespace OAI
 

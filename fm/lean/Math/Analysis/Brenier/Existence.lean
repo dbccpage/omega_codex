@@ -1,8 +1,8 @@
-import analysis.brenier.AffineOptimality
-import analysis.brenier.MapLimits
-import analysis.brenier.PotentialLimits
-import analysis.brenier.PrescribedCells
-import analysis.brenier.Quantization
+import Analysis.Brenier.AffineOptimality
+import Analysis.Brenier.MapLimits
+import Analysis.Brenier.PotentialLimits
+import Analysis.Brenier.PrescribedCells
+import Analysis.Brenier.Quantization
 
 namespace OAI
 

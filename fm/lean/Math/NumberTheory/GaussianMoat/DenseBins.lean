@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.ConditionalSampling
+import NumberTheory.GaussianMoat.ConditionalSampling
 
 namespace OAI
 

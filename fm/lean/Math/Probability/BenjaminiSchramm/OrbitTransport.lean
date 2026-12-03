@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.OrbitNormalization
-import probability.critical_percolation.modular.TiltedMassTransport
+import Probability.BenjaminiSchramm.OrbitNormalization
+import Probability.CriticalPercolation.Modular.TiltedMassTransport
 
 namespace OAI
 

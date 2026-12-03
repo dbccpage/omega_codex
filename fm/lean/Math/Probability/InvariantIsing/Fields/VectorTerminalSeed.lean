@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.VectorTerminalNoise
-import probability.invariant_ising.fields.CascadeSeedRetainedLaw
+import Probability.InvariantIsing.Fields.VectorTerminalNoise
+import Probability.InvariantIsing.Fields.CascadeSeedRetainedLaw
 
 namespace OAI
 

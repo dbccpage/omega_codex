@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.terminal.SpinEnergy
-import probability.sk_gap.entropy.GaussianExponentialLinear
+import Probability.SKGap.Terminal.SpinEnergy
+import Probability.SKGap.Entropy.GaussianExponentialLinear
 
 namespace OAI
 

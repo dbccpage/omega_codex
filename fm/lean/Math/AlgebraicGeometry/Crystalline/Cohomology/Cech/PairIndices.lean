@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.cech.ZeroDifferential
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.ZeroDifferential
 import Mathlib.Tactic.FinCases
 
 /-! # Pair Indices -/

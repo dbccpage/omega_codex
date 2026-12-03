@@ -1,4 +1,4 @@
-import geometry.singular_homology.SimplexCoordinates
+import Geometry.SingularHomology.SimplexCoordinates
 import Mathlib.Data.Fin.Tuple.Basic
 
 namespace OAI

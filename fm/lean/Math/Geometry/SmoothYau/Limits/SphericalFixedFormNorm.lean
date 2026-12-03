@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.smooth_yau.differential_eq.SphericalOpenFormNorm
-import geometry.smooth_yau.geometry.ChartTensorNeighborhoodInst1
-import geometry.smooth_yau.geometry.FixedMetricDiagonal
-import geometry.smooth_yau.smoothness.CompactSmoothJetMap
-import geometry.smooth_yau.spectrum.InverseFrequencyWeightedZero
+import Geometry.SmoothYau.DifferentialEq.SphericalOpenFormNorm
+import Geometry.SmoothYau.Geometry.ChartTensorNeighborhoodInst1
+import Geometry.SmoothYau.Geometry.FixedMetricDiagonal
+import Geometry.SmoothYau.Smoothness.CompactSmoothJetMap
+import Geometry.SmoothYau.Spectrum.InverseFrequencyWeightedZero
 
 namespace OAI
 

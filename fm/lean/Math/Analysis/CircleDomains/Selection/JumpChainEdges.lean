@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.PaidBlockAssembly
-import analysis.circle_domains.uniformization.FiniteLimitBlock
+import Analysis.CircleDomains.Selection.PaidBlockAssembly
+import Analysis.CircleDomains.Uniformization.FiniteLimitBlock
 
 namespace OAI
 

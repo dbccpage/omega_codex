@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.ContinuousWithinAtSurfaceGradientOfLocalLevel
+import Geometry.Perimeter.Regularity.ContinuousWithinAtSurfaceGradientOfLocalLevel
 
 namespace OAI
 

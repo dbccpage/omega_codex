@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FirstRetainedAssembly
-import number_theory.dirichlet_l.moments.FirstRetainedActive
-import number_theory.dirichlet_l.moments.FirstTailAggregate
+import NumberTheory.DirichletL.Moments.FirstRetainedAssembly
+import NumberTheory.DirichletL.Moments.FirstRetainedActive
+import NumberTheory.DirichletL.Moments.FirstTailAggregate
 
 namespace OAI
 

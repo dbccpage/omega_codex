@@ -1,4 +1,4 @@
-import optimization.linear_programming.recovery.PairBuilderWorkers
+import Optimization.LinearProgramming.Recovery.PairBuilderWorkers
 
 /-! Finite native rank/pointer receipts and dense exports, including caller frames. -/
 namespace OAI

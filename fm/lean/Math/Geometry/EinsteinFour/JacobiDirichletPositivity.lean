@@ -1,5 +1,5 @@
-import geometry.einstein_four.JacobiSchemeRatios
-import geometry.einstein_four.MatrixRatioPositivity
+import Geometry.EinsteinFour.JacobiSchemeRatios
+import Geometry.EinsteinFour.MatrixRatioPositivity
 
 namespace OAI
 

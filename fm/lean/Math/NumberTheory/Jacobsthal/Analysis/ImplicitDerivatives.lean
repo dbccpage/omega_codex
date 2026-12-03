@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.BivariateCalculus
+import NumberTheory.Jacobsthal.Estimates.BivariateCalculus
 
 namespace OAI
 

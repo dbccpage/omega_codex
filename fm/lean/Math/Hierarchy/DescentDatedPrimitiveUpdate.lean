@@ -1,9 +1,9 @@
-import hierarchy.DescentDatedPrimitiveExtent
-import hierarchy.DescentOrdinaryPaletteProgram
-import hierarchy.DescentOrdinaryPaletteBirthBook
-import hierarchy.DescentDatedWOrigin
-import hierarchy.DescentOrdinaryAfterSigned
-import hierarchy.DescentDatedOrdinaryCountRoof
+import Hierarchy.DescentDatedPrimitiveExtent
+import Hierarchy.DescentOrdinaryPaletteProgram
+import Hierarchy.DescentOrdinaryPaletteBirthBook
+import Hierarchy.DescentDatedWOrigin
+import Hierarchy.DescentOrdinaryAfterSigned
+import Hierarchy.DescentDatedOrdinaryCountRoof
 
 namespace OAI
 /-! The dated primitive updater uses the old halo, the real donor chip, and the already returned origin. -/

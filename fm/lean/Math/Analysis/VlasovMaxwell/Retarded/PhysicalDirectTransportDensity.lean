@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.PhysicalProjectedRemainderDensity
-import analysis.vlasov_maxwell.population.SqrtBaselineClippedLength
-import analysis.vlasov_maxwell.population.RelativeClosedBinHitGeometry
-import analysis.vlasov_maxwell.geometry.RelativeAngleCoordinate
+import Analysis.VlasovMaxwell.Retarded.PhysicalProjectedRemainderDensity
+import Analysis.VlasovMaxwell.Population.SqrtBaselineClippedLength
+import Analysis.VlasovMaxwell.Population.RelativeClosedBinHitGeometry
+import Analysis.VlasovMaxwell.Geometry.RelativeAngleCoordinate
 
 namespace OAI
 

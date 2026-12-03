@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.RadialCollisionMass
+import MeasureTheory.Falconer.Radial.RadialCollisionMass
 import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
 import Mathlib.MeasureTheory.Integral.Prod
 

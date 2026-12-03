@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.beams.CostDefinitions
+import Geometry.CylinderCovering.Beams.CostDefinitions
 
 namespace OAI
 

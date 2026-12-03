@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactHeatOsmoticVanishing
-import geometry.rcd.sobolev.WeightedGammaLocality
+import Geometry.RCD.Heat.CompactHeatOsmoticVanishing
+import Geometry.RCD.Sobolev.WeightedGammaLocality
 
 namespace OAI
 

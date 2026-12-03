@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.finite.ChartDerivations
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.AffineChartDimension
-import algebraic_geometry.complex_points.analytic.SmoothSchemeManifold
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Finite.ChartDerivations
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.AffineChartDimension
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothSchemeManifold
 
 /-! # Affine Derivation Chart -/
 

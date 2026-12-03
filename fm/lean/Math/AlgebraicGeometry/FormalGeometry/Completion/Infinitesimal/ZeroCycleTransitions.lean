@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.infinitesimal.ChartZeroCycles
-import algebraic_geometry.formal_geometry.completion.CochainReducedKernels
+import AlgebraicGeometry.FormalGeometry.Completion.Infinitesimal.ChartZeroCycles
+import AlgebraicGeometry.FormalGeometry.Completion.CochainReducedKernels
 
 /-! # Zero Cycle Transitions -/
 

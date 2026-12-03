@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.OneCovectorAntiProjection
-import algebraic_geometry.divisor_class.chern.AntiCovectorMetricDual
+import AlgebraicGeometry.DivisorClass.Chern.OneCovectorAntiProjection
+import AlgebraicGeometry.DivisorClass.Chern.AntiCovectorMetricDual
 
 /-! # One Covector Anti Pair -/
 

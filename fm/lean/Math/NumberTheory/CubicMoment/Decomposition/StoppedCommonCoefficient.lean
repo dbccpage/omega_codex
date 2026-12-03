@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CommonHeightCoefficient
-import number_theory.cubic_moment.decomposition.StoppedDivisorRows
+import NumberTheory.CubicMoment.Estimates.CommonHeightCoefficient
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorRows
 
 namespace OAI
 

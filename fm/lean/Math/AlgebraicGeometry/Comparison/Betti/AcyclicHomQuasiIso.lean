@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.HomQuasiIso
-import algebraic_geometry.comparison.betti.ExtendedAcyclicCocycles
-import algebraic_geometry.comparison.betti.FlasqueNatQuasiIso
-import algebraic_geometry.comparison.betti.LinearHomForget
+import AlgebraicGeometry.Comparison.Betti.HomQuasiIso
+import AlgebraicGeometry.Comparison.Betti.ExtendedAcyclicCocycles
+import AlgebraicGeometry.Comparison.Betti.FlasqueNatQuasiIso
+import AlgebraicGeometry.Comparison.Betti.LinearHomForget
 
 /-! # Acyclic Hom Quasi Iso -/
 

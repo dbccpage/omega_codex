@@ -1,7 +1,7 @@
-import computability.degree_rigidity.effective.UniformTableSimulation
-import computability.degree_rigidity.syntax.BoundedAutomorphismOutput
-import computability.degree_rigidity.representation.GenericIdentity
-import computability.degree_rigidity.constructibility.ConstructibleGroundReals
+import Computability.DegreeRigidity.Effective.UniformTableSimulation
+import Computability.DegreeRigidity.Syntax.BoundedAutomorphismOutput
+import Computability.DegreeRigidity.Representation.GenericIdentity
+import Computability.DegreeRigidity.Constructibility.ConstructibleGroundReals
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.CutOuterLaw
-import analysis.coulomb_ionization.form_domain.ShiftedCoulombIntegrable
+import Analysis.CoulombIonization.Localization.CutOuterLaw
+import Analysis.CoulombIonization.FormDomain.ShiftedCoulombIntegrable
 
 namespace OAI
 

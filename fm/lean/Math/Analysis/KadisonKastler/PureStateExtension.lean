@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SimpleIrreducibleRepresentation
-import analysis.tracial_splitting.StateExtension
+import Analysis.KadisonKastler.SimpleIrreducibleRepresentation
+import Analysis.TracialSplitting.StateExtension
 
 namespace OAI
 

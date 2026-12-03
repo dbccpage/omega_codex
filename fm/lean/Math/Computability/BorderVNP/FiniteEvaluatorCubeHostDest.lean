@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeRouteDirectoryPass
-import computability.border_vnp.CubeHostScatterSetup
-import computability.border_vnp.PackedRoutingHeaders
+import Computability.BorderVNP.CubeRouteDirectoryPass
+import Computability.BorderVNP.CubeHostScatterSetup
+import Computability.BorderVNP.PackedRoutingHeaders
 
 /-! # Owned host scatter destinations in the allocated receiving-cell banks -/
 

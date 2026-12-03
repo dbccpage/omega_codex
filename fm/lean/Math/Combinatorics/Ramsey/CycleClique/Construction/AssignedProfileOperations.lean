@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.AssignedLabels
+import Combinatorics.Ramsey.CycleClique.Construction.AssignedLabels
 
 namespace OAI
 

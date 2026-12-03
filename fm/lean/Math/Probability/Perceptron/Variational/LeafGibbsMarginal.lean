@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.GaussianCoupling
+import Probability.Perceptron.Variational.GaussianCoupling
 
 namespace OAI
 

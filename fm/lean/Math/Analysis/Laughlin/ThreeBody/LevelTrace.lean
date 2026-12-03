@@ -1,4 +1,4 @@
-import analysis.laughlin.three_body.TraceReadout
+import Analysis.Laughlin.ThreeBody.TraceReadout
 
 namespace OAI
 

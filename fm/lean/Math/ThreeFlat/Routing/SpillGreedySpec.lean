@@ -1,7 +1,7 @@
 import Mathlib.Data.Bool.Basic
-import three_flat.routing.SpillPrimaryMask
-import three_flat.routing.SpillGreedy
-import three_flat.SpillSorted
+import ThreeFlat.Routing.SpillPrimaryMask
+import ThreeFlat.Routing.SpillGreedy
+import ThreeFlat.SpillSorted
 
 namespace OAI
 /-! # Agreement of checked primary links with the ordered greedy pass -/

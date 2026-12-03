@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningCaseIIData
-import mathematical_physics.defocusing_nls.spectrum.SpectralNoTurnComparison
-import mathematical_physics.defocusing_nls.spectrum.SpectralNoTurnWeight
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningWeightEscape
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningCaseIIData
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNoTurnComparison
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNoTurnWeight
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningWeightEscape
 
 namespace OAI
 

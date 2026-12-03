@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.brownian.PathEquivalents
-import probability.sk_gap.localization.ProjectedReal
+import Probability.SKGap.Brownian.PathEquivalents
+import Probability.SKGap.Localization.ProjectedReal
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.PictureGenus
-import geometry.hyperbolic_groups.PolygonSphere
-import geometry.hyperbolic_groups.EdgeMerge
+import Geometry.HyperbolicGroups.PictureGenus
+import Geometry.HyperbolicGroups.PolygonSphere
+import Geometry.HyperbolicGroups.EdgeMerge
 
 namespace OAI
 

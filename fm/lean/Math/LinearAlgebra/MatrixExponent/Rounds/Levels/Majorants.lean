@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.rounds.levels.Terminal
-import linear_algebra.matrix_exponent.rounds.Sweep
-import linear_algebra.matrix_exponent.assembly.terminal.ContractRates
-import linear_algebra.matrix_exponent.rounds.levels.Log
-import linear_algebra.matrix_exponent.rounds.contraction.Access
-import linear_algebra.matrix_exponent.sphere.surface.Cardinality
-import linear_algebra.matrix_exponent.assembly.Prepare
-import linear_algebra.matrix_exponent.sphere.payload.Price
+import LinearAlgebra.MatrixExponent.Rounds.Levels.Terminal
+import LinearAlgebra.MatrixExponent.Rounds.Sweep
+import LinearAlgebra.MatrixExponent.Assembly.Terminal.ContractRates
+import LinearAlgebra.MatrixExponent.Rounds.Levels.Log
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Cardinality
+import LinearAlgebra.MatrixExponent.Assembly.Prepare
+import LinearAlgebra.MatrixExponent.Sphere.Payload.Price
 
 /-! # Common majorants for the three scales of terminal work -/
 

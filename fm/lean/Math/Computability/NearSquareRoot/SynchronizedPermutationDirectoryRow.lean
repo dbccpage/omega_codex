@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedPermutationDirectoryCorrect
+import Computability.NearSquareRoot.SynchronizedPermutationDirectoryCorrect
 
 /-! # The emitted Beneš tables execute the exact directed box row -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedFixedCommonCover
+import Combinatorics.Progressions.Estimates.AllocatedFixedCommonCover
 
 namespace OAI
 

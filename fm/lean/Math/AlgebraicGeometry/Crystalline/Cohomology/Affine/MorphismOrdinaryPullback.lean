@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.affine.MorphismOrdinaryForms
-import algebraic_geometry.crystalline.cohomology.ProjectedCechComplexPullback
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.MorphismOrdinaryForms
+import AlgebraicGeometry.Crystalline.Cohomology.ProjectedCechComplexPullback
 
 /-! # Morphism Ordinary Pullback -/
 

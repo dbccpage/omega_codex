@@ -1,4 +1,4 @@
-import probability.free_ising.spins.Kernel
+import Probability.FreeIsing.Spins.Kernel
 
 namespace OAI
 

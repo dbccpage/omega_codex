@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaBorelTransport
-import number_theory.cubic_moment.theta.CubicThetaPositiveModelIdentity
+import NumberTheory.CubicMoment.Theta.CubicThetaBorelTransport
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveModelIdentity
 
 namespace OAI
 

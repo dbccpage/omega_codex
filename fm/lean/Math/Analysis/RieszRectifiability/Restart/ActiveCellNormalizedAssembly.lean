@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.surfaces.BoundedNormalizedBallCharts
-import analysis.riesz_rectifiability.restart.ActiveCellChildImageMass
+import Analysis.RieszRectifiability.Surfaces.BoundedNormalizedBallCharts
+import Analysis.RieszRectifiability.Restart.ActiveCellChildImageMass
 
 namespace OAI
 

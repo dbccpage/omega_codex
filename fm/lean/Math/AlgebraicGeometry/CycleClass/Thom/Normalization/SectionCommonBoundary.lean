@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.regular.SectionDivisorOrder
-import algebraic_geometry.cycle_class.thom.normalization.PrincipalZero
-import algebraic_geometry.cycle_class.thom.normalization.OpenFunctionField
-import algebraic_geometry.cycle_class.thom.open.PrimeSupport
-import algebraic_geometry.cycle_class.thom.normalization_divisor.GraphOpen
+import AlgebraicGeometry.CycleClass.Thom.Regular.SectionDivisorOrder
+import AlgebraicGeometry.CycleClass.Thom.Normalization.PrincipalZero
+import AlgebraicGeometry.CycleClass.Thom.Normalization.OpenFunctionField
+import AlgebraicGeometry.CycleClass.Thom.Open.PrimeSupport
+import AlgebraicGeometry.CycleClass.Thom.NormalizationDivisor.GraphOpen
 
 /-! # Section Common Boundary -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.matrix.CokernelLocalization
-import algebraic_geometry.hilbert_scheme.presentations.matrix.FlatRankLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Matrix.CokernelLocalization
+import AlgebraicGeometry.HilbertScheme.Presentations.Matrix.FlatRankLocus
 
 /-! # Rank Affine Criterion -/
 

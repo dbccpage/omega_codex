@@ -1,6 +1,6 @@
-import computability.vpvnp.EvaluatorMonomialSchedule
-import computability.vpvnp.EvaluatorChronologicalSafety
-import computability.vpvnp.EvaluatorCellSafety
+import Computability.VPVNP.EvaluatorMonomialSchedule
+import Computability.VPVNP.EvaluatorChronologicalSafety
+import Computability.VPVNP.EvaluatorCellSafety
 
 /-! # The exponent scheduler's all-branch time and space bounds
 

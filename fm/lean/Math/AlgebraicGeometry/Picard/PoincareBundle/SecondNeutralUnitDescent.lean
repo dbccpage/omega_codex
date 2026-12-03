@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.SecondNeutralUnitCompatibility
-import algebraic_geometry.picard.poincare_bundle.recovered.MorphismDescent
+import AlgebraicGeometry.Picard.PoincareBundle.SecondNeutralUnitCompatibility
+import AlgebraicGeometry.Picard.PoincareBundle.Recovered.MorphismDescent
 
 /-! # Second Neutral Unit Descent -/
 

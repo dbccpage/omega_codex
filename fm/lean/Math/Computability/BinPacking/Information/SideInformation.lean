@@ -1,6 +1,6 @@
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Fintype.Pi
-import computability.bin_packing.information.GamesAdapter
+import Computability.BinPacking.Information.GamesAdapter
 
 namespace OAI
 

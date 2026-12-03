@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.TorusHeatTimeDerivative
-import mathematical_physics.navier_stokes.forced_computation.scalar.TorusHeatIntegrationByParts
-import mathematical_physics.navier_stokes.forced_computation.programs.TorusConvolution
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.TorusHeatTimeDerivative
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.TorusHeatIntegrationByParts
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.TorusConvolution
 
 namespace OAI
 

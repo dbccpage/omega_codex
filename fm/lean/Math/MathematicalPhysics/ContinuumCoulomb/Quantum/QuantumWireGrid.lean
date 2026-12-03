@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumTransferGate
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumTransferGate
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.AtlasPolynomialCancellation
-import geometry.surface_immersion.correction.AtlasCombinedModes
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialCancellation
+import Geometry.SurfaceImmersion.Correction.AtlasCombinedModes
 
 namespace OAI
 

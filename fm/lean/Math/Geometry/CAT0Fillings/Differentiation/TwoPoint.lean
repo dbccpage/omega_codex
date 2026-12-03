@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.differentiation.ErrorModulus
+import Geometry.CAT0Fillings.Differentiation.ErrorModulus
 
 namespace OAI
 

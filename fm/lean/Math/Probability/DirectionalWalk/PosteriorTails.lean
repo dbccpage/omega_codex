@@ -1,4 +1,4 @@
-import probability.directional_walk.PosteriorMax
+import Probability.DirectionalWalk.PosteriorMax
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.GenericProjectionParameter
-import geometry.surface_immersion.atlas.AtlasLinearMapBounds
-import geometry.surface_immersion.geometry.C1ImmersionApproximation
+import Geometry.SurfaceImmersion.Geometry.GenericProjectionParameter
+import Geometry.SurfaceImmersion.Atlas.AtlasLinearMapBounds
+import Geometry.SurfaceImmersion.Geometry.C1ImmersionApproximation
 
 namespace OAI
 

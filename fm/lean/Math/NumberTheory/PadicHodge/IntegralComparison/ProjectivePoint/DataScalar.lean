@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.ScalarIndependence
-import number_theory.padic_hodge.integral_comparison.projective_point.PairedParameters
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ScalarIndependence
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.PairedParameters
 
 /-! # Data Scalar -/
 

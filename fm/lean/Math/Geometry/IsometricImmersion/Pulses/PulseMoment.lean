@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.pulses.PulseProfiles
+import Geometry.IsometricImmersion.Pulses.PulseProfiles
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 import Mathlib.Analysis.Calculus.Deriv.Support
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper

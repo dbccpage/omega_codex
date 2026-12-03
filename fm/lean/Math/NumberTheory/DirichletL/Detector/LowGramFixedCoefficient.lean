@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.LowGramArithmetic
+import NumberTheory.DirichletL.Detector.LowGramArithmetic
 
 namespace OAI
 

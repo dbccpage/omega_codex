@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.supported.CechAmbientExtension
-import number_theory.padic_hodge.integral_comparison.principal.PresheafCover
+import NumberTheory.PadicHodge.IntegralComparison.Supported.CechAmbientExtension
+import NumberTheory.PadicHodge.IntegralComparison.Principal.PresheafCover
 
 /-! # Supported Cover -/
 

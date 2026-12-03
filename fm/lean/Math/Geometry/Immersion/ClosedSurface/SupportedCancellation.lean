@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.PhaseCancellation
-import geometry.immersion.closed_surface.PullbackBounds
+import Geometry.Immersion.ClosedSurface.PhaseCancellation
+import Geometry.Immersion.ClosedSurface.PullbackBounds
 
 namespace OAI
 

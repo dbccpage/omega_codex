@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarOneAtom
-import probability.sk_barriers.interpolation.FinitePressureAlgebra
-import probability.sk_barriers.scalar.EmbeddedSites
+import Probability.SKBarriers.Scalar.ScalarOneAtom
+import Probability.SKBarriers.Interpolation.FinitePressureAlgebra
+import Probability.SKBarriers.Scalar.EmbeddedSites
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.LaneCursorLayout
-import three_flat.diagonal.LaneCursorContraction
+import ThreeFlat.Diagonal.LaneCursorLayout
+import ThreeFlat.Diagonal.LaneCursorContraction
 
 namespace OAI
 /-! # Contracting a row-addressed trace on the lane cursor

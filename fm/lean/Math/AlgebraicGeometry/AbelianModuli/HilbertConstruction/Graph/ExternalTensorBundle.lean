@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.TensorBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.Products
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.TensorBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.Products
 
 /-! # External Tensor Bundle -/
 

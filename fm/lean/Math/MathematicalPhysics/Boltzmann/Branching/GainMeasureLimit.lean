@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.approximation.MassNormalizedCollisionLimits
-import mathematical_physics.boltzmann.approximation.PositiveVolterra
-import mathematical_physics.boltzmann.branching.TwoCoreLimit
-import mathematical_physics.boltzmann.compactness.PeriodicFiniteGainStrong
+import MathematicalPhysics.Boltzmann.Approximation.MassNormalizedCollisionLimits
+import MathematicalPhysics.Boltzmann.Approximation.PositiveVolterra
+import MathematicalPhysics.Boltzmann.Branching.TwoCoreLimit
+import MathematicalPhysics.Boltzmann.Compactness.PeriodicFiniteGainStrong
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.IndependentChangeOfRings
-import algebraic_geometry.cycle_class.thom.tor_algebra.Euler
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.IndependentChangeOfRings
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.Euler
 
 /-! # Independent Length -/
 

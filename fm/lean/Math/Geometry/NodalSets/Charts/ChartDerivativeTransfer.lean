@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
-import geometry.nodal_sets.charts.ChartPushforward
+import Geometry.NodalSets.Charts.ChartPushforward
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideSettlementPage
-import hierarchy.ProtocolRAMCatalystTerminalUpper
+import Hierarchy.ProbeFixedWideSettlementPage
+import Hierarchy.ProtocolRAMCatalystTerminalUpper
 
 namespace OAI
 /-! # Beginning of the role bank in the fixed physical calendar -/

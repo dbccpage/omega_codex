@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedArchivePrimitive
-import hierarchy.DescentDatedRootRegisterJoin
+import Hierarchy.DescentDatedArchivePrimitive
+import Hierarchy.DescentDatedRootRegisterJoin
 
 namespace OAI
 /-! # Chronological reset primitive pages from their actual prior registers -/

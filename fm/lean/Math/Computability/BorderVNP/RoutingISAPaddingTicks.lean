@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISAPaddingCommon
+import Computability.BorderVNP.RoutingISAPaddingCommon
 
 /-! # Linear time for all incident zero scans -/
 

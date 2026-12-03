@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.TensorRestrictPure
+import AlgebraicGeometry.Seshadri.Sheaves.TensorRestrictPure
 
 namespace OAI
 

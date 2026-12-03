@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.CapScaleGeometry
+import MeasureTheory.Falconer.Angular.CapScaleGeometry
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

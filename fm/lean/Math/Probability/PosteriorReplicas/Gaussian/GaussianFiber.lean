@@ -1,4 +1,4 @@
-import probability.posterior_replicas.regression.Conclusions
+import Probability.PosteriorReplicas.Regression.Conclusions
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.BistochasticTests
+import Analysis.TracialSplitting.BistochasticTests
 
 namespace OAI
 

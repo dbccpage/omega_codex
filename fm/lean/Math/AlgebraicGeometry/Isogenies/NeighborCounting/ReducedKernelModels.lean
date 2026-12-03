@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.ReducedCoefficientPerfection
-import algebraic_geometry.isogenies.neighbor_counting.PerfectAnnihilatorModels
-import algebraic_geometry.isogenies.neighbor_counting.IntegralIntrinsicBlock
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.AllKernelComponents
+import AlgebraicGeometry.Isogenies.NeighborCounting.ReducedCoefficientPerfection
+import AlgebraicGeometry.Isogenies.NeighborCounting.PerfectAnnihilatorModels
+import AlgebraicGeometry.Isogenies.NeighborCounting.IntegralIntrinsicBlock
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.AllKernelComponents
 
 /-! # Reduced Kernel Models -/
 

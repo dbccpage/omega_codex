@@ -1,7 +1,7 @@
-import computability.perfect_completeness.decoding.DecoderTableCoupling
-import computability.perfect_completeness.decoding.ProjectedLowerFiber
-import computability.perfect_completeness.decoding.ProjectedNativeCollision
-import computability.perfect_completeness.foundations.MultiplicationFormInjectiveLemmas
+import Computability.PerfectCompleteness.Decoding.DecoderTableCoupling
+import Computability.PerfectCompleteness.Decoding.ProjectedLowerFiber
+import Computability.PerfectCompleteness.Decoding.ProjectedNativeCollision
+import Computability.PerfectCompleteness.Foundations.MultiplicationFormInjectiveLemmas
 
 namespace OAI
 

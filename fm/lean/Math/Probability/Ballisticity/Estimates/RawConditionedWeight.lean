@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.NoDropApproxError
+import Probability.Ballisticity.Estimates.NoDropApproxError
 
 namespace OAI
 

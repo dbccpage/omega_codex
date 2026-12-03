@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.FiberSynchronization
-import linear_algebra.finite_fourier.convolution_grid.AtTwoGridProduct
-import linear_algebra.finite_fourier.AtTwoJetMatrixReindex
-import linear_algebra.finite_fourier.JetOpenAssemblyMonomial
+import LinearAlgebra.FiniteFourier.FiberSynchronization
+import LinearAlgebra.FiniteFourier.ConvolutionGrid.AtTwoGridProduct
+import LinearAlgebra.FiniteFourier.AtTwoJetMatrixReindex
+import LinearAlgebra.FiniteFourier.JetOpenAssemblyMonomial
 
 /-! # Compiling a family of occupied axis words in jet coordinates
 

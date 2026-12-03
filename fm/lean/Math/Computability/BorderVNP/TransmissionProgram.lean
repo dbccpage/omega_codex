@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionModel
+import Computability.BorderVNP.TransmissionModel
 
 /-! # Execution of the complete physical transmission directory -/
 

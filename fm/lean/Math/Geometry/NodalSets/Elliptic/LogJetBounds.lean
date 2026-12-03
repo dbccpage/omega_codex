@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.HalfScaleLemmas
-import geometry.nodal_sets.elliptic.Logarithm
-import geometry.nodal_sets.elliptic.PhaseBounds
+import Geometry.NodalSets.Elliptic.HalfScaleLemmas
+import Geometry.NodalSets.Elliptic.Logarithm
+import Geometry.NodalSets.Elliptic.PhaseBounds
 
 namespace OAI
 

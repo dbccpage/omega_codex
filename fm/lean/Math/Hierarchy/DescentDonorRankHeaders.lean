@@ -1,5 +1,5 @@
-import hierarchy.DescentDonorWalkObservation
-import hierarchy.DescentPackedZip
+import Hierarchy.DescentDonorWalkObservation
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 /-! # Host-shared ordinal and hub tables from the true preceding host census -/

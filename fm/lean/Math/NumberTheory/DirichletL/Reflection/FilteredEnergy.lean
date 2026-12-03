@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.Surviving
+import NumberTheory.DirichletL.Reflection.Surviving
 
 namespace OAI
 

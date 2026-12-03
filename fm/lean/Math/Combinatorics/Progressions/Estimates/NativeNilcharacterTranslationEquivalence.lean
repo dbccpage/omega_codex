@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ShiftedVerticalExpansion
+import Combinatorics.Progressions.Estimates.ShiftedVerticalExpansion
 
 namespace OAI
 

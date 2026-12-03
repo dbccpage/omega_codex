@@ -1,5 +1,5 @@
-import algebra.finitistic.dimension.PDTensorFunctor
-import algebra.finitistic.bar.Balanced
+import Algebra.Finitistic.Dimension.PDTensorFunctor
+import Algebra.Finitistic.Bar.Balanced
 
 namespace OAI
 noncomputable section

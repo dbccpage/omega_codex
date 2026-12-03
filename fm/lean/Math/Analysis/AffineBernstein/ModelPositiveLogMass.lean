@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ActualLogGrowth
-import analysis.affine_bernstein.ModelPositiveSigma
+import Analysis.AffineBernstein.ActualLogGrowth
+import Analysis.AffineBernstein.ModelPositiveSigma
 
 namespace OAI
 

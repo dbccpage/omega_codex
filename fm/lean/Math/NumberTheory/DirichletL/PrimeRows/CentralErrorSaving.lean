@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.CentralRectangle
+import NumberTheory.DirichletL.PrimeRows.CentralRectangle
 
 namespace OAI
 

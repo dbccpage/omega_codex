@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RemainingProductKernel
-import number_theory.duke_prime_degree.entropy.BoundedFutureMass
+import NumberTheory.DukePrimeDegree.Geometry.RemainingProductKernel
+import NumberTheory.DukePrimeDegree.Entropy.BoundedFutureMass
 
 namespace OAI
 

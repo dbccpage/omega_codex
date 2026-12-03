@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.FiniteCharacterConductor
-import representation_theory.weil.adelic_splitting.ArchimedeanAdeles
-import representation_theory.weil.adelic_splitting.RealCharacters
+import RepresentationTheory.Weil.AdelicSplitting.FiniteCharacterConductor
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanAdeles
+import RepresentationTheory.Weil.AdelicSplitting.RealCharacters
 
 /-! # Archimedean Character Lattice -/
 

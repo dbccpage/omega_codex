@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale.CoordinateCopy
-import algebraic_geometry.resolution.blowups.etale.ShearPartial
+import AlgebraicGeometry.Resolution.Blowups.Etale.CoordinateCopy
+import AlgebraicGeometry.Resolution.Blowups.Etale.ShearPartial
 
 /-! # Sheared Coordinates -/
 

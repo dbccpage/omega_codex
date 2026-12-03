@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.process.EvolveBindFinish
+import Combinatorics.TriangleRemoval.Process.EvolveBindFinish
 
 namespace OAI
 

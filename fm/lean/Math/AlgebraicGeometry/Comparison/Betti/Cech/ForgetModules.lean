@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.module.CechFunctor
-import algebraic_geometry.comparison.betti.cech.Functor
+import AlgebraicGeometry.Comparison.Betti.Module.CechFunctor
+import AlgebraicGeometry.Comparison.Betti.Cech.Functor
 import Mathlib.Algebra.Category.ModuleCat.Limits
 
 /-! # Forget Modules -/

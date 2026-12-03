@@ -1,6 +1,6 @@
-import combinatorics.ramsey.cycle_clique.construction.GlobalLongest
-import combinatorics.ramsey.cycle_clique.construction.CycleTwoPaths
-import combinatorics.ramsey.cycle_clique.construction.TriangleFacts
+import Combinatorics.Ramsey.CycleClique.Construction.GlobalLongest
+import Combinatorics.Ramsey.CycleClique.Construction.CycleTwoPaths
+import Combinatorics.Ramsey.CycleClique.Construction.TriangleFacts
 
 namespace OAI
 

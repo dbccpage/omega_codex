@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.sqrt_log_space.DisjointSparsify
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.NegatedCoreProgram
-import algorithms.subexponential_sat.ExecPetalChildProgram
-import algorithms.subexponential_sat.ExecBranchControllerSupport
-import algorithms.subexponential_sat.RegisterResetProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointSparsify
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.NegatedCoreProgram
+import Algorithms.SubexponentialSAT.ExecPetalChildProgram
+import Algorithms.SubexponentialSAT.ExecBranchControllerSupport
+import Algorithms.SubexponentialSAT.RegisterResetProgram
 import Mathlib.Algebra.BigOperators.Fin
 
 /-! List-level outputs for the concrete disjoint splitter.

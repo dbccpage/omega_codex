@@ -1,4 +1,4 @@
-import analysis.free_entropy.TerminalGaussian
+import Analysis.FreeEntropy.TerminalGaussian
 
 namespace OAI
 

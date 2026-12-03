@@ -1,7 +1,7 @@
 import Mathlib
-import probability.binary_sweep.young_theory.YoungDominance
-import probability.binary_sweep.young_theory.YoungPartition
-import probability.binary_sweep.representations.IrrepTransport
+import Probability.BinarySweep.YoungTheory.YoungDominance
+import Probability.BinarySweep.YoungTheory.YoungPartition
+import Probability.BinarySweep.Representations.IrrepTransport
 
 namespace OAI
 

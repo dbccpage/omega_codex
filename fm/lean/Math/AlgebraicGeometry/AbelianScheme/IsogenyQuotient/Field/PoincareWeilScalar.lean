@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.PoincareWeilCharacter
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.CharacterEvaluation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.PoincareWeilCharacter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.CharacterEvaluation
 
 /-! # Poincare Weil Scalar -/
 

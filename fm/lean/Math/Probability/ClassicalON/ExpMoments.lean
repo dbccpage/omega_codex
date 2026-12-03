@@ -1,4 +1,4 @@
-import probability.classical_on.IsingReference
+import Probability.ClassicalON.IsingReference
 
 namespace OAI
 

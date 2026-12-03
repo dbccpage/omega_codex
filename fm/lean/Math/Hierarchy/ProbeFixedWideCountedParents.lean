@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideCountedPrefix
-import hierarchy.ProbeFixedWideFundedSpace
-import hierarchy.ProbeFixedWidePaidTotal
+import Hierarchy.ProbeFixedWideCountedPrefix
+import Hierarchy.ProbeFixedWideFundedSpace
+import Hierarchy.ProbeFixedWidePaidTotal
 
 namespace OAI
 /-! # One genuine funded paid CPU, uniformly over admissible wide parents -/

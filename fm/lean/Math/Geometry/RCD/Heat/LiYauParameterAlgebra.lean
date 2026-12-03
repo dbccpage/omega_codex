@@ -1,4 +1,4 @@
-import geometry.rcd.heat.LiYauRiccatiAlgebra
+import Geometry.RCD.Heat.LiYauRiccatiAlgebra
 
 namespace OAI
 

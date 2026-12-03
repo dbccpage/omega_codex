@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.ordered_cech.Projection
-import number_theory.padic_hodge.integral_comparison.cech.SortedProjection
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.Projection
+import NumberTheory.PadicHodge.IntegralComparison.Cech.SortedProjection
 
 /-! # Retraction -/
 

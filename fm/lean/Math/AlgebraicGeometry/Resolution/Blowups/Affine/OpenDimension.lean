@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.IsomorphicBlowupChartEtale
+import AlgebraicGeometry.Resolution.Blowups.IsomorphicBlowupChartEtale
 import Mathlib.RingTheory.KrullDimension.Basic
 
 /-! # Open Dimension -/

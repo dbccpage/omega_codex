@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.central_action.GroupKernel
-import algebraic_geometry.abelian_scheme.central_action.Quotient
-import algebraic_geometry.abelian_scheme.tate_comparison.Etale
+import AlgebraicGeometry.AbelianScheme.CentralAction.GroupKernel
+import AlgebraicGeometry.AbelianScheme.CentralAction.Quotient
+import AlgebraicGeometry.AbelianScheme.TateComparison.Etale
 
 /-! # Geometric Kernel Descent -/
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.SurfaceVelocityIdentities
-import geometry.surface_immersion.geometry.BoundedCoefficientRecursion
-import geometry.surface_immersion.primitive.LocalPeriodicGlobalization
+import Geometry.SurfaceImmersion.Primitive.SurfaceVelocityIdentities
+import Geometry.SurfaceImmersion.Geometry.BoundedCoefficientRecursion
+import Geometry.SurfaceImmersion.Primitive.LocalPeriodicGlobalization
 
 namespace OAI
 

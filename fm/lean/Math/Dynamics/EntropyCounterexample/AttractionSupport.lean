@@ -1,2 +1,2 @@
-import dynamics.entropy_counterexample.OrbitAttraction
-import dynamics.entropy_counterexample.TopologicalAttraction
+import Dynamics.EntropyCounterexample.OrbitAttraction
+import Dynamics.EntropyCounterexample.TopologicalAttraction

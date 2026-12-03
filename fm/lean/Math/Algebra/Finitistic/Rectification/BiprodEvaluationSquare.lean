@@ -1,4 +1,4 @@
-import algebra.finitistic.localization.FormalSummandAction
+import Algebra.Finitistic.Localization.FormalSummandAction
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Biproducts
 
 namespace OAI

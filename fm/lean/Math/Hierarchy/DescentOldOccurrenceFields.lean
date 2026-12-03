@@ -1,5 +1,5 @@
-import hierarchy.DescentOldOccurrenceRAM
-import hierarchy.DescentCensusFields
+import Hierarchy.DescentOldOccurrenceRAM
+import Hierarchy.DescentCensusFields
 
 namespace OAI
 /-! # Two stable source streams from actual old cable, color and occupied-site words -/

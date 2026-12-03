@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.TrialQueryTraces
+import Optimization.LinearProgramming.PriceGame.TrialQueryTraces
 
 /-! Extending a finite execution prefix of an adaptive schedule without changing
 any completed value, designation, or reply. -/

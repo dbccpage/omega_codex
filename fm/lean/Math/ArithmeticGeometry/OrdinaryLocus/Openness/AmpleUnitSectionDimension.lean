@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.EmbeddedAmpleSectionDimension
-import arithmetic_geometry.ordinary_locus.openness.ProjectivePolynomialQuotient
+import ArithmeticGeometry.OrdinaryLocus.Openness.EmbeddedAmpleSectionDimension
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProjectivePolynomialQuotient
 
 /-! # Ample Unit Section Dimension -/
 

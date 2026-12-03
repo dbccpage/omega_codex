@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.rigidity.CorrectedInfinity
+import Geometry.BallPacking.Rigidity.CorrectedInfinity
 
 namespace OAI
 

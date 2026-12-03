@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.complexity.SparseScalarCost
-import analysis.matrix_signing.optimization.TerminalWitnessMachine
+import Analysis.MatrixSigning.Complexity.SparseScalarCost
+import Analysis.MatrixSigning.Optimization.TerminalWitnessMachine
 
 namespace OAI
 

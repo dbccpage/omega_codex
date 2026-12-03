@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.GlobalFrames
-import algebraic_geometry.hodge_conjecture.hecke_cycles.number_field.AdelicCharacter
-import representation_theory.theta.adelic.Characters
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.GlobalFrames
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.NumberField.AdelicCharacter
+import RepresentationTheory.Theta.Adelic.Characters
 
 /-! # Characters -/
 

@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.PolynomialSpectralFunctions
-import number_theory.arithmetic_groups.lattices.BoundedGeneralLinearAction
-import number_theory.arithmetic_groups.lattices.BoundedInfinitesimalRelations
+import NumberTheory.ArithmeticGroups.Lattices.PolynomialSpectralFunctions
+import NumberTheory.ArithmeticGroups.Lattices.BoundedGeneralLinearAction
+import NumberTheory.ArithmeticGroups.Lattices.BoundedInfinitesimalRelations
 
 /-! # Additive Spectral Action -/
 

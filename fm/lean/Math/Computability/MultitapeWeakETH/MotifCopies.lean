@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.MotifSupply
+import Computability.MultitapeWeakETH.MotifSupply
 
 /-! # Checking selected payload totals and locating the fields of one copy -/
 

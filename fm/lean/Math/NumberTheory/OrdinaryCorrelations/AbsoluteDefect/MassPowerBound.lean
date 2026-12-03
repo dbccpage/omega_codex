@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.GridMinLower
-import number_theory.ordinary_correlations.absolute_defect.TwoPowerRatioLimit
-import number_theory.ordinary_correlations.absolute_defect.CompressEnergy
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.GridMinLower
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.TwoPowerRatioLimit
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.CompressEnergy
 
 namespace OAI
 

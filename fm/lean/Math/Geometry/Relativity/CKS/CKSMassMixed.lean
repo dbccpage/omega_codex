@@ -1,5 +1,5 @@
-import geometry.relativity.cks.MixedMassCompact
-import geometry.relativity.cks.MixedInputBounds
+import Geometry.Relativity.CKS.MixedMassCompact
+import Geometry.Relativity.CKS.MixedInputBounds
 
 namespace OAI
 

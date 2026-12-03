@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.CentralBasisPowerCover
+import Combinatorics.Progressions.Linear.CentralBasisPowerCover
 
 namespace OAI
 

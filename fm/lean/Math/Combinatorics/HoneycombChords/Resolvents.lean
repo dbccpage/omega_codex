@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.Pollaczek
+import Combinatorics.HoneycombChords.Pollaczek
 
 namespace OAI
 

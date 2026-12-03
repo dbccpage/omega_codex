@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalInitialGridRouted
-import computability.border_vnp.DiagonalPowerCopies
+import Computability.BorderVNP.DiagonalInitialGridRouted
+import Computability.BorderVNP.DiagonalPowerCopies
 
 /-! # The initial repeated public grid of the shortening history -/
 

@@ -1,12 +1,12 @@
 import Mathlib.Algebra.Polynomial.Roots
 import Mathlib.Algebra.Polynomial.Taylor
 import Mathlib.LinearAlgebra.Dual.Lemmas
-import linear_algebra.matrix_exponent.routing.GeometryTerms
+import LinearAlgebra.MatrixExponent.Routing.GeometryTerms
 import Mathlib.Algebra.Module.Basic
 import Mathlib.Algebra.Polynomial.AlgebraMap
-import linear_algebra.matrix_exponent.sphere.Block
-import linear_algebra.matrix_exponent.sphere.Seam
-import linear_algebra.matrix_exponent.sphere.private.Preparation
+import LinearAlgebra.MatrixExponent.Sphere.Block
+import LinearAlgebra.MatrixExponent.Sphere.Seam
+import LinearAlgebra.MatrixExponent.Sphere.Private.Preparation
 import Mathlib.Algebra.Polynomial.Expand
 import Mathlib.RingTheory.AdjoinRoot
 

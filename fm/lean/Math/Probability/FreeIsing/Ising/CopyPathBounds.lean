@@ -1,5 +1,5 @@
-import probability.free_ising.ising.CopyCavityBounds
-import probability.free_ising.ising.ObservationComparison
+import Probability.FreeIsing.Ising.CopyCavityBounds
+import Probability.FreeIsing.Ising.ObservationComparison
 
 namespace OAI
 

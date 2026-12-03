@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.NormalVectors
-import analysis.kadison_similarity.derivation.CyclicDecomposition
+import Analysis.BoundedHochschild.NormalVectors
+import Analysis.KadisonSimilarity.Derivation.CyclicDecomposition
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ReducingCommutantCorner
-import analysis.kadison_kastler.FactorSpatialSplit
-import analysis.kadison_kastler.ConcreteTraceHilbert
+import Analysis.KadisonKastler.ReducingCommutantCorner
+import Analysis.KadisonKastler.FactorSpatialSplit
+import Analysis.KadisonKastler.ConcreteTraceHilbert
 
 namespace OAI
 

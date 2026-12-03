@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.etale.RetractionNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.Etale.RetractionNeighborhood
 import Mathlib.RingTheory.Localization.Ideal
 
 /-! # Unramified Quotient Section -/

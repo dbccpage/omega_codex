@@ -1,4 +1,4 @@
-import probability.sle.geometry.HalfPlaneCayleyInverse
+import Probability.SLE.Geometry.HalfPlaneCayleyInverse
 
 namespace OAI
 

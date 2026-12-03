@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.MixedHolder
+import Analysis.PDE.Elliptic.Boundary.MixedHolder
 
 /-! Actual differentiated log determinant equation implies boundary mixed-Hessian Hölder control. -/
 

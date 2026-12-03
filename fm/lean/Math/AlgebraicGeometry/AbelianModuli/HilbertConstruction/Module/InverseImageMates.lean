@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.InverseImageComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.InverseImageComparison
 import Mathlib.CategoryTheory.Adjunction.Mates
 
 /-! # Inverse Image Mates -/

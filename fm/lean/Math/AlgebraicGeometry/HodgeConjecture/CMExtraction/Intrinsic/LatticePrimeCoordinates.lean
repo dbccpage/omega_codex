@@ -1,10 +1,10 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.SplitCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.LatticePadic
-import algebraic_geometry.hodge_conjecture.cm_extraction.AwayLatticeCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.LocalizedLatticeMaps
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.Lattice
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.IntegralCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.IntegralCoordinatePredicate
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.SplitCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LatticePadic
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AwayLatticeCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LocalizedLatticeMaps
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.Lattice
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.IntegralCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IntegralCoordinatePredicate
 
 /-! # Lattice Prime Coordinates -/
 

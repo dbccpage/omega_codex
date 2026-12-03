@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.BaseMapCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.FamilyEquality
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.ParameterClosedFamilies
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.FamilyBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.BaseMapCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.FamilyEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.ParameterClosedFamilies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.FamilyBaseChange
 
 /-! # Universal Base Change -/
 

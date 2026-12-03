@@ -1,6 +1,6 @@
-import analysis.fourier.square_function.Summation
-import analysis.fourier.square_function.EnvelopeLp
-import analysis.fourier.bochner_riesz.Geometric
+import Analysis.Fourier.SquareFunction.Summation
+import Analysis.Fourier.SquareFunction.EnvelopeLp
+import Analysis.Fourier.BochnerRiesz.Geometric
 
 open _root_.MeasureTheory
 open scoped ENNReal

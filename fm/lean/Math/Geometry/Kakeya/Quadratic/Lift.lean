@@ -1,4 +1,4 @@
-import analysis.fourier.Estimates
+import Analysis.Fourier.Estimates
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 

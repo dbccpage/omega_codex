@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceRowCode
-import three_flat.diagonal.TraceWordTests
-import computability.vpvnp.LiveHeaderBits
+import ThreeFlat.Diagonal.TraceRowCode
+import ThreeFlat.Diagonal.TraceWordTests
+import Computability.VPVNP.LiveHeaderBits
 
 namespace OAI
 /-! # Checking the canonical bit pattern of a single CPU row -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.cech.UnitBaseChange
-import algebraic_geometry.abelian_moduli.reference_family.BaseStructureSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.UnitBaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.BaseStructureSections
 
 /-! # Unit Function Equiv -/
 

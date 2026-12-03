@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.collision.AngularPairTests
-import mathematical_physics.boltzmann.collision.SphereAntipodal
+import MathematicalPhysics.Boltzmann.Collision.AngularPairTests
+import MathematicalPhysics.Boltzmann.Collision.SphereAntipodal
 import Mathlib.Analysis.Calculus.Deriv.Add
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Analysis.InnerProductSpace.Calculus

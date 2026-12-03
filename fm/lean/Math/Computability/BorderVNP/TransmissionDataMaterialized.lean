@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionDataColumns
-import computability.border_vnp.CubeSharedRowsEmission
+import Computability.BorderVNP.TransmissionDataColumns
+import Computability.BorderVNP.CubeSharedRowsEmission
 
 /-! # The original data prefix in the combined native transfer table -/
 

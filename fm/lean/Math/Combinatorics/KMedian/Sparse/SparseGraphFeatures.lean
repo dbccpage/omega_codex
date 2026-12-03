@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseMarginalTools
-import combinatorics.k_median.sparse.SparseProduct
-import combinatorics.k_median.sparse.SparseMomentAlgebra
+import Combinatorics.KMedian.Sparse.SparseMarginalTools
+import Combinatorics.KMedian.Sparse.SparseProduct
+import Combinatorics.KMedian.Sparse.SparseMomentAlgebra
 
 namespace OAI
 

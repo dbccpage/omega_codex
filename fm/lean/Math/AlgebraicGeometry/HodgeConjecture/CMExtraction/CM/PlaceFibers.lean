@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.PadicEmbeddingPlace
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PadicEmbeddingPlace
 
 /-! # Place Fibers -/
 

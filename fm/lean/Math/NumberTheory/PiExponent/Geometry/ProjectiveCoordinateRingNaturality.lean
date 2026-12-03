@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.ProjectiveChartRingNaturality
-import number_theory.pi_exponent.geometry.ProjectiveCoordinateFiniteSections
+import NumberTheory.PiExponent.Geometry.ProjectiveChartRingNaturality
+import NumberTheory.PiExponent.Geometry.ProjectiveCoordinateFiniteSections
 
 namespace OAI
 

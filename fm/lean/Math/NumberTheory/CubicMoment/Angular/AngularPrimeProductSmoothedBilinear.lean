@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularPrimeProductBilinear
-import number_theory.cubic_moment.angular.AngularPrimeProductCenteredTail
-import number_theory.cubic_moment.angular.AngularGroupedPrimeHeight
-import number_theory.cubic_moment.estimates.SemiprimeLowWindow
+import NumberTheory.CubicMoment.Angular.AngularPrimeProductBilinear
+import NumberTheory.CubicMoment.Angular.AngularPrimeProductCenteredTail
+import NumberTheory.CubicMoment.Angular.AngularGroupedPrimeHeight
+import NumberTheory.CubicMoment.Estimates.SemiprimeLowWindow
 
 namespace OAI
 

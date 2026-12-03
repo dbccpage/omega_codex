@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalJointPrefixAdmission
-import computability.border_vnp.PackedNativeDemandPlacement
+import Computability.BorderVNP.DiagonalJointPrefixAdmission
+import Computability.BorderVNP.PackedNativeDemandPlacement
 
 /-! # The admitted writer and scan on the published pin of a joint return -/
 

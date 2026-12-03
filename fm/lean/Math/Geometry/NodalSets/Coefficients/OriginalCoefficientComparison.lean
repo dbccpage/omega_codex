@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.RadialMetricIdentification
-import geometry.nodal_sets.coefficients.WeightedCoefficientBounds
-import geometry.nodal_sets.elliptic.TargetWarpedComparison
+import Geometry.NodalSets.Charts.RadialMetricIdentification
+import Geometry.NodalSets.Coefficients.WeightedCoefficientBounds
+import Geometry.NodalSets.Elliptic.TargetWarpedComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentActorDestination
-import hierarchy.DescentHubCoalescence
+import Hierarchy.DescentActorDestination
+import Hierarchy.DescentHubCoalescence
 
 namespace OAI
 /-! The numeric venue and donor halo depend only on measured colony coordinates

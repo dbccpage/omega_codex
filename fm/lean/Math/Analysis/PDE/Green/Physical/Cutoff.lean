@@ -1,4 +1,4 @@
-import analysis.pde.green.physical.Coordinates
+import Analysis.PDE.Green.Physical.Coordinates
 
 /-! A scale-independent cutoff integral bound for the actual physical fibers,
 including the periodic real spatial variables. -/

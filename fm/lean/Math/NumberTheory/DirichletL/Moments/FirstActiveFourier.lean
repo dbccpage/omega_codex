@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.FirstReduced
+import NumberTheory.DirichletL.Moments.FirstReduced
 
 namespace OAI
 

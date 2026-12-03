@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-import geometry.nodal_sets.elliptic.CorrugationCubePartition
+import Geometry.NodalSets.Elliptic.CorrugationCubePartition
 
 namespace OAI
 

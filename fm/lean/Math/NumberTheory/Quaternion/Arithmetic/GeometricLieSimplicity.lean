@@ -1,7 +1,7 @@
-import number_theory.quaternion.arithmetic.AlmostSimpleLieIdeals
-import number_theory.quaternion.arithmetic.AlmostSimpleBaseChange
-import number_theory.quaternion.arithmetic.InfinitesimalNonzero
-import number_theory.arithmetic_groups.lattices.GeometricLieSemisimple
+import NumberTheory.Quaternion.Arithmetic.AlmostSimpleLieIdeals
+import NumberTheory.Quaternion.Arithmetic.AlmostSimpleBaseChange
+import NumberTheory.Quaternion.Arithmetic.InfinitesimalNonzero
+import NumberTheory.ArithmeticGroups.Lattices.GeometricLieSemisimple
 
 /-! # Geometric Lie Simplicity -/
 

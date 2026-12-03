@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningUniformCone
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarTerminalUniqueness
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningUniformCone
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarTerminalUniqueness
 
 namespace OAI
 

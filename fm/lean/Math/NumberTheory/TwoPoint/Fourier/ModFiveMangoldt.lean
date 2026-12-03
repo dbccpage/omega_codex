@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.ModFivePrimes
+import NumberTheory.TwoPoint.Fourier.ModFivePrimes
 import Mathlib.NumberTheory.Chebyshev
 import Mathlib.NumberTheory.DirichletCharacter.Orthogonality
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed

@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.ControlledPatching
-import group_theory.simple_amenable.central_covers.SmallFormalGlobal
-import group_theory.simple_amenable.central_covers.SmallStarRelators
-import group_theory.simple_amenable.central_covers.PrimitiveFormalSectors
+import GroupTheory.SimpleAmenable.PolygonGeometry.ControlledPatching
+import GroupTheory.SimpleAmenable.CentralCovers.SmallFormalGlobal
+import GroupTheory.SimpleAmenable.CentralCovers.SmallStarRelators
+import GroupTheory.SimpleAmenable.CentralCovers.PrimitiveFormalSectors
 
 namespace OAI
 

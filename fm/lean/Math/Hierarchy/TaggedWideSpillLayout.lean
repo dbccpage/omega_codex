@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideDatedLayout
-import hierarchy.TaggedWideMountedControlFields
+import Hierarchy.TaggedWideDatedLayout
+import Hierarchy.TaggedWideMountedControlFields
 
 namespace OAI
 /-! # The physical date sheets for intermediate widths and both halves of a spill -/

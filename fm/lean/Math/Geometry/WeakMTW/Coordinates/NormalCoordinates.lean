@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.coordinates.CoordinateGeometry
-import geometry.weak_mtw.variations.FlowLinearization
+import Geometry.WeakMTW.Coordinates.CoordinateGeometry
+import Geometry.WeakMTW.Variations.FlowLinearization
 
 namespace OAI
 

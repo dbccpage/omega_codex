@@ -1,4 +1,4 @@
-import hierarchy.DescentOriginalNumberInvoice
+import Hierarchy.DescentOriginalNumberInvoice
 
 namespace OAI
 /-! # A linear volume bound for all three native original-number formats -/

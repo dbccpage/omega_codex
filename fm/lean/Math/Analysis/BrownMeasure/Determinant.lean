@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.brown_measure.FunctionalCalculus
+import Analysis.BrownMeasure.FunctionalCalculus
 
 namespace OAI
 

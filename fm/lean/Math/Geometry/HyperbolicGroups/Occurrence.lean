@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.StarRate
-import geometry.hyperbolic_groups.SixCounts
+import Geometry.HyperbolicGroups.StarRate
+import Geometry.HyperbolicGroups.SixCounts
 
 namespace OAI
 

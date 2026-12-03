@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.Definitions
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Definitions
 import Mathlib.FieldTheory.Galois.GaloisClosure
 import Mathlib.FieldTheory.AlgebraicClosure
 

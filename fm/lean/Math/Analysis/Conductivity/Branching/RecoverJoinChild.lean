@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.ProductFactorSpec
+import Analysis.Conductivity.Variational.ProductFactorSpec
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistorySignedResiduesLift
-import number_theory.ostmann.arithmetic.HistorySignedSupportReductionResidue
-import number_theory.ostmann.arithmetic.HistorySignedXiTransport
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesLift
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSupportReductionResidue
+import NumberTheory.Ostmann.Arithmetic.HistorySignedXiTransport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.compact.Adjoint
-import algebraic_geometry.complex_multiplication.hodge_comparison.CoerciveKernelSolver
+import AlgebraicGeometry.DivisorClass.Chern.Compact.Adjoint
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CoerciveKernelSolver
 
 /-! # Bounded Adjoint Lp Pair -/
 

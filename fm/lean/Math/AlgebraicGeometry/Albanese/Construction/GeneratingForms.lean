@@ -1,6 +1,6 @@
-import algebraic_geometry.albanese.construction.AnalyticPullback
-import algebraic_geometry.albanese.construction.ClosedFormDescent
-import algebraic_geometry.albanese.construction.GeneratingWords
+import AlgebraicGeometry.Albanese.Construction.AnalyticPullback
+import AlgebraicGeometry.Albanese.Construction.ClosedFormDescent
+import AlgebraicGeometry.Albanese.Construction.GeneratingWords
 
 /-! # Generating Forms -/
 

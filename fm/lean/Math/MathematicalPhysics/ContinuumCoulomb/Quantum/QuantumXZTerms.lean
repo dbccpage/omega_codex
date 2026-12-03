@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourTensorFamilyAccuracy
-import mathematical_physics.continuum_coulomb.quantum.QuantumXZPrivate
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourTensorFamilyAccuracy
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumXZPrivate
 
 namespace OAI
 

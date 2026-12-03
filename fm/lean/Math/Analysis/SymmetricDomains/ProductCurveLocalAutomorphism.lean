@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.ProductCurveLocalFlow
+import Analysis.SymmetricDomains.ProductCurveLocalFlow
 
 namespace OAI
 

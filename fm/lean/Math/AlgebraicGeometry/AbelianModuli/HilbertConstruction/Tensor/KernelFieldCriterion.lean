@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.universal.KernelFieldCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Universal.KernelFieldCriterion
 
 /-! # Kernel Field Criterion -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetDigits
-import hierarchy.DescentCalendarNumbers
+import Hierarchy.DescentResetDigits
+import Hierarchy.DescentCalendarNumbers
 
 namespace OAI
 /-! # Width of the immutable exterior copy identifier in a packed scalar record -/

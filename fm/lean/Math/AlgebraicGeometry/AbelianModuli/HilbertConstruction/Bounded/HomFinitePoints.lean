@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.HomUnramified
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ParameterFieldPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.HomUnramified
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ParameterFieldPoints
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-! # Hom Finite Points -/

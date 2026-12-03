@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateSourcePivotLossActual
+import NumberTheory.Ostmann.Characters.TemplateSourcePivotLossActual
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.probability.AllocatedReferenceJetMass
-import combinatorics.progressions.sampling.SquareSamplingAccuracy
+import Combinatorics.Progressions.Probability.AllocatedReferenceJetMass
+import Combinatorics.Progressions.Sampling.SquareSamplingAccuracy
 
 namespace OAI
 

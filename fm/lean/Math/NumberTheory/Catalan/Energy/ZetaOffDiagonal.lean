@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Topology.Algebra.InfiniteSum.Ring
-import number_theory.catalan.analysis.ZetaIntegral
+import NumberTheory.Catalan.Analysis.ZetaIntegral
 
 namespace OAI
 

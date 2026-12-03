@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.positive.GraphPowerPresentationCompleteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.GraphPowerFrameCoverage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Positive.GraphPowerPresentationCompleteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.GraphPowerFrameCoverage
 
 /-! # Graph Power Completeness -/
 

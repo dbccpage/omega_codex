@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.CorePointMeasurable
-import analysis.coulomb_radii.spectral_theory.AmbientEigen
-import analysis.coulomb_radii.form_domain.RegularizedKinetic
+import Analysis.CoulombRadii.FieldAnalysis.CorePointMeasurable
+import Analysis.CoulombRadii.SpectralTheory.AmbientEigen
+import Analysis.CoulombRadii.FormDomain.RegularizedKinetic
 
 namespace OAI
 

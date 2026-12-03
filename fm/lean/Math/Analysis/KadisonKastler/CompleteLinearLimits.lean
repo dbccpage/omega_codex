@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MatrixCorrection
-import analysis.kadison_kastler.Haagerup
+import Analysis.KadisonKastler.MatrixCorrection
+import Analysis.KadisonKastler.Haagerup
 import Mathlib.Analysis.CStarAlgebra.Hom
 import Mathlib.Analysis.Normed.Ring.Units
 import Mathlib.Analysis.SpecificLimits.Normed

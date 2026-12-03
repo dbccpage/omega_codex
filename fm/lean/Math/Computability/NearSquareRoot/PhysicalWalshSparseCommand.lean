@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshSparseSweep
-import computability.near_square_root.PhysicalWalshPieceRateCommand
+import Computability.NearSquareRoot.PhysicalWalshSparseSweep
+import Computability.NearSquareRoot.PhysicalWalshPieceRateCommand
 
 /-! # Uniform sparse bounds on the generated Walsh sweep command -/
 

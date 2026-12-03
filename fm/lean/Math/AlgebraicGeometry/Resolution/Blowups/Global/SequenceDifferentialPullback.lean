@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global.SequenceOrderComplement
-import algebraic_geometry.resolution.blowups.global.DifferentialFiltration
+import AlgebraicGeometry.Resolution.Blowups.Global.SequenceOrderComplement
+import AlgebraicGeometry.Resolution.Blowups.Global.DifferentialFiltration
 
 /-! # Sequence Differential Pullback -/
 

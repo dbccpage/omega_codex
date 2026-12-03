@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.pd.LocalizationOperations
+import AlgebraicGeometry.Crystalline.Cohomology.PD.LocalizationOperations
 
 /-! # Localization -/
 

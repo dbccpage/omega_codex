@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.polynomial.EnvelopeDerivativeNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.EnvelopeDerivativeNaturality
 
 /-! # Envelope Map Derivatives -/
 

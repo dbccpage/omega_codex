@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.UniformScaleBudgets
+import MeasureTheory.Falconer.Recursion.UniformScaleBudgets
 
 namespace OAI
 

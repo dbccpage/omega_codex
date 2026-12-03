@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.ModuleAffineEpi
-import algebraic_geometry.sheaf_cohomology.projective.Quasicoherent
-import algebraic_geometry.sheaf_cohomology.projective.AffineSectionExact
+import AlgebraicGeometry.FormalGeometry.Completion.ModuleAffineEpi
+import AlgebraicGeometry.SheafCohomology.Projective.Quasicoherent
+import AlgebraicGeometry.SheafCohomology.Projective.AffineSectionExact
 
 /-! # Pushforward Exact -/
 

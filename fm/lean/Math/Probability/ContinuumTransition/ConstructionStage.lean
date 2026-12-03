@@ -1,4 +1,4 @@
-import probability.continuum_transition.InitialTriple
+import Probability.ContinuumTransition.InitialTriple
 
 namespace OAI
 

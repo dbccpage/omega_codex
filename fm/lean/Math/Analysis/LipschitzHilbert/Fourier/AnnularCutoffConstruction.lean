@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.ReflectedBandProjection
+import Analysis.LipschitzHilbert.Fourier.ReflectedBandProjection
 import Mathlib.Analysis.Calculus.BumpFunction.Normed
 
 namespace OAI

@@ -1,5 +1,5 @@
-import hierarchy.DescentScanMinimum
-import hierarchy.ProtocolRAMScan
+import Hierarchy.DescentScanMinimum
+import Hierarchy.ProtocolRAMScan
 
 namespace OAI
 /-! # Recording the first minimizing candidate in the actual public scan order -/

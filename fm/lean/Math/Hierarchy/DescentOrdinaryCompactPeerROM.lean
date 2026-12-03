@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryCompactRack
-import hierarchy.DescentOrdinaryCompactPeer
+import Hierarchy.DescentOrdinaryCompactRack
+import Hierarchy.DescentOrdinaryCompactPeer
 
 namespace OAI
 /-! # Install the immutable shape header of the eight-hop peer conversion -/

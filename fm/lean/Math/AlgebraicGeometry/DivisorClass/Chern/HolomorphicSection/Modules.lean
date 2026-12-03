@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.FunctionGluing
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.FunctionGluing
 import Mathlib.Algebra.Category.ModuleCat.Sheaf
 
 /-! # Modules -/

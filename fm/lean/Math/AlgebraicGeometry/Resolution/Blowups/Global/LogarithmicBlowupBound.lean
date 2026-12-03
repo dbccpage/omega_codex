@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global.LogarithmicAffineBounds
-import algebraic_geometry.resolution.blowups.global.MixedCenterModelRefinement
-import algebraic_geometry.resolution.blowups.mixed_boundary.LogarithmicTransform
+import AlgebraicGeometry.Resolution.Blowups.Global.LogarithmicAffineBounds
+import AlgebraicGeometry.Resolution.Blowups.Global.MixedCenterModelRefinement
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.LogarithmicTransform
 
 /-! # Logarithmic Blowup Bound -/
 

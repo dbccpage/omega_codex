@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityGaussianRankGram
-import probability.invariant_ising.cavity.CavityHaarCompression
+import Probability.InvariantIsing.Cavity.CavityGaussianRankGram
+import Probability.InvariantIsing.Cavity.CavityHaarCompression
 
 namespace OAI
 

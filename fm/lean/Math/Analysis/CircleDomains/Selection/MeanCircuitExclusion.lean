@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.CoordinateMapExclusion
-import analysis.circle_domains.sobolev.CircleIntegralCongruence
+import Analysis.CircleDomains.Selection.CoordinateMapExclusion
+import Analysis.CircleDomains.Sobolev.CircleIntegralCongruence
 
 namespace OAI
 

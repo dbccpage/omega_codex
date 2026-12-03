@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryRoleControlRead
-import hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentOrdinaryRoleControlRead
+import Hierarchy.DescentPrivateNativePhase
 
 namespace OAI
 /-! # Price of the two ordinary receiver controls shared by every operand page -/

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.MarkedRestriction
+import NumberTheory.DirichletL.Reflection.MarkedRestriction
 
 namespace OAI
 

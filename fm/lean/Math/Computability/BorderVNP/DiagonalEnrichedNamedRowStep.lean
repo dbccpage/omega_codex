@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenEnrichedNamedProgram
-import computability.border_vnp.DiagonalExternalSewEnriched
+import Computability.BorderVNP.ShortenEnrichedNamedProgram
+import Computability.BorderVNP.DiagonalExternalSewEnriched
 
 /-! # Original site row in a true named combining step
 

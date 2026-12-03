@@ -1,5 +1,5 @@
-import probability.sle.geometry.CompactPathNeighborhoods
-import probability.sle.loewner.TraceDomainBoundary
+import Probability.SLE.Geometry.CompactPathNeighborhoods
+import Probability.SLE.Loewner.TraceDomainBoundary
 
 namespace OAI
 

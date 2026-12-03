@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.CrossScalar
-import combinatorics.chromatic.shuffle.RestrictionTestHomogeneity
-import combinatorics.chromatic.walls.LinearFiltrationOperators
+import Combinatorics.Chromatic.Shuffle.CrossScalar
+import Combinatorics.Chromatic.Shuffle.RestrictionTestHomogeneity
+import Combinatorics.Chromatic.Walls.LinearFiltrationOperators
 
 namespace OAI
 

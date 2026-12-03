@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateGraphRegular
+import NumberTheory.Ostmann.Characters.TemplateGraphRegular
 
 namespace OAI
 

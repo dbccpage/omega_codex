@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.Crossing
-import linear_algebra.spectral_books.SourceRestrictions
+import LinearAlgebra.SpectralBooks.Crossing
+import LinearAlgebra.SpectralBooks.SourceRestrictions
 
 /-! # Site coordinates for the one-site increment
 

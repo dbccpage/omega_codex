@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.HomologyWithSupports
-import algebraic_geometry.cycle_class.geometric.LocalHomologyPresheaf
+import AlgebraicGeometry.CycleClass.Geometric.HomologyWithSupports
+import AlgebraicGeometry.CycleClass.Geometric.LocalHomologyPresheaf
 import Mathlib.Topology.Homeomorph.Lemmas
 
 /-! # Compact Support Assembly -/

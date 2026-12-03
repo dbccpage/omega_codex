@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.power_embedding.GraphBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.GraphBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PowerEmbedding.GraphBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.GraphBundles
 
 /-! # Graph Twisting Base Change -/
 

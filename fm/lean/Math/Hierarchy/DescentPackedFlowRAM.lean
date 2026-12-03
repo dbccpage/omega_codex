@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedPorts
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentPackedPorts
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Count paid directed neighbor incidences in place on packed old group sheets -/

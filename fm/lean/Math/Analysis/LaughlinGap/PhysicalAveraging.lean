@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.laughlin_gap.CovariantFamily
-import analysis.laughlin_gap.IrrepAveraging
-import analysis.laughlin_gap.ThreeSpin
+import Analysis.LaughlinGap.CovariantFamily
+import Analysis.LaughlinGap.IrrepAveraging
+import Analysis.LaughlinGap.ThreeSpin
 
 namespace OAI
 

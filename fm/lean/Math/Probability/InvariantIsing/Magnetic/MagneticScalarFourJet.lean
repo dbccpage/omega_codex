@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticFourJet
-import probability.invariant_ising.magnetic.MagneticScalarContinuation
+import Probability.InvariantIsing.Magnetic.MagneticFourJet
+import Probability.InvariantIsing.Magnetic.MagneticScalarContinuation
 
 namespace OAI
 

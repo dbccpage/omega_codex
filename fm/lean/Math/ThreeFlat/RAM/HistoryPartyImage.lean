@@ -1,6 +1,6 @@
-import three_flat.ram.HistoryPartyGather
-import three_flat.diagonal.HistogramPartyPointers
-import three_flat.ram.ContractionMemory
+import ThreeFlat.RAM.HistoryPartyGather
+import ThreeFlat.Diagonal.HistogramPartyPointers
+import ThreeFlat.RAM.ContractionMemory
 
 namespace OAI
 /-! # Addresses obtained from the selected per-bit gather tables -/

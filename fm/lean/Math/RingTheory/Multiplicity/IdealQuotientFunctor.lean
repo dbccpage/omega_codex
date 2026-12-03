@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.FibreSquare
-import ring_theory.multiplicity.ProductSourceCoverCechNat
+import RingTheory.Multiplicity.FibreSquare
+import RingTheory.Multiplicity.ProductSourceCoverCechNat
 
 namespace OAI
 

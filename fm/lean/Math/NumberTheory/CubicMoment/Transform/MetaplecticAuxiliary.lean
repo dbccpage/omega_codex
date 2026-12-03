@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticPartialSums
-import number_theory.cubic_gram.FrequencyGauss
+import NumberTheory.CubicMoment.Transform.MetaplecticPartialSums
+import NumberTheory.CubicGram.FrequencyGauss
 
 namespace OAI
 

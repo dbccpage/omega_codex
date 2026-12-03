@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.coefficient.Filtration
-import algebraic_geometry.resolution.blowups.ResidualCoefficientTransform
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.Filtration
+import AlgebraicGeometry.Resolution.Blowups.ResidualCoefficientTransform
 
 /-! # Polynomial Controlled Transform -/
 

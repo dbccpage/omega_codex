@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.routing.control.Rig
-import linear_algebra.matrix_exponent.protocol.Focus
-import linear_algebra.matrix_exponent.transport.Table
-import linear_algebra.matrix_exponent.protocol.Wired
-import linear_algebra.matrix_exponent.routing.Packets
+import LinearAlgebra.MatrixExponent.Routing.Control.Rig
+import LinearAlgebra.MatrixExponent.Protocol.Focus
+import LinearAlgebra.MatrixExponent.Transport.Table
+import LinearAlgebra.MatrixExponent.Protocol.Wired
+import LinearAlgebra.MatrixExponent.Routing.Packets
 
 /-!
 # Local profiles of a branch

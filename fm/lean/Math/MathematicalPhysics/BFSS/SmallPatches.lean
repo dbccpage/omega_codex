@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.OrbitDensity
+import MathematicalPhysics.BFSS.OrbitDensity
 
 namespace OAI
 

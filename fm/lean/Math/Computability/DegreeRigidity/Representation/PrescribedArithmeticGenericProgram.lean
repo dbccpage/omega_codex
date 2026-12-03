@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.RealHullPrescribedTruth
-import computability.degree_rigidity.representation.PrescribedOracleValue
+import Computability.DegreeRigidity.Representation.RealHullPrescribedTruth
+import Computability.DegreeRigidity.Representation.PrescribedOracleValue
 
 namespace OAI
 

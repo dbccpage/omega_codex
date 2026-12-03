@@ -1,10 +1,10 @@
-import category_theory.thomason.simplicial.LoopDimensionShift
-import category_theory.thomason.simplicial.SimplicialSpanFactorization
-import category_theory.thomason.simplicial.TruncatedLocalPresentability
-import category_theory.thomason.strict.StrictCompositeListReplacement
-import category_theory.thomason.transfer.FiniteEmptyAttachmentFibers
-import category_theory.thomason.transfer.ThomasonQuillenBridge
-import category_theory.thomason.transfer.WeakFactorizationRecognition
+import CategoryTheory.Thomason.Simplicial.LoopDimensionShift
+import CategoryTheory.Thomason.Simplicial.SimplicialSpanFactorization
+import CategoryTheory.Thomason.Simplicial.TruncatedLocalPresentability
+import CategoryTheory.Thomason.Strict.StrictCompositeListReplacement
+import CategoryTheory.Thomason.Transfer.FiniteEmptyAttachmentFibers
+import CategoryTheory.Thomason.Transfer.ThomasonQuillenBridge
+import CategoryTheory.Thomason.Transfer.WeakFactorizationRecognition
 import Mathlib.CategoryTheory.Localization.LocalizerMorphism
 import Mathlib.SetTheory.Cardinal.NatCard
 

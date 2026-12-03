@@ -1,5 +1,5 @@
-import analysis.calculus.smooth_extension.HalfspaceSeries
-import analysis.calculus.finite_extension.halfspace.extension.Local
+import Analysis.Calculus.SmoothExtension.HalfspaceSeries
+import Analysis.Calculus.FiniteExtension.Halfspace.Extension.Local
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 
 /-! A genuine smooth extension, with a single function valid at all orders. -/

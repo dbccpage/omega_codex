@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.CompactLimitSupport
-import analysis.riesz_rectifiability.packing.FittingPlaneFrameSubsequence
+import Analysis.RieszRectifiability.Limits.CompactLimitSupport
+import Analysis.RieszRectifiability.Packing.FittingPlaneFrameSubsequence
 
 namespace OAI
 

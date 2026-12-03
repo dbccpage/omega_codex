@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedOwnerWord
-import hierarchy.DescentPackedMatchNeeds
-import hierarchy.DescentColoredHost
+import Hierarchy.DescentPackedOwnerWord
+import Hierarchy.DescentPackedMatchNeeds
+import Hierarchy.DescentColoredHost
 
 namespace OAI
 /-! # Reading an old actor's thin-pack slot from its colony's packed blocks -/

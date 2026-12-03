@@ -1,4 +1,4 @@
-import computability.wl_identification.GlobalSolvability
+import Computability.WLIdentification.GlobalSolvability
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.BlockCatalog
+import Combinatorics.VariableWL.BlockCatalog
 
 namespace OAI
 

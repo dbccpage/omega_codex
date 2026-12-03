@@ -1,6 +1,6 @@
-import combinatorics.ramsey.cycle_clique.construction.RawReverse
-import combinatorics.ramsey.cycle_clique.construction.InteriorRepresentativeGrowth
-import combinatorics.ramsey.cycle_clique.construction.PathSystemCounts
+import Combinatorics.Ramsey.CycleClique.Construction.RawReverse
+import Combinatorics.Ramsey.CycleClique.Construction.InteriorRepresentativeGrowth
+import Combinatorics.Ramsey.CycleClique.Construction.PathSystemCounts
 
 namespace OAI
 

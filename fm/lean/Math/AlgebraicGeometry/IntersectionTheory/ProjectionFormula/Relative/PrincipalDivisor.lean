@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.relative.CurveZeros
-import algebraic_geometry.intersection_theory.projection_formula.relative.Divisor
-import algebraic_geometry.intersection_theory.projection_formula.parameter.Inversion
-import algebraic_geometry.intersection_theory.projection_formula.normalization.DivisorComparison
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.CurveZeros
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.Divisor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.Inversion
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.DivisorComparison
 
 /-! # Principal Divisor -/
 

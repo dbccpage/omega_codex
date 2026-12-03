@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.BranchInverse
-import analysis.biholder_transport.contact.ActiveContinuationLocal
-import analysis.biholder_transport.contact.SubgradientUpper
+import Analysis.BiholderTransport.Coordinates.BranchInverse
+import Analysis.BiholderTransport.Contact.ActiveContinuationLocal
+import Analysis.BiholderTransport.Contact.SubgradientUpper
 
 namespace OAI
 

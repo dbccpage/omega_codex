@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.koszul.CoefficientResidueClass
-import number_theory.padic_hodge.integral_comparison.koszul.FractionQuotient
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechSingleTopCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.CoefficientResidueClass
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.FractionQuotient
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechSingleTopCoordinates
 import Mathlib.Data.Int.Order.Units
 
 /-! # Fraction Ordinary Quotient -/

@@ -1,7 +1,7 @@
-import number_theory.two_point.walks.ColumnGeometryEncoding
-import number_theory.two_point.bounds.ShortColumnBlocks
-import number_theory.two_point.bounds.RegularLineAnchors
-import number_theory.two_point.walks.ColumnBudget
+import NumberTheory.TwoPoint.Walks.ColumnGeometryEncoding
+import NumberTheory.TwoPoint.Bounds.ShortColumnBlocks
+import NumberTheory.TwoPoint.Bounds.RegularLineAnchors
+import NumberTheory.TwoPoint.Walks.ColumnBudget
 
 namespace OAI
 

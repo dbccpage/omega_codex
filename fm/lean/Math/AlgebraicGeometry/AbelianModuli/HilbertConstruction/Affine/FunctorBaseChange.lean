@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CoordinateFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CoordinateFunctor
 
 /-! # Functor Base Change -/
 

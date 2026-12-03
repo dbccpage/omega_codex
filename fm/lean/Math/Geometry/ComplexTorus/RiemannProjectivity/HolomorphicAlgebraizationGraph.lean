@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.HolomorphicGraphProjective
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.SegreClosedSubscheme
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.FiniteNormalIso
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicGraphProjective
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.SegreClosedSubscheme
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.FiniteNormalIso
 
 /-! # Holomorphic Algebraization Graph -/
 

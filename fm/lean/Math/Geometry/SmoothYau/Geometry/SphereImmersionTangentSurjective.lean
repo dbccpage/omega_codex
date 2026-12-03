@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.limits.PlanePairMap
-import geometry.smooth_yau.smoothness.ActualCoordinateHessianApply
+import Geometry.SmoothYau.Limits.PlanePairMap
+import Geometry.SmoothYau.Smoothness.ActualCoordinateHessianApply
 
 namespace OAI
 

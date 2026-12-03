@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.PrimaryPrimePNTProofAP
-import number_theory.cubic_moment.estimates.PrimaryPrimePNTProofCounting
-import number_theory.cubic_moment.estimates.ModelPartialSummation
+import NumberTheory.CubicMoment.Estimates.PrimaryPrimePNTProofAP
+import NumberTheory.CubicMoment.Estimates.PrimaryPrimePNTProofCounting
+import NumberTheory.CubicMoment.Estimates.ModelPartialSummation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import three_flat.diagonal.ShrinkIssuedWidth
-import three_flat.diagonal.PhysicalStageBinary
-import three_flat.diagonal.PhysicalStateWidth
+import ThreeFlat.Diagonal.ShrinkIssuedWidth
+import ThreeFlat.Diagonal.PhysicalStageBinary
+import ThreeFlat.Diagonal.PhysicalStateWidth
 
 namespace OAI
 /-! # Maximum successor width of a physical binary shrink -/

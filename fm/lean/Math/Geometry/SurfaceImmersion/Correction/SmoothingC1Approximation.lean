@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.SmoothingDerivatives
+import Geometry.SurfaceImmersion.Correction.SmoothingDerivatives
 import Mathlib.Topology.UniformSpace.HeineCantor
 
 namespace OAI

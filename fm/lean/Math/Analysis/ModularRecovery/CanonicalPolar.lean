@@ -1,4 +1,4 @@
-import analysis.modular_recovery.CanonicalGraph
+import Analysis.ModularRecovery.CanonicalGraph
 
 namespace OAI
 

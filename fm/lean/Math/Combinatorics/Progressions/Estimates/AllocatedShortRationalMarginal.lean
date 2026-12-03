@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AllocatedForecastShortRawDependence
+import Combinatorics.Progressions.Sampling.AllocatedForecastShortRawDependence
 
 namespace OAI
 

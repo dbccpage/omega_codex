@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.SeparatedParameters
+import NumberTheory.GaussianMoat.SeparatedParameters
 
 namespace OAI
 

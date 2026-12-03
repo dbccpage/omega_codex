@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.GroundStageOneFormulaData
+import SetTheory.PartitionPrinciple.Definability.GroundStageOneFormulaData
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.pro_etale.AlgebraBaseChange
-import algebraic_geometry.formal_geometry.completion.CorepresentableDescent
-import algebraic_geometry.formal_geometry.completion.CommDescentObject
+import AlgebraicGeometry.FormalGeometry.Completion.ProEtale.AlgebraBaseChange
+import AlgebraicGeometry.FormalGeometry.Completion.CorepresentableDescent
+import AlgebraicGeometry.FormalGeometry.Completion.CommDescentObject
 
 /-! # Descent Data -/
 

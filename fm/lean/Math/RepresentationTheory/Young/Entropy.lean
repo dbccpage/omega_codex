@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.young.Classification
+import RepresentationTheory.Young.Classification
 
 namespace OAI
 

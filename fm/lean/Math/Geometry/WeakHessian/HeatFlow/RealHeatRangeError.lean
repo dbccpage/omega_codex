@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.HeatGeneratorOperator
+import Geometry.WeakHessian.HeatFlow.HeatGeneratorOperator
 
 namespace OAI
 

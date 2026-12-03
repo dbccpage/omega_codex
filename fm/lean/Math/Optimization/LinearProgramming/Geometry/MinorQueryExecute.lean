@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.PivotQueries
-import optimization.linear_programming.geometry.BorderProtocol
-import optimization.linear_programming.geometry.RecordedHistory
+import Optimization.LinearProgramming.Geometry.PivotQueries
+import Optimization.LinearProgramming.Geometry.BorderProtocol
+import Optimization.LinearProgramming.Geometry.RecordedHistory
 
 /-! Deterministic replay of an adaptive minor query with a persistent scalar service. -/
 namespace OAI

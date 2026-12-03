@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.GeometricFrameSmoothness
-import representation_theory.theta.adelic.TensorSmoothness
-import representation_theory.theta.adelic.Regularity
+import RepresentationTheory.Theta.Adelic.GeometricFrameSmoothness
+import RepresentationTheory.Theta.Adelic.TensorSmoothness
+import RepresentationTheory.Theta.Adelic.Regularity
 
 /-! # Geometric Tensor Smoothness -/
 

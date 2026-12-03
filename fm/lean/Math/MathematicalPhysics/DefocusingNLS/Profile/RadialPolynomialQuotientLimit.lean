@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialPolynomialUniform
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPolynomialUniform
 
 namespace OAI
 

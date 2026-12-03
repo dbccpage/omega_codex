@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.LongPrimeParameterScale
-import number_theory.cubic_moment.estimates.NarrowPrimeBinCount
-import number_theory.cubic_moment.decomposition.DistinguishedRoughness
+import NumberTheory.CubicMoment.Estimates.LongPrimeParameterScale
+import NumberTheory.CubicMoment.Estimates.NarrowPrimeBinCount
+import NumberTheory.CubicMoment.Decomposition.DistinguishedRoughness
 
 namespace OAI
 

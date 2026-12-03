@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.ProtectedCoordinateSubspaceCover
-import algebraic_geometry.resolution.blowups.finite.CoordinateComparisonPrograms
-import algebraic_geometry.resolution.blowups.coordinate.ComparisonProtectedChart
+import AlgebraicGeometry.Resolution.Blowups.ProtectedCoordinateSubspaceCover
+import AlgebraicGeometry.Resolution.Blowups.Finite.CoordinateComparisonPrograms
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.ComparisonProtectedChart
 
 /-! # Protected Pattern Program Existence -/
 

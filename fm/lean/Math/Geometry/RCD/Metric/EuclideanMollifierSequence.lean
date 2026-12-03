@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.EuclideanWeakHarmonicSmoothing
+import Geometry.RCD.Sobolev.EuclideanWeakHarmonicSmoothing
 import Mathlib.Analysis.Calculus.BumpFunction.Convolution
 
 namespace OAI

@@ -1,9 +1,9 @@
-import computability.type_system.Restriction
-import computability.type_system.Components
-import computability.type_system.Signed
-import computability.type_system.OneChild
-import computability.type_system.ObservationCandidates
-import computability.type_system.Diagonal
+import Computability.TypeSystem.Restriction
+import Computability.TypeSystem.Components
+import Computability.TypeSystem.Signed
+import Computability.TypeSystem.OneChild
+import Computability.TypeSystem.ObservationCandidates
+import Computability.TypeSystem.Diagonal
 
 namespace OAI
 

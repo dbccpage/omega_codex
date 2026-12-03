@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.slicing.WeakSlices
-import geometry.cat0_fillings.slicing.IntegralBoundary
+import Geometry.CAT0Fillings.Slicing.WeakSlices
+import Geometry.CAT0Fillings.Slicing.IntegralBoundary
 
 namespace OAI
 

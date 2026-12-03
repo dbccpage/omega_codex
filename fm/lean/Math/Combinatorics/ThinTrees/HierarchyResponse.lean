@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.ResponseBounds
+import Combinatorics.ThinTrees.ResponseBounds
 
 namespace OAI
 

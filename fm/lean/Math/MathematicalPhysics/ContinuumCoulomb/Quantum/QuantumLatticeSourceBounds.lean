@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumLatticePromise
-import mathematical_physics.continuum_coulomb.quantum.QuantumLatticeCoefficient
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLatticePromise
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLatticeCoefficient
 
 namespace OAI
 

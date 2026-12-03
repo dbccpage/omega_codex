@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.RuntimeCertificate
+import Combinatorics.UniformKServer.RuntimeCertificate
 
 namespace OAI
 

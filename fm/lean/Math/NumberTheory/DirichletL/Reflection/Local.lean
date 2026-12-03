@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.MarkedPhase
-import number_theory.dirichlet_l.descent.Poisson
+import NumberTheory.DirichletL.Descent.MarkedPhase
+import NumberTheory.DirichletL.Descent.Poisson
 
 namespace OAI
 

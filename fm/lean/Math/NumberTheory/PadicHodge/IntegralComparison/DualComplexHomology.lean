@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.ExactModuleDualFunctor
+import NumberTheory.PadicHodge.IntegralComparison.ExactModuleDualFunctor
 import Mathlib.Algebra.Homology.Opposite
 
 /-! # Dual Complex Homology -/

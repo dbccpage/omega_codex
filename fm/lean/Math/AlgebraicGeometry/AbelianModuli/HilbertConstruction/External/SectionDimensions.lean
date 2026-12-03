@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.external.ZeroCohomologyTensor
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.CohomologyRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.EquivalentDimensions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.External.ZeroCohomologyTensor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.CohomologyRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.EquivalentDimensions
 import Mathlib.LinearAlgebra.Dimension.Constructions
 
 /-! # Section Dimensions -/

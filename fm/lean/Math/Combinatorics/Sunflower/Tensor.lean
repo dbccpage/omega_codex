@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.MaskDiagonal
+import LinearAlgebra.SpectralBooks.MaskDiagonal
 
 /-!
 # Coefficient calculus for simultaneous local maps

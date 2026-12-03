@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.DualCochain
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.DualBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.additive.ComplexExtension
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.FieldSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.DualCochain
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.DualBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Additive.ComplexExtension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.FieldSupport
 
 /-! # Dual Field Support -/
 

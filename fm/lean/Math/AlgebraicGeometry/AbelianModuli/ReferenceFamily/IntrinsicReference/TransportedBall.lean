@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic_reference.TransportedForm
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic_reference.TransportedKernel
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic_reference.TestMarkingKernel
-import representation_theory.theta.geometric.reference.FieldMarkingBall
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicReference.TransportedForm
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicReference.TransportedKernel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicReference.TestMarkingKernel
+import RepresentationTheory.Theta.Geometric.Reference.FieldMarkingBall
 
 /-! # Transported Ball -/
 

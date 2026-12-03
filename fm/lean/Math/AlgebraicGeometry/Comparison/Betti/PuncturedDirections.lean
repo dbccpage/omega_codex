@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.PuncturedCauchy
-import algebraic_geometry.comparison.betti.ParameterLinePullbackDerivative
+import AlgebraicGeometry.Comparison.Betti.PuncturedCauchy
+import AlgebraicGeometry.Comparison.Betti.ParameterLinePullbackDerivative
 
 /-! # Punctured Directions -/
 

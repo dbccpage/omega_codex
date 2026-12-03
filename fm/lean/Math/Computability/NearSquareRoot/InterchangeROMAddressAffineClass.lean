@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMAddressAffineProject
-import computability.near_square_root.InterchangeROMAffineMask
-import computability.near_square_root.ScheduleRegisterSelect
+import Computability.NearSquareRoot.InterchangeROMAddressAffineProject
+import Computability.NearSquareRoot.InterchangeROMAffineMask
+import Computability.NearSquareRoot.ScheduleRegisterSelect
 
 /-! # Full affine class masks from two physical field descriptors
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ScheduledAnchorMatchingCount
+import NumberTheory.Ostmann.Construction.ScheduledAnchorMatchingCount
 
 namespace OAI
 

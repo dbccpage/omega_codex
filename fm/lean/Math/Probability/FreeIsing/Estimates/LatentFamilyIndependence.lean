@@ -1,4 +1,4 @@
-import probability.free_ising.estimates.LatentProductIndependence
+import Probability.FreeIsing.Estimates.LatentProductIndependence
 
 namespace OAI
 

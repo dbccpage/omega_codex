@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.calculus.HessianCommutator
-import geometry.isometric_immersion.curvature.GaussConnection
-import geometry.isometric_immersion.energy.HeightEnergy
+import Geometry.IsometricImmersion.Calculus.HessianCommutator
+import Geometry.IsometricImmersion.Curvature.GaussConnection
+import Geometry.IsometricImmersion.Energy.HeightEnergy
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
 

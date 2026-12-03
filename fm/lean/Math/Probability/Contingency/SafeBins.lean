@@ -1,5 +1,5 @@
 import Mathlib
-import probability.contingency.GridCover
+import Probability.Contingency.GridCover
 
 namespace OAI
 

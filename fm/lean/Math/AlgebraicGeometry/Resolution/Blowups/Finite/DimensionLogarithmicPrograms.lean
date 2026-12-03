@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.dimension.LogarithmicProgram
-import algebraic_geometry.resolution.blowups.BoundedComponent
-import algebraic_geometry.resolution.blowups.finite.DimensionCoefficientPrograms
+import AlgebraicGeometry.Resolution.Blowups.Dimension.LogarithmicProgram
+import AlgebraicGeometry.Resolution.Blowups.BoundedComponent
+import AlgebraicGeometry.Resolution.Blowups.Finite.DimensionCoefficientPrograms
 
 /-! # Dimension Logarithmic Programs -/
 

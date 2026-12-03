@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.WeaklyEtaleFields
+import AlgebraicGeometry.FormalGeometry.Completion.WeaklyEtaleFields
 import Mathlib.AlgebraicGeometry.Morphisms.WeaklyEtale
 import Mathlib.AlgebraicGeometry.ResidueField
 

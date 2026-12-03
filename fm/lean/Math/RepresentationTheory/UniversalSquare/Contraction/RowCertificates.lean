@@ -1,8 +1,8 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.band.TwoStrip
-import representation_theory.universal_square.support.SquareSemigroup
-import representation_theory.universal_square.support.ConstrainedRows
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Band.TwoStrip
+import RepresentationTheory.UniversalSquare.Support.SquareSemigroup
+import RepresentationTheory.UniversalSquare.Support.ConstrainedRows
 
 namespace OAI
 

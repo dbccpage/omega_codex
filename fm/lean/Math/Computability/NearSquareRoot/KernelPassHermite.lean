@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelPassBank
-import linear_algebra.finite_fourier.PrimeRepairProgram
+import Computability.NearSquareRoot.KernelPassBank
+import LinearAlgebra.FiniteFourier.PrimeRepairProgram
 
 /-! # Compiling the full-rate binary Hermite correction
 

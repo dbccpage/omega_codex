@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer_completion.angular.AngularOperator2
-import measure_theory.falconer_completion.sphere.SphereInverseArbitraryPower
-import measure_theory.falconer_completion.sphere.SphereMeasureTransport
+import MeasureTheory.FalconerCompletion.Angular.AngularOperator2
+import MeasureTheory.FalconerCompletion.Sphere.SphereInverseArbitraryPower
+import MeasureTheory.FalconerCompletion.Sphere.SphereMeasureTransport
 
 namespace OAI
 

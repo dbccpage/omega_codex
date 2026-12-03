@@ -1,7 +1,7 @@
-import computability.border_vnp.CoverFrameBins
-import computability.border_vnp.CoverFrameNormalizedHaar
-import computability.border_vnp.CoverHeckeDensity
-import computability.border_vnp.CoverMotionAddress
+import Computability.BorderVNP.CoverFrameBins
+import Computability.BorderVNP.CoverFrameNormalizedHaar
+import Computability.BorderVNP.CoverHeckeDensity
+import Computability.BorderVNP.CoverMotionAddress
 
 /-!
 # Finite motions of the arithmetic frame host

@@ -1,5 +1,5 @@
-import geometry.rcd.heat.GaussianIntegralEnvelope
-import geometry.rcd.heat.KernelMeasureBounds
+import Geometry.RCD.Heat.GaussianIntegralEnvelope
+import Geometry.RCD.Heat.KernelMeasureBounds
 
 namespace OAI
 

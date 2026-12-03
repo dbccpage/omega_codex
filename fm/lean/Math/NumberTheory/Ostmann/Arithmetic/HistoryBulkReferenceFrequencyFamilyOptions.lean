@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceFrequencyFamilyDefs
-import number_theory.ostmann.arithmetic.HistoryPairedFrequencyAverageRingUnitActual
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceFrequencyFamilyDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryPairedFrequencyAverageRingUnitActual
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.many_body.MediatorUnarySecond
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.MediatorUnarySecond
 
 namespace OAI
 

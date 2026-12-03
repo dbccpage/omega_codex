@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.Intersection
-import analysis.differential_forms.manifold.ComplexDerivativeParts
-import algebraic_topology.de_rham.comparison.DolbeaultProjection
-import algebraic_topology.de_rham.comparison.ManifoldDolbeaultIdentities
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Intersection
+import Analysis.DifferentialForms.Manifold.ComplexDerivativeParts
+import AlgebraicTopology.DeRham.Comparison.DolbeaultProjection
+import AlgebraicTopology.DeRham.Comparison.ManifoldDolbeaultIdentities
 
 /-! # One Form Projection -/
 

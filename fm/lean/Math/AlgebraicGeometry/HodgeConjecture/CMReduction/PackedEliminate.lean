@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.IntegrationComplex
-import algebraic_geometry.hodge_conjecture.cm_reduction.PackedRegroup
+import AlgebraicGeometry.HodgeConjecture.CMReduction.IntegrationComplex
+import AlgebraicGeometry.HodgeConjecture.CMReduction.PackedRegroup
 
 /-! # Packed Eliminate -/
 

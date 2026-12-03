@@ -1,4 +1,4 @@
-import mathematical_physics.rapid_forcing.CurlSupport
+import MathematicalPhysics.RapidForcing.CurlSupport
 
 namespace OAI
 

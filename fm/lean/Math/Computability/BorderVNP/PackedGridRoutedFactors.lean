@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedGridInitialFactors
+import Computability.BorderVNP.PackedGridInitialFactors
 
 /-! # Reading the original private rows after equality subdivision -/
 

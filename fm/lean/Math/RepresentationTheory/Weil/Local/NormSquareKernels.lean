@@ -1,6 +1,6 @@
-import representation_theory.weil.local.PrincipalSquareClasses
-import representation_theory.weil.local.QuadraticNormAt
-import representation_theory.weil.local.SquareIndexTools
+import RepresentationTheory.Weil.Local.PrincipalSquareClasses
+import RepresentationTheory.Weil.Local.QuadraticNormAt
+import RepresentationTheory.Weil.Local.SquareIndexTools
 
 /-! # Norm Square Kernels -/
 

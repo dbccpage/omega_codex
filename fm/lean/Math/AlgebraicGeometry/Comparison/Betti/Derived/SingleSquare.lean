@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.SingleFunctorSquare
+import AlgebraicGeometry.Comparison.Betti.SingleFunctorSquare
 
 /-! # Single Square -/
 

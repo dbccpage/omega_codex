@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.AngularAnalyticWeight
+import Analysis.LipschitzHilbert.Phase.AngularAnalyticWeight
 import Mathlib.Order.Interval.Finset.Nat
 
 namespace OAI

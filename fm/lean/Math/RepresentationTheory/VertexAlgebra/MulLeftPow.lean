@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.EnergyShiftPow
+import RepresentationTheory.VertexAlgebra.EnergyShiftPow
 
 namespace OAI
 

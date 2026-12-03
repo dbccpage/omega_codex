@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.HomFunctor
-import algebraic_geometry.hilbert_scheme.presentations.ChartHomogeneousIdeal
+import AlgebraicGeometry.HilbertScheme.Presentations.HomFunctor
+import AlgebraicGeometry.HilbertScheme.Presentations.ChartHomogeneousIdeal
 import Mathlib.CategoryTheory.Subfunctor.Basic
 
 /-! # Has -/

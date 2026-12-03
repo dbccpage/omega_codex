@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_finite.LocalBlocks
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceFinite.LocalBlocks
 
 /-! # Local Product Blocks -/
 

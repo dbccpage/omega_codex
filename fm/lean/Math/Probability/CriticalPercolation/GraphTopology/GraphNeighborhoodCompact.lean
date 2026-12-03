@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.graph_topology.GraphAutomorphismTopology
+import Probability.CriticalPercolation.GraphTopology.GraphAutomorphismTopology
 
 namespace OAI
 

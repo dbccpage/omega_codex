@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.OrdinaryLineBundleDescent
-import algebraic_geometry.picard.poincare_bundle.recovered.SquareDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.OrdinaryLineBundleDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Recovered.SquareDescent
 
 /-! # Ordinary Line Bundle Recovery -/
 

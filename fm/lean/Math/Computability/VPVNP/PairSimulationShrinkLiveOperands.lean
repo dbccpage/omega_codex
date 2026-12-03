@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationShrinkGatherRegisters
-import computability.vpvnp.PairSimulationMapHandlerOperand
+import Computability.VPVNP.PairSimulationShrinkGatherRegisters
+import Computability.VPVNP.PairSimulationMapHandlerOperand
 
 /-!
 # Operands carried through a shrinking-map list

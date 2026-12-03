@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.PrimitiveFrameBounds
-import geometry.surface_immersion.primitive.CenteredAtlasPrimitives
+import Geometry.SurfaceImmersion.Primitive.PrimitiveFrameBounds
+import Geometry.SurfaceImmersion.Primitive.CenteredAtlasPrimitives
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentOriginalSourcePaid
-import hierarchy.DescentArgumentRowVolume
-import hierarchy.DescentSourceRectangleCosts
+import Hierarchy.DescentOriginalSourcePaid
+import Hierarchy.DescentArgumentRowVolume
+import Hierarchy.DescentSourceRectangleCosts
 
 namespace OAI
 /-! # All native prior operand-page preparation and selection at the common date volume -/

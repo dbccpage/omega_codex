@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.CompleteFlow
-import geometry.nearby_lagrangian.SphereFields
+import Geometry.NearbyLagrangian.CompleteFlow
+import Geometry.NearbyLagrangian.SphereFields
 
 namespace OAI
 

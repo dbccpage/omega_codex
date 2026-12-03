@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.lattices.LatticeAutomorphismFlow
-import group_theory.polycyclic_recognition.lattices.IntegerSemidirectLattice
-import group_theory.polycyclic_recognition.lattices.DerivationSolvableModel
+import GroupTheory.PolycyclicRecognition.Lattices.LatticeAutomorphismFlow
+import GroupTheory.PolycyclicRecognition.Lattices.IntegerSemidirectLattice
+import GroupTheory.PolycyclicRecognition.Lattices.DerivationSolvableModel
 
 namespace OAI
 

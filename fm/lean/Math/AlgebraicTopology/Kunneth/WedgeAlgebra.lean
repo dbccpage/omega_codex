@@ -1,5 +1,5 @@
-import algebraic_topology.kunneth.WedgeLeibniz
-import analysis.differential_forms.manifold.ExteriorDerivative
+import AlgebraicTopology.Kunneth.WedgeLeibniz
+import Analysis.DifferentialForms.Manifold.ExteriorDerivative
 
 /-! # Wedge Algebra -/
 

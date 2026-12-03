@@ -1,7 +1,7 @@
-import combinatorics.low_space_subset_sum.compression.BudgetedCompressionPass
-import combinatorics.low_space_subset_sum.compression.CompressionJoinErasure
-import combinatorics.low_space_subset_sum.compression.CompressionTrialLedger
-import combinatorics.low_space_subset_sum.representation.RepresentationTaskSpace
+import Combinatorics.LowSpaceSubsetSum.Compression.BudgetedCompressionPass
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionJoinErasure
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionTrialLedger
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationTaskSpace
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.ReferenceCircularMargins
-import geometry.surface_immersion.geometry.TensorOperatorFrame
-import geometry.surface_immersion.geometry.FiniteScalarBounds
+import Geometry.SurfaceImmersion.Primitive.ReferenceCircularMargins
+import Geometry.SurfaceImmersion.Geometry.TensorOperatorFrame
+import Geometry.SurfaceImmersion.Geometry.FiniteScalarBounds
 
 namespace OAI
 

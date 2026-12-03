@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.separators.SeparatorIncidence
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorIncidence
 import Mathlib.Probability.Distributions.Uniform
 import Mathlib.Data.Fintype.Pi
 

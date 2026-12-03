@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CommonPairEquation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.EquationPoints
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CommonPairEquation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.EquationPoints
 
 /-! # Common Pair Specialization -/
 

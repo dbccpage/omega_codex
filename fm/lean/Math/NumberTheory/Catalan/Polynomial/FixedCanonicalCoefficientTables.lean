@@ -1,5 +1,5 @@
 import Mathlib.Tactic.FinCases
-import number_theory.catalan.determinants.FixedCompactRowsAll
+import NumberTheory.Catalan.Determinants.FixedCompactRowsAll
 
 namespace OAI
 

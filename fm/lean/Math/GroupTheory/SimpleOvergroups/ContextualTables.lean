@@ -1,7 +1,7 @@
 import Mathlib
-import computability.finite_compiler.Rewriting
-import computability.finite_compiler.Selectors
-import group_theory.simple_overgroups.EffectiveCode
+import Computability.FiniteCompiler.Rewriting
+import Computability.FiniteCompiler.Selectors
+import GroupTheory.SimpleOvergroups.EffectiveCode
 
 namespace OAI
 

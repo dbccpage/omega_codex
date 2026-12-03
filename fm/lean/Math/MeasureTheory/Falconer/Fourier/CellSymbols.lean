@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.CapAmplitudeDerivatives
-import measure_theory.falconer.estimates.DyadicDisplacements
+import MeasureTheory.Falconer.Angular.CapAmplitudeDerivatives
+import MeasureTheory.Falconer.Estimates.DyadicDisplacements
 
 namespace OAI
 

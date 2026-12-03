@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.incidence.AffineDoubleCount
-import combinatorics.balanced_ryser.incidence.AffineIncidence
-import combinatorics.balanced_ryser.incidence.AffineMomentAlgebraLemmas
-import combinatorics.balanced_ryser.incidence.ElementaryIncidence
+import Combinatorics.BalancedRyser.Incidence.AffineDoubleCount
+import Combinatorics.BalancedRyser.Incidence.AffineIncidence
+import Combinatorics.BalancedRyser.Incidence.AffineMomentAlgebraLemmas
+import Combinatorics.BalancedRyser.Incidence.ElementaryIncidence
 
 namespace OAI
 

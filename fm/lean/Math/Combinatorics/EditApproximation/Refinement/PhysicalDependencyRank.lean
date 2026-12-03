@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalWarmup
-import combinatorics.edit_approximation.geometry.DependencyExpansion
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalWarmup
+import Combinatorics.EditApproximation.Geometry.DependencyExpansion
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

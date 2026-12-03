@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.BasisCoordinateFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.SparseCoverage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.BasisCoordinateFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.SparseCoverage
 
 /-! # Field Evaluation Coverage -/
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.CriticalFiberLength
+import Analysis.CircleDomains.Modulus.CriticalFiberLength
 import Mathlib.Tactic.Finiteness
 
 namespace OAI

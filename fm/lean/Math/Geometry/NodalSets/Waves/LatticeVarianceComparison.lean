@@ -1,6 +1,6 @@
-import geometry.nodal_sets.waves.LatticeEnergyLowerBound
-import geometry.nodal_sets.waves.LatticeLogJets
-import geometry.nodal_sets.waves.LatticeVarianceUpper
+import Geometry.NodalSets.Waves.LatticeEnergyLowerBound
+import Geometry.NodalSets.Waves.LatticeLogJets
+import Geometry.NodalSets.Waves.LatticeVarianceUpper
 
 namespace OAI
 

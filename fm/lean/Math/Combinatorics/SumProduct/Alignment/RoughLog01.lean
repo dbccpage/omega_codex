@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sum_product.alignment.CoefficientPeeling01
-import geometry.nilpotent_charts.Filtrations
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.CoefficientPeeling01
+import Geometry.NilpotentCharts.Filtrations
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

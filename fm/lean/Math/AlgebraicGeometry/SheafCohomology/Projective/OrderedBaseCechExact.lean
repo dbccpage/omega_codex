@@ -4,8 +4,8 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Chris Birkbeck
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechExact
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseCechFunctor
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechExact
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseCechFunctor
 
 /-! # Ordered Base Cech Exact -/
 

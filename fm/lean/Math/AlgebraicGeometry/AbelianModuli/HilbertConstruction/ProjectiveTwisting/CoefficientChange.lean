@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.QuotientTwistingFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_twisting.TwistingRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.QuotientTwistingFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveTwisting.TwistingRestriction
 
 /-! # Coefficient Change -/
 

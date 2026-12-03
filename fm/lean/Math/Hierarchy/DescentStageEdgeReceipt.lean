@@ -1,12 +1,12 @@
-import hierarchy.DescentDensePhysicalOrder
-import hierarchy.DescentGroupHostOrdinal
-import hierarchy.DescentOrdinaryEdgeTape
-import hierarchy.DescentEdgeTapePrefix
-import hierarchy.DescentNextCoordinates
-import hierarchy.DescentVenueCodes
-import hierarchy.DescentPhysicalOrder
-import hierarchy.DescentMatchedTableOrder
-import hierarchy.DescentCableDonorNames
+import Hierarchy.DescentDensePhysicalOrder
+import Hierarchy.DescentGroupHostOrdinal
+import Hierarchy.DescentOrdinaryEdgeTape
+import Hierarchy.DescentEdgeTapePrefix
+import Hierarchy.DescentNextCoordinates
+import Hierarchy.DescentVenueCodes
+import Hierarchy.DescentPhysicalOrder
+import Hierarchy.DescentMatchedTableOrder
+import Hierarchy.DescentCableDonorNames
 
 namespace OAI
 /-! # Dense successor cable IDs from the chronological sparse stage table -/

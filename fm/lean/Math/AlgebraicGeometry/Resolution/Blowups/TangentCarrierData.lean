@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.TangentCarrierBoundaryReindex
+import AlgebraicGeometry.Resolution.Blowups.TangentCarrierBoundaryReindex
 
 /-! # Tangent Carrier Data -/
 

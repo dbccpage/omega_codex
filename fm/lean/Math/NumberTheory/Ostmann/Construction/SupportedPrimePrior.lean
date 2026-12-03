@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.PrimePriorDecay
+import NumberTheory.Ostmann.Construction.PrimePriorDecay
 
 namespace OAI
 

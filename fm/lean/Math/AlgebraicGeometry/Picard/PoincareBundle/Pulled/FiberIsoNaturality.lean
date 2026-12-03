@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.pulled.LineBilinear
+import AlgebraicGeometry.Picard.PoincareBundle.Pulled.LineBilinear
 
 /-! # Fiber Iso Naturality -/
 

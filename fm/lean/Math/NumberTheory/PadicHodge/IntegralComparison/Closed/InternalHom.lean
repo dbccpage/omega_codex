@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.SurjectiveScalarHom
-import number_theory.padic_hodge.integral_comparison.affine.HomPrincipalExt
-import number_theory.padic_hodge.integral_comparison.principal.BasisGluingNormalization
-import number_theory.padic_hodge.integral_comparison.finite.PushforwardCoherence
+import NumberTheory.PadicHodge.IntegralComparison.SurjectiveScalarHom
+import NumberTheory.PadicHodge.IntegralComparison.Affine.HomPrincipalExt
+import NumberTheory.PadicHodge.IntegralComparison.Principal.BasisGluingNormalization
+import NumberTheory.PadicHodge.IntegralComparison.Finite.PushforwardCoherence
 
 /-! # Internal Hom -/
 

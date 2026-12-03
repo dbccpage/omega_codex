@@ -1,5 +1,5 @@
-import computability.border_vnp.ResidueApproximation
-import computability.border_vnp.ResidueCompletion
+import Computability.BorderVNP.ResidueApproximation
+import Computability.BorderVNP.ResidueCompletion
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
 
 /-! # A polynomial test of absolute residue one

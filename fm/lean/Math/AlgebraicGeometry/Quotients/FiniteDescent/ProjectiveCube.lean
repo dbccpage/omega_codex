@@ -1,7 +1,7 @@
-import algebraic_geometry.quotients.finite_descent.AffineNeighborhoodTrivial
-import algebraic_geometry.quotients.finite_descent.CubeProductFrames
-import algebraic_geometry.quotients.finite_descent.PointedAffineCover
-import algebraic_geometry.quotients.finite_descent.AbelianGeometric
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineNeighborhoodTrivial
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeProductFrames
+import AlgebraicGeometry.Quotients.FiniteDescent.PointedAffineCover
+import AlgebraicGeometry.Quotients.FiniteDescent.AbelianGeometric
 
 /-! # Projective Cube -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.BinHits
+import Analysis.VlasovMaxwell.Population.BinHits
 
 namespace OAI
 

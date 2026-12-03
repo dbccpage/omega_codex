@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.Rotations
+import Analysis.InterpolatedFactors.Rotations
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.FlaggedSourceStart
+import NumberTheory.Jacobsthal.Paths.FlaggedSourceStart
 
 namespace OAI
 

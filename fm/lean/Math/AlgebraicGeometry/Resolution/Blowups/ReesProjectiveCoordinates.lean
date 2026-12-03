@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.affine.BlowupProjectiveProduct
-import algebraic_geometry.resolution.blowups.blowup.Functor
+import AlgebraicGeometry.Resolution.Blowups.Affine.BlowupProjectiveProduct
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Functor
 
 /-! # Rees Projective Coordinates -/
 

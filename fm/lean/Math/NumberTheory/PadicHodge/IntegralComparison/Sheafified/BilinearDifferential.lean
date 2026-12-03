@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.sheafified.PairingNaturality
-import number_theory.padic_hodge.integral_comparison.additive.LaxPairing
+import NumberTheory.PadicHodge.IntegralComparison.Sheafified.PairingNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Additive.LaxPairing
 import Mathlib.CategoryTheory.Sites.Abelian
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 

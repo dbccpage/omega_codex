@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.LocalIntersectionFormula
-import number_theory.pi_exponent.local_algebra.LocalizedMinimalPrimeFamily
+import NumberTheory.PiExponent.LocalAlgebra.LocalIntersectionFormula
+import NumberTheory.PiExponent.LocalAlgebra.LocalizedMinimalPrimeFamily
 
 namespace OAI
 

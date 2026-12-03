@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.processes.LocalPathWeight
-import probability.binary_sweep.finite_laws.CyclicHolder
+import Probability.BinarySweep.Processes.LocalPathWeight
+import Probability.BinarySweep.FiniteLaws.CyclicHolder
 
 namespace OAI
 

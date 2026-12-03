@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.TangentialMatrixInverse
+import Geometry.NodalSets.Charts.TangentialMatrixInverse
 
 namespace OAI
 

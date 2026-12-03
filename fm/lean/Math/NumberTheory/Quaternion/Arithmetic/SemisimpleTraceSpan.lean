@@ -1,7 +1,7 @@
-import number_theory.quaternion.arithmetic.SemisimpleFiniteGalois
-import number_theory.quaternion.arithmetic.ConjugateEigenbasis
-import number_theory.quaternion.arithmetic.GaloisTraceMatrix
-import number_theory.arithmetic_groups.lattices.infinitesimal.TangentExtension
+import NumberTheory.Quaternion.Arithmetic.SemisimpleFiniteGalois
+import NumberTheory.Quaternion.Arithmetic.ConjugateEigenbasis
+import NumberTheory.Quaternion.Arithmetic.GaloisTraceMatrix
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.TangentExtension
 
 /-! # Semisimple Trace Span -/
 

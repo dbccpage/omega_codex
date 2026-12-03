@@ -1,5 +1,5 @@
-import analysis.pde.nonlinear.CutoffJet
-import analysis.pde.elliptic.boundary.schauder.Hessian
+import Analysis.PDE.Nonlinear.CutoffJet
+import Analysis.PDE.Elliptic.Boundary.Schauder.Hessian
 
 open Set
 open scoped Topology

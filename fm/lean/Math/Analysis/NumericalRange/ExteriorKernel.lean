@@ -1,4 +1,4 @@
-import analysis.numerical_range.OuterNeighborhood
+import Analysis.NumericalRange.OuterNeighborhood
 
 namespace OAI
 

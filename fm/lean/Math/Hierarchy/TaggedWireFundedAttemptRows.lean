@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireFundedPurchasedLedger
-import hierarchy.TaggedWireBranchDebitPass
+import Hierarchy.TaggedWireFundedPurchasedLedger
+import Hierarchy.TaggedWireBranchDebitPass
 
 namespace OAI
 /-! # The signed operator from the exact packet rows of one physical calendar attempt -/

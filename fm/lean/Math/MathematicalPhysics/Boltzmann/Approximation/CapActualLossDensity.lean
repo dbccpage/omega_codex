@@ -1,12 +1,12 @@
-import mathematical_physics.boltzmann.approximation.CapHotUndamped
-import mathematical_physics.boltzmann.approximation.CapColdBounds
-import mathematical_physics.boltzmann.approximation.MildCharacteristics
-import mathematical_physics.boltzmann.branching.DilationBoxOrder
-import mathematical_physics.boltzmann.branching.EuclideanBackwardMap
-import mathematical_physics.boltzmann.branching.HotSeedCoreLower
-import mathematical_physics.boltzmann.branching.IncomingLossRate
-import mathematical_physics.boltzmann.branching.SeparationBoxContainment
-import mathematical_physics.boltzmann.jets.ColdCentralVanishing
+import MathematicalPhysics.Boltzmann.Approximation.CapHotUndamped
+import MathematicalPhysics.Boltzmann.Approximation.CapColdBounds
+import MathematicalPhysics.Boltzmann.Approximation.MildCharacteristics
+import MathematicalPhysics.Boltzmann.Branching.DilationBoxOrder
+import MathematicalPhysics.Boltzmann.Branching.EuclideanBackwardMap
+import MathematicalPhysics.Boltzmann.Branching.HotSeedCoreLower
+import MathematicalPhysics.Boltzmann.Branching.IncomingLossRate
+import MathematicalPhysics.Boltzmann.Branching.SeparationBoxContainment
+import MathematicalPhysics.Boltzmann.Jets.ColdCentralVanishing
 
 namespace OAI
 

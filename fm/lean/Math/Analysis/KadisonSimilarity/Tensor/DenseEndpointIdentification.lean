@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.DenseWordIdentification
+import Analysis.KadisonSimilarity.FreeProduct.DenseWordIdentification
 
 namespace OAI
 

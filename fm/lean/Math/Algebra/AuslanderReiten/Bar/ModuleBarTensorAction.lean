@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.bar.ModuleBarTensorTwist
-import algebra.auslander_reiten.ext.TensorExtCoefficients
+import Algebra.AuslanderReiten.Bar.ModuleBarTensorTwist
+import Algebra.AuslanderReiten.Ext.TensorExtCoefficients
 
 namespace OAI
 

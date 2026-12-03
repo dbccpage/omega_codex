@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.DriftPerturbation
-import geometry.weak_hessian.local_bounds.DriftFixedBase
+import Geometry.WeakHessian.LocalBounds.DriftPerturbation
+import Geometry.WeakHessian.LocalBounds.DriftFixedBase
 
 namespace OAI
 

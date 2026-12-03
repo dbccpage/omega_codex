@@ -1,6 +1,6 @@
-import analysis.fourier.wave_packets.PartialFourierSmooth
-import analysis.fourier.square_function.VectorYoung
-import analysis.fourier.square_function.VectorConvolution
+import Analysis.Fourier.WavePackets.PartialFourierSmooth
+import Analysis.Fourier.SquareFunction.VectorYoung
+import Analysis.Fourier.SquareFunction.VectorConvolution
 import Mathlib.Analysis.Distribution.FourierMultiplier
 
 open OAI.Analysis.Fourier.Wave

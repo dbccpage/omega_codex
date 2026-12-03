@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.localization.CoefficientRow
-import probability.sk_gap.stability.ImplicitPerturb
-import probability.sk_gap.stability.ImplicitUniform
+import Probability.SKGap.Localization.CoefficientRow
+import Probability.SKGap.Stability.ImplicitPerturb
+import Probability.SKGap.Stability.ImplicitUniform
 
 namespace OAI
 

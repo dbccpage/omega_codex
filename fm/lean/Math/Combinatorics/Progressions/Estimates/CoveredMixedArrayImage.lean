@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.CoefficientDeckChartRecovery
+import Combinatorics.Progressions.Geometry.CoefficientDeckChartRecovery
 
 namespace OAI
 

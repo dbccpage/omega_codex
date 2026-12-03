@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.CNFNetwork
+import Computability.MultitapeWeakETH.CNFNetwork
 
 /-! # Degree and sparse volume of the formula network -/
 

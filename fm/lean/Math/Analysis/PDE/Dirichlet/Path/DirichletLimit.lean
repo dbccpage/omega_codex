@@ -1,7 +1,7 @@
-import analysis.pde.dirichlet.path.LocalCompactness
-import analysis.pde.dirichlet.path.Barriers
-import analysis.pde.dirichlet.ZeroBoundaryLimit
-import analysis.pde.dirichlet.LimitCongruence
+import Analysis.PDE.Dirichlet.Path.LocalCompactness
+import Analysis.PDE.Dirichlet.Path.Barriers
+import Analysis.PDE.Dirichlet.ZeroBoundaryLimit
+import Analysis.PDE.Dirichlet.LimitCongruence
 
 open Set Module Metric Filter
 open scoped Topology

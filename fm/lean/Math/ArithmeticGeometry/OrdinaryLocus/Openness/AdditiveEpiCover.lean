@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.AdditiveLocalLifts
+import ArithmeticGeometry.OrdinaryLocus.Openness.AdditiveLocalLifts
 import Mathlib.Topology.Sheaves.LocallySurjective
 import Mathlib.CategoryTheory.Sites.EpiMono
 import Mathlib.CategoryTheory.Sites.Abelian

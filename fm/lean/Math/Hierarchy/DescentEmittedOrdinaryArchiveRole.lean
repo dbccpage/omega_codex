@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisteredRoleStock
-import hierarchy.DescentOrdinaryFullRoleCells
-import hierarchy.DescentRegisteredNodeChart
+import Hierarchy.DescentRegisteredRoleStock
+import Hierarchy.DescentOrdinaryFullRoleCells
+import Hierarchy.DescentRegisteredNodeChart
 
 namespace OAI
 /-! The complete ordinary primitive field in ArchiveRead, on the registered

@@ -1,4 +1,4 @@
-import probability.projection_moments.BorelRules
+import Probability.ProjectionMoments.BorelRules
 
 namespace OAI
 

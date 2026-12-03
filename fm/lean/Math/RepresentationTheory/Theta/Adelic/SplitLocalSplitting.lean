@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.SplitStableNormalization
-import representation_theory.theta.adelic.NormalizationConjugation
+import RepresentationTheory.Theta.Adelic.SplitStableNormalization
+import RepresentationTheory.Theta.Adelic.NormalizationConjugation
 
 /-! # Split Local Splitting -/
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SemiprimeGaussTailAngularMellin
-import number_theory.cubic_moment.estimates.SinglePrimeHeight
+import NumberTheory.CubicMoment.Estimates.SemiprimeGaussTailAngularMellin
+import NumberTheory.CubicMoment.Estimates.SinglePrimeHeight
 
 namespace OAI
 

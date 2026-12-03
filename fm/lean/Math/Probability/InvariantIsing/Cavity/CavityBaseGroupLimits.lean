@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityBaseGroups
+import Probability.InvariantIsing.Cavity.CavityBaseGroups
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

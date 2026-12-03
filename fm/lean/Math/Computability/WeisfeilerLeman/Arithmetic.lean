@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.Programs
+import Computability.WeisfeilerLeman.Programs
 
 namespace OAI
 

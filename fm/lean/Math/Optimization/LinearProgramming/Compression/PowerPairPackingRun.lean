@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.PowerPairPacking
-import optimization.linear_programming.compression.PowerPairWords
-import optimization.linear_programming.compression.PowerPairData
+import Optimization.LinearProgramming.Compression.PowerPairPacking
+import Optimization.LinearProgramming.Compression.PowerPairWords
+import Optimization.LinearProgramming.Compression.PowerPairData
 
 /-! A fixed RAM block prepares both input tapes of the native power comparator
 from two compacted arrays of scalar bases and signed integer exponents. -/

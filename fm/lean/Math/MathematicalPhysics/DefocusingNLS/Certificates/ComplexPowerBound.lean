@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.RegularizedSlowSolution
+import MathematicalPhysics.DefocusingNLS.Certificates.RegularizedSlowSolution
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import Mathlib.Tactic
 

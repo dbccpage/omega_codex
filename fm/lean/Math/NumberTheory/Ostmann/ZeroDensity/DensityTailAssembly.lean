@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityBlockWeights
+import NumberTheory.Ostmann.ZeroDensity.DensityBlockWeights
 
 namespace OAI
 

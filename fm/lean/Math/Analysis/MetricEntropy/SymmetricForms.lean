@@ -1,4 +1,4 @@
-import analysis.metric_entropy.SymmetricIndex
+import Analysis.MetricEntropy.SymmetricIndex
 import Mathlib.LinearAlgebra.Multilinear.Basis
 import Mathlib.LinearAlgebra.StdBasis
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset

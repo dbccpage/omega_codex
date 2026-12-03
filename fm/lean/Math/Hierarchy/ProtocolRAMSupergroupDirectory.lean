@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMSupergroupPorts
-import hierarchy.TaggedShorterSupergroups
+import Hierarchy.ProtocolRAMSupergroupPorts
+import Hierarchy.TaggedShorterSupergroups
 import Mathlib.Data.Nat.Log
 
 namespace OAI

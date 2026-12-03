@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.GrowthLayerSourceCongruence
-import set_theory.partition_principle.geometry.TemplateHeightRangeCodes
+import SetTheory.PartitionPrinciple.Geometry.GrowthLayerSourceCongruence
+import SetTheory.PartitionPrinciple.Geometry.TemplateHeightRangeCodes
 
 namespace OAI
 

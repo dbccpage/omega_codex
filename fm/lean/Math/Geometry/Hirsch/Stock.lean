@@ -1,4 +1,4 @@
-import geometry.hirsch.Sizing
+import Geometry.Hirsch.Sizing
 
 noncomputable section
 

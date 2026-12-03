@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.InjectiveAbelianCechExactness
+import NumberTheory.PadicHodge.IntegralComparison.InjectiveAbelianCechExactness
 
 /-! # Injective Single Cover Cocycles -/
 

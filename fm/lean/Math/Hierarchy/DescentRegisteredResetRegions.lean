@@ -1,12 +1,12 @@
-import hierarchy.DescentRegisteredResetSum
-import hierarchy.DescentRegisteredActorTariff
-import hierarchy.DescentRegisteredDirectoryTariff
-import hierarchy.DescentRegisteredContactTariff
-import hierarchy.DescentRegisteredMasksTariff
-import hierarchy.DescentRegisteredNumberTariff
-import hierarchy.DescentRegisteredFundingTariff
-import hierarchy.DescentRegisteredVenueTariff
-import hierarchy.DescentRegisteredRootTariff
+import Hierarchy.DescentRegisteredResetSum
+import Hierarchy.DescentRegisteredActorTariff
+import Hierarchy.DescentRegisteredDirectoryTariff
+import Hierarchy.DescentRegisteredContactTariff
+import Hierarchy.DescentRegisteredMasksTariff
+import Hierarchy.DescentRegisteredNumberTariff
+import Hierarchy.DescentRegisteredFundingTariff
+import Hierarchy.DescentRegisteredVenueTariff
+import Hierarchy.DescentRegisteredRootTariff
 
 namespace OAI
 /-! Uniform original component prices at a single chronological input position. -/

@@ -1,5 +1,5 @@
-import analysis.pde.energy.rank.energy.Upper
-import linear_algebra.moore.Form
+import Analysis.PDE.Energy.Rank.Energy.Upper
+import LinearAlgebra.Moore.Form
 
 /-! The sign of the Dirichlet correction follows from the singularity of
 the background Hessian, rather than being an additional energy assumption. -/

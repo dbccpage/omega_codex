@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCircuitPadding
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialPrivate
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialRational
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCircuitPadding
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialPrivate
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialRational
 
 namespace OAI
 

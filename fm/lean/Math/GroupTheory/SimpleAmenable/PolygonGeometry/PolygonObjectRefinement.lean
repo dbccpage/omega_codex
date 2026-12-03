@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.PairLawAssembly
-import group_theory.simple_amenable.configurations.PolygonGroupoid
+import GroupTheory.SimpleAmenable.CentralCovers.PairLawAssembly
+import GroupTheory.SimpleAmenable.Configurations.PolygonGroupoid
 
 namespace OAI
 

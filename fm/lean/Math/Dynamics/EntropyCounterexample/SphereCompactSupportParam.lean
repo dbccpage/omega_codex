@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.SphereCompactSupport
+import Dynamics.EntropyCounterexample.SphereCompactSupport
 
 namespace OAI
 

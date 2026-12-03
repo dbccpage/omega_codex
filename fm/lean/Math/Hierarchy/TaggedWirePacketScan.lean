@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMScan
-import hierarchy.TaggedShorterCommonScan
+import Hierarchy.ProtocolRAMScan
+import Hierarchy.TaggedShorterCommonScan
 
 namespace OAI
 /-! # Finite packet descriptor scans on actual repeated paid row IDs -/

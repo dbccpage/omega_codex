@@ -1,4 +1,4 @@
-import probability.free_ising.gaussian.IntegrationByParts
+import Probability.FreeIsing.Gaussian.IntegrationByParts
 
 namespace OAI
 

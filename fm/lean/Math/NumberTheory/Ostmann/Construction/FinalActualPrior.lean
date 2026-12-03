@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.FinalPermutationComparison
+import NumberTheory.Ostmann.Construction.FinalPermutationComparison
 
 namespace OAI
 

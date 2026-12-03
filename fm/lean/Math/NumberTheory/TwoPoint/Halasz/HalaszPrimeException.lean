@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszExceptionalWindow
+import NumberTheory.TwoPoint.Halasz.HalaszExceptionalWindow
 
 namespace OAI
 

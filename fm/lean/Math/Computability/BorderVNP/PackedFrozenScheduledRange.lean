@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenOperands
-import computability.border_vnp.PackedSelectedScheduleRanges
+import Computability.BorderVNP.PackedFrozenOperands
+import Computability.BorderVNP.PackedSelectedScheduleRanges
 
 /-! # Address and sorting widths of the immutable writer on selected geometry -/
 

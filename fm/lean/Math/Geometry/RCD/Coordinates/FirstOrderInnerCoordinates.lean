@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.FirstOrderSmallScaleApproximation
-import geometry.rcd.metric.PointedPhysicalScale
+import Geometry.RCD.Harmonic.FirstOrderSmallScaleApproximation
+import Geometry.RCD.Metric.PointedPhysicalScale
 
 namespace OAI
 

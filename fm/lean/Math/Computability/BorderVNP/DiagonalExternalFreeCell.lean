@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalExternalFreeCanonical
-import computability.border_vnp.PackedRoutingPlaced
-import computability.border_vnp.PackedCellWireView
+import Computability.BorderVNP.DiagonalExternalFreeCanonical
+import Computability.BorderVNP.PackedRoutingPlaced
+import Computability.BorderVNP.PackedCellWireView
 
 /-! # Cell-local argument addresses for the delivered grouped free bank
 

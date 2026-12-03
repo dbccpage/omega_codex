@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.ScaledLower
-import geometry.taming_compatibility.differential_forms.ParameterCoefficients
+import Geometry.TamingCompatibility.DifferentialForms.ScaledLower
+import Geometry.TamingCompatibility.DifferentialForms.ParameterCoefficients
 
 namespace OAI
 

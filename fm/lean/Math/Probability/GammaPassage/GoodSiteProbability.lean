@@ -1,4 +1,4 @@
-import probability.gamma_passage.GoodSiteEvents
+import Probability.GammaPassage.GoodSiteEvents
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetRateNumbers
-import hierarchy.DescentMixedRouter
+import Hierarchy.DescentResetRateNumbers
+import Hierarchy.DescentMixedRouter
 
 namespace OAI
 /-! # The global reset wire bill from the router selected at each endpoint -/

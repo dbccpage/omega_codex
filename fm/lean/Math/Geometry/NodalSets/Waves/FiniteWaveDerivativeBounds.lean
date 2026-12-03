@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.GaussianCoefficientTail
-import geometry.nodal_sets.waves.GaussianWaveJet
+import Geometry.NodalSets.Coefficients.GaussianCoefficientTail
+import Geometry.NodalSets.Waves.GaussianWaveJet
 
 namespace OAI
 

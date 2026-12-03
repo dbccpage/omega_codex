@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamScales
-import computability.vpvnp.CompressionBudget
+import Computability.BorderVNP.TeamScales
+import Computability.VPVNP.CompressionBudget
 
 /-! # Charged cables after repeated shortening
 

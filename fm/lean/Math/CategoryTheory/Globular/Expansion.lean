@@ -1,4 +1,4 @@
-import category_theory.globular.SmallObject
+import CategoryTheory.Globular.SmallObject
 
 namespace OAI
 

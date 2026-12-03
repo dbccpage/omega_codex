@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.fourier.TorusFourierTranslation
-import analysis.conductivity.geometry.TorusExponential
-import analysis.conductivity.sources.WeightedSpectralSpace
+import Analysis.Conductivity.Fourier.TorusFourierTranslation
+import Analysis.Conductivity.Geometry.TorusExponential
+import Analysis.Conductivity.Sources.WeightedSpectralSpace
 
 namespace OAI
 

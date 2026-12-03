@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.QuaternionApproximation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.QuaternionLocalImage
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.Projection
-import algebraic_geometry.hodge_conjecture.hecke_cycles.QuaternionSourceClosure
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.QuaternionApproximation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.QuaternionLocalImage
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.Projection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.QuaternionSourceClosure
 
 /-! # Quaternion Closure -/
 

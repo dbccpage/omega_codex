@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireFundedElectedRow
-import hierarchy.TaggedWireBranchRead
+import Hierarchy.TaggedWireFundedElectedRow
+import Hierarchy.TaggedWireBranchRead
 
 namespace OAI
 /-! # The encoded ballot read at its actual accepted original event -/

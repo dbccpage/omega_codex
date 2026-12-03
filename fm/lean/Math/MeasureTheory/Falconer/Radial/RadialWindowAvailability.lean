@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.DyadicWindowInterpolation
-import measure_theory.falconer.estimates.Availability
+import MeasureTheory.Falconer.Recursion.DyadicWindowInterpolation
+import MeasureTheory.Falconer.Estimates.Availability
 
 namespace OAI
 

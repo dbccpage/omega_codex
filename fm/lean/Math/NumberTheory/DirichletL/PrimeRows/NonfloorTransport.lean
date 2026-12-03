@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.prime_rows.NormalizedTransportSaving
-import number_theory.dirichlet_l.prime_rows.CentralSupportedSplit
-import number_theory.dirichlet_l.prime_rows.CubeFloorCollected
+import NumberTheory.DirichletL.PrimeRows.NormalizedTransportSaving
+import NumberTheory.DirichletL.PrimeRows.CentralSupportedSplit
+import NumberTheory.DirichletL.PrimeRows.CubeFloorCollected
 
 namespace OAI
 

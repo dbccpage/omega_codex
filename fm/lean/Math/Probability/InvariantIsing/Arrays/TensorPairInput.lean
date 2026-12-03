@@ -1,8 +1,8 @@
-import probability.invariant_ising.arrays.TensorSeedPairLaw
-import probability.invariant_ising.arrays.TensorTiltedPairIntegral
-import probability.invariant_ising.arrays.TensorMarkPairRecursion
-import probability.invariant_ising.fields.SeedPairIntegral
-import probability.invariant_ising.fields.SeedSharedKernel
+import Probability.InvariantIsing.Arrays.TensorSeedPairLaw
+import Probability.InvariantIsing.Arrays.TensorTiltedPairIntegral
+import Probability.InvariantIsing.Arrays.TensorMarkPairRecursion
+import Probability.InvariantIsing.Fields.SeedPairIntegral
+import Probability.InvariantIsing.Fields.SeedSharedKernel
 
 namespace OAI
 

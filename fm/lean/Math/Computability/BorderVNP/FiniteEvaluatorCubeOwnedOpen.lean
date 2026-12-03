@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteEvaluatorCubeHostReady
-import computability.border_vnp.FiniteEvaluatorCubeHostRetention
-import computability.border_vnp.FiniteEvaluatorCubeOpenReady
-import computability.border_vnp.FiniteEvaluatorCubeOpenReadback
+import Computability.BorderVNP.FiniteEvaluatorCubeHostReady
+import Computability.BorderVNP.FiniteEvaluatorCubeHostRetention
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenReady
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenReadback
 
 /-! # Opening inputs on a genuine returned host memory
 

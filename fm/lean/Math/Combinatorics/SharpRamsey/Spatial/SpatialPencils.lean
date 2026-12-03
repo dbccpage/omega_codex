@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.planar.PlanePencils
-import combinatorics.sharp_ramsey.learning.PreparedOverlapBounds
-import combinatorics.sharp_ramsey.selection.DyadicGrid
+import Combinatorics.SharpRamsey.Planar.PlanePencils
+import Combinatorics.SharpRamsey.Learning.PreparedOverlapBounds
+import Combinatorics.SharpRamsey.Selection.DyadicGrid
 
 namespace OAI
 

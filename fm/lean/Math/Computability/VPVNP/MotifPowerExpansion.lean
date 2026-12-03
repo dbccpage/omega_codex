@@ -1,4 +1,4 @@
-import computability.vpvnp.MotifPayloadIdentity
+import Computability.VPVNP.MotifPayloadIdentity
 
 /-!
 # The repeated motif identity as an ordinary sum over total widths

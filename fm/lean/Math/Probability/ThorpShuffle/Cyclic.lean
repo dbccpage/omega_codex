@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.Parity
+import Probability.ThorpShuffle.Parity
 
 namespace OAI
 

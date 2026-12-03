@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.SmoothAngleMask
+import MeasureTheory.Falconer.Angular.SmoothAngleMask
 
 namespace OAI
 

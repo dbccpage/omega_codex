@@ -1,4 +1,4 @@
-import probability.ising.FieldUpdate
+import Probability.Ising.FieldUpdate
 
 namespace OAI
 

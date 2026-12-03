@@ -1,6 +1,6 @@
-import three_flat.diagonal.RefreshGraphImage
-import three_flat.diagonal.RefreshWidthImage
-import three_flat.diagonal.SlotImageWrites
+import ThreeFlat.Diagonal.RefreshGraphImage
+import ThreeFlat.Diagonal.RefreshWidthImage
+import ThreeFlat.Diagonal.SlotImageWrites
 
 namespace OAI
 /-! # The two refresh publication tables form a true source-indexed graph image -/

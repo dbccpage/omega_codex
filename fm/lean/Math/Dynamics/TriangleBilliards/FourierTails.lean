@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.WeakGenerators
+import Dynamics.TriangleBilliards.WeakGenerators
 
 namespace OAI
 

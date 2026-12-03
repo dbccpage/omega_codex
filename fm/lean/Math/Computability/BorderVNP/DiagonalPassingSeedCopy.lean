@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalBottomSeedPhysicalBits
-import computability.border_vnp.DiagonalBottomSeedCheckedWords
-import computability.border_vnp.PackedBottomWiredSite
+import Computability.BorderVNP.DiagonalBottomSeedPhysicalBits
+import Computability.BorderVNP.DiagonalBottomSeedCheckedWords
+import Computability.BorderVNP.PackedBottomWiredSite
 
 /-! # Recovering the fine seed bits from a passing original site's report
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.polynomial.GraphSequence
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Polynomial.GraphSequence
 import Mathlib.RingTheory.TensorProduct.MvPolynomial
 import Mathlib.RingTheory.RingHom.Flat
 

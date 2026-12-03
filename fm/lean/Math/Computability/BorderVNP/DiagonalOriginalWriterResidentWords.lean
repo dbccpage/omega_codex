@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalOriginalWriterOwnerCast
-import computability.border_vnp.DiagonalRoutedOriginalOwnerWords
+import Computability.BorderVNP.DiagonalOriginalWriterOwnerCast
+import Computability.BorderVNP.DiagonalRoutedOriginalOwnerWords
 
 /-! # The original writer and its complete cell-owner array -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.NetworkEmissionPair
-import computability.quantum_factoring.BitStackListMapWith
+import Computability.QuantumFactoring.NetworkEmissionPair
+import Computability.QuantumFactoring.BitStackListMapWith
 
 namespace OAI
 

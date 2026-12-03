@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.DifferencePairs
-import algorithms.subexponential_sat.sqrt_log.SupportProgramCount
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DifferencePairs
+import Algorithms.SubexponentialSAT.SqrtLog.SupportProgramCount
 
 /-! The active-coordinate pair iterator is paid by the supplied ambient
 support envelope. These are cardinality comparisons, not stored families. -/

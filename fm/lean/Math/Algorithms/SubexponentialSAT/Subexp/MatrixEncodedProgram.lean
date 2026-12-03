@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.MatrixProgramSemantics
-import algorithms.subexponential_sat.subexp.MatrixPairProgram
-import algorithms.subexponential_sat.subexp.BlockCoefficientContext
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.MatrixProgramSemantics
+import Algorithms.SubexponentialSAT.Subexp.MatrixPairProgram
+import Algorithms.SubexponentialSAT.Subexp.BlockCoefficientContext
 
 namespace OAI.Algorithms
 

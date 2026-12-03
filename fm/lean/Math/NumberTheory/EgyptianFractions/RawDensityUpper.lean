@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.DensityAssembly
-import number_theory.egyptian_fractions.MainUpperReduction
+import NumberTheory.EgyptianFractions.DensityAssembly
+import NumberTheory.EgyptianFractions.MainUpperReduction
 
 namespace OAI
 noncomputable section

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.UniformMeasuredPlaneComparison
-import analysis.riesz_rectifiability.foundations.JointFitBasePoints
-import analysis.riesz_rectifiability.flatness.PlaneDistanceTransfer
+import Analysis.RieszRectifiability.Flatness.UniformMeasuredPlaneComparison
+import Analysis.RieszRectifiability.Foundations.JointFitBasePoints
+import Analysis.RieszRectifiability.Flatness.PlaneDistanceTransfer
 
 namespace OAI
 

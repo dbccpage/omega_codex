@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualUniversalPrincipalReplacement
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalSourceReindexFrequency
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualUniversalPrincipalReplacement
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalSourceReindexFrequency
 
 namespace OAI
 

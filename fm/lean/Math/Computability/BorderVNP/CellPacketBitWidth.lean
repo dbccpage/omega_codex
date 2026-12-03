@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketInputSize
+import Computability.BorderVNP.CellPacketInputSize
 
 /-! # Transport cost at the genuine bit width of the global packet fields -/
 

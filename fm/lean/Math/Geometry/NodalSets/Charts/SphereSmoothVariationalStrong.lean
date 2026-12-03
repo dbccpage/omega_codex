@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
-import geometry.nodal_sets.charts.SphereChartScalarExtension
-import geometry.nodal_sets.charts.SphereSmoothGreenLocal
-import geometry.nodal_sets.spectral.SphereWeakResolvent
+import Geometry.NodalSets.Charts.SphereChartScalarExtension
+import Geometry.NodalSets.Charts.SphereSmoothGreenLocal
+import Geometry.NodalSets.Spectral.SphereWeakResolvent
 
 namespace OAI
 

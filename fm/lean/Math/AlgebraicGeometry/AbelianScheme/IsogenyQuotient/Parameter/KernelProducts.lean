@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.SubgroupChoice
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.Tuples
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.SubgroupChoice
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.Tuples
 
 /-! # Kernel Products -/
 

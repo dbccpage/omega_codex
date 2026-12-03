@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.GroundCompressionHistoryFormulas
+import SetTheory.PartitionPrinciple.Definability.GroundCompressionHistoryFormulas
 
 namespace OAI
 

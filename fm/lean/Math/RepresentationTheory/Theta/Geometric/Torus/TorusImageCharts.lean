@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.HolomorphicRegularityAt
-import representation_theory.theta.geometric.torus.Root
-import algebraic_geometry.complex_points.analytic.ImmersionNormalForm
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicRegularityAt
+import RepresentationTheory.Theta.Geometric.Torus.Root
+import AlgebraicGeometry.ComplexPoints.Analytic.ImmersionNormalForm
 
 /-! # Torus Image Charts -/
 

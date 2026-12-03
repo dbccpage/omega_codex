@@ -1,8 +1,8 @@
-import hierarchy.TaggedWireEarnedTender
-import hierarchy.ProbeFixedStripQuotes
-import hierarchy.ProtocolRAMCatalystArchiveChronology
-import hierarchy.TaggedWireCommodityGraphs
-import hierarchy.ProtocolRAMCatalystArchiveDates
+import Hierarchy.TaggedWireEarnedTender
+import Hierarchy.ProbeFixedStripQuotes
+import Hierarchy.ProtocolRAMCatalystArchiveChronology
+import Hierarchy.TaggedWireCommodityGraphs
+import Hierarchy.ProtocolRAMCatalystArchiveDates
 
 namespace OAI
 /-! # A positive physical input tap belongs to its good or its single catalyst pair -/

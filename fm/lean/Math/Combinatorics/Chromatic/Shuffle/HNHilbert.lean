@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.HNHomogeneousBasis
-import combinatorics.chromatic.graded_algebra.HomogeneousBasisFibre
+import Combinatorics.Chromatic.Shuffle.HNHomogeneousBasis
+import Combinatorics.Chromatic.GradedAlgebra.HomogeneousBasisFibre
 
 namespace OAI
 

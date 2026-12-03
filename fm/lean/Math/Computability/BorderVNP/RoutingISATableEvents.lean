@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISATableState
+import Computability.BorderVNP.RoutingISATableState
 
 /-! # Choice-free, positive traces of the native scheduling instructions -/
 

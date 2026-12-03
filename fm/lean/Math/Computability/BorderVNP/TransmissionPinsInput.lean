@@ -1,8 +1,8 @@
-import computability.border_vnp.TransmissionPinsRead
-import computability.border_vnp.RoutingISABoot
-import computability.border_vnp.TeamTapeInput
-import computability.border_vnp.TeamTapeInputEmitChunks
-import computability.vpvnp.RAMRecordIndex
+import Computability.BorderVNP.TransmissionPinsRead
+import Computability.BorderVNP.RoutingISABoot
+import Computability.BorderVNP.TeamTapeInput
+import Computability.BorderVNP.TeamTapeInputEmitChunks
+import Computability.VPVNP.RAMRecordIndex
 
 /-! # Pin lookup in the initialized memory of the actual processor tapes -/
 

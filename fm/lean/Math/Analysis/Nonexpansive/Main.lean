@@ -1,6 +1,6 @@
-import analysis.nonexpansive.OriginalNorm
-import analysis.nonexpansive.Reduction
-import analysis.nonexpansive.NormalizedContradiction
+import Analysis.Nonexpansive.OriginalNorm
+import Analysis.Nonexpansive.Reduction
+import Analysis.Nonexpansive.NormalizedContradiction
 
 namespace OAI
 

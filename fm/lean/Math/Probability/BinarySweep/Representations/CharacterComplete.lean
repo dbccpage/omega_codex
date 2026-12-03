@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.representations.IrrepTransport
+import Probability.BinarySweep.Representations.IrrepTransport
 
 namespace OAI
 

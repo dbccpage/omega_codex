@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanSourceIntervals
-import group_theory.polycyclic_recognition.geometry.SequenceCartanConjugationBoxes
-import group_theory.polycyclic_recognition.geometry.SequenceCartanRecurrenceBoxes
-import group_theory.polycyclic_recognition.geometry.RootIntervalSupports
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSourceIntervals
+import GroupTheory.PolycyclicRecognition.Geometry.SequenceCartanConjugationBoxes
+import GroupTheory.PolycyclicRecognition.Geometry.SequenceCartanRecurrenceBoxes
+import GroupTheory.PolycyclicRecognition.Geometry.RootIntervalSupports
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.mass.PhysicalDiskMass
-import probability.sle.mass.DilationMass
+import Probability.SLE.Mass.PhysicalDiskMass
+import Probability.SLE.Mass.DilationMass
 
 namespace OAI
 

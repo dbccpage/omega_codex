@@ -1,4 +1,4 @@
-import category_theory.globular.CylinderJointUpper
+import CategoryTheory.Globular.CylinderJointUpper
 
 namespace OAI
 

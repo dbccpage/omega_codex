@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.PrimeBlockDimension
+import NumberTheory.TwoPoint.Bounds.PrimeBlockDimension
 
 namespace OAI
 

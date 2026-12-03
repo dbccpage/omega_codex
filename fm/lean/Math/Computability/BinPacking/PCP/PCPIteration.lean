@@ -2,8 +2,8 @@ import Mathlib.Data.Nat.Log
 import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import computability.bin_packing.information.SourceNonempty
-import computability.bin_packing.pcp.PoweringFinalConstants
+import Computability.BinPacking.Information.SourceNonempty
+import Computability.BinPacking.PCP.PoweringFinalConstants
 
 namespace OAI
 

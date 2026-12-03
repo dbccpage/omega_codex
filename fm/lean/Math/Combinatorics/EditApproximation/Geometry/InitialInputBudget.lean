@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.LocalInitialCones
-import combinatorics.edit_approximation.geometry.WideActions
+import Combinatorics.EditApproximation.Geometry.LocalInitialCones
+import Combinatorics.EditApproximation.Geometry.WideActions
 
 namespace OAI
 

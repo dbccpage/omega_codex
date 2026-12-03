@@ -1,4 +1,4 @@
-import geometry.rcd.metric.MonotoneSpatialMeasurable
+import Geometry.RCD.Metric.MonotoneSpatialMeasurable
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 namespace OAI

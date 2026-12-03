@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedGridReportedUse
-import computability.border_vnp.DiagonalInitialGridBundle
-import computability.border_vnp.PackedGridExternal
+import Computability.BorderVNP.PackedGridReportedUse
+import Computability.BorderVNP.DiagonalInitialGridBundle
+import Computability.BorderVNP.PackedGridExternal
 
 /-! # Actual selected bits through conditioned initial grid boxes -/
 

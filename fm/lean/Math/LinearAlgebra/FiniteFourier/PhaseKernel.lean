@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.Endpoint
+import LinearAlgebra.FiniteFourier.Endpoint
 import Mathlib.LinearAlgebra.Matrix.Kronecker
 
 /-!

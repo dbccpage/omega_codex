@@ -1,7 +1,7 @@
-import hierarchy.DescentPrimitiveBirthLayout
-import hierarchy.DescentOperandCandidateLookup
-import hierarchy.DescentZipBook
-import hierarchy.DescentResetRetainedPlacementRead
+import Hierarchy.DescentPrimitiveBirthLayout
+import Hierarchy.DescentOperandCandidateLookup
+import Hierarchy.DescentZipBook
+import Hierarchy.DescentResetRetainedPlacementRead
 
 namespace OAI
 /-! # Relocating guarded earlier root-opcode digits at their original physical pitch -/

@@ -1,7 +1,7 @@
-import probability.spanning_forest.IntrinsicPosteriorIdentification
-import probability.spanning_forest.PosteriorSupport
-import probability.spanning_forest.FUSFLawSupport
-import probability.spanning_forest.ExhaustionExistence
+import Probability.SpanningForest.IntrinsicPosteriorIdentification
+import Probability.SpanningForest.PosteriorSupport
+import Probability.SpanningForest.FUSFLawSupport
+import Probability.SpanningForest.ExhaustionExistence
 
 namespace OAI
 

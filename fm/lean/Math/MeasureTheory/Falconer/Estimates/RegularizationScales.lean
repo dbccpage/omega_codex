@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.BlockRegularization
+import MeasureTheory.Falconer.Recursion.BlockRegularization
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 namespace OAI

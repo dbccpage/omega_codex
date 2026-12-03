@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ScaleFirstStoppedEarly
-import number_theory.cubic_moment.theta.CubicThetaCentralStoppedOrdinaryLowSaving
+import NumberTheory.CubicMoment.Estimates.ScaleFirstStoppedEarly
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralStoppedOrdinaryLowSaving
 
 namespace OAI
 

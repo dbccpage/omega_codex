@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.transport.BoundedHopfMapLipschitz
-import geometry.weak_hessian.local_bounds.HopfInitialSlope
+import Geometry.WeakHessian.Transport.BoundedHopfMapLipschitz
+import Geometry.WeakHessian.LocalBounds.HopfInitialSlope
 
 namespace OAI
 

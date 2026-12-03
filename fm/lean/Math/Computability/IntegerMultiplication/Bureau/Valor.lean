@@ -1,5 +1,5 @@
-import computability.integer_multiplication.bureau.Radar
-import computability.integer_multiplication.halo.Lyric
+import Computability.IntegerMultiplication.Bureau.Radar
+import Computability.IntegerMultiplication.Halo.Lyric
 
 namespace OAI
 namespace Computability

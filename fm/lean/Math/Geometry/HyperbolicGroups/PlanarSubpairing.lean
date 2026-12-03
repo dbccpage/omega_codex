@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.PlanarEdgeOrdering
+import Geometry.HyperbolicGroups.PlanarEdgeOrdering
 
 namespace OAI
 

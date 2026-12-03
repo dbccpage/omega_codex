@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.HierarchyPrefix
-import probability.sk_barriers.hierarchy.HierarchyProbability
-import probability.sk_barriers.gaussian.AffineMomentCalculus
+import Probability.SKBarriers.Hierarchy.HierarchyPrefix
+import Probability.SKBarriers.Hierarchy.HierarchyProbability
+import Probability.SKBarriers.Gaussian.AffineMomentCalculus
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.GrassmannTypes
+import Computability.VPVNP.GrassmannTypes
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 

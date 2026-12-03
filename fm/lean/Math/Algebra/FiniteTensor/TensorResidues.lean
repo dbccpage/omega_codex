@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.finite_tensor.DeformedCycles
-import algebra.finite_tensor.FormReindexing
+import Algebra.FiniteTensor.DeformedCycles
+import Algebra.FiniteTensor.FormReindexing
 
 namespace OAI
 

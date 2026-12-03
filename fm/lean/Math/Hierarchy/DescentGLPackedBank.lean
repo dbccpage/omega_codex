@@ -1,6 +1,6 @@
-import hierarchy.DescentGLPackedSequence
-import hierarchy.DescentGLControlCode
-import hierarchy.DescentGLPackedScale
+import Hierarchy.DescentGLPackedSequence
+import Hierarchy.DescentGLControlCode
+import Hierarchy.DescentGLPackedScale
 
 namespace OAI
 /-! # The fixed route tables and the measured per-step control share one real native image -/

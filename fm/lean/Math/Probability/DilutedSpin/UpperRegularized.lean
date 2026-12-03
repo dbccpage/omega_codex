@@ -1,4 +1,4 @@
-import probability.diluted_spin.UpperCommonCoefficient
+import Probability.DilutedSpin.UpperCommonCoefficient
 
 namespace OAI
 

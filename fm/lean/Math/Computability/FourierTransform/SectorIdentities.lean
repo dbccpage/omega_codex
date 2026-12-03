@@ -1,5 +1,5 @@
-import computability.fourier_transform.SectorPacking
-import computability.fourier_transform.BitLayout
+import Computability.FourierTransform.SectorPacking
+import Computability.FourierTransform.BitLayout
 
 namespace OAI
 /-!

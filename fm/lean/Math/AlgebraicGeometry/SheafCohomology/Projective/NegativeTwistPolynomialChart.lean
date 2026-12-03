@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.ChartPolynomialMap
-import algebraic_geometry.sheaf_cohomology.projective.TwistedCoproductPolynomialSections
+import AlgebraicGeometry.SheafCohomology.Projective.ChartPolynomialMap
+import AlgebraicGeometry.SheafCohomology.Projective.TwistedCoproductPolynomialSections
 
 /-! # Negative Twist Polynomial Chart -/
 

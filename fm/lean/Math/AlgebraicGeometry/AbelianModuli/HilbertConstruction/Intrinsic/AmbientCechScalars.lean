@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.AmbientSectionScalars
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.AmbientCechNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.AmbientSectionScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.AmbientCechNaturality
 
 /-! # Ambient Cech Scalars -/
 

@@ -1,4 +1,4 @@
-import probability.sle.geometry.HalfDiskGeometry
+import Probability.SLE.Geometry.HalfDiskGeometry
 
 namespace OAI
 

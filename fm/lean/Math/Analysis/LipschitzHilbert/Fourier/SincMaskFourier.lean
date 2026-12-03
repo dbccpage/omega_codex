@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.SincMaskMotion
+import Analysis.LipschitzHilbert.Fourier.SincMaskMotion
 import Mathlib.Analysis.Fourier.FourierTransform
 import Mathlib.MeasureTheory.Integral.Prod
 

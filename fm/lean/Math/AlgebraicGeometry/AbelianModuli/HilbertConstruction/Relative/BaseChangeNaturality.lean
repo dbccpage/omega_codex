@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.FamilyBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.ParameterEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.FamilyBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.ParameterEquivalence
 
 /-! # Base Change Naturality -/
 

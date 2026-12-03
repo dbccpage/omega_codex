@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideCalendarIndexedStep
-import hierarchy.TaggedWideCursorPlacement
-import hierarchy.TaggedWireWidthRebase
-import hierarchy.TaggedWireCursorStep
+import Hierarchy.TaggedWideCalendarIndexedStep
+import Hierarchy.TaggedWideCursorPlacement
+import Hierarchy.TaggedWireWidthRebase
+import Hierarchy.TaggedWireCursorStep
 
 namespace OAI
 /-! # The original prefix and ballot at an indexed event of a complete path -/

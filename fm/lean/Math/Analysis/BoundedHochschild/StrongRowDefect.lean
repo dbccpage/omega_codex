@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.RowDefectCompletion
-import analysis.bounded_hochschild.WeakRepresentationAverages
+import Analysis.BoundedHochschild.RowDefectCompletion
+import Analysis.BoundedHochschild.WeakRepresentationAverages
 
 namespace OAI
 
