@@ -66,9 +66,12 @@ def render_sums(root: Path, manifest: Path) -> str:
 
 def main(argv: list[str]) -> int:
     root = package_root()
-    if not (root / "paper.md").is_file() and (
+    edition_paper = (
         (root.parent / "000_genesis/paper/paper.md").is_file()
         or (root.parent.name == "000_genesis" and (root.parent / "paper/paper.md").is_file())
+    )
+    if root.match("atlas/archive/000_genesis/003_u1_genesis") or (
+        edition_paper and not (root / "paper.md").is_file()
     ):
         print("This package was consolidated. Its README links to the historical release tree.")
         return 1
