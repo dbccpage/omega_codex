@@ -66,13 +66,13 @@
       ]
     },
     {
-      "content_sha256": "57c6c3265c19b7a2fa59ed1869b5d1c08dac54ebe815c95f037954f619bd2c6e",
+      "content_sha256": "525b3aa195a130290a554605646feee30c341f52579958ef6b7edae5d27c561c",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44984_replacement_cost_and_reversal_barrier.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "880d000f304e298491d7e73b7e1255b944fdf37eb63a47797e3974867495a462",
+      "content_sha256": "64c70fb7ec8928ad96720e330f8088c167af4abd70dddb15006f71eb77c81077",
       "kind": "local_disk",
       "path": "experiments/computation/witnessed_difference_erasure/paper.md",
       "role": "document_reference"

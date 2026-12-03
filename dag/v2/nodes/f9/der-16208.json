@@ -36,13 +36,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "5272d647b71083782e454a46440a864bc98248b535081638e2ae7f81123b2fba",
+      "content_sha256": "e125b6a67cfef52b086eae519964b9ad9528b7af87e032d8c4a31417b78420c2",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c75983e83b854802e32b863301a2b7b4dec06aec7345f47f380d4bf0d1a93ab0",
+      "content_sha256": "636fb22aff97cdf7cc75623e1c7816effd51475e0390a75d790ee94893b541dc",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16208_modular_digons.md",
       "role": "document_reference"
@@ -76,7 +76,7 @@
     "N26",
     "RT-04"
   ],
-  "revision": 5,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "For every p at least two, a graph with m edges gives m(p-1) digons. On the residue face checker their cost is m(p-2) plus the monochromatic-edge count. At p=2 it is the complement of cut size. The rational dual certificate is in DER-12910. The Rust census checks moduli 2 through 4, vertex counts 0 through 3, every edge list of length 0 through 2 whose endpoints are strictly below that vertex count, and every assignment of that length with each label strictly below the modulus (9648 rows): each such row has face count m(p-1) and unsatisfied-face count m(p-2) plus the monochromatic-edge count, and at p=2 the unsatisfied-face count plus the cut size equals m; that census does not claim every graph or every modulus.",
   "statement_sha256": "e4d094ae9f4620601c46966e51331cac36e00e57d47e6a5d382f3147addf6cda",

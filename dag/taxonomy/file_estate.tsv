@@ -26167,352 +26167,353 @@ education/003_mssn/rewriting/rewriting_strategies_mssn_wire.md	education		no-dir
 education/003_mssn/video/script.yaml	education		no-direct-reference		
 education/003_mssn/wire_representations/wire_representations.md	education		no-direct-reference		
 education/004_u1_genesis/README.md	education		no-direct-reference		
-education/0_start_here/README.md	education		no-direct-reference		
-education/0_start_here/glossary.md	education		no-direct-reference		
-education/0_start_here/how_we_know/integration_waves.md	education		no-direct-reference		
-education/0_start_here/how_we_know/reading_the_map.md	education		no-direct-reference		
-education/0_start_here/how_we_know/status_words.md	education		no-direct-reference		
-education/0_start_here/toys/01_the_first_mark.md	education		no-direct-reference		
-education/0_start_here/toys/02_two_things_no_names.md	education		no-direct-reference		
-education/0_start_here/toys/02b_the_mirror.md	education		no-direct-reference		
-education/0_start_here/toys/03_what_is_primitive.md	education		no-direct-reference		
-education/0_start_here/toys/03b_the_flip_and_the_ladder.md	education		no-direct-reference		
-education/0_start_here/toys/04_the_sign_character.md	education		no-direct-reference		
-education/0_start_here/toys/05_what_you_may_forget.md	education		no-direct-reference		
-education/0_start_here/toys/05b_keeping_and_refusing.md	education		no-direct-reference		
-education/0_start_here/toys/06_locally_fine_globally_stuck.md	education		no-direct-reference		
-education/0_start_here/toys/07_witnessed_difference.md	education		no-direct-reference		
-education/0_start_here/toys/07b_one_way_of_seeing.md	education		no-direct-reference		
-education/0_start_here/toys/08_what_a_shadow_eats.md	education		no-direct-reference		
-education/0_start_here/toys/09_from_dots_to_a_line.md	education		no-direct-reference		
-education/0_start_here/toys/10_what_a_rule_follower_can_do.md	education		no-direct-reference		
-education/0_start_here/toys/11_stages_and_the_ledger.md	education		no-direct-reference		
-education/0_start_here/toys/11b_smallest_alphabets.md	education		no-direct-reference		
-education/0_start_here/toys/12_the_genesis_ladder.md	education		no-direct-reference		
-education/0_start_here/toys/12b_a_language_for_saying_only_what_you_have.md	education		no-direct-reference		
-education/0_start_here/toys/13_finite_quantum_next_door.md	education		no-direct-reference		
-education/4_genesis_primitives/README.md	education		no-direct-reference		
-education/4_genesis_primitives/_docs/genesis_research_and_level_engine_synthesis.md	education		no-direct-reference		
-education/4_genesis_primitives/_images/README.md	education		no-direct-reference		
-education/4_genesis_primitives/_images/genesis_00_presentation_void.svg	education		no-direct-reference		
-education/4_genesis_primitives/_images/genesis_01_external_admission_datum.svg	education		no-direct-reference		
-education/4_genesis_primitives/_images/genesis_02_primitive_difference_separation.svg	education		no-direct-reference		
-education/4_genesis_primitives/_images/genesis_03_judgment_form_arities.svg	education		no-direct-reference		
-education/4_genesis_primitives/_images/genesis_04_instance_admission.svg	education		no-direct-reference		
-education/4_genesis_primitives/_images/genesis_05_metatheoretic_regime_state.svg	education		no-direct-reference		
-education/4_genesis_primitives/_images/genesis_06_minimal_candidate_response.svg	education		no-direct-reference		
-education/4_genesis_primitives/_images/genesis_07_observational_context_profiles.svg	education		no-direct-reference		
-education/4_genesis_primitives/_images/genesis_08_structural_isomorphism_quotient.svg	education		no-direct-reference		
-education/4_genesis_primitives/_images/genesis_09_readings_branch_closure.svg	education		no-direct-reference		
-education/4_genesis_primitives/_images/genesis_10_epistemic_quarantine.svg	education		no-direct-reference		
-education/4_genesis_primitives/_images/genesis_11_trace_algebra_confluence.svg	education		no-direct-reference		
-education/4_genesis_primitives/_images/genesis_12_deterministic_replay_export.svg	education		no-direct-reference		
-education/4_genesis_primitives/_images/genesis_13_primitive_passage_routing.svg	education		no-direct-reference		
-education/4_genesis_primitives/_images/genesis_14_search_exhaustion_gate.svg	education		no-direct-reference		
-education/4_genesis_primitives/_images/genesis_15_progress_licensing_contract.svg	education		no-direct-reference		
-education/4_genesis_primitives/_images/genesis_16_presentation_descent_coherence.svg	education		no-direct-reference		
-education/4_genesis_primitives/_images/genesis_17_digest_identity_compression.svg	education		no-direct-reference		
-education/4_genesis_primitives/_images/genesis_18_discrete_cochain_fencing.svg	education		no-direct-reference		
-education/4_genesis_primitives/_images/genesis_19_spectral_zeta_fencing.svg	education		no-direct-reference		
-education/4_genesis_primitives/_images/genesis_20_autopoietic_reflection_symmetry.svg	education		no-direct-reference		
-education/4_genesis_primitives/_images/genesis_21_combinatorial_simplex_ceiling.svg	education		no-direct-reference		
-education/4_genesis_primitives/archive/README.md	education		no-direct-reference		
-education/4_genesis_primitives/archive/genesis_pre_2026-10-09.md	education		no-direct-reference		
-education/4_genesis_primitives/code/README.md	education		no-direct-reference		
-education/4_genesis_primitives/code/__init__.py	education		no-direct-reference		
-education/4_genesis_primitives/code/check_genesis.py	education		no-direct-reference		
-education/4_genesis_primitives/code/tests/test_genesis_grammar.py	education		no-direct-reference		
-education/4_genesis_primitives/cosmology/README.md	education		no-direct-reference		
-education/4_genesis_primitives/cosmology/dag.md	education		no-direct-reference		
-education/4_genesis_primitives/cosmology/research-projects.md	education		no-direct-reference		
-education/4_genesis_primitives/cosmology/source-index.tsv	education		no-direct-reference		
-education/4_genesis_primitives/cosmology/source-review.md	education		no-direct-reference		
-education/4_genesis_primitives/cosmology/try-it.html	education		no-direct-reference		
-education/4_genesis_primitives/curriculum.md	education		no-direct-reference		
-education/4_genesis_primitives/demos/README.md	education		no-direct-reference		
-education/4_genesis_primitives/demos/__init__.py	education		no-direct-reference		
-education/4_genesis_primitives/demos/demo_01_genesis_ascent.py	education		no-direct-reference		
-education/4_genesis_primitives/demos/demo_02_observer_presheaf_cech_bell.py	education		no-direct-reference		
-education/4_genesis_primitives/demos/demo_03_regge_cech_curvature.py	education		no-direct-reference		
-education/4_genesis_primitives/demos/demo_04_sheaf_hott_quantum_regge.py	education		no-direct-reference		
-education/4_genesis_primitives/docs/supply_erasure_note.md	education		no-direct-reference		
-education/4_genesis_primitives/education_audit_2026-10-09.json	education		no-direct-reference		
-education/4_genesis_primitives/genesis.md	education		no-direct-reference		
-education/4_genesis_primitives/grammar/README.md	education		no-direct-reference		
-education/4_genesis_primitives/grammar/genesis.ebnf	education		no-direct-reference		
-education/4_genesis_primitives/grammar/genesis_conformance_cases.json	education		no-direct-reference		
-education/4_genesis_primitives/levels/README.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_00_presentation_void.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_01_external_admission_datum.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_02_primitive_difference_separation.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_03_judgment_form_arities.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_04_instance_admission.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_05_metatheoretic_regime_state.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_06_minimal_candidate_response.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_07_observational_context_profiles.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_08_structural_isomorphism_quotient.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_09_readings_branch_closure.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_100_open_horizon_claim_ledger.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_10_epistemic_quarantine.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_11_trace_algebra_confluence.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_12_deterministic_replay_export.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_13_primitive_passage_routing.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_14_search_exhaustion_gate.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_15_progress_licensing_contract.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_16_presentation_descent_coherence.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_17_digest_identity_compression.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_18_discrete_cochain_fencing.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_19_spectral_zeta_fencing.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_20_autopoietic_reflection_symmetry.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_21_combinatorial_simplex_ceiling.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_22_conservative_family_embedding.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_23_observer_descent_gluing.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_29_native_structure_separations.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_32_local_class_visibility_bounds.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_47_complex_pairs_no_signalling.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_55_no_signaling_marginal_bounds.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_65_quantum_gravity_bridge_commuting.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_66_signed_sum_character_refusal.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_80_scoped_authorization_invariants.md	education		no-direct-reference		
-education/4_genesis_primitives/levels/level_93_compiler_preservation_translation.md	education		no-direct-reference		
-education/4_genesis_primitives/normal_forms/README.md	education		no-direct-reference		
-education/4_genesis_primitives/normal_forms/nf.derivation.aonf.yaml	education		no-direct-reference		
-education/4_genesis_primitives/normal_forms/nf.derivation.apnf.yaml	education		no-direct-reference		
-education/4_genesis_primitives/normal_forms/nf.derivation.ignf.yaml	education		no-direct-reference		
-education/4_genesis_primitives/normal_forms/nf.derivation.irnf.yaml	education		no-direct-reference		
-education/4_genesis_primitives/normal_forms/nf.derivation.lsnf.yaml	education		no-direct-reference		
-education/4_genesis_primitives/normal_forms/nf.derivation.obnf.yaml	education		no-direct-reference		
-education/4_genesis_primitives/normal_forms/nf.derivation.pdnf.yaml	education		no-direct-reference		
-education/4_genesis_primitives/normal_forms/nf.derivation.rpnf.yaml	education		no-direct-reference		
-education/4_genesis_primitives/normal_forms/nf.epistemic.authority.yaml	education		no-direct-reference		
-education/4_genesis_primitives/normal_forms/nf.epistemic.efnf.yaml	education		no-direct-reference		
-education/4_genesis_primitives/normal_forms/nf.epistemic.enf.yaml	education		no-direct-reference		
-education/4_genesis_primitives/normal_forms/nf.epistemic.observer.yaml	education		no-direct-reference		
-education/4_genesis_primitives/normal_forms/nf.evidence.provenance.yaml	education		no-direct-reference		
-education/4_genesis_primitives/normal_forms/nf.runtime.mtnf.yaml	education		no-direct-reference		
-education/4_genesis_primitives/normal_forms/normal_form_contract_schema.yaml	education		no-direct-reference		
-education/4_genesis_primitives/normal_forms/shared_language_boundary.md	education		no-direct-reference		
-education/4_genesis_primitives/omega_codex_eschaton/Boundary_Weights.md	education		direct-reference	DER-91	algebraic-topology,chain-complexes
-education/4_genesis_primitives/omega_codex_eschaton/Campaign_Audit.md	education		direct-reference	DER-16579	clifford-algebra,combinatorial-geometry,general-relativity
-education/4_genesis_primitives/omega_codex_eschaton/Clock_and_Cone.md	education		direct-reference	DER-384,DER-14700	chain-complexes,geometry,graph-theory,linear-algebra,special-relativity
-education/4_genesis_primitives/omega_codex_eschaton/Closure_Continuation.md	education		direct-reference	DER-16405	group-theory,order-theory,relational-structures
-education/4_genesis_primitives/omega_codex_eschaton/Crossover_Questions.md	education		direct-reference	DER-177,DER-14700	geometry,harmonic-analysis,linear-algebra,number-theory,special-relativity,topology
-education/4_genesis_primitives/omega_codex_eschaton/EPIC_OMEGA_CODEX_ESCHATON.md	education		no-direct-reference		
-education/4_genesis_primitives/omega_codex_eschaton/Factor_Domains.md	education		direct-reference	DER-11	finite-state-behavior,sets-and-relations
-education/4_genesis_primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md	education		direct-reference	DER-94,DER-113,TFQ-0620	contextuality,enumeration,linear-algebra,quantum-formalism,rings-and-algebras
-education/4_genesis_primitives/omega_codex_eschaton/Genesis_Reconstruction.md	education		direct-reference	DER-05	relational-structures,universal-algebra
-education/4_genesis_primitives/omega_codex_eschaton/Interpreter_Limits.md	education		direct-reference	DER-17	finite-state-behavior,formal-verification,logic
-education/4_genesis_primitives/omega_codex_eschaton/Live_Transition_Handoff.md	education		no-direct-reference		
-education/4_genesis_primitives/omega_codex_eschaton/Network_Fidelity.md	education		direct-reference	DER-132	category-theory,graph-theory,group-theory
-education/4_genesis_primitives/omega_codex_eschaton/Observer_Pairs.md	education		direct-reference	DER-16400	sets-and-relations,universal-algebra
-education/4_genesis_primitives/omega_codex_eschaton/Observer_Visibility.md	education		direct-reference	DER-110	chain-complexes,functional-analysis,relational-structures
-education/4_genesis_primitives/omega_codex_eschaton/Passage_Attachment.md	education		direct-reference	DER-17119	finite-state-behavior,graph-theory
-education/4_genesis_primitives/omega_codex_eschaton/Pointed_Occurrence.md	education		direct-reference	DER-102	category-theory,relational-structures
-education/4_genesis_primitives/omega_codex_eschaton/Primitive_Witness.md	education		direct-reference	DER-01	group-theory,relational-structures
-education/4_genesis_primitives/omega_codex_eschaton/README.md	education		no-direct-reference		
-education/4_genesis_primitives/omega_codex_eschaton/Reading_F_Classes.md	education		direct-reference	DER-16534,OWE-6191	discrete-optimization,formal-verification,relational-structures
-education/4_genesis_primitives/omega_codex_eschaton/Relative_Compression.md	education		direct-reference	OWE-3568	information-theory,sets-and-relations
-education/4_genesis_primitives/omega_codex_eschaton/Report_Collision.md	education		direct-reference	DER-04	group-theory,relational-structures
-education/4_genesis_primitives/omega_codex_eschaton/Response_Prices.md	education		direct-reference	DER-16534	formal-verification,relational-structures
-education/4_genesis_primitives/omega_codex_eschaton/Stage_Refinement.md	education		direct-reference	DER-05	relational-structures,universal-algebra
-education/4_genesis_primitives/omega_codex_eschaton/Succession_and_Duration.md	education		direct-reference	DER-134	enumeration,finite-state-behavior,order-theory
-education/4_genesis_primitives/omega_codex_eschaton/Supply_and_Demand.md	education		direct-reference	DER-16822	finite-state-behavior,logic
-education/4_genesis_primitives/omega_codex_eschaton/Transport_and_Obstruction.md	education		direct-reference	DER-133	discrete-optimization,graph-theory,group-theory
-education/4_genesis_primitives/omega_codex_eschaton/Window_Capacity.md	education		direct-reference	DER-24263	enumeration,proof-theory,sets-and-relations
-education/4_genesis_primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md	education		direct-reference	DER-16238,DER-44977,DER-44985	automata-and-languages,computational-complexity,graph-theory,logic,sets-and-relations
-education/4_genesis_primitives/omega_codex_eschaton/audit_coverage.py	education		no-direct-reference		
-education/4_genesis_primitives/omega_codex_eschaton/coverage_ledger.json	education		direct-reference	DER-05	relational-structures,universal-algebra
-education/4_genesis_primitives/omega_codex_eschaton/generate_handout.py	education		no-direct-reference		
-education/4_genesis_primitives/omega_codex_eschaton/lesson_checks.py	education		no-direct-reference		
-education/4_genesis_primitives/omega_codex_eschaton/machine_context.json	education		no-direct-reference		
-education/4_genesis_primitives/omega_codex_eschaton/projection_quotient_descent.html	education		no-direct-reference		
-education/4_genesis_primitives/omega_codex_eschaton/projection_quotient_descent.md	education		no-direct-reference		
-education/4_genesis_primitives/omega_codex_eschaton/projection_quotient_descent.pdf	education		no-direct-reference		
-education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_1.json	education		direct-reference	OWE-6191	discrete-optimization,relational-structures
-education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_2.json	education		direct-reference	DER-134	enumeration,finite-state-behavior,order-theory
-education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_3.json	education		direct-reference	DER-133	discrete-optimization,graph-theory,group-theory
-education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_4.json	education		direct-reference	DER-110	chain-complexes,functional-analysis,relational-structures
-education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_4_support.json	education		direct-reference	DER-110	chain-complexes,functional-analysis,relational-structures
-education/4_genesis_primitives/omega_codex_eschaton/test_audit_coverage.py	education		no-direct-reference		
-education/4_genesis_primitives/omega_codex_eschaton/verification/boundary_weights.json	education		direct-reference	DER-91	algebraic-topology,chain-complexes
-education/4_genesis_primitives/omega_codex_eschaton/verification/closure_continuation.json	education		direct-reference	DER-16405	group-theory,order-theory,relational-structures
-education/4_genesis_primitives/omega_codex_eschaton/verification/der_05_atlas_snapshot.json	education		no-direct-reference		
-education/4_genesis_primitives/omega_codex_eschaton/verification/factor_domains.json	education		direct-reference	DER-11	finite-state-behavior,sets-and-relations
-education/4_genesis_primitives/omega_codex_eschaton/verification/factor_domains_compat.json	education		direct-reference	DER-11	finite-state-behavior,sets-and-relations
-education/4_genesis_primitives/omega_codex_eschaton/verification/handout_receipt.json	education		no-direct-reference		
-education/4_genesis_primitives/omega_codex_eschaton/verification/interpreter_limits.json	education		direct-reference	DER-17	finite-state-behavior,formal-verification,logic
-education/4_genesis_primitives/omega_codex_eschaton/verification/local_python.json	education		no-direct-reference		
-education/4_genesis_primitives/omega_codex_eschaton/verification/network_fidelity.json	education		direct-reference	DER-132	category-theory,graph-theory,group-theory
-education/4_genesis_primitives/omega_codex_eschaton/verification/obs_descent_bridge.json	education		direct-reference	DER-05	relational-structures,universal-algebra
-education/4_genesis_primitives/omega_codex_eschaton/verification/observation.json	education		direct-reference	DER-05	relational-structures,universal-algebra
-education/4_genesis_primitives/omega_codex_eschaton/verification/observation_compat.json	education		direct-reference	DER-05	relational-structures,universal-algebra
-education/4_genesis_primitives/omega_codex_eschaton/verification/observer_pairs.json	education		direct-reference	DER-16400	sets-and-relations,universal-algebra
-education/4_genesis_primitives/omega_codex_eschaton/verification/observer_pairs_compat.json	education		direct-reference	DER-16400	sets-and-relations,universal-algebra
-education/4_genesis_primitives/omega_codex_eschaton/verification/passage_attachment.json	education		direct-reference	DER-17119	finite-state-behavior,graph-theory
-education/4_genesis_primitives/omega_codex_eschaton/verification/pointed_occurrence.json	education		direct-reference	DER-102	category-theory,relational-structures
-education/4_genesis_primitives/omega_codex_eschaton/verification/pointed_occurrence_compat.json	education		direct-reference	DER-102	category-theory,relational-structures
-education/4_genesis_primitives/omega_codex_eschaton/verification/primitive_witness.json	education		direct-reference	DER-01	group-theory,relational-structures
-education/4_genesis_primitives/omega_codex_eschaton/verification/primitive_witness_compat.json	education		direct-reference	DER-01	group-theory,relational-structures
-education/4_genesis_primitives/omega_codex_eschaton/verification/reading_f_classes.json	education		direct-reference	DER-16534,OWE-6191	discrete-optimization,formal-verification,relational-structures
-education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression.json	education		direct-reference	OWE-3568	information-theory,sets-and-relations
-education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression_compat.json	education		direct-reference	OWE-3568	information-theory,sets-and-relations
-education/4_genesis_primitives/omega_codex_eschaton/verification/report_collision.json	education		direct-reference	DER-04	group-theory,relational-structures
-education/4_genesis_primitives/omega_codex_eschaton/verification/report_collision_compat.json	education		direct-reference	DER-04	group-theory,relational-structures
-education/4_genesis_primitives/omega_codex_eschaton/verification/response_prices.json	education		direct-reference	DER-16534	formal-verification,relational-structures
-education/4_genesis_primitives/omega_codex_eschaton/verification/s74_dag_maintenance.json	education		no-direct-reference		
-education/4_genesis_primitives/omega_codex_eschaton/verification/stage_refinement.json	education		direct-reference	DER-05	relational-structures,universal-algebra
-education/4_genesis_primitives/omega_codex_eschaton/verification/stage_refinement_compat.json	education		direct-reference	DER-05	relational-structures,universal-algebra
-education/4_genesis_primitives/omega_codex_eschaton/verification/succession_duration.json	education		direct-reference	DER-134	enumeration,finite-state-behavior,order-theory
-education/4_genesis_primitives/omega_codex_eschaton/verification/supply_and_demand.json	education		direct-reference	DER-16822	finite-state-behavior,logic
-education/4_genesis_primitives/omega_codex_eschaton/verification/three_point_map_invalidation.json	education		direct-reference	DER-16405	group-theory,order-theory,relational-structures
-education/4_genesis_primitives/omega_codex_eschaton/verification/transport_obstruction.json	education		direct-reference	DER-133	discrete-optimization,graph-theory,group-theory
-education/4_genesis_primitives/omega_codex_eschaton/verification/window_capacity.json	education		direct-reference	DER-24263	enumeration,proof-theory,sets-and-relations
-education/4_genesis_primitives/omega_codex_eschaton/verify_archived_profiles.py	education		no-direct-reference		
-education/4_genesis_primitives/omega_codex_eschaton/verify_obs_descent.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/README.md	education		no-direct-reference		
-education/4_genesis_primitives/primitives/__init__.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/__init__.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/apartness.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/attachment_ladder.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/canonical.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/controller_category.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/derivation_engine.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/endogenous_fidelity.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/hott_primitives.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/observer_inventory.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/presentation_relativity.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/primitive_contact.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/primitive_difference.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/primitive_passage.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/quantum_regge.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/refusal_and_boundary.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/renaming_structure.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/represented_progress.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/seed_and_regime.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/sheaf_theory.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/simplicial_complex.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/stable_content.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/tests/test_genesis_primitives.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/tests/test_primitive_boundaries.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/tests/test_sheaf_hott_quantum_regge.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/tests/test_supply_erasure.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/trace_algebra.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/transition_and_trace.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/code/weight_profile.py	education		no-direct-reference		
-education/4_genesis_primitives/primitives/lean4/Apartness.lean	education		no-direct-reference		
-education/4_genesis_primitives/primitives/lean4/AttachmentLadder.lean	education		no-direct-reference		
-education/4_genesis_primitives/primitives/lean4/AxiomAudit.lean	education		no-direct-reference		
-education/4_genesis_primitives/primitives/lean4/ControllerCategory.lean	education		no-direct-reference		
-education/4_genesis_primitives/primitives/lean4/DerivationEngine.lean	education		no-direct-reference		
-education/4_genesis_primitives/primitives/lean4/EndogenousFidelity.lean	education		no-direct-reference		
-education/4_genesis_primitives/primitives/lean4/ObserverInventory.lean	education		no-direct-reference		
-education/4_genesis_primitives/primitives/lean4/PresentationRelativity.lean	education		no-direct-reference		
-education/4_genesis_primitives/primitives/lean4/PrimitiveContact.lean	education		no-direct-reference		
-education/4_genesis_primitives/primitives/lean4/PrimitiveDifference.lean	education		no-direct-reference		
-education/4_genesis_primitives/primitives/lean4/PrimitivePassage.lean	education		no-direct-reference		
-education/4_genesis_primitives/primitives/lean4/RefusalAndBoundary.lean	education		no-direct-reference		
-education/4_genesis_primitives/primitives/lean4/RenamingStructure.lean	education		no-direct-reference		
-education/4_genesis_primitives/primitives/lean4/RepresentedProgress.lean	education		no-direct-reference		
-education/4_genesis_primitives/primitives/lean4/SeedAndRegime.lean	education		no-direct-reference		
-education/4_genesis_primitives/primitives/lean4/SimplicialComplex.lean	education		no-direct-reference		
-education/4_genesis_primitives/primitives/lean4/StableContent.lean	education		no-direct-reference		
-education/4_genesis_primitives/primitives/lean4/SupplyErasure.lean	education		no-direct-reference		
-education/4_genesis_primitives/primitives/lean4/TraceAlgebra.lean	education		no-direct-reference		
-education/4_genesis_primitives/primitives/lean4/TransitionAndTrace.lean	education		no-direct-reference		
-education/4_genesis_primitives/primitives/lean4/WeightProfile.lean	education		no-direct-reference		
-education/4_genesis_primitives/primitives/lean4/lake-manifest.json	education		no-direct-reference		
-education/4_genesis_primitives/primitives/lean4/lakefile.lean	education		no-direct-reference		
-education/4_genesis_primitives/primitives/lean4/lean-toolchain	education		no-direct-reference		
-education/4_genesis_primitives/primitives/meta_theory_deep_research_report.md	education		no-direct-reference		
-education/4_genesis_primitives/primitives/primitives_monograph.md	education		no-direct-reference		
-education/4_genesis_primitives/primitives/scripts/verify_lean.py	education		no-direct-reference		
-education/4_genesis_primitives/reading_guide.md	education		no-direct-reference		
-education/4_genesis_primitives/rewriting/rewriting_strategies_gen_wire.md	education		no-direct-reference		
-education/4_genesis_primitives/scripts/generate_genesis_svgs.py	education		no-direct-reference		
-education/4_genesis_primitives/source_crosswalk.md	education		no-direct-reference		
-education/4_genesis_primitives/video/script.yaml	education		no-direct-reference		
-education/4_genesis_primitives/wdp_integration.md	education		no-direct-reference		
-education/5_genesis_reading_notes/README.md	education		no-direct-reference		
-education/5_genesis_reading_notes/_images/genesis_ongoing_00_primordial_seed.svg	education		no-direct-reference		
-education/5_genesis_reading_notes/_images/genesis_ongoing_01_relation_embedding.svg	education		no-direct-reference		
-education/5_genesis_reading_notes/_images/genesis_ongoing_02_loop_ban_mss002.svg	education		no-direct-reference		
-education/5_genesis_reading_notes/_images/genesis_ongoing_03_discrete_cost_factor2.svg	education		no-direct-reference		
-education/5_genesis_reading_notes/_images/genesis_ongoing_04_bifurcation_lattice.svg	education		no-direct-reference		
-education/5_genesis_reading_notes/_images/genesis_ongoing_05_monotone_mass_growth.svg	education		no-direct-reference		
-education/5_genesis_reading_notes/_images/genesis_ongoing_06_stage_embeddings.svg	education		no-direct-reference		
-education/5_genesis_reading_notes/_images/genesis_ongoing_07_graph_reachability_closure.svg	education		no-direct-reference		
-education/5_genesis_reading_notes/_images/genesis_ongoing_08_discrete_primal_dual.svg	education		no-direct-reference		
-education/5_genesis_reading_notes/_images/genesis_ongoing_09_involution_swap.svg	education		no-direct-reference		
-education/5_genesis_reading_notes/_images/genesis_ongoing_10_five_structural_ceilings.svg	education		no-direct-reference		
-education/5_genesis_reading_notes/_images/genesis_ongoing_11_positioned_confluence.svg	education		no-direct-reference		
-education/5_genesis_reading_notes/_images/genesis_ongoing_12_meta_layer_apparatus.svg	education		no-direct-reference		
-education/5_genesis_reading_notes/_images/genesis_ongoing_13_cycle_classification.svg	education		no-direct-reference		
-education/5_genesis_reading_notes/_images/genesis_ongoing_14_bounded_search_horizon.svg	education		no-direct-reference		
-education/5_genesis_reading_notes/_images/genesis_ongoing_15_admission_record_boundary.svg	education		no-direct-reference		
-education/5_genesis_reading_notes/_images/genesis_ongoing_16_derivation_lattice.svg	education		no-direct-reference		
-education/5_genesis_reading_notes/_images/genesis_ongoing_17_packaging_isolation.svg	education		no-direct-reference		
-education/5_genesis_reading_notes/_images/genesis_ongoing_18_leftovers_unboundedness.svg	education		no-direct-reference		
-education/5_genesis_reading_notes/_images/genesis_ongoing_19_round_r1_cancellation.svg	education		no-direct-reference		
-education/5_genesis_reading_notes/_images/genesis_ongoing_20_round_r2_state_raising.svg	education		no-direct-reference		
-education/5_genesis_reading_notes/_images/genesis_ongoing_21_round_r3_twin_fills.svg	education		no-direct-reference		
-education/5_genesis_reading_notes/code/check_h3_pin.py	education		no-direct-reference		
-education/5_genesis_reading_notes/code/h3_origin_main_5d948832.lstree	education		no-direct-reference		
-education/5_genesis_reading_notes/curriculum/600_genesis_ongoing_overview/README.md	education		no-direct-reference		
-education/5_genesis_reading_notes/curriculum/600_genesis_ongoing_overview/concepts/lesson_600_01_genesis_ongoing_architecture.md	education		no-direct-reference		
-education/5_genesis_reading_notes/curriculum/600_genesis_ongoing_overview/notebooks/lesson_600_01_genesis_ongoing_architecture.ipynb	education		no-direct-reference		
-education/5_genesis_reading_notes/curriculum/600_genesis_ongoing_overview/scripts/.gitkeep	education		no-direct-reference		
-education/5_genesis_reading_notes/curriculum/600_genesis_ongoing_overview/scripts/lesson_600_01_genesis_ongoing_architecture.md	education		no-direct-reference		
-education/5_genesis_reading_notes/curriculum/600_genesis_ongoing_overview/videos/.gitkeep	education		no-direct-reference		
-education/5_genesis_reading_notes/curriculum/610_h3v7n5qf_derivations/README.md	education		no-direct-reference		
-education/5_genesis_reading_notes/curriculum/610_h3v7n5qf_derivations/concepts/lesson_610_01_h3v7n5qf_blind_derivations.md	education		no-direct-reference		
-education/5_genesis_reading_notes/curriculum/610_h3v7n5qf_derivations/notebooks/lesson_610_01_h3v7n5qf_blind_derivations.ipynb	education		no-direct-reference		
-education/5_genesis_reading_notes/curriculum/610_h3v7n5qf_derivations/scripts/.gitkeep	education		no-direct-reference		
-education/5_genesis_reading_notes/curriculum/610_h3v7n5qf_derivations/scripts/lesson_610_01_h3v7n5qf_blind_derivations.md	education		no-direct-reference		
-education/5_genesis_reading_notes/curriculum/610_h3v7n5qf_derivations/videos/.gitkeep	education		no-direct-reference		
-education/5_genesis_reading_notes/curriculum/620_genesis_ongoing_levels/README.md	education		no-direct-reference		
-education/5_genesis_reading_notes/curriculum/620_genesis_ongoing_levels/concepts/lesson_620_01_evolutionary_levels_overview.md	education		no-direct-reference		
-education/5_genesis_reading_notes/curriculum/620_genesis_ongoing_levels/notebooks/lesson_620_01_evolutionary_levels_overview.ipynb	education		no-direct-reference		
-education/5_genesis_reading_notes/curriculum/620_genesis_ongoing_levels/scripts/.gitkeep	education		no-direct-reference		
-education/5_genesis_reading_notes/curriculum/620_genesis_ongoing_levels/scripts/lesson_620_01_evolutionary_levels_overview.md	education		no-direct-reference		
-education/5_genesis_reading_notes/curriculum/620_genesis_ongoing_levels/videos/.gitkeep	education		no-direct-reference		
-education/5_genesis_reading_notes/curriculum/README.md	education		no-direct-reference		
-education/5_genesis_reading_notes/curriculum/scripts/.gitkeep	education		no-direct-reference		
-education/5_genesis_reading_notes/curriculum/videos/.gitkeep	education		no-direct-reference		
-education/5_genesis_reading_notes/genesis_ongoing.md	education		no-direct-reference		
-education/5_genesis_reading_notes/levels/README.md	education		no-direct-reference		
-education/5_genesis_reading_notes/levels/level_00_primordial_seed.md	education		no-direct-reference		
-education/5_genesis_reading_notes/levels/level_01_relation_embedding.md	education		no-direct-reference		
-education/5_genesis_reading_notes/levels/level_02_loop_ban_mss002.md	education		no-direct-reference		
-education/5_genesis_reading_notes/levels/level_03_discrete_cost_factor2.md	education		no-direct-reference		
-education/5_genesis_reading_notes/levels/level_04_bifurcation_lattice.md	education		no-direct-reference		
-education/5_genesis_reading_notes/levels/level_05_monotone_mass_growth.md	education		no-direct-reference		
-education/5_genesis_reading_notes/levels/level_06_stage_embeddings.md	education		no-direct-reference		
-education/5_genesis_reading_notes/levels/level_07_graph_reachability_closure.md	education		no-direct-reference		
-education/5_genesis_reading_notes/levels/level_08_discrete_primal_dual.md	education		no-direct-reference		
-education/5_genesis_reading_notes/levels/level_09_involution_swap.md	education		no-direct-reference		
-education/5_genesis_reading_notes/levels/level_10_five_structural_ceilings.md	education		no-direct-reference		
-education/5_genesis_reading_notes/levels/level_11_positioned_confluence.md	education		no-direct-reference		
-education/5_genesis_reading_notes/levels/level_12_meta_layer_apparatus.md	education		no-direct-reference		
-education/5_genesis_reading_notes/levels/level_13_cycle_classification.md	education		no-direct-reference		
-education/5_genesis_reading_notes/levels/level_14_bounded_search_horizon.md	education		no-direct-reference		
-education/5_genesis_reading_notes/levels/level_15_admission_record_boundary.md	education		no-direct-reference		
-education/5_genesis_reading_notes/levels/level_16_derivation_lattice.md	education		no-direct-reference		
-education/5_genesis_reading_notes/levels/level_17_packaging_isolation.md	education		no-direct-reference		
-education/5_genesis_reading_notes/levels/level_18_leftovers_unboundedness.md	education		no-direct-reference		
-education/5_genesis_reading_notes/levels/level_19_round_r1_cancellation.md	education		no-direct-reference		
-education/5_genesis_reading_notes/levels/level_20_round_r2_state_raising.md	education		no-direct-reference		
-education/5_genesis_reading_notes/levels/level_21_round_r3_twin_fills.md	education		no-direct-reference		
-education/5_genesis_reading_notes/normal_forms/README.md	education		no-direct-reference		
-education/5_genesis_reading_notes/normal_forms/nf.derivation.aonf.yaml	education		no-direct-reference		
-education/5_genesis_reading_notes/normal_forms/nf.derivation.rpnf.yaml	education		no-direct-reference		
-education/5_genesis_reading_notes/normal_forms/nf.epistemic.cnf.yaml	education		no-direct-reference		
-education/5_genesis_reading_notes/normal_forms/nf.epistemic.freshness.yaml	education		no-direct-reference		
-education/5_genesis_reading_notes/normal_forms/nf.evidence.ddanf.yaml	education		no-direct-reference		
-education/5_genesis_reading_notes/normal_forms/nf.evidence.provenance.yaml	education		no-direct-reference		
-education/6_genesis_foundations/genesis_19L57G1.md	education		no-direct-reference		
-education/6_genesis_foundations/genesis_ongoing.md	education		no-direct-reference		
-education/6_genesis_foundations/this_repo.md	education		no-direct-reference		
-education/7_genesis_language/SPEC.md	education		no-direct-reference		
+education/004_u1_genesis/foundations/genesis_19L57G1.md	education		no-direct-reference		
+education/004_u1_genesis/foundations/genesis_ongoing.md	education		no-direct-reference		
+education/004_u1_genesis/foundations/this_repo.md	education		no-direct-reference		
+education/004_u1_genesis/history_and_reconstruction.md	education		no-direct-reference		
+education/004_u1_genesis/language/SPEC.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/README.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/_docs/genesis_research_and_level_engine_synthesis.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/_images/README.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/_images/genesis_00_presentation_void.svg	education		no-direct-reference		
+education/004_u1_genesis/primitives/_images/genesis_01_external_admission_datum.svg	education		no-direct-reference		
+education/004_u1_genesis/primitives/_images/genesis_02_primitive_difference_separation.svg	education		no-direct-reference		
+education/004_u1_genesis/primitives/_images/genesis_03_judgment_form_arities.svg	education		no-direct-reference		
+education/004_u1_genesis/primitives/_images/genesis_04_instance_admission.svg	education		no-direct-reference		
+education/004_u1_genesis/primitives/_images/genesis_05_metatheoretic_regime_state.svg	education		no-direct-reference		
+education/004_u1_genesis/primitives/_images/genesis_06_minimal_candidate_response.svg	education		no-direct-reference		
+education/004_u1_genesis/primitives/_images/genesis_07_observational_context_profiles.svg	education		no-direct-reference		
+education/004_u1_genesis/primitives/_images/genesis_08_structural_isomorphism_quotient.svg	education		no-direct-reference		
+education/004_u1_genesis/primitives/_images/genesis_09_readings_branch_closure.svg	education		no-direct-reference		
+education/004_u1_genesis/primitives/_images/genesis_10_epistemic_quarantine.svg	education		no-direct-reference		
+education/004_u1_genesis/primitives/_images/genesis_11_trace_algebra_confluence.svg	education		no-direct-reference		
+education/004_u1_genesis/primitives/_images/genesis_12_deterministic_replay_export.svg	education		no-direct-reference		
+education/004_u1_genesis/primitives/_images/genesis_13_primitive_passage_routing.svg	education		no-direct-reference		
+education/004_u1_genesis/primitives/_images/genesis_14_search_exhaustion_gate.svg	education		no-direct-reference		
+education/004_u1_genesis/primitives/_images/genesis_15_progress_licensing_contract.svg	education		no-direct-reference		
+education/004_u1_genesis/primitives/_images/genesis_16_presentation_descent_coherence.svg	education		no-direct-reference		
+education/004_u1_genesis/primitives/_images/genesis_17_digest_identity_compression.svg	education		no-direct-reference		
+education/004_u1_genesis/primitives/_images/genesis_18_discrete_cochain_fencing.svg	education		no-direct-reference		
+education/004_u1_genesis/primitives/_images/genesis_19_spectral_zeta_fencing.svg	education		no-direct-reference		
+education/004_u1_genesis/primitives/_images/genesis_20_autopoietic_reflection_symmetry.svg	education		no-direct-reference		
+education/004_u1_genesis/primitives/_images/genesis_21_combinatorial_simplex_ceiling.svg	education		no-direct-reference		
+education/004_u1_genesis/primitives/archive/README.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/archive/genesis_pre_2026-10-09.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/code/README.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/code/__init__.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/code/check_genesis.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/code/tests/test_genesis_grammar.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/cosmology/README.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/cosmology/dag.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/cosmology/research-projects.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/cosmology/source-index.tsv	education		no-direct-reference		
+education/004_u1_genesis/primitives/cosmology/source-review.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/cosmology/try-it.html	education		no-direct-reference		
+education/004_u1_genesis/primitives/curriculum.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/demos/README.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/demos/__init__.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/demos/demo_01_genesis_ascent.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/demos/demo_02_observer_presheaf_cech_bell.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/demos/demo_03_regge_cech_curvature.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/demos/demo_04_sheaf_hott_quantum_regge.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/docs/supply_erasure_note.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/education_audit_2026-10-09.json	education		no-direct-reference		
+education/004_u1_genesis/primitives/genesis.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/grammar/README.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/grammar/genesis.ebnf	education		no-direct-reference		
+education/004_u1_genesis/primitives/grammar/genesis_conformance_cases.json	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/README.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_00_presentation_void.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_01_external_admission_datum.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_02_primitive_difference_separation.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_03_judgment_form_arities.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_04_instance_admission.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_05_metatheoretic_regime_state.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_06_minimal_candidate_response.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_07_observational_context_profiles.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_08_structural_isomorphism_quotient.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_09_readings_branch_closure.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_100_open_horizon_claim_ledger.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_10_epistemic_quarantine.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_11_trace_algebra_confluence.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_12_deterministic_replay_export.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_13_primitive_passage_routing.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_14_search_exhaustion_gate.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_15_progress_licensing_contract.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_16_presentation_descent_coherence.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_17_digest_identity_compression.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_18_discrete_cochain_fencing.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_19_spectral_zeta_fencing.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_20_autopoietic_reflection_symmetry.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_21_combinatorial_simplex_ceiling.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_22_conservative_family_embedding.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_23_observer_descent_gluing.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_29_native_structure_separations.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_32_local_class_visibility_bounds.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_47_complex_pairs_no_signalling.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_55_no_signaling_marginal_bounds.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_65_quantum_gravity_bridge_commuting.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_66_signed_sum_character_refusal.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_80_scoped_authorization_invariants.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/levels/level_93_compiler_preservation_translation.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/normal_forms/README.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/normal_forms/nf.derivation.aonf.yaml	education		no-direct-reference		
+education/004_u1_genesis/primitives/normal_forms/nf.derivation.apnf.yaml	education		no-direct-reference		
+education/004_u1_genesis/primitives/normal_forms/nf.derivation.ignf.yaml	education		no-direct-reference		
+education/004_u1_genesis/primitives/normal_forms/nf.derivation.irnf.yaml	education		no-direct-reference		
+education/004_u1_genesis/primitives/normal_forms/nf.derivation.lsnf.yaml	education		no-direct-reference		
+education/004_u1_genesis/primitives/normal_forms/nf.derivation.obnf.yaml	education		no-direct-reference		
+education/004_u1_genesis/primitives/normal_forms/nf.derivation.pdnf.yaml	education		no-direct-reference		
+education/004_u1_genesis/primitives/normal_forms/nf.derivation.rpnf.yaml	education		no-direct-reference		
+education/004_u1_genesis/primitives/normal_forms/nf.epistemic.authority.yaml	education		no-direct-reference		
+education/004_u1_genesis/primitives/normal_forms/nf.epistemic.efnf.yaml	education		no-direct-reference		
+education/004_u1_genesis/primitives/normal_forms/nf.epistemic.enf.yaml	education		no-direct-reference		
+education/004_u1_genesis/primitives/normal_forms/nf.epistemic.observer.yaml	education		no-direct-reference		
+education/004_u1_genesis/primitives/normal_forms/nf.evidence.provenance.yaml	education		no-direct-reference		
+education/004_u1_genesis/primitives/normal_forms/nf.runtime.mtnf.yaml	education		no-direct-reference		
+education/004_u1_genesis/primitives/normal_forms/normal_form_contract_schema.yaml	education		no-direct-reference		
+education/004_u1_genesis/primitives/normal_forms/shared_language_boundary.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/omega_codex_eschaton/Boundary_Weights.md	education		direct-reference	DER-91	algebraic-topology,chain-complexes
+education/004_u1_genesis/primitives/omega_codex_eschaton/Campaign_Audit.md	education		direct-reference	DER-16579	clifford-algebra,combinatorial-geometry,general-relativity
+education/004_u1_genesis/primitives/omega_codex_eschaton/Clock_and_Cone.md	education		direct-reference	DER-384,DER-14700	chain-complexes,geometry,graph-theory,linear-algebra,special-relativity
+education/004_u1_genesis/primitives/omega_codex_eschaton/Closure_Continuation.md	education		direct-reference	DER-16405	group-theory,order-theory,relational-structures
+education/004_u1_genesis/primitives/omega_codex_eschaton/Crossover_Questions.md	education		direct-reference	DER-177,DER-14700	geometry,harmonic-analysis,linear-algebra,number-theory,special-relativity,topology
+education/004_u1_genesis/primitives/omega_codex_eschaton/EPIC_OMEGA_CODEX_ESCHATON.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/omega_codex_eschaton/Factor_Domains.md	education		direct-reference	DER-11	finite-state-behavior,sets-and-relations
+education/004_u1_genesis/primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md	education		direct-reference	DER-94,DER-113,TFQ-0620	contextuality,enumeration,linear-algebra,quantum-formalism,rings-and-algebras
+education/004_u1_genesis/primitives/omega_codex_eschaton/Genesis_Reconstruction.md	education		direct-reference	DER-05	relational-structures,universal-algebra
+education/004_u1_genesis/primitives/omega_codex_eschaton/Interpreter_Limits.md	education		direct-reference	DER-17	finite-state-behavior,formal-verification,logic
+education/004_u1_genesis/primitives/omega_codex_eschaton/Live_Transition_Handoff.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/omega_codex_eschaton/Network_Fidelity.md	education		direct-reference	DER-132	category-theory,graph-theory,group-theory
+education/004_u1_genesis/primitives/omega_codex_eschaton/Observer_Pairs.md	education		direct-reference	DER-16400	sets-and-relations,universal-algebra
+education/004_u1_genesis/primitives/omega_codex_eschaton/Observer_Visibility.md	education		direct-reference	DER-110	chain-complexes,functional-analysis,relational-structures
+education/004_u1_genesis/primitives/omega_codex_eschaton/Passage_Attachment.md	education		direct-reference	DER-17119	finite-state-behavior,graph-theory
+education/004_u1_genesis/primitives/omega_codex_eschaton/Pointed_Occurrence.md	education		direct-reference	DER-102	category-theory,relational-structures
+education/004_u1_genesis/primitives/omega_codex_eschaton/Primitive_Witness.md	education		direct-reference	DER-01	group-theory,relational-structures
+education/004_u1_genesis/primitives/omega_codex_eschaton/README.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/omega_codex_eschaton/Reading_F_Classes.md	education		direct-reference	DER-16534,OWE-6191	discrete-optimization,formal-verification,relational-structures
+education/004_u1_genesis/primitives/omega_codex_eschaton/Relative_Compression.md	education		direct-reference	OWE-3568	information-theory,sets-and-relations
+education/004_u1_genesis/primitives/omega_codex_eschaton/Report_Collision.md	education		direct-reference	DER-04	group-theory,relational-structures
+education/004_u1_genesis/primitives/omega_codex_eschaton/Response_Prices.md	education		direct-reference	DER-16534	formal-verification,relational-structures
+education/004_u1_genesis/primitives/omega_codex_eschaton/Stage_Refinement.md	education		direct-reference	DER-05	relational-structures,universal-algebra
+education/004_u1_genesis/primitives/omega_codex_eschaton/Succession_and_Duration.md	education		direct-reference	DER-134	enumeration,finite-state-behavior,order-theory
+education/004_u1_genesis/primitives/omega_codex_eschaton/Supply_and_Demand.md	education		direct-reference	DER-16822	finite-state-behavior,logic
+education/004_u1_genesis/primitives/omega_codex_eschaton/Transport_and_Obstruction.md	education		direct-reference	DER-133	discrete-optimization,graph-theory,group-theory
+education/004_u1_genesis/primitives/omega_codex_eschaton/Window_Capacity.md	education		direct-reference	DER-24263	enumeration,proof-theory,sets-and-relations
+education/004_u1_genesis/primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md	education		direct-reference	DER-16238,DER-44977,DER-44985	automata-and-languages,computational-complexity,graph-theory,logic,sets-and-relations
+education/004_u1_genesis/primitives/omega_codex_eschaton/audit_coverage.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/omega_codex_eschaton/coverage_ledger.json	education		direct-reference	DER-05	relational-structures,universal-algebra
+education/004_u1_genesis/primitives/omega_codex_eschaton/generate_handout.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/omega_codex_eschaton/lesson_checks.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/omega_codex_eschaton/machine_context.json	education		no-direct-reference		
+education/004_u1_genesis/primitives/omega_codex_eschaton/projection_quotient_descent.html	education		no-direct-reference		
+education/004_u1_genesis/primitives/omega_codex_eschaton/projection_quotient_descent.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/omega_codex_eschaton/projection_quotient_descent.pdf	education		no-direct-reference		
+education/004_u1_genesis/primitives/omega_codex_eschaton/research_readings/s6_1.json	education		direct-reference	OWE-6191	discrete-optimization,relational-structures
+education/004_u1_genesis/primitives/omega_codex_eschaton/research_readings/s6_2.json	education		direct-reference	DER-134	enumeration,finite-state-behavior,order-theory
+education/004_u1_genesis/primitives/omega_codex_eschaton/research_readings/s6_3.json	education		direct-reference	DER-133	discrete-optimization,graph-theory,group-theory
+education/004_u1_genesis/primitives/omega_codex_eschaton/research_readings/s6_4.json	education		direct-reference	DER-110	chain-complexes,functional-analysis,relational-structures
+education/004_u1_genesis/primitives/omega_codex_eschaton/research_readings/s6_4_support.json	education		direct-reference	DER-110	chain-complexes,functional-analysis,relational-structures
+education/004_u1_genesis/primitives/omega_codex_eschaton/test_audit_coverage.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/boundary_weights.json	education		direct-reference	DER-91	algebraic-topology,chain-complexes
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/closure_continuation.json	education		direct-reference	DER-16405	group-theory,order-theory,relational-structures
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/der_05_atlas_snapshot.json	education		no-direct-reference		
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/factor_domains.json	education		direct-reference	DER-11	finite-state-behavior,sets-and-relations
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/factor_domains_compat.json	education		direct-reference	DER-11	finite-state-behavior,sets-and-relations
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/handout_receipt.json	education		no-direct-reference		
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/interpreter_limits.json	education		direct-reference	DER-17	finite-state-behavior,formal-verification,logic
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/local_python.json	education		no-direct-reference		
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/network_fidelity.json	education		direct-reference	DER-132	category-theory,graph-theory,group-theory
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/obs_descent_bridge.json	education		direct-reference	DER-05	relational-structures,universal-algebra
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/observation.json	education		direct-reference	DER-05	relational-structures,universal-algebra
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/observation_compat.json	education		direct-reference	DER-05	relational-structures,universal-algebra
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/observer_pairs.json	education		direct-reference	DER-16400	sets-and-relations,universal-algebra
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/observer_pairs_compat.json	education		direct-reference	DER-16400	sets-and-relations,universal-algebra
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/passage_attachment.json	education		direct-reference	DER-17119	finite-state-behavior,graph-theory
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/pointed_occurrence.json	education		direct-reference	DER-102	category-theory,relational-structures
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/pointed_occurrence_compat.json	education		direct-reference	DER-102	category-theory,relational-structures
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/primitive_witness.json	education		direct-reference	DER-01	group-theory,relational-structures
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/primitive_witness_compat.json	education		direct-reference	DER-01	group-theory,relational-structures
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/reading_f_classes.json	education		direct-reference	DER-16534,OWE-6191	discrete-optimization,formal-verification,relational-structures
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/relative_compression.json	education		direct-reference	OWE-3568	information-theory,sets-and-relations
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/relative_compression_compat.json	education		direct-reference	OWE-3568	information-theory,sets-and-relations
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/report_collision.json	education		direct-reference	DER-04	group-theory,relational-structures
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/report_collision_compat.json	education		direct-reference	DER-04	group-theory,relational-structures
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/response_prices.json	education		direct-reference	DER-16534	formal-verification,relational-structures
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/s74_dag_maintenance.json	education		no-direct-reference		
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/stage_refinement.json	education		direct-reference	DER-05	relational-structures,universal-algebra
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/stage_refinement_compat.json	education		direct-reference	DER-05	relational-structures,universal-algebra
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/succession_duration.json	education		direct-reference	DER-134	enumeration,finite-state-behavior,order-theory
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/supply_and_demand.json	education		direct-reference	DER-16822	finite-state-behavior,logic
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/three_point_map_invalidation.json	education		direct-reference	DER-16405	group-theory,order-theory,relational-structures
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/transport_obstruction.json	education		direct-reference	DER-133	discrete-optimization,graph-theory,group-theory
+education/004_u1_genesis/primitives/omega_codex_eschaton/verification/window_capacity.json	education		direct-reference	DER-24263	enumeration,proof-theory,sets-and-relations
+education/004_u1_genesis/primitives/omega_codex_eschaton/verify_archived_profiles.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/omega_codex_eschaton/verify_obs_descent.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/README.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/__init__.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/__init__.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/apartness.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/attachment_ladder.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/canonical.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/controller_category.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/derivation_engine.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/endogenous_fidelity.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/hott_primitives.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/observer_inventory.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/presentation_relativity.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/primitive_contact.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/primitive_difference.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/primitive_passage.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/quantum_regge.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/refusal_and_boundary.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/renaming_structure.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/represented_progress.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/seed_and_regime.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/sheaf_theory.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/simplicial_complex.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/stable_content.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/tests/test_genesis_primitives.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/tests/test_primitive_boundaries.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/tests/test_sheaf_hott_quantum_regge.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/tests/test_supply_erasure.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/trace_algebra.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/transition_and_trace.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/code/weight_profile.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/lean4/Apartness.lean	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/lean4/AttachmentLadder.lean	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/lean4/AxiomAudit.lean	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/lean4/ControllerCategory.lean	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/lean4/DerivationEngine.lean	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/lean4/EndogenousFidelity.lean	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/lean4/ObserverInventory.lean	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/lean4/PresentationRelativity.lean	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/lean4/PrimitiveContact.lean	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/lean4/PrimitiveDifference.lean	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/lean4/PrimitivePassage.lean	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/lean4/RefusalAndBoundary.lean	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/lean4/RenamingStructure.lean	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/lean4/RepresentedProgress.lean	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/lean4/SeedAndRegime.lean	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/lean4/SimplicialComplex.lean	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/lean4/StableContent.lean	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/lean4/SupplyErasure.lean	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/lean4/TraceAlgebra.lean	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/lean4/TransitionAndTrace.lean	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/lean4/WeightProfile.lean	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/lean4/lake-manifest.json	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/lean4/lakefile.lean	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/lean4/lean-toolchain	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/meta_theory_deep_research_report.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/primitives_monograph.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/primitives/scripts/verify_lean.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/reading_guide.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/rewriting/rewriting_strategies_gen_wire.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/scripts/generate_genesis_svgs.py	education		no-direct-reference		
+education/004_u1_genesis/primitives/source_crosswalk.md	education		no-direct-reference		
+education/004_u1_genesis/primitives/video/script.yaml	education		no-direct-reference		
+education/004_u1_genesis/primitives/wdp_integration.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/README.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/_images/genesis_ongoing_00_primordial_seed.svg	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/_images/genesis_ongoing_01_relation_embedding.svg	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/_images/genesis_ongoing_02_loop_ban_mss002.svg	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/_images/genesis_ongoing_03_discrete_cost_factor2.svg	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/_images/genesis_ongoing_04_bifurcation_lattice.svg	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/_images/genesis_ongoing_05_monotone_mass_growth.svg	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/_images/genesis_ongoing_06_stage_embeddings.svg	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/_images/genesis_ongoing_07_graph_reachability_closure.svg	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/_images/genesis_ongoing_08_discrete_primal_dual.svg	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/_images/genesis_ongoing_09_involution_swap.svg	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/_images/genesis_ongoing_10_five_structural_ceilings.svg	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/_images/genesis_ongoing_11_positioned_confluence.svg	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/_images/genesis_ongoing_12_meta_layer_apparatus.svg	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/_images/genesis_ongoing_13_cycle_classification.svg	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/_images/genesis_ongoing_14_bounded_search_horizon.svg	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/_images/genesis_ongoing_15_admission_record_boundary.svg	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/_images/genesis_ongoing_16_derivation_lattice.svg	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/_images/genesis_ongoing_17_packaging_isolation.svg	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/_images/genesis_ongoing_18_leftovers_unboundedness.svg	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/_images/genesis_ongoing_19_round_r1_cancellation.svg	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/_images/genesis_ongoing_20_round_r2_state_raising.svg	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/_images/genesis_ongoing_21_round_r3_twin_fills.svg	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/code/check_h3_pin.py	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/code/h3_origin_main_5d948832.lstree	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/curriculum/600_genesis_ongoing_overview/README.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/curriculum/600_genesis_ongoing_overview/concepts/lesson_600_01_genesis_ongoing_architecture.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/curriculum/600_genesis_ongoing_overview/notebooks/lesson_600_01_genesis_ongoing_architecture.ipynb	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/curriculum/600_genesis_ongoing_overview/scripts/.gitkeep	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/curriculum/600_genesis_ongoing_overview/scripts/lesson_600_01_genesis_ongoing_architecture.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/curriculum/600_genesis_ongoing_overview/videos/.gitkeep	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/curriculum/610_h3v7n5qf_derivations/README.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/curriculum/610_h3v7n5qf_derivations/concepts/lesson_610_01_h3v7n5qf_blind_derivations.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/curriculum/610_h3v7n5qf_derivations/notebooks/lesson_610_01_h3v7n5qf_blind_derivations.ipynb	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/curriculum/610_h3v7n5qf_derivations/scripts/.gitkeep	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/curriculum/610_h3v7n5qf_derivations/scripts/lesson_610_01_h3v7n5qf_blind_derivations.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/curriculum/610_h3v7n5qf_derivations/videos/.gitkeep	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/curriculum/620_genesis_ongoing_levels/README.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/curriculum/620_genesis_ongoing_levels/concepts/lesson_620_01_evolutionary_levels_overview.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/curriculum/620_genesis_ongoing_levels/notebooks/lesson_620_01_evolutionary_levels_overview.ipynb	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/curriculum/620_genesis_ongoing_levels/scripts/.gitkeep	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/curriculum/620_genesis_ongoing_levels/scripts/lesson_620_01_evolutionary_levels_overview.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/curriculum/620_genesis_ongoing_levels/videos/.gitkeep	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/curriculum/README.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/curriculum/scripts/.gitkeep	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/curriculum/videos/.gitkeep	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/genesis_ongoing.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/levels/README.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/levels/level_00_primordial_seed.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/levels/level_01_relation_embedding.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/levels/level_02_loop_ban_mss002.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/levels/level_03_discrete_cost_factor2.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/levels/level_04_bifurcation_lattice.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/levels/level_05_monotone_mass_growth.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/levels/level_06_stage_embeddings.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/levels/level_07_graph_reachability_closure.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/levels/level_08_discrete_primal_dual.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/levels/level_09_involution_swap.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/levels/level_10_five_structural_ceilings.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/levels/level_11_positioned_confluence.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/levels/level_12_meta_layer_apparatus.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/levels/level_13_cycle_classification.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/levels/level_14_bounded_search_horizon.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/levels/level_15_admission_record_boundary.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/levels/level_16_derivation_lattice.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/levels/level_17_packaging_isolation.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/levels/level_18_leftovers_unboundedness.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/levels/level_19_round_r1_cancellation.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/levels/level_20_round_r2_state_raising.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/levels/level_21_round_r3_twin_fills.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/normal_forms/README.md	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/normal_forms/nf.derivation.aonf.yaml	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/normal_forms/nf.derivation.rpnf.yaml	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/normal_forms/nf.epistemic.cnf.yaml	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/normal_forms/nf.epistemic.freshness.yaml	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/normal_forms/nf.evidence.ddanf.yaml	education		no-direct-reference		
+education/004_u1_genesis/reading_notes/normal_forms/nf.evidence.provenance.yaml	education		no-direct-reference		
+education/004_u1_genesis/start_here/README.md	education		no-direct-reference		
+education/004_u1_genesis/start_here/glossary.md	education		no-direct-reference		
+education/004_u1_genesis/start_here/how_we_know/integration_waves.md	education		no-direct-reference		
+education/004_u1_genesis/start_here/how_we_know/reading_the_map.md	education		no-direct-reference		
+education/004_u1_genesis/start_here/how_we_know/status_words.md	education		no-direct-reference		
+education/004_u1_genesis/start_here/toys/01_the_first_mark.md	education		no-direct-reference		
+education/004_u1_genesis/start_here/toys/02_two_things_no_names.md	education		no-direct-reference		
+education/004_u1_genesis/start_here/toys/02b_the_mirror.md	education		no-direct-reference		
+education/004_u1_genesis/start_here/toys/03_what_is_primitive.md	education		no-direct-reference		
+education/004_u1_genesis/start_here/toys/03b_the_flip_and_the_ladder.md	education		no-direct-reference		
+education/004_u1_genesis/start_here/toys/04_the_sign_character.md	education		no-direct-reference		
+education/004_u1_genesis/start_here/toys/05_what_you_may_forget.md	education		no-direct-reference		
+education/004_u1_genesis/start_here/toys/05b_keeping_and_refusing.md	education		no-direct-reference		
+education/004_u1_genesis/start_here/toys/06_locally_fine_globally_stuck.md	education		no-direct-reference		
+education/004_u1_genesis/start_here/toys/07_witnessed_difference.md	education		no-direct-reference		
+education/004_u1_genesis/start_here/toys/07b_one_way_of_seeing.md	education		no-direct-reference		
+education/004_u1_genesis/start_here/toys/08_what_a_shadow_eats.md	education		no-direct-reference		
+education/004_u1_genesis/start_here/toys/09_from_dots_to_a_line.md	education		no-direct-reference		
+education/004_u1_genesis/start_here/toys/10_what_a_rule_follower_can_do.md	education		no-direct-reference		
+education/004_u1_genesis/start_here/toys/11_stages_and_the_ledger.md	education		no-direct-reference		
+education/004_u1_genesis/start_here/toys/11b_smallest_alphabets.md	education		no-direct-reference		
+education/004_u1_genesis/start_here/toys/12_the_genesis_ladder.md	education		no-direct-reference		
+education/004_u1_genesis/start_here/toys/12b_a_language_for_saying_only_what_you_have.md	education		no-direct-reference		
+education/004_u1_genesis/start_here/toys/13_finite_quantum_next_door.md	education		no-direct-reference		
 education/8_witnessed_difference_programme/README.md	education		no-direct-reference		
 education/8_witnessed_difference_programme/_images/coda_00_witnessed_difference.svg	education		no-direct-reference		
 education/8_witnessed_difference_programme/_images/coda_01_observation_descent.svg	education		no-direct-reference		

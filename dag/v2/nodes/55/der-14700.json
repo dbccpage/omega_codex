@@ -68,21 +68,21 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "fb0a34df1694fa5e1829253a2a81837eb2e6e1f087c6307a396b6cbb76a31972",
+      "content_sha256": "91f0e78a3df8bb20b5638299add88120baf9adf8ddb09043d132c9eb804b2ddd",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/Clock_and_Cone.md",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Clock_and_Cone.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e0d86fb7ded730723bde627f260cbe8992e55586f6715217cfc2177f3e9c02e7",
+      "content_sha256": "c83b45dd5998da25b5cf173d0150617a3edc9cc40b850e079f792d5d5aece2c2",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14700_eschaton_calibration.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "465125f7912454629628953f5bbae7fd146b4151bc974375de6269e2a7885211",
+      "content_sha256": "e5a56007b6d86c16ecf7c0ca8e5b16df051cb30805a42935b342905a910813b4",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/Crossover_Questions.md",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Crossover_Questions.md",
       "role": "document_reference"
     }
   ],

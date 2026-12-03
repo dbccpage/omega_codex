@@ -34,13 +34,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "5272d647b71083782e454a46440a864bc98248b535081638e2ae7f81123b2fba",
+      "content_sha256": "e125b6a67cfef52b086eae519964b9ad9528b7af87e032d8c4a31417b78420c2",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a234ae2cbdc914a1788b189c1425be860b2f9cd9f55ce3f6917f4878697805e2",
+      "content_sha256": "b7ad0494520ea4ea62219cf820afcf161365d229ce8743c5bdfd26da5297d980",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16222_tm_projection.md",
       "role": "document_reference"
@@ -74,7 +74,7 @@
     "N01",
     "N24"
   ],
-  "revision": 5,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "An eight-state deterministic TM0 projects the first component of the binary pair. Its run is total on arbitrary input words with a bound of three times the input length plus one. The readout skips blank cells. The Rust census checks fst_all on every word of length 0 through 6 (127 words): the clock of budget 3|w|+1 returns, the cost is at most that budget, the machine is halted, and the output equals the first component of dec; checks that budget 0 returns none on each of those words, because state 0 moves; checks fst_pair on every pair of words of length 0 through 3 (225 pairs): the output equals the first word and dec of tpair equals that pair; and checks one tape whose cells are some true, blank, and some false, whose output is true then false, while a word of length 7 is not a row, a component of length 4 is not a row, and every longer word, eraseRun, scanRun, and DER-16223 stay in Lean.",
   "statement_sha256": "defef741bb794741565415d42a21407da17bc679c7a1171ee2a2fb9e53de2e99",

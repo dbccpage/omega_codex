@@ -108,13 +108,13 @@
       ]
     },
     {
-      "content_sha256": "9808be089950c34649f621d4f65ff6d8e58d20d6671b43099a1cf95104dcb07d",
+      "content_sha256": "f29607250d671cff57043b0f0ae63ef72523424d02909a2fab7d08745d0bb0cb",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44987_oracle_tape_bgs.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "880d000f304e298491d7e73b7e1255b944fdf37eb63a47797e3974867495a462",
+      "content_sha256": "64c70fb7ec8928ad96720e330f8088c167af4abd70dddb15006f71eb77c81077",
       "kind": "local_disk",
       "path": "experiments/computation/witnessed_difference_erasure/paper.md",
       "role": "document_reference"

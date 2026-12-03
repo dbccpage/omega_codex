@@ -78,13 +78,13 @@
       ]
     },
     {
-      "content_sha256": "64b143042fc9f363e24e8454334aa17d3e36328445a6c71c759fda3c687d5bec",
+      "content_sha256": "280279701484a6ef9eb62db3b84015dfac50e87f85c68cbb72251aa2e567a405",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44991_sparse_counting_compiler.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "880d000f304e298491d7e73b7e1255b944fdf37eb63a47797e3974867495a462",
+      "content_sha256": "64c70fb7ec8928ad96720e330f8088c167af4abd70dddb15006f71eb77c81077",
       "kind": "local_disk",
       "path": "experiments/computation/witnessed_difference_erasure/paper.md",
       "role": "document_reference"

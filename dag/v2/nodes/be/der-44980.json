@@ -36,13 +36,13 @@
       ]
     },
     {
-      "content_sha256": "fb7571c64610039d8bbff8fcfdc8919cb99512036d6d64ee7d6135f26bc103dc",
+      "content_sha256": "d39d5de3546f0da58cc015f3f6aaf5bbeaf6277024d214ba726c38551f92abb3",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44980_erasure_counting_and_barriers.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "880d000f304e298491d7e73b7e1255b944fdf37eb63a47797e3974867495a462",
+      "content_sha256": "64c70fb7ec8928ad96720e330f8088c167af4abd70dddb15006f71eb77c81077",
       "kind": "local_disk",
       "path": "experiments/computation/witnessed_difference_erasure/paper.md",
       "role": "document_reference"

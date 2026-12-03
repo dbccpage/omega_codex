@@ -27,7 +27,7 @@
       ]
     },
     {
-      "content_sha256": "5272d647b71083782e454a46440a864bc98248b535081638e2ae7f81123b2fba",
+      "content_sha256": "e125b6a67cfef52b086eae519964b9ad9528b7af87e032d8c4a31417b78420c2",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
@@ -35,8 +35,8 @@
     {
       "kind": "local_disk",
       "role": "document_reference",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md",
-      "content_sha256": "668d12974ce0b3fba4bd4be989d0c4de63a4007bdf3b8e7a7caa66a348b8a732"
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md",
+      "content_sha256": "daa611f5bc0761bfd6f6c7fef7210895fcd864a5dab30b4932253158b2d1c36d"
     }
   ],
   "bucket": "DERIVED",

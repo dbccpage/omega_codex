@@ -54,13 +54,13 @@
       ]
     },
     {
-      "content_sha256": "fd3ff596696483fa985952bafd4a71525f94651baffe6f3b008d66f092b1e6cd",
+      "content_sha256": "216703ef74846d363c503cdc97526efa97237ae4e1a8cf12f45238a91bb9349f",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44983_fano_retraction_and_matchgates.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "880d000f304e298491d7e73b7e1255b944fdf37eb63a47797e3974867495a462",
+      "content_sha256": "64c70fb7ec8928ad96720e330f8088c167af4abd70dddb15006f71eb77c81077",
       "kind": "local_disk",
       "path": "experiments/computation/witnessed_difference_erasure/paper.md",
       "role": "document_reference"

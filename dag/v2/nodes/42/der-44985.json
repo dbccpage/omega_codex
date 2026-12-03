@@ -37,21 +37,21 @@
       ]
     },
     {
-      "content_sha256": "553ddddf8d5729fd08be87009f38a7bf1e6b3b37088dc5afbfc779ab5f487470",
+      "content_sha256": "d65b765094db809196832d22e15b0160dc5e9c4d6be2c74ec4d56a642bee0215",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44985_witnessed_occurrence_cost.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "880d000f304e298491d7e73b7e1255b944fdf37eb63a47797e3974867495a462",
+      "content_sha256": "64c70fb7ec8928ad96720e330f8088c167af4abd70dddb15006f71eb77c81077",
       "kind": "local_disk",
       "path": "experiments/computation/witnessed_difference_erasure/paper.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "668d12974ce0b3fba4bd4be989d0c4de63a4007bdf3b8e7a7caa66a348b8a732",
+      "content_sha256": "daa611f5bc0761bfd6f6c7fef7210895fcd864a5dab30b4932253158b2d1c36d",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md",
       "role": "document_reference"
     }
   ],

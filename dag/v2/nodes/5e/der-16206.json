@@ -31,7 +31,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "e22c82246931db5c88f55122d2fcd03e6c3a9036d8602374c375816c0a58679f",
+      "content_sha256": "08cc62ce4c39b9d7ec9e3bf00df0a4e026e612bebda10fdfe1bf1032770aeeb1",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/repair.md",
       "role": "document_reference"
@@ -70,7 +70,7 @@
     "N27",
     "N28"
   ],
-  "revision": 5,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "The least integer shift sum lies between the loop cost plus the pair disagreement and that same lower bound plus twice the oriented complete-graph objective at any comparison potential. The Rust census checks the 81 ordered atom lists with term count 0 through 2 and length 0 through 2 whose endpoints lie below that count, against the potentials in {-1, 0, 1} on those terms (679 pairs): each pair meets the reverse residual bound and the loop-plus-disagreement floor, and on each list the least shift sum inside that box meets the upper bound at every potential in the box; that census does not claim the box contains the global integer minimizer and does not claim every state.",
   "statement_sha256": "ba402429777233f9a8dbd7438401bc462e1b58b262c55586a3da1ea53bcca55d",

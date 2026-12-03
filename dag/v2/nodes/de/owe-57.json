@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5272d647b71083782e454a46440a864bc98248b535081638e2ae7f81123b2fba",
+      "content_sha256": "e125b6a67cfef52b086eae519964b9ad9528b7af87e032d8c4a31417b78420c2",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
@@ -35,7 +35,7 @@
   "research_map_refs": [
     "N21"
   ],
-  "revision": 3,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "OPEN: that the TM0 machine compiled from the TM2 interpreter halts with a tape from which the value of the program can be read off (the output form), not only that it halts exactly when the value is defined. The legacy carries the halting equivalence and the TM2-level output (tm2_computes_eval) but records the TM0 output form as open (TFQM COMP-C6-TM0-OUTPUT-FORM-OPEN); halting equivalence alone must not be quoted as the stronger output theorem. Source: atlas from_first_mark_to_quantum_computing.md section 1. Discharge: an output-decoding theorem for the TM1 to TM0 compiler. Reconstruction: The pinned TFQM interpreter, compiler, output and computability statements and the remaining concrete premises are identified in the import record. Reconstruction: DER-16219 checks the following result. In the projected marked track every finite representative of a terminal singleton output, including any padding and the empty binary numeral for zero, decodes to its natural value. The pinned compiler relations in the derivation transfer this representation to the terminal tape of the fixed machine M0.",
   "statement_sha256": "fd7cb222912f2e03901da62a248c671a58fdf2fb92e45b16873082b71513ae2c",

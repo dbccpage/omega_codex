@@ -58,13 +58,13 @@
       ]
     },
     {
-      "content_sha256": "2f25a4cf860f44a3e9e6b9f61429c8ac4d7de2605dea54009dda62cdc3538397",
+      "content_sha256": "86f509db0b24ebba91b490c50a4837d3206ce1d020606f673edd80228d810ffe",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44982_parsimonious_patch_algebra.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "880d000f304e298491d7e73b7e1255b944fdf37eb63a47797e3974867495a462",
+      "content_sha256": "64c70fb7ec8928ad96720e330f8088c167af4abd70dddb15006f71eb77c81077",
       "kind": "local_disk",
       "path": "experiments/computation/witnessed_difference_erasure/paper.md",
       "role": "document_reference"

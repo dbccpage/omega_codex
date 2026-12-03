@@ -1,5 +1,5 @@
 {
-  "dag_sha256_lf": "c2e8f95c0ca8eb7f035a0ca0f8005292231318cb5b0cc25884a535991de5fade",
+  "dag_sha256_lf": "646d5dd1eabfa49dd69dc5606f64167dfe07bfcaf57dff146fb2fc1d618c3f7d",
   "canonical_nodes": 4802,
   "canonical_edges": 11231,
   "topic_review": {
@@ -26,7 +26,7 @@
     "derivations/direct-reference": 2227,
     "derivations/no-direct-reference": 9067,
     "education/direct-reference": 60,
-    "education/no-direct-reference": 2589,
+    "education/no-direct-reference": 2590,
     "experiments/direct-reference": 11,
     "experiments/no-direct-reference": 3097,
     "lean/direct-reference": 1259,

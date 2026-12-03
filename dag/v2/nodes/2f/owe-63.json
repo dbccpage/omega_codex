@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5272d647b71083782e454a46440a864bc98248b535081638e2ae7f81123b2fba",
+      "content_sha256": "e125b6a67cfef52b086eae519964b9ad9528b7af87e032d8c4a31417b78420c2",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
     "N16",
     "N21"
   ],
-  "revision": 3,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Completed for the fixed interpreter of OWE-55 in the pinned Mathlib host. In core Lean, DER-188 establishes the normal-form reach obstruction relative to a decider class satisfying four interpreter premises. Its bool_fixed_interpreter_fixture illustrates why the choice of class matters. DER-16226 establishes the realization and closure properties of Kleene-computable predicates. DER-16227 supplies the arithmetic used by DER-16228 to compute the canonical start word and establish faithful finite-word numbering. The core bridge retains the fixed machine simulation as a premise. In the external host, KleeneEvaluation establishes agreement with Mathlib Code.eval, and FixedInterpreter supplies the concrete machine simulation. Its fixed_bundle instantiates all four premises for the computable class. Its no_mathlib_decider theorem rules out a total Boolean decider of normal-form reach on all finite words of this machine. The original obligation arose in the review of PR #41 (2026-11-11), ASK-02.",
   "statement_sha256": "c17ddefd3fc996921469e4f80c55867b1cd0b22f5fd145e4b008eb3c170e2546",

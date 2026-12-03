@@ -2,7 +2,7 @@
 
 **AuthorityEffect:** None.  
 **Prerequisites:** None.  
-**Next Strand:** [`genesis_primitives`](../../4_genesis_primitives/README.md).
+**Next Strand:** [`genesis_primitives`](../../004_u1_genesis/primitives/README.md).
 
 ---
 
@@ -215,4 +215,4 @@ Then rewrite one claim from an old version of this strand (for example the "Prom
 
 Once you have completed this curriculum and validated the local checker:
 $$\text{000 Pre-Genesis} \quad\longrightarrow\quad \textbf{001 Genesis}$$
-Proceed to [`education/4_genesis_primitives/README.md`](../../4_genesis_primitives/README.md) to study the sealed 19L57G1 derivation engine and the Two Boxed Laws.
+Proceed to [`education/004_u1_genesis/primitives/README.md`](../../004_u1_genesis/primitives/README.md) to study the sealed 19L57G1 derivation engine and the Two Boxed Laws.

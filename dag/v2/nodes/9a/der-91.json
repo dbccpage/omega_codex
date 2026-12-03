@@ -69,21 +69,21 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "16840476ada9cc6fb654944e210c94648a45af8d137ff23707eb84e592b6197f",
+      "content_sha256": "e63c1dd4505f636cdb89ab0cd50efde0c18d38d8def3dcc9947de60c9a6c9e3b",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_91_eschaton_boundary_weights.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ad3c77fe8bda6688572d8d6d98f6de2bc9873935974c10a0f4827c04ee956c5a",
+      "content_sha256": "55e6267839ef073f97760e94b8ae4baedfe34f27bad68d0b5a4fce3d97c03b0e",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/Boundary_Weights.md",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Boundary_Weights.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "53fda9bb50bb113b5f82fa02a95132575448b78ae1159d206f2fc1f044db4fa7",
       "kind": "local_disk",
-      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/boundary_weights.json",
+      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/boundary_weights.json",
       "role": "document_reference"
     }
   ],
@@ -121,7 +121,7 @@
     "N28",
     "OQ-02"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "In lean4/WitnessedDifference/GeneralBoundaryCancellation.lean: states the list-level chain identity coeffN tau (pushN (bdN sigma)) = 0 for every sigma, tau : List Nat (d2_zero_unrestricted), with the declared alternating sign sgn i = (-1)^i over Int and facets sigma.eraseIdx i. The argument is the deletion-order pairing: for a < b the ordered pairs (b, a) and (a, b - 1) give the same codimension-two list (eraseIdx_swap) with opposite signs (sgn_cancel), and the triangular reindexing is exact (tri_transpose, coeff_rect, dterm_cancel). No well-formedness hypothesis appears. Negative fixtures, decided: the signless composite on [0, 1, 2] has coefficient 2 at each vertex and on [0, 1, 2, 3] coefficient 2 at [0, 1], while the signed composite is 0 (signless_countermodel, signless_countermodel_dim3), so the vanishing rests on the declared signs; the pseudo-cell [0, 0, 1] still cancels at [0] and [1] while positions 0 and 1 give the same facet and the slot [0] collects 4 ordered terms against 2 for [0, 1, 2] (illformed_countermodel). This is the general case of LocalGlobalObstruction.boundary_cancellation_tet_signed (DER-13). It is a chain identity only: it states no cochain exactness beyond d o d = 0 on list chains and does not discharge IMG-01 (non-abelian presheaf cohomology stays IMAGINED).",
   "statement_sha256": "c74164371d565fe7fb9846c87d535924ea780688c0a3480c87bc78208f956430",

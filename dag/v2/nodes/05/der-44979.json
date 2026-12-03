@@ -46,13 +46,13 @@
       ]
     },
     {
-      "content_sha256": "68f3e0bdef7f75a31426c22691a0eeb648f92a6da835093c53ef80da530d71d5",
+      "content_sha256": "9a1abdc948561fd59b7d4363e07d4f17bf8a0043c193405c79cbdd28e23dad91",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44979_local_replacement_obstructions.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "880d000f304e298491d7e73b7e1255b944fdf37eb63a47797e3974867495a462",
+      "content_sha256": "64c70fb7ec8928ad96720e330f8088c167af4abd70dddb15006f71eb77c81077",
       "kind": "local_disk",
       "path": "experiments/computation/witnessed_difference_erasure/paper.md",
       "role": "document_reference"
