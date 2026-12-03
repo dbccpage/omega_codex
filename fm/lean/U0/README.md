@@ -21,6 +21,12 @@ lake build U0Studies
 lake -d fm/lean build GenesisFoundations GenesisPrototype U1ContactChecks
 ```
 
+## Adding or replacing Liv’s question
+
+“I was waiting for Tom to let me in.” In this constructed rehearsal, Tom offers to hold the beat and leave the turn open. Liv can accept, decline, or say that the offer misses what she meant. If she accepts the wording “Did you experience an opening to come in?” and answers it, keep her answer under her name. A pass stays blank. Her answer and the audience’s laughter are the two recorded bits in this example.
+
+If Liv **adds** her question, a reader must be able to recover both answers. Two takes can both get a laugh while Liv answers yes on one and no on the other. Across the four possible answered takes, every adequate report must distinguish all four. Storing the pair suffices. If she **replaces** the laughter question, her answer alone suffices. A laughing and a silent audience can then get the same report. The earlier take can stay in the archive even when the new task has no use for its laughter field. The model takes Liv’s accepted wording and attributed answer as inputs. [QuestionRevision proofs in the retake module](ConcernRetake.lean) · [Earlier definition of adequacy](Participation.lean)
+
 ## U0 rehearsal examples
 
 [U0Beginning.lean](U0Beginning.lean) gives small models of denial on an occasion, reciprocal marks and wetness. [Participation.lean](Participation.lean) tests how a participant’s question changes what a rehearsal can establish. [Try the rehearsal](../../../experiments/u0/participation/README.md).
