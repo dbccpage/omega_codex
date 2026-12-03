@@ -1,5 +1,5 @@
 path	estate	tracked_files_below	referenced_files_below	dag_ids_linked_below	linked_reviewed_subjects
-atlas/archive	atlas-archive	8095	35	DER-341,DER-16001,DER-16002,DER-16003,DER-16004,DER-16005,DER-16006,DER-16007,DER-16008,DER-16009,DER-16010,DER-16011,DER-16012,DER-16013,DER-16014,DER-16015,DER-16016,DER-16017,DER-16018,DER-16019,DER-16020,DER-16021,DER-16022,DER-16023,DER-16024,DER-16025,DER-16026,DER-16027,DER-16028,DER-16029,DER-16030,DER-16031,DER-16032,DER-16033,DER-16034,DER-16035,DER-16036,DER-16037,DER-16038,DER-16309,DER-16310,DER-16328,DER-16329,DER-16330,DER-16331,DER-16332,DER-16333,DER-16334,DER-16335,DER-16336,DER-16337,DER-16338,DER-16339,DER-16340,DER-16356,DER-16358,OWE-8101,OWE-8102,OWE-8103,OWE-8104,OWE-8105,OWE-8106,OWE-8107,OWE-8108,OWE-8109,OWE-8110,OWE-8111,OWE-8112,OWE-8113,OWE-8114,OWE-8115,OWE-8116,OWE-8117,OWE-8118,OWE-8119,OWE-8120,OWE-8121,OWE-8122,OWE-8123,OWE-8124,OWE-8125,OWE-8126,OWE-8127,OWE-8128,OWE-8129,OWE-8130,OWE-8131,OWE-8132,TFQ-0600,TFQ-0609,TFQ-0611	algebraic-topology,category-theory,chain-complexes,contextuality,elementary-number-theory,enumeration,finite-state-behavior,formal-verification,graph-theory,inequalities,information-theory,linear-algebra,logic,mechanized-proof,model-theory,operator-theory,optimization,order-theory,probability,proof-theory,quantum-formalism,relational-structures,rings-and-algebras,scheduling,sets-and-relations,statistics
+atlas/archive	atlas-archive	8049	35	DER-341,DER-16001,DER-16002,DER-16003,DER-16004,DER-16005,DER-16006,DER-16007,DER-16008,DER-16009,DER-16010,DER-16011,DER-16012,DER-16013,DER-16014,DER-16015,DER-16016,DER-16017,DER-16018,DER-16019,DER-16020,DER-16021,DER-16022,DER-16023,DER-16024,DER-16025,DER-16026,DER-16027,DER-16028,DER-16029,DER-16030,DER-16031,DER-16032,DER-16033,DER-16034,DER-16035,DER-16036,DER-16037,DER-16038,DER-16309,DER-16310,DER-16328,DER-16329,DER-16330,DER-16331,DER-16332,DER-16333,DER-16334,DER-16335,DER-16336,DER-16337,DER-16338,DER-16339,DER-16340,DER-16356,DER-16358,OWE-8101,OWE-8102,OWE-8103,OWE-8104,OWE-8105,OWE-8106,OWE-8107,OWE-8108,OWE-8109,OWE-8110,OWE-8111,OWE-8112,OWE-8113,OWE-8114,OWE-8115,OWE-8116,OWE-8117,OWE-8118,OWE-8119,OWE-8120,OWE-8121,OWE-8122,OWE-8123,OWE-8124,OWE-8125,OWE-8126,OWE-8127,OWE-8128,OWE-8129,OWE-8130,OWE-8131,OWE-8132,TFQ-0600,TFQ-0609,TFQ-0611	algebraic-topology,category-theory,chain-complexes,contextuality,elementary-number-theory,enumeration,finite-state-behavior,formal-verification,graph-theory,inequalities,information-theory,linear-algebra,logic,mechanized-proof,model-theory,operator-theory,optimization,order-theory,probability,proof-theory,quantum-formalism,relational-structures,rings-and-algebras,scheduling,sets-and-relations,statistics
 atlas/archive/000_genesis	atlas-archive	356	0		
 atlas/archive/000_genesis/000_u0_eschaton	atlas-archive	1	0		
 atlas/archive/000_genesis/paper	atlas-archive	3	0		
@@ -1178,9 +1178,9 @@ atlas/archive/080_simplex_normal_forms_source/lean4	atlas-archive	5	0
 atlas/archive/080_simplex_normal_forms_source/lean4/SimplexNf	atlas-archive	2	0		
 atlas/archive/080_simplex_normal_forms_source/normal_forms	atlas-archive	1	0		
 atlas/archive/080_simplex_normal_forms_source/scripts	atlas-archive	1	0		
-atlas/archive/quantum_like_files	atlas-archive	155	0		
+atlas/archive/quantum_like_files	atlas-archive	109	0		
 atlas/archive/quantum_like_files/code	atlas-archive	21	0		
-atlas/archive/quantum_like_files/fsp	atlas-archive	120	0		
+atlas/archive/quantum_like_files/fsp	atlas-archive	74	0		
 atlas/archive/quantum_like_files/fsp/000_meron_sign_problem	atlas-archive	40	0		
 atlas/archive/quantum_like_files/fsp/000_meron_sign_problem/docs	atlas-archive	21	0		
 atlas/archive/quantum_like_files/fsp/000_meron_sign_problem/docs/replay_2026_10_02	atlas-archive	10	0		
@@ -1191,19 +1191,6 @@ atlas/archive/quantum_like_files/fsp/001_hubbard_sign_problem	atlas-archive	8	0
 atlas/archive/quantum_like_files/fsp/001_hubbard_sign_problem/code	atlas-archive	3	0		
 atlas/archive/quantum_like_files/fsp/001_hubbard_sign_problem/code/tests	atlas-archive	1	0		
 atlas/archive/quantum_like_files/fsp/001_hubbard_sign_problem/docs	atlas-archive	2	0		
-atlas/archive/quantum_like_files/fsp/authorization_incompleteness	atlas-archive	46	0		
-atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence	atlas-archive	32	0		
-atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/axiom_reports	atlas-archive	4	0		
-atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original	atlas-archive	25	0		
-atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/code	atlas-archive	10	0		
-atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/code/integration_tests	atlas-archive	1	0		
-atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/code/replay_packet	atlas-archive	7	0		
-atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/code/tests	atlas-archive	2	0		
-atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/evidence	atlas-archive	1	0		
-atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/formal	atlas-archive	12	0		
-atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/reconstructed	atlas-archive	1	0		
-atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/replay_results	atlas-archive	1	0		
-atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/tools	atlas-archive	1	0		
 atlas/archive/quantum_like_files/fsp/code	atlas-archive	1	0		
 atlas/archive/quantum_like_files/fsp/code/sign_sql	atlas-archive	1	0		
 atlas/archive/quantum_like_files/fsp/docs	atlas-archive	11	0		
@@ -3564,7 +3551,20 @@ education/9_omega_engine_documentation/019_oeops/curriculum	education	6	0
 education/9_omega_engine_documentation/019_oeops/curriculum/concepts	education	3	0		
 education/9_omega_engine_documentation/019_oeops/curriculum/scripts	education	1	0		
 education/9_omega_engine_documentation/019_oeops/curriculum/videos	education	1	0		
-experiments	experiments	3390	11	DER-10605,DER-10606,DER-10607,DER-10608,DER-10609,DER-16570,DER-16571,DER-16573,DER-16574,DER-16575,DER-16576,DER-16577,DER-16578,DER-44977,DER-44978,DER-44979,DER-44980,DER-44981,DER-44982,DER-44983,DER-44984,DER-44985,DER-44986,DER-44987,DER-44988,DER-44989,DER-44990,DER-44991,DER-44992,OWE-206,OWE-8040	algebraic-topology,automata-and-languages,codes,combinatorial-geometry,computability,computational-complexity,discrete-optimization,enumeration,epistemology,finite-state-behavior,formal-verification,general-relativity,graph-theory,group-theory,information-theory,linear-algebra,logic,mechanized-proof,numerical-analysis,order-theory,philosophy-of-mind,quantum-entanglement,quantum-gravity,relational-structures,rewriting,sets-and-relations,special-relativity,statistics,type-theory,universal-algebra
+experiments	experiments	3436	11	DER-10605,DER-10606,DER-10607,DER-10608,DER-10609,DER-16570,DER-16571,DER-16573,DER-16574,DER-16575,DER-16576,DER-16577,DER-16578,DER-44977,DER-44978,DER-44979,DER-44980,DER-44981,DER-44982,DER-44983,DER-44984,DER-44985,DER-44986,DER-44987,DER-44988,DER-44989,DER-44990,DER-44991,DER-44992,OWE-206,OWE-8040	algebraic-topology,automata-and-languages,codes,combinatorial-geometry,computability,computational-complexity,discrete-optimization,enumeration,epistemology,finite-state-behavior,formal-verification,general-relativity,graph-theory,group-theory,information-theory,linear-algebra,logic,mechanized-proof,numerical-analysis,order-theory,philosophy-of-mind,quantum-entanglement,quantum-gravity,relational-structures,rewriting,sets-and-relations,special-relativity,statistics,type-theory,universal-algebra
+experiments/authorization_incompleteness	experiments	46	0		
+experiments/authorization_incompleteness/evidence	experiments	32	0		
+experiments/authorization_incompleteness/evidence/axiom_reports	experiments	4	0		
+experiments/authorization_incompleteness/evidence/original	experiments	25	0		
+experiments/authorization_incompleteness/evidence/original/code	experiments	10	0		
+experiments/authorization_incompleteness/evidence/original/code/integration_tests	experiments	1	0		
+experiments/authorization_incompleteness/evidence/original/code/replay_packet	experiments	7	0		
+experiments/authorization_incompleteness/evidence/original/code/tests	experiments	2	0		
+experiments/authorization_incompleteness/evidence/original/evidence	experiments	1	0		
+experiments/authorization_incompleteness/evidence/original/formal	experiments	12	0		
+experiments/authorization_incompleteness/evidence/reconstructed	experiments	1	0		
+experiments/authorization_incompleteness/evidence/replay_results	experiments	1	0		
+experiments/authorization_incompleteness/evidence/tools	experiments	1	0		
 experiments/chalmers	experiments	182	2	DER-16570,DER-16571,DER-16573,DER-16574,DER-16575,DER-16576,DER-16577,DER-16578	algebraic-topology,codes,combinatorial-geometry,epistemology,formal-verification,general-relativity,group-theory,information-theory,numerical-analysis,order-theory,philosophy-of-mind,quantum-entanglement,quantum-gravity,relational-structures,sets-and-relations,special-relativity
 experiments/chalmers/code	experiments	27	0		
 experiments/chalmers/code/python	experiments	26	0		
