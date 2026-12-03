@@ -1,17 +1,18 @@
 schema_version: smplx.nf.contract.v0
-schema_ref: ./normal_form_contract_schema.yaml
-contract_kind: normal_form_contract
+schema_ref: ./_golden_nfs/normal_form_contract_schema.yaml
+contract_kind: form_contract
 identity:
-  id: nf.change.bqnf
-  name: Boundary-Quotient Normal Form
+  id: nf.change.bqnf_fsp
+  name: Boundary-quotient repair (FSP)
   short_name: BQNF
   version: v0
   theory_status: proposed
   contract_status: draft
+  status: draft
   verification_status: absent
   family: change
 classification:
-  hierarchy_level: normal_form
+  hierarchy_level: form
   subject_kind:
   - boundary_relvar
   - observer_relvar
@@ -138,9 +139,31 @@ examples:
   section: 3. Running example
 references:
 - coda_all_universe/1_the_tower/normal_forms/contracts/_paper_a_bqnf_incremental_repair.md
-- ./normal_form_contract_schema.yaml
-normalization:
-  kind: operational_contract
-  claim_scope: Operational evidence contract; no canonical representative, idempotence, or equivalence
-    completeness is established by its route predicates.
-  evidence: ../docs/normal_form_audit.md
+- ./_golden_nfs/normal_form_contract_schema.yaml
+authority_effect: None
+extensions:
+  normalization:
+    kind: operational_contract
+    claim_scope: Operational evidence contract; no canonical representative, idempotence, or equivalence
+      completeness is established by its route predicates.
+    evidence: ../atlas/archive/quantum_like_files/fsp/docs/normal_form_audit.md
+definition:
+  formal_statement: Route a write against the declared boundary of a cached select-project-join-aggregate
+    query. A witness for ω = d₀α licenses an additive repair.
+  quadrilateral:
+    qualifies_as_true_normal_form: false
+    anomaly_exclusion: silent under-invalidation / uncertified local repair during incremental maintenance
+    lossless_join:
+      status: protected_invariant_only
+      reconstruction_target: protected_invariant
+      statement: On the declared additive fragment, applying the witnessed delta recovers the query
+        result after the write.
+    dependency_preservation:
+      status: scoped_to_declared_inputs
+      statement: The boundary, aggregate, and repair policy must travel with the delta. An exact repair
+        of one query gives no dependency cover for another.
+    syntactic_decision:
+      status: instance_evidence_required
+      decision_subject: transition_certificate
+      statement: Check the write against the boundary, then check the repair witness or report the residual.
+        Missing evidence takes the declared fallback route.

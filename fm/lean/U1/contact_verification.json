@@ -1,0 +1,428 @@
+{
+  "scope": "Current states of two supplied contacts and same-sample bilateral delivery. Four possible contact states; an explicit family admits copied readings.",
+  "atlas": {
+    "query": "OWE-05 DER-9143",
+    "snapshot_revision": "e8330182365631e8a07b30cfba5463dbd46d8bcb",
+    "budget": 3000,
+    "estimated_tokens": 2810,
+    "packet_sha256": "a1f802f7ee7084993cf3bfcfd3d964c509d225f681ba2876b2886c84f2bc4678",
+    "claims": {
+      "OWE-05": {
+        "status": "OPEN",
+        "terms": [
+          "pg_r_gap_diamond_to_root_terms"
+        ]
+      },
+      "DER-9143": {
+        "status": "ESTABLISHED",
+        "terms": [
+          "S0_lean_core_host",
+          "U0_free_single_orbit"
+        ]
+      }
+    },
+    "warnings": [
+      "OWE-05 (PG-R-GAP-DIAMOND-TO-ROOT): remains OPEN_PROOF_OBLIGATION on terms ['pg_r_gap_diamond_to_root_terms']; no formal proof or discharging node exists.",
+      "DER-9143 (INSCRIPTION-AND-SUPPLIED-FLOOR): Lean 4 proof verified (WitnessedDifference.FirstThings), but no native Rust check is registered."
+    ]
+  },
+  "backbone": {
+    "path": "dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/backbone_v2.json",
+    "git_revision": "e8330182365631e8a07b30cfba5463dbd46d8bcb",
+    "sha256": "e86898be5294b3c314da932b65dfecf62a8384a7dd450927d543ecbd48e9ea1e",
+    "node": "B_RECIPROCAL",
+    "state": "open_interpretation"
+  },
+  "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "checkout_head_during_checks": "0cb2573359c33ba0188ac8f0a0a6b71256226d8c",
+  "source_evidence": [
+    {
+      "path": "fm/lean/EncounterPerformance.lean",
+      "git_revision": "e8330182365631e8a07b30cfba5463dbd46d8bcb",
+      "sha256": "92de048e6f677cb7191ff57eadd8729f524d5e2f14da6b087ea1b4a9219f6bc7",
+      "declarations_or_lines": {
+        "warrantsAt_iff": 20,
+        "Replay.warrants_live_iff": 72,
+        "Replay.own_indicators": 93
+      }
+    },
+    {
+      "path": "fm/lean/PartialObservation.lean",
+      "git_revision": "e8330182365631e8a07b30cfba5463dbd46d8bcb",
+      "sha256": "4cdc7365c2e0541a0b033495919045b00100d30e3b5ab038175c1842e8a0494f",
+      "declarations_or_lines": {
+        "Recovers": 13,
+        "graph_recovers_iff": 34,
+        "no_decoder_of_collision": 43
+      }
+    },
+    {
+      "path": "fm/lean/ReciprocalHandoff.lean",
+      "git_revision": "e8330182365631e8a07b30cfba5463dbd46d8bcb",
+      "sha256": "6192c522a759956e437496a9ab12de3aaabee3720612822a0aba698d587f3b1a",
+      "declarations_or_lines": {
+        "replay_iff": 25,
+        "reciprocal_iff": 50,
+        "replays_iff_recovers": 64
+      }
+    },
+    {
+      "path": "lean4/OmegaCodexEschaton/PrimitiveWitness.lean",
+      "git_revision": "e8330182365631e8a07b30cfba5463dbd46d8bcb",
+      "sha256": "5a6cd8798ecc6562a7ef2e73c197425b355bab45d661b3da7facb9bd6bb73aa3",
+      "declarations_or_lines": {
+        "irrefl_witness_ne": 14,
+        "selfdiff_consistent": 17
+      }
+    },
+    {
+      "path": "lean4/OmegaCodexEschaton/PointedOccurrence.lean",
+      "git_revision": "e8330182365631e8a07b30cfba5463dbd46d8bcb",
+      "sha256": "79638fafba3e35fad20b13532615e1373d3ffe84cfc50efcf8b19e777467125f",
+      "declarations_or_lines": {
+        "PairOrbit": 13,
+        "four_two_cycles": 45
+      }
+    },
+    {
+      "path": "fm/lean/CorrectionOrigins.lean",
+      "git_revision": "e8330182365631e8a07b30cfba5463dbd46d8bcb",
+      "sha256": "0ffd61bad21d27a61d4824eba972b23f8e0613417012f81287fc856920d6e340",
+      "declarations_or_lines": {
+        "honest_motion_with_servo": 63,
+        "pooling_motion_cannot_identify_cause": 75
+      }
+    },
+    {
+      "collection": "_genesis_lean_files",
+      "path": "0_genesis_initial/PrimDiff.lean",
+      "sha256": "10d4659e3774a69695f4d37614c9f56c8e7e72b484204c68f0dd9baf98c8835e",
+      "declarations_or_lines": {
+        "irrefl_witness_ne": 42,
+        "one_point_hosts_bare_witness": 143
+      }
+    },
+    {
+      "collection": "_genesis_lean_files",
+      "path": "0_genesis_initial/ObsDescent.lean",
+      "sha256": "6595310b18fff4e55cea1d22f1c8d825d3b4ec4796be31cf292bfc4fd799f0ba",
+      "declarations_or_lines": {
+        "descend": 108,
+        "descend_blocked_of_witness": 142
+      }
+    }
+  ],
+  "modules": {
+    "LocalContactWarrant": {
+      "source_sha256": "16edae8e456bc1e966a78d224e0758a667181e419e144c81572b8ea451859be3",
+      "git_blob": "7a70586dabbbd0f6ccf000ada05e654e627c10fd",
+      "theorems": [
+        {
+          "name": "with_reading_iff",
+          "type": "OmegaCodex.U1.LocalContactWarrant.with_reading_iff.{u, v, w} {H : Type u} {V : Type v} {S : Type w} (view : H → V) (reading : H → S) (own peer : H → Prop) (here : H) (self : OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt view own here) : OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (fun h => (view h, reading h)) (fun h => own h ∧ peer h) here ↔ ∀ (k : H), view k = view here → reading k = reading here → peer k",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "name": "local_warrant_iff",
+          "type": "OmegaCodex.U1.LocalContactWarrant.local_warrant_iff.{u} {S : Type u} (p : OmegaCodex.U1.LocalContactWarrant.Port) (reading : OmegaCodex.U1.LocalContactWarrant.Contacts → S) : OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (OmegaCodex.U1.LocalContactWarrant.grip p reading) OmegaCodex.U1.LocalContactWarrant.bothClosed OmegaCodex.U1.LocalContactWarrant.live ↔ reading (OmegaCodex.U1.LocalContactWarrant.alone p) ≠ reading OmegaCodex.U1.LocalContactWarrant.live",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "name": "common_reading_iff",
+          "type": "OmegaCodex.U1.LocalContactWarrant.common_reading_iff.{u} {S : Type u} (reading : OmegaCodex.U1.LocalContactWarrant.Contacts → S) : (∀ (p : OmegaCodex.U1.LocalContactWarrant.Port), OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (OmegaCodex.U1.LocalContactWarrant.grip p reading) OmegaCodex.U1.LocalContactWarrant.bothClosed OmegaCodex.U1.LocalContactWarrant.live) ↔ reading (true, false) ≠ reading OmegaCodex.U1.LocalContactWarrant.live ∧ reading (false, true) ≠ reading OmegaCodex.U1.LocalContactWarrant.live",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "name": "one_value_fails",
+          "type": "OmegaCodex.U1.LocalContactWarrant.one_value_fails.{u} {S : Type u} (p : OmegaCodex.U1.LocalContactWarrant.Port) (reading : OmegaCodex.U1.LocalContactWarrant.Contacts → S) (constant : ∀ (c : OmegaCodex.U1.LocalContactWarrant.Contacts), reading c = reading OmegaCodex.U1.LocalContactWarrant.live) : ¬OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (OmegaCodex.U1.LocalContactWarrant.grip p reading) OmegaCodex.U1.LocalContactWarrant.bothClosed OmegaCodex.U1.LocalContactWarrant.live",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "name": "agreement_warrants",
+          "type": "OmegaCodex.U1.LocalContactWarrant.agreement_warrants (p : OmegaCodex.U1.LocalContactWarrant.Port) : OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (OmegaCodex.U1.LocalContactWarrant.grip p OmegaCodex.U1.LocalContactWarrant.agreement) OmegaCodex.U1.LocalContactWarrant.bothClosed OmegaCodex.U1.LocalContactWarrant.live",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "name": "agreement_recovers_peer",
+          "type": "OmegaCodex.U1.LocalContactWarrant.agreement_recovers_peer (p : OmegaCodex.U1.LocalContactWarrant.Port) : Eschaton.PartialObservation.Recovers (Eschaton.PartialObservation.Graph (OmegaCodex.U1.LocalContactWarrant.ownContact (match p with | OmegaCodex.U1.LocalContactWarrant.Port.left => OmegaCodex.U1.LocalContactWarrant.Port.right | OmegaCodex.U1.LocalContactWarrant.Port.right => OmegaCodex.U1.LocalContactWarrant.Port.left))) (OmegaCodex.U1.LocalContactWarrant.grip p OmegaCodex.U1.LocalContactWarrant.agreement) (Eschaton.PartialObservation.Graph fun v => if v.snd = true then v.fst else !v.fst)",
+          "axioms": []
+        },
+        {
+          "name": "copied_reading_iff",
+          "type": "OmegaCodex.U1.LocalContactWarrant.copied_reading_iff (mayCopy : OmegaCodex.U1.LocalContactWarrant.Port → Prop) (p : OmegaCodex.U1.LocalContactWarrant.Port) : OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (OmegaCodex.U1.LocalContactWarrant.shown p) (fun h => OmegaCodex.U1.LocalContactWarrant.bothClosed (OmegaCodex.U1.LocalContactWarrant.contacts h)) (OmegaCodex.U1.LocalContactWarrant.History.current OmegaCodex.U1.LocalContactWarrant.live) ↔ ¬mayCopy p",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "name": "pooled_warrants",
+          "type": "OmegaCodex.U1.LocalContactWarrant.pooled_warrants (mayCopy : OmegaCodex.U1.LocalContactWarrant.Port → Prop) : OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (fun h => (OmegaCodex.U1.LocalContactWarrant.shown OmegaCodex.U1.LocalContactWarrant.Port.left h, OmegaCodex.U1.LocalContactWarrant.shown OmegaCodex.U1.LocalContactWarrant.Port.right h)) (fun h => OmegaCodex.U1.LocalContactWarrant.bothClosed (OmegaCodex.U1.LocalContactWarrant.contacts h)) (OmegaCodex.U1.LocalContactWarrant.History.current OmegaCodex.U1.LocalContactWarrant.live)",
+          "axioms": []
+        }
+      ],
+      "imports": [
+        "EncounterPerformance",
+        "PartialObservation"
+      ]
+    },
+    "ContactHandoff": {
+      "source_sha256": "aa805f00eb146abeac821ead76f6423f5ab52f1847c5224e752d31dca1297c6f",
+      "git_blob": "7f315c1923bcf02ec386e0297969ab6302bb97cf",
+      "theorems": [
+        {
+          "name": "exchange_iff",
+          "type": "OmegaCodex.U1.ContactHandoff.exchange_iff.{u, v} {L : Type u} {R : Type v} (leftSends : Bool → L) (rightSends : Bool → R) : OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (OmegaCodex.U1.LocalContactWarrant.grip OmegaCodex.U1.LocalContactWarrant.Port.left (OmegaCodex.U1.ContactHandoff.fromPeer OmegaCodex.U1.LocalContactWarrant.Port.left rightSends)) OmegaCodex.U1.LocalContactWarrant.bothClosed OmegaCodex.U1.LocalContactWarrant.live ∧ OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (OmegaCodex.U1.LocalContactWarrant.grip OmegaCodex.U1.LocalContactWarrant.Port.right (OmegaCodex.U1.ContactHandoff.fromPeer OmegaCodex.U1.LocalContactWarrant.Port.right leftSends)) OmegaCodex.U1.LocalContactWarrant.bothClosed OmegaCodex.U1.LocalContactWarrant.live ↔ rightSends false ≠ rightSends true ∧ leftSends false ≠ leftSends true",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "name": "compare_at_either_grip",
+          "type": "OmegaCodex.U1.ContactHandoff.compare_at_either_grip (p : OmegaCodex.U1.LocalContactWarrant.Port) (c : OmegaCodex.U1.LocalContactWarrant.Contacts) : have v := OmegaCodex.U1.LocalContactWarrant.grip p (OmegaCodex.U1.ContactHandoff.fromPeer p id) c; (v.fst == v.snd) = OmegaCodex.U1.LocalContactWarrant.agreement c",
+          "axioms": []
+        },
+        {
+          "name": "own_reencoding_fails",
+          "type": "OmegaCodex.U1.ContactHandoff.own_reencoding_fails.{u} {M : Type u} (p : OmegaCodex.U1.LocalContactWarrant.Port) (send : Bool → M) : ¬OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (OmegaCodex.U1.LocalContactWarrant.grip p fun c => send (OmegaCodex.U1.LocalContactWarrant.ownContact p c)) OmegaCodex.U1.LocalContactWarrant.bothClosed OmegaCodex.U1.LocalContactWarrant.live",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "name": "held_contacts_defeat_freshness",
+          "type": "OmegaCodex.U1.ContactHandoff.held_contacts_defeat_freshness.{u} {V : Type u} (read : OmegaCodex.U1.LocalContactWarrant.Contacts → V) : ¬OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (fun samples => read samples.snd) OmegaCodex.U1.ContactHandoff.bothBecameClosed ((false, false), OmegaCodex.U1.LocalContactWarrant.live)",
+          "axioms": []
+        }
+      ],
+      "imports": [
+        "LocalContactWarrant"
+      ]
+    }
+  },
+  "native_checks": {
+    "foundation_targets": [
+      "GenesisFoundations",
+      "GenesisPrototype",
+      "+EncounterPerformance"
+    ],
+    "foundation_build_exit": 0,
+    "adapted_prototype_sha256": "8492280733a4787c6a57fb7bb42655760663128e03c447b4367e1f0b1cb42ef2",
+    "commands_from_fm_lean": [
+      {
+        "argv": [
+          "lake",
+          "env",
+          "lean",
+          "--root=u1",
+          "-o",
+          ".lake/build/lib/lean/LocalContactWarrant.olean",
+          "u1/LocalContactWarrant.lean"
+        ],
+        "code": 0,
+        "output": ""
+      },
+      {
+        "argv": [
+          "lake",
+          "env",
+          "lean",
+          "--root=u1",
+          "-o",
+          ".lake/build/lib/lean/ContactHandoff.olean",
+          "u1/ContactHandoff.lean"
+        ],
+        "code": 0,
+        "output": ""
+      },
+      {
+        "argv": [
+          "lake",
+          "env",
+          "lean",
+          "--stdin"
+        ],
+        "stdin": "import ContactHandoff\nimport GenesisPrototype\nimport Eschaton\n#check OmegaCodex.U1.ContactHandoff.exchange_iff\n#check Eschaton.Relation.ne_of_local_refusal\n",
+        "code": 0,
+        "output": "OmegaCodex.U1.ContactHandoff.exchange_iff.{u, v} {L : Type u} {R : Type v} (leftSends : Bool → L)\n  (rightSends : Bool → R) :\n  OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt\n        (OmegaCodex.U1.LocalContactWarrant.grip OmegaCodex.U1.LocalContactWarrant.Port.left\n          (OmegaCodex.U1.ContactHandoff.fromPeer OmegaCodex.U1.LocalContactWarrant.Port.left rightSends))\n        OmegaCodex.U1.LocalContactWarrant.bothClosed OmegaCodex.U1.LocalContactWarrant.live ∧\n      OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt\n        (OmegaCodex.U1.LocalContactWarrant.grip OmegaCodex.U1.LocalContactWarrant.Port.right\n          (OmegaCodex.U1.ContactHandoff.fromPeer OmegaCodex.U1.LocalContactWarrant.Port.right leftSends))\n        OmegaCodex.U1.LocalContactWarrant.bothClosed OmegaCodex.U1.LocalContactWarrant.live ↔\n    rightSends false ≠ rightSends true ∧ leftSends false ≠ leftSends true\nEschaton.Relation.ne_of_local_refusal.{u} {X : Sort u} {R : X → X → Prop} {a b : X} (h : R a b) (hn : ¬R a a) : a ≠ b\n"
+      }
+    ]
+  },
+  "finite_checks": {
+    "state_order": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "rightmost_bit": "right contact",
+    "common_boolean_lamps": {
+      "tested": 16,
+      "work_for_both": [
+        "0001",
+        "0110",
+        "1001",
+        "1110"
+      ]
+    },
+    "independent_binary_readings": {
+      "tested": 256,
+      "work_for_both": 64
+    },
+    "simultaneous_boolean_senders": {
+      "tested": 16,
+      "work_for_both": 4
+    },
+    "copied_readings": [
+      {
+        "copies_allowed": [],
+        "left": true,
+        "right": true,
+        "pooled": true
+      },
+      {
+        "copies_allowed": [
+          "left"
+        ],
+        "left": false,
+        "right": true,
+        "pooled": true
+      },
+      {
+        "copies_allowed": [
+          "right"
+        ],
+        "left": true,
+        "right": false,
+        "pooled": true
+      },
+      {
+        "copies_allowed": [
+          "left",
+          "right"
+        ],
+        "left": false,
+        "right": false,
+        "pooled": true
+      }
+    ],
+    "same_present_different_past": {
+      "complete_current_records_at_live": 4,
+      "both_changed_from_open": 1
+    },
+    "cross_check": "For every enumerated grip or pool, a direct enumeration of accepting sound truth tables agreed with the same-view test."
+  },
+  "independent_review": {
+    "reviewer": "Omega Codex Cosmos 2",
+    "verdict": "APPROVE",
+    "sources_and_controls": [
+      {
+        "module": "LocalContactWarrant",
+        "candidate_sha256": "16edae8e456bc1e966a78d224e0758a667181e419e144c81572b8ea451859be3",
+        "original_review_receipt_sha256": "8f0a869858a16c01259395d3a92e30fc7dde0a566fa2459b15057714e509d42c",
+        "control_file": "CandidateReview.lean",
+        "control_source_sha256": "43a6094c1dac277fe128d516a7642a7aae3e3c6d548d890a3473de3f368292b9",
+        "controls": [
+          {
+            "name": "and_lamp_attains_pointed_warrant",
+            "axioms": [
+              "propext"
+            ]
+          },
+          {
+            "name": "and_lamp_does_not_recover_peer",
+            "axioms": []
+          },
+          {
+            "name": "two_realized_values_necessary",
+            "axioms": [
+              "propext"
+            ]
+          },
+          {
+            "name": "both_lamp_values_realized",
+            "axioms": []
+          },
+          {
+            "name": "one_sided_and_joint",
+            "axioms": [
+              "propext"
+            ]
+          },
+          {
+            "name": "joint_current_cannot_date_a_press",
+            "axioms": []
+          }
+        ],
+        "lean_source": "import LocalContactWarrant\nimport GenesisPrototype\n\nset_option autoImplicit false\n\nnamespace Cosmos2.U1CandidateReview\n\nopen OmegaCodex.Cosmos.EncounterPerformance\nopen OmegaCodex.U1.LocalContactWarrant\nopen Eschaton.PartialObservation\n\ndef andLamp (c : Contacts) : Bool := c.1 && c.2\n\ntheorem and_lamp_attains_pointed_warrant (p : Port) :\n    WarrantsAt (grip p andLamp) bothClosed live :=\n  (common_reading_iff andLamp).mpr ⟨by decide, by decide⟩ p\n\n/-- Any putative decoder fails with the speaker's own contact open. -/\ntheorem and_lamp_does_not_recover_peer (p : Port) :\n    ¬ ∃ d : Bool × Bool → Bool, ∀ c : Contacts,\n      d (grip p andLamp c) = ownContact (match p with | .left => .right | .right => .left) c := by\n  cases p with\n  | left =>\n    exact no_decoder_of_collision (grip .left andLamp) (ownContact .right)\n      (x := (false,false)) (y := (false,true)) rfl (fun e => Bool.noConfusion e)\n  | right =>\n    exact no_decoder_of_collision (grip .right andLamp) (ownContact .left)\n      (x := (false,false)) (y := (true,false)) rfl (fun e => Bool.noConfusion e)\n\ntheorem two_realized_values_necessary {S : Type} (reading : Contacts → S)\n    (p : Port) (w : WarrantsAt (grip p reading) bothClosed live) :\n    ∃ a b : S, (∃ x, reading x = a) ∧ (∃ y, reading y = b) ∧ a ≠ b :=\n  ⟨reading (alone p), reading live, ⟨alone p,rfl⟩, ⟨live,rfl⟩, (local_warrant_iff p reading).mp w⟩\n\ntheorem both_lamp_values_realized : agreement live = true ∧ agreement (alone .left) = false :=\n  ⟨rfl,rfl⟩\n\ndef leftOnlyCopies (p : Port) := p = .left\n\ntheorem one_sided_and_joint :\n    (¬ WarrantsAt (shown .left) (fun h : History leftOnlyCopies => bothClosed (contacts h)) (.current live)) ∧\n    WarrantsAt (shown .right) (fun h : History leftOnlyCopies => bothClosed (contacts h)) (.current live) ∧\n    WarrantsAt (fun h : History leftOnlyCopies => (shown .left h, shown .right h))\n      (fun h => bothClosed (contacts h)) (.current live) := by\n  refine ⟨fun w => ((copied_reading_iff leftOnlyCopies .left).mp w) rfl,\n    (copied_reading_iff leftOnlyCopies .right).mpr ?_, pooled_warrants _⟩\n  intro eq\n  cases eq\n\n/-- Right has either just pressed or was holding its already-closed contact.\nEvery current contact observation (even both complete grips together) agrees. -/\ninductive Origin where\n  | pressedHere | heldFromBefore\n\ndef allCurrent (_ : Origin) := (grip .left agreement live, grip .right agreement live)\ndef freshRight : Origin → Prop\n  | .pressedHere => True\n  | .heldFromBefore => False\n\ntheorem joint_current_cannot_date_a_press :\n    freshRight .pressedHere ∧ ¬ freshRight .heldFromBefore ∧\n    allCurrent .pressedHere = allCurrent .heldFromBefore ∧\n    ¬ WarrantsAt allCurrent freshRight .pressedHere := by\n  exact ⟨trivial, id, rfl, fun w => (warrantsAt_iff _ _ _).mp w .heldFromBefore rfl⟩\n\n#check Eschaton.Relation.ne_of_local_refusal\n#check Eschaton.PrototypeAliases.irrefl_witness_ne\n#print axioms OmegaCodex.U1.LocalContactWarrant.with_reading_iff\n#print axioms OmegaCodex.U1.LocalContactWarrant.local_warrant_iff\n#print axioms OmegaCodex.U1.LocalContactWarrant.common_reading_iff\n#print axioms OmegaCodex.U1.LocalContactWarrant.one_value_fails\n#print axioms OmegaCodex.U1.LocalContactWarrant.agreement_warrants\n#print axioms OmegaCodex.U1.LocalContactWarrant.agreement_recovers_peer\n#print axioms OmegaCodex.U1.LocalContactWarrant.copied_reading_iff\n#print axioms OmegaCodex.U1.LocalContactWarrant.pooled_warrants\n#print axioms and_lamp_attains_pointed_warrant\n#print axioms and_lamp_does_not_recover_peer\n#print axioms two_realized_values_necessary\n#print axioms both_lamp_values_realized\n#print axioms one_sided_and_joint\n#print axioms joint_current_cannot_date_a_press\n\nend Cosmos2.U1CandidateReview\n"
+      },
+      {
+        "module": "ContactHandoff",
+        "candidate_sha256": "aa805f00eb146abeac821ead76f6423f5ab52f1847c5224e752d31dca1297c6f",
+        "original_review_receipt_sha256": "91933609269e736b67fb996809267a0ada85227c3f57b5a517d78a2610e8c59f",
+        "control_file": "HandoffReview.lean",
+        "control_source_sha256": "ef8130353fbff4318dcbb8ec82ecf56343982e8db219cbbe17dc26bd9ef208e9",
+        "controls": [
+          {
+            "name": "unequal_alphabets_work",
+            "axioms": [
+              "propext"
+            ]
+          },
+          {
+            "name": "constant_left_sender_only_harms_right",
+            "axioms": [
+              "propext"
+            ]
+          },
+          {
+            "name": "inverted_wire_needs_its_decoder",
+            "axioms": [
+              "propext"
+            ]
+          },
+          {
+            "name": "identity_decoding_and_loopback",
+            "axioms": [
+              "propext"
+            ]
+          },
+          {
+            "name": "partial_hold_has_same_current",
+            "axioms": []
+          },
+          {
+            "name": "both_samples_support_endpoint_claim",
+            "axioms": []
+          }
+        ],
+        "lean_source": "import ContactHandoff\nimport GenesisPrototype\n\nset_option autoImplicit false\n\nnamespace Cosmos2.U1HandoffReview\n\nopen OmegaCodex.Cosmos.EncounterPerformance\nopen OmegaCodex.U1.LocalContactWarrant\nopen OmegaCodex.U1.ContactHandoff\n\ndef tri : Bool → Fin 3\n  | false => 2\n  | true => 0\n\ndef opt : Bool → Option Bool\n  | false => some true\n  | true => none\n\ntheorem unequal_alphabets_work :\n    WarrantsAt (grip .left (fromPeer .left opt)) bothClosed live ∧\n    WarrantsAt (grip .right (fromPeer .right tri)) bothClosed live :=\n  (exchange_iff tri opt).mpr ⟨by decide, by decide⟩\n\n/-- Left sends an uninformative value, but Right still sends both of its symbols. -/\ntheorem constant_left_sender_only_harms_right :\n    WarrantsAt (grip .left (fromPeer .left opt)) bothClosed live ∧\n    ¬ WarrantsAt (grip .right (fromPeer .right (fun _ => ()))) bothClosed live :=\n  ⟨unequal_alphabets_work.1, fun w => (local_warrant_iff _ _).mp w rfl⟩\n\n/-- Negated identity is perfectly informative. A listener who treats it as\nidentity and simply compares the two displayed bits gets the wrong lamp. -/\ntheorem inverted_wire_needs_its_decoder (p : Port) :\n    WarrantsAt (grip p (fromPeer p Bool.not)) bothClosed live ∧\n    ((grip p (fromPeer p Bool.not) live).1 == (grip p (fromPeer p Bool.not) live).2) ≠ agreement live := by\n  have both := (exchange_iff Bool.not Bool.not).mpr ⟨by decide, by decide⟩\n  cases p with\n  | left => exact ⟨both.1, by decide⟩\n  | right => exact ⟨both.2, by decide⟩\n\ntheorem identity_decoding_and_loopback (p : Port) :\n    (∀ c, (ownContact p c == fromPeer p id c) = agreement c) ∧\n    ¬ WarrantsAt (grip p (fun c => some (ownContact p c))) bothClosed live :=\n  ⟨compare_at_either_grip p, own_reencoding_fails p some⟩\n\n/-- Keeping Right's actual earlier contact open while changing only Left's\nearlier contact already defeats a reader given both current contacts. -/\ntheorem partial_hold_has_same_current {V : Type} (read : Contacts → V) :\n    read (((false,false),live) : Contacts × Contacts).2 =\n      read (((true,false),live) : Contacts × Contacts).2 ∧\n    bothBecameClosed ((false,false),live) ∧ ¬ bothBecameClosed ((true,false),live) ∧\n    ¬ WarrantsAt (fun t : Contacts × Contacts => read t.2) bothBecameClosed ((false,false),live) := by\n  have held : ¬ bothBecameClosed ((true,false),live) := fun h => Bool.noConfusion (congrArg Prod.fst h.1)\n  exact ⟨rfl, ⟨rfl, rfl, rfl⟩, held, fun w => held ((warrantsAt_iff _ _ _).mp w ((true,false),live) rfl)⟩\n\ntheorem both_samples_support_endpoint_claim :\n    WarrantsAt id bothBecameClosed ((false,false),live) :=\n  ⟨bothBecameClosed, ⟨rfl,rfl,rfl⟩, fun _ h => h⟩\n\n#print axioms OmegaCodex.U1.ContactHandoff.exchange_iff\n#print axioms OmegaCodex.U1.ContactHandoff.compare_at_either_grip\n#print axioms OmegaCodex.U1.ContactHandoff.own_reencoding_fails\n#print axioms OmegaCodex.U1.ContactHandoff.held_contacts_defeat_freshness\n#print axioms unequal_alphabets_work\n#print axioms constant_left_sender_only_harms_right\n#print axioms inverted_wire_needs_its_decoder\n#print axioms identity_decoding_and_loopback\n#print axioms partial_hold_has_same_current\n#print axioms both_samples_support_endpoint_claim\n\nend Cosmos2.U1HandoffReview\n"
+      }
+    ],
+    "asymmetric_sender_census": {
+      "L_alphabet_size": 2,
+      "R_alphabet_size": 3,
+      "pairs_considered": 36,
+      "verdicts_in_Left_Right_order": {
+        "00": 6,
+        "01": 6,
+        "10": 12,
+        "11": 12
+      }
+    }
+  },
+  "open_terms": [
+    "Evidence available at each grip tying the peer message to these contacts and this occasion across replay.",
+    "A binding from each contact to its named human and from a change in contact to a response to the other person.",
+    "The occurrence licence in OWE-05."
+  ]
+}

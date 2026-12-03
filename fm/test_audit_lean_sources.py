@@ -17,6 +17,18 @@ class CosmosAuditTests(unittest.TestCase):
         cls.manifest = json.loads((PACKAGE / "flat_sources.json").read_bytes())
         cls.graph_path = PACKAGE / cls.manifest["graph"]
 
+    def test_u1_target_builds_every_registered_proof(self):
+        config = (PACKAGE / "lakefile.toml").read_text(encoding="utf-8")
+        target = 'name = "U1ContactChecks"'
+        with tempfile.TemporaryDirectory() as tmp:
+            package = Path(tmp)
+            for field, error in [('globs = ["ContactHandoff"]', "globs in U1ContactChecks omit"),
+                                 ('defaultFacets = []', "must include leanArts")]:
+                with self.subTest(field=field):
+                    (package / "lakefile.toml").write_text(config.replace(target, target + "\n" + field))
+                    with self.assertRaisesRegex(ValueError, error):
+                        check_lake_roots(package, self.manifest)
+
     def test_only_registered_mub_modules_may_be_nested(self):
         with tempfile.TemporaryDirectory() as tmp:
             repo = Path(tmp)

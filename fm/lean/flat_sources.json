@@ -11,19 +11,22 @@
   "openai_math_source_revision": "3344da59991ed94f9ba711217b29c1d760badfa6",
   "files": {
     "ComputationDescent.lean": {
-      "file": "ComputationDescent.lean",
+      "file": "U1/ComputationDescent.lean",
       "original_sha256": "77782439536de13d827f349b9be6ce0de17d10434644a4328ef8f6b74abc50e7",
-      "flat_sha256": "77782439536de13d827f349b9be6ce0de17d10434644a4328ef8f6b74abc50e7"
+      "flat_sha256": "77782439536de13d827f349b9be6ce0de17d10434644a4328ef8f6b74abc50e7",
+      "baseline_file": "ComputationDescent.lean"
     },
     "EncounterAlignment.lean": {
-      "file": "EncounterAlignment.lean",
+      "file": "U1/EncounterAlignment.lean",
       "original_sha256": "474bef7fac5422ad5ad5248a49948f75650e0a336520eb07f3bc2d12bdf957a4",
-      "flat_sha256": "474bef7fac5422ad5ad5248a49948f75650e0a336520eb07f3bc2d12bdf957a4"
+      "flat_sha256": "474bef7fac5422ad5ad5248a49948f75650e0a336520eb07f3bc2d12bdf957a4",
+      "baseline_file": "EncounterAlignment.lean"
     },
     "EncounterCollision.lean": {
-      "file": "EncounterCollision.lean",
+      "file": "U1/EncounterCollision.lean",
       "original_sha256": "dc86f0abfbd5260c672809dfac55b88ac87646ceec68ebeb9d93193da52aaa7f",
-      "flat_sha256": "4eb5027eff7ef94ccbb7ee69ef0be6d5a0a3be08981f30f88a38c2389d4afe8b"
+      "flat_sha256": "4eb5027eff7ef94ccbb7ee69ef0be6d5a0a3be08981f30f88a38c2389d4afe8b",
+      "baseline_file": "EncounterCollision.lean"
     },
     "EncounterPerformance.lean": {
       "file": "EncounterPerformance.lean",
@@ -31,9 +34,10 @@
       "flat_sha256": "92de048e6f677cb7191ff57eadd8729f524d5e2f14da6b087ea1b4a9219f6bc7"
     },
     "Eschaton.lean": {
-      "file": "Eschaton.lean",
+      "file": "U1/Eschaton.lean",
       "original_sha256": "a65d2d77f92f72e5e7ab74c3e97a7a558adb5b49cb62f8266d393fd200813a72",
-      "flat_sha256": "5686529e62ffb929cc44d5b2759117260cd410de79c46f92dd29bb7169347665"
+      "flat_sha256": "5686529e62ffb929cc44d5b2759117260cd410de79c46f92dd29bb7169347665",
+      "baseline_file": "Eschaton.lean"
     },
     "Eschaton/AttestationControls.lean": {
       "file": "AttestationControls.lean",
@@ -66,14 +70,16 @@
       "flat_sha256": "809520da5ce989d9082de742cb18d0f0227dbdce653f9c52dddc0a2d17a06193"
     },
     "PartialObservation.lean": {
-      "file": "PartialObservation.lean",
+      "file": "U1/PartialObservation.lean",
       "original_sha256": "4cdc7365c2e0541a0b033495919045b00100d30e3b5ab038175c1842e8a0494f",
-      "flat_sha256": "4cdc7365c2e0541a0b033495919045b00100d30e3b5ab038175c1842e8a0494f"
+      "flat_sha256": "4cdc7365c2e0541a0b033495919045b00100d30e3b5ab038175c1842e8a0494f",
+      "baseline_file": "PartialObservation.lean"
     },
     "ReciprocalHandoff.lean": {
-      "file": "ReciprocalHandoff.lean",
+      "file": "U1/ReciprocalHandoff.lean",
       "original_sha256": "6192c522a759956e437496a9ab12de3aaabee3720612822a0aba698d587f3b1a",
-      "flat_sha256": "6192c522a759956e437496a9ab12de3aaabee3720612822a0aba698d587f3b1a"
+      "flat_sha256": "6192c522a759956e437496a9ab12de3aaabee3720612822a0aba698d587f3b1a",
+      "baseline_file": "ReciprocalHandoff.lean"
     },
     "replays/ReaderCorpusReuse.lean": {
       "file": "ReaderCorpusReuse.lean",
@@ -3403,6 +3409,22 @@
     "SquareGramRepair.lean": {
       "origin": "Combines the original Gaussian-rational Q4 state factor, positive-denominator descent, weighted density channel and explicit rectangular Gram.",
       "flat_sha256": "ce816a5fde7ea78329a0295a78d5730424c13d3e77ea47e4ce179cef18844d42"
+    },
+    "U1/GenesisPrototype.lean": {
+      "flat_sha256": "8492280733a4787c6a57fb7bb42655760663128e03c447b4367e1f0b1cb42ef2",
+      "origin": "Four-root Genesis prototype with scoped historical aliases"
+    },
+    "U1/LocalContactWarrant.lean": {
+      "flat_sha256": "16edae8e456bc1e966a78d224e0758a667181e419e144c81572b8ea451859be3",
+      "origin": "U1 contact comparison at a supplied sample"
+    },
+    "U1/ContactHandoff.lean": {
+      "flat_sha256": "aa805f00eb146abeac821ead76f6423f5ab52f1847c5224e752d31dca1297c6f",
+      "origin": "U1 current-sample message exchange"
+    },
+    "U1/FixedCueResponse.lean": {
+      "flat_sha256": "592b92c949cf0eb4d102bc6f6edaa984e88acf284268595621f676ecdecf5b7a",
+      "origin": "U1 fixed-cue choice and servo control"
     }
   },
   "reading_order": [
@@ -3430,7 +3452,7 @@
         "T-reading"
       ],
       "active_comparisons": [
-        "ReciprocalHandoff.lean"
+        "U1/ReciprocalHandoff.lean"
       ],
       "cited_lean_files": [
         "PrimDiff.lean",
@@ -3456,7 +3478,7 @@
         "T-overlap"
       ],
       "active_comparisons": [
-        "PartialObservation.lean"
+        "U1/PartialObservation.lean"
       ],
       "cited_lean_files": [],
       "opening_question": "The same words can acquire different meanings for each party. What overlap can each actually recognize in the other’s account?"
@@ -3469,8 +3491,8 @@
         "T-voice-exchange"
       ],
       "active_comparisons": [
-        "EncounterAlignment.lean",
-        "EncounterCollision.lean"
+        "U1/EncounterAlignment.lean",
+        "U1/EncounterCollision.lean"
       ],
       "cited_lean_files": [],
       "opening_question": "Which common encounter do the local entries refer to? Exchange the occupants while preserving the local entries and test the proposed identification."
@@ -3499,7 +3521,7 @@
         "T-voice-exchange"
       ],
       "active_comparisons": [
-        "ReciprocalHandoff.lean",
+        "U1/ReciprocalHandoff.lean",
         "EncounterPerformance.lean"
       ],
       "cited_lean_files": [],
@@ -3512,7 +3534,7 @@
         "T-reading"
       ],
       "active_comparisons": [
-        "Eschaton.lean"
+        "U1/Eschaton.lean"
       ],
       "cited_lean_files": [
         "Bridge.lean",
@@ -3653,8 +3675,8 @@
         "T-task"
       ],
       "active_comparisons": [
-        "ComputationDescent.lean",
-        "PartialObservation.lean"
+        "U1/ComputationDescent.lean",
+        "U1/PartialObservation.lean"
       ],
       "cited_lean_files": [
         "DiffInterface.lean",
@@ -3839,7 +3861,7 @@
         "T-task"
       ],
       "active_comparisons": [
-        "EncounterCollision.lean"
+        "U1/EncounterCollision.lean"
       ],
       "cited_lean_files": [
         "PrimDiff.lean",
@@ -4424,7 +4446,7 @@
       ],
       "active_comparisons": [
         "EncounterPerformance.lean",
-        "EncounterAlignment.lean"
+        "U1/EncounterAlignment.lean"
       ],
       "cited_lean_files": [
         "CarrierBridge.lean",
@@ -5037,16 +5059,28 @@
       "WeightSplitting.lean"
     ],
     "active_graph_comparisons": [
-      "ComputationDescent.lean",
-      "EncounterAlignment.lean",
-      "EncounterCollision.lean",
+      "U1/ComputationDescent.lean",
+      "U1/EncounterAlignment.lean",
+      "U1/EncounterCollision.lean",
       "EncounterPerformance.lean",
-      "Eschaton.lean",
-      "PartialObservation.lean",
-      "ReciprocalHandoff.lean"
+      "U1/Eschaton.lean",
+      "U1/PartialObservation.lean",
+      "U1/ReciprocalHandoff.lean"
     ],
     "reviewed_interfaces": [
       "PresentationNaturality.lean"
+    ],
+    "u1": [
+      "U1/ComputationDescent.lean",
+      "U1/ContactHandoff.lean",
+      "U1/EncounterAlignment.lean",
+      "U1/EncounterCollision.lean",
+      "U1/Eschaton.lean",
+      "U1/FixedCueResponse.lean",
+      "U1/GenesisPrototype.lean",
+      "U1/LocalContactWarrant.lean",
+      "U1/PartialObservation.lean",
+      "U1/ReciprocalHandoff.lean"
     ]
   },
   "local_imports": {
@@ -5365,8 +5399,8 @@
     "Compression.lean": [
       "PrimitiveCore.lean"
     ],
-    "ComputationDescent.lean": [
-      "Eschaton.lean"
+    "U1/ComputationDescent.lean": [
+      "U1/Eschaton.lean"
     ],
     "ConcatenatedIncidenceBounds.lean": [
       "ConcatenatedResidualPieces.lean",
@@ -5555,9 +5589,9 @@
     "EmbeddedPathTags.lean": [
       "AffineTagRestriction.lean"
     ],
-    "EncounterAlignment.lean": [
-      "EncounterCollision.lean",
-      "ReciprocalHandoff.lean"
+    "U1/EncounterAlignment.lean": [
+      "U1/EncounterCollision.lean",
+      "U1/ReciprocalHandoff.lean"
     ],
     "EncounterAttestation.lean": [
       "PrimitiveVocabulary.lean",
@@ -5566,7 +5600,7 @@
     "EncounterClocks.lean": [
       "WalkHolonomy.lean"
     ],
-    "EncounterCollision.lean": [
+    "U1/EncounterCollision.lean": [
       "PrimDiff.lean"
     ],
     "EncounterTestimony.lean": [
@@ -5581,7 +5615,7 @@
     "Erasure.lean": [
       "DerivationBasic.lean"
     ],
-    "Eschaton.lean": [
+    "U1/Eschaton.lean": [
       "DerivationBasic.lean",
       "DiffInterface.lean",
       "PrimDiff.lean",
@@ -5989,8 +6023,8 @@
     "OuterContours.lean": [
       "JordanContours.lean"
     ],
-    "PartialObservation.lean": [
-      "ComputationDescent.lean"
+    "U1/PartialObservation.lean": [
+      "U1/ComputationDescent.lean"
     ],
     "PartnerOrbitCoverage.lean": [
       "EncounterPerformance.lean",
@@ -6197,9 +6231,9 @@
     ],
     "PrimitiveVocabulary.lean": [
       "DifferenceVocabulary.lean",
-      "EncounterAlignment.lean",
       "EncounterPerformance.lean",
-      "Eschaton.lean"
+      "U1/EncounterAlignment.lean",
+      "U1/Eschaton.lean"
     ],
     "PrimitiveWitness.lean": [
       "ZeroEquivalence.lean"
@@ -6314,8 +6348,8 @@
       "IncidenceIdentity.lean",
       "ReceiptAdmission.lean"
     ],
-    "ReciprocalHandoff.lean": [
-      "PartialObservation.lean"
+    "U1/ReciprocalHandoff.lean": [
+      "U1/PartialObservation.lean"
     ],
     "RectifiableOccupationCode.lean": [
       "PathOccupation.lean",
@@ -6665,8 +6699,8 @@
       "CountingFailure.lean"
     ],
     "TwoSidedCorrection.lean": [
-      "EncounterAlignment.lean",
-      "FixedReader.lean"
+      "FixedReader.lean",
+      "U1/EncounterAlignment.lean"
     ],
     "TwoSidedCorrectionControls.lean": [
       "TwoSidedCorrection.lean"
@@ -6788,6 +6822,17 @@
       "RationalQubitCarrier.lean",
       "ThreeIsNotARationalNorm.lean",
       "WeightedFlipChannel.lean"
+    ],
+    "U1/LocalContactWarrant.lean": [
+      "EncounterPerformance.lean",
+      "U1/PartialObservation.lean"
+    ],
+    "U1/ContactHandoff.lean": [
+      "U1/LocalContactWarrant.lean"
+    ],
+    "U1/FixedCueResponse.lean": [
+      "CorrectionOrigins.lean",
+      "U1/ContactHandoff.lean"
     ]
   },
   "host_imports": {
@@ -7238,11 +7283,11 @@
     ]
   },
   "coverage": {
-    "current_files": 562,
+    "current_files": 566,
     "direct_graph_citations": 96,
     "current_closure_of_citations": 460,
-    "distinct_development_roots": 137,
-    "reachable_files": 562,
+    "distinct_development_roots": 141,
+    "reachable_files": 566,
     "unreached_files": []
   },
   "source_walk": {
