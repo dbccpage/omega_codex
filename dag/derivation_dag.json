@@ -44672,8 +44672,8 @@
         ],
         "doc_refs": [
           "dag/derivations/06_wdp/der_341_witness_role_adapter_gate.md",
-          "atlas/archive/070_witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md",
-          "atlas/archive/070_witnessed_difference_programme/witnessed_difference_programme.md"
+          "atlas/archive/001_witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md",
+          "atlas/archive/001_witnessed_difference_programme/witnessed_difference_programme.md"
         ]
       }
     },
@@ -143215,7 +143215,7 @@
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
           "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
-          "atlas/archive/070_witnessed_difference_programme/docs/01_substantiated/guarded_schedule_topology.md"
+          "atlas/archive/001_witnessed_difference_programme/docs/01_substantiated/guarded_schedule_topology.md"
         ],
         "rust_checks": [
           "code/rust/tests/ready_followup.rs"

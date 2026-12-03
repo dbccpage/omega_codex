@@ -36532,7 +36532,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (1)**: `code/rust/tests/ready_followup.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json`, `atlas/archive/070_witnessed_difference_programme/docs/01_substantiated/guarded_schedule_topology.md`
+  - **Dossier / source references**: `dag/derivations/integration/ready_intake_25/README.md`, `dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json`, `atlas/archive/001_witnessed_difference_programme/docs/01_substantiated/guarded_schedule_topology.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: RUST_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
 

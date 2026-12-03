@@ -99,7 +99,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "c0782da6413ea09af1abea42e1efb77a07457a626b135c7a0489c5a1f8395cf3",
+      "content_sha256": "ad38c61b5d9c0a52bc0d4ed4f457877df62541a4d02a097f360e8464edc00975",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_34_wdp_finite_distinction_horizon_and_minimal_quotient.md",
       "role": "document_reference"
