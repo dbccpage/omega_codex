@@ -1,0 +1,31 @@
+# Certified adaptive quantum dynamics
+
+The five CAQD math modules and their axiom-audit fixture compiled from this directory with Lean 4.33.0 and 4.36.0 on Linux. All 15 theorems in the five historical receipts produced the same axiom sets on both compilers. The checked source edition is `30f151150780ac0669f06fff0af41d65627da3ae`. Each file’s SHA-256, each earlier receipt’s SHA-256, the compiler commits and the individual theorem results are in the [compatibility receipt](../../../../../governance/lean/math_ownership/caqd/verification.json).
+
+## Mathematical scope
+
+The model gives an abstract operator space natural-number-valued norms and an integer-valued pairing. A discrete trajectory supplies a Hölder bound for that pairing and a contractivity bound for its propagators. On those terms, `duhamel_observable_bound` bounds the absolute cumulative pairing by the observable norm times the sum of residual trace norms. [Core](Core.lean) · [Duhamel](Duhamel.lean)
+
+When each trace norm is bounded by its local residual budget, `certificate_honesty` transfers the trajectory bound to the edge-rate certificate. A certificate within tolerance then bounds the measured pairing. Keeping the same edge count and lowering every edge rate can only lower the certificate. For one step, agreement of the supplied rates at time zero gives the stated equality between the certificate and the observable norm times the sum of those initial rates. [Local decomposition](LocalDecomposition.lean) · [Tolerance and refinement](ErrorBound.lean) · [One-step rates](ShortTimeRate.lean)
+
+The five axiom-free theorems are the two zero-norm projections, `single_step_rate`, `sumEdgeRates_eq` and `leading_linear_rate_matches_defect_sum`. Each of the other ten uses exactly `propext` and `Quot.sound`. The package’s existing audit prints results for eleven of the fifteen. [Audit fixture](AxiomAudit.lean)
+
+## Replay from this directory’s sources
+
+Run the replay from the repository root with the paths to your installed Lean executables. The Linux run used these paths. [Replay script](../../../../../governance/lean/math_ownership/caqd/replay.py)
+
+```sh
+python governance/lean/math_ownership/caqd/replay.py \
+  --lean /workspace/.toolchains/lean-4.33.0/bin/lean \
+  --lean /workspace/.toolchains/lean-4.36.0/bin/lean
+```
+
+The script checks the reviewed hashes of all six files and the direct and transitive import hashes in each earlier receipt. It copies those exact bytes into an empty directory for each compiler. Lean reads the module headers, compiles the chain from `Core` through `AxiomAudit`, and reports the dependencies of all fifteen theorems from the fresh compiled modules. `Init` is the only external import in that chain. [Original ownership reviews](../../../../../governance/lean/math_ownership/reviews/projection-obstruction.tsv) · [Core ownership review](../../../../../governance/lean/math_ownership/reviews.tsv)
+
+## Physical ownership and toolchain migration
+
+At the checked edition, the six files here are byte-identical to their counterparts in `lean4/ProjectionObstruction/CAQD`. The math package exposes this directory through its `projection_obstruction` library. The repository’s default `ProjectionObstruction` target still routes the public module names through `lean4`, and its umbrella imports the audit fixture. [Math package](../../lakefile.lean) · [Root package](../../../../../lakefile.toml) · [Umbrella imports](../../../../../lean4/ProjectionObstruction.lean)
+
+Retiring the older paths requires moving the root package routing, teaching the Rust receipt reader to resolve the original source and compiled-module paths, and updating the active DAG artifact bindings for TFQ-0606, TFQ-0610, TFQ-0679, TFQ-0680 and TFQ-0681. The current relocation map covers the earlier snake_case math paths. The historical CAQD receipts use the separate `lean4` paths. [Rust receipt reader](../../../../../code/rust/po/receipts.rs) · [Relocation map](../../../../../dag/derivations/lean_receipt_relocations.json) · [Registered source bindings](../../../../../dag/taxonomy/lean_source_bindings.tsv)
+
+The root package pins Lean 4.33.0. The nested math package pins Lean 4.34.1 and has its own external dependencies and patches. Its full build remains unverified by this replay. This replay establishes 4.36.0 compatibility for the six core-only CAQD modules. A shared 4.36.0 pin still requires compatible dependency revisions and package-level checks for the remaining libraries, their consumers and their receipts. [Root pin](../../../../../lean-toolchain) · [Math package pin](../../lean-toolchain)
