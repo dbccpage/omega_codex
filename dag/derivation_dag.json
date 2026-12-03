@@ -9949,7 +9949,7 @@
     {
       "module": "Reasoning.GradeTwo.Agent2ProbeOwners",
       "source": "lean4/Reasoning/GradeTwo/Agent2ProbeOwners.lean",
-      "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.replay-2026-11-24.json",
+      "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.archive-004.json",
       "theorems_checked": 18,
       "allowed_axioms": [
         "Quot.sound",
@@ -136813,7 +136813,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -136839,7 +136839,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -136865,7 +136865,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -136891,7 +136891,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -136917,7 +136917,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -136943,7 +136943,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -136969,7 +136969,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -136995,7 +136995,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137021,7 +137021,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137047,7 +137047,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137073,7 +137073,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137099,7 +137099,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137125,7 +137125,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137151,7 +137151,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137177,7 +137177,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137203,7 +137203,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137229,7 +137229,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137255,7 +137255,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137281,7 +137281,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137307,7 +137307,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137333,7 +137333,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137359,7 +137359,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137385,7 +137385,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137411,7 +137411,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137437,7 +137437,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137463,7 +137463,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137489,7 +137489,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137515,7 +137515,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137541,7 +137541,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137567,7 +137567,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137593,7 +137593,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137619,7 +137619,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137645,7 +137645,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137671,7 +137671,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137697,7 +137697,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137723,7 +137723,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137749,7 +137749,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137775,7 +137775,7 @@
         ],
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137798,7 +137798,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137821,7 +137821,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137844,7 +137844,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137867,7 +137867,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137890,7 +137890,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137913,7 +137913,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137936,7 +137936,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -137959,7 +137959,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md",
+          "atlas/archive/005_local_green_global_red_lggr/README.md",
           "dag/derivations/integration/next_thousand/results.tsv"
         ]
       },
@@ -137983,7 +137983,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md",
+          "atlas/archive/005_local_green_global_red_lggr/README.md",
           "dag/derivations/08_spine/obligation_derivations/repair.md"
         ]
       },
@@ -138007,7 +138007,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -138030,7 +138030,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -138053,7 +138053,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -138076,7 +138076,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/README.md"
         ]
       },
       "holds_on": [
@@ -138099,7 +138099,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/010_lggr_i_evaluated_path_kernels/README.md"
         ]
       },
       "holds_on": [
@@ -138122,7 +138122,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/020_lggr_ii_organizational_gluing/README.md"
         ]
       },
       "holds_on": [
@@ -138145,7 +138145,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/030_lggr_iii_epk_gtla_overlay/README.md"
         ]
       },
       "holds_on": [
@@ -138168,7 +138168,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/040_lggr_iv_finite_presentations_completion_relative/README.md"
         ]
       },
       "holds_on": [
@@ -138191,7 +138191,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/050_lggr_v_local_green_global_red/README.md"
         ]
       },
       "holds_on": [
@@ -138214,7 +138214,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/README.md"
         ]
       },
       "holds_on": [
@@ -138237,7 +138237,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/070_lggr_vii_projection_residuals_and_witness_composition/README.md"
         ]
       },
       "holds_on": [
@@ -138260,7 +138260,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/README.md"
+          "atlas/archive/005_local_green_global_red_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/README.md"
         ]
       },
       "holds_on": [
@@ -141945,7 +141945,7 @@
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
           "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
-          "atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/axiom_census.json"
+          "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/040_bell_positive_extensions_and_projection_residuals/axiom_census.json"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g08/tests/test_ready_intake_receipts.rs"
@@ -141971,7 +141971,7 @@
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
           "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
-          "atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/axiom_census.json"
+          "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/040_bell_positive_extensions_and_projection_residuals/axiom_census.json"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g08/tests/test_ready_intake_receipts.rs"
@@ -143271,7 +143271,7 @@
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
           "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
-          "atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/axiom_census.json"
+          "atlas/archive/004_cognitive_warfare_and_limits_of_knowing/040_bell_positive_extensions_and_projection_residuals/axiom_census.json"
         ],
         "rust_checks": [
           "code/rust/checks/checks_g08/tests/test_ready_followup_evidence.rs"
@@ -173762,7 +173762,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeTwo/Agent2ProbeOwners.lean",
         "lean_module": "Reasoning.GradeTwo.Agent2ProbeOwners",
-        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.replay-2026-11-24.json",
+        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.archive-004.json",
         "lean_theorems": [
           "structural_alignment_example",
           "structural_alignment_lacks_report_grounding",
@@ -173834,7 +173834,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeTwo/Agent2ProbeOwners.lean",
         "lean_module": "Reasoning.GradeTwo.Agent2ProbeOwners",
-        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.replay-2026-11-24.json",
+        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.archive-004.json",
         "lean_theorems": [
           "nonboundary_cup_square"
         ],
@@ -173953,7 +173953,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeTwo/Agent2ProbeOwners.lean",
         "lean_module": "Reasoning.GradeTwo.Agent2ProbeOwners",
-        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.replay-2026-11-24.json",
+        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.archive-004.json",
         "lean_theorems": [
           "all_words_criterion",
           "bounded_words_criterion"
@@ -173982,7 +173982,7 @@
       "artifacts": {
         "lean_file": "lean4/Reasoning/GradeTwo/Agent2ProbeOwners.lean",
         "lean_module": "Reasoning.GradeTwo.Agent2ProbeOwners",
-        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.replay-2026-11-24.json",
+        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.archive-004.json",
         "lean_theorems": [
           "reading_w",
           "reading_a",

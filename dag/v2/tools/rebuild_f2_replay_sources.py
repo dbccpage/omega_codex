@@ -13,7 +13,7 @@ from dag.v2.tools.repair_evidence_paths import current_path, relocation_paths
 
 ROOT = Path(__file__).resolve().parents[3]
 LEAN_MOVES = "dag/derivations/lean_receipt_relocations.json"
-SOURCE_EDITIONS = {"f2_fundamental_calculus": 5, "f2_dyadic_schedules": 5, "f2_score_bounds": 6}
+SOURCE_EDITIONS = {"f2_fundamental_calculus": 7, "f2_dyadic_schedules": 7, "f2_score_bounds": 8}
 SUPPORT = "code/rust/checks/checks_g09/tests/support/current_custody.rs"
 
 
@@ -26,7 +26,7 @@ def resolve(path: str, moves: dict[str, str]) -> str:
     if not (ROOT / candidate).is_file() and path.startswith("code/rust/checks/"):
         alias = path.replace("code/rust/checks/", "code/rust/src/checks/", 1)
         candidate = current_path(alias, moves)
-    candidate = candidate.replace("atlas/archive/040_lggr/", "atlas/archive/100_lggr/", 1)
+    candidate = candidate.replace("atlas/archive/040_lggr/", "atlas/archive/005_local_green_global_red_lggr/", 1)
     if not (ROOT / candidate).is_file():
         with (ROOT / "dag/derivation_layout.tsv").open(encoding="utf-8", newline="") as stream:
             layout = {row["previous_path"]: row["current_path"] for row in csv.DictReader(stream, delimiter="\t")}
@@ -58,9 +58,7 @@ def build(family: str, baseline: str) -> dict:
     if len(names) != len(set(names)):
         raise ValueError(f"Duplicate replay inputs for {family}")
     prior = f"dag/v2/receipts/f2_replay_sources/v{SOURCE_EDITIONS[family] - 1}/{family}.json"
-    basis = "The current suite, mutation helper and Rust and Lean path maps used for the FM math layout."
-    if family == "f2_score_bounds":
-        basis = "The score-bounds suite and its root Lake configuration for the MUB package layout."
+    basis = "Current replay inputs bind the manuscript in the renamed LGGR archive."
     return {
         **original,
         "inputs": sorted(inputs, key=lambda entry: entry["path"]),

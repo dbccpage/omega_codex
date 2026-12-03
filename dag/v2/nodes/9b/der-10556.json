@@ -37,7 +37,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "N14"
   ],
-  "revision": 4,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "For every budget, remaining, and charge below 8, the subtraction rejection test agrees with the sum test. The empty trace spends 0. The charges 0, 1, 0, and 1 on remainings 5, 4, 4, and 2, from budget 5, spend 2, and the accepted prefixes keep spent plus remaining at most 5. The step with remaining 4 and charge 2 from budget 5 is rejected by both tests. Overwriting from the pair (false, false) through the blocked pair stays at (false, false), and the word blocked, admitted, blocked ends at (true, false). An unsafe initial state 1 returns no state. The guarded case product 27 * 27 * 8 * 3 * 15 equals 262440. These are finite identities in CognitiveWarfare.GuardedQuery. The query budget stays at DER-152.",
   "statement_sha256": "0d4627a1202eec2cccabab1185765ac7d4435d1f427ccb1a217be6b017f8543b",

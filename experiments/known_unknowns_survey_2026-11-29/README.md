@@ -22,7 +22,7 @@ The four evidence questions and every candidate claim are in
 
 Local read of these trees on 2026-11-29:
 
-- `atlas/archive/100_cognitive_warfare`
+- [Cognitive warfare and limits of knowing](../../atlas/archive/004_cognitive_warfare_and_limits_of_knowing/README.md)
 - `experiments/institutional_dark_age`
 - `experiments/institutional_knowledge_transfer`
 - `experiments/institutional_program_review`

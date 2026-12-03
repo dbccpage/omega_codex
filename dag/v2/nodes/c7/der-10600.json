@@ -43,7 +43,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -67,7 +67,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 4,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "In CognitiveWarfare.Source.InquiryBoundary, 8 theorems check the following. Every question of the old grammar gives equal answers on records with the same first bit, so the second bit is not definable there, while the expanded grammar reads it. The first bit recovers the current question and not the future one, and no deterministic postprocessing repairs a supplied collision. Calibration on one context does not force transfer to the other. Without a mandate there is no authorization, and a present field can hold invalid evidence. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/lib.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/inquiry_boundary.rs (15 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
   "statement_sha256": "bed74bfcfbfc0d1d1756a803cd5dfc668f8866e7db408ea590c826ff033d6e7c",

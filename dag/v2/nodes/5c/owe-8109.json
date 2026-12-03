@@ -9,7 +9,7 @@
     {
       "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
       "kind": "local_disk",
-      "path": "atlas/archive/100_lggr/README.md",
+      "path": "atlas/archive/005_local_green_global_red_lggr/README.md",
       "role": "document_reference"
     },
     {
@@ -40,7 +40,7 @@
     "LGGR",
     "LGGR-O02"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Formalize LGGR-C14 and LGGR-C22 for arbitrary finite rational data. Reconstruction: DER-16205 checks the following result. The sharp uniform error budget on a finite report table is the largest half-width, attained by fibre midpoints. A positive feasible dual value rules out an exact repair for all finite rational input matrices.",
   "statement_sha256": "d042af3be6a33985e72cd9fe3e41c4f5ad916d9cfe2cc532dd8b27edf13e7287",

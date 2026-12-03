@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "bound_sha256": "ee573b5084e6ef83e2dcd3236b0eac989ce905f68069b1ceb918ab725892e53e",
       "crate": "lggr_derivations",
       "file": "code/rust/tests/lggr/archive_review.rs",
       "kind": "rust_check",
@@ -17,7 +17,7 @@
     {
       "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
       "kind": "local_disk",
-      "path": "atlas/archive/100_lggr/README.md",
+      "path": "atlas/archive/005_local_green_global_red_lggr/README.md",
       "role": "document_reference"
     }
   ],
@@ -43,7 +43,7 @@
     "LGGR",
     "LGGR-L"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4 declarations across LggrVII, LggrVIII, WorldLGGRWitness, and PrimitiveDifference compile without sorry in lean4/LGGR under propext and Quot.sound alone, with finite execution kernels verified by 94 tests in code/rust/lggr.",
   "statement_sha256": "0e0b3f56bc4632563742b7a24f9c7dc43a9f8b299df8a64c4cd6acfe6d80679b",

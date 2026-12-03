@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -33,7 +33,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 4,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-11510. OWED: DER-11503 decides which root orders M admit shift-invariant mass-keeping kernels on Z/N only for bounded M (N = 2 to M = 16 in Lean and 24 in Rust; N = 3 to 12 and 30; N = 5 to 6 and 20; N = 7 to 14 in Rust only). Owed: for N = 2 and for every odd prime N, keepers exist exactly when D(N) divides M and every phase lies in the subgroup of order D(N), for every M; or a reduction from an arbitrary M to a bounded census. DER-11504 forces the reduced denominator of the quadratic coefficient for every M; this asks the same for every cost table, with the even-site rivals (N = 4, 6, 8) kept apart.",
   "statement_sha256": "5573e6eac02636f4411a7f24f9660fff0002692a8127aa70f4bed68247895bc8",

@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bf04ebb4e1cfa83d0ddc8ba5a7771bd3c558b1d503e9acbcfbe85b10ffc47b9",
+      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "N14"
   ],
-  "revision": 4,
+  "revision": 5,
   "schema_version": "2.0.0",
   "statement": "The process CPU clock, named refusal enumerations, the 65536-row partition search, the 262440-row guarded replay beyond the product 262440, the optimal query search beyond the recorded ticks, and the intervention search that returns initial error 7 are not finite Bool or Int identities in CognitiveWarfare.GuardedQuery. They stay owed. Prefix numerals are DER-10556. Query numerals are DER-10557. Planner and latency numerals are DER-10558. The query budget stays at DER-152.",
   "statement_sha256": "9278ceae1f48908fca61a7e6193ebda6e1dbeb0301e3fa3b10abd325fe701009",

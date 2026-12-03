@@ -15,7 +15,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "f367b9bad0f3b8a20e1000899faf490db32875da762f83a938b2c7b5a7bc3d8b",
+      "content_sha256": "f3527e40f4ac7a6de4f8c33b61b9a118a39565cd426458ea6b7f04de1c1ae061",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/README.md",
       "role": "document_reference"
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 4,
   "schema_version": "2.0.0",
   "statement": "Solving MJ=JM in two real dimensions gives M=aI+bJ. Then M²=−I requires 2ab=0 and a²−b²=−1, hence a=0 and b=±1. In blocks, intertwining J forces the form [[P,−Q],[Q,P]], the realification of P+iQ. Block multiplication and transpose give product and adjoint preservation, multiplication by i acts as J, and the real trace is twice the real part of the complex trace. Exact checks include rectangular maps and an out-of-image matrix.",
   "statement_sha256": "befabfa4f01d141a65433e1767627f46e605b6957018ff932db515f3fc4d4a8a",

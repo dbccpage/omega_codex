@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "fd685c7f9b1bb51145fb3cefffb2c250ef45ef5e3ceec4059bc38de554c6de51",
+      "content_sha256": "9c6785196d06b9cacb8f11c52bfb304095ea2200a79931b4a33e827ebc240ac1",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Counterexample to the queued statement in DER-16350. Recovered claim (high value): QM_020 Theorem 2b: for real p > 1 the l^p power sum is strictly subadditive on vectors with overlapping opposite-sign support; the integer case p >= 2 is in BornNormalizationLaws (witness_root_strict_step), the real-exponent case is not mechanized anywhere. Source: TFQM dag/derivations/08_l1_to_l2/sources/qm_020_born_normalization_and_conditional_hilbert_lift.md, Theorem 2b. From the phase-origin report of 2026-11-16: not mechanized in omega_codex, TFQM or PFP. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "359fff3d7763c75137f2d01ca17adaeb07b7482e764c0d9a9d11f3b42a4ca859",

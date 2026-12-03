@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "f367b9bad0f3b8a20e1000899faf490db32875da762f83a938b2c7b5a7bc3d8b",
+      "content_sha256": "f3527e40f4ac7a6de4f8c33b61b9a118a39565cd426458ea6b7f04de1c1ae061",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 3,
   "schema_version": "2.0.0",
   "statement": "Rust result registered at DER-16367. Native Lean discharge remains open. Recovered claim (medium value): (Lemma A2) If one of the components K (cover), Adm (admissible polytope), norm or Term (terminal rule) is left undeclared, no evaluation's receipt is invariant across all admissible completions. PR-box witnesses: Bell cover defect 2 vs acyclic sub-cover {ab,ab'} defect 0; noncontextual polytope 2 vs no-signalling polytope 0; l1 gives 2 vs 2*l1 gives 4; two terminal rules give OpenObstruction vs ExactRepair. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/underdetermination-a2; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "81a7ba82d0dce8c0127938be23cf86f244056baffd03f7fc240d023f022b6650",
