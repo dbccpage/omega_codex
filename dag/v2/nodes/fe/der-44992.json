@@ -32,21 +32,21 @@
       ]
     },
     {
-      "content_sha256": "e93c40f0490e3670c145365ca6a69de478e90671554c08177aaa9bfb4cd09532",
+      "content_sha256": "219552b567f2a56d6ab73c978ecd21833b011398c8ddde841c364e6354684a62",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44992_boundary_projection_bridge.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b50bb065d4c18c8503634db3bab11d568baf19a631ab8bda237d2b2acc9387dd",
+      "content_sha256": "bf828ed1106958fc5725f5f519023a619080e53437d52b9056c35e1df2bf3987",
       "kind": "local_disk",
       "path": "experiments/computation/witnessed_difference_erasure/paper.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c35c95ba53814a271b63975d91abfb638465226167eb4bd4524c4aeda0c9f27a",
+      "content_sha256": "d58239c36a2970d1526d5fa2c73cf465b3124a42f57667b0c60629c8addc4fa0",
       "kind": "local_disk",
-      "path": "experiments/computation/from_u0_to_computation/paper.md",
+      "path": "experiments/computation/papers/paper.md",
       "role": "document_reference"
     }
   ],

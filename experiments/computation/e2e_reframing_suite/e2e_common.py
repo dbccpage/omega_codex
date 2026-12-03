@@ -118,9 +118,9 @@ HEAVY_BUILD_COMMS: frozenset[str] = frozenset(
 )
 
 M5_CLEAN_MARKDOWN_TARGETS: tuple[str, ...] = (
-    "experiments/computation/from_u0_to_computation/paper.md",
-    "experiments/computation/from_u0_to_computation/paper_claim_ledger.md",
-    "experiments/computation/from_u0_to_computation/paper_change_log.md",
+    "experiments/computation/papers/paper.md",
+    "experiments/computation/papers/paper_claim_ledger.md",
+    "experiments/computation/papers/paper_change_log.md",
     "experiments/computation/witnessed_difference_erasure/paper.md",
     "experiments/computation/witnessed_difference_erasure/paper_change_log.md",
     "dag/derivations/29_computation/der_signed_tensor_crossing_note.md",
@@ -2058,7 +2058,6 @@ def load_replay_json(ctx: E2EContext) -> tuple[dict[str, Any], bytes]:
     script = ctx.repo_root.joinpath(
         "experiments",
         "computation",
-        "from_u0_to_computation",
         "code",
         "signed_tensor_reframing_replay.py",
     )
@@ -3299,7 +3298,7 @@ def verify_fi07_evidence(ctx: E2EContext, payload: dict[str, Any]) -> dict[str, 
 
     lean_p = ctx.repo_root.joinpath("fm", "lean", "math", "Computation", "SignedTensorCrossing.lean")
     rust_p = ctx.repo_root.joinpath("code", "rust", "math", "information_theory", "signed_tensor_crossing.rs")
-    paper_p = ctx.repo_root.joinpath("experiments", "computation", "from_u0_to_computation", "paper.md")
+    paper_p = ctx.repo_root.joinpath("experiments", "computation", "papers", "paper.md")
     require(lean_p.is_file(), f"Missing {lean_p}")
     require(rust_p.is_file(), f"Missing {rust_p}")
     require(paper_p.is_file(), f"Missing {paper_p}")
@@ -3971,7 +3970,10 @@ def verify_frozen_sources_manifests(repo_root: Path) -> dict[str, Any]:
     return {"checked_count": len(checked_files), "checked_files": checked_files}
 
 
-MONOGRAPH_SHARED_WORKERS = (
+MONOGRAPH_PYTHON_FILES = (
+    "signed_tensor_reframing_replay.py",
+    "check_computation_monograph.py",
+    "tests/test_signed_tensor_reframing.py",
     "ca_shortcut_and_hierarchy.py",
     "dag_computation_census.py",
     "exact_qi_circuit_replay.py",
@@ -3981,9 +3983,8 @@ MONOGRAPH_SHARED_WORKERS = (
     "tests/__init__.py",
     "tests/test_computation_road.py",
     "tests/test_computation_road_suite.py",
-    "review_bridges_check.py",
-    "erasure_census.py",
 )
+MONOGRAPH_SHARED_WORKERS = (*MONOGRAPH_PYTHON_FILES, "review_bridges_check.py", "erasure_census.py")
 
 
 PR611_FORBIDDEN_SEGMENT_TUPLES: tuple[tuple[str, ...], ...] = (
@@ -4348,15 +4349,12 @@ def audit_estate_ast_hygiene_and_links(ctx: E2EContext) -> dict[str, Any]:
     """Audit computation Python files, all 10 M5 Markdown files, and PR #611 path/prose fences."""
     verify_pr611_zero_conflict_fence(ctx)
     u0_code = ctx.repo_root.joinpath(
-        "experiments", "computation", "from_u0_to_computation", "code"
+        "experiments", "computation", "code"
     )
     require(u0_code.is_dir(), f"Missing {u0_code}")
-    py_files = sorted(p for p in u0_code.rglob("*.py") if "__pycache__" not in p.parts)
-    shared_code = u0_code.parents[1].joinpath("code")
-    for name in MONOGRAPH_SHARED_WORKERS:
-        if name in ("erasure_census.py", "review_bridges_check.py"):
-            continue
-        worker = shared_code.joinpath(name)
+    py_files = []
+    for name in MONOGRAPH_PYTHON_FILES:
+        worker = u0_code.joinpath(name)
         require(worker.is_file(), f"Missing monograph source {name}")
         py_files.append(worker)
     require(len(py_files) >= 12, f"Expected the 12 monograph sources, found {len(py_files)}")

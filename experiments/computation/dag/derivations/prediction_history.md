@@ -48,7 +48,7 @@ Stephen Wolfram’s Ruliad proposal considers all rules, initial conditions and 
 
 **Lean / Rust / Receipt Pointers**
 
-The [Lean source](../../lean/ComputationReview/PredictionAndHistory.lean) gives the theorem statements. The sharp query bound uses propext and Quot.sound. The history criterion uses propext. The finite-run coverage theorem uses propext and Quot.sound. The [Rust controls](../../rust/src/prediction_and_history.rs) independently evolve every four-step light cone (512 assignments) and every eight-cell ring (256 assignments), run the priced swap in both orders, and enumerate stages zero through three. Stages two and three contain 117 and 1,360 descriptions. These Rust checks have finite input domains.
+The [Lean source](../../lean4/PredictionAndHistory.lean) gives the theorem statements. The sharp query bound uses propext and Quot.sound. The history criterion uses propext. The finite-run coverage theorem uses propext and Quot.sound. The [Rust controls](../../code/src/prediction_and_history.rs) independently evolve every four-step light cone (512 assignments) and every eight-cell ring (256 assignments), run the priced swap in both orders, and enumerate stages zero through three. Stages two and three contain 117 and 1,360 descriptions. These Rust checks have finite input domains.
 
 Run the [checker](../../code/claims/prediction_history.py) from the worktree root with the command below. It checks the two archived standard-library Python scripts against their exact output bytes, elaborates the local file against the pinned package cache, queries its public theorems, and runs the standalone Rust tests.
 

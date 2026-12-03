@@ -1611,16 +1611,16 @@ fn test_fi16_live_axiom_and_bypass_census_on_m2_lean_modules() {
     );
 
     lean_gate_parity::verify_module_gate(
-        &root.join("experiments/computation/from_u0_to_computation/lean4"),
-        "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/SignedTensorReframing.lean",
+        &root.join("experiments/computation/lean4"),
+        "experiments/computation/lean4/FromU0ToComputation/SignedTensorReframing.lean",
         "FromU0ToComputation/SignedTensorReframing.olean",
         "FromU0ToComputation.SignedTensorReframing",
         91,
         749,
         &[
-            "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/SignedTensorReframing.lean",
-            "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/QuantumCircuitBridge.lean",
-            "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean",
+            "experiments/computation/lean4/FromU0ToComputation/SignedTensorReframing.lean",
+            "experiments/computation/lean4/FromU0ToComputation/QuantumCircuitBridge.lean",
+            "experiments/computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean",
         ],
     );
 }

@@ -251,7 +251,7 @@ class LiveManuscript(unittest.TestCase):
         self.assertNotIn("P = NP", paper)
         self.assertNotIn("P ≠ NP", paper)
         checker = Path(live.__file__).read_text(encoding="utf-8")
-        self.assertNotIn("from_u0_to_computation/paper.md", checker)
+        self.assertNotIn("papers/paper.md", checker)
         self.assertNotIn("witnessed_difference_erasure/paper.md", checker)
         for name in (live.PAPER, live.LEDGER):
             raw = (live.REPO / name).read_bytes()

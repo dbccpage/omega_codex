@@ -92,7 +92,7 @@ class MonographSupport(unittest.TestCase):
         self.assertNotIn("only when that map is injective", letter_map)
         self.assertFalse(any("only when that map is injective" in row["limit"] for row in rows.values()))
         self.assertEqual(rows["halts_iff"]["path"], support.VERIFICATION)
-        bridge = "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean"
+        bridge = "experiments/computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean"
         self.assertEqual(rows["signed_and_gi_cancellation_break_support"]["path"], bridge)
         self.assertEqual(rows["signed_and_gi_cancellation_break_support"]["ledger_id"], "p31")
         swap2 = rows["swap2_schedule_vs_history_class_counts"]
@@ -124,7 +124,7 @@ class MonographSupport(unittest.TestCase):
             self.assertEqual(rows[name]["path"], support.VERIFICATION)
             self.assertNotIn("computation_proofs.md", rows[name]["path"])
         self.assertEqual(rows["p_iff"]["path"], "experiments/computation/dag/derivations/tape_classes.md")
-        self.assertEqual(rows["telescope"]["path"], "experiments/computation/from_u0_to_computation/paper.md")
+        self.assertEqual(rows["telescope"]["path"], "experiments/computation/papers/paper.md")
         wrong = "Lean: `lean4/QcRepairQueue.lean::backlog_bounded_iff`,"
         host = "lean4/Computation/FaultToleranceRecurrences.lean"
         module = "Computation.FaultToleranceRecurrences"

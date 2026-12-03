@@ -118,7 +118,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b50bb065d4c18c8503634db3bab11d568baf19a631ab8bda237d2b2acc9387dd",
+      "content_sha256": "bf828ed1106958fc5725f5f519023a619080e53437d52b9056c35e1df2bf3987",
       "kind": "local_disk",
       "path": "experiments/computation/witnessed_difference_erasure/paper.md",
       "role": "document_reference"

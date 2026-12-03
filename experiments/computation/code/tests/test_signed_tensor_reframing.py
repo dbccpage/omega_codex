@@ -20,7 +20,7 @@ sys.dont_write_bytecode = True
 
 TESTS_DIR = Path(__file__).resolve().parent
 CODE_DIR = TESTS_DIR.parent
-PACKAGE_DIR = TESTS_DIR.parents[1].joinpath("from_u0_to_computation")
+PACKAGE_DIR = CODE_DIR.parent
 REPO_ROOT = TESTS_DIR.parents[3]
 
 def load_code_module(module_name: str, directory: Path = CODE_DIR) -> Any:
@@ -496,7 +496,7 @@ class TestCLIReceiptDeterminismAndMonographGate(unittest.TestCase):
             # Stage post-M5 U0C-41 + der_signed_tensor_crossing_note.md forward-compat check
             m5_stage = sdir.joinpath("post_m5_stage")
             _MONO_MOD.build_minimal_valid_stage(m5_stage)
-            pkg = m5_stage.joinpath("experiments", "computation", "from_u0_to_computation")
+            pkg = m5_stage.joinpath("experiments", "computation", "papers")
             p_path = pkg.joinpath("paper.md")
             l_path = pkg.joinpath("paper_claim_ledger.md")
             p_path.write_text(

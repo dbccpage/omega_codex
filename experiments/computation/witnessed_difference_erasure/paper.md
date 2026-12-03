@@ -7,7 +7,7 @@
 
 ---
 
-The signed crossing provides a companion example of erasure. An exterior integer weight can read the reconstructed scalar after summing the row and column contributions. A request for either individual contribution requires retaining the branch label and sign. [Signed crossing and cost examples](../from_u0_to_computation/paper.md#49-signed-tensor-reframing)
+The signed crossing provides a companion example of erasure. An exterior integer weight can read the reconstructed scalar after summing the row and column contributions. A request for either individual contribution requires retaining the branch label and sign. [Signed crossing and cost examples](../papers/paper.md#49-signed-tensor-reframing)
 
 ## Abstract
 
@@ -468,7 +468,7 @@ In `lean4/Computation/BoundaryProjectionBridge.lean` (`13` public theorems, `2` 
 
 **Counterexamples / Excluded Scope** *Countermodel:* `ordered_list_pushforward_noncomm_counterexample` (`[0, 1, 2] ≠ [0, 2, 1]` under grouped ordered concatenation), `diamond_schedule_vs_class_counts` (`2 ≠ 1` between schedule count and causal-class count), and `fibre_descent_vs_fibre_aggregation` (`w = [1, 2]` on a single 2-point fibre has pushforward `3` while `¬ DescendsAlong q w`). *Obstructs:* Extending `CommAddMonoid` grouped-composition laws to ordered `List` concatenation without permutation/multiset quotienting, identifying multiway schedule counts with causal-class counts, or confusing fibrewise descent (`w = wBar ∘ q`) with fibrewise summation (`q_* w`).
 
-**Lean / Rust / Receipt Pointers** [`lean4/Computation/BoundaryProjectionBridge.lean`](../../../fm/lean/math/Computation/BoundaryProjectionBridge.lean), [`FromU0ToComputation/BoundaryProjectionBridge.lean`](../from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean), [`multiway_causal_check.py`](../code/multiway_causal_check.py), [`computation_boundary_projection_bridge_verification.json`](../../../dag/derivations/29_computation/evidence/lean_receipts/computation_boundary_projection_bridge_verification.json).
+**Lean / Rust / Receipt Pointers** [`lean4/Computation/BoundaryProjectionBridge.lean`](../../../fm/lean/math/Computation/BoundaryProjectionBridge.lean), [`FromU0ToComputation/BoundaryProjectionBridge.lean`](../lean4/FromU0ToComputation/BoundaryProjectionBridge.lean), [`multiway_causal_check.py`](../code/multiway_causal_check.py), [`computation_boundary_projection_bridge_verification.json`](../../../dag/derivations/29_computation/evidence/lean_receipts/computation_boundary_projection_bridge_verification.json).
 
 ---
 

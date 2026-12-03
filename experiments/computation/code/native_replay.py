@@ -31,10 +31,11 @@ def package_inputs(root):
         "review_corpus.py", "registry.py", "custody.py", "graph_checks.py", "published.py",
         "native_replay.py", "prepare_native.py", "native_sources.json", "bytecode.py", "checkout_sources.py",
         "native_imports.py")]
-    for folder in ("code/claims", "code/support", "lean/ComputationReview", "rust/src"):
+    for folder in ("code/claims", "code/support", "code/src"):
         paths.extend(sorted(p for p in (root / folder).glob("*") if p.is_file()))
-    paths.extend(root / name for name in ("lean/lean-toolchain", "lean/Audit.lean", "lean/lakefile.toml",
-                                          "lean/lake-manifest.json", "rust/Cargo.toml", "rust/Cargo.lock"))
+    paths.extend(sorted((root / "lean4").glob("*.lean")))
+    paths.extend(root / name for name in ("lean4/lean-toolchain", "lean4/lakefile.review.toml",
+                                          "lean4/lake-manifest.review.json", "code/Cargo.toml", "code/Cargo.lock"))
     for path in paths:
         inputs[path.relative_to(root).as_posix()] = digest(path.read_bytes())
     return inputs
@@ -42,13 +43,16 @@ def package_inputs(root):
 
 def packages(root):
     prepare(root)
-    lean = root / "lean"
-    rust = root / "rust"
-    libs = tomllib.loads((lean / "lakefile.toml").read_text(encoding="utf8"))["lean_lib"]
+    lean = root / "lean4"
+    rust = root / "code"
+    libs = tomllib.loads((lean / "lakefile.review.toml").read_text(encoding="utf8"))["lean_lib"]
     modules = next(lib["roots"] for lib in libs if lib["name"] == "ComputationReview")
-    require(set(modules) == {p.stem for p in (lean / "ComputationReview").glob("*.lean")}, "Lake witness coverage")
-    invoke(["lake", "build", "ComputationReview"], lean)
-    report = invoke(["lake", "env", "lean", "--run", "Audit.lean", *modules], lean)
+    review_sources = {p.stem for p in lean.glob("*.lean")
+                      if not p.name.startswith("External") and p.stem not in {"Audit", "FromU0ToComputation"}}
+    require(set(modules) == review_sources, "Lake witness coverage")
+    lake = ["lake", "-f", "lakefile.review.toml"]
+    invoke(lake + ["build", "ComputationReview"], lean)
+    report = invoke(lake + ["env", "lean", "--run", "Audit.lean", *modules], lean)
     axioms = {}
     for line in report.splitlines():
         parsed = json.loads(line)
@@ -68,7 +72,7 @@ def packages(root):
     binaries = {}
     for binary in ("primitive_controls", "acceptance_reports"):
         binaries[binary] = json.loads(invoke(["cargo", "run", "--quiet", "--locked", "--offline", "--bin", binary], rust))
-    return {"lean_version": invoke(["lake", "env", "lean", "--version"], lean).strip(),
+    return {"lean_version": invoke(lake + ["env", "lean", "--version"], lean).strip(),
             "rust_version": invoke(["rustc", "--version"], rust).strip(),
             "axioms": axioms, "rust_tests": tests, "binary_outputs": binaries}
 
