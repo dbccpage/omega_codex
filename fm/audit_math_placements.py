@@ -97,13 +97,20 @@ def reviewed_solutions(path):
     return {r["upstream_module"]: (r["local_source"], r["local_git_blob"], r["local_lf_blob"]) for r in rows}
 
 
-def source_bytes(math, path):
+def source_bytes(math, path, indexed_oid):
     file = math / path
     if os.path.lexists(file):
         if file.is_symlink() or not file.is_file():
             raise ValueError(f"{path}: expected a regular Lean source")
         return file.read_bytes()
-    return subprocess.check_output(["git", "show", ":./" + path], cwd=math)
+    return subprocess.check_output(["git", "cat-file", "blob", indexed_oid], cwd=math)
+
+
+def check_copies(path, raw_oid, lf, by_blob, description):
+    variants = {raw_oid, git_id(lf), git_id(lf.replace(b"\n", b"\r\n"))}
+    copies = set().union(*(by_blob[oid] for oid in variants)) - {path}
+    if copies:
+        raise ValueError(f"{path}: duplicate {description} at {sorted(copies)}")
 
 
 def challenge_digest(source, expected, original_dirs):
@@ -144,6 +151,7 @@ def audit(math):
     top_dirs = {p.split("/", 1)[0] for p in sources if "/" in p}
     expected_root = {"lakefile.lean"}
     expected_challenges = set()
+    checked_solutions = set()
     results = []
     for name in sorted(catalog.keys() | decisions.keys()):
         decision = decisions.get(name, {})
@@ -161,18 +169,19 @@ def audit(math):
                 raise ValueError(f"{name}: solution directory has no intake mapping for {module}")
             owner = dirs[upstream_dir]
             evidence = f"{owner}/{stem}.lean"
-            reviewed_path, raw_oid, lf_oid = owners[module]
+            reviewed_path, _, lf_oid = owners[module]
             if evidence != reviewed_path:
                 raise ValueError(f"{module}: expected reviewed solution {reviewed_path}, got {evidence}")
             indexed_oid = sources.get(evidence)
             if not indexed_oid:
                 raise ValueError(f"{name}: missing local solution module {evidence}")
-            # A genuinely sparse file can be identified from its staged Git blob.
-            if os.path.lexists(math / evidence) or indexed_oid not in {raw_oid, lf_oid}:
-                if git_id(source_bytes(math, evidence).replace(b"\r\n", b"\n")) != lf_oid:
+            solution_key = (evidence, lf_oid)
+            if solution_key not in checked_solutions:
+                lf = source_bytes(math, evidence, indexed_oid).replace(b"\r\n", b"\n")
+                if git_id(lf) != lf_oid:
                     raise ValueError(f"{evidence}: solution source differs from the reviewed translation")
-            if copies := by_blob[sources[evidence]] - {evidence}:
-                raise ValueError(f"{evidence}: duplicate solution source at {sorted(copies)}")
+                check_copies(evidence, indexed_oid, lf, by_blob, "solution source")
+                checked_solutions.add(solution_key)
             required = "ComparatorChallenges/" + name
             path = required if state == "place" else name
             if state == "place":
@@ -190,7 +199,7 @@ def audit(math):
             expected_root.add(name)
         if not sources.get(path):
             raise ValueError(f"{name}: expected a regular source at {path}")
-        raw = source_bytes(math, path)
+        raw = source_bytes(math, path, sources[path])
         if name in catalog:
             try:
                 challenge_digest(raw, upstream_oid, original_dirs)
@@ -199,9 +208,7 @@ def audit(math):
         if anchor and anchor not in raw.decode("utf-8-sig"):
             raise ValueError(f"{path}: placement evidence absent: {anchor}")
         lf = raw.replace(b"\r\n", b"\n")
-        copies = by_blob[git_id(lf)] | by_blob[git_id(lf.replace(b"\n", b"\r\n"))]
-        if copies - {path}:
-            raise ValueError(f"{path}: duplicate source at {sorted(copies - {path})}")
+        check_copies(path, sources[path], lf, by_blob, "source")
         results.append(Placement(state, path, required, owner, topic, evidence, ", ".join(theorems)))
     for actual, expected, location in [
         ({p for p in sources if "/" not in p}, expected_root, "math root"),

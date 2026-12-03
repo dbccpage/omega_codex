@@ -105,6 +105,26 @@ class PlacementTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "duplicate source"):
             placements.audit(self.math)
 
+    def test_solution_copy_with_other_line_endings(self):
+        lf = self.solution.read_bytes()
+        crlf = lf.replace(b"\n", b"\r\n")
+        duplicate = self.math / "analysis/Alternate.lean"
+        for original, copy in [(lf, crlf), (crlf, lf)]:
+            with self.subTest(original=original):
+                self.solution.write_bytes(original)
+                duplicate.write_bytes(copy)
+                with self.assertRaisesRegex(ValueError, r"duplicate solution source.*Alternate\.lean"):
+                    placements.audit(self.math)
+
+    def test_sparse_solution_copy_uses_the_index_and_detects_crlf(self):
+        original = self.solution.read_bytes()
+        subprocess.run(["git", "update-index", "--skip-worktree", "analysis/example/Main.lean"],
+                       cwd=self.math, check=True)
+        self.solution.unlink()
+        (self.math / "analysis/Alternate.lean").write_bytes(original.replace(b"\n", b"\r\n"))
+        with self.assertRaisesRegex(ValueError, r"duplicate solution source.*Alternate\.lean"):
+            placements.audit(self.math)
+
     def test_changed_source_and_unreviewed_root(self):
         (self.math / "Unsorted.lean").touch()
         with self.assertRaisesRegex(ValueError, "Unexpected math root inventory"):
