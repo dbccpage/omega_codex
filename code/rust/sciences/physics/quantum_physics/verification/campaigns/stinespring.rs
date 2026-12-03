@@ -4,11 +4,7 @@ use num_rational::BigRational;
 
 pub fn verify() -> Result<BigRational, &'static str> {
     let (v0, v1, by_squares) = stinespring_columns_and_squares()?;
-    let g11 = verify_gram_identity(&v0, &v1)?;
-    if by_squares != g11 {
-        return Err("amplitude squares disagree with the Gram entry");
-    }
-    Ok(g11)
+    verify_columns(&v0, &v1, &by_squares)
 }
 
 fn stinespring_columns_and_squares(
@@ -23,9 +19,10 @@ fn stinespring_columns_and_squares(
     Ok((v0, v1, by_squares))
 }
 
-fn verify_gram_identity(
+fn verify_columns(
     v0: &[BigRational; 4],
     v1: &[BigRational; 4],
+    amplitude_squares: &BigRational,
 ) -> Result<BigRational, &'static str> {
     let zero = ratio(0, 1)?;
     let one = ratio(1, 1)?;
@@ -34,6 +31,9 @@ fn verify_gram_identity(
     let g01 = dot(v0, v1)?;
     if g00 != one || g11 != one || g01 != zero {
         return Err("Stinespring Gram matrix is not I");
+    }
+    if amplitude_squares != &g11 {
+        return Err("amplitude squares disagree with the Gram entry");
     }
     Ok(g11)
 }
@@ -54,10 +54,7 @@ mod tests {
     use super::*;
 
     fn prior_dot(left: &[BigRational; 4], right: &[BigRational; 4]) -> BigRational {
-        &left[0] * &right[0]
-            + &left[1] * &right[1]
-            + &left[2] * &right[2]
-            + &left[3] * &right[3]
+        &left[0] * &right[0] + &left[1] * &right[1] + &left[2] * &right[2] + &left[3] * &right[3]
     }
 
     #[test]
@@ -83,22 +80,37 @@ mod tests {
             assert_eq!(prior_dot(left, right), expected);
             assert_eq!(dot(left, right)?, expected);
         }
-        assert_eq!(verify_gram_identity(&v0, &v1)?, by_squares);
+        assert_eq!(verify_columns(&v0, &v1, &by_squares)?, by_squares);
         assert_eq!(verify()?, ratio(1, 1)?);
         Ok(())
     }
 
     #[test]
     fn rejects_either_nonunit_column_and_nonorthogonal_unit_columns() -> Result<(), &'static str> {
-        let (v0, v1, _) = stinespring_columns_and_squares()?;
+        let (v0, v1, by_squares) = stinespring_columns_and_squares()?;
         let mut scaled = v1.clone();
         scaled[2] = ratio(6, 5)?;
         for (left, right) in [(&scaled, &v0), (&v0, &scaled), (&v1, &v1)] {
             assert_eq!(
-                verify_gram_identity(left, right),
+                verify_columns(left, right, &by_squares),
                 Err("Stinespring Gram matrix is not I")
             );
         }
+        Ok(())
+    }
+
+    #[test]
+    fn rejects_disagreeing_squares_after_checking_the_gram() -> Result<(), &'static str> {
+        let (v0, v1, _) = stinespring_columns_and_squares()?;
+        let wrong_squares = ratio(0, 1)?;
+        assert_eq!(
+            verify_columns(&v0, &v1, &wrong_squares),
+            Err("amplitude squares disagree with the Gram entry")
+        );
+        assert_eq!(
+            verify_columns(&v0, &v0, &wrong_squares),
+            Err("Stinespring Gram matrix is not I")
+        );
         Ok(())
     }
 
