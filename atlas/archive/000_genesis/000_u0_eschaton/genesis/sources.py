@@ -9,7 +9,7 @@ from zipfile import ZipFile
 
 
 HERE = Path(__file__).resolve().parent
-REPO = HERE.parents[2]
+REPO = HERE.parents[4]
 RECEIPT = json.loads((HERE / "source_receipt.json").read_bytes())
 
 

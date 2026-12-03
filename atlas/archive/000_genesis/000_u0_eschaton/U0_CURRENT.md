@@ -19,7 +19,7 @@ in mind as you try the comparisons below.
 
 ## Primitive Difference
 
-The [U0 teaching proofs](../../fm/lean/U0/U0Beginning.lean) work through denial on an occasion, reciprocal marks and two descriptions called wet. The [participation model](../../fm/lean/U0/Participation.lean) follows the twins through a change of question.
+The [U0 teaching proofs](../../../../fm/lean/U0/U0Beginning.lean) work through denial on an occasion, reciprocal marks and two descriptions called wet. The [participation model](../../../../fm/lean/U0/Participation.lean) follows the twins through a change of question.
 
 **Primitive Difference ($\Delta$) is one cut, “this and that,” with neither
 side privileged. Exchanging its two sides preserves the cut. Identifying
@@ -506,4 +506,4 @@ Historical-record SHA-256: `4f8e97d8c26472ef20de8daed138b293f43a3f5d518fc795cc8a
 This working note carries the current account through Round 65. Exact sent
 prompts and full answers remain in the corresponding round records.
 
-The [split-cue timing result](../../fm/lean/U0/README.md#did-who-follow-the-lean-or-the-beat) gives the smallest frame separation that lets the twins distinguish the two timing predictions at an agreed error. Each twin still records how the take felt before playback.
+The [split-cue timing result](../../../../fm/lean/U0/README.md#did-who-follow-the-lean-or-the-beat) gives the smallest frame separation that lets the twins distinguish the two timing predictions at an agreed error. Each twin still records how the take felt before playback.
