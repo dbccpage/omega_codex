@@ -1551,31 +1551,8 @@ pub fn cover_chart_arc(
         }
     }
 
-    let mut max_depth_reached = 0usize;
-    let mut worst_cube = BigRational::zero();
-    let mut min_margin: Option<BigRational> = None;
-    for sub in &subintervals {
-        if sub.depth > max_depth_reached {
-            max_depth_reached = sub.depth;
-        }
-        if sub.obstruction_kind == ObstructionKind::Cubic {
-            let cu = parse_decimal_rational(&sub.cube_upper_norm)?;
-            if cu > worst_cube {
-                worst_cube = cu;
-            }
-        }
-        let sm = parse_decimal_rational(&sub.strict_margin)?;
-        min_margin = Some(match min_margin {
-            None => sm,
-            Some(prev) => prev.min(sm),
-        });
-    }
-    for ex in &exceptional_brackets {
-        if ex.depth > max_depth_reached {
-            max_depth_reached = ex.depth;
-        }
-    }
-
+    let (max_depth_reached, worst_cube, min_margin) =
+        arc_extrema(&subintervals, &exceptional_brackets)?;
     let glued = exceptional_brackets.is_empty()
         && validate_arc_gluing(&subintervals, t_min, t_max).is_ok();
     let fully_certified = exceptional_brackets.is_empty() && glued && !subintervals.is_empty();
@@ -1591,11 +1568,47 @@ pub fn cover_chart_arc(
         max_depth_reached,
         endpoints_glued_contiguously: glued,
         worst_cube_upper_norm: format_ratio(&worst_cube),
-        min_strict_margin: format_ratio(&min_margin.unwrap_or_else(BigRational::zero)),
+        min_strict_margin: format_ratio(&min_margin),
         subintervals,
         exceptional_brackets,
         fully_certified,
     })
+}
+
+fn arc_extrema(
+    subintervals: &[CertifiedSubinterval],
+    exceptional_brackets: &[ExceptionalBracket],
+) -> Result<(usize, BigRational, BigRational), String> {
+    let mut max_depth_reached = 0usize;
+    let mut worst_cube = BigRational::zero();
+    let mut min_margin: Option<BigRational> = None;
+    for sub in subintervals {
+        if sub.depth > max_depth_reached {
+            max_depth_reached = sub.depth;
+        }
+        if sub.obstruction_kind == ObstructionKind::Cubic {
+            let cu = parse_decimal_rational(&sub.cube_upper_norm)?;
+            if cu > worst_cube {
+                worst_cube = cu;
+            }
+        }
+        let sm = parse_decimal_rational(&sub.strict_margin)?;
+        min_margin = Some(match min_margin {
+            None => sm,
+            Some(prev) => prev.min(sm),
+        });
+    }
+    for ex in exceptional_brackets {
+        if ex.depth > max_depth_reached {
+            max_depth_reached = ex.depth;
+        }
+    }
+
+    Ok((
+        max_depth_reached,
+        worst_cube,
+        min_margin.unwrap_or_else(BigRational::zero),
+    ))
 }
 
 /// Certify the complete 100%-`S^1` cover (`East` and `West` on `[-1, 1]`) across all 4 equal-sign
@@ -1768,6 +1781,22 @@ pub fn validate_compact_cover_report(report: &CompactCoverReport) -> Result<(), 
                     }
                 }
             }
+        }
+        let (depth, worst, margin) = arc_extrema(&arc.subintervals, &arc.exceptional_brackets)?;
+        if arc.t_min != format_ratio(&neg_one)
+            || arc.t_max != format_ratio(&pos_one)
+            || !arc.endpoints_glued_contiguously
+            || !arc.fully_certified
+            || arc.subinterval_count != arc.subintervals.len()
+            || arc.exceptional_count != 0
+            || arc.max_depth_reached != depth
+            || arc.worst_cube_upper_norm != format_ratio(&worst)
+            || arc.min_strict_margin != format_ratio(&margin)
+        {
+            return Err(format!(
+                "arc ({}, {}, {}) summary disagrees with its intervals",
+                arc.l, arc.sign, arc.chart.tag()
+            ));
         }
     }
 
@@ -2012,13 +2041,40 @@ fn json_interval_ratio(
     Ok(BigRational::new(num, den))
 }
 
-/// Check canonical JSON, the stored interval partition and the declared bound inequalities.
-///
-/// Exact interval witnesses are checked during generation by
-/// [certify_v_eq_iu_full_s1_cover]. This payload contains their summaries.
+fn replay_interval_summary(sub: &CertifiedSubinterval, meas: &CMatrixS) -> Result<(), String> {
+    let lo = parse_decimal_rational(&sub.t_lo)?;
+    let hi = parse_decimal_rational(&sub.t_hi)?;
+    let witness = propose_leaf_witness(sub.chart, sub.l, sub.sign, &lo, &hi, meas)?;
+    let replayed = verify_leaf_independently(
+        sub.chart, sub.l, sub.sign, &lo, &hi, sub.depth, &witness, meas, None,
+    )?;
+    if replayed != *sub {
+        return Err(format!(
+            "leaf bounds differ for ({}, {}, {}) on [{}, {}]",
+            sub.l, sub.sign, sub.chart.tag(), sub.t_lo, sub.t_hi
+        ));
+    }
+    Ok(())
+}
+
+/// Verify the canonical partition and regenerate the exact numerical bounds of each leaf.
 pub fn verify_compact_cover_json_bytes(
     json_bytes: &[u8],
 ) -> Result<CompactCoverJsonSummary, String> {
+    let (report, summary) = read_compact_cover_json(json_bytes)?;
+    let meas = exact_measurements_s();
+    for arc in &report.arcs {
+        for sub in &arc.subintervals {
+            replay_interval_summary(sub, &meas)?;
+        }
+    }
+    Ok(summary)
+}
+
+/// Read canonical summaries and check their gluing and inequalities.
+fn read_compact_cover_json(
+    json_bytes: &[u8],
+) -> Result<(CompactCoverReport, CompactCoverJsonSummary), String> {
     let root = parse_json(json_bytes)?;
     let payload_sha256 = root.get("payload_sha256")?.as_str()?.to_string();
     let total_subintervals = root.get("total_subintervals")?.as_usize()?;
@@ -2151,7 +2207,7 @@ pub fn verify_compact_cover_json_bytes(
         return Err("compact cover JSON canonical byte/SHA-256 mismatch".to_string());
     }
 
-    Ok(CompactCoverJsonSummary {
+    let summary = CompactCoverJsonSummary {
         total_subintervals,
         total_exceptional_brackets,
         payload_sha256,
@@ -2160,7 +2216,8 @@ pub fn verify_compact_cover_json_bytes(
         worst_cube_upper_norm,
         min_strict_margin,
         accepted,
-    })
+    };
+    Ok((report, summary))
 }
 
 // ---------------------------------------------------------------------------
@@ -2318,6 +2375,11 @@ mod tests {
             certify_chart_interval(CayleyChart::East, 0, 1, &mk(0, 1), &mk(1, 10_000), 0, None)
                 .unwrap();
 
+        replay_interval_summary(&c_left, &meas).expect("valid leaf must replay");
+        let mut wrong_bound = c_left.clone();
+        wrong_bound.g_w = if c_left.g_w == "0/1" { "1/1000" } else { "0/1" }.to_string();
+        assert!(replay_interval_summary(&wrong_bound, &meas).is_err());
+
         // 1. Drop one interior subinterval -> must fail gap check.
         let (_, c_mid) =
             certify_chart_interval(CayleyChart::East, 0, 1, &mk(-1, 10_000), &mk(0, 1), 0, None)
@@ -2375,6 +2437,12 @@ mod tests {
             }
         }
         assert!(validate_compact_cover_report(&base_report).is_ok());
+
+        // These narrow-leaf bounds were copied onto [-1, 1] for every component.
+        // Even a freshly hashed, structurally valid summary must fail numerical replay.
+        let (forged, _) = format_compact_cover_json(&base_report).expect("format forged report");
+        assert!(read_compact_cover_json(forged.as_bytes()).is_ok());
+        assert!(verify_compact_cover_json_bytes(forged.as_bytes()).is_err());
 
         let mut bad_thresh = base_report.clone();
         bad_thresh.arcs[0].subintervals[0].cube_upper_norm = "1/8".to_string();
@@ -2490,7 +2558,8 @@ mod tests {
             "committed JSON {} differs from deterministic live generator output",
             cert_path.display()
         );
-        let summary = verify_compact_cover_json_bytes(&disk_bytes).expect("verify JSON");
+        // The live generator above already independently verified every interval.
+        let (_, summary) = read_compact_cover_json(&disk_bytes).expect("verify canonical JSON");
         assert_eq!(summary.file_sha256, sha);
         assert!(summary.accepted);
         eprintln!(
