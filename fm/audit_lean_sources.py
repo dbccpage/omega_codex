@@ -17,6 +17,17 @@ PACKAGE = Path(__file__).resolve().parent / "lean"
 IMPORT = re.compile(r"^\s*(?:(?:public|private|protected|meta|all)\s+)*import\s+(.+)$")
 STAMP = re.compile(r"^(?:import |namespace |section$|end(?: |$)|open |#)")
 WINDOW = 8
+CHECKPOINT_IMPORT_MOVES = {
+    "PhaseKernels.QiMatrixCayley": "QiMatrixCayley",
+    "WitnessedDifference.F2.DyadicSchedules": "WitnessedDifference.DyadicSchedules",
+}
+
+
+def lean_source(module: str) -> str:
+    return module.replace(".", "/") + ".lean"
+
+
+CHECKPOINT_SOURCE_MOVES = {lean_source(old): lean_source(new) for old, new in CHECKPOINT_IMPORT_MOVES.items()}
 
 
 def without_comments(source: str) -> str:
@@ -78,10 +89,13 @@ def repeated_blocks(lines: dict[str, list[tuple[str, int]]]) -> dict:
 
 def current_checkpoint_path(recorded: str) -> str:
     """Resolve source roots recorded by earlier FM checkpoint layouts."""
-    for prefix in ("", "fm/lean/"):
-        for old, new in (("math/", "Math/"), ("LegacyImports/", "U1/")):
-            if recorded.startswith(prefix + old):
-                return prefix + new + recorded.removeprefix(prefix + old)
+    prefix = "fm/lean/" if recorded.startswith("fm/lean/") else ""
+    relative = recorded.removeprefix(prefix)
+    if relative in CHECKPOINT_SOURCE_MOVES:
+        return prefix + CHECKPOINT_SOURCE_MOVES[relative]
+    for old, new in (("math/", "Math/"), ("LegacyImports/", "U1/")):
+        if relative.startswith(old):
+            return prefix + new + relative.removeprefix(old)
     return recorded
 
 
@@ -519,6 +533,15 @@ def check_research_spine(package: Path, manifest: dict) -> None:
         visit(n)
 
 
+def checkpoint_inputs_header(aliases: list[str]) -> bytes:
+    """Render the exact Lake header that the scoped receipt binds for these public imports."""
+    header = 'name = "CheckpointMathInputs"\n'
+    if aliases:
+        header += (f'srcDir = "ImportAliases"\nroots = {json.dumps(aliases)}\n'
+                   'needs = ["CheckpointMathSources"]\n\n[[lean_lib]]\nname = "CheckpointMathSources"\n')
+    return header.encode()
+
+
 def check_scoped_build(package: Path, manifest: dict, receipt: dict) -> None:
     """Bind the last successful scoped run to the project sources that it built."""
     import gzip
@@ -544,6 +567,24 @@ def check_scoped_build(package: Path, manifest: dict, receipt: dict) -> None:
     # Reconstruct just the source roots used by this receipt. All other Lake bytes remain bound.
     config = (package / "lakefile.toml").read_bytes()
     recorded = run["scoped_source_paths"]
+    historical_imports = []
+    for old, new in CHECKPOINT_IMPORT_MOVES.items():
+        forwarder = package / "ImportAliases" / lean_source(old)
+        if not forwarder.is_file() or forwarder.read_bytes() != f"import {new}\n".encode():
+            raise ValueError(f"{old} compatibility import differs")
+        if "fm/lean/" + lean_source(old) in recorded:
+            historical_imports.append(old)
+    if historical_imports:
+        live_header = checkpoint_inputs_header(list(CHECKPOINT_IMPORT_MOVES))
+        if config.count(live_header) != 1:
+            raise ValueError("Build configuration changed: lakefile.toml")
+        prior_aliases = [name for name in CHECKPOINT_IMPORT_MOVES if name not in historical_imports]
+        config = config.replace(live_header, checkpoint_inputs_header(prior_aliases), 1)
+        for old in historical_imports:
+            current_entry = f'  "{CHECKPOINT_IMPORT_MOVES[old]}",\n'.encode()
+            if config.count(current_entry) != 1:
+                raise ValueError("Build configuration changed: lakefile.toml")
+            config = config.replace(current_entry, f'  "{old}",\n'.encode(), 1)
     historical_aliases = any(path.startswith("fm/lean/LegacyImports/") for path in recorded)
     if historical_aliases:
         for library in ("GenesisFoundations", "GenesisPrototype"):
@@ -575,6 +616,14 @@ def check_scoped_build(package: Path, manifest: dict, receipt: dict) -> None:
     if missing := required.difference(cmd[2:]):
         raise ValueError(f"Scoped run omitted required targets: {sorted(missing)}")
     paths = scoped_sources(package, cmd[2:])
+    # Earlier builds reached these proofs directly via their former module names.
+    for old in historical_imports:
+        old_source = lean_source(old)
+        live_paths = {"fm/lean/" + CHECKPOINT_SOURCE_MOVES[old_source], "fm/lean/ImportAliases/" + old_source}
+        if not live_paths <= paths:
+            raise ValueError("Scoped source closure differs from the recorded build")
+        paths.difference_update(live_paths)
+        paths.add("fm/lean/" + old_source)
     if historical_aliases:
         former = {f"fm/lean/U1/{name}.lean": f"fm/lean/LegacyImports/{name}.lean"
                   for name in manifest["u1_import_aliases"]}
@@ -923,14 +972,19 @@ def inspect(package: Path, transcript: Path | None = None) -> dict:
     expected.update({name: row["flat_sha256"] for name, row in manifest["added"].items()})
     recorded_names = {current_checkpoint_path(name): name for name in expected}
     check_nested_sources(package)
-    sources = {p.name: p for p in sorted(package.glob("*.lean"))}
+    sources = {recorded_names.get(p.name, p.name): p for p in sorted(package.glob("*.lean"))}
+    forwarders = {"ImportAliases/" + old for old in CHECKPOINT_SOURCE_MOVES}
     libs = tomllib.loads((package / "lakefile.toml").read_text())["lean_lib"]
     for path in lake_sources(package, libs).values():
         path = path.resolve()
         if path.is_relative_to(package.resolve()) and path.parent != package.resolve():
             relative = path.relative_to(package.resolve()).as_posix()
-            sources[recorded_names.get(relative, relative)] = path
+            if relative not in forwarders:
+                sources[recorded_names.get(relative, relative)] = path
     modules = {module_name(file): file for file in sources}
+    # The historical import graph refers to each proof by its original path.
+    for old, new in CHECKPOINT_IMPORT_MOVES.items():
+        modules[old] = modules[new]
     if expected.keys() != sources.keys():
         raise ValueError(f"Unexpected source inventory: {expected.keys() ^ sources.keys()}")
     imports, lines, hashes, token_hashes = {}, {}, defaultdict(list), defaultdict(list)
