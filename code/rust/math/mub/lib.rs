@@ -11,6 +11,7 @@ pub mod frame_potential;
 pub mod isolated_locus;
 pub mod isolated_wall;
 pub mod published_ratios;
+pub mod quaternionic_obstructions;
 pub mod quaternionic_quartet;
 pub mod t1_center_gram;
 pub mod two_circulant;
