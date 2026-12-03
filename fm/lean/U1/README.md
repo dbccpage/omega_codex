@@ -2,7 +2,7 @@
 
 U1 is the home of **Genesis** and **Genesis Ongoing**. We are building a cosmology from the distinctions the parties can make and testing how far its terms carry into mathematics and physics. The separate U0 program is where Jeremy is exploring possible starting terms and qualia.
 
-Start with [RelationFoundations](RelationFoundations.lean). The four sources it imports are [PrimDiff](PrimDiff.lean), [PrimitiveCore](PrimitiveCore.lean), [DerivationBasic](DerivationBasic.lean), and [DiffInterface](DiffInterface.lean). In a client, use `import RelationFoundations` for those foundations and `import ContextProgram` for the compiled two-party program. The earlier public import names forward through [LegacyImports](../LegacyImports). To review the endpoint and contact proofs alongside U0’s marks and attributed decisions, start with the [joint reading and build guide](../U0/README.md#review-u0-with-u1-genesis).
+Start with [RelationFoundations](RelationFoundations.lean). The four sources it imports are [PrimDiff](PrimDiff.lean), [PrimitiveCore](PrimitiveCore.lean), [DerivationBasic](DerivationBasic.lean), and [DiffInterface](DiffInterface.lean). In a client, use `import RelationFoundations` for those foundations and `import ContextProgram` for the compiled two-party program. The seven earlier public imports also live in this folder. For example, [Eschaton](Eschaton.lean) forwards to the relation foundations and [U1Genesis](U1Genesis.lean) forwards to the compiled program. To review the endpoint and contact proofs alongside U0’s marks and attributed decisions, start with the [joint reading and build guide](../U0/README.md#review-u0-with-u1-genesis).
 
 ## Run the joined Genesis program
 

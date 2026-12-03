@@ -52,12 +52,12 @@ roots = [
 
 [[lean_lib]]
 name = "GenesisFoundations"
-srcDir = "LegacyImports"
+srcDir = "U1"
 roots = ["Eschaton", "GenesisReadings", "GenesisPassage", "GenesisRealization", "GenesisRoster", "U1Genesis"]
 
 [[lean_lib]]
 name = "GenesisPrototype"
-srcDir = "LegacyImports"
+srcDir = "U1"
 roots = ["GenesisPrototype"]
 
 [[lean_lib]]

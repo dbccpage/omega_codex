@@ -1,0 +1,125 @@
+[
+  {
+    "finding_id": "SCIENCES-5ffe8d96-9660-5a97-a08a-c7c5f5fa6918-1",
+    "tested_revision": "365a377bea69e144fc0ebacd21646d61a21b590b",
+    "predecessor": {
+      "path": "code/rust/sciences/physics/quantum_physics/mub/native/mub6_matolcsi_weiner_conj2.rs",
+      "sha256": "35a3c59c22869f42031e92d78e58a16a0c099ba926518ab8cb7b3f51bd907d3f",
+      "file_id": "rust:5ffe8d96-9660-5a97-a08a-c7c5f5fa6918",
+      "status": "open",
+      "evidence": {
+        "end_line": 58,
+        "start_line": 39,
+        "symbol": "next_permutation"
+      }
+    },
+    "caller": {
+      "path": "code/rust/sciences/physics/quantum_physics/mub/native/mub6_matolcsi_weiner_conj2.rs",
+      "sha256": "450c14f9c5925d2a0cad0b05a0d55307ded439deb93549a0a1857d34c067773f"
+    },
+    "providers": [
+      {
+        "path": "code/rust/math/mub/balanced_words.rs",
+        "sha256": "9c5d2092349431f0728461687d7b00df71deb501570ac7a9fbe532c898ba0212",
+        "api": "omega_mub_math::balanced_words::{gamma1_permutations,gamma2_permutations}"
+      },
+      {
+        "path": "code/rust/math/combinatorics/enumeration.rs",
+        "sha256": "2d3e71e95505877b13949f34c695df5d23eb0a68859c05bfae8e22f33cdf6308",
+        "api": "engine_combinatorics::enumeration::next_permutation"
+      }
+    ],
+    "evidence": {
+      "symbol": "omega_mub_math::balanced_words",
+      "start_line": 9,
+      "end_line": 9
+    },
+    "receipt": "governance/rust/math_ownership/reconciliation/successors.json",
+    "change": "https://github.com/dbccpage/omega_codex/pull/813",
+    "reason": "Both physics entry points re-export the MUB provider. It enumerates balanced indices through the combinatorics next_permutation API, then maps them to signed charges. The provider test checks both ordered 20-word sequences and the native caller tests exercise both public entry points.",
+    "verification": {
+      "rustc": "1.100.0 (0ef1bc386 2026-11-09)",
+      "cargo": "1.100.0 (3acc79c0c 2026-11-05)",
+      "environment": {
+        "CARGO_PROFILE_TEST_DEBUG": "0",
+        "CARGO_INCREMENTAL": "0",
+        "CARGO_BUILD_JOBS": "3"
+      },
+      "scope": "Focused library tests with the tracked Rust contract records, repository policy and baseline available. Cargo used the default warning mode.",
+      "governance_warning": "The omega_mub build hook reported MISSING_COMPANION for the current Matolcsi\u2013Weiner physics caller path."
+    },
+    "runs": [
+      {
+        "command": "cargo test --locked --offline --manifest-path code/rust/Cargo.toml -p omega_mub_math --lib charge_words_retain_lexicographic_order",
+        "passed_tests": [
+          "balanced_words::tests::charge_words_retain_lexicographic_order"
+        ]
+      },
+      {
+        "command": "cargo test --locked --offline --manifest-path code/rust/Cargo.toml -p omega_mub --lib has_20_permutations",
+        "passed_tests": [
+          "native::exact::mub6_matolcsi_weiner_conj2::tests::gamma1_has_20_permutations",
+          "native::exact::mub6_matolcsi_weiner_conj2::tests::gamma2_has_20_permutations"
+        ]
+      }
+    ]
+  },
+  {
+    "finding_id": "MATH-FILE-rust:a5898839-82ad-5aa8-b145-8bf2e809047e",
+    "tested_revision": "365a377bea69e144fc0ebacd21646d61a21b590b",
+    "predecessor": {
+      "path": "code/rust/wdp/linalg.rs",
+      "sha256": "009b9076d1fe666834483ef2b4e3ec759d12ec7ed58018559974adc53f0b83d7",
+      "file_id": "rust:a5898839-82ad-5aa8-b145-8bf2e809047e",
+      "status": "open",
+      "evidence": {
+        "end_line": 46,
+        "start_line": 12,
+        "symbol": "rref"
+      }
+    },
+    "caller": {
+      "path": "code/rust/wdp/linalg.rs",
+      "sha256": "59e26ab57c11c7ea277fe588a938362208b1c170a23864adc3de0de7673d2974"
+    },
+    "providers": [
+      {
+        "path": "code/rust/math/linear_algebra/exact_field/elimination.rs",
+        "sha256": "684b1160b0f2385d40883d99a7fb15ec209c7b9402d5b665d8c6f4f42739f981",
+        "api": "linear_algebra::exact_field::elimination::{rref,kernel_basis,rank}"
+      },
+      {
+        "path": "code/rust/math/linear_algebra/exact_field/matrix.rs",
+        "sha256": "3457bc72f5c8e3da790e3e90d281ed1827320832891e8ad1ef732292d0cfbb09",
+        "api": "linear_algebra::exact_field::matrix::multiply"
+      }
+    ],
+    "evidence": {
+      "symbol": "elimination::rref",
+      "start_line": 21,
+      "end_line": 57
+    },
+    "receipt": "governance/rust/math_ownership/reconciliation/successors.json",
+    "change": "https://github.com/dbccpage/omega_codex/pull/730",
+    "reason": "WDP delegates RREF, kernel basis, rank and multiplication to exact_field. The caller tests check pivot and free-column order, a signed rational product, and the WDP empty-shape conventions. The historical interface assumes rectangular, dimension-compatible inputs. Malformed inputs lie outside this comparison.",
+    "verification": {
+      "rustc": "1.100.0 (0ef1bc386 2026-11-09)",
+      "cargo": "1.100.0 (3acc79c0c 2026-11-05)",
+      "environment": {
+        "CARGO_PROFILE_TEST_DEBUG": "0",
+        "CARGO_INCREMENTAL": "0",
+        "CARGO_BUILD_JOBS": "3"
+      },
+      "scope": "Focused library tests with the tracked Rust contract records, repository policy and baseline available. Cargo used the default warning mode."
+    },
+    "runs": [
+      {
+        "command": "cargo test --locked --offline --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --lib wdp::linalg::tests",
+        "passed_tests": [
+          "wdp::linalg::tests::elimination_preserves_pivot_and_free_column_order",
+          "wdp::linalg::tests::empty_matrix_conventions_stay_at_the_wdp_boundary"
+        ]
+      }
+    ]
+  }
+]
