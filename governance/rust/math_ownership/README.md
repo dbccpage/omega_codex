@@ -25,6 +25,12 @@ contract comparison and a verified provider matching the routine destination.
 These publication checks validate records; recorded commands and labels alone
 do not establish mathematical correctness or coverage.
 
+The Stinespring verifier uses the shared exact dot product for both column
+norms and their cross term. Its [successor record](stinespring_dot_successor.json)
+tracks finding `SCIENCES-76c7732b-e952-523a-b3a0-c4884fc30bb2-1` from the
+open row at census revision `747624995` through the tested caller and provider.
+The verifier also checks the supplied amplitude sum against the second norm.
+
 The [quantum module-route prerequisite](QM_MODULE_ROUTES.md) repairs 34
 flattening-related paths and adds an explicit quantum-library check to CI.
 Its [receipt](quantum_module_routes_receipt.json) records native compilation,
