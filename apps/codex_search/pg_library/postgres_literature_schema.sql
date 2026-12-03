@@ -11,10 +11,10 @@
 
 CREATE EXTENSION IF NOT EXISTS vector;
 
-CREATE SCHEMA IF NOT EXISTS omega_library;
-SET search_path TO omega_library, public;
+CREATE SCHEMA IF NOT EXISTS omega_library_old;
+SET search_path TO omega_library_old, public;
 
-CREATE TABLE IF NOT EXISTS omega_library.documents (
+CREATE TABLE IF NOT EXISTS omega_library_old.documents (
     doc_sha256 TEXT PRIMARY KEY,
     corpus TEXT NOT NULL,
     section TEXT NOT NULL,
@@ -30,7 +30,7 @@ CREATE TABLE IF NOT EXISTS omega_library.documents (
     ingested_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
 
-CREATE TABLE IF NOT EXISTS omega_library.embedding_config (
+CREATE TABLE IF NOT EXISTS omega_library_old.embedding_config (
     singleton_id SMALLINT PRIMARY KEY DEFAULT 1 CHECK (singleton_id = 1),
     provider TEXT NOT NULL,
     model_name TEXT NOT NULL,
@@ -39,11 +39,11 @@ CREATE TABLE IF NOT EXISTS omega_library.embedding_config (
     updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
 
-ALTER TABLE omega_library.embedding_config ADD COLUMN IF NOT EXISTS generation BIGINT NOT NULL DEFAULT 1;
+ALTER TABLE omega_library_old.embedding_config ADD COLUMN IF NOT EXISTS generation BIGINT NOT NULL DEFAULT 1;
 
-CREATE TABLE IF NOT EXISTS omega_library.chunks (
+CREATE TABLE IF NOT EXISTS omega_library_old.chunks (
     chunk_id TEXT PRIMARY KEY,
-    doc_sha256 TEXT NOT NULL REFERENCES omega_library.documents(doc_sha256) ON DELETE CASCADE,
+    doc_sha256 TEXT NOT NULL REFERENCES omega_library_old.documents(doc_sha256) ON DELETE CASCADE,
     corpus TEXT NOT NULL,
     section TEXT NOT NULL,
     chunk_ordinal INTEGER NOT NULL,
@@ -58,21 +58,21 @@ CREATE TABLE IF NOT EXISTS omega_library.chunks (
     embedding halfvec(384)
 );
 
-ALTER TABLE omega_library.chunks ADD COLUMN IF NOT EXISTS embedding_model TEXT;
+ALTER TABLE omega_library_old.chunks ADD COLUMN IF NOT EXISTS embedding_model TEXT;
 
-CREATE INDEX IF NOT EXISTS idx_lib_docs_status ON omega_library.documents (status, corpus, section);
-CREATE INDEX IF NOT EXISTS idx_lib_chunks_fts ON omega_library.chunks USING GIN (fts_doc);
-CREATE INDEX IF NOT EXISTS idx_lib_chunks_corpus_section ON omega_library.chunks (corpus, section);
-CREATE INDEX IF NOT EXISTS idx_lib_chunks_doc ON omega_library.chunks (doc_sha256, chunk_ordinal);
-CREATE INDEX IF NOT EXISTS idx_lib_chunks_emb_sha ON omega_library.chunks (embedding_text_sha256);
+CREATE INDEX IF NOT EXISTS idx_lib_docs_status ON omega_library_old.documents (status, corpus, section);
+CREATE INDEX IF NOT EXISTS idx_lib_chunks_fts ON omega_library_old.chunks USING GIN (fts_doc);
+CREATE INDEX IF NOT EXISTS idx_lib_chunks_corpus_section ON omega_library_old.chunks (corpus, section);
+CREATE INDEX IF NOT EXISTS idx_lib_chunks_doc ON omega_library_old.chunks (doc_sha256, chunk_ordinal);
+CREATE INDEX IF NOT EXISTS idx_lib_chunks_emb_sha ON omega_library_old.chunks (embedding_text_sha256);
 
-CREATE TABLE IF NOT EXISTS omega_library.openai_file_imports (
+CREATE TABLE IF NOT EXISTS omega_library_old.openai_file_imports (
     vector_store_id TEXT NOT NULL,
     openai_file_id TEXT NOT NULL,
     vector_store_name TEXT NOT NULL,
     filename TEXT NOT NULL,
     openai_bytes BIGINT,
-    doc_sha256 TEXT REFERENCES omega_library.documents(doc_sha256) ON DELETE SET NULL,
+    doc_sha256 TEXT REFERENCES omega_library_old.documents(doc_sha256) ON DELETE SET NULL,
     import_status TEXT NOT NULL, -- 'imported', 'dedup_existing_sha', 'quarantined_html_signin', 'quarantined_empty', 'failed'
     error_detail TEXT,
     page_count INTEGER NOT NULL DEFAULT 0,
@@ -80,13 +80,13 @@ CREATE TABLE IF NOT EXISTS omega_library.openai_file_imports (
     PRIMARY KEY (vector_store_id, openai_file_id)
 );
 
-CREATE INDEX IF NOT EXISTS idx_lib_oai_imports_status ON omega_library.openai_file_imports (vector_store_id, import_status);
-CREATE INDEX IF NOT EXISTS idx_lib_oai_imports_sha ON omega_library.openai_file_imports (doc_sha256);
+CREATE INDEX IF NOT EXISTS idx_lib_oai_imports_status ON omega_library_old.openai_file_imports (vector_store_id, import_status);
+CREATE INDEX IF NOT EXISTS idx_lib_oai_imports_sha ON omega_library_old.openai_file_imports (doc_sha256);
 
 -- Two-stage Pattern-2 Hybrid RRF Search (Binary Hamming ANN -> Exact halfvec Re-rank + GIN FTS)
-DROP FUNCTION IF EXISTS omega_library.hybrid_search_chunks(TEXT, halfvec(384), TEXT, TEXT, INT, INT, INT);
+DROP FUNCTION IF EXISTS omega_library_old.hybrid_search_chunks(TEXT, halfvec(384), TEXT, TEXT, INT, INT, INT);
 
-CREATE OR REPLACE FUNCTION omega_library.hybrid_search_chunks(
+CREATE OR REPLACE FUNCTION omega_library_old.hybrid_search_chunks(
     query_text TEXT,
     query_embedding halfvec(384) DEFAULT NULL,
     corpus_filter TEXT DEFAULT NULL,
@@ -110,14 +110,14 @@ RETURNS TABLE (
     text_preview TEXT
 )
 LANGUAGE sql STABLE
-SET search_path = omega_library, public
+SET search_path = omega_library_old, public
 AS $$
 WITH ann_candidates AS (
     SELECT
         c.chunk_id,
         c.doc_sha256,
         c.embedding
-    FROM omega_library.chunks c
+    FROM omega_library_old.chunks c
     WHERE query_embedding IS NOT NULL
       AND c.embedding IS NOT NULL
       AND (expected_model IS NULL OR c.embedding_model = expected_model)
@@ -143,7 +143,7 @@ fts AS (
         ROW_NUMBER() OVER (
             ORDER BY ts_rank_cd(c.fts_doc, websearch_to_tsquery('english', query_text)) DESC, c.chunk_id ASC
         ) AS rnk
-    FROM omega_library.chunks c
+    FROM omega_library_old.chunks c
     WHERE NULLIF(btrim(coalesce(query_text, '')), '') IS NOT NULL
       AND btrim(query_text) <> '*'
       AND (corpus_filter IS NULL OR c.corpus = corpus_filter)
@@ -173,8 +173,8 @@ SELECT
     combined.cosine_dist,
     left(c.text, 500) AS text_preview
 FROM combined
-JOIN omega_library.chunks c ON c.chunk_id = combined.cid
-JOIN omega_library.documents d ON d.doc_sha256 = c.doc_sha256
+JOIN omega_library_old.chunks c ON c.chunk_id = combined.cid
+JOIN omega_library_old.documents d ON d.doc_sha256 = c.doc_sha256
 ORDER BY combined.score DESC, c.chunk_id ASC
 LIMIT GREATEST(match_count, 0);
 $$;
