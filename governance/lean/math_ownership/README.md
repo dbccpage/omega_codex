@@ -259,9 +259,12 @@ The other 3,599 baseline sources still match at their original paths.
 Each TSV row binds an original path and SHA-256 to an ownership decision,
 its proposed owner and the evidence used to identify its current role.
 The audit reads the original ledger and every `reviews/*.tsv` file. It
-rejects duplicate paths across ledgers, damaged rows, malformed digests and
-unrecognized dispositions. A changed source
-makes its decision stale. For `extract_math`, read the reason for the
+checks source paths against the pinned input, validates each destination
+against its disposition, and resolves evidence files and cited Lake targets.
+The five standalone checks use the later receipt that ships with this audit.
+A changed source makes its decision stale. A different canonical home for a
+shared implementation or an exact-reuse decision must still have identical
+bytes. For `extract_math`, read the reason for the
 specific declarations and the caller that keeps the remainder. Proposed
 owners need their public imports, package routes and replay consumers
 checked at relocation time.
@@ -278,11 +281,11 @@ Gaussian-integer vectors in `WitnessedDifference.GaussianIntQuantumReadout`.
 The ledger identifies their extraction from the project-specific readout.
 [Odd-characteristic replay](../../../dag/derivations/integration/ready_intake_50/odd_characteristic/campaign_mub-prime-power-construction-odd_lean_replay.json) · [MUB source map](../../../fm/lean/mub/source_map.tsv) · [Qubit decision](reviews/witnessed-difference.tsv)
 
-Each of the 22 `ProjectionObstruction` sources already has a corresponding
-FM math source. Their declaration and proof bodies agree line for line,
-with differences confined to case and underscores in the imports. Twenty
-math decisions point to the existing destinations. Two files contain
-axiom-print queries. Those queries stay verification fixtures. Package-level
+All 42 `ProjectionObstruction` sources have corresponding FM math files.
+Twenty are byte-identical. The remaining 22 have identical declaration
+and proof lines, with differences confined to case and underscores in the
+imports. Twenty of these decisions point to existing math destinations.
+Two files contain axiom-print queries and stay verification fixtures. Package-level
 import resolution and elaboration are still required before unifying the
 routes. The stricter `reuse_existing_math_source` decision requires exact
 bytes.

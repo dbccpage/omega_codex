@@ -6,7 +6,7 @@ import json
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from audit import git, pinned, tree
+from audit import git, pinned, pinned_blobs, tree
 
 
 MAP = "dag/derivations/lean_receipt_relocations.json"
@@ -28,6 +28,9 @@ def read_checkpoint(directory: Path):
         rows[path] = row
     if rows.keys() != inputs.keys() or len(rows) != summary["paths"]:
         raise ValueError("Catalogue does not cover the pinned lean4 tree")
+    for path, data in pinned_blobs(revision, set(rows)):
+        if hashlib.sha256(data).hexdigest() != rows[path].get("sha256"):
+            raise ValueError(f"Catalogue SHA-256 differs from pinned source: {path}")
     return summary, rows
 
 

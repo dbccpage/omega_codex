@@ -30,6 +30,7 @@ TFQM_MANIFESTS = (
     "lean4/Tfqm/Imported/import_manifest_programmes.json",
 )
 STANDALONE_RECEIPT = "standalone_elaboration.json"
+REVIEW_INPUT = "37ca8550acf142eed9ef6b0f68d6805dc4382019"
 REVIEW_COLUMNS = ("path", "sha256", "disposition", "canonical_path", "reason", "evidence")
 REVIEW_DISPOSITIONS = {
     "extract_math", "preserve_historical", "relocate_math", "retain_shared_implementation",
@@ -171,8 +172,8 @@ def lake_routes(revision: str, sources: dict[str, str], toolchains: dict[str, st
     return targets, module_paths, package_pins
 
 
-def pinned_receipts(revision: str, paths: set[str]):
-    """Read registered JSON blobs with one Git process."""
+def pinned_blobs(revision: str, paths: set[str], *, allow_missing: bool = False):
+    """Read selected Git file blobs in a single batch."""
     with subprocess.Popen(
         ["git", "cat-file", "--batch"], cwd=REPO,
         stdin=subprocess.PIPE, stdout=subprocess.PIPE,
@@ -182,17 +183,24 @@ def pinned_receipts(revision: str, paths: set[str]):
             batch.stdin.flush()
             header = batch.stdout.readline().split()
             if header[-1:] == [b"missing"]:
-                continue
+                if allow_missing:
+                    continue
+                raise ValueError(f"Missing pinned blob: {path}")
             if len(header) != 3 or header[1] != b"blob":
-                raise ValueError(f"Unexpected Git object for receipt {path}")
+                raise ValueError(f"Expected a Git blob for {path}")
             size = int(header[2])
             data = batch.stdout.read(size)
             if len(data) != size or batch.stdout.read(1) != b"\n":
-                raise ValueError(f"Incomplete Git blob for receipt {path}")
-            yield path, json.loads(data)
+                raise ValueError(f"Incomplete Git blob for {path}")
+            yield path, data
         batch.stdin.close()
         if batch.wait():
-            raise ValueError("Git could not read the registered receipts")
+            raise ValueError("Git could not read the selected blobs")
+
+
+def pinned_receipts(revision: str, paths: set[str]):
+    for path, data in pinned_blobs(revision, paths, allow_missing=True):
+        yield path, json.loads(data)
 
 
 def evidence_by_path(revision: str, digests: dict[str, str], toolchains: dict[str, str]):
@@ -236,7 +244,14 @@ def evidence_by_path(revision: str, digests: dict[str, str], toolchains: dict[st
     return index, recorded, mub
 
 
-def load_reviews(directory: Path) -> dict[str, dict[str, str]]:
+def repo_path(value: str) -> bool:
+    path = PurePosixPath(value)
+    return (bool(path.parts) and not path.is_absolute() and ".." not in path.parts
+            and path.as_posix() == value and value == value.strip()
+            and "\\" not in value and all(char.isprintable() for char in value))
+
+
+def load_reviews(directory: Path, input_paths: set[str] | None = None) -> dict[str, dict[str, str]]:
     decisions = {}
     for ledger in [directory / "reviews.tsv", *sorted((directory / "reviews").glob("*.tsv"))]:
         with ledger.open(encoding="utf-8", newline="") as stream:
@@ -251,10 +266,59 @@ def load_reviews(directory: Path) -> dict[str, dict[str, str]]:
                 if row["disposition"] not in REVIEW_DISPOSITIONS:
                     raise ValueError(f"{ledger}:{reader.line_num}: unknown disposition {row['disposition']!r}")
                 path = row["path"]
+                if not (repo_path(path) and path.startswith("lean4/") and path.endswith(".lean")):
+                    raise ValueError(f"{ledger}:{reader.line_num}: invalid Lean source path {path!r}")
+                if input_paths is not None and path not in input_paths:
+                    raise ValueError(f"{ledger}:{reader.line_num}: source outside the review input: {path}")
+                dest = row["canonical_path"]
+                disposition = row["disposition"]
+                if not (repo_path(dest) and dest.endswith(".lean")):
+                    raise ValueError(f"{ledger}:{reader.line_num}: invalid canonical path {dest!r}")
+                if disposition == "relocate_math":
+                    correct_home = dest.startswith(MATH)
+                elif disposition == "reuse_existing_math_source":
+                    correct_home = dest.startswith((MATH, "fm/lean/mub/"))
+                elif disposition == "retain_shared_implementation":
+                    correct_home = dest == path or dest.startswith("fm/lean/")
+                else:
+                    correct_home = dest == path
+                if not correct_home:
+                    raise ValueError(f"{ledger}:{reader.line_num}: {dest!r} is not a valid home for {disposition}")
+                reference, _, fragment = row["evidence"].partition("#")
+                if not repo_path(reference) or ("#" in row["evidence"] and
+                                                 (not fragment or fragment != fragment.strip())):
+                    raise ValueError(f"{ledger}:{reader.line_num}: invalid evidence reference {row['evidence']!r}")
                 if path in decisions:
                     raise ValueError(f"{ledger}:{reader.line_num}: multiple review decisions for {path}")
                 decisions[path] = row
     return decisions
+
+
+def check_review_evidence(revision: str, decisions: dict):
+    refs = {row["evidence"] for row in decisions.values()}
+    # The standalone replay was recorded after the source snapshot and ships with this audit.
+    refs.discard((HERE / STANDALONE_RECEIPT).relative_to(REPO).as_posix())
+    paths = sorted({ref.partition("#")[0] for ref in refs})
+    if not paths:
+        return
+    objects = subprocess.run(
+        ["git", "cat-file", "--batch-check=%(objecttype)"], cwd=REPO,
+        input="".join(f"{revision}:{path}\n" for path in paths),
+        text=True, capture_output=True, check=True,
+    ).stdout.splitlines()
+    for path, kind in zip(paths, objects, strict=True):
+        if kind != "blob":
+            raise ValueError(f"Missing review evidence at {revision}: {path}")
+    lake_targets = {}
+    for ref in sorted(refs):
+        path, _, anchor = ref.partition("#")
+        if anchor and PurePosixPath(path).name == "lakefile.toml":
+            if path not in lake_targets:
+                config = tomllib.loads(pinned(revision, path))
+                lake_targets[path] = {target["name"] for kind in ("lean_lib", "lean_exe")
+                                      for target in config.get(kind, [])}
+            if anchor not in lake_targets[path]:
+                raise ValueError(f"Unknown Lake target in review evidence: {ref}")
 
 
 def review(path: str, digest: str, peers: list[str], decisions: dict, mub: dict,
@@ -263,7 +327,8 @@ def review(path: str, digest: str, peers: list[str], decisions: dict, mub: dict,
         decision = decisions[path]
         if decision["sha256"] == digest:
             destination = decision["canonical_path"]
-            if decision["disposition"] == "reuse_existing_math_source" and destination not in peers:
+            if (decision["disposition"] in ("reuse_existing_math_source", "retain_shared_implementation")
+                    and destination != path and destination not in peers):
                 return {"status": "stale", "disposition": "review_required",
                         "reason": "The reviewed destination no longer has the same bytes"}
             return {"status": "reviewed", **{key: decision[key] for key in (
@@ -373,6 +438,11 @@ def write_catalog(revision: str, lean: str, out: Path) -> dict:
     paths = sorted(path for path in sources if path.startswith("lean4/"))
     if not paths:
         raise ValueError(f"No tracked Lean sources under lean4 at {revision}")
+    # A moved or retired original path may be absent when scanning a later revision.
+    # In the ledger's own snapshot every explicit decision must address an actual input.
+    decisions = load_reviews(HERE, set(paths) if revision == REVIEW_INPUT else None)
+    if revision == REVIEW_INPUT:
+        check_review_evidence(revision, decisions)
     scanned = scan(lean, paths)
     cross_package_headers = scan(lean, sorted(sources.keys() - scanned.keys()), headers=True)
     targets, module_paths, package_pins = lake_routes(revision, sources, toolchains)
@@ -386,7 +456,6 @@ def write_catalog(revision: str, lean: str, out: Path) -> dict:
     provenance, provenance_counts = tfqm_provenance(revision, digests)
     fixtures, fixture_counts = tfqm_fixtures(revision, digests)
     performed = standalone_passes(revision, actual, digests, scanned)
-    decisions = load_reviews(HERE)
 
     dispositions = Counter()
     review_states = Counter()
