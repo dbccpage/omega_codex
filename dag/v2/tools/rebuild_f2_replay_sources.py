@@ -17,7 +17,7 @@ LEAN_MOVES = "dag/derivations/lean_receipt_relocations.json"
 SOURCE_EDITIONS = {
     "f2_fundamental_calculus": (11, 9),
     "f2_dyadic_schedules": (11, 9),
-    "f2_score_bounds": (11, 10),
+    "f2_score_bounds": (12, 11),
 }
 SUPPORT = "code/rust/checks/checks_g09/tests/support/current_custody.rs"
 
@@ -65,7 +65,7 @@ def build(family: str, baseline: str) -> dict:
     prior = f"dag/v2/receipts/f2_replay_sources/v{SOURCE_EDITIONS[family][1]}/{family}.json"
     basis = "The F2 suite binds the relocation registry for the five canonical CAQD Lean sources."
     if family == "f2_score_bounds":
-        basis += " The score replay also binds the root Lake routing for these modules."
+        basis += " The score replay also binds the combined CAQD and MUB roots in the root Lake configuration."
     return {
         **original,
         "inputs": sorted(inputs, key=lambda entry: entry["path"]),
