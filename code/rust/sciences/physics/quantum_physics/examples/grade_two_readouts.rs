@@ -13,7 +13,7 @@ type Matrix = BasicMatrix<Rational>;
 macro_rules! fixture {
     ($name:literal) => {
         include_str!(concat!(
-            "../../../../../dag/derivations/integration/grade2_agent4/fixtures/",
+            "../../../../../../dag/derivations/integration/grade2_agent4/fixtures/",
             $name
         ))
     };
@@ -105,7 +105,7 @@ fn projectors_and_kernels() {
 }
 
 fn custody_ledger() {
-    let ledger = include_str!("../../../../../dag/derivations/tfqm/derivations/10_finite_qm_core/sources/finite_quantum_mechanics_claim_ledger.md");
+    let ledger = include_str!("../../../../../../dag/derivations/tfqm/derivations/10_finite_qm_core/sources/finite_quantum_mechanics_claim_ledger.md");
     let mut ids = std::collections::BTreeSet::new();
     for line in ledger.lines() {
         let Some(row) = line.strip_prefix("| ") else {
@@ -123,7 +123,7 @@ fn custody_ledger() {
 
 fn observer_ranks() {
     let source: serde_json::Value = serde_json::from_str(include_str!(
-        "../../../../../atlas/archive/070_witnessed_difference_programme/code/observer_completion/observer_completion_certificates.json"
+        "../../../../../../atlas/archive/001_witnessed_difference_programme/code/observer_completion/observer_completion_certificates.json"
     )).unwrap();
     for (name, expected) in [
         ("three_patch", (15, 12, 12)),

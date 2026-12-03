@@ -201,7 +201,7 @@ pub fn receipt_path(check: &str, root: &Path) -> PathBuf {
     }
 }
 
-const CURRENT_RECEIPT_EDITION: u8 = 9;
+const CURRENT_RECEIPT_EDITION: u8 = 10;
 
 fn new_current_receipt_path(check: &str, root: &Path) -> PathBuf {
     root.join(RECEIPT_DIR).join("current").join(format!("v{CURRENT_RECEIPT_EDITION}")).join(format!("{}.json", stem(check)))
@@ -298,13 +298,13 @@ pub fn lean_import_closure_files(root: &Path, module: &str) -> Vec<String> {
 }
 
 fn current_f2_manifest(check: &str) -> Option<String> {
-    let family = match check {
-        "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs" => "f2_fundamental_calculus",
-        "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs" => "f2_dyadic_schedules",
-        "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs" => "f2_score_bounds",
+    let (edition, family) = match check {
+        "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs" => (5, "f2_fundamental_calculus"),
+        "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs" => (5, "f2_dyadic_schedules"),
+        "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs" => (6, "f2_score_bounds"),
         _ => return None,
     };
-    Some(format!("dag/v2/receipts/f2_replay_sources/v5/{family}.json"))
+    Some(format!("dag/v2/receipts/f2_replay_sources/v{edition}/{family}.json"))
 }
 
 fn safe_relative_path(path: &str) -> bool {
@@ -1699,14 +1699,18 @@ mod tests {
         let eighth = format!("{RECEIPT_DIR}/current/v8/{}.json", stem(F2_CHECK));
         fixture_write(&tmp.0, &eighth, "v8 receipt bytes");
         assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&eighth));
+        let ninth = format!("{RECEIPT_DIR}/current/v9/{}.json", stem(F2_CHECK));
+        fixture_write(&tmp.0, &ninth, "v9 receipt bytes");
+        assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&ninth));
         let fresh = new_current_receipt_path(F2_CHECK, &tmp.0);
-        assert_eq!(fresh, tmp.0.join(format!("{RECEIPT_DIR}/current/v9/{}.json", stem(F2_CHECK))));
+        assert_eq!(fresh, tmp.0.join(format!("{RECEIPT_DIR}/current/v10/{}.json", stem(F2_CHECK))));
         assert_ne!(fresh, tmp.0.join(&third));
         assert_ne!(fresh, tmp.0.join(&original));
         assert_ne!(fresh, tmp.0.join(&prior));
         std::fs::create_dir_all(fresh.parent().unwrap()).unwrap();
         std::fs::write(&fresh, "fresh replay receipt bytes").unwrap();
         assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), fresh);
+        assert_eq!(std::fs::read_to_string(tmp.0.join(ninth)).unwrap(), "v9 receipt bytes");
         assert_eq!(std::fs::read_to_string(tmp.0.join(eighth)).unwrap(), "v8 receipt bytes");
         assert_eq!(std::fs::read_to_string(tmp.0.join(seventh)).unwrap(), "v7 receipt bytes");
         assert_eq!(std::fs::read_to_string(tmp.0.join(sixth)).unwrap(), "v6 receipt bytes");

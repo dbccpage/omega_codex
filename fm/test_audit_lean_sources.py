@@ -3,11 +3,12 @@ import csv
 import hashlib
 import json
 import tempfile
+import tomllib
 import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from audit_lean_sources import PACKAGE, check_lake_roots, check_mub_source_map, check_nested_sources, check_research_spine, check_review_inputs, check_source_walk, scoped_sources, verify_upstream
+from audit_lean_sources import PACKAGE, check_lake_roots, check_mub_source_map, check_nested_sources, check_research_spine, check_review_inputs, check_source_walk, lake_builds_module, scoped_sources, verify_upstream
 
 
 class CosmosAuditTests(unittest.TestCase):
@@ -16,26 +17,49 @@ class CosmosAuditTests(unittest.TestCase):
         cls.manifest = json.loads((PACKAGE / "flat_sources.json").read_bytes())
         cls.graph_path = PACKAGE / cls.manifest["graph"]
 
-    def test_only_registered_mub_and_u0_modules_may_be_nested(self):
+    def test_u1_target_builds_every_registered_proof(self):
+        config = (PACKAGE / "lakefile.toml").read_text(encoding="utf-8")
+        target = 'name = "U1ContactChecks"'
+        with tempfile.TemporaryDirectory() as tmp:
+            package = Path(tmp)
+            for field, error in [('globs = ["ContactHandoff"]', "globs in U1ContactChecks omit"),
+                                 ('defaultFacets = []', "must include leanArts")]:
+                with self.subTest(field=field):
+                    (package / "lakefile.toml").write_text(config.replace(target, target + "\n" + field))
+                    with self.assertRaisesRegex(ValueError, error):
+                        check_lake_roots(package, self.manifest)
+
+    def test_u0_inventory_requires_its_registered_sources(self):
         with tempfile.TemporaryDirectory() as tmp:
             repo = Path(tmp)
             package = repo / "fm" / "lean"
-            source = package / "mub" / "MUB" / "Example.lean"
             study = package / "U0" / "Study.lean"
             study.parent.mkdir(parents=True)
-            source.parent.mkdir(parents=True)
             (repo / "lakefile.toml").write_text(
-                '[[lean_lib]]\nname = "MUB"\nsrcDir = "fm/lean/mub"\nroots = ["MUB.Example"]\n'
                 '[[lean_lib]]\nname = "U0Studies"\nsrcDir = "fm/lean/U0"\nroots = ["Study"]\n'
             )
-            with self.assertRaisesRegex(ValueError, "Example.lean"):
-                check_nested_sources(package)
-            source.touch()
             with self.assertRaisesRegex(ValueError, "Study.lean"):
                 check_nested_sources(package)
             study.touch()
             check_nested_sources(package)
-            for path in (source.with_name("Unregistered.lean"), study.with_name("Extra.lean"), package / "stray" / source.name):
+            study.with_name("Unregistered.lean").touch()
+            with self.assertRaisesRegex(ValueError, "Unregistered.lean"):
+                check_nested_sources(package)
+
+    def test_only_registered_mub_modules_may_be_nested(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            package = repo / "fm" / "lean"
+            source = package / "MUB" / "Example.lean"
+            source.parent.mkdir(parents=True)
+            (repo / "lakefile.toml").write_text(
+                '[[lean_lib]]\nname = "MUB"\nsrcDir = "fm/lean"\nroots = ["MUB.Example"]\n'
+            )
+            with self.assertRaisesRegex(ValueError, "Example.lean"):
+                check_nested_sources(package)
+            source.touch()
+            check_nested_sources(package)
+            for path in (source.with_name("Unregistered.lean"), package / "stray" / source.name):
                 with self.subTest(path=path):
                     path.parent.mkdir(exist_ok=True)
                     path.touch()
@@ -43,18 +67,129 @@ class CosmosAuditTests(unittest.TestCase):
                         check_nested_sources(package)
                     path.unlink()
 
+    def test_flat_mub_pairing_matches_its_published_import(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            package = repo / "fm/lean"
+            flat = package / "MUB/SzollosiLaurentPairing.lean"
+            flat.parent.mkdir(parents=True)
+            flat.write_text("def pairing := 1")
+            published = repo / "lean4/Tfqm/SzollosiLaurentPairing.lean"
+            published.parent.mkdir(parents=True)
+            published.write_text("def pairing := 2")
+            (repo / "lakefile.toml").write_text(
+                '[[lean_lib]]\nname = "MUBPairingSource"\nsrcDir = "lean4"\nroots = ["Tfqm.SzollosiLaurentPairing"]\n'
+            )
+            with self.assertRaisesRegex(ValueError, "Published pairing import differs"):
+                check_nested_sources(package)
+            published.write_bytes(flat.read_bytes())
+            manifest = repo / "lakefile.toml"
+            pairing = manifest.read_text()
+            for claim in ('roots = ["Tfqm.SzollosiLaurentPairing"]', 'roots = ["Tfqm"]', 'globs = "Tfqm.+"'):
+                with self.subTest(claim=claim):
+                    manifest.write_text(pairing + '[[lean_lib]]\nname = "Shadow"\n' + claim + '\n')
+                    with self.assertRaisesRegex(ValueError, r"Multiple Lake registrations for Tfqm\.SzollosiLaurentPairing"):
+                        check_nested_sources(package)
+            manifest.write_text(pairing + 'globs = []\n')
+            with self.assertRaisesRegex(ValueError, "MUBPairingSource cannot build its public import"):
+                check_nested_sources(package)
+            (repo / "lakefile.toml").write_text("")
+            with self.assertRaisesRegex(ValueError, "Published pairing import differs"):
+                check_nested_sources(package)
+
+    def test_mub_public_import_requires_its_namespace_even_at_the_same_file(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            package = repo / "fm/lean"
+            source = package / "MUB/CubeFibers.lean"
+            source.parent.mkdir(parents=True)
+            source.touch()
+            (repo / "lakefile.toml").write_text(
+                '[[lean_lib]]\nname = "MUB"\nsrcDir = "fm/lean/MUB"\nroots = ["CubeFibers"]\n'
+            )
+            with self.assertRaisesRegex(ValueError, r"Expected public MUB import MUB\.CubeFibers"):
+                check_nested_sources(package)
+
+    def test_only_public_mub_imports_require_unique_root_library_owners(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            package = repo / "fm/lean"
+            source = package / "MUB/CubeFibers.lean"
+            source.parent.mkdir(parents=True)
+            source.touch()
+            manifest = repo / "lakefile.toml"
+            public = '[[lean_lib]]\nname = "MUB"\nsrcDir = "fm/lean"\nroots = ["MUB.CubeFibers"]\n'
+            unrelated = '[[lean_lib]]\nname = "A"\nroots = ["Other.Module"]\n[[lean_lib]]\nname = "Other.Module"\n'
+            manifest.write_text(public + unrelated)
+            check_nested_sources(package)
+            shadow = '[[lean_lib]]\nname = "Shadow"\nroots = ["MUB"]\n'
+            manifest.write_text(public + shadow + 'globs = ["Elsewhere"]\n')
+            check_nested_sources(package)
+            manifest.write_text(public + shadow)
+            with self.assertRaisesRegex(ValueError, r"Multiple Lake registrations for MUB\.CubeFibers"):
+                check_nested_sources(package)
+            manifest.write_text(public + unrelated + '[[lean_lib]]\nname = "MUB.CubeFibers"\nsrcDir = "lean4"\n')
+            with self.assertRaisesRegex(ValueError, r"Multiple Lake registrations for MUB\.CubeFibers"):
+                check_nested_sources(package)
+            manifest.write_text(public + '[[lean_lib]]\nname = "MUB"\nroots = []\n')
+            with self.assertRaisesRegex(ValueError, "Multiple Lake libraries named MUB"):
+                check_nested_sources(package)
+            manifest.write_text(public + 'globs = []\n' + shadow)
+            with self.assertRaisesRegex(ValueError, r"MUB cannot build its public import MUB\.CubeFibers"):
+                check_nested_sources(package)
+            manifest.write_text('srcDir = "elsewhere"\n' + public)
+            with self.assertRaisesRegex(ValueError, "Lake MUB source outside its package"):
+                check_nested_sources(package)
+
+    def test_buildable_lake_globs_match_modules_and_governed_roots(self):
+        module = "MUB.CubeFibers"
+        cases = [
+            (["OnlyOther"], [module], True),
+            (["OnlyOther"], module, True),
+            (["OnlyOther"], "MUB.+", True),
+            (["OnlyOther"], module + ".*", True),
+            (["OnlyOther"], module + ".+", False),
+            (["OnlyOther"], "MUB.Cube.*", False),
+            (["OnlyOther"], "MUB.CubeFibersExtra", False),
+            (["MUB"], "MUB", True),
+            (["MUB"], "Elsewhere", False),
+            (["MUB"], [], False),
+        ]
+        for roots, globs, expected in cases:
+            with self.subTest(roots=roots, globs=globs):
+                self.assertEqual(lake_builds_module({"name": "Shadow", "roots": roots, "globs": globs}, module), expected)
+
+    def test_mapped_public_mub_source_needs_its_lake_root(self):
+        load_config = tomllib.loads
+
+        def without_cube_fibers(text):
+            config = load_config(text)
+            for lib in config["lean_lib"]:
+                if lib["name"] == "MUB":
+                    lib["roots"].remove("MUB.CubeFibers")
+            return config
+
+        with patch("audit_lean_sources.tomllib.loads", side_effect=without_cube_fibers):
+            with self.assertRaisesRegex(ValueError, "Active MUB sources differ.*CubeFibers"):
+                check_nested_sources(PACKAGE)
+
     def test_mub_map_rejects_duplicate_paths_and_incomplete_dita_registrations(self):
-        with (PACKAGE / "mub/source_map.tsv").open(encoding="utf-8", newline="") as stream:
+        with (PACKAGE / "MUB/source_map.tsv").open(encoding="utf-8", newline="") as stream:
             rows = list(csv.DictReader(stream, delimiter="\t"))
-        core = next(row for row in rows if row["current_path"] == "fm/lean/mub/MUB/CubeFibers.lean")
+        core = next(row for row in rows if row["current_path"] == "fm/lean/MUB/CubeFibers.lean")
         historical = next(row for row in rows if row["current_path"].startswith("experiments/"))
         dita = next(row for row in rows if row["original_path"] == "lean4/DitaTorus/Algebra.lean")
         other = next(row for row in rows if row["original_path"] == "lean4/DitaTorus/Arithmetic.lean")
         switched = {dita["original_path"]: other["original_path"], other["original_path"]: dita["original_path"]}
         swapped = [dict(row, original_path=switched.get(row["original_path"], row["original_path"])) for row in rows]
         cases = [
+            ([dict(row, current_path="fm/lean/mub/CubeFibers.lean") if row is core else row for row in rows],
+             "Unexpected case for current MUB source"),
             (rows + [dict(historical, current_path="history/Other.lean")], "Duplicate MUB original_path"),
             (rows + [dict(historical, original_path="other/Historical.lean")], "Duplicate MUB current_path"),
+            (rows + [dict(historical, original_path="other/Historical.lean",
+                          current_path=historical["current_path"].replace("experiments/", "Experiments/", 1))],
+             "Duplicate MUB current_path"),
             ([row for row in rows if row is not dita], "Missing shared Dita source registrations"),
             (swapped, "Shared Dita source registration differs"),
             ([dict(row, sha256="0" * 64) if row is dita else row for row in rows],

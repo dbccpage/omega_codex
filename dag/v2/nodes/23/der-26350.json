@@ -25,7 +25,7 @@
       "target": "test:grade_two_fixtures"
     },
     {
-      "content_sha256": "38cb9edfc6b9f0daab15e96615388c5726e3b33de6be97593a93dea3ccb826ee",
+      "content_sha256": "5cd8724eb9ab1c2cb4d751e1cf5164005f65478987d784847023806aa6a8baa6",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
       "role": "document_reference"
@@ -49,7 +49,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "03a022b44f4e88b71fbb1da0bc4f39b098ea729382f010ce0f005bc249d7fa85",
+      "content_sha256": "d0ca32e7f35f601f71c420a9619fc0185aa6763fa75a7ac0c44507ca944e3f56",
       "kind": "local_disk",
       "path": "code/rust/sciences/physics/quantum_physics/examples/grade_two_readouts.rs",
       "role": "document_reference"

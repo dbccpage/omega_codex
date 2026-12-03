@@ -12,6 +12,11 @@ from io import StringIO
 from pathlib import Path
 from urllib.parse import unquote
 
+try:
+    import tomllib
+except ModuleNotFoundError:  # Python 3.8–3.10
+    import tomli as tomllib
+
 ROOT = Path(__file__).resolve().parents[3]
 PROJECT = Path("experiments/noah_invariant_systems_mub")
 PROGRAMS = ("0_mub_invariant_systems", "1_mub_omega_extension", "2_mub_invariant_systems_20261201", "mub6")
@@ -244,7 +249,7 @@ def lean_map(revision):
     # The input list names the approved intake. source_map.tsv is purely an output.
     intake_file = ROOT / PROJECT / "inventory" / "lean_intake.txt"
     intake = set(intake_file.read_text(encoding="utf-8").splitlines())
-    form = ROOT / "fm/lean/mub"
+    form = ROOT / "fm/lean/MUB"
     rows = []
     receipt = json.loads(git("show", revision + ":dag/derivations/integration/dita_torus_replay/DitaTorus.json"))
     signed = {receipt["source"]: receipt["source_sha256"], **receipt["import_closure"]}
@@ -269,7 +274,15 @@ def lean_map(revision):
             if path in intake:
                 intake.remove(path)
                 destination = ROOT / "fm/lean/math" if path in signed else form
-                candidate = destination / Path(path).relative_to("lean4")
+                relative = Path(path).relative_to("lean4")
+                if relative.parts[0] == "Tfqm":
+                    # Challenge and Solution use the same filenames in the historical package.
+                    role_dir = relative.parts[1:3]
+                    prefix = role_dir[1] if role_dir in {("Contract", "Challenge"), ("Contract", "Solution")} else ""
+                    relative = Path(prefix + relative.name)
+                elif path == "lean4/DerivationSources/Integration/ReadyIntake50/OddCharacteristic/MubPrimePowerOddCharacteristic.lean":
+                    relative = Path(relative.name)
+                candidate = destination / relative
                 current = candidate.relative_to(ROOT).as_posix()
                 if not candidate.is_file() or hashlib.sha256(candidate.read_bytes()).hexdigest() != digest:
                     raise ValueError(f"Relocated MUB source missing or changed: {current}")
@@ -288,21 +301,27 @@ def lean_map(revision):
         "QuaternionicMUB6.lean",
         "TwoCirculant.lean",
     }
-    for file in sorted((form / "MUB").glob("*.lean")):
+    first_edition = {
+        "CenterLocus.lean": "new module; the Rust census supplies the rank hypotheses",
+        "FramePotential.lean": "new module; the Rust census supplies the ensemble potential",
+    }
+    # Only the registered MUB library roots are active. Historical copies share the directory.
+    libraries = tomllib.loads((ROOT / "lakefile.toml").read_text(encoding="utf-8"))["lean_lib"]
+    library, = (lib for lib in libraries if lib["name"] == "MUB")
+    for module in sorted(library["roots"]):
+        file = ROOT / library["srcDir"] / Path(*module.split(".")).with_suffix(".lean")
         digest = hashlib.sha256(file.read_bytes()).hexdigest()
         current = file.relative_to(ROOT).as_posix()
         if file.name in relocated:
             rows.append(("lean4/MUB/" + file.name, current, digest, "active Omega MUB library",
                          "moved; original module name retained"))
         else:
-            note = {
-                "CenterLocus.lean": "new module; the Rust census supplies the rank hypotheses",
-                "FramePotential.lean": "new module; the Rust census supplies the ensemble potential",
-            }.get(file.name, "new module; the Rust census supplies the checked counts")
-            rows.append((current, current, digest, "active Omega MUB library", note))
-    oracle = form / "tests" / "CubeFibersOracle.lean"
+            original = "fm/lean/mub/MUB/" + file.name if file.name in first_edition else current
+            note = first_edition.get(file.name, "new module; the Rust census supplies the checked counts")
+            rows.append((original, current, digest, "active Omega MUB library", note))
+    oracle = form / "Tests" / "CubeFibersOracle.lean"
     current = oracle.relative_to(ROOT).as_posix()
-    rows.append((current, current, hashlib.sha256(oracle.read_bytes()).hexdigest(),
+    rows.append(("fm/lean/mub/tests/CubeFibersOracle.lean", current, hashlib.sha256(oracle.read_bytes()).hexdigest(),
                  "MUB conformance test", "standalone Lean replay of both moments over six-entry histograms"))
     save(form, "source_map.tsv", tsv(("original_path", "current_path", "sha256", "role", "disposition"), rows))
 

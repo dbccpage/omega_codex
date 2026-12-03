@@ -1,0 +1,413 @@
+{
+  "scope": "U1 fixed public cue and one private tab switch, with either grip as tester",
+  "claim": {
+    "statement": "At genuine, each grip warrants its own movement and its observed force comparison. For the stable family, a grip warrants nonconstancy of its incoming law exactly when it is the tester and the law gives different values on false and true.",
+    "holds_on": [
+      "Two specified grips and one ordered baseline/switch comparison. The public cue stays fixed. Both tabs start at its value and only the tester changes tab. Either grip may be the tester.",
+      "At each supplied sample a grip receives the cue, its own tab, the arriving opposite tab, an accurate own-movement indication and its incoming force. The comparison is available locally when both samples are retained and correctly paired.",
+      "The stable-law family fixes the headers and the two own-motion reports across alternatives. A fixed deterministic law reads only the receiver's outgoing tab at both slots. The two calibrated rules are a narrower family and specify the opposing correction in advance.",
+      "Run varies the two mechanics independently. The force source and the honest own-movement indications can vary independently. Neither grip receives the mechanism constructor or a human-origin signal."
+    ],
+    "discharges_or_extends": "Adds a role-symmetric two-sample test to the earlier contact handoff. With two calibrated opposing rules a single switched sample distinguishes them. Across arbitrary stable return laws one sample always fits a constant.",
+    "counterexample_and_excluded_inference": "A scheduled tape fits the whole paired record. A fitted held return can replace one source at one slot and leave the other slot genuine. A responsive servo at that same slot preserves counterfactual sensitivity, both honest movements and both complete records. Either receiver and either tester may be selected independently.",
+    "lean_and_checks": {
+      "module": "fm/lean/u1/FixedCueResponse.lean",
+      "independent_controls": 9,
+      "author_theorems": 11
+    }
+  },
+  "atlas": {
+    "question": "OWE-05 DER-9143",
+    "snapshot_revision": "e8330182365631e8a07b30cfba5463dbd46d8bcb",
+    "token_budget": 3000,
+    "estimated_tokens": 2810,
+    "packet_sha256": "a1f802f7ee7084993cf3bfcfd3d964c509d225f681ba2876b2886c84f2bc4678",
+    "claims": {
+      "OWE-05": {
+        "status": "OPEN",
+        "holds_on": [
+          "pg_r_gap_diamond_to_root_terms"
+        ]
+      },
+      "DER-9143": {
+        "status": "ESTABLISHED",
+        "holds_on": [
+          "S0_lean_core_host",
+          "U0_free_single_orbit"
+        ]
+      }
+    },
+    "warnings": [
+      "OWE-05 (PG-R-GAP-DIAMOND-TO-ROOT): remains OPEN_PROOF_OBLIGATION on terms ['pg_r_gap_diamond_to_root_terms']; no formal proof or discharging node exists.",
+      "DER-9143 (INSCRIPTION-AND-SUPPLIED-FLOOR): Lean 4 proof verified (WitnessedDifference.FirstThings), but no native Rust check is registered."
+    ],
+    "consulted_spans": [
+      {
+        "path": "dag/derivations/owe_05_occurrence_license/warrant_to_quantum.md",
+        "revision": "e8330182365631e8a07b30cfba5463dbd46d8bcb",
+        "first_line": 3,
+        "last_line": 13,
+        "span_sha256_lf": "cf25c3b89fdfb0291e0abbb6a153492e616e0673cb1c2d702c0aaacd8921d4ea"
+      },
+      {
+        "path": "dag/derivation_dag.json",
+        "revision": "e8330182365631e8a07b30cfba5463dbd46d8bcb",
+        "first_line": 48760,
+        "last_line": 48760,
+        "span_sha256_lf": "2068480999763c9e80b5f3a204b52f96486cd5d69f412a1639c61473a22e952e"
+      }
+    ]
+  },
+  "backbone": {
+    "path": "dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/backbone_v2.json",
+    "git_revision": "e8330182365631e8a07b30cfba5463dbd46d8bcb",
+    "sha256": "e86898be5294b3c314da932b65dfecf62a8384a7dd450927d543ecbd48e9ea1e",
+    "node": "B_RECIPROCAL",
+    "state": "open_interpretation"
+  },
+  "checkout_head_during_verification": "0cb2573359c33ba0188ac8f0a0a6b71256226d8c",
+  "previous_receipt": {
+    "path": "fm/lean/u1/contact_verification.json",
+    "sha256": "a6d2ad4f969cd9c506d9317efbc9e38ad5990f18485d684e56994acdf4c8f7e5"
+  },
+  "dependencies": {
+    "ContactHandoff": {
+      "path": "fm/lean/u1/ContactHandoff.lean",
+      "role": "direct",
+      "source_sha256": "aa805f00eb146abeac821ead76f6423f5ab52f1847c5224e752d31dca1297c6f",
+      "git_blob": "7f315c1923bcf02ec386e0297969ab6302bb97cf",
+      "declaration_lines": {
+        "fromPeer": 21
+      },
+      "preceding_local_receipt": "fm/lean/u1/contact_verification.json",
+      "imported_olean_sha256": "aeb41c82e5a4fbca884e43fa4496630e3b5774898f1e8cf1828eef9879f79b85"
+    },
+    "CorrectionOrigins": {
+      "path": "fm/lean/CorrectionOrigins.lean",
+      "role": "direct",
+      "source_sha256": "0ffd61bad21d27a61d4824eba972b23f8e0613417012f81287fc856920d6e340",
+      "git_blob": "d0c5e05513abab3347feb9f7cd887b081937a5dc",
+      "declaration_lines": {
+        "Mechanics": 48,
+        "manual": 60,
+        "honest_motion_with_servo": 63,
+        "pooling_motion_cannot_identify_cause": 75
+      },
+      "byte_identical_at_commit": "e8330182365631e8a07b30cfba5463dbd46d8bcb",
+      "imported_olean_sha256": "abbc523258ac4bbb869ce52d0e5b725cd44f7cde7bef1d5601da402343371583"
+    },
+    "LocalContactWarrant": {
+      "path": "fm/lean/u1/LocalContactWarrant.lean",
+      "role": "through ContactHandoff",
+      "source_sha256": "16edae8e456bc1e966a78d224e0758a667181e419e144c81572b8ea451859be3",
+      "git_blob": "7a70586dabbbd0f6ccf000ada05e654e627c10fd",
+      "declaration_lines": {
+        "Port": 37,
+        "Contacts": 41,
+        "ownContact": 47
+      },
+      "preceding_local_receipt": "fm/lean/u1/contact_verification.json"
+    },
+    "TwoSidedCorrection": {
+      "path": "fm/lean/TwoSidedCorrection.lean",
+      "role": "through CorrectionOrigins",
+      "source_sha256": "a79a4e47944262dbea11b5ef1c8fc2e5bb5cba91d3e398b3e4d3b4d68c8cd47d",
+      "git_blob": "13d81d8ed78c92c70f671537c43daea4cbb286b7",
+      "declaration_lines": {
+        "Driver": 26,
+        "reply": 33,
+        "atPair": 103
+      },
+      "byte_identical_at_commit": "e8330182365631e8a07b30cfba5463dbd46d8bcb"
+    },
+    "EncounterPerformance": {
+      "path": "fm/lean/EncounterPerformance.lean",
+      "role": "definition of local warrant",
+      "source_sha256": "92de048e6f677cb7191ff57eadd8729f524d5e2f14da6b087ea1b4a9219f6bc7",
+      "git_blob": "9934d351dfa7875f78a025ac3aef852704829b74",
+      "declaration_lines": {
+        "WarrantsAt": 15,
+        "warrantsAt_iff": 20
+      },
+      "byte_identical_at_commit": "e8330182365631e8a07b30cfba5463dbd46d8bcb"
+    }
+  },
+  "lean": {
+    "module": "fm/lean/u1/FixedCueResponse.lean",
+    "namespace": "OmegaCodex.U1.FixedCueResponse",
+    "source_sha256": "592b92c949cf0eb4d102bc6f6edaa984e88acf284268595621f676ecdecf5b7a",
+    "git_blob": "e6cf7b850531d745063a0e9bae76c5b09220f016",
+    "package_toolchain": "leanprover/lean4:v4.33.0",
+    "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "focused_command": [
+      "lake",
+      "env",
+      "lean",
+      "--root=u1",
+      "-o",
+      ".lake/build/lib/lean/FixedCueResponse.olean",
+      "u1/FixedCueResponse.lean"
+    ],
+    "client_command": [
+      "lake",
+      "env",
+      "lean",
+      "--stdin"
+    ],
+    "client": "import FixedCueResponse\nimport Eschaton\nimport GenesisPrototype\n#check OmegaCodex.U1.FixedCueResponse.single_switch_known_rules_iff\n#print axioms OmegaCodex.U1.FixedCueResponse.single_switch_known_rules_iff\n#check OmegaCodex.U1.FixedCueResponse.single_return_underdetermines\n#print axioms OmegaCodex.U1.FixedCueResponse.single_return_underdetermines\n#check OmegaCodex.U1.FixedCueResponse.paired_returns_iff\n#print axioms OmegaCodex.U1.FixedCueResponse.paired_returns_iff\n#check OmegaCodex.U1.FixedCueResponse.stable_at_grip_iff\n#print axioms OmegaCodex.U1.FixedCueResponse.stable_at_grip_iff\n#check OmegaCodex.U1.FixedCueResponse.manual_records\n#print axioms OmegaCodex.U1.FixedCueResponse.manual_records\n#check OmegaCodex.U1.FixedCueResponse.warrants_return_comparison\n#print axioms OmegaCodex.U1.FixedCueResponse.warrants_return_comparison\n#check OmegaCodex.U1.FixedCueResponse.warrants_own_motion\n#print axioms OmegaCodex.U1.FixedCueResponse.warrants_own_motion\n#check OmegaCodex.U1.FixedCueResponse.tape_control\n#print axioms OmegaCodex.U1.FixedCueResponse.tape_control\n#check OmegaCodex.U1.FixedCueResponse.held_slot_control\n#print axioms OmegaCodex.U1.FixedCueResponse.held_slot_control\n#check OmegaCodex.U1.FixedCueResponse.servo_control\n#print axioms OmegaCodex.U1.FixedCueResponse.servo_control\n#check OmegaCodex.U1.FixedCueResponse.source_limits\n#print axioms OmegaCodex.U1.FixedCueResponse.source_limits\n",
+    "theorems": [
+      {
+        "name": "OmegaCodex.U1.FixedCueResponse.single_switch_known_rules_iff",
+        "type": "OmegaCodex.U1.FixedCueResponse.single_switch_known_rules_iff (cue choice : Bool) : OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (OmegaCodex.U1.FixedCueResponse.knownReturn cue choice) (fun tracks => tracks = true) true ↔ choice ≠ cue",
+        "axioms": []
+      },
+      {
+        "name": "OmegaCodex.U1.FixedCueResponse.single_return_underdetermines",
+        "type": "OmegaCodex.U1.FixedCueResponse.single_return_underdetermines.{u} {A : Type u} (choice : Bool) (f : Bool → A) : ¬OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (fun g => g choice) (fun g => g false ≠ g true) f",
+        "axioms": []
+      },
+      {
+        "name": "OmegaCodex.U1.FixedCueResponse.paired_returns_iff",
+        "type": "OmegaCodex.U1.FixedCueResponse.paired_returns_iff.{u} {A : Type u} (a b : Bool) (f : Bool → A) : OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (OmegaCodex.U1.FixedCueResponse.returns a b) (fun g => g false ≠ g true) f ↔ f a ≠ f b",
+        "axioms": []
+      },
+      {
+        "name": "OmegaCodex.U1.FixedCueResponse.stable_at_grip_iff",
+        "type": "OmegaCodex.U1.FixedCueResponse.stable_at_grip_iff.{u} {A : Type u} (who tester : OmegaCodex.U1.LocalContactWarrant.Port) (cue : Bool) (motion : Bool × Bool) (f : Bool → A) : OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (fun g => OmegaCodex.U1.FixedCueResponse.withHeaders who tester cue motion (OmegaCodex.U1.FixedCueResponse.returns cue (OmegaCodex.U1.LocalContactWarrant.ownContact who (OmegaCodex.U1.FixedCueResponse.tabs tester cue true)) g)) (fun g => g false ≠ g true) f ↔ who = tester ∧ f false ≠ f true",
+        "axioms": [
+          "propext"
+        ]
+      },
+      {
+        "name": "OmegaCodex.U1.FixedCueResponse.manual_records",
+        "type": "OmegaCodex.U1.FixedCueResponse.manual_records (tester : OmegaCodex.U1.LocalContactWarrant.Port) (cue : Bool) : OmegaCodex.U1.FixedCueResponse.atGrip tester tester cue (OmegaCodex.U1.FixedCueResponse.genuine cue) = ({ cue := cue, chosen := cue, arriving := cue, moved := true, force := !cue }, { cue := cue, chosen := !cue, arriving := cue, moved := true, force := cue }) ∧ OmegaCodex.U1.FixedCueResponse.atGrip (OmegaCodex.U1.FixedCueResponse.other tester) tester cue (OmegaCodex.U1.FixedCueResponse.genuine cue) = ({ cue := cue, chosen := cue, arriving := cue, moved := true, force := !cue }, { cue := cue, chosen := cue, arriving := !cue, moved := true, force := !cue })",
+        "axioms": []
+      },
+      {
+        "name": "OmegaCodex.U1.FixedCueResponse.warrants_return_comparison",
+        "type": "OmegaCodex.U1.FixedCueResponse.warrants_return_comparison (who tester : OmegaCodex.U1.LocalContactWarrant.Port) (cue : Bool) : OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (OmegaCodex.U1.FixedCueResponse.atGrip who tester cue) (fun r => (OmegaCodex.U1.FixedCueResponse.atGrip who tester cue r).fst.force ≠ (OmegaCodex.U1.FixedCueResponse.atGrip who tester cue r).snd.force ↔ who = tester) (OmegaCodex.U1.FixedCueResponse.genuine cue)",
+        "axioms": []
+      },
+      {
+        "name": "OmegaCodex.U1.FixedCueResponse.warrants_own_motion",
+        "type": "OmegaCodex.U1.FixedCueResponse.warrants_own_motion (who tester : OmegaCodex.U1.LocalContactWarrant.Port) (cue slot : Bool) : OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (OmegaCodex.U1.FixedCueResponse.atGrip who tester cue) (fun r => OmegaCodex.U1.FixedCueResponse.ownMoved who (OmegaCodex.U1.FixedCueResponse.inSlot r slot) = true) (OmegaCodex.U1.FixedCueResponse.genuine cue)",
+        "axioms": []
+      },
+      {
+        "name": "OmegaCodex.U1.FixedCueResponse.tape_control",
+        "type": "OmegaCodex.U1.FixedCueResponse.tape_control (tester : OmegaCodex.U1.LocalContactWarrant.Port) (cue : Bool) : have m := OmegaCodex.U1.FixedCueResponse.replaced tester cue (OmegaCodex.Cosmos.TwoSidedCorrection.Driver.tape !cue); OmegaCodex.U1.FixedCueResponse.pool tester cue { baseline := m, switched := m } = OmegaCodex.U1.FixedCueResponse.pool tester cue (OmegaCodex.U1.FixedCueResponse.genuine cue) ∧ ∀ (slot : Bool), ¬OmegaCodex.U1.FixedCueResponse.sensitiveAt tester slot { baseline := m, switched := m }",
+        "axioms": []
+      },
+      {
+        "name": "OmegaCodex.U1.FixedCueResponse.held_slot_control",
+        "type": "OmegaCodex.U1.FixedCueResponse.held_slot_control (receiver tester : OmegaCodex.U1.LocalContactWarrant.Port) (cue slot : Bool) : have input := OmegaCodex.U1.LocalContactWarrant.ownContact receiver (OmegaCodex.U1.FixedCueResponse.tabs tester cue slot); have alt := OmegaCodex.U1.FixedCueResponse.replaceAt receiver cue slot (OmegaCodex.Cosmos.TwoSidedCorrection.Driver.held !input); (OmegaCodex.U1.FixedCueResponse.inSlot alt !slot) = OmegaCodex.Cosmos.CorrectionOrigins.manual cue cue ∧ OmegaCodex.U1.FixedCueResponse.pool tester cue alt = OmegaCodex.U1.FixedCueResponse.pool tester cue (OmegaCodex.U1.FixedCueResponse.genuine cue) ∧ ¬OmegaCodex.U1.FixedCueResponse.sensitiveAt receiver slot alt",
+        "axioms": []
+      },
+      {
+        "name": "OmegaCodex.U1.FixedCueResponse.servo_control",
+        "type": "OmegaCodex.U1.FixedCueResponse.servo_control (receiver tester : OmegaCodex.U1.LocalContactWarrant.Port) (cue slot : Bool) : have alt := OmegaCodex.U1.FixedCueResponse.replaceAt receiver cue slot OmegaCodex.Cosmos.TwoSidedCorrection.Driver.standIn; have m := OmegaCodex.U1.FixedCueResponse.inSlot alt slot; (OmegaCodex.U1.FixedCueResponse.inSlot alt !slot) = OmegaCodex.Cosmos.CorrectionOrigins.manual cue cue ∧ m.leftMoved = true ∧ m.rightMoved = true ∧ OmegaCodex.U1.FixedCueResponse.pool tester cue alt = OmegaCodex.U1.FixedCueResponse.pool tester cue (OmegaCodex.U1.FixedCueResponse.genuine cue) ∧ OmegaCodex.U1.FixedCueResponse.sensitiveAt receiver slot alt ∧ OmegaCodex.U1.FixedCueResponse.driverAtPeer receiver m ≠ OmegaCodex.Cosmos.TwoSidedCorrection.Driver.person",
+        "axioms": []
+      },
+      {
+        "name": "OmegaCodex.U1.FixedCueResponse.source_limits",
+        "type": "OmegaCodex.U1.FixedCueResponse.source_limits.{u} {V : Type u} (receiver tester : OmegaCodex.U1.LocalContactWarrant.Port) (cue slot : Bool) (read : (OmegaCodex.U1.FixedCueResponse.Grip Bool × OmegaCodex.U1.FixedCueResponse.Grip Bool) × OmegaCodex.U1.FixedCueResponse.Grip Bool × OmegaCodex.U1.FixedCueResponse.Grip Bool → V) : ¬OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (fun r => read (OmegaCodex.U1.FixedCueResponse.pool tester cue r)) (OmegaCodex.U1.FixedCueResponse.sensitiveAt receiver slot) (OmegaCodex.U1.FixedCueResponse.genuine cue) ∧ ¬OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt (fun r => read (OmegaCodex.U1.FixedCueResponse.pool tester cue r)) (fun r => OmegaCodex.U1.FixedCueResponse.driverAtPeer receiver (OmegaCodex.U1.FixedCueResponse.inSlot r slot) = OmegaCodex.Cosmos.TwoSidedCorrection.Driver.person) (OmegaCodex.U1.FixedCueResponse.genuine cue)",
+        "axioms": []
+      }
+    ]
+  },
+  "execution": {
+    "working_directory": "fm/lean",
+    "focused_exit": 0,
+    "axiom_client_exit": 0,
+    "axiom_transcript_sha256": "22e5dadb8662821906ac21447faae44994f5fec650219366dd02afd493c59845",
+    "prerequisite_replay": [
+      "lake build GenesisFoundations GenesisPrototype +EncounterPerformance +CorrectionOrigins",
+      "lake env lean --root=u1 -o .lake/build/lib/lean/LocalContactWarrant.olean u1/LocalContactWarrant.lean",
+      "lake env lean --root=u1 -o .lake/build/lib/lean/ContactHandoff.olean u1/ContactHandoff.lean"
+    ],
+    "package_scope": "Focused compilation used the shared package cache. Importing FixedCueResponse together with Eschaton and GenesisPrototype succeeded. The package lists six historical GenesisFoundations roots. Inspect the focused command and prerequisite commands for this additional U1 module."
+  },
+  "finite_checks": {
+    "python": "3.12.10",
+    "sha256": "dcddfb6bdf39a80e53576bd421de4a0464de9c4962e5ecd43b63ba64a0a1f9b1",
+    "counts": {
+      "known_law_cases": 4,
+      "ordered_return_pair_cases": 52,
+      "physical_receiver_tester_cue_slot_cases": 16,
+      "single_sample_cases": 26,
+      "stable_full_grip_cases": 104,
+      "whole_tape_cases": 4
+    },
+    "optimized_matches": true,
+    "python_source": "\"\"\"Finite controls for one paired tab experiment. Run with Python's standard library.\"\"\"\nfrom itertools import product\nimport json\n\nbits = (0, 1)\nports = (0, 1)\n\n\ndef check(condition, case):\n    if not condition:\n        raise ValueError(case)\n\n\ndef warranted(histories, observation, claim, live):\n    return all(claim(h) for h in histories if observation(h) == observation(live))\n\n\ndef choice(who, tester, cue, slot):\n    return cue ^ int(who == tester and slot == 1)\n\n\ndef header(who, tester, cue, slot, moved, force):\n    return (cue, choice(who, tester, cue, slot), choice(1 - who, tester, cue, slot), moved, force)\n\n\ndef response(driver, slot, tab):\n    name, parameter = driver\n    if name in (\"finger\", \"servo\"):\n        return 1 - tab\n    if name == \"held\":\n        return parameter\n    if name == \"tape\":\n        return parameter ^ slot\n    raise ValueError(driver)\n\n\n# Each row lists Left's and Right's force sources. Both humans move in these rival runs.\nmanual = (((\"finger\", 0), (\"finger\", 0)),) * 2\n\n\ndef substitute(receiver, slots, replacement):\n    return tuple(tuple(replacement if t in slots and p == 1 - receiver else manual[t][p]\n                       for p in ports) for t in bits)\n\n\ndef pool(run, tester, cue):\n    return tuple(tuple(header(w, tester, cue, t, True,\n                              response(run[t][1 - w], t, choice(w, tester, cue, t)))\n                       for t in bits) for w in ports)\n\n\ndef verify():\n    counts = {\"known_law_cases\": 0, \"single_sample_cases\": 0, \"ordered_return_pair_cases\": 0,\n              \"stable_full_grip_cases\": 0, \"physical_receiver_tester_cue_slot_cases\": 0,\n              \"whole_tape_cases\": 0}\n    for cue, tab in product(bits, repeat=2):\n        observed = lambda follows: (1 - tab) if follows else (1 - cue)\n        check(warranted(bits, observed, bool, 1) == (tab != cue), (cue, tab))\n        counts[\"known_law_cases\"] += 1\n    for alphabet_size in (2, 3):\n        laws = tuple(product(range(alphabet_size), repeat=2))\n        differs = lambda law: law[0] != law[1]\n        for law in laws:\n            for tab in bits:\n                check(not warranted(laws, lambda g: g[tab], differs, law), (law, tab))\n                counts[\"single_sample_cases\"] += 1\n            for a, b in product(bits, repeat=2):\n                check(warranted(laws, lambda g: (g[a], g[b]), differs, law) == (law[a] != law[b]),\n                      (law, a, b))\n                counts[\"ordered_return_pair_cases\"] += 1\n            for who, tester, cue in product(ports, ports, bits):\n                def grip(g):\n                    return tuple(header(who, tester, cue, t, True, g[choice(who, tester, cue, t)])\n                                 for t in bits)\n                check(warranted(laws, grip, differs, law) == (who == tester and differs(law)),\n                      (who, tester, cue, law))\n                counts[\"stable_full_grip_cases\"] += 1\n    for tester, cue in product(ports, bits):\n        live = pool(manual, tester, cue)\n        for who in ports:\n            forces = tuple(record[-1] for record in live[who])\n            check((forces[0] != forces[1]) == (who == tester), (who, tester, cue))\n        tape = substitute(tester, bits, (\"tape\", 1 - cue))\n        check(pool(tape, tester, cue) == live, (tester, cue, \"whole tape\"))\n        for t in bits:\n            driver = tape[t][1 - tester]\n            check(response(driver, t, 0) == response(driver, t, 1), (tester, cue, t, \"tape\"))\n        counts[\"whole_tape_cases\"] += 1\n        for receiver, slot in product(ports, bits):\n            for kind in (\"held\", \"servo\"):\n                parameter = 1 - choice(receiver, tester, cue, slot) if kind == \"held\" else 0\n                alt = substitute(receiver, (slot,), (kind, parameter))\n                driver = alt[slot][1 - receiver]\n                check(alt[1 - slot] == manual[1 - slot] and alt[slot][receiver] == manual[slot][receiver],\n                      (receiver, tester, cue, slot, kind, \"untouched mechanics\"))\n                check(pool(alt, tester, cue) == live and driver[0] != \"finger\",\n                      (receiver, tester, cue, slot, kind, \"pool or source\"))\n                check((response(driver, slot, 0) != response(driver, slot, 1)) == (kind == \"servo\"),\n                      (receiver, tester, cue, slot, kind, \"counterfactual\"))\n            counts[\"physical_receiver_tester_cue_slot_cases\"] += 1\n    return counts\n\n\nif __name__ == \"__main__\":\n    print(json.dumps(verify(), sort_keys=True))\n",
+    "interpretation": "The enumerator searches the same-observation class on each Boolean and ternary return-law table. The 16 source positions test a fitted constant and a responsive servo separately. Lean covers arbitrary return alphabets in the stable-law theorems."
+  },
+  "independent_review": {
+    "reviewer": "Omega Codex Cosmos 2",
+    "verdict": "APPROVE",
+    "original_filename": "independent_verification.json",
+    "received_sha256": "998ab30c766dbabcae3a0d50b31c84c17d11c36d42692753fb7318518d3b98da",
+    "original_serialization": "UTF-8, json.dumps(document, ensure_ascii=False, indent=2) plus a final newline, with CRLF line endings",
+    "document": {
+      "schema": "omega.u1.fixed_cue.independent_review.v1",
+      "module": "FixedCueResponse",
+      "candidate_source_sha256": "592b92c949cf0eb4d102bc6f6edaa984e88acf284268595621f676ecdecf5b7a",
+      "candidate_git_blob": "e6cf7b850531d745063a0e9bae76c5b09220f016",
+      "toolchain": "leanprover/lean4:v4.33.0",
+      "direct_imports": {
+        "ContactHandoff": {
+          "source_sha256": "aa805f00eb146abeac821ead76f6423f5ab52f1847c5224e752d31dca1297c6f",
+          "olean_sha256": "aeb41c82e5a4fbca884e43fa4496630e3b5774898f1e8cf1828eef9879f79b85"
+        },
+        "CorrectionOrigins": {
+          "source_sha256": "0ffd61bad21d27a61d4824eba972b23f8e0613417012f81287fc856920d6e340",
+          "olean_sha256": "abbc523258ac4bbb869ce52d0e5b725cd44f7cde7bef1d5601da402343371583"
+        }
+      },
+      "controls": [
+        {
+          "file": "FixedCueGripsReview.lean",
+          "sha256": "b6a5e93cd355e1b2346b5f8c025f01463c2bfaf88a8ebc0c9a5f152ce659c616",
+          "axioms": {
+            "FixedCueGripsReview.only_tester_switches": [],
+            "FixedCueGripsReview.single_sample_terms": [],
+            "FixedCueGripsReview.honest_local_changes": [],
+            "FixedCueGripsReview.peer_swap_for_either_speaker_in_one_test": [],
+            "FixedCueGripsReview.each_voice_and_pool_fail_for_its_peer": []
+          },
+          "lean_source": "import FixedCueResponse\n\nset_option autoImplicit false\n\nnamespace FixedCueGripsReview\n\nopen OmegaCodex.Cosmos.EncounterPerformance\nopen OmegaCodex.Cosmos.CorrectionOrigins (Mechanics manual)\nopen OmegaCodex.U1.LocalContactWarrant (Port ownContact)\nopen OmegaCodex.U1.FixedCueResponse\n\n/-- Fix the tester independently of the person making the claim. One tab\nchanges; the other person's tab and the public cue remain as before. -/\ntheorem only_tester_switches (tester : Port) (cue : Bool) :\n    ownContact tester (tabs tester cue false) = cue ∧\n    ownContact tester (tabs tester cue true) = !cue ∧\n    ownContact (other tester) (tabs tester cue false) = cue ∧\n    ownContact (other tester) (tabs tester cue true) = cue := by\n  cases tester <;> exact ⟨rfl, rfl, rfl, rfl⟩\n\n/-- A calibrated two-law contest and a contest open to every constant law\nreally give opposite verdicts about what a single switched return licenses. -/\ntheorem single_sample_terms (cue : Bool) :\n    WarrantsAt (knownReturn cue (!cue)) (fun tracks => tracks = true) true ∧\n    ¬ WarrantsAt (fun f : Bool → Bool => f (!cue)) (fun f => f false ≠ f true) Bool.not :=\n  ⟨(single_switch_known_rules_iff _ _).mpr (by cases cue <;> decide),\n   single_return_underdetermines _ _⟩\n\n/-- Explicit readings of locally accessible records. The other grip can feel\nthe tester's new tab while its own incoming force stays fixed. -/\ntheorem honest_local_changes (tester : Port) (cue : Bool) :\n    WarrantsAt (atGrip tester tester cue)\n      (fun m => (atGrip tester tester cue m).1.force ≠ (atGrip tester tester cue m).2.force)\n      (genuine cue) ∧\n    WarrantsAt (atGrip (other tester) tester cue)\n      (fun m => (atGrip (other tester) tester cue m).1.arriving ≠\n                    (atGrip (other tester) tester cue m).2.arriving ∧\n                (atGrip (other tester) tester cue m).1.force =\n                    (atGrip (other tester) tester cue m).2.force)\n      (genuine cue) := by\n  refine ⟨⟨fun v => v.1.force ≠ v.2.force, ?_, fun _ yes => yes⟩,\n    ⟨fun v => v.1.arriving ≠ v.2.arriving ∧ v.1.force = v.2.force, ?_, fun _ yes => yes⟩⟩\n  · rw [(manual_records tester cue).1]\n    cases cue <;> decide\n  · rw [(manual_records tester cue).2]\n    cases cue <;> decide\n\n/-- During this single intervention, `speaker` and `tester` are independent.\nReplace only the physical source opposite the speaker at the selected sample.\nThe remaining sample stays manual. Both humans still move at the selected one. -/\ndef humanResponseHere (speaker : Port) (slot : Bool) (r : Run) : Prop :=\n  driverAtPeer speaker (inSlot r slot) = .person ∧ sensitiveAt speaker slot r\n\ntheorem peer_swap_for_either_speaker_in_one_test (speaker tester : Port) (cue slot : Bool) :\n    let alt := replaceAt speaker cue slot .standIn\n    inSlot alt (!slot) = inSlot (genuine cue) (!slot) ∧\n    pool tester cue alt = pool tester cue (genuine cue) ∧\n    atGrip speaker tester cue alt = atGrip speaker tester cue (genuine cue) ∧\n    humanResponseHere speaker slot (genuine cue) ∧ ¬ humanResponseHere speaker slot alt ∧\n    sensitiveAt speaker slot alt ∧\n    (inSlot alt slot).leftMoved = true ∧ (inSlot alt slot).rightMoved = true := by\n  cases speaker <;> cases tester <;> cases cue <;> cases slot <;>\n    exact ⟨rfl, rfl, rfl, ⟨rfl, Bool.noConfusion⟩, (fun h => OmegaCodex.Cosmos.TwoSidedCorrection.Driver.noConfusion h.1),\n      Bool.noConfusion, rfl, rfl⟩\n\ntheorem each_voice_and_pool_fail_for_its_peer (speaker tester : Port) (cue slot : Bool) :\n    ¬ WarrantsAt (atGrip speaker tester cue) (humanResponseHere speaker slot) (genuine cue) ∧\n    ¬ WarrantsAt (pool tester cue) (humanResponseHere speaker slot) (genuine cue) := by\n  obtain ⟨_, poolEq, localEq, _, servoFalse, _⟩ := peer_swap_for_either_speaker_in_one_test speaker tester cue slot\n  exact ⟨fun w => servoFalse ((warrantsAt_iff _ _ _).mp w _ localEq),\n    fun w => servoFalse ((warrantsAt_iff _ _ _).mp w _ poolEq)⟩\n\nprivate def mark (b : Bool) : String := if b then \"1\" else \"0\"\n\nprivate def row (g : Grip Bool) : String :=\n  String.join ([g.cue, g.chosen, g.arriving, g.moved, g.force].map mark)\n\nprivate def display (r : Run) : String :=\n  let l := atGrip .left .left false r\n  let r' := atGrip .right .left false r\n  String.intercalate \" \" [row l.1, row l.2, row r'.1, row r'.2]\n\n#eval IO.println (display (genuine false))\n#eval IO.println (display (replaceAt .left false true .standIn))\n#eval IO.println (display (replaceAt .right false true .standIn))\n\n#print axioms only_tester_switches\n#print axioms single_sample_terms\n#print axioms honest_local_changes\n#print axioms peer_swap_for_either_speaker_in_one_test\n#print axioms each_voice_and_pool_fail_for_its_peer\n\nend FixedCueGripsReview\n"
+        },
+        {
+          "file": "FixedCuePencilReview.lean",
+          "sha256": "285d0f5b507b708e68e6024bf6c1d3fc8b062063cbc30c5a43609b2e0567e4fa",
+          "axioms": {
+            "FixedCuePencilReview.both_moved_at_switch": [],
+            "FixedCuePencilReview.replacing_only_at_switch": [
+              "propext"
+            ],
+            "FixedCuePencilReview.neither_grip_nor_pool_identifies_source": [
+              "propext"
+            ],
+            "FixedCuePencilReview.ordered_tape_control": []
+          },
+          "lean_source": "import CorrectionOrigins\nimport LocalContactWarrant\n\n/- Independent controls on the existing two-ended pencil. The cue and other person's\nchoice are held fixed. The baseline is manual in both alternatives. Only the source\nof the force at the second sample changes; honest felt motion remains in the record. -/\nset_option autoImplicit false\nnamespace FixedCuePencilReview\n\nopen OmegaCodex.Cosmos.EncounterPerformance\nopen OmegaCodex.Cosmos.TwoSidedCorrection\nopen OmegaCodex.Cosmos.CorrectionOrigins\nabbrev Side := OmegaCodex.U1.LocalContactWarrant.Port\n\ndef choices (side : Side) (mine other : Bool) : Bool × Bool :=\n  match side with\n  | .left => (mine, other)\n  | .right => (other, mine)\n\n/-- The alternative uses a servo at the side opposite the challenger. The two\nhumans still move. The positive alternative uses the named manual sources. -/\ndef delivery (side : Side) (mine other manualNow : Bool) : Mechanics :=\n  let pair := choices side mine other\n  if manualNow then manual pair.1 pair.2\n  else match side with\n  | .left => servoForce pair.1 pair.2\n  | .right => ⟨atPair pair.1 pair.2 .standIn .person, true, true⟩\n\ndef peerSupplied (side : Side) (m : Mechanics) : Prop :=\n  match side with\n  | .left => m.ports.right.driver = .person\n  | .right => m.ports.left.driver = .person\n\ndef pooledPair (side : Side) (cue mine other manualNow : Bool) :=\n  (cue, records (delivery side mine other true), records (delivery side (!mine) other manualNow))\n\ndef ownView (side : Side) (vs : View × View) :=\n  match side with\n  | .left => vs.1\n  | .right => vs.2\n\ndef ownPair (side : Side) (cue mine other manualNow : Bool) :=\n  let seen := pooledPair side cue mine other manualNow\n  (seen.1, ownView side seen.2.1, ownView side seen.2.2)\n\ndef partnerAtSwitch (side : Side) (mine other manualNow : Bool) : Prop :=\n  peerSupplied side (delivery side (!mine) other manualNow)\n\ntheorem both_moved_at_switch (side : Side) (mine other src : Bool) :\n    (delivery side (!mine) other src).leftMoved = true ∧\n    (delivery side (!mine) other src).rightMoved = true := by\n  cases side <;> cases src <;> exact ⟨rfl, rfl⟩\n\n/-- Both baseline and switched records agree, at both grips. This falsifies even\nattribution at the second sample after an authentic first sample. -/\ntheorem replacing_only_at_switch (side : Side) (cue mine other : Bool) :\n    pooledPair side cue mine other false = pooledPair side cue mine other true ∧\n    ownPair side cue mine other false = ownPair side cue mine other true ∧\n    partnerAtSwitch side mine other true ∧ ¬ partnerAtSwitch side mine other false := by\n  cases side <;> exact ⟨rfl, rfl, rfl, fun h => by cases h⟩\n\ntheorem neither_grip_nor_pool_identifies_source (side : Side) (cue mine other : Bool) :\n    ¬ WarrantsAt (ownPair side cue mine other) (partnerAtSwitch side mine other) true ∧\n    ¬ WarrantsAt (pooledPair side cue mine other) (partnerAtSwitch side mine other) true := by\n  obtain ⟨pool, localPair, _, falseSource⟩ := replacing_only_at_switch side cue mine other\n  exact ⟨fun h => falseSource ((warrantsAt_iff _ _ _).mp h false localPair),\n    fun h => falseSource ((warrantsAt_iff _ _ _).mp h false pool)⟩\n\n/-- Numbering successive trials can explain opposite returns even with a fixed cue.\nCompare the same phase instead and a tape ignores the changed choice. -/\ntheorem ordered_tape_control (first : Bool) :\n    sweep (.tape (!first)) first = sweep .person first ∧\n    reply (.tape (!first)) false first = reply (.tape (!first)) false (!first) ∧\n    reply .person false first ≠ reply .person false (!first) := by\n  exact ⟨(replay_limits first).2.2.1, rfl, by cases first <;> decide⟩\n\n#print axioms both_moved_at_switch\n#print axioms replacing_only_at_switch\n#print axioms neither_grip_nor_pool_identifies_source\n#print axioms ordered_tape_control\n\nend FixedCuePencilReview\n"
+        }
+      ],
+      "commands": [
+        {
+          "argv": [
+            "C:\\Users\\a343o\\source\\repos\\.elan\\toolchains\\leanprover--lean4---v4.33.0\\bin\\lean.exe",
+            "--version"
+          ],
+          "exit": 0,
+          "output": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)\n"
+        },
+        {
+          "argv": [
+            "C:\\Users\\a343o\\source\\repos\\.elan\\toolchains\\leanprover--lean4---v4.33.0\\bin\\lean.exe",
+            "-o",
+            "FixedCueResponse.olean",
+            "FixedCueResponse.lean"
+          ],
+          "exit": 0,
+          "output": ""
+        },
+        {
+          "argv": [
+            "C:\\Users\\a343o\\source\\repos\\.elan\\toolchains\\leanprover--lean4---v4.33.0\\bin\\lean.exe",
+            "Audit.lean"
+          ],
+          "exit": 0,
+          "output": "'OmegaCodex.U1.FixedCueResponse.single_switch_known_rules_iff' does not depend on any axioms\n'OmegaCodex.U1.FixedCueResponse.single_return_underdetermines' does not depend on any axioms\n'OmegaCodex.U1.FixedCueResponse.paired_returns_iff' does not depend on any axioms\n'OmegaCodex.U1.FixedCueResponse.stable_at_grip_iff' depends on axioms: [propext]\n'OmegaCodex.U1.FixedCueResponse.manual_records' does not depend on any axioms\n'OmegaCodex.U1.FixedCueResponse.warrants_return_comparison' does not depend on any axioms\n'OmegaCodex.U1.FixedCueResponse.warrants_own_motion' does not depend on any axioms\n'OmegaCodex.U1.FixedCueResponse.tape_control' does not depend on any axioms\n'OmegaCodex.U1.FixedCueResponse.held_slot_control' does not depend on any axioms\n'OmegaCodex.U1.FixedCueResponse.servo_control' does not depend on any axioms\n'OmegaCodex.U1.FixedCueResponse.source_limits' does not depend on any axioms\n"
+        },
+        {
+          "argv": [
+            "C:\\Users\\a343o\\source\\repos\\.elan\\toolchains\\leanprover--lean4---v4.33.0\\bin\\lean.exe",
+            "FixedCueGripsReview.lean"
+          ],
+          "exit": 0,
+          "output": "00011 01010 00011 00111\n00011 01010 00011 00111\n00011 01010 00011 00111\n'FixedCueGripsReview.only_tester_switches' does not depend on any axioms\n'FixedCueGripsReview.single_sample_terms' does not depend on any axioms\n'FixedCueGripsReview.honest_local_changes' does not depend on any axioms\n'FixedCueGripsReview.peer_swap_for_either_speaker_in_one_test' does not depend on any axioms\n'FixedCueGripsReview.each_voice_and_pool_fail_for_its_peer' does not depend on any axioms\n"
+        },
+        {
+          "argv": [
+            "C:\\Users\\a343o\\source\\repos\\.elan\\toolchains\\leanprover--lean4---v4.33.0\\bin\\lean.exe",
+            "FixedCuePencilReview.lean"
+          ],
+          "exit": 0,
+          "output": "'FixedCuePencilReview.both_moved_at_switch' does not depend on any axioms\n'FixedCuePencilReview.replacing_only_at_switch' depends on axioms: [propext]\n'FixedCuePencilReview.neither_grip_nor_pool_identifies_source' depends on axioms: [propext]\n'FixedCuePencilReview.ordered_tape_control' does not depend on any axioms\n"
+        }
+      ],
+      "public_axioms": {
+        "OmegaCodex.U1.FixedCueResponse.single_switch_known_rules_iff": [],
+        "OmegaCodex.U1.FixedCueResponse.single_return_underdetermines": [],
+        "OmegaCodex.U1.FixedCueResponse.paired_returns_iff": [],
+        "OmegaCodex.U1.FixedCueResponse.stable_at_grip_iff": [
+          "propext"
+        ],
+        "OmegaCodex.U1.FixedCueResponse.manual_records": [],
+        "OmegaCodex.U1.FixedCueResponse.warrants_return_comparison": [],
+        "OmegaCodex.U1.FixedCueResponse.warrants_own_motion": [],
+        "OmegaCodex.U1.FixedCueResponse.tape_control": [],
+        "OmegaCodex.U1.FixedCueResponse.held_slot_control": [],
+        "OmegaCodex.U1.FixedCueResponse.servo_control": [],
+        "OmegaCodex.U1.FixedCueResponse.source_limits": []
+      },
+      "worked_grip_records": {
+        "fields": [
+          "cue",
+          "own tab",
+          "arriving tab",
+          "own moved",
+          "force"
+        ],
+        "columns": [
+          "Left baseline",
+          "Left switch",
+          "Right baseline",
+          "Right switch"
+        ],
+        "manual_and_two_servo_controls": [
+          "00011 01010 00011 00111",
+          "00011 01010 00011 00111",
+          "00011 01010 00011 00111"
+        ]
+      }
+    },
+    "replayed_through_installed_package": [
+      {
+        "file": "FixedCueGripsReview.lean",
+        "source_sha256": "b6a5e93cd355e1b2346b5f8c025f01463c2bfaf88a8ebc0c9a5f152ce659c616",
+        "stdout_sha256_lf": "6fd931cda5af3d87c0f711e737c455d93f6ac272cdcf97e5e86e1d43864e71b4",
+        "reported_axioms": {
+          "FixedCueGripsReview.only_tester_switches": [],
+          "FixedCueGripsReview.single_sample_terms": [],
+          "FixedCueGripsReview.honest_local_changes": [],
+          "FixedCueGripsReview.peer_swap_for_either_speaker_in_one_test": [],
+          "FixedCueGripsReview.each_voice_and_pool_fail_for_its_peer": []
+        },
+        "exit": 0
+      },
+      {
+        "file": "FixedCuePencilReview.lean",
+        "source_sha256": "285d0f5b507b708e68e6024bf6c1d3fc8b062063cbc30c5a43609b2e0567e4fa",
+        "stdout_sha256_lf": "7b1dca6248a93f310e4409d9643d4cdd69ce5771b72d6cd2bb24f61dc11a32f0",
+        "reported_axioms": {
+          "FixedCuePencilReview.both_moved_at_switch": [],
+          "FixedCuePencilReview.replacing_only_at_switch": [
+            "propext"
+          ],
+          "FixedCuePencilReview.neither_grip_nor_pool_identifies_source": [
+            "propext"
+          ],
+          "FixedCuePencilReview.ordered_tape_control": []
+        },
+        "exit": 0
+      }
+    ]
+  },
+  "remaining_terms": [
+    "Tie each named person and each record to this occasion. Supply a grip-accessible distinction between the human-driven run and the responsive substitute at the selected slot. The responsive substitute can match either grip, even when both people move and the entire other slot is genuinely manual.",
+    "Credit a correction to an answer to the other person here. Identify what licenses a common occasion, the route from the private choice to the responding person, the exclusive causal source of the delivered correction and the intended reading for both parties.",
+    "If a stable-law comparison bears on a particular act, justify the stability and the exclusion of slot schedules and other routes for that act. Reversing the tester is a second experiment on its stated terms."
+  ]
+}
