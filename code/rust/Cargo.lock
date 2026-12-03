@@ -2328,6 +2328,7 @@ dependencies = [
 name = "omega_mub_math"
 version = "0.1.0"
 dependencies = [
+ "engine_combinatorics",
  "engine_number_theory",
  "flate2",
  "num-bigint",

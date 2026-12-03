@@ -1,53 +1,50 @@
 //! Balanced length-six words used in the two-circulant calculations.
 
+use engine_combinatorics::enumeration::next_permutation;
+
 pub type GammaVec = [i64; 6];
 
-pub fn gamma1_permutations() -> Vec<GammaVec> {
-    let base = [1i64, 1, 1, -1, -1, -1];
-    let mut perms = Vec::new();
-    for_each_perm_of_multiset(&base, &mut perms);
-    perms.sort();
-    perms.dedup();
-    perms
-}
-
-pub fn gamma2_permutations() -> Vec<GammaVec> {
-    let base = [3i64, 3, 3, -3, -3, -3];
-    let mut perms = Vec::new();
-    for_each_perm_of_multiset(&base, &mut perms);
-    perms.sort();
-    perms.dedup();
-    perms
-}
-
-fn for_each_perm_of_multiset(base: &[i64; 6], out: &mut Vec<GammaVec>) {
-    let mut arr = *base;
-    arr.sort();
+fn balanced_words(charges: [i64; 2]) -> Vec<GammaVec> {
+    let mut indices = [0, 0, 0, 1, 1, 1];
+    let mut words = Vec::with_capacity(20);
     loop {
-        out.push(arr);
-        if !next_permutation(&mut arr) {
-            break;
+        words.push(indices.map(|i| charges[i]));
+        if !next_permutation(&mut indices) {
+            return words;
         }
     }
 }
 
-fn next_permutation(arr: &mut [i64; 6]) -> bool {
-    let n = arr.len();
-    if n <= 1 {
-        return false;
+/// The distinct permutations of three negative and three positive unit charges, in order.
+pub fn gamma1_permutations() -> Vec<GammaVec> {
+    balanced_words([-1, 1])
+}
+
+/// The distinct permutations of three negative and three positive triple charges, in order.
+pub fn gamma2_permutations() -> Vec<GammaVec> {
+    balanced_words([-3, 3])
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn charge_words_retain_lexicographic_order() {
+        for (charge, actual) in [(1, gamma1_permutations()), (3, gamma2_permutations())] {
+            let expected: Vec<GammaVec> = (0u8..64)
+                .filter(|mask| mask.count_ones() == 3)
+                .map(|mask| {
+                    std::array::from_fn(|i| {
+                        if mask & (1 << (5 - i)) == 0 {
+                            -charge
+                        } else {
+                            charge
+                        }
+                    })
+                })
+                .collect();
+            assert_eq!(actual, expected);
+        }
     }
-    let mut i = n - 1;
-    while i > 0 && arr[i - 1] >= arr[i] {
-        i -= 1;
-    }
-    if i == 0 {
-        return false;
-    }
-    let mut j = n - 1;
-    while arr[j] <= arr[i - 1] {
-        j -= 1;
-    }
-    arr.swap(i - 1, j);
-    arr[i..].reverse();
-    true
 }
