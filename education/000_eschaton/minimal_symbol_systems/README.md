@@ -20,10 +20,10 @@ grammars, proposed interfaces, finite examples and verification obligations for
 constructing mathematical representations. Its row number does not identify a
 stage in the frozen Genesis derivation.
 
-The active combined manuscript is [Omega Codex Eschaton](../../../atlas/archive/000_eschaton/paper.md).
+The active combined manuscript is [Omega Codex Eschaton](../../../atlas/archive/000_genesis/paper/paper.md).
 The former paper packages have been consolidated and removed; that manuscript
 replaces them.
-The [Genesis chapter](../../../atlas/archive/000_eschaton/paper.md#finite-genesis)
+The [Genesis chapter](../../../atlas/archive/000_genesis/paper/paper.md#finite-genesis)
 addresses the source derivation itself.
 
 ## Where to start
@@ -35,7 +35,7 @@ addresses the source derivation itself.
 | [Alphabet and encoding note](levels/level_insert_38_symbol_ladder_and_transfinite_forms.md) | Exact alphabet inclusions, free-monoid non-isomorphism and a decodable countable code. |
 | [Grammar](grammar/README.md) | The 22 named public starts and their lexical conventions. |
 | [Code](code/README.md) | Grammar checker, codecs and targeted test commands. |
-| [Lean inventory](../../../atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4) | The Lean modules of this module were byte copies of the atlas package; the copies were removed and the package is the one to read. |
+| [Lean inventory](../../../atlas/archive/000_genesis/000_pregenesis_mssn/lean4) | The Lean modules of this module were byte copies of the atlas package; the copies were removed and the package is the one to read. |
 | [Domain packages](domains/README.md) | Finite examples and model-specific obligations. |
 | [Publication review](publication_review.md) | Corrections, validation scope and remaining obligations. |
 

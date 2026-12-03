@@ -8,7 +8,7 @@
 
 ## 1. Abstract & Formal Statement
 
-[Eschaton claim E-01](../../../atlas/archive/000_eschaton/paper_claim_ledger.md#e-01).
+[Eschaton claim E-01](../../../atlas/archive/000_genesis/paper/paper_claim_ledger.md#e-01).
 
 The derivation_dag.json node PG-INERT-DIAMOND records literal <> as supplied or mentioned text with no object-language meaning until a separate admission treats it as a datum. Opened Pre-Genesis paper.md section 1 and Genesis paper.md section 1 call that mark two host characters or one opaque lexer token, and they say an empty set or a singleton carrier does not follow. The finite statement still required is a typed host token for <> kept apart from an absent payload and from an empty word. This inventory does not build that token.
 
@@ -33,7 +33,7 @@ In accordance with strict constructive principles:
 
 ### Lean 4 Theorems
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_root_coproduct_inert_diamond_and_six_operation_separation`](../../code/lean4/)
-- [`missing declaration obligation: a literal inscription type in atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/Paper.lean, which was opened and does not declare that token`](../../code/lean4/)
+- [`missing declaration obligation: a literal inscription type in atlas/archive/000_genesis/000_pregenesis_mssn/lean4/Paper.lean, which was opened and does not declare that token`](../../code/lean4/)
 - [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/GenesisConstruction.lean::literalRoot`](../../code/lean4/)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)

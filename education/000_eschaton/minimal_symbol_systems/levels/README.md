@@ -10,14 +10,14 @@ lift_status: unlicensed
 source_provenance: external_mss_atlas
 authority_effect: "None"
 source_paths:
-  - atlas/archive/000_eschaton/paper.md
+  - atlas/archive/000_genesis/paper/paper.md
 ---
 
 # Minimal Symbol System Levels Catalog: Level 00 to Level 100
 
 **AuthorityEffect:** None.\
 **Framework:** Minimal Symbol System (MSS-N) Normative Architecture\
-**Active combined manuscript:** [Omega Codex Eschaton](../../../../atlas/archive/000_eschaton/paper.md)\
+**Active combined manuscript:** [Omega Codex Eschaton](../../../../atlas/archive/000_genesis/paper/paper.md)\
 **Total Stages:** 101 Stages ($N=0 \dots 100$)
 
 ---

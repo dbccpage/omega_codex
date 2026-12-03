@@ -8,7 +8,7 @@
 
 ## 1. Abstract & Formal Statement
 
-[Eschaton claim E-01](../../../atlas/archive/000_eschaton/paper_claim_ledger.md#e-01).
+[Eschaton claim E-01](../../../atlas/archive/000_genesis/paper/paper_claim_ledger.md#e-01).
 
 Route PG-R-GAP-DIAMOND-TO-ROOT in derivation_dag.json is marked GAP_NO_DERIVATION from PG-INERT-DIAMOND to PG-ROOT-DIFF-STRUCTURE. The opened reading note says no source derives the admitted root Difference joined with Structure from the inscription <>, and that the root is defined separately. Pre-Genesis paper.md section 1 states the opposite of that identification: the inscription stays inert. The finite statement still required is an explicit refusal, not a bridge term, between the host token for <> and any coproduct of two channels. This node does not supply that bridge.
 
@@ -42,7 +42,7 @@ In accordance with strict constructive principles:
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.master_dag_177_node_10_stage_and_172_route_partition_conservation`](../../code/lean4/)
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.master_operad_25_family_composition_and_end_to_end_chain_closure`](../../code/lean4/)
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_root_coproduct_inert_diamond_and_six_operation_separation`](../../code/lean4/)
-- [`missing declaration obligation: no arrow in atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/Paper.lean from a literal inscription to a coproduct root`](../../code/lean4/)
+- [`missing declaration obligation: no arrow in atlas/archive/000_genesis/000_pregenesis_mssn/lean4/Paper.lean from a literal inscription to a coproduct root`](../../code/lean4/)
 - [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/GenesisConstruction.lean::literalRoot`](../../code/lean4/)
 - [`external:sha256:1758a99dfa72fba91d01d0dfa5fc4fa5aced126b77ab906cd01118b497793533::Real0`](../../code/lean4/)
 

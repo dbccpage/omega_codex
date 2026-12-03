@@ -8910,4 +8910,4 @@ All `1026` DAG nodes in [`dag/derivation_dag.json`](../dag/derivations/tfqm/deri
 
 ## Omega Codex Eschaton
 
-Follow the [paper](archive/000_eschaton/paper.md) from a two-history collision to the finite separation task and the homological obstruction. The [little DAG](archive/000_eschaton/paper.md#a-first-experiment) identifies the supplied terms and the remaining question about the primitive parties.
+Follow the [paper](archive/000_genesis/paper/paper.md) from a two-history collision to the finite separation task and the homological obstruction. The [little DAG](archive/000_genesis/paper/paper.md#a-first-experiment) identifies the supplied terms and the remaining question about the primitive parties.

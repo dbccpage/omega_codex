@@ -10,7 +10,7 @@
 
 ## 1. Abstract & Formal Statement
 
-[Eschaton claim WDP-P001-007](../../../atlas/archive/000_eschaton/paper_claim_ledger.md#wdp-p001-007).
+[Eschaton claim WDP-P001-007](../../../atlas/archive/000_genesis/paper/paper_claim_ledger.md#wdp-p001-007).
 
 WDP-P001-007 records that free monoids on different finite alphabet sizes are nonisomorphic. WDP-P001-008 records that discrete categories of different finite object counts are inequivalent, with isomorphism classes as singletons. WDP-P001-009 records that language restriction, partial word recovery, and total erasure have different types, and that no Ext calculation is included. The DAG node PG-FREE-MONOID-NONISO cites the Pre-Genesis lines and Paper001.lean symbols no_free_monoid_iso and no_discrete_equivalence.
 
@@ -35,11 +35,11 @@ In accordance with strict constructive principles:
 
 ### Lean 4 Theorems
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_to_sn_and_wdp_route_chain_composition`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean#L1257)
-- [`atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/Paper.lean`](../../../atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/Paper.lean)
-- [`atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/Paper.lean::unequal_finite_alphabets_not_iso`](../../../atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/Paper.lean)
-- [`atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean`](../../../atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean)
-- [`atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean::no_discrete_equivalence`](../../../atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean)
-- [`atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean::no_free_monoid_iso`](../../../atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean)
+- [`atlas/archive/000_genesis/000_pregenesis_mssn/lean4/Paper.lean`](../../../atlas/archive/000_genesis/000_pregenesis_mssn/lean4/Paper.lean)
+- [`atlas/archive/000_genesis/000_pregenesis_mssn/lean4/Paper.lean::unequal_finite_alphabets_not_iso`](../../../atlas/archive/000_genesis/000_pregenesis_mssn/lean4/Paper.lean)
+- [`atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean`](../../../atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean)
+- [`atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean::no_discrete_equivalence`](../../../atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean)
+- [`atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean::no_free_monoid_iso`](../../../atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche12_pg_l1_fq_gp_second_witness_certificates_witness`

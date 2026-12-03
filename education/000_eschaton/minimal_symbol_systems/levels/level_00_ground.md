@@ -28,7 +28,7 @@ crosswalks:
     relation: foundational-grounding
     status: post-hoc
 source_paths:
-  - atlas/archive/000_eschaton/paper.md
+  - atlas/archive/000_genesis/paper/paper.md
   - omega_engine_education/documentation/003_minimal_symbol_system_n_mssn/_images/mss_00_ground.svg
 ---
 

@@ -8,9 +8,9 @@
 
 ## 1. Abstract & Formal Statement
 
-[Eschaton claim E-02](../../../atlas/archive/000_eschaton/paper_claim_ledger.md#e-02).
+[Eschaton claim E-02](../../../atlas/archive/000_genesis/paper/paper_claim_ledger.md#e-02).
 
-Opened PreMssn.history_report_criterion in atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/Paper.lean says a question factors through the report image exactly when it is constant on report fibers, and the file header says Classical.choice is used for arbitrary report images. history_factor_unique is the companion declaration. DAG node PG-HISTORY-REPORT-CRITERION and ledger rows WDP-P000-005 and WDP-P001-018 record that image-restricted criterion. The finite statement still required is to keep the choice-using direction for unlisted images separate from a listed population.
+Opened PreMssn.history_report_criterion in atlas/archive/000_genesis/000_pregenesis_mssn/lean4/Paper.lean says a question factors through the report image exactly when it is constant on report fibers, and the file header says Classical.choice is used for arbitrary report images. history_factor_unique is the companion declaration. DAG node PG-HISTORY-REPORT-CRITERION and ledger rows WDP-P000-005 and WDP-P001-018 record that image-restricted criterion. The finite statement still required is to keep the choice-using direction for unlisted images separate from a listed population.
 
 ### Governing Obligation
 A question over histories factors through the realized report image exactly when it is constant on report fibers, and the factor is unique on that image.
@@ -37,13 +37,13 @@ In accordance with strict constructive principles:
 ### Lean 4 Theorems
 - [`declaration obligation: history_report_criterion and history_factor_unique, with Classical.choice left visible on the unlisted direction`](../../code/lean4/)
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_to_sn_and_wdp_route_chain_composition`](../../code/lean4/)
-- [`atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/Paper.lean`](../../../atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/Paper.lean)
-- [`atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/Paper.lean::history_factor_unique`](../../../atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/Paper.lean)
-- [`atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/Paper.lean::history_report_criterion`](../../../atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/Paper.lean)
+- [`atlas/archive/000_genesis/000_pregenesis_mssn/lean4/Paper.lean`](../../../atlas/archive/000_genesis/000_pregenesis_mssn/lean4/Paper.lean)
+- [`atlas/archive/000_genesis/000_pregenesis_mssn/lean4/Paper.lean::history_factor_unique`](../../../atlas/archive/000_genesis/000_pregenesis_mssn/lean4/Paper.lean)
+- [`atlas/archive/000_genesis/000_pregenesis_mssn/lean4/Paper.lean::history_report_criterion`](../../../atlas/archive/000_genesis/000_pregenesis_mssn/lean4/Paper.lean)
 - [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/Descent.lean::function_descends_iff_fiber_constant`](../../code/lean4/)
 - [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/ProposalAdmissionBridge.lean::factorization_iff_fiber_constancy`](../../code/lean4/)
-- [`atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean::descent_unique`](../../../atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean)
-- [`atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean::exists_descent_of_constant`](../../../atlas/archive/000_eschaton/sources/symmetric_groups_and_mss/lean4/Paper001.lean)
+- [`atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean::descent_unique`](../../../atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean)
+- [`atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean::exists_descent_of_constant`](../../../atlas/archive/000_genesis/001_sn_mssn/lean4/Paper001.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - [`missing obligation: a report-factor checker in crate pre_mssn_preservation that refuses answers outside the realized image`](../../code/rust/src/)

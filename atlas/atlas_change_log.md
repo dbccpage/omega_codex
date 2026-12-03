@@ -1679,4 +1679,4 @@ Additional metadata records observed:
 
 ## Omega Codex Eschaton archive consolidation
 
-28 November 2026. The three programs now share a [research paper](archive/000_eschaton/paper.md), [claim ledger](archive/000_eschaton/paper_claim_ledger.md) and [attributed change log](archive/000_eschaton/paper_change_log.md). The [source concordance](archive/000_eschaton/docs/sources.md) identifies prior editions and the locations of retained proof and trial records.
+28 November 2026. The three programs now share a [research paper](archive/000_genesis/paper/paper.md), [claim ledger](archive/000_genesis/paper/paper_claim_ledger.md) and [attributed change log](archive/000_genesis/paper/paper_change_log.md). The [source concordance](archive/000_genesis/docs/sources.md) identifies prior editions and the locations of retained proof and trial records.

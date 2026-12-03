@@ -4,14 +4,14 @@ AuthorityEffect: None.
 
 Follow a mark from the recorded Pre-Genesis trials through finite presentations
 and on to the structures specified by MSS-N. Each strand keeps its own examples,
-grammar, and evidence. The [Eschaton manuscript](../../atlas/archive/000_eschaton/paper.md)
+grammar, and evidence. The [Eschaton manuscript](../../atlas/archive/000_genesis/paper/paper.md)
 connects the arguments and gives the terms for each result.
 
 | Strand | Start here | In the manuscript |
 | --- | --- | --- |
-| [Pre-Genesis](pregenesis/README.md) | [Trial record](pregenesis/02_trial_record.md) and [curriculum](pregenesis/curriculum/README.md) | [Before the first mark](../../atlas/archive/000_eschaton/paper.md#mark-and-terms) |
-| [S(n) presentations](symmetric_groups/README.md) | [Reading guide](symmetric_groups/reading_guide.md) and [levels](symmetric_groups/levels/README.md) | [Stages and accounting](../../atlas/archive/000_eschaton/paper.md#stages) and [Lifts, words and decoders](../../atlas/archive/000_eschaton/paper.md#recovery) |
-| [Minimal Symbol Systems](minimal_symbol_systems/README.md) | [Reading guide](minimal_symbol_systems/reading_guide.md) and [levels](minimal_symbol_systems/levels/README.md) | [MSS grammar starts](../../atlas/archive/000_eschaton/paper.md#grammar) |
+| [Pre-Genesis](pregenesis/README.md) | [Trial record](pregenesis/02_trial_record.md) and [curriculum](pregenesis/curriculum/README.md) | [Before the first mark](../../atlas/archive/000_genesis/paper/paper.md#mark-and-terms) |
+| [S(n) presentations](symmetric_groups/README.md) | [Reading guide](symmetric_groups/reading_guide.md) and [levels](symmetric_groups/levels/README.md) | [Stages and accounting](../../atlas/archive/000_genesis/paper/paper.md#stages) and [Lifts, words and decoders](../../atlas/archive/000_genesis/paper/paper.md#recovery) |
+| [Minimal Symbol Systems](minimal_symbol_systems/README.md) | [Reading guide](minimal_symbol_systems/reading_guide.md) and [levels](minimal_symbol_systems/levels/README.md) | [MSS grammar starts](../../atlas/archive/000_genesis/paper/paper.md#grammar) |
 
 Start with the [first-mark exercise](../0_start_here/toys/01_the_first_mark.md)
 for a hands-on introduction. Continue with [Genesis primitives](../4_genesis_primitives/README.md)
@@ -20,7 +20,7 @@ Those lessons cite the [maintained Lean modules](../../lean4/OmegaCodexEschaton/
 and their scoped replay commands.
 
 The three grammar checkers share the
-[archive's EBNF recognizer](../../atlas/archive/000_eschaton/sources/pregenesis_and_mss/code/grammar/check_grammars.py).
+[archive's EBNF recognizer](../../atlas/archive/000_genesis/000_pregenesis_mssn/code/grammar/check_grammars.py).
 Run these commands from the repository root to check the declared grammar cases.
 
 ```sh

@@ -95,7 +95,7 @@
       "holds_on": [],
       "source_refs": [
         "dag/derivations/01_pregenesis/owe_05/first_things_scenario.md:7",
-        "atlas/archive/000_eschaton/paper.md:30"
+        "atlas/archive/000_genesis/paper/paper.md:30"
       ],
       "limit": "There is no formal assertion about the inscription at this node.",
       "stage": "boundary",
@@ -818,7 +818,7 @@
         "atlas/archive/030_genesis/lean4/Derivation/Basic.lean:117",
         "atlas/archive/030_genesis/lean4/Derivation/Minimality.lean:1",
         "lean4/OmegaCodexEschaton/ResponsePrices.lean:1",
-        "atlas/archive/000_eschaton/paper.md:58"
+        "atlas/archive/000_genesis/paper/paper.md:58"
       ],
       "limit": "The minimum is for the named finite challenges and grammar. A new carrier entry can leave profiles equal.",
       "stage": "frozen continuation",
@@ -903,7 +903,7 @@
         "atlas/archive/030_genesis/lean4/Derivation/Progress.lean:1",
         "atlas/archive/030_genesis/lean4/Derivation/Rounds.lean:1",
         "lean4/OmegaCodexEschaton/ClosureContinuation.lean:1",
-        "atlas/archive/000_eschaton/paper.md:72"
+        "atlas/archive/000_genesis/paper/paper.md:72"
       ],
       "limit": "The round count and terminal separation have different terms. An unseparated stored target can remain when no fresh target is available.",
       "stage": "frozen continuation",
@@ -978,7 +978,7 @@
         "atlas/archive/030_genesis/lean4/Derivation/PresentationDescent.lean:1",
         "atlas/archive/030_genesis/lean4/Derivation/NoOutsideFidelity.lean:30",
         "lean4/OmegaCodexEschaton/NetworkFidelity.lean:49",
-        "atlas/archive/000_eschaton/paper.md:97"
+        "atlas/archive/000_genesis/paper/paper.md:97"
       ],
       "limit": "On-image recovery, outside-image behavior and joint compatibility require separate statements.",
       "stage": "frozen continuation",
@@ -1033,7 +1033,7 @@
         "atlas/archive/030_genesis/lean4/Derivation/GraphGenesis.lean:59",
         "atlas/archive/030_genesis/lean4/Derivation/Composing.lean:79",
         "lean4/OmegaCodexEschaton/PassageAttachment.lean:21",
-        "atlas/archive/000_eschaton/paper.md:111"
+        "atlas/archive/000_genesis/paper/paper.md:111"
       ],
       "limit": "A new report may leave the carrier fixed. A new edge can kill an old class while keeping both vertex names.",
       "stage": "frozen continuation",
@@ -1078,7 +1078,7 @@
         "T-physical"
       ],
       "source_refs": [
-        "atlas/archive/000_eschaton/paper.md:123"
+        "atlas/archive/000_genesis/paper/paper.md:123"
       ],
       "limit": "A physical interpretation, its observables and empirical terms are owed by any such claim.",
       "stage": "frozen continuation",

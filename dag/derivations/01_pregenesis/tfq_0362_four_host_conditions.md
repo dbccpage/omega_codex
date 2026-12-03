@@ -8,7 +8,7 @@
 
 ## 1. Abstract & Formal Statement
 
-[Eschaton claim E-01](../../../atlas/archive/000_eschaton/paper_claim_ledger.md#e-01).
+[Eschaton claim E-01](../../../atlas/archive/000_genesis/paper/paper_claim_ledger.md#e-01).
 
 Historical ledger row WDP-P000-001, read in atlas/archive/030_genesis/code/fixtures/historical_claim_ledger.md, separates absent input, the empty word, literal <>, and an admitted ground. The same four-row table is in opened Pre-Genesis paper.md section 1 and Genesis paper.md section 1. An absent option payload is not an object-level empty word, and a grammar start need not accept that empty word. The finite statement still required is four distinct host conditions with an explicit premise that the host can represent absence. Later code must not collapse those four rows into one carrier.
 
@@ -32,10 +32,10 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`absent: missing declaration obligation: a four-constructor host condition in atlas/archive/000_eschaton/sources/pregenesis_and_mss/lean4/Paper.lean matching ledger row WDP-P000-001`](../../lean4/)
+- [`absent: missing declaration obligation: a four-constructor host condition in atlas/archive/000_genesis/000_pregenesis_mssn/lean4/Paper.lean matching ledger row WDP-P000-001`](../../lean4/)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`absent: no local rust twin located for atlas/archive/000_eschaton/sources/pregenesis_and_mss/code/rust/src/main.rs`](../../code/rust/src/)
+- [`absent: no local rust twin located for atlas/archive/000_genesis/000_pregenesis_mssn/code/rust/src/main.rs`](../../code/rust/src/)
 - [`absent: missing obligation: an enum in crate pre_mssn_preservation with those four host conditions`](../../code/rust/src/)
 
 ---

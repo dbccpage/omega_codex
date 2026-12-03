@@ -4,7 +4,7 @@
 
 Maintained destination for the piecemeal Lean `v4.33.0` (core Lean only, zero Mathlib, zero `sorry`) Genesis-to-Cosmos reconstruction and correspondence modules in `omega_codex`.
 
-The [Eschaton archive](../../atlas/archive/000_eschaton/README.md) links the manuscript to its historical sources and edition replay. The [education companion](../../education/000_eschaton/README.md) introduces the Pre-Genesis, S(n), and MSS-N material.
+The [Genesis archive](../../atlas/archive/000_genesis/README.md) links the monograph to its historical sources and edition replay. The [education companion](../../education/000_eschaton/README.md) introduces the Pre-Genesis, S(n), and MSS-N material.
 
 ## Current Build-Status Boundary
 

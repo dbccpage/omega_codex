@@ -11,8 +11,8 @@ from tempfile import TemporaryDirectory
 EDITION = Path(__file__).resolve().parents[1]
 ARCHIVE = EDITION.parent
 REPO = EDITION.parents[2]
-PRE = EDITION / "sources/pregenesis_and_mss"
-SN = EDITION / "sources/symmetric_groups_and_mss"
+PRE = EDITION / "000_pregenesis_mssn"
+SN = EDITION / "001_sn_mssn"
 GENESIS = ARCHIVE / "030_genesis"
 EDUCATION = REPO / "education/000_eschaton/symmetric_groups/lean4"
 FOUNDATION = REPO / "lean4"
