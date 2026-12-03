@@ -691,7 +691,7 @@
           "store_id": null,
           "score": 0.3161,
           "attributes": {
-            "repo_path": "atlas/archive/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action/references.md",
+            "repo_path": "atlas/archive/classical_action_waves/references.md",
             "converted_to_md": false,
             "corpus": "tfqm",
             "section": "atlas_archive",
