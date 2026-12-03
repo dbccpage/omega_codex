@@ -308,7 +308,7 @@ def _t1_fi02_05(ctx: E2EContext) -> dict[str, Any]:
 
 def _read_u0_paper(ctx: E2EContext) -> str:
     p = ctx.repo_root.joinpath(
-        "experiments", "computation", "papers", "paper.md"
+        "experiments", "computation", "papers", "from_u0_to_computation_paper.md"
     )
     require(p.exists(), f"Missing {p}")
     return p.read_text(encoding="utf-8")
@@ -364,7 +364,7 @@ def _t1_fi03_04(ctx: E2EContext) -> dict[str, Any]:
         "paper.md must compare octonion 11/12 and partition/Heisenberg/Meixner 1/sqrt(2) crossing trade-offs",
     )
     ledger = ctx.repo_root.joinpath(
-        "experiments", "computation", "papers", "paper_claim_ledger.md"
+        "experiments", "computation", "papers", "from_u0_to_computation_paper_claim_ledger.md"
     ).read_text(encoding="utf-8")
     require("U0C-41" in ledger or "SignedTensorCrossing" in ledger, "New U0C-* claim bound in ledger")
     return {"has_11_12": has_11_12, "has_sqrt2": has_sqrt2}
@@ -1022,7 +1022,7 @@ def _t1_fi12_02(ctx: E2EContext) -> dict[str, Any]:
     require("flat" in low and "contracting" in low, "paper.md must state flat-vs-contracting split")
     require("vp" in low and "vnp" in low, "paper.md must discuss VP vs VNP")
     ledger = ctx.repo_root.joinpath(
-        "experiments", "computation", "papers", "paper_claim_ledger.md"
+        "experiments", "computation", "papers", "from_u0_to_computation_paper_claim_ledger.md"
     ).read_text(encoding="utf-8")
     require("OWE-51" in ledger and "OPEN" in ledger, "OWE-51 must remain OPEN in ledger")
     return {"owe51_open": True}
@@ -1138,7 +1138,7 @@ def _t1_fi13_04(ctx: E2EContext) -> dict[str, Any]:
 def _t1_fi13_05(ctx: E2EContext) -> dict[str, Any]:
     u0_txt = _read_u0_paper(ctx)
     eth_txt = ctx.repo_root.joinpath(
-        "experiments", "computation", "p_vs_np_and_eth_from_genesis.md"
+        "experiments", "computation", "papers", "p_vs_np_and_eth_from_genesis.md"
     ).read_text(encoding="utf-8")
     combined = u0_txt + "\n" + eth_txt
     require(
@@ -1177,7 +1177,7 @@ def _t1_fi14_01(ctx: E2EContext) -> dict[str, Any]:
 
 def _t1_fi14_02(ctx: E2EContext) -> dict[str, Any]:
     wde_paper = ctx.repo_root.joinpath(
-        "experiments", "computation", "witnessed_difference_erasure", "paper.md"
+        "experiments", "computation", "papers", "witnessed_difference_erasure_paper.md"
     )
     wde_txt = wde_paper.read_text(encoding="utf-8")
     require(

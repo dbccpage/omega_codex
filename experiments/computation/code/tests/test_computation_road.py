@@ -446,6 +446,15 @@ class TestClaimHygieneAndTerms(unittest.TestCase):
 
     def test_source_manifests_byte_identical(self) -> None:
         sources_dir = PACKAGE_DIR.joinpath("docs")
+        papers_dir = PACKAGE_DIR.joinpath("papers")
+        moved_manifest_sources = {
+            "computation_proofs.md": "computation_proofs_frozen.md",
+            "from_first_mark_to_quantum_computing.md": "from_first_mark_to_quantum_computing_frozen.md",
+            "p_vs_np_and_eth_from_genesis.md": "p_vs_np_and_eth_from_genesis_frozen.md",
+            "perplexity_p_np_2026_11_23_receipt.md": "perplexity_p_np_2026_11_23_receipt.md",
+            "pequalnp_and_external_lean_2026_11_24_receipt.md": "pequalnp_and_external_lean_2026_11_24_receipt.md",
+            "u0_to_a_bit.md": "u0_to_a_bit.md",
+        }
         for manifest_name in ("SHA256_MANIFEST.json", "ADDENDUM_SHA256_MANIFEST.json"):
             manifest_path = sources_dir.joinpath(manifest_name)
             self.assertTrue(manifest_path.is_file(), f"Missing manifest {manifest_path}")
@@ -456,7 +465,12 @@ class TestClaimHygieneAndTerms(unittest.TestCase):
                 rel = Path(entry["relative_path"]).relative_to(
                     "experiments/computation/from_u0_to_computation/sources"
                 )
-                target = sources_dir.joinpath(rel)
+                moved_name = moved_manifest_sources.get(rel.as_posix())
+                target = (
+                    papers_dir.joinpath(moved_name)
+                    if moved_name is not None
+                    else sources_dir.joinpath(rel)
+                )
                 self.assertTrue(target.is_file(), f"Missing source {target}")
                 raw = target.read_bytes()
                 self.assertEqual(len(raw), entry["bytes"], f"Byte count drift on {target}")
