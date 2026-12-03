@@ -2,7 +2,7 @@
 //! A monomial is its six signed Laurent exponents in the independent
 //! phases of the first rows of A and B. No phase sampling is involved.
 
-use crate::native::exact::mub6_matolcsi_weiner_conj2::gamma1_permutations;
+use crate::balanced_words::gamma1_permutations;
 use std::collections::BTreeMap;
 
 fn exponents(charge: &[i64; 6], column: usize, transpose: bool) -> [i64; 6] {

@@ -1,0 +1,24 @@
+[package]
+name = "omega_mub_math"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Exact mathematics of mutually unbiased bases"
+
+[lib]
+path = "lib.rs"
+
+[dependencies]
+engine_combinatorics = { path = "../combinatorics" }
+engine_number_theory = { path = "../number_theory" }
+num-bigint = "0.4"
+num-rational = "0.4"
+num-traits = "0.2"
+serde = { version = "1", features = ["derive"] }
+
+[dev-dependencies]
+flate2 = "1"
+sha2 = "0.10"
+
+[lints]
+workspace = true

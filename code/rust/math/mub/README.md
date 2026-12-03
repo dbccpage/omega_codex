@@ -1,6 +1,6 @@
 # MUB mathematics in Rust
 
-Use the existing Cargo package `omega_mub` and its `mub_invariant_systems` binary. Its public library mounts the mathematics in this directory. It also exposes the existing cyclotomic, Gram-certificate, interval-cover and dimension-ten routines. New MUB mathematics belongs here. Existing callers can continue to import the package and its historical module paths. [Library](../../sciences/physics/quantum_physics/mub/lib.rs) · [CLI](../../sciences/physics/quantum_physics/mub/bin/mub_invariant_systems.rs) · [Earlier replay protocol](../../sciences/physics/quantum_physics/mub/INVARIANT_SYSTEMS.md)
+The `omega_mub_math` library owns the exact kernels below. The `omega_mub` physics crate re-exports their modules at the existing paths and provides the `mub_invariant_systems` command, cyclotomic checks, interval covers and dimension-ten replays. [Math library](lib.rs) · [Physics library](../../sciences/physics/quantum_physics/mub/lib.rs) · [CLI](../../sciences/physics/quantum_physics/mub/bin/mub_invariant_systems.rs) · [Earlier replay protocol](../../sciences/physics/quantum_physics/mub/INVARIANT_SYSTEMS.md)
 
 | Module | Input and result |
 | --- | --- |
@@ -20,7 +20,8 @@ cargo run --locked --offline --manifest-path code/rust/Cargo.toml -p omega_mub -
 cargo run --locked --offline --manifest-path code/rust/Cargo.toml -p omega_mub --bin mub_invariant_systems -- cube-fibers
 cargo run --locked --offline --manifest-path code/rust/Cargo.toml -p omega_mub --bin mub_invariant_systems -- center-locus
 cargo run --locked --offline --manifest-path code/rust/Cargo.toml -p omega_mub --bin mub_invariant_systems -- frame-potential
-cargo test --locked --offline --manifest-path code/rust/Cargo.toml -p omega_mub --lib -- agreement::tests two_circulant::tests quaternionic_quartet::tests cube_fibers::tests center_locus::tests frame_potential::tests
+cargo test --locked --offline --manifest-path code/rust/Cargo.toml -p omega_mub_math --lib
+cargo test --locked --offline --manifest-path code/rust/Cargo.toml -p omega_mub --lib canonical_frame_potential_matches_the_math_library
 ```
 
 The first command returns `gap = 8023514353/117187500000000` and `excluded_on_supplied_floor`. At zero gap the verdict is `inconclusive`. The second returns 80 verified identities, evaluated symbolically in six independent variables. The quartet command returns 144 within-basis and 216 between-basis entries with squared column lengths 1, 24, 24 and 24. The cube-fiber command checks 462 histograms and returns exactly three. Its negative control has vanishing first moment and second moment six. The center-locus command returns kernel dimension 916 when the jet rank is 132. The frame-potential command returns total 45, ideal 36, defect 9, and Welch bound 192/7, and it leaves the nonexistence flag false. The focused tests also change the lower-right sign, try an even multiplier, replace a quaternionic axis, drop a center clock class, alter one witness coordinate, repeat a Fourier basis, and alter one identity entry.

@@ -646,6 +646,58 @@ def check_declaration_view(package: Path, manifest: dict) -> None:
         if (owner, row["declaration"]) not in declared:
             raise ValueError(f"Research declaration absent from elaborated index: {row['declaration']}")
 
+
+def check_mub_source_map(package: Path, mapping: Path) -> set[Path]:
+    """Verify map identities and the MUB sources shared with the math package."""
+    root = package.parents[1]
+    # The inventory source revision c5735d7f records the root and its 16 imports
+    # before relocation. Their bytes and their current locations have separate records.
+    receipt_bytes = (root / "dag/derivations/integration/dita_torus_replay/DitaTorus.json").read_bytes()
+    if hashlib.sha256(receipt_bytes).hexdigest() != "3f49d6f49d3c088733597205a4c3e6044a8e1ee10597d040fd133eade2d60a48":
+        raise ValueError("Shared Dita source receipt differs from the MUB inventory pin")
+    receipt = json.loads(receipt_bytes)
+    signed = {receipt["source"]: receipt["source_sha256"], **receipt["import_closure"]}
+    moves = json.loads((root / "dag/derivations/lean_receipt_relocations.json").read_bytes())
+    expected_dita = {}
+    for original, digest in signed.items():
+        current = (Path("fm/lean/math") / Path(original).relative_to("lean4")).as_posix()
+        if moves.get(original) != current:
+            raise ValueError(f"Shared Dita relocation differs for {original}: expected {current}")
+        expected_dita[original] = (current, digest)
+
+    identities = {"original_path": set(), "current_path": set()}
+    registered = set()
+    with mapping.open(encoding="utf-8", newline="") as stream:
+        for row in csv.DictReader(stream, delimiter="\t"):
+            for field, seen in identities.items():
+                value = row[field]
+                path = Path(value or "")
+                if (not value or path.is_absolute() or ".." in path.parts or ":" in value
+                        or "\\" in value or path.as_posix() != value or path.suffix != ".lean"):
+                    raise ValueError(f"Invalid MUB {field}: {value}")
+                if path in seen:
+                    raise ValueError(f"Duplicate MUB {field}: {value}")
+                seen.add(path)
+            original, current, digest = row["original_path"], row["current_path"], row["sha256"]
+            path = Path(current)
+            shared = (path == Path("fm/lean/math/DitaTorus.lean")
+                      or path.is_relative_to("fm/lean/math/DitaTorus"))
+            if original in expected_dita:
+                if (current, digest) != expected_dita.pop(original):
+                    raise ValueError(f"Shared Dita source registration differs for {original}: {current}")
+            elif shared:
+                raise ValueError(f"Unexpected shared Dita source registration: {original} -> {current}")
+            if shared or path.is_relative_to("fm/lean/mub"):
+                source = root / path
+                if not source.is_file() or hashlib.sha256(source.read_bytes()).hexdigest() != digest:
+                    raise ValueError(f"MUB source missing or changed: {path}")
+                if not shared:
+                    registered.add(path.relative_to("fm/lean"))
+    if expected_dita:
+        raise ValueError(f"Missing shared Dita source registrations: {sorted(expected_dita)}")
+    return registered
+
+
 def check_nested_sources(package: Path) -> None:
     """Check the roots and source-bound intake of the separate MUB package."""
     registered = set()
@@ -666,21 +718,7 @@ def check_nested_sources(package: Path) -> None:
                     registered.add(rel)
     mapping = package / "mub" / "source_map.tsv"
     if mapping.is_file():
-        with mapping.open(encoding="utf-8", newline="") as stream:
-            for row in csv.DictReader(stream, delimiter="\t"):
-                path = Path(row["current_path"])
-                shared_dita = (path == Path("fm/lean/math/DitaTorus.lean")
-                               or path.is_relative_to("fm/lean/math/DitaTorus"))
-                if not (shared_dita or path.is_relative_to("fm/lean/mub")):
-                    continue
-                if ".." in path.parts or path.suffix != ".lean":
-                    raise ValueError(f"Invalid nested MUB source: {path}")
-                relative = path.relative_to("fm/lean")
-                source = package / relative
-                if not source.is_file() or hashlib.sha256(source.read_bytes()).hexdigest() != row["sha256"]:
-                    raise ValueError(f"MUB source missing or changed: {path}")
-                if not shared_dita:
-                    registered.add(relative)
+        registered.update(check_mub_source_map(package, mapping))
     # The Genesis math collection is a separate Lake package with its own intake map.
     math = package / "math"
     separate_math = (math / "lakefile.lean").is_file() and (math / "directory_moves.tsv").is_file()

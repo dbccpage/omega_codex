@@ -10,7 +10,7 @@ disposition = "REQUIRED"
 run = ["cargo", "build", "--offline", "--manifest-path", "code/rust/Cargo.toml", "--workspace"]
 paths = ["code/rust/**"]
 timeout = 1200
-why = "The Rust kernels and every check crate (code/rust/src/checks/*) must compile. --workspace includes the check crates alongside the default packages."
+why = "The Rust kernels and every check crate (code/rust/checks/*) must compile. --workspace includes the check crates alongside the default packages."
 
 [[gate]]
 id = "zed_adapter_tests"
@@ -32,7 +32,7 @@ why = "Replay the Zed predicates and check the feasibility verdicts and returned
 id = "rust_fisher_check_tests_build"
 disposition = "REQUIRED"
 run = ["cargo", "test", "--offline", "--manifest-path", "code/rust/Cargo.toml", "-p", "checks_g07", "-p", "checks_g09", "--test", "test_check_discrete_fisher", "--test", "test_discrete_fisher_mutations", "--no-run"]
-paths = ["code/rust/checks/checks_g07/**", "code/rust/checks/checks_g09/**", "code/rust/checks/common/**", "lean4/WitnessedDifference/DiscreteFisher.lean"]
+paths = ["code/rust/checks/checks_g07/**", "code/rust/checks/checks_g09/**", "code/rust/checks/common/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "operations/cicd/gates.toml", "lean4/WitnessedDifference/DiscreteFisher.lean"]
 timeout = 1200
 why = "rust_build compiles libraries and binaries, not integration tests. This compiles (does not run) the two DER-336 test targets, so the six density-coefficient mutants (M10 to M15) and the cross-multiplied tests cannot stop compiling unnoticed (PR 76 review, 76-B)."
 
@@ -80,7 +80,7 @@ why = "Verify source and evidence hashes, review pointers, imports and reachabil
 id = "autop_s1"
 disposition = "REQUIRED"
 run = ["cargo", "test", "--offline", "--manifest-path", "code/rust/Cargo.toml", "-p", "omega_autop_s1", "--", "--include-ignored"]
-paths = ["code/rust/src/autop/autop_s1/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "lean4/AutoP/AutoPHiddenChordCensus.lean", "lean4/WitnessedDifference/**", "lean4/PricedObservation.lean", "lean-toolchain", "lakefile.toml", "lake-manifest.json", "dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv", "dag/derivations/integration/omega_products_2026-11-13/atpu_c5_schematic.svg", "dag/derivations/integration/omega_products_2026-11-13/design_check.json"]
+paths = ["code/rust/autop/autop_s1/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "lean4/AutoP/AutoPHiddenChordCensus.lean", "lean4/WitnessedDifference/**", "lean4/PricedObservation.lean", "lean-toolchain", "lakefile.toml", "lake-manifest.json", "dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv", "dag/derivations/integration/omega_products_2026-11-13/atpu_c5_schematic.svg", "dag/derivations/integration/omega_products_2026-11-13/design_check.json"]
 timeout = 1200
 why = "Execute S1's independent finite checker, CLI controls, committed circuit calculation, and explicit Lean comparison. The Lean test builds its own scoped census target before executing it, so this gate does not depend on gate order or an existing .lake cache."
 
@@ -88,7 +88,7 @@ why = "Execute S1's independent finite checker, CLI controls, committed circuit 
 id = "autop_s2"
 disposition = "REQUIRED"
 run = ["cargo", "test", "--offline", "--manifest-path", "code/rust/Cargo.toml", "-p", "omega_autop_s2"]
-paths = ["code/rust/src/autop/autop_s2/**", "code/rust/src/autop/autop_s1/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "operations/cicd/gates.toml"]
+paths = ["code/rust/autop/autop_s2/**", "code/rust/autop/autop_s1/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "operations/cicd/gates.toml"]
 timeout = 1200
 why = "Execute the finite language, independent set oracle, 50,176 C5 lowering/verification cases, strict input/effect/evidence boundaries, CLI, and resource stops. The selected Lean core comparison is run separately by autop_s3."
 
@@ -96,7 +96,7 @@ why = "Execute the finite language, independent set oracle, 50,176 C5 lowering/v
 id = "autop_s3"
 disposition = "REQUIRED"
 run = ["cargo", "test", "--offline", "--manifest-path", "code/rust/Cargo.toml", "-p", "omega_autop_s2", "--test", "s3_conformance", "--", "--include-ignored", "--test-threads=1"]
-paths = ["code/rust/src/autop/autop_s2/**", "code/rust/src/autop/autop_s1/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "operations/cicd/gates.toml", "lakefile.toml", "lake-manifest.json", "lean-toolchain", "lean4/AutoP/AutoPFinite/**", "lean4/AutoP/AutoPFiniteCensus.lean", "lean4/AutoP/AutoPFiniteCore.lean", "lean4/WitnessedDifference/**", "lean4/PricedObservation.lean", "dag/derivations/integration/omega_products_2026-11-13/s3/**", "dag/derivations/integration/omega_products_2026-11-13/s4/**", "operations/cicd/receipts/zed_gate_catalog/s3_lean_receipt.json"]
+paths = ["code/rust/autop/autop_s2/**", "code/rust/autop/autop_s1/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "operations/cicd/gates.toml", "lakefile.toml", "lake-manifest.json", "lean-toolchain", "lean4/AutoP/AutoPFinite/**", "lean4/AutoP/AutoPFiniteCensus.lean", "lean4/AutoP/AutoPFiniteCore.lean", "lean4/WitnessedDifference/**", "lean4/PricedObservation.lean", "dag/derivations/integration/omega_products_2026-11-13/s3/**", "dag/derivations/integration/omega_products_2026-11-13/s4/**", "operations/cicd/receipts/mub_math_workspace/s3_lean_receipt.json"]
 timeout = 1200
 why = "Build the selected Lean core, execute it against parsed/normalized Rust programs, audit current theorem statements/axioms and source-bound receipt, and reject semantic definition mutants. Explicitly enables the Lean test; does not depend on another gate's cache or order."
 
@@ -104,7 +104,7 @@ why = "Build the selected Lean core, execute it against parsed/normalized Rust p
 id = "atpu_s4"
 disposition = "REQUIRED"
 run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/Cargo.toml", "-p", "omega_atpu_c5", "--", "--include-ignored", "--test-threads=1"]
-paths = ["code/rust/src/atpu/atpu_c5/**", "code/rust/src/atpu/atpu_c5_protocol/**", "code/rust/src/atpu/atpu_c5_firmware/**", "code/rust/src/autop/autop_s1/**", "code/rust/src/autop/autop_s2/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "operations/cicd/gates.toml", "lakefile.toml", "lake-manifest.json", "lean-toolchain", "lean4/Atpu/**", "lean4/WitnessedDifference/**", "dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv", "dag/derivations/integration/omega_products_2026-11-13/s4/**", "operations/cicd/receipts/zed_gate_catalog/s4_circuit_lean_receipt.json", "operations/cicd/receipts/lggr_probability_workspace/firmware/**"]
+paths = ["code/rust/atpu/atpu_c5/**", "code/rust/atpu/atpu_c5_protocol/**", "code/rust/atpu/atpu_c5_firmware/**", "code/rust/autop/autop_s1/**", "code/rust/autop/autop_s2/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "operations/cicd/gates.toml", "lakefile.toml", "lake-manifest.json", "lean-toolchain", "lean4/Atpu/**", "lean4/WitnessedDifference/**", "dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv", "dag/derivations/integration/omega_products_2026-11-13/s4/**", "operations/cicd/receipts/mub_math_workspace/s4_circuit_lean_receipt.json", "operations/cicd/receipts/mub_math_workspace/firmware/**"]
 timeout = 1200
 why = "Run the bounded protocol, synthetic GPIO host/evidence tests, distributed firmware source/image consistency, actual Lean circuit census, generated netlist proof, axiom/source audit and semantic wiring mutants. No device is opened or physically tested."
 
@@ -112,7 +112,7 @@ why = "Run the bounded protocol, synthetic GPIO host/evidence tests, distributed
 id = "atpu_s4_firmware"
 disposition = "REQUIRED"
 run = ["cargo", "build", "--offline", "--locked", "--manifest-path", "code/rust/Cargo.toml", "-p", "omega_atpu_c5_firmware", "--features", "device", "--target", "thumbv8m.main-none-eabihf", "--release"]
-paths = ["code/rust/src/atpu/atpu_c5_protocol/**", "code/rust/src/atpu/atpu_c5_firmware/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "operations/cicd/gates.toml"]
+paths = ["code/rust/atpu/atpu_c5_protocol/**", "code/rust/atpu/atpu_c5_firmware/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "operations/cicd/gates.toml"]
 timeout = 1200
 why = "Cross-link the real Pico 2 firmware; the explicit Arm target is installed during S4 setup. Host workspace success cannot replace this check. Does not flash hardware."
 

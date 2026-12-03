@@ -310,3 +310,4 @@ lean4/MUB/CubeFibers.lean	fm/lean/mub/MUB/CubeFibers.lean	2ae886b605b4739fb8e4e9
 fm/lean/mub/MUB/FramePotential.lean	fm/lean/mub/MUB/FramePotential.lean	19bec4b0c68103553d792c9ae55d4fdf237c7ca7efb875fda4ec7be4d34bc01e	active Omega MUB library	new module; the Rust census supplies the ensemble potential
 lean4/MUB/QuaternionicMUB6.lean	fm/lean/mub/MUB/QuaternionicMUB6.lean	7c1206f17cd9dacd0b9201e29088397254a8436dda6972bb51705524e3193e5c	active Omega MUB library	moved; original module name retained
 lean4/MUB/TwoCirculant.lean	fm/lean/mub/MUB/TwoCirculant.lean	b066423c5e8f9b1d81c2d3caf04c3b7decbe4ffaa09aebdbc835906b59e85a77	active Omega MUB library	moved; original module name retained
+fm/lean/mub/tests/CubeFibersOracle.lean	fm/lean/mub/tests/CubeFibersOracle.lean	2e08c622bcbc37b5b01dec9add6791641996f84ba0875cfa65d330557c4c044b	MUB conformance test	standalone Lean replay of both moments over six-entry histograms
