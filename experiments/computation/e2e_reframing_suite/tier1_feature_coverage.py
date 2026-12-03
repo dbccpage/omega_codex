@@ -196,7 +196,7 @@ def _load_atlas_packet(ctx: E2EContext) -> dict[str, Any]:
     pkt_path = ctx.repo_root.joinpath(
         "experiments",
         "computation",
-        "from_u0_to_computation",
+        "docs",
         "evidence",
         "atlas_packet_der193_reframing.json",
     )
@@ -1329,7 +1329,7 @@ def _t1_fi15_04(ctx: E2EContext) -> dict[str, Any]:
     shared = code_dir.parents[1].joinpath("code")
     road_py = shared.joinpath("tests", "test_computation_road.py")
     census_py = shared.joinpath("dag_computation_census.py")
-    census_json = code_dir.parent.joinpath("evidence", "dag_computation_census.json")
+    census_json = code_dir.parents[1].joinpath("docs", "evidence", "dag_computation_census.json")
 
     base_py = python_cmd_prefix()[0]
     r_std = run_cmd(ctx, [base_py, "-B", str(road_py), "--check"], cache_key="road_check_std")

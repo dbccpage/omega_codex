@@ -14,7 +14,7 @@ from pathlib import Path
 
 _HERE = Path(__file__).resolve()
 REPO_ROOT = _HERE.parents[4]
-PKG_ROOT = REPO_ROOT / "experiments" / "computation" / "intake" / "z_jhc" / "pfp_classical_computation"
+PKG_ROOT = REPO_ROOT / "experiments" / "computation" / "docs" / "pfp_classical_computation"
 CODE_ROOT = REPO_ROOT / "experiments" / "computation" / "code"
 if str(CODE_ROOT) not in sys.path:
     sys.path.insert(0, str(CODE_ROOT))
@@ -1268,7 +1268,7 @@ class TestPfpClassicalComputation(unittest.TestCase):
     def test_claim_hygiene_new_authored_docs_and_code(self) -> None:
         """Newly authored README / synthesis docs contain zero forbidden hype words outside verbatim quotes."""
         targets = [
-            REPO_ROOT / "experiments/computation/from_u0_to_computation/sources/what_is_a_classical_computation.md",
+            REPO_ROOT / "experiments/computation/docs/what_is_a_classical_computation.md",
             PKG_ROOT.parent / "witnessed_internal_transition.md",
             PKG_ROOT / "README.md",
             CODE_ROOT / "pfp_cc" / "transition_verifier.py",
@@ -1647,7 +1647,7 @@ class TestPfpClassicalComputation(unittest.TestCase):
             rel = entry["canonical_path"]
             self.assertTrue(rel.startswith("experiments/z_jhc/"), rel)
             self.assertIn(f"/blob/{pin_sha}/{rel}", entry["blob"])
-            p = REPO_ROOT / "experiments/computation/intake/z_jhc" / rel.removeprefix("experiments/z_jhc/")
+            p = REPO_ROOT / "experiments/computation/docs" / rel.removeprefix("experiments/z_jhc/")
             self.assertTrue(p.is_file(), f"Missing pinned file {rel}")
             raw = p.read_bytes()
             self.assertEqual(entry["byte_length"], len(raw))

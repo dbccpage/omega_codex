@@ -588,12 +588,20 @@ def mask_inline_code_spans(line: str) -> str:
 # ---------------------------------------------------------------------------
 
 
+def current_manifest_path(recorded: str) -> str:
+    """Translate the stored source prefix before applying normal path confinement."""
+    prefix = "experiments/computation/from_u0_to_computation/sources/"
+    if recorded.startswith(prefix):
+        return "experiments/computation/docs/" + recorded[len(prefix):]
+    return recorded
+
+
 def check_manifests_and_pinned_artifacts(
     repo_root: Path, violations: list[CheckViolation], counts: dict[str, int], *, fixture: bool = False
 ) -> None:
     repo_resolved = repo_root.resolve()
     pkg_dir = repo_resolved.joinpath("experiments", "computation", "from_u0_to_computation")
-    sources_dir = pkg_dir.joinpath("sources")
+    sources_dir = pkg_dir.parent.joinpath("docs")
 
     is_real_monograph_checkout = (
         sources_dir.joinpath("computation_proofs.md").is_file()
@@ -665,7 +673,7 @@ def check_manifests_and_pinned_artifacts(
                 violations.append(CheckViolation("manifest_sha256", mrel, 1, "Invalid manifest file entry"))
                 continue
             rel_entry = entry["relative_path"]
-            ok_conf, resolved_f, norm_rel = check_confined_path(repo_resolved, rel_entry, repo_resolved)
+            ok_conf, resolved_f, norm_rel = check_confined_path(repo_resolved, current_manifest_path(rel_entry), repo_resolved)
             if not ok_conf or resolved_f is None or not resolved_f.is_file():
                 violations.append(
                     CheckViolation(
@@ -713,7 +721,7 @@ def check_manifests_and_pinned_artifacts(
             f_rel = ve.get("folded_rel")
             f_meta = ve.get("folded")
             if isinstance(f_rel, str) and isinstance(f_meta, dict):
-                ok_c, res_v, n_rel = check_confined_path(repo_resolved, f_rel, repo_resolved)
+                ok_c, res_v, n_rel = check_confined_path(repo_resolved, current_manifest_path(f_rel), repo_resolved)
                 if not ok_c or res_v is None or not res_v.is_file():
                     violations.append(
                         CheckViolation("manifest_sha256", mrel, 1, f"Missing folded source {f_rel}")
@@ -737,7 +745,7 @@ def check_manifests_and_pinned_artifacts(
         for auth in records:
             a_rel = auth.get("rel")
             if isinstance(a_rel, str):
-                ok_c, res_a, n_rel = check_confined_path(repo_resolved, a_rel, repo_resolved)
+                ok_c, res_a, n_rel = check_confined_path(repo_resolved, current_manifest_path(a_rel), repo_resolved)
                 if not ok_c or res_a is None or not res_a.is_file():
                     violations.append(
                         CheckViolation("manifest_sha256", mrel, 1, f"Missing authored source {a_rel}")
@@ -803,7 +811,7 @@ def check_manifests_and_pinned_artifacts(
                     )
                 )
 
-    evidence_dir = pkg_dir.joinpath("evidence")
+    evidence_dir = pkg_dir.parent.joinpath("docs", "evidence")
     if evidence_dir.is_dir():
         for jpath in sorted(evidence_dir.glob("*.json")):
             jrel = rel_posix_of(jpath, repo_resolved)
@@ -842,7 +850,7 @@ def _compute_expected_replay_bytes(worker_path: Path) -> bytes:
     module = importlib.util.module_from_spec(spec)
     sys.modules[mod_name] = module
     try:
-        loader.exec_module(module)
+        exec(loader.source_to_code(w_raw, str(worker_path)), module.__dict__)
         if sha256_hex(worker_path.read_bytes()) != digest:
             raise ImportError(f"replay worker bytes changed during load: {worker_path}")
         rendered = module.render_json(module.build_receipt())
@@ -867,8 +875,8 @@ def check_live_receipt_parity(
         if candidate.is_file() and "def build_receipt" in candidate.read_text(encoding="utf-8"):
             replay_py = candidate
             break
-    receipt_json = pkg_dir.joinpath("evidence", "signed_tensor_reframing_receipt.json")
-    rrel = "experiments/computation/from_u0_to_computation/evidence/signed_tensor_reframing_receipt.json"
+    receipt_json = pkg_dir.parent.joinpath("docs", "evidence", "signed_tensor_reframing_receipt.json")
+    rrel = "experiments/computation/docs/evidence/signed_tensor_reframing_receipt.json"
 
     if not receipt_json.is_file():
         violations.append(
@@ -2548,7 +2556,7 @@ def check_monograph_tree(repo_root: Path, *, fixture: bool = False) -> dict[str,
     # Discover Tier A, Tier B, Companion, Tier C, and External Radar Markdown files
     anchor_cache: dict[Path, tuple[set[str], list[tuple[int, str]]]] = {}
     tier_a_files: list[Path] = sorted(pkg_dir.glob("*.md"))
-    ev_dir = pkg_dir.joinpath("evidence")
+    ev_dir = pkg_dir.parent.joinpath("docs", "evidence")
     if ev_dir.is_dir():
         tier_a_files.extend(sorted(ev_dir.glob("*.md")))
 
@@ -2698,8 +2706,8 @@ def _write_lf(path: Path, content: str) -> None:
 def build_minimal_valid_stage(stage_root: Path) -> None:
     pkg = stage_root.joinpath("experiments", "computation", "from_u0_to_computation")
     _write_lf(stage_root.joinpath("dag", "derivation_dag.json"), '{"nodes":[{"id":"DER-193"}]}\n')
-    src_dir = pkg.joinpath("sources")
-    ev_dir = pkg.joinpath("evidence")
+    src_dir = pkg.parent.joinpath("docs")
+    ev_dir = pkg.parent.joinpath("docs", "evidence")
     code_dir = pkg.joinpath("code")
     lean_dir = pkg.joinpath("lean4")
 
@@ -2762,7 +2770,7 @@ def build_minimal_valid_stage(stage_root: Path) -> None:
         "# Synthetic Computation Monograph\n\n"
         "## 1. Core Crossing Slice\n\n"
         "Claim `U0C-01` checks [`Mod.lean`](lean4/Mod.lean#L1-L3), "
-        "[angle](<evidence/doc_(1).md>), [parens](evidence/doc_(1).md), and `#1-core-crossing-slice` "
+        "[angle](<../docs/evidence/doc_(1).md>), [parens](../docs/evidence/doc_(1).md), and `#1-core-crossing-slice` "
         "via [self anchor](#1-core-crossing-slice), while ignoring `[fake](does_not_exist.md)` in code.\n\n"
         "For the task of decomposing 3-bit crossings over the comparison class of entrywise nonnegative "
         "Q-tensor pairs, the directional rank-sum cost measure satisfies a lower bound of 64.\n\n"
@@ -2776,7 +2784,7 @@ def build_minimal_valid_stage(stage_root: Path) -> None:
         "gives `2 != 0` at `(0, 0, 1, 1)`. obstructs: Dropping sign cancellation in directional "
         "rank-8 decompositions.\n\n"
         "**Lean / Rust / Receipt Pointers** [`Mod.lean`](lean4/Mod.lean#L1-L3) and "
-        "[`signed_tensor_reframing_receipt.json`](evidence/signed_tensor_reframing_receipt.json).\n\n"
+        "[`signed_tensor_reframing_receipt.json`](../docs/evidence/signed_tensor_reframing_receipt.json).\n\n"
         "## 2. Secondary Section\n\n"
         "Claim `U0C-02` records open target `OWE-51`.\n"
     )
@@ -2844,16 +2852,16 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
         run_tamper_case(
             "tamper_manifest_source_bytes",
             {"manifest_sha256"},
-            lambda st: st.joinpath(pkg_rel, "sources", "source_one.md").write_bytes(b"tampered\n"),
+            lambda st: st.joinpath(pkg_rel.parent, "docs", "source_one.md").write_bytes(b"tampered\n"),
         )
 
         # 2. Tamper manifest reseal attack via .git OR production schema / subtree marker (C01 & C02)
         def _mut_reseal_subtree(st: Path) -> None:
             _write_lf(st.joinpath(pkg_rel, "lean4", "FromU0ToComputation.lean"), "import Mod\n")
-            s_path = st.joinpath(pkg_rel, "sources", "source_one.md")
+            s_path = st.joinpath(pkg_rel.parent, "docs", "source_one.md")
             new_b = b"# Resealed\n"
             s_path.write_bytes(new_b)
-            m_path = st.joinpath(pkg_rel, "sources", "SHA256_MANIFEST.json")
+            m_path = st.joinpath(pkg_rel.parent, "docs", "SHA256_MANIFEST.json")
             m_obj = json.loads(m_path.read_text(encoding="utf-8"))
             m_obj["schema"] = "from_u0_to_computation_sources_manifest_v1"
             m_obj["files"][0]["bytes"] = len(new_b)
@@ -2892,7 +2900,7 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
             "tamper_missing_live_receipt",
             {"receipt_parity"},
             lambda st: st.joinpath(
-                pkg_rel, "evidence", "signed_tensor_reframing_receipt.json"
+                pkg_rel.parent, "docs", "evidence", "signed_tensor_reframing_receipt.json"
             ).unlink(),
         )
 
@@ -2907,7 +2915,7 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
 
         # 7. Modified live receipt byte mismatch
         def _mut_receipt_mismatch(st: Path) -> None:
-            rp = st.joinpath(pkg_rel, "evidence", "signed_tensor_reframing_receipt.json")
+            rp = st.joinpath(pkg_rel.parent, "docs", "evidence", "signed_tensor_reframing_receipt.json")
             txt = rp.read_text(encoding="utf-8").replace("4096", "4095", 1)
             _write_lf(rp, txt)
 
@@ -2918,7 +2926,7 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
             "tamper_json_float_and_dup_key",
             {"json_no_float"},
             lambda st: _write_lf(
-                st.joinpath(pkg_rel, "evidence", "extra_bad.json"),
+                st.joinpath(pkg_rel.parent, "docs", "evidence", "extra_bad.json"),
                 '{"a": 1, "a": 2}\n',
             ),
         )
@@ -3136,7 +3144,7 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
             run_tamper_case(
                 "tamper_manifest_shape_" + label,
                 {"manifest_sha256"},
-                lambda st, body=contents: _write_lf(st.joinpath(pkg_rel, "sources", "SHA256_MANIFEST.json"), body + "\n"),
+                lambda st, body=contents: _write_lf(st.joinpath(pkg_rel.parent, "docs", "SHA256_MANIFEST.json"), body + "\n"),
             )
         for label, contents in (("empty", "{}"), ("corrupt", "{"), ("unregistered", '{"nodes":[]}')):
             run_tamper_case(
@@ -3148,7 +3156,7 @@ def run_self_test(scratch_dir: Path | None = None) -> dict[str, Any]:
             "tamper_receipt_nested_shape",
             {"receipt_parity", "lower_bound_triple"},
             lambda st: _write_lf(
-                st.joinpath(pkg_rel, "evidence", "signed_tensor_reframing_receipt.json"),
+                st.joinpath(pkg_rel.parent, "docs", "evidence", "signed_tensor_reframing_receipt.json"),
                 '{"certificates":"bad"}\n',
             ),
         )

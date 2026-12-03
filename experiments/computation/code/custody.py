@@ -137,16 +137,25 @@ def restore_group(repo, entries):
 
 
 # Inventory rows keep their recorded path. These working-tree copies moved under code/.
-# A recorded experiments/z_jhc/ path also resolves under the intake tree when the bytes match.
+# A recorded experiments/z_jhc/ path also resolves under docs when the bytes match.
 # valid() still requires the recorded size and sha256, so an edited copy is not accepted.
 Z_JHC_RECORDED = "experiments/z_jhc/"
-Z_JHC_INTAKE = "experiments/computation/intake/z_jhc/"
+DOCS = "experiments/computation/docs/"
+RECORDED_DOC_ROOTS = {
+    Z_JHC_RECORDED: DOCS,
+    "experiments/computation/intake/z_jhc/": DOCS,
+    "experiments/computation/from_u0_to_computation/sources/": DOCS,
+    "experiments/computation/from_u0_to_computation/evidence/": DOCS + "evidence/",
+    "experiments/computation/from_u0_to_computation/packets/": DOCS + "packets/",
+}
 
 
 def intake_alias(recorded):
-    if not isinstance(recorded, str) or not recorded.startswith(Z_JHC_RECORDED):
-        return None
-    return Z_JHC_INTAKE + recorded[len(Z_JHC_RECORDED):]
+    if isinstance(recorded, str):
+        for old, current in RECORDED_DOC_ROOTS.items():
+            if recorded.startswith(old):
+                return current + recorded[len(old):]
+    return None
 
 
 PYTHON_MOVED = {
@@ -208,7 +217,8 @@ def resolve_sources(rows, root=ROOT):
         aliased = intake_alias(rel.as_posix()) if owner == "omega_codex" else None
         candidates = ([repo / relative(moved)] if moved else [])
         if aliased:
-            candidates.append(repo / relative(aliased))
+            current = relative(aliased)
+            candidates.extend((root.parents[1] / current, repo / current))
         if owner == "omega_codex":
             candidates.append(root.parents[1] / rel)
         candidates.extend((repo / rel, dest))

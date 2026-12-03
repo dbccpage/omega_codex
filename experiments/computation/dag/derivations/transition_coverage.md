@@ -8,7 +8,7 @@ The local theorem identifies the role of **coverage**. Enlarge that carrier by a
 
 **Holds On (Terms)**
 
-The occupied presentation supplies the exchanged pair, one fixed mixed configuration and the division of the carrier into those three positions and the extra part. The theorem quantifies over all endomorphisms commuting with the given action. A program that restricts the allowed updates to a specified instruction set has a different comparison class. Distinguishing the equal and mixed *reports* takes a data-level comparison on the original two-pole carrier in the archived construction. A supplied initial state and a performed update remain separate terms. [Canonical U0 bridge and readout](reader_sources.md) · [Atlas packet](../../from_u0_to_computation/packets/from_u0_to_computation_packet.json)
+The occupied presentation supplies the exchanged pair, one fixed mixed configuration and the division of the carrier into those three positions and the extra part. The theorem quantifies over all endomorphisms commuting with the given action. A program that restricts the allowed updates to a specified instruction set has a different comparison class. Distinguishing the equal and mixed *reports* takes a data-level comparison on the original two-pole carrier in the archived construction. A supplied initial state and a performed update remain separate terms. [Canonical U0 bridge and readout](reader_sources.md) · [Atlas packet](../../docs/packets/from_u0_to_computation_packet.json)
 
 **Discharges / Extends**
 
