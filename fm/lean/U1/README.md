@@ -1,6 +1,6 @@
 # U1 — Pre-Genesis and Genesis
 
-This directory houses the Pre-Genesis and Genesis programs.
+This directory houses the Pre-Genesis and Genesis programs. To review the endpoint and contact proofs alongside U0’s marks and attributed decisions, start with the [joint reading and build guide](../U0/README.md#review-u0-with-u1-genesis).
 
 The six original modules came from the Genesis reconstruction and retain their existing Lean import names. From the repository root run `lake -d fm/lean build GenesisFoundations`.
 
