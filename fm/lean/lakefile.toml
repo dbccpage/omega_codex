@@ -625,9 +625,15 @@ roots = [
 
 [[lean_lib]]
 name = "CheckpointMathInputs"
+srcDir = "ImportAliases"
+roots = ["PhaseKernels.QiMatrixCayley", "WitnessedDifference.F2.DyadicSchedules"]
+needs = ["CheckpointMathSources"]
+
+[[lean_lib]]
+name = "CheckpointMathSources"
 roots = [
-  "PhaseKernels.QiMatrixCayley",
+  "QiMatrixCayley",
   "WitnessedDifference.DyadicPresentation",
-  "WitnessedDifference.F2.DyadicSchedules",
+  "WitnessedDifference.DyadicSchedules",
   "WitnessedDifference.ShadowPhaseBlindDescent",
 ]
