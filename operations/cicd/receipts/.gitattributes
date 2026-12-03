@@ -1,0 +1,4 @@
+riemann_hypo/*.json -text
+stinespring/*.json -text
+riemann_hypo/*.sha256 -text whitespace=cr-at-eol
+stinespring/*.sha256 -text whitespace=cr-at-eol
