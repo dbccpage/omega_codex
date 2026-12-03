@@ -81,11 +81,13 @@ def module_name(file: str) -> str:
     return ".".join(Path(file.removeprefix("math/")).with_suffix("").parts)
 
 
-def lake_sources(package: Path, libs: list[dict]) -> dict[str, Path]:
+def lake_sources(package: Path, libs: list[dict], *, only: set[str] | None = None) -> dict[str, Path]:
     owners = {}
     for lib in libs:
         directory = package / lib.get("srcDir", ".")
         for name in lib.get("roots", [lib["name"]]):
+            if only is not None and name not in only:
+                continue
             if name in owners:
                 raise ValueError(f"Multiple Lake registrations for {name}")
             owners[name] = (directory / Path(*name.split("."))).with_suffix(".lean")
@@ -711,12 +713,20 @@ def check_nested_sources(package: Path) -> None:
     config = tomllib.loads(repository_lake.read_text(encoding="utf-8")) if repository_lake.is_file() else {}
     libs = config.get("lean_lib", [])
     mub_libs = [lib for lib in libs if lib["name"] == "MUB"]
-    mub_roots = set(lake_sources(repository_lake.parent, mub_libs).values())
-    for source in mub_roots:
+    pairing_libs = [lib for lib in libs if lib["name"] == "MUBPairingSource"]
+    for declarations in (mub_libs, pairing_libs):
+        if len(declarations) > 1:
+            raise ValueError(f"Multiple Lake libraries named {declarations[0]['name']}")
+    mub_sources = lake_sources(repository_lake.parent, mub_libs)
+    public_names = set(mub_sources)
+    for name, source in mub_sources.items():
         if not source.is_relative_to(package / "MUB"):
             raise ValueError(f"Lake MUB source outside its package: {source}")
-        registered.add(source.relative_to(package))
-    pairing_libs = [lib for lib in libs if lib["name"] == "MUBPairingSource"]
+        relative = source.relative_to(package)
+        expected = module_name(relative.as_posix())
+        if name != expected:
+            raise ValueError(f"Expected public MUB import {expected} for {relative}, found {name}")
+        registered.add(relative)
     flat = package / "MUB/SzollosiLaurentPairing.lean"
     if pairing_libs or flat.is_file():
         pairing = "Tfqm.SzollosiLaurentPairing"
@@ -724,6 +734,9 @@ def check_nested_sources(package: Path) -> None:
         if (lake_sources(repository_lake.parent, pairing_libs) != {pairing: source}
                 or not source.is_file() or not flat.is_file() or source.read_bytes() != flat.read_bytes()):
             raise ValueError(f"Published pairing import differs from the flat MUB source: {pairing}")
+        public_names.add(pairing)
+    # Another root library can claim the same public import from a different directory.
+    lake_sources(repository_lake.parent, libs, only=public_names)
     config_file = package / "lakefile.toml"
     if config_file.is_file():
         libs = tomllib.loads(config_file.read_text())["lean_lib"]
@@ -735,6 +748,7 @@ def check_nested_sources(package: Path) -> None:
     mapping = package / "MUB" / "source_map.tsv"
     if mapping.is_file():
         mapped, active = check_mub_source_map(package, mapping)
+        mub_roots = set(mub_sources.values())
         if active != mub_roots:
             raise ValueError(f"Active MUB sources differ from their Lake roots: {sorted(active ^ mub_roots)}")
         registered.update(mapped)

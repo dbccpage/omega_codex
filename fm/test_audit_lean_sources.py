@@ -54,8 +54,44 @@ class CosmosAuditTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Published pairing import differs"):
                 check_nested_sources(package)
             published.write_bytes(flat.read_bytes())
+            with (repo / "lakefile.toml").open("a") as config:
+                config.write('[[lean_lib]]\nname = "Shadow"\nsrcDir = "fm/lean"\nroots = ["Tfqm.SzollosiLaurentPairing"]\n')
+            with self.assertRaisesRegex(ValueError, r"Multiple Lake registrations for Tfqm\.SzollosiLaurentPairing"):
+                check_nested_sources(package)
             (repo / "lakefile.toml").write_text("")
             with self.assertRaisesRegex(ValueError, "Published pairing import differs"):
+                check_nested_sources(package)
+
+    def test_mub_public_import_requires_its_namespace_even_at_the_same_file(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            package = repo / "fm/lean"
+            source = package / "MUB/CubeFibers.lean"
+            source.parent.mkdir(parents=True)
+            source.touch()
+            (repo / "lakefile.toml").write_text(
+                '[[lean_lib]]\nname = "MUB"\nsrcDir = "fm/lean/MUB"\nroots = ["CubeFibers"]\n'
+            )
+            with self.assertRaisesRegex(ValueError, r"Expected public MUB import MUB\.CubeFibers"):
+                check_nested_sources(package)
+
+    def test_only_public_mub_imports_require_unique_root_library_owners(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            package = repo / "fm/lean"
+            source = package / "MUB/CubeFibers.lean"
+            source.parent.mkdir(parents=True)
+            source.touch()
+            manifest = repo / "lakefile.toml"
+            public = '[[lean_lib]]\nname = "MUB"\nsrcDir = "fm/lean"\nroots = ["MUB.CubeFibers"]\n'
+            unrelated = '[[lean_lib]]\nname = "A"\nroots = ["Other.Module"]\n[[lean_lib]]\nname = "Other.Module"\n'
+            manifest.write_text(public + unrelated)
+            check_nested_sources(package)
+            manifest.write_text(public + unrelated + '[[lean_lib]]\nname = "MUB.CubeFibers"\nsrcDir = "lean4"\n')
+            with self.assertRaisesRegex(ValueError, r"Multiple Lake registrations for MUB\.CubeFibers"):
+                check_nested_sources(package)
+            manifest.write_text(public + '[[lean_lib]]\nname = "MUB"\nroots = []\n')
+            with self.assertRaisesRegex(ValueError, "Multiple Lake libraries named MUB"):
                 check_nested_sources(package)
 
     def test_mapped_public_mub_source_needs_its_lake_root(self):
