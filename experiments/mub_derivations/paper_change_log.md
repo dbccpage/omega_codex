@@ -125,3 +125,7 @@ The computation monograph records this ensemble only after ledger row MUB-12. Th
 ## 3 December 2026 · Center, family and quaternionic certificate replay
 
 The [Rust verifier guide](../../code/rust/math/mub/README.md) gives the inputs and commands for the native recovery of the December jobs. The isolated wall and equality ideal use the published v1.3 matrix. The center calculation checks exact first jets at 36 rays and the 916-dimensional image of the coefficient map. The family minimum uses the hydrated 184,784,045-byte kit. The quaternionic calculation extends the discrete phase checks on four equal-sign components to five closed intervals. The [formal library](../../fm/lean/MUB/README.md) records the terms of the four new Lean modules. Global classification, other exceptional phases and unclassified quaternionic rays retain their separate obligations.
+
+## 3 December 2026 · Monograph and source consolidation
+
+The new chapters trace the June wall, finite controls, dimension-ten correction, December family extrema, quaternionic extension and archive frontiers. The [catalog](docs/source-catalog.md) and [ZIP index](docs/verification-kits.md) identify the underlying documents and replay inputs. The first two trees have identical import histories. Their 169 relative file pairs differ only by line endings in 69 cases. The surviving extension is the tie-breaker. The June dimension-ten packet and three further working copies resolve to the July packet. Historical byte digests remain in the pinned edition.

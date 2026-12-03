@@ -52,7 +52,10 @@ def save(directory, name, contents):
 def relocate_project_path(path):
     legacy_prefix = LEGACY_PROJECT.as_posix() + "/"
     if path.startswith(legacy_prefix):
-        return PROJECT.as_posix() + "/" + path[len(legacy_prefix):]
+        path = PROJECT.as_posix() + "/" + path[len(legacy_prefix):]
+    original = (PROJECT / PROGRAMS[0]).as_posix() + "/"
+    if path.startswith(original):
+        return (PROJECT / PROGRAMS[1]).as_posix() + "/" + path[len(original):]
     return path
 
 

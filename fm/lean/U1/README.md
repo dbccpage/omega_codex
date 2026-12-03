@@ -22,6 +22,8 @@ The regime, event program, interpreter rules and access to a reading are supplie
 
 Run `python fm/lean/U1/replay.py` from the repository root with the package toolchain. For the new entry point alone, run `lake -d fm/lean build +ContextProgram`.
 
+The [source review plan](WORK_QUEUE.md#upstream-review-register) records what U1 uses from the frozen derivation, which proofs are still candidates, and the order for reviewing the [558 upstream Lean files](source_inventory.yaml).
+
 ## Earlier modules
 
 From the repository root, `lake -d fm/lean build GenesisFoundations` prepares both `import RelationFoundations` and the earlier `import Eschaton`. It also builds the earlier program imports through `U1Genesis`. The table lists the six original modules under their current filenames.
