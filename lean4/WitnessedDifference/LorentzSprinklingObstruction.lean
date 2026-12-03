@@ -5117,7 +5117,8 @@ private theorem count_overlap_for_fixed_pair {N : Nat} {p1 : Fin N × Fin N} (hp
       have heq : ((List.finRange N).filter fun m => decide (m = a)).length =
           ((List.range N).filter fun x => decide (x = a.val)).length := by
         rw [← hmap, List.filter_map, List.length_map]
-        congr 1; apply List.filter_congr
+        apply congrArg List.length
+        apply List.filter_congr
         intro m _
         dsimp only [Function.comp_def]
         dec_cases hm : m = a

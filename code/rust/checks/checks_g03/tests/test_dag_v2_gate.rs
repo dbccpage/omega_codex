@@ -476,6 +476,25 @@ fn pending_or_missing_edge_doc_fails_strict_but_migrated_baseline_flags_legacy()
 }
 
 #[test]
+fn lean_receipt_follows_registered_source_and_import_moves_and_rechecks_bytes() {
+    let (mut mem, opts) = base_memory_fixture();
+    let moves = serde_json::json!({
+        "lean4/MedStep.lean": "fm/lean/Math/MedStep.lean",
+        "lean4/MedHelper.lean": "fm/lean/Math/MedHelper.lean"
+    });
+    for (from, to) in moves.as_object().unwrap() {
+        let bytes = mem.repo_files.remove(from).unwrap();
+        mem.repo_files.insert(to.as_str().unwrap().to_owned(), bytes);
+    }
+    mem.insert_repo_text("dag/derivations/lean_receipt_relocations.json", moves.to_string());
+    let result = verify_store(&mem, &opts);
+    assert!(!check_failed(&result, GateCheckId::LeanAxiomAndReceiptValid));
+    mem.insert_repo_text("fm/lean/Math/MedHelper.lean", "-- changed dependency\n");
+    let result = verify_store(&mem, &opts);
+    assert!(check_failed(&result, GateCheckId::LeanAxiomAndReceiptValid));
+}
+
+#[test]
 fn lean_classical_choice_and_stale_import_closure_fail_closed() {
     let (mut mem, opts) = base_memory_fixture();
     let bad_receipt = serde_json::json!({

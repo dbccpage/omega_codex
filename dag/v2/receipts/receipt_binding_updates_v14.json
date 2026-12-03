@@ -1,0 +1,167 @@
+{
+  "schema_version": "omega_codex.receipt_binding_updates/1",
+  "authority_effect": "None",
+  "source_revision": "91128d1b770a91b03fa6c8f3ecf936981ba6b78c",
+  "updates": [
+    {
+      "artifact_index": 2,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_residue_refinement_mutations.json",
+      "current_receipt_sha256": "2582c3a73d427e757cf59e974a1aaf4968445a02e8af9e6e10f976f4628ab4cd",
+      "execution_revision": "91128d1b770a91b03fa6c8f3ecf936981ba6b78c",
+      "node_id": "DER-15020",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_residue_refinement_mutations.json",
+      "previous_receipt_sha256": "2418ee2c1472cf3f16a84a8f80625cd55465d3fa77902d3558e69b1d042bb4c8",
+      "reason": "Replayed the mutation suite against the repaired sources with pinned Lean 4.33.0. The module receipt and the mutation receipt each bind the same current Lean source bytes."
+    },
+    {
+      "artifact_index": 2,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_residue_refinement_mutations.json",
+      "current_receipt_sha256": "2582c3a73d427e757cf59e974a1aaf4968445a02e8af9e6e10f976f4628ab4cd",
+      "execution_revision": "91128d1b770a91b03fa6c8f3ecf936981ba6b78c",
+      "node_id": "DER-15021",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_residue_refinement_mutations.json",
+      "previous_receipt_sha256": "2418ee2c1472cf3f16a84a8f80625cd55465d3fa77902d3558e69b1d042bb4c8",
+      "reason": "Replayed the mutation suite against the repaired sources with pinned Lean 4.33.0. The module receipt and the mutation receipt each bind the same current Lean source bytes."
+    },
+    {
+      "artifact_index": 2,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_residue_refinement_mutations.json",
+      "current_receipt_sha256": "2582c3a73d427e757cf59e974a1aaf4968445a02e8af9e6e10f976f4628ab4cd",
+      "execution_revision": "91128d1b770a91b03fa6c8f3ecf936981ba6b78c",
+      "node_id": "DER-15022",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_residue_refinement_mutations.json",
+      "previous_receipt_sha256": "2418ee2c1472cf3f16a84a8f80625cd55465d3fa77902d3558e69b1d042bb4c8",
+      "reason": "Replayed the mutation suite against the repaired sources with pinned Lean 4.33.0. The module receipt and the mutation receipt each bind the same current Lean source bytes."
+    },
+    {
+      "artifact_index": 2,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_lorentz_sprinkling_obstruction_mutations.json",
+      "current_receipt_sha256": "c639e030f1d7285bb5ce7af03f6398670c268553996f8b72df2937d3652d5722",
+      "execution_revision": "91128d1b770a91b03fa6c8f3ecf936981ba6b78c",
+      "node_id": "DER-15030",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_lorentz_sprinkling_obstruction_mutations.json",
+      "previous_receipt_sha256": "821e3a85c14682ac4766db1efcad4f740179677e25de77de0c1848c429204824",
+      "reason": "Replayed the mutation suite against the repaired sources with pinned Lean 4.33.0. The module receipt and the mutation receipt each bind the same current Lean source bytes."
+    },
+    {
+      "artifact_index": 2,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_lorentz_sprinkling_obstruction_mutations.json",
+      "current_receipt_sha256": "c639e030f1d7285bb5ce7af03f6398670c268553996f8b72df2937d3652d5722",
+      "execution_revision": "91128d1b770a91b03fa6c8f3ecf936981ba6b78c",
+      "node_id": "DER-15031",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_lorentz_sprinkling_obstruction_mutations.json",
+      "previous_receipt_sha256": "821e3a85c14682ac4766db1efcad4f740179677e25de77de0c1848c429204824",
+      "reason": "Replayed the mutation suite against the repaired sources with pinned Lean 4.33.0. The module receipt and the mutation receipt each bind the same current Lean source bytes."
+    },
+    {
+      "artifact_index": 2,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_lorentz_sprinkling_obstruction_mutations.json",
+      "current_receipt_sha256": "c639e030f1d7285bb5ce7af03f6398670c268553996f8b72df2937d3652d5722",
+      "execution_revision": "91128d1b770a91b03fa6c8f3ecf936981ba6b78c",
+      "node_id": "DER-15032",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_lorentz_sprinkling_obstruction_mutations.json",
+      "previous_receipt_sha256": "821e3a85c14682ac4766db1efcad4f740179677e25de77de0c1848c429204824",
+      "reason": "Replayed the mutation suite against the repaired sources with pinned Lean 4.33.0. The module receipt and the mutation receipt each bind the same current Lean source bytes."
+    },
+    {
+      "artifact_index": 2,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_lorentz_sprinkling_obstruction_mutations.json",
+      "current_receipt_sha256": "c639e030f1d7285bb5ce7af03f6398670c268553996f8b72df2937d3652d5722",
+      "execution_revision": "91128d1b770a91b03fa6c8f3ecf936981ba6b78c",
+      "node_id": "DER-15033",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_lorentz_sprinkling_obstruction_mutations.json",
+      "previous_receipt_sha256": "821e3a85c14682ac4766db1efcad4f740179677e25de77de0c1848c429204824",
+      "reason": "Replayed the mutation suite against the repaired sources with pinned Lean 4.33.0. The module receipt and the mutation receipt each bind the same current Lean source bytes."
+    },
+    {
+      "artifact_index": 2,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_happy_three_readings_mutations.json",
+      "current_receipt_sha256": "5d0648b3eb9427769c7857e20151da2c1e22c15209b9b869bf9208750ae45691",
+      "execution_revision": "91128d1b770a91b03fa6c8f3ecf936981ba6b78c",
+      "node_id": "DER-15040",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_happy_three_readings_mutations.json",
+      "previous_receipt_sha256": "97519b7faf8bc1f37219b09b459fc3ef650a3737d99cd3e73a8a45f8071866de",
+      "reason": "Replayed the mutation suite against the repaired sources with pinned Lean 4.33.0. The module receipt and the mutation receipt each bind the same current Lean source bytes."
+    },
+    {
+      "artifact_index": 2,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_happy_three_readings_mutations.json",
+      "current_receipt_sha256": "5d0648b3eb9427769c7857e20151da2c1e22c15209b9b869bf9208750ae45691",
+      "execution_revision": "91128d1b770a91b03fa6c8f3ecf936981ba6b78c",
+      "node_id": "DER-15041",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_happy_three_readings_mutations.json",
+      "previous_receipt_sha256": "97519b7faf8bc1f37219b09b459fc3ef650a3737d99cd3e73a8a45f8071866de",
+      "reason": "Replayed the mutation suite against the repaired sources with pinned Lean 4.33.0. The module receipt and the mutation receipt each bind the same current Lean source bytes."
+    },
+    {
+      "artifact_index": 2,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_happy_three_readings_mutations.json",
+      "current_receipt_sha256": "5d0648b3eb9427769c7857e20151da2c1e22c15209b9b869bf9208750ae45691",
+      "execution_revision": "91128d1b770a91b03fa6c8f3ecf936981ba6b78c",
+      "node_id": "DER-15042",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_happy_three_readings_mutations.json",
+      "previous_receipt_sha256": "97519b7faf8bc1f37219b09b459fc3ef650a3737d99cd3e73a8a45f8071866de",
+      "reason": "Replayed the mutation suite against the repaired sources with pinned Lean 4.33.0. The module receipt and the mutation receipt each bind the same current Lean source bytes."
+    },
+    {
+      "artifact_index": 2,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_word_rewriting_mutations.json",
+      "current_receipt_sha256": "25f3c37616882650dcd4b05ebb805c440a0e9591d06aac783a305a086fbd1829",
+      "execution_revision": "91128d1b770a91b03fa6c8f3ecf936981ba6b78c",
+      "node_id": "DER-186",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_word_rewriting_mutations.json",
+      "previous_receipt_sha256": "b6b25838bb216c1efc295e66dea52e4e99d443391fdbb5f87ab2b58fe51d6f56",
+      "reason": "Replayed the mutation suite against the repaired sources with pinned Lean 4.33.0. The module receipt and the mutation receipt each bind the same current Lean source bytes."
+    },
+    {
+      "artifact_index": 2,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_cheap_phases_mutations.json",
+      "current_receipt_sha256": "caef7eae20d1d01bed3699e445b43754e0dc3af0b96ffa0a5340cdaa2d0b54a3",
+      "execution_revision": "91128d1b770a91b03fa6c8f3ecf936981ba6b78c",
+      "node_id": "DER-9820",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_cheap_phases_mutations.json",
+      "previous_receipt_sha256": "1c367459f93b16b67ae5d85e666f27718a53f2132c366e35e844c18c966a9f28",
+      "reason": "Replayed the mutation suite against the repaired sources with pinned Lean 4.33.0. The module receipt and the mutation receipt each bind the same current Lean source bytes."
+    },
+    {
+      "artifact_index": 2,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_cheap_phases_mutations.json",
+      "current_receipt_sha256": "caef7eae20d1d01bed3699e445b43754e0dc3af0b96ffa0a5340cdaa2d0b54a3",
+      "execution_revision": "91128d1b770a91b03fa6c8f3ecf936981ba6b78c",
+      "node_id": "DER-9821",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_cheap_phases_mutations.json",
+      "previous_receipt_sha256": "1c367459f93b16b67ae5d85e666f27718a53f2132c366e35e844c18c966a9f28",
+      "reason": "Replayed the mutation suite against the repaired sources with pinned Lean 4.33.0. The module receipt and the mutation receipt each bind the same current Lean source bytes."
+    },
+    {
+      "artifact_index": 2,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_cheap_phases_mutations.json",
+      "current_receipt_sha256": "caef7eae20d1d01bed3699e445b43754e0dc3af0b96ffa0a5340cdaa2d0b54a3",
+      "execution_revision": "91128d1b770a91b03fa6c8f3ecf936981ba6b78c",
+      "node_id": "DER-9822",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_cheap_phases_mutations.json",
+      "previous_receipt_sha256": "1c367459f93b16b67ae5d85e666f27718a53f2132c366e35e844c18c966a9f28",
+      "reason": "Replayed the mutation suite against the repaired sources with pinned Lean 4.33.0. The module receipt and the mutation receipt each bind the same current Lean source bytes."
+    },
+    {
+      "artifact_index": 2,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_cheap_phases_mutations.json",
+      "current_receipt_sha256": "caef7eae20d1d01bed3699e445b43754e0dc3af0b96ffa0a5340cdaa2d0b54a3",
+      "execution_revision": "91128d1b770a91b03fa6c8f3ecf936981ba6b78c",
+      "node_id": "DER-9823",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_cheap_phases_mutations.json",
+      "previous_receipt_sha256": "1c367459f93b16b67ae5d85e666f27718a53f2132c366e35e844c18c966a9f28",
+      "reason": "Replayed the mutation suite against the repaired sources with pinned Lean 4.33.0. The module receipt and the mutation receipt each bind the same current Lean source bytes."
+    },
+    {
+      "artifact_index": 2,
+      "current_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_cheap_phases_mutations.json",
+      "current_receipt_sha256": "caef7eae20d1d01bed3699e445b43754e0dc3af0b96ffa0a5340cdaa2d0b54a3",
+      "execution_revision": "91128d1b770a91b03fa6c8f3ecf936981ba6b78c",
+      "node_id": "DER-9824",
+      "previous_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_cheap_phases_mutations.json",
+      "previous_receipt_sha256": "1c367459f93b16b67ae5d85e666f27718a53f2132c366e35e844c18c966a9f28",
+      "reason": "Replayed the mutation suite against the repaired sources with pinned Lean 4.33.0. The module receipt and the mutation receipt each bind the same current Lean source bytes."
+    }
+  ]
+}

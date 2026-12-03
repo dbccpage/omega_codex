@@ -38,7 +38,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b22e48b6e8162c060fe0a55607004dd72998fefdfb415aa235f82b7239c35e53",
+      "content_sha256": "367ff46366d1b8051bf8acea4892da681a7484a47c7a2152fac3708eff767135",
       "kind": "local_disk",
       "path": "atlas/atlas_claim_ledger.md",
       "role": "document_reference"
@@ -64,7 +64,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 5,
+  "revision": 6,
   "schema_version": "2.0.0",
   "statement": "The pairs (80, 20) and (120, -20) both sum to 100. The first pair is componentwise nonnegative and the second is not, because -20 is negative. Keeping the second coordinate 20 retains only the first pair, and keeping -20 retains only the second. Any Bool function of the sum alone agrees on the two pairs. Five named lenses receive five distinct codes, and 5 is not 1. A constant observation on two Bool states agrees while the state bit differs. These are finite checks in CognitiveWarfare.ResearchDossiers. The fibre criterion stays at DER-117.",
   "statement_sha256": "3f39ab94f1610f42dd8656c9123a1ec0670ab01a8ef38e09eb46e746c2c441ff",

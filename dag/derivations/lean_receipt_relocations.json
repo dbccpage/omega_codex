@@ -1598,5 +1598,11 @@
   "lean4/CompositionalAssurance/Basic.lean": "fm/lean/Math/CompositionalAssurance/Basic.lean",
   "lean4/CompositionalAssurance/EvaluatedPathKernel.lean": "fm/lean/Math/CompositionalAssurance/EvaluatedPathKernel.lean",
   "lean4/CompositionalAssurance/CarrierCollision.lean": "fm/lean/Math/CompositionalAssurance/CarrierCollision.lean",
-  "lean4/CompositionalAssurance/MasterSoundness.lean": "fm/lean/Math/CompositionalAssurance/MasterSoundness.lean"
+  "lean4/CompositionalAssurance/MasterSoundness.lean": "fm/lean/Math/CompositionalAssurance/MasterSoundness.lean",
+  "fm/lean/PhaseKernels/QiMatrixCayley.lean": "fm/lean/Math/PhaseKernels/QiMatrixCayley.lean",
+  "lean4/PhaseKernels/QiMatrixCayley.lean": "fm/lean/Math/PhaseKernels/QiMatrixCayley.lean",
+  "fm/lean/CayleyStep.lean": "fm/lean/Math/PhaseKernels/CayleyStep.lean",
+  "lean4/PhaseKernels/CayleyStep.lean": "fm/lean/Math/PhaseKernels/CayleyStep.lean",
+  "fm/lean/FiniteHermitianization.lean": "fm/lean/WitnessedDifference/FiniteHermitianization.lean",
+  "fm/lean/QiMatrixCayley.lean": "fm/lean/Math/PhaseKernels/QiMatrixCayley.lean"
 }

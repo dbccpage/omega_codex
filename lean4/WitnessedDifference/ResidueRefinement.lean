@@ -1005,7 +1005,7 @@ private theorem finRange_ge_count (n t : Nat) (ht : t ≤ n) :
         have hmap : (((List.finRange m).map Fin.succ).filter fun y => decide (y.val < k' + 1)).length =
             ((List.finRange m).filter fun y => decide (y.val < k')).length := by
           rw [List.filter_map, List.length_map]
-          congr 1
+          apply congrArg List.length
           apply filter_eq_of_pred_eq
           intro y _
           simp only [Function.comp_def, Fin.val_succ]

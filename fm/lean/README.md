@@ -5,20 +5,15 @@ The [third-party licenses and attributions](licenses/README.md) identify the ups
 The [twelve-slice warrant-to-quantum derivation](../../dag/derivations/owe_05_occurrence_license/warrant_to_quantum.md) follows the local verdict through its acceptance law, binary channels and rational matrix readouts. The [bridge comparison](../../dag/derivations/owe_05_occurrence_license/warrant_to_quantum_bridges.json) records the checked instances under their original edge IDs.
 
 The [dependency spine](SPINE.md) explains the alternative roots, proved
-consequences, counterexamples, and open application bridges. The FM checkpoint indexes 579 Lean sources. Of these, 27 live in
+consequences, counterexamples, and open application bridges. The FM checkpoint indexes 580 Lean sources. Of these, 28 live in
 [U1](U1/README.md), including its four relation and observation foundations
 and the seven forwarding modules for earlier clients. The
-package also builds 11 modules from `Math/` and three from
-`WitnessedDifference/`. The other 538 modules live in this directory. Import a shared math module by
+package also builds 13 modules from `Math/` and four from
+`WitnessedDifference/`. The other 535 modules live in this directory. Import a shared math module by
 its qualified name, for example `import Computation.CircuitCounting`.
-The original declaration namespaces are preserved.
-
-The earlier imports reach the same proofs through one-line modules in [ImportAliases](ImportAliases/).
-
-| FM proof | Current import | Earlier import |
-| --- | --- | --- |
-| [Cayley matrices](QiMatrixCayley.lean) | `QiMatrixCayley` | `PhaseKernels.QiMatrixCayley` |
-| [Dyadic schedules](WitnessedDifference/DyadicSchedules.lean) | `WitnessedDifference.DyadicSchedules` | `WitnessedDifference.F2.DyadicSchedules` |
+The original declaration namespaces are preserved. The earlier dyadic import
+`WitnessedDifference.F2.DyadicSchedules` forwards to
+`WitnessedDifference.DyadicSchedules`. [Dyadic schedules](WitnessedDifference/DyadicSchedules.lean)
 
 Run this command from the repository root.
 
@@ -29,8 +24,7 @@ lake -d fm/lean build CosmosCheckpoint SpineReplays
 Both libraries use the pinned Lean 4.33.0 toolchain. Use `lake -d fm/lean build +ModuleName` for one module. The
 [verification receipt](checkpoint_verification.json) records the larger scoped
 build and links its exact source paths to the [Lake transcript](verification/source_walk_build.log.gz).
-The receipt records 11 of those paths under the former `fm/lean/math/` directory.
-The source audit checks their bytes under `fm/lean/Math/` and uses their recorded names to reproduce the original digest.
+The source audit hashes the 13 shared Math modules at their current paths.
 The [Lean axiom output](verification/checkpoint_axioms.txt) lists the dependencies
 of all 195 checkpoint theorems. Some of the wider graph requires an external
 Mathlib host. The [OWE-05 partner-name slice](../../dag/derivations/owe_05_occurrence_license/partner_name_warrant.md)

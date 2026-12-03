@@ -111,7 +111,7 @@ const MUTANTS: &[Mutation] = &[
     ),
 ];
 
-const REPLAY_MANIFEST: &str = "dag/v2/receipts/f2_replay_sources/v15/f2_score_bounds.json";
+const REPLAY_MANIFEST: &str = "dag/v2/receipts/f2_replay_sources/v16/f2_score_bounds.json";
 const ORACLE_SOURCE: &str = "lean4/DerivationSources/N09Information/F2ScoreBounds/OracleSuffix.lean";
 
 fn oracle_source(root: &std::path::Path) -> Result<String, String> {

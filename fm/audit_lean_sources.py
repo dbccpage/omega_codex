@@ -18,7 +18,6 @@ IMPORT = re.compile(r"^\s*(?:(?:public|private|protected|meta|all)\s+)*import\s+
 STAMP = re.compile(r"^(?:import |namespace |section$|end(?: |$)|open |#)")
 WINDOW = 8
 CHECKPOINT_IMPORT_MOVES = {
-    "PhaseKernels.QiMatrixCayley": "QiMatrixCayley",
     "WitnessedDifference.F2.DyadicSchedules": "WitnessedDifference.DyadicSchedules",
 }
 
@@ -921,13 +920,18 @@ def check_nested_sources(package: Path) -> None:
                 rel = path.resolve().relative_to(package.resolve())
                 if len(rel.parts) > 1 and rel.parts[0] != "Math":
                     registered.add(rel)
-    isolated = package / "MUB" / "MUBN6Full"
-    manifest = isolated / "lakefile.toml"
-    if manifest.is_file():
+    for project in ("MUB/MUBN6Full", "MUBFullBridge"):
+        isolated = package / project
+        manifest = isolated / "lakefile.toml"
+        if not manifest.is_file():
+            continue
         libs = tomllib.loads(manifest.read_text(encoding="utf-8"))["lean_lib"]
-        for source in lake_sources(isolated, libs).values():
-            rel = source.resolve().relative_to(isolated.resolve())
-            registered.add(isolated.relative_to(package) / rel)
+        for module, source in lake_sources(isolated, libs).items():
+            if project == "MUBFullBridge" and module in mub_sources:
+                if source.resolve() != mub_sources[module].resolve():
+                    raise ValueError(f"{project} must reuse the registered source for {module}")
+                continue
+            registered.add(Path(project) / source.resolve().relative_to(isolated.resolve()))
     mapping = package / "MUB" / "source_map.tsv"
     if mapping.is_file():
         mapped, active = check_mub_source_map(package, mapping)
