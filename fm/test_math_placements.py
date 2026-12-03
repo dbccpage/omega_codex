@@ -140,6 +140,52 @@ class PlacementTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, r"duplicate solution source.*Alternate\.lean"):
             placements.audit(self.math)
 
+    def test_staged_crlf_solution_copy_with_both_paths_sparse(self):
+        owner = "analysis/example/Main.lean"
+        copy = "analysis/Elsewhere.lean"
+        (self.math / copy).write_bytes(self.solution.read_bytes().replace(b"\n", b"\r\n"))
+        for stage in (False, True):
+            if stage:
+                self.git("add", copy)
+            with self.assertRaisesRegex(ValueError, "duplicate solution source.*Elsewhere"):
+                placements.audit(self.math)
+        self.git("update-index", "--skip-worktree", owner, copy)
+        self.solution.unlink()
+        (self.math / copy).unlink()
+        with self.assertRaisesRegex(ValueError, "duplicate solution source.*Elsewhere"):
+            placements.audit(self.math)
+
+    def test_changed_and_untracked_paths_are_relative_to_the_math_directory(self):
+        subdir = self.solution.parent
+        edited = b"-- edited tracked file\n"
+        added = b"-- new untracked file\n"
+        self.solution.write_bytes(edited)
+        (subdir / "New.lean").write_bytes(added)
+        sources, copies = placements.source_index(subdir)
+        self.assertEqual(sources, {"Main.lean": placements.git_id(edited), "New.lean": placements.git_id(added)})
+        self.assertEqual(copies.changed_paths, {"Main.lean", "New.lean"})
+        self.solution.unlink()
+        sources, _ = placements.source_index(subdir)
+        self.assertEqual(sources, {"New.lean": placements.git_id(added)})
+
+    def test_sparse_evidence_and_mixed_index_blobs_share_one_batch(self):
+        mixed = "analysis/Mixed.lean"
+        mixed_bytes = b"-- unrelated\r\n\n"
+        (self.math / mixed).write_bytes(mixed_bytes)
+        self.git("add", mixed)
+        self.git("update-index", "--skip-worktree", mixed, "analysis/example/Main.lean",
+                 "ComparatorChallenges/Example.lean")
+        for path in [self.math / mixed, self.solution, self.challenge]:
+            path.unlink()
+        sources, copies = placements.source_index(self.math)
+        self.assertEqual(sources[mixed], placements.git_id(mixed_bytes))
+        self.assertEqual(copies.indexed_by_eol["lf", placements.git_id(b"-- unrelated\n\n")], {mixed})
+        with patch.object(subprocess, "Popen", wraps=subprocess.Popen) as calls:
+            self.assertEqual(len(placements.audit(self.math)), 1)
+        readers = [call.args[0] for call in calls.call_args_list if "cat-file" in call.args[0]]
+        self.assertEqual(len(readers), 1)
+        self.assertIn("--batch", readers[0])
+
     def test_first_newline_only_copy_in_untracked_and_dirty_files(self):
         duplicate = self.math / "analysis/Alternate.lean"
         for source, error in [(self.challenge, "duplicate source"), (self.solution, "duplicate solution source")]:
