@@ -13,7 +13,7 @@ from dag.v2.tools.repair_evidence_paths import current_path, relocation_paths
 
 ROOT = Path(__file__).resolve().parents[3]
 LEAN_MOVES = "dag/derivations/lean_receipt_relocations.json"
-FAMILIES = ("f2_fundamental_calculus", "f2_dyadic_schedules", "f2_score_bounds")
+SOURCE_EDITIONS = {"f2_fundamental_calculus": 5, "f2_dyadic_schedules": 5, "f2_score_bounds": 6}
 SUPPORT = "code/rust/checks/checks_g09/tests/support/current_custody.rs"
 
 
@@ -57,7 +57,10 @@ def build(family: str, baseline: str) -> dict:
     names = [entry["path"] for entry in inputs]
     if len(names) != len(set(names)):
         raise ValueError(f"Duplicate replay inputs for {family}")
-    prior = f"dag/v2/receipts/f2_replay_sources/v4/{family}.json"
+    prior = f"dag/v2/receipts/f2_replay_sources/v{SOURCE_EDITIONS[family] - 1}/{family}.json"
+    basis = "The current suite, mutation helper and Rust and Lean path maps used for the FM math layout."
+    if family == "f2_score_bounds":
+        basis = "The score-bounds suite and its root Lake configuration for the MUB package layout."
     return {
         **original,
         "inputs": sorted(inputs, key=lambda entry: entry["path"]),
@@ -65,7 +68,7 @@ def build(family: str, baseline: str) -> dict:
             "baseline_revision": baseline,
             "canonical_manifest_path": canonical,
             "canonical_manifest_sha256": sha256(ROOT / canonical),
-            "basis": "The current suite, mutation helper and Rust and Lean path maps used for the FM math layout.",
+            "basis": basis,
             "execution_status": "Execution is recorded separately by the gated Rust replay receipt",
             "previous_manifest_path": prior,
             "previous_manifest_sha256": sha256(ROOT / prior),
@@ -77,20 +80,26 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
-    out = ROOT / "dag/v2/receipts/f2_replay_sources/v5"
-    out.mkdir(parents=True, exist_ok=True)
     current = subprocess.check_output(["git", "-C", str(ROOT), "rev-parse", "HEAD"], text=True).strip()
-    for family in FAMILIES:
-        path = out / f"{family}.json"
-        previous = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
+    for family, edition in SOURCE_EDITIONS.items():
+        relative = f"dag/v2/receipts/f2_replay_sources/v{edition}/{family}.json"
+        path = ROOT / relative
+        existing = path.read_bytes() if path.is_file() else None
+        previous = json.loads(existing) if existing is not None else None
         baseline = previous["current_replay_sources"]["baseline_revision"] if previous else current
         manifest = build(family, baseline)
-        encoded = json.dumps(manifest, ensure_ascii=False, indent=2) + "\n"
-        if args.check:
-            if not path.is_file() or path.read_text(encoding="utf-8") != encoded:
-                raise ValueError(f"Replay inputs differ: {path.relative_to(ROOT)}")
+        encoded = (json.dumps(manifest, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+        if existing is not None:
+            if existing != encoded:
+                raise ValueError(f"Replay inputs differ from {relative}; select a new source edition")
         else:
-            path.write_text(encoded, encoding="utf-8", newline="\n")
+            if args.check or subprocess.run(
+                ["git", "-C", str(ROOT), "cat-file", "-e", f"HEAD:{relative}"], stderr=subprocess.DEVNULL,
+            ).returncode == 0:
+                raise ValueError(f"Missing replay manifest: {relative}")
+            path.parent.mkdir(parents=True, exist_ok=True)
+            with path.open("xb") as output:
+                output.write(encoded)
         print(f"{family}: {len(manifest['inputs'])} current input files")
     return 0
 
