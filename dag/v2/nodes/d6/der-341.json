@@ -39,13 +39,13 @@
     {
       "content_sha256": "1596c27b09af32aec26710dacafcbe1dcb5081bc06d35d094b4c0b0353932e64",
       "kind": "local_disk",
-      "path": "atlas/archive/070_witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md",
+      "path": "atlas/archive/001_witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "753d1c99c799f84f9a71912b98082d590c89c531f980c112b62ee2a86ab2726b",
       "kind": "local_disk",
-      "path": "atlas/archive/070_witnessed_difference_programme/witnessed_difference_programme.md",
+      "path": "atlas/archive/001_witnessed_difference_programme/witnessed_difference_programme.md",
       "role": "document_reference"
     }
   ],

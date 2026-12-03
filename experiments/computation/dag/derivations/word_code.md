@@ -6,7 +6,7 @@ AuthorityEffect None
 
 A table giving the value on every short word can answer every word query and still leave some coefficients undetermined. In a two-slot example the run encoding used in the VP/VNP development gives two different answers to “what is the polynomial?” depending on whether we require correct word values or the particular formal sum printed in the paper.
 
-Jeremy H. Carroll's §7.6 asks what future output is determined by a retained measurement. Here the full object is a polynomial, the retained measurement is the table of values on encoded words, and the further query is evaluation at an input that encodes no word. The polynomial comparison below is our application. [Carroll, §§7.5–7.6](../../../../atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md#76-prediction-under-dynamics-and-completed-linear-observers)
+Jeremy H. Carroll's §7.6 asks what future output is determined by a retained measurement. Here the full object is a polynomial, the retained measurement is the table of values on encoded words, and the further query is evaluation at an input that encodes no word. The polynomial comparison below is our application. [Carroll, §§7.5–7.6](../../../../atlas/archive/003_projection_obstruction/010_projection_obstruction/projection_obstruction.md#76-prediction-under-dynamics-and-completed-linear-observers)
 
 ## Holds On (Terms)
 

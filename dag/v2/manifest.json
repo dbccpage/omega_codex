@@ -29,7 +29,7 @@
   },
   "description": "Directed acyclic graph recording the initial mark '<>' with R1 led by the supplied U0 orbit and the oriented floor retained for comparison, classifying each node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or by Rust checks with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and proof obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "lean_inventory_ref": "indexes/lean_inventory.json",
-  "migrated_from_v1_sha256": "f306467b1456d51c235d586f9aea2f7c391b58f478942694729060d5a8d06790",
+  "migrated_from_v1_sha256": "807ce5227631b9558e7bd916a4b978595762c3c58324c582d2058b3891c7c9c6",
   "review_checkpoints": [
     {
       "artifacts": [
@@ -386,70 +386,70 @@
       "status": "EMPIRICAL_OPEN"
     },
     {
-      "archive_root": "atlas/archive/060_projection_obstruction/010_projection_obstruction",
+      "archive_root": "atlas/archive/003_projection_obstruction/010_projection_obstruction",
       "artifacts": [
         {
-          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md",
+          "path": "atlas/archive/003_projection_obstruction/010_projection_obstruction/projection_obstruction.md",
           "sha256": "b8db11154f00ff0a867a53f06cf05849f6c1933693af0c8854d3e555187bfa68"
         },
         {
-          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.tex",
+          "path": "atlas/archive/003_projection_obstruction/010_projection_obstruction/projection_obstruction.tex",
           "sha256": "02d45fcd9a12b63cb99684e91a6d076d06b7c6c83cf5d99c1da0396644aefdca"
         },
         {
           "bytes": 500919,
           "note": "Rebuilt locally with Tectonic 0.17.0 (--only-cached, pinned SOURCE_DATE_EPOCH); log audit 0 missing chars, 0 overfull > 10pt.",
           "pages": 84,
-          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.pdf",
+          "path": "atlas/archive/003_projection_obstruction/010_projection_obstruction/projection_obstruction.pdf",
           "sha256": "cd57dced0f070675cb3955a3d5f10dc73af97d0b3e4dd01747430eba8e489aac"
         },
         {
-          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.md",
+          "path": "atlas/archive/003_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.md",
           "sha256": "f8393e546f5e6096620a96594bdf1039be26bf3be9a279dfffea8d48722fbe7d"
         },
         {
-          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.tex",
+          "path": "atlas/archive/003_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.tex",
           "sha256": "08904780aca198cf77bc4fd3f83400bbff74b40de58fe9be29a492856d9778c0"
         },
         {
           "bytes": 69656,
           "note": "Rebuilt locally with Tectonic 0.17.0 (--only-cached, pinned SOURCE_DATE_EPOCH); log audit 0 missing chars, 0 overfull > 10pt; embeds upstream 8a8c0e14e ReportLab cycle_comparison.pdf.",
           "pages": 6,
-          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.pdf",
+          "path": "atlas/archive/003_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.pdf",
           "sha256": "1b69c1b0e673810db495b043dc5a6c76bf0ec6e408d9aa9025958e2642d77682"
         },
         {
-          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/code/signed_cut_purity.py",
+          "path": "atlas/archive/003_projection_obstruction/010_projection_obstruction/code/signed_cut_purity.py",
           "sha256": "42dd892cbdbda3834e2ede86145baf486a56a0366044bca6614d2a88bd3b8b9e"
         },
         {
-          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/lean4/SignedCutCycle.lean",
+          "path": "atlas/archive/003_projection_obstruction/010_projection_obstruction/lean4/SignedCutCycle.lean",
           "sha256": "4e59b808c083905d88bc78e722a78f5890264facbf35951deb7344a868c04a8a"
         },
         {
-          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/code/rust/entropy_taylor.rs",
+          "path": "atlas/archive/003_projection_obstruction/010_projection_obstruction/code/rust/entropy_taylor.rs",
           "sha256": "e9c4749bf0a0a1b8a0982b64ef86b156a881797bac3fc23f1edb6a7dedb22be1"
         },
         {
-          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/code/rust/graph_state_timing.rs",
+          "path": "atlas/archive/003_projection_obstruction/010_projection_obstruction/code/rust/graph_state_timing.rs",
           "sha256": "ff3c444be33d8443a61264530c7b57daa30d7ddb26fed3fdb39b4dfa806f9f0b"
         },
         {
-          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/code/republication/qpu_experiment.py",
+          "path": "atlas/archive/003_projection_obstruction/010_projection_obstruction/code/republication/qpu_experiment.py",
           "sha256": "98a6c2476d1b85d9e31e4337963c8dd34d5274020d85697ce84edd5605a4e7d3"
         },
         {
-          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/republication_evidence/qpu_protocol.md",
+          "path": "atlas/archive/003_projection_obstruction/010_projection_obstruction/docs/republication_evidence/qpu_protocol.md",
           "sha256": "d1b6001ddcc544b5c66086f508440f425ece1394362f72c009135240ee91a9f9"
         },
         {
-          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/republication_evidence/qpu_plan.json",
+          "path": "atlas/archive/003_projection_obstruction/010_projection_obstruction/docs/republication_evidence/qpu_plan.json",
           "sha256": "939913cc6f1e397ef7eaebf730afa04329af153556734a755634caa8254272ea"
         },
         {
           "bytes": 6519862,
           "member_count": 246,
-          "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/dist/projection_obstruction_v6.9.26.zip",
+          "path": "atlas/archive/003_projection_obstruction/010_projection_obstruction/dist/projection_obstruction_v6.9.26.zip",
           "sha256": "35de8b1b6fc1553c078f6911c8779be4f4b27e7c15867a36a3637b4d1788b7c9"
         }
       ],
@@ -471,7 +471,7 @@
     "max_stem_chars": 80,
     "prefix_hex_chars": 2
   },
-  "snapshot_seq": 24,
+  "snapshot_seq": 26,
   "source_graphs_ref": "indexes/source_graphs_tfqm.json",
   "subject_systems_ref": "dag/taxonomy/subject_systems.json",
   "terms_catalog_ref": "indexes/terms_catalog.json",

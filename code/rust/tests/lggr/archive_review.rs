@@ -12,8 +12,12 @@ fn root() -> lggr_derivations::repo::Root {
     lggr_derivations::repo::Root
 }
 
-fn paper_roots() -> [std::path::PathBuf; 2] {
+fn paper_entries() -> impl Iterator<Item = std::fs::DirEntry> {
     [root().join("atlas/archive/papers"), omega_root().join(PEA_ARCHIVE)]
+        .into_iter()
+        .flat_map(|directory| std::fs::read_dir(directory).unwrap())
+        .map(Result::unwrap)
+        .filter(|entry| root().relative(&entry.path()).starts_with("atlas/archive/papers/"))
 }
 
 fn json(relative: &str) -> Value {
@@ -43,16 +47,15 @@ fn safe_relative(value: &Value) -> &str {
     p
 }
 
-fn collect_files(dir: &Path, paths: &mut BTreeSet<String>) {
-    for entry in std::fs::read_dir(dir).unwrap() {
-        let entry = entry.unwrap();
-        let kind = entry.file_type().unwrap();
-        assert!(!kind.is_symlink(), "archive symlink: {:?}", entry.path());
-        if kind.is_dir() {
-            collect_files(&entry.path(), paths);
-        } else {
-            paths.insert(root().relative(&entry.path()));
+fn collect_files(entry: std::fs::DirEntry, paths: &mut BTreeSet<String>) {
+    let kind = entry.file_type().unwrap();
+    assert!(!kind.is_symlink(), "archive symlink: {:?}", entry.path());
+    if kind.is_dir() {
+        for child in std::fs::read_dir(entry.path()).unwrap() {
+            collect_files(child.unwrap(), paths);
         }
+    } else {
+        paths.insert(root().relative(&entry.path()));
     }
 }
 
@@ -71,8 +74,8 @@ const COMBINED_CHORD_SQUARE_FILES: &[(&str, u64, &str)] = &[
 fn every_archived_file_retains_its_bytes_and_path() {
     let manifest = review_json("archive_manifest");
     let mut actual = BTreeSet::new();
-    for directory in paper_roots() {
-        collect_files(&directory, &mut actual);
+    for entry in paper_entries() {
+        collect_files(entry, &mut actual);
     }
     let mut recorded = BTreeSet::new();
     let mut retired_seen = BTreeSet::new();
@@ -133,10 +136,7 @@ fn each_paper_and_source_assertion_is_indexed_once() {
         .filter(|n| n["layer"] == "archive_papers")
         .map(|n| (n["id"].as_str().unwrap(), n))
         .collect();
-    let actual_dirs: BTreeSet<String> = paper_roots()
-        .into_iter()
-        .flat_map(|directory| std::fs::read_dir(directory).unwrap())
-        .map(Result::unwrap)
+    let actual_dirs: BTreeSet<String> = paper_entries()
         .filter(|e| e.file_type().unwrap().is_dir())
         .map(|e| e.file_name().into_string().unwrap())
         .filter(|name| name != "_support")

@@ -51,7 +51,7 @@ All seven files of [`../sources/qm_path_integral_projection/`](../sources/qm_pat
 
 | Archived Link in `sources/qm_path_integral_projection/paper.md` | Live Target From `docs/` | Live Target From `experiments/chalmers/` |
 | --- | --- | --- |
-| Line 46: `../../atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md` | [`projection_obstruction.md`](../../../atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md) | `../../atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md` |
+| Line 46: `../../atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md` | [`projection_obstruction.md`](../../../atlas/archive/003_projection_obstruction/010_projection_obstruction/projection_obstruction.md) | `../../atlas/archive/003_projection_obstruction/010_projection_obstruction/projection_obstruction.md` |
 | Line 62: `../../experiments/chalmers/paper.md` | [`paper.md`](../paper.md) | `paper.md` |
 
 ---

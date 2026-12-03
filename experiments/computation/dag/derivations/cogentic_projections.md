@@ -4,7 +4,7 @@ AuthorityEffect None. Local reading of the deterministic factoring and bimatrix 
 
 ## Statement
 
-For a proposed record r and a requested answer F, compare two inputs with the same r. If their F values differ, no function of that record alone can recover F on both. The following examples use the base-field zeros of a polynomial and a rounded mixed strategy. Their answers are a character sum and a regret-threshold decision, respectively. [Carroll, §§7.5–7.8](../../../../atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md)
+For a proposed record r and a requested answer F, compare two inputs with the same r. If their F values differ, no function of that record alone can recover F on both. The following examples use the base-field zeros of a polynomial and a rounded mixed strategy. Their answers are a character sum and a regret-threshold decision, respectively. [Carroll, §§7.5–7.8](../../../../atlas/archive/003_projection_obstruction/010_projection_obstruction/projection_obstruction.md)
 
 ## Holds On (Terms)
 

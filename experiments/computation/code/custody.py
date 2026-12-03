@@ -148,6 +148,7 @@ def restore_group(repo, entries):
 Z_JHC_RECORDED = "experiments/z_jhc/"
 DOCS = "experiments/computation/docs/"
 RECORDED_DOC_ROOTS = {
+    "atlas/archive/080_projection_obstruction/": "atlas/archive/003_projection_obstruction/",
     Z_JHC_RECORDED: DOCS,
     "experiments/computation/intake/z_jhc/": DOCS,
     "experiments/computation/from_u0_to_computation/sources/": DOCS,
