@@ -14,7 +14,7 @@ LICENSES = LEAN / "licenses"
 # These fingerprints cover the reviewed provider assignments, locator/blob pairs,
 # scope and row membership. See lean/licenses/README.md for their source evidence.
 REVIEWED_TABLES = {
-    "source_notices.tsv": "dff6cb94b5cfdd80904c3ceed9ccba7048b9519c4fb50aeff1d3df35cd5b08b0",
+    "source_notices.tsv": "5ca8000af7e05e049f0d5d9bbcc7d90a7dfc85214f8d3f13ef61836931c96240",
     "upstream_notices.tsv": "c23d5de8dd4fea948498d96c186fe0d73eeb795dd420eaf2a7fa5688f0c54c79",
     "patch_headers.tsv": "c75450350c5600b2530d82e34c7f296dcf3d3efdba114b0e42d09c415aebc7fc",
 }
