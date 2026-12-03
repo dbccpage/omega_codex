@@ -1,1 +1,1 @@
-Name match for `fm/lean/math/physlib`. Not a Cargo package.
+Name match for `fm/lean/Math/Physlib`. Not a Cargo package.
