@@ -90,6 +90,7 @@ groups:
     - "code/rust/math/mub/lib.rs"
     - "code/rust/math/mub/published_ratios.rs"
     - "code/rust/math/mub/quaternionic_obstructions/circles.rs"
+    - "code/rust/math/mub/quaternionic_obstructions/circles_compact_cover.rs"
     - "code/rust/math/mub/quaternionic_obstructions/fixed_pair.rs"
     - "code/rust/math/mub/quaternionic_obstructions/mod.rs"
     - "code/rust/math/mub/quaternionic_obstructions/pairs.rs"
