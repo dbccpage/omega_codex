@@ -16,7 +16,7 @@ AuthorityEffect: None.
 
 ## Fermion sign problem contracts
 
-The `_fsp` suffix identifies the contracts from the fermion sign problem archive. They record operational checks on declared inputs. Each page gives the four-pillar assessment, the route diagram, and a link to the source YAML at the revision preceding the move. [FSP audit](../atlas/archive/quantum_like_files/fsp/docs/normal_form_audit.md)
+The `_fsp` suffix identifies the contracts from the fermion sign problem archive. They record operational checks on declared inputs. Each page gives the four-pillar assessment, the route diagram, and a link to the source YAML at the revision preceding the move. [FSP audit](../atlas/archive/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/docs/normal_form_audit.md)
 
 | Family | FSP contracts |
 | --- | --- |
