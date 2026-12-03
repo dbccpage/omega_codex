@@ -13,7 +13,8 @@ from dag.v2.tools.repair_evidence_paths import current_path, relocation_paths
 
 ROOT = Path(__file__).resolve().parents[3]
 LEAN_MOVES = "dag/derivations/lean_receipt_relocations.json"
-SOURCE_EDITIONS = {"f2_fundamental_calculus": 5, "f2_dyadic_schedules": 5, "f2_score_bounds": 6}
+SOURCE_EDITION = 7
+PREVIOUS_SOURCE_EDITIONS = {"f2_fundamental_calculus": 5, "f2_dyadic_schedules": 5, "f2_score_bounds": 6}
 SUPPORT = "code/rust/checks/checks_g09/tests/support/current_custody.rs"
 
 
@@ -57,10 +58,8 @@ def build(family: str, baseline: str) -> dict:
     names = [entry["path"] for entry in inputs]
     if len(names) != len(set(names)):
         raise ValueError(f"Duplicate replay inputs for {family}")
-    prior = f"dag/v2/receipts/f2_replay_sources/v{SOURCE_EDITIONS[family] - 1}/{family}.json"
-    basis = "The current suite, mutation helper and Rust and Lean path maps used for the FM math layout."
-    if family == "f2_score_bounds":
-        basis = "The score-bounds suite and its root Lake configuration for the MUB package layout."
+    prior = f"dag/v2/receipts/f2_replay_sources/v{PREVIOUS_SOURCE_EDITIONS[family]}/{family}.json"
+    basis = "The current F2 suite and Lean relocation map for fm/lean/Math."
     return {
         **original,
         "inputs": sorted(inputs, key=lambda entry: entry["path"]),
@@ -81,8 +80,8 @@ def main() -> int:
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     current = subprocess.check_output(["git", "-C", str(ROOT), "rev-parse", "HEAD"], text=True).strip()
-    for family, edition in SOURCE_EDITIONS.items():
-        relative = f"dag/v2/receipts/f2_replay_sources/v{edition}/{family}.json"
+    for family in PREVIOUS_SOURCE_EDITIONS:
+        relative = f"dag/v2/receipts/f2_replay_sources/v{SOURCE_EDITION}/{family}.json"
         path = ROOT / relative
         existing = path.read_bytes() if path.is_file() else None
         previous = json.loads(existing) if existing is not None else None
