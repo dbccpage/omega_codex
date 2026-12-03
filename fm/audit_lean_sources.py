@@ -762,17 +762,19 @@ def check_nested_sources(package: Path) -> None:
     root_src_dir = repository_lake.parent / config.get("srcDir", ".")
     libs = config.get("lean_lib", [])
     u0_libs = [lib for lib in libs if lib["name"] == "U0Studies"]
-    for source in lake_sources(root_src_dir, u0_libs).values():
-        if not source.is_relative_to(package / "U0"):
-            raise ValueError(f"Lake U0 source outside its package: {source}")
-        registered.add(source.relative_to(package))
     mub_libs = [lib for lib in libs if lib["name"] == "MUB"]
     pairing_libs = [lib for lib in libs if lib["name"] == "MUBPairingSource"]
-    for declarations in (mub_libs, pairing_libs):
+    for declarations in (u0_libs, mub_libs, pairing_libs):
         if len(declarations) > 1:
             raise ValueError(f"Multiple Lake libraries named {declarations[0]['name']}")
+    u0_sources = lake_sources(root_src_dir, u0_libs)
+    public_owners = dict.fromkeys(u0_sources, "U0Studies")
+    for module, source in u0_sources.items():
+        if source != package / "U0" / Path(*module.split(".")).with_suffix(".lean"):
+            raise ValueError(f"Lake U0 source outside its module path: {source}")
+        registered.add(source.relative_to(package))
     mub_sources = lake_sources(root_src_dir, mub_libs)
-    public_owners = dict.fromkeys(mub_sources, "MUB")
+    public_owners.update(dict.fromkeys(mub_sources, "MUB"))
     for name, source in mub_sources.items():
         if not source.is_relative_to(package / "MUB"):
             raise ValueError(f"Lake MUB source outside its package: {source}")

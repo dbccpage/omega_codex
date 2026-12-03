@@ -201,7 +201,7 @@ pub fn receipt_path(check: &str, root: &Path) -> PathBuf {
     }
 }
 
-const CURRENT_RECEIPT_EDITION: u8 = 13;
+const CURRENT_RECEIPT_EDITION: u8 = 14;
 
 fn new_current_receipt_path(check: &str, root: &Path) -> PathBuf {
     root.join(RECEIPT_DIR).join("current").join(format!("v{CURRENT_RECEIPT_EDITION}")).join(format!("{}.json", stem(check)))
@@ -298,13 +298,13 @@ pub fn lean_import_closure_files(root: &Path, module: &str) -> Vec<String> {
 }
 
 fn current_f2_manifest(check: &str) -> Option<String> {
-    let family = match check {
-        "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs" => "f2_fundamental_calculus",
-        "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs" => "f2_dyadic_schedules",
-        "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs" => "f2_score_bounds",
+    let (edition, family) = match check {
+        "code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs" => (9, "f2_fundamental_calculus"),
+        "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs" => (9, "f2_dyadic_schedules"),
+        "code/rust/checks/checks_g07/tests/test_f2_score_bounds.rs" => (10, "f2_score_bounds"),
         _ => return None,
     };
-    Some(format!("dag/v2/receipts/f2_replay_sources/v9/{family}.json"))
+    Some(format!("dag/v2/receipts/f2_replay_sources/v{edition}/{family}.json"))
 }
 
 fn safe_relative_path(path: &str) -> bool {
@@ -1680,14 +1680,14 @@ mod tests {
         fixture_write(&tmp.0, &first, "historical receipt bytes");
         assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&first));
         let mut historical = vec![(first, String::from("historical receipt bytes"))];
-        for edition in 2..=12 {
+        for edition in 2..CURRENT_RECEIPT_EDITION {
             let path = format!("{RECEIPT_DIR}/current/v{edition}/{family}.json");
             let content = format!("receipt from edition {edition}");
             fixture_write(&tmp.0, &path, &content);
             assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&path));
             historical.push((path, content));
         }
-        let new = format!("{RECEIPT_DIR}/current/v13/{family}.json");
+        let new = format!("{RECEIPT_DIR}/current/v{CURRENT_RECEIPT_EDITION}/{family}.json");
         assert_eq!(new_current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&new));
         fixture_write(&tmp.0, &new, "fresh replay receipt bytes");
         assert_eq!(current_receipt_path(F2_CHECK, &tmp.0), tmp.0.join(&new));
