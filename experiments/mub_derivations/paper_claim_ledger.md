@@ -30,7 +30,7 @@ This register attributes individual results and replays. Authorship of a future 
 
 obstructs: Extending the lower bound to all mixed preparations.
 
-**Lean / Rust / Receipt Pointers** [Native June replay](../../code/rust/sciences/physics/quantum_physics/mub/INVARIANT_SYSTEMS.md) · [Identical-tree December full replay](../product_paper_ripper/one_equator_three_axes/evidence/full-replay.txt). The native wall pass did not count the 72 equality rays.
+**Lean / Rust / Receipt Pointers** [Native June replay](../../code/rust/sciences/physics/quantum_physics/mub/INVARIANT_SYSTEMS.md) · [Identical-tree December full replay](../product_paper_ripper/one_equator_three_axes/evidence/full-replay.txt). The December replay checks the 72-ray orbit and the equality-ideal ranks against the published matrix. The Lean count uses the stated evaluation and degree-propagation hypotheses. [Wall certificate](../../code/rust/math/mub/isolated_wall.rs) · [Equality locus](../../code/rust/math/mub/isolated_locus.rs) · [Lean count](../../fm/lean/MUB/IsolatedLocus.lean)
 
 ## MUB-02 · Family extrema and the center
 
@@ -42,7 +42,7 @@ obstructs: Extending the lower bound to all mixed preparations.
 
 **Counterexamples / Excluded Scope** An exact value at a stationary state allows another state with a lower score. Endpoint witnesses alone also allow a lower intermediate floor. Adding 1009 × 1033 to the first eigenbasis coordinate preserves both modular reports, so the ranks alone cannot identify the exact witness.
 
-**Lean / Rust / Receipt Pointers** [Center integer replay](../product_paper_ripper/one_equator_three_axes/evidence/center-integer.json) · [Review of all 14 numbered results](../product_paper_ripper/one_equator_three_axes/2_dag.json) · [Independent jet and locus census](../../code/rust/math/mub/center_locus.rs) · [Kernel count](../../fm/lean/MUB/CenterLocus.lean). The native indirect-attainment path checks the June witness. The new census recomputes rank 132 on the 132-by-1,048 jet, kernel dimension 916, 36 rays, cubic rank 36 and quartic rank 90 at primes 1009 and 1033. Dropping a clock class or a ray changes the census. The independent [deposited coefficient replay](../../code/rust/math/mub/check_center_witness.py) supplies the exact radicand and six coordinate pairs against which the Rust checker rejects that edit. The positive Gram correction and the family endpoint certificates remain Erlwein's.
+**Lean / Rust / Receipt Pointers** [Center integer replay](../product_paper_ripper/one_equator_three_axes/evidence/center-integer.json) · [Review of all 14 numbered results](../product_paper_ripper/one_equator_three_axes/2_dag.json) · [Independent jet and locus census](../../code/rust/math/mub/center_locus.rs) · [Kernel count](../../fm/lean/MUB/CenterLocus.lean). The native indirect-attainment path checks the June witness. The new census recomputes rank 132 on the 132-by-1,048 jet, kernel dimension 916, 36 rays, cubic rank 36 and quartic rank 90 at primes 1009 and 1033. Dropping a clock class or a ray changes the census. The independent [deposited coefficient replay](../../code/rust/math/mub/check_center_witness.py) supplies the exact radicand and six coordinate pairs against which the Rust checker rejects that edit. The native replay checks Erlwein’s six Gram blocks, exact stationarity at all 36 rays, conditioning on the image and family endpoint certificates. A residual in a left-null direction can be arbitrarily small and still have no preimage. The jet-kernel dimension and the target’s vanishing jets supply the required image membership. [Center replay](../../code/rust/math/mub/t1_center_gram.rs) · [Family bounds](../../code/rust/math/mub/family_bounds.rs)
 
 ## MUB-03 · Exhaustiveness over all complex triples
 
@@ -102,11 +102,11 @@ obstructs: Identifying Fourier from a single zero or ruling out Tao from a singl
 
 **Holds On (Terms)** Use the right-Hilbert inner product, the published multiplication order and the specified quartet. The unrestricted-third exclusion takes its first two rays from the isolated set.
 
-**Discharges / Extends** The 816 surviving isolated-pair candidates partition into 624 quadratic and 192 cubic exclusions. Generic circle-pair exclusion and the 96 specified phase pairs are separate results.
+**Discharges / Extends** The 816 surviving isolated-pair candidates partition into 624 quadratic and 192 cubic exclusions. The 96 discrete phase checks are supplemented on the four equal-sign components of $v=iu$ by five contiguous closed intervals covering $[-1/200000,1/200000]$ in the Cayley parameter.
 
 **Counterexamples / Excluded Scope** Testing 24 phases on a circle cannot bound a function between them without further information. Whether unclassified rays supply a triple or fifth basis remains open.
 
-**Lean / Rust / Receipt Pointers** [Native quaternionic quartet](../../code/rust/math/mub/quaternionic_quartet.rs) · [Deposited Lean proof, compiled in MUB](../../fm/lean/MUB/QuaternionicMUB6.lean) · [Quartet axiom report](../product_paper_ripper/one_equator_three_axes/evidence/quartet-lean.txt) · [Full replay including pairs and circles](../product_paper_ripper/one_equator_three_axes/evidence/full-replay.txt). The archived Gram identities concern the explicit quartet. The other exclusions use separate computation.
+**Lean / Rust / Receipt Pointers** [Native quaternionic quartet](../../code/rust/math/mub/quaternionic_quartet.rs) · [Deposited Lean proof, compiled in MUB](../../fm/lean/MUB/QuaternionicMUB6.lean) · [Quartet axiom report](../product_paper_ripper/one_equator_three_axes/evidence/quartet-lean.txt) · [Full replay including pairs and circles](../product_paper_ripper/one_equator_three_axes/evidence/full-replay.txt). The archived Gram identities concern the explicit quartet. Rust bounds the cubic on each closed interval. Lean checks the rational contradiction given the Gram, normalization, physical-trace and cubic estimates. [Interval replay](../../code/rust/math/mub/quaternionic_obstructions/circles.rs) · [Lean hypotheses](../../fm/lean/MUB/QuaternionicObstructions.lean)
 
 ## MUB-08 · Omega controls and dimension ten
 

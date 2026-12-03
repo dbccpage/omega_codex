@@ -10,6 +10,10 @@ Two retakes can both be recorded as “later” even when “Who?” came at dif
 
 The source Lean module is the lab’s standalone four-root prototype. It differs from the [maintained Genesis module](../../../fm/lean/U1/Eschaton.lean). The preview of the joke, the two response laws and a rule for reading the record each supply terms. The modeled success of that rule leaves the source of felt presence open.
 
+### How to read Q12
+
+Q12’s coarse report assigns labels `(0,0,1)` to positions 0, 1 and 2. It separates 1 from 2, yet positions 0 and 1 share a label and their images under `g = (0,2,1)` have different labels. This particular report therefore fails to preserve the update. Among all 27 labelings, the six permutations of three distinct labels **both** separate 1 from 2 and preserve the update. Read the first “surviving” sentence in the archived receipt with that qualification. [Historical receipt](refutation_queue_receipt.json) · [Q12 enumeration](refutations.py)
+
 ## Reading and replay
 
 From this directory, use Python 3.11 or later for the archive reader. The finite checker uses only the standard library.

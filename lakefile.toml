@@ -994,7 +994,7 @@ roots = ["Tfqm.SzollosiLaurentPairing"]
 [[lean_lib]]
 name = "MUB"
 srcDir = "fm/lean"
-roots = ["MUB.AgreementMargin", "MUB.CenterLocus", "MUB.CubeFibers", "MUB.FramePotential", "MUB.TwoCirculant", "MUB.QuaternionicMUB6"]
+roots = ["MUB.AgreementMargin", "MUB.CenterLocus", "MUB.CubeFibers", "MUB.FramePotential", "MUB.TwoCirculant", "MUB.QuaternionicMUB6", "MUB.IsolatedWall", "MUB.CenterGramBridge", "MUB.IsolatedLocus", "MUB.QuaternionicObstructions"]
 
 # Track N2 (HYP-N2-M0 / HYP-N2-M1): Fermat numbers, Goldbach coprimality, Euler-Lucas congruence; core only.
 [[lean_lib]]

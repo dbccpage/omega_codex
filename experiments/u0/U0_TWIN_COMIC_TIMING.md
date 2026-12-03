@@ -2,7 +2,7 @@
 
 One twin leans toward an imaginary voice terminal and says, “It knows my voice.” The other plays the terminal and answers, “Who?” First tell it once your own way. Then try this version. You need a phone filming from the side with sound, the printed packet and a pen for each twin.
 
-[Print the score sheets, worked example and cue slips](U0_TWIN_COMIC_TIMING_SCORE_SHEET.pdf). Print all six pages single-sided in landscape. Pages 1 and 2 are the 12-take sheets, page 3 is the worked example, and page 4 has the twelve cut-out cue slips. For the split-cue retake alone, print pages **5 and 6** and give one to each twin.
+[Print the score sheets, worked example and cue slips](U0_TWIN_COMIC_TIMING_SCORE_SHEET.pdf). Print all six pages single-sided in landscape. Read page 3 together before filming. Pages 1 and 2 are the 12-take sheets, page 3 gives the scoring rules and examples, and page 4 has the twelve cut-out cue slips. For the split-cue retake alone, print pages **5 and 6** and give one to each twin.
 
 ## Play it
 
@@ -21,14 +21,17 @@ One twin leans toward an imaginary voice terminal and says, “It knows my voice
 
 ## Score it
 
-Set the last tap to zero. Estimate the silent beat one tap-gap later. Use slow playback or count video frames. Use the playback columns on your own sheet for your twelve turns as the terminal.
+**Agree before filming.** Record the frame rate. Use the first audible onset of the last tap as zero and the gap from the preceding tap to estimate the next silent beat. Mark the lean at the first frame it reaches its forward hold and “Who?” at the first audible onset of the word. Use the same marks for every take. If a mark could fall on more than one frame, keep the plausible range. Use your own playback columns for the twelve takes in which you answered.
 
-Use the same units throughout. Check the actual delivery. On **fast/long**, the silent beat should come well before the lean settles. On **slow/short**, it should come well after. When you compare takes at a fixed pace or lean length, check that it really stayed roughly fixed. If the cues moved together throughout, call the run unclear.
+For this rehearsal use **T = 0.20 s** for a noticeable shift (6 frames at 30 fps). A signed shift is small when its absolute size is **less than T**. Equality counts as noticeable. This is a rehearsal convention. If you choose a different positive cutoff, write it down before the first take.
+
+Check what the teller actually did, in the same units throughout. For each slip, take the median delivered lean time and the median beat time. At each pace the long lean must settle at least T later than the short lean. At each lean length the slow beat must fall at least T later than the fast beat. In each comparison the cue meant to stay fixed must move by less than T in either direction. On each **fast/long** take the beat must precede the lean by at least T. On each **slow/short** take the lean must precede the beat by at least T. If a delivery check fails, keep the measurements and mark the block **unclear**.
 
 For each twin separately, take the middle “Who?” time of the three attempts on each slip. Keep missing or spoiled takes marked and leave an incomplete set unscored. Read the four times two ways.
 
-- **Hold the beat fixed.** Does “Who?” move later with the longer lean at both speeds?
-- **Hold the lean fixed.** Does “Who?” move later with the slower beat at both lean lengths?
+- **Lean shifts.** At the fast beat calculate FL − FS. At the slow beat calculate SL − SS.
+- **Beat shifts.** With the short lean calculate SS − FS. With the long lean calculate SL − FL.
+- **Interaction.** Subtract the fast-beat lean shift from the slow-beat lean shift. The same result comes from subtracting the short-lean beat shift from the long-lean beat shift. Keep the signs: positive means later for each cue shift. A negative interaction means the lean shift was smaller at the slow beat.
 
 ### Worked example
 
@@ -44,9 +47,13 @@ These invented times come from one twin's twelve replies, filmed at 30 frames pe
 - **Change the lean, keep the beat.** At the fast beat, 21 − 13 = **8 frames later**. At the slow beat, 28 − 20 = **8 later**.
 - **Change the beat, keep the lean.** With the short lean, 20 − 13 = **7 frames later**. With the long lean, 28 − 21 = **7 later**.
 
-At 30 fps the protocol's 0.2-second threshold is 6 frames. Both changes clear it in both comparisons, and the repeats within any slip span only 2 frames. Score **both** for this twin. A timing pattern alone leaves open how the twin made the entrance or how it felt.
+Both cues delayed the reply by at least 6 frames in both comparisons. The largest within-slip range was 2 frames. Score **both**, with an interaction of 8 − 8 = **0**.
 
-Use **lean** when the lean clears the threshold twice and the beat changes little both times. Use **beat** for the reverse, and **both** when both clear it twice. If all shifts are small, write **no clear cue**. If the repeats scatter as much as the shifts, the paired comparisons disagree or reverse, practice changes the timing, or a required set is incomplete, write **unclear**.
+Now suppose the medians FS, FL, SS, SL are **12, 24, 24, 12**, each repeated exactly. The lean shifts are **+12, −12** frames. The interaction is −12 − (+12) = **−24 frames**. Record **interaction**. The lean delayed the reply at the fast beat and advanced it at the slow beat. Unequal shifts in the same direction can also show an interaction.
+
+**Score your own block.** Record the four signed shifts. Mark **lean** or **beat** when that cue delays the reply by at least T twice and the other cue’s two shifts are small. Mark **both** when both cues delay it by at least T twice. If all four shifts are small, record **no clear cue**. Independently flag **interaction** when its absolute size reaches T. For any other repeatable direction or mixed pattern, report the shifts in words. These labels describe these takes.
+
+Also mark **unclear** if a set is incomplete, practice drifted, or the three replies on one slip span T or more. For ambiguous frames, recalculate with the earliest and latest plausible marks in each affected cell. If a plausible combination changes a verdict, mark it **frame-sensitive / unclear** and keep the possible readings. Keep both twins’ pre-playback accounts, including any disagreement with their timing scores.
 
 ## Split-cue retake
 
