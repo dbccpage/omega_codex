@@ -3,7 +3,8 @@
 `lean_math generate` reads a reviewed math source from a Git commit and compiles
 those bytes in a fresh module directory using the root `lean-toolchain` and
 only `Init`. The translation receipt records both the compiler actually used
-and the source package's `fm/lean/math/lean-toolchain` when that file is present.
+and the source package’s `lean-toolchain` at the requested revision when that file is present.
+The current source package is `fm/lean/Math`. Older revisions use `fm/lean/math`.
 For the first edition these are Lean 4.33.0 and 4.34.1, respectively. The
 exporter checks each declaration's module, type, safety, equations and axiom
 dependencies before emitting Rust. It accepts raw natural literals and the
