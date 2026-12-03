@@ -15,9 +15,9 @@ ROOT = Path(__file__).resolve().parents[3]
 LEAN_MOVES = "dag/derivations/lean_receipt_relocations.json"
 # Each family advances when its own inputs change. Keep the preceding edition for provenance.
 SOURCE_EDITIONS = {
-    "f2_fundamental_calculus": (13, 11),
-    "f2_dyadic_schedules": (13, 11),
-    "f2_score_bounds": (13, 12),
+    "f2_fundamental_calculus": (14, 13),
+    "f2_dyadic_schedules": (14, 13),
+    "f2_score_bounds": (14, 13),
 }
 SUPPORT = "code/rust/checks/checks_g09/tests/support/current_custody.rs"
 
