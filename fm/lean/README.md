@@ -8,16 +8,17 @@ The [dependency spine](SPINE.md) explains the alternative roots, proved
 consequences, counterexamples, and open application bridges. The FM checkpoint indexes 579 Lean sources. Of these, 27 live in
 [U1](U1/README.md), including its four relation and observation foundations
 and the seven forwarding modules for earlier clients. The
-package also builds 11 modules from `Math/` and resolves four namespaced
-dependencies under `PhaseKernels/` and `WitnessedDifference/`. The other
-537 modules live in this directory. Import a shared math module by
+package also builds 11 modules from `Math/` and three from
+`WitnessedDifference/`. The other 538 modules live in this directory. Import a shared math module by
 its qualified name, for example `import Computation.CircuitCounting`.
 The original declaration namespaces are preserved.
 
-Import the [dyadic schedules proof](WitnessedDifference/DyadicSchedules.lean)
-with `import WitnessedDifference.DyadicSchedules`. The earlier
-`WitnessedDifference.F2.DyadicSchedules` import reaches the same proof through
-a [one-line forwarding module](ImportAliases/WitnessedDifference/F2/DyadicSchedules.lean).
+The earlier imports reach the same proofs through one-line modules in [ImportAliases](ImportAliases/).
+
+| FM proof | Current import | Earlier import |
+| --- | --- | --- |
+| [Cayley matrices](QiMatrixCayley.lean) | `QiMatrixCayley` | `PhaseKernels.QiMatrixCayley` |
+| [Dyadic schedules](WitnessedDifference/DyadicSchedules.lean) | `WitnessedDifference.DyadicSchedules` | `WitnessedDifference.F2.DyadicSchedules` |
 
 Run this command from the repository root.
 
