@@ -1,0 +1,82 @@
+{
+  "declarations": [
+    {
+      "axioms": [],
+      "bodies": {
+        "body": {
+          "kind": "add",
+          "left": {
+            "kind": "pow",
+            "left": {
+              "kind": "literal",
+              "value": 2
+            },
+            "right": {
+              "kind": "pow",
+              "left": {
+                "kind": "literal",
+                "value": 2
+              },
+              "right": {
+                "kind": "input"
+              }
+            }
+          },
+          "right": {
+            "kind": "literal",
+            "value": 1
+          }
+        }
+      },
+      "equations": [
+        "OmegaCodex.NumberTheory.FermatPrimes.fermatNum.eq_1"
+      ],
+      "name": "OmegaCodex.NumberTheory.FermatPrimes.fermatNum",
+      "rust_function": "fermat_num",
+      "type": "Nat → Nat"
+    },
+    {
+      "axioms": [],
+      "bodies": {
+        "base": {
+          "kind": "literal",
+          "value": 1
+        },
+        "step": {
+          "kind": "mul",
+          "left": {
+            "kind": "previous"
+          },
+          "right": {
+            "arg": {
+              "kind": "input"
+            },
+            "kind": "call",
+            "name": "OmegaCodex.NumberTheory.FermatPrimes.fermatNum"
+          }
+        }
+      },
+      "equations": [
+        "OmegaCodex.NumberTheory.FermatPrimes.fermatProd.eq_1",
+        "OmegaCodex.NumberTheory.FermatPrimes.fermatProd.eq_2"
+      ],
+      "name": "OmegaCodex.NumberTheory.FermatPrimes.fermatProd",
+      "rust_function": "fermat_product",
+      "type": "Nat → Nat"
+    }
+  ],
+  "lean_commit": "d8b18978322de05a8f3dba51ef03cf5461676c17",
+  "module": "NumberTheory.FermatPrimes",
+  "revision": "e9c2d13e0dbc2af90c79b70667db83d781de8595",
+  "rust_file": "fermat.rs",
+  "rust_sha256": "a120b535910cc8f7fecb9e9e41b447087cb2d79f829874cdd7417c7569ae5d94",
+  "sample_check": "Lean.Kernel.isDefEq",
+  "sample_count": 12,
+  "source": "fm/lean/math/number_theory/FermatPrimes.lean",
+  "source_sha256": "751e80e462ce04c46730ff31bf933b2318dc0b2587040fd4c29aadcf146176e2",
+  "source_toolchain": "leanprover/lean4:v4.34.1",
+  "source_toolchain_path": "fm/lean/math/lean-toolchain",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "toolchain_path": "lean-toolchain",
+  "values_sha256": "d590f1ade96dd4dcfdb4a51a2a63b79b8c6d42e8d01300cc121d434fc79da26b"
+}
