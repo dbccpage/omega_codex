@@ -22,7 +22,7 @@ ledger_rows:
 - WDP-CH01-N01
 prerequisites:
 - ../../002_s_n/sn.md
-- atlas/archive/000_eschaton/paper.md
+- atlas/archive/000_genesis/paper/paper.md
 aliases:
 - wdp_level_00
 - admitted_cut
