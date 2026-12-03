@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalStretchAssembly
-import computability.border_vnp.CrossingNormalization
-import computability.border_vnp.ModelGroundImage
-import computability.border_vnp.RateCrossing
+import Computability.BorderVNP.DiagonalStretchAssembly
+import Computability.BorderVNP.CrossingNormalization
+import Computability.BorderVNP.ModelGroundImage
+import Computability.BorderVNP.RateCrossing
 
 /-! # The profile-shortening hypothesis and the degree-component size in Theorem 3.2 -/
 

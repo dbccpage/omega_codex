@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRationalDegreeReduction
-import mathematical_physics.continuum_coulomb.quantum.QuantumRationalSpatialPackage
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRationalDegreeReduction
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRationalSpatialPackage
 
 namespace OAI
 

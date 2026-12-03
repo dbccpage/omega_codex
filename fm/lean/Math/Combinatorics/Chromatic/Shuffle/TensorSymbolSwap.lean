@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.SymbolSwap
-import combinatorics.chromatic.shuffle.GradedCoproduct
-import combinatorics.chromatic.walls.FilteredTensorComm
+import Combinatorics.Chromatic.Shuffle.SymbolSwap
+import Combinatorics.Chromatic.Shuffle.GradedCoproduct
+import Combinatorics.Chromatic.Walls.FilteredTensorComm
 
 namespace OAI
 

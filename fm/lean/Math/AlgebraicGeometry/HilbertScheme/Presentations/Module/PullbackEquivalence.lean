@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.FramePullbackComposition
+import AlgebraicGeometry.HilbertScheme.Presentations.FramePullbackComposition
 
 /-! # Pullback Equivalence -/
 

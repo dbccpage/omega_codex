@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.TransverseCurveEquation
+import Geometry.SurfaceImmersion.Geometry.TransverseCurveEquation
 
 namespace OAI
 

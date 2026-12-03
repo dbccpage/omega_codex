@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.point.SupportDimension
-import algebraic_geometry.cycle_class.geometric.StratumClosure
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportDimension
+import AlgebraicGeometry.CycleClass.Geometric.StratumClosure
 
 /-! # Support Image -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.prime_packets.AdelicMonomial
-import number_theory.prime_packets.AdelicRealIdentity
+import NumberTheory.PrimePackets.AdelicMonomial
+import NumberTheory.PrimePackets.AdelicRealIdentity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.ramsey.cycle_clique.construction.RawOrientations
-import combinatorics.ramsey.cycle_clique.construction.RawPermutation
-import combinatorics.ramsey.cycle_clique.construction.RawCliqueCompletion
+import Combinatorics.Ramsey.CycleClique.Construction.RawOrientations
+import Combinatorics.Ramsey.CycleClique.Construction.RawPermutation
+import Combinatorics.Ramsey.CycleClique.Construction.RawCliqueCompletion
 
 namespace OAI
 

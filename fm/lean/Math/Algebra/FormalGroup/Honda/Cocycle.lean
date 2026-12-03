@@ -1,4 +1,4 @@
-import algebra.formal_group.honda.ChainRule
+import Algebra.FormalGroup.Honda.ChainRule
 
 namespace OAI
 

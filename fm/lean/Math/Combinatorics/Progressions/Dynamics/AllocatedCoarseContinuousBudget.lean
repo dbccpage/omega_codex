@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedCoarseGenuineSource
-import combinatorics.progressions.estimates.AllocatedGenuineNativePartner
+import Combinatorics.Progressions.Estimates.AllocatedCoarseGenuineSource
+import Combinatorics.Progressions.Estimates.AllocatedGenuineNativePartner
 
 namespace OAI
 

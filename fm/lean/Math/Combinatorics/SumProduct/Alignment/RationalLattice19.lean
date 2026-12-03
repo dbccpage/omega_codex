@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sum_product.alignment.RationalLattice18
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.RationalLattice18
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

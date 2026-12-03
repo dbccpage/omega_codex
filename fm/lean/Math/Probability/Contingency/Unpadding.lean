@@ -1,5 +1,5 @@
 import Mathlib
-import probability.contingency.SmallPoincare
+import Probability.Contingency.SmallPoincare
 
 namespace OAI
 

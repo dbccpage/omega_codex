@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.LabelWeight
+import Analysis.VlasovMaxwell.Population.LabelWeight
 
 namespace OAI
 

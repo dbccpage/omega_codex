@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.NormalizedArgument
-import analysis.circle_domains.topology.CirclePathPrefixes
+import Analysis.CircleDomains.Modulus.NormalizedArgument
+import Analysis.CircleDomains.Topology.CirclePathPrefixes
 
 namespace OAI
 

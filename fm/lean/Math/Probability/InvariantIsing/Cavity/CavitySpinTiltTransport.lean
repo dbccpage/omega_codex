@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFullTilt
-import probability.invariant_ising.cavity.CavityQuadraticOneReplica
+import Probability.InvariantIsing.Cavity.CavityFullTilt
+import Probability.InvariantIsing.Cavity.CavityQuadraticOneReplica
 
 namespace OAI
 

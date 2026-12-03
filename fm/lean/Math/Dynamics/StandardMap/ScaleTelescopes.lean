@@ -1,4 +1,4 @@
-import dynamics.standard_map.ScaleLaws
+import Dynamics.StandardMap.ScaleLaws
 
 namespace OAI
 

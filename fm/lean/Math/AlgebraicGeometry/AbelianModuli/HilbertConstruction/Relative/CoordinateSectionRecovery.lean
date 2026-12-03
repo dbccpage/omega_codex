@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CoordinateSectionRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical.ProjectiveSectionData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CoordinateSectionRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Canonical.ProjectiveSectionData
 
 /-! # Coordinate Section Recovery -/
 

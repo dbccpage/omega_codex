@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedInheritedWorkStep
-import computability.border_vnp.PackedInheritedFlatOrder
-import computability.border_vnp.PackedInheritedParallelOrder
-import computability.border_vnp.ShortenPublicSubdivisionRows
+import Computability.BorderVNP.PackedInheritedWorkStep
+import Computability.BorderVNP.PackedInheritedFlatOrder
+import Computability.BorderVNP.PackedInheritedParallelOrder
+import Computability.BorderVNP.ShortenPublicSubdivisionRows
 
 /-! # Static port columns throughout the work-width replay
 

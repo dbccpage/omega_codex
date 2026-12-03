@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.RationalIntervalControl
-import analysis.circle_domains.sobolev.LineLIntegralAbsoluteContinuity
+import Analysis.CircleDomains.Topology.RationalIntervalControl
+import Analysis.CircleDomains.Sobolev.LineLIntegralAbsoluteContinuity
 import Mathlib.MeasureTheory.Measure.WithDensity
 
 namespace OAI

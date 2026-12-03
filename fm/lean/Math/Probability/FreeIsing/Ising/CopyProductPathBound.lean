@@ -1,5 +1,5 @@
-import probability.free_ising.ising.CopyPathVariance
-import probability.free_ising.ising.CopyProductVariance
+import Probability.FreeIsing.Ising.CopyPathVariance
+import Probability.FreeIsing.Ising.CopyProductVariance
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.CountableFieldEmbeddings
-import group_theory.polycyclic_recognition.algebra.CompleteValuedExtensions
+import GroupTheory.PolycyclicRecognition.Algebra.CountableFieldEmbeddings
+import GroupTheory.PolycyclicRecognition.Algebra.CompleteValuedExtensions
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.RingTheory.EssentialFiniteness

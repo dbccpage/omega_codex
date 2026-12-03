@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.SubexpTautologyProgram
-import algorithms.subexponential_sat.ExecLiteralDedupProgram
-import algorithms.subexponential_sat.ProgramFrames
-import algorithms.subexponential_sat.BitProgramSpace
+import Algorithms.SubexponentialSAT.SubexpTautologyProgram
+import Algorithms.SubexponentialSAT.ExecLiteralDedupProgram
+import Algorithms.SubexponentialSAT.ProgramFrames
+import Algorithms.SubexponentialSAT.BitProgramSpace
 
 /-! Concrete negated singleton generation for the disjoint B child.
 The fixed routine consumes a unary literal-record list on stack 0 and prepends

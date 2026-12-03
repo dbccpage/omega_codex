@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.HeadSumSpace
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryAdapter
-import algorithms.subexponential_sat.sqrt_log_space.HeadRepresentativeSemantics
-import algorithms.subexponential_sat.sqrt_log_space.CommandRegisterFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadSumSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryAdapter
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadRepresentativeSemantics
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CommandRegisterFrames
 
 /-! Concrete head-sum assembly. The first head gate receives a physically
 cleared arithmetic bank; persistent source parameters remain outside that bank.

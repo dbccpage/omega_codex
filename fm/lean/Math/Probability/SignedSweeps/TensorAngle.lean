@@ -1,5 +1,5 @@
-import probability.signed_sweeps.DensityComparison
-import probability.signed_sweeps.TensorSupport
+import Probability.SignedSweeps.DensityComparison
+import Probability.SignedSweeps.TensorSupport
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryBootPaths
-import computability.border_vnp.PackedRoutingControls
-import computability.border_vnp.GeometryAdviceAllocation
+import Computability.BorderVNP.PackedHistoryBootPaths
+import Computability.BorderVNP.PackedRoutingControls
+import Computability.BorderVNP.GeometryAdviceAllocation
 
 /-! # Routing and delivery operands after the native signed pack-history prefix -/
 

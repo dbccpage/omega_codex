@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityLinearSpinEvaluation
-import probability.invariant_ising.magnetic.RestrictedDepthPair
-import probability.invariant_ising.magnetic.RestrictedLinearCoordinate
+import Probability.InvariantIsing.Cavity.CavityLinearSpinEvaluation
+import Probability.InvariantIsing.Magnetic.RestrictedDepthPair
+import Probability.InvariantIsing.Magnetic.RestrictedLinearCoordinate
 
 namespace OAI
 

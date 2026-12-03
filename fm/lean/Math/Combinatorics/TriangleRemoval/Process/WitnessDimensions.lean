@@ -1,11 +1,11 @@
 import Mathlib
-import combinatorics.triangle_removal.queries.CallPath
-import combinatorics.triangle_removal.queries.CallPathCollisionWitness
-import combinatorics.triangle_removal.queries.Address
-import combinatorics.triangle_removal.queries.MemAddressId
-import combinatorics.triangle_removal.process.IndexedWitnessCode
-import combinatorics.triangle_removal.process.MatchingSeedFullEdge
-import combinatorics.triangle_removal.queries.VertexCall
+import Combinatorics.TriangleRemoval.Queries.CallPath
+import Combinatorics.TriangleRemoval.Queries.CallPathCollisionWitness
+import Combinatorics.TriangleRemoval.Queries.Address
+import Combinatorics.TriangleRemoval.Queries.MemAddressId
+import Combinatorics.TriangleRemoval.Process.IndexedWitnessCode
+import Combinatorics.TriangleRemoval.Process.MatchingSeedFullEdge
+import Combinatorics.TriangleRemoval.Queries.VertexCall
 
 namespace OAI
 

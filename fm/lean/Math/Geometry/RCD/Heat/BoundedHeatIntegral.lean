@@ -1,6 +1,6 @@
-import geometry.rcd.heat.HeatRadonDensity
-import geometry.rcd.heat.BoundedHeatLimit
-import geometry.rcd.metric.BoundedContinuousL2Approximation
+import Geometry.RCD.Heat.HeatRadonDensity
+import Geometry.RCD.Heat.BoundedHeatLimit
+import Geometry.RCD.Metric.BoundedContinuousL2Approximation
 
 namespace OAI
 

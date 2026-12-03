@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.ExteriorLeadingCoefficient
-import mathematical_physics.defocusing_nls.certificates.ExteriorRealProjection
+import MathematicalPhysics.DefocusingNLS.Certificates.ExteriorLeadingCoefficient
+import MathematicalPhysics.DefocusingNLS.Certificates.ExteriorRealProjection
 
 namespace OAI
 

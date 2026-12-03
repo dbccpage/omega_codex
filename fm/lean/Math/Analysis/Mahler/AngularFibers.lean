@@ -1,5 +1,5 @@
-import analysis.mahler.ImplicitAngle
-import analysis.mahler.SineBound
+import Analysis.Mahler.ImplicitAngle
+import Analysis.Mahler.SineBound
 
 namespace OAI
 

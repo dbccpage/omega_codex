@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.RepeatedPatternPrior
-import number_theory.ostmann.zero_density.FinitePriorDensity
+import NumberTheory.Ostmann.Construction.RepeatedPatternPrior
+import NumberTheory.Ostmann.ZeroDensity.FinitePriorDensity
 
 namespace OAI
 

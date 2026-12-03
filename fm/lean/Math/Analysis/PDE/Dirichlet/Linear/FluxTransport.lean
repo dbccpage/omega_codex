@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.linear.Divergence
+import Analysis.PDE.Dirichlet.Linear.Divergence
 
 open Set Filter InnerProductSpace
 open scoped ContDiff Topology Matrix.Norms.Elementwise

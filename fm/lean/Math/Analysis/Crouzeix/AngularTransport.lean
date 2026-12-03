@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.crouzeix.InteriorCollar
-import analysis.crouzeix.PhysicalModule
+import Analysis.Crouzeix.InteriorCollar
+import Analysis.Crouzeix.PhysicalModule
 
 namespace OAI
 

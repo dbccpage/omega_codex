@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpSetupBoundSpec
-import algorithms.subexponential_sat.SubexpSetupControl
-import algorithms.subexponential_sat.SubexpSetupCounters
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpSetupBoundSpec
+import Algorithms.SubexponentialSAT.SubexpSetupControl
+import Algorithms.SubexponentialSAT.SubexpSetupCounters
 
 namespace OAI.Algorithms
 

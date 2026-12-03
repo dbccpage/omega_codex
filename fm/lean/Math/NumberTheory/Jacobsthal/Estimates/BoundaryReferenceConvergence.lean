@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.analysis.ContinuousReference
-import number_theory.jacobsthal.primes.BoundaryPrimeStep
-import number_theory.jacobsthal.primes.ReferenceSourcePrimeSets
+import NumberTheory.Jacobsthal.Analysis.ContinuousReference
+import NumberTheory.Jacobsthal.Primes.BoundaryPrimeStep
+import NumberTheory.Jacobsthal.Primes.ReferenceSourcePrimeSets
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedActorGate
-import hierarchy.DescentDatedActorAperture
+import Hierarchy.DescentDatedActorGate
+import Hierarchy.DescentDatedActorAperture
 
 namespace OAI
 /-! The actor gate reads scalar headers and the three pages of its own broadcast. -/

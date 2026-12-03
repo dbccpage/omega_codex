@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GlobalRegion
-import number_theory.dirichlet_l.detector.EulerHolomorphic
+import NumberTheory.DirichletL.Detector.GlobalRegion
+import NumberTheory.DirichletL.Detector.EulerHolomorphic
 
 namespace OAI
 

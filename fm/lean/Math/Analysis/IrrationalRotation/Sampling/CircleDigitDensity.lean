@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.couplings.CircleDigitCoupling
+import Analysis.IrrationalRotation.Couplings.CircleDigitCoupling
 
 namespace OAI
 

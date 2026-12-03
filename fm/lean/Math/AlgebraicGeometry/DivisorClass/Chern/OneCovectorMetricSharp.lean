@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.AntiOneFormCoordinates
-import analysis.hodge_theory.decomposition.MetricDualBasis
-import analysis.hodge_theory.decomposition.BilinearFormMetric
-import algebraic_geometry.complex_multiplication.hodge_comparison.CovectorPair
+import AlgebraicGeometry.DivisorClass.Chern.AntiOneFormCoordinates
+import Analysis.HodgeTheory.Decomposition.MetricDualBasis
+import Analysis.HodgeTheory.Decomposition.BilinearFormMetric
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CovectorPair
 
 /-! # One Covector Metric Sharp -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.PullbackIso
-import algebraic_geometry.divisors.line_bundles.open.SupportRestriction
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.PullbackIso
+import AlgebraicGeometry.Divisors.LineBundles.Open.SupportRestriction
 
 /-! # Open Support Pullback -/
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianClippedStieltjes
+import Probability.InvariantIsing.Gaussian.GaussianClippedStieltjes
 
 namespace OAI
 

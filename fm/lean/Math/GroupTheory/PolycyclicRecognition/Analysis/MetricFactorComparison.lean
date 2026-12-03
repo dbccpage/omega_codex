@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.TemplateBoxEnvelopes
+import GroupTheory.PolycyclicRecognition.Analysis.TemplateBoxEnvelopes
 
 namespace OAI
 

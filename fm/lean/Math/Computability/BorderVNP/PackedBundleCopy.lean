@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedReportWriter
-import computability.border_vnp.CellPacketChunk
+import Computability.BorderVNP.PackedReportWriter
+import Computability.BorderVNP.CellPacketChunk
 
 /-! # Native copying of scalar bundle-directory sections -/
 

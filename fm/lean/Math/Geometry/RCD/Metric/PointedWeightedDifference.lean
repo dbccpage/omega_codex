@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.PointedTestLocalization
-import geometry.rcd.sobolev.WeightedEnergyDifference
+import Geometry.RCD.Sobolev.PointedTestLocalization
+import Geometry.RCD.Sobolev.WeightedEnergyDifference
 
 namespace OAI
 

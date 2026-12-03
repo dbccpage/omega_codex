@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularStoppedOuterCoefficient
-import number_theory.cubic_moment.estimates.CenteredProductHeight
+import NumberTheory.CubicMoment.Angular.AngularStoppedOuterCoefficient
+import NumberTheory.CubicMoment.Estimates.CenteredProductHeight
 
 namespace OAI
 

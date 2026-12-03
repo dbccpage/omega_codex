@@ -1,6 +1,6 @@
-import analysis.fourier.local_smoothing.Main
-import analysis.fourier.bochner_riesz.MainTheorem
-import analysis.fourier.radial.BRConjecture
+import Analysis.Fourier.LocalSmoothing.Main
+import Analysis.Fourier.BochnerRiesz.MainTheorem
+import Analysis.Fourier.Radial.BRConjecture
 
 /-! # Bochner–Riesz estimates throughout the strict range -/
 

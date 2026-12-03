@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPublicEndpointMerge
-import computability.border_vnp.ShortenStaticOldRows
+import Computability.BorderVNP.ShortenPublicEndpointMerge
+import Computability.BorderVNP.ShortenStaticOldRows
 
 /-!
 # Public cable and site table for the next shortening epoch

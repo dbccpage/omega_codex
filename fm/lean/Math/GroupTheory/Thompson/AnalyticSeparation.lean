@@ -1,4 +1,4 @@
-import group_theory.thompson.AnalyticSinc
+import GroupTheory.Thompson.AnalyticSinc
 import Mathlib.Analysis.Normed.Group.Basic
 
 namespace OAI

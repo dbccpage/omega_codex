@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityFiniteGroupSelection
+import Probability.InvariantIsing.Cavity.CavityFiniteGroupSelection
 
 namespace OAI
 

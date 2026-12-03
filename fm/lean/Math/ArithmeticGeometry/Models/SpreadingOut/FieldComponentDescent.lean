@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.FiniteOpenDescent
+import ArithmeticGeometry.Models.SpreadingOut.FiniteOpenDescent
 import Mathlib.RingTheory.Algebraic.Basic
 
 /-! # Field Component Descent -/

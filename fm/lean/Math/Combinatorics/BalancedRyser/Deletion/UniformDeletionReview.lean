@@ -1,5 +1,5 @@
 import Mathlib.Data.ZMod.Basic
-import combinatorics.balanced_ryser.deletion.UniformDeletionMoments
+import Combinatorics.BalancedRyser.Deletion.UniformDeletionMoments
 
 namespace OAI
 

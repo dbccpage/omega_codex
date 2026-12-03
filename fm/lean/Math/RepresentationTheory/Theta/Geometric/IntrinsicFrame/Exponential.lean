@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.family.ChartOpenImage
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicHolomorphicExponentialOn
+import RepresentationTheory.Theta.Geometric.Family.ChartOpenImage
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicHolomorphicExponentialOn
 
 /-! # Exponential -/
 

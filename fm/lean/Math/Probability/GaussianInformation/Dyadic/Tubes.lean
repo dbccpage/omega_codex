@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.dyadic.GridSpread
+import Probability.GaussianInformation.Dyadic.GridSpread
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Set

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ChamberExtremeDirections
+import GroupTheory.PolycyclicRecognition.Algebra.ChamberExtremeDirections
 import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 
 namespace OAI

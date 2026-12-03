@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.DetectorDyadicProfiles
-import number_theory.dirichlet_l.hecke.DetectorProfilesCutoffs
+import NumberTheory.DirichletL.Hecke.DetectorDyadicProfiles
+import NumberTheory.DirichletL.Hecke.DetectorProfilesCutoffs
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.FreshCoins
+import Probability.ThorpShuffle.FreshCoins
 
 namespace OAI
 

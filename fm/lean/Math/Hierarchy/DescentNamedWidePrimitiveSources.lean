@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedLeafCoordinates
-import hierarchy.DescentNamedPostEarlyPreflight
-import hierarchy.DescentTerminalPrimitivePrivateFields
-import hierarchy.DescentNamedWideFlightSources
-import hierarchy.DescentNamedScheduledRasters
+import Hierarchy.DescentNamedLeafCoordinates
+import Hierarchy.DescentNamedPostEarlyPreflight
+import Hierarchy.DescentTerminalPrimitivePrivateFields
+import Hierarchy.DescentNamedWideFlightSources
+import Hierarchy.DescentNamedScheduledRasters
 
 namespace OAI
 /-! # The observed wide inputs on the physically scheduled primitive page -/

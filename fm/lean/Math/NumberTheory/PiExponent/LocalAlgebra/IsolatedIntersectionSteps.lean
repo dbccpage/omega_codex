@@ -1,7 +1,7 @@
 import Lean.Elab.Tactic.Omega
 import Mathlib.RingTheory.Ideal.Colon
 import Mathlib.RingTheory.Ideal.MinimalPrime.Localization
-import number_theory.pi_exponent.local_algebra.GenericCombination
+import NumberTheory.PiExponent.LocalAlgebra.GenericCombination
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import probability.strong_rayleigh.BivariateStability
-import probability.strong_rayleigh.PairCoefficients
-import probability.strong_rayleigh.TwoCoordinateCoefficients
-import probability.strong_rayleigh.TiltScaling
+import Probability.StrongRayleigh.BivariateStability
+import Probability.StrongRayleigh.PairCoefficients
+import Probability.StrongRayleigh.TwoCoordinateCoefficients
+import Probability.StrongRayleigh.TiltScaling
 
 namespace OAI
 

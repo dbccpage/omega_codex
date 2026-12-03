@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ProfileIterationBudget
-import measure_theory.falconer.incidence.ProfileBlockBudget
+import MeasureTheory.Falconer.Recursion.ProfileIterationBudget
+import MeasureTheory.Falconer.Incidence.ProfileBlockBudget
 
 namespace OAI
 

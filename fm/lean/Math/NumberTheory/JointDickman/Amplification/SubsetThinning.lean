@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.SubsetPartition
-import number_theory.joint_dickman.probability.FairSplitChannel
+import NumberTheory.JointDickman.Amplification.SubsetPartition
+import NumberTheory.JointDickman.Probability.FairSplitChannel
 
 namespace OAI
 

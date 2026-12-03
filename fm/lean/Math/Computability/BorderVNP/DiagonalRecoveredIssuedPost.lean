@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalRecoveredBootVisitCharges
-import computability.border_vnp.DiagonalIssuedChargeDomains
+import Computability.BorderVNP.DiagonalRecoveredBootVisitCharges
+import Computability.BorderVNP.DiagonalIssuedChargeDomains
 
 /-! # The original boot charges from front and post on the registered route -/
 

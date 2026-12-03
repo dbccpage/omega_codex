@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.comparison.BoundedClassApproximation
+import Geometry.IsometricImmersion.Comparison.BoundedClassApproximation
 import Mathlib.Topology.GDelta.Basic
 
 namespace OAI

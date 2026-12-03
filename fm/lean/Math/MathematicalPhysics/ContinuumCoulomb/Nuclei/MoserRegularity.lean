@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.MoserFlux
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserFlux
 
 namespace OAI
 

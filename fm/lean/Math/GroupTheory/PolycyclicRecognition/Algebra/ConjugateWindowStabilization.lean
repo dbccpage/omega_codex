@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.ShortSubgroupChains
+import GroupTheory.PolycyclicRecognition.Analysis.ShortSubgroupChains
 import Mathlib.Data.Int.Interval
 
 namespace OAI

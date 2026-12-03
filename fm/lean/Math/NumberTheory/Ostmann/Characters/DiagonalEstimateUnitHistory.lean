@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.DiagonalEstimateHistoryExpansion
-import number_theory.ostmann.characters.DiagonalEstimateUnitMatching
+import NumberTheory.Ostmann.Characters.DiagonalEstimateHistoryExpansion
+import NumberTheory.Ostmann.Characters.DiagonalEstimateUnitMatching
 
 namespace OAI
 

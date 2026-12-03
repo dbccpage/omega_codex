@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.DominatedAffineComparison
-import group_theory.polycyclic_recognition.analysis.BasepointAffineSeparation
+import GroupTheory.PolycyclicRecognition.Analysis.DominatedAffineComparison
+import GroupTheory.PolycyclicRecognition.Analysis.BasepointAffineSeparation
 
 namespace OAI
 

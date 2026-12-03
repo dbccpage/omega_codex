@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticMainCoefficientBound
+import NumberTheory.Ostmann.Quadratic.QuadraticMainCoefficientBound
 
 namespace OAI
 

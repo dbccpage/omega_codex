@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.isotropic.TranslationCommutation
-import algebraic_geometry.picard.poincare_bundle.OriginPathDefectSymmetry
-import algebraic_geometry.picard.poincare_bundle.InducingFormulaFieldSymmetry
+import AlgebraicGeometry.Picard.PoincareBundle.Isotropic.TranslationCommutation
+import AlgebraicGeometry.Picard.PoincareBundle.OriginPathDefectSymmetry
+import AlgebraicGeometry.Picard.PoincareBundle.InducingFormulaFieldSymmetry
 
 /-! # Translation Defect Symmetry -/
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScaledWeightedInverse
-import measure_theory.falconer.fourier.SeparatedInverseIntegration
+import MeasureTheory.Falconer.Estimates.ScaledWeightedInverse
+import MeasureTheory.Falconer.Fourier.SeparatedInverseIntegration
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.ReindexProduct
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.RefinedFactorization
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.ReindexProduct
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.RefinedFactorization
 
 /-! # Reindex Composition -/
 

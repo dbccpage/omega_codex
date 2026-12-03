@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.radius.Dyadic
+import Analysis.Fourier.SquareFunction.Radius.Dyadic
 
 /-! The reverse dyadic-radius comparison, used to pass the exact Stein
 Plancherel identity to the smooth low-frequency square function. -/

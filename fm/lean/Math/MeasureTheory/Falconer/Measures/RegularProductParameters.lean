@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarScaleAlignment
+import MeasureTheory.Falconer.Estimates.ScalarScaleAlignment
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.CompactSelectedReplacement
+import Analysis.Conductivity.Variational.CompactSelectedReplacement
 
 namespace OAI
 

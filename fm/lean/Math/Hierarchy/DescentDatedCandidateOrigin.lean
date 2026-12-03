@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedPeerAperture
-import hierarchy.DescentResetTrunkChip
-import hierarchy.DescentResetTrunkScalar
+import Hierarchy.DescentDatedPeerAperture
+import Hierarchy.DescentResetTrunkChip
+import Hierarchy.DescentResetTrunkScalar
 
 namespace OAI
 /-! # From issued roots to the physical peer directory and the observed trunk tags -/

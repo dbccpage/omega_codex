@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PacketLineConcentration
+import Analysis.LipschitzHilbert.Packets.PacketLineConcentration
 
 namespace OAI
 

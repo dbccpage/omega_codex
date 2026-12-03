@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.BandGroupSampling
+import Combinatorics.EditApproximation.Geometry.BandGroupSampling
 
 namespace OAI
 

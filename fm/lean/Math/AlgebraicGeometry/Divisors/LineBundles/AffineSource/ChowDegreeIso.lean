@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.affine_source.ChowIsoPushforward
-import algebraic_geometry.divisors.line_bundles.line_bundle.ChowOverProjection
-import algebraic_geometry.divisors.line_bundles.line_bundle.SeparatedChowIso
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.ChowIsoPushforward
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ChowOverProjection
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.SeparatedChowIso
 
 /-! # Chow Degree Iso -/
 

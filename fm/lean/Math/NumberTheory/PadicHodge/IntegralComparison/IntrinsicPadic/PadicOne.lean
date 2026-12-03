@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.FirstThreeCechReduction
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.OrdinaryReduction
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.SmallReductionSquare
+import NumberTheory.PadicHodge.IntegralComparison.FirstThreeCechReduction
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.OrdinaryReduction
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.SmallReductionSquare
 
 /-! # Padic One -/
 

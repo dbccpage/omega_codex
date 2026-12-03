@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.AffineClippedIntervals
-import analysis.circle_domains.modulus.CountableConcatenationLength
+import Analysis.CircleDomains.Topology.AffineClippedIntervals
+import Analysis.CircleDomains.Modulus.CountableConcatenationLength
 
 namespace OAI
 

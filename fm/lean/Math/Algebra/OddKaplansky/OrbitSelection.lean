@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.WeightedProjection
+import Algebra.OddKaplansky.WeightedProjection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.PotentialFrostman
+import MeasureTheory.Falconer.Recursion.PotentialFrostman
 import Mathlib.MeasureTheory.Integral.Lebesgue.Map
 
 namespace OAI

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.AlgebraFreeExpectation
-import analysis.commutator.HankelAlgebra
+import Analysis.Commutator.AlgebraFreeExpectation
+import Analysis.Commutator.HankelAlgebra
 
 namespace OAI
 

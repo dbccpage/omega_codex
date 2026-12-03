@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.ComplexDeterminantBaseChange
-import algebraic_geometry.intersection_theory.projection_formula.flat.Extension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ComplexDeterminantBaseChange
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Flat.Extension
 
 /-! # Resolution Local Exact -/
 

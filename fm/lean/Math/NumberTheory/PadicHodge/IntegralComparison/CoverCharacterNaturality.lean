@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.CoverCharacter
+import NumberTheory.PadicHodge.IntegralComparison.CoverCharacter
 
 /-! # Cover Character Naturality -/
 

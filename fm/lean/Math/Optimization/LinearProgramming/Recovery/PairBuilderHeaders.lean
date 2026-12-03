@@ -1,6 +1,6 @@
-import optimization.linear_programming.ram.FrameHeaders
-import optimization.linear_programming.ram.RAMFrame
-import optimization.linear_programming.ram.CallableOddLeaf
+import Optimization.LinearProgramming.RAM.FrameHeaders
+import Optimization.LinearProgramming.RAM.RAMFrame
+import Optimization.LinearProgramming.RAM.CallableOddLeaf
 
 /-! Fresh staging headers may read a fixed set of actual registers. Their cost is independent
 of old values in all other logical registers, including unrelated hidden solver state. -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme.SupportNeighborhoodDetection
-import algebraic_geometry.cycle_class.thom.open.ImageComplement
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SupportNeighborhoodDetection
+import AlgebraicGeometry.CycleClass.Thom.Open.ImageComplement
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 
 /-! # Regular Open -/

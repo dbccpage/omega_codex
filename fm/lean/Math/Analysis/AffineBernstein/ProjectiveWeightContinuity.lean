@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.MatrixMetric
-import analysis.affine_bernstein.TubeInvariantSmooth
+import Analysis.AffineBernstein.MatrixMetric
+import Analysis.AffineBernstein.TubeInvariantSmooth
 
 namespace OAI
 

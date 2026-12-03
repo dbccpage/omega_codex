@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.MeshSpectralUpper
+import Topology.ArtinGroups.ParabolicIntersections.MeshSpectralUpper
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import number_theory.totient_asymptotic.FailedRowCutoff
-import number_theory.totient_asymptotic.ProjectedGaussian
-import number_theory.totient_asymptotic.UniformPrefactor
-import number_theory.totient_asymptotic.CollisionScale
-import number_theory.totient_asymptotic.RenewalInput
+import NumberTheory.TotientAsymptotic.FailedRowCutoff
+import NumberTheory.TotientAsymptotic.ProjectedGaussian
+import NumberTheory.TotientAsymptotic.UniformPrefactor
+import NumberTheory.TotientAsymptotic.CollisionScale
+import NumberTheory.TotientAsymptotic.RenewalInput
 
 namespace OAI
 

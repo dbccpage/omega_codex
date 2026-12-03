@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.OpenFrames
-import algebraic_geometry.sheaf_cohomology.projective.ModuleComposition
+import AlgebraicGeometry.SheafCohomology.Projective.OpenFrames
+import AlgebraicGeometry.SheafCohomology.Projective.ModuleComposition
 
 /-! # Open Over Coherence -/
 

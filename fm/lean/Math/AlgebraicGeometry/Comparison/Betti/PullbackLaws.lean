@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.smooth.ReferenceCongruence
+import AlgebraicGeometry.Comparison.Betti.Smooth.ReferenceCongruence
 
 /-! # Pullback Laws -/
 

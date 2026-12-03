@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.VisualTrivialSegment
-import topology.artin_groups.parabolic_intersections.WeakMalnormalAlgebra
+import Topology.ArtinGroups.ParabolicIntersections.VisualTrivialSegment
+import Topology.ArtinGroups.ParabolicIntersections.WeakMalnormalAlgebra
 
 namespace OAI
 

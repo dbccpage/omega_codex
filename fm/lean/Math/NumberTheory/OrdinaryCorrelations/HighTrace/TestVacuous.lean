@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.SpecPrimeSlot
-import number_theory.ordinary_correlations.high_trace.AttachedMetadata
-import number_theory.ordinary_correlations.high_trace.Cylinder
-import number_theory.ordinary_correlations.high_trace.IntegerResidues
+import NumberTheory.OrdinaryCorrelations.HighTrace.SpecPrimeSlot
+import NumberTheory.OrdinaryCorrelations.HighTrace.AttachedMetadata
+import NumberTheory.OrdinaryCorrelations.HighTrace.Cylinder
+import NumberTheory.OrdinaryCorrelations.HighTrace.IntegerResidues
 
 namespace OAI
 

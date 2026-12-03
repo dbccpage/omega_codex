@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatRelativeTangent
-import geometry.rcd.transport.RelativeEntropyIntegral
+import Geometry.RCD.Heat.HeatRelativeTangent
+import Geometry.RCD.Transport.RelativeEntropyIntegral
 
 namespace OAI
 

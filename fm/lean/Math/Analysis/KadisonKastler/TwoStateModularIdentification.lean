@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.TwoStateGraphCompression
-import analysis.kadison_kastler.TwoStateCornerCovariance
-import analysis.kadison_kastler.ModularIsometryTransport
-import analysis.kadison_kastler.ModularActionVector
+import Analysis.KadisonKastler.TwoStateGraphCompression
+import Analysis.KadisonKastler.TwoStateCornerCovariance
+import Analysis.KadisonKastler.ModularIsometryTransport
+import Analysis.KadisonKastler.ModularActionVector
 
 namespace OAI
 

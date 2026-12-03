@@ -1,6 +1,6 @@
-import computability.perfect_completeness.machines.BinaryHeaderMachine
-import computability.perfect_completeness.machines.NormalizationLoopMachine
-import computability.unique_games.machines.MachineFiniteAlphabet
+import Computability.PerfectCompleteness.Machines.BinaryHeaderMachine
+import Computability.PerfectCompleteness.Machines.NormalizationLoopMachine
+import Computability.UniqueGames.Machines.MachineFiniteAlphabet
 
 namespace OAI
 

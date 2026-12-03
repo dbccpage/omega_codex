@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.BorderCharacteristic
-import computability.border_vnp.ModelGroundImage
-import computability.border_vnp.ModelGateExtension
+import LinearAlgebra.SpectralBooks.BorderCharacteristic
+import Computability.BorderVNP.ModelGroundImage
+import Computability.BorderVNP.ModelGateExtension
 
 /-! # Transfer of the companion degree-component circuit lower bound -/
 

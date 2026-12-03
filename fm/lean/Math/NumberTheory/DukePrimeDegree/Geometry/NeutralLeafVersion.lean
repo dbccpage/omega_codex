@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.InvariantVersion
-import number_theory.duke_prime_degree.geometry.NeutralWeightSpace
+import NumberTheory.DukePrimeDegree.Dynamics.InvariantVersion
+import NumberTheory.DukePrimeDegree.Geometry.NeutralWeightSpace
 
 namespace OAI
 

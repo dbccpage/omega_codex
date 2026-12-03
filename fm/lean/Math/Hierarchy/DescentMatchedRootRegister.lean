@@ -1,5 +1,5 @@
-import hierarchy.DescentMatchedPublicOrigins
-import hierarchy.DescentNamedOriginalRegister
+import Hierarchy.DescentMatchedPublicOrigins
+import Hierarchy.DescentNamedOriginalRegister
 
 namespace OAI
 /-! # Original root register at a scheduled reset -/

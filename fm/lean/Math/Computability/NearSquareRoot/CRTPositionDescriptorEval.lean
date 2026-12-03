@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTPositionDescriptor
-import computability.near_square_root.CRTPositionMirror
-import computability.near_square_root.CRTControlledPositions
+import Computability.NearSquareRoot.CRTPositionDescriptor
+import Computability.NearSquareRoot.CRTPositionMirror
+import Computability.NearSquareRoot.CRTControlledPositions
 
 /-! # Correctness of the executable bit-position reflection tables -/
 

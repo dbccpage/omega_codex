@@ -1,5 +1,5 @@
-import computability.vpvnp.GrassmannRigidityFrames
-import hierarchy.GrassmannTransitivity
+import Computability.VPVNP.GrassmannRigidityFrames
+import Hierarchy.GrassmannTransitivity
 
 namespace OAI
 namespace Computability.VPVNP.Grassmann.Rigidity

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.BlockPairingBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.KernelProducts
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ChoiceKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.BlockPairingBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.KernelProducts
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ChoiceKernel
 
 /-! # Kernel Parameter Base Change -/
 

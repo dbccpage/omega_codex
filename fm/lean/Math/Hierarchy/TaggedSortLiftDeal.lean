@@ -1,4 +1,4 @@
-import hierarchy.TaggedSortLiftStage
+import Hierarchy.TaggedSortLiftStage
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Algebra.BigOperators.Ring.Finset

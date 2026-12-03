@@ -1,4 +1,4 @@
-import computability.finite_compiler.Transition
+import Computability.FiniteCompiler.Transition
 
 namespace OAI
 

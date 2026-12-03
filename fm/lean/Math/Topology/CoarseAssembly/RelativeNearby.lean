@@ -1,5 +1,5 @@
-import topology.coarse_assembly.K1Nearby
-import topology.coarse_assembly.RelativeUnitary
+import Topology.CoarseAssembly.K1Nearby
+import Topology.CoarseAssembly.RelativeUnitary
 
 namespace OAI
 

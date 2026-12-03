@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteProcessorEndpointLive
-import computability.border_vnp.TeamSiteProcessorRow
+import Computability.BorderVNP.FiniteProcessorEndpointLive
+import Computability.BorderVNP.TeamSiteProcessorRow
 
 /-! # Neutral raw-input and final-sorting phases of the finite-field processor -/
 

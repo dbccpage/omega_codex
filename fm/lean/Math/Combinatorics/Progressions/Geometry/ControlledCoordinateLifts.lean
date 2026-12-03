@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RealGeneratorCombinations
-import combinatorics.progressions.linear.RationalTaggedSpanProjection
+import Combinatorics.Progressions.Estimates.RealGeneratorCombinations
+import Combinatorics.Progressions.Linear.RationalTaggedSpanProjection
 
 namespace OAI
 

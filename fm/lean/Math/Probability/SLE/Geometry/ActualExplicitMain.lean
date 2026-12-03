@@ -1,6 +1,6 @@
-import probability.sle.gauge.ActualDenseCoverProbability
-import probability.sle.gauge.DenseCoverExpectation
-import probability.sle.geometry.SpatialExhaustion
+import Probability.SLE.Gauge.ActualDenseCoverProbability
+import Probability.SLE.Gauge.DenseCoverExpectation
+import Probability.SLE.Geometry.SpatialExhaustion
 
 namespace OAI
 

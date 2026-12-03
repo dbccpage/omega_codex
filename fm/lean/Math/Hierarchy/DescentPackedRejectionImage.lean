@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedRejection
-import three_flat.ram.PhysicalExactRun
+import Hierarchy.DescentPackedRejection
+import ThreeFlat.RAM.PhysicalExactRun
 
 namespace OAI
 /-! # Deterministic physical image of the packed initial seed rejection -/

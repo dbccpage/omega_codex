@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.ZeroIdeals
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.ModuleCech
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.IntegerQuotient
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.ZeroIdeals
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.ModuleCech
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.IntegerQuotient
 
 /-! # Zero Cech -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.Model
-import analysis.biholder_transport.geodesics.SprayMinimizing
-import analysis.biholder_transport.geodesics.EndpointIdentity
+import Analysis.BiholderTransport.Model
+import Analysis.BiholderTransport.Geodesics.SprayMinimizing
+import Analysis.BiholderTransport.Geodesics.EndpointIdentity
 
 namespace OAI
 

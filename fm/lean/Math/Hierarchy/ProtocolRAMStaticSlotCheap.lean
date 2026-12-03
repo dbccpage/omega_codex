@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMStaticPorts
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProtocolRAMStaticPorts
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Allowed word instructions for the fixed slot and lane multiplier -/

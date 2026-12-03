@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.WordRangeReplay
+import NumberTheory.Ostmann.Construction.WordRangeReplay
 
 namespace OAI
 

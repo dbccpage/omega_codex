@@ -1,5 +1,5 @@
-import hierarchy.DescentResetPeerDirectory
-import hierarchy.DescentContactDonorReached
+import Hierarchy.DescentResetPeerDirectory
+import Hierarchy.DescentContactDonorReached
 
 namespace OAI
 /-! # The three-port directory after the genuine preceding sender exchange -/

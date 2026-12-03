@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryShapeSlots
-import hierarchy.DescentIncomingHosts
-import hierarchy.DescentCalendarNumbers
+import Hierarchy.DescentOrdinaryShapeSlots
+import Hierarchy.DescentIncomingHosts
+import Hierarchy.DescentCalendarNumbers
 
 namespace OAI
 /-! # The physical compact root labels fit the next calendar host bank -/

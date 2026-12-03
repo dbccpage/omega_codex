@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.SheafTraceDegree
-import arithmetic_geometry.ordinary_locus.openness.FiniteFlatChartModule
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.SheafTraceDegree
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiniteFlatChartModule
 
 /-! # Trace Rank -/
 

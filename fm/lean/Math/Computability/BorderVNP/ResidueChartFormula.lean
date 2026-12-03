@@ -1,6 +1,6 @@
-import computability.border_vnp.ResidueCoordinateJets
-import computability.border_vnp.ResidueChartMap
-import computability.border_vnp.ResidueCartierIteration
+import Computability.BorderVNP.ResidueCoordinateJets
+import Computability.BorderVNP.ResidueChartMap
+import Computability.BorderVNP.ResidueCartierIteration
 
 /-!
 # The complete-intersection Cartier formula

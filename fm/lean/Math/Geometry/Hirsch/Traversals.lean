@@ -1,4 +1,4 @@
-import geometry.hirsch.Crossing
+import Geometry.Hirsch.Crossing
 
 noncomputable section
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentEqualityRangeDigits
-import hierarchy.DescentBundleBank
+import Hierarchy.DescentEqualityRangeDigits
+import Hierarchy.DescentBundleBank
 
 namespace OAI
 /-! # Operand range digits survive installation at the actual physical ports -/

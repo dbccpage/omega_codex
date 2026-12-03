@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.matrix.MatrixLogDet
-import probability.sk_gap.localization.FrobeniusSq
+import Probability.SKGap.Matrix.MatrixLogDet
+import Probability.SKGap.Localization.FrobeniusSq
 
 namespace OAI
 

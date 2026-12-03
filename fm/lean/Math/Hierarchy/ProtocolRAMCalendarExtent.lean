@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMInstalledCost
+import Hierarchy.ProtocolRAMInstalledCost
 
 namespace OAI
 /-! # Physical row counts for an installed strip attempt -/

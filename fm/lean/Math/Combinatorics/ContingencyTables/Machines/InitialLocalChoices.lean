@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.counting.InitializationBrackets
+import Combinatorics.ContingencyTables.Counting.InitializationBrackets
 
 namespace OAI
 

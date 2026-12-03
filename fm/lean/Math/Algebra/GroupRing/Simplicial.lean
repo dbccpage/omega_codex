@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.SimplexTopology
+import Algebra.GroupRing.SimplexTopology
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.PrimeLocalizationUnitExponent
-import algebraic_geometry.hilbert_scheme.presentations.projective.OverlapSectionUnits
+import AlgebraicGeometry.HilbertScheme.Presentations.PrimeLocalizationUnitExponent
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.OverlapSectionUnits
 
 /-! # Overlap Exponents -/
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.KernelTowerCechNaturality
+import NumberTheory.PadicHodge.IntegralComparison.KernelTowerCechNaturality
 
 /-! # Tower Cech Positive Naturality -/
 

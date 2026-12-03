@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.FavorableBlockScale
-import number_theory.ostmann.preliminaries.CollisionScale
+import NumberTheory.Ostmann.Construction.FavorableBlockScale
+import NumberTheory.Ostmann.Preliminaries.CollisionScale
 
 namespace OAI
 

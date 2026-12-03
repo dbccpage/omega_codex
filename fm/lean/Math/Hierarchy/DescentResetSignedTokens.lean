@@ -1,7 +1,7 @@
-import hierarchy.DescentResetSignedTokenShape
-import hierarchy.DescentVenueSlabPhase
-import hierarchy.DescentStaticWordCheap
-import hierarchy.DescentMarkedNeighborToken
+import Hierarchy.DescentResetSignedTokenShape
+import Hierarchy.DescentVenueSlabPhase
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentMarkedNeighborToken
 
 namespace OAI
 /-! # Retiling signed records and publishing their reset tokens -/

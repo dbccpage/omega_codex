@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.RoundGap
-import computability.max_cut.machines.RawInitialMachineBudget
+import Computability.MaxCut.PCP.RoundGap
+import Computability.MaxCut.Machines.RawInitialMachineBudget
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.machines.StackCompression
+import GroupTheory.PeriodicGroups.Machines.StackCompression
 
 namespace OAI
 

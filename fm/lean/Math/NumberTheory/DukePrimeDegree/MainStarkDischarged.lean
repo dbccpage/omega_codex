@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.arithmetic.StarkUnconditional
-import number_theory.duke_prime_degree.MainReduction
+import NumberTheory.DukePrimeDegree.Arithmetic.StarkUnconditional
+import NumberTheory.DukePrimeDegree.MainReduction
 
 namespace OAI
 

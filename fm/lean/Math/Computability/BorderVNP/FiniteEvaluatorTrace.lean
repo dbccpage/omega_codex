@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteProcessorWeightEvents
-import computability.border_vnp.RoutingISALink
+import Computability.BorderVNP.FiniteProcessorWeightEvents
+import Computability.BorderVNP.RoutingISALink
 
 /-! # The field product of the assembled word evaluator
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.FunctorialCokernel
+import AlgebraicGeometry.Comparison.Betti.FunctorialCokernel
 
 /-! # Relative Quotient Map -/
 

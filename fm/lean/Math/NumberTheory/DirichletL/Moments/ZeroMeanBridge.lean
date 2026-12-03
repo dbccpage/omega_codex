@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstLocalization
-import number_theory.dirichlet_l.moments.ZeroMode
+import NumberTheory.DirichletL.Moments.FirstLocalization
+import NumberTheory.DirichletL.Moments.ZeroMode
 
 namespace OAI
 

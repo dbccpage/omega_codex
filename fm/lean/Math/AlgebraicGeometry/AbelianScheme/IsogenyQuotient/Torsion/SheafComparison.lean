@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.Groups
-import algebraic_geometry.abelian_scheme.isogeny_quotient.sheaf.Pairing
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafTorsionMaps
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.Groups
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Sheaf.Pairing
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafTorsionMaps
 
 /-! # Sheaf Comparison -/
 

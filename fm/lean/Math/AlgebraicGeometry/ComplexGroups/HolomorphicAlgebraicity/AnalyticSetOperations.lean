@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ZeroLocus
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ZeroLocus
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Data.Fin.Tuple.Basic
 

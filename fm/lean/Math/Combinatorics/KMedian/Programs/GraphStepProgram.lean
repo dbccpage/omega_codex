@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseGraphLaw
-import combinatorics.k_median.programs.DependentSparseProgram
-import combinatorics.k_median.sparse.SparseProductProgram
-import combinatorics.k_median.geometry.GraphListOperations
+import Combinatorics.KMedian.Sparse.SparseGraphLaw
+import Combinatorics.KMedian.Programs.DependentSparseProgram
+import Combinatorics.KMedian.Sparse.SparseProductProgram
+import Combinatorics.KMedian.Geometry.GraphListOperations
 
 namespace OAI
 

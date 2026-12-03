@@ -1,9 +1,9 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.band.CommonPath
-import representation_theory.universal_square.band.BandPath
-import representation_theory.universal_square.band.BandExtras
-import representation_theory.universal_square.contraction.FlagDetection
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Band.CommonPath
+import RepresentationTheory.UniversalSquare.Band.BandPath
+import RepresentationTheory.UniversalSquare.Band.BandExtras
+import RepresentationTheory.UniversalSquare.Contraction.FlagDetection
 
 namespace OAI
 

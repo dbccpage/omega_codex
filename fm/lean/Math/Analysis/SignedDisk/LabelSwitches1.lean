@@ -1,4 +1,4 @@
-import analysis.signed_disk.IntrinsicMarks1
+import Analysis.SignedDisk.IntrinsicMarks1
 
 namespace OAI
 

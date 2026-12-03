@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.GramEncoding
-import optimization.linear_programming.oracle_spec.Compression
+import Optimization.LinearProgramming.Geometry.GramEncoding
+import Optimization.LinearProgramming.OracleSpec.Compression
 import Mathlib.Data.List.OfFn
 
 /-! The row-major arithmetic input and the minor oracle's row-by-row encoding agree. -/

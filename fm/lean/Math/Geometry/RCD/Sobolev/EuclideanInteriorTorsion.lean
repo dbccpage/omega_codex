@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.EuclideanQuadraticDefect
-import geometry.rcd.sobolev.BoundaryTorsionProfile
-import geometry.rcd.sobolev.InteriorSmoothTestBounds
+import Geometry.RCD.Harmonic.EuclideanQuadraticDefect
+import Geometry.RCD.Sobolev.BoundaryTorsionProfile
+import Geometry.RCD.Sobolev.InteriorSmoothTestBounds
 
 namespace OAI
 

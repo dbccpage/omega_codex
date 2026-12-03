@@ -1,7 +1,7 @@
-import analysis.circle_domains.topology.CompactObstaclePartition
-import analysis.circle_domains.selection.SaturatedNonseparation
-import analysis.circle_domains.topology.ConnectedExteriorNeighborhood
-import analysis.circle_domains.selection.DisjointDustContours
+import Analysis.CircleDomains.Topology.CompactObstaclePartition
+import Analysis.CircleDomains.Selection.SaturatedNonseparation
+import Analysis.CircleDomains.Topology.ConnectedExteriorNeighborhood
+import Analysis.CircleDomains.Selection.DisjointDustContours
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.StageParameterBounds
-import combinatorics.edit_approximation.geometry.TreeParameters
+import Combinatorics.EditApproximation.Refinement.StageParameterBounds
+import Combinatorics.EditApproximation.Geometry.TreeParameters
 
 namespace OAI
 

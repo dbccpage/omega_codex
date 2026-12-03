@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth_witt.FrameCover
-import number_theory.padic_hodge.integral_comparison.crystalline.OpenPresentation
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.FrameCover
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.OpenPresentation
 
 /-! # Smooth Witt Frame -/
 

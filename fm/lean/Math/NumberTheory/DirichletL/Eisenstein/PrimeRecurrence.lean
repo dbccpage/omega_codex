@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.ResidualOrthogonality
+import NumberTheory.DirichletL.Eisenstein.ResidualOrthogonality
 
 namespace OAI
 

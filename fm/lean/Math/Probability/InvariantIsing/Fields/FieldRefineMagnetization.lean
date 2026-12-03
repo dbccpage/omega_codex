@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldRefineIncrements
+import Probability.InvariantIsing.Fields.FieldRefineIncrements
 
 namespace OAI
 

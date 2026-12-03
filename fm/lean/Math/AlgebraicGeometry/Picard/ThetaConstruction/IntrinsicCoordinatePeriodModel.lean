@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.IntrinsicProjectivePeriodData
-import algebraic_geometry.picard.theta_construction.IntrinsicChernPairing
+import AlgebraicGeometry.Picard.ThetaConstruction.IntrinsicProjectivePeriodData
+import AlgebraicGeometry.Picard.ThetaConstruction.IntrinsicChernPairing
 
 /-! # Intrinsic Coordinate Period Model -/
 

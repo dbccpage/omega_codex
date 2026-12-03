@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.ModFiveRightBound
+import NumberTheory.TwoPoint.Fourier.ModFiveRightBound
 import Mathlib.MeasureTheory.Measure.Lebesgue.Integral
 
 namespace OAI

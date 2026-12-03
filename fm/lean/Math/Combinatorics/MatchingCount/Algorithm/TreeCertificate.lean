@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.GuardProbability
-import combinatorics.matching_count.algorithm.TreeGeneratedUpdate
+import Combinatorics.MatchingCount.Algorithm.GuardProbability
+import Combinatorics.MatchingCount.Algorithm.TreeGeneratedUpdate
 
 namespace OAI
 

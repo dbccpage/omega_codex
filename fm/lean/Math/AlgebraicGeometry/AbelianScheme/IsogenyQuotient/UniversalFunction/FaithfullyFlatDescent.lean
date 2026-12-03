@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.FunctionsMapRigidity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.FunctionsMapRigidity
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 
 /-! # Faithfully Flat Descent -/

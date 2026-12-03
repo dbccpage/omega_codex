@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.FavorableBlockScale
+import NumberTheory.Ostmann.Construction.FavorableBlockScale
 
 namespace OAI
 

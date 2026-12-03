@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.storage.CanonicalGuesses
+import Combinatorics.LowSpaceSubsetSum.Storage.CanonicalGuesses
 
 namespace OAI
 

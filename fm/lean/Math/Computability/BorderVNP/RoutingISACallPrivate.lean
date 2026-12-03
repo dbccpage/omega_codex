@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISACallProof
-import computability.border_vnp.CellStackTape
-import computability.border_vnp.TeamPrivateClock
+import Computability.BorderVNP.RoutingISACallProof
+import Computability.BorderVNP.CellStackTape
+import Computability.BorderVNP.TeamPrivateClock
 
 /-!
 # Private cell bytecode at directory call sites

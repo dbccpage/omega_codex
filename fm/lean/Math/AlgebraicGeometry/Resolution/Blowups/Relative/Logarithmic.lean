@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.relative.LogarithmicBoundary
-import algebraic_geometry.resolution.blowups.LogarithmicEtaleMap
-import algebraic_geometry.resolution.blowups.ActiveBoundaryNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.Relative.LogarithmicBoundary
+import AlgebraicGeometry.Resolution.Blowups.LogarithmicEtaleMap
+import AlgebraicGeometry.Resolution.Blowups.ActiveBoundaryNeighborhood
 
 /-! # Logarithmic -/
 

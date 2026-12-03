@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.AmplificationRegularity
-import number_theory.joint_dickman.probability.AmplificationFirstMoment
+import NumberTheory.JointDickman.Amplification.AmplificationRegularity
+import NumberTheory.JointDickman.Probability.AmplificationFirstMoment
 
 namespace OAI
 

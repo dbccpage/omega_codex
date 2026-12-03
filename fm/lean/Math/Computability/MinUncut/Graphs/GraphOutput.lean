@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.graphs.SignedGraph
+import Computability.MinUncut.Graphs.SignedGraph
 
 namespace OAI
 

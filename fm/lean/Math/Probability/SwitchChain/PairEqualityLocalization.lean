@@ -1,5 +1,5 @@
-import probability.switch_chain.PairEqualityProjection
-import probability.switch_chain.PairProjectionCell
+import Probability.SwitchChain.PairEqualityProjection
+import Probability.SwitchChain.PairProjectionCell
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SeedChartScalarExtension
-import geometry.nodal_sets.elliptic.JacobianCalculus
+import Geometry.NodalSets.Charts.SeedChartScalarExtension
+import Geometry.NodalSets.Elliptic.JacobianCalculus
 
 namespace OAI
 

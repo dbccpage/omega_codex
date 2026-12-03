@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorGrowingGeometricLimit
-import probability.invariant_ising.cavity.CavityBasePerturbedLaw
+import Probability.InvariantIsing.Arrays.TensorGrowingGeometricLimit
+import Probability.InvariantIsing.Cavity.CavityBasePerturbedLaw
 
 namespace OAI
 

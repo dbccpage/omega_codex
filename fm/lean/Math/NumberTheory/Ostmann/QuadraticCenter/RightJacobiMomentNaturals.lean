@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.RightJacobiMomentFamily
-import number_theory.ostmann.quadratic_center.RightJacobiMomentReindex
+import NumberTheory.Ostmann.QuadraticCenter.RightJacobiMomentFamily
+import NumberTheory.Ostmann.QuadraticCenter.RightJacobiMomentReindex
 
 namespace OAI
 

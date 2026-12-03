@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryCompression
-import algebra.finitistic.tensor.IdempotentTensor
+import Algebra.Finitistic.Ordinary.OrdinaryCompression
+import Algebra.Finitistic.Tensor.IdempotentTensor
 
 namespace OAI
 noncomputable section

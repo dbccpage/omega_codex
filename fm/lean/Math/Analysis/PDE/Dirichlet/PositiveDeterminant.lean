@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.Continuity
-import linear_algebra.moore.Square
-import analysis.pde.dirichlet.MatrixBounds
+import Analysis.PDE.Dirichlet.Continuity
+import LinearAlgebra.Moore.Square
+import Analysis.PDE.Dirichlet.MatrixBounds
 
 open Set Filter
 open scoped Matrix ComplexOrder Topology

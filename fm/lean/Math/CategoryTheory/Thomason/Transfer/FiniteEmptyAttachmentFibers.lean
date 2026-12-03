@@ -1,11 +1,11 @@
-import category_theory.thomason.simplicial.ConstructedPosetCosieves
-import category_theory.thomason.simplicial.HornWeakEquivalences
-import category_theory.thomason.simplicial.SieveFiberPresentation
-import category_theory.thomason.strict.OrientalFiniteCells
-import category_theory.thomason.strict.StrictPosetWeakEquivalences
-import category_theory.thomason.strict.UnderlyingCategory
-import category_theory.thomason.transfer.PastingGlobeCylinderPushout
-import category_theory.thomason.transfer.ThomasonQuillenBridge
+import CategoryTheory.Thomason.Simplicial.ConstructedPosetCosieves
+import CategoryTheory.Thomason.Simplicial.HornWeakEquivalences
+import CategoryTheory.Thomason.Simplicial.SieveFiberPresentation
+import CategoryTheory.Thomason.Strict.OrientalFiniteCells
+import CategoryTheory.Thomason.Strict.StrictPosetWeakEquivalences
+import CategoryTheory.Thomason.Strict.UnderlyingCategory
+import CategoryTheory.Thomason.Transfer.PastingGlobeCylinderPushout
+import CategoryTheory.Thomason.Transfer.ThomasonQuillenBridge
 
 namespace OAI
 

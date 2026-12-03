@@ -1,4 +1,4 @@
-import computability.mean_payoff.GridLabels
+import Computability.MeanPayoff.GridLabels
 
 namespace OAI
 

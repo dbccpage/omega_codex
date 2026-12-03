@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ComplexifiedLieAutomorphism
-import group_theory.polycyclic_recognition.geometry.RealNormedLieAlgebra
+import GroupTheory.PolycyclicRecognition.Geometry.ComplexifiedLieAutomorphism
+import GroupTheory.PolycyclicRecognition.Geometry.RealNormedLieAlgebra
 
 namespace OAI
 

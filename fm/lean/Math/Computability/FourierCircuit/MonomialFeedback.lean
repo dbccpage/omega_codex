@@ -1,4 +1,4 @@
-import computability.fourier_circuit.PivotJoin
+import Computability.FourierCircuit.PivotJoin
 
 namespace OAI
 

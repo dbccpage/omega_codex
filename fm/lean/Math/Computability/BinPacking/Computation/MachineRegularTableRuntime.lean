@@ -1,4 +1,4 @@
-import computability.bin_packing.computation.MachineRegularTable
+import Computability.BinPacking.Computation.MachineRegularTable
 
 namespace OAI
 

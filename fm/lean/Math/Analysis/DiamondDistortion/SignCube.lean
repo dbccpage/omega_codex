@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.RecursiveBounds
+import Analysis.DiamondDistortion.RecursiveBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.SourceRootReference
+import NumberTheory.Jacobsthal.Estimates.SourceRootReference
 
 namespace OAI
 

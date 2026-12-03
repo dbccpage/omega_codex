@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.MatrixAverages
+import Combinatorics.MatchingPSD.MatrixAverages
 
 namespace OAI
 

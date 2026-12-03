@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.ResidueAttenuation
+import NumberTheory.JointDickman.Probability.ResidueAttenuation
 
 namespace OAI
 

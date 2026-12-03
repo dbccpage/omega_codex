@@ -1,9 +1,9 @@
-import number_theory.pi_exponent.ampleness.ClosedAmpleRestriction
-import number_theory.pi_exponent.approximation.ClosedPushforwardCoherent
-import number_theory.pi_exponent.approximation.SerreSectionLifting
-import number_theory.pi_exponent.geometry.ProjectiveGlobalPolynomials
-import number_theory.pi_exponent.geometry.ProjectiveSpaceSerre
-import number_theory.pi_exponent.local_algebra.IdealModule
+import NumberTheory.PiExponent.Ampleness.ClosedAmpleRestriction
+import NumberTheory.PiExponent.Approximation.ClosedPushforwardCoherent
+import NumberTheory.PiExponent.Approximation.SerreSectionLifting
+import NumberTheory.PiExponent.Geometry.ProjectiveGlobalPolynomials
+import NumberTheory.PiExponent.Geometry.ProjectiveSpaceSerre
+import NumberTheory.PiExponent.LocalAlgebra.IdealModule
 
 namespace OAI
 

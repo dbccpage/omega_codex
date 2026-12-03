@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.NilpotentTaylorMap
+import AlgebraicGeometry.Resolution.Blowups.NilpotentTaylorMap
 import Mathlib.RingTheory.Unramified.Basic
 
 /-! # Taylor Congruence -/

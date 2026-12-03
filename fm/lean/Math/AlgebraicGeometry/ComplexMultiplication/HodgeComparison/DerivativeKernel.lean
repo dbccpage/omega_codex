@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.GlobalSmoothSolution
-import algebraic_geometry.complex_multiplication.hodge_comparison.SmoothOneFormFaithful
-import analysis.differential_forms.manifold.LocallyConstant
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GlobalSmoothSolution
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SmoothOneFormFaithful
+import Analysis.DifferentialForms.Manifold.LocallyConstant
 
 /-! # Derivative Kernel -/
 

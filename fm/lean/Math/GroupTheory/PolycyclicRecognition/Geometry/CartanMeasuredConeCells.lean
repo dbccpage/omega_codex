@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanMeasuredConeHaar
-import group_theory.polycyclic_recognition.analysis.ConeSourceCellVolumes
+import GroupTheory.PolycyclicRecognition.Geometry.CartanMeasuredConeHaar
+import GroupTheory.PolycyclicRecognition.Analysis.ConeSourceCellVolumes
 import Mathlib.MeasureTheory.Measure.Regular
 
 namespace OAI

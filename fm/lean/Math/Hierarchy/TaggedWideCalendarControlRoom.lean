@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideOriginalCalendarPrice
-import hierarchy.TaggedWideCalendarControlBounds
+import Hierarchy.TaggedWideOriginalCalendarPrice
+import Hierarchy.TaggedWideCalendarControlBounds
 
 namespace OAI
 /-! # The physical control addresses and digits of the corrected calendar -/

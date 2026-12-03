@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.PeriodBandGraph
-import analysis.circle_domains.modulus.LevelIncidence
+import Analysis.CircleDomains.Selection.PeriodBandGraph
+import Analysis.CircleDomains.Modulus.LevelIncidence
 
 namespace OAI
 

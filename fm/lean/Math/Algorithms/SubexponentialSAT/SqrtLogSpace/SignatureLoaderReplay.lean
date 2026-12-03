@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.SignatureHeadLoader
-import algorithms.subexponential_sat.sqrt_log.ProgramTapeReplayFootprint
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureHeadLoader
+import Algorithms.SubexponentialSAT.SqrtLog.ProgramTapeReplayFootprint
 
 /-! The actual bootstrap and head loader never inspect the two retained
 collector tapes. This syntactic certificate includes peeks and all calls. -/

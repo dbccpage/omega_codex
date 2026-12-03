@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.profiles.ProfileFiniteMarks
-import combinatorics.balanced_ryser.profiles.ProfileScheduledApproximation
+import Combinatorics.BalancedRyser.Profiles.ProfileFiniteMarks
+import Combinatorics.BalancedRyser.Profiles.ProfileScheduledApproximation
 
 namespace OAI
 

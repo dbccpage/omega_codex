@@ -1,4 +1,4 @@
-import analysis.calculus.current.Quantitative
+import Analysis.Calculus.Current.Quantitative
 
 /-! Uniform Gaussian decay of the smoothed wave term on the lateral boundary. -/
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleGeneratorSyntaxDigit
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxDigit
 
 /-! # Numerically effective physical rows of a family of digit commands -/
 

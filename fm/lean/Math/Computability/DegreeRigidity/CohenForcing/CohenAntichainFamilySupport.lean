@@ -1,7 +1,7 @@
-import computability.degree_rigidity.cohen_forcing.CohenAntichainSelector
-import computability.degree_rigidity.cohen_forcing.CohenInternalSupport
-import computability.degree_rigidity.set_models.InternalCountableUnion
-import computability.degree_rigidity.set_models.InternalSequenceRange
+import Computability.DegreeRigidity.CohenForcing.CohenAntichainSelector
+import Computability.DegreeRigidity.CohenForcing.CohenInternalSupport
+import Computability.DegreeRigidity.SetModels.InternalCountableUnion
+import Computability.DegreeRigidity.SetModels.InternalSequenceRange
 
 namespace OAI
 

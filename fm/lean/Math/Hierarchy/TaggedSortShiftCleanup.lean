@@ -1,4 +1,4 @@
-import hierarchy.TaggedSortCutPass
+import Hierarchy.TaggedSortCutPass
 import Mathlib.Tactic
 
 namespace OAI

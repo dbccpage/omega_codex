@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.foundations.Taylor1Bound
-import probability.sk_support.control.GridApprox
+import Probability.SKSupport.Foundations.Taylor1Bound
+import Probability.SKSupport.Control.GridApprox
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.KernelHilbert
-import analysis.fourier.bochner_riesz.Dilation
+import Analysis.Fourier.SquareFunction.KernelHilbert
+import Analysis.Fourier.BochnerRiesz.Dilation
 
 open OAI.Analysis.Fourier.Wave
 

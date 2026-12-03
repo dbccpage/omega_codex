@@ -1,7 +1,7 @@
-import geometry.surface_immersion.geometry.MatchedZeroLineData
-import geometry.surface_immersion.atlas.PairCurveChartDerivative
-import geometry.surface_immersion.whitney.SurfacePairLocalRegularization
-import geometry.surface_immersion.whitney.CompactDoublePairs
+import Geometry.SurfaceImmersion.Geometry.MatchedZeroLineData
+import Geometry.SurfaceImmersion.Atlas.PairCurveChartDerivative
+import Geometry.SurfaceImmersion.Whitney.SurfacePairLocalRegularization
+import Geometry.SurfaceImmersion.Whitney.CompactDoublePairs
 
 namespace OAI
 

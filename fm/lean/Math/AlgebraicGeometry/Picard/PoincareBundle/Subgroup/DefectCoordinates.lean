@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.subgroup.ProductDefect
+import AlgebraicGeometry.Picard.PoincareBundle.Subgroup.ProductDefect
 
 /-! # Defect Coordinates -/
 

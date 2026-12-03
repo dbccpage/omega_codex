@@ -1,5 +1,5 @@
-import probability.invariant_ising.haar.HaarPolynomialSpace
-import probability.invariant_ising.haar.HaarContinuousDerivative
+import Probability.InvariantIsing.Haar.HaarPolynomialSpace
+import Probability.InvariantIsing.Haar.HaarContinuousDerivative
 
 namespace OAI
 

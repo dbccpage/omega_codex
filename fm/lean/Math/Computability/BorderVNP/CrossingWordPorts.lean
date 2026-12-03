@@ -1,6 +1,6 @@
-import computability.border_vnp.CrossingPaddedModes
-import computability.border_vnp.CrossingSignedLookup
-import computability.vpvnp.JointScalarCore
+import Computability.BorderVNP.CrossingPaddedModes
+import Computability.BorderVNP.CrossingSignedLookup
+import Computability.VPVNP.JointScalarCore
 
 /-! # Boolean input ports and erasure transitions for the signed field-word verifier -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.CurveProjection
-import algebraic_geometry.numerical_dimension.FixedDivisors
+import AlgebraicGeometry.NumericalDimension.CurveProjection
+import AlgebraicGeometry.NumericalDimension.FixedDivisors
 
 namespace OAI
 

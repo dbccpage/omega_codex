@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.polynomial.ProductChart
-import algebraic_geometry.intersection_theory.projection_formula.affine.ParameterFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Polynomial.ProductChart
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ParameterFiber
 
 /-! # Product Germs -/
 

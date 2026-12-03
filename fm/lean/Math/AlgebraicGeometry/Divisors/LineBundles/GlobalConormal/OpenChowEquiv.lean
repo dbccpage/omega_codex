@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.global_conormal.InfinityOpenCharts
-import algebraic_geometry.divisors.line_bundles.affine.OpenBaseChangeChow
-import algebraic_geometry.divisors.line_bundles.affine_bundle.RankZeroChow
+import AlgebraicGeometry.Divisors.LineBundles.GlobalConormal.InfinityOpenCharts
+import AlgebraicGeometry.Divisors.LineBundles.Affine.OpenBaseChangeChow
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.RankZeroChow
 
 /-! # Open Chow Equiv -/
 

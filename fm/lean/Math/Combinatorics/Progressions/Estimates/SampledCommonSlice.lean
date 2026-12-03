@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
-import combinatorics.progressions.estimates.CenteredFiniteSliceResidualEnvelope
+import Combinatorics.Progressions.Estimates.CenteredFiniteSliceResidualEnvelope
 
 namespace OAI
 

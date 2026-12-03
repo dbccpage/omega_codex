@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.path_selection.ContourDivision
+import Analysis.PathSelection.ContourDivision
 
 namespace OAI
 

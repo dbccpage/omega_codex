@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.Extension
-import algebraic_geometry.cycle_class.geometric.RelativeCohomologyExtensionNaturality
+import AlgebraicGeometry.CycleClass.Geometric.Extension
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCohomologyExtensionNaturality
 
 /-! # Cycle Extension Naturality -/
 

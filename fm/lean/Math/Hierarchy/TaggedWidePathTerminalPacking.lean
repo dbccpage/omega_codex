@@ -1,8 +1,8 @@
-import hierarchy.TaggedWideNumberedChordOrder
-import hierarchy.TaggedWidePathFinalAmounts
-import hierarchy.TaggedWideTerminalPlacement
-import hierarchy.TaggedWideTerminalParallelOrder
-import hierarchy.ProtocolRAMTurnReportEvidence
+import Hierarchy.TaggedWideNumberedChordOrder
+import Hierarchy.TaggedWidePathFinalAmounts
+import Hierarchy.TaggedWideTerminalPlacement
+import Hierarchy.TaggedWideTerminalParallelOrder
+import Hierarchy.ProtocolRAMTurnReportEvidence
 
 namespace OAI
 /-! # Actual last-date role placement for the five-word funded terminal shelf -/

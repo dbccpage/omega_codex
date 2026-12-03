@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ParameterHalfDet
-import algebraic_geometry.hodge_conjecture.theta_cycle.CompactFiber
-import algebraic_geometry.hodge_conjecture.theta_cycle.PartialSmoothJets
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ParameterHalfDet
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CompactFiber
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.PartialSmoothJets
 
 /-! # Uniform Total Jets -/
 

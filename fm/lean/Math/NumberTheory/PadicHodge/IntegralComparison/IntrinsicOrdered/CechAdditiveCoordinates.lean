@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_ordered.CechTotalCoordinates
-import number_theory.padic_hodge.integral_comparison.ordered_cech.CoefficientNaturality
-import number_theory.padic_hodge.integral_comparison.relative.AdditiveCechConcentration
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicOrdered.CechTotalCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.CoefficientNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Relative.AdditiveCechConcentration
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
 
 /-! # Cech Additive Coordinates -/
 

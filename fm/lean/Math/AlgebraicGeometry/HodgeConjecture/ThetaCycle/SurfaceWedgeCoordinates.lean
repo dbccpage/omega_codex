@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.MixedTopWedge
-import algebraic_geometry.hodge_conjecture.theta_cycle.RechartPartition
-import algebraic_geometry.hodge_conjecture.theta_cycle.SurfacePairing
-import algebraic_topology.kunneth.ManifoldWedge
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.MixedTopWedge
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RechartPartition
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SurfacePairing
+import AlgebraicTopology.Kunneth.ManifoldWedge
 
 /-! # Surface Wedge Coordinates -/
 

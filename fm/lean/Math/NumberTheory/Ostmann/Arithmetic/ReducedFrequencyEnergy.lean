@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.UnitRamanujanProduct
-import number_theory.ostmann.preliminaries.AdditiveSieveProbability
+import NumberTheory.Ostmann.Characters.UnitRamanujanProduct
+import NumberTheory.Ostmann.Preliminaries.AdditiveSieveProbability
 
 namespace OAI
 

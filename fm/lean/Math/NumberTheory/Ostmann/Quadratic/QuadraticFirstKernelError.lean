@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticPairTailGeometry
+import NumberTheory.Ostmann.Quadratic.QuadraticPairTailGeometry
 
 namespace OAI
 

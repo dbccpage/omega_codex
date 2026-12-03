@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.DifferencePairsSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DifferencePairsSpace
 
 /-! Relational accumulator correctness for the existing four-stack pair DFS.
 Only the proof invariant is generalized: the actual commands, branch order,

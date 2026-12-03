@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic_frame.EndomorphismTransport
-import representation_theory.theta.geometric.intrinsic_frame.TorusMap
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.EndomorphismTransport
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.TorusMap
 
 /-! # Central Identification -/
 

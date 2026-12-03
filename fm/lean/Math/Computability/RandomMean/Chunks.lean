@@ -1,4 +1,4 @@
-import computability.random_mean.Traces
+import Computability.RandomMean.Traces
 
 namespace OAI
 

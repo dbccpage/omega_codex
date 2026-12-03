@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.PicardCoefficientTransport
-import algebraic_geometry.abelian_scheme.isogeny_quotient.fixed_fiber.TranslationLog
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.PicardCoefficientTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FixedFiber.TranslationLog
 
 /-! # Picard Coordinates -/
 

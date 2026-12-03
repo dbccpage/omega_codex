@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMClock
-import computability.vpvnp.RAMSiteInput
+import Computability.VPVNP.RAMClock
+import Computability.VPVNP.RAMSiteInput
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!

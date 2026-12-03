@@ -1,8 +1,8 @@
-import number_theory.cubic_moment.angular.AngularStoppedCoefficient
-import number_theory.cubic_moment.angular.AngularStoppedMellinRows
-import number_theory.cubic_moment.angular.AngularStoppedReflectedMellin
-import number_theory.cubic_moment.decomposition.StoppedReflectedMellin
-import number_theory.cubic_moment.decomposition.StoppedSignedMellin
+import NumberTheory.CubicMoment.Angular.AngularStoppedCoefficient
+import NumberTheory.CubicMoment.Angular.AngularStoppedMellinRows
+import NumberTheory.CubicMoment.Angular.AngularStoppedReflectedMellin
+import NumberTheory.CubicMoment.Decomposition.StoppedReflectedMellin
+import NumberTheory.CubicMoment.Decomposition.StoppedSignedMellin
 
 namespace OAI
 

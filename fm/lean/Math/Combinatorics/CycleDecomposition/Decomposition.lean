@@ -1,4 +1,4 @@
-import combinatorics.cycle_decomposition.EndpointPartition
+import Combinatorics.CycleDecomposition.EndpointPartition
 
 namespace OAI
 

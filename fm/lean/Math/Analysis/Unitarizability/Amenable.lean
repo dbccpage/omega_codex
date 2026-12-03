@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.unitarizability.AveragedForm
+import Analysis.Unitarizability.AveragedForm
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.FourierCharacterScaling
-import representation_theory.weil.local.QuadraticIntertwiner
-import representation_theory.weil.adelic_splitting.RationalLevi
+import RepresentationTheory.Weil.AdelicSplitting.FourierCharacterScaling
+import RepresentationTheory.Weil.Local.QuadraticIntertwiner
+import RepresentationTheory.Weil.AdelicSplitting.RationalLevi
 
 /-! # Scalar Levi Normalization -/
 

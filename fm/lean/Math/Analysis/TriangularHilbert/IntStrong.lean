@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.StrongLayer
+import Analysis.TriangularHilbert.StrongLayer
 
 namespace OAI
 

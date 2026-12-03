@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.ClockTails
+import MathematicalPhysics.Heisenberg.ClockTails
 
 namespace OAI
 

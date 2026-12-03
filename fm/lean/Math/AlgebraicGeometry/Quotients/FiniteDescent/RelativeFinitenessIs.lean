@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.PowerOrbitEq
+import AlgebraicGeometry.Quotients.FiniteDescent.PowerOrbitEq
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 
 /-! # Relative Finiteness Is -/

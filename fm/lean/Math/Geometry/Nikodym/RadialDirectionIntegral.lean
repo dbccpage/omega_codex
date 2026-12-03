@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.Polar
-import measure_theory.kakeya.Maximal
+import Analysis.Fourier.Restriction.Polar
+import MeasureTheory.Kakeya.Maximal
 
 open OAI.Analysis.Fourier.Wave
 

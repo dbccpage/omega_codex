@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarRetainedSensors
-import hierarchy.DescentRetainedIssuedSelectors
+import Hierarchy.DescentCalendarRetainedSensors
+import Hierarchy.DescentRetainedIssuedSelectors
 
 namespace OAI
 /-! Original reset owner bits and prior-grain comparisons at a registered retained caller. -/

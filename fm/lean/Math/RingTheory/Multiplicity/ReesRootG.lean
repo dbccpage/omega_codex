@@ -1,7 +1,7 @@
 import Mathlib
-import ring_theory.multiplicity.IdealFilteredComplex
-import ring_theory.multiplicity.ReesRootLayers
-import ring_theory.multiplicity.TensorIdealRange
+import RingTheory.Multiplicity.IdealFilteredComplex
+import RingTheory.Multiplicity.ReesRootLayers
+import RingTheory.Multiplicity.TensorIdealRange
 
 namespace OAI
 

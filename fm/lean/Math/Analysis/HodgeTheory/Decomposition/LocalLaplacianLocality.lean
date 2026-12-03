@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.LocalLaplacianBoundary
+import Analysis.HodgeTheory.Decomposition.LocalLaplacianBoundary
 
 /-! # Local Laplacian Locality -/
 

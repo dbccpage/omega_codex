@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.WeightedSieve
+import NumberTheory.JointDickman.Arithmetic.WeightedSieve
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 namespace OAI

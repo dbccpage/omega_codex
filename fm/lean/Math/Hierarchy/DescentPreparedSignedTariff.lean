@@ -1,6 +1,6 @@
-import hierarchy.DescentPreparedPageTariff
-import hierarchy.DescentPackedMatchedAll
-import hierarchy.DescentPackedColumnHardware
+import Hierarchy.DescentPreparedPageTariff
+import Hierarchy.DescentPackedMatchedAll
+import Hierarchy.DescentPackedColumnHardware
 
 namespace OAI
 /-! Costs of all original-port retile reads and all signed matrix passes before root extraction. -/

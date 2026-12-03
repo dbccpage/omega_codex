@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.optimization.Outside
-import analysis.matrix_signing.realization.OriginalSignRealization
-import analysis.matrix_signing.realization.OriginalParserRoutine
+import Analysis.MatrixSigning.Optimization.Outside
+import Analysis.MatrixSigning.Realization.OriginalSignRealization
+import Analysis.MatrixSigning.Realization.OriginalParserRoutine
 
 namespace OAI
 

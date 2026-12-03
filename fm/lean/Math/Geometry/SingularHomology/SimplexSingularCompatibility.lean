@@ -1,5 +1,5 @@
-import geometry.singular_homology.SimplexSingularRealization
-import geometry.singular_homology.AffineSingularRealization
+import Geometry.SingularHomology.SimplexSingularRealization
+import Geometry.SingularHomology.AffineSingularRealization
 
 namespace OAI
 

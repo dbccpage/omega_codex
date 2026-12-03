@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.oracle_programs.RoutineBudget
-import probability.log_concave.oracle_programs.FullTape
-import probability.log_concave.complexity.OccurrenceBudget
+import Probability.LogConcave.OraclePrograms.RoutineBudget
+import Probability.LogConcave.OraclePrograms.FullTape
+import Probability.LogConcave.Complexity.OccurrenceBudget
 
 namespace OAI
 

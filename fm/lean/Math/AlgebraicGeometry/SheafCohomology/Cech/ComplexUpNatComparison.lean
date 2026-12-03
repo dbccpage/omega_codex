@@ -4,8 +4,8 @@ Derived from AINTLIB:
 The upstream AINTLIB repository is licensed under Apache 2.0.
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.cech.UpNatBoundaryLift
-import algebraic_geometry.sheaf_cohomology.cech.ComplexUpNatSurjective
+import AlgebraicGeometry.SheafCohomology.Cech.UpNatBoundaryLift
+import AlgebraicGeometry.SheafCohomology.Cech.ComplexUpNatSurjective
 
 /-! # Complex Up Nat Comparison -/
 

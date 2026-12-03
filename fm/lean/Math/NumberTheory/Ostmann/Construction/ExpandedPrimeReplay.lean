@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ExpandedOutsideWords
-import number_theory.ostmann.construction.ExpandedRangeReplay
-import number_theory.ostmann.construction.WordPrimeReplay
+import NumberTheory.Ostmann.Construction.ExpandedOutsideWords
+import NumberTheory.Ostmann.Construction.ExpandedRangeReplay
+import NumberTheory.Ostmann.Construction.WordPrimeReplay
 
 namespace OAI
 

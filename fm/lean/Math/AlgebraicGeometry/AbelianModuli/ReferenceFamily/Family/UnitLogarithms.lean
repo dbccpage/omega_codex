@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.CoefficientUnitLogarithms
-import algebraic_geometry.abelian_moduli.reference_family.family_tangent.DifferenceNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CoefficientUnitLogarithms
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyTangent.DifferenceNaturality
 
 /-! # Unit Logarithms -/
 

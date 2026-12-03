@@ -1,4 +1,4 @@
-import analysis.ancient_flat.regularity.CoreLaplacianHolder
+import Analysis.AncientFlat.Regularity.CoreLaplacianHolder
 
 namespace OAI
 noncomputable section

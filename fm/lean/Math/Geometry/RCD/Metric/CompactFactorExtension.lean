@@ -1,4 +1,4 @@
-import geometry.rcd.heat.CompactKernelFactor
+import Geometry.RCD.Heat.CompactKernelFactor
 import Mathlib.MeasureTheory.Function.LpSeminorm.Indicator
 import Mathlib.MeasureTheory.MeasurableSpace.Embedding
 

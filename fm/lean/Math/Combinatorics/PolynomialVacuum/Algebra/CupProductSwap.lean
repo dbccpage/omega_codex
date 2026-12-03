@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.CupDivisibility
-import combinatorics.polynomial_vacuum.algebra.ExchangeDiscrepancy
+import Combinatorics.PolynomialVacuum.Algebra.CupDivisibility
+import Combinatorics.PolynomialVacuum.Algebra.ExchangeDiscrepancy
 
 namespace OAI
 

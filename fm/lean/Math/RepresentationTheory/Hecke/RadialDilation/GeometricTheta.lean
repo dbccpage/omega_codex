@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.FramePositivity
-import representation_theory.hecke.radial_dilation.RealStructure
+import RepresentationTheory.Hecke.RadialDilation.FramePositivity
+import RepresentationTheory.Hecke.RadialDilation.RealStructure
 
 /-! # Geometric Theta -/
 

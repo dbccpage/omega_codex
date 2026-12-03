@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityLinearNoiseEvaluation
-import probability.invariant_ising.fields.PriorLabeledRootPair
-import probability.invariant_ising.fields.PriorLinearIntegrability
-import probability.invariant_ising.magnetic.RestrictedLinearCoordinate
+import Probability.InvariantIsing.Cavity.CavityLinearNoiseEvaluation
+import Probability.InvariantIsing.Fields.PriorLabeledRootPair
+import Probability.InvariantIsing.Fields.PriorLinearIntegrability
+import Probability.InvariantIsing.Magnetic.RestrictedLinearCoordinate
 
 namespace OAI
 

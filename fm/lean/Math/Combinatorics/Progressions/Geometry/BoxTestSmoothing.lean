@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AffineBoxTest
+import Combinatorics.Progressions.Lattices.AffineBoxTest
 
 namespace OAI
 

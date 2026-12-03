@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.ScalarContinuationEnergy
+import Analysis.CircleDomains.Sobolev.ScalarContinuationEnergy
 
 namespace OAI
 

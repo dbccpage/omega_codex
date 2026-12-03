@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRationalPathStep
-import mathematical_physics.continuum_coulomb.quantum.QuantumRoutingProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRationalPathStep
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRoutingProgram
 
 namespace OAI
 

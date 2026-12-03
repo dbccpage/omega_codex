@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedCancellationVariation
-import number_theory.ostmann.characters.TemplateOneSidedRelabelGuards
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationVariation
+import NumberTheory.Ostmann.Characters.TemplateOneSidedRelabelGuards
 
 namespace OAI
 

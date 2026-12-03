@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.FinitePiLaw
-import combinatorics.ramsey_five.probability.AmbientPublicTest
+import Combinatorics.RamseyFive.Entropy.FinitePiLaw
+import Combinatorics.RamseyFive.Probability.AmbientPublicTest
 
 namespace OAI
 

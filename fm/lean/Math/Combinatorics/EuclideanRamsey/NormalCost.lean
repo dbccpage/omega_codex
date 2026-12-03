@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.ColoringCompactness
+import Combinatorics.EuclideanRamsey.ColoringCompactness
 
 namespace OAI
 

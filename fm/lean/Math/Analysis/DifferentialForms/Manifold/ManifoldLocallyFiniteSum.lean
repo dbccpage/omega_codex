@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.OpenDerivative
-import analysis.differential_forms.manifold.LocallyFiniteSum
+import Analysis.DifferentialForms.Manifold.OpenDerivative
+import Analysis.DifferentialForms.Manifold.LocallyFiniteSum
 
 /-! # Manifold Locally Finite Sum -/
 

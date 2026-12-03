@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.ChildScan
+import Computability.MultitapeWeakETH.ChildScan
 
 /-! # Correctness of the child scan in the replayed selected directory -/
 

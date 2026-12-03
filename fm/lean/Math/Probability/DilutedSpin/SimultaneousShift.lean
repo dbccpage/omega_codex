@@ -1,4 +1,4 @@
-import probability.diluted_spin.RegularScheduleShift
+import Probability.DilutedSpin.RegularScheduleShift
 
 namespace OAI
 

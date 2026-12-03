@@ -1,9 +1,9 @@
-import probability.switch_chain.TripleCellTransport
-import probability.switch_chain.TripleMatrixFinEquiv
-import probability.switch_chain.MatrixRowVariance
-import probability.switch_chain.CellProjectionTransport
-import probability.switch_chain.TripleCellVarianceGluing
-import probability.switch_chain.FiniteVarianceEuclidean
+import Probability.SwitchChain.TripleCellTransport
+import Probability.SwitchChain.TripleMatrixFinEquiv
+import Probability.SwitchChain.MatrixRowVariance
+import Probability.SwitchChain.CellProjectionTransport
+import Probability.SwitchChain.TripleCellVarianceGluing
+import Probability.SwitchChain.FiniteVarianceEuclidean
 
 namespace OAI
 

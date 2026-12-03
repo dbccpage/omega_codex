@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.support.ActiveContinuation
+import Geometry.WeakMTW.Support.ActiveContinuation
 
 namespace OAI
 

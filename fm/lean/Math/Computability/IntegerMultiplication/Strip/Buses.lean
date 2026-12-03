@@ -1,4 +1,4 @@
-import computability.integer_multiplication.strip.Relay
+import Computability.IntegerMultiplication.Strip.Relay
 
 namespace OAI
 namespace Computability

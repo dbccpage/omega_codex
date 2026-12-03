@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.conductivity.branching.AttachedEndGradientL2
-import analysis.conductivity.geometry.CollarLip
-import analysis.conductivity.branching.AttachedCutLayer
-import analysis.conductivity.geometry.CollarInteriorFacts
+import Analysis.Conductivity.Branching.AttachedEndGradientL2
+import Analysis.Conductivity.Geometry.CollarLip
+import Analysis.Conductivity.Branching.AttachedCutLayer
+import Analysis.Conductivity.Geometry.CollarInteriorFacts
 
 namespace OAI
 

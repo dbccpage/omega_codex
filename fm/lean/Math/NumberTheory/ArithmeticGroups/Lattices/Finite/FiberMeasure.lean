@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.QuotientMeasure
+import NumberTheory.ArithmeticGroups.Lattices.QuotientMeasure
 import Mathlib.MeasureTheory.Integral.Lebesgue.Add
 
 /-! # Fiber Measure -/

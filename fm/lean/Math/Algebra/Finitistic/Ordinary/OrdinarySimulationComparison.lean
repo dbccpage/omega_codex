@@ -1,6 +1,6 @@
-import algebra.finitistic.ordinary.OrdinaryFullTensorComplex
-import algebra.finitistic.ordinary.OrdinarySupportedExtension
-import algebra.finitistic.ordinary.OrdinaryShiftSign
+import Algebra.Finitistic.Ordinary.OrdinaryFullTensorComplex
+import Algebra.Finitistic.Ordinary.OrdinarySupportedExtension
+import Algebra.Finitistic.Ordinary.OrdinaryShiftSign
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.coppersmith_winograd.CWWindowedLeaves
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.CWWindowedLeaves
 
 namespace OAI
 

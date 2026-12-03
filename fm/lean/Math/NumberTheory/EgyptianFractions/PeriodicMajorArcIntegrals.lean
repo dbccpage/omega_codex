@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.PeriodicMajorArcs
-import number_theory.egyptian_fractions.MinorArcMeasure
+import NumberTheory.EgyptianFractions.PeriodicMajorArcs
+import NumberTheory.EgyptianFractions.MinorArcMeasure
 
 namespace OAI
 noncomputable section

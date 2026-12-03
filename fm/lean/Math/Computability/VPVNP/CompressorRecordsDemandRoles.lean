@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordsDemandRAM
-import computability.vpvnp.CompressorRecordsBundleInputs
-import computability.vpvnp.CompressorRecordsBundleRoleIndex
+import Computability.VPVNP.CompressorRecordsDemandRAM
+import Computability.VPVNP.CompressorRecordsBundleInputs
+import Computability.VPVNP.CompressorRecordsBundleRoleIndex
 
 /-!
 # Absolute shrinking arc records and the selected role sites

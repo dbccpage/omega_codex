@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularTwistedShortProducts
-import number_theory.cubic_moment.estimates.ComplexWeightedConvolution
-import number_theory.cubic_moment.estimates.PrimeWeightExpansion
+import NumberTheory.CubicMoment.Angular.AngularTwistedShortProducts
+import NumberTheory.CubicMoment.Estimates.ComplexWeightedConvolution
+import NumberTheory.CubicMoment.Estimates.PrimeWeightExpansion
 
 namespace OAI
 

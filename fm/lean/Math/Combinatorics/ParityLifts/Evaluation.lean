@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.CodeErasure
+import Combinatorics.ParityLifts.CodeErasure
 
 namespace OAI
 

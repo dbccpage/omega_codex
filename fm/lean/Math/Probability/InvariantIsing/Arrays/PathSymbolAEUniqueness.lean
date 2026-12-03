@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.PathSymbolUniqueness
+import Probability.InvariantIsing.Arrays.PathSymbolUniqueness
 
 namespace OAI
 

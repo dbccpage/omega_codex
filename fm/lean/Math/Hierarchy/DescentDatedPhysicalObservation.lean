@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedStageObserved
-import hierarchy.DescentDatedOrdinaryProfileIssue
-import hierarchy.DescentDatedVenueFloor
-import hierarchy.DescentDatedVenueBelow
+import Hierarchy.DescentDatedStageObserved
+import Hierarchy.DescentDatedOrdinaryProfileIssue
+import Hierarchy.DescentDatedVenueFloor
+import Hierarchy.DescentDatedVenueBelow
 
 namespace OAI
 /-! # Load the actual compact ballot and observe the chosen physical matcher on its resulting RAM -/

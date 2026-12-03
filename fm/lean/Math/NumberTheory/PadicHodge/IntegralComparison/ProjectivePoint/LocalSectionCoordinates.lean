@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.BaseRecovery
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.BaseRecovery
 
 /-! # Local Section Coordinates -/
 

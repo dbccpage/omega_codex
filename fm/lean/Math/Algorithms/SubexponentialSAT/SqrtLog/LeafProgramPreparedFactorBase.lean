@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramPreparedSpec
-import algorithms.subexponential_sat.sqrt_log.RingNodeProgramModel
-import algorithms.subexponential_sat.sqrt_log.PackingIncidenceInputPackingTransport
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedSpec
+import Algorithms.SubexponentialSAT.SqrtLog.RingNodeProgramModel
+import Algorithms.SubexponentialSAT.SqrtLog.PackingIncidenceInputPackingTransport
 
 namespace OAI.Algorithms
 

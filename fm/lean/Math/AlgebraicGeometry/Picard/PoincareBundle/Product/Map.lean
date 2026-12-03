@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.vertical.Homogeneity
+import AlgebraicGeometry.Picard.PoincareBundle.Vertical.Homogeneity
 
 /-! # Map -/
 

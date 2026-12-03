@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.pel.ReferenceDualProjection
-import algebraic_geometry.pel_moduli.integral_model.family.PointProjection
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.ReferenceDualProjection
+import AlgebraicGeometry.PELModuli.IntegralModel.Family.PointProjection
 
 /-! # Reference Dual Transport -/
 

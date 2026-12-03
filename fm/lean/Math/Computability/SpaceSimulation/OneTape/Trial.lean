@@ -1,6 +1,6 @@
-import computability.space_simulation.one_tape.Control
-import computability.space_simulation.one_tape.Sweeps
-import computability.space_simulation.epoch.Theorem
+import Computability.SpaceSimulation.OneTape.Control
+import Computability.SpaceSimulation.OneTape.Sweeps
+import Computability.SpaceSimulation.Epoch.Theorem
 
 namespace OAI
 

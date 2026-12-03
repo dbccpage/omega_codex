@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.tor.Annihilator
-import algebraic_geometry.intersection_theory.projection_formula.tor.LocalFree
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.Annihilator
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.LocalFree
 import Mathlib.LinearAlgebra.Dimension.FreeAndStrongRankCondition
 import Mathlib.RingTheory.Regular.IsSMulRegular
 

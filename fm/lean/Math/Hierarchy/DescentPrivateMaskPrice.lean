@@ -1,4 +1,4 @@
-import hierarchy.DescentPrivateHomeHardwareCost
+import Hierarchy.DescentPrivateHomeHardwareCost
 
 namespace OAI
 /-! # Complete price of the nine masked fields and terminal private exponent -/

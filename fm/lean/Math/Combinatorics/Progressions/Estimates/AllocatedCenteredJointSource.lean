@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedIdealReferenceTail
-import combinatorics.progressions.geometry.NormalizedSpatialChoiceBudget
-import combinatorics.progressions.probability.JointDensityConstantSubtraction
+import Combinatorics.Progressions.Estimates.AllocatedIdealReferenceTail
+import Combinatorics.Progressions.Geometry.NormalizedSpatialChoiceBudget
+import Combinatorics.Progressions.Probability.JointDensityConstantSubtraction
 
 namespace OAI
 

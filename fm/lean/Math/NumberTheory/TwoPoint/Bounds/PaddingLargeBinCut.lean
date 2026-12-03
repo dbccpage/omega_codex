@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.PaddingResidueTilt
+import NumberTheory.TwoPoint.Bounds.PaddingResidueTilt
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.einstein_four.WeylLaplacian
-import geometry.einstein_four.BianchiCurvatureProjection
+import Geometry.EinsteinFour.WeylLaplacian
+import Geometry.EinsteinFour.BianchiCurvatureProjection
 
 namespace OAI
 

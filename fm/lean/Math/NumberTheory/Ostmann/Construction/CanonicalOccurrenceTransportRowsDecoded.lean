@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.CanonicalOccurrenceTransport
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportRowsCoefficients
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransport
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportRowsCoefficients
 
 namespace OAI
 

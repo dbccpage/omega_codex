@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.GraphDirectionalBound
+import Analysis.KadisonKastler.GraphDirectionalBound
 
 namespace OAI
 

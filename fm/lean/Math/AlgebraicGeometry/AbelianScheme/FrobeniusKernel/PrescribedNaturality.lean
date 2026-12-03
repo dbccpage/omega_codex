@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalPoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalPoints
 
 /-! # Prescribed Naturality -/
 

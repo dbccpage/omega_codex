@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.DirectionRecoveryScale
+import Geometry.RCD.Harmonic.DirectionRecoveryScale
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.HeckeKernel
-import algebraic_geometry.abelian_scheme.tate_comparison.CentralConvolution
+import AlgebraicGeometry.AbelianScheme.TateComparison.HeckeKernel
+import AlgebraicGeometry.AbelianScheme.TateComparison.CentralConvolution
 
 /-! # Support -/
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.SmoothCalculus
+import Analysis.LipschitzEquivalence.SmoothCalculus
 
 namespace OAI
 

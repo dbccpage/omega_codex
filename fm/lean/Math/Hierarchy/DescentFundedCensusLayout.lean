@@ -1,4 +1,4 @@
-import hierarchy.DescentSIMDLookup
+import Hierarchy.DescentSIMDLookup
 
 namespace OAI
 /-! # Storage for the reset's pre-compaction charged record counts -/

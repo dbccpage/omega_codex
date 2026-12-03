@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.brown_measure.Mercator
+import Analysis.BrownMeasure.Mercator
 
 namespace OAI
 

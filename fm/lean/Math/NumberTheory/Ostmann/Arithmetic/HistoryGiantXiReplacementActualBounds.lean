@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryGiantXiReplacementActualBoundsFinite
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantXiReplacementActualBoundsFinite
 
 namespace OAI
 

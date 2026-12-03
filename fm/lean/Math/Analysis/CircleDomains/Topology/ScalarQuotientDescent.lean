@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.ClosedMapDescent
+import Analysis.CircleDomains.Topology.ClosedMapDescent
 
 namespace OAI
 

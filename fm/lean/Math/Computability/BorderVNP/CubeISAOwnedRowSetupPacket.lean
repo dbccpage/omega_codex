@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAOwnedRowSetupSingle
-import computability.border_vnp.CubeISAOwnedRowSetupLiterals
+import Computability.BorderVNP.CubeISAOwnedRowSetupSingle
+import Computability.BorderVNP.CubeISAOwnedRowSetupLiterals
 
 /-! # Native setup of the strict symbol-pair packet loop -/
 

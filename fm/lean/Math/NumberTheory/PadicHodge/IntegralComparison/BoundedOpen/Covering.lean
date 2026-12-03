@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_open.Support
-import number_theory.padic_hodge.integral_comparison.principal.OpenCover
-import number_theory.padic_hodge.integral_comparison.bounded.PrincipalCovers
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.Support
+import NumberTheory.PadicHodge.IntegralComparison.Principal.OpenCover
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.PrincipalCovers
 
 /-! # Covering -/
 

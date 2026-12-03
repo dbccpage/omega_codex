@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingTemplateLogCorrelation
-import number_theory.ostmann.arithmetic.MovingTemplateLogDiagonal
-import number_theory.ostmann.arithmetic.MovingTemplateSymmetrizedNorm
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateLogCorrelation
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateLogDiagonal
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateSymmetrizedNorm
 
 namespace OAI
 

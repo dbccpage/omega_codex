@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.ChowModificationModel
-import algebraic_geometry.quotients.finite_descent.ProjectiveCoordinatesApp
-import algebraic_geometry.quotients.finite_descent.SectionCoverProjective
+import AlgebraicGeometry.Quotients.FiniteDescent.ChowModificationModel
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectiveCoordinatesApp
+import AlgebraicGeometry.Quotients.FiniteDescent.SectionCoverProjective
 
 /-! # Projective Chow Modification -/
 

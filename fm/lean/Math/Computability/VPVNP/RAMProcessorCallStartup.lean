@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMProcessorCallInvariant
-import computability.vpvnp.RAMProcessorLogged
+import Computability.VPVNP.RAMProcessorCallInvariant
+import Computability.VPVNP.RAMProcessorLogged
 
 /-! # State and native semantics of a freshly charged physical call -/
 

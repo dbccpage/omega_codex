@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.ReducedFrame
-import algebraic_geometry.sheaf_cohomology.projective.PullbackFrameComposition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReducedFrame
+import AlgebraicGeometry.SheafCohomology.Projective.PullbackFrameComposition
 
 /-! # Tensor Frame -/
 

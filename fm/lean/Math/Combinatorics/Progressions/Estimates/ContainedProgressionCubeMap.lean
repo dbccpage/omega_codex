@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.ProgressionTupleSliceSupport
+import Combinatorics.Progressions.Geometry.ProgressionTupleSliceSupport
 
 namespace OAI
 

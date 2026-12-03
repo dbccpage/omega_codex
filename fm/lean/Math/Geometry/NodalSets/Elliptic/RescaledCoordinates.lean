@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Calculus.MeanValue
-import geometry.nodal_sets.elliptic.CoordinateNorm
+import Geometry.NodalSets.Elliptic.CoordinateNorm
 
 namespace OAI
 

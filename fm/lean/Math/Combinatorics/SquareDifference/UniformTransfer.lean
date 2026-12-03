@@ -1,4 +1,4 @@
-import combinatorics.square_difference.CRTTransfer
+import Combinatorics.SquareDifference.CRTTransfer
 
 namespace OAI
 

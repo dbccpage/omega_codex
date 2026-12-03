@@ -1,5 +1,5 @@
-import analysis.markov_type.FinitelyRepresentable
-import analysis.markov_type.FiniteRepresentation
+import Analysis.MarkovType.FinitelyRepresentable
+import Analysis.MarkovType.FiniteRepresentation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.PeelingReplacementPotential
+import Combinatorics.Progressions.Dynamics.PeelingReplacementPotential
 
 namespace OAI
 

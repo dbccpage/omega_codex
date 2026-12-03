@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.execution.PreparedOutput
-import combinatorics.sharp_ramsey.windows.OpenQuarter
+import Combinatorics.SharpRamsey.Execution.PreparedOutput
+import Combinatorics.SharpRamsey.Windows.OpenQuarter
 
 namespace OAI
 

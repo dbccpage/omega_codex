@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.queries.QueryDependencyExpansion
-import combinatorics.edit_approximation.geometry.RankedMemoSimulation
+import Combinatorics.EditApproximation.Queries.QueryDependencyExpansion
+import Combinatorics.EditApproximation.Geometry.RankedMemoSimulation
 
 namespace OAI
 

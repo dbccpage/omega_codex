@@ -1,5 +1,5 @@
-import hierarchy.DescentNormalizedBundle
-import hierarchy.DescentChronologicalFee
+import Hierarchy.DescentNormalizedBundle
+import Hierarchy.DescentChronologicalFee
 
 namespace OAI
 /-! # The true private cable width of the issued terminal archive -/

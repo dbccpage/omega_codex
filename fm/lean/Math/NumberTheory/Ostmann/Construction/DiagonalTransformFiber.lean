@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.DiagonalRegrouping
-import number_theory.ostmann.construction.DiagonalTransformBasic
+import NumberTheory.Ostmann.Construction.DiagonalRegrouping
+import NumberTheory.Ostmann.Construction.DiagonalTransformBasic
 
 namespace OAI
 

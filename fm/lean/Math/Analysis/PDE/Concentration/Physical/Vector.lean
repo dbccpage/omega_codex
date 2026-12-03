@@ -1,4 +1,4 @@
-import analysis.pde.concentration.physical.RankOne
+import Analysis.PDE.Concentration.Physical.RankOne
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

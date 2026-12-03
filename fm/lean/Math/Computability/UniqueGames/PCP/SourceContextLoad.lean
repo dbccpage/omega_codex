@@ -1,5 +1,5 @@
-import computability.unique_games.machines.MachineDrain
-import computability.unique_games.pcp.SourceFieldArrayLemmas
+import Computability.UniqueGames.Machines.MachineDrain
+import Computability.UniqueGames.PCP.SourceFieldArrayLemmas
 
 namespace OAI
 

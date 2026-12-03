@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningAiryNonzero
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningPhysicalMargin
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningAiryNonzero
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningPhysicalMargin
 
 namespace OAI
 

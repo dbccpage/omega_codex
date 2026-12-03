@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedRetainedRoleSource
-import hierarchy.DescentPhysicalResetDateOutput
+import Hierarchy.DescentDatedRetainedRoleSource
+import Hierarchy.DescentPhysicalResetDateOutput
 
 namespace OAI
 /-! # Saved old primitives, matrix packets and elected bases at the physical movement -/

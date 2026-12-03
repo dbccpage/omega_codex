@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.AllocatedModularRankIntegerDecay
-import combinatorics.progressions.sampling.SamplerSeparatedVariables
+import Combinatorics.Progressions.Lattices.AllocatedModularRankIntegerDecay
+import Combinatorics.Progressions.Sampling.SamplerSeparatedVariables
 
 namespace OAI
 

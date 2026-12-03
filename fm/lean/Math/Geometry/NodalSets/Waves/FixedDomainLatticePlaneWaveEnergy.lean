@@ -1,8 +1,8 @@
-import geometry.nodal_sets.elliptic.FrequencyDerivativeEnergy
-import geometry.nodal_sets.waves.FixedDomainLatticeFrequencyAnnulus
-import geometry.nodal_sets.waves.LatticeFullPlaneWaveApprox
-import geometry.nodal_sets.waves.LatticeNormalizedWeights
-import geometry.nodal_sets.waves.LatticePlaneWaveEnergy
+import Geometry.NodalSets.Elliptic.FrequencyDerivativeEnergy
+import Geometry.NodalSets.Waves.FixedDomainLatticeFrequencyAnnulus
+import Geometry.NodalSets.Waves.LatticeFullPlaneWaveApprox
+import Geometry.NodalSets.Waves.LatticeNormalizedWeights
+import Geometry.NodalSets.Waves.LatticePlaneWaveEnergy
 
 namespace OAI
 

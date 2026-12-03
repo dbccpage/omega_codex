@@ -1,5 +1,5 @@
-import hierarchy.DescentArchivePadInputs
-import hierarchy.DescentFullPriorPad
+import Hierarchy.DescentArchivePadInputs
+import Hierarchy.DescentFullPriorPad
 
 namespace OAI
 /-! The role and arity of every original node in the padded reset input, including

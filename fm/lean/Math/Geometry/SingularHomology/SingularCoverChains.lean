@@ -1,5 +1,5 @@
-import geometry.singular_homology.SimplexCoordinates
-import geometry.singular_homology.HomologyCycle
+import Geometry.SingularHomology.SimplexCoordinates
+import Geometry.SingularHomology.HomologyCycle
 import Mathlib.AlgebraicTopology.SimplicialSet.SubcomplexColimits
 import Mathlib.CategoryTheory.Abelian.CommSq
 import Mathlib.CategoryTheory.Limits.Preserves.SigmaConst

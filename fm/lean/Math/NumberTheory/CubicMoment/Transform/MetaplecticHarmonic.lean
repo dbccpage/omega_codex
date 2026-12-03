@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.transform.MetaplecticSupportedSum
+import NumberTheory.CubicMoment.Transform.MetaplecticSupportedSum
 
 namespace OAI
 

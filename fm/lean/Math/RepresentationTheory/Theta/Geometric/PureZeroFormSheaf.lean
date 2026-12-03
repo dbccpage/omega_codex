@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.SmoothZeroFormFunctions
-import algebraic_geometry.divisor_class.chern.PureManifoldDolbeaultSheaf
+import RepresentationTheory.Theta.Geometric.SmoothZeroFormFunctions
+import AlgebraicGeometry.DivisorClass.Chern.PureManifoldDolbeaultSheaf
 
 /-! # Pure Zero Form Sheaf -/
 

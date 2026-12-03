@@ -1,5 +1,5 @@
-import analysis.operator_algebra.WeakOperatorUltralimit
-import analysis.operator_algebra.FiniteHilbertCompression
+import Analysis.OperatorAlgebra.WeakOperatorUltralimit
+import Analysis.OperatorAlgebra.FiniteHilbertCompression
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.assembly.Boundary
-import linear_algebra.matrix_exponent.batch_descent.Dictionary
-import linear_algebra.matrix_exponent.coloring.VectorSort
-import linear_algebra.matrix_exponent.batch_descent.trail.Compact
+import LinearAlgebra.MatrixExponent.Assembly.Boundary
+import LinearAlgebra.MatrixExponent.BatchDescent.Dictionary
+import LinearAlgebra.MatrixExponent.Coloring.VectorSort
+import LinearAlgebra.MatrixExponent.BatchDescent.Trail.Compact
 
 /-!
 # Following original exterior stacks

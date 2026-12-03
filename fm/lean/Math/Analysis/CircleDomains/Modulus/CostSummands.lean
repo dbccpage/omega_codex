@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.PathCostReference
+import Analysis.CircleDomains.Modulus.PathCostReference
 
 namespace OAI
 

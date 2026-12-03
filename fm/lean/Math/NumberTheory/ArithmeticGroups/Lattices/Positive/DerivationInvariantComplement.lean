@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.TransportedInvariantComplement
-import number_theory.arithmetic_groups.lattices.split.FlowHilbertSymmetry
-import number_theory.arithmetic_groups.lattices.split.ConjugationBracketOperators
+import NumberTheory.ArithmeticGroups.Lattices.TransportedInvariantComplement
+import NumberTheory.ArithmeticGroups.Lattices.Split.FlowHilbertSymmetry
+import NumberTheory.ArithmeticGroups.Lattices.Split.ConjugationBracketOperators
 
 /-! # Derivation Invariant Complement -/
 

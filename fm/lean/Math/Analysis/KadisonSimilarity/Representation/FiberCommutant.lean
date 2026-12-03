@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.DiagonalFieldAlgebra
-import analysis.kadison_similarity.tracial.MatrixVonNeumannRange
+import Analysis.KadisonSimilarity.Representation.DiagonalFieldAlgebra
+import Analysis.KadisonSimilarity.Tracial.MatrixVonNeumannRange
 
 namespace OAI
 

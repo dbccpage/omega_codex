@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.MaximumRank
-import analysis.biholder_transport.regularity.FirstOutward
+import Analysis.BiholderTransport.LinearAlgebra.MaximumRank
+import Analysis.BiholderTransport.Regularity.FirstOutward
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.RayPrimeNormalizer
-import number_theory.dirichlet_l.moments.AmplificationCount
+import NumberTheory.DirichletL.RayPrimeNormalizer
+import NumberTheory.DirichletL.Moments.AmplificationCount
 
 namespace OAI
 

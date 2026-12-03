@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.CycleLinearExpansion
-import algebraic_geometry.intersection_theory.projection_formula.general.ChowAssociativity
-import algebraic_geometry.intersection_theory.projection_formula.closed.EmbeddingCycle
-import algebraic_geometry.intersection_theory.projection_formula.ChowPushforwardComposition
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CycleLinearExpansion
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.ChowAssociativity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.EmbeddingCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ChowPushforwardComposition
 
 /-! # Support -/
 

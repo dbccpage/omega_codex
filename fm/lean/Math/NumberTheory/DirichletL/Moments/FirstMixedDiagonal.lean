@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.FirstMixedExceptionalCap
+import NumberTheory.DirichletL.Moments.FirstMixedExceptionalCap
 
 namespace OAI
 

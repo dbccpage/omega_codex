@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.AnalytificationUnit
-import algebraic_geometry.abelian_moduli.reference_family.HolomorphicLineMorphismAlgebraization
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.AnalytificationUnit
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HolomorphicLineMorphismAlgebraization
 
 /-! # Functional Ne -/
 

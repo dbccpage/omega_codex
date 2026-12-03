@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.FiniteFlatKernels
-import algebraic_geometry.isogenies.neighbor_counting.GroupProductCoordinates
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.FiniteFlatKernels
+import AlgebraicGeometry.Isogenies.NeighborCounting.GroupProductCoordinates
 
 /-! # Source Kernel Images -/
 

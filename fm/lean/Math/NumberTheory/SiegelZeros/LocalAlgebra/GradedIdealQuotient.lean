@@ -1,6 +1,6 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.local_algebra.CoefficientSubspaceEquiv
+import NumberTheory.SiegelZeros.LocalAlgebra.CoefficientSubspaceEquiv
 
 namespace OAI
 

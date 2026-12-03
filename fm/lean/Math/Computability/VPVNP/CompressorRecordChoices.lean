@@ -1,6 +1,6 @@
-import computability.vpvnp.MotifConversion
-import computability.vpvnp.CompressionState
-import computability.vpvnp.PrimedCounterBits
+import Computability.VPVNP.MotifConversion
+import Computability.VPVNP.CompressionState
+import Computability.VPVNP.PrimedCounterBits
 
 /-!
 # Reading the outer compressor term choices

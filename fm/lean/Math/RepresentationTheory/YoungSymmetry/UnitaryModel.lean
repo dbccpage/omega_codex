@@ -1,6 +1,6 @@
-import representation_theory.young_symmetry.Dimensions
-import representation_theory.finite_unitary.Action
-import representation_theory.finite_unitary.KernelBounds
+import RepresentationTheory.YoungSymmetry.Dimensions
+import RepresentationTheory.FiniteUnitary.Action
+import RepresentationTheory.FiniteUnitary.KernelBounds
 
 namespace OAI
 

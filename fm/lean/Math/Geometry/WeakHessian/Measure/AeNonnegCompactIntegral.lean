@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.calculus.CompactThickenedIndicator
+import Geometry.WeakHessian.Calculus.CompactThickenedIndicator
 
 namespace OAI
 

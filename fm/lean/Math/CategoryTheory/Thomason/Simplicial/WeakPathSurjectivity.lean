@@ -1,12 +1,12 @@
-import category_theory.thomason.gray.SimplicialHomotopyWhiskering
-import category_theory.thomason.gray.SingularCylinderEquivalence
-import category_theory.thomason.simplicial.FixedInternalPathMaps
-import category_theory.thomason.simplicial.KanContractedFamilyLifting
-import category_theory.thomason.simplicial.KanFiberComponentTransport
-import category_theory.thomason.simplicial.LoopDimensionShift
-import category_theory.thomason.simplicial.NonsingularFaceCarriers
-import category_theory.thomason.simplicial.RealizationTopology
-import category_theory.thomason.simplicial.TruncationCongruence
+import CategoryTheory.Thomason.Gray.SimplicialHomotopyWhiskering
+import CategoryTheory.Thomason.Gray.SingularCylinderEquivalence
+import CategoryTheory.Thomason.Simplicial.FixedInternalPathMaps
+import CategoryTheory.Thomason.Simplicial.KanContractedFamilyLifting
+import CategoryTheory.Thomason.Simplicial.KanFiberComponentTransport
+import CategoryTheory.Thomason.Simplicial.LoopDimensionShift
+import CategoryTheory.Thomason.Simplicial.NonsingularFaceCarriers
+import CategoryTheory.Thomason.Simplicial.RealizationTopology
+import CategoryTheory.Thomason.Simplicial.TruncationCongruence
 import Mathlib.AlgebraicTopology.SimplicialSet.FiniteProd
 import Mathlib.Order.NonemptyFiniteChains
 

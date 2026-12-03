@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.SubgroupChoices
-import algebraic_geometry.abelian_scheme.torsion_quotient.RepresentabilityAnd
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.SubgroupChoices
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.RepresentabilityAnd
 
 /-! # Torsion Choices -/
 

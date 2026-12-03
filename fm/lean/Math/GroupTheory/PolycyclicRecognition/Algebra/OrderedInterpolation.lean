@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ControlledContraction
-import group_theory.polycyclic_recognition.algebra.MassFractionBounds
+import GroupTheory.PolycyclicRecognition.Geometry.ControlledContraction
+import GroupTheory.PolycyclicRecognition.Algebra.MassFractionBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseSupport
-import combinatorics.k_median.sparse.SparseBernoulliSubsets
+import Combinatorics.KMedian.Sparse.SparseSupport
+import Combinatorics.KMedian.Sparse.SparseBernoulliSubsets
 
 namespace OAI
 

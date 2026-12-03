@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.coupling.HyperScanAction
-import combinatorics.triangle_removal.coupling.ScanList
+import Combinatorics.TriangleRemoval.Coupling.HyperScanAction
+import Combinatorics.TriangleRemoval.Coupling.ScanList
 
 namespace OAI
 

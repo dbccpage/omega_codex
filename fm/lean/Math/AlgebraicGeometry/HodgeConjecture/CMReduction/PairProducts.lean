@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.EvenAppend
-import algebraic_geometry.hodge_conjecture.cm_reduction.CupPermutation
-import algebraic_geometry.hodge_conjecture.cm_reduction.CanonicalExterior
-import algebraic_geometry.hodge_conjecture.cm_reduction.AmplePowers
+import AlgebraicGeometry.HodgeConjecture.CMReduction.EvenAppend
+import AlgebraicGeometry.HodgeConjecture.CMReduction.CupPermutation
+import AlgebraicGeometry.HodgeConjecture.CMReduction.CanonicalExterior
+import AlgebraicGeometry.HodgeConjecture.CMReduction.AmplePowers
 import Mathlib.Logic.Equiv.Sum
 
 /-! # Pair Products -/

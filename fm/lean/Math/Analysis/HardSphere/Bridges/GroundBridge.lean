@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.bridges.BridgeResidual
-import analysis.hard_sphere.geometry.GroundPathWeight
+import Analysis.HardSphere.Bridges.BridgeResidual
+import Analysis.HardSphere.Geometry.GroundPathWeight
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedWeakDeterminant
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedWeakDeterminant
 
 namespace OAI
 

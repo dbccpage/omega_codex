@@ -1,7 +1,7 @@
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.incidence.AffineMomentAlgebraLemmas
-import combinatorics.balanced_ryser.incidence.CorePencil
-import combinatorics.balanced_ryser.incidence.CorePencilReduction
+import Combinatorics.BalancedRyser.Incidence.AffineMomentAlgebraLemmas
+import Combinatorics.BalancedRyser.Incidence.CorePencil
+import Combinatorics.BalancedRyser.Incidence.CorePencilReduction
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.replicas.TripleRetainedStats
-import probability.sk_barriers.hierarchy.WeightedMarkedIntegral
-import probability.sk_barriers.scalar.ScalarTentMixed
+import Probability.SKBarriers.Replicas.TripleRetainedStats
+import Probability.SKBarriers.Hierarchy.WeightedMarkedIntegral
+import Probability.SKBarriers.Scalar.ScalarTentMixed
 
 namespace OAI
 

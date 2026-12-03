@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.HighShellParentEnergy
+import MeasureTheory.Falconer.Shells.HighShellParentEnergy
 
 namespace OAI
 

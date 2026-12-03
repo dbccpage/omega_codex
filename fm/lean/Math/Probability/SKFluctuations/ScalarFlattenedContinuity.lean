@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.MartingaleCompensatorLp
+import Probability.SKFluctuations.MartingaleCompensatorLp
 
 namespace OAI
 

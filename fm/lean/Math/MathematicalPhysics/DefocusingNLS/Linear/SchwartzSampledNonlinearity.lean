@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.UnitTorusCoefficients
-import mathematical_physics.defocusing_nls.linear.SchwartzNonlinearPeriodization
+import MathematicalPhysics.DefocusingNLS.Nonlinear.UnitTorusCoefficients
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzNonlinearPeriodization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.PatternHarmonicSum
+import NumberTheory.TwoPoint.Bounds.PatternHarmonicSum
 
 namespace OAI
 

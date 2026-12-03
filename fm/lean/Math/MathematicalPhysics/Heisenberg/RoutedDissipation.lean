@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.RegularKernels
+import MathematicalPhysics.Heisenberg.RegularKernels
 
 namespace OAI
 

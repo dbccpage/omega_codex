@@ -1,4 +1,4 @@
-import analysis.ancient_flat.geometry.AnnularCore
+import Analysis.AncientFlat.Geometry.AnnularCore
 
 namespace OAI
 noncomputable section

@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.RegularFourierTransport
-import analysis.kadison_kastler.RegularFieldMembership
-import analysis.kadison_kastler.PublishedRegularDiagonal
-import analysis.kadison_kastler.RegularCoreIntersection
-import analysis.kadison_kastler.PublishedCentralDecomposition
+import Analysis.KadisonKastler.RegularFourierTransport
+import Analysis.KadisonKastler.RegularFieldMembership
+import Analysis.KadisonKastler.PublishedRegularDiagonal
+import Analysis.KadisonKastler.RegularCoreIntersection
+import Analysis.KadisonKastler.PublishedCentralDecomposition
 
 namespace OAI
 

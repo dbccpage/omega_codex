@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpExtractionKey
-import algorithms.subexponential_sat.SubexpJobFrames
-import algorithms.subexponential_sat.UnaryForPrograms
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpExtractionKey
+import Algorithms.SubexponentialSAT.SubexpJobFrames
+import Algorithms.SubexponentialSAT.UnaryForPrograms
 
 namespace OAI.Algorithms
 

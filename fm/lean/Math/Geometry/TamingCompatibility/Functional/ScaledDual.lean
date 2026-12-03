@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.CriticalInverse
+import Geometry.TamingCompatibility.DifferentialForms.CriticalInverse
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.CircularPhaseBoundaryCurve
-import geometry.surface_immersion.atlas.PhaseDiskSupport
-import geometry.surface_immersion.correction.CompactSmoothCutoffs
+import Geometry.SurfaceImmersion.Primitive.CircularPhaseBoundaryCurve
+import Geometry.SurfaceImmersion.Atlas.PhaseDiskSupport
+import Geometry.SurfaceImmersion.Correction.CompactSmoothCutoffs
 
 namespace OAI
 

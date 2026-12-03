@@ -1,4 +1,4 @@
-import analysis.operator_algebra.GNSVectorDensity
+import Analysis.OperatorAlgebra.GNSVectorDensity
 
 namespace OAI
 

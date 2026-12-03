@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateOneSidedPhasePriorJoinFullDisintegrationBasic
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhasePriorJoinFullDisintegrationBasic
 
 namespace OAI
 

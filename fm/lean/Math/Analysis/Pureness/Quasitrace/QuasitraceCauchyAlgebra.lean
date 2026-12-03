@@ -1,4 +1,4 @@
-import analysis.pureness.quasitrace.QuasitraceCauchy
+import Analysis.Pureness.Quasitrace.QuasitraceCauchy
 import Mathlib.Analysis.CStarAlgebra.lpSpace
 
 namespace OAI

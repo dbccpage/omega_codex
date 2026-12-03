@@ -1,5 +1,5 @@
 import Mathlib.Analysis.InnerProductSpace.PiL2
-import combinatorics.progressions.estimates.NormalizedVectorLipschitz
+import Combinatorics.Progressions.Estimates.NormalizedVectorLipschitz
 
 namespace OAI
 

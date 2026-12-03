@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.TupleFormula
+import Computability.DegreeRigidity.Effective.TupleFormula
 
 namespace OAI
 

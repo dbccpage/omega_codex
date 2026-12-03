@@ -1,4 +1,4 @@
-import analysis.pureness.quasitrace.QuasitraceFamily
+import Analysis.Pureness.Quasitrace.QuasitraceFamily
 import Mathlib.Analysis.CStarAlgebra.PositiveLinearMap
 
 namespace OAI

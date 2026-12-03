@@ -1,4 +1,4 @@
-import probability.free_ising.trees.Transitivity
+import Probability.FreeIsing.Trees.Transitivity
 
 namespace OAI
 

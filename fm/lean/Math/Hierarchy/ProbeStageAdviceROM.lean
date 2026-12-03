@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageAddress
-import hierarchy.ProbeStageRowLayout
+import Hierarchy.ProbeStageAddress
+import Hierarchy.ProbeStageRowLayout
 
 namespace OAI
 /-! # One fixed geometry tape shared by all input permutations -/

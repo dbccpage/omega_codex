@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.local_pde.PicardBounds
+import Analysis.VlasovMaxwell.LocalPDE.PicardBounds
 
 namespace OAI
 

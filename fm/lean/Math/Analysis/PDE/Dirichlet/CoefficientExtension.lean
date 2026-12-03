@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.L2Coefficient
+import Analysis.PDE.Dirichlet.L2Coefficient
 
 open Set _root_.MeasureTheory Filter
 noncomputable section

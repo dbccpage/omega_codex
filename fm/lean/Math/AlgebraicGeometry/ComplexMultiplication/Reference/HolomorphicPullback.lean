@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.SchemeHolomorphic
-import algebraic_geometry.hodge.AnalyticDifferentialForms
+import AlgebraicGeometry.ComplexMultiplication.Reference.SchemeHolomorphic
+import AlgebraicGeometry.Hodge.AnalyticDifferentialForms
 
 /-! # Holomorphic Pullback -/
 

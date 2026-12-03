@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialProduct
-import group_theory.polycyclic_recognition.algebra.ContinuousOneParameter
-import group_theory.polycyclic_recognition.geometry.LocalParameterSmoothness
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialProduct
+import GroupTheory.PolycyclicRecognition.Algebra.ContinuousOneParameter
+import GroupTheory.PolycyclicRecognition.Geometry.LocalParameterSmoothness
 
 namespace OAI
 

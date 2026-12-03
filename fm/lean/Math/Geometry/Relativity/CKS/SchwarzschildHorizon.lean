@@ -1,4 +1,4 @@
-import geometry.relativity.cks.SchwarzschildGraphSecondForm
+import Geometry.Relativity.CKS.SchwarzschildGraphSecondForm
 
 namespace OAI
 

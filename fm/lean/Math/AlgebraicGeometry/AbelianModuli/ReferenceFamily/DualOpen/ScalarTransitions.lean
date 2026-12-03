@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.StableOpenFrameTransitions
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.Scalars
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.StableOpenFrameTransitions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.Scalars
 
 /-! # Scalar Transitions -/
 

@@ -1,4 +1,4 @@
-import probability.sle.loewner.UnivalentInverseAnalytic
+import Probability.SLE.Loewner.UnivalentInverseAnalytic
 import Mathlib.Analysis.Complex.BranchLogRoot
 import Mathlib.Analysis.Convex.Contractible
 

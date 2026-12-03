@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.boundary.CenterReplacementFrame
+import AlgebraicGeometry.Resolution.Blowups.Boundary.CenterReplacementFrame
 
 /-! # Boundary Center Replacement -/
 

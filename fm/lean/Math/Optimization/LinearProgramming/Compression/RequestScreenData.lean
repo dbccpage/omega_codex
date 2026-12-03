@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.Request
+import Optimization.LinearProgramming.Compression.Request
 
 /-! Scalar specification for inspecting packed rational rows. The deployment theorem
 compares this reference directly with the register and bit-program implementations. -/

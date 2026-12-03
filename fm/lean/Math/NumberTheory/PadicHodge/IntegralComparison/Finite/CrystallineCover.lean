@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite.CrystallineFrame
-import number_theory.padic_hodge.integral_comparison.crystalline.Cover
+import NumberTheory.PadicHodge.IntegralComparison.Finite.CrystallineFrame
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.Cover
 
 /-! # Crystalline Cover -/
 

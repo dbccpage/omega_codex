@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.ReserveAtom
-import group_theory.simple_amenable.central_covers.InitialCoverSystem
+import GroupTheory.SimpleAmenable.Configurations.ReserveAtom
+import GroupTheory.SimpleAmenable.CentralCovers.InitialCoverSystem
 
 namespace OAI
 

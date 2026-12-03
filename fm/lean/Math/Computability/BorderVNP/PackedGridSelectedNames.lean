@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBottomNativeNames
+import Computability.BorderVNP.PackedBottomNativeNames
 
 /-! # Selected wires and named choices on the physical grid
 

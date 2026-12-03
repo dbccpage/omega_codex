@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.coordinates.NormalFlowLength
-import geometry.weak_mtw.coordinates.ChartLength
+import Geometry.WeakMTW.Coordinates.NormalFlowLength
+import Geometry.WeakMTW.Coordinates.ChartLength
 
 namespace OAI
 

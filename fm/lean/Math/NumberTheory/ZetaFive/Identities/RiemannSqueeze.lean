@@ -1,7 +1,7 @@
 import Lean.Elab.Tactic.Omega
 import Mathlib.Order.Interval.Set.Union
 import Mathlib.Tactic.Linarith
-import number_theory.zeta_five.identities.WeightedOrder
+import NumberTheory.ZetaFive.Identities.WeightedOrder
 
 namespace OAI
 

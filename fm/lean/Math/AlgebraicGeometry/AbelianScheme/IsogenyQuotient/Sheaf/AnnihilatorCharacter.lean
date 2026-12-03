@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.sheaf.PairingAdjoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Sheaf.PairingAdjoints
 
 /-! # Annihilator Character -/
 

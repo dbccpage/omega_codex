@@ -1,9 +1,9 @@
-import algebraic_geometry.divisors.line_bundles.graph.ProjectionComponentPoint
-import algebraic_geometry.divisors.line_bundles.graph.ProjectionPointDimension
-import algebraic_geometry.divisors.line_bundles.projective.PointComponentDimension
-import algebraic_geometry.divisors.line_bundles.graph_normal.ComponentRank
-import algebraic_geometry.divisors.line_bundles.graph.Conormal
-import algebraic_geometry.divisors.line_bundles.GlobalSpecializationGrading
+import AlgebraicGeometry.Divisors.LineBundles.Graph.ProjectionComponentPoint
+import AlgebraicGeometry.Divisors.LineBundles.Graph.ProjectionPointDimension
+import AlgebraicGeometry.Divisors.LineBundles.Projective.PointComponentDimension
+import AlgebraicGeometry.Divisors.LineBundles.GraphNormal.ComponentRank
+import AlgebraicGeometry.Divisors.LineBundles.Graph.Conormal
+import AlgebraicGeometry.Divisors.LineBundles.GlobalSpecializationGrading
 
 /-! # Specialization Point Codimension -/
 

@@ -1,5 +1,5 @@
-import combinatorics.spherical_ramsey.MonochromaticObstruction
-import combinatorics.spherical_ramsey.AffineCopy
+import Combinatorics.SphericalRamsey.MonochromaticObstruction
+import Combinatorics.SphericalRamsey.AffineCopy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.geometry.PolarBoundarySeparation
-import probability.sle.loewner.InverseBoundaryClosingPath
+import Probability.SLE.Geometry.PolarBoundarySeparation
+import Probability.SLE.Loewner.InverseBoundaryClosingPath
 
 namespace OAI
 

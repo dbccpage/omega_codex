@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOrdinaryProgram
-import hierarchy.DescentPackedOrdinaryPublicHardware
+import Hierarchy.DescentDatedOrdinaryProgram
+import Hierarchy.DescentPackedOrdinaryPublicHardware
 
 namespace OAI
 /-! # Control storage of the same date-only ordinary instruction tape -/

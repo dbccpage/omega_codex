@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_potential.CoordinateInnerCover
-import geometry.prescribed_potential.CoordinateMinimumBound
-import geometry.prescribed_potential.NormalizedPotentialL1
-import geometry.prescribed_potential.PathCoordinateDensity
-import geometry.prescribed_potential.VolumePath
+import Geometry.PrescribedPotential.CoordinateInnerCover
+import Geometry.PrescribedPotential.CoordinateMinimumBound
+import Geometry.PrescribedPotential.NormalizedPotentialL1
+import Geometry.PrescribedPotential.PathCoordinateDensity
+import Geometry.PrescribedPotential.VolumePath
 
 namespace OAI
 

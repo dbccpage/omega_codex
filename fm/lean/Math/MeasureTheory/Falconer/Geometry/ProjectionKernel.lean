@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.ProjectionAngularMoment
+import MeasureTheory.Falconer.Angular.ProjectionAngularMoment
 
 namespace OAI
 

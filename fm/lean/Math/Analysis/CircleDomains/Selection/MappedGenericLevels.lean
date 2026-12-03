@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.LevelLawQuantifiers
-import analysis.circle_domains.probability.SupportedProbability
+import Analysis.CircleDomains.Probability.LevelLawQuantifiers
+import Analysis.CircleDomains.Probability.SupportedProbability
 
 namespace OAI
 

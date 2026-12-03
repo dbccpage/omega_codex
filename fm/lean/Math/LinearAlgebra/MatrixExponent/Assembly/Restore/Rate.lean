@@ -1,14 +1,14 @@
-import linear_algebra.matrix_exponent.assembly.restore.Exterior
-import linear_algebra.matrix_exponent.rounds.Scale
-import linear_algebra.matrix_exponent.assembly.attachment.Frame
-import linear_algebra.matrix_exponent.rounds.Sweep
-import linear_algebra.matrix_exponent.assembly.Volumes
-import linear_algebra.matrix_exponent.assembly.SpanSupplies
-import linear_algebra.matrix_exponent.assembly.Serial
-import linear_algebra.matrix_exponent.assembly.SpanTiles
-import linear_algebra.matrix_exponent.rounds.contraction.Shipment
-import linear_algebra.matrix_exponent.assembly.shipment.Bound
-import linear_algebra.matrix_exponent.batch_descent.trail.Compact
+import LinearAlgebra.MatrixExponent.Assembly.Restore.Exterior
+import LinearAlgebra.MatrixExponent.Rounds.Scale
+import LinearAlgebra.MatrixExponent.Assembly.Attachment.Frame
+import LinearAlgebra.MatrixExponent.Rounds.Sweep
+import LinearAlgebra.MatrixExponent.Assembly.Volumes
+import LinearAlgebra.MatrixExponent.Assembly.SpanSupplies
+import LinearAlgebra.MatrixExponent.Assembly.Serial
+import LinearAlgebra.MatrixExponent.Assembly.SpanTiles
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Shipment
+import LinearAlgebra.MatrixExponent.Assembly.Shipment.Bound
+import LinearAlgebra.MatrixExponent.BatchDescent.Trail.Compact
 
 /-! # Restarting a controlled round with bounded degree and load -/
 

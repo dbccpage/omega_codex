@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.CodeResidualAvoidance
-import analysis.circle_domains.rigidity.TaggedNullTrace
+import Analysis.CircleDomains.Selection.CodeResidualAvoidance
+import Analysis.CircleDomains.Rigidity.TaggedNullTrace
 
 namespace OAI
 

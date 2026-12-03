@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.GlobalRecord
-import number_theory.ordinary_correlations.high_trace.DataInjective
-import number_theory.ordinary_correlations.high_trace.LinePrimeMemFullUsed
+import NumberTheory.OrdinaryCorrelations.HighTrace.GlobalRecord
+import NumberTheory.OrdinaryCorrelations.HighTrace.DataInjective
+import NumberTheory.OrdinaryCorrelations.HighTrace.LinePrimeMemFullUsed
 
 namespace OAI
 

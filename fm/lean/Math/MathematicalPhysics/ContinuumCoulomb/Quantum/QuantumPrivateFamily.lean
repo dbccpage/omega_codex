@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPrivateAccuracy
-import mathematical_physics.continuum_coulomb.quantum.QuantumPrivateRaw
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPrivateAccuracy
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPrivateRaw
 
 namespace OAI
 

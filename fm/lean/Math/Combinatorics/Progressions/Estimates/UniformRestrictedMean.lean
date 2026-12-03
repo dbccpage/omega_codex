@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.IntervalDivisorProbability
+import Combinatorics.Progressions.Probability.IntervalDivisorProbability
 
 namespace OAI
 

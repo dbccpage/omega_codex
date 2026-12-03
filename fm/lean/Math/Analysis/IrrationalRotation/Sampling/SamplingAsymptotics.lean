@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.sampling.ProductSamplingMoments
+import Analysis.IrrationalRotation.Sampling.ProductSamplingMoments
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

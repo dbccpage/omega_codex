@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.NonflatSupportHole
-import analysis.riesz_rectifiability.flatness.RelativePlaneDimensionDrop
+import Analysis.RieszRectifiability.Flatness.NonflatSupportHole
+import Analysis.RieszRectifiability.Flatness.RelativePlaneDimensionDrop
 
 namespace OAI
 

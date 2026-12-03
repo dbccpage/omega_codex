@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.PhysicalBinPhaseSet
-import analysis.vlasov_maxwell.population.RepresentativeClosedBinSourceIndices
-import analysis.vlasov_maxwell.retarded.GeneralDirectRadial
+import Analysis.VlasovMaxwell.Population.PhysicalBinPhaseSet
+import Analysis.VlasovMaxwell.Population.RepresentativeClosedBinSourceIndices
+import Analysis.VlasovMaxwell.Retarded.GeneralDirectRadial
 
 namespace OAI
 

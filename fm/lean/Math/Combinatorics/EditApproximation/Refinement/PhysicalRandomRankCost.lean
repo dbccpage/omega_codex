@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalRandomPassCopy
-import combinatorics.edit_approximation.geometry.GlobalQueryCost
+import Combinatorics.EditApproximation.Refinement.PhysicalRandomPassCopy
+import Combinatorics.EditApproximation.Geometry.GlobalQueryCost
 
 namespace OAI
 

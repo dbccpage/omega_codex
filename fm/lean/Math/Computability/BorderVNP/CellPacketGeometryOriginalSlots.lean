@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometryFinalDirectory
+import Computability.BorderVNP.CellPacketGeometryFinalDirectory
 
 /-! # Injecting each per-cell original site occurrence into the global source directory -/
 

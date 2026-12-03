@@ -1,6 +1,6 @@
-import probability.sat_computability.HierarchyExpectation
-import probability.sat_computability.HierarchyBounds
-import probability.sat_computability.WeightedExpressions
+import Probability.SATComputability.HierarchyExpectation
+import Probability.SATComputability.HierarchyBounds
+import Probability.SATComputability.WeightedExpressions
 
 namespace OAI
 

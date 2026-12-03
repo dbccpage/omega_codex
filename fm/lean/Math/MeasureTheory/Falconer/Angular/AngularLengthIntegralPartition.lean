@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.AngularLengthShellCover
+import MeasureTheory.Falconer.Shells.AngularLengthShellCover
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 namespace OAI

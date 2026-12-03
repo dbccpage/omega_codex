@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingSelectProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingSelectionUnique
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingListActual
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingSelectProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingSelectionUnique
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingListActual
 
 namespace OAI
 

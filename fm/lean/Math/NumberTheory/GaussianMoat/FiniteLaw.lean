@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.SignedGeometry
+import NumberTheory.GaussianMoat.SignedGeometry
 
 namespace OAI
 

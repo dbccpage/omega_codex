@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.heat_flow.HodgeGlobalHeatBound
+import Geometry.TamingCompatibility.HeatFlow.HodgeGlobalHeatBound
 
 namespace OAI
 

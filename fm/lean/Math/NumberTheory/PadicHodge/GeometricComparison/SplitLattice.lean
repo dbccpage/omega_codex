@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.integral.DeterminantDivisibility
-import number_theory.padic_hodge.geometric_comparison.FreeQuotient
+import NumberTheory.PadicHodge.GeometricComparison.Integral.DeterminantDivisibility
+import NumberTheory.PadicHodge.GeometricComparison.FreeQuotient
 import Mathlib.LinearAlgebra.Basis.Prod
 import Mathlib.LinearAlgebra.FreeModule.PID
 import Mathlib.LinearAlgebra.Determinant

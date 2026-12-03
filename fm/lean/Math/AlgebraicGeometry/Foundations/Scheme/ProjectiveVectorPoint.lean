@@ -1,4 +1,4 @@
-import algebraic_geometry.foundations.scheme.ProjectiveSpace
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveSpace
 import Mathlib.RingTheory.Ideal.Maps
 
 /-! # Projective Vector Point -/

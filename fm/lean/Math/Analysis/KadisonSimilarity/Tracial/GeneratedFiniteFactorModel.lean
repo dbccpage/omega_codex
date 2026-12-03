@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.ConcreteFiniteFactorModel
-import analysis.kadison_similarity.tracial.MatrixStageGrowth
+import Analysis.KadisonSimilarity.Tracial.ConcreteFiniteFactorModel
+import Analysis.KadisonSimilarity.Tracial.MatrixStageGrowth
 
 namespace OAI
 

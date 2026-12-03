@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleGeneratorPresentation
-import computability.near_square_root.ScheduleGeneratorAlphabetDigits
-import computability.near_square_root.ScheduleGeneratorBounds
+import Computability.NearSquareRoot.ScheduleGeneratorPresentation
+import Computability.NearSquareRoot.ScheduleGeneratorAlphabetDigits
+import Computability.NearSquareRoot.ScheduleGeneratorBounds
 
 /-! # Computable representations of the finite arrays in a serialized controller -/
 

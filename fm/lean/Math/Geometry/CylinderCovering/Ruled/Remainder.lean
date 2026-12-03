@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.ruled.LogarithmicLocalDefinitions
-import geometry.cylinder_covering.ruled.LocalEndpoint
-import geometry.cylinder_covering.convexity.QuadraticTaylorBound
+import Geometry.CylinderCovering.Ruled.LogarithmicLocalDefinitions
+import Geometry.CylinderCovering.Ruled.LocalEndpoint
+import Geometry.CylinderCovering.Convexity.QuadraticTaylorBound
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.thin_trees.arithmetic.WordHead
-import combinatorics.thin_trees.encoding.BoundaryCases
-import combinatorics.thin_trees.encoding.InputOutput
+import Combinatorics.ThinTrees.Arithmetic.WordHead
+import Combinatorics.ThinTrees.Encoding.BoundaryCases
+import Combinatorics.ThinTrees.Encoding.InputOutput
 
 namespace OAI
 

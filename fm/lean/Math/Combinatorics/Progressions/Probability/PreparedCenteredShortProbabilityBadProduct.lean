@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.MeasurableConstantCenterRepresentative
-import combinatorics.progressions.estimates.PreparedCenteredShortJointBadProduct
+import Combinatorics.Progressions.Estimates.MeasurableConstantCenterRepresentative
+import Combinatorics.Progressions.Estimates.PreparedCenteredShortJointBadProduct
 
 namespace OAI
 

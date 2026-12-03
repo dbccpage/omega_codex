@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.counting.BalancedPartitions
-import combinatorics.low_space_subset_sum.counting.PrimeHash
+import Combinatorics.LowSpaceSubsetSum.Counting.BalancedPartitions
+import Combinatorics.LowSpaceSubsetSum.Counting.PrimeHash
 import Mathlib.Data.Nat.Log
 
 namespace OAI

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarPlannerReportCoordinates
+import Computability.BorderVNP.DiagonalCalendarPlannerReportCoordinates
 
 /-! # The registered owner of the original resident demand rows -/
 

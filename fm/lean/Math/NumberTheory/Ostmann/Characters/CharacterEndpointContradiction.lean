@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.CharacterUniformIteration
-import number_theory.ostmann.characters.CharacterScheduledInitialRate
-import number_theory.ostmann.characters.CharacterLiftCellBounds
+import NumberTheory.Ostmann.Characters.CharacterUniformIteration
+import NumberTheory.Ostmann.Characters.CharacterScheduledInitialRate
+import NumberTheory.Ostmann.Characters.CharacterLiftCellBounds
 
 namespace OAI
 

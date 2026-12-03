@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.BalancedSymmetry
-import analysis.commutator.MatrixEntryWOT
+import Analysis.Commutator.BalancedSymmetry
+import Analysis.Commutator.MatrixEntryWOT
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebra.finitistic.ordinary.OrdinaryFreeTensorExactness
-import algebra.finitistic.ordinary.OrdinaryFixedTensorFunctor
-import algebra.finitistic.tensor.BalancedTensorMaps
+import Algebra.Finitistic.Ordinary.OrdinaryFreeTensorExactness
+import Algebra.Finitistic.Ordinary.OrdinaryFixedTensorFunctor
+import Algebra.Finitistic.Tensor.BalancedTensorMaps
 import Mathlib.Algebra.Module.Projective
 
 namespace OAI

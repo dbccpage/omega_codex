@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.barycentric.SweepsDefinitions
+import Geometry.CylinderCovering.Barycentric.SweepsDefinitions
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.peps_filters.LocalOperators
-import mathematical_physics.peps_subvolume.PhysicalModular
+import MathematicalPhysics.PEPSFilters.LocalOperators
+import MathematicalPhysics.PEPSSubvolume.PhysicalModular
 
 namespace OAI
 

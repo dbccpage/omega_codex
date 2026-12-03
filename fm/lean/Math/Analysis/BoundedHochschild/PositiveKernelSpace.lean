@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.PositiveKernelMatrices
+import Analysis.BoundedHochschild.PositiveKernelMatrices
 
 namespace OAI
 

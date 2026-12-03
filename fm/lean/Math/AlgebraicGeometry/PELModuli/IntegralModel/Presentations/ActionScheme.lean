@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.presentations.BoundedActionFunctor
-import algebraic_geometry.pel_moduli.integral_model.presentations.Parameter
-import algebraic_geometry.pel_moduli.integral_model.RepresentedSubfunctor
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.BoundedActionFunctor
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.Parameter
+import AlgebraicGeometry.PELModuli.IntegralModel.RepresentedSubfunctor
 
 /-! # Action Scheme -/
 

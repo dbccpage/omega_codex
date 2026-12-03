@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.calculus.boundary.LowerJets
+import Analysis.PDE.Elliptic.Calculus.Boundary.LowerJets
 
 noncomputable section
 open Set

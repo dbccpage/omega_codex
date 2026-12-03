@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTPositionRouterTotal
-import computability.near_square_root.PhysicalWalshPositionCommand
-import computability.near_square_root.PhysicalWalshGatherTotal
+import Computability.NearSquareRoot.CRTPositionRouterTotal
+import Computability.NearSquareRoot.PhysicalWalshPositionCommand
+import Computability.NearSquareRoot.PhysicalWalshGatherTotal
 
 /-! # Routing the original Walsh record array with a named rectangular interchanger -/
 

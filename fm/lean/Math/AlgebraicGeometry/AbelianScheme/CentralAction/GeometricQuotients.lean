@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.central_action.PolarizationEtale
-import algebraic_geometry.abelian_scheme.central_action.GeometricKernelDescent
+import AlgebraicGeometry.AbelianScheme.CentralAction.PolarizationEtale
+import AlgebraicGeometry.AbelianScheme.CentralAction.GeometricKernelDescent
 
 /-! # Geometric Quotients -/
 

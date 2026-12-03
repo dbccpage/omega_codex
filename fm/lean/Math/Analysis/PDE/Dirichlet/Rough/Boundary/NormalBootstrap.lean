@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.boundary.NormalImplicit
-import analysis.pde.dirichlet.rough.boundary.NormalJet
+import Analysis.PDE.Dirichlet.Rough.Boundary.NormalImplicit
+import Analysis.PDE.Dirichlet.Rough.Boundary.NormalJet
 
 noncomputable section
 open Set Filter

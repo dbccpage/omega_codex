@@ -1,4 +1,4 @@
-import geometry.complex_torus.riemann_projectivity.ReducedFamiliesOn
+import Geometry.ComplexTorus.RiemannProjectivity.ReducedFamiliesOn
 
 /-! # Glue Reduced -/
 

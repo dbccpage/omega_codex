@@ -1,6 +1,6 @@
-import hierarchy.DescentZipBook
-import hierarchy.DescentResidentDonorFields
-import hierarchy.DescentDonorLayoutBit
+import Hierarchy.DescentZipBook
+import Hierarchy.DescentResidentDonorFields
+import Hierarchy.DescentDonorLayoutBit
 
 namespace OAI
 /-! # Actual binary gates installed once for the ordinary donor census -/

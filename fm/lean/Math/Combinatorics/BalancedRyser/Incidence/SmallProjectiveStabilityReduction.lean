@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.incidence.PrimeStabilityReduction
+import Combinatorics.BalancedRyser.Incidence.PrimeStabilityReduction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.ResidueHaar
-import number_theory.ostmann.supply.CRTPrimitiveEnergy
-import number_theory.ostmann.supply.FiniteParseval
+import NumberTheory.Ostmann.Arithmetic.ResidueHaar
+import NumberTheory.Ostmann.Supply.CRTPrimitiveEnergy
+import NumberTheory.Ostmann.Supply.FiniteParseval
 
 namespace OAI
 

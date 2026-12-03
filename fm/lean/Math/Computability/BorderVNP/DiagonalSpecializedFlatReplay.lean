@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalFlatReplay
-import computability.border_vnp.DiagonalSpecializedHistory
+import Computability.BorderVNP.DiagonalFlatReplay
+import Computability.BorderVNP.DiagonalSpecializedHistory
 
 /-! # Flat, field-specialized output on the chosen public histories
 

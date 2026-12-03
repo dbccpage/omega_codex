@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveSmoothingColumnDyadic
-import number_theory.ostmann.QuadraticSieveSmoothingGcdRemoval
+import NumberTheory.Ostmann.QuadraticSieveSmoothingColumnDyadic
+import NumberTheory.Ostmann.QuadraticSieveSmoothingGcdRemoval
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.product_measure.Association
+import Probability.UnimodularPercolation.ProductMeasure.Association
 
 namespace OAI
 

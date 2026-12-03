@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.OscillationTests
+import Analysis.RieszRectifiability.Kernel.OscillationTests
 
 namespace OAI
 

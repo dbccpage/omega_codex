@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactHeatPowerGronwall
-import geometry.rcd.metric.PowerGrowthGeometricBound
-import geometry.rcd.sobolev.GeometricMomentPointwiseBound
+import Geometry.RCD.Heat.CompactHeatPowerGronwall
+import Geometry.RCD.Metric.PowerGrowthGeometricBound
+import Geometry.RCD.Sobolev.GeometricMomentPointwiseBound
 
 namespace OAI
 

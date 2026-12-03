@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.arithmetic.StarkZeros
-import number_theory.duke_prime_degree.MainConditional
+import NumberTheory.DukePrimeDegree.Arithmetic.StarkZeros
+import NumberTheory.DukePrimeDegree.MainConditional
 
 namespace OAI
 

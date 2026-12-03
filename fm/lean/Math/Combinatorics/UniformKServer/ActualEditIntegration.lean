@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.HiddenTesting
-import combinatorics.uniform_k_server.ActualEditCosts
-import combinatorics.uniform_k_server.ActualCoordinate
+import Combinatorics.UniformKServer.HiddenTesting
+import Combinatorics.UniformKServer.ActualEditCosts
+import Combinatorics.UniformKServer.ActualCoordinate
 
 namespace OAI
 

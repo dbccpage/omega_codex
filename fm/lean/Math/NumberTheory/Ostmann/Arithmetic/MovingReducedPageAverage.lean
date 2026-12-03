@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.PageRegularAverage
-import number_theory.ostmann.arithmetic.MovingRegularCoprime
+import NumberTheory.Ostmann.ZeroDensity.PageRegularAverage
+import NumberTheory.Ostmann.Arithmetic.MovingRegularCoprime
 
 namespace OAI
 

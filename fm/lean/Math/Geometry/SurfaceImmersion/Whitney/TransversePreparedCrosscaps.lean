@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.RelativeGlobalTransversality
-import geometry.surface_immersion.whitney.PreparedCrosscapNeighborhoods
-import geometry.surface_immersion.geometry.TaylorTargetTranslation
+import Geometry.SurfaceImmersion.Geometry.RelativeGlobalTransversality
+import Geometry.SurfaceImmersion.Whitney.PreparedCrosscapNeighborhoods
+import Geometry.SurfaceImmersion.Geometry.TaylorTargetTranslation
 
 namespace OAI
 

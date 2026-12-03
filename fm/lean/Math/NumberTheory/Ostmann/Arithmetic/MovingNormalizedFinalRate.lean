@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingFinalRate
+import NumberTheory.Ostmann.Arithmetic.MovingFinalRate
 
 namespace OAI
 

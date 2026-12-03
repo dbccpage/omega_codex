@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.DivisorWitness
+import NumberTheory.DirichletL.Moments.DivisorWitness
 
 namespace OAI
 

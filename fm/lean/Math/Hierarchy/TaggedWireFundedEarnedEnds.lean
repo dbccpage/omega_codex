@@ -1,10 +1,10 @@
-import hierarchy.TaggedWireFundedPurchasedLedger
-import hierarchy.TaggedWireFundedBallots
-import hierarchy.ProbeFixedEarlierBought
-import hierarchy.ProbeFixedWideBoughtCatalogue
-import hierarchy.ProbeFixedWideBoughtViewPrefix
-import hierarchy.ProbePaidOriginalFaces
-import hierarchy.TaggedWireEarnedPhysical
+import Hierarchy.TaggedWireFundedPurchasedLedger
+import Hierarchy.TaggedWireFundedBallots
+import Hierarchy.ProbeFixedEarlierBought
+import Hierarchy.ProbeFixedWideBoughtCatalogue
+import Hierarchy.ProbeFixedWideBoughtViewPrefix
+import Hierarchy.ProbePaidOriginalFaces
+import Hierarchy.TaggedWireEarnedPhysical
 
 namespace OAI
 /-! # The reference ballot and the chosen continuation use the same previously purchased sites -/

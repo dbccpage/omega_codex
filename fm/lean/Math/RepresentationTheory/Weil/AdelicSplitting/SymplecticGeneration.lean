@@ -1,5 +1,5 @@
-import linear_algebra.symplectic.BigCell
-import representation_theory.weil.local.Generators
+import LinearAlgebra.Symplectic.BigCell
+import RepresentationTheory.Weil.Local.Generators
 
 /-! # Symplectic Generation -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polynomial.EventualGrid
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polynomial.EventualGrid
 
 /-! # Integer Multiples -/
 

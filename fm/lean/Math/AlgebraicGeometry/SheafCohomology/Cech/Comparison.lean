@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.cech.HorizontalComparison
-import algebraic_geometry.sheaf_cohomology.cech.VerticalComparison
+import AlgebraicGeometry.SheafCohomology.Cech.HorizontalComparison
+import AlgebraicGeometry.SheafCohomology.Cech.VerticalComparison
 
 /-! # Comparison -/
 

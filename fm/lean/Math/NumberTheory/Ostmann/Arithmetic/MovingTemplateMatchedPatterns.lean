@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingTemplateExternalMultiplier
-import number_theory.ostmann.arithmetic.MovingWeightedMatchedRelabel
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateExternalMultiplier
+import NumberTheory.Ostmann.Arithmetic.MovingWeightedMatchedRelabel
 
 namespace OAI
 

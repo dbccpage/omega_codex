@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NativeTwoVariableSplitFreezing
-import combinatorics.progressions.polynomial.CanonicalPositivePolynomialSplitting
+import Combinatorics.Progressions.Estimates.NativeTwoVariableSplitFreezing
+import Combinatorics.Progressions.Polynomial.CanonicalPositivePolynomialSplitting
 
 namespace OAI
 

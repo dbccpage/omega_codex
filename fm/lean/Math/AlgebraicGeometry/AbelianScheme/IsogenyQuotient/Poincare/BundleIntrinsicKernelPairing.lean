@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.UnitPairingTo
-import algebraic_geometry.picard.poincare_bundle.ConcreteKernelPairing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UnitPairingTo
+import AlgebraicGeometry.Picard.PoincareBundle.ConcreteKernelPairing
 
 /-! # Bundle Intrinsic Kernel Pairing -/
 

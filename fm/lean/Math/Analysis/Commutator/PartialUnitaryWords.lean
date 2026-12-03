@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.FiniteWordTelescoping
-import analysis.commutator.PartialUnitaryAlgebra
+import Analysis.Commutator.FiniteWordTelescoping
+import Analysis.Commutator.PartialUnitaryAlgebra
 
 namespace OAI
 

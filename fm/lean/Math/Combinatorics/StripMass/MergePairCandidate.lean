@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.NodalTorusValue
+import Combinatorics.StripMass.NodalTorusValue
 
 namespace OAI
 

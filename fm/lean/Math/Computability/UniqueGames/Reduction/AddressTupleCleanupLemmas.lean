@@ -1,5 +1,5 @@
-import computability.unique_games.machines.MachineDrainManyLemmas
-import computability.unique_games.reduction.AddressMachineSpace
+import Computability.UniqueGames.Machines.MachineDrainManyLemmas
+import Computability.UniqueGames.Reduction.AddressMachineSpace
 
 namespace OAI
 

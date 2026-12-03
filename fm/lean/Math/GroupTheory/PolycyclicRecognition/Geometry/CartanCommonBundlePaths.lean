@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanSuccessfulBundlePaths
-import group_theory.polycyclic_recognition.analysis.BridgedProfileBounds
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSuccessfulBundlePaths
+import GroupTheory.PolycyclicRecognition.Analysis.BridgedProfileBounds
 
 namespace OAI
 

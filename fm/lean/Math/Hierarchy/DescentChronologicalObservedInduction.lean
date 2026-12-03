@@ -1,4 +1,4 @@
-import hierarchy.DescentChronologicalWordReads
+import Hierarchy.DescentChronologicalWordReads
 
 namespace OAI
 /-! # Following the actual accepted prefix through its first failed ordinary ballot -/

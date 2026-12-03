@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.UniformHighTail
-import number_theory.cubic_moment.estimates.HighStoppedTail
+import NumberTheory.CubicMoment.Estimates.UniformHighTail
+import NumberTheory.CubicMoment.Estimates.HighStoppedTail
 
 namespace OAI
 

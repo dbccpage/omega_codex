@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.ResidualFourierBounds
+import NumberTheory.DirichletL.Eisenstein.ResidualFourierBounds
 
 namespace OAI
 

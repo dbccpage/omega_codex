@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ReferenceSupportedComparison
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeLocalDetection
-import algebraic_geometry.hodge_conjecture.degree_two.ParameterComplementVanishing
-import algebraic_geometry.divisor_class.chern.SupportedDivisorSum
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ReferenceSupportedComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeLocalDetection
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ParameterComplementVanishing
+import AlgebraicGeometry.DivisorClass.Chern.SupportedDivisorSum
 
 /-! # Divisor Local Comparison -/
 

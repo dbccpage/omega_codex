@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.EffectiveCoordinateCount
+import NumberTheory.TotientAsymptotic.EffectiveCoordinateCount
 
 namespace OAI
 

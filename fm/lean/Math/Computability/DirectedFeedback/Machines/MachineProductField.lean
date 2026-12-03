@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.machines.MachineUnaryAdd
+import Computability.DirectedFeedback.Machines.MachineUnaryAdd
 
 namespace OAI
 

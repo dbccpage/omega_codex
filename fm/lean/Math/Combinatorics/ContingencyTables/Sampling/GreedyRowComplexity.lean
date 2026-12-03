@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.GreedyRowMachine
-import combinatorics.matching_count.complexity.TreePolynomialLists
+import Combinatorics.ContingencyTables.Sampling.GreedyRowMachine
+import Combinatorics.MatchingCount.Complexity.TreePolynomialLists
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.DifferentialHullGroup
+import NumberTheory.ArithmeticGroups.Lattices.DifferentialHullGroup
 
 /-! # Differential Hull -/
 

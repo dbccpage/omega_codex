@@ -1,6 +1,6 @@
-import analysis.circle_domains.probability.PathIntersectionMeasure
-import analysis.circle_domains.transfer.TransportedMeanIndex
-import analysis.circle_domains.selection.LiftedMeanContinuity
+import Analysis.CircleDomains.Probability.PathIntersectionMeasure
+import Analysis.CircleDomains.Transfer.TransportedMeanIndex
+import Analysis.CircleDomains.Selection.LiftedMeanContinuity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledComparisonCutoffs
-import number_theory.ostmann.arithmetic.MovingRegularTemplate
+import NumberTheory.Ostmann.Construction.ScheduledComparisonCutoffs
+import NumberTheory.Ostmann.Arithmetic.MovingRegularTemplate
 
 namespace OAI
 

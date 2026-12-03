@@ -1,5 +1,5 @@
-import computability.border_vnp.CellLocalFactor
-import computability.border_vnp.CellEmitSweep
+import Computability.BorderVNP.CellLocalFactor
+import Computability.BorderVNP.CellEmitSweep
 
 /-! # Preparing short per-factor packets during the private site scan
 

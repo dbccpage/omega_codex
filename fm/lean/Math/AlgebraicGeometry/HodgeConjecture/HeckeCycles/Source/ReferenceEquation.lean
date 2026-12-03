@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.LocalNeighbors
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReferenceLocalEquation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TateComparisonPointEvaluation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.LocalNeighbors
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReferenceLocalEquation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TateComparisonPointEvaluation
 
 /-! # Reference Equation -/
 

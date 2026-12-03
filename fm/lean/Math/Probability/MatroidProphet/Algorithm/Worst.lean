@@ -1,6 +1,6 @@
-import probability.matroid_prophet.algorithm.Statistics
-import probability.matroid_prophet.algorithm.Mean
-import probability.matroid_prophet.WeightedAccounting
+import Probability.MatroidProphet.Algorithm.Statistics
+import Probability.MatroidProphet.Algorithm.Mean
+import Probability.MatroidProphet.WeightedAccounting
 
 namespace OAI
 

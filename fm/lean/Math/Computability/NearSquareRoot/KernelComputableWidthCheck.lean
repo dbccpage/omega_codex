@@ -1,6 +1,6 @@
-import computability.near_square_root.KernelComputableMatrix
-import computability.near_square_root.KernelComputableAddressLeaves
-import computability.near_square_root.KernelPassCutoff
+import Computability.NearSquareRoot.KernelComputableMatrix
+import Computability.NearSquareRoot.KernelComputableAddressLeaves
+import Computability.NearSquareRoot.KernelPassCutoff
 
 /-! # Primitive recursive finite-matrix test for a binary program
 

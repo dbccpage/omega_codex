@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.HolomorphicCoefficientPatch
-import algebraic_geometry.pel_moduli.cm_points.FixedCoefficientPatch
-import algebraic_geometry.pel_moduli.cm_points.RationalCoefficientLabels
+import AlgebraicGeometry.PELModuli.CMPoints.HolomorphicCoefficientPatch
+import AlgebraicGeometry.PELModuli.CMPoints.FixedCoefficientPatch
+import AlgebraicGeometry.PELModuli.CMPoints.RationalCoefficientLabels
 
 /-! # Fixed Holomorphic Coefficient Patch -/
 

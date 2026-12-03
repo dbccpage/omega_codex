@@ -1,6 +1,6 @@
-import analysis.differential_forms.manifold.IntrinsicOpenEquivalence
-import analysis.differential_forms.manifold.OpenEquivalence
-import analysis.differential_forms.manifold.NormedSpace
+import Analysis.DifferentialForms.Manifold.IntrinsicOpenEquivalence
+import Analysis.DifferentialForms.Manifold.OpenEquivalence
+import Analysis.DifferentialForms.Manifold.NormedSpace
 
 /-! # Local Normed Form Equivalence -/
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.QuantitativePacketPoints
+import MeasureTheory.Falconer.Estimates.QuantitativePacketPoints
 
 namespace OAI
 

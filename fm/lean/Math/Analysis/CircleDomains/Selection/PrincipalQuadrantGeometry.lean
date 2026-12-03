@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.QuarterCircleAverage
+import Analysis.CircleDomains.Topology.QuarterCircleAverage
 
 namespace OAI
 

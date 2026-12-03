@@ -1,4 +1,4 @@
-import analysis.pureness.group_algebra.FreeGroupFiniteWordBalls
+import Analysis.Pureness.GroupAlgebra.FreeGroupFiniteWordBalls
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import analysis.mahler.HemisphereMeasure
-import analysis.mahler.SphereTransport
+import Analysis.Mahler.HemisphereMeasure
+import Analysis.Mahler.SphereTransport
 
 namespace OAI
 

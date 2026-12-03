@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryPeerSlots
-import hierarchy.DescentTenHopRAM
+import Hierarchy.DescentOrdinaryPeerSlots
+import Hierarchy.DescentTenHopRAM
 
 namespace OAI
 /-! # Emitting the full ordinary successor adjacency from the old physical bank -/

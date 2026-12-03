@@ -1,5 +1,5 @@
-import combinatorics.crossing.ReducedPolygonalPresentation
-import combinatorics.crossing.CutVertexAvoidance
+import Combinatorics.Crossing.ReducedPolygonalPresentation
+import Combinatorics.Crossing.CutVertexAvoidance
 
 namespace OAI
 

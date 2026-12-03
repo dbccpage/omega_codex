@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedChosenPoints
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalOppositePoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedChosenPoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalOppositePoints
 
 /-! # Prescribed Opposite Points -/
 

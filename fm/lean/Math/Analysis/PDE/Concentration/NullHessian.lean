@@ -1,5 +1,5 @@
-import analysis.pde.concentration.CovarianceLocal
-import analysis.pde.concentration.physical.Current
+import Analysis.PDE.Concentration.CovarianceLocal
+import Analysis.PDE.Concentration.Physical.Current
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

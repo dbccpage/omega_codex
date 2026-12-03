@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.PatchAverageSubmeanBarrier
+import Analysis.CoulombIonization.RadialBounds.PatchAverageSubmeanBarrier
 
 namespace OAI
 

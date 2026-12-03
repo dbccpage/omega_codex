@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.interior.MoorePhysical
-import analysis.pde.schauder.calculus.JetRestriction
+import Analysis.PDE.Schauder.Calculus.Interior.MoorePhysical
+import Analysis.PDE.Schauder.Calculus.JetRestriction
 
 noncomputable section
 open Set Metric

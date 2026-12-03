@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import linear_algebra.matrix_exponent.packing.BadBases
-import linear_algebra.matrix_exponent.packing.Frame
-import linear_algebra.matrix_exponent.packing.FieldLift
+import LinearAlgebra.MatrixExponent.Packing.BadBases
+import LinearAlgebra.MatrixExponent.Packing.Frame
+import LinearAlgebra.MatrixExponent.Packing.FieldLift
 
 /-! # Matching whole items in a linear stream of bins -/
 

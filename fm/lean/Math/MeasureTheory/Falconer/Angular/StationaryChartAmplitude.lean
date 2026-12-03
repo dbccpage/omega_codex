@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.StationaryChartCutoffs
-import measure_theory.falconer.estimates.SmoothCompositionScale
-import measure_theory.falconer.angular.CompactStationaryAmplitude
+import MeasureTheory.Falconer.Angular.StationaryChartCutoffs
+import MeasureTheory.Falconer.Estimates.SmoothCompositionScale
+import MeasureTheory.Falconer.Angular.CompactStationaryAmplitude
 
 namespace OAI
 

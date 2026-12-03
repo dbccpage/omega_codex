@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_gap.FourAveraging
+import Analysis.LaughlinGap.FourAveraging
 
 namespace OAI
 

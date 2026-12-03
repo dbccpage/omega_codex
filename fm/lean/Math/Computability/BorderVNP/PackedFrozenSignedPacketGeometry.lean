@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenProfilePins
-import computability.border_vnp.PackedSewnFragmentSelectedFields
-import computability.border_vnp.PackedTerminalStagedSewnImage
+import Computability.BorderVNP.PackedFrozenProfilePins
+import Computability.BorderVNP.PackedSewnFragmentSelectedFields
+import Computability.BorderVNP.PackedTerminalStagedSewnImage
 
 /-! # The actual signed, sewn terminal packet source on the selected frozen profile -/
 

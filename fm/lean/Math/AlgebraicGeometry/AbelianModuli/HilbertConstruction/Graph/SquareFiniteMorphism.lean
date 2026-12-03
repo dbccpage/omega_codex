@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.SquareFieldGeneration
-import algebraic_geometry.abelian_moduli.hilbert_construction.GeometricallyAmpleSectionMorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.SquareFieldGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GeometricallyAmpleSectionMorphism
 
 /-! # Square Finite Morphism -/
 

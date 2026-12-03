@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.ClosedWords
+import Algebra.GroupRing.ClosedWords
 
 namespace OAI
 

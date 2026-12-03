@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTPositionProgramTable
+import Computability.NearSquareRoot.CRTPositionProgramTable
 
 /-! # Clock of the assembled position-table sweep
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CenteredSmallCutoffs
-import analysis.circle_domains.sobolev.SphericalGradientEnergyNorm
+import Analysis.CircleDomains.Topology.CenteredSmallCutoffs
+import Analysis.CircleDomains.Sobolev.SphericalGradientEnergyNorm
 import Mathlib.MeasureTheory.Function.LpSpace.InfiniteSum
 
 namespace OAI

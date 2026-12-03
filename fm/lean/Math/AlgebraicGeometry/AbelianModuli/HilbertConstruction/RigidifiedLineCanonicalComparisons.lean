@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.RigidifiedLineSquarePullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.RigidifiedGlobalFunctions
-import algebraic_geometry.abelian_moduli.reference_family.relative.PicardFunctions
-import algebraic_geometry.isogenies.neighbor_counting.PoincareNormalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.FieldBaseChangeConstants
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RigidifiedLineSquarePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RigidifiedGlobalFunctions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Relative.PicardFunctions
+import AlgebraicGeometry.Isogenies.NeighborCounting.PoincareNormalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.FieldBaseChangeConstants
 
 /-! # Rigidified Line Canonical Comparisons -/
 

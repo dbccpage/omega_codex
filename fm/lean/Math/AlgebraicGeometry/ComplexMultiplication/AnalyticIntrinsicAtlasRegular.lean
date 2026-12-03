@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.PointBettiBridge
-import algebraic_geometry.complex_multiplication.IntrinsicRegularCoordinates
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothSchemeManifold
-import algebraic_geometry.complex_points.analytic.AffineOverlap
+import AlgebraicGeometry.ComplexMultiplication.PointBettiBridge
+import AlgebraicGeometry.ComplexMultiplication.IntrinsicRegularCoordinates
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothSchemeManifold
+import AlgebraicGeometry.ComplexPoints.Analytic.AffineOverlap
 
 /-! # Analytic Intrinsic Atlas Regular -/
 

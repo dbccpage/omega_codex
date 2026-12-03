@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.BorderWire
-import optimization.linear_programming.geometry.Pivot
-import optimization.linear_programming.geometry.CanonicalMinorQuery
+import Optimization.LinearProgramming.Geometry.BorderWire
+import Optimization.LinearProgramming.Geometry.Pivot
+import Optimization.LinearProgramming.Geometry.CanonicalMinorQuery
 
 /-! Every successful or restarting request in the physical prefix loop refers to a
 canonical nonzero minor of the original matrix. This holds for arbitrary answer values. -/

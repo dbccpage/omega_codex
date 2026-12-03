@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.MixedExternalMass
+import NumberTheory.Ostmann.Characters.MixedExternalMass
 
 namespace OAI
 

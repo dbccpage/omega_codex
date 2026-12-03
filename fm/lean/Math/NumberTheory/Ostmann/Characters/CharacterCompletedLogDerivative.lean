@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.CharacterGammaContour
-import number_theory.ostmann.characters.CharacterLogDerivativeRight
+import NumberTheory.Ostmann.ZeroDensity.CharacterGammaContour
+import NumberTheory.Ostmann.Characters.CharacterLogDerivativeRight
 
 namespace OAI
 

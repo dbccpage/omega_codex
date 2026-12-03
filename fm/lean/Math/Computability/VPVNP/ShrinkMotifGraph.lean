@@ -1,4 +1,4 @@
-import computability.vpvnp.MotifSelector
+import Computability.VPVNP.MotifSelector
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Analysis.Real.Sqrt

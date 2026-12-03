@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.AssignedSubcollection
+import Combinatorics.Ramsey.CycleClique.Construction.AssignedSubcollection
 
 namespace OAI
 

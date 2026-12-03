@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.SpatialConjugacyTransport
-import analysis.kadison_kastler.HilbertSumFieldAction
-import analysis.kadison_kastler.RegularTensorGap
+import Analysis.KadisonKastler.SpatialConjugacyTransport
+import Analysis.KadisonKastler.HilbertSumFieldAction
+import Analysis.KadisonKastler.RegularTensorGap
 
 namespace OAI
 

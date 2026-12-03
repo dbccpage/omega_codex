@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.SupportedCochains
-import algebraic_geometry.sheaf_cohomology.projective.CechTupleAlternatingHomotopy
+import AlgebraicGeometry.Comparison.Betti.SupportedCochains
+import AlgebraicGeometry.SheafCohomology.Projective.CechTupleAlternatingHomotopy
 
 /-! # Tuple Cochain Boundary -/
 

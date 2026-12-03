@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_mtw.variations.BranchInitialGeometry
-import geometry.weak_mtw.variations.GeodesicSecondCoordinates
-import geometry.weak_mtw.variations.MTWConcavity
+import Geometry.WeakMTW.Variations.BranchInitialGeometry
+import Geometry.WeakMTW.Variations.GeodesicSecondCoordinates
+import Geometry.WeakMTW.Variations.MTWConcavity
 
 namespace OAI
 

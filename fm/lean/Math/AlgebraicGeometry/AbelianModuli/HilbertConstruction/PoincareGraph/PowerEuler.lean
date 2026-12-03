@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level_multiplication.Euler
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_graph.PowerIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LevelMultiplication.Euler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareGraph.PowerIsomorphism
 
 /-! # Power Euler -/
 

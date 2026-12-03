@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.NoNormalizedMaximalModel
-import analysis.affine_bernstein.NoZeroTransverse
+import Analysis.AffineBernstein.NoNormalizedMaximalModel
+import Analysis.AffineBernstein.NoZeroTransverse
 
 namespace OAI
 

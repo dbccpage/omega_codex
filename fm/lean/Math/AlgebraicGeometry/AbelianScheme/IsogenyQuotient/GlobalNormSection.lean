@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.LocalNormRefinement
-import algebraic_geometry.abelian_scheme.isogeny_quotient.NormRankBasis
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.LocalNormRefinement
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.NormRankBasis
 
 /-! # Global Norm Section -/
 

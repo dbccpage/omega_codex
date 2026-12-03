@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FirstAllocationGaussEnergy
-import number_theory.dirichlet_l.moments.AmplificationChildInput
-import number_theory.dirichlet_l.moments.AllocationCost
+import NumberTheory.DirichletL.Moments.FirstAllocationGaussEnergy
+import NumberTheory.DirichletL.Moments.AmplificationChildInput
+import NumberTheory.DirichletL.Moments.AllocationCost
 
 namespace OAI
 

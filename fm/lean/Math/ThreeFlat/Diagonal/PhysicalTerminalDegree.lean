@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceTerminalEdges
+import ThreeFlat.Diagonal.TraceTerminalEdges
 
 namespace OAI
 /-! # Terminal port degree of repeats of an issued shrink–refresh block -/

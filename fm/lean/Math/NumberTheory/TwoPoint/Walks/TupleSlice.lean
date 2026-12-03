@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PrimeTuplePool
-import number_theory.two_point.bounds.IndependentSampling
+import NumberTheory.TwoPoint.Bounds.PrimeTuplePool
+import NumberTheory.TwoPoint.Bounds.IndependentSampling
 
 namespace OAI
 

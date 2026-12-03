@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.PullbackBounds
-import analysis.pde.elliptic.TraceDual
+import Analysis.PDE.Elliptic.Boundary.PullbackBounds
+import Analysis.PDE.Elliptic.TraceDual
 
 /-! Quantitative recovery of the missing normal-normal Hessian entry from
 the two supporting inequalities of a uniformly elliptic concave operator. -/

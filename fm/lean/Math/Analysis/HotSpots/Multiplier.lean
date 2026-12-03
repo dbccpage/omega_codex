@@ -1,4 +1,4 @@
-import analysis.hot_spots.VectorEnergy
+import Analysis.HotSpots.VectorEnergy
 
 namespace OAI
 

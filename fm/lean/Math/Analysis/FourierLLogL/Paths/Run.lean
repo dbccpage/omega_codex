@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.paths.Flash
-import analysis.fourier_l_log_l.paths.Wager
+import Analysis.FourierLLogL.Paths.Flash
+import Analysis.FourierLLogL.Paths.Wager
 /-! # The uniform output path -/
 
 open Function Set Filter

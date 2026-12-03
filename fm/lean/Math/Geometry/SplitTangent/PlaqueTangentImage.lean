@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.split_tangent.TensorVanishing
-import geometry.split_tangent.Basic
+import Geometry.SplitTangent.TensorVanishing
+import Geometry.SplitTangent.Basic
 
 namespace OAI
 

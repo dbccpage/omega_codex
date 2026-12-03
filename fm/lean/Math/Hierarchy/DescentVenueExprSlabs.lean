@@ -1,8 +1,8 @@
-import hierarchy.DescentVenueShape
-import hierarchy.DescentOverlapRAM
-import hierarchy.DescentPackedPorts
-import hierarchy.DescentResetStemProjectExprGather
-import hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentVenueShape
+import Hierarchy.DescentOverlapRAM
+import Hierarchy.DescentPackedPorts
+import Hierarchy.DescentResetStemProjectExprGather
+import Hierarchy.DescentPrivateNativePhase
 
 namespace OAI
 /-! # Changing the lane width of a predecessor's evaluated packed columns -/

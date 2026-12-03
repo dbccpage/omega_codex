@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.VectorRealSubstitutionBound
-import combinatorics.progressions.geometry.CertifiedFullChartDecompositionSource
+import Combinatorics.Progressions.Estimates.VectorRealSubstitutionBound
+import Combinatorics.Progressions.Geometry.CertifiedFullChartDecompositionSource
 
 namespace OAI
 

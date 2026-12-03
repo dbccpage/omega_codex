@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.SplitActionSchur
+import Analysis.BiholderTransport.LinearAlgebra.SplitActionSchur
 
 namespace OAI
 

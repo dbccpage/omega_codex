@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.SequentialRepresentationColimit
+import GroupTheory.PolycyclicRecognition.Algebra.SequentialRepresentationColimit
 import Mathlib.Data.Nat.Factorial.BigOperators
 
 namespace OAI

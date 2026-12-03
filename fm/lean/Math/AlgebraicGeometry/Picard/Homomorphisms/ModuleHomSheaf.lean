@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line.Bundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Line.Bundles
 import Mathlib.CategoryTheory.Sites.SheafHom
 import Mathlib.CategoryTheory.Sites.Subsheaf
 import Mathlib.Topology.Sheaves.Sheaf

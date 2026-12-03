@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.AffineGlobalBlowupLift
-import algebraic_geometry.resolution.blowups.global_controlled.IdealReesComparison
-import algebraic_geometry.resolution.blowups.global_controlled.BaseChangeCharts
+import AlgebraicGeometry.Resolution.Blowups.AffineGlobalBlowupLift
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.IdealReesComparison
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.BaseChangeCharts
 
 /-! # Reduced Rees Comparison -/
 

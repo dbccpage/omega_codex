@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.RationalApproximationLift
-import number_theory.ostmann.quadratic_center.UniformDenominatorLifts
+import NumberTheory.Ostmann.QuadraticCenter.RationalApproximationLift
+import NumberTheory.Ostmann.QuadraticCenter.UniformDenominatorLifts
 
 namespace OAI
 

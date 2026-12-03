@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.affine.ChartSectionRing
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ChartSectionRing
 
 /-! # Chart Section Algebra -/
 

@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.GoodRepresentative
-import combinatorics.ramsey_five.decoding.HighSampleDecoder
-import combinatorics.ramsey_five.entropy.IndependentSampling
-import combinatorics.ramsey_five.entropy.HighEndpointCutoffs
+import Combinatorics.RamseyFive.Entropy.GoodRepresentative
+import Combinatorics.RamseyFive.Decoding.HighSampleDecoder
+import Combinatorics.RamseyFive.Entropy.IndependentSampling
+import Combinatorics.RamseyFive.Entropy.HighEndpointCutoffs
 
 namespace OAI
 

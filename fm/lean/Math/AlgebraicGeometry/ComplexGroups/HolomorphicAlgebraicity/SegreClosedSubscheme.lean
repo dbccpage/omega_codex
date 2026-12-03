@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.AffineFactoring
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.SegreRegularEquations
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.AffineFactoring
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.SegreRegularEquations
 
 /-! # Segre Closed Subscheme -/
 

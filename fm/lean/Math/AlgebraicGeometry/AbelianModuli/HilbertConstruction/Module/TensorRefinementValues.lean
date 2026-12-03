@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.PullbackRefinement
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.TensorSectionValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.UnitCompositionValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.ScalarBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.PullbackRefinement
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.TensorSectionValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.UnitCompositionValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.ScalarBaseChange
 
 /-! # Tensor Refinement Values -/
 

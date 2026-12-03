@@ -1,4 +1,4 @@
-import computability.vpvnp.MacaulayAppendedPower
+import Computability.VPVNP.MacaulayAppendedPower
 
 /-! # Native read of a shifted integer equation in the Macaulay matrix
 

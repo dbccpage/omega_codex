@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.EnergyLocalizationPair
-import analysis.hodge_theory.decomposition.WeakEquation
+import Analysis.HodgeTheory.Decomposition.EnergyLocalizationPair
+import Analysis.HodgeTheory.Decomposition.WeakEquation
 
 /-! # Smooth Weak Equation -/
 

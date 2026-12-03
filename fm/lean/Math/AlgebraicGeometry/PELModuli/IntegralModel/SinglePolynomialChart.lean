@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.presentations.ChartCoordinates
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.ChartCoordinates
 
 /-! # Single Polynomial Chart -/
 

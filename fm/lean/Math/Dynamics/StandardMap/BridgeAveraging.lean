@@ -1,4 +1,4 @@
-import dynamics.standard_map.VectorGrowth
+import Dynamics.StandardMap.VectorGrowth
 
 namespace OAI
 

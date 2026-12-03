@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.BoundaryModulus
+import Analysis.Crouzeix.BoundaryModulus
 
 namespace OAI
 

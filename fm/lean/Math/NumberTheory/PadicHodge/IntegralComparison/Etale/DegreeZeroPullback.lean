@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.EtaleDegreeZero
-import number_theory.padic_hodge.integral_comparison.etale.Frobenius
+import NumberTheory.PadicHodge.PeriodInvariants.EtaleDegreeZero
+import NumberTheory.PadicHodge.IntegralComparison.Etale.Frobenius
 
 /-! # Degree Zero Pullback -/
 

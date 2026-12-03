@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CubicWhittakerExponential
-import number_theory.cubic_moment.estimates.CubicWhittakerConvergence
+import NumberTheory.CubicMoment.Estimates.CubicWhittakerExponential
+import NumberTheory.CubicMoment.Estimates.CubicWhittakerConvergence
 
 namespace OAI
 

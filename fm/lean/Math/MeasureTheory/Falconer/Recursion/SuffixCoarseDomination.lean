@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.SuffixRetainedPairs
-import measure_theory.falconer.recursion.SuffixGoodTransport
+import MeasureTheory.Falconer.Recursion.SuffixRetainedPairs
+import MeasureTheory.Falconer.Recursion.SuffixGoodTransport
 
 namespace OAI
 

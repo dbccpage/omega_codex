@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPinnedBroadcastRouting
-import computability.border_vnp.DiagonalObservedFrameBuilders
+import Computability.BorderVNP.DiagonalPinnedBroadcastRouting
+import Computability.BorderVNP.DiagonalObservedFrameBuilders
 
 /-! # Selecting one physical signed implementation for each admitted cube broadcast -/
 

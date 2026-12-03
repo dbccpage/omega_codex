@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.rotation.FloorCocycle
+import Analysis.IrrationalRotation.Rotation.FloorCocycle
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 namespace OAI

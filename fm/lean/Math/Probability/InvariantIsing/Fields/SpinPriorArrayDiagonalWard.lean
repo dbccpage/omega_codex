@@ -1,7 +1,7 @@
-import probability.invariant_ising.fields.SpinPriorPrincipalWard
-import probability.invariant_ising.fields.SpinPriorArrayLaw
-import probability.invariant_ising.spectral.SpectralDiagonalWardLimits
-import probability.invariant_ising.arrays.TensorArrayDiagonalWard
+import Probability.InvariantIsing.Fields.SpinPriorPrincipalWard
+import Probability.InvariantIsing.Fields.SpinPriorArrayLaw
+import Probability.InvariantIsing.Spectral.SpectralDiagonalWardLimits
+import Probability.InvariantIsing.Arrays.TensorArrayDiagonalWard
 
 namespace OAI
 

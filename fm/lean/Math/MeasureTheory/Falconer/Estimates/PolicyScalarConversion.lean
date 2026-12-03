@@ -1,11 +1,11 @@
-import measure_theory.falconer.fourier.RotatedMaskedJetShell
-import measure_theory.falconer.estimates.RotatedInverseCost
-import measure_theory.falconer.recursion.ProfilePairMass
-import measure_theory.falconer.fourier.DescriptorPairDerivativeScale
-import measure_theory.falconer.shells.DescriptorShellRegime
-import measure_theory.falconer.estimates.ScalarErrorBudget
-import measure_theory.falconer.estimates.FarEnvelope
-import measure_theory.falconer.geometry.CellNorthFrame
+import MeasureTheory.Falconer.Fourier.RotatedMaskedJetShell
+import MeasureTheory.Falconer.Estimates.RotatedInverseCost
+import MeasureTheory.Falconer.Recursion.ProfilePairMass
+import MeasureTheory.Falconer.Fourier.DescriptorPairDerivativeScale
+import MeasureTheory.Falconer.Shells.DescriptorShellRegime
+import MeasureTheory.Falconer.Estimates.ScalarErrorBudget
+import MeasureTheory.Falconer.Estimates.FarEnvelope
+import MeasureTheory.Falconer.Geometry.CellNorthFrame
 
 namespace OAI
 

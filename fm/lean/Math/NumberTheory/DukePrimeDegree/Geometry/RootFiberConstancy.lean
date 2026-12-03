@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.ExtremalRootQuotient
+import NumberTheory.DukePrimeDegree.Geometry.ExtremalRootQuotient
 
 namespace OAI
 

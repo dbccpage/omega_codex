@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISACallModel
+import Computability.BorderVNP.RoutingISACallModel
 
 /-! # Inverting private call instructions and directory tests -/
 

@@ -1,4 +1,4 @@
-import geometry.translative_covering.JansonSampling
+import Geometry.TranslativeCovering.JansonSampling
 
 namespace OAI
 

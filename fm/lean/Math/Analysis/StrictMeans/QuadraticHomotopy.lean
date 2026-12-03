@@ -1,4 +1,4 @@
-import analysis.strict_means.SquaredPotential
+import Analysis.StrictMeans.SquaredPotential
 
 namespace OAI
 

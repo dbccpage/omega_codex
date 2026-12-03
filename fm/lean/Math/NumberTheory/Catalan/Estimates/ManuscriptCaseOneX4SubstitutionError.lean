@@ -1,4 +1,4 @@
-import number_theory.catalan.estimates.ManuscriptCaseOneX4PointRounding
+import NumberTheory.Catalan.Estimates.ManuscriptCaseOneX4PointRounding
 
 namespace OAI
 

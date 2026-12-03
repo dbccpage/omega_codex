@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.WitnessGridGap
+import NumberTheory.Ostmann.QuadraticCenter.WitnessGridGap
 
 namespace OAI
 

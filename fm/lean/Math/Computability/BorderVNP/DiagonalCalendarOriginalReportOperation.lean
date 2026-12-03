@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarOriginalOwnership
-import computability.border_vnp.DiagonalCalendarPlannerPostOperands
-import computability.border_vnp.DiagonalCalendarPlannerMeanOwner
-import computability.border_vnp.DiagonalEmittedWriterPost
+import Computability.BorderVNP.DiagonalCalendarOriginalOwnership
+import Computability.BorderVNP.DiagonalCalendarPlannerPostOperands
+import Computability.BorderVNP.DiagonalCalendarPlannerMeanOwner
+import Computability.BorderVNP.DiagonalEmittedWriterPost
 
 /-! # The registered native report operation at each original issued point -/
 

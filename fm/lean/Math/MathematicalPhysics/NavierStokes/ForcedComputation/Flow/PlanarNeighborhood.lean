@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarNeighborhoodMotion
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarConcatenation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarNeighborhoodMotion
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarConcatenation
 
 namespace OAI
 

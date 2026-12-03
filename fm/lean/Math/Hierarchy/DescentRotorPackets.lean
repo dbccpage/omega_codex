@@ -1,4 +1,4 @@
-import hierarchy.DescentRotorReset
+import Hierarchy.DescentRotorReset
 
 namespace OAI
 /-! # Contiguous group assignment for every bundle of an integer routing matrix -/

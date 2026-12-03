@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.PerturbedCircularCutoffs
+import Geometry.SurfaceImmersion.Primitive.PerturbedCircularCutoffs
 
 namespace OAI
 

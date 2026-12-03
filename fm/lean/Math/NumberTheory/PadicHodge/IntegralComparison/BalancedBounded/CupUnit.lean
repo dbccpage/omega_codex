@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.balanced_bounded.CechCup
-import number_theory.padic_hodge.integral_comparison.GradedCupUnit
-import number_theory.padic_hodge.integral_comparison.cosimplicial.ModuleCupAlgebra
+import NumberTheory.PadicHodge.IntegralComparison.BalancedBounded.CechCup
+import NumberTheory.PadicHodge.IntegralComparison.GradedCupUnit
+import NumberTheory.PadicHodge.IntegralComparison.Cosimplicial.ModuleCupAlgebra
 
 /-! # Cup Unit -/
 

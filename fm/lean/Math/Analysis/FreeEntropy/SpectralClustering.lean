@@ -1,4 +1,4 @@
-import analysis.free_entropy.MatrixSpectralMoments
+import Analysis.FreeEntropy.MatrixSpectralMoments
 
 namespace OAI
 

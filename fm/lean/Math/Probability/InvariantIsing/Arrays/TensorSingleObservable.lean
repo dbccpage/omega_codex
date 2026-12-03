@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.TensorObservableAverageLaw
+import Probability.InvariantIsing.Arrays.TensorObservableAverageLaw
 
 namespace OAI
 

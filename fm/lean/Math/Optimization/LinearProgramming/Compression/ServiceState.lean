@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ServiceStart
-import optimization.linear_programming.compression.ServiceGeneratorTable
+import Optimization.LinearProgramming.Compression.ServiceStart
+import Optimization.LinearProgramming.Compression.ServiceGeneratorTable
 
 /-! Persistent representation of the online service between public calls. The retained
 rows are precisely the canonical sorted generators; prior answer pairs do not need to be

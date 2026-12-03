@@ -1,6 +1,6 @@
 import Mathlib.Data.Int.Basic
 import Mathlib.Data.Rat.Defs
-import number_theory.catalan.polynomial.FixedBaseCertificateTransfer
+import NumberTheory.Catalan.Polynomial.FixedBaseCertificateTransfer
 
 namespace OAI
 

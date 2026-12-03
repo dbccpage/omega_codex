@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reciprocity.CubicJacobi
-import number_theory.dirichlet_l.gauss_sum.ReflectionBrackets
+import NumberTheory.DirichletL.Reciprocity.CubicJacobi
+import NumberTheory.DirichletL.GaussSum.ReflectionBrackets
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.analytification.OpenTrivialization
-import algebraic_geometry.comparison.betti.projective.IntersectionHolomorphy
-import algebraic_geometry.comparison.betti.projective.Intersections
-import algebraic_geometry.sheaf_cohomology.projective.TwistPowers
+import AlgebraicGeometry.Comparison.Betti.Analytification.OpenTrivialization
+import AlgebraicGeometry.Comparison.Betti.Projective.IntersectionHolomorphy
+import AlgebraicGeometry.Comparison.Betti.Projective.Intersections
+import AlgebraicGeometry.SheafCohomology.Projective.TwistPowers
 
 /-! # Analytification -/
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.NaturalFixedRaySourceNaturalPrime
-import number_theory.dirichlet_l.moments.LiveCapacity
-import number_theory.dirichlet_l.moments.SlotNormalization
+import NumberTheory.DirichletL.Moments.NaturalFixedRaySourceNaturalPrime
+import NumberTheory.DirichletL.Moments.LiveCapacity
+import NumberTheory.DirichletL.Moments.SlotNormalization
 
 namespace OAI
 

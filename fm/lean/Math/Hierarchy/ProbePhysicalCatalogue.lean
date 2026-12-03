@@ -1,7 +1,7 @@
-import hierarchy.ProbeStripMenu
-import hierarchy.ProbePacketRate
-import hierarchy.ProbeQuotePrecision
-import hierarchy.ProtocolRAMActiveRate
+import Hierarchy.ProbeStripMenu
+import Hierarchy.ProbePacketRate
+import Hierarchy.ProbeQuotePrecision
+import Hierarchy.ProtocolRAMActiveRate
 
 namespace OAI
 /-! # Joint read-only rates of the payload and bought finite packet menus -/

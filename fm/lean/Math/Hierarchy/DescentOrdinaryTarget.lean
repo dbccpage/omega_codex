@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryDestRAM
-import hierarchy.DescentGadgetNetwork
+import Hierarchy.DescentOrdinaryDestRAM
+import Hierarchy.DescentGadgetNetwork
 
 namespace OAI
 /-! # The destination of every surviving old cable is computed from the actual chosen demand -/

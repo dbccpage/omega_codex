@@ -1,4 +1,4 @@
-import probability.sle.loewner.InitialSubarc
+import Probability.SLE.Loewner.InitialSubarc
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.BilinearMatrix
-import analysis.biholder_transport.regularity.FunctionalDet
+import Analysis.BiholderTransport.LinearAlgebra.BilinearMatrix
+import Analysis.BiholderTransport.Regularity.FunctionalDet
 
 namespace OAI
 

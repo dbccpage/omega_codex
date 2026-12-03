@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeSquareRecovery
+import Combinatorics.Progressions.Estimates.NativeSquareRecovery
 
 namespace OAI
 

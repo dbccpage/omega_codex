@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.ReversePoincarePointwise
-import geometry.weak_hessian.local_bounds.LpLipschitzClosed
-import geometry.weak_hessian.entropy.BoundedLipschitzDensity
+import Geometry.WeakHessian.LocalBounds.ReversePoincarePointwise
+import Geometry.WeakHessian.LocalBounds.LpLipschitzClosed
+import Geometry.WeakHessian.Entropy.BoundedLipschitzDensity
 
 namespace OAI
 

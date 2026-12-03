@@ -1,4 +1,4 @@
-import hierarchy.TaggedSortedKeys
+import Hierarchy.TaggedSortedKeys
 
 namespace OAI
 /-! # Indexed digit readings and order conditions in a real prefix -/

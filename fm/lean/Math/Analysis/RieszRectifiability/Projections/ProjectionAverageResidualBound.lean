@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.projections.ProjectionAverageGlobalIncrement
+import Analysis.RieszRectifiability.Projections.ProjectionAverageGlobalIncrement
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.CompactIntegration
+import Analysis.AffineBernstein.CompactIntegration
 
 namespace OAI
 

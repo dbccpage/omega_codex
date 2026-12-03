@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.NormalNormChange
-import algebraic_geometry.cycle_class.geometric.LocalNormalHomology
+import AlgebraicGeometry.CycleClass.Geometric.NormalNormChange
+import AlgebraicGeometry.CycleClass.Geometric.LocalNormalHomology
 import Mathlib.Analysis.Complex.Basic
 
 /-! # Real Complex Normal Model -/

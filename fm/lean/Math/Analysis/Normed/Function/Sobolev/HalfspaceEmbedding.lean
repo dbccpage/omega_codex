@@ -1,5 +1,5 @@
-import analysis.normed.function.sobolev.reflection.Family
-import analysis.normed.function.sobolev.PiEmbedding
+import Analysis.Normed.Function.Sobolev.Reflection.Family
+import Analysis.Normed.Function.Sobolev.PiEmbedding
 
 open Set Filter _root_.MeasureTheory
 open scoped Topology ContDiff

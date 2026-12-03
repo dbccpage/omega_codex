@@ -1,4 +1,4 @@
-import hierarchy.DescentRetainedHomeMoverRead
+import Hierarchy.DescentRetainedHomeMoverRead
 
 namespace OAI
 /-! # A retained primitive is exactly the ordinal from its earlier original rack -/

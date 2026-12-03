@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.modulus.AnnularCutoffEnergy2
-import geometry.cannon.energy.StopInside
+import Geometry.Cannon.Modulus.AnnularCutoffEnergy2
+import Geometry.Cannon.Energy.StopInside
 
 namespace OAI
 

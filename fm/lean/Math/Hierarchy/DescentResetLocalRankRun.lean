@@ -1,5 +1,5 @@
-import hierarchy.DescentResetLocalRankRAM
-import hierarchy.DescentResetRankedCandidates
+import Hierarchy.DescentResetLocalRankRAM
+import Hierarchy.DescentResetRankedCandidates
 
 namespace OAI
 /-! # All reset receiver ranks from meta records and the measured ticket at their source -/

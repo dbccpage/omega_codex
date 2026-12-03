@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationLeafRoleJobs
-import computability.vpvnp.PairTerminalFootprint
-import computability.vpvnp.CompressorFlowFootprint
+import Computability.VPVNP.PairSimulationLeafRoleJobs
+import Computability.VPVNP.PairTerminalFootprint
+import Computability.VPVNP.CompressorFlowFootprint
 
 /-! # Public-memory footprint of a selected cursor leaf -/
 

@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.diagram.Basic
-import linear_algebra.matrix_exponent.CompareExchange
+import LinearAlgebra.MatrixExponent.Diagram.Basic
+import LinearAlgebra.MatrixExponent.CompareExchange
 
 section
 /-!

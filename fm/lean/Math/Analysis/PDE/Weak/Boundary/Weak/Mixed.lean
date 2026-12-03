@@ -1,6 +1,6 @@
-import analysis.pde.weak.boundary.H1WeakGradient
-import analysis.pde.weak.elliptic.LocalDerivative
-import analysis.pde.dirichlet.Derivative
+import Analysis.PDE.Weak.Boundary.H1WeakGradient
+import Analysis.PDE.Weak.Elliptic.LocalDerivative
+import Analysis.PDE.Dirichlet.Derivative
 
 /-! Componentwise distributional derivatives and symmetry of mixed
 derivatives of the actual H¹ gradient. -/

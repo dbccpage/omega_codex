@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.GraphEmbeddingCartesian
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.FamilyKernelRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.GraphEmbeddingCartesian
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.FamilyKernelRecovery
 
 /-! # Graph Base Change -/
 

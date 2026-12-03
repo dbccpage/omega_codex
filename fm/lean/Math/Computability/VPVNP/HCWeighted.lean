@@ -1,8 +1,8 @@
-import computability.vpvnp.HCForwardSpanning
-import computability.vpvnp.HCReadback
-import computability.vpvnp.HamiltonianRelabel
-import computability.vpvnp.ExactOneOccurrences
-import computability.vpvnp.ExactOneWeights
+import Computability.VPVNP.HCForwardSpanning
+import Computability.VPVNP.HCReadback
+import Computability.VPVNP.HamiltonianRelabel
+import Computability.VPVNP.ExactOneOccurrences
+import Computability.VPVNP.ExactOneWeights
 
 /-!
 # Exact-one generating polynomials as Hamiltonian-cycle projections

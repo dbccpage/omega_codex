@@ -1,4 +1,4 @@
-import probability.radial_transition.CanonicalCorner
+import Probability.RadialTransition.CanonicalCorner
 
 namespace OAI
 

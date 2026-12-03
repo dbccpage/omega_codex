@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.variational.PhysicalFaceSum
-import analysis.conductivity.sources.FacePasting
-import analysis.conductivity.sources.NonzeroJacobianAE
+import Analysis.Conductivity.Variational.PhysicalFaceSum
+import Analysis.Conductivity.Sources.FacePasting
+import Analysis.Conductivity.Sources.NonzeroJacobianAE
 
 namespace OAI
 

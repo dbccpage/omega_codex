@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.LargeCertificates
+import Probability.GaussianPropeller.LargeCertificates
 
 namespace OAI
 

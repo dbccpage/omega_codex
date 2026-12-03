@@ -1,7 +1,7 @@
-import probability.sle.loewner.TargetContinuationPullback
-import probability.sle.mass.NormalizedDiskCompensator
-import probability.sle.angle.TargetPotentialMeasurability
-import probability.sle.mass.TargetDiscreteMassRecovery
+import Probability.SLE.Loewner.TargetContinuationPullback
+import Probability.SLE.Mass.NormalizedDiskCompensator
+import Probability.SLE.Angle.TargetPotentialMeasurability
+import Probability.SLE.Mass.TargetDiscreteMassRecovery
 
 namespace OAI
 

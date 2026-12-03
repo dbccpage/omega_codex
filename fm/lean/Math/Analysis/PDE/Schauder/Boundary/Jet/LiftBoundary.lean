@@ -1,5 +1,5 @@
-import analysis.pde.schauder.boundary.jet.LiftCalculus
-import analysis.pde.schauder.boundary.jet.LiftSecond
+import Analysis.PDE.Schauder.Boundary.Jet.LiftCalculus
+import Analysis.PDE.Schauder.Boundary.Jet.LiftSecond
 
 noncomputable section
 open Filter

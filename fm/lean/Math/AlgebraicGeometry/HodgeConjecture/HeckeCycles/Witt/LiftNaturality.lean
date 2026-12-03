@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.FieldPoint
-import algebraic_geometry.hodge_conjecture.hecke_cycles.LiftMap
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReductionPointProjection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.FieldPoint
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.LiftMap
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReductionPointProjection
 
 /-! # Lift Naturality -/
 

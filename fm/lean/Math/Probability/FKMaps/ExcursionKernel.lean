@@ -1,4 +1,4 @@
-import probability.fk_maps.SimpleWalk
+import Probability.FKMaps.SimpleWalk
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.witnessed_choice.GridAction
+import Computability.WitnessedChoice.GridAction
 
 namespace OAI
 

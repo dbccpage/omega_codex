@@ -1,7 +1,7 @@
-import geometry.complex_torus.riemann_projectivity.PolynomialFiber
-import geometry.complex_torus.riemann_projectivity.ConstantFiber
-import geometry.complex_torus.riemann_projectivity.AnalyticCone
-import geometry.complex_torus.riemann_projectivity.ConeSurjectivityEq
+import Geometry.ComplexTorus.RiemannProjectivity.PolynomialFiber
+import Geometry.ComplexTorus.RiemannProjectivity.ConstantFiber
+import Geometry.ComplexTorus.RiemannProjectivity.AnalyticCone
+import Geometry.ComplexTorus.RiemannProjectivity.ConeSurjectivityEq
 
 /-! # Global Equation -/
 

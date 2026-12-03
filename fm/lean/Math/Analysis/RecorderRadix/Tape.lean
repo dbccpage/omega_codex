@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.recorder_radix.Codes
-import computability.solenoidal_recorder.Machines
+import Analysis.RecorderRadix.Codes
+import Computability.SolenoidalRecorder.Machines
 
 namespace OAI
 

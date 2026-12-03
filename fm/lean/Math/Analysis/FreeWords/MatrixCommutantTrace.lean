@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.MatrixCommutant
-import analysis.free_words.ProjectionSmall
+import Analysis.FreeWords.MatrixCommutant
+import Analysis.FreeWords.ProjectionSmall
 
 namespace OAI
 

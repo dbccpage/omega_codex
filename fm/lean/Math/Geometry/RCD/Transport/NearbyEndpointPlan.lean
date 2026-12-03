@@ -1,4 +1,4 @@
-import geometry.rcd.transport.NearbySegment
+import Geometry.RCD.Transport.NearbySegment
 
 namespace OAI
 

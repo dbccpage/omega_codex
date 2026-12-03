@@ -1,7 +1,7 @@
-import combinatorics.hadwiger_counterexample.PairedMassIdentities
-import combinatorics.hadwiger_counterexample.UnaryPositivityBounds
-import combinatorics.hadwiger_counterexample.RecursiveComparisonErrors
-import combinatorics.hadwiger_counterexample.MixerExistence
+import Combinatorics.HadwigerCounterexample.PairedMassIdentities
+import Combinatorics.HadwigerCounterexample.UnaryPositivityBounds
+import Combinatorics.HadwigerCounterexample.RecursiveComparisonErrors
+import Combinatorics.HadwigerCounterexample.MixerExistence
 
 namespace OAI
 

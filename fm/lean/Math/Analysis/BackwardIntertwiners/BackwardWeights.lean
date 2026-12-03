@@ -1,4 +1,4 @@
-import analysis.backward_intertwiners.FiberMaps
+import Analysis.BackwardIntertwiners.FiberMaps
 
 namespace OAI
 

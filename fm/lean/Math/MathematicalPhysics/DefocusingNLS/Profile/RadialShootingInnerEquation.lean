@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialInnerShootingFamily
-import mathematical_physics.defocusing_nls.profile.RadialStationaryReconstruction
+import MathematicalPhysics.DefocusingNLS.Profile.RadialInnerShootingFamily
+import MathematicalPhysics.DefocusingNLS.Profile.RadialStationaryReconstruction
 
 namespace OAI
 

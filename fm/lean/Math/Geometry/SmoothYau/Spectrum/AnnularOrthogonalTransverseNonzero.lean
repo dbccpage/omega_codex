@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.geometry.CoordinateGradientPairCongrNhds
-import geometry.smooth_yau.smoothness.ExistsSupportedPinningBump
+import Geometry.SmoothYau.Geometry.CoordinateGradientPairCongrNhds
+import Geometry.SmoothYau.Smoothness.ExistsSupportedPinningBump
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.MeanR
-import number_theory.ordinary_correlations.absolute_defect.CardFourLeEnergy
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.MeanR
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.CardFourLeEnergy
 
 namespace OAI
 

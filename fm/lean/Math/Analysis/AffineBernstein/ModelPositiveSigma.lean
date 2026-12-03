@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.RegularFiberDomain
-import analysis.affine_bernstein.ModelFaceMass
-import analysis.affine_bernstein.FaceSigmaTransport
+import Analysis.AffineBernstein.RegularFiberDomain
+import Analysis.AffineBernstein.ModelFaceMass
+import Analysis.AffineBernstein.FaceSigmaTransport
 
 namespace OAI
 

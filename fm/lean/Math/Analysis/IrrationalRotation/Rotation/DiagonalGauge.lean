@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.DiagonalGauge
-import analysis.irrational_rotation.rotation.FieldDiagonalConvergence
+import Analysis.IrrationalRotation.Model.DiagonalGauge
+import Analysis.IrrationalRotation.Rotation.FieldDiagonalConvergence
 import Mathlib.Topology.Sequences
 
 namespace OAI

@@ -1,5 +1,5 @@
-import geometry.rcd.heat.LocalLogarithmicSumFlux
-import geometry.rcd.harmonic.ProbabilityDensityPairing
+import Geometry.RCD.Heat.LocalLogarithmicSumFlux
+import Geometry.RCD.Harmonic.ProbabilityDensityPairing
 
 namespace OAI
 

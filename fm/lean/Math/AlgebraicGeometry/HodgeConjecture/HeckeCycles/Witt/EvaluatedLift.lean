@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EvaluationBaseSquare
-import algebraic_geometry.hodge_conjecture.hecke_cycles.LiftBaseChange
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EvaluationBaseSquare
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.LiftBaseChange
 
 /-! # Evaluated Lift -/
 

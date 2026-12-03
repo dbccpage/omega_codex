@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.ProductRetractionConormal
-import algebraic_geometry.abelian_moduli.reference_family.family.CommonOpenProducts
-import algebraic_geometry.abelian_moduli.reference_family.fixed_fiber.AffineCoefficient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ProductRetractionConormal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.CommonOpenProducts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FixedFiber.AffineCoefficient
 
 /-! # Common Open Group Retractions -/
 

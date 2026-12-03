@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.WeightedFamilyCenterLift
-import algebraic_geometry.resolution.blowups.relative.CoefficientTransform
+import AlgebraicGeometry.Resolution.Blowups.WeightedFamilyCenterLift
+import AlgebraicGeometry.Resolution.Blowups.Relative.CoefficientTransform
 
 /-! # Coefficient Family Interval -/
 

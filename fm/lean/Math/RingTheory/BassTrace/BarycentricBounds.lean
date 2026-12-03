@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.AveragedChains
+import RingTheory.BassTrace.AveragedChains
 
 namespace OAI
 

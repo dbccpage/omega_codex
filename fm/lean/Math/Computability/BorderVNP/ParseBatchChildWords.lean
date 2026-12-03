@@ -1,4 +1,4 @@
-import computability.border_vnp.ParseBatchRawWord
+import Computability.BorderVNP.ParseBatchRawWord
 
 /-! # Address and label words emitted by a binary parse record -/
 

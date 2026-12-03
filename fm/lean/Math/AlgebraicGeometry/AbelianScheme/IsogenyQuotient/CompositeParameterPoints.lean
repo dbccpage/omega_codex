@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PELCompositeSource
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.TestComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TotalParameters
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.KernelPoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PELCompositeSource
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.TestComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TotalParameters
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.KernelPoints
 
 /-! # Composite Parameter Points -/
 

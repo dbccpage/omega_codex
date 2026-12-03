@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.FullAtomProductBounds
+import NumberTheory.Ostmann.Construction.FullAtomProductBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalOperandSlots
-import hierarchy.DescentPackedPrivateAliases
+import Hierarchy.DescentTerminalOperandSlots
+import Hierarchy.DescentPackedPrivateAliases
 
 namespace OAI
 /-! # First-occurrence ranks on packed and padded operand banks -/

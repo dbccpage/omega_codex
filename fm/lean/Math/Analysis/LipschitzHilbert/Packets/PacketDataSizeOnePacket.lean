@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.PacketDataTwoSidedSelection
+import Analysis.LipschitzHilbert.Geometry.PacketDataTwoSidedSelection
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.hecke.LogarithmicActual
-import number_theory.dirichlet_l.hecke.ReciprocalGrowth
-import number_theory.dirichlet_l.hecke.DetectorZeros
+import NumberTheory.DirichletL.Hecke.LogarithmicActual
+import NumberTheory.DirichletL.Hecke.ReciprocalGrowth
+import NumberTheory.DirichletL.Hecke.DetectorZeros
 
 namespace OAI
 

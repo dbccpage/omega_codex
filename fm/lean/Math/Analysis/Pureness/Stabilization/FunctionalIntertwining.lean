@@ -1,4 +1,4 @@
-import analysis.pureness.stabilization.Weights
+import Analysis.Pureness.Stabilization.Weights
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute
 
 namespace OAI

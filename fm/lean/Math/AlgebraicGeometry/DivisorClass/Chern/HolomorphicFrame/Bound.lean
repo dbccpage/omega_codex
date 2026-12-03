@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.CoefficientEnergyBound
-import algebraic_geometry.divisor_class.chern.holomorphic_frame.Schwartz
-import analysis.hodge_theory.decomposition.VectorEnergy
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CoefficientEnergyBound
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicFrame.Schwartz
+import Analysis.HodgeTheory.Decomposition.VectorEnergy
 
 /-! # Bound -/
 

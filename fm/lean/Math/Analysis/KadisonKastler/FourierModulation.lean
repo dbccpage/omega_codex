@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FrequencyNest
+import Analysis.KadisonKastler.FrequencyNest
 
 namespace OAI
 

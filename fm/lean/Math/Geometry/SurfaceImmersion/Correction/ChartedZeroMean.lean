@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.ChartedFreeSeed
-import geometry.immersion.closed_surface.MeanBilinearity
+import Geometry.SurfaceImmersion.Correction.ChartedFreeSeed
+import Geometry.Immersion.ClosedSurface.MeanBilinearity
 
 namespace OAI
 

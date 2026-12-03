@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.RoundExteriorBoundaryInjectivity
-import analysis.circle_domains.reflection.InjectiveConformalBoundaryChart
+import Analysis.CircleDomains.Reflection.RoundExteriorBoundaryInjectivity
+import Analysis.CircleDomains.Reflection.InjectiveConformalBoundaryChart
 
 namespace OAI
 

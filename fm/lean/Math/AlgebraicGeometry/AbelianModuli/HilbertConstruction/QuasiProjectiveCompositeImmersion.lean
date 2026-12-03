@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SpaceOverComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.QuasiProjectiveProducts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SpaceOverComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.QuasiProjectiveProducts
 
 /-! # Quasi Projective Composite Immersion -/
 

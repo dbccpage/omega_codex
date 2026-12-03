@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.HarmonicBochnerCutoffLimit
+import Geometry.RCD.Sobolev.HarmonicBochnerCutoffLimit
 
 namespace OAI
 

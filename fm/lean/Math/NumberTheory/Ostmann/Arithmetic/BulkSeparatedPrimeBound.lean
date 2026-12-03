@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.RestoredBulkSignedBound
+import NumberTheory.Ostmann.Arithmetic.RestoredBulkSignedBound
 
 namespace OAI
 

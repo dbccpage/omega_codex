@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.RadialContinuousL2Time
-import geometry.rcd.coordinates.TimeAverageLinearMap
+import Geometry.RCD.Harmonic.RadialContinuousL2Time
+import Geometry.RCD.Coordinates.TimeAverageLinearMap
 
 namespace OAI
 

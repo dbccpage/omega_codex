@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.GuardedLimits
+import Computability.DegreeRigidity.Effective.GuardedLimits
 
 namespace OAI
 

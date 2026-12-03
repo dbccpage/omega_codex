@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendar
+import Hierarchy.ProtocolRAMCalendar
 
 namespace OAI
 /-! # Reading a completely paid epoch from the chronological mode words -/

@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SliceDensityLp
-import analysis.circle_domains.topology.PhysicalPlaneCoordinates
+import Analysis.CircleDomains.Sobolev.SliceDensityLp
+import Analysis.CircleDomains.Topology.PhysicalPlaneCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.integral.upper.Coefficients
-import linear_algebra.matrix_multiplication.tensor.ComplexTensorRestrictionComposition
+import LinearAlgebra.MatrixExponent.Integral.Upper.Coefficients
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensorRestrictionComposition
 import Mathlib.Basic.NNReal.Defs
 
 open OAI.LinearAlgebra.MatrixExponent.Integral OAI.LinearAlgebra.TensorSpectrum

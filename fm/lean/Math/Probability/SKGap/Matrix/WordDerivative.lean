@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.matrix.Word
-import probability.sk_gap.matrix.MatrixWordIncrement
+import Probability.SKGap.Matrix.Word
+import Probability.SKGap.Matrix.MatrixWordIncrement
 
 namespace OAI
 

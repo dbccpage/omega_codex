@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.borsuk.matrix_geometry.ReflectionTransport
-import geometry.borsuk.simplicial.SignVector
-import geometry.borsuk.simplicial.EventuallyFineSphereLabel
+import Geometry.Borsuk.MatrixGeometry.ReflectionTransport
+import Geometry.Borsuk.Simplicial.SignVector
+import Geometry.Borsuk.Simplicial.EventuallyFineSphereLabel
 
 namespace OAI
 

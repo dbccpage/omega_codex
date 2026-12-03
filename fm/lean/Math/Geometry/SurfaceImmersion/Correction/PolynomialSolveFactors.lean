@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialSolveData
-import geometry.surface_immersion.primitive.FiniteProfileBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialSolveData
+import Geometry.SurfaceImmersion.Primitive.FiniteProfileBounds
 
 namespace OAI
 

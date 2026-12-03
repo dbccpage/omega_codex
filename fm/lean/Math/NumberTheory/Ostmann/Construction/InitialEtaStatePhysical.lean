@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialEtaCRTBasic
-import number_theory.ostmann.construction.InitialEtaStateProducts
+import NumberTheory.Ostmann.Construction.InitialEtaCRTBasic
+import NumberTheory.Ostmann.Construction.InitialEtaStateProducts
 
 namespace OAI
 

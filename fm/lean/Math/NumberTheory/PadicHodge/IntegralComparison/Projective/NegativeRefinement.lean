@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.NegativeCommonRefinement
-import number_theory.padic_hodge.integral_comparison.NegativeTerms
+import NumberTheory.PadicHodge.IntegralComparison.NegativeCommonRefinement
+import NumberTheory.PadicHodge.IntegralComparison.NegativeTerms
 
 /-! # Negative Refinement -/
 

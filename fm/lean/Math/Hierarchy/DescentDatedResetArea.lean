@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedResetPrice
+import Hierarchy.DescentDatedResetPrice
 
 namespace OAI
 /-! # Public numeric addresses for every phase after the reset estimator -/

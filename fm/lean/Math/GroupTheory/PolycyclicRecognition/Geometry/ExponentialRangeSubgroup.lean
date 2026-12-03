@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.DynkinInput
+import GroupTheory.PolycyclicRecognition.Algebra.DynkinInput
 import Mathlib.Topology.Algebra.OpenSubgroup
 import Mathlib.Topology.Connected.Clopen
 

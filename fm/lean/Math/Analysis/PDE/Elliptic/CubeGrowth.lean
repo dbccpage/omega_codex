@@ -1,6 +1,6 @@
-import analysis.pde.elliptic.CubeParents
-import analysis.pde.elliptic.CubeMeasure
-import analysis.pde.elliptic.LevelMeasure
+import Analysis.PDE.Elliptic.CubeParents
+import Analysis.PDE.Elliptic.CubeMeasure
+import Analysis.PDE.Elliptic.LevelMeasure
 
 open Set BoxIntegral _root_.MeasureTheory
 noncomputable section

@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.RationalOrderTransport
+import AlgebraicGeometry.CycleClass.Thom.RationalOrderTransport
 
 /-! # Morphism Order Stalk -/
 

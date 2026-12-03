@@ -1,7 +1,7 @@
-import combinatorics.ramsey.cycle_clique.construction.EndpointStructure
-import combinatorics.ramsey.cycle_clique.construction.DeletionOrder
-import combinatorics.ramsey.cycle_clique.construction.AttachmentResidual
-import combinatorics.ramsey.cycle_clique.construction.ResidualPaths
+import Combinatorics.Ramsey.CycleClique.Construction.EndpointStructure
+import Combinatorics.Ramsey.CycleClique.Construction.DeletionOrder
+import Combinatorics.Ramsey.CycleClique.Construction.AttachmentResidual
+import Combinatorics.Ramsey.CycleClique.Construction.ResidualPaths
 
 namespace OAI
 

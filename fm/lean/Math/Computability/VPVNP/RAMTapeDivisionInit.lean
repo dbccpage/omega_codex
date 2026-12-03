@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeDivisionCore
+import Computability.VPVNP.RAMTapeDivisionCore
 
 /-!
 # Initialization and division by zero on bit stacks

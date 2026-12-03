@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.CoefficientEndomorphismComparison
-import arithmetic_geometry.descent.cm_variety.FiniteCoefficientTuples
-import arithmetic_geometry.descent.cm_variety.FiniteCoefficientGroupLaws
+import ArithmeticGeometry.Descent.CMVariety.CoefficientEndomorphismComparison
+import ArithmeticGeometry.Descent.CMVariety.FiniteCoefficientTuples
+import ArithmeticGeometry.Descent.CMVariety.FiniteCoefficientGroupLaws
 
 /-! # Abelian Endomorphism -/
 

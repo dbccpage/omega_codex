@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.queries.QueryFamilyNormalize
-import combinatorics.edit_approximation.refinement.ComputedSeedWords
-import combinatorics.edit_approximation.refinement.ComputedKernelWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryFamilyNormalize
+import Combinatorics.EditApproximation.Refinement.ComputedSeedWords
+import Combinatorics.EditApproximation.Refinement.ComputedKernelWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

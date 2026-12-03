@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPencilComplexEquation
-import mathematical_physics.defocusing_nls.spectrum.SpectralHarmonicScalarPairing
-import mathematical_physics.defocusing_nls.spectrum.SpectralLowerOrderOperator
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPencilComplexEquation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHarmonicScalarPairing
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLowerOrderOperator
 
 namespace OAI
 

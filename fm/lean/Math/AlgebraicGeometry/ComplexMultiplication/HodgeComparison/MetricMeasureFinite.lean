@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.GlobalMetricMeasure
-import algebraic_geometry.cycle_class.geometric.CompactChartCover
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GlobalMetricMeasure
+import AlgebraicGeometry.CycleClass.Geometric.CompactChartCover
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
 
 /-! # Metric Measure Finite -/

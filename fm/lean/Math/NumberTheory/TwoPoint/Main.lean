@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTInputsTheorem
-import number_theory.two_point.MainWithMRTInputs
+import NumberTheory.TwoPoint.ShortIntervals.MRTInputsTheorem
+import NumberTheory.TwoPoint.MainWithMRTInputs
 
 namespace OAI
 

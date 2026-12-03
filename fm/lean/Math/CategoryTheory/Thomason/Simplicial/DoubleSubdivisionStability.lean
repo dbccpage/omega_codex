@@ -1,5 +1,5 @@
-import category_theory.thomason.simplicial.AcyclicKanSimplexLifting
-import category_theory.thomason.transfer.ThomasonLeftProperness
+import CategoryTheory.Thomason.Simplicial.AcyclicKanSimplexLifting
+import CategoryTheory.Thomason.Transfer.ThomasonLeftProperness
 
 namespace OAI
 

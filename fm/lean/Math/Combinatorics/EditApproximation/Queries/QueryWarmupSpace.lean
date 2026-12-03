@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.queries.QueryGatherSpace
-import combinatorics.edit_approximation.queries.QueryContinuationSpace
-import combinatorics.edit_approximation.queries.QueryWarmupProgram
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryGatherSpace
+import Combinatorics.EditApproximation.Queries.QueryContinuationSpace
+import Combinatorics.EditApproximation.Queries.QueryWarmupProgram
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

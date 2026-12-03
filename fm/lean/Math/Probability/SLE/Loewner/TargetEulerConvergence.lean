@@ -1,4 +1,4 @@
-import probability.sle.loewner.TargetEulerInterpolation
+import Probability.SLE.Loewner.TargetEulerInterpolation
 
 namespace OAI
 

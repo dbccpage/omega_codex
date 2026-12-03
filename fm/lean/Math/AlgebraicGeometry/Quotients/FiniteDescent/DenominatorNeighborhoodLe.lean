@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.DenominatorStalkIs
-import algebraic_geometry.quotients.finite_descent.PrincipalNeighborhoodEq
+import AlgebraicGeometry.Quotients.FiniteDescent.DenominatorStalkIs
+import AlgebraicGeometry.Quotients.FiniteDescent.PrincipalNeighborhoodEq
 
 /-! # Denominator Neighborhood Le -/
 

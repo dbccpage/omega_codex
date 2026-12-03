@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.thin_trees.encoding.GreedyRealization
+import Combinatorics.ThinTrees.Encoding.GreedyRealization
 
 namespace OAI
 

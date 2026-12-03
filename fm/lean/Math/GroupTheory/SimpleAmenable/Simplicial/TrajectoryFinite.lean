@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_amenable.homology.E2Descend
-import group_theory.simple_amenable.simplicial.LowerBarComposition
-import group_theory.simple_amenable.simplicial.StringBarNaturality
-import group_theory.simple_amenable.homology.TrajectoryDifferential
+import GroupTheory.SimpleAmenable.Homology.E2Descend
+import GroupTheory.SimpleAmenable.Simplicial.LowerBarComposition
+import GroupTheory.SimpleAmenable.Simplicial.StringBarNaturality
+import GroupTheory.SimpleAmenable.Homology.TrajectoryDifferential
 
 namespace OAI
 

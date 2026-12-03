@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.TateAction
+import AlgebraicGeometry.AbelianScheme.TateComparison.TateAction
 
 /-! # Product Action Decomposition -/
 

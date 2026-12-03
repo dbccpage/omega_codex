@@ -1,5 +1,5 @@
-import computability.near_square_root.WalshPadding
-import computability.near_square_root.PhysicalWalshMint
+import Computability.NearSquareRoot.WalshPadding
+import Computability.NearSquareRoot.PhysicalWalshMint
 
 /-! # Uniform computation of the selected-Walsh padding descriptor
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingSolutionContinuity
-import mathematical_physics.defocusing_nls.linear.ExpandingPerturbationExistence
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingSolutionContinuity
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPerturbationExistence
 
 namespace OAI
 

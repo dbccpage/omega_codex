@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReciprocalFrameTensorIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.bilinear.Sheaves
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReciprocalFrameTensorIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bilinear.Sheaves
 
 /-! # Reciprocal Frame Pairing Values -/
 

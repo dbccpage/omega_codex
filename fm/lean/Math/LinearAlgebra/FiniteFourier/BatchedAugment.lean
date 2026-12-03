@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.BatchedRepetition
-import linear_algebra.finite_fourier.BatchedBlockDetection
+import LinearAlgebra.FiniteFourier.BatchedRepetition
+import LinearAlgebra.FiniteFourier.BatchedBlockDetection
 
 /-! # Passing from repeated joint errors to the list of inputs and outputs -/
 

@@ -1,4 +1,4 @@
-import geometry.kahler.BaseAdaptedHopf
+import Geometry.Kahler.BaseAdaptedHopf
 
 namespace OAI
 

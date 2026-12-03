@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.FiniteSymmetryCoordinates
+import MathematicalPhysics.DefocusingNLS.Nonlinear.FiniteSymmetryCoordinates
 
 namespace OAI
 

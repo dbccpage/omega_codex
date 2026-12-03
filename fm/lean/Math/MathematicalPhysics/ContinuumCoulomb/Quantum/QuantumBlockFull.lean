@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumBlockHamiltonian
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourTensorFullFamily
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBlockHamiltonian
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourTensorFullFamily
 
 namespace OAI
 

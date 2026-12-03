@@ -1,10 +1,10 @@
-import hierarchy.DescentNamedCensusPacketLimits
-import hierarchy.DescentNamedResetOutput
-import hierarchy.DescentDatedOperandHeader
-import hierarchy.DescentResetReceiverPitch
-import hierarchy.DescentRecipeClosedReset
-import hierarchy.DescentPacketSenderLimits
-import hierarchy.DescentCapCalendarPositive
+import Hierarchy.DescentNamedCensusPacketLimits
+import Hierarchy.DescentNamedResetOutput
+import Hierarchy.DescentDatedOperandHeader
+import Hierarchy.DescentResetReceiverPitch
+import Hierarchy.DescentRecipeClosedReset
+import Hierarchy.DescentPacketSenderLimits
+import Hierarchy.DescentCapCalendarPositive
 
 namespace OAI
 /-! # Source-word and address limits at the reached predecessor reset -/

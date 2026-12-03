@@ -1,5 +1,5 @@
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.incidence.Affine
+import Combinatorics.BalancedRyser.Incidence.Affine
 
 namespace OAI
 

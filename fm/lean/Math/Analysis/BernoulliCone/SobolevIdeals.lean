@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.GroundState
+import Analysis.BernoulliCone.GroundState
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Data.Fintype.Sum
-import number_theory.ostmann.construction.MatchedGraphQuotient
+import NumberTheory.Ostmann.Construction.MatchedGraphQuotient
 
 namespace OAI
 

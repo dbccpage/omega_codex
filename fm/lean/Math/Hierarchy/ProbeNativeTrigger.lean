@@ -1,5 +1,5 @@
-import hierarchy.ProbeExcess
-import hierarchy.ProbeSortedPayload
+import Hierarchy.ProbeExcess
+import Hierarchy.ProbeSortedPayload
 
 namespace OAI
 /-! # The two actual excess branches imply the native signed-motion energy test -/

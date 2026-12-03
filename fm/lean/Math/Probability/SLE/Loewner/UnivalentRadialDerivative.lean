@@ -1,5 +1,5 @@
-import probability.sle.loewner.UnivalentKoebeTransform
-import probability.sle.LoewnerCharts
+import Probability.SLE.Loewner.UnivalentKoebeTransform
+import Probability.SLE.LoewnerCharts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentIssuedNodeOrder
-import hierarchy.DescentEpochHistory
+import Hierarchy.DescentIssuedNodeOrder
+import Hierarchy.DescentEpochHistory
 
 namespace OAI
 /-! # Matched-pair order families on the input branches of a fixed schedule -/

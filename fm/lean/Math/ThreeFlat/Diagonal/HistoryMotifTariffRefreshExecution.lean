@@ -1,5 +1,5 @@
-import three_flat.diagonal.HistoryMotifTariffGather
-import three_flat.ram.HistorySelectedFrame
+import ThreeFlat.Diagonal.HistoryMotifTariffGather
+import ThreeFlat.RAM.HistorySelectedFrame
 
 namespace OAI
 /-! # Native refresh execution for the physical motif tariff -/

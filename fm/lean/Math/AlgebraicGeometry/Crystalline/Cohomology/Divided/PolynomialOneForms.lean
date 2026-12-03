@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.divided.PolynomialDerivation
-import algebraic_geometry.crystalline.cohomology.pd.OneForms
+import AlgebraicGeometry.Crystalline.Cohomology.Divided.PolynomialDerivation
+import AlgebraicGeometry.Crystalline.Cohomology.PD.OneForms
 
 /-! # Polynomial One Forms -/
 

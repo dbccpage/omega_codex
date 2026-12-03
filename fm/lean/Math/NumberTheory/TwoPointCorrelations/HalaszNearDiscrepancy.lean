@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.HalaszPrimeTheta
-import number_theory.two_point_correlations.MRTSmoothDistance
+import NumberTheory.TwoPointCorrelations.HalaszPrimeTheta
+import NumberTheory.TwoPointCorrelations.MRTSmoothDistance
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.RationalTranslations
+import NumberTheory.DirichletL.Eisenstein.RationalTranslations
 
 namespace OAI
 

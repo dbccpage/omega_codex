@@ -1,5 +1,5 @@
-import hierarchy.DescentReachedWordInputs
-import hierarchy.DescentPostedOriginalStemWords
+import Hierarchy.DescentReachedWordInputs
+import Hierarchy.DescentPostedOriginalStemWords
 
 namespace OAI
 /-! # The original chronology words on the actual prefix and all later number shelves -/

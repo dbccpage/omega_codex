@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.SingularInjective
-import algebraic_geometry.comparison.betti.ConstantSheafSections
-import algebraic_geometry.comparison.betti.InjectiveHomologyExt
+import AlgebraicGeometry.Comparison.Betti.SingularInjective
+import AlgebraicGeometry.Comparison.Betti.ConstantSheafSections
+import AlgebraicGeometry.Comparison.Betti.InjectiveHomologyExt
 
 /-! # Derived Sheaf Betti -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedLocalScale
+import Hierarchy.DescentDatedLocalScale
 
 namespace OAI
 /-! # A common dyadic exponent for the original-number reset sheets -/

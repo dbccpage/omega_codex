@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedFieldGather
-import hierarchy.DescentNativeBankLookup
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentPackedFieldGather
+import Hierarchy.DescentNativeBankLookup
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Looking up a host-shared leaf rank in every local packed group -/

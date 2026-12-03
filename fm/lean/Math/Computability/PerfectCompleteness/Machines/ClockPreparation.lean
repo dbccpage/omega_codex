@@ -1,5 +1,5 @@
-import computability.perfect_completeness.machines.VerifierCircuit
-import computability.unique_games.pcp.SourceHeaderCounts
+import Computability.PerfectCompleteness.Machines.VerifierCircuit
+import Computability.UniqueGames.PCP.SourceHeaderCounts
 
 namespace OAI
 

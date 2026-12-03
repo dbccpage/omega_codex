@@ -1,6 +1,6 @@
-import computability.degree_rigidity.effective.PartialComputability
-import computability.degree_rigidity.set_models.ParametricEval
-import computability.degree_rigidity.effective.FiniteApproximation
+import Computability.DegreeRigidity.Effective.PartialComputability
+import Computability.DegreeRigidity.SetModels.ParametricEval
+import Computability.DegreeRigidity.Effective.FiniteApproximation
 
 namespace OAI
 

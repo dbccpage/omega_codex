@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LogEnergyMeanValue
-import number_theory.cubic_moment.estimates.LowCoreSupport
+import NumberTheory.CubicMoment.Estimates.LogEnergyMeanValue
+import NumberTheory.CubicMoment.Estimates.LowCoreSupport
 
 namespace OAI
 

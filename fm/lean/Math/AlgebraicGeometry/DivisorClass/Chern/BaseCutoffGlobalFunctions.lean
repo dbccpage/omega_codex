@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective.BaseCutoffBounds
-import algebraic_geometry.divisor_class.chern.RealChartExtension
+import AlgebraicGeometry.DivisorClass.Chern.Projective.BaseCutoffBounds
+import AlgebraicGeometry.DivisorClass.Chern.RealChartExtension
 
 /-! # Base Cutoff Global Functions -/
 

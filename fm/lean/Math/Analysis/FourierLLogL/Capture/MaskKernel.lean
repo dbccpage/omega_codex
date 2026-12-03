@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.plateau.Thread
+import Analysis.FourierLLogL.Plateau.Thread
 
 /-! # Band-limited cutoffs -/
 open Function Set Filter

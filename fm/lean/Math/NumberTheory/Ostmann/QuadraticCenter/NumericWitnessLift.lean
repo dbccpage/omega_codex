@@ -1,7 +1,7 @@
-import number_theory.ostmann.quadratic_center.InverseWeylWitnessLift
-import number_theory.ostmann.quadratic_center.NumericWitnessAlgebra
-import number_theory.ostmann.quadratic_center.NumericWitnessGeometry
-import number_theory.ostmann.quadratic_center.NumericWitnessScales
+import NumberTheory.Ostmann.QuadraticCenter.InverseWeylWitnessLift
+import NumberTheory.Ostmann.QuadraticCenter.NumericWitnessAlgebra
+import NumberTheory.Ostmann.QuadraticCenter.NumericWitnessGeometry
+import NumberTheory.Ostmann.QuadraticCenter.NumericWitnessScales
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.lattices.JointFixedReductionData
-import group_theory.polycyclic_recognition.analysis.CommutingIntegralHom
-import group_theory.polycyclic_recognition.geometry.SmoothPolynomialAutomorphisms
-import group_theory.polycyclic_recognition.algebra.FactorSystemSymmetrySubgroup
+import GroupTheory.PolycyclicRecognition.Lattices.JointFixedReductionData
+import GroupTheory.PolycyclicRecognition.Analysis.CommutingIntegralHom
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothPolynomialAutomorphisms
+import GroupTheory.PolycyclicRecognition.Algebra.FactorSystemSymmetrySubgroup
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.ConnectedQuasiUnipotentAction
-import group_theory.polycyclic_recognition.algebra.SolvableLinearStructure
+import GroupTheory.PolycyclicRecognition.Analysis.ConnectedQuasiUnipotentAction
+import GroupTheory.PolycyclicRecognition.Algebra.SolvableLinearStructure
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.ParseBatchRecordsCheck
+import Computability.BorderVNP.ParseBatchRecordsCheck
 
 /-! # Executable packed parse-block validation -/
 

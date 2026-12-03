@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryOffDiagonalComplex
+import Algebra.Finitistic.Ordinary.OrdinaryOffDiagonalComplex
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchCone
-import computability.border_vnp.BranchDegree
+import Computability.BorderVNP.BranchCone
+import Computability.BorderVNP.BranchDegree
 
 /-!
 # Separating equations for rational charts

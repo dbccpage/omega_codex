@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.PhaseCombinatorics
-import analysis.lipschitz_hilbert.estimates.Hellinger
+import Analysis.LipschitzHilbert.Phase.PhaseCombinatorics
+import Analysis.LipschitzHilbert.Estimates.Hellinger
 
 namespace OAI
 

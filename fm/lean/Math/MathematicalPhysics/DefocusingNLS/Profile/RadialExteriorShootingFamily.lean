@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorShootingData
-import mathematical_physics.defocusing_nls.profile.RadialExteriorCompactLimit
-import mathematical_physics.defocusing_nls.profile.RadialExteriorCanonicalContinuity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorShootingData
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorCompactLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorCanonicalContinuity
 
 namespace OAI
 

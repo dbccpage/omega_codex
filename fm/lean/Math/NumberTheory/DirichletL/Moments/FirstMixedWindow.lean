@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstMixedRoot
-import number_theory.dirichlet_l.moments.FirstWindowBudgets
+import NumberTheory.DirichletL.Moments.FirstMixedRoot
+import NumberTheory.DirichletL.Moments.FirstWindowBudgets
 
 namespace OAI
 

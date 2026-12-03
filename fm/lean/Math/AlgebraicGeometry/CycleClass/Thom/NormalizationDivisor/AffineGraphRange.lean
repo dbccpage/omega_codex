@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normalization_divisor.AffineCoordinates
-import algebraic_geometry.cycle_class.thom.normalization_divisor.Range
+import AlgebraicGeometry.CycleClass.Thom.NormalizationDivisor.AffineCoordinates
+import AlgebraicGeometry.CycleClass.Thom.NormalizationDivisor.Range
 
 /-! # Affine Graph Range -/
 

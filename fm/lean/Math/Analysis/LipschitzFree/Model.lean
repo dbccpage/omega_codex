@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.lipschitz_free.RenormingModel
+import Analysis.LipschitzFree.RenormingModel
 
 namespace OAI
 

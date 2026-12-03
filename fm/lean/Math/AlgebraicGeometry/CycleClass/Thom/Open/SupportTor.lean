@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.open.StalkSupport
-import algebraic_geometry.cycle_class.thom.tor_algebra.QuotientBaseChange
+import AlgebraicGeometry.CycleClass.Thom.Open.StalkSupport
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.QuotientBaseChange
 
 /-! # Support Tor -/
 

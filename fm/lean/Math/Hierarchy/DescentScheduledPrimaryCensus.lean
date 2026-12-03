@@ -1,6 +1,6 @@
-import hierarchy.DescentScheduledPrimaryDonorWords
-import hierarchy.DescentScheduledPrimaryDonorRead
-import hierarchy.DescentCalendarPrimarySpans
+import Hierarchy.DescentScheduledPrimaryDonorWords
+import Hierarchy.DescentScheduledPrimaryDonorRead
+import Hierarchy.DescentCalendarPrimarySpans
 
 namespace OAI
 /-! # The actual reset operand panels provide every primary donor register -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.IsoGlobalFunctions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.IsoGlobalFunctions
 import Mathlib.AlgebraicGeometry.Pullbacks
 
 /-! # Global Functions -/

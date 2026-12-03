@@ -1,6 +1,6 @@
-import hierarchy.DescentObservedTreeSocketKey
-import hierarchy.DescentMeasuredFallbackDonors
-import hierarchy.DescentStemCoordinateObserved
+import Hierarchy.DescentObservedTreeSocketKey
+import Hierarchy.DescentMeasuredFallbackDonors
+import Hierarchy.DescentStemCoordinateObserved
 
 namespace OAI
 /-! # The six authentic old-tree readings from the original coordinate sheet -/

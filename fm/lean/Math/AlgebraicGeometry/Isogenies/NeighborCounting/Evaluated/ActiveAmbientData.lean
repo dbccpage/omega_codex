@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.ActiveParameterFamily
-import algebraic_geometry.isogenies.neighbor_counting.ActiveAmbientComparisonData
-import algebraic_geometry.isogenies.neighbor_counting.GenericActiveCoordinateData
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.ActiveParameterFamily
+import AlgebraicGeometry.Isogenies.NeighborCounting.ActiveAmbientComparisonData
+import AlgebraicGeometry.Isogenies.NeighborCounting.GenericActiveCoordinateData
 
 /-! # Active Ambient Data -/
 

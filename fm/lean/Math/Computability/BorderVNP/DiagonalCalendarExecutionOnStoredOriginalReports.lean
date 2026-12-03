@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarReportProgramTerm
-import computability.border_vnp.DiagonalCalendarRequestsOnOriginalStoredReports
-import computability.border_vnp.DiagonalCalendarRunsOnOriginalStoredReports
-import computability.border_vnp.DiagonalCalendarSiteOnStoredOriginalReports
+import Computability.BorderVNP.DiagonalCalendarReportProgramTerm
+import Computability.BorderVNP.DiagonalCalendarRequestsOnOriginalStoredReports
+import Computability.BorderVNP.DiagonalCalendarRunsOnOriginalStoredReports
+import Computability.BorderVNP.DiagonalCalendarSiteOnStoredOriginalReports
 
 /-! # Native execution on the original funded reports of one calendar pin -/
 

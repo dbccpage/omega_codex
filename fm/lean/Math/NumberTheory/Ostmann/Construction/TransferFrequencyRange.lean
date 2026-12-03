@@ -3,7 +3,7 @@ import Mathlib.Data.Int.Interval
 import Mathlib.Basic.Complex.Basic
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import number_theory.ostmann.construction.TransferArithmetic
+import NumberTheory.Ostmann.Construction.TransferArithmetic
 
 namespace OAI
 

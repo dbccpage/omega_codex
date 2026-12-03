@@ -1,6 +1,6 @@
-import probability.sle.geometry.RecenteredGuideCompactness
-import probability.sle.stochastic.PlanarCoordinatePassage
-import probability.sle.gauge.RibbonSequenceCompactness
+import Probability.SLE.Geometry.RecenteredGuideCompactness
+import Probability.SLE.Stochastic.PlanarCoordinatePassage
+import Probability.SLE.Gauge.RibbonSequenceCompactness
 
 namespace OAI
 

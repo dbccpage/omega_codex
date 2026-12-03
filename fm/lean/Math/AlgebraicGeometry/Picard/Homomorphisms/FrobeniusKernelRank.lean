@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.FrobeniusDegree
-import algebraic_geometry.picard.homomorphisms.Kernel
+import AlgebraicGeometry.Picard.Homomorphisms.FrobeniusDegree
+import AlgebraicGeometry.Picard.Homomorphisms.Kernel
 
 /-! # Frobenius Kernel Rank -/
 

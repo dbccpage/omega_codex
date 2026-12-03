@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.LocalizedPrincipalOrder
-import algebraic_geometry.intersection_theory.projection_formula.smooth.AffineFactorial
-import algebraic_geometry.intersection_theory.projection_formula.projective.AffineNeighborhood
-import algebraic_geometry.intersection_theory.projection_formula.projective.Approximation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.LocalizedPrincipalOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.AffineFactorial
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.AffineNeighborhood
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.Approximation
 
 /-! # Point Approximation -/
 

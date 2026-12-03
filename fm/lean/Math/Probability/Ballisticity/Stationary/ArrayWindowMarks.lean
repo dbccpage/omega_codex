@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.GlobalContinuation
-import probability.ballisticity.walk.KernelTranslation
+import Probability.Ballisticity.Estimates.GlobalContinuation
+import Probability.Ballisticity.Walk.KernelTranslation
 
 namespace OAI
 

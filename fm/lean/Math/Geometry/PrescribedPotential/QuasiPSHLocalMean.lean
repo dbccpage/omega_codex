@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.BallSubmean
-import geometry.prescribed_potential.QuadraticContact
+import Geometry.PrescribedPotential.BallSubmean
+import Geometry.PrescribedPotential.QuadraticContact
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantOriginalMeanChoicesDefs
-import number_theory.ostmann.arithmetic.HistoryGiantUncorrectedOriginalMeanApproximation
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantOriginalMeanChoicesDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantUncorrectedOriginalMeanApproximation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Field.ZMod
-import computability.perfect_completeness.foundations.ClauseSupportLemmas
-import computability.perfect_completeness.foundations.RecursiveSpaces
+import Computability.PerfectCompleteness.Foundations.ClauseSupportLemmas
+import Computability.PerfectCompleteness.Foundations.RecursiveSpaces
 
 namespace OAI
 

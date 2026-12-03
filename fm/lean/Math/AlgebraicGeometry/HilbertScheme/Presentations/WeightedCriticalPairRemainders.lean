@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.LeadingBoundSpans
-import algebraic_geometry.hilbert_scheme.presentations.WeightedFiniteDivision
+import AlgebraicGeometry.HilbertScheme.Presentations.LeadingBoundSpans
+import AlgebraicGeometry.HilbertScheme.Presentations.WeightedFiniteDivision
 
 /-! # Weighted Critical Pair Remainders -/
 

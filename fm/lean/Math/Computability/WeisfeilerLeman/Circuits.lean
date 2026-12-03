@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.Enumeration
+import Computability.WeisfeilerLeman.Enumeration
 
 namespace OAI
 

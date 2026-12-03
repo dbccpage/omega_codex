@@ -1,4 +1,4 @@
-import analysis.hyperbolic_cones.FormBasic
+import Analysis.HyperbolicCones.FormBasic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryInletChip
-import hierarchy.DescentOrdinaryRoleControlRead
+import Hierarchy.DescentOrdinaryInletChip
+import Hierarchy.DescentOrdinaryRoleControlRead
 
 namespace OAI
 /-! # The actual population and local venue controls for the ordinary gather -/

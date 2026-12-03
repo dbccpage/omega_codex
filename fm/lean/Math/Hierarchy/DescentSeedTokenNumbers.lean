@@ -1,5 +1,5 @@
-import hierarchy.DescentPrimitivePaletteCounts
-import hierarchy.DescentSIMDLookup
+import Hierarchy.DescentPrimitivePaletteCounts
+import Hierarchy.DescentSIMDLookup
 import Mathlib.Tactic
 
 namespace OAI

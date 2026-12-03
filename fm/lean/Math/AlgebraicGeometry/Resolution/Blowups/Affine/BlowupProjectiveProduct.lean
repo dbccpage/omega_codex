@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.PolynomialProjectiveBaseChange
-import algebraic_geometry.resolution.blowups.ReesPresentation
-import algebraic_geometry.foundations.scheme.ProjectiveSpace
+import AlgebraicGeometry.Resolution.Blowups.PolynomialProjectiveBaseChange
+import AlgebraicGeometry.Resolution.Blowups.ReesPresentation
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveSpace
 
 /-! # Blowup Projective Product -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.OffsetSuffix
-import combinatorics.uniform_k_server.UniformSlope
-import combinatorics.uniform_k_server.OffsetParameters
+import Combinatorics.UniformKServer.OffsetSuffix
+import Combinatorics.UniformKServer.UniformSlope
+import Combinatorics.UniformKServer.OffsetParameters
 
 namespace OAI
 

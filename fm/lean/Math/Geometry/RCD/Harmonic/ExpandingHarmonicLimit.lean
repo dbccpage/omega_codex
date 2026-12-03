@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.BoundedHarmonicValueLimit
-import geometry.rcd.metric.ExpandingPointedValueLimit
+import Geometry.RCD.Harmonic.BoundedHarmonicValueLimit
+import Geometry.RCD.Metric.ExpandingPointedValueLimit
 
 namespace OAI
 

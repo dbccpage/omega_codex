@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.LiteralInitialSystem
-import probability.sk_gap.stability.LocalImplicitNode
+import Probability.SKGap.Localization.LiteralInitialSystem
+import Probability.SKGap.Stability.LocalImplicitNode
 
 namespace OAI
 

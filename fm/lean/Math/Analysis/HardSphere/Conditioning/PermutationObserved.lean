@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.collisions.PartialPhysicalLaw
-import analysis.hard_sphere.bridges.PhysicalSparse
+import Analysis.HardSphere.Collisions.PartialPhysicalLaw
+import Analysis.HardSphere.Bridges.PhysicalSparse
 
 namespace OAI
 

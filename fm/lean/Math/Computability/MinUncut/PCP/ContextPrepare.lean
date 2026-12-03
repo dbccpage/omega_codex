@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.ProfileBridge
-import computability.min_uncut.machines.MachineSubroutine
+import Computability.MinUncut.PCP.ProfileBridge
+import Computability.MinUncut.Machines.MachineSubroutine
 
 namespace OAI
 

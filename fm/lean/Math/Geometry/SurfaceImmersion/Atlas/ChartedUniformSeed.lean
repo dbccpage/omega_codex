@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.ChartedUniformFree
+import Geometry.SurfaceImmersion.Correction.ChartedUniformFree
 
 namespace OAI
 

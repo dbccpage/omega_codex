@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityUniformComparison
-import probability.ising_perceptron.BoundedTiltAverage
+import Probability.InvariantIsing.Cavity.CavityUniformComparison
+import Probability.IsingPerceptron.BoundedTiltAverage
 
 namespace OAI
 

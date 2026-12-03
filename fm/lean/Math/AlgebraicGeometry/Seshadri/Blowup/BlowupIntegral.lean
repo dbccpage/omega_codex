@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.blowup.PointSmoothness
+import AlgebraicGeometry.Seshadri.Blowup.PointSmoothness
 
 namespace OAI
 

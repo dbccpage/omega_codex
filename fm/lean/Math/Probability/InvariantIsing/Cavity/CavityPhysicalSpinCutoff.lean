@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityHaarFiniteSpin
-import probability.invariant_ising.cavity.CavityPhysicalSpinObservable
-import probability.invariant_ising.cavity.CavitySpinSplitOverlap
-import probability.invariant_ising.cavity.CavityRotationVectors
+import Probability.InvariantIsing.Cavity.CavityHaarFiniteSpin
+import Probability.InvariantIsing.Cavity.CavityPhysicalSpinObservable
+import Probability.InvariantIsing.Cavity.CavitySpinSplitOverlap
+import Probability.InvariantIsing.Cavity.CavityRotationVectors
 
 namespace OAI
 

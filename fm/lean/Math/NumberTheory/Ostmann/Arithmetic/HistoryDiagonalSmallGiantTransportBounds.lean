@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.DiagonalSmallResidueNormBound
-import number_theory.ostmann.arithmetic.HistoryDiagonalSmallGiantTransportBasic
+import NumberTheory.Ostmann.Arithmetic.DiagonalSmallResidueNormBound
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalSmallGiantTransportBasic
 
 namespace OAI
 

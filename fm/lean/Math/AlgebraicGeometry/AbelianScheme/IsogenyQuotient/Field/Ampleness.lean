@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AmpleDescent
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.TranslationRelation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AmpleDescent
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.TranslationRelation
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 
 /-! # Ampleness -/

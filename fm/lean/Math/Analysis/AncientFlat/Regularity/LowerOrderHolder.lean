@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.LowerOrderCore
-import analysis.ancient_flat.regularity.HolderAlgebra
+import Analysis.AncientFlat.Evolution.LowerOrderCore
+import Analysis.AncientFlat.Regularity.HolderAlgebra
 
 namespace OAI
 noncomputable section

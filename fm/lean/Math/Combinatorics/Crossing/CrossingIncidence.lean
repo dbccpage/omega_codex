@@ -1,4 +1,4 @@
-import combinatorics.crossing.DrawingDefinition
+import Combinatorics.Crossing.DrawingDefinition
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 namespace OAI

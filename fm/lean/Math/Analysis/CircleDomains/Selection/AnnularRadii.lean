@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.AnnularCutoffs
+import Analysis.CircleDomains.Topology.AnnularCutoffs
 
 namespace OAI
 

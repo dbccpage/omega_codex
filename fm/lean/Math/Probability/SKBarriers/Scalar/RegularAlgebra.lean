@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.gaussian.GaussianZeroMass
+import Probability.SKBarriers.Gaussian.GaussianZeroMass
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_fock.FermionOperators
-import analysis.laughlin_fock.SphereScaling
+import Analysis.LaughlinFock.FermionOperators
+import Analysis.LaughlinFock.SphereScaling
 
 namespace OAI
 

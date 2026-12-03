@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.polynomials.SimplexCounting
-import number_theory.pi_exponent.polynomials.SimplexRationalWeights
+import NumberTheory.PiExponent.Polynomials.SimplexCounting
+import NumberTheory.PiExponent.Polynomials.SimplexRationalWeights
 
 namespace OAI
 

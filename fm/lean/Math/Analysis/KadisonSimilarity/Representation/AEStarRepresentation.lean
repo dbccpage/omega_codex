@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.DenseStarRepresentation
+import Analysis.KadisonSimilarity.Representation.DenseStarRepresentation
 
 namespace OAI
 

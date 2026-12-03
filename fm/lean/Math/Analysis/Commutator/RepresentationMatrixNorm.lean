@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.CyclicMatrix
-import analysis.commutator.CyclicSpatialImplementation
-import analysis.commutator.Definitions
-import analysis.commutator.VonNeumannCStar
+import Analysis.Commutator.CyclicMatrix
+import Analysis.Commutator.CyclicSpatialImplementation
+import Analysis.Commutator.Definitions
+import Analysis.Commutator.VonNeumannCStar
 
 namespace OAI
 

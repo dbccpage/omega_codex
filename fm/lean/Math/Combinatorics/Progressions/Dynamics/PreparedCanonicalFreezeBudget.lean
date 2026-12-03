@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.PreparedFreezingEarlyLogBudget
-import combinatorics.progressions.estimates.PreparedFamilyCanonicalGeometry
+import Combinatorics.Progressions.Dynamics.PreparedFreezingEarlyLogBudget
+import Combinatorics.Progressions.Estimates.PreparedFamilyCanonicalGeometry
 
 namespace OAI
 

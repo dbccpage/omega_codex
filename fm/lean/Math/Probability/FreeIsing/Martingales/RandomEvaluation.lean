@@ -1,5 +1,5 @@
-import probability.free_ising.martingales.ContinuousSelection
-import probability.free_ising.martingales.StrongMaximal
+import Probability.FreeIsing.Martingales.ContinuousSelection
+import Probability.FreeIsing.Martingales.StrongMaximal
 
 namespace OAI
 

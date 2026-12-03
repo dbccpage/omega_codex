@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AxisCompression
-import combinatorics.progressions.geometry.BoxCyclicEncoding
+import Combinatorics.Progressions.Estimates.AxisCompression
+import Combinatorics.Progressions.Geometry.BoxCyclicEncoding
 
 namespace OAI
 

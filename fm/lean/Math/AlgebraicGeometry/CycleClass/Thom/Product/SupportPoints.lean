@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.product.PresentationPoints
-import algebraic_geometry.complex_points.analytic.SchemeImmersionPointTopology
+import AlgebraicGeometry.CycleClass.Thom.Product.PresentationPoints
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeImmersionPointTopology
 
 /-! # Support Points -/
 

@@ -1,4 +1,4 @@
-import analysis.o_infinity.BufferAnchor
+import Analysis.OInfinity.BufferAnchor
 import Mathlib.Algebra.Star.UnitaryStarAlgAut
 
 namespace OAI

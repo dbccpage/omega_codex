@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryTerminal
+import Algebra.Finitistic.Ordinary.OrdinaryTerminal
 
 namespace OAI
 noncomputable section

@@ -1,10 +1,10 @@
-import computability.vpvnp.PairRefreshTraversalAction
-import computability.vpvnp.PairVertexLevelBounds
-import computability.vpvnp.CompressorBlockLevelFit
-import computability.vpvnp.CompressorBlockShrinkPrefixFits
-import computability.vpvnp.CompressorRefreshTraversalChild
-import computability.vpvnp.PairShrinkCallCapacity
-import computability.vpvnp.PairShrinkGeometryLimit
+import Computability.VPVNP.PairRefreshTraversalAction
+import Computability.VPVNP.PairVertexLevelBounds
+import Computability.VPVNP.CompressorBlockLevelFit
+import Computability.VPVNP.CompressorBlockShrinkPrefixFits
+import Computability.VPVNP.CompressorRefreshTraversalChild
+import Computability.VPVNP.PairShrinkCallCapacity
+import Computability.VPVNP.PairShrinkGeometryLimit
 
 /-!
 # Bounds for the selected degree-refresh traversal

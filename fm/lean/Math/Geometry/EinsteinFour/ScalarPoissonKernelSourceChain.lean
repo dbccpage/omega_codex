@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarPoissonKernelLocalizationChain
+import Geometry.EinsteinFour.ScalarPoissonKernelLocalizationChain
 
 namespace OAI
 

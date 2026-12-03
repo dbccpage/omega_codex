@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryChainAlgebra
+import Algebra.Finitistic.Ordinary.OrdinaryChainAlgebra
 import Mathlib.Algebra.BigOperators.Module
 import Mathlib.LinearAlgebra.Pi
 import Mathlib.Tactic.Module

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.ConeWalkTarget
-import geometry.hyperbolic_groups.FrozenWalk
+import Geometry.HyperbolicGroups.ConeWalkTarget
+import Geometry.HyperbolicGroups.FrozenWalk
 
 namespace OAI
 

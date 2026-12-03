@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SievedFullModel
-import number_theory.cubic_moment.estimates.CubeMassLogSaving
+import NumberTheory.CubicMoment.Estimates.SievedFullModel
+import NumberTheory.CubicMoment.Estimates.CubeMassLogSaving
 
 namespace OAI
 

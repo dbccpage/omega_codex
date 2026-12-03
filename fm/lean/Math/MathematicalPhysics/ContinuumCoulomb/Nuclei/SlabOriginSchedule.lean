@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.nuclei.SlabOriginValue
-import mathematical_physics.continuum_coulomb.one_particle.ResolventSchedule
-import mathematical_physics.continuum_coulomb.one_particle.ResolventNumericalBounds
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabOriginValue
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ResolventSchedule
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ResolventNumericalBounds
 
 namespace OAI
 

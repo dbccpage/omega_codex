@@ -1,7 +1,7 @@
-import analysis.circle_domains.rigidity.ModelPointTrace
-import analysis.circle_domains.topology.ClosedMapDescent
-import analysis.circle_domains.topology.ModelHeightComponents
-import analysis.circle_domains.selection.ControlledHeight
+import Analysis.CircleDomains.Rigidity.ModelPointTrace
+import Analysis.CircleDomains.Topology.ClosedMapDescent
+import Analysis.CircleDomains.Topology.ModelHeightComponents
+import Analysis.CircleDomains.Selection.ControlledHeight
 
 namespace OAI
 

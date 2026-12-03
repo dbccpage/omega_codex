@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.FamilyRecovery
+import AlgebraicGeometry.Picard.PoincareBundle.FamilyRecovery
 
 /-! # Picard Pullback -/
 

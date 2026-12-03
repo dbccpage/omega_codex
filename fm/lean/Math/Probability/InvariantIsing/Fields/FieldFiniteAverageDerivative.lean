@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldFiniteLocal
-import probability.invariant_ising.fields.FieldFiniteMeasurable
+import Probability.InvariantIsing.Fields.FieldFiniteLocal
+import Probability.InvariantIsing.Fields.FieldFiniteMeasurable
 
 namespace OAI
 

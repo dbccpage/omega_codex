@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.FrameFirstCall
-import optimization.linear_programming.ram.RAMPolynomial
+import Optimization.LinearProgramming.RAM.FrameFirstCall
+import Optimization.LinearProgramming.RAM.RAMPolynomial
 
 /-! Dimension-only polynomial bounds for establishing and invoking the first LP frame. -/
 namespace OAI

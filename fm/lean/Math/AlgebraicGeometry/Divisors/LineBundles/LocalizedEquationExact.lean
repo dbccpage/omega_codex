@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.periodic.Localization
-import algebraic_geometry.divisors.line_bundles.branch.PeriodicComplex
+import AlgebraicGeometry.Divisors.LineBundles.Periodic.Localization
+import AlgebraicGeometry.Divisors.LineBundles.Branch.PeriodicComplex
 import Mathlib.Algebra.Module.LocalizedModule.Exact
 
 /-! # Localized Equation Exact -/

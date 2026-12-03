@@ -1,5 +1,5 @@
-import probability.matroid_secretary.labels.RelabelingModel
-import probability.matroid_prophet.Main
+import Probability.MatroidSecretary.Labels.RelabelingModel
+import Probability.MatroidProphet.Main
 import Mathlib.Combinatorics.Matroid.Loop
 
 namespace OAI

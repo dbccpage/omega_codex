@@ -1,7 +1,7 @@
-import representation_theory.foulkes_howe.SecondLabels
-import representation_theory.foulkes_howe.FlattenedForm
-import representation_theory.foulkes_howe.MonomialCut
-import representation_theory.foulkes_howe.MultilinearPolynomial
+import RepresentationTheory.FoulkesHowe.SecondLabels
+import RepresentationTheory.FoulkesHowe.FlattenedForm
+import RepresentationTheory.FoulkesHowe.MonomialCut
+import RepresentationTheory.FoulkesHowe.MultilinearPolynomial
 
 namespace OAI
 

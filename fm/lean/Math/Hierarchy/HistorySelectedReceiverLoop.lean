@@ -1,5 +1,5 @@
-import hierarchy.HistorySelectedPrograms
-import three_flat.ram.HistorySelectedInterior
+import Hierarchy.HistorySelectedPrograms
+import ThreeFlat.RAM.HistorySelectedInterior
 
 namespace OAI
 /-! # The chronological selected-node controller with a receiver-specific leaf -/

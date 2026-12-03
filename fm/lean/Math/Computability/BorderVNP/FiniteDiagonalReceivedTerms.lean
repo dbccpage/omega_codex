@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteEvaluatorPublicFiber
+import Computability.BorderVNP.FiniteEvaluatorPublicFiber
 
 /-! # Group the finite-field routed terms by their actual received shared lists -/
 

@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.IntegralAdeles
+import RepresentationTheory.Weil.AdelicSplitting.IntegralAdeles
 
 /-! # Finite Lattices -/
 

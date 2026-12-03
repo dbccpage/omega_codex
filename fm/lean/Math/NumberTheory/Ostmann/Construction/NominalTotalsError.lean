@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.NominalTotals
+import NumberTheory.Ostmann.Construction.NominalTotals
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinarySignedArchiveRead
+import Hierarchy.DescentOrdinarySignedArchiveRead
 
 namespace OAI
 /-! Physical predecessor actor and hub fields on the registered signed RAM. -/

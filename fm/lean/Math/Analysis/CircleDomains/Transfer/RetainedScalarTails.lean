@@ -1,4 +1,4 @@
-import analysis.circle_domains.transfer.RetainedScalarEstimates
+import Analysis.CircleDomains.Transfer.RetainedScalarEstimates
 
 namespace OAI
 

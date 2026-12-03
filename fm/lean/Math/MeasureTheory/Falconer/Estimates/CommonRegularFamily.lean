@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.PopularRegularity
+import MeasureTheory.Falconer.Estimates.PopularRegularity
 
 namespace OAI
 

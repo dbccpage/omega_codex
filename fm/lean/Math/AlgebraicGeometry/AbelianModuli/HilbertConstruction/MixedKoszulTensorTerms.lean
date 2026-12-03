@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.LineBundleKoszulComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundleKoszulComplex
 
 /-! # Mixed Koszul Tensor Terms -/
 

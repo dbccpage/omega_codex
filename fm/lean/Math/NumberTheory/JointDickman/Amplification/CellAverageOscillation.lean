@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.IntervalSquareBound
+import NumberTheory.JointDickman.Amplification.IntervalSquareBound
 
 namespace OAI
 

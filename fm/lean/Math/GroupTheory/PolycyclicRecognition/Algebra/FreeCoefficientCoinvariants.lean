@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.IntegralFinsuppFunctor
-import group_theory.polycyclic_recognition.finiteness.NormalExtensionBicomplex
+import GroupTheory.PolycyclicRecognition.Analysis.IntegralFinsuppFunctor
+import GroupTheory.PolycyclicRecognition.Finiteness.NormalExtensionBicomplex
 
 namespace OAI
 

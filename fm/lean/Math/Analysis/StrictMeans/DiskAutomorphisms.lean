@@ -1,4 +1,4 @@
-import analysis.strict_means.RootTransform
+import Analysis.StrictMeans.RootTransform
 
 namespace OAI
 

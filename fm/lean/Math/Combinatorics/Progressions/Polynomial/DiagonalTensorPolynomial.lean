@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PrincipalBlockExponent
-import combinatorics.progressions.geometry.MultilinearCoordinateExpansion
+import Combinatorics.Progressions.Estimates.PrincipalBlockExponent
+import Combinatorics.Progressions.Geometry.MultilinearCoordinateExpansion
 
 namespace OAI
 

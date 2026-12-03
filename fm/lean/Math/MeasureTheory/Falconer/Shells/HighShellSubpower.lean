@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.HighShellCoefficientBounds
+import MeasureTheory.Falconer.Shells.HighShellCoefficientBounds
 
 namespace OAI
 

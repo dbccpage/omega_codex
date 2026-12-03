@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.VerifiedRoot
-import computability.quantum_factoring.TreePadding
-import computability.quantum_factoring.QuarterPreparation
+import Computability.QuantumFactoring.VerifiedRoot
+import Computability.QuantumFactoring.TreePadding
+import Computability.QuantumFactoring.QuarterPreparation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFiniteCovariancePath
-import probability.invariant_ising.cavity.CavityRootedReplicaTransport
+import Probability.InvariantIsing.Cavity.CavityFiniteCovariancePath
+import Probability.InvariantIsing.Cavity.CavityRootedReplicaTransport
 
 namespace OAI
 

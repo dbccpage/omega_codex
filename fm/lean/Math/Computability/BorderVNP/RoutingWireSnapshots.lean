@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingWireChecks
+import Computability.BorderVNP.RoutingWireChecks
 
 /-! # Exterior multiplicity during a sequence of native checks
 

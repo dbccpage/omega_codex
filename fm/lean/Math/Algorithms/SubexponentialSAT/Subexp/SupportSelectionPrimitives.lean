@@ -1,11 +1,11 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.SupportSelectionData
-import algorithms.subexponential_sat.subexp.GlobalBasisRowPrepare
-import algorithms.subexponential_sat.subexp.GlobalBasisProgramSupport
-import algorithms.subexponential_sat.subexp.TupleProgram
-import algorithms.subexponential_sat.subexp.SequentialProgram
-import algorithms.subexponential_sat.CounterConversions
-import algorithms.subexponential_sat.UnaryForPrograms
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.SupportSelectionData
+import Algorithms.SubexponentialSAT.Subexp.GlobalBasisRowPrepare
+import Algorithms.SubexponentialSAT.Subexp.GlobalBasisProgramSupport
+import Algorithms.SubexponentialSAT.Subexp.TupleProgram
+import Algorithms.SubexponentialSAT.Subexp.SequentialProgram
+import Algorithms.SubexponentialSAT.CounterConversions
+import Algorithms.SubexponentialSAT.UnaryForPrograms
 
 namespace OAI.Algorithms
 

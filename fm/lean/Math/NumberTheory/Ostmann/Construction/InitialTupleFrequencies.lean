@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialAtomGuards
-import number_theory.ostmann.arithmetic.SampledTupleAmplitude
+import NumberTheory.Ostmann.Construction.InitialAtomGuards
+import NumberTheory.Ostmann.Arithmetic.SampledTupleAmplitude
 
 namespace OAI
 

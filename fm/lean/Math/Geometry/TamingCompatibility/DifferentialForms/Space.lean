@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.ContDiffLinearEmbedding
+import Geometry.TamingCompatibility.DifferentialForms.ContDiffLinearEmbedding
 
 namespace OAI
 

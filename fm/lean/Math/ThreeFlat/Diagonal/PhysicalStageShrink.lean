@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalStage
-import three_flat.diagonal.PhysicalShrink
-import three_flat.diagonal.ShrinkTagPadding
+import ThreeFlat.Diagonal.PhysicalStage
+import ThreeFlat.Diagonal.PhysicalShrink
+import ThreeFlat.Diagonal.ShrinkTagPadding
 
 namespace OAI
 /-! # A full shrinking pass as an adaptive transition on physical lifted states -/

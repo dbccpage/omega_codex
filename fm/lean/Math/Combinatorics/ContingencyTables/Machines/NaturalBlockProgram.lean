@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.DependentWordProgram
+import Combinatorics.ContingencyTables.Machines.DependentWordProgram
 import Mathlib.Data.List.SplitLengths
 
 namespace OAI

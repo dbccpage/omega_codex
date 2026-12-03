@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.matrix.RankKernelClassifier
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ParameterIntersections
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.Proper
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.UniversalFamily
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Matrix.RankKernelClassifier
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ParameterIntersections
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.Proper
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.UniversalFamily
 
 /-! # Configuration Locus -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.young_theory.CoinductionTools
-import probability.binary_sweep.young_theory.CutTensor
+import Probability.BinarySweep.YoungTheory.CoinductionTools
+import Probability.BinarySweep.YoungTheory.CutTensor
 
 namespace OAI
 

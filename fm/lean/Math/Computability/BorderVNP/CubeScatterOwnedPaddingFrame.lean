@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorCubeHostPointers
-import computability.border_vnp.CubeScatterPaddingArenaRoom
+import Computability.BorderVNP.FiniteEvaluatorCubeHostPointers
+import Computability.BorderVNP.CubeScatterPaddingArenaRoom
 
 /-! # Primary and secondary padding fields on the recovered native memory -/
 

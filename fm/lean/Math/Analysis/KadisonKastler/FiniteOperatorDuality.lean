@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ContractionPolarFactor
+import Analysis.KadisonKastler.ContractionPolarFactor
 import Mathlib.Analysis.InnerProductSpace.Trace
 
 namespace OAI

@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.StageDiagramCoverage
-import group_theory.simple_amenable.simplicial.IntervalEquivalence
+import GroupTheory.SimpleAmenable.Configurations.StageDiagramCoverage
+import GroupTheory.SimpleAmenable.Simplicial.IntervalEquivalence
 
 namespace OAI
 

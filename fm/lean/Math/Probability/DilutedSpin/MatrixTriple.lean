@@ -1,4 +1,4 @@
-import probability.diluted_spin.MatrixRoot
+import Probability.DilutedSpin.MatrixRoot
 
 namespace OAI
 

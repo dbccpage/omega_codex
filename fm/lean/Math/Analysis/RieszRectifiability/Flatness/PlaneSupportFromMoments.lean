@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.LeastSquaredExcess
-import analysis.riesz_rectifiability.kernel.BoundedBoxHeight
+import Analysis.RieszRectifiability.Kernel.LeastSquaredExcess
+import Analysis.RieszRectifiability.Kernel.BoundedBoxHeight
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.finitistic.selected.SelectedOrdinaryAlgebra
-import algebra.finitistic.ordinary.OrdinaryGlobalDimension
+import Algebra.Finitistic.Selected.SelectedOrdinaryAlgebra
+import Algebra.Finitistic.Ordinary.OrdinaryGlobalDimension
 
 namespace OAI
 noncomputable section

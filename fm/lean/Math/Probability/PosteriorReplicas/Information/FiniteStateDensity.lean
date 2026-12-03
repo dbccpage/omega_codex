@@ -1,4 +1,4 @@
-import probability.posterior_replicas.information.FiniteEntropyBounds
+import Probability.PosteriorReplicas.Information.FiniteEntropyBounds
 
 namespace OAI
 

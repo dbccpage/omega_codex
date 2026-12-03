@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.CenteredShellMoments
+import Analysis.RieszRectifiability.Kernel.CenteredShellMoments
 
 namespace OAI
 

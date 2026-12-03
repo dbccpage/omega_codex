@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.CanonicalSiteBlocks
-import combinatorics.progressions.lattices.AllocatedIdealResidueData
-import combinatorics.progressions.sampling.AllocatedReferenceIdealSampling
+import Combinatorics.Progressions.Estimates.CanonicalSiteBlocks
+import Combinatorics.Progressions.Lattices.AllocatedIdealResidueData
+import Combinatorics.Progressions.Sampling.AllocatedReferenceIdealSampling
 
 namespace OAI
 

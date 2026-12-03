@@ -1,8 +1,8 @@
-import geometry.surface_immersion.primitive.AtlasLeadingProfileStability
-import geometry.surface_immersion.geometry.CompactCompositionBound
-import geometry.surface_immersion.primitive.LeadingProfileStability
-import geometry.surface_immersion.primitive.PrimitiveProfileStability
-import geometry.surface_immersion.atlas.AtlasLowJetNeighborhood
+import Geometry.SurfaceImmersion.Primitive.AtlasLeadingProfileStability
+import Geometry.SurfaceImmersion.Geometry.CompactCompositionBound
+import Geometry.SurfaceImmersion.Primitive.LeadingProfileStability
+import Geometry.SurfaceImmersion.Primitive.PrimitiveProfileStability
+import Geometry.SurfaceImmersion.Atlas.AtlasLowJetNeighborhood
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.RegularizationPairBounds
-import measure_theory.falconer.shells.OriginalClassDistance
-import measure_theory.falconer.estimates.ClassPairWeights
+import MeasureTheory.Falconer.Estimates.RegularizationPairBounds
+import MeasureTheory.Falconer.Shells.OriginalClassDistance
+import MeasureTheory.Falconer.Estimates.ClassPairWeights
 
 namespace OAI
 

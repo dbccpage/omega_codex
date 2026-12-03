@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialGrowth
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialGrowth
 
 namespace OAI
 

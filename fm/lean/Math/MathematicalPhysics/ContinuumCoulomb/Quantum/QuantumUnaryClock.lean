@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumLocalInput
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLocalInput
 import Mathlib.Order.Fin.Basic
 import Mathlib.Order.UpperLower.Basic
 

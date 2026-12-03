@@ -1,5 +1,5 @@
-import computability.degree_rigidity.computability.RationalCoding
-import computability.degree_rigidity.effective.UniformOracle
+import Computability.DegreeRigidity.Computability.RationalCoding
+import Computability.DegreeRigidity.Effective.UniformOracle
 
 namespace OAI
 

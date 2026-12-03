@@ -1,6 +1,6 @@
-import computability.degree_rigidity.syntax.BoundedOmegaGraph
-import computability.degree_rigidity.effective.FiniteBlockProducts
-import computability.degree_rigidity.constructibility.UniformOmegaLevels
+import Computability.DegreeRigidity.Syntax.BoundedOmegaGraph
+import Computability.DegreeRigidity.Effective.FiniteBlockProducts
+import Computability.DegreeRigidity.Constructibility.UniformOmegaLevels
 
 namespace OAI
 

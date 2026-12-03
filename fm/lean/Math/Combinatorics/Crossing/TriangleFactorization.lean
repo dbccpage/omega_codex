@@ -1,5 +1,5 @@
-import combinatorics.crossing.HalfOrderReduction
-import combinatorics.crossing.WeightedGram
+import Combinatorics.Crossing.HalfOrderReduction
+import Combinatorics.Crossing.WeightedGram
 
 namespace OAI
 

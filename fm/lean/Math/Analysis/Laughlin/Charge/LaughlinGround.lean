@@ -1,5 +1,5 @@
-import analysis.laughlin.charge.Tensor
-import analysis.laughlin.charge.Recursion
+import Analysis.Laughlin.Charge.Tensor
+import Analysis.Laughlin.Charge.Recursion
 
 namespace OAI
 

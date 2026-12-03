@@ -1,8 +1,8 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.TwistSheafTransport
-import algebraic_geometry.crystalline.cohomology.SheafSectionConstant
-import algebraic_geometry.crystalline.cohomology.ExtZero
-import number_theory.padic_hodge.period_invariants.CrystallineTwistGenerators
-import number_theory.padic_hodge.integral_comparison.ext.ZeroPresheafSections
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.TwistSheafTransport
+import AlgebraicGeometry.Crystalline.Cohomology.SheafSectionConstant
+import AlgebraicGeometry.Crystalline.Cohomology.ExtZero
+import NumberTheory.PadicHodge.PeriodInvariants.CrystallineTwistGenerators
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ZeroPresheafSections
 
 /-! # Twist Section Coordinates -/
 

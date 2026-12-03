@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.cartier.IdealBundle
-import algebraic_geometry.divisors.line_bundles.line_bundle.MorphismRationalCoordinate
-import algebraic_geometry.divisors.line_bundles.scheme.IdealModule
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.IdealBundle
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.MorphismRationalCoordinate
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.IdealModule
 
 /-! # Ideal Equation -/
 

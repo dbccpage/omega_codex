@@ -1,4 +1,4 @@
-import geometry.nikodym.riemannian.VolumeIntegral
+import Geometry.Nikodym.Riemannian.VolumeIntegral
 
 open Set _root_.MeasureTheory
 open scoped ENNReal ContDiff

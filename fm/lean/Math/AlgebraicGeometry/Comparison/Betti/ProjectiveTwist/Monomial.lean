@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective_twist.LaurentEvaluation
-import algebraic_geometry.comparison.betti.HomogeneousLaurentMonomialEvaluation
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.LaurentEvaluation
+import AlgebraicGeometry.Comparison.Betti.HomogeneousLaurentMonomialEvaluation
 
 /-! # Monomial -/
 

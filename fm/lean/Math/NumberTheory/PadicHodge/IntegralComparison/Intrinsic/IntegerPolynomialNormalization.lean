@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.EtaleIntegerCharacteristicPolynomial
-import number_theory.padic_hodge.integral_comparison.DegreePolynomialPlusNormalization
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.EtaleIntegerCharacteristicPolynomial
+import NumberTheory.PadicHodge.IntegralComparison.DegreePolynomialPlusNormalization
 
 /-! # Integer Polynomial Normalization -/
 

@@ -1,11 +1,11 @@
-import geometry.cylinder_covering.angular.TableCoverDefinitions
-import geometry.cylinder_covering.angular.Table
-import geometry.cylinder_covering.angular.PartitionIdentities
-import geometry.cylinder_covering.angular.TableFamilyCosts
-import geometry.cylinder_covering.angular.GeneralTheorem
-import geometry.cylinder_covering.angular.OrdinaryCaps
-import geometry.cylinder_covering.convexity.SquaredCapData
-import geometry.cylinder_covering.cartesian.CoverEligibility
+import Geometry.CylinderCovering.Angular.TableCoverDefinitions
+import Geometry.CylinderCovering.Angular.Table
+import Geometry.CylinderCovering.Angular.PartitionIdentities
+import Geometry.CylinderCovering.Angular.TableFamilyCosts
+import Geometry.CylinderCovering.Angular.GeneralTheorem
+import Geometry.CylinderCovering.Angular.OrdinaryCaps
+import Geometry.CylinderCovering.Convexity.SquaredCapData
+import Geometry.CylinderCovering.Cartesian.CoverEligibility
 
 namespace OAI
 

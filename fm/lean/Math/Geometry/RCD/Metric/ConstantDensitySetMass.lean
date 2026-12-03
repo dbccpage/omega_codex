@@ -1,4 +1,4 @@
-import geometry.rcd.metric.ConstantDensityMeasure
+import Geometry.RCD.Metric.ConstantDensityMeasure
 
 namespace OAI
 

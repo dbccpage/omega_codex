@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.TranslationDefectChange
-import algebraic_geometry.picard.poincare_bundle.NormalizedTranslationUnit
+import AlgebraicGeometry.Picard.PoincareBundle.TranslationDefectChange
+import AlgebraicGeometry.Picard.PoincareBundle.NormalizedTranslationUnit
 
 /-! # Translation Symmetry Independence -/
 

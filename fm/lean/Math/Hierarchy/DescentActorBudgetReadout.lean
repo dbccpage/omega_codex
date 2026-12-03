@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalBudget
-import hierarchy.DescentResetAtomLedger
+import Hierarchy.DescentTerminalBudget
+import Hierarchy.DescentResetAtomLedger
 
 namespace OAI
 /-! # From the paid endpoint quantities to actual weights of each installed local tensor -/

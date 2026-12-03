@@ -1,5 +1,5 @@
-import hierarchy.DescentIssuedDonorTotal
-import hierarchy.DescentResidentDonorReadRoom
+import Hierarchy.DescentIssuedDonorTotal
+import Hierarchy.DescentResidentDonorReadRoom
 
 namespace OAI
 /-! # Numerical room of the true venue, donor input and six-birth table -/

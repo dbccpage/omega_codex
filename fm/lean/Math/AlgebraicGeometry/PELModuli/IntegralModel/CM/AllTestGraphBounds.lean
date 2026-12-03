@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.cm.FieldGraphBounds
-import algebraic_geometry.pel_moduli.integral_model.presentations.GraphFiberCoordinates
-import algebraic_geometry.pel_moduli.integral_model.integral.ActionFunctor
+import AlgebraicGeometry.PELModuli.IntegralModel.CM.FieldGraphBounds
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.GraphFiberCoordinates
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.ActionFunctor
 
 /-! # All Test Graph Bounds -/
 

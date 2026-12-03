@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionButterflyHeader
-import computability.near_square_root.PrecisionButterflyRun
-import computability.near_square_root.PrecisionWalshWidth
+import Computability.NearSquareRoot.PrecisionButterflyHeader
+import Computability.NearSquareRoot.PrecisionButterflyRun
+import Computability.NearSquareRoot.PrecisionWalshWidth
 
 /-! # Initializing and running a full odd-bit layer
 

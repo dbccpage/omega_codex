@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.ampleness.ReesProductChart
+import NumberTheory.PiExponent.Ampleness.ReesProductChart
 
 namespace OAI
 

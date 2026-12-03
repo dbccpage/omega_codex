@@ -1,5 +1,5 @@
-import probability.invariant_ising.gaussian.HermitianQuadraticCoordinates
-import probability.invariant_ising.gaussian.GaussianDiagonalQuadratic
+import Probability.InvariantIsing.Gaussian.HermitianQuadraticCoordinates
+import Probability.InvariantIsing.Gaussian.GaussianDiagonalQuadratic
 
 namespace OAI
 

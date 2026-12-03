@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.CoordinateSupport
-import algebraic_geometry.hodge_conjecture.cm_extraction.CMPELReferenceVector
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.CoordinateSupport
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CMPELReferenceVector
 
 /-! # CMPEL Residual Coordinates -/
 

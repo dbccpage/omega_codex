@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.beams.NeighborhoodSimilarityDefinitions
-import geometry.cylinder_covering.beams.NeighborhoodCovers
-import geometry.cylinder_covering.beams.RectangleSimilarity
-import geometry.cylinder_covering.ruled.Similarity
+import Geometry.CylinderCovering.Beams.NeighborhoodSimilarityDefinitions
+import Geometry.CylinderCovering.Beams.NeighborhoodCovers
+import Geometry.CylinderCovering.Beams.RectangleSimilarity
+import Geometry.CylinderCovering.Ruled.Similarity
 
 namespace OAI
 

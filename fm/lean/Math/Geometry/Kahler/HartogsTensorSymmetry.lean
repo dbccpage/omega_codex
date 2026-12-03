@@ -1,4 +1,4 @@
-import geometry.kahler.HartogsNormalBlocks
+import Geometry.Kahler.HartogsNormalBlocks
 
 namespace OAI
 

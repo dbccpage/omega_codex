@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.projective.TopFormIso
-import number_theory.padic_hodge.integral_comparison.etale.FormSections
-import number_theory.padic_hodge.integral_comparison.affine_open.LinearHom
-import number_theory.padic_hodge.integral_comparison.TopExteriorBaseChange
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.SectionRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Projective.TopFormIso
+import NumberTheory.PadicHodge.IntegralComparison.Etale.FormSections
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.LinearHom
+import NumberTheory.PadicHodge.IntegralComparison.TopExteriorBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.SectionRestriction
 
 /-! # Ambient Adjunction -/
 

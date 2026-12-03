@@ -1,5 +1,5 @@
-import geometry.hirsch.Episode
-import geometry.hirsch.Tracer
+import Geometry.Hirsch.Episode
+import Geometry.Hirsch.Tracer
 
 noncomputable section
 

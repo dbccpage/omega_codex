@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.young_theory.CoinductionTools
+import Probability.BinarySweep.YoungTheory.CoinductionTools
 
 namespace OAI
 

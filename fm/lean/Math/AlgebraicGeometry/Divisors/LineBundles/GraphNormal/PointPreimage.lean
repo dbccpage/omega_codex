@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine_bundle.VaryingPointPreimage
-import algebraic_geometry.divisors.line_bundles.graph_normal.ChowJointDetection
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.VaryingPointPreimage
+import AlgebraicGeometry.Divisors.LineBundles.GraphNormal.ChowJointDetection
 
 /-! # Point Preimage -/
 

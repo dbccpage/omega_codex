@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.principal.BallAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Principal.BallAction
 import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 /-! # Ball Diffeomorphisms -/

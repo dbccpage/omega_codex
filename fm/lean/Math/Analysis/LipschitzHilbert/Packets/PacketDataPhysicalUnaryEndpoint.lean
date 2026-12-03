@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataPhysicalPropagatedTail
-import analysis.lipschitz_hilbert.trees.SourcePhysicalUnaryEndpoint
+import Analysis.LipschitzHilbert.Packets.PacketDataPhysicalPropagatedTail
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalUnaryEndpoint
 
 namespace OAI
 

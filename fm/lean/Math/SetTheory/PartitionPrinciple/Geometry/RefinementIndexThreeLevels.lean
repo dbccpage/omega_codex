@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundStageTwoIndexAnchors
+import SetTheory.PartitionPrinciple.Transfinite.GroundStageTwoIndexAnchors
 
 namespace OAI
 

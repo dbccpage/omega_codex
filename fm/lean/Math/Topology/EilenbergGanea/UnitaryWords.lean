@@ -1,4 +1,4 @@
-import topology.eilenberg_ganea.Regularization
+import Topology.EilenbergGanea.Regularization
 import Mathlib.Analysis.Quaternion
 import Mathlib.Analysis.Complex.Circle
 import Mathlib.Analysis.Complex.Polynomial.Basic

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarUniqueness
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarUniqueness
 
 namespace OAI
 

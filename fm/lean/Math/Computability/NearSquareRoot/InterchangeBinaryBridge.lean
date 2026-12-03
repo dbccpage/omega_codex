@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledXor
-import computability.integer_multiplication.Short
+import Computability.NearSquareRoot.CRTControlledXor
+import Computability.IntegerMultiplication.Short
 
 /-!
 # Binary rectangular interchange from a fixed prime-radix interchange

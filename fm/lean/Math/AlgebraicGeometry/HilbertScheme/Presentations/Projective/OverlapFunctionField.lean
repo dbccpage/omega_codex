@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.FunctionFieldRestrictions
-import algebraic_geometry.hilbert_scheme.presentations.projective.OverlapSectionUnits
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.FunctionFieldRestrictions
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.OverlapSectionUnits
 
 /-! # Overlap Function Field -/
 

@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.CenteredSphereMetricLemmas
-import geometry.nodal_sets.charts.SphereTangentTrace
-import geometry.nodal_sets.elliptic.CenteredRoundOperator
+import Geometry.NodalSets.Charts.CenteredSphereMetricLemmas
+import Geometry.NodalSets.Charts.SphereTangentTrace
+import Geometry.NodalSets.Elliptic.CenteredRoundOperator
 
 namespace OAI
 

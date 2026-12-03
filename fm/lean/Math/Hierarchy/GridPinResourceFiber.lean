@@ -1,5 +1,5 @@
-import hierarchy.FactorPinIntervals
-import hierarchy.TraceIntervalFibers
+import Hierarchy.FactorPinIntervals
+import Hierarchy.TraceIntervalFibers
 
 namespace OAI
 /-! # The input-length word in the actual certified resource matrix -/

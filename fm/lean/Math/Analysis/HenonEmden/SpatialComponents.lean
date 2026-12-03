@@ -1,4 +1,4 @@
-import analysis.henon_emden.Angular
+import Analysis.HenonEmden.Angular
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.line.Bundles
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
+import AlgebraicGeometry.DivisorClass.Chern.Line.Bundles
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
 
 /-! # Analytic Transitions -/
 

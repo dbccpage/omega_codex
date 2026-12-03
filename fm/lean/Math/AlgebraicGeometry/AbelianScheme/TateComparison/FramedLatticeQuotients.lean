@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FramedBlockLattices
-import algebraic_geometry.abelian_scheme.tate_comparison.FramedSourceDecomposition
+import AlgebraicGeometry.AbelianScheme.TateComparison.FramedBlockLattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.FramedSourceDecomposition
 
 /-! # Framed Lattice Quotients -/
 

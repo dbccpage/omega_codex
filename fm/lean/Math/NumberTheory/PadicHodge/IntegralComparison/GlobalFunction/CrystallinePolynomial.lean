@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.global_function.CrystallineEquivalence
-import number_theory.padic_hodge.integral_comparison.global_function.CrystallineFrobenius
+import NumberTheory.PadicHodge.IntegralComparison.GlobalFunction.CrystallineEquivalence
+import NumberTheory.PadicHodge.IntegralComparison.GlobalFunction.CrystallineFrobenius
 import Mathlib.LinearAlgebra.Charpoly.ToMatrix
 
 /-! # Crystalline Polynomial -/

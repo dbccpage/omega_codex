@@ -1,4 +1,4 @@
-import number_theory.prime_packets.ObservationRefinement
+import NumberTheory.PrimePackets.ObservationRefinement
 
 namespace OAI
 

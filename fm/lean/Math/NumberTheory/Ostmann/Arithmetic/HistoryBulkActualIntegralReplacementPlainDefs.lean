@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualGoodPrincipalPlain
-import number_theory.ostmann.arithmetic.HistoryBulkPatternIntegralReplacementBackground
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConverseSelectedInputs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualGoodPrincipalPlain
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPatternIntegralReplacementBackground
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConverseSelectedInputs
 
 namespace OAI
 

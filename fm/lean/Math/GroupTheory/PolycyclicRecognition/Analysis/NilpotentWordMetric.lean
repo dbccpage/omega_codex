@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RescaledUniformGeneration
-import group_theory.polycyclic_recognition.geometry.CoarseFlowBounds
+import GroupTheory.PolycyclicRecognition.Algebra.RescaledUniformGeneration
+import GroupTheory.PolycyclicRecognition.Geometry.CoarseFlowBounds
 
 namespace OAI
 

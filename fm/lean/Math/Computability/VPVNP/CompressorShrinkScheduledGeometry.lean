@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorShrinkScheduledPrefix
-import computability.vpvnp.CompressorShrinkSelectedGroup
-import computability.vpvnp.CompressorShrinkGeometryHeadRetention
-import computability.vpvnp.CompressorSourceGroupSplit
-import computability.vpvnp.CompressorBlockShrinkPrefixFits
+import Computability.VPVNP.CompressorShrinkScheduledPrefix
+import Computability.VPVNP.CompressorShrinkSelectedGroup
+import Computability.VPVNP.CompressorShrinkGeometryHeadRetention
+import Computability.VPVNP.CompressorSourceGroupSplit
+import Computability.VPVNP.CompressorBlockShrinkPrefixFits
 
 /-!
 # The shrinking calendar through the selected geometry

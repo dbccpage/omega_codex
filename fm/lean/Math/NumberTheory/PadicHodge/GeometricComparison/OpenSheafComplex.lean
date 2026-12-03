@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.OpenSheafOf
+import NumberTheory.PadicHodge.GeometricComparison.OpenSheafOf
 import Mathlib.Algebra.Homology.Additive
 
 /-! # Open Sheaf Complex -/

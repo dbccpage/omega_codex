@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.LogCorrelation
-import number_theory.ordinary_correlations.absolute_defect.Tent
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.LogCorrelation
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Tent
 
 namespace OAI
 

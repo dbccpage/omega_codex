@@ -1,4 +1,4 @@
-import algebra.finitistic.rectification.ColumnProperties
+import Algebra.Finitistic.Rectification.ColumnProperties
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits HomologicalComplex

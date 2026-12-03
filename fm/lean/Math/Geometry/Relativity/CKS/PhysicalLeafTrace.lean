@@ -1,5 +1,5 @@
-import geometry.relativity.cks.FoliationFrameRegularity
-import geometry.relativity.cks.PhysicalNormalFrame
+import Geometry.Relativity.CKS.FoliationFrameRegularity
+import Geometry.Relativity.CKS.PhysicalNormalFrame
 
 namespace OAI
 

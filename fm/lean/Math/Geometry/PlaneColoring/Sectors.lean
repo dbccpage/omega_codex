@@ -1,5 +1,5 @@
-import geometry.plane_coloring.AngularBoundary
-import geometry.plane_coloring.Moser
+import Geometry.PlaneColoring.AngularBoundary
+import Geometry.PlaneColoring.Moser
 
 namespace OAI
 

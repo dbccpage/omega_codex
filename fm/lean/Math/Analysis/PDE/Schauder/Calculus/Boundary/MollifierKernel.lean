@@ -1,5 +1,5 @@
-import analysis.pde.schauder.boundary.jet.LiftRegularization
-import analysis.pde.schauder.calculus.boundary.KernelIntegral
+import Analysis.PDE.Schauder.Boundary.Jet.LiftRegularization
+import Analysis.PDE.Schauder.Calculus.Boundary.KernelIntegral
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 
 /-! The actual moving-scale smoothing kernel and its change-of-variables formula. -/

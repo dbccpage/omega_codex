@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.NonTripodSlope
-import linear_algebra.spectral_books.PricePlanePatch
+import LinearAlgebra.SpectralBooks.NonTripodSlope
+import LinearAlgebra.SpectralBooks.PricePlanePatch
 
 /-! # A four-point violation yields a spectral Euclidean plane
 

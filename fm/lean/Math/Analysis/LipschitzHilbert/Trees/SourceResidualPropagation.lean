@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.phase.AngularAmplitudeIdentity
-import analysis.lipschitz_hilbert.trees.ResidualOscillation
-import analysis.lipschitz_hilbert.trees.SourcePathProduct
+import Analysis.LipschitzHilbert.Phase.AngularAmplitudeIdentity
+import Analysis.LipschitzHilbert.Trees.ResidualOscillation
+import Analysis.LipschitzHilbert.Trees.SourcePathProduct
 
 namespace OAI
 

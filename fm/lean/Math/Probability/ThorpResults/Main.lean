@@ -1,4 +1,4 @@
-import probability.thorp_results.Statements
+import Probability.ThorpResults.Statements
 
 namespace OAI
 

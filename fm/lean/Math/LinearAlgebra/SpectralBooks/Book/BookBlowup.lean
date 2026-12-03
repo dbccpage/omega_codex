@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.MetricLimitPrice
-import linear_algebra.spectral_books.PriceBlowup
-import linear_algebra.spectral_books.SpectralDiagonal
+import LinearAlgebra.SpectralBooks.MetricLimitPrice
+import LinearAlgebra.SpectralBooks.PriceBlowup
+import LinearAlgebra.SpectralBooks.SpectralDiagonal
 
 /-!
 # Pointed blow-ups with placement prices

@@ -1,4 +1,4 @@
-import three_flat.ExpanderBasic
+import ThreeFlat.ExpanderBasic
 import Mathlib.Combinatorics.SimpleGraph.Acyclic
 
 namespace OAI

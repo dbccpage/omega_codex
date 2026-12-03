@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.relative.CurvePointDimension
+import AlgebraicGeometry.Divisors.LineBundles.Relative.CurvePointDimension
 
 /-! # Local Valuation -/
 

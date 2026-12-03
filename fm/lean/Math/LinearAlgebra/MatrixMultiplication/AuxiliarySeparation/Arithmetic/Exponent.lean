@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.arithmetic.RankExponent
-import linear_algebra.matrix_multiplication.complex_arithmetic.Growth
-import linear_algebra.matrix_multiplication.arithmetic.Compatibility
-import linear_algebra.matrix_multiplication.arithmetic.Exponent
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Arithmetic.RankExponent
+import LinearAlgebra.MatrixMultiplication.ComplexArithmetic.Growth
+import LinearAlgebra.MatrixMultiplication.Arithmetic.Compatibility
+import LinearAlgebra.MatrixMultiplication.Arithmetic.Exponent
 
 namespace OAI
 

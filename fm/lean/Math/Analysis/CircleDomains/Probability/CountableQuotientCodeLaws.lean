@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.CountableDiffuseCodeLaws
-import analysis.circle_domains.sobolev.UniformSphericalBallArea
+import Analysis.CircleDomains.Probability.CountableDiffuseCodeLaws
+import Analysis.CircleDomains.Sobolev.UniformSphericalBallArea
 
 namespace OAI
 

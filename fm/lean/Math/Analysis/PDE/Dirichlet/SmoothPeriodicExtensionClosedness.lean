@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.SmoothPeriodicExtensionSequential
+import Analysis.PDE.Dirichlet.SmoothPeriodicExtensionSequential
 import Mathlib.Topology.Sequences
 
 /-! The actual solvable parameter set is closed once the explicit

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.PullbackComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.PullbackUnits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.PullbackComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.PullbackUnits
 
 /-! # Pullback Units -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineRegularTableRuntime
-import combinatorics.independent_sets.machines.VertexLabel
+import Combinatorics.IndependentSets.Machines.MachineRegularTableRuntime
+import Combinatorics.IndependentSets.Machines.VertexLabel
 
 namespace OAI
 

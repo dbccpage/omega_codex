@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.StageOneDataBoundLaws
+import SetTheory.PartitionPrinciple.Transfinite.StageOneDataBoundLaws
 
 namespace OAI
 

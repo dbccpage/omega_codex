@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavitySpecialPythagoras
-import probability.invariant_ising.cavity.CavityOverlapError
+import Probability.InvariantIsing.Cavity.CavitySpecialPythagoras
+import Probability.InvariantIsing.Cavity.CavityOverlapError
 
 namespace OAI
 

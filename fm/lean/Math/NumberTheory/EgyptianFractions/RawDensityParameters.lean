@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.GeometricRawDensity
+import NumberTheory.EgyptianFractions.GeometricRawDensity
 
 namespace OAI
 noncomputable section

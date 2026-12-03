@@ -1,8 +1,8 @@
-import number_theory.pi_exponent.ampleness.AmpleFiniteProjectiveEmbedding
-import number_theory.pi_exponent.ampleness.IntegralComponentAmple
-import number_theory.pi_exponent.ampleness.ProperAmpleFiniteDimension
-import number_theory.pi_exponent.ampleness.ZeroDimensionalAmple
-import number_theory.pi_exponent.cohomology.NumericalEulerSlopeInputs
+import NumberTheory.PiExponent.Ampleness.AmpleFiniteProjectiveEmbedding
+import NumberTheory.PiExponent.Ampleness.IntegralComponentAmple
+import NumberTheory.PiExponent.Ampleness.ProperAmpleFiniteDimension
+import NumberTheory.PiExponent.Ampleness.ZeroDimensionalAmple
+import NumberTheory.PiExponent.Cohomology.NumericalEulerSlopeInputs
 
 namespace OAI
 

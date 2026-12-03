@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.ScalarDeficit
+import InformationTheory.AmplitudeDamping.ScalarDeficit
 
 namespace OAI
 

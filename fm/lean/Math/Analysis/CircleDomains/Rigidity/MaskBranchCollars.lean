@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.ExteriorMaskReplacement
-import analysis.circle_domains.selection.PhysicalTerminals
+import Analysis.CircleDomains.Rigidity.ExteriorMaskReplacement
+import Analysis.CircleDomains.Selection.PhysicalTerminals
 
 namespace OAI
 

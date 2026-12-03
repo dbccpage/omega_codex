@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.darboux.SixVariableQ
-import geometry.isometric_immersion.pulses.ActualForcingCoefficient
-import geometry.isometric_immersion.pulses.PulseActualDensity
+import Geometry.IsometricImmersion.Darboux.SixVariableQ
+import Geometry.IsometricImmersion.Pulses.ActualForcingCoefficient
+import Geometry.IsometricImmersion.Pulses.PulseActualDensity
 
 namespace OAI
 

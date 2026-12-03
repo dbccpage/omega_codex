@@ -1,5 +1,5 @@
-import probability.free_ising.conditioning.Product
-import probability.free_ising.spins.Kernel
+import Probability.FreeIsing.Conditioning.Product
+import Probability.FreeIsing.Spins.Kernel
 
 namespace OAI
 

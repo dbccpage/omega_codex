@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedGoodObservation
-import hierarchy.DescentNamedMountedGoodSpan
+import Hierarchy.DescentNamedGoodObservation
+import Hierarchy.DescentNamedMountedGoodSpan
 
 namespace OAI
 /-! # Original menu publication for all three span digits at a reached, installed rotor -/

@@ -1,6 +1,6 @@
 import Mathlib.Data.PNat.Basic
-import number_theory.siegel_zeros.characters.BoundedConductor
-import number_theory.siegel_zeros.Model
+import NumberTheory.SiegelZeros.Characters.BoundedConductor
+import NumberTheory.SiegelZeros.Model
 
 namespace OAI
 

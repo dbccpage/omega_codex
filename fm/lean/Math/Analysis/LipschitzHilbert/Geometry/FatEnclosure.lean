@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.ClippedSlopeBox
-import analysis.lipschitz_hilbert.geometry.VerticalRectangle
-import analysis.lipschitz_hilbert.geometry.RectangleIndicator
+import Analysis.LipschitzHilbert.Estimates.ClippedSlopeBox
+import Analysis.LipschitzHilbert.Geometry.VerticalRectangle
+import Analysis.LipschitzHilbert.Geometry.RectangleIndicator
 
 namespace OAI
 

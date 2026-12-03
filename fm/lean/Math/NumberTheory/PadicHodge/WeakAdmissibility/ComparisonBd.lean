@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.DeRhamDVR
-import number_theory.padic_hodge.weak_admissibility.DeRhamLog
+import NumberTheory.PadicHodge.WeakAdmissibility.DeRhamDVR
+import NumberTheory.PadicHodge.WeakAdmissibility.DeRhamLog
 
 /-! # Comparison Bd -/
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.PotentialFrostman
+import MeasureTheory.Falconer.Recursion.PotentialFrostman
 
 namespace OAI
 

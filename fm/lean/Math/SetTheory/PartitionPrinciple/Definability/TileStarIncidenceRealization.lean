@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundTileStarIncidence
+import SetTheory.PartitionPrinciple.Geometry.GroundTileStarIncidence
 
 namespace OAI
 

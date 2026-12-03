@@ -1,4 +1,4 @@
-import geometry.lattice_covering.CircuitErrors
+import Geometry.LatticeCovering.CircuitErrors
 
 namespace OAI
 

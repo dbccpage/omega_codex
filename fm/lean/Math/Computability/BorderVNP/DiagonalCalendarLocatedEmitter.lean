@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarDeployment
-import computability.border_vnp.PackedLocatedFrozenSemantics
+import Computability.BorderVNP.DiagonalCalendarDeployment
+import Computability.BorderVNP.PackedLocatedFrozenSemantics
 
 /-! # Actual emitted words on the signed calendar's frozen physical tape -/
 

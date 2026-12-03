@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarSplit
-import probability.sk_barriers.parisi.CDFOverlap
-import probability.sk_barriers.parisi.CDFPartitionRepresentation
+import Probability.SKBarriers.Scalar.ScalarSplit
+import Probability.SKBarriers.Parisi.CDFOverlap
+import Probability.SKBarriers.Parisi.CDFPartitionRepresentation
 
 namespace OAI
 

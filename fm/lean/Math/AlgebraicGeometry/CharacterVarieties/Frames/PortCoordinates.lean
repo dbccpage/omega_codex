@@ -1,6 +1,6 @@
-import algebraic_geometry.character_varieties.frames.Mirror
-import algebraic_geometry.character_varieties.frames.LocalFrames
-import algebraic_geometry.character_varieties.frames.FramedFlags
+import AlgebraicGeometry.CharacterVarieties.Frames.Mirror
+import AlgebraicGeometry.CharacterVarieties.Frames.LocalFrames
+import AlgebraicGeometry.CharacterVarieties.Frames.FramedFlags
 
 namespace OAI
 

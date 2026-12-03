@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.RootCurveExtraction
+import NumberTheory.DukePrimeDegree.Geometry.RootCurveExtraction
 
 namespace OAI
 

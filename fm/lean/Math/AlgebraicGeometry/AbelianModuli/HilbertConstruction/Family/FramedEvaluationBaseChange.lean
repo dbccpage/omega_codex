@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.FramedSectionEvaluation
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.SectionPullbackComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.FramedSectionEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.SectionPullbackComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.BaseChange
 
 /-! # Framed Evaluation Base Change -/
 

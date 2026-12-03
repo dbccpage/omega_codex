@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.RootProductReorder
+import NumberTheory.DukePrimeDegree.Geometry.RootProductReorder
 import Mathlib.MeasureTheory.Constructions.Pi
 
 namespace OAI

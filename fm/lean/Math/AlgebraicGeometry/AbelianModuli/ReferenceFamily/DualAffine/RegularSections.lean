@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_affine.ConormalInclusions
-import algebraic_geometry.abelian_moduli.reference_family.OverPullbackOpenCover
-import algebraic_geometry.abelian_moduli.reference_family.open.ImmersionGlobalSections
-import algebraic_geometry.abelian_moduli.reference_family.regular.SectionTransport
-import algebraic_geometry.abelian_moduli.reference_family.affine.CoordinateSectionMap
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualAffine.ConormalInclusions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.OverPullbackOpenCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.ImmersionGlobalSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.SectionTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.CoordinateSectionMap
 
 /-! # Regular Sections -/
 

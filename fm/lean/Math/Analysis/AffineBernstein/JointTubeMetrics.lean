@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.affine_bernstein.ParametricSmoothness
-import analysis.affine_bernstein.InverseTracePullback
-import analysis.affine_bernstein.ActualTubeWeights
-import analysis.affine_bernstein.JointAngularCalculus
+import Analysis.AffineBernstein.ParametricSmoothness
+import Analysis.AffineBernstein.InverseTracePullback
+import Analysis.AffineBernstein.ActualTubeWeights
+import Analysis.AffineBernstein.JointAngularCalculus
 
 namespace OAI
 

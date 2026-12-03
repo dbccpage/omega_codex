@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshGatherMask
-import computability.near_square_root.PhysicalWalshGatherAccuracy
+import Computability.NearSquareRoot.PhysicalWalshGatherMask
+import Computability.NearSquareRoot.PhysicalWalshGatherAccuracy
 
 /-! # Physical gather controls for finite sets of address bits -/
 

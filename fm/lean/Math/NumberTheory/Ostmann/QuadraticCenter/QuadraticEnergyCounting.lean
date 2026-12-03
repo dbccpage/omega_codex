@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.QuadraticCorrelationCounting
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticCorrelationCounting
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.IntersectionEqBotOfSupport
+import NumberTheory.OrdinaryCorrelations.HighTrace.IntersectionEqBotOfSupport
 
 namespace OAI
 

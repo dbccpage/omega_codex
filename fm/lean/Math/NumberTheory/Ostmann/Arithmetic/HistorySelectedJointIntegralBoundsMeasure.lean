@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryPrincipalIntegralBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryPrincipalIntegralBounds
 
 namespace OAI
 

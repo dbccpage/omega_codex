@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.density.RadialEstimate
+import Geometry.CAT0Fillings.Density.RadialEstimate
 
 namespace OAI
 

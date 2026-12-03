@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PolynomialAxisCompression
+import Combinatorics.Progressions.Polynomial.PolynomialAxisCompression
 
 namespace OAI
 

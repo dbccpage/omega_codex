@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.JetProduct
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.JetProduct
 import Mathlib.RingTheory.Localization.Basic
 
 /-! # Localized Jet Generation -/

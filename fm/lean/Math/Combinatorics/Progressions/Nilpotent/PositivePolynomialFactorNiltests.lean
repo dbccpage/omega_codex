@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PositivePolynomialVectorOrbit
+import Combinatorics.Progressions.Polynomial.PositivePolynomialVectorOrbit
 
 namespace OAI
 

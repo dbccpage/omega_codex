@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.signed_program.SignedFrameEncoding
-import linear_algebra.spectral_books.signed_program.SignedCellCircuit
-import linear_algebra.spectral_books.signed_program.SignedFrameStep
-import linear_algebra.spectral_books.signed_program.SignedProgramActionBits
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedFrameEncoding
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedCellCircuit
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedFrameStep
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramActionBits
 
 /-! # Boolean circuit for one complete signed-machine tableau row
 

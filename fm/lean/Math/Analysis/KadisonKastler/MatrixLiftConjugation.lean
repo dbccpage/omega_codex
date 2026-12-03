@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.MatrixEmbedding
-import analysis.kadison_kastler.FiniteMatrixFreeModel
-import analysis.kadison_kastler.MatrixCommutantLifts
-import analysis.kadison_kastler.SequenceTransport
+import Analysis.KadisonKastler.MatrixEmbedding
+import Analysis.KadisonKastler.FiniteMatrixFreeModel
+import Analysis.KadisonKastler.MatrixCommutantLifts
+import Analysis.KadisonKastler.SequenceTransport
 import Mathlib.Algebra.Star.UnitaryStarAlgAut
 
 namespace OAI

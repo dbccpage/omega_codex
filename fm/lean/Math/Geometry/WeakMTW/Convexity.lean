@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.support.AllScales
+import Geometry.WeakMTW.Support.AllScales
 
 namespace OAI
 

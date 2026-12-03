@@ -1,5 +1,5 @@
 import Mathlib.Analysis.MeanInequalitiesPow
-import number_theory.ostmann.supply.PrimeSubsetProducts
+import NumberTheory.Ostmann.Supply.PrimeSubsetProducts
 
 namespace OAI
 

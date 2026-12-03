@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.RetrospectiveOrder
-import computability.quantum_factoring.PrimeRecords
+import Computability.QuantumFactoring.RetrospectiveOrder
+import Computability.QuantumFactoring.PrimeRecords
 
 namespace OAI
 

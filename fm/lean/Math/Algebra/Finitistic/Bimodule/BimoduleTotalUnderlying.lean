@@ -1,4 +1,4 @@
-import algebra.finitistic.bimodule.BimoduleTotalFunctor
+import Algebra.Finitistic.Bimodule.BimoduleTotalFunctor
 
 namespace OAI
 noncomputable section

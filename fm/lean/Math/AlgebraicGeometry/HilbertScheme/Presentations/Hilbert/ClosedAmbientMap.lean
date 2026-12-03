@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.closed.ImmersionFamily
+import AlgebraicGeometry.HilbertScheme.Presentations.Closed.ImmersionFamily
 
 /-! # Closed Ambient Map -/
 

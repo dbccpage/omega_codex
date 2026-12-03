@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.KoszulSwap
-import ring_theory.multiplicity.LechLengthLe
+import RingTheory.Multiplicity.KoszulSwap
+import RingTheory.Multiplicity.LechLengthLe
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaShiftedWindowTest
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedWindowTest
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 
 namespace OAI

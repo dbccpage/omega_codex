@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.AllocatedGoodKernelIdealComparison
-import combinatorics.progressions.polynomial.AllocatedIdealScalePolynomial
+import Combinatorics.Progressions.Linear.AllocatedGoodKernelIdealComparison
+import Combinatorics.Progressions.Polynomial.AllocatedIdealScalePolynomial
 
 namespace OAI
 

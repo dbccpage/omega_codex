@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.BarSegal
-import group_theory.simple_amenable.simplicial.TrajectoryFinite
+import GroupTheory.SimpleAmenable.Simplicial.BarSegal
+import GroupTheory.SimpleAmenable.Simplicial.TrajectoryFinite
 
 namespace OAI
 

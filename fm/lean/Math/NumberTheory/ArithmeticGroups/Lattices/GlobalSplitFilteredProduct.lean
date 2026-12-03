@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.LocalSplitFilteredProduct
-import number_theory.arithmetic_groups.lattices.bracket.ExponentialComponent
+import NumberTheory.ArithmeticGroups.Lattices.LocalSplitFilteredProduct
+import NumberTheory.ArithmeticGroups.Lattices.Bracket.ExponentialComponent
 
 /-! # Global Split Filtered Product -/
 

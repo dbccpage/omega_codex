@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceMeanBasic
-import number_theory.ostmann.arithmetic.HistoryPairGiantCoordinatesBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceMeanBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryPairGiantCoordinatesBasic
 
 namespace OAI
 

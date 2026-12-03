@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.GoodSmoothingAtlas
-import geometry.surface_immersion.atlas.MetricAtlasReference
+import Geometry.SurfaceImmersion.Correction.GoodSmoothingAtlas
+import Geometry.SurfaceImmersion.Atlas.MetricAtlasReference
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.FirstSmoothProduct
-import number_theory.cubic_moment.estimates.SmoothNormPartition
-import number_theory.cubic_moment.estimates.SmoothShortContinuity
+import NumberTheory.CubicMoment.Estimates.FirstSmoothProduct
+import NumberTheory.CubicMoment.Estimates.SmoothNormPartition
+import NumberTheory.CubicMoment.Estimates.SmoothShortContinuity
 
 namespace OAI
 

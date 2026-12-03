@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PartialPinchingRefinement
-import analysis.kadison_kastler.CornerLossBound
+import Analysis.KadisonKastler.PartialPinchingRefinement
+import Analysis.KadisonKastler.CornerLossBound
 
 namespace OAI
 

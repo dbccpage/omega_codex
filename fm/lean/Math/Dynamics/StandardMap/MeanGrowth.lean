@@ -1,4 +1,4 @@
-import dynamics.standard_map.MeanCancellation
+import Dynamics.StandardMap.MeanCancellation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.InheritedTaggedQuotientPrecenterMasks
+import Combinatorics.Progressions.Estimates.InheritedTaggedQuotientPrecenterMasks
 
 namespace OAI
 

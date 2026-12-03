@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.gaussian.GaussianRegression
-import probability.sk_gap.localization.EqualityCurve
-import probability.sk_gap.localization.RankCovariance
+import Probability.SKGap.Gaussian.GaussianRegression
+import Probability.SKGap.Localization.EqualityCurve
+import Probability.SKGap.Localization.RankCovariance
 
 namespace OAI
 

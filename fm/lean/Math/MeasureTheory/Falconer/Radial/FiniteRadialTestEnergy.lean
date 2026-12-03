@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.RadialTestEnergy
+import MeasureTheory.Falconer.Radial.RadialTestEnergy
 
 namespace OAI
 

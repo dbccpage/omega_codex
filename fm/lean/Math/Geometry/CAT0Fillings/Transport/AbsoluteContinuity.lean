@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.transport.RadialCDF
+import Geometry.CAT0Fillings.Transport.RadialCDF
 
 namespace OAI
 

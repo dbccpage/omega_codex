@@ -1,7 +1,7 @@
 import Mathlib.Algebra.MvPolynomial.PDeriv
 import Mathlib.Algebra.MvPolynomial.Rename
-import combinatorics.progressions.polynomial.JointPolynomialDilationGrid
-import combinatorics.progressions.polynomial.PolynomialCoefficientNormalization
+import Combinatorics.Progressions.Polynomial.JointPolynomialDilationGrid
+import Combinatorics.Progressions.Polynomial.PolynomialCoefficientNormalization
 
 namespace OAI
 

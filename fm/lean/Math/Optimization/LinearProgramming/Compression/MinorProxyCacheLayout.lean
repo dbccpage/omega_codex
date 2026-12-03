@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ProxyFieldNumerator
-import optimization.linear_programming.compression.MinorProxyInputsStep
+import Optimization.LinearProgramming.Compression.ProxyFieldNumerator
+import Optimization.LinearProgramming.Compression.MinorProxyInputsStep
 
 /-! Physical reading convention of the finite cache shared by all subsequent signed queries. -/
 namespace OAI

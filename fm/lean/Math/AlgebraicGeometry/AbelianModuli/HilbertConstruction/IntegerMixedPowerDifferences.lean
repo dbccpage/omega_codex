@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.MixedPowerFiniteDifferences
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MixedPowerFiniteDifferences
 
 /-! # Integer Mixed Power Differences -/
 

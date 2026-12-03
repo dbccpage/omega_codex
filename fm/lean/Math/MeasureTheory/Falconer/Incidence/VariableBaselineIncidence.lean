@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.PencilSecondMoment
+import MeasureTheory.Falconer.Incidence.PencilSecondMoment
 
 namespace OAI
 

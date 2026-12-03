@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.IsoReduced
-import algebraic_geometry.abelian_moduli.reference_family.dual.ProductReductionIsomorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.IsoReduced
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ProductReductionIsomorphism
 
 /-! # Product Iso Existence -/
 

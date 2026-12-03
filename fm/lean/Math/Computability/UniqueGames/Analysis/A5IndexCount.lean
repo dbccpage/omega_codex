@@ -1,5 +1,5 @@
-import computability.unique_games.analysis.CompressionCountLemmas
-import computability.unique_games.analysis.OperatorPartitions
+import Computability.UniqueGames.Analysis.CompressionCountLemmas
+import Computability.UniqueGames.Analysis.OperatorPartitions
 
 namespace OAI
 

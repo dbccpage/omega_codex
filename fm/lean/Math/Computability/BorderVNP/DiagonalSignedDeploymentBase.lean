@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalFixedSignedSites
-import computability.border_vnp.RoutingISASignedSiteOperands
-import computability.border_vnp.CubeRoutePinnedFrame
-import computability.border_vnp.PackedRoutingDemandHeader
+import Computability.BorderVNP.DiagonalFixedSignedSites
+import Computability.BorderVNP.RoutingISASignedSiteOperands
+import Computability.BorderVNP.CubeRoutePinnedFrame
+import Computability.BorderVNP.PackedRoutingDemandHeader
 
 /-! # The signed processor's initial ordinary operands before any public profile -/
 

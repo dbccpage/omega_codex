@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.InverseWeylBlocks
-import number_theory.ostmann.quadratic_center.InverseWeylDifference
+import NumberTheory.Ostmann.QuadraticCenter.InverseWeylBlocks
+import NumberTheory.Ostmann.QuadraticCenter.InverseWeylDifference
 
 namespace OAI
 

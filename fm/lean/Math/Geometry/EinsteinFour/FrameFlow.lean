@@ -1,5 +1,5 @@
-import geometry.einstein_four.FrameAverages
-import geometry.einstein_four.ContinuousFieldDerivative
+import Geometry.EinsteinFour.FrameAverages
+import Geometry.EinsteinFour.ContinuousFieldDerivative
 
 namespace OAI
 

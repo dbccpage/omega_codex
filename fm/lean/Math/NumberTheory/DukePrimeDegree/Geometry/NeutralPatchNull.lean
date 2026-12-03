@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.NeutralAtomicPatch
-import number_theory.duke_prime_degree.geometry.NeutralGraphLifts
+import NumberTheory.DukePrimeDegree.Geometry.NeutralAtomicPatch
+import NumberTheory.DukePrimeDegree.Geometry.NeutralGraphLifts
 
 namespace OAI
 

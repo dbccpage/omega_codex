@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledMatchingError
-import number_theory.ostmann.construction.RoundedEnergyCutoffs
+import NumberTheory.Ostmann.Construction.ScheduledMatchingError
+import NumberTheory.Ostmann.Construction.RoundedEnergyCutoffs
 
 namespace OAI
 

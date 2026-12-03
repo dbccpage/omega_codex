@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicCoordinateAgreement
-import representation_theory.theta.kernel.IntrinsicBallTopology
+import RepresentationTheory.Theta.Kernel.IntrinsicCoordinateAgreement
+import RepresentationTheory.Theta.Kernel.IntrinsicBallTopology
 
 /-! # Intrinsic Determinant Comparison -/
 

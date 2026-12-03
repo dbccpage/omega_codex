@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.OrthogonalLinkSums
+import Analysis.Commutator.OrthogonalLinkSums
 
 namespace OAI
 

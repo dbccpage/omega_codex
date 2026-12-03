@@ -1,4 +1,4 @@
-import analysis.pde.concentration.Parallelepiped
+import Analysis.PDE.Concentration.Parallelepiped
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

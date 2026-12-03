@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorStackRows
-import computability.integer_multiplication.sm.Output
+import Computability.NearSquareRoot.ScheduleGeneratorStackRows
+import Computability.IntegerMultiplication.SM.Output
 import Batteries.Tactic.OpenPrivate
 
 /-! # Numbered transition rows for the final stack output copy

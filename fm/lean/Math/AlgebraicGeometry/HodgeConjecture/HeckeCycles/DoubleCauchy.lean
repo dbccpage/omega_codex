@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CircleIntegral
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CauchyKernel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CircleIntegral
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CauchyKernel
 
 /-! # Double Cauchy -/
 

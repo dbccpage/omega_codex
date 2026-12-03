@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.rectangle.face.Contact
-import linear_algebra.matrix_exponent.rectangle.profile.Scale
-import linear_algebra.matrix_exponent.prices.Chord
+import LinearAlgebra.MatrixExponent.Rectangle.Face.Contact
+import LinearAlgebra.MatrixExponent.Rectangle.Profile.Scale
+import LinearAlgebra.MatrixExponent.Prices.Chord
 
 /-! # Critical widths for a tripod with positive arms -/
 

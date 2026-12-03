@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sobolev.VoltageH1Completion
-import analysis.conductivity.branching.PhysicalAttachedAssembly
+import Analysis.Conductivity.Sobolev.VoltageH1Completion
+import Analysis.Conductivity.Branching.PhysicalAttachedAssembly
 
 namespace OAI
 

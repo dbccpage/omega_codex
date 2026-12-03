@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveHeaderBits
+import Computability.VPVNP.LiveHeaderBits
 import Mathlib.Data.Nat.BitIndices
 import Mathlib.Data.Nat.Log
 

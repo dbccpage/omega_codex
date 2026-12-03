@@ -1,11 +1,11 @@
 import Mathlib
-import topology.artin_groups.complexes.ComplexPacketLowerBound
-import topology.artin_groups.complexes.BottomSocleZero
-import topology.artin_groups.harmonic.IsolatedBoundaryAbsent
-import topology.artin_groups.harmonic.UnfoldedInclusionRange
-import topology.artin_groups.harmonic.FusionOrbitColorSecondary
-import topology.artin_groups.harmonic.FusionOrbitColorTop
-import topology.artin_groups.complexes.PacketTwistRaisedGenerator2
+import Topology.ArtinGroups.Complexes.ComplexPacketLowerBound
+import Topology.ArtinGroups.Complexes.BottomSocleZero
+import Topology.ArtinGroups.Harmonic.IsolatedBoundaryAbsent
+import Topology.ArtinGroups.Harmonic.UnfoldedInclusionRange
+import Topology.ArtinGroups.Harmonic.FusionOrbitColorSecondary
+import Topology.ArtinGroups.Harmonic.FusionOrbitColorTop
+import Topology.ArtinGroups.Complexes.PacketTwistRaisedGenerator2
 
 namespace OAI
 

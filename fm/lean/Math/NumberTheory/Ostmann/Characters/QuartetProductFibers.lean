@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TreeLeafIndex
-import number_theory.ostmann.tree.SamePairFiber
+import NumberTheory.Ostmann.Characters.TreeLeafIndex
+import NumberTheory.Ostmann.Tree.SamePairFiber
 
 namespace OAI
 

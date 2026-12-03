@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedPhysicalReset
-import hierarchy.DescentResetWindowTail
+import Hierarchy.DescentDatedPhysicalReset
+import Hierarchy.DescentResetWindowTail
 
 namespace OAI
 /-! # The dated candidate and rank operands of the signed-window issuer -/

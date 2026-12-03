@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.RectifiableSubarcs
+import Analysis.CircleDomains.Topology.RectifiableSubarcs
 
 namespace OAI
 

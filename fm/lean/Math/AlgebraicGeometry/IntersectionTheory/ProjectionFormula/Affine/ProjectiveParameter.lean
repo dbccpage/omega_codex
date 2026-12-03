@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.polynomial.ChartFractions
-import algebraic_geometry.intersection_theory.projection_formula.projective.FamilyIs
-import algebraic_geometry.intersection_theory.projection_formula.affine.ParameterFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Polynomial.ChartFractions
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.FamilyIs
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ParameterFiber
 
 /-! # Projective Parameter -/
 

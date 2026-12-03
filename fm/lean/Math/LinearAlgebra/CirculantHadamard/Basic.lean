@@ -1,4 +1,4 @@
-import linear_algebra.circulant_hadamard.Model
+import LinearAlgebra.CirculantHadamard.Model
 
 namespace OAI
 

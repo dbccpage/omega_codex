@@ -1,4 +1,4 @@
-import analysis.rcd_heat.CompressionIntegral
+import Analysis.RCDHeat.CompressionIntegral
 
 namespace OAI
 

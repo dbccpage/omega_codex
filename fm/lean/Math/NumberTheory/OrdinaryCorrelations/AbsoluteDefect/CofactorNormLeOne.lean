@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.SumRangeSuccEqIcc
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SumRangeSuccEqIcc
 
 namespace OAI
 

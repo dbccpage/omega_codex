@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalSupportedGlobal
-import number_theory.padic_hodge.integral_comparison.truncated_model.SupportedGlobal
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalTopGlobal
-import number_theory.padic_hodge.integral_comparison.truncated_model.AdditiveTopFraction
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalTopFactor
-import number_theory.padic_hodge.integral_comparison.truncated_model.SupportedBoundedCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalSupportedGlobal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SupportedGlobal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalTopGlobal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.AdditiveTopFraction
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalTopFactor
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SupportedBoundedCoordinates
 
 /-! # Principal Top Bounded Data -/
 

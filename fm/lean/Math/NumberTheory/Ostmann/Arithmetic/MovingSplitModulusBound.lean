@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingRegularCoprime
-import number_theory.ostmann.arithmetic.MovingRegularResidues
-import number_theory.ostmann.arithmetic.MovingFullModulusScale
+import NumberTheory.Ostmann.Arithmetic.MovingRegularCoprime
+import NumberTheory.Ostmann.Arithmetic.MovingRegularResidues
+import NumberTheory.Ostmann.Arithmetic.MovingFullModulusScale
 
 namespace OAI
 

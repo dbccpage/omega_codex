@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.LocalMarkedLatticeCorrection
-import combinatorics.progressions.polynomial.LocalPhaseMarkedObservable
+import Combinatorics.Progressions.Lattices.LocalMarkedLatticeCorrection
+import Combinatorics.Progressions.Polynomial.LocalPhaseMarkedObservable
 
 namespace OAI
 

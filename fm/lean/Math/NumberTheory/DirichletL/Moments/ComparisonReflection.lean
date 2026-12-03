@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.hecke.Primitive
-import number_theory.dirichlet_l.hecke.Dyadic
-import number_theory.dirichlet_l.detector.RadialMellin
+import NumberTheory.DirichletL.Hecke.Primitive
+import NumberTheory.DirichletL.Hecke.Dyadic
+import NumberTheory.DirichletL.Detector.RadialMellin
 
 namespace OAI
 

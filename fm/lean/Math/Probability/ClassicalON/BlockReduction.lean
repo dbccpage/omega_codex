@@ -1,4 +1,4 @@
-import probability.classical_on.BlockKernel
+import Probability.ClassicalON.BlockKernel
 
 namespace OAI
 

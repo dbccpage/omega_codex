@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.PointIsogeny
-import algebraic_geometry.isogenies.neighbor_counting.SameKernelBaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.PointIsogeny
+import AlgebraicGeometry.Isogenies.NeighborCounting.SameKernelBaseChange
 
 /-! # Point Kernel Comparison -/
 

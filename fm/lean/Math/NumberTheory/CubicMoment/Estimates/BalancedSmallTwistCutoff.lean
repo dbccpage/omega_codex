@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.BalancedSmallTwistPower
-import number_theory.cubic_moment.estimates.BalancedCutoff
+import NumberTheory.CubicMoment.Estimates.BalancedSmallTwistPower
+import NumberTheory.CubicMoment.Estimates.BalancedCutoff
 
 namespace OAI
 

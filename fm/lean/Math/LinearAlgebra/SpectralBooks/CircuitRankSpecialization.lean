@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.AbsoluteTensorRank
-import linear_algebra.spectral_books.QuotientCircuit
+import LinearAlgebra.SpectralBooks.AbsoluteTensorRank
+import LinearAlgebra.SpectralBooks.QuotientCircuit
 
 /-! # Specializing a rational matrix multiplication circuit
 

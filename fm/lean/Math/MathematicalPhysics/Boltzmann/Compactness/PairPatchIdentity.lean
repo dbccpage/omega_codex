@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.Admissibility
-import mathematical_physics.boltzmann.branching.SmoothTestFamily
-import mathematical_physics.boltzmann.branching.SupportedTensorConvergence
-import mathematical_physics.boltzmann.branching.WeightedPairUniformIntegrability
-import mathematical_physics.boltzmann.Model
+import MathematicalPhysics.Boltzmann.Admissibility
+import MathematicalPhysics.Boltzmann.Branching.SmoothTestFamily
+import MathematicalPhysics.Boltzmann.Branching.SupportedTensorConvergence
+import MathematicalPhysics.Boltzmann.Branching.WeightedPairUniformIntegrability
+import MathematicalPhysics.Boltzmann.Model
 import Mathlib.MeasureTheory.Function.LpSpace.ContinuousCompMeasurePreserving
 import Mathlib.MeasureTheory.Integral.Prod
 

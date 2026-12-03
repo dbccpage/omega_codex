@@ -1,4 +1,4 @@
-import combinatorics.treewidth_l1.ReservedCoupling
+import Combinatorics.TreewidthL1.ReservedCoupling
 
 namespace OAI
 

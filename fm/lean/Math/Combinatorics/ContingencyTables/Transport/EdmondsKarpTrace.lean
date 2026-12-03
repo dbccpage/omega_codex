@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.EdmondsKarpAugmentation
+import Combinatorics.ContingencyTables.Transport.EdmondsKarpAugmentation
 import Mathlib.Order.Fin.Basic
 
 namespace OAI

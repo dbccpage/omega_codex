@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.hermitian.Reconstruction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Hermitian.Reconstruction
 import Mathlib.LinearAlgebra.Matrix.SesquilinearForm
 
 /-! # Matrices -/

@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMRepairCommit
+import Hierarchy.ProtocolRAMRepairCommit
 
 namespace OAI
 /-! # Stock coordinates and the physical row/port enumeration of a committed ballot -/

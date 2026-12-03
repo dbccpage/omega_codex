@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.convexity.UniformEnvelope
-import analysis.biholder_transport.geodesics.MinimizingChartParameters
-import analysis.biholder_transport.regularity.MovingPrefix
+import Analysis.BiholderTransport.Convexity.UniformEnvelope
+import Analysis.BiholderTransport.Geodesics.MinimizingChartParameters
+import Analysis.BiholderTransport.Regularity.MovingPrefix
 
 namespace OAI
 

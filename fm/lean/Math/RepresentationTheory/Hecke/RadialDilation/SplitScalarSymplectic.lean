@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.SplitPairedTrace
-import representation_theory.hecke.radial_dilation.PairingTransport
+import RepresentationTheory.Hecke.RadialDilation.SplitPairedTrace
+import RepresentationTheory.Hecke.RadialDilation.PairingTransport
 
 /-! # Split Scalar Symplectic -/
 

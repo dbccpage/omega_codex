@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.FiberIndicators
+import Analysis.FiniteFactor.CrossedProduct.FiberIndicators
 import Mathlib.MeasureTheory.Function.AEEqOfIntegral
 
 namespace OAI

@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTTableWeights
-import computability.near_square_root.CRTTableSubstitution
-import computability.near_square_root.CRTTableAxisList
+import Computability.NearSquareRoot.CRTTableWeights
+import Computability.NearSquareRoot.CRTTableSubstitution
+import Computability.NearSquareRoot.CRTTableAxisList
 
 /-! # Triangular substitution on the observed left-child output
 

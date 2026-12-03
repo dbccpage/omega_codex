@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairedFrequencyAverageHaarBasic
-import number_theory.ostmann.characters.BinaryExposure
+import NumberTheory.Ostmann.Arithmetic.HistoryPairedFrequencyAverageHaarBasic
+import NumberTheory.Ostmann.Characters.BinaryExposure
 
 namespace OAI
 

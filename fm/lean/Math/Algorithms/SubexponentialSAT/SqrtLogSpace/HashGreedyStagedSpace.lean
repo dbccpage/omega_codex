@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedyExecution
-import algorithms.subexponential_sat.sqrt_log_space.HashMassStagedSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyExecution
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashMassStagedSpace
 
 /-! Prefix storage for the physically staged candidate attempt. The full marked-query
 runtime never appears in this bound: the marked queries supply an independent

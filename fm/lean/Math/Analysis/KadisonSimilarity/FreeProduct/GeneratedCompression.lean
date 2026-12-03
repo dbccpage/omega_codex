@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.free_product.GeneratedWordDensity
-import analysis.kadison_similarity.free_product.FreeProductMatrixContinuity
-import analysis.kadison_similarity.free_product.PublishedWordCreation
+import Analysis.KadisonSimilarity.FreeProduct.GeneratedWordDensity
+import Analysis.KadisonSimilarity.FreeProduct.FreeProductMatrixContinuity
+import Analysis.KadisonSimilarity.FreeProduct.PublishedWordCreation
 
 namespace OAI
 

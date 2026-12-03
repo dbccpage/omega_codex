@@ -1,5 +1,5 @@
-import analysis.pde.weak.elliptic.RegularDivergence
-import analysis.pde.weak.elliptic.DifferentiatedEquation
+import Analysis.PDE.Weak.Elliptic.RegularDivergence
+import Analysis.PDE.Weak.Elliptic.DifferentiatedEquation
 
 noncomputable section
 open Set _root_.MeasureTheory Filter

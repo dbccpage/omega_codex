@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedPlacementSum
-import computability.border_vnp.PackedBottomBoxValue
+import Computability.BorderVNP.PackedInheritedPlacementSum
+import Computability.BorderVNP.PackedBottomBoxValue
 
 /-! # Signed observation products of merged physical directories
 

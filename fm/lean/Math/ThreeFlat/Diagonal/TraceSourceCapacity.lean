@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceSourceRectangle
+import ThreeFlat.Diagonal.TraceSourceRectangle
 
 namespace OAI
 /-! # A single row-scale width for every reverse-lookup candidate -/

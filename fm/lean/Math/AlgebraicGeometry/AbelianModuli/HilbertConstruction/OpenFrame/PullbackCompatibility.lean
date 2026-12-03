@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.PullbackTuples
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.PullbackOnInverseImages
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.PullbackTuples
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.PullbackOnInverseImages
 
 /-! # Pullback Compatibility -/
 

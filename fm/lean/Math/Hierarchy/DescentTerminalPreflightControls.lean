@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPreflightChronology
-import hierarchy.DescentTerminalPreflightEarlier
-import hierarchy.DescentTerminalPlacedAcquiredControls
+import Hierarchy.DescentTerminalPreflightChronology
+import Hierarchy.DescentTerminalPreflightEarlier
+import Hierarchy.DescentTerminalPlacedAcquiredControls
 
 namespace OAI
 /-! # The acquired site directory at the same memory used by the two physical port scatters -/

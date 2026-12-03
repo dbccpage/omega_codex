@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.RestrictedTestApproximation
+import Analysis.LipschitzHilbert.Estimates.RestrictedTestApproximation
 
 namespace OAI
 

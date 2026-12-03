@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStencilAddressBook
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentResetStencilAddressBook
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! # Linear logarithmic address width for the literal reset split, cutoff and stencil -/

@@ -1,11 +1,11 @@
-import computability.vpvnp.CompressorPacketPassRun
-import computability.vpvnp.CompressorNativePassRates
-import computability.vpvnp.CompressorShrinkScheduledRunRate
-import computability.vpvnp.CompressorShrinkFinishedResident
-import computability.vpvnp.CompressorShrinkSourceWorker
-import computability.vpvnp.CompressorCanonicalNativeTapes
-import computability.vpvnp.CompressorScheduledPassCases
-import computability.vpvnp.CompressorPassWindowBounds
+import Computability.VPVNP.CompressorPacketPassRun
+import Computability.VPVNP.CompressorNativePassRates
+import Computability.VPVNP.CompressorShrinkScheduledRunRate
+import Computability.VPVNP.CompressorShrinkFinishedResident
+import Computability.VPVNP.CompressorShrinkSourceWorker
+import Computability.VPVNP.CompressorCanonicalNativeTapes
+import Computability.VPVNP.CompressorScheduledPassCases
+import Computability.VPVNP.CompressorPassWindowBounds
 
 /-! # A physical shrinking pass on the concrete resident graph
 

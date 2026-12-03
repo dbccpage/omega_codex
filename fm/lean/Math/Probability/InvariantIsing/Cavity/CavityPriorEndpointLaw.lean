@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityLabeledModel
-import probability.invariant_ising.cavity.CavityOneReplicaGaussian
+import Probability.InvariantIsing.Cavity.CavityLabeledModel
+import Probability.InvariantIsing.Cavity.CavityOneReplicaGaussian
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.OrderedPrimeTupleLimit
-import number_theory.joint_dickman.arithmetic.PrimeBinPartition
+import NumberTheory.JointDickman.Arithmetic.OrderedPrimeTupleLimit
+import NumberTheory.JointDickman.Arithmetic.PrimeBinPartition
 
 namespace OAI
 

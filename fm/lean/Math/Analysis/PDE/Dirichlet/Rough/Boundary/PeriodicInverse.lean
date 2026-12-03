@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.boundary.CompactDeformation
-import analysis.pde.dirichlet.rough.boundary.PeriodizationSmooth
+import Analysis.PDE.Dirichlet.Rough.Boundary.CompactDeformation
+import Analysis.PDE.Dirichlet.Rough.Boundary.PeriodizationSmooth
 
 noncomputable section
 open Set Filter Metric

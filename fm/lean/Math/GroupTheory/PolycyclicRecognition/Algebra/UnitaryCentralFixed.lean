@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.HilbertOrbitAverage
+import GroupTheory.PolycyclicRecognition.Algebra.HilbertOrbitAverage
 import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 import Mathlib.GroupTheory.Subgroup.Center
 

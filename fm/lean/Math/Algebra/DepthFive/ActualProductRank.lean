@@ -1,6 +1,6 @@
-import algebra.depth_five.ProductRankCanonical
-import algebra.depth_five.CircuitWeightBound
-import algebra.depth_five.AnalyticParameters
+import Algebra.DepthFive.ProductRankCanonical
+import Algebra.DepthFive.CircuitWeightBound
+import Algebra.DepthFive.AnalyticParameters
 
 namespace OAI
 

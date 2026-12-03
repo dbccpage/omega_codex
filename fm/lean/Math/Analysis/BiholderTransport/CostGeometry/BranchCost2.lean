@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.BranchInverse
-import analysis.biholder_transport.regularity.ReverseRegular
+import Analysis.BiholderTransport.Coordinates.BranchInverse
+import Analysis.BiholderTransport.Regularity.ReverseRegular
 
 namespace OAI
 

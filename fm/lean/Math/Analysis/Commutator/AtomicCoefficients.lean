@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.AtomicDecomposition
+import Analysis.Commutator.AtomicDecomposition
 
 namespace OAI
 

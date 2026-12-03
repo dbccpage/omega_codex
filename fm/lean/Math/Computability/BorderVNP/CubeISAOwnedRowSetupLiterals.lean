@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISACubeConstantRun
-import computability.border_vnp.RoutingISADeterministic
-import computability.border_vnp.DiagonalTallyPacketBank
+import Computability.BorderVNP.RoutingISACubeConstantRun
+import Computability.BorderVNP.RoutingISADeterministic
+import Computability.BorderVNP.DiagonalTallyPacketBank
 
 /-! # Literal packet parameters for the owned row iterator -/
 

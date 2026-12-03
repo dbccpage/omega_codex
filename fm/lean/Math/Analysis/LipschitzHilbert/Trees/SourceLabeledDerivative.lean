@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceSlottedConcentration
-import analysis.lipschitz_hilbert.trees.SourceCrossDerivative
+import Analysis.LipschitzHilbert.Trees.SourceSlottedConcentration
+import Analysis.LipschitzHilbert.Trees.SourceCrossDerivative
 
 namespace OAI
 

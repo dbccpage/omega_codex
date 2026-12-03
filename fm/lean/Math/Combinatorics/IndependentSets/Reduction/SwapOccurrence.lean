@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.Small
-import combinatorics.independent_sets.reduction.SubchainView
+import Combinatorics.IndependentSets.Reduction.Small
+import Combinatorics.IndependentSets.Reduction.SubchainView
 
 namespace OAI
 

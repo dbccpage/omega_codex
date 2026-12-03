@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.SphereRotations
-import measure_theory.falconer.slicing.TransverseFrame
+import MeasureTheory.Falconer.Angular.SphereRotations
+import MeasureTheory.Falconer.Slicing.TransverseFrame
 
 namespace OAI
 

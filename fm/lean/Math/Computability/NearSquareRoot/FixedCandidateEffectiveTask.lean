@@ -1,7 +1,7 @@
-import computability.near_square_root.FixedCandidateGuard
-import computability.near_square_root.FixedCandidateFrame
-import computability.near_square_root.KernelEffectiveFamilyProduct
-import computability.near_square_root.ScheduleRegisterSelect
+import Computability.NearSquareRoot.FixedCandidateGuard
+import Computability.NearSquareRoot.FixedCandidateFrame
+import Computability.NearSquareRoot.KernelEffectiveFamilyProduct
+import Computability.NearSquareRoot.ScheduleRegisterSelect
 
 /-! # Effective families with simultaneous time and live-stack bounds -/
 

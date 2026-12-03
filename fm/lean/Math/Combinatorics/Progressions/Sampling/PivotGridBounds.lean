@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PivotStageBoundary
+import Combinatorics.Progressions.Estimates.PivotStageBoundary
 
 namespace OAI
 

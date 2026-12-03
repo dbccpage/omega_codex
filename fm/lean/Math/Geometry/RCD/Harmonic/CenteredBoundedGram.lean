@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.CenteredBoundedFrame
+import Geometry.RCD.Coordinates.CenteredBoundedFrame
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.OneSpanning
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.OneSpanning
 import Mathlib.LinearAlgebra.Prod
 
 /-! # Canonical One Forms -/

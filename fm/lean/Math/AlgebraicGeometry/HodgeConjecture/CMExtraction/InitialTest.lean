@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.InitialReference
-import algebraic_geometry.hodge_conjecture.cm_extraction.PreprimeComparison
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.InitialReference
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PreprimeComparison
 
 /-! # Initial Test -/
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CoefficientTargetSubgroup
-import algebraic_geometry.abelian_scheme.frobenius_kernel.SubgroupPreimageProjector
-import algebraic_geometry.abelian_scheme.frobenius_kernel.SubgroupPreimageGeometry
-import algebraic_geometry.pel_moduli.cm_points.BlockDecomposition
-import algebraic_geometry.picard.homomorphisms.FinitePresentation
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CoefficientTargetSubgroup
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.SubgroupPreimageProjector
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.SubgroupPreimageGeometry
+import AlgebraicGeometry.PELModuli.CMPoints.BlockDecomposition
+import AlgebraicGeometry.Picard.Homomorphisms.FinitePresentation
 
 /-! # Coefficient Preimage -/
 

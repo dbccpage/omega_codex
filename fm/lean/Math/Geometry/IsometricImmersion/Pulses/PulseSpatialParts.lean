@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.pulses.PulseTestEnergy
+import Geometry.IsometricImmersion.Pulses.PulseTestEnergy
 
 namespace OAI
 

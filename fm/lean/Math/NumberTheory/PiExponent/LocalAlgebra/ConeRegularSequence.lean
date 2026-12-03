@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 import Mathlib.RingTheory.Regular.Flat
-import number_theory.pi_exponent.local_algebra.ConeEquationLength
+import NumberTheory.PiExponent.LocalAlgebra.ConeEquationLength
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SobolevConformalTransport
-import analysis.circle_domains.rigidity.ZeroTraceEnergy
+import Analysis.CircleDomains.Sobolev.SobolevConformalTransport
+import Analysis.CircleDomains.Rigidity.ZeroTraceEnergy
 
 namespace OAI
 

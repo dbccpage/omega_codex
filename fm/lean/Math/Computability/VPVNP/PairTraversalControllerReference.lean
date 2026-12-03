@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTraversalControllerBody
-import computability.vpvnp.PairTraversalRoleExecution
-import computability.vpvnp.PairTraversalDirectoryRun
+import Computability.VPVNP.PairTraversalControllerBody
+import Computability.VPVNP.PairTraversalRoleExecution
+import Computability.VPVNP.PairTraversalDirectoryRun
 
 /-!
 # Chronological traversal passes and their reset-entry calls

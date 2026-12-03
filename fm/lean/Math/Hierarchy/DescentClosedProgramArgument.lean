@@ -1,5 +1,5 @@
-import hierarchy.DescentClosedDeviceArgumentKeys
-import hierarchy.DescentResetRegisteredFacePointer
+import Hierarchy.DescentClosedDeviceArgumentKeys
+import Hierarchy.DescentResetRegisteredFacePointer
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.ClosedReset.Window

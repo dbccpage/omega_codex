@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.AdjointMatrixHeight
+import GroupTheory.PolycyclicRecognition.Geometry.AdjointMatrixHeight
 
 namespace OAI
 

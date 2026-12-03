@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PowerSavings
+import NumberTheory.CubicMoment.Estimates.PowerSavings
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshSwapGeometry
-import computability.near_square_root.FixedCandidateGuard
+import Computability.NearSquareRoot.PhysicalWalshSwapGeometry
+import Computability.NearSquareRoot.FixedCandidateGuard
 
 /-! # Removing an empty interchange from a packed Walsh slot swap
 

@@ -1,4 +1,4 @@
-import analysis.lp_dimension.ClippedMoments
+import Analysis.LpDimension.ClippedMoments
 
 namespace OAI
 

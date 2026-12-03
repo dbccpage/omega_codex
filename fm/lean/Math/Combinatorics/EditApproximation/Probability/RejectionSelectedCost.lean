@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.probability.RejectionArrayLaw
-import combinatorics.edit_approximation.probability.FreshCoordinateCost
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Probability.RejectionArrayLaw
+import Combinatorics.EditApproximation.Probability.FreshCoordinateCost
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

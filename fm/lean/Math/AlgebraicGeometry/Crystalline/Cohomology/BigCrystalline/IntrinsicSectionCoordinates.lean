@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.IntrinsicSections
-import algebraic_geometry.crystalline.cohomology.SheafSectionHomEquiv
-import algebraic_geometry.crystalline.cohomology.ExtZero
-import number_theory.padic_hodge.integral_comparison.ext.ZeroPresheafSections
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.IntrinsicSections
+import AlgebraicGeometry.Crystalline.Cohomology.SheafSectionHomEquiv
+import AlgebraicGeometry.Crystalline.Cohomology.ExtZero
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ZeroPresheafSections
 
 /-! # Intrinsic Section Coordinates -/
 

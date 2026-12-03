@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.DeterminantCoordinates
+import RepresentationTheory.Theta.Adelic.DeterminantCoordinates
 
 /-! # Radius Chart Conjugation -/
 

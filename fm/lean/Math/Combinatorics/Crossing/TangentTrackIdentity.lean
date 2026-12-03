@@ -1,5 +1,5 @@
-import combinatorics.crossing.CircleOffsetLine
-import combinatorics.crossing.CircleConnectors
+import Combinatorics.Crossing.CircleOffsetLine
+import Combinatorics.Crossing.CircleConnectors
 
 namespace OAI
 

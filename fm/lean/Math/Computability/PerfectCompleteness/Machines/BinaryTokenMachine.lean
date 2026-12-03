@@ -1,7 +1,7 @@
 import Mathlib.Tactic.DeriveFintype
-import computability.perfect_completeness.machines.BinaryFormulaLemmas
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.reduction.MachineTransfer
+import Computability.PerfectCompleteness.Machines.BinaryFormulaLemmas
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.Reduction.MachineTransfer
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszCollisionMoment
-import number_theory.two_point.halasz.HalaszVinogradovProduct
+import NumberTheory.TwoPoint.Halasz.HalaszCollisionMoment
+import NumberTheory.TwoPoint.Halasz.HalaszVinogradovProduct
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.ConditionalLaw
+import Probability.ThorpShuffle.ConditionalLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.ComplexFamilies
+import Analysis.LiebThirring.ComplexFamilies
 
 namespace OAI
 

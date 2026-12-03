@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.ModuleCechCup
-import number_theory.padic_hodge.integral_comparison.bounded_frame.CechPresheafCohomology
-import number_theory.padic_hodge.integral_comparison.lifted.HomologyCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.ModuleCechCup
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.CechPresheafCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Lifted.HomologyCoordinates
 
 /-! # Cech Cup -/
 

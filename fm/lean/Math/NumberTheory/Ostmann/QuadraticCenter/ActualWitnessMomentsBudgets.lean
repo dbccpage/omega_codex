@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.ActualWitnessMomentsScalar
+import NumberTheory.Ostmann.QuadraticCenter.ActualWitnessMomentsScalar
 
 namespace OAI
 

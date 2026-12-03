@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPlacedSocketMask
-import hierarchy.DescentTerminalNormalizedVenues
+import Hierarchy.DescentTerminalPlacedSocketMask
+import Hierarchy.DescentTerminalNormalizedVenues
 
 namespace OAI
 /-! # Numeric occupancy of each raw terminal socket after the physical row pass -/

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.certificates.HorizontalForwardLink
-import mathematical_physics.defocusing_nls.certificates.HorizontalContinuity
-import mathematical_physics.defocusing_nls.certificates.RightMatchingExclusion
+import MathematicalPhysics.DefocusingNLS.Certificates.HorizontalForwardLink
+import MathematicalPhysics.DefocusingNLS.Certificates.HorizontalContinuity
+import MathematicalPhysics.DefocusingNLS.Certificates.RightMatchingExclusion
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.FieldSectionSpanning
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.SectionSpanDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.FieldExtensionReflection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.FieldSectionSpanning
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.SectionSpanDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.FieldExtensionReflection
 
 /-! # Extension Power Section Descent -/
 

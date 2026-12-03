@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.LabelPrimeSet
-import number_theory.ordinary_correlations.high_trace.HarmonicCongruenceBound
-import number_theory.ordinary_correlations.high_trace.SquarefreeExpression
-import number_theory.ordinary_correlations.high_trace.VertexAt
+import NumberTheory.OrdinaryCorrelations.HighTrace.LabelPrimeSet
+import NumberTheory.OrdinaryCorrelations.HighTrace.HarmonicCongruenceBound
+import NumberTheory.OrdinaryCorrelations.HighTrace.SquarefreeExpression
+import NumberTheory.OrdinaryCorrelations.HighTrace.VertexAt
 
 namespace OAI
 

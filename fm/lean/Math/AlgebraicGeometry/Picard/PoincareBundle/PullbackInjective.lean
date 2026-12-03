@@ -1,8 +1,8 @@
-import algebraic_geometry.picard.poincare_bundle.poincare.ScalarClasses
-import algebraic_geometry.picard.poincare_bundle.ComplementaryIsogeny
-import algebraic_geometry.picard.poincare_bundle.scalar.PullbackCancellation
-import algebraic_geometry.picard.poincare_bundle.EffectiveOverQuotient
-import algebraic_geometry.picard.poincare_bundle.DualMapCongruence
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.ScalarClasses
+import AlgebraicGeometry.Picard.PoincareBundle.ComplementaryIsogeny
+import AlgebraicGeometry.Picard.PoincareBundle.Scalar.PullbackCancellation
+import AlgebraicGeometry.Picard.PoincareBundle.EffectiveOverQuotient
+import AlgebraicGeometry.Picard.PoincareBundle.DualMapCongruence
 
 /-! # Pullback Injective -/
 

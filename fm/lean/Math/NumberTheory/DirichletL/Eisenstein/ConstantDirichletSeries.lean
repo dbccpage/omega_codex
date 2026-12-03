@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.FrequencyCutoffs
+import NumberTheory.DirichletL.CubicSieve.FrequencyCutoffs
 
 namespace OAI
 

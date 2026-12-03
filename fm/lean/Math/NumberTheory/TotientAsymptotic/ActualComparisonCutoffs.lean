@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.ComparisonGridFromHeights
-import number_theory.totient_asymptotic.HeightAlignment
-import number_theory.totient_asymptotic.SurvivingBlockSize
-import number_theory.totient_asymptotic.SurvivingAlignment
+import NumberTheory.TotientAsymptotic.ComparisonGridFromHeights
+import NumberTheory.TotientAsymptotic.HeightAlignment
+import NumberTheory.TotientAsymptotic.SurvivingBlockSize
+import NumberTheory.TotientAsymptotic.SurvivingAlignment
 
 namespace OAI
 

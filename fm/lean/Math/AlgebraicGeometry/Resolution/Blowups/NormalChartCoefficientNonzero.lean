@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.integral.ModeledNormalChart
-import algebraic_geometry.resolution.blowups.global.NormalChartIntrinsicData
-import algebraic_geometry.resolution.blowups.global_coefficient.BoundRestriction
-import algebraic_geometry.resolution.blowups.global_coefficient.ZeroCenter
+import AlgebraicGeometry.Resolution.Blowups.Integral.ModeledNormalChart
+import AlgebraicGeometry.Resolution.Blowups.Global.NormalChartIntrinsicData
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.BoundRestriction
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.ZeroCenter
 
 /-! # Normal Chart Coefficient Nonzero -/
 

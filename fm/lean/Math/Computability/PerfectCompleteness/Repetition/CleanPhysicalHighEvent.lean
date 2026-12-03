@@ -1,5 +1,5 @@
-import computability.perfect_completeness.decoding.CleanPhysicalDecoderLaw
-import computability.perfect_completeness.decoding.DecoderFamilyLawLemmas
+import Computability.PerfectCompleteness.Decoding.CleanPhysicalDecoderLaw
+import Computability.PerfectCompleteness.Decoding.DecoderFamilyLawLemmas
 
 namespace OAI
 

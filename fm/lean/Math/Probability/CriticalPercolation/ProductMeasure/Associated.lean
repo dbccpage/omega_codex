@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.product_measure.FiniteMarkovAvg
+import Probability.CriticalPercolation.ProductMeasure.FiniteMarkovAvg
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.TestLineTriviality
-import representation_theory.theta.geometric.ParameterizedPicardClass
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PairClass
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PairNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TestLineTriviality
+import RepresentationTheory.Theta.Geometric.ParameterizedPicardClass
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PairClass
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PairNaturality
 
 /-! # Poincare Dual Pair Coordinates -/
 

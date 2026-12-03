@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.ContainmentAffineCharts
-import algebraic_geometry.hilbert_scheme.presentations.closed.ParameterOverlapIdeals
-import algebraic_geometry.hilbert_scheme.presentations.closed.SubschemeDescent
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.ContainmentAffineCharts
+import AlgebraicGeometry.HilbertScheme.Presentations.Closed.ParameterOverlapIdeals
+import AlgebraicGeometry.HilbertScheme.Presentations.Closed.SubschemeDescent
 
 /-! # Parameter Affine Gluing -/
 

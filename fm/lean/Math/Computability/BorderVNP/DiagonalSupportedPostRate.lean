@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedPhysicalRoomReader
-import computability.border_vnp.RoutingISASignedPhysicalRoomStartup
+import Computability.BorderVNP.RoutingISASignedPhysicalRoomReader
+import Computability.BorderVNP.RoutingISASignedPhysicalRoomStartup
 
 /-! # Budget of the physical tally rectangle and the lead reader on the same batch -/
 

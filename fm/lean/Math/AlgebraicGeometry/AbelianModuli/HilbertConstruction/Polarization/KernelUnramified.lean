@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.KernelGeometricPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.UnramifiedFieldCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.KernelGeometricPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.UnramifiedFieldCriterion
 
 /-! # Kernel Unramified -/
 

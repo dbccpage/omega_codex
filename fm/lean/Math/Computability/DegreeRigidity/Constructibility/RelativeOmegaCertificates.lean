@@ -1,7 +1,7 @@
-import computability.degree_rigidity.set_models.RestrictedOmegaRecursion
-import computability.degree_rigidity.ordinal_codes.OmegaPowerCertificates
-import computability.degree_rigidity.constructibility.RelativeDefCertificates
-import computability.degree_rigidity.constructibility.RelativeModelOrdinals
+import Computability.DegreeRigidity.SetModels.RestrictedOmegaRecursion
+import Computability.DegreeRigidity.OrdinalCodes.OmegaPowerCertificates
+import Computability.DegreeRigidity.Constructibility.RelativeDefCertificates
+import Computability.DegreeRigidity.Constructibility.RelativeModelOrdinals
 
 namespace OAI
 

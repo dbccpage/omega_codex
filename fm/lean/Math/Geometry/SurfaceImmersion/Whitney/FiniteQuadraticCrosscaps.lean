@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.FiniteSurfaceReplacement
-import geometry.surface_immersion.whitney.RegularCrosscapRepresentatives
+import Geometry.SurfaceImmersion.Geometry.FiniteSurfaceReplacement
+import Geometry.SurfaceImmersion.Whitney.RegularCrosscapRepresentatives
 
 namespace OAI
 

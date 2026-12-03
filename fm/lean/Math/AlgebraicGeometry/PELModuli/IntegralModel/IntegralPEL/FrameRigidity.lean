@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_pel.FrameExistence
-import algebraic_geometry.pel_moduli.integral_model.prescribed.FrameUniqueness
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPEL.FrameExistence
+import AlgebraicGeometry.PELModuli.IntegralModel.Prescribed.FrameUniqueness
 
 /-! # Frame Rigidity -/
 

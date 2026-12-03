@@ -1,5 +1,5 @@
-import probability.signed_sweeps.ColumnAnnihilation
-import probability.signed_sweeps.PartitionGeometry
+import Probability.SignedSweeps.ColumnAnnihilation
+import Probability.SignedSweeps.PartitionGeometry
 
 namespace OAI
 

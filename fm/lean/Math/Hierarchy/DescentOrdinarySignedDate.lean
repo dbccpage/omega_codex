@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryParentWordRAM
-import hierarchy.DescentOrdinarySignedEmission
+import Hierarchy.DescentOrdinaryParentWordRAM
+import Hierarchy.DescentOrdinarySignedEmission
 
 namespace OAI
 /-! A fixed public date installs the original donor record converter, executes

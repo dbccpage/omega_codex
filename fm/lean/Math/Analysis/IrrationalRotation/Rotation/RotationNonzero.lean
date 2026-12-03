@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.rotation.RotationHilbert
+import Analysis.IrrationalRotation.Rotation.RotationHilbert
 import Mathlib.MeasureTheory.Measure.OpenPos
 
 namespace OAI

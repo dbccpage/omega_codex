@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.ExteriorFormBounds
-import mathematical_physics.defocusing_nls.certificates.ForwardConeTransport
+import MathematicalPhysics.DefocusingNLS.Certificates.ExteriorFormBounds
+import MathematicalPhysics.DefocusingNLS.Certificates.ForwardConeTransport
 
 namespace OAI
 

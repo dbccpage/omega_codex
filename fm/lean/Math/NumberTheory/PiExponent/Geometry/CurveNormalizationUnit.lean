@@ -1,5 +1,5 @@
 import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
-import number_theory.pi_exponent.geometry.CurveNormalizationDegree
+import NumberTheory.PiExponent.Geometry.CurveNormalizationDegree
 
 namespace OAI
 

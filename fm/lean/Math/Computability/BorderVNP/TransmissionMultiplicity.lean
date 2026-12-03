@@ -1,7 +1,7 @@
-import computability.border_vnp.TransmissionProgramBits
-import computability.border_vnp.TransmissionChoiceDecoder
-import computability.border_vnp.TransmissionTableInverse
-import computability.border_vnp.TransmissionPinsPositive
+import Computability.BorderVNP.TransmissionProgramBits
+import Computability.BorderVNP.TransmissionChoiceDecoder
+import Computability.BorderVNP.TransmissionTableInverse
+import Computability.BorderVNP.TransmissionPinsPositive
 
 /-! # Multiplicity of the physical transmission program
 

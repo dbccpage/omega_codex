@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ValuedEigenlineContraction
+import GroupTheory.PolycyclicRecognition.Geometry.ValuedEigenlineContraction
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_mtw.variations.ActionHessian
-import geometry.weak_mtw.variations.CostSplitting
-import geometry.weak_mtw.support.FiniteActiveGraph
+import Geometry.WeakMTW.Variations.ActionHessian
+import Geometry.WeakMTW.Variations.CostSplitting
+import Geometry.WeakMTW.Support.FiniteActiveGraph
 
 namespace OAI
 

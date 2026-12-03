@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.OmegaReciprocal
+import NumberTheory.TotientAsymptotic.OmegaReciprocal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.trace_cone.NormalWeight
-import analysis.trace_cone.StrongConvergence
+import Analysis.TraceCone.NormalWeight
+import Analysis.TraceCone.StrongConvergence
 import Mathlib.Analysis.VonNeumannAlgebra.Basic
 
 namespace OAI

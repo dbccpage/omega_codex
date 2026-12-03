@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.group.HomEvaluation
-import algebraic_geometry.pel_moduli.integral_model.IntrinsicPointedDescent
-import algebraic_geometry.pel_moduli.integral_model.group.PointsBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.HomEvaluation
+import AlgebraicGeometry.PELModuli.IntegralModel.IntrinsicPointedDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.PointsBaseChange
 
 /-! # Intrinsic Group Hom Points -/
 

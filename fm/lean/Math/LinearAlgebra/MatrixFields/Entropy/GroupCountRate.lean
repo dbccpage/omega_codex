@@ -1,6 +1,6 @@
 import Mathlib
-import linear_algebra.matrix_fields.construction.GroupAmbientDegree
-import linear_algebra.matrix_fields.construction.JointCompatibilityCountProducer
+import LinearAlgebra.MatrixFields.Construction.GroupAmbientDegree
+import LinearAlgebra.MatrixFields.Construction.JointCompatibilityCountProducer
 
 namespace OAI
 

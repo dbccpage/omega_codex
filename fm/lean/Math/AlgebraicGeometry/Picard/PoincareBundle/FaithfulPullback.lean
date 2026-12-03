@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.GlobalLineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.GlobalLineDescent
 
 /-! # Faithful Pullback -/
 

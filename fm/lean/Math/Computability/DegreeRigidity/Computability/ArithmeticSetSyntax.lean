@@ -1,6 +1,6 @@
-import computability.degree_rigidity.syntax.PrimitivePredicateFormula
-import computability.degree_rigidity.set_models.ModelReals
-import computability.degree_rigidity.computability.UniformArithmetic
+import Computability.DegreeRigidity.Syntax.PrimitivePredicateFormula
+import Computability.DegreeRigidity.SetModels.ModelReals
+import Computability.DegreeRigidity.Computability.UniformArithmetic
 
 namespace OAI
 

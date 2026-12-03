@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.periodic.Exact
-import algebraic_geometry.divisors.line_bundles.NestedQuotientLength
-import algebraic_geometry.divisors.line_bundles.EquationEulerEquiv
+import AlgebraicGeometry.Divisors.LineBundles.Periodic.Exact
+import AlgebraicGeometry.Divisors.LineBundles.NestedQuotientLength
+import AlgebraicGeometry.Divisors.LineBundles.EquationEulerEquiv
 
 /-! # Scaling Of -/
 

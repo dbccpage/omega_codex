@@ -1,5 +1,5 @@
-import analysis.cotype.ProjectionDerivatives
-import analysis.cotype.CoefficientArithmetic
+import Analysis.Cotype.ProjectionDerivatives
+import Analysis.Cotype.CoefficientArithmetic
 
 namespace OAI
 

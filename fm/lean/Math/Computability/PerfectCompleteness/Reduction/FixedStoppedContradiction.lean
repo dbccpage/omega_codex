@@ -1,5 +1,5 @@
-import computability.perfect_completeness.decoding.DecoderFamilyLawLemmas
-import computability.perfect_completeness.reduction.FixedStoppedHighBound
+import Computability.PerfectCompleteness.Decoding.DecoderFamilyLawLemmas
+import Computability.PerfectCompleteness.Reduction.FixedStoppedHighBound
 
 namespace OAI
 

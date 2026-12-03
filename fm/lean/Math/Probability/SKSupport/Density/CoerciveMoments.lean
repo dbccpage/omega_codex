@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_support.diffusion.FiniteFeedback
-import probability.sk_support.regularity.PositiveRegularity
-import probability.sk_support.density.GaussianLogDensity
+import Probability.SKSupport.Diffusion.FiniteFeedback
+import Probability.SKSupport.Regularity.PositiveRegularity
+import Probability.SKSupport.Density.GaussianLogDensity
 
 namespace OAI
 

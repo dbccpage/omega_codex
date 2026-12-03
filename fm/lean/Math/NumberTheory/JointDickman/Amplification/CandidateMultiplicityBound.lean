@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.CandidateMultiplicityAverage
-import number_theory.joint_dickman.amplification.GridMultiplicityBounds
+import NumberTheory.JointDickman.Amplification.CandidateMultiplicityAverage
+import NumberTheory.JointDickman.Amplification.GridMultiplicityBounds
 
 namespace OAI
 

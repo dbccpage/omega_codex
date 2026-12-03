@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.queries.QueryEarlierInputs
-import combinatorics.edit_approximation.refinement.PhysicalRationalWarmup
+import Combinatorics.EditApproximation.Queries.QueryEarlierInputs
+import Combinatorics.EditApproximation.Refinement.PhysicalRationalWarmup
 
 namespace OAI
 

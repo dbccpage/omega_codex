@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.DegreeLocus
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.Truncation
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.DegreeLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.Truncation
 
 /-! # Degree Rank Profile -/
 

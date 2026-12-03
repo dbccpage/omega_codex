@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingResidualStability
-import mathematical_physics.defocusing_nls.linear.ExpandingMildStrong
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingResidualStability
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingMildStrong
 
 namespace OAI
 

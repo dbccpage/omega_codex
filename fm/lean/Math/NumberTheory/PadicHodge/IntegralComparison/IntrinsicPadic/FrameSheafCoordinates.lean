@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.cech.LevelSourceCoordinates
-import number_theory.padic_hodge.integral_comparison.cech.PresheafConeLevelCoordinates
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.FrameProductMap
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.PadicDiagonalCechComparison
+import NumberTheory.PadicHodge.IntegralComparison.Cech.LevelSourceCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PresheafConeLevelCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.FrameProductMap
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.PadicDiagonalCechComparison
 
 /-! # Frame Sheaf Coordinates -/
 

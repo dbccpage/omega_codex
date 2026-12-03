@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.GreedyExposures
+import Combinatorics.HadwigerCounterexample.GreedyExposures
 
 namespace OAI
 

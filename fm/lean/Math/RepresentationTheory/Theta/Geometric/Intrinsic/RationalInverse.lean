@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.intrinsic.FrameRationalEquiv
+import RepresentationTheory.Theta.Geometric.Intrinsic.FrameRationalEquiv
 
 /-! # Rational Inverse -/
 

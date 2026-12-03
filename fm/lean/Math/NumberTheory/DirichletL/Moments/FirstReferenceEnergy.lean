@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FirstReferenceSource
-import number_theory.dirichlet_l.moments.FirstPhysicalOriginalMask
-import number_theory.dirichlet_l.moments.FirstPhysicalZeroRadius
+import NumberTheory.DirichletL.Moments.FirstReferenceSource
+import NumberTheory.DirichletL.Moments.FirstPhysicalOriginalMask
+import NumberTheory.DirichletL.Moments.FirstPhysicalZeroRadius
 
 namespace OAI
 

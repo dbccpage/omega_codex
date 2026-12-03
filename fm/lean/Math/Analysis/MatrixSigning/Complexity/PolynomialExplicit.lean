@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.complexity.PolynomialScalar
-import analysis.matrix_signing.complexity.PolynomialStored
-import analysis.matrix_signing.complexity.PolynomialFamilies
+import Analysis.MatrixSigning.Complexity.PolynomialScalar
+import Analysis.MatrixSigning.Complexity.PolynomialStored
+import Analysis.MatrixSigning.Complexity.PolynomialFamilies
 
 namespace OAI
 

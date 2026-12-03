@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.GeometricTheta
-import representation_theory.hecke.radial_dilation.Mem
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.GeometricTheta
+import RepresentationTheory.Hecke.RadialDilation.Mem
 
 /-! # Spherical Action -/
 

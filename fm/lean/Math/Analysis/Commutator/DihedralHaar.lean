@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.HankelAlgebra
+import Analysis.Commutator.HankelAlgebra
 
 namespace OAI
 

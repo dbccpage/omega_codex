@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.ResidualMixture
+import Combinatorics.ContingencyTables.Sampling.ResidualMixture
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Algebra.Order.Ring.Abs

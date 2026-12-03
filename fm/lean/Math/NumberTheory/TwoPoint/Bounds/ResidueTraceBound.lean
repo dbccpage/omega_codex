@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.UniformResidues
-import number_theory.two_point.bounds.DesignationWeights
+import NumberTheory.TwoPoint.Bounds.UniformResidues
+import NumberTheory.TwoPoint.Bounds.DesignationWeights
 
 namespace OAI
 

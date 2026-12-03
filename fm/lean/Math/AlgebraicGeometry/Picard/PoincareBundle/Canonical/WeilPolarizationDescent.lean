@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.canonical.WeilPositiveDescent
-import algebraic_geometry.picard.poincare_bundle.GroundFormulaGeometricPositivity
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.WeilPositiveDescent
+import AlgebraicGeometry.Picard.PoincareBundle.GroundFormulaGeometricPositivity
 
 /-! # Weil Polarization Descent -/
 

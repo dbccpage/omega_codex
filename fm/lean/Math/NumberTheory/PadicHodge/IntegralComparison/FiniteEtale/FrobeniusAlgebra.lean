@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.WittPermutation
-import number_theory.padic_hodge.integral_comparison.frobenius.Geometry
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.WittPermutation
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.Geometry
 
 /-! # Frobenius Algebra -/
 

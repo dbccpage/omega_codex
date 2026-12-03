@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTFinalBand
+import NumberTheory.TwoPoint.ShortIntervals.MRTFinalBand
 
 namespace OAI
 

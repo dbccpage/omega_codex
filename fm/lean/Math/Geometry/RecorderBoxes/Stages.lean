@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.recorder_boxes.Bounds
-import analysis.solenoidal_shears.Affine
+import Geometry.RecorderBoxes.Bounds
+import Analysis.SolenoidalShears.Affine
 
 namespace OAI
 

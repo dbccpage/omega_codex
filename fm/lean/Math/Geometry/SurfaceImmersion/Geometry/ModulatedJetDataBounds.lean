@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.ModulatedPolynomialJets
+import Geometry.SurfaceImmersion.Correction.ModulatedPolynomialJets
 
 namespace OAI
 

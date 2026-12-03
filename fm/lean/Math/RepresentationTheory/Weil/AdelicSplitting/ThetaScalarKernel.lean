@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.TestFamilyAction
-import representation_theory.weil.adelic_splitting.PositiveTestFamily
-import representation_theory.weil.adelic_splitting.GlobalKernel
+import RepresentationTheory.Weil.AdelicSplitting.TestFamilyAction
+import RepresentationTheory.Weil.AdelicSplitting.PositiveTestFamily
+import RepresentationTheory.Weil.AdelicSplitting.GlobalKernel
 
 /-! # Theta Scalar Kernel -/
 

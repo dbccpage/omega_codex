@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PELModuli
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELModuli
 
 /-! # Marking -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.FaithfullyFlatQuasicoherentIso
+import AlgebraicGeometry.SheafCohomology.Projective.FaithfullyFlatQuasicoherentIso
 
 /-! # Quasicoherent Affine Pullback -/
 

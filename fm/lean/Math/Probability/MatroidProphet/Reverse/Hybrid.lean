@@ -1,4 +1,4 @@
-import probability.matroid_prophet.reverse.Exposure
+import Probability.MatroidProphet.Reverse.Exposure
 
 namespace OAI
 

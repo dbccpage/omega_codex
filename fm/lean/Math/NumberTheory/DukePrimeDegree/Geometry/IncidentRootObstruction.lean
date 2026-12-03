@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.SingleBlockLocalStabilizer
+import NumberTheory.DukePrimeDegree.Dynamics.SingleBlockLocalStabilizer
 
 namespace OAI
 

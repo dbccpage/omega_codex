@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.LaurentZeroNegative
-import algebraic_geometry.sheaf_cohomology.projective.NegativeLaurentDimension
-import algebraic_geometry.sheaf_cohomology.projective.NegativeLaurentVanishing
+import AlgebraicGeometry.SheafCohomology.Projective.LaurentZeroNegative
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeLaurentDimension
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeLaurentVanishing
 
 /-! # Laurent Dimensions -/
 

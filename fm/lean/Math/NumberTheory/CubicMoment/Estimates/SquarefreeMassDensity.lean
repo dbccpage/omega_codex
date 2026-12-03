@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SquarefreeModelMass
-import number_theory.cubic_moment.estimates.MoebiusDensityTail
-import number_theory.cubic_moment.estimates.FiniteSieveDensity
+import NumberTheory.CubicMoment.Estimates.SquarefreeModelMass
+import NumberTheory.CubicMoment.Estimates.MoebiusDensityTail
+import NumberTheory.CubicMoment.Estimates.FiniteSieveDensity
 
 namespace OAI
 

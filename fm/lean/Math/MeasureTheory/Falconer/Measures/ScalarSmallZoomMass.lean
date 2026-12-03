@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.ScalarPositiveZoom
+import MeasureTheory.Falconer.Shells.ScalarPositiveZoom
 
 namespace OAI
 

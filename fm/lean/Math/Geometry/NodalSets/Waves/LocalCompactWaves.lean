@@ -1,7 +1,7 @@
-import geometry.nodal_sets.elliptic.CompactSourceRepresentatives
-import geometry.nodal_sets.waves.CompactSourceWaves
-import geometry.nodal_sets.waves.LocalSourceWaveTransfer
-import geometry.nodal_sets.waves.WaveSecondJet
+import Geometry.NodalSets.Elliptic.CompactSourceRepresentatives
+import Geometry.NodalSets.Waves.CompactSourceWaves
+import Geometry.NodalSets.Waves.LocalSourceWaveTransfer
+import Geometry.NodalSets.Waves.WaveSecondJet
 
 namespace OAI
 

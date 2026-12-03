@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.BoundedSquareLaplacian
-import geometry.rcd.sobolev.BoundedSquareVariation
+import Geometry.RCD.Sobolev.BoundedSquareLaplacian
+import Geometry.RCD.Sobolev.BoundedSquareVariation
 
 namespace OAI
 

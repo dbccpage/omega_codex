@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RandomWalkPathAction
+import Analysis.KadisonKastler.RandomWalkPathAction
 import Mathlib.Probability.Independence.InfinitePi
 
 namespace OAI

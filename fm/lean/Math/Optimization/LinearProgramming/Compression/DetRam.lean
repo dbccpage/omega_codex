@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.DetCircuit
-import optimization.linear_programming.compression.CircuitLayers
+import Optimization.LinearProgramming.Compression.DetCircuit
+import Optimization.LinearProgramming.Compression.CircuitLayers
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Tactic
 

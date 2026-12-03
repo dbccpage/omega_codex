@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.evolution.ShortStrip
+import Probability.SKValue.Evolution.ShortStrip
 
 namespace OAI
 

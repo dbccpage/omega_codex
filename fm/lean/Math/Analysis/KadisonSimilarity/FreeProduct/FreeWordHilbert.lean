@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.free_product.FreePairWords
-import analysis.kadison_similarity.free_product.ReducedWordModel
-import analysis.kadison_similarity.free_product.FreeDihedral
+import Analysis.KadisonSimilarity.FreeProduct.FreePairWords
+import Analysis.KadisonSimilarity.FreeProduct.ReducedWordModel
+import Analysis.KadisonSimilarity.FreeProduct.FreeDihedral
 
 namespace OAI
 

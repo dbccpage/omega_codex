@@ -1,4 +1,4 @@
-import linear_algebra.moore.MooreRankProduct
+import LinearAlgebra.Moore.MooreRankProduct
 
 noncomputable section
 open scoped Matrix ComplexOrder

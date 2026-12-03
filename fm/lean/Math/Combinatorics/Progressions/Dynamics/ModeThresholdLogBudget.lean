@@ -1,6 +1,6 @@
 import Mathlib.Basic.NNReal.Defs
-import combinatorics.progressions.estimates.AlgebraicMajorUniformExponent
-import combinatorics.progressions.estimates.ModeRemovalThresholds
+import Combinatorics.Progressions.Estimates.AlgebraicMajorUniformExponent
+import Combinatorics.Progressions.Estimates.ModeRemovalThresholds
 
 namespace OAI
 

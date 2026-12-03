@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.borsuk.finite_cases.Cases017
-import geometry.borsuk.finite_cases.Cases018
-import geometry.borsuk.finite_cases.Cases019
-import geometry.borsuk.finite_cases.Cases077
+import Geometry.Borsuk.FiniteCases.Cases017
+import Geometry.Borsuk.FiniteCases.Cases018
+import Geometry.Borsuk.FiniteCases.Cases019
+import Geometry.Borsuk.FiniteCases.Cases077
 
 namespace OAI
 

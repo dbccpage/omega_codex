@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.RationalAwayCoordinates
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_finite.ProjectionTopology
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ProjectedCoordinateSplitting
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.RationalAwayCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceFinite.ProjectionTopology
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ProjectedCoordinateSplitting
 
 /-! # Splitting Projection -/
 

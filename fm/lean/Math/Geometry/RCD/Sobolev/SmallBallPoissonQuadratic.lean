@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.SmallBallPoissonValue
-import geometry.rcd.sobolev.ActualPoissonQuadratic
+import Geometry.RCD.Sobolev.SmallBallPoissonValue
+import Geometry.RCD.Sobolev.ActualPoissonQuadratic
 
 namespace OAI
 

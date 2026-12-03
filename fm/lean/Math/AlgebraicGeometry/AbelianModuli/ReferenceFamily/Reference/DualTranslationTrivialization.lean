@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.TranslationSub
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.Translation
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HolomorphicIsoClass
-import representation_theory.theta.geometric.HermitianTranslationCharacter
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.TranslationSub
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.Translation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HolomorphicIsoClass
+import RepresentationTheory.Theta.Geometric.HermitianTranslationCharacter
 
 /-! # Dual Translation Trivialization -/
 

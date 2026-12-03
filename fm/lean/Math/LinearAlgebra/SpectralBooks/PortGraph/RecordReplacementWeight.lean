@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.port_graph.ReplacementRoundForward
-import linear_algebra.spectral_books.port_graph.ReplacementChoicePartition
-import linear_algebra.spectral_books.port_graph.ReplacementChoiceTag
-import linear_algebra.spectral_books.port_graph.ReplacementNewWeight
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementRoundForward
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoicePartition
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoiceTag
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementNewWeight
 
 /-! # Weight of the concrete replacement selected on an old map -/
 

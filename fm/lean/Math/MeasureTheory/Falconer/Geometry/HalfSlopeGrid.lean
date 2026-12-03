@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularGainFinite
+import MeasureTheory.Falconer.Angular.AngularGainFinite
 
 namespace OAI
 

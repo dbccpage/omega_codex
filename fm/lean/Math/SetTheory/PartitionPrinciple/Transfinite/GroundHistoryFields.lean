@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.HistoryFieldFormulas
+import SetTheory.PartitionPrinciple.Definability.HistoryFieldFormulas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.LatticeIdentification
-import representation_theory.theta.adelic.Prerequisites
+import RepresentationTheory.Theta.Adelic.LatticeIdentification
+import RepresentationTheory.Theta.Adelic.Prerequisites
 
 /-! # Regularity -/
 

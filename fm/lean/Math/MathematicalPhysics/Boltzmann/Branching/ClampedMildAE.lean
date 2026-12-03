@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.WeightedNetLoss
-import mathematical_physics.boltzmann.approximation.PositiveIntegralPasting
+import MathematicalPhysics.Boltzmann.Branching.WeightedNetLoss
+import MathematicalPhysics.Boltzmann.Approximation.PositiveIntegralPasting
 
 namespace OAI
 

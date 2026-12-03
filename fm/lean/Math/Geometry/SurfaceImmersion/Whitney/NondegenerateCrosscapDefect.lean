@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CrosscapCoordinateRegularity
-import geometry.surface_immersion.whitney.CrosscapNormalDefect
+import Geometry.SurfaceImmersion.Whitney.CrosscapCoordinateRegularity
+import Geometry.SurfaceImmersion.Whitney.CrosscapNormalDefect
 
 namespace OAI
 

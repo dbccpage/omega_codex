@@ -1,7 +1,7 @@
-import computability.vpvnp.GeodesicExtension
-import computability.vpvnp.SpectralCurvature
-import computability.vpvnp.SpectralGeometry
-import computability.vpvnp.WireCoupling
+import Computability.VPVNP.GeodesicExtension
+import Computability.VPVNP.SpectralCurvature
+import Computability.VPVNP.SpectralGeometry
+import Computability.VPVNP.WireCoupling
 
 /-!
 # CAT(0) completion and the six-party wire inequality

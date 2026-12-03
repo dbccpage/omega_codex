@@ -1,4 +1,4 @@
-import computability.mean_payoff.RecursiveExecution
+import Computability.MeanPayoff.RecursiveExecution
 
 namespace OAI
 

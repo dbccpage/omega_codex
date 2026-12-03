@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.FiniteFunctionField
+import AlgebraicGeometry.SheafCohomology.Projective.FiniteFunctionField
 import Mathlib.Algebra.Module.Torsion.Free
 import Mathlib.RingTheory.Localization.BaseChange
 

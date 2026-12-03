@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.FiniteNormalizerGrowth
-import geometry.rcd.coordinates.InitialAnalyticBounds
+import Geometry.RCD.Coordinates.FiniteNormalizerGrowth
+import Geometry.RCD.Coordinates.InitialAnalyticBounds
 
 namespace OAI
 

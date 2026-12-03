@@ -1,5 +1,5 @@
-import analysis.operator_algebra.TracialProductApproximation
-import analysis.nuclearity.SpatialStateUltralimit
+import Analysis.OperatorAlgebra.TracialProductApproximation
+import Analysis.Nuclearity.SpatialStateUltralimit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.UniformOracleSimulation
-import computability.degree_rigidity.computability.OracleJump
+import Computability.DegreeRigidity.Effective.UniformOracleSimulation
+import Computability.DegreeRigidity.Computability.OracleJump
 
 namespace OAI
 

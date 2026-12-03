@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelPassComputablePacked
-import computability.near_square_root.KernelPassMix
+import Computability.NearSquareRoot.KernelPassComputablePacked
+import Computability.NearSquareRoot.KernelPassMix
 
 /-! # Source parameters for a compiled row of dyadic coefficients
 

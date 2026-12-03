@@ -1,6 +1,6 @@
-import combinatorics.infinite_matroid.TransfiniteConstruction
-import combinatorics.infinite_matroid.RankDescent
-import combinatorics.infinite_matroid.PackingCovering
+import Combinatorics.InfiniteMatroid.TransfiniteConstruction
+import Combinatorics.InfiniteMatroid.RankDescent
+import Combinatorics.InfiniteMatroid.PackingCovering
 
 namespace OAI
 

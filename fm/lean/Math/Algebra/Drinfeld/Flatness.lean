@@ -1,4 +1,4 @@
-import algebra.drinfeld.RealLie
+import Algebra.Drinfeld.RealLie
 
 namespace OAI
 

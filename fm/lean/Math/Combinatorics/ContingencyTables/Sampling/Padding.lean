@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.SmallEntries
+import Combinatorics.ContingencyTables.Sampling.SmallEntries
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.SetTheory.Cardinal.Finite
 

@@ -1,4 +1,4 @@
-import three_flat.ram.MotifRows
+import ThreeFlat.RAM.MotifRows
 
 namespace OAI
 /-! # Overflow-safe admission of a packed histogram

@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsController
-import computability.vpvnp.CompressorRecordsSchedule
+import Computability.VPVNP.CompressorRecordsController
+import Computability.VPVNP.CompressorRecordsSchedule
 
 /-!
 # The pair workspace as the compressor scheduler's native parameter bank

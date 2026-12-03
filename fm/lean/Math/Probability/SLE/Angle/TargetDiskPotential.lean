@@ -1,6 +1,6 @@
-import probability.sle.angle.TargetClockIdentification
-import probability.sle.angle.TargetDiskRadius
-import probability.sle.geometry.RestartGreenIntegral
+import Probability.SLE.Angle.TargetClockIdentification
+import Probability.SLE.Angle.TargetDiskRadius
+import Probability.SLE.Geometry.RestartGreenIntegral
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.kahler.BaseDensityBandwidth
+import Geometry.Kahler.BaseDensityBandwidth
 
 namespace OAI
 

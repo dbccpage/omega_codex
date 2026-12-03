@@ -1,5 +1,5 @@
-import computability.vpvnp.VerifierSummand
-import computability.vpvnp.VerifierWeight
+import Computability.VPVNP.VerifierSummand
+import Computability.VPVNP.VerifierWeight
 
 /-!
 # Exact circuit and degree bounds for the §1.1 summand

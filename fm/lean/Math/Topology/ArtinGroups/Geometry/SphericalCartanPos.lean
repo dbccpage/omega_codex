@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.Model
-import topology.artin_groups.geometry.Form
+import Topology.ArtinGroups.Model
+import Topology.ArtinGroups.Geometry.Form
 
 namespace OAI
 

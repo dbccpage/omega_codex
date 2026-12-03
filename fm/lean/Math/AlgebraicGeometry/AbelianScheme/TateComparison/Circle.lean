@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PadicResidueLimit
-import algebraic_geometry.abelian_moduli.reference_family.TorsionCongruence
+import AlgebraicGeometry.AbelianScheme.TateComparison.PadicResidueLimit
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TorsionCongruence
 
 /-! # Circle -/
 

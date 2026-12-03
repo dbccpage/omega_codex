@@ -1,5 +1,5 @@
-import computability.integer_multiplication.adic.Affine
-import computability.integer_multiplication.code.Fold
+import Computability.IntegerMultiplication.Adic.Affine
+import Computability.IntegerMultiplication.Code.Fold
 
 namespace OAI
 namespace Computability

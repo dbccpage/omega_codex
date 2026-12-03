@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.AbelianCentralSupport
-import analysis.bounded_hochschild.OrthogonalProjectionSums
+import Analysis.BoundedHochschild.AbelianCentralSupport
+import Analysis.BoundedHochschild.OrthogonalProjectionSums
 
 namespace OAI
 

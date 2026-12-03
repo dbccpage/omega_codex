@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedDivisorAnnulus
-import number_theory.cubic_moment.estimates.DivisorNoncubeDyadic
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorAnnulus
+import NumberTheory.CubicMoment.Estimates.DivisorNoncubeDyadic
 
 namespace OAI
 

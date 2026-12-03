@@ -1,6 +1,6 @@
-import optimization.linear_programming.bit_ram.DispatchPrefixFacts
-import optimization.linear_programming.oracle_spec.PriceGame
-import optimization.linear_programming.oracle_spec.CompilerProof
+import Optimization.LinearProgramming.BitRAM.DispatchPrefixFacts
+import Optimization.LinearProgramming.OracleSpec.PriceGame
+import Optimization.LinearProgramming.OracleSpec.CompilerProof
 
 /-! A completed PCG machine certificate validates each price packet before its numeric
 callback is evaluated, including on branches with arbitrary inconsistent answers. -/

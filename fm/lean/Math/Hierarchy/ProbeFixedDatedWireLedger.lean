@@ -1,6 +1,6 @@
-import hierarchy.ProbePaidChordWeights
-import hierarchy.ProbeFixedWirePaidEnds
-import hierarchy.ProbeFixedWideDatedAmounts
+import Hierarchy.ProbePaidChordWeights
+import Hierarchy.ProbeFixedWirePaidEnds
+import Hierarchy.ProbeFixedWideDatedAmounts
 
 namespace OAI
 /-! # The three dated financial rows on the original signed graph -/

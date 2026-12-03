@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.strip_mass.ArchTrig
-import combinatorics.strip_mass.HoneycombClip
+import Combinatorics.StripMass.ArchTrig
+import Combinatorics.StripMass.HoneycombClip
 
 namespace OAI
 

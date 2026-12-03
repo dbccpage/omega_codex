@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialStationaryField
+import MathematicalPhysics.DefocusingNLS.Profile.RadialStationaryField
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import Mathlib.Analysis.Complex.RealDeriv
 

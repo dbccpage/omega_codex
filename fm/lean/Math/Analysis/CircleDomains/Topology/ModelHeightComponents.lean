@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.CompactScalarModel
-import analysis.circle_domains.topology.BoundedRoundDisks
-import analysis.circle_domains.sobolev.LocalZeroGradientConstant
+import Analysis.CircleDomains.Topology.CompactScalarModel
+import Analysis.CircleDomains.Topology.BoundedRoundDisks
+import Analysis.CircleDomains.Sobolev.LocalZeroGradientConstant
 
 namespace OAI
 

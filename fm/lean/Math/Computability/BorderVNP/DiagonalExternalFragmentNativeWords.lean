@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalExternalFragmentHostWords
-import computability.border_vnp.DiagonalExternalFragmentOwnedWords
-import computability.border_vnp.DiagonalExternalFreeReceived
-import computability.border_vnp.DiagonalExternalFragmentScatter
-import computability.border_vnp.FragmentRowsArenaBounds
+import Computability.BorderVNP.DiagonalExternalFragmentHostWords
+import Computability.BorderVNP.DiagonalExternalFragmentOwnedWords
+import Computability.BorderVNP.DiagonalExternalFreeReceived
+import Computability.BorderVNP.DiagonalExternalFragmentScatter
+import Computability.BorderVNP.FragmentRowsArenaBounds
 
 /-! # Sparse exterior sources in a genuine recovered owned-group execution -/
 

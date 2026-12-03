@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.ControlAssemblyValue
+import Optimization.LinearProgramming.PriceGame.ControlAssemblyValue
 
 /-! The dynamic bit-stack assembly traverses visibly encoded arrays. Its prices,
 integer scores and chronological probe log agree with the indexed trial operation. -/

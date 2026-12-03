@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.CMFormCoordinates
-import algebraic_geometry.hodge_conjecture.theta_cycle.DiagonalNormalization
-import algebraic_geometry.hodge_conjecture.theta_cycle.CoefficientSigns
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CMFormCoordinates
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.DiagonalNormalization
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CoefficientSigns
 
 /-! # CM Orthonormal Frames -/
 

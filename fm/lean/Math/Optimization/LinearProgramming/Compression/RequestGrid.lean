@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.Request
+import Optimization.LinearProgramming.Compression.Request
 
 /-! Binary search for the residual on an explicit rational grid, using one
 integer affine sign query for each tested grid point (Section 3.2). -/

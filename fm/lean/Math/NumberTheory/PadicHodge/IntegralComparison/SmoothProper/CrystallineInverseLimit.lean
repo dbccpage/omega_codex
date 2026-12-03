@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.BoundedFiniteness
-import number_theory.padic_hodge.integral_comparison.crystalline.FiniteInverseLimit
-import number_theory.padic_hodge.integral_comparison.global.Crystalline
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.BoundedFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.FiniteInverseLimit
+import NumberTheory.PadicHodge.IntegralComparison.Global.Crystalline
 
 /-! # Crystalline Inverse Limit -/
 

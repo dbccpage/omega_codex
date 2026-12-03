@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.CorrectedGeneratorKernels
-import representation_theory.weil.unitary_splitting.WeakCayleyCoefficients
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedGeneratorKernels
+import RepresentationTheory.Weil.UnitarySplitting.WeakCayleyCoefficients
 
 /-! # Corrected Normalization -/
 

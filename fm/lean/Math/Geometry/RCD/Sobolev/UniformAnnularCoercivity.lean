@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.LocalZeroSetCoercivity
-import geometry.rcd.sobolev.DirichletPoincare
+import Geometry.RCD.Sobolev.LocalZeroSetCoercivity
+import Geometry.RCD.Sobolev.DirichletPoincare
 
 namespace OAI
 

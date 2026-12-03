@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.GaussianSeparation
-import analysis.kadison_kastler.GaussianStateCovariance
+import Analysis.KadisonKastler.GaussianSeparation
+import Analysis.KadisonKastler.GaussianStateCovariance
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import measure_theory.falconer.angular.SphereCapBound
-import measure_theory.falconer.measures.TestNormRepresentation
-import measure_theory.falconer.measures.TestNormMeasurable
-import measure_theory.falconer.measures.TestNormDensity
-import measure_theory.falconer.radial.RadonLpDensity
+import MeasureTheory.Falconer.Angular.SphereCapBound
+import MeasureTheory.Falconer.Measures.TestNormRepresentation
+import MeasureTheory.Falconer.Measures.TestNormMeasurable
+import MeasureTheory.Falconer.Measures.TestNormDensity
+import MeasureTheory.Falconer.Radial.RadonLpDensity
 
 namespace OAI
 

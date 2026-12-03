@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicSplitRegularity
-import representation_theory.theta.kernel.IntrinsicSecondDescent
+import RepresentationTheory.Theta.Kernel.IntrinsicSplitRegularity
+import RepresentationTheory.Theta.Kernel.IntrinsicSecondDescent
 
 /-! # Intrinsic Split Descent -/
 

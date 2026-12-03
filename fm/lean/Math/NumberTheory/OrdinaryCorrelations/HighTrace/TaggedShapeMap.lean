@@ -1,8 +1,8 @@
-import number_theory.ordinary_correlations.high_trace.TopologyTreeSteps
-import number_theory.ordinary_correlations.high_trace.SpecPrimeSlot
-import number_theory.ordinary_correlations.high_trace.TaggedShape
-import number_theory.ordinary_correlations.high_trace.Enum
-import number_theory.ordinary_correlations.high_trace.VertexIndex
+import NumberTheory.OrdinaryCorrelations.HighTrace.TopologyTreeSteps
+import NumberTheory.OrdinaryCorrelations.HighTrace.SpecPrimeSlot
+import NumberTheory.OrdinaryCorrelations.HighTrace.TaggedShape
+import NumberTheory.OrdinaryCorrelations.HighTrace.Enum
+import NumberTheory.OrdinaryCorrelations.HighTrace.VertexIndex
 
 namespace OAI
 

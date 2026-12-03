@@ -1,4 +1,4 @@
-import geometry.rcd.transport.RelativePowerRemainder
+import Geometry.RCD.Transport.RelativePowerRemainder
 
 namespace OAI
 

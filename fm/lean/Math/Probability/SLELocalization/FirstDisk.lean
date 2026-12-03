@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle_localization.LoewnerExit
-import probability.sle_localization.PhysicalPast
+import Probability.SLELocalization.LoewnerExit
+import Probability.SLELocalization.PhysicalPast
 
 namespace OAI
 

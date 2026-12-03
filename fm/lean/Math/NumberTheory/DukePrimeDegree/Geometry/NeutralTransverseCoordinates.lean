@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.TransverseDiagonalFactorization
+import NumberTheory.DukePrimeDegree.Geometry.TransverseDiagonalFactorization
 
 namespace OAI
 

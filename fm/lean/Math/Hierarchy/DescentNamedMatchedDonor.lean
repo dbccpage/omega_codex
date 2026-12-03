@@ -1,5 +1,5 @@
-import hierarchy.DescentSelectedMatchedBanks
-import hierarchy.DescentNamedMeterCode
+import Hierarchy.DescentSelectedMatchedBanks
+import Hierarchy.DescentNamedMeterCode
 
 namespace OAI
 /-! # Branch-independent code of the complete private update after the real matcher -/

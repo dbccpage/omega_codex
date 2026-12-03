@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.reduction.SourceGraphIndex
-import mathematical_physics.continuum_coulomb.reduction.SourceFiniteBounds
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedFrequency
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceGraphIndex
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceFiniteBounds
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedFrequency
 
 namespace OAI
 

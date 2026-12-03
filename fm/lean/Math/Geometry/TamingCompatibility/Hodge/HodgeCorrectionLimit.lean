@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeCorrectionRegularization
-import geometry.taming_compatibility.heat_flow.ResolventTaylor
+import Geometry.TamingCompatibility.Hodge.HodgeCorrectionRegularization
+import Geometry.TamingCompatibility.HeatFlow.ResolventTaylor
 
 namespace OAI
 

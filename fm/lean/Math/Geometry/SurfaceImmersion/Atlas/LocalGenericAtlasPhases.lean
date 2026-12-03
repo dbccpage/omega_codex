@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.GenericAtlasPhases
-import geometry.surface_immersion.correction.CompactSmoothCutoffs
+import Geometry.SurfaceImmersion.Atlas.GenericAtlasPhases
+import Geometry.SurfaceImmersion.Correction.CompactSmoothCutoffs
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib.Tactic.FinCases
-import number_theory.catalan.finite_matrices.FixedGaussianMinusStep47
-import number_theory.catalan.finite_matrices.FixedGaussianPlusStep47
-import number_theory.catalan.finite_matrices.FixedGaussianZeroStep47
+import NumberTheory.Catalan.FiniteMatrices.FixedGaussianMinusStep47
+import NumberTheory.Catalan.FiniteMatrices.FixedGaussianPlusStep47
+import NumberTheory.Catalan.FiniteMatrices.FixedGaussianZeroStep47
 
 namespace OAI
 

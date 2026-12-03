@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.AnalyticRepresentationAtlas
+import GroupTheory.PolycyclicRecognition.Geometry.AnalyticRepresentationAtlas
 
 namespace OAI
 

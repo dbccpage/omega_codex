@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeBoundaryControl
+import Computability.VPVNP.RAMTapeBoundaryControl
 
 /-!
 # Restoring a record and checking zero boundary messages

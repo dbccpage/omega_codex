@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.MainTransitionValidityCodes
+import SetTheory.PartitionPrinciple.Definability.MainTransitionValidityCodes
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.gamma_passage.FiniteMoments
+import Probability.GammaPassage.FiniteMoments
 import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
 import Mathlib.Tactic.Ring
 

@@ -1,5 +1,5 @@
-import analysis.planar_packing.FiniteProjection
-import analysis.planar_packing.certificate.TableData
+import Analysis.PlanarPacking.FiniteProjection
+import Analysis.PlanarPacking.Certificate.TableData
 
 namespace OAI
 

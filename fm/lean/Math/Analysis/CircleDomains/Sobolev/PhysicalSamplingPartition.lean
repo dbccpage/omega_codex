@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.PhysicalPlaneCoordinates
-import analysis.circle_domains.sobolev.SmallShrinkingRectanglePartition
+import Analysis.CircleDomains.Topology.PhysicalPlaneCoordinates
+import Analysis.CircleDomains.Sobolev.SmallShrinkingRectanglePartition
 
 namespace OAI
 

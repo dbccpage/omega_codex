@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicPeriodPairing
-import algebraic_geometry.pel_moduli.cm_points.HodgeEquivalenceInverse
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicPeriodPairing
+import AlgebraicGeometry.PELModuli.CMPoints.HodgeEquivalenceInverse
 
 /-! # Intrinsic Period Hodge -/
 

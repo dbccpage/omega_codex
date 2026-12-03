@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.CircleParameterBlocks
-import analysis.irrational_rotation.sampling.MixedRadixCircle
+import Analysis.IrrationalRotation.Rotation.CircleParameterBlocks
+import Analysis.IrrationalRotation.Sampling.MixedRadixCircle
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Tactic
 

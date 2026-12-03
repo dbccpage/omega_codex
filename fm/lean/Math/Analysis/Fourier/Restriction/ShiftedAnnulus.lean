@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.ProductNorm
+import Analysis.Fourier.Restriction.ProductNorm
 
 open OAI.Analysis.Fourier.Wave
 

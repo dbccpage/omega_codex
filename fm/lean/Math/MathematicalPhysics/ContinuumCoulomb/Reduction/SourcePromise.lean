@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumVerifier
-import mathematical_physics.continuum_coulomb.reduction.SourceSpectrum
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumVerifier
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceSpectrum
 import Mathlib.Data.List.GetD
 import Mathlib.Data.List.Nodup
 

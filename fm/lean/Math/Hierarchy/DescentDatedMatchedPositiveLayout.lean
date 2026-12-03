@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedObservationAccepted
-import hierarchy.DescentPackedOrdinaryRotation
-import hierarchy.DescentDatedObservedWords
+import Hierarchy.DescentDatedObservationAccepted
+import Hierarchy.DescentPackedOrdinaryRotation
+import Hierarchy.DescentDatedObservedWords
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology.PhysicalOrdinary

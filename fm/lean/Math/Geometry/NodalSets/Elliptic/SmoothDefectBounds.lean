@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.UniformSmoothBounds
+import Geometry.NodalSets.Elliptic.UniformSmoothBounds
 
 namespace OAI
 

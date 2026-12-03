@@ -1,6 +1,6 @@
-import computability.vpvnp.BitSlotIndex
-import computability.vpvnp.SlotOtherEnd
-import computability.vpvnp.SlotSeparation
+import Computability.VPVNP.BitSlotIndex
+import Computability.VPVNP.SlotOtherEnd
+import Computability.VPVNP.SlotSeparation
 import Mathlib.Data.Nat.Log
 import Mathlib.Logic.Equiv.Fin.Basic
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.flat_base.AffineOpenResolution
-import algebraic_geometry.crystalline.cohomology.module.PushforwardExtVanishing
+import AlgebraicGeometry.Crystalline.Cohomology.FlatBase.AffineOpenResolution
+import AlgebraicGeometry.Crystalline.Cohomology.Module.PushforwardExtVanishing
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-! # Affine Open Pushforward Acyclic -/

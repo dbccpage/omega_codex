@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.UnaryRecords
-import combinatorics.hadwiger_counterexample.ConstructionScales
+import Combinatorics.HadwigerCounterexample.UnaryRecords
+import Combinatorics.HadwigerCounterexample.ConstructionScales
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.DiscreteHeightKernel
-import group_theory.polycyclic_recognition.lattices.UniformLatticeFiniteGeneration
-import group_theory.polycyclic_recognition.analysis.ConstructChainMetric
-import group_theory.polycyclic_recognition.geometry.MatrixDifferentialFromSmoothness
+import GroupTheory.PolycyclicRecognition.Geometry.DiscreteHeightKernel
+import GroupTheory.PolycyclicRecognition.Lattices.UniformLatticeFiniteGeneration
+import GroupTheory.PolycyclicRecognition.Analysis.ConstructChainMetric
+import GroupTheory.PolycyclicRecognition.Geometry.MatrixDifferentialFromSmoothness
 
 namespace OAI
 

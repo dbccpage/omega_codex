@@ -1,4 +1,4 @@
-import computability.integer_multiplication.cone.Pipe
+import Computability.IntegerMultiplication.Cone.Pipe
 
 namespace OAI
 namespace Computability

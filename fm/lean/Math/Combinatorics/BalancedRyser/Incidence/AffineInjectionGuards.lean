@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.incidence.AffineInjectionExposure
+import Combinatorics.BalancedRyser.Incidence.AffineInjectionExposure
 
 namespace OAI
 

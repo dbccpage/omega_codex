@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingCapacity
-import computability.border_vnp.RoutingISAAddressProof
+import Computability.BorderVNP.RoutingCapacity
+import Computability.BorderVNP.RoutingISAAddressProof
 
 /-! # A bijection on the actual exterior wire assignment
 

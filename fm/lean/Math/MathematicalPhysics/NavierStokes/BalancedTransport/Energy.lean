@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.balanced_transport.Sobolev
+import MathematicalPhysics.NavierStokes.BalancedTransport.Sobolev
 
 namespace OAI
 

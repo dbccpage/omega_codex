@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.ZeroCarriers
+import RingTheory.BassTrace.ZeroCarriers
 
 namespace OAI
 

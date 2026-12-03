@@ -1,4 +1,4 @@
-import analysis.pde.weak.boundary.weak.Scalar
+import Analysis.PDE.Weak.Boundary.Weak.Scalar
 
 /-! Recovering a genuine L² normal derivative by the divergence equation,
 the known off-diagonal derivative, and the positive normal coefficient. -/

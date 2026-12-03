@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.DispersionModelEnergy
+import NumberTheory.CubicMoment.Estimates.DispersionModelEnergy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.computability.OracleCode
-import computability.degree_rigidity.representation.Category
+import Computability.DegreeRigidity.Computability.OracleCode
+import Computability.DegreeRigidity.Representation.Category
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Real
 
 namespace OAI

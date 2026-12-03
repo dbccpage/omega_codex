@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.EtaleCoefficientDerivationExtension
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EtaleCoefficientDerivationExtension
 
 /-! # Overlap Derivation Map -/
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentProfiledOfferInvoice
-import hierarchy.DescentFundedRasterRowFeeProfile
-import hierarchy.DescentNamedRegisteredSuffix
-import hierarchy.DescentDateAtomColumns
+import Hierarchy.DescentProfiledOfferInvoice
+import Hierarchy.DescentFundedRasterRowFeeProfile
+import Hierarchy.DescentNamedRegisteredSuffix
+import Hierarchy.DescentDateAtomColumns
 
 namespace OAI
 /-! # The full paid and alive update executed by the profiled ordinary register -/

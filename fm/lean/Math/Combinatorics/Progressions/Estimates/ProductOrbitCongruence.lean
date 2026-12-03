@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PolarizedCoefficientPermutation
-import combinatorics.progressions.nilpotent.NiltestBasepointNormalization
+import Combinatorics.Progressions.Estimates.PolarizedCoefficientPermutation
+import Combinatorics.Progressions.Nilpotent.NiltestBasepointNormalization
 
 namespace OAI
 

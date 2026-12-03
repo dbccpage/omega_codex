@@ -1,5 +1,5 @@
-import hierarchy.DescentResetReceiverRead
-import hierarchy.DescentPreparedPrivateRoots
+import Hierarchy.DescentResetReceiverRead
+import Hierarchy.DescentPreparedPrivateRoots
 
 namespace OAI
 /-! # Physical window and private-root reads in the unique output of the public reset CPU -/

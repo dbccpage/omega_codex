@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.ExteriorCoordinates
-import number_theory.arithmetic_groups.lattices.Realizations
+import NumberTheory.ArithmeticGroups.Lattices.ExteriorCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.Realizations
 
 /-! # Polynomial Continuity -/
 

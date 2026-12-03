@@ -1,10 +1,10 @@
-import hierarchy.DescentTerminalBranchInputs
-import hierarchy.DescentTerminalBranchBankRoom
-import hierarchy.DescentTerminalBranchEventRoom
-import hierarchy.DescentTerminalBranchPointerRoom
-import hierarchy.DescentTerminalBranchLiteralReads
-import hierarchy.DescentTerminalPlacedSeen
-import hierarchy.DescentTerminalScalarLUTPrice
+import Hierarchy.DescentTerminalBranchInputs
+import Hierarchy.DescentTerminalBranchBankRoom
+import Hierarchy.DescentTerminalBranchEventRoom
+import Hierarchy.DescentTerminalBranchPointerRoom
+import Hierarchy.DescentTerminalBranchLiteralReads
+import Hierarchy.DescentTerminalPlacedSeen
+import Hierarchy.DescentTerminalScalarLUTPrice
 
 namespace OAI
 /-! # A reached leaf printed by the placed native terminal program -/

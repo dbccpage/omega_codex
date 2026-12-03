@@ -1,8 +1,8 @@
-import representation_theory.theta.adelic.LocalConstancy
-import representation_theory.theta.adelic.LocalKernel
-import representation_theory.theta.adelic.BigCellOne
-import representation_theory.weil.unitary_splitting.FourierPairing
-import representation_theory.weil.adelic_splitting.NonarchimedeanIntertwiner
+import RepresentationTheory.Theta.Adelic.LocalConstancy
+import RepresentationTheory.Theta.Adelic.LocalKernel
+import RepresentationTheory.Theta.Adelic.BigCellOne
+import RepresentationTheory.Weil.UnitarySplitting.FourierPairing
+import RepresentationTheory.Weil.AdelicSplitting.NonarchimedeanIntertwiner
 
 /-! # Local Generators -/
 

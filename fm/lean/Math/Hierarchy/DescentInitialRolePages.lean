@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisterTypes
-import hierarchy.DescentSeedTokenSourceLayout
-import hierarchy.DescentSeedTokenLayout
+import Hierarchy.DescentRegisterTypes
+import Hierarchy.DescentSeedTokenSourceLayout
+import Hierarchy.DescentSeedTokenLayout
 
 namespace OAI
 /-! # The physical primitive role-page register at the seed date -/

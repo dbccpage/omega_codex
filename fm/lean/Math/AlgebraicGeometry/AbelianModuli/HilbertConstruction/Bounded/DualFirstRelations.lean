@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.DualFieldSupport
-import algebraic_geometry.abelian_moduli.hilbert_construction.regular.LocalCochainAcyclicity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.DualFieldSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Regular.LocalCochainAcyclicity
 
 /-! # Dual First Relations -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ComplexUniversal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ComplexUniversal
 
 /-! # Base Maps -/
 

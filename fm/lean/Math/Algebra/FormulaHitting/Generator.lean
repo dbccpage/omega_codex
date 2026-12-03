@@ -1,4 +1,4 @@
-import algebra.formula_hitting.Model
+import Algebra.FormulaHitting.Model
 import Mathlib.Data.Matrix.Basic
 import Mathlib.Data.Rat.Defs
 import Mathlib.Data.Nat.Size

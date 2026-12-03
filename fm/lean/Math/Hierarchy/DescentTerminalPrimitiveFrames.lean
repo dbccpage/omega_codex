@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalPrimitivePair
-import hierarchy.DescentTerminalMaskAllocation
-import hierarchy.DescentTerminalPrimitiveReceipts
+import Hierarchy.DescentTerminalPrimitivePair
+import Hierarchy.DescentTerminalMaskAllocation
+import Hierarchy.DescentTerminalPrimitiveReceipts
 
-import hierarchy.DescentTerminalPrimitiveFrameReads
+import Hierarchy.DescentTerminalPrimitiveFrameReads
 
 namespace OAI
 

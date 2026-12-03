@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_variety.PowerCohomology
-import algebraic_topology.kunneth.CupPullbackSingular
+import AlgebraicGeometry.AbelianVariety.PowerCohomology
+import AlgebraicTopology.Kunneth.CupPullbackSingular
 
 /-! # Doubling Difference -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.Admissible
-import combinatorics.chromatic.histories.ColorBlockEnergy
+import Combinatorics.Chromatic.QuantumTorus.Admissible
+import Combinatorics.Chromatic.Histories.ColorBlockEnergy
 
 namespace OAI
 

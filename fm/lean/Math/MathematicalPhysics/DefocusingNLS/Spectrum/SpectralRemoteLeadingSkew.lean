@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteEnergy
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteInitialEquation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteEnergy
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteInitialEquation
 
 namespace OAI
 

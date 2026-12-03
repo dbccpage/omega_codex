@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeFrontend
-import algorithms.subexponential_sat.sqrt_log_space.FiniteFallback
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeFrontend
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FiniteFallback
 
 /-! The canonical frontend and actual fixed-cutoff dispatcher share one finite
 program. The large command is supplied by the subsequent concrete integration. -/

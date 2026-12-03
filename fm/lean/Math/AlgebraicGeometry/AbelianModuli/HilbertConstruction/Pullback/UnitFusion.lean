@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.AssociativityComponents
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.AssociativityComponents
 
 /-! # Unit Fusion -/
 

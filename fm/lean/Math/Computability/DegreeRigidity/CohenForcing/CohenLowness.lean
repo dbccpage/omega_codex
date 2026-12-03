@@ -1,4 +1,4 @@
-import computability.degree_rigidity.cohen_forcing.CohenHalting
+import Computability.DegreeRigidity.CohenForcing.CohenHalting
 
 namespace OAI
 

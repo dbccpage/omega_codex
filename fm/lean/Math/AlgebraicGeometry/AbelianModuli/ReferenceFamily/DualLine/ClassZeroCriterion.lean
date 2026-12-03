@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.ReductionFrameIndependence
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.TensorAdditivity
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.DeformationTriviality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.ReductionFrameIndependence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.TensorAdditivity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.DeformationTriviality
 
 /-! # Class Zero Criterion -/
 

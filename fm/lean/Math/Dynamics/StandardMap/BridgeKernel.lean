@@ -1,4 +1,4 @@
-import dynamics.standard_map.StablePrefix
+import Dynamics.StandardMap.StablePrefix
 
 namespace OAI
 

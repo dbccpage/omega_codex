@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.IsogenyQuotientRelativePosition
-import representation_theory.theta.geometric.ReverseActiveWeight
-import representation_theory.theta.geometric.active.CosetFiberBranch
+import RepresentationTheory.Theta.Geometric.IsogenyQuotientRelativePosition
+import RepresentationTheory.Theta.Geometric.ReverseActiveWeight
+import RepresentationTheory.Theta.Geometric.Active.CosetFiberBranch
 
 /-! # Complement Type -/
 

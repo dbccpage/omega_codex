@@ -16,7 +16,7 @@ limitations under the License.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.singular.subdivision.BarycentricChains
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicTopology.Singular.Subdivision.BarycentricChains
 import Mathlib.GroupTheory.Perm.Fin
 
 namespace OAI.AlgebraicTopology.Singular.SubdivisionBarycentricAllDegrees

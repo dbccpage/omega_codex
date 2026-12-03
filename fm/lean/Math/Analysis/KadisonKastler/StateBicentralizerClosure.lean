@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.StateBicentralizerLocal
+import Analysis.KadisonKastler.StateBicentralizerLocal
 
 namespace OAI
 

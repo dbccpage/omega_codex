@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.RadialErrorUnits
+import Geometry.RCD.Harmonic.RadialErrorUnits
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.UnbundledHomogeneousPullback
-import algebraic_geometry.picard.homomorphisms.UnbundledPoincareDetection
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledHomogeneousPullback
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledPoincareDetection
 
 /-! # Unbundled Dual Pullback -/
 

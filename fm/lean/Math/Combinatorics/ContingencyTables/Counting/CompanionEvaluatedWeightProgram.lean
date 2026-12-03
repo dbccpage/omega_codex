@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionStateMultiplierProgram
-import combinatorics.contingency_tables.rooted.RootedLabelWeightProgram
-import combinatorics.contingency_tables.rooted.RootedOracleAcceptance
+import Combinatorics.ContingencyTables.Counting.CompanionStateMultiplierProgram
+import Combinatorics.ContingencyTables.Rooted.RootedLabelWeightProgram
+import Combinatorics.ContingencyTables.Rooted.RootedOracleAcceptance
 
 namespace OAI
 

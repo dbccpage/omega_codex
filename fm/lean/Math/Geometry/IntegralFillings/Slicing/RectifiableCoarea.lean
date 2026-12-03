@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.integral_fillings.slicing.ScalarCoarea
-import geometry.integral_fillings.currents.ChartSums
+import Geometry.IntegralFillings.Slicing.ScalarCoarea
+import Geometry.IntegralFillings.Currents.ChartSums
 
 namespace OAI
 

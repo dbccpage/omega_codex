@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.PolarizedTowerIso
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.SourceGroupIso
-import algebraic_geometry.isogenies.neighbor_counting.PolarizedIsoCanonicalPairing
+import AlgebraicGeometry.Isogenies.NeighborCounting.PolarizedTowerIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.SourceGroupIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.PolarizedIsoCanonicalPairing
 
 /-! # Pairing Source Maps -/
 

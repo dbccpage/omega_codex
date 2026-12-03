@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.WeightedPair
+import Geometry.SmoothYau.Smoothness.WeightedPair
 
 namespace OAI
 

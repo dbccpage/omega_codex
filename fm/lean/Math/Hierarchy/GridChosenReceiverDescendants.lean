@@ -1,7 +1,7 @@
-import hierarchy.GridChosenReceiverInstalledPrefix
-import hierarchy.GridChosenReceiverExecution
-import hierarchy.TraceReceiverElectedReplay
-import hierarchy.TraceReceiverInstalledScalars
+import Hierarchy.GridChosenReceiverInstalledPrefix
+import Hierarchy.GridChosenReceiverExecution
+import Hierarchy.TraceReceiverElectedReplay
+import Hierarchy.TraceReceiverInstalledScalars
 
 namespace OAI
 /-! # Compiling the chosen tick of the actual installed receiver image -/

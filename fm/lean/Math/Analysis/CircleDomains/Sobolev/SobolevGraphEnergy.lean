@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.RescaledBandEnergy
-import analysis.circle_domains.sobolev.PhysicalSobolevLipschitzCover
+import Analysis.CircleDomains.Sobolev.RescaledBandEnergy
+import Analysis.CircleDomains.Sobolev.PhysicalSobolevLipschitzCover
 
 namespace OAI
 

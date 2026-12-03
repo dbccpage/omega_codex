@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.WeylSynthesisAdd
-import representation_theory.weil.unitary_splitting.StandardTransvections
+import RepresentationTheory.Weil.UnitarySplitting.WeylSynthesisAdd
+import RepresentationTheory.Weil.UnitarySplitting.StandardTransvections
 
 /-! # Weyl Synthesis Covariance -/
 

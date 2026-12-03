@@ -5,7 +5,7 @@ import Mathlib.Geometry.Manifold.MFDeriv.Basic
 import Mathlib.Geometry.Manifold.VectorBundle.Riemannian
 import Mathlib.Geometry.Manifold.VectorBundle.Tangent
 import Mathlib.Tactic.Linarith
-import geometry.stable_bernstein.Model
+import Geometry.StableBernstein.Model
 
 namespace OAI
 

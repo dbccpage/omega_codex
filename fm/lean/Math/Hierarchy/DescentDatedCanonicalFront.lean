@@ -1,9 +1,9 @@
-import hierarchy.DescentPhysicalResetEvidence
-import hierarchy.DescentResetPeerAxes
-import hierarchy.DescentResetStemIssuedWindows
-import hierarchy.DescentResetStemShapeTemplate
-import hierarchy.DescentRecordedRotorLayers
-import hierarchy.DescentPackedPrivateMenu
+import Hierarchy.DescentPhysicalResetEvidence
+import Hierarchy.DescentResetPeerAxes
+import Hierarchy.DescentResetStemIssuedWindows
+import Hierarchy.DescentResetStemShapeTemplate
+import Hierarchy.DescentRecordedRotorLayers
+import Hierarchy.DescentPackedPrivateMenu
 
 namespace OAI
 /-! # The reset's peer probes, donors, stems and compact trunk from public calendar data -/

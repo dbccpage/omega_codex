@@ -1,5 +1,5 @@
-import representation_theory.weil.local.QuadraticNormAt
-import representation_theory.weil.local.QuadraticNormSubgroup
+import RepresentationTheory.Weil.Local.QuadraticNormAt
+import RepresentationTheory.Weil.Local.QuadraticNormSubgroup
 import Mathlib.Algebra.QuadraticAlgebra.Basic
 
 /-! # Quadratic Norm Units -/

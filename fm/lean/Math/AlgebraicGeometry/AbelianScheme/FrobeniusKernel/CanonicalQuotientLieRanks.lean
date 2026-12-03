@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalQuotientPELData
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryIntegralLieRanks
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalQuotientPELData
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryIntegralLieRanks
 
 /-! # Canonical Quotient Lie Ranks -/
 

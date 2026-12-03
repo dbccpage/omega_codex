@@ -1,4 +1,4 @@
-import probability.free_ising.trees.SelectedPathAttenuation
+import Probability.FreeIsing.Trees.SelectedPathAttenuation
 
 namespace OAI
 

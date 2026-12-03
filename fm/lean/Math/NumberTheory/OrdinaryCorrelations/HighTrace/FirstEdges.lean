@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.TokenSlot
-import number_theory.ordinary_correlations.high_trace.SpecPrimeSlot
-import number_theory.ordinary_correlations.high_trace.RecordedTopOutgoing
+import NumberTheory.OrdinaryCorrelations.HighTrace.TokenSlot
+import NumberTheory.OrdinaryCorrelations.HighTrace.SpecPrimeSlot
+import NumberTheory.OrdinaryCorrelations.HighTrace.RecordedTopOutgoing
 
 namespace OAI
 

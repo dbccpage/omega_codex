@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.PositiveRootPattern
-import number_theory.duke_prime_degree.geometry.RootHolonomy
+import NumberTheory.DukePrimeDegree.Geometry.PositiveRootPattern
+import NumberTheory.DukePrimeDegree.Geometry.RootHolonomy
 
 namespace OAI
 

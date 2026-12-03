@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.port_graph.ReplacementChoiceFamily
-import linear_algebra.spectral_books.port_graph.ReplacementRecordRecovery
-import linear_algebra.spectral_books.port_graph.ReplacementPatchIds
-import linear_algebra.spectral_books.port_graph.RootedMapRelabel
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoiceFamily
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementRecordRecovery
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementPatchIds
+import LinearAlgebra.SpectralBooks.PortGraph.RootedMapRelabel
 
 /-! # Recovering the choices of a certified representative
 

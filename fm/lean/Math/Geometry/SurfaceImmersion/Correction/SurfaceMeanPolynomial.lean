@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.SurfaceMetricExpansion
-import geometry.surface_immersion.correction.PolynomialPerturbationCalculus
-import geometry.surface_immersion.correction.PolynomialCoefficientExtension
+import Geometry.SurfaceImmersion.Geometry.SurfaceMetricExpansion
+import Geometry.SurfaceImmersion.Correction.PolynomialPerturbationCalculus
+import Geometry.SurfaceImmersion.Correction.PolynomialCoefficientExtension
 
 namespace OAI
 

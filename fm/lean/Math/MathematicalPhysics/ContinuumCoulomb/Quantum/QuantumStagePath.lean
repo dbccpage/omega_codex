@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumStageStep
-import mathematical_physics.continuum_coulomb.quantum.QuantumSweepCongestion
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumStageStep
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSweepCongestion
 
 namespace OAI
 

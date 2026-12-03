@@ -1,4 +1,4 @@
-import probability.matroid_secretary.sampling.FiniteSeedModel
+import Probability.MatroidSecretary.Sampling.FiniteSeedModel
 import Mathlib.MeasureTheory.Measure.Map
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import Mathlib.Probability.Independence.Basic

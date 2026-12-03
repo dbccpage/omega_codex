@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorMergedLogicalRows
-import computability.border_vnp.FiniteEvaluatorSparseInput
-import computability.border_vnp.DiagonalExternalFragmentValues
+import Computability.BorderVNP.FiniteEvaluatorMergedLogicalRows
+import Computability.BorderVNP.FiniteEvaluatorSparseInput
+import Computability.BorderVNP.DiagonalExternalFragmentValues
 
 /-! # Logical merged cell scores on the real compressed argument memory -/
 

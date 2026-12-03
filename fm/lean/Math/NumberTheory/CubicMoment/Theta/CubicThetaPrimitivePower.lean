@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaSpatialDerivativeBound
-import number_theory.cubic_moment.theta.CubicThetaCuspRowTransport
+import NumberTheory.CubicMoment.Theta.CubicThetaSpatialDerivativeBound
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspRowTransport
 
 namespace OAI
 

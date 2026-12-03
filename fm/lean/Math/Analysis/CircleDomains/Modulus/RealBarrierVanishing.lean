@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.RealBarrierProjection
+import Analysis.CircleDomains.Modulus.RealBarrierProjection
 
 namespace OAI
 

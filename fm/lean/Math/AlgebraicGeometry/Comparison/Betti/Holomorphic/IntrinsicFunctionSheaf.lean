@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.SectionManifold
-import algebraic_geometry.comparison.betti.holomorphic.FunctionSheaf
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.SectionManifold
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.FunctionSheaf
 import Mathlib.Geometry.Manifold.Sheaf.Smooth
 
 /-! # Intrinsic Function Sheaf -/

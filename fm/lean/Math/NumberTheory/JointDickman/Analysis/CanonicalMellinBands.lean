@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.analysis.MultiscaleMellinEnergy
-import number_theory.two_point_correlations.MRTFirstBinSum
-import number_theory.two_point_correlations.MRTLaterBinSum
-import number_theory.two_point_correlations.MRTBandSeparation
+import NumberTheory.JointDickman.Analysis.MultiscaleMellinEnergy
+import NumberTheory.TwoPointCorrelations.MRTFirstBinSum
+import NumberTheory.TwoPointCorrelations.MRTLaterBinSum
+import NumberTheory.TwoPointCorrelations.MRTBandSeparation
 
 namespace OAI
 

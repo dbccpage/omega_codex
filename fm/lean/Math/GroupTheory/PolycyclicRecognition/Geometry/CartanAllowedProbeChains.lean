@@ -1,8 +1,8 @@
-import group_theory.polycyclic_recognition.geometry.CartanBoxProbeChains
-import group_theory.polycyclic_recognition.geometry.CartanTranslatedProbeChains
-import group_theory.polycyclic_recognition.geometry.CartanCompactSupportSlack
-import group_theory.polycyclic_recognition.analysis.WordBoxComparison
-import group_theory.polycyclic_recognition.analysis.TemplateSupportOrder
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoxProbeChains
+import GroupTheory.PolycyclicRecognition.Geometry.CartanTranslatedProbeChains
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCompactSupportSlack
+import GroupTheory.PolycyclicRecognition.Analysis.WordBoxComparison
+import GroupTheory.PolycyclicRecognition.Analysis.TemplateSupportOrder
 
 namespace OAI
 

@@ -1,12 +1,12 @@
-import computability.border_vnp.RoutingISABoot
-import computability.border_vnp.RoutingISAAdvice
-import computability.border_vnp.RoutingISABroadcastProof
-import computability.border_vnp.PackedDirectoryISA
-import computability.border_vnp.TransmissionPins
-import computability.border_vnp.TransmissionISA
-import computability.border_vnp.DiagonalTallyRAMSerialize
-import computability.border_vnp.DiagonalResidueRAMStage
-import computability.border_vnp.RoutingISAInverse
+import Computability.BorderVNP.RoutingISABoot
+import Computability.BorderVNP.RoutingISAAdvice
+import Computability.BorderVNP.RoutingISABroadcastProof
+import Computability.BorderVNP.PackedDirectoryISA
+import Computability.BorderVNP.TransmissionPins
+import Computability.BorderVNP.TransmissionISA
+import Computability.BorderVNP.DiagonalTallyRAMSerialize
+import Computability.BorderVNP.DiagonalResidueRAMStage
+import Computability.BorderVNP.RoutingISAInverse
 
 /-! # Linking the signed diagonal evaluator's word instructions
 

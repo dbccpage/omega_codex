@@ -1,4 +1,4 @@
-import three_flat.ram.HistoryGatherBody
+import ThreeFlat.RAM.HistoryGatherBody
 
 namespace OAI
 /-! # Ordered physical joins over the selected parties and motifs of a site -/

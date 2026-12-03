@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.OperatorQuadraticDerivative
+import Geometry.RCD.Harmonic.OperatorQuadraticDerivative
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import Mathlib.MeasureTheory.SpecificCodomains.Pi
 

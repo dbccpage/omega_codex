@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PointedPowerConfigurations
+import Analysis.KadisonKastler.PointedPowerConfigurations
 
 namespace OAI
 

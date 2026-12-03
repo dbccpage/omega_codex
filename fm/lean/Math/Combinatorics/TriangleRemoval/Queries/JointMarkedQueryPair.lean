@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.spectral.CheckMarkedTraceCommon
-import combinatorics.triangle_removal.process.PathRequiredBaseAppend
+import Combinatorics.TriangleRemoval.Spectral.CheckMarkedTraceCommon
+import Combinatorics.TriangleRemoval.Process.PathRequiredBaseAppend
 
 namespace OAI
 

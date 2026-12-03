@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.CuspCongruence
-import number_theory.dirichlet_l.descent.MarkedStratum
+import NumberTheory.DirichletL.Descent.CuspCongruence
+import NumberTheory.DirichletL.Descent.MarkedStratum
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.CountingLagVariation
-import number_theory.joint_dickman.arithmetic.ResidueSmoothingIdentity
+import NumberTheory.JointDickman.Counting.CountingLagVariation
+import NumberTheory.JointDickman.Arithmetic.ResidueSmoothingIdentity
 
 namespace OAI
 

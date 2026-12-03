@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingOriginalStatistic
-import number_theory.ostmann.characters.MixedExternalMass
-import number_theory.ostmann.arithmetic.MovingDiagonalOuterWeight
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalStatistic
+import NumberTheory.Ostmann.Characters.MixedExternalMass
+import NumberTheory.Ostmann.Arithmetic.MovingDiagonalOuterWeight
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.CartierModule
-import algebraic_geometry.seshadri.local_algebra.SmoothCurvePrincipal
-import algebraic_geometry.seshadri.local_algebra.IntegralCurveIdeal
+import AlgebraicGeometry.Seshadri.Sheaves.CartierModule
+import AlgebraicGeometry.Seshadri.LocalAlgebra.SmoothCurvePrincipal
+import AlgebraicGeometry.Seshadri.LocalAlgebra.IntegralCurveIdeal
 
 namespace OAI
 

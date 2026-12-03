@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.ProjectiveBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.relative.PolynomialFamily
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.ProjectiveBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.PolynomialFamily
 
 /-! # Parameter Specialization -/
 

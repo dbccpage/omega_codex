@@ -1,7 +1,7 @@
 import Mathlib.Data.Fintype.Prod
-import combinatorics.progressions.dynamics.RationalConstraintCountBudget
-import combinatorics.progressions.estimates.FiniteBoundedListEnumeration
-import combinatorics.progressions.estimates.FiniteEnumerationFilter
+import Combinatorics.Progressions.Dynamics.RationalConstraintCountBudget
+import Combinatorics.Progressions.Estimates.FiniteBoundedListEnumeration
+import Combinatorics.Progressions.Estimates.FiniteEnumerationFilter
 
 namespace OAI
 

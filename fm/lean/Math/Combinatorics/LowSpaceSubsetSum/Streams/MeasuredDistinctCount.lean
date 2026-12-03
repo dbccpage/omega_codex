@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.streams.DistinctStreamCount
+import Combinatorics.LowSpaceSubsetSum.Streams.DistinctStreamCount
 
 namespace OAI
 

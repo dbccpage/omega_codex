@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.resolution_hom.Total
-import number_theory.padic_hodge.integral_comparison.BicomplexHorizontalEdge
+import NumberTheory.PadicHodge.IntegralComparison.ResolutionHom.Total
+import NumberTheory.PadicHodge.IntegralComparison.BicomplexHorizontalEdge
 
 /-! # Source Naturality -/
 

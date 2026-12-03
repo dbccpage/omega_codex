@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.geometry.Sphere
+import Analysis.VlasovMaxwell.Geometry.Sphere
 
 namespace OAI
 

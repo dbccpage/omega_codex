@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.FirstCrossing
+import Combinatorics.EditApproximation.Geometry.FirstCrossing
 
 namespace OAI
 

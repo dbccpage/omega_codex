@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedChooserLayout
-import computability.border_vnp.FiniteEvaluatorCubeHostPointers
+import Computability.BorderVNP.DiagonalSignedChooserLayout
+import Computability.BorderVNP.FiniteEvaluatorCubeHostPointers
 
 /-! # Signed host pointers in the reached directory publication -/
 

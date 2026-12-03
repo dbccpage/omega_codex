@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.exploration.Marked
+import Probability.UnimodularPercolation.Exploration.Marked
 
 namespace OAI
 

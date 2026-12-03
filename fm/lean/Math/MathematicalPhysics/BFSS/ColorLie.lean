@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.ColorMatrices
+import MathematicalPhysics.BFSS.ColorMatrices
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AllocatedSlicedProxyLaw
+import Combinatorics.Progressions.Probability.AllocatedSlicedProxyLaw
 
 namespace OAI
 

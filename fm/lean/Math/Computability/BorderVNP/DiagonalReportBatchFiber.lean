@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCheckedCellNative
+import Computability.BorderVNP.DiagonalCheckedCellNative
 
 /-! # The ordered batch of checked reports and genuine private auxiliary tapes -/
 

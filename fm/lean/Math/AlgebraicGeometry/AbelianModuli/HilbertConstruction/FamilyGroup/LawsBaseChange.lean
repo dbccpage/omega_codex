@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.GeometricFamilyGroupOperations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.GeometricFamilyGroupOperations
 
 /-! # Laws Base Change -/
 

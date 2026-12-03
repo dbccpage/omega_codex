@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.calculus.LipschitzFTC
-import geometry.cat0_fillings.reconstruction.Slices
-import geometry.cat0_fillings.reconstruction.AtomGraphs
+import Geometry.CAT0Fillings.Calculus.LipschitzFTC
+import Geometry.CAT0Fillings.Reconstruction.Slices
+import Geometry.CAT0Fillings.Reconstruction.AtomGraphs
 
 namespace OAI
 

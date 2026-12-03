@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.ProEtaleConstant
-import algebraic_geometry.formal_geometry.completion.CohomologyFunctoriality
+import NumberTheory.PadicHodge.GeometricComparison.ProEtaleConstant
+import AlgebraicGeometry.FormalGeometry.Completion.CohomologyFunctoriality
 
 /-! # Pro Etale Pullback -/
 

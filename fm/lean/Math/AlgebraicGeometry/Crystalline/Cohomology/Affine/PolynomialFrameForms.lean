@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.affine.PolynomialFramePD
-import algebraic_geometry.crystalline.cohomology.pd.CoordinateBasis
-import algebraic_geometry.crystalline.cohomology.pd.DeRhamTensor
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.PolynomialFramePD
+import AlgebraicGeometry.Crystalline.Cohomology.PD.CoordinateBasis
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRhamTensor
 
 /-! # Polynomial Frame Forms -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentMountedRotorSpan
-import hierarchy.DescentOriginalPublicOperandBoard
-import hierarchy.DescentNativeFreshRangePlaces
+import Hierarchy.DescentMountedRotorSpan
+import Hierarchy.DescentOriginalPublicOperandBoard
+import Hierarchy.DescentNativeFreshRangePlaces
 
 namespace OAI
 /-! # Transport of the mounted range law to a recorded board and operand configuration -/

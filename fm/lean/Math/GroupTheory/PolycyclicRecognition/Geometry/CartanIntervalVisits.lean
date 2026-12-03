@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanPivotVisits
-import group_theory.polycyclic_recognition.geometry.RootIntervalSampling
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPivotVisits
+import GroupTheory.PolycyclicRecognition.Geometry.RootIntervalSampling
 
 namespace OAI
 

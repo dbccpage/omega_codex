@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.MoserDerivatives
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserDerivatives
 import Mathlib.Topology.Algebra.Module.Determinant
 
 namespace OAI

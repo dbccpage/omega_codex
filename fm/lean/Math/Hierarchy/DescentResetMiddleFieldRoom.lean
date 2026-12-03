@@ -1,5 +1,5 @@
-import hierarchy.DescentResetMiddleCalendar
-import hierarchy.DescentClosedReset
+import Hierarchy.DescentResetMiddleCalendar
+import Hierarchy.DescentClosedReset
 
 namespace OAI
 namespace Hierarchy.DescentDatedAddressBook.ResetMiddle

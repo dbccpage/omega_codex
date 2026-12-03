@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ComplexFactorParameters
-import group_theory.polycyclic_recognition.geometry.CartanRealShadow
+import GroupTheory.PolycyclicRecognition.Algebra.ComplexFactorParameters
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRealShadow
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Algebra.Lie.OfAssociative
 

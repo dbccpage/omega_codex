@@ -3,14 +3,14 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebraic_geometry.stratification.ClosedFiltration
-import algebraic_geometry.smooth.SingularLocusDimension
-import topology.dimension.ClosedSubset
+import AlgebraicGeometry.Stratification.ClosedFiltration
+import AlgebraicGeometry.Smooth.SingularLocusDimension
+import Topology.Dimension.ClosedSubset
 import Mathlib.Topology.NoetherianSpace
-import algebraic_geometry.stratification.AnalytificationIs
-import algebraic_geometry.smooth.AffineRelativeDimension
-import algebraic_geometry.complex_point.Open
-import category_theory.concrete_category.Notation
+import AlgebraicGeometry.Stratification.AnalytificationIs
+import AlgebraicGeometry.Smooth.AffineRelativeDimension
+import AlgebraicGeometry.ComplexPoint.Open
+import CategoryTheory.ConcreteCategory.Notation
 
 /-! # Component Singular Closed Filtration -/
 

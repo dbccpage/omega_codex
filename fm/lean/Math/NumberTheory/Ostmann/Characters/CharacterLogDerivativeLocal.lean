@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.CharacterZeroQuotientLog
+import NumberTheory.Ostmann.ZeroDensity.CharacterZeroQuotientLog
 
 namespace OAI
 

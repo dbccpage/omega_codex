@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.packets.PacketDataDensity
-import analysis.lipschitz_hilbert.trees.SourceLabelScaleEnergy
-import analysis.lipschitz_hilbert.trees.SourceSlottedLattice
-import analysis.lipschitz_hilbert.trees.SourceLatticeScaleEnergy
+import Analysis.LipschitzHilbert.Packets.PacketDataDensity
+import Analysis.LipschitzHilbert.Trees.SourceLabelScaleEnergy
+import Analysis.LipschitzHilbert.Trees.SourceSlottedLattice
+import Analysis.LipschitzHilbert.Trees.SourceLatticeScaleEnergy
 
 namespace OAI
 

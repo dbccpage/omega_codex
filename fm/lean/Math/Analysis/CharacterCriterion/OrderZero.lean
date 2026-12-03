@@ -1,4 +1,4 @@
-import analysis.character_criterion.FlipPath
+import Analysis.CharacterCriterion.FlipPath
 
 namespace OAI
 

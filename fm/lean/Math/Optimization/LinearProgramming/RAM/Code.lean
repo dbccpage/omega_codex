@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Execution
+import Optimization.LinearProgramming.RAM.Execution
 import Lean.Elab.Tactic.Omega
 
 /-! A small assembler for structured RAM programs. The semantics charges every compiled

@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.GridStageContours
-import analysis.circle_domains.selection.SubordinateDustCover
+import Analysis.CircleDomains.Transfer.GridStageContours
+import Analysis.CircleDomains.Selection.SubordinateDustCover
 
 namespace OAI
 

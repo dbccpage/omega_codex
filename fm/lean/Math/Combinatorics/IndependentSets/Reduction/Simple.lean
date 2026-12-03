@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.Model
-import combinatorics.independent_sets.reduction.SamplerParameters
+import Combinatorics.IndependentSets.Model
+import Combinatorics.IndependentSets.Reduction.SamplerParameters
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.FiniteProbability
-import combinatorics.progression_coloring.CyclicBasic
+import Combinatorics.ProgressionColoring.FiniteProbability
+import Combinatorics.ProgressionColoring.CyclicBasic
 import Mathlib.Data.Bool.Basic
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Lean.Elab.Tactic.Omega

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.GlobalDeRhamScalarNaturality
-import number_theory.padic_hodge.geometric_comparison.de_rham.Functor
+import NumberTheory.PadicHodge.GeometricComparison.GlobalDeRhamScalarNaturality
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.Functor
 
 /-! # De Rham Scalar Cover Invariance -/
 

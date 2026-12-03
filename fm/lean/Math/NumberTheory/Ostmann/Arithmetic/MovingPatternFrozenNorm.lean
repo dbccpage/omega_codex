@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.FrozenUnitArithmetic
-import number_theory.ostmann.arithmetic.MovingPatternSpectatorUnits
-import number_theory.ostmann.arithmetic.MovingPatternBulkFrozen
+import NumberTheory.Ostmann.Arithmetic.FrozenUnitArithmetic
+import NumberTheory.Ostmann.Arithmetic.MovingPatternSpectatorUnits
+import NumberTheory.Ostmann.Arithmetic.MovingPatternBulkFrozen
 
 namespace OAI
 

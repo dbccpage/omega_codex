@@ -1,6 +1,6 @@
-import geometry.rcd.transport.ResolvedBranchMixture
-import geometry.rcd.transport.ResolvedSubplanEntropy
-import geometry.rcd.transport.EntropyChordAlgebra
+import Geometry.RCD.Transport.ResolvedBranchMixture
+import Geometry.RCD.Transport.ResolvedSubplanEntropy
+import Geometry.RCD.Transport.EntropyChordAlgebra
 
 namespace OAI
 

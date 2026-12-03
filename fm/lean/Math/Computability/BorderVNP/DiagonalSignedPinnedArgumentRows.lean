@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalJointOwnedCableClock
-import computability.border_vnp.DiagonalSignedPinnedHost
-import computability.border_vnp.DiagonalSignedPublishedWeightImage
-import computability.border_vnp.DiagonalPinnedBroadcastReadback
+import Computability.BorderVNP.DiagonalJointOwnedCableClock
+import Computability.BorderVNP.DiagonalSignedPinnedHost
+import Computability.BorderVNP.DiagonalSignedPublishedWeightImage
+import Computability.BorderVNP.DiagonalPinnedBroadcastReadback
 
 /-! # The genuine signed source publication supplies the pre-call owned clock -/
 

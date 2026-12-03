@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingFreeContinuity
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingFreeContinuity
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 namespace OAI

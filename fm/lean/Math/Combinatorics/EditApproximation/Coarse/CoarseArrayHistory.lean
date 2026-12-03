@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.coarse.CoarseArrayStorage
+import Combinatorics.EditApproximation.Coarse.CoarseArrayStorage
 
 namespace OAI
 

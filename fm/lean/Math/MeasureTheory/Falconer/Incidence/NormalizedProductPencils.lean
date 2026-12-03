@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.CommonRowNormalization
+import MeasureTheory.Falconer.Graphs.CommonRowNormalization
 
 namespace OAI
 

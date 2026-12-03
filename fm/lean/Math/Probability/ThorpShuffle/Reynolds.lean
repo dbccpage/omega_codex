@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.ReciprocalDegrees
+import Probability.ThorpShuffle.ReciprocalDegrees
 
 namespace OAI
 

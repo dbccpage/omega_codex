@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.PackingEstimates
+import Analysis.TracialSplitting.PackingEstimates
 
 namespace OAI
 

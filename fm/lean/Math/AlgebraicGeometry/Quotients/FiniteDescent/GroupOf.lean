@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.Proper
-import algebraic_geometry.quotients.finite_descent.SchemeFiniteness
+import AlgebraicGeometry.Quotients.FiniteDescent.Proper
+import AlgebraicGeometry.Quotients.FiniteDescent.SchemeFiniteness
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Connected
 

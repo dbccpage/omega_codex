@@ -6,7 +6,7 @@ import Mathlib.LinearAlgebra.Basis.Fin
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Ring
 import Mathlib.Topology.Algebra.Module.FiniteDimension
-import algebraic_geometry.plane_curves.AnalyticTaylor
+import AlgebraicGeometry.PlaneCurves.AnalyticTaylor
 
 namespace OAI
 

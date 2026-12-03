@@ -1,5 +1,5 @@
-import analysis.markov_type.OrderedNorm
-import analysis.markov_type.MarkedChains
+import Analysis.MarkovType.OrderedNorm
+import Analysis.MarkovType.MarkedChains
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.NormalizedDivisorFiber
-import algebraic_geometry.cycle_class.thom.normalization.Height
-import algebraic_geometry.cycle_class.thom.PushforwardFiber
+import AlgebraicGeometry.CycleClass.Thom.NormalizedDivisorFiber
+import AlgebraicGeometry.CycleClass.Thom.Normalization.Height
+import AlgebraicGeometry.CycleClass.Thom.PushforwardFiber
 
 /-! # Pushforward -/
 

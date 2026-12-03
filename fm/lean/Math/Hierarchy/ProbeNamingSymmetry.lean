@@ -1,5 +1,5 @@
-import hierarchy.ProbeNamedChainReads
-import linear_algebra.spectral_books.TensorGroupCompose
+import Hierarchy.ProbeNamedChainReads
+import LinearAlgebra.SpectralBooks.TensorGroupCompose
 
 namespace OAI
 /-! # One score table for all physical orders of a finite strip -/

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.QuantumTorusChartCompletion
-import combinatorics.chromatic.walls.TruncatedFactorization
-import combinatorics.chromatic.graded_algebra.KernelTraceLog
+import Combinatorics.Chromatic.Walls.QuantumTorusChartCompletion
+import Combinatorics.Chromatic.Walls.TruncatedFactorization
+import Combinatorics.Chromatic.GradedAlgebra.KernelTraceLog
 
 namespace OAI
 

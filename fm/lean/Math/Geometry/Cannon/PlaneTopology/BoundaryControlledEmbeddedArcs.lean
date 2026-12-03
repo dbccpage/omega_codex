@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.boundary.WordBall
-import geometry.cannon.plane_topology.IncidentEdges
+import Geometry.Cannon.Boundary.WordBall
+import Geometry.Cannon.PlaneTopology.IncidentEdges
 
 namespace OAI
 

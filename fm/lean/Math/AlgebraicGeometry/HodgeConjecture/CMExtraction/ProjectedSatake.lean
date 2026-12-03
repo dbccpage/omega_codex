@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.radial.DualOccurrence
-import representation_theory.hecke.SphericalActionModelInverse
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Radial.DualOccurrence
+import RepresentationTheory.Hecke.SphericalActionModelInverse
 
 /-! # Projected Satake -/
 

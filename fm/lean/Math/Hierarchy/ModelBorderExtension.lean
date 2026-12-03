@@ -1,7 +1,7 @@
-import hierarchy.BorderExtension
-import hierarchy.ModelBorder
-import hierarchy.FormulaParameters
-import hierarchy.ABPParameters
+import Hierarchy.BorderExtension
+import Hierarchy.ModelBorder
+import Hierarchy.FormulaParameters
+import Hierarchy.ABPParameters
 import Mathlib.Algebra.Algebra.ZMod
 import Mathlib.Algebra.Field.ZMod
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.ReducedGlobalBlowupLift
-import algebraic_geometry.resolution.blowups.RegularPrincipalDenseComplement
-import algebraic_geometry.resolution.blowups.affine.OpenBoundaryTransport
-import algebraic_geometry.resolution.blowups.TransformRegularElements
+import AlgebraicGeometry.Resolution.Blowups.ReducedGlobalBlowupLift
+import AlgebraicGeometry.Resolution.Blowups.RegularPrincipalDenseComplement
+import AlgebraicGeometry.Resolution.Blowups.Affine.OpenBoundaryTransport
+import AlgebraicGeometry.Resolution.Blowups.TransformRegularElements
 
 /-! # Affine Global Blowup Lift -/
 

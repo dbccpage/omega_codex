@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.MetricInterpolation
+import Analysis.CircleDomains.Sobolev.MetricInterpolation
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 

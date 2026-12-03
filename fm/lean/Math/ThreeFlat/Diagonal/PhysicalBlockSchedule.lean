@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalStageProgram
-import three_flat.diagonal.BlockDegreeSchedule
+import ThreeFlat.Diagonal.PhysicalStageProgram
+import ThreeFlat.Diagonal.BlockDegreeSchedule
 
 namespace OAI
 /-! # A repeatable physical program from fixed shrink and refresh tables -/

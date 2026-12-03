@@ -1,4 +1,4 @@
-import algebraic_geometry.cycles.functoriality.UnitCap
+import AlgebraicGeometry.Cycles.Functoriality.UnitCap
 
 /-! # Reduction -/
 

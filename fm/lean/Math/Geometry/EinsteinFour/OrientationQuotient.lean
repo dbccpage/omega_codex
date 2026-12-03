@@ -1,5 +1,5 @@
-import geometry.einstein_four.Quotient
-import geometry.einstein_four.Statement
+import Geometry.EinsteinFour.Quotient
+import Geometry.EinsteinFour.Statement
 
 namespace OAI
 

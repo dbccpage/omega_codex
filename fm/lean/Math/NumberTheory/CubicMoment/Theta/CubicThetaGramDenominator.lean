@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaGramRowReindex
+import NumberTheory.CubicMoment.Theta.CubicThetaGramRowReindex
 
 namespace OAI
 

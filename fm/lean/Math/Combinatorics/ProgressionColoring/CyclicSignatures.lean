@@ -1,6 +1,6 @@
-import combinatorics.progression_coloring.Perturbation
-import combinatorics.progression_coloring.KeyMultiplicity
-import combinatorics.progression_coloring.SignatureCounting
+import Combinatorics.ProgressionColoring.Perturbation
+import Combinatorics.ProgressionColoring.KeyMultiplicity
+import Combinatorics.ProgressionColoring.SignatureCounting
 
 namespace OAI
 

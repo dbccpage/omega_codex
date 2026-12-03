@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMCalendarGlobalCalibration
-import hierarchy.ProtocolRAMCalendarGlobalRoom
-import hierarchy.ProtocolRAMCalendarGlobalHeader
-import hierarchy.ProtocolRAMCalendarMount
+import Hierarchy.ProtocolRAMCalendarGlobalCalibration
+import Hierarchy.ProtocolRAMCalendarGlobalRoom
+import Hierarchy.ProtocolRAMCalendarGlobalHeader
+import Hierarchy.ProtocolRAMCalendarMount
 
 namespace OAI
 /-! # Reading the shared score ROM at an actual live native trial -/

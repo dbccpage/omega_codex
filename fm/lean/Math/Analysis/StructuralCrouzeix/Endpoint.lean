@@ -1,5 +1,5 @@
-import analysis.structural_crouzeix.Main
-import analysis.structural_crouzeix.UnitDisk
+import Analysis.StructuralCrouzeix.Main
+import Analysis.StructuralCrouzeix.UnitDisk
 
 namespace OAI
 

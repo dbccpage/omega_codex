@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathsGraph
-import mathematical_physics.continuum_coulomb.quantum.QuantumRoutingSize
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathDegrees
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathsGraph
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRoutingSize
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathDegrees
 
 namespace OAI
 

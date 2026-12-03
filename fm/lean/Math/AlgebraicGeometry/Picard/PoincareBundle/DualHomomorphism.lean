@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.TensorPullback
-import algebraic_geometry.picard.poincare_bundle.product.Homomorphism
-import algebraic_geometry.picard.poincare_bundle.DualMaps
+import AlgebraicGeometry.Picard.PoincareBundle.TensorPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Product.Homomorphism
+import AlgebraicGeometry.Picard.PoincareBundle.DualMaps
 
 /-! # Dual Homomorphism -/
 

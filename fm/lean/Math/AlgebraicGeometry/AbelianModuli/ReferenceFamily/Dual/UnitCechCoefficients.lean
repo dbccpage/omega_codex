@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.UnitCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.cech.OneCocycleValues
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.UnitCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.OneCocycleValues
 import Mathlib.Algebra.Category.Ring.Basic
 
 /-! # Unit Cech Coefficients -/

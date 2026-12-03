@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.dirichlet.FamilyTheorem
-import analysis.fourier.wave_packets.general.family.Padding
+import Analysis.Fourier.WavePackets.Dirichlet.FamilyTheorem
+import Analysis.Fourier.WavePackets.General.Family.Padding
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

@@ -1,6 +1,6 @@
-import three_flat.diagonal.RefreshWidthWriter
-import three_flat.diagonal.CompressorStageMachine
-import three_flat.ram.HeaderScanProcedure
+import ThreeFlat.Diagonal.RefreshWidthWriter
+import ThreeFlat.Diagonal.CompressorStageMachine
+import ThreeFlat.RAM.HeaderScanProcedure
 
 namespace OAI
 /-! # Linked native pre-admission and admitted-output refresh stages -/

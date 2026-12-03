@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.IrreducibleDensity
-import number_theory.quaternion.arithmetic.LieScalarSimplicity
+import NumberTheory.Quaternion.Arithmetic.IrreducibleDensity
+import NumberTheory.Quaternion.Arithmetic.LieScalarSimplicity
 import Mathlib.Algebra.Algebra.Subalgebra.Basic
 
 /-! # Adjoint Associative Density -/

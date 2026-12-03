@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavitySlowDepth
+import Probability.InvariantIsing.Cavity.CavitySlowDepth
 
 namespace OAI
 

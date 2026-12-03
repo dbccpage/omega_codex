@@ -1,5 +1,5 @@
-import probability.signed_sweeps.TypeTrace
-import probability.signed_sweeps.LocalTraceBudget
+import Probability.SignedSweeps.TypeTrace
+import Probability.SignedSweeps.LocalTraceBudget
 
 namespace OAI
 

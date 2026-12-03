@@ -1,5 +1,5 @@
-import computability.border_vnp.CrossingCellWord
-import computability.border_vnp.CrossingProfileScan
+import Computability.BorderVNP.CrossingCellWord
+import Computability.BorderVNP.CrossingProfileScan
 
 /-!
 # Reading a profile selector in a private cell

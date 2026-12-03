@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.CorrugationMetricError
+import Geometry.NodalSets.Charts.CorrugationMetricError
 
 namespace OAI
 

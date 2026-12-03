@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_points.analytic.OpenImmersion
+import AlgebraicGeometry.ComplexPoints.Analytic.OpenImmersion
 import Mathlib.Topology.LocalAtTarget
 
 /-! # Analytic Restriction -/

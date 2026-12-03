@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.cones.TwoConeRestriction
+import Algebra.AuslanderReiten.Cones.TwoConeRestriction
 
 namespace OAI
 

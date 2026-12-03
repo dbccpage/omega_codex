@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineCloudCount
-import combinatorics.independent_sets.machines.MachineCeilingPower
+import Combinatorics.IndependentSets.Machines.MachineCloudCount
+import Combinatorics.IndependentSets.Machines.MachineCeilingPower
 
 namespace OAI
 

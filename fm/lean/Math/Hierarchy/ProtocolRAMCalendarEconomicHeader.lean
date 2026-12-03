@@ -1,7 +1,7 @@
-import hierarchy.ProbeDiscrepancyLayout
-import hierarchy.ProtocolRAMCalendarStripMenuBoot
-import hierarchy.ProtocolRAMCalendarStripTrees
-import hierarchy.ProtocolRAMCalendarStripArena
+import Hierarchy.ProbeDiscrepancyLayout
+import Hierarchy.ProtocolRAMCalendarStripMenuBoot
+import Hierarchy.ProtocolRAMCalendarStripTrees
+import Hierarchy.ProtocolRAMCalendarStripArena
 
 namespace OAI
 /-! # One layout for the immutable inputs of every chronological repair and replay -/

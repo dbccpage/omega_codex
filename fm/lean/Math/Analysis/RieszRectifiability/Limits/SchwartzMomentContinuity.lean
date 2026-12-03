@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.SchwartzFirstMomentTails
+import Analysis.RieszRectifiability.Kernel.SchwartzFirstMomentTails
 
 namespace OAI
 

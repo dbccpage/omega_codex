@@ -1,5 +1,5 @@
-import three_flat.ram.PhysicalPinsNumeric
-import three_flat.diagonal.ApproximateImage
+import ThreeFlat.RAM.PhysicalPinsNumeric
+import ThreeFlat.Diagonal.ApproximateImage
 
 namespace OAI
 /-! # Decoding the eight fields of an aligned physical tick row -/

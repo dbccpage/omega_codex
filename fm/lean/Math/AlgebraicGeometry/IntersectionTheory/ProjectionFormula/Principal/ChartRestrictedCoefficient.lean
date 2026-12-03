@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.principal.ChartComponentSum
-import algebraic_geometry.intersection_theory.projection_formula.NestedGenericRatio
-import algebraic_geometry.intersection_theory.projection_formula.principal.WeightDifference
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.ChartComponentSum
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.NestedGenericRatio
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.WeightDifference
 
 /-! # Chart Restricted Coefficient -/
 

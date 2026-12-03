@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.reduction.HighVectorsSeparated
+import Computability.VertexCover.Reduction.HighVectorsSeparated
 
 namespace OAI
 

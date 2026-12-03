@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.PhaseSelection
+import Analysis.LipschitzHilbert.Phase.PhaseSelection
 
 namespace OAI
 

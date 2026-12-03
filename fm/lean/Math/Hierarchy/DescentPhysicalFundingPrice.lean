@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalFundingVolume
-import hierarchy.DescentResetClippedDatePrice
-import hierarchy.DescentPackedChunkWork
+import Hierarchy.DescentPhysicalFundingVolume
+import Hierarchy.DescentResetClippedDatePrice
+import Hierarchy.DescentPackedChunkWork
 
 namespace OAI
 /-! Funding on two independently selected input and output pitches. -/

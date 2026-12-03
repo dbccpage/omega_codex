@@ -1,5 +1,5 @@
-import hierarchy.DescentReturnTailNumbers
-import hierarchy.DescentFundedReturnVenue
+import Hierarchy.DescentReturnTailNumbers
+import Hierarchy.DescentFundedReturnVenue
 
 namespace OAI
 /-! # Word charge of the successor, metadata, operand output, and final pair-count clock -/

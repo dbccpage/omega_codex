@@ -1,5 +1,5 @@
-import geometry.rcd.metric.ModelVolumeComparison
-import geometry.rcd.metric.VolumeDensity
+import Geometry.RCD.Metric.ModelVolumeComparison
+import Geometry.RCD.Metric.VolumeDensity
 import Mathlib.Topology.Order.Monotone
 
 namespace OAI

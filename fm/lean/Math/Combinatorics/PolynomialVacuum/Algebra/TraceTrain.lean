@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.RowCircuit
+import Combinatorics.PolynomialVacuum.Algebra.RowCircuit
 
 namespace OAI
 

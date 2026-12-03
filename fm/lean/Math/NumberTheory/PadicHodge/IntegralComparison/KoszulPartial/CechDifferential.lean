@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.koszul_partial.Differential
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPartial.Differential
 
 /-! # Cech Differential -/
 

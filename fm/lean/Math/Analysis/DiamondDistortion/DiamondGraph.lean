@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.ForestModels
+import Analysis.DiamondDistortion.ForestModels
 
 namespace OAI
 

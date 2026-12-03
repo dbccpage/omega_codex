@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.ResolutionExactImage
-import algebraic_geometry.sheaf_cohomology.cech.AcyclicResolution
-import algebraic_geometry.sheaf_cohomology.cech.TopCatRestrict
+import AlgebraicGeometry.Comparison.Betti.ResolutionExactImage
+import AlgebraicGeometry.SheafCohomology.Cech.AcyclicResolution
+import AlgebraicGeometry.SheafCohomology.Cech.TopCatRestrict
 
 /-! # Flasque Resolution Open Sections -/
 

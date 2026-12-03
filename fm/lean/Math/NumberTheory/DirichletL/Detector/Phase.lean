@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.Foundation
+import NumberTheory.DirichletL.Foundation
 
 namespace OAI
 

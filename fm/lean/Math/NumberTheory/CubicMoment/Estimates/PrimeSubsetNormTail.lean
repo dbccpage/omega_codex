@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.NormSeries
-import number_theory.cubic_moment.estimates.SieveMobius
+import NumberTheory.CubicMoment.Estimates.NormSeries
+import NumberTheory.CubicMoment.Estimates.SieveMobius
 
 namespace OAI
 

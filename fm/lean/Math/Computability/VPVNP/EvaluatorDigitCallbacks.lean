@@ -1,5 +1,5 @@
-import computability.vpvnp.EvaluatorDigitRepeat
-import computability.vpvnp.RAMTapeWordSlice
+import Computability.VPVNP.EvaluatorDigitRepeat
+import Computability.VPVNP.RAMTapeWordSlice
 
 /-!
 # Iterating a branching evaluator callback by a binary digit

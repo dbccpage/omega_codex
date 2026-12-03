@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.LinearFrameCalculus
-import geometry.prescribed_potential.TracePositivity
+import Geometry.PrescribedPotential.LinearFrameCalculus
+import Geometry.PrescribedPotential.TracePositivity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import ring_theory.bass_trace.TraceRank
-import ring_theory.bass_trace.RegularRepresentation
-import ring_theory.bass_trace.CoefficientDescent
+import RingTheory.BassTrace.TraceRank
+import RingTheory.BassTrace.RegularRepresentation
+import RingTheory.BassTrace.CoefficientDescent
 
 namespace OAI
 

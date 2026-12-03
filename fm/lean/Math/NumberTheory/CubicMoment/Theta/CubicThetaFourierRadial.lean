@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaFourierMode
-import number_theory.cubic_moment.theta.CubicThetaRadialEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaFourierMode
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialEnergy
 
 namespace OAI
 

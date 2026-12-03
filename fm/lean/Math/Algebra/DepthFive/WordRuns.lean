@@ -1,4 +1,4 @@
-import algebra.depth_five.WordSwitches
+import Algebra.DepthFive.WordSwitches
 
 namespace OAI
 

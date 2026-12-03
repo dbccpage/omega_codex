@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.InitialCyclicCommutantNeighbor
-import analysis.kadison_kastler.CyclicCommonMatrixStages
-import analysis.kadison_kastler.MatrixCommonPositionData
-import analysis.kadison_kastler.RelativeIrreducibilityTransport
+import Analysis.KadisonKastler.InitialCyclicCommutantNeighbor
+import Analysis.KadisonKastler.CyclicCommonMatrixStages
+import Analysis.KadisonKastler.MatrixCommonPositionData
+import Analysis.KadisonKastler.RelativeIrreducibilityTransport
 
 namespace OAI
 

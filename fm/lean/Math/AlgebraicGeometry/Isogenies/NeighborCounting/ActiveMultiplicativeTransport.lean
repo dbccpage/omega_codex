@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ActiveEtaleTransport
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryFactorization
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ActiveEtaleTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryFactorization
 
 /-! # Active Multiplicative Transport -/
 

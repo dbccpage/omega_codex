@@ -1,5 +1,5 @@
-import hierarchy.DescentBitDescription
-import hierarchy.DescentNetworkWorld
+import Hierarchy.DescentBitDescription
+import Hierarchy.DescentNetworkWorld
 
 namespace OAI
 /-! The original marked-world bit description and its dependent type of physical recipe nodes. -/

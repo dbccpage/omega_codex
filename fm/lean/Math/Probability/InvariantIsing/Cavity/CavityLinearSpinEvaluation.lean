@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityProjectedPair
-import probability.invariant_ising.fields.FieldSpinMeasurability
+import Probability.InvariantIsing.Cavity.CavityProjectedPair
+import Probability.InvariantIsing.Fields.FieldSpinMeasurability
 
 namespace OAI
 

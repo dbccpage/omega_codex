@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceMemoryPacketInputs
-import three_flat.diagonal.TracePhysicalPorts
-import three_flat.diagonal.TraceMemoryPassCircuit
+import ThreeFlat.Diagonal.TraceMemoryPacketInputs
+import ThreeFlat.Diagonal.TracePhysicalPorts
+import ThreeFlat.Diagonal.TraceMemoryPassCircuit
 
 namespace OAI
 /-! # Physical CPU and public header pins drive the distributed memory checker -/

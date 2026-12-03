@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.acyclic.SectionTransportFactor
-import number_theory.padic_hodge.integral_comparison.sheaf.ExtRestrictionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.SectionTransportFactor
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.ExtRestrictionCoordinates
 
 /-! # Ext Transport Coordinates -/
 

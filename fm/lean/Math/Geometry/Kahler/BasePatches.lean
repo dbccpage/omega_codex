@@ -1,4 +1,4 @@
-import geometry.kahler.BaseTestAveraging
+import Geometry.Kahler.BaseTestAveraging
 
 namespace OAI
 

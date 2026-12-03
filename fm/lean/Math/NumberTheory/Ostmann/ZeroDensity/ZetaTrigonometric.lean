@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.ZetaNearZeroBound
-import number_theory.ostmann.zero_density.ComplexCharacterTrigonometric
-import number_theory.ostmann.zero_density.NonquadraticZeroBound
+import NumberTheory.Ostmann.ZeroDensity.ZetaNearZeroBound
+import NumberTheory.Ostmann.ZeroDensity.ComplexCharacterTrigonometric
+import NumberTheory.Ostmann.ZeroDensity.NonquadraticZeroBound
 
 namespace OAI
 

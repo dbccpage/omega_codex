@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.Dirichlet
+import Optimization.LinearProgramming.Lattice.Dirichlet
 import Mathlib.Algebra.Order.Round
 
 /-! A bounded, executable reference implementation of simultaneous rational approximation. -/

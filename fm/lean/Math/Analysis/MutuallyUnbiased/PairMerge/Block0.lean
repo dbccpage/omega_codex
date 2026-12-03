@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.certificate.IntegerMerge
-import analysis.mutually_unbiased.pair_data.Data
+import Analysis.MutuallyUnbiased.Certificate.IntegerMerge
+import Analysis.MutuallyUnbiased.PairData.Data
 
 namespace OAI
 

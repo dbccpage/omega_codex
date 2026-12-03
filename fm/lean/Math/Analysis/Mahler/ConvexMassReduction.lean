@@ -1,6 +1,6 @@
-import analysis.mahler.ConvexENNRealTransfer
-import analysis.mahler.ConvexPolarBody
-import analysis.mahler.SpecialMassBridge
+import Analysis.Mahler.ConvexENNRealTransfer
+import Analysis.Mahler.ConvexPolarBody
+import Analysis.Mahler.SpecialMassBridge
 
 namespace OAI
 

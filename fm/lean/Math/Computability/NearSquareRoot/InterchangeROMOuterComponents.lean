@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMFamilyComponents
-import computability.near_square_root.InterchangeROMOuterSelected
-import computability.near_square_root.InterchangeROMOuterRulersTemplate
+import Computability.NearSquareRoot.InterchangeROMFamilyComponents
+import Computability.NearSquareRoot.InterchangeROMOuterSelected
+import Computability.NearSquareRoot.InterchangeROMOuterRulersTemplate
 
 /-! # Concrete native component certificates for the selected family -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.PointProjection
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EvaluatedNeighborSpecialization
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ProjectedLiftReduction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.PointProjection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EvaluatedNeighborSpecialization
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ProjectedLiftReduction
 
 /-! # Evaluated Lift Projection -/
 

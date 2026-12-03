@@ -1,6 +1,6 @@
-import analysis.fourier.wave_packets.PeriodicDirichlet
-import analysis.pde.dirichlet.closed.Admissible
-import analysis.pde.dirichlet.periodic.SmoothJet
+import Analysis.Fourier.WavePackets.PeriodicDirichlet
+import Analysis.PDE.Dirichlet.Closed.Admissible
+import Analysis.PDE.Dirichlet.Periodic.SmoothJet
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

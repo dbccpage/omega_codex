@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.probability.ConditionalOrderVariance
-import combinatorics.balanced_ryser.profiles.MarkedExposure
-import combinatorics.balanced_ryser.profiles.ProfileDetectionConcentration
+import Combinatorics.BalancedRyser.Probability.ConditionalOrderVariance
+import Combinatorics.BalancedRyser.Profiles.MarkedExposure
+import Combinatorics.BalancedRyser.Profiles.ProfileDetectionConcentration
 
 namespace OAI
 

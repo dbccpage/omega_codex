@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.ScalarImageIdentification
-import analysis.circle_domains.transfer.TransportedRealCoordinates
+import Analysis.CircleDomains.Transfer.ScalarImageIdentification
+import Analysis.CircleDomains.Transfer.TransportedRealCoordinates
 
 namespace OAI
 

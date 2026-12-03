@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTSparseContourScale
+import NumberTheory.TwoPoint.ShortIntervals.MRTSparseContourScale
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

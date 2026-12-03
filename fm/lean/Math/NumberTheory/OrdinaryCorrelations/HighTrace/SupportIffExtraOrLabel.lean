@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.ListSupport
-import number_theory.ordinary_correlations.high_trace.LastEdge
+import NumberTheory.OrdinaryCorrelations.HighTrace.ListSupport
+import NumberTheory.OrdinaryCorrelations.HighTrace.LastEdge
 
 namespace OAI
 

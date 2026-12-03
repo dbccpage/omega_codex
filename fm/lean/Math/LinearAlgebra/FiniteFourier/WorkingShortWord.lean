@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.WorkingGroup
-import linear_algebra.finite_fourier.RadixButterfly
-import linear_algebra.finite_fourier.GridFactorWord
+import LinearAlgebra.FiniteFourier.WorkingGroup
+import LinearAlgebra.FiniteFourier.RadixButterfly
+import LinearAlgebra.FiniteFourier.GridFactorWord
 
 /-! # Fourier words on the short coprime factors
 

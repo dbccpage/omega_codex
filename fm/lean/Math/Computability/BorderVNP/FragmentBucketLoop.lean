@@ -1,4 +1,4 @@
-import computability.border_vnp.FragmentBucketLayout
+import Computability.BorderVNP.FragmentBucketLayout
 
 /-! # Running a native counting-sort pass over its actual finite input bound -/
 

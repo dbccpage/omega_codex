@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarPreparedPacket
-import computability.border_vnp.PackedFrozenOriginalCellOwner
+import Computability.BorderVNP.DiagonalCalendarPreparedPacket
+import Computability.BorderVNP.PackedFrozenOriginalCellOwner
 
 /-! # The selected network’s original private boxes on a physical calendar return -/
 

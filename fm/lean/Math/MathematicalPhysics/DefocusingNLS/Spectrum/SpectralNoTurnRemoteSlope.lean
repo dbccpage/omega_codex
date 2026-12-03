@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralNoTurnBounds
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNoTurnBounds
 
 namespace OAI
 

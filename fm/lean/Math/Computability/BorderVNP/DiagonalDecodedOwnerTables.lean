@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalDecodedPrefixOwnership
-import computability.border_vnp.DiagonalNativeJoinedRows
+import Computability.BorderVNP.DiagonalDecodedPrefixOwnership
+import Computability.BorderVNP.DiagonalNativeJoinedRows
 
 /-! # The controller's returned owner table on every recovered positive prefix -/
 

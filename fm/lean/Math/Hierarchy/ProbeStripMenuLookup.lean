@@ -1,5 +1,5 @@
-import hierarchy.ProbeStripMenu
-import hierarchy.ProtocolRAMRowChoice
+import Hierarchy.ProbeStripMenu
+import Hierarchy.ProtocolRAMRowChoice
 
 namespace OAI
 /-! # One-indexed native lookup for the original finite strip menu -/

@@ -1,8 +1,8 @@
-import hierarchy.DescentDatedSeedExtent
-import hierarchy.DescentDatedSeedNodes
-import hierarchy.DescentDatedSeedStartup
-import hierarchy.DescentOperandSeedPhysical
-import hierarchy.DescentDatedPublicFloor
+import Hierarchy.DescentDatedSeedExtent
+import Hierarchy.DescentDatedSeedNodes
+import Hierarchy.DescentDatedSeedStartup
+import Hierarchy.DescentOperandSeedPhysical
+import Hierarchy.DescentDatedPublicFloor
 
 namespace OAI
 /-! # The first public age starts after the issued seed, its argument book and the actual roster -/

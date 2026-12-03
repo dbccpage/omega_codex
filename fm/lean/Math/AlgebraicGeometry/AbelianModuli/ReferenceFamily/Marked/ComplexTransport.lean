@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.marked.PeriodTransport
-import algebraic_geometry.abelian_moduli.reference_family.EmbeddingMatrixTransport
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.EmbeddingSigns
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Marked.PeriodTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EmbeddingMatrixTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.EmbeddingSigns
 
 /-! # Complex Transport -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.SelectedDensityAmbientProductFourier
-import combinatorics.progressions.polynomial.PolynomialCoefficientDensityMass
+import Combinatorics.Progressions.Fourier.SelectedDensityAmbientProductFourier
+import Combinatorics.Progressions.Polynomial.PolynomialCoefficientDensityMass
 
 namespace OAI
 

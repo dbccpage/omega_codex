@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.PhysicalSmallGraph
-import combinatorics.contingency_tables.transport.FiniteSupportEnergy
+import Combinatorics.ContingencyTables.Sampling.PhysicalSmallGraph
+import Combinatorics.ContingencyTables.Transport.FiniteSupportEnergy
 
 namespace OAI
 

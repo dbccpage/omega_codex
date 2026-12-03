@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.SingleStationaryRadial
-import measure_theory.falconer.angular.StationaryProductIntegral
+import MeasureTheory.Falconer.Angular.SingleStationaryRadial
+import MeasureTheory.Falconer.Angular.StationaryProductIntegral
 
 namespace OAI
 

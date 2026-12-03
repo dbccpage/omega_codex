@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.AttachmentOldCodeLaws
-import set_theory.partition_principle.forcing.SmallCodedMeetActions
-import set_theory.partition_principle.transfinite.FinalInsertionStages
+import SetTheory.PartitionPrinciple.Definability.AttachmentOldCodeLaws
+import SetTheory.PartitionPrinciple.Forcing.SmallCodedMeetActions
+import SetTheory.PartitionPrinciple.Transfinite.FinalInsertionStages
 
 namespace OAI
 

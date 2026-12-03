@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalExternalFragmentHostWords
+import Computability.BorderVNP.DiagonalExternalFragmentHostWords
 import Mathlib.Order.Preorder.Finite
 
 /-! # The common physical rank of a crossing edge in every native team's scan -/

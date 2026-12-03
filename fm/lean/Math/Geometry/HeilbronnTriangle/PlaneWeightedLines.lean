@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.PlaneLineMatrices
+import Geometry.HeilbronnTriangle.PlaneLineMatrices
 
 namespace OAI
 

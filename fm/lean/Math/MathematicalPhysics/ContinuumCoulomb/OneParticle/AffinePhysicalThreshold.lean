@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.CenteredPhysicalThresholdProgram
-import mathematical_physics.continuum_coulomb.programs.CoulombPairSumProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.CenteredPhysicalThresholdProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.CoulombPairSumProgram
 
 namespace OAI
 

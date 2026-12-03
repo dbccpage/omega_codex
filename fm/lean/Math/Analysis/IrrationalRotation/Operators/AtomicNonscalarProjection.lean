@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.ConcreteSpectral
-import analysis.irrational_rotation.operators.JointEigenprojection
+import Analysis.IrrationalRotation.Model.ConcreteSpectral
+import Analysis.IrrationalRotation.Operators.JointEigenprojection
 
 namespace OAI
 

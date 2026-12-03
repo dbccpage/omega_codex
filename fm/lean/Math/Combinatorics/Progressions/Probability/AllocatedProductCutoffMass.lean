@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AllocatedUniformGridVolumeCap
+import Combinatorics.Progressions.Sampling.AllocatedUniformGridVolumeCap
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentOriginalFundedSetup
+import Hierarchy.DescentOriginalFundedSetup
 
 namespace OAI
 /-! # Funded reset tables over the full family of purchased cutoff parameters -/

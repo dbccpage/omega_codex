@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveDualAggregateBlocks
-import number_theory.ostmann.QuadraticSieveDualAggregateBoundary
+import NumberTheory.Ostmann.QuadraticSieveDualAggregateBlocks
+import NumberTheory.Ostmann.QuadraticSieveDualAggregateBoundary
 
 namespace OAI
 

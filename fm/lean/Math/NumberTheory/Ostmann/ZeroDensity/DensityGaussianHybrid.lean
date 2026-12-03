@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.DensityShiftedHybrid
-import number_theory.ostmann.zero_density.DensityGaussianCauchy
+import NumberTheory.Ostmann.ZeroDensity.DensityShiftedHybrid
+import NumberTheory.Ostmann.ZeroDensity.DensityGaussianCauchy
 
 namespace OAI
 

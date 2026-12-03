@@ -1,5 +1,5 @@
-import hierarchy.DescentRetainedHomeMover
-import hierarchy.DescentRetainedTargetPlacementRead
+import Hierarchy.DescentRetainedHomeMover
+import Hierarchy.DescentRetainedTargetPlacementRead
 
 namespace OAI
 /-! # Read the filtered previous primitive word after the date's actual target compaction -/

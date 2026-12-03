@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleMachine
-import computability.near_square_root.ScheduleCharges
+import Computability.NearSquareRoot.ScheduleMachine
+import Computability.NearSquareRoot.ScheduleCharges
 
 /-!
 # Correctness, time, and space of the physical round loop

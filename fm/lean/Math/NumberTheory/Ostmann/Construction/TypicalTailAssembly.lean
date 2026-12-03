@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.SimultaneousTailTests
+import NumberTheory.Ostmann.Construction.SimultaneousTailTests
 
 namespace OAI
 

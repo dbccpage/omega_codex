@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousFiniteRankLimit
-import mathematical_physics.defocusing_nls.linear.HomogeneousFiniteRankEigen
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFiniteRankLimit
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFiniteRankEigen
 
 namespace OAI
 

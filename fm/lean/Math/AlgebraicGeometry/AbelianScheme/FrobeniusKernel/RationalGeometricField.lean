@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.RationalResidueField
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.RationalResidueField
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-! # Rational Geometric Field -/

@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.RegularPhaseSides
-import analysis.circle_domains.topology.AnalyticCircleImage
+import Analysis.CircleDomains.Reflection.RegularPhaseSides
+import Analysis.CircleDomains.Topology.AnalyticCircleImage
 
 namespace OAI
 

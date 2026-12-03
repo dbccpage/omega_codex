@@ -1,7 +1,7 @@
-import representation_theory.weil.local.ComplexPowerGaussian
-import representation_theory.weil.local.ComplexTransportedNorm
-import representation_theory.weil.local.FieldCoordinates
-import representation_theory.weil.local.ArchimedeanKernel
+import RepresentationTheory.Weil.Local.ComplexPowerGaussian
+import RepresentationTheory.Weil.Local.ComplexTransportedNorm
+import RepresentationTheory.Weil.Local.FieldCoordinates
+import RepresentationTheory.Weil.Local.ArchimedeanKernel
 
 /-! # Complex Field Gaussian -/
 

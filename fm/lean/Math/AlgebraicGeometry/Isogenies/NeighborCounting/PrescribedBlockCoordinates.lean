@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.canonical.OppositeRestriction
+import AlgebraicGeometry.Isogenies.NeighborCounting.Canonical.OppositeRestriction
 
 /-! # Prescribed Block Coordinates -/
 

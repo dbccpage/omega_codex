@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.Archimedean
+import RepresentationTheory.Hecke.RadialDilation.Archimedean
 
 /-! # Complexification -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalEnrichedInstalledTags
-import computability.border_vnp.DiagonalInnerTagModels
-import computability.border_vnp.DiagonalEnrichedOuterReplay
+import Computability.BorderVNP.DiagonalEnrichedInstalledTags
+import Computability.BorderVNP.DiagonalInnerTagModels
+import Computability.BorderVNP.DiagonalEnrichedOuterReplay
 
 /-! # Private birth observations after one entire compiled enriched epoch -/
 

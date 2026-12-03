@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.CenterCorrection
-import number_theory.ostmann.quadratic_center.CenteredQuadraticSum
-import number_theory.ostmann.supply.FiniteParseval
+import NumberTheory.Ostmann.QuadraticCenter.CenterCorrection
+import NumberTheory.Ostmann.QuadraticCenter.CenteredQuadraticSum
+import NumberTheory.Ostmann.Supply.FiniteParseval
 
 namespace OAI
 

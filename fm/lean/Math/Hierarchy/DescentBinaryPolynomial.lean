@@ -1,4 +1,4 @@
-import hierarchy.DescentGLPrefix
+import Hierarchy.DescentGLPrefix
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.Polynomial.BigOperators
 import Mathlib.Algebra.Polynomial.Degree.Operations

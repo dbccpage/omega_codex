@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.replicas.MatrixReplicaBridge
-import probability.sk_barriers.replicas.TriplePerturbation
-import probability.sk_barriers.replicas.PairFactor
+import Probability.SKBarriers.Replicas.MatrixReplicaBridge
+import Probability.SKBarriers.Replicas.TriplePerturbation
+import Probability.SKBarriers.Replicas.PairFactor
 
 namespace OAI
 

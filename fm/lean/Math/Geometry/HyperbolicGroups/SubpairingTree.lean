@@ -1,11 +1,11 @@
 import Mathlib
-import geometry.hyperbolic_groups.PictureMap
-import geometry.hyperbolic_groups.CycleCount
-import geometry.hyperbolic_groups.InvolutionPairs
-import geometry.hyperbolic_groups.PairingTreeCotree
-import geometry.hyperbolic_groups.PictureDual
-import geometry.hyperbolic_groups.PlanarSubpairing
-import geometry.hyperbolic_groups.SubpairingGraph
+import Geometry.HyperbolicGroups.PictureMap
+import Geometry.HyperbolicGroups.CycleCount
+import Geometry.HyperbolicGroups.InvolutionPairs
+import Geometry.HyperbolicGroups.PairingTreeCotree
+import Geometry.HyperbolicGroups.PictureDual
+import Geometry.HyperbolicGroups.PlanarSubpairing
+import Geometry.HyperbolicGroups.SubpairingGraph
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.bridge.BridgeWordMass
-import combinatorics.polynomial_vacuum.cylinder.Lift
+import Combinatorics.PolynomialVacuum.Bridge.BridgeWordMass
+import Combinatorics.PolynomialVacuum.Cylinder.Lift
 
 namespace OAI
 

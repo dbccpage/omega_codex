@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.CompactSobolevCutoff
-import analysis.circle_domains.sobolev.CompactMollifierSampling
+import Analysis.CircleDomains.Sobolev.CompactSobolevCutoff
+import Analysis.CircleDomains.Sobolev.CompactMollifierSampling
 
 namespace OAI
 

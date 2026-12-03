@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.EnergyStates
+import LinearAlgebra.SpectralBooks.EnergyStates
 
 /-! # Exponential control of the two energy tails
 

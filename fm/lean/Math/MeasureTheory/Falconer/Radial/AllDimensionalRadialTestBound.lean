@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.SurfaceTestNorm
-import measure_theory.falconer.radial.EuclideanRadialDensity
+import MeasureTheory.Falconer.Geometry.SurfaceTestNorm
+import MeasureTheory.Falconer.Radial.EuclideanRadialDensity
 
 namespace OAI
 

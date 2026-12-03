@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverMotionFrames
-import computability.border_vnp.StackFramePairCode
+import Computability.BorderVNP.CoverMotionFrames
+import Computability.BorderVNP.StackFramePairCode
 
 /-! # Multiplication and projection on deck wires
 

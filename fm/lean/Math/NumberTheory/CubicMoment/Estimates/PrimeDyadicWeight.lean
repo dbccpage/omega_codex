@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.PrimeLogWindowCost
-import number_theory.cubic_moment.estimates.LogSchwartzWeight
-import number_theory.cubic_moment.estimates.MellinPrimeControl
+import NumberTheory.CubicMoment.Estimates.PrimeLogWindowCost
+import NumberTheory.CubicMoment.Estimates.LogSchwartzWeight
+import NumberTheory.CubicMoment.Estimates.MellinPrimeControl
 
 namespace OAI
 

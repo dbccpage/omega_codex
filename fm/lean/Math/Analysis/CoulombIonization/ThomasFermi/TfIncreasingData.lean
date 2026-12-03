@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.TfReactionCoefficient
+import Analysis.CoulombIonization.ThomasFermi.TfReactionCoefficient
 
 namespace OAI
 

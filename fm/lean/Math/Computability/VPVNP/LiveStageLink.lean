@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMUniform
+import Computability.VPVNP.RAMUniform
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Nat.Log
 

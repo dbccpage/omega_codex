@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereEnergyForm
-import geometry.nodal_sets.elliptic.CompactFirstJetFunctionalLimit
+import Geometry.NodalSets.Charts.SphereEnergyForm
+import Geometry.NodalSets.Elliptic.CompactFirstJetFunctionalLimit
 
 namespace OAI
 

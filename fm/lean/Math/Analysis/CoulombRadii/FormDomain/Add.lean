@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.HardyMollifier
+import Analysis.CoulombRadii.FormDomain.HardyMollifier
 
 namespace OAI
 

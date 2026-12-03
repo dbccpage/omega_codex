@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.ActualDistanceChildEnergy
-import measure_theory.falconer.estimates.DistanceProfileFactor
-import measure_theory.falconer.graphs.ActualProductEnergyFinite
+import MeasureTheory.Falconer.Graphs.ActualDistanceChildEnergy
+import MeasureTheory.Falconer.Estimates.DistanceProfileFactor
+import MeasureTheory.Falconer.Graphs.ActualProductEnergyFinite
 
 namespace OAI
 

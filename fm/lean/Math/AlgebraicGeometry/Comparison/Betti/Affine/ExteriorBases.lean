@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.affine.ExteriorRestrictions
-import algebraic_geometry.comparison.betti.module.FrameBases
+import AlgebraicGeometry.Comparison.Betti.Affine.ExteriorRestrictions
+import AlgebraicGeometry.Comparison.Betti.Module.FrameBases
 
 /-! # Exterior Bases -/
 

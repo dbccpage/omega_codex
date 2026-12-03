@@ -1,8 +1,8 @@
-import number_theory.ordinary_correlations.high_trace.Splice
-import number_theory.ordinary_correlations.high_trace.EdgeInjective
-import number_theory.ordinary_correlations.high_trace.LabelPrimeSetEraseProduct
-import number_theory.ordinary_correlations.high_trace.CoordinateEquiv
-import number_theory.ordinary_correlations.high_trace.CoefficientEqSingle
+import NumberTheory.OrdinaryCorrelations.HighTrace.Splice
+import NumberTheory.OrdinaryCorrelations.HighTrace.EdgeInjective
+import NumberTheory.OrdinaryCorrelations.HighTrace.LabelPrimeSetEraseProduct
+import NumberTheory.OrdinaryCorrelations.HighTrace.CoordinateEquiv
+import NumberTheory.OrdinaryCorrelations.HighTrace.CoefficientEqSingle
 
 namespace OAI
 

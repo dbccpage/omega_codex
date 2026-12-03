@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.FixedNegativeQuotient
-import algebraic_geometry.sheaf_cohomology.projective.PairedTwistEquivalence
-import algebraic_geometry.sheaf_cohomology.projective.PositiveTwistEquivalence
+import AlgebraicGeometry.SheafCohomology.Projective.FixedNegativeQuotient
+import AlgebraicGeometry.SheafCohomology.Projective.PairedTwistEquivalence
+import AlgebraicGeometry.SheafCohomology.Projective.PositiveTwistEquivalence
 
 /-! # Bounded Negative Quotient -/
 

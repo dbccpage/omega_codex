@@ -1,7 +1,7 @@
-import computability.near_square_root.ScheduleStagingProduct
-import computability.near_square_root.ScheduleStagingFailureDigit
-import computability.near_square_root.ScheduleStagingFailure
-import computability.near_square_root.ScheduleChunkCompare
+import Computability.NearSquareRoot.ScheduleStagingProduct
+import Computability.NearSquareRoot.ScheduleStagingFailureDigit
+import Computability.NearSquareRoot.ScheduleStagingFailure
+import Computability.NearSquareRoot.ScheduleChunkCompare
 
 /-! # Finite, fenced physical candidates on a shared alphabet and tape bank -/
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.chord_graph.BoundedPatchReplacementWiring
-import computability.vpvnp.RAMSerialization
+import LinearAlgebra.SpectralBooks.ChordGraph.BoundedPatchReplacementWiring
+import Computability.VPVNP.RAMSerialization
 
 namespace OAI
 /-! # Bit coordinates at a vertex of a chord graph -/

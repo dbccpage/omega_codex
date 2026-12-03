@@ -1,4 +1,4 @@
-import combinatorics.edit_distance.PrimeDisplacement
+import Combinatorics.EditDistance.PrimeDisplacement
 
 namespace OAI
 

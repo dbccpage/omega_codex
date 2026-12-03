@@ -1,4 +1,4 @@
-import geometry.rcd.heat.ScaledCompactReferenceBounds
+import Geometry.RCD.Heat.ScaledCompactReferenceBounds
 
 namespace OAI
 

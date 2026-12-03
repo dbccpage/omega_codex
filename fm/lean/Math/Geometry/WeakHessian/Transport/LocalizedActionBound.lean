@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.LocalizedCertificate
-import geometry.weak_hessian.heat_flow.PlanHeatEntropy
+import Geometry.WeakHessian.LocalBounds.LocalizedCertificate
+import Geometry.WeakHessian.HeatFlow.PlanHeatEntropy
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalCorrectionCanonical
-import computability.near_square_root.InterchangeROMRepairPhysicalSelected
-import computability.near_square_root.InterchangeROMStageVerifyPayload
-import computability.near_square_root.InterchangeROMStageVolume
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalCorrectionCanonical
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSelected
+import Computability.NearSquareRoot.InterchangeROMStageVerifyPayload
+import Computability.NearSquareRoot.InterchangeROMStageVolume
 
 /-! # Execution of the selected correction instruction on its two packed banks -/
 

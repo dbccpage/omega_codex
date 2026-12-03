@@ -1,4 +1,4 @@
-import three_flat.CrossingBudget
+import ThreeFlat.CrossingBudget
 
 namespace OAI
 /-! # Exact wire budgets for a word of crossing tiles and a remainder -/

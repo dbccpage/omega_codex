@@ -1,7 +1,7 @@
-import computability.vpvnp.PrimedCounterAdmin
-import computability.vpvnp.PrimedCounterAdminExec
-import computability.vpvnp.PrimedCounterAdminFrame
-import computability.vpvnp.PrimedInputRAMHeaders
+import Computability.VPVNP.PrimedCounterAdmin
+import Computability.VPVNP.PrimedCounterAdminExec
+import Computability.VPVNP.PrimedCounterAdminFrame
+import Computability.VPVNP.PrimedInputRAMHeaders
 
 /-!
 # Logical memory effects of scheduled administrative calls

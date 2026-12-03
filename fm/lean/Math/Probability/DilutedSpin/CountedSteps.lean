@@ -1,7 +1,7 @@
-import probability.diluted_spin.CountedSizeCoupling
-import probability.diluted_spin.CountedSpinMean
-import probability.diluted_spin.PoissonRateCoupling
-import probability.diluted_spin.RegularDepth
+import Probability.DilutedSpin.CountedSizeCoupling
+import Probability.DilutedSpin.CountedSpinMean
+import Probability.DilutedSpin.PoissonRateCoupling
+import Probability.DilutedSpin.RegularDepth
 
 namespace OAI
 

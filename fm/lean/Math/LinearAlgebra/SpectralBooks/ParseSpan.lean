@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.FormalCircuit
+import LinearAlgebra.SpectralBooks.FormalCircuit
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPolarL2
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPolarL2
 import Mathlib.Topology.ContinuousMap.StoneWeierstrass
 import Mathlib.Algebra.MvPolynomial.Eval
 import Mathlib.MeasureTheory.Measure.OpenPos

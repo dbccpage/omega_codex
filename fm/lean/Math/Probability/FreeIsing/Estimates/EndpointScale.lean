@@ -1,4 +1,4 @@
-import probability.free_ising.estimates.EndpointSums
+import Probability.FreeIsing.Estimates.EndpointSums
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.PositiveGeometricPairing
-import representation_theory.theta.adelic.GeometricFrame
-import representation_theory.hecke.radial_dilation.PositiveGraph
+import RepresentationTheory.Theta.Adelic.PositiveGeometricPairing
+import RepresentationTheory.Theta.Adelic.GeometricFrame
+import RepresentationTheory.Hecke.RadialDilation.PositiveGraph
 
 /-! # Period Coordinates -/
 

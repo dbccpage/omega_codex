@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMAdviceLocal
-import hierarchy.ProtocolRAMCoreRouteImage
+import Hierarchy.ProtocolRAMAdviceLocal
+import Hierarchy.ProtocolRAMCoreRouteImage
 
 namespace OAI
 /-! # Coordinate independence of the fixed route, column and public core loaders -/

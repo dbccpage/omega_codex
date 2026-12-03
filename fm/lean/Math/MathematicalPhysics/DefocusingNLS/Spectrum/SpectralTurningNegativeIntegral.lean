@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningForbiddenGeometry
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBDecreasingIntegral
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBScaledEndpoint
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningForbiddenGeometry
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBDecreasingIntegral
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBScaledEndpoint
 
 namespace OAI
 

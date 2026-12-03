@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.independent_sets.geometry.PatternInvariant
-import combinatorics.independent_sets.encoding.Target
-import combinatorics.independent_sets.machines.MachineComposition
-import combinatorics.independent_sets.machines.Placement
+import Combinatorics.IndependentSets.Geometry.PatternInvariant
+import Combinatorics.IndependentSets.Encoding.Target
+import Combinatorics.IndependentSets.Machines.MachineComposition
+import Combinatorics.IndependentSets.Machines.Placement
 
 namespace OAI
 

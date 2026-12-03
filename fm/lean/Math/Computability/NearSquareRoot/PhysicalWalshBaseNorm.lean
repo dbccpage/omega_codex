@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshBaseField
-import computability.near_square_root.PhysicalWalshRelease
-import computability.near_square_root.KernelPassAxes
-import computability.near_square_root.SynchronizedNorm
+import Computability.NearSquareRoot.PhysicalWalshBaseField
+import Computability.NearSquareRoot.PhysicalWalshRelease
+import Computability.NearSquareRoot.KernelPassAxes
+import Computability.NearSquareRoot.SynchronizedNorm
 import Mathlib.LinearAlgebra.Matrix.Kronecker
 
 /-! # Unitary target and roundoff of the physical two-bit base

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_server.Behavior
+import Combinatorics.KServer.Behavior
 
 namespace OAI
 

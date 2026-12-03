@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Qprimitive
+import Geometry.Convex.GeneralMahler.Qprimitive
 
 namespace OAI
 /-! Inverse-kernel and variation identity Eq14. -/

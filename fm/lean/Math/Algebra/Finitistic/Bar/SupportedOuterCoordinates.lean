@@ -1,5 +1,5 @@
-import algebra.finitistic.bar.SupportedInnerCoordinates
-import algebra.finitistic.bar.LeadingTotalComparison
+import Algebra.Finitistic.Bar.SupportedInnerCoordinates
+import Algebra.Finitistic.Bar.LeadingTotalComparison
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits TensorProduct TrivSqZeroExt

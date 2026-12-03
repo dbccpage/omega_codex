@@ -1,7 +1,7 @@
-import combinatorics.progressions.geometry.SymbolRepresentativeTransport
-import combinatorics.progressions.polynomial.NativePolynomialOrbitConstruction
-import combinatorics.progressions.polynomial.PolynomialBasisTransport
-import combinatorics.progressions.polynomial.PolynomialGridValues
+import Combinatorics.Progressions.Geometry.SymbolRepresentativeTransport
+import Combinatorics.Progressions.Polynomial.NativePolynomialOrbitConstruction
+import Combinatorics.Progressions.Polynomial.PolynomialBasisTransport
+import Combinatorics.Progressions.Polynomial.PolynomialGridValues
 
 namespace OAI
 

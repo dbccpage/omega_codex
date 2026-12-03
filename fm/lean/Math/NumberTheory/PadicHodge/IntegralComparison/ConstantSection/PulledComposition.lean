@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.constant_section.ComplexRestriction
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.ComplexRestriction
 
 /-! # Pulled Composition -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.WeaklySingularContinuity
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.WeaklySingularContinuity
 import Mathlib.Topology.Order.ProjIcc
 import Mathlib.Topology.ContinuousMap.Compact
 

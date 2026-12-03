@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedSignedDate
-import hierarchy.DescentSignedStageRates
-import hierarchy.DescentCapAtAge
-import hierarchy.DescentSeedNumberRates
+import Hierarchy.DescentNamedSignedDate
+import Hierarchy.DescentSignedStageRates
+import Hierarchy.DescentCapAtAge
+import Hierarchy.DescentSeedNumberRates
 
 namespace OAI
 /-! # Choosing a single signed address budget before the original dates -/

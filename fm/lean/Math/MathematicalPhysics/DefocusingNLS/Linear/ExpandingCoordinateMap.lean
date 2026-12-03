@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousYLocalization
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousYLocalization
 
 namespace OAI
 

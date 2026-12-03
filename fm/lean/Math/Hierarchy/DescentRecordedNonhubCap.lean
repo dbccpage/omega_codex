@@ -1,6 +1,6 @@
-import hierarchy.DescentStageAtoms
-import hierarchy.DescentStageUnitCap
-import hierarchy.DescentScaledOccupiedGain
+import Hierarchy.DescentStageAtoms
+import Hierarchy.DescentStageUnitCap
+import Hierarchy.DescentScaledOccupiedGain
 
 namespace OAI
 /-! # The full wire-and-history coefficient cap for the actual recorded next-stage nonhub -/

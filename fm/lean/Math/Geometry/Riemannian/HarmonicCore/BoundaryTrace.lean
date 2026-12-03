@@ -1,5 +1,5 @@
-import geometry.riemannian.harmonic_core.SphericalMean
-import geometry.riemannian.harmonic_core.DirichletOperator
+import Geometry.Riemannian.HarmonicCore.SphericalMean
+import Geometry.Riemannian.HarmonicCore.DirichletOperator
 
 namespace OAI
 

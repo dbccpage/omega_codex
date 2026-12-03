@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DeterminantFrameLinearMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.product.OfErasedProducts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DeterminantFrameLinearMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Product.OfErasedProducts
 import Mathlib.LinearAlgebra.Matrix.Adjugate
 
 /-! # Determinant Frame Normalizer Determinant -/

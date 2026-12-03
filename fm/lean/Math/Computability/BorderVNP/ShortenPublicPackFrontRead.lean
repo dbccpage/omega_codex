@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPublicPackFrontWires
-import computability.border_vnp.ShortenCompiledAt
+import Computability.BorderVNP.ShortenPublicPackFrontWires
+import Computability.BorderVNP.ShortenCompiledAt
 
 /-! # Reading the calibrated child geometry from its merged public cable records -/
 

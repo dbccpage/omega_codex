@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.TranslationPolynomialPackingDerivative
-import combinatorics.progressions.sampling.TranslationLogCoordinateInputGrid
+import Combinatorics.Progressions.Polynomial.TranslationPolynomialPackingDerivative
+import Combinatorics.Progressions.Sampling.TranslationLogCoordinateInputGrid
 
 namespace OAI
 

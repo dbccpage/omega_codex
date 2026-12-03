@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.RadialEligibleEnergy
-import number_theory.dirichlet_l.moments.DivisorRawEnergy
+import NumberTheory.DirichletL.Moments.RadialEligibleEnergy
+import NumberTheory.DirichletL.Moments.DivisorRawEnergy
 
 namespace OAI
 

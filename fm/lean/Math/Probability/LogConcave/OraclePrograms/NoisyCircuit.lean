@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.dynamics.NormSubSqThree
-import probability.log_concave.dynamics.SameLaw
-import probability.log_concave.dynamics.SharedLipschitz
+import Probability.LogConcave.Dynamics.NormSubSqThree
+import Probability.LogConcave.Dynamics.SameLaw
+import Probability.LogConcave.Dynamics.SharedLipschitz
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.calculus.current.fiber.Rescale
+import Analysis.Calculus.Current.Fiber.Rescale
 
 /-! Uniform ellipticity on the true fibers, including the small-time scaling. -/
 

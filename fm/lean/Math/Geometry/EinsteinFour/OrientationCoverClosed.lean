@@ -1,5 +1,5 @@
-import geometry.einstein_four.OrientationCoverCompactness
-import geometry.einstein_four.OrientationCoverCharts
+import Geometry.EinsteinFour.OrientationCoverCompactness
+import Geometry.EinsteinFour.OrientationCoverCharts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.CompactPairs
-import group_theory.polycyclic_recognition.analysis.CoarsePathConcatenation
+import GroupTheory.PolycyclicRecognition.Analysis.CompactPairs
+import GroupTheory.PolycyclicRecognition.Analysis.CoarsePathConcatenation
 
 namespace OAI
 

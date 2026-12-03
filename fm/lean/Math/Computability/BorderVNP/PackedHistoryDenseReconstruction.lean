@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedCheckedGeometry
-import computability.border_vnp.PackedHistoryDenseReady
+import Computability.BorderVNP.PackedCheckedGeometry
+import Computability.BorderVNP.PackedHistoryDenseReady
 
 /-! # Reconstructing the actual sorted physical successor and its saved state
 

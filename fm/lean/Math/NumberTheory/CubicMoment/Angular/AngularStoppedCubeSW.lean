@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularStoppedSequenceRows
-import number_theory.cubic_moment.estimates.StructuredResidualFrequencies
+import NumberTheory.CubicMoment.Angular.AngularStoppedSequenceRows
+import NumberTheory.CubicMoment.Estimates.StructuredResidualFrequencies
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.multitape_weak_eth.CoarseTrace
-import computability.multitape_weak_eth.Reduction
-import computability.multitape_weak_eth.MiddleDecision
-import computability.multitape_weak_eth.FieldLower
+import Computability.MultitapeWeakETH.CoarseTrace
+import Computability.MultitapeWeakETH.Reduction
+import Computability.MultitapeWeakETH.MiddleDecision
+import Computability.MultitapeWeakETH.FieldLower
 
 /-! # Multitape integer multiplication under Weak ETH
 

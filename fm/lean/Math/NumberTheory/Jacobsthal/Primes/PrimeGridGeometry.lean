@@ -1,10 +1,10 @@
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import Mathlib.Probability.Kernel.Composition.Comp
-import number_theory.jacobsthal.estimates.FiniteMonotoneComparison
-import number_theory.jacobsthal.estimates.LowStateHorizon
-import number_theory.jacobsthal.primes.PrimeRatioBins
-import number_theory.jacobsthal.sieve.AdmittedExponentMarginal
+import NumberTheory.Jacobsthal.Estimates.FiniteMonotoneComparison
+import NumberTheory.Jacobsthal.Estimates.LowStateHorizon
+import NumberTheory.Jacobsthal.Primes.PrimeRatioBins
+import NumberTheory.Jacobsthal.Sieve.AdmittedExponentMarginal
 
 namespace OAI
 

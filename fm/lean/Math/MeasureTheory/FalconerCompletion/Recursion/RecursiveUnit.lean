@@ -1,12 +1,12 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.BranchTransitions
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.recursion.PolicyDescriptorAnchorGtStart
-import measure_theory.falconer_completion.recursion.PrefixDepth
-import measure_theory.falconer_completion.recursion.RecursiveEnvironment
-import measure_theory.falconer_completion.recursion.ResidualAngularTerminal
-import measure_theory.falconer_completion.shells.PrefixParallelMem
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.BranchTransitions
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Recursion.PolicyDescriptorAnchorGtStart
+import MeasureTheory.FalconerCompletion.Recursion.PrefixDepth
+import MeasureTheory.FalconerCompletion.Recursion.RecursiveEnvironment
+import MeasureTheory.FalconerCompletion.Recursion.ResidualAngularTerminal
+import MeasureTheory.FalconerCompletion.Shells.PrefixParallelMem
 
 namespace OAI
 

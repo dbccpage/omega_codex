@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.LocalPDMap
-import number_theory.padic_hodge.integral_comparison.bounded_section.FamilyCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.LocalPDMap
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSection.FamilyCoordinates
 
 /-! # Order PD Square -/
 

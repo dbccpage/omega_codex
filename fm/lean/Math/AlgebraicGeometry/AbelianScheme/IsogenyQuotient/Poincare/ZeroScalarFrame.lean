@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.ScalarVerticalAxis
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.ScalarFrameTarget
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.KernelScalarRatio
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.ScalarVerticalAxis
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.ScalarFrameTarget
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.KernelScalarRatio
 
 /-! # Zero Scalar Frame -/
 

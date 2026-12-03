@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.finite.CoordinateSubspaceCover
-import algebraic_geometry.resolution.blowups.coordinate.SubspaceChartBaseExtension
+import AlgebraicGeometry.Resolution.Blowups.Finite.CoordinateSubspaceCover
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.SubspaceChartBaseExtension
 
 /-! # Protected Coordinate Subspace Cover -/
 

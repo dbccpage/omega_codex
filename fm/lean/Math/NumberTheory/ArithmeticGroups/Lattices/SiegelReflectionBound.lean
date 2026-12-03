@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.compact.ActionBounds
-import number_theory.arithmetic_groups.lattices.DiagonalActionSquareBound
-import number_theory.arithmetic_groups.lattices.ClosedOrbitBoundedRepresentatives
+import NumberTheory.ArithmeticGroups.Lattices.Compact.ActionBounds
+import NumberTheory.ArithmeticGroups.Lattices.DiagonalActionSquareBound
+import NumberTheory.ArithmeticGroups.Lattices.ClosedOrbitBoundedRepresentatives
 
 /-! # Siegel Reflection Bound -/
 

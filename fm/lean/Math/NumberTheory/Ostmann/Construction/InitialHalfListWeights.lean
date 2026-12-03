@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialLogSumRate
-import number_theory.ostmann.construction.HalfPrimeFactorization
+import NumberTheory.Ostmann.Construction.InitialLogSumRate
+import NumberTheory.Ostmann.Construction.HalfPrimeFactorization
 
 namespace OAI
 

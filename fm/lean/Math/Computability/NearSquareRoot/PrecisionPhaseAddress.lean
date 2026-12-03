@@ -1,4 +1,4 @@
-import computability.near_square_root.PrecisionPhaseStream
+import Computability.NearSquareRoot.PrecisionPhaseStream
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Analysis.Normed.Ring.Basic
 

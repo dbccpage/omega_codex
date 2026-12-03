@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.lattices.NilpotentLatticeInnerAdjoint
-import group_theory.polycyclic_recognition.algebra.CanonicalNilpotentLogarithm
-import group_theory.polycyclic_recognition.geometry.AnalyticNilpotentExponential
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentLatticeInnerAdjoint
+import GroupTheory.PolycyclicRecognition.Algebra.CanonicalNilpotentLogarithm
+import GroupTheory.PolycyclicRecognition.Geometry.AnalyticNilpotentExponential
 import Mathlib.Algebra.Lie.Nilpotent
 
 namespace OAI

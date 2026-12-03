@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTControlledResidues
-import computability.near_square_root.CRTPositionReadRows
-import computability.integer_multiplication.staff.Nat
+import Computability.NearSquareRoot.CRTControlledResidues
+import Computability.NearSquareRoot.CRTPositionReadRows
+import Computability.IntegerMultiplication.Staff.Nat
 
 /-! # Serialized residue and singleton passes for a gathered XOR
 

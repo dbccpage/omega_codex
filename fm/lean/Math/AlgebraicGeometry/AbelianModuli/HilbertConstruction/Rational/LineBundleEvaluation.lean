@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.FramedSectionEvaluation
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.NonvanishingBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.PointGlobalEvaluation
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.SpectrumLineBundleFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.RingSectionBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.FramedSectionEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.NonvanishingBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.PointGlobalEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.SpectrumLineBundleFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.RingSectionBasis
 
 /-! # Line Bundle Evaluation -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.MorphismFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.MorphismEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.MorphismFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.MorphismEquality
 
 /-! # Morphism Field Equality -/
 

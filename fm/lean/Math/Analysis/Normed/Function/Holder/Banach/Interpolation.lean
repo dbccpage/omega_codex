@@ -1,5 +1,5 @@
-import analysis.normed.function.holder.banach.Norm
-import analysis.normed.function.holder.banach.Maps
+import Analysis.Normed.Function.Holder.Banach.Norm
+import Analysis.Normed.Function.Holder.Banach.Maps
 import Mathlib.Analysis.Real.Sqrt
 
 open Set

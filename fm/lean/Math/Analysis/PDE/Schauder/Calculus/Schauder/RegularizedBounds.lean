@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Regularized
+import Analysis.PDE.Schauder.Calculus.Schauder.Regularized
 
 /-! Uniform singular majorants for the smooth Newtonian regularizations. -/
 

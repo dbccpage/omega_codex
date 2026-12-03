@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.CoordinateLp
+import Analysis.HodgeTheory.Decomposition.CoordinateLp
 import Mathlib.Topology.MetricSpace.Pseudo.Basic
 
 /-! # Compact Transfer -/

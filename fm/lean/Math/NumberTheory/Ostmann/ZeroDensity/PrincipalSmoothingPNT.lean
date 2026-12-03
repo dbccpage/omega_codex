@@ -1,9 +1,9 @@
 import Mathlib.Analysis.MellinInversion
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import Mathlib.Tactic
-import number_theory.ostmann.dirichlet.ZetaCompactStrip
-import number_theory.ostmann.dirichlet.ZetaStrip
-import number_theory.ostmann.zero_density.PrincipalSmoothingAbel
+import NumberTheory.Ostmann.Dirichlet.ZetaCompactStrip
+import NumberTheory.Ostmann.Dirichlet.ZetaStrip
+import NumberTheory.Ostmann.ZeroDensity.PrincipalSmoothingAbel
 import StrongPNT.Erdos970.PNT5_Strong
 
 namespace OAI

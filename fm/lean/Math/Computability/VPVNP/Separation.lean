@@ -1,5 +1,5 @@
-import computability.vpvnp.FamilyResult
-import computability.vpvnp.FixedPaperPairCompiler
+import Computability.VPVNP.FamilyResult
+import Computability.VPVNP.FixedPaperPairCompiler
 
 /-! # Separation over every field
 

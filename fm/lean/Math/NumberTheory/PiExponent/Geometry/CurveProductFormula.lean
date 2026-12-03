@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.pi_exponent.geometry.CurveValuationCenter
+import NumberTheory.PiExponent.Geometry.CurveValuationCenter
 
 namespace OAI
 

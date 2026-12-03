@@ -1,4 +1,4 @@
-import mathematical_physics.alternating_flow.Machines
+import MathematicalPhysics.AlternatingFlow.Machines
 
 namespace OAI
 

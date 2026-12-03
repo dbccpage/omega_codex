@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanGenerators
-import group_theory.polycyclic_recognition.geometry.CartanWeights
-import group_theory.polycyclic_recognition.algebra.HomogeneousGenerators
+import GroupTheory.PolycyclicRecognition.Geometry.CartanGenerators
+import GroupTheory.PolycyclicRecognition.Geometry.CartanWeights
+import GroupTheory.PolycyclicRecognition.Algebra.HomogeneousGenerators
 
 namespace OAI
 

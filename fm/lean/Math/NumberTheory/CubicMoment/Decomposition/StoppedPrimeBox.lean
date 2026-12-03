@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LongPrimeBox
-import number_theory.cubic_moment.decomposition.StoppedPrimePredicate
+import NumberTheory.CubicMoment.Estimates.LongPrimeBox
+import NumberTheory.CubicMoment.Decomposition.StoppedPrimePredicate
 
 namespace OAI
 

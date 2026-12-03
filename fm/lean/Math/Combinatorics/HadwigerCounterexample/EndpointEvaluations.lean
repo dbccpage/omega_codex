@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.PairIndexedTests
-import combinatorics.hadwiger_counterexample.BinaryPrescriptions
+import Combinatorics.HadwigerCounterexample.PairIndexedTests
+import Combinatorics.HadwigerCounterexample.BinaryPrescriptions
 
 namespace OAI
 

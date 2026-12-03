@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.quotient.SmoothCenterLift
-import algebraic_geometry.resolution.blowups.relative.CoefficientFamilyInterval
+import AlgebraicGeometry.Resolution.Blowups.Quotient.SmoothCenterLift
+import AlgebraicGeometry.Resolution.Blowups.Relative.CoefficientFamilyInterval
 
 /-! # Coefficient Family Center -/
 

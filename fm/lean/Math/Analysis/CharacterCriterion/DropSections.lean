@@ -1,4 +1,4 @@
-import analysis.character_criterion.FieldCalculus
+import Analysis.CharacterCriterion.FieldCalculus
 
 namespace OAI
 

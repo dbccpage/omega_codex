@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.CanonicalFiberPolynomial
-import algebraic_geometry.sheaf_cohomology.projective.CoordinateExtensions
+import AlgebraicGeometry.HilbertScheme.Presentations.CanonicalFiberPolynomial
+import AlgebraicGeometry.SheafCohomology.Projective.CoordinateExtensions
 
 /-! # Cartesian Projective Comparisons -/
 

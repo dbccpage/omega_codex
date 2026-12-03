@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MatrixCentralVectorTests
-import analysis.kadison_kastler.SelfAdjointProjectionCut
+import Analysis.KadisonKastler.MatrixCentralVectorTests
+import Analysis.KadisonKastler.SelfAdjointProjectionCut
 
 namespace OAI
 

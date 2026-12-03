@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.LatticeCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.AdelicCoordinateSplit
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LatticeCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AdelicCoordinateSplit
 
 /-! # Lattice Padic -/
 

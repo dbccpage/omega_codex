@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.LocalPowerIn
-import algebraic_geometry.abelian_scheme.torsion_quotient.LocalUnramified
-import algebraic_geometry.abelian_scheme.torsion_quotient.Quasi
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.LocalPowerIn
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.LocalUnramified
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Quasi
 
 /-! # Power -/
 

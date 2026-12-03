@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparsePreparedBudget
+import Combinatorics.KMedian.Sparse.SparsePreparedBudget
 
 namespace OAI
 

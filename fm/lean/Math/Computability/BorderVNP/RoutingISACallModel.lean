@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISAHeader
-import computability.border_vnp.RoutingISANatural
+import Computability.BorderVNP.RoutingISAHeader
+import Computability.BorderVNP.RoutingISANatural
 
 /-!
 # Cell-call directory and signed call records

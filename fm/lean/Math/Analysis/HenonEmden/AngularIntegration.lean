@@ -1,4 +1,4 @@
-import analysis.henon_emden.IntegratedRecovery
+import Analysis.HenonEmden.IntegratedRecovery
 
 namespace OAI
 

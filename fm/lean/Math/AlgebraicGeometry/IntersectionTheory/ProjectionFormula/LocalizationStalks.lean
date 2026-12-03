@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.stalk.ResidueDegree
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.ResidueDegree
 import Mathlib.RingTheory.Ideal.Height
 
 /-! # Localization Stalks -/

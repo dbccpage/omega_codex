@@ -1,4 +1,4 @@
-import dynamics.standard_map.CappedPrelimit
+import Dynamics.StandardMap.CappedPrelimit
 
 namespace OAI
 

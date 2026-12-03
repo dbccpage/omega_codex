@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 import Mathlib.Data.List.FinRange
-import geometry.nodal_sets.elliptic.SmoothJet
+import Geometry.NodalSets.Elliptic.SmoothJet
 
 namespace OAI
 

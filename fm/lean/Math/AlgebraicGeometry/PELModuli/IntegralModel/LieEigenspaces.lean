@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.LieAlgebraic
+import AlgebraicGeometry.PELModuli.IntegralModel.LieAlgebraic
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 
 /-! # Lie Eigenspaces -/

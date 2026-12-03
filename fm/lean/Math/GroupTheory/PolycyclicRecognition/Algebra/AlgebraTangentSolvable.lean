@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.AlgebraTangentLie
+import GroupTheory.PolycyclicRecognition.Geometry.AlgebraTangentLie
 import Mathlib.GroupTheory.Solvable
 
 namespace OAI

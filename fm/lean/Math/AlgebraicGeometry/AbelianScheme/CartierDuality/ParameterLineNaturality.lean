@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.ParameterCharacterRestriction
-import algebraic_geometry.abelian_scheme.cartier_duality.ParameterizedCharacterProducts
+import AlgebraicGeometry.AbelianScheme.CartierDuality.ParameterCharacterRestriction
+import AlgebraicGeometry.AbelianScheme.CartierDuality.ParameterizedCharacterProducts
 
 /-! # Parameter Line Naturality -/
 

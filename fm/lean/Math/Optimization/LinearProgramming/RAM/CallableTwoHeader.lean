@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.Array
-import optimization.linear_programming.ram.FrameStatic
+import Optimization.LinearProgramming.RAM.Array
+import Optimization.LinearProgramming.RAM.FrameStatic
 import Mathlib.Tactic.FinCases
 
 /-! A two-dimensional ordinary input header for the finite caller bootstrap. Both the

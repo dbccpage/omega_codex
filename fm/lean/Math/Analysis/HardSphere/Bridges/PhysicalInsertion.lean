@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.hard_sphere.bridges.JointCollision
-import analysis.hard_sphere.collisions.Insertion
-import analysis.hard_sphere.bridges.ReferenceHit
-import analysis.hard_sphere.conditioning.RestrictedMeasure
+import Analysis.HardSphere.Bridges.JointCollision
+import Analysis.HardSphere.Collisions.Insertion
+import Analysis.HardSphere.Bridges.ReferenceHit
+import Analysis.HardSphere.Conditioning.RestrictedMeasure
 
 namespace OAI
 

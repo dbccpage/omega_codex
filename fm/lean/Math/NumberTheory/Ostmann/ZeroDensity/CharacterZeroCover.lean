@@ -1,5 +1,5 @@
 import Mathlib.Data.Int.Interval
-import number_theory.ostmann.zero_density.CharacterZeroMultiplicity
+import NumberTheory.Ostmann.ZeroDensity.CharacterZeroMultiplicity
 
 namespace OAI
 

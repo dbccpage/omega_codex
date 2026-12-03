@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.Finite2
-import combinatorics.independent_sets.expansion.GraphRounding
-import combinatorics.independent_sets.expansion.Indicators
+import Combinatorics.IndependentSets.Expansion.Finite2
+import Combinatorics.IndependentSets.Expansion.GraphRounding
+import Combinatorics.IndependentSets.Expansion.Indicators
 
 namespace OAI
 

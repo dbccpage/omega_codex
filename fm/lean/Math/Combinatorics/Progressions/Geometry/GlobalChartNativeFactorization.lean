@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.FullMarkedNativeFactorization
-import combinatorics.progressions.lattices.IntegerHomogeneousSymbolPullbackGrid
-import combinatorics.progressions.polynomial.HomogeneousRealSymbolPolynomial
+import Combinatorics.Progressions.Estimates.FullMarkedNativeFactorization
+import Combinatorics.Progressions.Lattices.IntegerHomogeneousSymbolPullbackGrid
+import Combinatorics.Progressions.Polynomial.HomogeneousRealSymbolPolynomial
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.Loops
-import optimization.linear_programming.primal_dual.CopyRAM
+import Optimization.LinearProgramming.RAM.Loops
+import Optimization.LinearProgramming.PrimalDual.CopyRAM
 
 /-! Reinitializing the virtual register file between two isolated subroutine calls.
 Only odd address registers implement the scan, so clearing address values cannot erase

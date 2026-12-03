@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.PositiveDistanceBins
-import measure_theory.falconer.recursion.Ledger
+import MeasureTheory.Falconer.Geometry.PositiveDistanceBins
+import MeasureTheory.Falconer.Recursion.Ledger
 
 namespace OAI
 

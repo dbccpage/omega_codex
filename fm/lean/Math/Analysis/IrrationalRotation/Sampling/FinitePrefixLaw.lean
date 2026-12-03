@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.FiniteUniformLaw
+import Analysis.IrrationalRotation.Analysis.FiniteUniformLaw
 
 namespace OAI
 

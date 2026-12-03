@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.ControlCampaignTrace
-import optimization.linear_programming.price_game.ControlCampaignCommon
-import optimization.linear_programming.price_game.ControlCampaignScoreGuard
+import Optimization.LinearProgramming.PriceGame.ControlCampaignTrace
+import Optimization.LinearProgramming.PriceGame.ControlCampaignCommon
+import Optimization.LinearProgramming.PriceGame.ControlCampaignScoreGuard
 
 /-! # Numeric guards on every genuine campaign execution -/
 namespace OAI

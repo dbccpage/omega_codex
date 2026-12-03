@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalIssuedCandidateGeometry
-import computability.border_vnp.DiagonalCandidateReportFamily
+import Computability.BorderVNP.DiagonalIssuedCandidateGeometry
+import Computability.BorderVNP.DiagonalCandidateReportFamily
 
 /-! # The source-specific marked geometry at an actual returned candidate -/
 

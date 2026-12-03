@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.MatrixFlow
+import Analysis.LiebThirring.MatrixFlow
 
 namespace OAI
 

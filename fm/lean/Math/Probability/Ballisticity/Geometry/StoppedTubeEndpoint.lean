@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.walk.QuenchedRegularPathAe
-import probability.ballisticity.crossings.CoordinateHitExact
+import Probability.Ballisticity.Walk.QuenchedRegularPathAe
+import Probability.Ballisticity.Crossings.CoordinateHitExact
 
 namespace OAI
 

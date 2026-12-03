@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CollarFragmentSelection
-import analysis.circle_domains.modulus.EventualFragmentBudget
+import Analysis.CircleDomains.Topology.CollarFragmentSelection
+import Analysis.CircleDomains.Modulus.EventualFragmentBudget
 
 namespace OAI
 

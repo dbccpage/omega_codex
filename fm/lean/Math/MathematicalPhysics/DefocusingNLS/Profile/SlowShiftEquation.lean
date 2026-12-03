@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.SlowRecurrenceBridge
+import MathematicalPhysics.DefocusingNLS.Profile.SlowRecurrenceBridge
 
 namespace OAI
 

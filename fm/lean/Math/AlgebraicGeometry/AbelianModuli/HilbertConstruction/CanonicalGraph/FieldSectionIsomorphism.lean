@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper_flat.FieldSectionIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.ResidueCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.GraphPowerBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProperFlat.FieldSectionIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.ResidueCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.GraphPowerBasis
 
 /-! # Field Section Isomorphism -/
 

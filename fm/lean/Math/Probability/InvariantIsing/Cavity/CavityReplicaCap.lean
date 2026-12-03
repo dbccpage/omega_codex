@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityContinuousReplicaTilt
-import probability.invariant_ising.cavity.CavitySoftCutoff
-import probability.invariant_ising.cavity.CavityLogCap
+import Probability.InvariantIsing.Cavity.CavityContinuousReplicaTilt
+import Probability.InvariantIsing.Cavity.CavitySoftCutoff
+import Probability.InvariantIsing.Cavity.CavityLogCap
 
 namespace OAI
 

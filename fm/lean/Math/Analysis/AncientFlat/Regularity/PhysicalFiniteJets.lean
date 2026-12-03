@@ -1,6 +1,6 @@
-import analysis.ancient_flat.evolution.PhysicalCompact
-import analysis.ancient_flat.weighted.WeightedSourceHolder
-import analysis.ancient_flat.regularity.FiniteLocalJets
+import Analysis.AncientFlat.Evolution.PhysicalCompact
+import Analysis.AncientFlat.Weighted.WeightedSourceHolder
+import Analysis.AncientFlat.Regularity.FiniteLocalJets
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.earth.Charge
+import Computability.IntegerMultiplication.Earth.Charge
 
 namespace OAI
 namespace Computability

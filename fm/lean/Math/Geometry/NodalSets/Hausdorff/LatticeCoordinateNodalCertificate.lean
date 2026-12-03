@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.SignMass
-import geometry.nodal_sets.hausdorff.FiniteNodalCylinder
-import geometry.nodal_sets.waves.LatticeSuccessfulPacking
+import Geometry.NodalSets.Elliptic.SignMass
+import Geometry.NodalSets.Hausdorff.FiniteNodalCylinder
+import Geometry.NodalSets.Waves.LatticeSuccessfulPacking
 
 namespace OAI
 

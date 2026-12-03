@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.affine.SchemeGraphAnalytic
-import algebraic_geometry.cycle_class.thom.affine.SchemeIntegralProper
+import AlgebraicGeometry.CycleClass.Thom.Affine.SchemeGraphAnalytic
+import AlgebraicGeometry.CycleClass.Thom.Affine.SchemeIntegralProper
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
 
 /-! # Affine Scheme Graph -/

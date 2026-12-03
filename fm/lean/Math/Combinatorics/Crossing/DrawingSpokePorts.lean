@@ -1,5 +1,5 @@
-import combinatorics.crossing.RadialBoundaryPorts
-import combinatorics.crossing.ChainPieceInteriors
+import Combinatorics.Crossing.RadialBoundaryPorts
+import Combinatorics.Crossing.ChainPieceInteriors
 
 namespace OAI
 

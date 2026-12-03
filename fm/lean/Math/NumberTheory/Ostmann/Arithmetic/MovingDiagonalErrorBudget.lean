@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.ArithmeticErrorRates
-import number_theory.ostmann.construction.SpectatorBulkScale
+import NumberTheory.Ostmann.Arithmetic.ArithmeticErrorRates
+import NumberTheory.Ostmann.Construction.SpectatorBulkScale
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.candidates.CandidateConditionalMean
-import combinatorics.balanced_ryser.candidates.CandidatePrescribedLine
-import combinatorics.balanced_ryser.probability.FiniteExposureTower
+import Combinatorics.BalancedRyser.Candidates.CandidateConditionalMean
+import Combinatorics.BalancedRyser.Candidates.CandidatePrescribedLine
+import Combinatorics.BalancedRyser.Probability.FiniteExposureTower
 
 namespace OAI
 

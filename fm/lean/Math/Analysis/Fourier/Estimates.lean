@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.fourier.restriction.Definitions
-import analysis.fourier.bochner_riesz.Definitions
-import measure_theory.kakeya.Definitions
-import analysis.fourier.square_function.Definitions
+import Analysis.Fourier.Restriction.Definitions
+import Analysis.Fourier.BochnerRiesz.Definitions
+import MeasureTheory.Kakeya.Definitions
+import Analysis.Fourier.SquareFunction.Definitions
 
 /-! The estimate interfaces, collected without asserting any of them. -/

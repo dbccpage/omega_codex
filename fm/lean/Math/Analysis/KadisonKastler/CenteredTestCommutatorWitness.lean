@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CenteredTestCentralVectors
-import analysis.kadison_kastler.CenteredTestEnergy
+import Analysis.KadisonKastler.CenteredTestCentralVectors
+import Analysis.KadisonKastler.CenteredTestEnergy
 
 namespace OAI
 

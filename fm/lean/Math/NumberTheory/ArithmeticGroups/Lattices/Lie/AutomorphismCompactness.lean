@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.lie.BracketVolume
-import number_theory.arithmetic_groups.lattices.MahlerFrameOf
-import number_theory.arithmetic_groups.lattices.MahlerFrameNormed
+import NumberTheory.ArithmeticGroups.Lattices.Lie.BracketVolume
+import NumberTheory.ArithmeticGroups.Lattices.MahlerFrameOf
+import NumberTheory.ArithmeticGroups.Lattices.MahlerFrameNormed
 
 /-! # Automorphism Compactness -/
 

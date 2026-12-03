@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.ShiftedDensity
-import number_theory.totient_asymptotic.PeriodicSieveCount
-import number_theory.totient_asymptotic.ShiftedSieveCount
+import NumberTheory.TotientAsymptotic.ShiftedDensity
+import NumberTheory.TotientAsymptotic.PeriodicSieveCount
+import NumberTheory.TotientAsymptotic.ShiftedSieveCount
 
 namespace OAI
 

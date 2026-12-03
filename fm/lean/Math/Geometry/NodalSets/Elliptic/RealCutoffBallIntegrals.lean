@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealBallCutoffChain
+import Geometry.NodalSets.Elliptic.RealBallCutoffChain
 
 namespace OAI
 

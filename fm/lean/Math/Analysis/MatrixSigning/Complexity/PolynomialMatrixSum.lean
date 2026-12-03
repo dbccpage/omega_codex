@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.complexity.PolynomialMatrixFold
+import Analysis.MatrixSigning.Complexity.PolynomialMatrixFold
 
 namespace OAI
 

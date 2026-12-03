@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteTimedRowStart
-import computability.border_vnp.TeamSiteProcessorRowHalt
+import Computability.BorderVNP.TeamSiteTimedRowStart
+import Computability.BorderVNP.TeamSiteProcessorRowHalt
 
 /-! # The timed physical processor row after its predecessor has halted -/
 

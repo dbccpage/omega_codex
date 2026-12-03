@@ -1,4 +1,4 @@
-import hierarchy.DescentChronologicalObservedInduction
+import Hierarchy.DescentChronologicalObservedInduction
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology

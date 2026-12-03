@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.Request
-import optimization.linear_programming.compression.ProjectionCramer
-import optimization.linear_programming.lattice.Rounding
+import Optimization.LinearProgramming.Compression.Request
+import Optimization.LinearProgramming.Compression.ProjectionCramer
+import Optimization.LinearProgramming.Lattice.Rounding
 
 /-! ## Committing to bounded generator values
 

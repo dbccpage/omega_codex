@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.LocalUnary
-import computability.degree_rigidity.set_models.IdealCopy
+import Computability.DegreeRigidity.Effective.LocalUnary
+import Computability.DegreeRigidity.SetModels.IdealCopy
 
 namespace OAI
 

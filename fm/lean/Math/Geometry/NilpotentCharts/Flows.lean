@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.nilpotent_charts.Adjoint
+import Geometry.NilpotentCharts.Adjoint
 
 namespace OAI
 

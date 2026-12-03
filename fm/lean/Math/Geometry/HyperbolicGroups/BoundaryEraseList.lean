@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.BoundaryList
-import geometry.hyperbolic_groups.BoundaryFold
+import Geometry.HyperbolicGroups.BoundaryList
+import Geometry.HyperbolicGroups.BoundaryFold
 
 namespace OAI
 

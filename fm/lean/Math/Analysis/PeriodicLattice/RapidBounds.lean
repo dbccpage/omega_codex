@@ -1,4 +1,4 @@
-import analysis.periodic_lattice.DerivativeWords
+import Analysis.PeriodicLattice.DerivativeWords
 
 namespace OAI
 

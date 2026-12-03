@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientWitnessConstruction
-import algebraic_geometry.abelian_scheme.frobenius_kernel.DualMapBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedKernelBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.BaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ClassifyingDataIso
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientWitness
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientWitnessConstruction
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.DualMapBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedKernelBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.BaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ClassifyingDataIso
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientWitness
 
 /-! # Quotient Witness Base Change -/
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.cubic_sieve.Smoothed
-import number_theory.dirichlet_l.cubic_sieve.Majorant
-import number_theory.dirichlet_l.cubic_sieve.ZeroMode
+import NumberTheory.DirichletL.CubicSieve.Smoothed
+import NumberTheory.DirichletL.CubicSieve.Majorant
+import NumberTheory.DirichletL.CubicSieve.ZeroMode
 
 namespace OAI
 

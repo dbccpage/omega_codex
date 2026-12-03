@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.RowReindex
-import number_theory.dirichlet_l.reflection.TupleDyads
+import NumberTheory.DirichletL.Reflection.RowReindex
+import NumberTheory.DirichletL.Reflection.TupleDyads
 
 namespace OAI
 

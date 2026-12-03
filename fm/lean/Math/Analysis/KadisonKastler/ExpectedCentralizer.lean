@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ConcreteTraceUniqueness
-import analysis.kadison_kastler.PreparedPairState
+import Analysis.KadisonKastler.ConcreteTraceUniqueness
+import Analysis.KadisonKastler.PreparedPairState
 
 namespace OAI
 

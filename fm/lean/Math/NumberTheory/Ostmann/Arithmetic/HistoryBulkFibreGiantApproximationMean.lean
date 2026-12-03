@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFibreGiantApproximationPrime
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreGiantApproximationPrime
 
 namespace OAI
 

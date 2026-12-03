@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.FrobeniusCoset
+import NumberTheory.PrimePackets.FrobeniusCoset
 
 namespace OAI
 

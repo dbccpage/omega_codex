@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.finite.ComplexEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.ComplexEuler
 import Mathlib.Algebra.Homology.SpectralSequence.Basic
 
 /-! # Spectral Sequence Euler -/

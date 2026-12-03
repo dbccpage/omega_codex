@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.FiniteBirational
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.SmoothNormal
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.FiniteBirational
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.SmoothNormal
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-! # Finite Normal Iso -/

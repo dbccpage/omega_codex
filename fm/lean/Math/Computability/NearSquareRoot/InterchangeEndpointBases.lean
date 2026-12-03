@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeEndpoint
-import computability.near_square_root.InterchangeEndpointMatrix
+import Computability.NearSquareRoot.InterchangeEndpoint
+import Computability.NearSquareRoot.InterchangeEndpointMatrix
 
 /-! # Bases for the three blocks of a rectangle address
 

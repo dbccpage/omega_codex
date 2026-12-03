@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.bfss.PotentialBasis
-import mathematical_physics.bfss.ColorMatrices
+import MathematicalPhysics.BFSS.PotentialBasis
+import MathematicalPhysics.BFSS.ColorMatrices
 
 namespace OAI
 

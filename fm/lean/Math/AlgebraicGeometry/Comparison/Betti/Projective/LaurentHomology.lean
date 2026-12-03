@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.projective.LaurentComplex
+import AlgebraicGeometry.Comparison.Betti.Projective.LaurentComplex
 
 /-! # Laurent Homology -/
 

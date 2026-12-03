@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalPinsExpr
+import ThreeFlat.RAM.PhysicalPinsExpr
 import Mathlib.Tactic.FinCases
 import Mathlib.Data.ZMod.Defs
 

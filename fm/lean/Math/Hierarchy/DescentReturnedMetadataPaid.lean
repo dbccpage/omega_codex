@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisteredReturnedVenue
-import hierarchy.DescentNativeMetadataPaid
-import hierarchy.DescentDatedOrdinaryRegisteredOperand
+import Hierarchy.DescentRegisteredReturnedVenue
+import Hierarchy.DescentNativeMetadataPaid
+import Hierarchy.DescentDatedOrdinaryRegisteredOperand
 
 namespace OAI
 /-! The physical count used by the ordinary node checkpoint after the venue has returned. -/

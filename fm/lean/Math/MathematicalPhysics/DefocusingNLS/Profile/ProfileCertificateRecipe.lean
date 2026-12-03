@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.RationalComplexMatrix
+import MathematicalPhysics.DefocusingNLS.Certificates.RationalComplexMatrix
 
 namespace OAI
 

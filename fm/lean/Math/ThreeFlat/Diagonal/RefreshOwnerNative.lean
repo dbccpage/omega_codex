@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshNodeOwners
-import three_flat.diagonal.RefreshCursorFrame
+import ThreeFlat.Diagonal.RefreshNodeOwners
+import ThreeFlat.Diagonal.RefreshCursorFrame
 
 namespace OAI
 /-! # The two native refresh node-ownership streams -/

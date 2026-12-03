@@ -1,6 +1,6 @@
-import optimization.linear_programming.ram.FrameClear
-import optimization.linear_programming.ram.CallMemory
-import optimization.linear_programming.ram.StrideCopy
+import Optimization.LinearProgramming.RAM.FrameClear
+import Optimization.LinearProgramming.RAM.CallMemory
+import Optimization.LinearProgramming.RAM.StrideCopy
 
 /-! Prepare an isolated call from staged flat input and a separate caller save area.
 The callee sees its exact input and zeros in every other scalar register. -/

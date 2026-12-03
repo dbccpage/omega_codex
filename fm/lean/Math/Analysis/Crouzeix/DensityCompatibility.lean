@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.crouzeix.Density
-import analysis.crouzeix.DiskEndpoint
-import analysis.crouzeix.TensorDensity
+import Analysis.Crouzeix.Density
+import Analysis.Crouzeix.DiskEndpoint
+import Analysis.Crouzeix.TensorDensity
 
 namespace OAI
 

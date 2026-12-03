@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.PrivateProducts
-import linear_algebra.spectral_books.ConcreteSpectrum
+import LinearAlgebra.SpectralBooks.PrivateProducts
+import LinearAlgebra.SpectralBooks.ConcreteSpectrum
 
 /-! # Price selection on the tensor semiring of an actual field
 

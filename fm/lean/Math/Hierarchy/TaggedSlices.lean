@@ -1,6 +1,6 @@
-import hierarchy.TaggedSharedProduct
-import hierarchy.TaggedSliceData
-import hierarchy.TaggedWidthSlices
+import Hierarchy.TaggedSharedProduct
+import Hierarchy.TaggedSliceData
+import Hierarchy.TaggedWidthSlices
 
 namespace OAI
 /-! # Physical payload slicing at a common address length -/

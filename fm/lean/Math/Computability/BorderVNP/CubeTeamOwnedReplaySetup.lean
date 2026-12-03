@@ -1,8 +1,8 @@
-import computability.border_vnp.CubeTeamOwnedArenaSetup
-import computability.border_vnp.CubeScatterTransmissionRoutedDispatch
-import computability.border_vnp.CubeTeamOwnedPhysicalRun
-import computability.border_vnp.CubeISAOwnedStrictSideInverse
-import computability.border_vnp.DiagonalResidueRAMReplay
+import Computability.BorderVNP.CubeTeamOwnedArenaSetup
+import Computability.BorderVNP.CubeScatterTransmissionRoutedDispatch
+import Computability.BorderVNP.CubeTeamOwnedPhysicalRun
+import Computability.BorderVNP.CubeISAOwnedStrictSideInverse
+import Computability.BorderVNP.DiagonalResidueRAMReplay
 
 /-! # Instantiating the owned bytecode from its decoded common inputs
 

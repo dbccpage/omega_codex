@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.TupleBarPrepend
-import group_theory.polycyclic_recognition.finiteness.AbelianMultilinearHomology
+import GroupTheory.PolycyclicRecognition.Algebra.TupleBarPrepend
+import GroupTheory.PolycyclicRecognition.Finiteness.AbelianMultilinearHomology
 
 namespace OAI
 

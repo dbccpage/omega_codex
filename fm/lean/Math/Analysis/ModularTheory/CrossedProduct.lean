@@ -1,5 +1,5 @@
-import analysis.modular_theory.LpTranslation
-import analysis.modular_theory.LpFaithful
+import Analysis.ModularTheory.LpTranslation
+import Analysis.ModularTheory.LpFaithful
 
 namespace OAI
 

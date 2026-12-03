@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.selection.SelectionHistoryFinalLaw
-import combinatorics.balanced_ryser.selection.SelectionOccupancyTail
-import combinatorics.balanced_ryser.selection.SelectionProcessScales
+import Combinatorics.BalancedRyser.Selection.SelectionHistoryFinalLaw
+import Combinatorics.BalancedRyser.Selection.SelectionOccupancyTail
+import Combinatorics.BalancedRyser.Selection.SelectionProcessScales
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedGridCells
-import computability.border_vnp.PackedProfiles
-import computability.border_vnp.CrossingProfileNetwork
+import Computability.BorderVNP.PackedGridCells
+import Computability.BorderVNP.PackedProfiles
+import Computability.BorderVNP.CrossingProfileNetwork
 
 /-! # Keeping the bottom bundle on the same public grid
 

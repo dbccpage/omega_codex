@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.JointTubeMetrics
-import analysis.affine_bernstein.MatrixCombination
+import Analysis.AffineBernstein.JointTubeMetrics
+import Analysis.AffineBernstein.MatrixCombination
 
 namespace OAI
 

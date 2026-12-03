@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedPrimitiveExtent
-import hierarchy.DescentOrdinaryRoleRetileRate
+import Hierarchy.DescentDatedPrimitiveExtent
+import Hierarchy.DescentOrdinaryRoleRetileRate
 
 namespace OAI
 /-! Exponential address room for the physical primitive archive from the public scalar dimensions and LUT widths. -/

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.TransferHistorySquare
+import NumberTheory.Ostmann.Construction.TransferHistorySquare
 
 namespace OAI
 

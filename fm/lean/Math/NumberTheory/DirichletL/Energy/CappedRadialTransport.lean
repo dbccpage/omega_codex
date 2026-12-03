@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.CappedWidthInduction
+import NumberTheory.DirichletL.Energy.CappedWidthInduction
 
 namespace OAI
 

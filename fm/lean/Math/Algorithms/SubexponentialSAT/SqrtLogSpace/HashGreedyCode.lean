@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedyCNF
-import algorithms.subexponential_sat.sqrt_log.LeafOuterProgramInitial
-import algorithms.subexponential_sat.sqrt_log.HashScopeProgramRawTable
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyCNF
+import Algorithms.SubexponentialSAT.SqrtLog.LeafOuterProgramInitial
+import Algorithms.SubexponentialSAT.SqrtLog.HashScopeProgramRawTable
 
 /-! Actual supplied-code row payloads initialize the streamed selector. Raw
 slot bounds retain repeated indices and zero coefficients, as the physical

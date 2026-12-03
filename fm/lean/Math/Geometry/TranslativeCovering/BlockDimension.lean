@@ -1,4 +1,4 @@
-import geometry.translative_covering.BlockRow
+import Geometry.TranslativeCovering.BlockRow
 
 namespace OAI
 

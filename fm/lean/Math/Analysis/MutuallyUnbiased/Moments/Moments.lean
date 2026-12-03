@@ -1,6 +1,6 @@
 import Mathlib.Data.Fintype.BigOperators
-import analysis.mutually_unbiased.matrix.Hadamard
-import analysis.mutually_unbiased.moments.AverageAlgebra
+import Analysis.MutuallyUnbiased.Matrix.Hadamard
+import Analysis.MutuallyUnbiased.Moments.AverageAlgebra
 
 namespace OAI
 

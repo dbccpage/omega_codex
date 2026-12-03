@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.probability.ProbabilitySupport
-import combinatorics.k_median.process.ConditionalRoundDrift
-import combinatorics.k_median.process.TaperGraph
+import Combinatorics.KMedian.Probability.ProbabilitySupport
+import Combinatorics.KMedian.Process.ConditionalRoundDrift
+import Combinatorics.KMedian.Process.TaperGraph
 
 namespace OAI
 

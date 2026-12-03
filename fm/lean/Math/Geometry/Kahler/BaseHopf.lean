@@ -1,4 +1,4 @@
-import geometry.kahler.BasePotentialControl
+import Geometry.Kahler.BasePotentialControl
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentResetWindowCompare
+import Hierarchy.DescentResetWindowCompare
 
 namespace OAI
 /-! # A bounded authentic source ticket for every positive post-reset window -/

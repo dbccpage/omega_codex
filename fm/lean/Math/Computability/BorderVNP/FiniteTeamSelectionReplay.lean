@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteOutputSelect
-import computability.border_vnp.FiniteTeamReplay
+import Computability.BorderVNP.FiniteOutputSelect
+import Computability.BorderVNP.FiniteTeamReplay
 
 /-! # Choice-tape accounting for the finite-field return selector
 

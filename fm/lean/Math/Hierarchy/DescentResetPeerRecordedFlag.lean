@@ -1,5 +1,5 @@
-import hierarchy.DescentRecordedStencilCell
-import hierarchy.DescentResetPeerGoodInputs
+import Hierarchy.DescentRecordedStencilCell
+import Hierarchy.DescentResetPeerGoodInputs
 
 namespace OAI
 /-! # The sampled good-root flag from the actual recorded predecessor stencil -/

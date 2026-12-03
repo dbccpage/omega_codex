@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.NormalizedLocalEnergyBasic
-import analysis.riesz_rectifiability.kernel.DyadicSourceMoments
+import Analysis.RieszRectifiability.Foundations.NormalizedLocalEnergyBasic
+import Analysis.RieszRectifiability.Kernel.DyadicSourceMoments
 
 namespace OAI
 

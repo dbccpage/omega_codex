@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedState
-import computability.border_vnp.PackedBankPacket
+import Computability.BorderVNP.PackedInheritedState
+import Computability.BorderVNP.PackedBankPacket
 
 /-! # Address and directory tags on frozen site-local packet words
 

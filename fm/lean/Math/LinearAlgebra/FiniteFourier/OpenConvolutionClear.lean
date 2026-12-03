@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.OpenConvolution
-import linear_algebra.finite_fourier.FractionFreeWires
-import linear_algebra.finite_fourier.ReadoutAlignment
+import LinearAlgebra.FiniteFourier.OpenConvolution
+import LinearAlgebra.FiniteFourier.FractionFreeWires
+import LinearAlgebra.FiniteFourier.ReadoutAlignment
 
 /-! # Clearing the denominators of an open convolution reduction
 

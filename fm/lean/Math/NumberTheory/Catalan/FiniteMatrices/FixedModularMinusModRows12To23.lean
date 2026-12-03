@@ -1,4 +1,4 @@
-import number_theory.catalan.finite_matrices.FixedModularMinusModRows0To11
+import NumberTheory.Catalan.FiniteMatrices.FixedModularMinusModRows0To11
 
 namespace OAI
 

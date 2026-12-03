@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.LinearPolynomialExtension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.LinearPolynomialExtension
 import Mathlib.RingTheory.Polynomial.Quotient
 
 /-! # Linear Prime Ideal -/

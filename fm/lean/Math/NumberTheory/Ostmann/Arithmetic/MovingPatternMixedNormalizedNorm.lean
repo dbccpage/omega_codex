@@ -1,10 +1,10 @@
-import number_theory.ostmann.arithmetic.FrozenBulkFrequencyNorm
-import number_theory.ostmann.arithmetic.BulkResidueAbsolute
+import NumberTheory.Ostmann.Arithmetic.FrozenBulkFrequencyNorm
+import NumberTheory.Ostmann.Arithmetic.BulkResidueAbsolute
 
-import number_theory.ostmann.arithmetic.FrozenUnitArithmetic
-import number_theory.ostmann.arithmetic.MovingPatternSpectatorUnits
-import number_theory.ostmann.arithmetic.MovingPatternBulkFrozen
-import number_theory.ostmann.characters.NormalizedResidueIndicator
+import NumberTheory.Ostmann.Arithmetic.FrozenUnitArithmetic
+import NumberTheory.Ostmann.Arithmetic.MovingPatternSpectatorUnits
+import NumberTheory.Ostmann.Arithmetic.MovingPatternBulkFrozen
+import NumberTheory.Ostmann.Characters.NormalizedResidueIndicator
 
 namespace OAI
 

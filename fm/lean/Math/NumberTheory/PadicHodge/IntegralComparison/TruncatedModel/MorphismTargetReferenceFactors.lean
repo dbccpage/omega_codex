@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismTargetOldCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.TargetCommonReferenceCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismTargetReferenceData
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismTargetOldCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.TargetCommonReferenceCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismTargetReferenceData
 
 /-! # Morphism Target Reference Factors -/
 

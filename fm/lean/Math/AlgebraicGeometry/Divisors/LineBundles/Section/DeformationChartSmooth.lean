@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine.SectionChartDeformation
-import algebraic_geometry.divisors.line_bundles.global.PuncturedLaurentChart
+import AlgebraicGeometry.Divisors.LineBundles.Affine.SectionChartDeformation
+import AlgebraicGeometry.Divisors.LineBundles.Global.PuncturedLaurentChart
 
 /-! # Deformation Chart Smooth -/
 

@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.SplitMatrices
-import number_theory.quaternion.arithmetic.SpecialLinear
+import NumberTheory.Quaternion.Arithmetic.SplitMatrices
+import NumberTheory.Quaternion.Arithmetic.SpecialLinear
 
 /-! # Split Group -/
 

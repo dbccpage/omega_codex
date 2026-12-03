@@ -1,8 +1,8 @@
-import geometry.isometric_immersion.metrics.SmoothMetricRestriction
-import geometry.isometric_immersion.coordinates.ActualReferenceSegment
-import geometry.isometric_immersion.comparison.ActualComparisonGradient
-import geometry.isometric_immersion.comparison.ComparisonPulseGeometry
-import geometry.isometric_immersion.taylor.TaylorInitialVelocity
+import Geometry.IsometricImmersion.Metrics.SmoothMetricRestriction
+import Geometry.IsometricImmersion.Coordinates.ActualReferenceSegment
+import Geometry.IsometricImmersion.Comparison.ActualComparisonGradient
+import Geometry.IsometricImmersion.Comparison.ComparisonPulseGeometry
+import Geometry.IsometricImmersion.Taylor.TaylorInitialVelocity
 
 namespace OAI
 

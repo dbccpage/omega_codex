@@ -1,4 +1,4 @@
-import analysis.lipschitz_free.Coordinates
+import Analysis.LipschitzFree.Coordinates
 
 namespace OAI
 

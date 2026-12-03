@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.ChernLuIdentity
-import geometry.prescribed_potential.TracePositivity
+import Geometry.PrescribedPotential.ChernLuIdentity
+import Geometry.PrescribedPotential.TracePositivity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszLogBilinear
-import number_theory.two_point.halasz.HalaszShiftAveraging
+import NumberTheory.TwoPoint.Halasz.HalaszLogBilinear
+import NumberTheory.TwoPoint.Halasz.HalaszShiftAveraging
 
 namespace OAI
 

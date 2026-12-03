@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalRoleWords
-import hierarchy.DescentPrivateShapeNumbers
-import hierarchy.DescentPrimitivePaletteCounts
-import hierarchy.DescentGrainCalendar
+import Hierarchy.DescentTerminalRoleWords
+import Hierarchy.DescentPrivateShapeNumbers
+import Hierarchy.DescentPrimitivePaletteCounts
+import Hierarchy.DescentGrainCalendar
 
 namespace OAI
 /-! # Sizes of the six original terminal role-table inputs -/

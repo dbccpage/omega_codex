@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.PrimitiveCycleBounds
-import geometry.surface_immersion.atlas.UniformAtlasConvexPhases
+import Geometry.SurfaceImmersion.Primitive.PrimitiveCycleBounds
+import Geometry.SurfaceImmersion.Atlas.UniformAtlasConvexPhases
 
 namespace OAI
 

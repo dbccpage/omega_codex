@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.FirstParticleDensityNonneg
-import analysis.coulomb_radii.field_analysis.SpinCubeEquiv
+import Analysis.CoulombRadii.FieldAnalysis.FirstParticleDensityNonneg
+import Analysis.CoulombRadii.FieldAnalysis.SpinCubeEquiv
 
 namespace OAI
 

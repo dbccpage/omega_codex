@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedMatchedInput
-import hierarchy.DescentPositiveAperture
-import hierarchy.DescentPhysicalOrder
+import Hierarchy.DescentPackedMatchedInput
+import Hierarchy.DescentPositiveAperture
+import Hierarchy.DescentPhysicalOrder
 
 namespace OAI
 /-! # Occupied target geometry preserves the true positive first-fit order -/

@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalExternalFineView
-import computability.border_vnp.DiagonalExternalSewPhysical
-import computability.border_vnp.PackedBankInheritedValue
-import computability.border_vnp.PackedGridExternal
+import Computability.BorderVNP.DiagonalExternalFineView
+import Computability.BorderVNP.DiagonalExternalSewPhysical
+import Computability.BorderVNP.PackedBankInheritedValue
+import Computability.BorderVNP.PackedGridExternal
 
 /-! # The actual input lanes of a retained site after exterior sewing
 

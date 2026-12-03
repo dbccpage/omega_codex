@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.arithmetic.TreeSubtract
-import combinatorics.matching_count.machines.TreeChoice
+import Combinatorics.MatchingCount.Arithmetic.TreeSubtract
+import Combinatorics.MatchingCount.Machines.TreeChoice
 
 namespace OAI
 

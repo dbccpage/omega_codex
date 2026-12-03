@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.Rank
+import AlgebraicGeometry.AbelianScheme.CartierDuality.Rank
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 
 /-! # Finite Group Rank Iso -/

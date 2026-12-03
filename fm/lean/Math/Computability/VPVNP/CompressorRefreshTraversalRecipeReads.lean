@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorRefreshTraversalHeadReads
-import computability.vpvnp.CompressorRefreshMapCall
-import computability.vpvnp.CompressorRefreshDiagonalFrame
-import computability.vpvnp.CompressorRefreshMapRoute
+import Computability.VPVNP.CompressorRefreshTraversalHeadReads
+import Computability.VPVNP.CompressorRefreshMapCall
+import Computability.VPVNP.CompressorRefreshDiagonalFrame
+import Computability.VPVNP.CompressorRefreshMapRoute
 
 /-!
 # Addresses read by the refresh diagonal, dispatch and motif map recipes

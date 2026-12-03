@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.reciprocal.AuxiliaryLevels
+import Combinatorics.SharpRamsey.Reciprocal.AuxiliaryLevels
 
 namespace OAI
 

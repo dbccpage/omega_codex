@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.HomogeneousGroup
+import AlgebraicGeometry.Picard.Homomorphisms.HomogeneousGroup
 
 /-! # Group Functor -/
 

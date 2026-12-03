@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaFiniteFourierInverse
-import number_theory.cubic_moment.theta.CubicThetaKloostermanExactEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaFiniteFourierInverse
+import NumberTheory.CubicMoment.Theta.CubicThetaKloostermanExactEnergy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationMixerPreparation
-import combinatorics.low_space_subset_sum.counting.MixerParameterExecution
-import combinatorics.low_space_subset_sum.representation.RepresentationSamplerWork
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationMixerPreparation
+import Combinatorics.LowSpaceSubsetSum.Counting.MixerParameterExecution
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationSamplerWork
 
 namespace OAI
 

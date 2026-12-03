@@ -1,4 +1,4 @@
-import combinatorics.boolean_functions.GaussianGain
+import Combinatorics.BooleanFunctions.GaussianGain
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousFiniteRankStep
-import mathematical_physics.defocusing_nls.linear.HomogeneousMatchedObservation
-import mathematical_physics.defocusing_nls.linear.HomogeneousLinearizedSemigroup
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFiniteRankStep
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousMatchedObservation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLinearizedSemigroup
 
 namespace OAI
 

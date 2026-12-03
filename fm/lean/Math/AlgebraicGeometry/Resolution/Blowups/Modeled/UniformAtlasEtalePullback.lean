@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.modeled.UniformAtlasPointedPullback
-import algebraic_geometry.resolution.blowups.modeled.UniformAtlasFiniteRefinement
-import algebraic_geometry.resolution.blowups.control_prefix.ComparisonOpen
+import AlgebraicGeometry.Resolution.Blowups.Modeled.UniformAtlasPointedPullback
+import AlgebraicGeometry.Resolution.Blowups.Modeled.UniformAtlasFiniteRefinement
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.ComparisonOpen
 
 /-! # Uniform Atlas Etale Pullback -/
 

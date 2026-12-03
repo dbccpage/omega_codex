@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.FiniteFunctionalFactorization
+import Analysis.Commutator.FiniteFunctionalFactorization
 
 namespace OAI
 

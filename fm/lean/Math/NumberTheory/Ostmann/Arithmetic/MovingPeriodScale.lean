@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSamplePeriod
-import number_theory.ostmann.arithmetic.ArithmeticErrorRates
+import NumberTheory.Ostmann.Arithmetic.MovingSamplePeriod
+import NumberTheory.Ostmann.Arithmetic.ArithmeticErrorRates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaUnitLifting
+import NumberTheory.CubicMoment.Theta.CubicThetaUnitLifting
 
 namespace OAI
 

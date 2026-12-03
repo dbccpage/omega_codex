@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPrimePatternProducts
-import number_theory.ostmann.arithmetic.MovingPatternFrozenMultiplier
+import NumberTheory.Ostmann.Arithmetic.MovingPrimePatternProducts
+import NumberTheory.Ostmann.Arithmetic.MovingPatternFrozenMultiplier
 
 namespace OAI
 

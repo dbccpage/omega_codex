@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalDenseWindowRAM
-import hierarchy.DescentTerminalGraphPositions
-import hierarchy.DescentTerminalPaidRows
+import Hierarchy.DescentTerminalDenseWindowRAM
+import Hierarchy.DescentTerminalGraphPositions
+import Hierarchy.DescentTerminalPaidRows
 
 namespace OAI
 /-! # Two-load readback of genuine dense cable bits and exterior port bits -/

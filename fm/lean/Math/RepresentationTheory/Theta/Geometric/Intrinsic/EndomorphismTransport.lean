@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.PresentedFrameEndomorphism
-import representation_theory.theta.geometric.intrinsic_frame.ChernMaps
+import RepresentationTheory.Theta.Geometric.PresentedFrameEndomorphism
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.ChernMaps
 
 /-! # Endomorphism Transport -/
 

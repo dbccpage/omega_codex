@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.QuarticPairPartitionedModel
+import Combinatorics.Progressions.Estimates.QuarticPairPartitionedModel
 
 namespace OAI
 

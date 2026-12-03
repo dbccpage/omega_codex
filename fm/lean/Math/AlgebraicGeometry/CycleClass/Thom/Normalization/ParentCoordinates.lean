@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.normalization.ParentGraphImage
-import algebraic_geometry.cycle_class.thom.open.AmbientImage
-import algebraic_geometry.cycle_class.thom.normalization_affine.GraphDimension
+import AlgebraicGeometry.CycleClass.Thom.Normalization.ParentGraphImage
+import AlgebraicGeometry.CycleClass.Thom.Open.AmbientImage
+import AlgebraicGeometry.CycleClass.Thom.NormalizationAffine.GraphDimension
 
 /-! # Parent Coordinates -/
 

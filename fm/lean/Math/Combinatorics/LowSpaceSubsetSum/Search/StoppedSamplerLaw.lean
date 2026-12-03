@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.counting.RejectionSamplerCoupling
+import Combinatorics.LowSpaceSubsetSum.Counting.RejectionSamplerCoupling
 
 namespace OAI
 

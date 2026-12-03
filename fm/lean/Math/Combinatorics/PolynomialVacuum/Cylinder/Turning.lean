@@ -1,6 +1,6 @@
-import combinatorics.polynomial_vacuum.cylinder.LowestRotation
-import combinatorics.polynomial_vacuum.cylinder.BottomCalibration
-import combinatorics.polynomial_vacuum.cylinder.Ends
+import Combinatorics.PolynomialVacuum.Cylinder.LowestRotation
+import Combinatorics.PolynomialVacuum.Cylinder.BottomCalibration
+import Combinatorics.PolynomialVacuum.Cylinder.Ends
 
 namespace OAI
 

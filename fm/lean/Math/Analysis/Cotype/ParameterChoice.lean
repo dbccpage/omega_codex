@@ -1,4 +1,4 @@
-import analysis.cotype.CoefficientTarget
+import Analysis.Cotype.CoefficientTarget
 import Mathlib.Analysis.SpecificLimits.Normed
 
 namespace OAI

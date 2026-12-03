@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.HalfspaceGroundstate
+import Analysis.BernoulliCone.HalfspaceGroundstate
 
 namespace OAI
 

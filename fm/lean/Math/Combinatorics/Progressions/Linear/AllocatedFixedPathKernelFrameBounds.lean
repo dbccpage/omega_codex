@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AllocatedFixedPathSlicedPhysicalDensityComparison
+import Combinatorics.Progressions.Probability.AllocatedFixedPathSlicedPhysicalDensityComparison
 
 namespace OAI
 

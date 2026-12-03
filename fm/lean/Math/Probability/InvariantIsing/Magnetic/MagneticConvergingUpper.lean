@@ -1,8 +1,8 @@
-import probability.invariant_ising.magnetic.RestrictedSpectrumEntropyUpper
-import probability.invariant_ising.magnetic.MagneticGroupEntropyLimit
-import probability.invariant_ising.magnetic.MagneticGroupInterior
-import probability.invariant_ising.magnetic.MagneticTrialApproximation
-import probability.invariant_ising.core.TrialGridApproximation
+import Probability.InvariantIsing.Magnetic.RestrictedSpectrumEntropyUpper
+import Probability.InvariantIsing.Magnetic.MagneticGroupEntropyLimit
+import Probability.InvariantIsing.Magnetic.MagneticGroupInterior
+import Probability.InvariantIsing.Magnetic.MagneticTrialApproximation
+import Probability.InvariantIsing.Core.TrialGridApproximation
 
 namespace OAI
 

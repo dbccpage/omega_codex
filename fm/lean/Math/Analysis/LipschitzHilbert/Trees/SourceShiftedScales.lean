@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.SourceAngularScales
-import analysis.lipschitz_hilbert.estimates.ShiftedBlocks
+import Analysis.LipschitzHilbert.Phase.SourceAngularScales
+import Analysis.LipschitzHilbert.Estimates.ShiftedBlocks
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.pde.weak.elliptic.classical.Divergence
-import analysis.pde.weak.elliptic.SmoothGradient
-import analysis.pde.weak.elliptic.LocalH2
+import Analysis.PDE.Weak.Elliptic.Classical.Divergence
+import Analysis.PDE.Weak.Elliptic.SmoothGradient
+import Analysis.PDE.Weak.Elliptic.LocalH2
 
 noncomputable section
 open Set _root_.MeasureTheory Filter InnerProductSpace

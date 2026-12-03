@@ -1,6 +1,6 @@
-import representation_theory.hecke.radial_dilation.TensorCommutant
-import representation_theory.hecke.radial_dilation.TensorAction
-import representation_theory.weil.unitary_splitting.UltraMultiplier
+import RepresentationTheory.Hecke.RadialDilation.TensorCommutant
+import RepresentationTheory.Hecke.RadialDilation.TensorAction
+import RepresentationTheory.Weil.UnitarySplitting.UltraMultiplier
 
 /-! # Padic Tensor Commutant -/
 

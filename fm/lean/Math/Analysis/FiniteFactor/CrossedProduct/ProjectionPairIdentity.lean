@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.OrbitNormalization
-import analysis.finite_factor.crossed_product.CappedTransfer
+import Analysis.FiniteFactor.CrossedProduct.OrbitNormalization
+import Analysis.FiniteFactor.CrossedProduct.CappedTransfer
 
 namespace OAI
 

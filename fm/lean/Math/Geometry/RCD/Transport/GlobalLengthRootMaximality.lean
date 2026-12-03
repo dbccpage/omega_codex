@@ -1,6 +1,6 @@
-import geometry.rcd.transport.LengthRootMaximality
-import geometry.rcd.transport.LocalRenyiMaximality
-import geometry.rcd.coordinates.NormalizedOptimalSubplan
+import Geometry.RCD.Transport.LengthRootMaximality
+import Geometry.RCD.Transport.LocalRenyiMaximality
+import Geometry.RCD.Coordinates.NormalizedOptimalSubplan
 
 namespace OAI
 

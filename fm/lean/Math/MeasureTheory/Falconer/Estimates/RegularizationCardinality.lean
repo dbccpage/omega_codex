@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.RegularizationLabels
-import measure_theory.falconer.geometry.DyadicClasses
+import MeasureTheory.Falconer.Estimates.RegularizationLabels
+import MeasureTheory.Falconer.Geometry.DyadicClasses
 import Mathlib.Data.Finset.Prod
 
 namespace OAI

@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalPlacedControlColumns
-import hierarchy.DescentTerminalPlacedHeaderDates
-import hierarchy.DescentTerminalHeaderReady
-import hierarchy.DescentTerminalPlacedWidthRows
-import hierarchy.DescentTerminalEarlierWidthRows
+import Hierarchy.DescentTerminalPlacedControlColumns
+import Hierarchy.DescentTerminalPlacedHeaderDates
+import Hierarchy.DescentTerminalHeaderReady
+import Hierarchy.DescentTerminalPlacedWidthRows
+import Hierarchy.DescentTerminalEarlierWidthRows
 
 namespace OAI
 /-! # From the previous row plan and the two native width inputs to the chip ports -/

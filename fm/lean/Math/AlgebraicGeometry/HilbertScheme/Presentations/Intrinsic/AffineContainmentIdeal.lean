@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.ProjectiveIdealCoordinates
-import algebraic_geometry.hilbert_scheme.presentations.projective.ContainmentCoefficientIdeal
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.ProjectiveIdealCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.ContainmentCoefficientIdeal
 
 /-! # Affine Containment Ideal -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationTensorTwisting
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.GraphEmbeddingCartesian
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.TwistingBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationTensorTwisting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.GraphEmbeddingCartesian
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.TwistingBaseChange
 
 /-! # Product Embedding Twisting -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.bounded_hochschild.ProductTaylor
+import Analysis.BoundedHochschild.ProductTaylor
 
 namespace OAI
 

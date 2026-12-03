@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.central_action.LineGeometricExt
-import algebraic_geometry.abelian_scheme.central_action.NormalizedLineIso
+import AlgebraicGeometry.AbelianScheme.CentralAction.LineGeometricExt
+import AlgebraicGeometry.AbelianScheme.CentralAction.NormalizedLineIso
 
 /-! # Zero Slice Scalars -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentSignedFeedWidths
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentSignedFeedWidths
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # Packed rows and literal tables installed before the ordinary signed tail -/

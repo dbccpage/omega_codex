@@ -1,6 +1,6 @@
-import computability.unique_games.machines.MachineExpanderFamilyTransferLemmas
-import computability.unique_games.machines.MachineExpanderRow
-import computability.unique_games.pcp.ExpanderTableEnumeration
+import Computability.UniqueGames.Machines.MachineExpanderFamilyTransferLemmas
+import Computability.UniqueGames.Machines.MachineExpanderRow
+import Computability.UniqueGames.PCP.ExpanderTableEnumeration
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SelectedSectionEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SelectedSectionEmbedding
 
 /-! # Selected Section Immersion -/
 

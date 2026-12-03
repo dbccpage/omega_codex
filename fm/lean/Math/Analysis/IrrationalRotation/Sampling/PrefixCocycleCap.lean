@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.couplings.PrefixHybrid
-import analysis.irrational_rotation.product.ProductCocycle
+import Analysis.IrrationalRotation.Couplings.PrefixHybrid
+import Analysis.IrrationalRotation.Product.ProductCocycle
 
 namespace OAI
 

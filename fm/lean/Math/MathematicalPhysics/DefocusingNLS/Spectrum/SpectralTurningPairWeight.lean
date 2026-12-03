@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningWeightEscape
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningWeightEscape
 
 namespace OAI
 

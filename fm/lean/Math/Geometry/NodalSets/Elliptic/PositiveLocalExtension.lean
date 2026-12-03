@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.CommonLocalExtension
+import Geometry.NodalSets.Elliptic.CommonLocalExtension
 
 namespace OAI
 

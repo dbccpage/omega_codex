@@ -1,5 +1,5 @@
-import analysis.calculus.quaternion.IndexedCofactor
-import analysis.calculus.quaternion.Bochner
+import Analysis.Calculus.Quaternion.IndexedCofactor
+import Analysis.Calculus.Quaternion.Bochner
 
 /-! Bochner averaging preserves the actual current's algebraic constraints. -/
 

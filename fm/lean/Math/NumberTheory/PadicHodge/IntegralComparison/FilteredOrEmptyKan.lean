@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.FlatModuleKanExtension
-import number_theory.padic_hodge.integral_comparison.FlatFromNonemptyLimits
+import NumberTheory.PadicHodge.IntegralComparison.FlatModuleKanExtension
+import NumberTheory.PadicHodge.IntegralComparison.FlatFromNonemptyLimits
 
 /-! # Filtered Or Empty Kan -/
 

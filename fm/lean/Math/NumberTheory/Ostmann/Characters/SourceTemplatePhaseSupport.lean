@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.CharacterPhaseBounds
-import number_theory.ostmann.characters.SourceTemplatePhase
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrencePrimeSupport
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceSupport
+import NumberTheory.Ostmann.Characters.CharacterPhaseBounds
+import NumberTheory.Ostmann.Characters.SourceTemplatePhase
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrencePrimeSupport
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceSupport
 
 namespace OAI
 

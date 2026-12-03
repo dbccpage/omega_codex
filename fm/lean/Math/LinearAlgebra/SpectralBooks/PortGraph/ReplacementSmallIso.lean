@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.port_graph.ReplacementEncoder
-import linear_algebra.spectral_books.port_graph.ReplacementReconstruction
-import linear_algebra.spectral_books.port_graph.ReplacementAssemblyIso
-import linear_algebra.spectral_books.port_graph.ReplacementUniform
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementEncoder
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementReconstruction
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementAssemblyIso
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementUniform
 
 /-! # Recovering the smaller decorated map up to rooted isomorphism
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.DifferenceNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.DifferenceNaturality
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 
 /-! # Section Locality -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.ProperProjectionOn
-import algebraic_geometry.divisors.line_bundles.line_bundle.ChowIntersection
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ProperProjectionOn
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ChowIntersection
 
 /-! # Proper Chow Intersection -/
 

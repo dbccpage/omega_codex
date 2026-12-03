@@ -1,4 +1,4 @@
-import geometry.conjugate_points.Passages
+import Geometry.ConjugatePoints.Passages
 
 namespace OAI
 

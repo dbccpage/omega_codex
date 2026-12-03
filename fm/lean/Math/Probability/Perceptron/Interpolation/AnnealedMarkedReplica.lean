@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.interpolation.KernelInfiniteReplica
+import Probability.Perceptron.Interpolation.KernelInfiniteReplica
 
 namespace OAI
 

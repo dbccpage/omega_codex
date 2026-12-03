@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FiniteTargetRigidity
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FiniteTargetRigidity
 
 /-! # Finite Cancellation -/
 

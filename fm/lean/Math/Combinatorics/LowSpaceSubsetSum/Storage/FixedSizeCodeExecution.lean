@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.storage.PermutationSubsetCode
-import combinatorics.low_space_subset_sum.storage.PermutationDigitsExecution
-import combinatorics.low_space_subset_sum.representation.RepresentationSamplerExecution
+import Combinatorics.LowSpaceSubsetSum.Storage.PermutationSubsetCode
+import Combinatorics.LowSpaceSubsetSum.Storage.PermutationDigitsExecution
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationSamplerExecution
 
 namespace OAI
 

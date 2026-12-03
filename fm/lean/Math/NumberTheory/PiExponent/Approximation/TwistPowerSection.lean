@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.TensorMixedSection
-import number_theory.pi_exponent.approximation.TwistSectionScalars
+import NumberTheory.PiExponent.Approximation.TensorMixedSection
+import NumberTheory.PiExponent.Approximation.TwistSectionScalars
 
 namespace OAI
 

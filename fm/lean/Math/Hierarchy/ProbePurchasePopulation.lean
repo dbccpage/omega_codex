@@ -1,4 +1,4 @@
-import hierarchy.ProbeDisjointStrips
+import Hierarchy.ProbeDisjointStrips
 
 namespace OAI
 /-! # The total number of purchased tests fits the original payload normalization -/

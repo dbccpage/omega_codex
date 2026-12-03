@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveGaussBridgeCRT
+import NumberTheory.Ostmann.QuadraticSieveGaussBridgeCRT
 
 namespace OAI
 

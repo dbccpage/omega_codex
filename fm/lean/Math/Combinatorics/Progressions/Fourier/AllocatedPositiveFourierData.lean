@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.PositiveComparisonDataBudget
+import Combinatorics.Progressions.Dynamics.PositiveComparisonDataBudget
 
 namespace OAI
 

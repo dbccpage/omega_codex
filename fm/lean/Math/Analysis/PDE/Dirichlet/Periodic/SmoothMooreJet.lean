@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.periodic.SmoothJetEquation
+import Analysis.PDE.Dirichlet.Periodic.SmoothJetEquation
 
 open Set Module
 open scoped Topology ContDiff Matrix.Norms.Elementwise

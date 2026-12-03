@@ -1,7 +1,7 @@
-import computability.quantum_factoring.BitStackRationalDivision
-import optimization.linear_programming.oracle_spec.Arithmetic
-import computability.quantum_factoring.BitStackListFold
-import optimization.linear_programming.price_game.MarketExecutablePrices
+import Computability.QuantumFactoring.BitStackRationalDivision
+import Optimization.LinearProgramming.OracleSpec.Arithmetic
+import Computability.QuantumFactoring.BitStackListFold
+import Optimization.LinearProgramming.PriceGame.MarketExecutablePrices
 
 /-! # Finite bit-stack procedures for market output operations
 

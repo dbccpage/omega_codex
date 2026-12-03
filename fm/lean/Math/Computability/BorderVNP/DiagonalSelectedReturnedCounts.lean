@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSelectedTermCountBounds
-import computability.border_vnp.DiagonalPinnedPacketRow
+import Computability.BorderVNP.DiagonalSelectedTermCountBounds
+import Computability.BorderVNP.DiagonalPinnedPacketRow
 
 /-! # Physical and original tallies on the selected signed decoder -/
 

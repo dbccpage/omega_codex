@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingTemplateSupport
-import number_theory.ostmann.arithmetic.MovingNormalizedStatistic
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateSupport
+import NumberTheory.Ostmann.Arithmetic.MovingNormalizedStatistic
 
 namespace OAI
 

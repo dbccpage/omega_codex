@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryLocalSelectors
-import combinatorics.edit_approximation.binary.BinaryPreparedActionStorage
-import combinatorics.edit_approximation.binary.BinaryPreparedListBounds
+import Combinatorics.EditApproximation.Queries.QueryLocalSelectors
+import Combinatorics.EditApproximation.Binary.BinaryPreparedActionStorage
+import Combinatorics.EditApproximation.Binary.BinaryPreparedListBounds
 
 namespace OAI
 

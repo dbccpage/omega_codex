@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.homology.CoefficientContraction
-import group_theory.simple_amenable.homology.ExactShapeHomology
+import GroupTheory.SimpleAmenable.Homology.CoefficientContraction
+import GroupTheory.SimpleAmenable.Homology.ExactShapeHomology
 
 namespace OAI
 

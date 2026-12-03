@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sobolev.CollarLpPullback
+import Analysis.Conductivity.Sobolev.CollarLpPullback
 
 namespace OAI
 

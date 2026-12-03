@@ -1,5 +1,5 @@
-import computability.vpvnp.PairTraversalSelectedOrder
-import computability.vpvnp.CompressorLevelCounts
+import Computability.VPVNP.PairTraversalSelectedOrder
+import Computability.VPVNP.CompressorLevelCounts
 
 /-!
 # Descriptor storage along the compression schedule

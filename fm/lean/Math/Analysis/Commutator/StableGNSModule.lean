@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.CountableGNSColumn
-import analysis.commutator.FaithfulVectorGNS
-import analysis.commutator.HilbertModuleSchroederBernstein
-import analysis.commutator.InfiniteReindex
+import Analysis.Commutator.CountableGNSColumn
+import Analysis.Commutator.FaithfulVectorGNS
+import Analysis.Commutator.HilbertModuleSchroederBernstein
+import Analysis.Commutator.InfiniteReindex
 
 namespace OAI
 

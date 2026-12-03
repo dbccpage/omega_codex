@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.profiles.SmoothSeamProbability
+import Geometry.CubicTorus.Profiles.SmoothSeamProbability
 
 namespace OAI
 

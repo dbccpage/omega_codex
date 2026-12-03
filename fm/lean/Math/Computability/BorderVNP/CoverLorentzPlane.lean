@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverLorentzFrames
+import Computability.BorderVNP.CoverLorentzFrames
 import Mathlib.Analysis.Complex.UpperHalfPlane.ProperAction
 import Mathlib.Analysis.Complex.UpperHalfPlane.Metric
 

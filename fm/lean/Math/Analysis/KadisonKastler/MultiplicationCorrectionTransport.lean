@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FullOperatorMultiplicationCorrection
-import analysis.kadison_kastler.FaithfulRepresentation
+import Analysis.KadisonKastler.FullOperatorMultiplicationCorrection
+import Analysis.KadisonKastler.FaithfulRepresentation
 
 namespace OAI
 

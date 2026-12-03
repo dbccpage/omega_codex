@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.SourceProgram
-import computability.multitape_weak_eth.SparseExpansion
+import Computability.MultitapeWeakETH.SourceProgram
+import Computability.MultitapeWeakETH.SparseExpansion
 
 /-! # Zero-bit source readers in the same expansion that counts the DFS leaf -/
 

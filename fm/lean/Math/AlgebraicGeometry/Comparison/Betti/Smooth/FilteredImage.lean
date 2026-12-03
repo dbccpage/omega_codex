@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.algebraic.FilteredComponents
-import algebraic_geometry.comparison.betti.filtered.LinearComponents
-import algebraic_geometry.comparison.betti.Target
+import AlgebraicGeometry.Comparison.Betti.Algebraic.FilteredComponents
+import AlgebraicGeometry.Comparison.Betti.Filtered.LinearComponents
+import AlgebraicGeometry.Comparison.Betti.Target
 
 /-! # Filtered Image -/
 

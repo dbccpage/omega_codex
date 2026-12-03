@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.PullbackLeftUnit
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.TensorBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.PullbackLeftUnit
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.TensorBaseChange
 
 /-! # Tensor Module Pullback -/
 

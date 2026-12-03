@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.SmoothRegular
+import ArithmeticGeometry.OrdinaryLocus.Openness.SmoothRegular
 import Mathlib.RingTheory.Etale.Kaehler
 import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 import Mathlib.RingTheory.Etale.Field

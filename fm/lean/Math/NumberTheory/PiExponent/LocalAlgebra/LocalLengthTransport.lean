@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.Localization.AtPrime.Basic
-import number_theory.pi_exponent.local_algebra.QuotientLengthEquivalence
+import NumberTheory.PiExponent.LocalAlgebra.QuotientLengthEquivalence
 
 namespace OAI
 

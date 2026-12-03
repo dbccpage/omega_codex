@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.machines.MachineRegularMetadata
-import computability.max_cut.machines.MachineRegularVertexBlock
-import computability.max_cut.pcp.PreprocessingFamilyBridge
+import Computability.MaxCut.Machines.MachineRegularMetadata
+import Computability.MaxCut.Machines.MachineRegularVertexBlock
+import Computability.MaxCut.PCP.PreprocessingFamilyBridge
 
 namespace OAI
 

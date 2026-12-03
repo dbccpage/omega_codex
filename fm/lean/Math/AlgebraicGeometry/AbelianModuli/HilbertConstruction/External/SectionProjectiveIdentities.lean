@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.OverMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.OverMaps
 
 /-! # Section Projective Identities -/
 

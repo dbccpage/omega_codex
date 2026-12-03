@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFixedReferenceTransportPair
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFixedReferenceTransportPair
 
 namespace OAI
 

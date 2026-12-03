@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.ConcreteShiftFiber
-import representation_theory.theta.geometric.reference.GenericPELFamily
+import RepresentationTheory.Theta.Geometric.ConcreteShiftFiber
+import RepresentationTheory.Theta.Geometric.Reference.GenericPELFamily
 
 /-! # Fiber Marking -/
 

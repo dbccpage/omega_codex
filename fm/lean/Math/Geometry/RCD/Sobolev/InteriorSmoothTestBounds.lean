@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.PoissonHarmonicCompactnessInput
+import Geometry.RCD.Sobolev.PoissonHarmonicCompactnessInput
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 
 namespace OAI

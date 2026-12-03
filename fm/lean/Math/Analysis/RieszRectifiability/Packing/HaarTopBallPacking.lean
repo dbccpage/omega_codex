@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.packing.HaarAverageGapPacking
-import analysis.riesz_rectifiability.limits.FixedCutoffPairingLimit
+import Analysis.RieszRectifiability.Packing.HaarAverageGapPacking
+import Analysis.RieszRectifiability.Limits.FixedCutoffPairingLimit
 
 namespace OAI
 

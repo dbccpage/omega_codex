@@ -1,5 +1,5 @@
-import analysis.triangular.certificate.ParamA
-import analysis.triangular.certificate.ParamNormBase
+import Analysis.Triangular.Certificate.ParamA
+import Analysis.Triangular.Certificate.ParamNormBase
 
 namespace OAI
 

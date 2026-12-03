@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.UniversalGNSRepresentation
+import Analysis.BoundedHochschild.UniversalGNSRepresentation
 
 namespace OAI
 

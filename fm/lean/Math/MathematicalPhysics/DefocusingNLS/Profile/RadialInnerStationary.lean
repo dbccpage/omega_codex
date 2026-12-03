@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialStationaryReconstruction
-import mathematical_physics.defocusing_nls.profile.RadialCoupledLargePower
+import MathematicalPhysics.DefocusingNLS.Profile.RadialStationaryReconstruction
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCoupledLargePower
 
 namespace OAI
 

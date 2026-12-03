@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.ConstMul
-import geometry.weak_hessian.local_bounds.ClosedQuadraticEnergy
+import Geometry.WeakHessian.LocalBounds.ConstMul
+import Geometry.WeakHessian.LocalBounds.ClosedQuadraticEnergy
 
 namespace OAI
 

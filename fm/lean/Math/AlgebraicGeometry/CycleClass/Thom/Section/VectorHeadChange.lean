@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.ElementaryEquationHomotopy
-import algebraic_geometry.cycle_class.thom.GlobalSectionUnitEvaluation
-import algebraic_geometry.cycle_class.thom.ThomOpenRestriction
+import AlgebraicGeometry.CycleClass.Thom.ElementaryEquationHomotopy
+import AlgebraicGeometry.CycleClass.Thom.GlobalSectionUnitEvaluation
+import AlgebraicGeometry.CycleClass.Thom.ThomOpenRestriction
 
 /-! # Vector Head Change -/
 

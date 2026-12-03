@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternGoodSelectedPriors
-import number_theory.ostmann.arithmetic.MovingMatchedCorrelationRate
-import number_theory.ostmann.arithmetic.MovingPatternEnumeration
+import NumberTheory.Ostmann.Arithmetic.MovingPatternGoodSelectedPriors
+import NumberTheory.Ostmann.Arithmetic.MovingMatchedCorrelationRate
+import NumberTheory.Ostmann.Arithmetic.MovingPatternEnumeration
 
 namespace OAI
 

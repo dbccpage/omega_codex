@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedPrivate
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedSpatial
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedPrivate
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedSpatial
 
 namespace OAI
 

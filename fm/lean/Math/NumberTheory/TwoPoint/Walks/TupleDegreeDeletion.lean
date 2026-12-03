@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.DegreeDeletionSum
-import number_theory.two_point.walks.TupleDeletionNormalizer
+import NumberTheory.TwoPoint.Bounds.DegreeDeletionSum
+import NumberTheory.TwoPoint.Walks.TupleDeletionNormalizer
 
 namespace OAI
 

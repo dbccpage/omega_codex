@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.polarization.Biextension
-import algebraic_geometry.abelian_moduli.reference_family.product.ClassPairingNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarization.Biextension
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Product.ClassPairingNaturality
 
 /-! # Homology Form -/
 

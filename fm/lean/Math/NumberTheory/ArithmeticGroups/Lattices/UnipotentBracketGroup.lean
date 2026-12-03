@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.weight.RaisingMultiplication
-import number_theory.arithmetic_groups.lattices.NilSubmoduleUnipotentGroup
+import NumberTheory.ArithmeticGroups.Lattices.Weight.RaisingMultiplication
+import NumberTheory.ArithmeticGroups.Lattices.NilSubmoduleUnipotentGroup
 import Mathlib.Topology.Algebra.Group.Units
 
 /-! # Unipotent Bracket Group -/

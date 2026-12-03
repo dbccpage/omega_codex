@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.LipschitzGreenPairing
+import Geometry.RCD.Sobolev.LipschitzGreenPairing
 
 namespace OAI
 

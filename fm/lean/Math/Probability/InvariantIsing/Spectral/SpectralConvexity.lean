@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.SpectralCovariance
+import Probability.InvariantIsing.Spectral.SpectralCovariance
 import Mathlib.Analysis.Convex.Deriv
 
 namespace OAI

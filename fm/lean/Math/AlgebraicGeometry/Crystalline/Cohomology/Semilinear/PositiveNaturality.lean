@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.semilinear.ResolutionNaturality
-import algebraic_geometry.crystalline.cohomology.mapped.ComplexHomology
-import algebraic_geometry.crystalline.cohomology.acyclic.PositiveNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Semilinear.ResolutionNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Mapped.ComplexHomology
+import AlgebraicGeometry.Crystalline.Cohomology.Acyclic.PositiveNaturality
 
 /-! # Positive Naturality -/
 

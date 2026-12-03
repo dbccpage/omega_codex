@@ -1,4 +1,4 @@
-import three_flat.diagonal.ShrinkIteration
+import ThreeFlat.Diagonal.ShrinkIteration
 
 namespace OAI
 /-! # Fixing the degrees and lane budget for a compressor block

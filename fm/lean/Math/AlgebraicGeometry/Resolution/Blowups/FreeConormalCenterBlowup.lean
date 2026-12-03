@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ConormalBasisDerivations
-import algebraic_geometry.resolution.blowups.NormalQuotientFrameBlowup
+import AlgebraicGeometry.Resolution.Blowups.ConormalBasisDerivations
+import AlgebraicGeometry.Resolution.Blowups.NormalQuotientFrameBlowup
 
 /-! # Free Conormal Center Blowup -/
 

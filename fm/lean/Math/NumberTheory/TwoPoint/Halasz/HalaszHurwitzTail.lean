@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszHurwitzContinuation
+import NumberTheory.TwoPoint.Halasz.HalaszHurwitzContinuation
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 
 namespace OAI

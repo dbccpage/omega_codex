@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.degree.ChartFormZeroExtension
+import Geometry.BallPacking.Degree.ChartFormZeroExtension
 
 namespace OAI
 

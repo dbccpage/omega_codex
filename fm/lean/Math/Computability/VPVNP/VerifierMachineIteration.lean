@@ -1,5 +1,5 @@
-import computability.vpvnp.VerifierMachineRegisters
-import computability.vpvnp.VerifierMachineNetwork
+import Computability.VPVNP.VerifierMachineRegisters
+import Computability.VPVNP.VerifierMachineNetwork
 
 /-!
 # Iterating the universal verifier on its bounded tape window

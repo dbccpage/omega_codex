@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.LocalMaskNeighborhoods
-import analysis.circle_domains.transfer.GridCoordinateFilling
+import Analysis.CircleDomains.Rigidity.LocalMaskNeighborhoods
+import Analysis.CircleDomains.Transfer.GridCoordinateFilling
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.OrbitAveraging
+import Combinatorics.EuclideanRamsey.OrbitAveraging
 
 namespace OAI
 

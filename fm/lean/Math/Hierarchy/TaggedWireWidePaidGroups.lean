@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideFundedAlignment
-import hierarchy.TaggedWireWidePaidCoordinates
-import hierarchy.TaggedWireWidePaidShelf
+import Hierarchy.ProbeFixedWideFundedAlignment
+import Hierarchy.TaggedWireWidePaidCoordinates
+import Hierarchy.TaggedWireWidePaidShelf
 
 namespace OAI
 /-! # Actual group owners of both sides of the funded native reporter -/

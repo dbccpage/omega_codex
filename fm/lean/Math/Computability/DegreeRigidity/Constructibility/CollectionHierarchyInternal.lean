@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.CollectionHierarchyRecursion
-import computability.degree_rigidity.constructibility.InternalConstructibleHierarchy
+import Computability.DegreeRigidity.Constructibility.CollectionHierarchyRecursion
+import Computability.DegreeRigidity.Constructibility.InternalConstructibleHierarchy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.Model
+import Probability.SphericalField.Model
 
 namespace OAI
 

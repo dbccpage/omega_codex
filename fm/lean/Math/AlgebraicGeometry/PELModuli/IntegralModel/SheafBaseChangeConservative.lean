@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.FppfBaseCoverSieve
-import algebraic_geometry.pel_moduli.integral_model.SheafCoverIso
+import AlgebraicGeometry.PELModuli.IntegralModel.FppfBaseCoverSieve
+import AlgebraicGeometry.PELModuli.IntegralModel.SheafCoverIso
 
 /-! # Sheaf Base Change Conservative -/
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.TwoInputMain
-import analysis.lipschitz_hilbert.estimates.LepingleProof
+import Analysis.LipschitzHilbert.TwoInputMain
+import Analysis.LipschitzHilbert.Estimates.LepingleProof
 
 namespace OAI
 

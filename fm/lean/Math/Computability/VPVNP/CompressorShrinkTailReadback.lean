@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorShrinkScheduledTail
+import Computability.VPVNP.CompressorShrinkScheduledTail
 
 /-! # All DFS header words after the terminal shrinking group
 

@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.heat.RebasedHeatMeanComparison
-import geometry.rcd.metric.DyadicMassReindex
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Heat.RebasedHeatMeanComparison
+import Geometry.RCD.Metric.DyadicMassReindex
 
 namespace OAI
 

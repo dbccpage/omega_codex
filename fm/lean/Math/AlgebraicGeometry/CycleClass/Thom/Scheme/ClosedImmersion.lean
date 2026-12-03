@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.closed.ComplexImmersion
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothImmersion
+import AlgebraicGeometry.CycleClass.Thom.Closed.ComplexImmersion
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothImmersion
 
 /-! # Closed Immersion -/
 

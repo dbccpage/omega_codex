@@ -1,6 +1,6 @@
-import combinatorics.polynomial_vacuum.separator.Summability
-import combinatorics.polynomial_vacuum.pairing.BlockCharge
-import combinatorics.polynomial_vacuum.algebra.Existence
+import Combinatorics.PolynomialVacuum.Separator.Summability
+import Combinatorics.PolynomialVacuum.Pairing.BlockCharge
+import Combinatorics.PolynomialVacuum.Algebra.Existence
 
 namespace OAI
 

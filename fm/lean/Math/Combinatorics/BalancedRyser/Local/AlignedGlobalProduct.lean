@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.local.AlignedFreeCoordinates
-import combinatorics.balanced_ryser.local.AlignedGlobalCardinality
-import combinatorics.balanced_ryser.local.OneReuseDecomposition
+import Combinatorics.BalancedRyser.Local.AlignedFreeCoordinates
+import Combinatorics.BalancedRyser.Local.AlignedGlobalCardinality
+import Combinatorics.BalancedRyser.Local.OneReuseDecomposition
 
 namespace OAI
 

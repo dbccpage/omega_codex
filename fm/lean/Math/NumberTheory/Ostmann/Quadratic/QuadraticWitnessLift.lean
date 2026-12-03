@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.DivisorQuadraticWitness
+import NumberTheory.Ostmann.QuadraticCenter.DivisorQuadraticWitness
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.Auxiliary
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ParameterConjugation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.Auxiliary
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ParameterConjugation
 
 /-! # Parameter Valuations -/
 

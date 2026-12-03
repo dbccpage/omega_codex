@@ -1,4 +1,4 @@
-import computability.vpvnp.PairVertexFrameData
+import Computability.VPVNP.PairVertexFrameData
 
 /-! # Physical leaf domain for a stored cursor packet -/
 

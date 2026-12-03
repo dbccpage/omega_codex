@@ -1,4 +1,4 @@
-import analysis.c_star_algebra.pure_infiniteness.Ultrafilter
+import Analysis.CStarAlgebra.PureInfiniteness.Ultrafilter
 
 namespace OAI
 

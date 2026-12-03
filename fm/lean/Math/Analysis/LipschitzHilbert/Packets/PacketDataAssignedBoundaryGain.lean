@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedBoundaryError
-import analysis.lipschitz_hilbert.trees.SourceBoundaryIntegratedGain
-import analysis.lipschitz_hilbert.estimates.TopWeightIntegral
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedBoundaryError
+import Analysis.LipschitzHilbert.Trees.SourceBoundaryIntegratedGain
+import Analysis.LipschitzHilbert.Estimates.TopWeightIntegral
 
 namespace OAI
 

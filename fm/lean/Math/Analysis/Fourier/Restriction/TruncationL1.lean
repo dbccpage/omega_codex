@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.TruncationMoments
-import analysis.fourier.restriction.Basic
+import Analysis.Fourier.Restriction.TruncationMoments
+import Analysis.Fourier.Restriction.Basic
 
 open OAI.Analysis.Fourier.Wave
 

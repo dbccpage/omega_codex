@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawCellLocality
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourSpatial
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawCellLocality
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourSpatial
 
 namespace OAI
 

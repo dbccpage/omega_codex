@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceDensityRadius
+import Analysis.LipschitzHilbert.Trees.SourceDensityRadius
 
 namespace OAI
 

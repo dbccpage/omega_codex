@@ -1,6 +1,6 @@
-import analysis.fourier.square_function.shell.Kernel
-import analysis.fourier.square_function.shell.Convolution
-import analysis.fourier.wave_packets.PartialFourier
+import Analysis.Fourier.SquareFunction.Shell.Kernel
+import Analysis.Fourier.SquareFunction.Shell.Convolution
+import Analysis.Fourier.WavePackets.PartialFourier
 
 open OAI.Analysis.Fourier.Wave
 

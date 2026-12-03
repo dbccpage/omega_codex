@@ -1,6 +1,6 @@
-import geometry.rcd.heat.ScaledHeatLogTimeData
-import geometry.rcd.heat.CompactTimePairing
-import geometry.rcd.metric.CompactFactorL2
+import Geometry.RCD.Heat.ScaledHeatLogTimeData
+import Geometry.RCD.Heat.CompactTimePairing
+import Geometry.RCD.Metric.CompactFactorL2
 
 namespace OAI
 

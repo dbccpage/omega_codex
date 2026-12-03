@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.punctured.ProductCharts
-import algebraic_geometry.divisors.line_bundles.punctured.SupportPreimage
-import algebraic_geometry.divisors.line_bundles.LocallyProductSupportedClass
-import algebraic_geometry.divisors.line_bundles.scheme.AbsoluteProjection
+import AlgebraicGeometry.Divisors.LineBundles.Punctured.ProductCharts
+import AlgebraicGeometry.Divisors.LineBundles.Punctured.SupportPreimage
+import AlgebraicGeometry.Divisors.LineBundles.LocallyProductSupportedClass
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.AbsoluteProjection
 
 /-! # Supported Class -/
 

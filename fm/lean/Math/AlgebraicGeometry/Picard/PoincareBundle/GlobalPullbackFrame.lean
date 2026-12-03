@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.PullbackFiberComposition
-import algebraic_geometry.picard.poincare_bundle.FramePullbackComposition
-import algebraic_geometry.picard.poincare_bundle.line.Fibers
+import AlgebraicGeometry.Picard.PoincareBundle.PullbackFiberComposition
+import AlgebraicGeometry.Picard.PoincareBundle.FramePullbackComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Fibers
 
 /-! # Global Pullback Frame -/
 

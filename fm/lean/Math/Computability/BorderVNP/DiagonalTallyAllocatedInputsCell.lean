@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyAllocatedInputsBundle
-import computability.border_vnp.DiagonalTallyReportRanges
+import Computability.BorderVNP.DiagonalTallyAllocatedInputsBundle
+import Computability.BorderVNP.DiagonalTallyReportRanges
 
 /-! # Persistence of the true grouped headers and opaque sites across owned cells -/
 

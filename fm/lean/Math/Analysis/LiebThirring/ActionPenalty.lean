@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.FieldPrimitive
+import Analysis.LiebThirring.FieldPrimitive
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.central_action.Arithmetic
-import algebraic_geometry.abelian_scheme.tate_comparison.Duality
-import algebra.modules.ElementaryDivisors
-import number_theory.class_group.Finiteness
+import AlgebraicGeometry.AbelianScheme.CentralAction.Arithmetic
+import AlgebraicGeometry.AbelianScheme.TateComparison.Duality
+import Algebra.Modules.ElementaryDivisors
+import NumberTheory.ClassGroup.Finiteness
 
 /-! # Established Arithmetic -/
 

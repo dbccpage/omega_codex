@@ -1,4 +1,4 @@
-import number_theory.siegel_zeros.hilbert.PrimeHilbertComparison
+import NumberTheory.SiegelZeros.Hilbert.PrimeHilbertComparison
 
 namespace OAI
 

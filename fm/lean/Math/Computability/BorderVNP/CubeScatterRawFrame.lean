@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeScatterDigits
+import Computability.BorderVNP.CubeScatterDigits
 
 /-! # Write confinement for arbitrary routed machine words
 

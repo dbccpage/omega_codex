@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.ChartTransition
-import geometry.smooth_yau.smoothness.SphericalBaseProfileRadius
+import Geometry.SmoothYau.Smoothness.ChartTransition
+import Geometry.SmoothYau.Smoothness.SphericalBaseProfileRadius
 
 namespace OAI
 

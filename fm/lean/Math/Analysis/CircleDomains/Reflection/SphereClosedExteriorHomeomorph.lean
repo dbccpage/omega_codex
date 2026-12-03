@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.SphereClosedExteriorInjection
+import Analysis.CircleDomains.Reflection.SphereClosedExteriorInjection
 import Mathlib.Topology.Homeomorph.Lemmas
 
 namespace OAI

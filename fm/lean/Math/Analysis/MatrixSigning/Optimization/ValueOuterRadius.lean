@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.potential.PositiveMapMono
-import analysis.matrix_signing.optimization.PackValue
+import Analysis.MatrixSigning.Potential.PositiveMapMono
+import Analysis.MatrixSigning.Optimization.PackValue
 
 namespace OAI
 

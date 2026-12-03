@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRefreshOperandInputs
-import computability.vpvnp.CompressorRefreshLevelRecipe
-import computability.vpvnp.CompressorRecordRefreshResult
+import Computability.VPVNP.CompressorRefreshOperandInputs
+import Computability.VPVNP.CompressorRefreshLevelRecipe
+import Computability.VPVNP.CompressorRecordRefreshResult
 
 /-!
 # Constructing the refresh argument bank from level and traversal addresses

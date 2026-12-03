@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.sphere.proof.ScalarHost
-import linear_algebra.matrix_exponent.sphere.verifier.Caps
-import linear_algebra.matrix_exponent.sphere.geometry.Decoding
-import linear_algebra.matrix_exponent.sphere.copy.Overlay
-import linear_algebra.matrix_exponent.sphere.proof.Accept
-import linear_algebra.matrix_exponent.sphere.geometry.Boundary
-import linear_algebra.matrix_exponent.sphere.geometry.Exterior
+import LinearAlgebra.MatrixExponent.Sphere.Proof.ScalarHost
+import LinearAlgebra.MatrixExponent.Sphere.Verifier.Caps
+import LinearAlgebra.MatrixExponent.Sphere.Geometry.Decoding
+import LinearAlgebra.MatrixExponent.Sphere.Copy.Overlay
+import LinearAlgebra.MatrixExponent.Sphere.Proof.Accept
+import LinearAlgebra.MatrixExponent.Sphere.Geometry.Boundary
+import LinearAlgebra.MatrixExponent.Sphere.Geometry.Exterior
 
 /-! # Uniform sizes of the fixed parts of a binary controller -/
 

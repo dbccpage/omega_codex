@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.foundation.BandCycles
+import AlgebraicGeometry.CharacterVarieties.Foundation.BandCycles
 
 namespace OAI
 

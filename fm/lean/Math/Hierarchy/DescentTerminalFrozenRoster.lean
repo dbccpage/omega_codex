@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalCohortNumbering
-import hierarchy.DescentCensusRAM
+import Hierarchy.DescentTerminalCohortNumbering
+import Hierarchy.DescentCensusRAM
 
 namespace OAI
 /-! # A sparse list of the true frozen-copy digits at one common home -/

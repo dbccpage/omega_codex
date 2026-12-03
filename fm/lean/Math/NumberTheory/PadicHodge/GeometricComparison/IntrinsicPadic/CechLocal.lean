@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CechChartAugmentation
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CechInjective
-import number_theory.padic_hodge.integral_comparison.bounded.GeometricResolution
-import number_theory.padic_hodge.integral_comparison.single.ComplexTransportNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CechChartAugmentation
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CechInjective
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.GeometricResolution
+import NumberTheory.PadicHodge.IntegralComparison.Single.ComplexTransportNaturality
 
 /-! # Cech Local -/
 

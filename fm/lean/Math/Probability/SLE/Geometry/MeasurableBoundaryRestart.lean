@@ -1,5 +1,5 @@
-import probability.sle.geometry.RandomBoundaryTubes
-import probability.sle.geometry.StoppedBoundaryRestart
+import Probability.SLE.Geometry.RandomBoundaryTubes
+import Probability.SLE.Geometry.StoppedBoundaryRestart
 
 namespace OAI
 

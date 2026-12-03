@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.plane_topology.PairComponentClosure
-import geometry.cannon.plane_topology.IncidentFaces
-import geometry.cannon.boundary.GraphReachableCover
+import Geometry.Cannon.PlaneTopology.PairComponentClosure
+import Geometry.Cannon.PlaneTopology.IncidentFaces
+import Geometry.Cannon.Boundary.GraphReachableCover
 
 namespace OAI
 

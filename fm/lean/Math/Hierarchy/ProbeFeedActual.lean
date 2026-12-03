@@ -1,5 +1,5 @@
-import hierarchy.ProbeLedger
-import hierarchy.ProbeFeed
+import Hierarchy.ProbeLedger
+import Hierarchy.ProbeFeed
 
 namespace OAI
 /-! # Feeding the withheld integer inventory along the actual nonlinear ledger -/

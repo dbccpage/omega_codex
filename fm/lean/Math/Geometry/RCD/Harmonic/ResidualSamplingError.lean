@@ -1,4 +1,4 @@
-import geometry.rcd.transport.GeodesicProductSamples
+import Geometry.RCD.Transport.GeodesicProductSamples
 
 namespace OAI
 

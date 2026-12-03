@@ -1,4 +1,4 @@
-import representation_theory.weil.local.FunctionsMetaplectic
+import RepresentationTheory.Weil.Local.FunctionsMetaplectic
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.Deriv
 import Mathlib.Analysis.Calculus.Deriv.Pow
 

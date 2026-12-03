@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.relative.PicardFunctions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Relative.PicardFunctions
 
 /-! # Picard Functions -/
 

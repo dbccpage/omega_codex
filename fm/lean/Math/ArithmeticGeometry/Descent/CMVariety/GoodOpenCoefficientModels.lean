@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.GeometricPrincipalCoefficients
-import algebraic_geometry.pel_moduli.integral_model.coefficient.OpenImmersionStages
-import arithmetic_geometry.models.spreading_out.SmoothGeometricIntegrality
+import ArithmeticGeometry.Descent.CMVariety.GeometricPrincipalCoefficients
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.OpenImmersionStages
+import ArithmeticGeometry.Models.SpreadingOut.SmoothGeometricIntegrality
 
 /-! # Good Open Coefficient Models -/
 

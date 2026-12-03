@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.CommonCoveredSiteCharacter
-import combinatorics.progressions.linear.BooleanJetMatrixFactor
+import Combinatorics.Progressions.Fourier.CommonCoveredSiteCharacter
+import Combinatorics.Progressions.Linear.BooleanJetMatrixFactor
 
 namespace OAI
 

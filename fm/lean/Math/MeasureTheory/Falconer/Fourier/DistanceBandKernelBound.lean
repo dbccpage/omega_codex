@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.DistanceFrequencyMajorant
-import measure_theory.falconer.fourier.DistanceSincCollision
+import MeasureTheory.Falconer.Fourier.DistanceFrequencyMajorant
+import MeasureTheory.Falconer.Fourier.DistanceSincCollision
 
 namespace OAI
 

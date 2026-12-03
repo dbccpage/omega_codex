@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.RestrictionGlobalDivisor
-import algebraic_geometry.divisors.line_bundles.normal.ResidueDifference
-import algebraic_geometry.divisors.line_bundles.ResidueCycleFamily
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.RestrictionGlobalDivisor
+import AlgebraicGeometry.Divisors.LineBundles.Normal.ResidueDifference
+import AlgebraicGeometry.Divisors.LineBundles.ResidueCycleFamily
 
 /-! # Proper Residue Contribution -/
 

@@ -1,6 +1,6 @@
-import measure_theory.falconer.shells.RootShellMain
-import measure_theory.falconer.shells.SmoothShellDomination
-import measure_theory.falconer.recursion.ParentHFBridge
+import MeasureTheory.Falconer.Shells.RootShellMain
+import MeasureTheory.Falconer.Shells.SmoothShellDomination
+import MeasureTheory.Falconer.Recursion.ParentHFBridge
 
 namespace OAI
 

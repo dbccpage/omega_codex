@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Function.FactorsThrough
-import probability.free_ising.conditioning.StatisticLoss
-import probability.free_ising.posterior.ComponentPosteriorTilt
+import Probability.FreeIsing.Conditioning.StatisticLoss
+import Probability.FreeIsing.Posterior.ComponentPosteriorTilt
 
 namespace OAI
 

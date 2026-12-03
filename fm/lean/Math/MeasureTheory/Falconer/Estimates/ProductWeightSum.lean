@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ProductTransformPartition
+import MeasureTheory.Falconer.Estimates.ProductTransformPartition
 
 namespace OAI
 

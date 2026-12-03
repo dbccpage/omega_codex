@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.inversion.KernelSourceUniform
-import number_theory.dirichlet_l.descent.WindowFourier
-import number_theory.dirichlet_l.descent.DescentHeight
-import number_theory.dirichlet_l.descent.FullProfile
+import NumberTheory.DirichletL.Inversion.KernelSourceUniform
+import NumberTheory.DirichletL.Descent.WindowFourier
+import NumberTheory.DirichletL.Descent.DescentHeight
+import NumberTheory.DirichletL.Descent.FullProfile
 
 namespace OAI
 

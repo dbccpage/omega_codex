@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.DiskRayProper
-import analysis.circle_domains.topology.DiskRayTranslates
+import Analysis.CircleDomains.Topology.DiskRayProper
+import Analysis.CircleDomains.Topology.DiskRayTranslates
 import Mathlib.Topology.Maps.Proper.CompactlyGenerated
 
 namespace OAI

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CoefficientFixedCover
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ProductProjection
-import algebraic_geometry.abelian_scheme.frobenius_kernel.DiagonalizableQuotientTangentBound
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CoefficientFixedCover
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ProductProjection
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.DiagonalizableQuotientTangentBound
 
 /-! # Coefficient Subgroup Tangent Bound -/
 

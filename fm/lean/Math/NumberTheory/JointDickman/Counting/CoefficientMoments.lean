@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.RoughMeanBounds
-import number_theory.joint_dickman.counting.CoefficientWeights
+import NumberTheory.JointDickman.Arithmetic.RoughMeanBounds
+import NumberTheory.JointDickman.Counting.CoefficientWeights
 
 namespace OAI
 

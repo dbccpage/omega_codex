@@ -1,7 +1,7 @@
-import measure_theory.falconer.fourier.ParentInactiveKernel
-import measure_theory.falconer.recursion.ParentBinSelection
-import measure_theory.falconer.geometry.CellwiseDistanceForm
-import measure_theory.falconer.estimates.ActualTransformSplitting
+import MeasureTheory.Falconer.Fourier.ParentInactiveKernel
+import MeasureTheory.Falconer.Recursion.ParentBinSelection
+import MeasureTheory.Falconer.Geometry.CellwiseDistanceForm
+import MeasureTheory.Falconer.Estimates.ActualTransformSplitting
 
 namespace OAI
 

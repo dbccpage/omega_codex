@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalJointSparseWindow
-import computability.border_vnp.DiagonalProducedRoster
-import computability.border_vnp.RoutingISAScheduleClockInputVisits
+import Computability.BorderVNP.DiagonalJointSparseWindow
+import Computability.BorderVNP.DiagonalProducedRoster
+import Computability.BorderVNP.RoutingISAScheduleClockInputVisits
 
 /-! # Charging the actual signed arguments of a jointly reachable private call -/
 

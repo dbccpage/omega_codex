@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundPairNameFamilies
-import set_theory.partition_principle.forcing.RefinementAssignmentLabelNames
+import SetTheory.PartitionPrinciple.Forcing.GroundPairNameFamilies
+import SetTheory.PartitionPrinciple.Forcing.RefinementAssignmentLabelNames
 
 namespace OAI
 

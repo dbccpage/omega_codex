@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.PullbackTensorNaturality
+import ArithmeticGeometry.OrdinaryLocus.Openness.PullbackTensorNaturality
 
 /-! # Module Sections Base Change -/
 

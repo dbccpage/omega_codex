@@ -1,6 +1,6 @@
-import combinatorics.progressions.geometry.CertifiedFullChartFrozenTerminal
-import combinatorics.progressions.lattices.ResidueBoxSliceSubtypeSites
-import combinatorics.progressions.nilpotent.NativeIntegerChartNiltest
+import Combinatorics.Progressions.Geometry.CertifiedFullChartFrozenTerminal
+import Combinatorics.Progressions.Lattices.ResidueBoxSliceSubtypeSites
+import Combinatorics.Progressions.Nilpotent.NativeIntegerChartNiltest
 
 namespace OAI
 

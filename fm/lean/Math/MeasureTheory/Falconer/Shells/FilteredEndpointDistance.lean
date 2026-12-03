@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.EndpointWeightedDistance
-import measure_theory.falconer.fourier.ProductFilterIntegral
+import MeasureTheory.Falconer.Shells.EndpointWeightedDistance
+import MeasureTheory.Falconer.Fourier.ProductFilterIntegral
 
 namespace OAI
 

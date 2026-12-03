@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.ConcatenatedTags
-import analysis.circle_domains.modulus.TimeIncidenceReparametrization
+import Analysis.CircleDomains.Selection.ConcatenatedTags
+import Analysis.CircleDomains.Modulus.TimeIncidenceReparametrization
 
 namespace OAI
 

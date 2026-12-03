@@ -1,4 +1,4 @@
-import analysis.pureness.comparison.TraceFunctionalCalculus
+import Analysis.Pureness.Comparison.TraceFunctionalCalculus
 import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
 
 namespace OAI

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.GaussianStep
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.GaussianStep
 import Mathlib.Algebra.Category.ModuleCat.Basic
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.RingTheory.Finiteness.Prod

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalBSquareReplacementFinite
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalBSquareReplacementFrequency
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalBSquareReplacementFinite
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalBSquareReplacementFrequency
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_geometric.ThetaPureTheta
-import algebraic_geometry.hodge_conjecture.hecke_cycles.geometric.ThetaReferenceCoverMap
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReferenceThetaClassMatch
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceGeometric.ThetaPureTheta
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Geometric.ThetaReferenceCoverMap
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReferenceThetaClassMatch
 
 /-! # Theta Class Match -/
 

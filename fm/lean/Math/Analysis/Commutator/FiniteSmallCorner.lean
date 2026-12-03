@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.FiniteFactorCornerTransport
+import Analysis.Commutator.FiniteFactorCornerTransport
 
 namespace OAI
 

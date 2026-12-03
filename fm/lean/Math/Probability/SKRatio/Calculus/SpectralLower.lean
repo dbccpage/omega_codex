@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.dynamics.Median
-import probability.sk_ratio.calculus.GradientMoments
+import Probability.SKRatio.Dynamics.Median
+import Probability.SKRatio.Calculus.GradientMoments
 
 namespace OAI
 

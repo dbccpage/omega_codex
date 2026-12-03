@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.UnramifiedScalar
-import number_theory.dirichlet_l.detector.LocalWeights
+import NumberTheory.DirichletL.Detector.UnramifiedScalar
+import NumberTheory.DirichletL.Detector.LocalWeights
 
 namespace OAI
 

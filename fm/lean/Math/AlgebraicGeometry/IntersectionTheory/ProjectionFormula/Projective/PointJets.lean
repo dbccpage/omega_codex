@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.CoordinateAlgebra
-import algebraic_geometry.intersection_theory.projection_formula.HomogeneousFormJets
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.CoordinateAlgebra
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.HomogeneousFormJets
 
 /-! # Point Jets -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentMergedCableCost
+import Hierarchy.DescentMergedCableCost
 
 namespace OAI
 /-! # Incident width at a genuine merged site of a six-party subround -/

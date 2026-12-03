@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.AxisWidthRegularity
+import Analysis.LienardCycles.AxisWidthRegularity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.MixedNormalizedCaps
-import measure_theory.falconer.fourier.SmoothMask
+import MeasureTheory.Falconer.Angular.MixedNormalizedCaps
+import MeasureTheory.Falconer.Fourier.SmoothMask
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPackedSchedule
-import mathematical_physics.continuum_coulomb.quantum.QuantumPortScheduleActual
-import mathematical_physics.continuum_coulomb.quantum.QuantumBufferedPortRealization
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPackedSchedule
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPortScheduleActual
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBufferedPortRealization
 
 namespace OAI
 

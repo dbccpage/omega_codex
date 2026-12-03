@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.LocalizedSelectorDerivative
+import Analysis.LipschitzHilbert.Estimates.LocalizedSelectorDerivative
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

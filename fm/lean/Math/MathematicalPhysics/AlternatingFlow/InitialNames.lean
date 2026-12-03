@@ -1,4 +1,4 @@
-import mathematical_physics.alternating_flow.ConstructiveBounds
+import MathematicalPhysics.AlternatingFlow.ConstructiveBounds
 
 namespace OAI
 

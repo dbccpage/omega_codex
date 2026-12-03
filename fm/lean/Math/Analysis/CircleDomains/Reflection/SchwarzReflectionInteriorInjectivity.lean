@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.HolomorphicBoundaryInjectivity
+import Analysis.CircleDomains.Reflection.HolomorphicBoundaryInjectivity
 
 namespace OAI
 

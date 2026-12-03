@@ -1,7 +1,7 @@
-import computability.perfect_completeness.decoding.FixedStoppedDecoderLaw
-import computability.perfect_completeness.machines.LowerCutInstalledInput
-import computability.perfect_completeness.reduction.FixedNativeHigh
-import computability.perfect_completeness.reduction.FixedStoppedDirections
+import Computability.PerfectCompleteness.Decoding.FixedStoppedDecoderLaw
+import Computability.PerfectCompleteness.Machines.LowerCutInstalledInput
+import Computability.PerfectCompleteness.Reduction.FixedNativeHigh
+import Computability.PerfectCompleteness.Reduction.FixedStoppedDirections
 
 namespace OAI
 

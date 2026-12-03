@@ -1,8 +1,8 @@
-import probability.free_ising.brownian.ArrayFiltrationIntegral
-import probability.free_ising.energy.FiniteIsingCrossEnergy
-import probability.free_ising.estimates.FiniteIsingInnovation
-import probability.free_ising.posterior.FilteringCrossLimit
-import probability.free_ising.posterior.FilteringRepresentationClosure
+import Probability.FreeIsing.Brownian.ArrayFiltrationIntegral
+import Probability.FreeIsing.Energy.FiniteIsingCrossEnergy
+import Probability.FreeIsing.Estimates.FiniteIsingInnovation
+import Probability.FreeIsing.Posterior.FilteringCrossLimit
+import Probability.FreeIsing.Posterior.FilteringRepresentationClosure
 
 namespace OAI
 

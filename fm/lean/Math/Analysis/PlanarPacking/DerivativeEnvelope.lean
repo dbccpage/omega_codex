@@ -1,5 +1,5 @@
-import analysis.planar_packing.TableEnvelopes
-import analysis.planar_packing.CoefficientClose
+import Analysis.PlanarPacking.TableEnvelopes
+import Analysis.PlanarPacking.CoefficientClose
 
 namespace OAI
 

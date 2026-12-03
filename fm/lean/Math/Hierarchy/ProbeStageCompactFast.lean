@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageCompactPrepare
-import hierarchy.ProbeStagePhysicalChoice
+import Hierarchy.ProbeStageCompactPrepare
+import Hierarchy.ProbeStagePhysicalChoice
 
 namespace OAI
 /-! # The staged packed-mask lookup and its literal string read -/

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.ComparisonGalois
-import number_theory.padic_hodge.weak_admissibility.Galois
+import NumberTheory.PadicHodge.WeakAdmissibility.ComparisonGalois
+import NumberTheory.PadicHodge.WeakAdmissibility.Galois
 
 /-! # Comparison Scalars -/
 

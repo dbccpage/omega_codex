@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCalendarReportTaskImage
-import computability.border_vnp.DiagonalCalendarPlannerTask
-import computability.border_vnp.DiagonalCalendarCommonFrame
-import computability.border_vnp.DiagonalReportTaskAtSite
-import computability.border_vnp.DiagonalFrozenReturnInputs
+import Computability.BorderVNP.DiagonalCalendarReportTaskImage
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalCalendarCommonFrame
+import Computability.BorderVNP.DiagonalReportTaskAtSite
+import Computability.BorderVNP.DiagonalFrozenReturnInputs
 
 /-! # The complete report descriptor at the original planner site's native return -/
 

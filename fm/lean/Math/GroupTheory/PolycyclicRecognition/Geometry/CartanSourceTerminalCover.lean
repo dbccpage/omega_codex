@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanPathPacking
-import group_theory.polycyclic_recognition.analysis.SequencePathCover
-import group_theory.polycyclic_recognition.analysis.NormalizedPairPacking
-import group_theory.polycyclic_recognition.geometry.CartanFactorHaarInvariance
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPathPacking
+import GroupTheory.PolycyclicRecognition.Analysis.SequencePathCover
+import GroupTheory.PolycyclicRecognition.Analysis.NormalizedPairPacking
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorHaarInvariance
 
 namespace OAI
 

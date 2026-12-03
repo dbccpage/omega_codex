@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyPacketLookupLoop
-import computability.border_vnp.RoutingISATableState
+import Computability.BorderVNP.DiagonalTallyPacketLookupLoop
+import Computability.BorderVNP.RoutingISATableState
 
 /-!
 # Emitting physical packet lookup operands from the owned triples

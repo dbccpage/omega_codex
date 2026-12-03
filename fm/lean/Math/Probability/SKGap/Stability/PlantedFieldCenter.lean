@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.stability.GaugedField
-import probability.sk_gap.gaussian.SubgaussianAbsTail
+import Probability.SKGap.Stability.GaugedField
+import Probability.SKGap.Gaussian.SubgaussianAbsTail
 
 namespace OAI
 

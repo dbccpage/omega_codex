@@ -1,5 +1,5 @@
-import probability.free_ising.ising.ObservationLaw
-import probability.free_ising.trees.NoisyEdgeDecay
+import Probability.FreeIsing.Ising.ObservationLaw
+import Probability.FreeIsing.Trees.NoisyEdgeDecay
 
 namespace OAI
 

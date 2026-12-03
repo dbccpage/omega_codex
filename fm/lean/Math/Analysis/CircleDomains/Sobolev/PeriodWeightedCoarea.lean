@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.CircleWeightedCoarea
-import analysis.circle_domains.sobolev.SmoothMeanPeriodData
+import Analysis.CircleDomains.Sobolev.CircleWeightedCoarea
+import Analysis.CircleDomains.Sobolev.SmoothMeanPeriodData
 
 namespace OAI
 

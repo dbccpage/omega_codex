@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.MemoizedOracle
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.MemoizedOracle
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

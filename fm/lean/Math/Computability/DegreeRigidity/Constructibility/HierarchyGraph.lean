@@ -1,6 +1,6 @@
-import computability.degree_rigidity.constructibility.UniformDefSuccessor
-import computability.degree_rigidity.constructibility.ConstructibleStages
-import computability.degree_rigidity.syntax.CheckGraphConstruction
+import Computability.DegreeRigidity.Constructibility.UniformDefSuccessor
+import Computability.DegreeRigidity.Constructibility.ConstructibleStages
+import Computability.DegreeRigidity.Syntax.CheckGraphConstruction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.relativity.cks.SchwarzschildCKS
-import geometry.relativity.cks.SchwarzschildArea
-import geometry.relativity.cks.SourceReplacementDefinitions
+import Geometry.Relativity.CKS.SchwarzschildCKS
+import Geometry.Relativity.CKS.SchwarzschildArea
+import Geometry.Relativity.CKS.SourceReplacementDefinitions
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.FinitenessProperty
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.FinitenessProperty
 
 /-! # Additivity -/
 

@@ -1,4 +1,4 @@
-import geometry.hirsch.ModulePlan
+import Geometry.Hirsch.ModulePlan
 
 noncomputable section
 

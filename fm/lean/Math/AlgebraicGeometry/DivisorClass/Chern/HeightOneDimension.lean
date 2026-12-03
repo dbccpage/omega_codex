@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.PolynomialDimension
+import AlgebraicGeometry.DivisorClass.Chern.PolynomialDimension
 import Mathlib.RingTheory.IntegralClosure.GoingDown
 
 /-! # Height One Dimension -/

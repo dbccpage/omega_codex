@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.KernelTransfer
+import NumberTheory.DirichletL.CubicSieve.KernelTransfer
 
 namespace OAI
 

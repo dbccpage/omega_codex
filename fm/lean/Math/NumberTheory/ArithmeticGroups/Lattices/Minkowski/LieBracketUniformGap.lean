@@ -1,7 +1,7 @@
-import number_theory.arithmetic_groups.lattices.minkowski.AdjointOperator
-import number_theory.arithmetic_groups.lattices.lie.BracketStabilizer
-import number_theory.arithmetic_groups.lattices.CharacteristicInvariant
-import number_theory.arithmetic_groups.lattices.InvariantGap
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.AdjointOperator
+import NumberTheory.ArithmeticGroups.Lattices.Lie.BracketStabilizer
+import NumberTheory.ArithmeticGroups.Lattices.CharacteristicInvariant
+import NumberTheory.ArithmeticGroups.Lattices.InvariantGap
 
 /-! # Lie Bracket Uniform Gap -/
 

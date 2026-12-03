@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.RegularTreeCompatibility
-import computability.degree_rigidity.cohen_forcing.InternalCohenFilters
+import Computability.DegreeRigidity.SetModels.RegularTreeCompatibility
+import Computability.DegreeRigidity.CohenForcing.InternalCohenFilters
 
 namespace OAI
 

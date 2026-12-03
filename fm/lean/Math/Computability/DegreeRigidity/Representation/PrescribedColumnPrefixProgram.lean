@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.SelectedColumnPrefixProgram
-import computability.degree_rigidity.representation.PrescribedRealHullExtension
+import Computability.DegreeRigidity.SetModels.SelectedColumnPrefixProgram
+import Computability.DegreeRigidity.Representation.PrescribedRealHullExtension
 
 namespace OAI
 

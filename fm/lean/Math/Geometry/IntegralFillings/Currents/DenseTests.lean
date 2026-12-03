@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.integral_fillings.currents.WeakMass
+import Geometry.IntegralFillings.Currents.WeakMass
 
 namespace OAI
 

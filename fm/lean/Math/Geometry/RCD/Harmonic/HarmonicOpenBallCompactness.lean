@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.HarmonicCountableCompactness
-import geometry.rcd.metric.BallLimitGluing
+import Geometry.RCD.Harmonic.HarmonicCountableCompactness
+import Geometry.RCD.Metric.BallLimitGluing
 
 namespace OAI
 

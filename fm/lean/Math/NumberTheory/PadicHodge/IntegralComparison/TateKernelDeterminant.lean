@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.CokernelDeterminant
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TateCokernel
-import algebraic_geometry.abelian_scheme.tate_comparison.FiniteGeneration
+import NumberTheory.PadicHodge.IntegralComparison.CokernelDeterminant
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TateCokernel
+import AlgebraicGeometry.AbelianScheme.TateComparison.FiniteGeneration
 
 /-! # Tate Kernel Determinant -/
 

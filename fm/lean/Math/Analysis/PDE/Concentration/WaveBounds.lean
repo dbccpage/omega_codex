@@ -1,6 +1,6 @@
-import analysis.pde.concentration.AngularKernel
-import analysis.pde.concentration.FourierMultiplier
-import analysis.pde.concentration.Recovery
+import Analysis.PDE.Concentration.AngularKernel
+import Analysis.PDE.Concentration.FourierMultiplier
+import Analysis.PDE.Concentration.Recovery
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

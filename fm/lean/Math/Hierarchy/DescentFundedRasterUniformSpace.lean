@@ -1,4 +1,4 @@
-import hierarchy.DescentFundedRasterRoomNumbers
+import Hierarchy.DescentFundedRasterRoomNumbers
 
 namespace OAI
 /-! # A single public exponent for every funded ordinary raster under common scalar caps -/

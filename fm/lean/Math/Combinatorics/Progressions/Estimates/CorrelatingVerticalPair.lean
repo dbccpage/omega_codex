@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AntisymmetricPairVerticalModel
+import Combinatorics.Progressions.Estimates.AntisymmetricPairVerticalModel
 
 namespace OAI
 

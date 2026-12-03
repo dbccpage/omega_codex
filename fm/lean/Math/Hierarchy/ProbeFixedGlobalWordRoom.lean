@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedPhase
-import hierarchy.ProtocolRAMCalendarGlobalRoom
-import hierarchy.ProtocolRAMCalendarGlobalHeader
-import hierarchy.ProbeFixedGuardPages
+import Hierarchy.ProbeFixedPhase
+import Hierarchy.ProtocolRAMCalendarGlobalRoom
+import Hierarchy.ProtocolRAMCalendarGlobalHeader
+import Hierarchy.ProbeFixedGuardPages
 
 namespace OAI
 /-! # Accumulator and threshold space for both global scans before admission -/

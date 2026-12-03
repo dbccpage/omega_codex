@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.general.ClopenCycles
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.ClopenCycles
 
 /-! # Clopen Target -/
 

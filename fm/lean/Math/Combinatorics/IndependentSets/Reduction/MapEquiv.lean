@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.Mixed
-import combinatorics.independent_sets.reduction.EnumerationSimple
+import Combinatorics.IndependentSets.Reduction.Mixed
+import Combinatorics.IndependentSets.Reduction.EnumerationSimple
 
 namespace OAI
 

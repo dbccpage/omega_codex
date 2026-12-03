@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.FiniteTestPatching
-import analysis.commutator.IrreducibleTowerAveraging
-import analysis.commutator.MatrixExpectation
-import analysis.commutator.NormalGNS
+import Analysis.Commutator.FiniteTestPatching
+import Analysis.Commutator.IrreducibleTowerAveraging
+import Analysis.Commutator.MatrixExpectation
+import Analysis.Commutator.NormalGNS
 
 namespace OAI
 

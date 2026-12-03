@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.geometric.CompactSupportExcision
-import algebraic_geometry.cycle_class.geometric.RationalRelativeHomology
-import algebraic_geometry.cycle_class.geometric.RelativeScalarChains
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteScalarRestriction
+import AlgebraicGeometry.CycleClass.Geometric.CompactSupportExcision
+import AlgebraicGeometry.CycleClass.Geometric.RationalRelativeHomology
+import AlgebraicGeometry.CycleClass.Geometric.RelativeScalarChains
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteScalarRestriction
 
 /-! # Compact Relative Trace -/
 

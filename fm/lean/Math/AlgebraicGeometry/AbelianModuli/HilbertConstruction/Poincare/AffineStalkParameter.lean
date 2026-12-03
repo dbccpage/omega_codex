@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_open.StalkLocalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.ZeroAffineLift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineOpen.StalkLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.ZeroAffineLift
 
 /-! # Affine Stalk Parameter -/
 

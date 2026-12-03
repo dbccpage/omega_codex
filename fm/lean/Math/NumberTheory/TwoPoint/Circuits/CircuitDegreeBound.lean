@@ -1,4 +1,4 @@
-import number_theory.two_point.circuits.CircuitRecursiveApproximation
+import NumberTheory.TwoPoint.Circuits.CircuitRecursiveApproximation
 
 namespace OAI
 

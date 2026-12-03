@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.global_component.Center
+import AlgebraicGeometry.Resolution.Blowups.GlobalComponent.Center
 import Mathlib.Topology.KrullDimension
 
 /-! # Cover Dimension -/

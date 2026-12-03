@@ -1,4 +1,4 @@
-import three_flat.routing.TypedWiring
+import ThreeFlat.Routing.TypedWiring
 import Mathlib.Data.Fin.VecNotation
 import Init.Data.BitVec.Bitblast
 

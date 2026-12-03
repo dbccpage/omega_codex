@@ -1,4 +1,4 @@
-import analysis.planar_packing.Roots
+import Analysis.PlanarPacking.Roots
 import Mathlib.Tactic.FinCases
 
 namespace OAI

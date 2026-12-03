@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.SixthArray
+import NumberTheory.DirichletL.Detector.SixthArray
 
 namespace OAI
 

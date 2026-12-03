@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.GlobalGeometry
+import Combinatorics.MatchingPSD.GlobalGeometry
 
 namespace OAI
 

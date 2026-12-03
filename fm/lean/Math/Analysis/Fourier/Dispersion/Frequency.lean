@@ -1,5 +1,5 @@
-import analysis.fourier.dispersion.Massive
-import analysis.fourier.local_smoothing.interpolation.Basic
+import Analysis.Fourier.Dispersion.Massive
+import Analysis.Fourier.LocalSmoothing.Interpolation.Basic
 
 open OAI.Analysis.Fourier.Wave
 

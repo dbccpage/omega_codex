@@ -1,5 +1,5 @@
-import dynamics.multiple_mixing.OrbitCancellation
-import dynamics.multiple_mixing.Saturation
+import Dynamics.MultipleMixing.OrbitCancellation
+import Dynamics.MultipleMixing.Saturation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingDiagonalOuterWeight
-import number_theory.ostmann.arithmetic.MovingPatternCoefficientMass
+import NumberTheory.Ostmann.Arithmetic.MovingDiagonalOuterWeight
+import NumberTheory.Ostmann.Arithmetic.MovingPatternCoefficientMass
 
 namespace OAI
 

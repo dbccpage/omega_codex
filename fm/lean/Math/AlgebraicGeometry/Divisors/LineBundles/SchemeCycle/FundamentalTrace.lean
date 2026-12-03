@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.scheme.SupportRegularImmersion
-import algebraic_geometry.divisors.line_bundles.scheme.AbsoluteCycleClass
-import algebraic_geometry.cycle_class.thom.immersion.Trace
-import algebraic_geometry.cycle_class.thom.open.CompactPairing
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SupportRegularImmersion
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.AbsoluteCycleClass
+import AlgebraicGeometry.CycleClass.Thom.Immersion.Trace
+import AlgebraicGeometry.CycleClass.Thom.Open.CompactPairing
 
 /-! # Fundamental Trace -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarOriginalReceiver
-import computability.border_vnp.DiagonalCalendarReturnedMarkers
-import computability.border_vnp.PackedFrozenOriginalIssuedDirectory
+import Computability.BorderVNP.DiagonalCalendarOriginalReceiver
+import Computability.BorderVNP.DiagonalCalendarReturnedMarkers
+import Computability.BorderVNP.PackedFrozenOriginalIssuedDirectory
 
 /-! # Original anchor rows in the selected signed calendar directory -/
 

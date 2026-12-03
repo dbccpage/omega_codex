@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.NormalCoefficient
-import analysis.pde.dirichlet.Continuity
+import Analysis.PDE.Dirichlet.NormalCoefficient
+import Analysis.PDE.Dirichlet.Continuity
 
 open Set
 open scoped Matrix ComplexOrder MatrixOrder Topology

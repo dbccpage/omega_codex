@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.module_cech.Card
+import AlgebraicGeometry.HilbertScheme.Presentations.ModuleCech.Card
 
 /-! # Cech Restriction Index Equality -/
 

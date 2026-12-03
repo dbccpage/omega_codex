@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.CompactLimitLowerMass
-import analysis.riesz_rectifiability.limits.CompactLimitOrigin
+import Analysis.RieszRectifiability.Limits.CompactLimitLowerMass
+import Analysis.RieszRectifiability.Limits.CompactLimitOrigin
 
 namespace OAI
 

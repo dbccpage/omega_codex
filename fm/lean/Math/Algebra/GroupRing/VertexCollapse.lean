@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.GraphConeCW
-import algebra.group_ring.AttachmentHEP
+import Algebra.GroupRing.GraphConeCW
+import Algebra.GroupRing.AttachmentHEP
 
 namespace OAI
 

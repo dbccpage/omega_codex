@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarPoissonKernelCutoffs
+import Geometry.EinsteinFour.ScalarPoissonKernelCutoffs
 
 namespace OAI
 

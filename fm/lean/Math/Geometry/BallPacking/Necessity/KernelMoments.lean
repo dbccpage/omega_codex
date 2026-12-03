@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.holder.NonlinearCR
+import Geometry.BallPacking.Holder.NonlinearCR
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.plane_coloring.DiskAverages
+import Geometry.PlaneColoring.DiskAverages
 
 namespace OAI
 

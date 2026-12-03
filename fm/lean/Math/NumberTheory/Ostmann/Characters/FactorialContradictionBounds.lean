@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Stirling
-import number_theory.ostmann.characters.ParityPermutations
+import NumberTheory.Ostmann.Characters.ParityPermutations
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PrivatePlacementPass
-import computability.border_vnp.TransmissionDataPlacement
+import Computability.BorderVNP.PrivatePlacementPass
+import Computability.BorderVNP.TransmissionDataPlacement
 
 /-! # Separation of supplied inputs and staged private metadata in each cell
 

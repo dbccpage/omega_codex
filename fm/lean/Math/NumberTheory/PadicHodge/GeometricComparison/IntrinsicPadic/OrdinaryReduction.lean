@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ReducedSource
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ReductionSquare
-import number_theory.padic_hodge.geometric_comparison.OrdinaryReduction
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ReducedSource
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ReductionSquare
+import NumberTheory.PadicHodge.GeometricComparison.OrdinaryReduction
 
 /-! # Ordinary Reduction -/
 

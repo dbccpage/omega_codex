@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.DiagonalWrapComparison
-import combinatorics.progressions.polynomial.BoundedRootDegreeEquivalence
+import Combinatorics.Progressions.Estimates.DiagonalWrapComparison
+import Combinatorics.Progressions.Polynomial.BoundedRootDegreeEquivalence
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.entropy.MulLogDivScaled
+import Probability.CriticalPercolation.Entropy.MulLogDivScaled
 
 namespace OAI
 

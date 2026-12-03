@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.PrimeWordCoefficient
-import number_theory.ostmann.construction.PrimePairSupport
+import NumberTheory.Ostmann.Construction.PrimeWordCoefficient
+import NumberTheory.Ostmann.Construction.PrimePairSupport
 
 namespace OAI
 

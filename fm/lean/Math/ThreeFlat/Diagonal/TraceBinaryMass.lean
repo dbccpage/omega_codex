@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceBinaryWitness
-import three_flat.diagonal.TraceMass
-import three_flat.diagonal.TraceCpuBits
+import ThreeFlat.Diagonal.TraceBinaryWitness
+import ThreeFlat.Diagonal.TraceMass
+import ThreeFlat.Diagonal.TraceCpuBits
 
 namespace OAI
 /-! # The native path sum on fixed binary CPU and sort arrays -/

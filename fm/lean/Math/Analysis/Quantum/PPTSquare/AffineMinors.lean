@@ -1,4 +1,4 @@
-import analysis.quantum.ppt_square.PencilData
+import Analysis.Quantum.PPTSquare.PencilData
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingApproximationCircular
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingApproximationCircular
 
 namespace OAI
 

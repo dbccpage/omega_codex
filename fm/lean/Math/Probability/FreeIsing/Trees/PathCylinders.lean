@@ -1,5 +1,5 @@
-import probability.free_ising.spins.Kernel
-import probability.free_ising.trees.ConnectedHull
+import Probability.FreeIsing.Spins.Kernel
+import Probability.FreeIsing.Trees.ConnectedHull
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.ConeCover
+import Geometry.HyperbolicGroups.ConeCover
 
 namespace OAI
 

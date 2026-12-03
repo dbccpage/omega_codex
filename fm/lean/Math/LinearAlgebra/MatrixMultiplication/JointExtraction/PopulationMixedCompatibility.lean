@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.joint_extraction.PopulationCompatibility
-import linear_algebra.matrix_multiplication.joint_extraction.PopulationMixedNonzero
-import linear_algebra.matrix_multiplication.coppersmith_winograd.CWStrandCompatibility
+import LinearAlgebra.MatrixMultiplication.JointExtraction.PopulationCompatibility
+import LinearAlgebra.MatrixMultiplication.JointExtraction.PopulationMixedNonzero
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.CWStrandCompatibility
 
 namespace OAI
 

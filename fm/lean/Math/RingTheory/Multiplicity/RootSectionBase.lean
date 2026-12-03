@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.RootCechProjective
-import ring_theory.multiplicity.RootRestriction
+import RingTheory.Multiplicity.RootCechProjective
+import RingTheory.Multiplicity.RootRestriction
 
 namespace OAI
 

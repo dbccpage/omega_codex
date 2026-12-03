@@ -1,4 +1,4 @@
-import analysis.pureness.tensor.CommutingTensorInjective
+import Analysis.Pureness.Tensor.CommutingTensorInjective
 import Mathlib.Analysis.Normed.Module.Basic
 import Mathlib.Analysis.CStarAlgebra.Hom
 

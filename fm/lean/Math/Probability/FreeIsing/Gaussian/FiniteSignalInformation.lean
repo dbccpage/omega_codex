@@ -1,4 +1,4 @@
-import probability.free_ising.conditioning.ObservationInformation
+import Probability.FreeIsing.Conditioning.ObservationInformation
 
 namespace OAI
 

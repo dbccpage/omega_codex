@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.foundations.ExpTranslateLocalBound
+import Probability.SKSupport.Foundations.ExpTranslateLocalBound
 
 namespace OAI
 

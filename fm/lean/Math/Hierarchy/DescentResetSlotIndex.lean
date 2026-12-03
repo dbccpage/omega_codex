@@ -1,4 +1,4 @@
-import hierarchy.DescentPublicStepKinds
+import Hierarchy.DescentPublicStepKinds
 import Mathlib.Tactic
 
 namespace OAI

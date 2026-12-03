@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.CoordinateImageMass
+import Geometry.RCD.Coordinates.CoordinateImageMass
 
 namespace OAI
 

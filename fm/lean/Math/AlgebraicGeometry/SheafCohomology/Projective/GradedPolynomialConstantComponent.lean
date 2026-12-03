@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.GradedPieceFiniteness
-import algebraic_geometry.sheaf_cohomology.projective.GradedCyclicSubmodule
+import AlgebraicGeometry.SheafCohomology.Projective.GradedPieceFiniteness
+import AlgebraicGeometry.SheafCohomology.Projective.GradedCyclicSubmodule
 
 /-! # Graded Polynomial Constant Component -/
 

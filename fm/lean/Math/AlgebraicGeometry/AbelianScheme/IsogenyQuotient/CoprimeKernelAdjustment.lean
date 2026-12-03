@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.CoprimePowerRoots
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CoprimePowerRoots
 
 /-! # Coprime Kernel Adjustment -/
 

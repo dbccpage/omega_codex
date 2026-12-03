@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.TypeProbabilities
+import Combinatorics.MatchingPSD.TypeProbabilities
 
 namespace OAI
 

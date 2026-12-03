@@ -1,5 +1,5 @@
-import geometry.projection_volume.ProductCounterexample
-import geometry.projection_volume.SimplexAffine
+import Geometry.ProjectionVolume.ProductCounterexample
+import Geometry.ProjectionVolume.SimplexAffine
 
 namespace OAI
 

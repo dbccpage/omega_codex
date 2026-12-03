@@ -1,4 +1,4 @@
-import geometry.relativity.cks.FoliationFirstJet
+import Geometry.Relativity.CKS.FoliationFirstJet
 
 namespace OAI
 

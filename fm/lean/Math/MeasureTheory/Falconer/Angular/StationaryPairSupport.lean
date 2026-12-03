@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.SignedStationaryJet
-import measure_theory.falconer.fourier.InheritedSymbolSupport
-import measure_theory.falconer.angular.InheritedCircleRegularity
+import MeasureTheory.Falconer.Angular.SignedStationaryJet
+import MeasureTheory.Falconer.Fourier.InheritedSymbolSupport
+import MeasureTheory.Falconer.Angular.InheritedCircleRegularity
 
 namespace OAI
 

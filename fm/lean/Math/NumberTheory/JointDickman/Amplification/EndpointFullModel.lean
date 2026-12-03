@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.FullArcDenominators
-import number_theory.joint_dickman.amplification.EndpointIntegralReplacement
-import number_theory.joint_dickman.probability.LogSampledKernel
+import NumberTheory.JointDickman.Amplification.FullArcDenominators
+import NumberTheory.JointDickman.Amplification.EndpointIntegralReplacement
+import NumberTheory.JointDickman.Probability.LogSampledKernel
 
 namespace OAI
 

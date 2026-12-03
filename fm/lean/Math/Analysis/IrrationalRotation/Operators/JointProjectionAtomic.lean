@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.operators.JointEigenprojection
-import analysis.irrational_rotation.operators.JointEigenspaceAlgebra
+import Analysis.IrrationalRotation.Operators.JointEigenprojection
+import Analysis.IrrationalRotation.Operators.JointEigenspaceAlgebra
 import Mathlib.Analysis.InnerProductSpace.Spectrum
 
 namespace OAI

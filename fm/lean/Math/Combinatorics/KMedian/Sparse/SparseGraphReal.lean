@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseGraphLaw
-import combinatorics.k_median.sparse.SparseRealLaw
+import Combinatorics.KMedian.Sparse.SparseGraphLaw
+import Combinatorics.KMedian.Sparse.SparseRealLaw
 
 namespace OAI
 

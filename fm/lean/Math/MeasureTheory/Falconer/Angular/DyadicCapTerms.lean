@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.CapCrossIntegral
+import MeasureTheory.Falconer.Angular.CapCrossIntegral
 
 namespace OAI
 

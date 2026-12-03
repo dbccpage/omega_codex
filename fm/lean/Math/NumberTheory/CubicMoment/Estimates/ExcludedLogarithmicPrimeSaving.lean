@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeExclusionSavingPowers
+import NumberTheory.CubicMoment.Estimates.PrimeExclusionSavingPowers
 
 namespace OAI
 

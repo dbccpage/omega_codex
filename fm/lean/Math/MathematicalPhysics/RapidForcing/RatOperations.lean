@@ -1,5 +1,5 @@
-import mathematical_physics.rapid_forcing.RatComputable
-import mathematical_physics.rapid_forcing.ComputableAutomation
+import MathematicalPhysics.RapidForcing.RatComputable
+import MathematicalPhysics.RapidForcing.ComputableAutomation
 
 namespace OAI
 

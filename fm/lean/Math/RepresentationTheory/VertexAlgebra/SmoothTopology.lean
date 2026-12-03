@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.PropagatorContinuation
+import RepresentationTheory.VertexAlgebra.PropagatorContinuation
 
 namespace OAI
 

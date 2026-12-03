@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.FullNorm
+import NumberTheory.DirichletL.CubicSieve.FullNorm
 
 namespace OAI
 

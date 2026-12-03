@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.IntegerAuxiliaryEnumeration
-import combinatorics.contingency_tables.rooted.LargePairEnumeration
+import Combinatorics.ContingencyTables.Transport.IntegerAuxiliaryEnumeration
+import Combinatorics.ContingencyTables.Rooted.LargePairEnumeration
 
 namespace OAI
 

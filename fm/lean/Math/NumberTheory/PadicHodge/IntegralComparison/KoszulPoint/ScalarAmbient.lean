@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.koszul_point.ScalarCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPoint.ScalarCoordinates
 
 /-! # Scalar Ambient -/
 

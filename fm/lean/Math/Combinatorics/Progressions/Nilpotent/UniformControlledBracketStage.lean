@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.FormalCurrentInputBounds
-import combinatorics.progressions.estimates.UniformControlledCurrentStage
+import Combinatorics.Progressions.Estimates.FormalCurrentInputBounds
+import Combinatorics.Progressions.Estimates.UniformControlledCurrentStage
 
 namespace OAI
 

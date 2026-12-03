@@ -1,8 +1,8 @@
-import combinatorics.sharp_threshold.GraphQuantile
-import combinatorics.sharp_threshold.Probability
-import combinatorics.sharp_threshold.Russo
-import combinatorics.sharp_threshold.ThresholdODE
-import combinatorics.sharp_threshold.ThresholdConstants
+import Combinatorics.SharpThreshold.GraphQuantile
+import Combinatorics.SharpThreshold.Probability
+import Combinatorics.SharpThreshold.Russo
+import Combinatorics.SharpThreshold.ThresholdODE
+import Combinatorics.SharpThreshold.ThresholdConstants
 
 namespace OAI
 

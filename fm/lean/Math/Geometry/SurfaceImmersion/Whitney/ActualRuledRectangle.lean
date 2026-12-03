@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.SurfaceRuledInterior
-import geometry.surface_immersion.geometry.CompactAxisGermEquality
+import Geometry.SurfaceImmersion.Whitney.SurfaceRuledInterior
+import Geometry.SurfaceImmersion.Geometry.CompactAxisGermEquality
 
 namespace OAI
 

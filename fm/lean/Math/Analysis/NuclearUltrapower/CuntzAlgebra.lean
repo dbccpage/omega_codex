@@ -1,6 +1,6 @@
-import analysis.nuclear_ultrapower.Model
-import analysis.nuclear_ultrapower.HilbertInduction
-import analysis.nuclear_ultrapower.FullGroupAlgebra
+import Analysis.NuclearUltrapower.Model
+import Analysis.NuclearUltrapower.HilbertInduction
+import Analysis.NuclearUltrapower.FullGroupAlgebra
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.TwoSiteConditionalLaw
-import number_theory.joint_dickman.probability.OrientedSplitExpansion
+import NumberTheory.JointDickman.Probability.TwoSiteConditionalLaw
+import NumberTheory.JointDickman.Probability.OrientedSplitExpansion
 
 namespace OAI
 

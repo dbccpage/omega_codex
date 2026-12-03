@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteProcessorEndpoint
+import Computability.BorderVNP.FiniteProcessorEndpoint
 
 /-! # End-to-end field endpoint replay on a live incoming frame -/
 

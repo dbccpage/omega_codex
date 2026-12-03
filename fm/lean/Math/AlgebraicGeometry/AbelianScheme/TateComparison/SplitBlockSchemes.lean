@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.IntegralTorsionProjectors
-import algebraic_geometry.abelian_scheme.isogeny_quotient.OppositeKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Unit
-import algebraic_geometry.abelian_scheme.torsion_quotient.Etale
+import AlgebraicGeometry.AbelianScheme.TateComparison.IntegralTorsionProjectors
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.OppositeKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Unit
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Etale
 
 /-! # Split Block Schemes -/
 

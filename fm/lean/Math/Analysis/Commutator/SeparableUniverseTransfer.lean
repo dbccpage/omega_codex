@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.SeparableBoundTransfer
-import analysis.commutator.SeparableSmall
-import analysis.commutator.UnitaryMainTransport
+import Analysis.Commutator.SeparableBoundTransfer
+import Analysis.Commutator.SeparableSmall
+import Analysis.Commutator.UnitaryMainTransport
 
 namespace OAI
 

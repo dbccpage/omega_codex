@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.SummandIntertwining
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.SummandIntertwining
 
 /-! # Comparison Transport -/
 

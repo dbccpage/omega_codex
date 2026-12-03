@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.dual.OpenRegularHolomorphic
-import representation_theory.theta.geometric.IsoGaugeCompatibility
-import representation_theory.theta.geometric.dual.SourceReduction
+import RepresentationTheory.Theta.Geometric.Dual.OpenRegularHolomorphic
+import RepresentationTheory.Theta.Geometric.IsoGaugeCompatibility
+import RepresentationTheory.Theta.Geometric.Dual.SourceReduction
 
 /-! # Iso Coefficients -/
 

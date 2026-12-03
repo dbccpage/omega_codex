@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.probability.HorizontalBoundaryMarks
-import number_theory.jacobsthal.probability.RealExceptionalMarks
+import NumberTheory.Jacobsthal.Probability.HorizontalBoundaryMarks
+import NumberTheory.Jacobsthal.Probability.RealExceptionalMarks
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CornerProjectionRefinement
-import analysis.kadison_kastler.PositiveConeQuadraticSupport
+import Analysis.KadisonKastler.CornerProjectionRefinement
+import Analysis.KadisonKastler.PositiveConeQuadraticSupport
 
 namespace OAI
 

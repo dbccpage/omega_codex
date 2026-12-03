@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HarmonicRadialNonvanishing
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialGaugeEnergy
+import MathematicalPhysics.DefocusingNLS.Linear.HarmonicRadialNonvanishing
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialGaugeEnergy
 
 namespace OAI
 

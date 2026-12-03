@@ -1,5 +1,5 @@
-import probability.sle.multipoint.MultipointLogClockTransport
-import probability.sle.multipoint.MultipointGlobalDiscount
+import Probability.SLE.Multipoint.MultipointLogClockTransport
+import Probability.SLE.Multipoint.MultipointGlobalDiscount
 
 namespace OAI
 

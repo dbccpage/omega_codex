@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.TripleTransitionHeight
-import number_theory.cubic_moment.angular.AngularPrimeProductCentered
-import number_theory.cubic_moment.angular.AngularPrimeTransitionHeight
+import NumberTheory.CubicMoment.Estimates.TripleTransitionHeight
+import NumberTheory.CubicMoment.Angular.AngularPrimeProductCentered
+import NumberTheory.CubicMoment.Angular.AngularPrimeTransitionHeight
 
 namespace OAI
 

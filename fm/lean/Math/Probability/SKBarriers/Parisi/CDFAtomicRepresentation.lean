@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.parisi.QuantileMinimizer
-import probability.sk_barriers.scalar.ScalarCDFLimit
-import probability.sk_barriers.hierarchy.TimeChainRepresentation
-import probability.sk_barriers.parisi.QuantileChain
+import Probability.SKBarriers.Parisi.QuantileMinimizer
+import Probability.SKBarriers.Scalar.ScalarCDFLimit
+import Probability.SKBarriers.Hierarchy.TimeChainRepresentation
+import Probability.SKBarriers.Parisi.QuantileChain
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.criticality.BoundaryCount
+import Probability.CriticalPercolation.Criticality.BoundaryCount
 
 namespace OAI
 

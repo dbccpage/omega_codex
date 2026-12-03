@@ -2,10 +2,10 @@ import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.MeasureTheory.Measure.HasOuterApproxClosed
 import Mathlib.Probability.Distributions.Uniform
 import Mathlib.Probability.ProbabilityMassFunction.Integrals
-import combinatorics.progressions.estimates.ContinuousImageFactor
-import combinatorics.progressions.geometry.IndependentProductTransport
-import combinatorics.progressions.lattices.CoverBasisResidues
-import combinatorics.progressions.probability.SlicedRemainderDensityFamily
+import Combinatorics.Progressions.Estimates.ContinuousImageFactor
+import Combinatorics.Progressions.Geometry.IndependentProductTransport
+import Combinatorics.Progressions.Lattices.CoverBasisResidues
+import Combinatorics.Progressions.Probability.SlicedRemainderDensityFamily
 
 namespace OAI
 

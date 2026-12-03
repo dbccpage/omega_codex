@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.WallLineInitial
-import combinatorics.chromatic.quantum_torus.SectionCharts
+import Combinatorics.Chromatic.Walls.WallLineInitial
+import Combinatorics.Chromatic.QuantumTorus.SectionCharts
 
 namespace OAI
 

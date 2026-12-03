@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSignedProducerMergeRows
-import computability.border_vnp.DiagonalSignedBuilderMergeFields
-import computability.border_vnp.FiniteEvaluatorCubeOpenRoom
-import computability.border_vnp.FiniteEvaluatorProducedCellMemory
+import Computability.BorderVNP.DiagonalSignedProducerMergeRows
+import Computability.BorderVNP.DiagonalSignedBuilderMergeFields
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenRoom
+import Computability.BorderVNP.FiniteEvaluatorProducedCellMemory
 
 /-! # All native supplemental parser fields at a compact signed cell -/
 

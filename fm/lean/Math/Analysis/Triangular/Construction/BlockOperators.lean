@@ -1,6 +1,6 @@
-import analysis.triangular.envelope.KernelBounds
-import analysis.triangular.construction.L1Matrix
-import analysis.triangular.certificate.Inverse
+import Analysis.Triangular.Envelope.KernelBounds
+import Analysis.Triangular.Construction.L1Matrix
+import Analysis.Triangular.Certificate.Inverse
 
 namespace OAI
 

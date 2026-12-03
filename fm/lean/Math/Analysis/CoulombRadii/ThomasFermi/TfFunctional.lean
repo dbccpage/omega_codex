@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.thomas_fermi.TFNonneg
+import Analysis.CoulombRadii.ThomasFermi.TFNonneg
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.DispersionExpansion
-import number_theory.cubic_gram.CubicOperator
+import NumberTheory.CubicMoment.Estimates.DispersionExpansion
+import NumberTheory.CubicGram.CubicOperator
 
 namespace OAI
 

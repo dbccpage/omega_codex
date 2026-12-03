@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.MatrixInvariantExponential
-import number_theory.arithmetic_groups.lattices.infinitesimal.Action
+import NumberTheory.ArithmeticGroups.Lattices.MatrixInvariantExponential
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.Action
 
 /-! # Exponential Normal -/
 

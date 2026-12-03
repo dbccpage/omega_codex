@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.procedure.Fork
+import Analysis.FourierLLogL.Procedure.Fork
 
 /-! # Thin parts of a grid interval -/
 open Function Set Filter

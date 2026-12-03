@@ -4,12 +4,12 @@ import Mathlib.LinearAlgebra.Prod
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
-import computability.unique_games.analysis.CompressionCountLemmas
-import computability.unique_games.analysis.SubspaceCountingLemmas
-import computability.unique_games.inverse.KMSAffineRestrictionPresentationLemmas
-import computability.unique_games.inverse.KMSAnalyticHybridCoordinatesRankLemmas
-import computability.unique_games.inverse.KMSAnalyticHybridEnergyImageTransportCoreLemmas
-import computability.unique_games.inverse.KMSFourthMomentMixedScalarLemmas
+import Computability.UniqueGames.Analysis.CompressionCountLemmas
+import Computability.UniqueGames.Analysis.SubspaceCountingLemmas
+import Computability.UniqueGames.Inverse.KMSAffineRestrictionPresentationLemmas
+import Computability.UniqueGames.Inverse.KMSAnalyticHybridCoordinatesRankLemmas
+import Computability.UniqueGames.Inverse.KMSAnalyticHybridEnergyImageTransportCoreLemmas
+import Computability.UniqueGames.Inverse.KMSFourthMomentMixedScalarLemmas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.depth_five.MatrixPathVertices
-import algebra.depth_five.RelaxedPaths
+import Algebra.DepthFive.MatrixPathVertices
+import Algebra.DepthFive.RelaxedPaths
 
 namespace OAI
 

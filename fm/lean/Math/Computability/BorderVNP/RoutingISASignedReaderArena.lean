@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISASignedTaskArena
-import computability.border_vnp.TransmissionChosenArena
-import computability.border_vnp.DiagonalResidueRAMSources
+import Computability.BorderVNP.RoutingISASignedTaskArena
+import Computability.BorderVNP.TransmissionChosenArena
+import Computability.BorderVNP.DiagonalResidueRAMSources
 
 /-! # Physical addresses of the row, column and tally operands of the chosen reader -/
 

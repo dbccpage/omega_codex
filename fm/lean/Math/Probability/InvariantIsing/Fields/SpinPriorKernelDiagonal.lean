@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.SpinPriorObservableAverageLaw
-import probability.invariant_ising.arrays.TensorKernelDiagonalError
+import Probability.InvariantIsing.Fields.SpinPriorObservableAverageLaw
+import Probability.InvariantIsing.Arrays.TensorKernelDiagonalError
 
 namespace OAI
 

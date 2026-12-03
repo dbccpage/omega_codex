@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_gap.ThreeComparison
+import Analysis.LaughlinGap.ThreeComparison
 
 namespace OAI
 

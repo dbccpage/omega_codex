@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.AbelianDifferenceBundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.Isogenies
+import RepresentationTheory.Theta.Geometric.AbelianDifferenceBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogenies
 
 /-! # Quotient Difference Normalization -/
 

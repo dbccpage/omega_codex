@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedPrimitiveReturned
-import hierarchy.DescentDatedRegisterState
-import hierarchy.DescentDatedPrimitiveRead
+import Hierarchy.DescentDatedPrimitiveReturned
+import Hierarchy.DescentDatedRegisterState
+import Hierarchy.DescentDatedPrimitiveRead
 
 namespace OAI
 /-! The ordinary register hands its actual primitive pages on to the next date, after the counter write. -/

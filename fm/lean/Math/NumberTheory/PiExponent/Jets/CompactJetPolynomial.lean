@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.analysis.LogarithmicContactIdeal
-import number_theory.pi_exponent.jets.AlgebraicJetPackets
-import number_theory.pi_exponent.local_algebra.WeightedBezout
+import NumberTheory.PiExponent.Analysis.LogarithmicContactIdeal
+import NumberTheory.PiExponent.Jets.AlgebraicJetPackets
+import NumberTheory.PiExponent.LocalAlgebra.WeightedBezout
 
 namespace OAI
 

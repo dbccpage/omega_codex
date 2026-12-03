@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.LaurentResidueNaturality
+import NumberTheory.PadicHodge.IntegralComparison.LaurentResidueNaturality
 
 /-! # Laurent Polynomial Action -/
 

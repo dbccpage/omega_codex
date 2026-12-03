@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalFrozenSignedDeployment
-import computability.border_vnp.DiagonalFrozenSignedInstallation
-import computability.border_vnp.DiagonalNativeTimedArena
+import Computability.BorderVNP.DiagonalFrozenSignedDeployment
+import Computability.BorderVNP.DiagonalFrozenSignedInstallation
+import Computability.BorderVNP.DiagonalNativeTimedArena
 
 /-! # Physical boot on the fully deployed signed site table -/
 

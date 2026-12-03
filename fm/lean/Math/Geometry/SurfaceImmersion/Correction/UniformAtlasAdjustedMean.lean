@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.UniformAtlasFiniteMean
-import geometry.surface_immersion.correction.ChartedAtlasQuadraticResidual
+import Geometry.SurfaceImmersion.Correction.UniformAtlasFiniteMean
+import Geometry.SurfaceImmersion.Correction.ChartedAtlasQuadraticResidual
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_added.PELId
-import algebraic_geometry.pel_moduli.integral_model.pel.ScalarRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.PELId
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.ScalarRestriction
 
 /-! # Scalar Change -/
 

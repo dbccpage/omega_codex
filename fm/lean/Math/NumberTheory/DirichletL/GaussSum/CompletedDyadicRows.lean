@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.LocalCutoffs
+import NumberTheory.DirichletL.Eisenstein.LocalCutoffs
 
 namespace OAI
 

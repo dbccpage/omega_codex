@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.dyadic.Discrete
+import Analysis.FourierLLogL.Dyadic.Discrete
 /-! # Thermal forms on the grid -/
 
 open Function Set Filter

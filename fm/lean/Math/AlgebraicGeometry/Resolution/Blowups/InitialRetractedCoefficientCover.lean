@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.GlobalCoefficientFamilyCharts
-import algebraic_geometry.resolution.blowups.RetractedGlobalCoefficientChart
-import algebraic_geometry.resolution.blowups.coefficient.ChartSupport
-import algebraic_geometry.resolution.blowups.finite.TypeRingDimensionBound
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficientFamilyCharts
+import AlgebraicGeometry.Resolution.Blowups.RetractedGlobalCoefficientChart
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.ChartSupport
+import AlgebraicGeometry.Resolution.Blowups.Finite.TypeRingDimensionBound
 
 /-! # Initial Retracted Coefficient Cover -/
 

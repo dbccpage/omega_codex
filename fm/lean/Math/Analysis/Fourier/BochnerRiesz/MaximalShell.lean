@@ -1,6 +1,6 @@
-import analysis.fourier.bochner_riesz.shell.Scales
-import analysis.fourier.bochner_riesz.MaximalSummation
-import analysis.fourier.bochner_riesz.LittlewoodPaleyEndpoint
+import Analysis.Fourier.BochnerRiesz.Shell.Scales
+import Analysis.Fourier.BochnerRiesz.MaximalSummation
+import Analysis.Fourier.BochnerRiesz.LittlewoodPaleyEndpoint
 
 open OAI.Analysis.Fourier.Wave
 

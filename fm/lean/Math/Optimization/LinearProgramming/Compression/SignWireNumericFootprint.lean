@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ProxyNumericComplexity
-import optimization.linear_programming.ram.Footprint
+import Optimization.LinearProgramming.Compression.ProxyNumericComplexity
+import Optimization.LinearProgramming.RAM.Footprint
 
 /-! A dimension-only bound on the occupied address and scalar files of a
 completed ordinary numerical cache computation. -/

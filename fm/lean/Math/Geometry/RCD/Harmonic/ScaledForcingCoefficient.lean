@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.AffineForcingBound
-import geometry.rcd.harmonic.ScaledHarmonicAffine
+import Geometry.RCD.Harmonic.AffineForcingBound
+import Geometry.RCD.Harmonic.ScaledHarmonicAffine
 
 namespace OAI
 

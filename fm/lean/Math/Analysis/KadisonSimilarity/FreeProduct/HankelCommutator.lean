@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.HankelOperator
-import analysis.kadison_similarity.representation.Amplification
+import Analysis.KadisonSimilarity.FreeProduct.HankelOperator
+import Analysis.KadisonSimilarity.Representation.Amplification
 
 namespace OAI
 

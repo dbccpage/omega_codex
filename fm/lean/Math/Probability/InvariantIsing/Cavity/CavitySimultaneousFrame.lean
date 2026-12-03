@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityConcreteFrameOrbit
-import probability.invariant_ising.cavity.CavityBaseHaarFactorization
+import Probability.InvariantIsing.Cavity.CavityConcreteFrameOrbit
+import Probability.InvariantIsing.Cavity.CavityBaseHaarFactorization
 
 namespace OAI
 

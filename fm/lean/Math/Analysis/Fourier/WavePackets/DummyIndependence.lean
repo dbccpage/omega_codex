@@ -1,6 +1,6 @@
-import analysis.fourier.wave_packets.PaddingLattice
-import analysis.pde.dirichlet.ContinuousComparison
-import analysis.pde.dirichlet.Translation
+import Analysis.Fourier.WavePackets.PaddingLattice
+import Analysis.PDE.Dirichlet.ContinuousComparison
+import Analysis.PDE.Dirichlet.Translation
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.WitnessForestCodes
-import computability.vpvnp.PairSimulationVertexJobs
+import Computability.MultitapeWeakETH.WitnessForestCodes
+import Computability.VPVNP.PairSimulationVertexJobs
 
 /-! # Exact witness words for pushing site factors through a compression term -/
 

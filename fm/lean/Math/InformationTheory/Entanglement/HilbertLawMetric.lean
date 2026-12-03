@@ -1,5 +1,5 @@
-import information_theory.entanglement.HilbertChannel
-import information_theory.entanglement.HilbertLawFinite
+import InformationTheory.Entanglement.HilbertChannel
+import InformationTheory.Entanglement.HilbertLawFinite
 
 namespace OAI
 

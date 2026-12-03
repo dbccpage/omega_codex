@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.FaceChainSelection
-import geometry.hyperbolic_groups.IndexedWordPicture
+import Geometry.HyperbolicGroups.FaceChainSelection
+import Geometry.HyperbolicGroups.IndexedWordPicture
 
 namespace OAI
 

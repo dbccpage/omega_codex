@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle.WindowAssembly
-import probability.sle.WindowTails
+import Probability.SLE.WindowAssembly
+import Probability.SLE.WindowTails
 
 namespace OAI
 

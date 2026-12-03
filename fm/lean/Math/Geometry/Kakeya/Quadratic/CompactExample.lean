@@ -1,4 +1,4 @@
-import geometry.kakeya.quadratic.CompressionDimension
+import Geometry.Kakeya.Quadratic.CompressionDimension
 
 open Set Module
 open scoped Topology ContDiff ENNReal

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPackedRanked
-import hierarchy.ProtocolRAMPackedBias
+import Hierarchy.ProtocolRAMPackedRanked
+import Hierarchy.ProtocolRAMPackedBias
 
 namespace OAI
 /-! # Installed width-class and piece counters for the translated rank CPU -/

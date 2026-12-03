@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.SharedFreeComparisonOrbit
-import combinatorics.progressions.linear.SharedFreeComparisonBasis
+import Combinatorics.Progressions.Estimates.SharedFreeComparisonOrbit
+import Combinatorics.Progressions.Linear.SharedFreeComparisonBasis
 
 namespace OAI
 

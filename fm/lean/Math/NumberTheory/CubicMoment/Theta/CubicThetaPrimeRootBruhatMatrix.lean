@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeRootWeylMeasure
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeRootWeylMeasure
 
 namespace OAI
 

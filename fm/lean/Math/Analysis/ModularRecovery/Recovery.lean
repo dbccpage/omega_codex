@@ -1,4 +1,4 @@
-import analysis.modular_recovery.FourierLocalization
+import Analysis.ModularRecovery.FourierLocalization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.chart.Fields
+import Analysis.PDE.Elliptic.Boundary.Chart.Fields
 
 /-! Uniform bounds over all unit coordinate tangent fields.  These constants
 depend on the chart and prescribed background, not on a solution. -/

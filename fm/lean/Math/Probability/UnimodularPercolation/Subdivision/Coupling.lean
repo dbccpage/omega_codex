@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.subdivision.Graph
+import Probability.UnimodularPercolation.Subdivision.Graph
 
 namespace OAI
 

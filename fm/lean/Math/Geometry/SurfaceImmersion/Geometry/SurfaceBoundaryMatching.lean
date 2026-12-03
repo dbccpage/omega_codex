@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.SurfaceCurveExterior
-import geometry.surface_immersion.geometry.BoundaryNormalMatching
-import geometry.surface_immersion.atlas.PhaseMetricRegularity
+import Geometry.SurfaceImmersion.Geometry.SurfaceCurveExterior
+import Geometry.SurfaceImmersion.Geometry.BoundaryNormalMatching
+import Geometry.SurfaceImmersion.Atlas.PhaseMetricRegularity
 
 namespace OAI
 

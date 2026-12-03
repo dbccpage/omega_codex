@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.potential.UnpackKkt
-import analysis.matrix_signing.potential.TightSystem
-import analysis.matrix_signing.calculus.LocalMinSecondNonnegative
+import Analysis.MatrixSigning.Potential.UnpackKkt
+import Analysis.MatrixSigning.Potential.TightSystem
+import Analysis.MatrixSigning.Calculus.LocalMinSecondNonnegative
 
 namespace OAI
 

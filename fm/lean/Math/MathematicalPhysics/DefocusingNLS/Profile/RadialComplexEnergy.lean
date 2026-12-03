@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialComplexVirial
-import mathematical_physics.defocusing_nls.profile.RadialAngularScalarEstimates
-import mathematical_physics.defocusing_nls.spectrum.SpectralComplexWeightedSquare
+import MathematicalPhysics.DefocusingNLS.Profile.RadialComplexVirial
+import MathematicalPhysics.DefocusingNLS.Profile.RadialAngularScalarEstimates
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralComplexWeightedSquare
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.IntrinsicComparison
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicAbelianTorusModel
+import AlgebraicGeometry.HodgeConjecture.CMVariety.IntrinsicComparison
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicAbelianTorusModel
 
 /-! # Riemann Realization -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ExpandedRangeReplay
-import number_theory.ostmann.construction.GroupedScheduleCoefficient
+import NumberTheory.Ostmann.Construction.ExpandedRangeReplay
+import NumberTheory.Ostmann.Construction.GroupedScheduleCoefficient
 
 namespace OAI
 

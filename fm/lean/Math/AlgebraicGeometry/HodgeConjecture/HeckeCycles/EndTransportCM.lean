@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PointEvaluationCM
-import algebraic_geometry.abelian_scheme.tate_comparison.BaseChange
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PointEvaluationCM
+import AlgebraicGeometry.AbelianScheme.TateComparison.BaseChange
 
 /-! # End Transport CM -/
 

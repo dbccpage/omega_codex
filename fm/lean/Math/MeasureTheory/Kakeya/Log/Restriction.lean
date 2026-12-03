@@ -1,6 +1,6 @@
-import measure_theory.kakeya.log.RestrictionKernels
-import measure_theory.kakeya.log.RestrictionNarrow
-import measure_theory.kakeya.log.KernelAsymptotic
+import MeasureTheory.Kakeya.Log.RestrictionKernels
+import MeasureTheory.Kakeya.Log.RestrictionNarrow
+import MeasureTheory.Kakeya.Log.KernelAsymptotic
 
 open OAI.Analysis.Fourier.Wave
 

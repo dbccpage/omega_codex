@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchVerifierCountWords
-import computability.border_vnp.ParseFanoutBounds
+import Computability.BorderVNP.ParseBatchVerifierCountWords
+import Computability.BorderVNP.ParseFanoutBounds
 
 /-! # Short names for vertices and their truth-table rows in Lemma 2.3 -/
 

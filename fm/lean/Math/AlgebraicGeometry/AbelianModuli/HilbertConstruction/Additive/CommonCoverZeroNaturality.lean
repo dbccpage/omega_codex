@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.additive.CommonCoverDegreeZero
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Additive.CommonCoverDegreeZero
 
 /-! # Common Cover Zero Naturality -/
 

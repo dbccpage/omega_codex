@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.integral.upper.Coefficients
-import linear_algebra.matrix_exponent.integral.upper.tensor.Blocks
+import LinearAlgebra.MatrixExponent.Integral.Upper.Coefficients
+import LinearAlgebra.MatrixExponent.Integral.Upper.Tensor.Blocks
 import Mathlib.Logic.Equiv.Sum
 import Mathlib.Logic.Equiv.Prod
 import Mathlib.Algebra.Ring.Defs

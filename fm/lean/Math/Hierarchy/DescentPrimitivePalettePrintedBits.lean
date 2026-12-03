@@ -1,4 +1,4 @@
-import hierarchy.DescentPrimitivePaletteCounts
+import Hierarchy.DescentPrimitivePaletteCounts
 
 namespace OAI
 /-! # Width of the one-based coefficient word in the fixed primitive dictionary -/

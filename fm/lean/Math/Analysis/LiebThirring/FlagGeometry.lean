@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.CubeFlags
+import Analysis.LiebThirring.CubeFlags
 
 namespace OAI
 

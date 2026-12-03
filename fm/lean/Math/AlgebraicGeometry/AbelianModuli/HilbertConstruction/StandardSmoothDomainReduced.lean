@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SubmersiveEtaleCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.EtaleDomainReduced
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SubmersiveEtaleCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EtaleDomainReduced
 import Mathlib.RingTheory.Smooth.Flat
 
 /-! # Standard Smooth Domain Reduced -/

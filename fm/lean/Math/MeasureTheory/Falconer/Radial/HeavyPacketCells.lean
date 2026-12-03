@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.HeavyCellRegularity
+import MeasureTheory.Falconer.Radial.HeavyCellRegularity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.geometric.DescentEquations
-import algebraic_geometry.quotients.finite_descent.ReducedSectionsEq
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.DescentEquations
+import AlgebraicGeometry.Quotients.FiniteDescent.ReducedSectionsEq
 
 /-! # Pullback Coherence -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.functors.ZigzagLinear
-import topology.artin_groups.harmonic.ProbePacket
-import topology.artin_groups.functors.TwistProdGeneratorExterior
+import Topology.ArtinGroups.Functors.ZigzagLinear
+import Topology.ArtinGroups.Harmonic.ProbePacket
+import Topology.ArtinGroups.Functors.TwistProdGeneratorExterior
 
 namespace OAI
 

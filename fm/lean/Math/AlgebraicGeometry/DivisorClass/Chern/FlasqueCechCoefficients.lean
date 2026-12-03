@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.GammaSectionsComparison
+import AlgebraicGeometry.DivisorClass.Chern.GammaSectionsComparison
 
 /-! # Flasque Cech Coefficients -/
 

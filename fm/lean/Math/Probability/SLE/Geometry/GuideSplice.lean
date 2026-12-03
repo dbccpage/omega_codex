@@ -1,4 +1,4 @@
-import probability.sle.geometry.SmallImageSector
+import Probability.SLE.Geometry.SmallImageSector
 
 namespace OAI
 

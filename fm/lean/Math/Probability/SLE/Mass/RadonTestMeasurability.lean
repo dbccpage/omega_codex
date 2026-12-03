@@ -1,4 +1,4 @@
-import probability.sle.mass.RadonTestLimitProperties
+import Probability.SLE.Mass.RadonTestLimitProperties
 import Mathlib.MeasureTheory.Measure.GiryMonad
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 

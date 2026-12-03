@@ -1,5 +1,5 @@
-import hierarchy.TaggedWirePacketCatalogueControls
-import hierarchy.TaggedWireStripPacketCost
+import Hierarchy.TaggedWirePacketCatalogueControls
+import Hierarchy.TaggedWireStripPacketCost
 
 namespace OAI
 /-! # Dated ballot cost from the real strip lookup, stored commodity and quantity expression -/

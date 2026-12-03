@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedOperandSignedHeads
-import hierarchy.DescentDatedOperandHeadShape
-import hierarchy.DescentOrdinaryHeadRetile
+import Hierarchy.DescentDatedOperandSignedHeads
+import Hierarchy.DescentDatedOperandHeadShape
+import Hierarchy.DescentOrdinaryHeadRetile
 
 namespace OAI
 /-! # Read the five original signed source families at the ordinary resolver's pitch -/

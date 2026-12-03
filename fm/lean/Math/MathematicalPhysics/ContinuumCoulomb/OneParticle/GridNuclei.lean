@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.nuclei.NuclearGridPotential
-import mathematical_physics.continuum_coulomb.nuclei.TransportedNodes
-import mathematical_physics.continuum_coulomb.one_particle.ShiftedPhysicalForm
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.NuclearGridPotential
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.TransportedNodes
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ShiftedPhysicalForm
 
 namespace OAI
 

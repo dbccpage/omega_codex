@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.HeatEnergyQuotient
-import geometry.weak_hessian.heat_flow.HeatFormContinuous
-import geometry.weak_hessian.calculus.RightEndpointDerivative
+import Geometry.WeakHessian.HeatFlow.HeatEnergyQuotient
+import Geometry.WeakHessian.HeatFlow.HeatFormContinuous
+import Geometry.WeakHessian.Calculus.RightEndpointDerivative
 
 namespace OAI
 

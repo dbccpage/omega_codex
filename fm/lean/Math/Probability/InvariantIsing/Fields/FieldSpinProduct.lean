@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldSpinSampling
-import probability.invariant_ising.fields.SpinFactorization
+import Probability.InvariantIsing.Fields.FieldSpinSampling
+import Probability.InvariantIsing.Fields.SpinFactorization
 
 namespace OAI
 

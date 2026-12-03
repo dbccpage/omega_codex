@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.TailRenewal
-import number_theory.totient_asymptotic.PowerApproximation
+import NumberTheory.TotientAsymptotic.TailRenewal
+import NumberTheory.TotientAsymptotic.PowerApproximation
 
 namespace OAI
 

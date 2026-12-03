@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.RadialLower
+import Geometry.TamingCompatibility.DifferentialForms.RadialLower
 
 namespace OAI
 

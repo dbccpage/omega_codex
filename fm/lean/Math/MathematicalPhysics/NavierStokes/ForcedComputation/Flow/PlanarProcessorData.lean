@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarNeighborhood
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarProcessorOrbit
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarNeighborhood
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarProcessorOrbit
 
 namespace OAI
 

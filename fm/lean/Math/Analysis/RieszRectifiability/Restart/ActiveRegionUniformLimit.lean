@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionSurfaces
-import analysis.riesz_rectifiability.limits.GeometricUniformLimit
+import Analysis.RieszRectifiability.Restart.ActiveRegionSurfaces
+import Analysis.RieszRectifiability.Limits.GeometricUniformLimit
 
 namespace OAI
 

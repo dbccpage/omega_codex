@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.BalancedAffineCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.BalancedChartIntersections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.BalancedAffineCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.BalancedChartIntersections
 
 /-! # Balanced Chart Overlap Morphisms -/
 

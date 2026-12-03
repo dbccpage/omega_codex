@@ -1,6 +1,6 @@
-import analysis.circle_domains.uniformization.HeightTestLimit
-import analysis.circle_domains.modulus.WeightedScalarTests
-import analysis.circle_domains.sobolev.WeakPairEnergy
+import Analysis.CircleDomains.Uniformization.HeightTestLimit
+import Analysis.CircleDomains.Modulus.WeightedScalarTests
+import Analysis.CircleDomains.Sobolev.WeakPairEnergy
 
 namespace OAI
 

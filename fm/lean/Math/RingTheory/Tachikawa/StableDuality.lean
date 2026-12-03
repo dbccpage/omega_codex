@@ -1,4 +1,4 @@
-import ring_theory.tachikawa.Symmetry
+import RingTheory.Tachikawa.Symmetry
 
 namespace OAI
 

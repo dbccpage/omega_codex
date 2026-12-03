@@ -1,6 +1,6 @@
-import mathematical_physics.transonic.exterior.SourceTrace
-import mathematical_physics.transonic.exterior.Bound
-import mathematical_physics.transonic.exterior.BarrierWeights
+import MathematicalPhysics.Transonic.Exterior.SourceTrace
+import MathematicalPhysics.Transonic.Exterior.Bound
+import MathematicalPhysics.Transonic.Exterior.BarrierWeights
 
 namespace OAI
 

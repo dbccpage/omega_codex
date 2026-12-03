@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.HermitianAntiDual
-import analysis.differential_forms.manifold.Bidegree
+import RepresentationTheory.Theta.Geometric.HermitianAntiDual
+import Analysis.DifferentialForms.Manifold.Bidegree
 
 /-! # Hermitian Antiholomorphic Covectors -/
 

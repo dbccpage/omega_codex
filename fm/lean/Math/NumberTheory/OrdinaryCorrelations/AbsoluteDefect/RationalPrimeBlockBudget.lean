@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.PrimeBlockPacket
-import number_theory.ordinary_correlations.absolute_defect.PhaseSubInt
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrimeBlockPacket
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PhaseSubInt
 
 namespace OAI
 

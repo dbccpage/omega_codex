@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RowReducedChart
-import number_theory.duke_prime_degree.entropy.NestedRealConditionals
+import NumberTheory.DukePrimeDegree.Geometry.RowReducedChart
+import NumberTheory.DukePrimeDegree.Entropy.NestedRealConditionals
 
 namespace OAI
 

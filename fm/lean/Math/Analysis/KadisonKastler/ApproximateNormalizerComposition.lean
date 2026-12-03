@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.NearInclusionDistance
+import Analysis.KadisonKastler.NearInclusionDistance
 
 namespace OAI
 

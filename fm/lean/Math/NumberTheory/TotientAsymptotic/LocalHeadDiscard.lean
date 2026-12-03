@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.LocalCandidateAbundance
-import number_theory.totient_asymptotic.CandidateNormalHead
-import number_theory.totient_asymptotic.CollisionLogBudget
+import NumberTheory.TotientAsymptotic.LocalCandidateAbundance
+import NumberTheory.TotientAsymptotic.CandidateNormalHead
+import NumberTheory.TotientAsymptotic.CollisionLogBudget
 
 namespace OAI
 

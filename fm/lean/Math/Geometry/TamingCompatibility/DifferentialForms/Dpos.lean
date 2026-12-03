@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.taming_compatibility.charts.InverseCutoff
-import geometry.taming_compatibility.hodge.HodgeGeometricCoefficients
-import geometry.taming_compatibility.functional.NormalChart
-import geometry.taming_compatibility.differential_forms.ChristoffelCLM
+import Geometry.TamingCompatibility.Charts.InverseCutoff
+import Geometry.TamingCompatibility.Hodge.HodgeGeometricCoefficients
+import Geometry.TamingCompatibility.Functional.NormalChart
+import Geometry.TamingCompatibility.DifferentialForms.ChristoffelCLM
 
 namespace OAI
 

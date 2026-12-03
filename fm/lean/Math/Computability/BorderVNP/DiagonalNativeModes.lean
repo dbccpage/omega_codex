@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativePacketColumn
-import computability.border_vnp.DiagonalNativeEvalPacket
+import Computability.BorderVNP.DiagonalNativePacketColumn
+import Computability.BorderVNP.DiagonalNativeEvalPacket
 
 /-! # Agreement of the physical branch tag in the global signed contraction -/
 

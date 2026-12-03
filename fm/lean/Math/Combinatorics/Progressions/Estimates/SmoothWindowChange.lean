@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.SmoothIntegerTranslation
-import combinatorics.progressions.probability.ObservedProductDensity
+import Combinatorics.Progressions.Lattices.SmoothIntegerTranslation
+import Combinatorics.Progressions.Probability.ObservedProductDensity
 
 namespace OAI
 

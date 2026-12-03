@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.ComplexMollification
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ComplexMollification
 
 namespace OAI
 

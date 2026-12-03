@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.QualitativeRoughBins
-import number_theory.two_point.bounds.RescaledPrefixSums
+import NumberTheory.TwoPoint.Bounds.QualitativeRoughBins
+import NumberTheory.TwoPoint.Bounds.RescaledPrefixSums
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.ProductFrames
-import representation_theory.theta.geometric.picard.PicardPullback
+import RepresentationTheory.Theta.Geometric.ProductFrames
+import RepresentationTheory.Theta.Geometric.Picard.PicardPullback
 
 /-! # Product Picard Class -/
 

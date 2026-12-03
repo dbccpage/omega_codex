@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.SolvableRepresentationAnnihilator
-import group_theory.polycyclic_recognition.geometry.SimultaneousAdjointBasis
+import GroupTheory.PolycyclicRecognition.Algebra.SolvableRepresentationAnnihilator
+import GroupTheory.PolycyclicRecognition.Geometry.SimultaneousAdjointBasis
 
 namespace OAI
 

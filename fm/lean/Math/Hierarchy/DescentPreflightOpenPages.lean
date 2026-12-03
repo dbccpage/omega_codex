@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalCalibratedRowArithmetic
+import Hierarchy.DescentTerminalCalibratedRowArithmetic
 
 namespace OAI
 /-! # The original paired public header and paid row bank in the terminal open invoice -/

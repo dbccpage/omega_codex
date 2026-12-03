@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.SparseObservationEntropy
-import number_theory.duke_prime_degree.entropy.EncodedObservationEntropy
+import NumberTheory.DukePrimeDegree.Entropy.SparseObservationEntropy
+import NumberTheory.DukePrimeDegree.Entropy.EncodedObservationEntropy
 
 namespace OAI
 

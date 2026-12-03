@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.StinespringStar
+import Analysis.BoundedHochschild.StinespringStar
 
 namespace OAI
 

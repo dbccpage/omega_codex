@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.Reference
+import Probability.GaussianReplacement.Reference
 
 namespace OAI
 

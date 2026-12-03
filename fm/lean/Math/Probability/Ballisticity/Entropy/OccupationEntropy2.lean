@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.geometry.WindowProjection
-import probability.ballisticity.estimates.OwnMarginalOccupation
+import Probability.Ballisticity.Geometry.WindowProjection
+import Probability.Ballisticity.Estimates.OwnMarginalOccupation
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.heat.BoundedDensityGaussian
-import geometry.rcd.heat.ShortAverageHeatBound
-import geometry.rcd.heat.LongAverageHeatBound
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Heat.BoundedDensityGaussian
+import Geometry.RCD.Heat.ShortAverageHeatBound
+import Geometry.RCD.Heat.LongAverageHeatBound
 
 namespace OAI
 

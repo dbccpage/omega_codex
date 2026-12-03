@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.FiberDomainTransfer
+import ArithmeticGeometry.Models.SpreadingOut.FiberDomainTransfer
 import Mathlib.RingTheory.TensorProduct.Quotient
 
 /-! # Principal Flat Shrink -/

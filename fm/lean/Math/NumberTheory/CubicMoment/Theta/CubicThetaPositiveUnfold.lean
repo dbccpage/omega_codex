@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPoincareUnfolding
+import NumberTheory.CubicMoment.Theta.CubicThetaPoincareUnfolding
 
 namespace OAI
 

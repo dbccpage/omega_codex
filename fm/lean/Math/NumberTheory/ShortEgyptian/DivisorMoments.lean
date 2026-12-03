@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.SmoothBounds
+import NumberTheory.ShortEgyptian.SmoothBounds
 
 namespace OAI
 

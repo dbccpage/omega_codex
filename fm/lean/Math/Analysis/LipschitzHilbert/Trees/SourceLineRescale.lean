@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.HorizontalDilation
-import analysis.lipschitz_hilbert.trees.FiniteLineGrid
+import Analysis.LipschitzHilbert.Estimates.HorizontalDilation
+import Analysis.LipschitzHilbert.Trees.FiniteLineGrid
 
 namespace OAI
 

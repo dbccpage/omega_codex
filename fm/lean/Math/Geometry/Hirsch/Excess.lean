@@ -1,4 +1,4 @@
-import geometry.hirsch.Asymptotics
+import Geometry.Hirsch.Asymptotics
 
 noncomputable section
 

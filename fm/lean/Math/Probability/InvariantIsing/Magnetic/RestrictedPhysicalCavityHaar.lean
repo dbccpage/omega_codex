@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedProjectorCutoffLaw
-import probability.invariant_ising.cavity.CavityProjectorJointHaar
+import Probability.InvariantIsing.Magnetic.RestrictedProjectorCutoffLaw
+import Probability.InvariantIsing.Cavity.CavityProjectorJointHaar
 
 namespace OAI
 

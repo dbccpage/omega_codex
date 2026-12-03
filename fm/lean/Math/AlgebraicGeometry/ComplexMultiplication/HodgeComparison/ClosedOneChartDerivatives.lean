@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ClosedOneMixedDerivatives
-import algebraic_geometry.complex_multiplication.hodge_comparison.OneFormProjection
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ClosedOneMixedDerivatives
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.OneFormProjection
 
 /-! # Closed One Chart Derivatives -/
 

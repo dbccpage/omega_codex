@@ -1,5 +1,5 @@
-import computability.perfect_completeness.machines.Completeness
-import computability.perfect_completeness.machines.PreprocessingMachineLemmas
+import Computability.PerfectCompleteness.Machines.Completeness
+import Computability.PerfectCompleteness.Machines.PreprocessingMachineLemmas
 
 namespace OAI
 

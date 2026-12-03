@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireFixedFeedTransfer
-import hierarchy.TaggedWirePublicShelf
-import hierarchy.ProbeFixedWideMountAgreement
+import Hierarchy.TaggedWireFixedFeedTransfer
+import Hierarchy.TaggedWirePublicShelf
+import Hierarchy.ProbeFixedWideMountAgreement
 
 namespace OAI
 /-! # A feed reads identical physical operands on every continuation of one cursor -/

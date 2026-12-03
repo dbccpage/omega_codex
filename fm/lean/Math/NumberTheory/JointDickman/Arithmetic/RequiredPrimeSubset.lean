@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimeSetWeights
+import NumberTheory.JointDickman.Arithmetic.PrimeSetWeights
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.MertensHarmonicBands
-import number_theory.ostmann.preliminaries.TailCollisionCutoff
+import NumberTheory.Ostmann.Preliminaries.MertensHarmonicBands
+import NumberTheory.Ostmann.Preliminaries.TailCollisionCutoff
 
 namespace OAI
 

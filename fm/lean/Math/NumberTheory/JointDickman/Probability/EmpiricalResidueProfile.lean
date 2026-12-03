@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.ResidueProfiles
+import NumberTheory.JointDickman.Probability.ResidueProfiles
 import Mathlib.Topology.Sequences
 
 namespace OAI

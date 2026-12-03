@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkRoleCompiledSite
-import computability.vpvnp.PairShrinkSelectedOccurrence
-import computability.vpvnp.PairVertexCompiledPayload
+import Computability.VPVNP.PairShrinkRoleCompiledSite
+import Computability.VPVNP.PairShrinkSelectedOccurrence
+import Computability.VPVNP.PairVertexCompiledPayload
 
 /-!
 # Physical shrinking sites for the terminal traversal

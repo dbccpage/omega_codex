@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.open.ComparisonAt
-import algebraic_geometry.resolution.blowups.global_blowup.MapComposition
-import algebraic_geometry.resolution.blowups.global_blowup.OpenComparison
+import AlgebraicGeometry.Resolution.Blowups.Open.ComparisonAt
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.MapComposition
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.OpenComparison
 
 /-! # Compatible Prefix Tail -/
 

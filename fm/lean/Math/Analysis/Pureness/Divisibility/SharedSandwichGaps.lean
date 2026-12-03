@@ -1,6 +1,6 @@
-import analysis.pureness.divisibility.ExtendedSandwichRanks
-import analysis.pureness.divisibility.SharedRankAddition
-import analysis.pureness.cuntz.SharedCuntzBridge
+import Analysis.Pureness.Divisibility.ExtendedSandwichRanks
+import Analysis.Pureness.Divisibility.SharedRankAddition
+import Analysis.Pureness.Cuntz.SharedCuntzBridge
 
 namespace OAI
 noncomputable section

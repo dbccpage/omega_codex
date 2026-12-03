@@ -1,11 +1,11 @@
-import hierarchy.TaggedWideSignedMeasuredPair
-import hierarchy.ProbeFixedWideSignedControlFields
-import hierarchy.TaggedWideFundedSelectedPacket
-import hierarchy.ProbeFixedFundedLowTable
-import hierarchy.TaggedWideSelectedSignedNeighbors
-import hierarchy.TaggedWideFundedIndexedReplay
-import hierarchy.ProbeFixedFundedPartyTag
-import hierarchy.ProbeFixedFundedOccupiedRows
+import Hierarchy.TaggedWideSignedMeasuredPair
+import Hierarchy.ProbeFixedWideSignedControlFields
+import Hierarchy.TaggedWideFundedSelectedPacket
+import Hierarchy.ProbeFixedFundedLowTable
+import Hierarchy.TaggedWideSelectedSignedNeighbors
+import Hierarchy.TaggedWideFundedIndexedReplay
+import Hierarchy.ProbeFixedFundedPartyTag
+import Hierarchy.ProbeFixedFundedOccupiedRows
 
 namespace OAI
 /-! # The selected vote is read from its own native processing snapshot -/

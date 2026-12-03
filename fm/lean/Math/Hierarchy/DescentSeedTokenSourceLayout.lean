@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedOriginalVertex
-import hierarchy.DescentSeedTokenPlan
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentSeedOriginalVertex
+import Hierarchy.DescentSeedTokenPlan
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # Fixed addresses of the native packed primitive-role source -/

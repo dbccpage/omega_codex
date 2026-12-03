@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.CornerCenteredEstimates
-import analysis.commutator.PartialUnitaryWords
+import Analysis.Commutator.CornerCenteredEstimates
+import Analysis.Commutator.PartialUnitaryWords
 
 namespace OAI
 

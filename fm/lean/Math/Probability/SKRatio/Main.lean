@@ -1,12 +1,12 @@
 import Mathlib
-import probability.sk_ratio.matrices.NormalizedIncrement
-import probability.sk_ratio.matrices.FiniteTimeMesh
-import probability.sk_ratio.matrices.DetMultilinear
-import probability.sk_ratio.matrices.RealSymmetricResolventUnit
-import probability.sk_ratio.matrices.ScaledDiagonalExpectedMargin
-import probability.sk_ratio.gaussian.EmpiricalIntervals
-import probability.sk_ratio.variational.ScalarTransfer
-import probability.sk_ratio.certificates.FinalScalar
+import Probability.SKRatio.Matrices.NormalizedIncrement
+import Probability.SKRatio.Matrices.FiniteTimeMesh
+import Probability.SKRatio.Matrices.DetMultilinear
+import Probability.SKRatio.Matrices.RealSymmetricResolventUnit
+import Probability.SKRatio.Matrices.ScaledDiagonalExpectedMargin
+import Probability.SKRatio.Gaussian.EmpiricalIntervals
+import Probability.SKRatio.Variational.ScalarTransfer
+import Probability.SKRatio.Certificates.FinalScalar
 
 namespace OAI
 

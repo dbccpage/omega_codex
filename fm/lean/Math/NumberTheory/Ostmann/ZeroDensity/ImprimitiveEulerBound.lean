@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.PrimeDivisors
-import number_theory.ostmann.characters.CharacterCompletedLogDerivative
+import NumberTheory.Ostmann.Preliminaries.PrimeDivisors
+import NumberTheory.Ostmann.Characters.CharacterCompletedLogDerivative
 
 namespace OAI
 

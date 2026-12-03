@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant_scheme.OpenTranslations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConstantScheme.OpenTranslations
 
 /-! # Open Function Translation Values -/
 

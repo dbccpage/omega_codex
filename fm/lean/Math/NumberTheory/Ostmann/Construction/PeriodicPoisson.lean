@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.Poisson
+import NumberTheory.Ostmann.Construction.Poisson
 
 namespace OAI
 

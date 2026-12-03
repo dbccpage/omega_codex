@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.exploration.CompileContactPrefixCongr
-import probability.critical_percolation.exploration.GlobalNode
-import probability.critical_percolation.exploration.Initial2
+import Probability.CriticalPercolation.Exploration.CompileContactPrefixCongr
+import Probability.CriticalPercolation.Exploration.GlobalNode
+import Probability.CriticalPercolation.Exploration.Initial2
 
 namespace OAI
 

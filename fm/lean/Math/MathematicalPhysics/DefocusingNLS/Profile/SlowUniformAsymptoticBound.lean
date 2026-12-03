@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.SlowUniformGrowth
-import mathematical_physics.defocusing_nls.profile.SlowAllOrdersAsymptotic
+import MathematicalPhysics.DefocusingNLS.Profile.SlowUniformGrowth
+import MathematicalPhysics.DefocusingNLS.Profile.SlowAllOrdersAsymptotic
 
 namespace OAI
 

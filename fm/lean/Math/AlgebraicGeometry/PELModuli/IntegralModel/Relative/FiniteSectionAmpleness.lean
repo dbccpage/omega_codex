@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.affine.SectionAmpleness
-import algebraic_geometry.pel_moduli.integral_model.proper.RelativeFiniteNeighborhood
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.SectionAmpleness
+import AlgebraicGeometry.PELModuli.IntegralModel.Proper.RelativeFiniteNeighborhood
 
 /-! # Finite Section Ampleness -/
 

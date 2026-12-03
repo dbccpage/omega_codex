@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.Cubes
+import Analysis.Fourier.WavePackets.Cubes
 
 namespace OAI.Analysis.Fourier.WavePackets
 

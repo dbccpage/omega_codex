@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.FlatJet
-import analysis.pde.elliptic.boundary.GradientRestricted
+import Analysis.PDE.Elliptic.Boundary.FlatJet
+import Analysis.PDE.Elliptic.Boundary.GradientRestricted
 
 /-! The boundary slope is the actual full differential of a function with
 zero trace. Thus the interpolation estimate controls the difference of

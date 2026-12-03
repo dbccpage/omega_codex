@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatExpansionCoarse
+import Geometry.RCD.Heat.HeatExpansionCoarse
 
 namespace OAI
 

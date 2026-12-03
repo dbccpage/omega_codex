@@ -1,10 +1,10 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicForms
-import algebraic_geometry.hodge_conjecture.cm_variety.TorusRealManifold
-import algebraic_geometry.hodge_conjecture.cm_variety.Torus
-import algebraic_topology.de_rham.comparison.Manifold
-import algebraic_topology.de_rham.comparison.SmoothSimplexClass
-import algebraic_topology.cohomology.singular.GlobalSmoothComparison
-import algebraic_geometry.complex_multiplication.CohomologyBaseChange
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicForms
+import AlgebraicGeometry.HodgeConjecture.CMVariety.TorusRealManifold
+import AlgebraicGeometry.HodgeConjecture.CMVariety.Torus
+import AlgebraicTopology.DeRham.Comparison.Manifold
+import AlgebraicTopology.DeRham.Comparison.SmoothSimplexClass
+import AlgebraicTopology.Cohomology.Singular.GlobalSmoothComparison
+import AlgebraicGeometry.ComplexMultiplication.CohomologyBaseChange
 
 /-! # Algebraic Betti -/
 

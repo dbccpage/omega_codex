@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.CorrectedNormalSeed
-import geometry.surface_immersion.correction.PolynomialModeResidual
+import Geometry.SurfaceImmersion.Geometry.CorrectedNormalSeed
+import Geometry.SurfaceImmersion.Correction.PolynomialModeResidual
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.cotype.WalshMonotonicity
+import Analysis.Cotype.WalshMonotonicity
 
 namespace OAI
 

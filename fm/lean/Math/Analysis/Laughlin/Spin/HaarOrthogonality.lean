@@ -1,6 +1,6 @@
-import analysis.laughlin.spin.CopySchur
-import analysis.laughlin.spin.Disjoint
-import analysis.laughlin.spin.RectangularAverage
+import Analysis.Laughlin.Spin.CopySchur
+import Analysis.Laughlin.Spin.Disjoint
+import Analysis.Laughlin.Spin.RectangularAverage
 
 namespace OAI
 

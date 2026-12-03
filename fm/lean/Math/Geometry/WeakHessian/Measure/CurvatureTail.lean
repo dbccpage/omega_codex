@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.DriftHeatSobolevPointwise
-import geometry.weak_hessian.local_bounds.LocalizedCertificate
-import geometry.weak_hessian.measure.DaviesTail
+import Geometry.WeakHessian.HeatFlow.DriftHeatSobolevPointwise
+import Geometry.WeakHessian.LocalBounds.LocalizedCertificate
+import Geometry.WeakHessian.Measure.DaviesTail
 
 namespace OAI
 

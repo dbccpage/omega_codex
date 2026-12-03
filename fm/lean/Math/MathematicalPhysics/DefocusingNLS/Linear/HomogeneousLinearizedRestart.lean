@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousLinearizedFlow
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLinearizedFlow
 
 namespace OAI
 

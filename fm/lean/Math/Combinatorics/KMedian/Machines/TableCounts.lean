@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.amplification.PowerTable
-import combinatorics.k_median.machines.AlphabetTable
+import Combinatorics.KMedian.Amplification.PowerTable
+import Combinatorics.KMedian.Machines.AlphabetTable
 
 namespace OAI
 

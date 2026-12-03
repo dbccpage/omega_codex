@@ -1,4 +1,4 @@
-import computability.vpvnp.MacaulayPairCall
+import Computability.VPVNP.MacaulayPairCall
 
 /-!
 # Uniform register widths and bounds for the physical Macaulay entry arms

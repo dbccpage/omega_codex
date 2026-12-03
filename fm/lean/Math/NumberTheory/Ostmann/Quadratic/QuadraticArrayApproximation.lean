@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.OffWitnessCover
-import number_theory.ostmann.preliminaries.FiniteMomentMean
+import NumberTheory.Ostmann.QuadraticCenter.OffWitnessCover
+import NumberTheory.Ostmann.Preliminaries.FiniteMomentMean
 
 namespace OAI
 

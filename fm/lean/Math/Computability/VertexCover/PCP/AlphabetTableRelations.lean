@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.pcp.AlphabetTableEnumeration
-import computability.vertex_cover.pcp.AlphabetTableQueries
+import Computability.VertexCover.PCP.AlphabetTableEnumeration
+import Computability.VertexCover.PCP.AlphabetTableQueries
 
 namespace OAI
 

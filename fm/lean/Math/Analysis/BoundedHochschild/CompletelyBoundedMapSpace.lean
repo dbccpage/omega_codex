@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.CompletelyBoundedArithmetic
+import Analysis.BoundedHochschild.CompletelyBoundedArithmetic
 
 namespace OAI
 

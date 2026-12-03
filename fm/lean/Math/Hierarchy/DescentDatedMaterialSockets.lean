@@ -1,6 +1,6 @@
-import hierarchy.DescentMaterialSocketProgram
-import hierarchy.DescentDatedMaterialIssued
-import hierarchy.DescentMaterialSocketRoom
+import Hierarchy.DescentMaterialSocketProgram
+import Hierarchy.DescentDatedMaterialIssued
+import Hierarchy.DescentMaterialSocketRoom
 
 namespace OAI
 /-! Actual earlier expressions for the nine fields of an ordinary signed receiving socket. -/

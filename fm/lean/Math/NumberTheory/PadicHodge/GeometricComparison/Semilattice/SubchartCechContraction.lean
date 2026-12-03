@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.semilattice.LocalCechContraction
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.LocalCechContraction
 
 /-! # Subchart Cech Contraction -/
 

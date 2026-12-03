@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaNineCusp
-import number_theory.cubic_moment.theta.CubicThetaSelectedGaussSum
+import NumberTheory.CubicMoment.Theta.CubicThetaNineCusp
+import NumberTheory.CubicMoment.Theta.CubicThetaSelectedGaussSum
 
 namespace OAI
 

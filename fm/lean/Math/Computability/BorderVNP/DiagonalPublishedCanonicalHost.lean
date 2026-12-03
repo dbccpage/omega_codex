@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPinnedPlacementKeys
-import computability.border_vnp.DiagonalPublishedSlottedReadback
+import Computability.BorderVNP.DiagonalPinnedPlacementKeys
+import Computability.BorderVNP.DiagonalPublishedSlottedReadback
 
 /-! # The occupied placement keys and canonical writer on a returned calendar pin -/
 

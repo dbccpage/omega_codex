@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.foulkes_sixth.AlternantExpansion
+import RepresentationTheory.FoulkesSixth.AlternantExpansion
 
 namespace OAI
 

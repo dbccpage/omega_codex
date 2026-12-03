@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.localized.QuotientFlatness
-import algebraic_geometry.hilbert_scheme.presentations.proper.ClosedFiberFlatness
+import AlgebraicGeometry.HilbertScheme.Presentations.Localized.QuotientFlatness
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.ClosedFiberFlatness
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Closed Fiber Flatness -/

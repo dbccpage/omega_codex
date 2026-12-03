@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.TransitionEqualization
-import computability.quantum_factoring.ProductStates
+import Computability.QuantumFactoring.TransitionEqualization
+import Computability.QuantumFactoring.ProductStates
 
 namespace OAI
 

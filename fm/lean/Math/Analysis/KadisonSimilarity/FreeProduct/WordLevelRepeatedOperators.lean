@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.OrthogonalWordLevels
+import Analysis.KadisonSimilarity.FreeProduct.OrthogonalWordLevels
 
 namespace OAI
 

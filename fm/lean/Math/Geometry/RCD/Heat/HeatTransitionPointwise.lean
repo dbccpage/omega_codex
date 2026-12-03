@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatTransitionDecay
+import Geometry.RCD.Heat.HeatTransitionDecay
 
 namespace OAI
 

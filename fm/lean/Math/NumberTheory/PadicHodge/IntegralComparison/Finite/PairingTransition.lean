@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.finite_coefficient.Compatibility
-import number_theory.padic_hodge.integral_comparison.MultiplicationRefinementEvaluation
-import number_theory.padic_hodge.integral_comparison.finite.TorsionCharacterEquivalence
+import NumberTheory.PadicHodge.IntegralComparison.FiniteCoefficient.Compatibility
+import NumberTheory.PadicHodge.IntegralComparison.MultiplicationRefinementEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.Finite.TorsionCharacterEquivalence
 
 /-! # Pairing Transition -/
 

@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.LogJetBounds
-import geometry.nodal_sets.elliptic.ScalarBounds
-import geometry.nodal_sets.waves.LocalWaveHessian
+import Geometry.NodalSets.Elliptic.LogJetBounds
+import Geometry.NodalSets.Elliptic.ScalarBounds
+import Geometry.NodalSets.Waves.LocalWaveHessian
 
 namespace OAI
 

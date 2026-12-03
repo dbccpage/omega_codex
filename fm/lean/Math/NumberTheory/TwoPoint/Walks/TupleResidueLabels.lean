@@ -1,6 +1,6 @@
-import number_theory.two_point.walks.TupleWordPrimeSupport
-import number_theory.two_point.walks.WeightedWordEnvelope
-import number_theory.two_point.walks.WordBlockGeometry
+import NumberTheory.TwoPoint.Walks.TupleWordPrimeSupport
+import NumberTheory.TwoPoint.Walks.WeightedWordEnvelope
+import NumberTheory.TwoPoint.Walks.WordBlockGeometry
 
 namespace OAI
 

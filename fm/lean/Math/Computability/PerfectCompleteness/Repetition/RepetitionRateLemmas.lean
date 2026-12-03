@@ -1,8 +1,8 @@
-import computability.perfect_completeness.foundations.FiniteProduct
-import computability.perfect_completeness.reduction.OccurrenceGame
-import computability.unique_games.foundations.SamplingLemmas
-import computability.unique_games.games.CompletedSamplingLemmas
-import computability.unique_games.soundness.PartnerLinearLemmas
+import Computability.PerfectCompleteness.Foundations.FiniteProduct
+import Computability.PerfectCompleteness.Reduction.OccurrenceGame
+import Computability.UniqueGames.Foundations.SamplingLemmas
+import Computability.UniqueGames.Games.CompletedSamplingLemmas
+import Computability.UniqueGames.Soundness.PartnerLinearLemmas
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.LinearTupleMap
-import algebraic_geometry.intersection_theory.projection_formula.LinearFormAutomorphism
-import algebraic_geometry.intersection_theory.projection_formula.projective.ConePreimage
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.LinearTupleMap
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.LinearFormAutomorphism
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.ConePreimage
 
 /-! # Coordinate Change -/
 

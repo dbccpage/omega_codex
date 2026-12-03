@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszCircleWindow
+import NumberTheory.TwoPoint.Halasz.HalaszCircleWindow
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 

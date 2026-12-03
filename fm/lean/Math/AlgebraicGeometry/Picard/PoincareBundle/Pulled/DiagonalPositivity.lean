@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.DiagonalLineAmpleness
-import algebraic_geometry.picard.poincare_bundle.DiagonalRecovery
-import algebraic_geometry.picard.poincare_bundle.NormalizedPositiveFormula
+import AlgebraicGeometry.Picard.PoincareBundle.DiagonalLineAmpleness
+import AlgebraicGeometry.Picard.PoincareBundle.DiagonalRecovery
+import AlgebraicGeometry.Picard.PoincareBundle.NormalizedPositiveFormula
 
 /-! # Diagonal Positivity -/
 

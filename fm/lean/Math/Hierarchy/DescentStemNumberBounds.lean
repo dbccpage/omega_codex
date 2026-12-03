@@ -1,5 +1,5 @@
-import hierarchy.DescentStemNumberOperands
-import hierarchy.DescentStemProjectedRegister
+import Hierarchy.DescentStemNumberOperands
+import Hierarchy.DescentStemProjectedRegister
 
 namespace OAI
 /-! # Address bounds for the six physical inputs to a numbered stem -/

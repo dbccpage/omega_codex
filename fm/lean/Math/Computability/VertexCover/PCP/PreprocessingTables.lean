@@ -1,8 +1,8 @@
 import Mathlib
-import computability.vertex_cover.pcp.PreprocessingRegularTables
-import computability.vertex_cover.pcp.PreprocessingPaddingTables
-import computability.vertex_cover.pcp.PreprocessingOverlayTables
-import computability.vertex_cover.pcp.Preprocessing
+import Computability.VertexCover.PCP.PreprocessingRegularTables
+import Computability.VertexCover.PCP.PreprocessingPaddingTables
+import Computability.VertexCover.PCP.PreprocessingOverlayTables
+import Computability.VertexCover.PCP.Preprocessing
 
 namespace OAI
 

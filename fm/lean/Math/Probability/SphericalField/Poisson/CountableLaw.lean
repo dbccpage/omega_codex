@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.poisson.Intensity
+import Probability.SphericalField.Poisson.Intensity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.CollapseCoding
-import computability.degree_rigidity.ordinal_codes.RankOrdinal
+import Computability.DegreeRigidity.SetModels.CollapseCoding
+import Computability.DegreeRigidity.OrdinalCodes.RankOrdinal
 
 namespace OAI
 

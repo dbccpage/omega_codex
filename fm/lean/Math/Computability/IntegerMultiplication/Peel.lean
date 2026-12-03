@@ -1,4 +1,4 @@
-import computability.integer_multiplication.loom.Fare
+import Computability.IntegerMultiplication.Loom.Fare
 
 namespace OAI
 namespace Computability

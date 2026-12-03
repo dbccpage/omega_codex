@@ -1,4 +1,4 @@
-import geometry.einstein_four.MetricChartDistance
+import Geometry.EinsteinFour.MetricChartDistance
 
 namespace OAI
 

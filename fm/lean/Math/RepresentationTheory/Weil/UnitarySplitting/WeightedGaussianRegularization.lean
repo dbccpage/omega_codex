@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.GaussianRegularization
-import representation_theory.weil.unitary_splitting.WeightedTensorGaussian
+import RepresentationTheory.Weil.UnitarySplitting.GaussianRegularization
+import RepresentationTheory.Weil.UnitarySplitting.WeightedTensorGaussian
 
 /-! # Weighted Gaussian Regularization -/
 

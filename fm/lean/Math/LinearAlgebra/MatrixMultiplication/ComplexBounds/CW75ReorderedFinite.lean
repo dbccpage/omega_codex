@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.complex_bounds.CW75ReorderedExecution
-import linear_algebra.matrix_multiplication.separation.ExecutionApproximation
+import LinearAlgebra.MatrixMultiplication.ComplexBounds.CW75ReorderedExecution
+import LinearAlgebra.MatrixMultiplication.Separation.ExecutionApproximation
 
 namespace OAI
 

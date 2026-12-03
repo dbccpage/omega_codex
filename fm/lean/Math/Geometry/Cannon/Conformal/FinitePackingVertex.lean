@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.conformal.ClosureCoeBall
-import geometry.cannon.modulus.TangentDiskMeet
+import Geometry.Cannon.Conformal.ClosureCoeBall
+import Geometry.Cannon.Modulus.TangentDiskMeet
 
 namespace OAI
 

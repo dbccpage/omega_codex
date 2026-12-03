@@ -1,4 +1,4 @@
-import probability.sle.geometry.DiskCrosscutPartition
+import Probability.SLE.Geometry.DiskCrosscutPartition
 
 namespace OAI
 

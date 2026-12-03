@@ -1,4 +1,4 @@
-import analysis.free_entropy.SignalCovariance
+import Analysis.FreeEntropy.SignalCovariance
 
 namespace OAI
 

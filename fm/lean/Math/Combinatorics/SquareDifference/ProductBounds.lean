@@ -1,4 +1,4 @@
-import combinatorics.square_difference.TupleWeights
+import Combinatorics.SquareDifference.TupleWeights
 
 namespace OAI
 

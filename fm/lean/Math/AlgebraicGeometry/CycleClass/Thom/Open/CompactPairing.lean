@@ -1,6 +1,6 @@
-import algebraic_topology.duality.poincare.CompactSupportDualCohomology
-import algebraic_topology.duality.poincare.CanonicalCapNaturality
-import algebraic_topology.cohomology.singular.EvaluationNaturality
+import AlgebraicTopology.Duality.Poincare.CompactSupportDualCohomology
+import AlgebraicTopology.Duality.Poincare.CanonicalCapNaturality
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
 
 /-! # Compact Pairing -/
 

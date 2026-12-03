@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationLeafCacheRead
+import Computability.VPVNP.PairSimulationLeafCacheRead
 
 /-!
 # Storing the coefficient counter's scalar cache once per pair call

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.binary.BooleanProducts
-import combinatorics.k_median.binary.BooleanListPrimitives
+import Combinatorics.KMedian.Binary.BooleanProducts
+import Combinatorics.KMedian.Binary.BooleanListPrimitives
 
 namespace OAI
 

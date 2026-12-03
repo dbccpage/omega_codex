@@ -1,4 +1,4 @@
-import analysis.sphere_isometry.KuratowskiBasic
+import Analysis.SphereIsometry.KuratowskiBasic
 import Mathlib.Algebra.Order.Field.Basic
 import Mathlib.Data.Fintype.Basic
 import Mathlib.Data.Fintype.Sum

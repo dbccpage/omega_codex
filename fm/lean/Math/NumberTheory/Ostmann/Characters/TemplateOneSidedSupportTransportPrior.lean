@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateConstituentActions
-import number_theory.ostmann.characters.TemplateSupportRemovalPrior
+import NumberTheory.Ostmann.Characters.TemplateConstituentActions
+import NumberTheory.Ostmann.Characters.TemplateSupportRemovalPrior
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.GraphWirePorts
-import hierarchy.ABPFirstCutCoeff
+import Hierarchy.GraphWirePorts
+import Hierarchy.ABPFirstCutCoeff
 
 namespace OAI
 /-! # The coefficients of graph contractions are equality wires -/

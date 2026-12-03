@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PowerIndexFromOrderedGenerators
-import combinatorics.progressions.nilpotent.RealBCHOrderedReduction
+import Combinatorics.Progressions.Estimates.PowerIndexFromOrderedGenerators
+import Combinatorics.Progressions.Nilpotent.RealBCHOrderedReduction
 
 namespace OAI
 

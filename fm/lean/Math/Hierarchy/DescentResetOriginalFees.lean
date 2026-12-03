@@ -1,5 +1,5 @@
-import hierarchy.DescentResetActualSourcePull
-import hierarchy.DescentResetSourceTicketPair
+import Hierarchy.DescentResetActualSourcePull
+import Hierarchy.DescentResetSourceTicketPair
 
 namespace OAI
 /-! # The original positive-parent invoice at every reset receiver -/

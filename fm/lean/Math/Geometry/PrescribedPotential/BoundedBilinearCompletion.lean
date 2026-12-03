@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.CircleRadialCalculus
-import geometry.prescribed_potential.GlobalExtension
-import geometry.prescribed_potential.KaehlerClosedDerivatives
+import Geometry.PrescribedPotential.CircleRadialCalculus
+import Geometry.PrescribedPotential.GlobalExtension
+import Geometry.PrescribedPotential.KaehlerClosedDerivatives
 
 namespace OAI
 

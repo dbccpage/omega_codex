@@ -1,4 +1,4 @@
-import computability.rational_hitting.BinomialBounds
+import Computability.RationalHitting.BinomialBounds
 
 namespace OAI
 

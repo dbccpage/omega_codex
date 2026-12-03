@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ModerateSliceTensorApproximation
-import combinatorics.progressions.probability.SmoothModerateBlockLaw
+import Combinatorics.Progressions.Estimates.ModerateSliceTensorApproximation
+import Combinatorics.Progressions.Probability.SmoothModerateBlockLaw
 
 namespace OAI
 

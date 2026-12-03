@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramResidualNativeCount
-import algorithms.subexponential_sat.sqrt_log.LeafRingSetupProgramNative
-import algorithms.subexponential_sat.sqrt_log.LeafProgramConstantsModel
-import algorithms.subexponential_sat.sqrt_log.RingNodeProgramModel
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramResidualNativeCount
+import Algorithms.SubexponentialSAT.SqrtLog.LeafRingSetupProgramNative
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramConstantsModel
+import Algorithms.SubexponentialSAT.SqrtLog.RingNodeProgramModel
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.LatticeEquivTransport
-import number_theory.arithmetic_groups.lattices.OpenSubgroupLattice
+import NumberTheory.ArithmeticGroups.Lattices.LatticeEquivTransport
+import NumberTheory.ArithmeticGroups.Lattices.OpenSubgroupLattice
 import Mathlib.Topology.Algebra.Group.OpenMapping
 
 /-! # Lattice Open Image -/

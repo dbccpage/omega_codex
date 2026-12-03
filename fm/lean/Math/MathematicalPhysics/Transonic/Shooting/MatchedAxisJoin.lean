@@ -1,5 +1,5 @@
-import mathematical_physics.transonic.shooting.MatchedInterior
-import mathematical_physics.transonic.shooting.AxisGermEquation
+import MathematicalPhysics.Transonic.Shooting.MatchedInterior
+import MathematicalPhysics.Transonic.Shooting.AxisGermEquation
 
 namespace OAI
 

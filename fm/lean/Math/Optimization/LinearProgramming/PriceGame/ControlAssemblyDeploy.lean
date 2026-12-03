@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.ControlAssemblyMachine
-import optimization.linear_programming.price_game.ControlAssemblySpec
-import optimization.linear_programming.price_game.ControlTrialAssemble
+import Optimization.LinearProgramming.PriceGame.ControlAssemblyMachine
+import Optimization.LinearProgramming.PriceGame.ControlAssemblySpec
+import Optimization.LinearProgramming.PriceGame.ControlTrialAssemble
 
 /-! The binary program assembles exactly the public data of each completed recursive trial. -/
 namespace OAI

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.CenteredSphereSecondJet
+import Geometry.NodalSets.Charts.CenteredSphereSecondJet
 
 namespace OAI
 

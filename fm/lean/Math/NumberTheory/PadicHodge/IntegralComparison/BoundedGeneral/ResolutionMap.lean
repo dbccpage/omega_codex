@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.CrystallinePullback
-import number_theory.padic_hodge.integral_comparison.single.ComplexTransport
-import number_theory.padic_hodge.integral_comparison.augmented.ResolutionToInjective
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.CrystallinePullback
+import NumberTheory.PadicHodge.IntegralComparison.Single.ComplexTransport
+import NumberTheory.PadicHodge.IntegralComparison.Augmented.ResolutionToInjective
 
 /-! # Resolution Map -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.rigidified.QuotientTransport
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.QuotientTransport
 
 /-! # Quotient Naturality -/
 

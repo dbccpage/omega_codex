@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.Foundation
-import number_theory.dirichlet_l.moments.PrimePower
-import number_theory.dirichlet_l.moments.CRT
+import NumberTheory.DirichletL.Foundation
+import NumberTheory.DirichletL.Moments.PrimePower
+import NumberTheory.DirichletL.Moments.CRT
 
 namespace OAI
 

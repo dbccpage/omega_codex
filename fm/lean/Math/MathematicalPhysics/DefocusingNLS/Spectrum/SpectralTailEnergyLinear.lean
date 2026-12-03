@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTailEnergyOperations
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTailEnergyOperations
 
 namespace OAI
 

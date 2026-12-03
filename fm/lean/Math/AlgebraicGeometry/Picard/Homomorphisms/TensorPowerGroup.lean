@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.homomorphisms.SchemeGroup
-import algebraic_geometry.picard.homomorphisms.MultilinearHom
-import algebraic_geometry.picard.homomorphisms.LineBundleClasses
+import AlgebraicGeometry.Picard.Homomorphisms.SchemeGroup
+import AlgebraicGeometry.Picard.Homomorphisms.MultilinearHom
+import AlgebraicGeometry.Picard.Homomorphisms.LineBundleClasses
 
 /-! # Tensor Power Group -/
 

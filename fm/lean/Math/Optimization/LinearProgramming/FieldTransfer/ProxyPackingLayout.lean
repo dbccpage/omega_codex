@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.RAM.Array
 
 /-! Layout and loop invariant for the compacted list of symbolic logarithm operands. -/
 

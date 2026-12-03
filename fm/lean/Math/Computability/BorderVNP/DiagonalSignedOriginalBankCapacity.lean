@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSignedDescriptionFits
+import Computability.BorderVNP.DiagonalSignedDescriptionFits
 
 /-! # The complete original-description interval inside an actually selected signed cell bank -/
 

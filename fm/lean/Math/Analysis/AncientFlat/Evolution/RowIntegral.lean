@@ -1,4 +1,4 @@
-import analysis.ancient_flat.evolution.BetaRow
+import Analysis.AncientFlat.Evolution.BetaRow
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.ResidueDegree
+import AlgebraicGeometry.CycleClass.Thom.ResidueDegree
 
 /-! # Stalk Residue Degree -/
 

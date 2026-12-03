@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.HomotopyFunctor
+import Algebra.GroupRing.HomotopyFunctor
 
 namespace OAI
 

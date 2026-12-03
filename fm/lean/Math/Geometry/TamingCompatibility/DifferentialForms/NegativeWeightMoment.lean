@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.Bessel
-import geometry.taming_compatibility.currents.BoundedDistribution
+import Geometry.TamingCompatibility.DifferentialForms.Bessel
+import Geometry.TamingCompatibility.Currents.BoundedDistribution
 
 namespace OAI
 

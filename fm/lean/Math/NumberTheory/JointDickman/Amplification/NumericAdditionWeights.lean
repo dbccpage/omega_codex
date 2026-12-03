@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.AdditionProgressionSieve
-import number_theory.joint_dickman.probability.ArithmeticSplitWeights
+import NumberTheory.JointDickman.Arithmetic.AdditionProgressionSieve
+import NumberTheory.JointDickman.Probability.ArithmeticSplitWeights
 
 namespace OAI
 

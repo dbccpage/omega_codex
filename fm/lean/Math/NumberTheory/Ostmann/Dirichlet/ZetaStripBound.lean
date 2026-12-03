@@ -1,4 +1,4 @@
-import number_theory.ostmann.dirichlet.ZetaSeparation
+import NumberTheory.Ostmann.Dirichlet.ZetaSeparation
 
 namespace OAI
 

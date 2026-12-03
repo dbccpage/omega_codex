@@ -1,4 +1,4 @@
-import hierarchy.TaggedWirePacketInputs
+import Hierarchy.TaggedWirePacketInputs
 
 namespace OAI
 /-! # One immutable occurrence order and native operand array for each original strip menu -/

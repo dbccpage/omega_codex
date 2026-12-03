@@ -1,6 +1,6 @@
-import dynamics.entropy_counterexample.MapData
-import dynamics.entropy_counterexample.MapContinuity
-import dynamics.entropy_counterexample.MapQuotientContinuity
+import Dynamics.EntropyCounterexample.MapData
+import Dynamics.EntropyCounterexample.MapContinuity
+import Dynamics.EntropyCounterexample.MapQuotientContinuity
 
 namespace OAI
 

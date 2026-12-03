@@ -1,8 +1,8 @@
 import Mathlib
-import algebraic_geometry.seshadri.divisors.IntegralCurveCartier
-import algebraic_geometry.seshadri.intersection.CurveIdealDegree
-import algebraic_geometry.seshadri.intersection.SurfacePositiveSquare
-import algebraic_geometry.seshadri.divisors.CartierResidual
+import AlgebraicGeometry.Seshadri.Divisors.IntegralCurveCartier
+import AlgebraicGeometry.Seshadri.Intersection.CurveIdealDegree
+import AlgebraicGeometry.Seshadri.Intersection.SurfacePositiveSquare
+import AlgebraicGeometry.Seshadri.Divisors.CartierResidual
 
 namespace OAI
 

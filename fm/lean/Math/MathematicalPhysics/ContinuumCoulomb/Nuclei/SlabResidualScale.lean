@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.SlabOrbitalResidual
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabOrbitalResidual
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.ParameterIntegralDerivative
-import algebraic_topology.de_rham.comparison.RadialOne
+import AlgebraicTopology.DeRham.Comparison.ParameterIntegralDerivative
+import AlgebraicTopology.DeRham.Comparison.RadialOne
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 
 /-! # Radial Exterior Integral -/

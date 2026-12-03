@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.FreeCechLinearAssembly
-import algebraic_geometry.hilbert_scheme.presentations.finite.PolynomialCechClasses
+import AlgebraicGeometry.HilbertScheme.Presentations.FreeCechLinearAssembly
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.PolynomialCechClasses
 
 /-! # Free Cech Residues -/
 

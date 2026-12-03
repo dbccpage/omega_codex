@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.NormalizedProbeGenerator
-import group_theory.polycyclic_recognition.geometry.CartanFactorModel
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponentialRate
+import GroupTheory.PolycyclicRecognition.Analysis.NormalizedProbeGenerator
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorModel
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponentialRate
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.ChangeBase
+import AlgebraicGeometry.Picard.Homomorphisms.ChangeBase
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import Mathlib.RingTheory.RingHom.StandardSmooth
 

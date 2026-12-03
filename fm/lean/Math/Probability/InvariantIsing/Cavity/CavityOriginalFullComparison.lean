@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityOriginalTreeLimit
-import probability.invariant_ising.cavity.CavityFullTreeCutoff
+import Probability.InvariantIsing.Cavity.CavityOriginalTreeLimit
+import Probability.InvariantIsing.Cavity.CavityFullTreeCutoff
 
 namespace OAI
 

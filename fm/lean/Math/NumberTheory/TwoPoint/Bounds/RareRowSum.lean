@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ActualRareRow
-import number_theory.two_point.bounds.PositiveRowMajorant
+import NumberTheory.TwoPoint.Bounds.ActualRareRow
+import NumberTheory.TwoPoint.Bounds.PositiveRowMajorant
 
 namespace OAI
 

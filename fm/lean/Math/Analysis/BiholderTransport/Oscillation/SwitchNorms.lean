@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.regularity.LiftedSections
-import analysis.biholder_transport.regularity.ModifiedData
-import analysis.biholder_transport.regularity.RayAnchor
+import Analysis.BiholderTransport.Regularity.LiftedSections
+import Analysis.BiholderTransport.Regularity.ModifiedData
+import Analysis.BiholderTransport.Regularity.RayAnchor
 
 namespace OAI
 

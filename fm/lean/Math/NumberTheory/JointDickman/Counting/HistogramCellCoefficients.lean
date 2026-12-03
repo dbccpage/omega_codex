@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.HistogramProductError
-import number_theory.joint_dickman.probability.ResidueFourierProjection
+import NumberTheory.JointDickman.Probability.HistogramProductError
+import NumberTheory.JointDickman.Probability.ResidueFourierProjection
 
 namespace OAI
 

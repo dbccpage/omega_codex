@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.commutator.FaithfulPositive
-import analysis.commutator.MatrixScalar
-import analysis.commutator.PaulsenSystem
-import analysis.commutator.OperatorSystem
-import analysis.commutator.SchurTransfer
+import Analysis.Commutator.FaithfulPositive
+import Analysis.Commutator.MatrixScalar
+import Analysis.Commutator.PaulsenSystem
+import Analysis.Commutator.OperatorSystem
+import Analysis.Commutator.SchurTransfer
 
 namespace OAI
 

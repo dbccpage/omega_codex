@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.SemisimpleCentralizerExtension
-import group_theory.polycyclic_recognition.algebra.FiniteSemisimpleLiftFamily
+import GroupTheory.PolycyclicRecognition.Algebra.SemisimpleCentralizerExtension
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteSemisimpleLiftFamily
 
 namespace OAI
 

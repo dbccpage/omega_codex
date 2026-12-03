@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.UniformGramInput
+import Optimization.LinearProgramming.Geometry.UniformGramInput
 
 /-! Reuse the completed mask as the general matrix input to the uniform inverse program. -/
 namespace OAI

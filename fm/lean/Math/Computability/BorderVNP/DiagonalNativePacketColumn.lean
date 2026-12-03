@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeUnitRate
-import computability.border_vnp.TeamSiteEvents
+import Computability.BorderVNP.DiagonalNativeUnitRate
+import Computability.BorderVNP.TeamSiteEvents
 
 /-! # The assembled, clocked processor tables give the complete unit column
 

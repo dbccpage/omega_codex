@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.open.PullbackImmersion
-import algebraic_geometry.divisors.line_bundles.scheme.SupportNeighborhoodDetection
+import AlgebraicGeometry.Divisors.LineBundles.Open.PullbackImmersion
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SupportNeighborhoodDetection
 
 /-! # Image Cohomology Detection -/
 

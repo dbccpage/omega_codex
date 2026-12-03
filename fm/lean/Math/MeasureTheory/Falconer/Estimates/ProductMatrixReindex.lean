@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ProductMatrixIntegrand
+import MeasureTheory.Falconer.Estimates.ProductMatrixIntegrand
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.DerivativeTests
-import analysis.riesz_rectifiability.kernel.ExpandingSmoothCutoffs
-import analysis.riesz_rectifiability.limits.SchwartzCutoffConvergence
+import Analysis.RieszRectifiability.Kernel.DerivativeTests
+import Analysis.RieszRectifiability.Kernel.ExpandingSmoothCutoffs
+import Analysis.RieszRectifiability.Limits.SchwartzCutoffConvergence
 
 namespace OAI
 

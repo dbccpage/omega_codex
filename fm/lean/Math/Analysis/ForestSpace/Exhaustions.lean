@@ -1,4 +1,4 @@
-import analysis.forest_space.Distortion
+import Analysis.ForestSpace.Distortion
 
 namespace OAI
 

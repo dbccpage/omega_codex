@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.AffineCohomologyOne
+import ArithmeticGeometry.OrdinaryLocus.Openness.AffineCohomologyOne
 
 /-! # Cohomology Terminal -/
 

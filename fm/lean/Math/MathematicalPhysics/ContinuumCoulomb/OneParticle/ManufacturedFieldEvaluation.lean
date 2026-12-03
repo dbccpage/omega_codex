@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.one_particle.CountertermEvaluation
-import mathematical_physics.continuum_coulomb.one_particle.PlanarWellNumerics
-import mathematical_physics.continuum_coulomb.programs.VerticalCutoffProgram
-import mathematical_physics.continuum_coulomb.programs.RawDensitySample
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CountertermEvaluation
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarWellNumerics
+import MathematicalPhysics.ContinuumCoulomb.Programs.VerticalCutoffProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.RawDensitySample
 
 namespace OAI
 

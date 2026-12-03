@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.blowup.OverlapTransitions
-import algebraic_geometry.resolution.blowups.boundary.PhaseLeaves
+import AlgebraicGeometry.Resolution.Blowups.Blowup.OverlapTransitions
+import AlgebraicGeometry.Resolution.Blowups.Boundary.PhaseLeaves
 
 /-! # Overlap -/
 

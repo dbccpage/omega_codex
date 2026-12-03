@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.SplitBlockSchemes
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.TateChoices
+import AlgebraicGeometry.AbelianScheme.TateComparison.SplitBlockSchemes
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.TateChoices
 
 /-! # Geometric Block Subgroups -/
 

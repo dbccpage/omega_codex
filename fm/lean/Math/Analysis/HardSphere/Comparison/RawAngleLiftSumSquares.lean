@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.RawAngleLift
+import Analysis.HardSphere.Geometry.RawAngleLift
 
 namespace OAI
 

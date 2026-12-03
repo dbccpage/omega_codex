@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.angular.GeneralDefinitions
-import geometry.cylinder_covering.angular.Partition
-import geometry.triangular_covering.Main
+import Geometry.CylinderCovering.Angular.GeneralDefinitions
+import Geometry.CylinderCovering.Angular.Partition
+import Geometry.TriangularCovering.Main
 
 namespace OAI
 

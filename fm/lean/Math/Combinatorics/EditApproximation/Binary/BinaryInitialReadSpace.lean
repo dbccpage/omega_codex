@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryInitialGuardSpace
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryInitialGuardSpace
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

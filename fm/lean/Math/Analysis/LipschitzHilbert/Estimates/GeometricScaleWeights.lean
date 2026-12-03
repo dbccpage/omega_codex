@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.FiniteEnergySchur
+import Analysis.LipschitzHilbert.Estimates.FiniteEnergySchur
 import Mathlib.Data.Nat.Dist
 
 namespace OAI

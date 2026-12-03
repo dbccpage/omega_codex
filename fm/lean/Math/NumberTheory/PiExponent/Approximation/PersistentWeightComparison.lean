@@ -1,8 +1,8 @@
-import number_theory.pi_exponent.approximation.FrameEquationFamily
-import number_theory.pi_exponent.approximation.OrdinaryComponentRigidity
-import number_theory.pi_exponent.approximation.OrdinarySliceComparison
-import number_theory.pi_exponent.geometry.CurveComponentRigidity
-import number_theory.pi_exponent.jets.TransverseSliceComparison
+import NumberTheory.PiExponent.Approximation.FrameEquationFamily
+import NumberTheory.PiExponent.Approximation.OrdinaryComponentRigidity
+import NumberTheory.PiExponent.Approximation.OrdinarySliceComparison
+import NumberTheory.PiExponent.Geometry.CurveComponentRigidity
+import NumberTheory.PiExponent.Jets.TransverseSliceComparison
 
 namespace OAI
 

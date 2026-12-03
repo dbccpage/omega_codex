@@ -1,8 +1,8 @@
-import probability.free_ising.cavity.BaseMoments
-import probability.free_ising.cavity.MomentRecurrence
-import probability.free_ising.cavity.MomentTransport
-import probability.free_ising.energy.MomentTail
-import probability.free_ising.gaussian.Moments
+import Probability.FreeIsing.Cavity.BaseMoments
+import Probability.FreeIsing.Cavity.MomentRecurrence
+import Probability.FreeIsing.Cavity.MomentTransport
+import Probability.FreeIsing.Energy.MomentTail
+import Probability.FreeIsing.Gaussian.Moments
 
 namespace OAI
 

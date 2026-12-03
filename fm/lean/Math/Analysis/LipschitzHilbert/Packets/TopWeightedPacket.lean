@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.VerticalWeight
+import Analysis.LipschitzHilbert.Fourier.VerticalWeight
 
 namespace OAI
 

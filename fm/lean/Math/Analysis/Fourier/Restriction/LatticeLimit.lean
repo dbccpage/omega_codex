@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.LatticeAverage
-import analysis.fourier.restriction.LatticeBoxes
+import Analysis.Fourier.Restriction.LatticeAverage
+import Analysis.Fourier.Restriction.LatticeBoxes
 
 open OAI.Analysis.Fourier.Wave
 

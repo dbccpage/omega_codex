@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.BoundedTransverseTest
-import geometry.rcd.sobolev.TransverseTestFormula
+import Geometry.RCD.Sobolev.BoundedTransverseTest
+import Geometry.RCD.Sobolev.TransverseTestFormula
 
 namespace OAI
 

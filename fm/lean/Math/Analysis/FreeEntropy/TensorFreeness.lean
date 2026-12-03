@@ -1,4 +1,4 @@
-import analysis.free_entropy.TensorConcat
+import Analysis.FreeEntropy.TensorConcat
 
 namespace OAI
 

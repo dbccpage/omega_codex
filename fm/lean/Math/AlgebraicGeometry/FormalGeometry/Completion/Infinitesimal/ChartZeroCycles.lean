@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.infinitesimal.SectionCoordinates
+import AlgebraicGeometry.FormalGeometry.Completion.Infinitesimal.SectionCoordinates
 
 /-! # Chart Zero Cycles -/
 

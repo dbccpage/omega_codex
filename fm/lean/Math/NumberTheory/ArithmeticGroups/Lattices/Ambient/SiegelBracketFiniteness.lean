@@ -1,7 +1,7 @@
-import number_theory.arithmetic_groups.lattices.ambient.OperatorSiegelData
-import number_theory.arithmetic_groups.lattices.ambient.SiegelTensorWeights
-import number_theory.arithmetic_groups.lattices.bracket.CartanOrbitBound
-import number_theory.arithmetic_groups.lattices.FiniteTensorSiegelCover
+import NumberTheory.ArithmeticGroups.Lattices.Ambient.OperatorSiegelData
+import NumberTheory.ArithmeticGroups.Lattices.Ambient.SiegelTensorWeights
+import NumberTheory.ArithmeticGroups.Lattices.Bracket.CartanOrbitBound
+import NumberTheory.ArithmeticGroups.Lattices.FiniteTensorSiegelCover
 
 /-! # Siegel Bracket Finiteness -/
 

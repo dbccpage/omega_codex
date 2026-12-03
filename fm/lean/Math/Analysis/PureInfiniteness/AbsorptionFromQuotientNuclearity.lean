@@ -1,7 +1,7 @@
-import analysis.nuclearity.RepresentedIdealGeneration
-import analysis.nuclearity.UnitizedIdealGeneration
-import analysis.nuclearity.ConeIdealGeneration
-import analysis.pure_infiniteness.AbsorptionFromTensorIdeal
+import Analysis.Nuclearity.RepresentedIdealGeneration
+import Analysis.Nuclearity.UnitizedIdealGeneration
+import Analysis.Nuclearity.ConeIdealGeneration
+import Analysis.PureInfiniteness.AbsorptionFromTensorIdeal
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.homomorphisms.DualPullback
-import algebraic_geometry.picard.homomorphisms.HomogeneousTensorPower
-import algebraic_geometry.picard.homomorphisms.FrobeniusPairing
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.BaseChange
+import AlgebraicGeometry.Picard.Homomorphisms.DualPullback
+import AlgebraicGeometry.Picard.Homomorphisms.HomogeneousTensorPower
+import AlgebraicGeometry.Picard.Homomorphisms.FrobeniusPairing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.BaseChange
 
 /-! # Dual Frobenius -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.ModulatedRealDerivativeNorm
-import analysis.coulomb_radii.form_domain.SchwartzFourierDerivativeNorm
+import Analysis.CoulombRadii.FieldAnalysis.ModulatedRealDerivativeNorm
+import Analysis.CoulombRadii.FormDomain.SchwartzFourierDerivativeNorm
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.FactorPhaseDerivative
+import GroupTheory.PolycyclicRecognition.Geometry.FactorPhaseDerivative
 
 namespace OAI
 

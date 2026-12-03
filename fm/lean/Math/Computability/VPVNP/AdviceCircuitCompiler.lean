@@ -1,5 +1,5 @@
-import computability.vpvnp.AdviceCircuitProgram
-import computability.vpvnp.BooleanTranscript
+import Computability.VPVNP.AdviceCircuitProgram
+import Computability.VPVNP.BooleanTranscript
 
 /-!
 # Translating coefficient verifiers to bit-stack interpreter advice

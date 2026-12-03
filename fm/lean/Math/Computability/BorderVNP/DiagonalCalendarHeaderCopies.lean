@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarFrozenBoots
-import computability.border_vnp.DiagonalSignedBareHeaderReceipts
+import Computability.BorderVNP.DiagonalCalendarFrozenBoots
+import Computability.BorderVNP.DiagonalSignedBareHeaderReceipts
 
 /-! # Header-copy returns on the actual selected calendar boot -/
 

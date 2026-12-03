@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ComplexPairSelection
+import NumberTheory.TwoPoint.Bounds.ComplexPairSelection
 
 namespace OAI
 

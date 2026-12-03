@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.process.HistoryGraphNested
+import Combinatorics.TriangleRemoval.Process.HistoryGraphNested
 
 namespace OAI
 

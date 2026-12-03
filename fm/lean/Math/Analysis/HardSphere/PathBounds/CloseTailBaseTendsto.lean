@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.thermodynamics.SpatialCloseScale2
+import Analysis.HardSphere.Thermodynamics.SpatialCloseScale2
 
 namespace OAI
 

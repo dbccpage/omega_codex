@@ -1,5 +1,5 @@
-import probability.sle.multipoint.MultipointLocalizedStages
-import probability.sle.multipoint.MultipointPatternExpectation
+import Probability.SLE.Multipoint.MultipointLocalizedStages
+import Probability.SLE.Multipoint.MultipointPatternExpectation
 
 namespace OAI
 

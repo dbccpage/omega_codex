@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedWindowPrefactor
+import Combinatorics.Progressions.Estimates.AllocatedWindowPrefactor
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactHeatSecondVariationLimit
-import geometry.rcd.sobolev.LipschitzDerivativeValueLimit
+import Geometry.RCD.Heat.CompactHeatSecondVariationLimit
+import Geometry.RCD.Sobolev.LipschitzDerivativeValueLimit
 
 namespace OAI
 

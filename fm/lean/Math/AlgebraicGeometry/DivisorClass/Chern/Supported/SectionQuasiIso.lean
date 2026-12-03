@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.SupportStalkVanishes
-import algebraic_topology.cohomology.singular.ShortExactQuasiIso
+import AlgebraicGeometry.CycleClass.Geometric.SupportStalkVanishes
+import AlgebraicTopology.Cohomology.Singular.ShortExactQuasiIso
 
 /-! # Section Quasi Iso -/
 

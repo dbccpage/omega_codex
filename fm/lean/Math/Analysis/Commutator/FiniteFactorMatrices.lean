@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.FiniteFactorComparison
-import analysis.commutator.MatrixUnits
-import analysis.commutator.NormalTraceProjection
+import Analysis.Commutator.FiniteFactorComparison
+import Analysis.Commutator.MatrixUnits
+import Analysis.Commutator.NormalTraceProjection
 
 namespace OAI
 

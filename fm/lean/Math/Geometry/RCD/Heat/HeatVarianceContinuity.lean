@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatVarianceDerivative
+import Geometry.RCD.Heat.HeatVarianceDerivative
 
 namespace OAI
 

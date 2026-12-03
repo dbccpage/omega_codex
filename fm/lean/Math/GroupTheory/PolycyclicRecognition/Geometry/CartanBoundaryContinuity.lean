@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanContinuousRayLimits
-import group_theory.polycyclic_recognition.geometry.BoundedCenteredHeight
-import group_theory.polycyclic_recognition.analysis.CompactLiftQuotient
+import GroupTheory.PolycyclicRecognition.Geometry.CartanContinuousRayLimits
+import GroupTheory.PolycyclicRecognition.Geometry.BoundedCenteredHeight
+import GroupTheory.PolycyclicRecognition.Analysis.CompactLiftQuotient
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.CurveCoareaInput
-import analysis.circle_domains.sobolev.LocalDerivativeCover
+import Analysis.CircleDomains.Sobolev.CurveCoareaInput
+import Analysis.CircleDomains.Sobolev.LocalDerivativeCover
 import Mathlib.Topology.MetricSpace.Lipschitz
 import Mathlib.MeasureTheory.Integral.Lebesgue.Add
 

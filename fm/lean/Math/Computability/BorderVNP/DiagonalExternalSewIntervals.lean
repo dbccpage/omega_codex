@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedDeliveries
+import Computability.BorderVNP.PackedDeliveries
 import Mathlib.Data.Finset.Sort
 
 /-! # Ordered intervals shared by a pair of exterior fields

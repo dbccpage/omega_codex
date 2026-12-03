@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_variety.CupDimensions
+import AlgebraicGeometry.AbelianVariety.CupDimensions
 
 /-! # Cup Range -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CubePhysicalRoutedTallies
-import computability.border_vnp.CellDirectoryObservationLedger
-import computability.border_vnp.DiagonalTallyRAMEvaluation
+import Computability.BorderVNP.CubePhysicalRoutedTallies
+import Computability.BorderVNP.CellDirectoryObservationLedger
+import Computability.BorderVNP.DiagonalTallyRAMEvaluation
 
 /-! # Native sparse operand subtotals on one fully assigned physical path
 

@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.FiniteRemovabilityOn
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.Moments
+import Geometry.ComplexTorus.RiemannProjectivity.FiniteRemovabilityOn
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.Moments
 
 /-! # Cauchy Extension On -/
 

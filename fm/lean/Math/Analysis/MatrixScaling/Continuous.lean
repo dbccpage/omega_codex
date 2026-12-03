@@ -1,4 +1,4 @@
-import analysis.matrix_scaling.Critical
+import Analysis.MatrixScaling.Critical
 import Mathlib.Analysis.Matrix.Order
 import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Isometric
 import Mathlib.Topology.Instances.Real.Lemmas

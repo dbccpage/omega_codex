@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_integral.ReductionComplex
-import number_theory.padic_hodge.geometric_comparison.intrinsic_integral.ReductionExact
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicIntegral.ReductionComplex
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicIntegral.ReductionExact
 
 /-! # Reduction Sequence -/
 

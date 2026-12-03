@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.CutSlotOutside
-import computability.perfect_completeness.foundations.WholeCutExteriorTransportLemmas
-import computability.perfect_completeness.foundations.WholeCutGrouping
+import Computability.PerfectCompleteness.Foundations.CutSlotOutside
+import Computability.PerfectCompleteness.Foundations.WholeCutExteriorTransportLemmas
+import Computability.PerfectCompleteness.Foundations.WholeCutGrouping
 
 namespace OAI
 

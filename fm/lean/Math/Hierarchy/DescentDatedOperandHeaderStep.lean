@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOperandHeaderTriplet
-import hierarchy.DescentDatedSourcePathHeaders
+import Hierarchy.DescentDatedOperandHeaderTriplet
+import Hierarchy.DescentDatedSourcePathHeaders
 
 namespace OAI
 /-! # Unconditional bounded execution of the prior chip, route directory, and old local ranks -/

@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.LLLIndependence
-import optimization.linear_programming.lattice.ProjectionMatrix
+import Optimization.LinearProgramming.Lattice.LLLIndependence
+import Optimization.LinearProgramming.Lattice.ProjectionMatrix
 import Mathlib.Analysis.InnerProductSpace.GramMatrix
 import Mathlib.LinearAlgebra.Matrix.Adjugate
 import Mathlib.Data.Rat.Lemmas

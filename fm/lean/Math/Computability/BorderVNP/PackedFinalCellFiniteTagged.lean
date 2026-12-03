@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedEncodedCellIncidence
-import computability.border_vnp.PackedFinalCellTaggedGuard
+import Computability.BorderVNP.PackedEncodedCellIncidence
+import Computability.BorderVNP.PackedFinalCellTaggedGuard
 
 /-! # The native cell guard classifies the true finite owner's staged physical term -/
 

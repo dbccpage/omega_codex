@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.ProductChart
-import algebraic_geometry.intersection_theory.projection_formula.affine.PairSupportDimension
-import algebraic_geometry.intersection_theory.projection_formula.open.SupportDimension
-import algebraic_geometry.foundations.scheme.AffineSectionFiniteType
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ProductChart
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.PairSupportDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.SupportDimension
+import AlgebraicGeometry.Foundations.Scheme.AffineSectionFiniteType
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Product Support Dimension -/

@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.StageGeometry
+import GroupTheory.FiniteType.StageGeometry
 
 namespace OAI
 

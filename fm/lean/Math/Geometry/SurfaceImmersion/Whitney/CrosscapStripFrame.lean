@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CrosscapCoordinateStrip
-import geometry.surface_immersion.geometry.CurveNormalFrame
+import Geometry.SurfaceImmersion.Whitney.CrosscapCoordinateStrip
+import Geometry.SurfaceImmersion.Geometry.CurveNormalFrame
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import linear_algebra.circulant_hadamard.CyclicRing
-import linear_algebra.circulant_hadamard.ProjectionCoefficients
-import linear_algebra.circulant_hadamard.OrderCyclotomicDivisibility
+import LinearAlgebra.CirculantHadamard.CyclicRing
+import LinearAlgebra.CirculantHadamard.ProjectionCoefficients
+import LinearAlgebra.CirculantHadamard.OrderCyclotomicDivisibility
 import Mathlib.Algebra.Ring.Parity
 import Mathlib.Data.Int.Basic
 import Mathlib.Tactic.Ring

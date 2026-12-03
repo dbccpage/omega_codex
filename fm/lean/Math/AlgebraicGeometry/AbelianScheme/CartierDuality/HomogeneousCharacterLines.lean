@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.UnitFamilyCoordinates
+import AlgebraicGeometry.AbelianScheme.CartierDuality.UnitFamilyCoordinates
 
 /-! # Homogeneous Character Lines -/
 

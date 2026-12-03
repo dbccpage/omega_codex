@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.linear.InnerInverse
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Linear.InnerInverse
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import Mathlib.Topology.Instances.Rat
 import Mathlib.Topology.NhdsWithin

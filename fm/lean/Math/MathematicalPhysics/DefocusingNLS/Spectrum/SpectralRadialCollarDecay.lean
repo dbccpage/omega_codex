@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialLocalEnergy
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialLocalEnergy
 
 namespace OAI
 

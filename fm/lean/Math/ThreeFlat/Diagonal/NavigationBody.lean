@@ -1,10 +1,10 @@
-import three_flat.diagonal.NavigationCountedLoop
-import three_flat.diagonal.NavigationScalar
-import three_flat.ram.CountedProcedure
-import three_flat.diagonal.NavigationPass
-import three_flat.diagonal.PhysicalBlockSchedule
-import three_flat.ram.CompressorIteration
-import three_flat.ram.PackedStageArchive
+import ThreeFlat.Diagonal.NavigationCountedLoop
+import ThreeFlat.Diagonal.NavigationScalar
+import ThreeFlat.RAM.CountedProcedure
+import ThreeFlat.Diagonal.NavigationPass
+import ThreeFlat.Diagonal.PhysicalBlockSchedule
+import ThreeFlat.RAM.CompressorIteration
+import ThreeFlat.RAM.PackedStageArchive
 
 namespace OAI
 /-! # Single copy of all physical pass instructions, repeated by an external memory counter -/

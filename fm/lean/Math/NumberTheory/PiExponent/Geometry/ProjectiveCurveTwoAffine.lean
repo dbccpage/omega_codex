@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.FiniteCurveZeros
-import number_theory.pi_exponent.geometry.ProjectiveCharts
+import NumberTheory.PiExponent.Geometry.FiniteCurveZeros
+import NumberTheory.PiExponent.Geometry.ProjectiveCharts
 
 namespace OAI
 

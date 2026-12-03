@@ -1,8 +1,8 @@
 import Mathlib
-import algebraic_geometry.seshadri.blowup.FiniteCenters
-import algebraic_geometry.seshadri.blowup.BlowupIntegral
-import algebraic_geometry.seshadri.configurations.AffinePointParameters
-import algebraic_geometry.seshadri.sheaves.EtaleLineFrame
+import AlgebraicGeometry.Seshadri.Blowup.FiniteCenters
+import AlgebraicGeometry.Seshadri.Blowup.BlowupIntegral
+import AlgebraicGeometry.Seshadri.Configurations.AffinePointParameters
+import AlgebraicGeometry.Seshadri.Sheaves.EtaleLineFrame
 
 namespace OAI
 

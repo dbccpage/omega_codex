@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.comparison.RawAngleLiftSumSquares
-import analysis.hard_sphere.cutoffs.Near
+import Analysis.HardSphere.Comparison.RawAngleLiftSumSquares
+import Analysis.HardSphere.Cutoffs.Near
 
 namespace OAI
 

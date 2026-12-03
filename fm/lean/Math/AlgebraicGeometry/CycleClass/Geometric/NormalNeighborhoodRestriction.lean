@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.NormalBallRestriction
-import algebraic_geometry.cycle_class.geometric.NormalProductCohomology
+import AlgebraicGeometry.CycleClass.Geometric.NormalBallRestriction
+import AlgebraicGeometry.CycleClass.Geometric.NormalProductCohomology
 
 /-! # Normal Neighborhood Restriction -/
 

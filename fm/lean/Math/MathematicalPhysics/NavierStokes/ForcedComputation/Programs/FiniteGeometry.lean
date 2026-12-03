@@ -1,7 +1,7 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.FiniteLabels
-import mathematical_physics.navier_stokes.forced_computation.programs.RecorderCoordinates
-import mathematical_physics.navier_stokes.forced_computation.programs.BoxBounds
-import mathematical_physics.navier_stokes.forced_computation.programs.RectangleSeparation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.FiniteLabels
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.RecorderCoordinates
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.BoxBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.RectangleSeparation
 
 namespace OAI
 

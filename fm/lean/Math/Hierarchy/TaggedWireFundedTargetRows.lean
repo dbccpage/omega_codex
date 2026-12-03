@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireFundedTargetTransport
-import hierarchy.TaggedWireFundedEarnedTarget
+import Hierarchy.TaggedWireFundedTargetTransport
+import Hierarchy.TaggedWireFundedEarnedTarget
 
 namespace OAI
 /-! # Original archived credits supply every output row of a fixed signed ballot -/

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyReportDriver
+import Computability.BorderVNP.DiagonalTallyReportDriver
 
 /-! # Executing the complete native kernel for a delivered bottom bundle -/
 

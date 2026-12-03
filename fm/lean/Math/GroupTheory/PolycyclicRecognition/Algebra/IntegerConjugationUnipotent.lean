@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.DualUnipotentPower
+import GroupTheory.PolycyclicRecognition.Algebra.DualUnipotentPower
 import Mathlib.LinearAlgebra.Charpoly.BaseChange
 import Mathlib.LinearAlgebra.Matrix.Dual
 import Mathlib.FieldTheory.SplittingField.Construction

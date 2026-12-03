@@ -1,8 +1,8 @@
-import hierarchy.DescentDatedTicketWords
-import hierarchy.DescentDatedGrainBank
-import hierarchy.DescentOrdinarySideProjection
-import hierarchy.DescentChronologicalGrains
-import hierarchy.DescentPackedOperandPublic
+import Hierarchy.DescentDatedTicketWords
+import Hierarchy.DescentDatedGrainBank
+import Hierarchy.DescentOrdinarySideProjection
+import Hierarchy.DescentChronologicalGrains
+import Hierarchy.DescentPackedOperandPublic
 
 namespace OAI
 /-! # The sixth registered operand field of an actual ordinary descent date -/

@@ -1,4 +1,4 @@
-import projection_obstruction.caqd.ShortTimeRate
+import ProjectionObstruction.CAQD.ShortTimeRate
 
 -- Core Duhamel bounds
 #print axioms ProjectionObstruction.CAQD.abs_stepPairing_le_sumAbs

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.arithmetic.SquarefreeDivisors
+import NumberTheory.DirichletL.Arithmetic.SquarefreeDivisors
 
 namespace OAI
 

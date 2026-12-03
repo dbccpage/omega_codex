@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.pi_exponent.polynomials.PolynomialFrameDegree
+import NumberTheory.PiExponent.Polynomials.PolynomialFrameDegree
 
 namespace OAI
 

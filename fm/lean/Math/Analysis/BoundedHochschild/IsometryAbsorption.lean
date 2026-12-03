@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.ProperlyInfiniteColumns
+import Analysis.BoundedHochschild.ProperlyInfiniteColumns
 
 namespace OAI
 

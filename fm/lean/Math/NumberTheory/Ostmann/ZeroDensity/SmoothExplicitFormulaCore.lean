@@ -1,7 +1,7 @@
 import Mathlib.Topology.Algebra.InfiniteSum.Real
-import number_theory.ostmann.zero_density.PublishedSmoothExplicitFormula
-import number_theory.ostmann.zero_density.SmoothMellinBounds
-import number_theory.ostmann.zero_density.HighZeroTailBound
+import NumberTheory.Ostmann.ZeroDensity.PublishedSmoothExplicitFormula
+import NumberTheory.Ostmann.ZeroDensity.SmoothMellinBounds
+import NumberTheory.Ostmann.ZeroDensity.HighZeroTailBound
 
 namespace OAI
 

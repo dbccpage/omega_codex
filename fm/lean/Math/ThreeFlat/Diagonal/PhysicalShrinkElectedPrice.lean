@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalShrinkStagePrice
-import three_flat.diagonal.PhysicalShrinkTilePrices
-import three_flat.diagonal.PhysicalShrinkAssembly
+import ThreeFlat.Diagonal.PhysicalShrinkStagePrice
+import ThreeFlat.Diagonal.PhysicalShrinkTilePrices
+import ThreeFlat.Diagonal.PhysicalShrinkAssembly
 
 namespace OAI
 /-! # The paid price of the elected shrink kernel in its original graph coordinates -/

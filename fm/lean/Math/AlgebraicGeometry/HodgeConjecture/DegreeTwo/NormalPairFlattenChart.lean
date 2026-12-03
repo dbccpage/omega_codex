@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.NormalPairProductSupport
-import algebraic_geometry.hodge_conjecture.degree_two.LocalProductCoefficient
-import algebraic_geometry.hodge_conjecture.degree_two.SmoothOpenChartTrace
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalPairProductSupport
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LocalProductCoefficient
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SmoothOpenChartTrace
 
 /-! # Normal Pair Flatten Chart -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentCompilerSlack
+import Hierarchy.DescentCompilerSlack
 
 namespace OAI
 /-! # Counting retained descriptions only at their creation -/

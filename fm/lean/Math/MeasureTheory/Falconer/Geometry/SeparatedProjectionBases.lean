@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.CommonSliceSelection
+import MeasureTheory.Falconer.Slicing.CommonSliceSelection
 
 namespace OAI
 

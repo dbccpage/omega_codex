@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_prescribed.PointEquations
-import algebraic_geometry.pel_moduli.integral_model.DescentCocycleChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.ReducedFibers
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPrescribed.PointEquations
+import AlgebraicGeometry.PELModuli.IntegralModel.DescentCocycleChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.ReducedFibers
 
 /-! # Total Space -/
 

@@ -1,9 +1,9 @@
-import representation_theory.theta.geometric.CorrectedBranchComponent
-import representation_theory.theta.geometric.BallFormsProjector
-import representation_theory.theta.geometric.dual.TestFormFaithfulness
-import representation_theory.theta.geometric.AlbaneseFormFaithfulness
-import representation_theory.theta.geometric.ComponentVarieties
-import representation_theory.theta.geometric.dual.BranchSplitting
+import RepresentationTheory.Theta.Geometric.CorrectedBranchComponent
+import RepresentationTheory.Theta.Geometric.BallFormsProjector
+import RepresentationTheory.Theta.Geometric.Dual.TestFormFaithfulness
+import RepresentationTheory.Theta.Geometric.AlbaneseFormFaithfulness
+import RepresentationTheory.Theta.Geometric.ComponentVarieties
+import RepresentationTheory.Theta.Geometric.Dual.BranchSplitting
 
 /-! # Corrected Trace Projector -/
 

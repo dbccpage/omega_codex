@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMStageTableCoverage
-import computability.near_square_root.InterchangeROMStageMoves
+import Computability.NearSquareRoot.InterchangeROMStageTableCoverage
+import Computability.NearSquareRoot.InterchangeROMStageMoves
 
 /-! # Intermediate semantic banks of the eleven-stage rectangle script -/
 

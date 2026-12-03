@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.structure.SheafBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Structure.SheafBaseChange
 
 /-! # Base Change Mate Identification -/
 

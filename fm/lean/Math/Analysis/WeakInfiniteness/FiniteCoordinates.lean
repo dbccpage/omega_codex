@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.ReducingColumns
+import Analysis.WeakInfiniteness.ReducingColumns
 
 namespace OAI
 

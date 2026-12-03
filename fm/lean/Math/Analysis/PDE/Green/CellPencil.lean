@@ -1,5 +1,5 @@
-import analysis.pde.green.CellQuaternion
-import analysis.pde.green.WeakLaplacian
+import Analysis.PDE.Green.CellQuaternion
+import Analysis.PDE.Green.WeakLaplacian
 
 /-! Determinant energy and its weak time Laplacian on periodic cells. -/
 

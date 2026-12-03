@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.IntegralOrthogonalSection
-import combinatorics.progressions.estimates.JointRationalSpaceGenerators
-import combinatorics.progressions.fourier.CommonCoveredSiteCharacter
-import combinatorics.progressions.lattices.EuclideanShortLatticeBasis
+import Combinatorics.Progressions.Estimates.IntegralOrthogonalSection
+import Combinatorics.Progressions.Estimates.JointRationalSpaceGenerators
+import Combinatorics.Progressions.Fourier.CommonCoveredSiteCharacter
+import Combinatorics.Progressions.Lattices.EuclideanShortLatticeBasis
 
 namespace OAI
 

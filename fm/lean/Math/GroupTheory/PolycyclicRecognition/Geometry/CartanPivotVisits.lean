@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanSampledVisits
-import group_theory.polycyclic_recognition.geometry.CartanSegmentSupportTimes
-import group_theory.polycyclic_recognition.analysis.WordChartPivot
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSampledVisits
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSegmentSupportTimes
+import GroupTheory.PolycyclicRecognition.Analysis.WordChartPivot
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.LocalPointedFieldDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.PointedBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.HomLocalRingDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.MorphismFieldEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.LocalPointedFieldDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.PointedBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.HomLocalRingDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.MorphismFieldEquality
 
 /-! # Universal Pointed Field Detection -/
 

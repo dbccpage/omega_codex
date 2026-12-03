@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.ConcreteCells
+import Combinatorics.SparsestCut.ConcreteCells
 
 namespace OAI
 

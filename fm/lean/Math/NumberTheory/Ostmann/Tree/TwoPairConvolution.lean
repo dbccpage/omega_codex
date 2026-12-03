@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.DoubleMellinEnergy
-import number_theory.ostmann.tree.TwoPairMellin
+import NumberTheory.Ostmann.Tree.DoubleMellinEnergy
+import NumberTheory.Ostmann.Tree.TwoPairMellin
 
 namespace OAI
 

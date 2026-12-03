@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sources.PhysicalC1Pullback
-import analysis.conductivity.geometry.ParametricPotentialCoordinates
+import Analysis.Conductivity.Sources.PhysicalC1Pullback
+import Analysis.Conductivity.Geometry.ParametricPotentialCoordinates
 
 namespace OAI
 

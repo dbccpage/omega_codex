@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.PureTopCoefficient
-import topology.euclidean.ComplexModelRealCoordinates
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.PureTopCoefficient
+import Topology.Euclidean.ComplexModelRealCoordinates
 
 /-! # Real Model Charts -/
 

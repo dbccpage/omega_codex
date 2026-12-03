@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.ChangedCoefficientSheafification
+import NumberTheory.PadicHodge.PeriodInvariants.ChangedCoefficientSheafification
 
 /-! # Sheafification Map -/
 

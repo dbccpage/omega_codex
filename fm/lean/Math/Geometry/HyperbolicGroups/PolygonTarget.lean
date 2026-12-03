@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.NormalCell
+import Geometry.HyperbolicGroups.NormalCell
 
 namespace OAI
 

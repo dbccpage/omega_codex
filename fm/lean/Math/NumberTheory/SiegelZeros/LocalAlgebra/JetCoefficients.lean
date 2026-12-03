@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.Ideal.Quotient.Operations
-import number_theory.siegel_zeros.structure.RectangleGenerators
+import NumberTheory.SiegelZeros.Structure.RectangleGenerators
 
 namespace OAI
 

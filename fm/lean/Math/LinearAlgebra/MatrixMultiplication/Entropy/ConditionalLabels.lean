@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.separation.AuxiliarySeparation
-import linear_algebra.matrix_multiplication.entropy.ComplexHierarchyEntropy
+import LinearAlgebra.MatrixMultiplication.Separation.AuxiliarySeparation
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexHierarchyEntropy
 
 namespace OAI
 

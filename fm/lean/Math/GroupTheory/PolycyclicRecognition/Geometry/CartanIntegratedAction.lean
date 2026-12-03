@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ConjugationLift
-import group_theory.polycyclic_recognition.geometry.CartanSemidirectWords
+import GroupTheory.PolycyclicRecognition.Algebra.ConjugationLift
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSemidirectWords
 
 namespace OAI
 

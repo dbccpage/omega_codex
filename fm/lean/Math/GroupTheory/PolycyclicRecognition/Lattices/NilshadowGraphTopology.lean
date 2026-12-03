@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.lattices.NilshadowPowerGraph
-import group_theory.polycyclic_recognition.lattices.KernelCompletionEmbedding
+import GroupTheory.PolycyclicRecognition.Lattices.NilshadowPowerGraph
+import GroupTheory.PolycyclicRecognition.Lattices.KernelCompletionEmbedding
 
 namespace OAI
 

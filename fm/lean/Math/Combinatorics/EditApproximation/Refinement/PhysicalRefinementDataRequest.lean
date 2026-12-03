@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.RefinementDataQuery
-import combinatorics.edit_approximation.refinement.PhysicalRefinementRequest
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.RefinementDataQuery
+import Combinatorics.EditApproximation.Refinement.PhysicalRefinementRequest
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

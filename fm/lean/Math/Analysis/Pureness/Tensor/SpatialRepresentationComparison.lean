@@ -1,5 +1,5 @@
-import analysis.pureness.tensor.SpatialFiniteCompression
-import analysis.pureness.tensor.FiniteTensorEnvelopes
+import Analysis.Pureness.Tensor.SpatialFiniteCompression
+import Analysis.Pureness.Tensor.FiniteTensorEnvelopes
 
 namespace OAI
 noncomputable section

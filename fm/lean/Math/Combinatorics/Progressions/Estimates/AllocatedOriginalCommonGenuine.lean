@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedOriginalCoarseBoxSource
+import Combinatorics.Progressions.Geometry.AllocatedOriginalCoarseBoxSource
 
 namespace OAI
 

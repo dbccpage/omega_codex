@@ -1,6 +1,6 @@
-import computability.bin_packing.computation.MachineVertexPadding
-import computability.bin_packing.cook_levin.VerifierCircuit
-import computability.bin_packing.information.SourceNonempty
+import Computability.BinPacking.Computation.MachineVertexPadding
+import Computability.BinPacking.CookLevin.VerifierCircuit
+import Computability.BinPacking.Information.SourceNonempty
 
 namespace OAI
 

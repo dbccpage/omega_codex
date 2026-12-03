@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.SmoothFiniteRegularization
-import number_theory.ostmann.zero_density.RectangleGeometry
+import NumberTheory.Ostmann.ZeroDensity.SmoothFiniteRegularization
+import NumberTheory.Ostmann.ZeroDensity.RectangleGeometry
 
 namespace OAI
 

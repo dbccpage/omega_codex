@@ -2,7 +2,7 @@ import Mathlib.Algebra.BigOperators.Pi
 import Mathlib.Algebra.MvPolynomial.Monad
 import Mathlib.Algebra.MvPolynomial.PDeriv
 import Mathlib.Algebra.Polynomial.Derivative
-import combinatorics.progressions.polynomial.VectorPolynomialReconstruction
+import Combinatorics.Progressions.Polynomial.VectorPolynomialReconstruction
 
 namespace OAI
 

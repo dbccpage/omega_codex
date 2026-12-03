@@ -1,6 +1,6 @@
-import algebraic_geometry.stable_coordinate.ReesToDegeneration
-import algebraic_geometry.stable_coordinate.SourceInvariant
-import algebraic_geometry.stable_coordinate.SourceCoordinateTransport
+import AlgebraicGeometry.StableCoordinate.ReesToDegeneration
+import AlgebraicGeometry.StableCoordinate.SourceInvariant
+import AlgebraicGeometry.StableCoordinate.SourceCoordinateTransport
 
 namespace OAI
 

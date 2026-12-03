@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionReady
+import Computability.BorderVNP.TransmissionReady
 
 /-! # Read-only schedule allocation and the exact sender acceptance condition -/
 

@@ -1,5 +1,5 @@
-import analysis.quantum.dimension_ten.GaloisCertificate
-import analysis.quantum.dimension_ten.LowBasis
+import Analysis.Quantum.DimensionTen.GaloisCertificate
+import Analysis.Quantum.DimensionTen.LowBasis
 
 namespace OAI
 

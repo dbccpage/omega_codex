@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.ExteriorCertificatePositivity
-import mathematical_physics.defocusing_nls.certificates.ExteriorRealProjection
+import MathematicalPhysics.DefocusingNLS.Certificates.ExteriorCertificatePositivity
+import MathematicalPhysics.DefocusingNLS.Certificates.ExteriorRealProjection
 
 namespace OAI
 

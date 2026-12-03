@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactorArithmetic
-import algorithms.subexponential_sat.sqrt_log_space.TruncatedRingProgram
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactorArithmetic
+import Algorithms.SubexponentialSAT.SqrtLogSpace.TruncatedRingProgram
 
 /-! The original concrete factor accumulator, with empty correction support.
 All three tape moves and the original sparse product call are charged. -/

@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.ArvesonDistance
-import analysis.commutator.CyclicCb
-import analysis.commutator.ModuleZeroExtension
-import analysis.commutator.OperatorAmplification
+import Analysis.Commutator.ArvesonDistance
+import Analysis.Commutator.CyclicCb
+import Analysis.Commutator.ModuleZeroExtension
+import Analysis.Commutator.OperatorAmplification
 
 namespace OAI
 

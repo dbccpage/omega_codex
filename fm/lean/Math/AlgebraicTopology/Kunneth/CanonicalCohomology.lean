@@ -1,5 +1,5 @@
-import algebraic_topology.kunneth.TensorAlexanderWhitney
-import algebraic_topology.kunneth.CohomologyTensorLof
+import AlgebraicTopology.Kunneth.TensorAlexanderWhitney
+import AlgebraicTopology.Kunneth.CohomologyTensorLof
 
 /-! # Canonical Cohomology -/
 

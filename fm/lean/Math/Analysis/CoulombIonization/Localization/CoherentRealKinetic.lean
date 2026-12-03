@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.CoherentLimitInsertion
-import analysis.coulomb_ionization.localization.FermiDensity
+import Analysis.CoulombIonization.FormDomain.CoherentLimitInsertion
+import Analysis.CoulombIonization.Localization.FermiDensity
 
 namespace OAI
 

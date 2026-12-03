@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMOuterComponents
-import computability.near_square_root.InterchangeROMBinarySelected
+import Computability.NearSquareRoot.InterchangeROMOuterComponents
+import Computability.NearSquareRoot.InterchangeROMBinarySelected
 
 /-!
 # The uniform physical interchange codes

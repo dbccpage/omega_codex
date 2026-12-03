@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFiniteGroupSelection
-import probability.invariant_ising.cavity.CavityReplicaGaussianAverage
+import Probability.InvariantIsing.Cavity.CavityFiniteGroupSelection
+import Probability.InvariantIsing.Cavity.CavityReplicaGaussianAverage
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverEntryFrame
-import hierarchy.GridReceiverIntervalSchedule
+import Hierarchy.TraceReceiverEntryFrame
+import Hierarchy.GridReceiverIntervalSchedule
 
 namespace OAI
 /-! # Retaining the four actual classifier and ancestor inputs across table mounting -/

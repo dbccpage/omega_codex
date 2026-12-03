@@ -1,5 +1,5 @@
-import hierarchy.DescentSharedCableNames
-import hierarchy.DescentPhysicalOrder
+import Hierarchy.DescentSharedCableNames
+import Hierarchy.DescentPhysicalOrder
 
 namespace OAI
 /-! # Consecutive emitted cable grains have consecutive shared endpoint serials -/

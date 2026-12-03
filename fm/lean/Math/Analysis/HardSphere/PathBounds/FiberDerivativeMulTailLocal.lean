@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.comparison.SafeMass
+import Analysis.HardSphere.Comparison.SafeMass
 
 namespace OAI
 

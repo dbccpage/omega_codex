@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.ExactTraceSmoothing
-import analysis.circle_domains.rigidity.ZeroTraceEnergy
-import analysis.circle_domains.sobolev.SmoothPlaneSobolev
+import Analysis.CircleDomains.Rigidity.ExactTraceSmoothing
+import Analysis.CircleDomains.Rigidity.ZeroTraceEnergy
+import Analysis.CircleDomains.Sobolev.SmoothPlaneSobolev
 
 namespace OAI
 

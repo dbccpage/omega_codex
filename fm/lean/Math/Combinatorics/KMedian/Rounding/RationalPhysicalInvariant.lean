@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.rounding.RationalPhysicalKernel
+import Combinatorics.KMedian.Rounding.RationalPhysicalKernel
 
 namespace OAI
 

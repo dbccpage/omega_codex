@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.TriangularDuals
+import Analysis.LipschitzEquivalence.TriangularDuals
 
 namespace OAI
 

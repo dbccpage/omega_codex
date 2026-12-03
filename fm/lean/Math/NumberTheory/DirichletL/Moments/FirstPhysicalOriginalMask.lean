@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FirstPhysicalSourceFixedFamily
-import number_theory.dirichlet_l.moments.FirstSourceReduction
-import number_theory.dirichlet_l.moments.AmplificationChildInput
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourceFixedFamily
+import NumberTheory.DirichletL.Moments.FirstSourceReduction
+import NumberTheory.DirichletL.Moments.AmplificationChildInput
 
 namespace OAI
 

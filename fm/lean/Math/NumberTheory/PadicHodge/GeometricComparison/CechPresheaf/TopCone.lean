@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.ConeTotal
-import number_theory.padic_hodge.geometric_comparison.semilattice.CechAugmentation
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.ConeTotal
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.CechAugmentation
 
 /-! # Top Cone -/
 

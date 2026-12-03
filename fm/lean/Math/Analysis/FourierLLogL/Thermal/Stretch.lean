@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.thermal.Packing
-import analysis.fourier_l_log_l.thermal.Obtain
+import Analysis.FourierLLogL.Thermal.Packing
+import Analysis.FourierLLogL.Thermal.Obtain
 
 /-! # The packing consequence for weighted update choices -/
 open Function Set Filter

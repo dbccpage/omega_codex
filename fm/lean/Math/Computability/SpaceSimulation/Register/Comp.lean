@@ -1,5 +1,5 @@
-import computability.space_simulation.register.Ports
-import computability.space_simulation.stack.Duo
+import Computability.SpaceSimulation.Register.Ports
+import Computability.SpaceSimulation.Stack.Duo
 
 namespace OAI
 

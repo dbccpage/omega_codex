@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.LineBundleSectionCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.ScalarSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.NonvanishingAddition
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.ModuleSectionIdentity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.LineBundleSectionCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.ScalarSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.NonvanishingAddition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.ModuleSectionIdentity
 import Mathlib.Algebra.Module.Submodule.Union
 
 /-! # Point Section Avoidance -/

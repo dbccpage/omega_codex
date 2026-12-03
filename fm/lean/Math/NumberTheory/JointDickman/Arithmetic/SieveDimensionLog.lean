@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.UpperSieveInput
+import NumberTheory.JointDickman.Arithmetic.UpperSieveInput
 
 namespace OAI
 

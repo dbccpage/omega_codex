@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedOrdinaryMark
-import hierarchy.DescentDatedStageVenue
-import hierarchy.DescentDatedPriorHeaderPorts
-import hierarchy.DescentOrdinaryResidentMark
+import Hierarchy.DescentDatedOrdinaryMark
+import Hierarchy.DescentDatedStageVenue
+import Hierarchy.DescentDatedPriorHeaderPorts
+import Hierarchy.DescentOrdinaryResidentMark
 
 namespace OAI
 /-! Read each prior normalized signed wire and the actual visited halo at their stored addresses. -/

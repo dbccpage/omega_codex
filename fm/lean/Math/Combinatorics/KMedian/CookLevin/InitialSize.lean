@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.cook_levin.InitialAlphabet
+import Combinatorics.KMedian.CookLevin.InitialAlphabet
 
 namespace OAI
 

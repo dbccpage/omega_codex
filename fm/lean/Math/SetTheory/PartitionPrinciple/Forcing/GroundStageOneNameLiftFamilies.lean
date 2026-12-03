@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundStageOneGroundAction
+import SetTheory.PartitionPrinciple.Forcing.GroundStageOneGroundAction
 
 namespace OAI
 

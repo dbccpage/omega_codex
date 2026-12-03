@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.FiniteLengthPrimary
+import RingTheory.Multiplicity.FiniteLengthPrimary
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.ram.DeterministicBlock
+import ThreeFlat.RAM.DeterministicBlock
 
 namespace OAI
 /-! # Forward copy between two external memory regions

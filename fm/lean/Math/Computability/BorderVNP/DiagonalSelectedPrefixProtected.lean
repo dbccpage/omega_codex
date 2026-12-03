@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSelectedProtectedCompletion
-import computability.border_vnp.DiagonalSelectedReturnedFinish
-import computability.border_vnp.DiagonalSelectedReturnedCounts
-import computability.border_vnp.RoutingISASignedPhysicalRoomParameters
+import Computability.BorderVNP.DiagonalSelectedProtectedCompletion
+import Computability.BorderVNP.DiagonalSelectedReturnedFinish
+import Computability.BorderVNP.DiagonalSelectedReturnedCounts
+import Computability.BorderVNP.RoutingISASignedPhysicalRoomParameters
 
 /-! # Protected completion from the native cuts of the selected frozen run -/
 

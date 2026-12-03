@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.AlgebraExponentialNaturality
-import group_theory.polycyclic_recognition.geometry.TriangularLieDifferential
-import group_theory.polycyclic_recognition.geometry.ExponentialRepresentationInput
+import GroupTheory.PolycyclicRecognition.Geometry.AlgebraExponentialNaturality
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularLieDifferential
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialRepresentationInput
 
 namespace OAI
 

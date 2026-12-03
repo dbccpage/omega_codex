@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.Interpolation
+import Analysis.PDE.Elliptic.Boundary.Interpolation
 
 /-! Boundary-scale interpolation: a first-order boundary expansion and a
 scale-invariant interior derivative estimate yield an actual derivative

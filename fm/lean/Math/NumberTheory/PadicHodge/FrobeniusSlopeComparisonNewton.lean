@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.complex_multiplication.HeckePolynomial
+import AlgebraicGeometry.ComplexMultiplication.HeckePolynomial
 
 /-! # Frobenius Slope Comparison Newton -/
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.pure.Fine
-import algebraic_geometry.abelian_moduli.reference_family.OverOpenCoverGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.QuasiProjectiveParameterCuts
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.BaseSquareIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.ModeledTargetIsoExistence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.Fine
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.OverOpenCoverGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.QuasiProjectiveParameterCuts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.BaseSquareIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ModeledTargetIsoExistence
 
 /-! # Noetherian Cover Classification -/
 

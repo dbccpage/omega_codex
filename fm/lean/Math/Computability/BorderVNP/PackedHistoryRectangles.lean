@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryNestedCost
-import computability.border_vnp.ShortenPublicPaddedWords
+import Computability.BorderVNP.PackedHistoryNestedCost
+import Computability.BorderVNP.ShortenPublicPaddedWords
 
 /-! # Charging nested Boolean epochs at their real sparse site and cable rectangles -/
 

@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaMassFactorization
-import number_theory.cubic_moment.theta.CubicThetaPrimaryCubes
-import number_theory.cubic_moment.estimates.IdealEulerSeries
-import number_theory.cubic_moment.transform.MetaplecticEulerFactor
+import NumberTheory.CubicMoment.Theta.CubicThetaMassFactorization
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimaryCubes
+import NumberTheory.CubicMoment.Estimates.IdealEulerSeries
+import NumberTheory.CubicMoment.Transform.MetaplecticEulerFactor
 
 namespace OAI
 

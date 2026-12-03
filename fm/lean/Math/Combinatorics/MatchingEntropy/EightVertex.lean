@@ -1,4 +1,4 @@
-import combinatorics.matching_entropy.KleeSharpness
+import Combinatorics.MatchingEntropy.KleeSharpness
 
 namespace OAI
 

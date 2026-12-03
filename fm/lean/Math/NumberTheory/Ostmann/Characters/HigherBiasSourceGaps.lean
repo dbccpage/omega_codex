@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.InitialCharacterStatisticScaleActual
+import NumberTheory.Ostmann.Characters.InitialCharacterStatisticScaleActual
 
 namespace OAI
 

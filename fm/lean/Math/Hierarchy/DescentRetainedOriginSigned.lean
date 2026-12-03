@@ -1,7 +1,7 @@
-import hierarchy.DescentRetainedOriginalLanding
-import hierarchy.DescentCarriedOriginFields
-import hierarchy.DescentOldSenderReturn
-import hierarchy.DescentCalendarRootProfile
+import Hierarchy.DescentRetainedOriginalLanding
+import Hierarchy.DescentCarriedOriginFields
+import Hierarchy.DescentOldSenderReturn
+import Hierarchy.DescentCalendarRootProfile
 
 namespace OAI
 /-! # Original retained node and earlier signed grain at the reached primary terminal -/

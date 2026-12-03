@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.level_zero.FrameOpenFrobeniusNaturality
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrobeniusFrameSource
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrobeniusSectionMap
-import number_theory.padic_hodge.geometric_comparison.section.ComplexWhisker
-import number_theory.padic_hodge.geometric_comparison.MappedSquare
+import NumberTheory.PadicHodge.GeometricComparison.LevelZero.FrameOpenFrobeniusNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrobeniusFrameSource
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrobeniusSectionMap
+import NumberTheory.PadicHodge.GeometricComparison.Section.ComplexWhisker
+import NumberTheory.PadicHodge.GeometricComparison.MappedSquare
 
 /-! # Frobenius Frame Open -/
 

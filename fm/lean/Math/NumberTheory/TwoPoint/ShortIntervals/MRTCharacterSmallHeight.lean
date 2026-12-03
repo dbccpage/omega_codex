@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTCharacterGlobalTail
-import number_theory.two_point.short_intervals.MRTLiouvilleLSeries
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterGlobalTail
+import NumberTheory.TwoPoint.ShortIntervals.MRTLiouvilleLSeries
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

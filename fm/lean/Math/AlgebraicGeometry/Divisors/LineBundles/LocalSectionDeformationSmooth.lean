@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.CoordinateDeformationSmooth
-import algebraic_geometry.divisors.line_bundles.FlatSectionCoordinates
+import AlgebraicGeometry.Divisors.LineBundles.CoordinateDeformationSmooth
+import AlgebraicGeometry.Divisors.LineBundles.FlatSectionCoordinates
 
 /-! # Local Section Deformation Smooth -/
 

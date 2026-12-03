@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.AmbientProduct
+import MeasureTheory.Falconer.Measures.AmbientProduct
 import Mathlib.MeasureTheory.MeasurableSpace.Constructions
 
 namespace OAI

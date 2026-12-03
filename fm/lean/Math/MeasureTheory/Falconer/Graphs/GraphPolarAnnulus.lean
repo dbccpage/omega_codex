@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphProductMeasure
-import measure_theory.falconer.angular.GraphTorusAngles
+import MeasureTheory.Falconer.Graphs.GraphProductMeasure
+import MeasureTheory.Falconer.Angular.GraphTorusAngles
 
 namespace OAI
 

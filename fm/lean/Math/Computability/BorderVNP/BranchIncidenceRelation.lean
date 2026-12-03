@@ -1,6 +1,6 @@
-import computability.border_vnp.BranchIncidenceCount
-import computability.border_vnp.BranchIncidenceProducts
-import computability.border_vnp.BranchRationalSubstitution
+import Computability.BorderVNP.BranchIncidenceCount
+import Computability.BorderVNP.BranchIncidenceProducts
+import Computability.BorderVNP.BranchRationalSubstitution
 
 /-!
 # Bounded relations on the incidence strata of the weighted slices

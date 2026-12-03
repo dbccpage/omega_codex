@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.UniformTrialAmplitude
-import geometry.surface_immersion.atlas.ChartedTrialAmplitude
+import Geometry.SurfaceImmersion.Geometry.UniformTrialAmplitude
+import Geometry.SurfaceImmersion.Atlas.ChartedTrialAmplitude
 
 namespace OAI
 

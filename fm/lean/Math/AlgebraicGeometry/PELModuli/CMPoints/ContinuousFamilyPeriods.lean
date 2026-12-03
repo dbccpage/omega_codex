@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.ExponentialScaling
-import arithmetic_geometry.descent.cm_variety.PeriodContinuation
+import ArithmeticGeometry.Descent.CMVariety.ExponentialScaling
+import ArithmeticGeometry.Descent.CMVariety.PeriodContinuation
 
 /-! # Continuous Family Periods -/
 

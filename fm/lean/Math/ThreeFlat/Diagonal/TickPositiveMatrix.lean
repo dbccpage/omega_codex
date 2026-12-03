@@ -1,13 +1,13 @@
-import three_flat.diagonal.AlignedChunkVisit
-import three_flat.diagonal.HistoryAssembly
-import three_flat.diagonal.TickInstalledExecution
-import three_flat.diagonal.TracePreparedSuffix
-import three_flat.ram.PhysicalPreparedMatrix
-import three_flat.ram.PhysicalGuardRoute
-import three_flat.ram.FoldSuffixScale
-import three_flat.diagonal.TickBucketChronology
-import three_flat.diagonal.TickLocalMatrix
-import three_flat.diagonal.NetworkDiagonal
+import ThreeFlat.Diagonal.AlignedChunkVisit
+import ThreeFlat.Diagonal.HistoryAssembly
+import ThreeFlat.Diagonal.TickInstalledExecution
+import ThreeFlat.Diagonal.TracePreparedSuffix
+import ThreeFlat.RAM.PhysicalPreparedMatrix
+import ThreeFlat.RAM.PhysicalGuardRoute
+import ThreeFlat.RAM.FoldSuffixScale
+import ThreeFlat.Diagonal.TickBucketChronology
+import ThreeFlat.Diagonal.TickLocalMatrix
+import ThreeFlat.Diagonal.NetworkDiagonal
 
 namespace OAI
 /-! # The positive chronological matrix at the actual physical endpoints -/

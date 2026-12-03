@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.WeightedDimensionalH1Square
+import Analysis.RCDHeat.WeightedDimensionalH1Square
 
 namespace OAI
 

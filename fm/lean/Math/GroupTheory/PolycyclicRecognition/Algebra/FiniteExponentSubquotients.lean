@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.SquareZeroPower
-import group_theory.polycyclic_recognition.algebra.QuotientLinearAction
+import GroupTheory.PolycyclicRecognition.Algebra.SquareZeroPower
+import GroupTheory.PolycyclicRecognition.Algebra.QuotientLinearAction
 
 namespace OAI
 

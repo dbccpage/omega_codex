@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenSourceSelectedPath
-import computability.border_vnp.PackedHistoryNamedState
-import computability.border_vnp.ShortenEpochRoundDenseReplay
+import Computability.BorderVNP.ShortenSourceSelectedPath
+import Computability.BorderVNP.PackedHistoryNamedState
+import Computability.BorderVNP.ShortenEpochRoundDenseReplay
 
 /-!
 # Installing selected physical stages on enriched public states

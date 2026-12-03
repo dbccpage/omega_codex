@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.FiniteProfile
+import Analysis.CoulombIonization.FieldAnalysis.FiniteProfile
 
 namespace OAI
 

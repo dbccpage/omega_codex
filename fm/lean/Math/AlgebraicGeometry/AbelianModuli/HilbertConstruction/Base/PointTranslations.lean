@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionScheme
 
 /-! # Point Translations -/
 

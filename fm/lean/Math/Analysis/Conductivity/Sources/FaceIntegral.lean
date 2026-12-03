@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sources.FaceMeasure
+import Analysis.Conductivity.Sources.FaceMeasure
 
 namespace OAI
 

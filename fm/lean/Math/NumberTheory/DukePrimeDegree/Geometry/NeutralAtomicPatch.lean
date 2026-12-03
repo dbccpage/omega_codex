@@ -1,7 +1,7 @@
-import number_theory.duke_prime_degree.geometry.NeutralPrefixMap
-import number_theory.duke_prime_degree.geometry.IndependentGraphSlice
-import number_theory.duke_prime_degree.geometry.RemainingAtomicProduct
-import number_theory.duke_prime_degree.geometry.TranslatedNeutralProduct
+import NumberTheory.DukePrimeDegree.Geometry.NeutralPrefixMap
+import NumberTheory.DukePrimeDegree.Geometry.IndependentGraphSlice
+import NumberTheory.DukePrimeDegree.Geometry.RemainingAtomicProduct
+import NumberTheory.DukePrimeDegree.Geometry.TranslatedNeutralProduct
 
 namespace OAI
 

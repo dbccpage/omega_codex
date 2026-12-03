@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.tensor.ExternalTensorDifferential
+import Algebra.AuslanderReiten.Tensor.ExternalTensorDifferential
 import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
-import algebra.auslander_reiten.modules.ModuleRestriction
+import Algebra.AuslanderReiten.Modules.ModuleRestriction
 
 namespace OAI
 

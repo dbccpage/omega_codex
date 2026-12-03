@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.regularity.OuterTemplate
+import Analysis.BiholderTransport.Regularity.OuterTemplate
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.diagonal.MotifOrderedCells
+import ThreeFlat.Diagonal.MotifOrderedCells
 
 namespace OAI
 /-! # Uniqueness of all local guesses in a tiled payload expansion -/

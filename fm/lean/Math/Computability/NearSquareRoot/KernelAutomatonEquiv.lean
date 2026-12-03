@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelAutomatonSearch
+import Computability.NearSquareRoot.KernelAutomatonSearch
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.Matrix.ToLin

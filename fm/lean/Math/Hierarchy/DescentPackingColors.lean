@@ -1,4 +1,4 @@
-import hierarchy.DescentWalshCorrelation
+import Hierarchy.DescentWalshCorrelation
 import Mathlib.Analysis.Real.Sqrt
 
 namespace OAI

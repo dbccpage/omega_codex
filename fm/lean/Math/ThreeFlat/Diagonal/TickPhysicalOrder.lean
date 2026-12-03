@@ -1,4 +1,4 @@
-import three_flat.diagonal.TemplateDiagonal
+import ThreeFlat.Diagonal.TemplateDiagonal
 
 namespace OAI
 /-! # Single-step chronological entries of the actual physical tick template -/

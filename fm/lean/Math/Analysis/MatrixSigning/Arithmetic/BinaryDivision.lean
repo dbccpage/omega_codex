@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.encoding.BinaryEncoding
+import Analysis.MatrixSigning.Encoding.BinaryEncoding
 
 namespace OAI
 

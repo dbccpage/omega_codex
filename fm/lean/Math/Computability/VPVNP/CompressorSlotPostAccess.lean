@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorSlotCoreAccess
-import computability.vpvnp.CompressorSlotMateFootprint
-import computability.vpvnp.CompressorSlotWidthFootprint
+import Computability.VPVNP.CompressorSlotCoreAccess
+import Computability.VPVNP.CompressorSlotMateFootprint
+import Computability.VPVNP.CompressorSlotWidthFootprint
 
 /-! # Retained endpoint identifiers after all shrinking output scans
 

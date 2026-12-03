@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.PowerFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.RestrictionCoordinates
-import algebraic_geometry.hilbert_scheme.presentations.cech.PolynomialScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.PowerFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.RestrictionCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.PolynomialScalars
 
 /-! # Power Frame Restrictions -/
 

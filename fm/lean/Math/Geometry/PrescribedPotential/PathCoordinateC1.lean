@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.CalabiCoordinateBound
-import geometry.prescribed_potential.PathCalabiBound
-import geometry.prescribed_potential.PathCalabiRicci
-import geometry.prescribed_potential.PathEllipticity
+import Geometry.PrescribedPotential.CalabiCoordinateBound
+import Geometry.PrescribedPotential.PathCalabiBound
+import Geometry.PrescribedPotential.PathCalabiRicci
+import Geometry.PrescribedPotential.PathEllipticity
 
 namespace OAI
 

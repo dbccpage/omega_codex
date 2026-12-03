@@ -1,7 +1,7 @@
-import computability.perfect_completeness.algebra.BilinearWitnessLemmas
-import computability.perfect_completeness.construction.ChildUnmarkedSpace
-import computability.perfect_completeness.decoding.ChildBlockProjection
-import computability.perfect_completeness.sampling.RationalFiniteLawLemmas
+import Computability.PerfectCompleteness.Algebra.BilinearWitnessLemmas
+import Computability.PerfectCompleteness.Construction.ChildUnmarkedSpace
+import Computability.PerfectCompleteness.Decoding.ChildBlockProjection
+import Computability.PerfectCompleteness.Sampling.RationalFiniteLawLemmas
 
 namespace OAI
 

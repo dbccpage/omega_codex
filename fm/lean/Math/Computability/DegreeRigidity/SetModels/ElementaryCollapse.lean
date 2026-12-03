@@ -1,6 +1,6 @@
-import computability.degree_rigidity.set_models.CountableElementaryHull
-import computability.degree_rigidity.set_models.InternalStructureCollapse
-import computability.degree_rigidity.set_models.ModelReals
+import Computability.DegreeRigidity.SetModels.CountableElementaryHull
+import Computability.DegreeRigidity.SetModels.InternalStructureCollapse
+import Computability.DegreeRigidity.SetModels.ModelReals
 
 namespace OAI
 

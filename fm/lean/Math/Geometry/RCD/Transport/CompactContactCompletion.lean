@@ -1,5 +1,5 @@
-import analysis.rcd_heat.InnerPath
-import analysis.rcd_heat.KantorovichRadius
+import Analysis.RCDHeat.InnerPath
+import Analysis.RCDHeat.KantorovichRadius
 
 namespace OAI
 

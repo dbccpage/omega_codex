@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.Dust
+import Probability.Ballisticity.Estimates.Dust
 
 namespace OAI
 

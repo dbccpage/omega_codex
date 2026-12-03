@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryBirthCases
+import Computability.BorderVNP.PackedHistoryBirthCases
 
 /-! # Complete birth-box classification at every host of the actual outer machine -/
 

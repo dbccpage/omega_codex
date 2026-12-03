@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.IncidenceCirculation
-import number_theory.ostmann.tree.ParallelCycle
+import NumberTheory.Ostmann.Tree.IncidenceCirculation
+import NumberTheory.Ostmann.Tree.ParallelCycle
 
 namespace OAI
 

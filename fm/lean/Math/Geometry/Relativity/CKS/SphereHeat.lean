@@ -1,4 +1,4 @@
-import geometry.relativity.cks.HeatRegularity
+import Geometry.Relativity.CKS.HeatRegularity
 
 namespace OAI
 

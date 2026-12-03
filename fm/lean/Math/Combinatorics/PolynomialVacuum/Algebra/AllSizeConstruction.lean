@@ -1,8 +1,8 @@
-import combinatorics.polynomial_vacuum.algebra.HomogeneityStep
-import combinatorics.polynomial_vacuum.algebra.ChargeStep
-import combinatorics.polynomial_vacuum.algebra.BaseGrading
-import combinatorics.polynomial_vacuum.algebra.BaseBounds
-import combinatorics.polynomial_vacuum.algebra.BaseEndpoints
+import Combinatorics.PolynomialVacuum.Algebra.HomogeneityStep
+import Combinatorics.PolynomialVacuum.Algebra.ChargeStep
+import Combinatorics.PolynomialVacuum.Algebra.BaseGrading
+import Combinatorics.PolynomialVacuum.Algebra.BaseBounds
+import Combinatorics.PolynomialVacuum.Algebra.BaseEndpoints
 
 namespace OAI
 

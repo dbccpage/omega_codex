@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.ModelUnaveraged
-import analysis.symmetric_domains.SupportedHermitianModel
+import Analysis.SymmetricDomains.ModelUnaveraged
+import Analysis.SymmetricDomains.SupportedHermitianModel
 
 namespace OAI
 

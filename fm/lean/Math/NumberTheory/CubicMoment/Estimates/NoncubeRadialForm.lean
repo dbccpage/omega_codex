@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.CoprimeNoncubeIntegral
-import number_theory.cubic_moment.estimates.FullPrimeMellin
-import number_theory.cubic_moment.estimates.NormCoprimeMellin
+import NumberTheory.CubicMoment.Estimates.CoprimeNoncubeIntegral
+import NumberTheory.CubicMoment.Estimates.FullPrimeMellin
+import NumberTheory.CubicMoment.Estimates.NormCoprimeMellin
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.cech.TupleRestrictionFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Cech.TupleRestrictionFunctor
 
 /-! # Tuple Restriction Naturality -/
 

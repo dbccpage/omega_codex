@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.SiteFourierHaarMean
-import combinatorics.progressions.probability.CoefficientProductLaw
+import Combinatorics.Progressions.Fourier.SiteFourierHaarMean
+import Combinatorics.Progressions.Probability.CoefficientProductLaw
 
 namespace OAI
 

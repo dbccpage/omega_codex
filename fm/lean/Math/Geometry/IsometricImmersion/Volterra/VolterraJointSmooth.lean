@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.curvature.CurvatureParameterJets
-import geometry.isometric_immersion.calculus.JointDerivative
+import Geometry.IsometricImmersion.Curvature.CurvatureParameterJets
+import Geometry.IsometricImmersion.Calculus.JointDerivative
 
 namespace OAI
 

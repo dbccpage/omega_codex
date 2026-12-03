@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.foulkes_sixth.VanishingSteps
+import RepresentationTheory.FoulkesSixth.VanishingSteps
 
 namespace OAI
 

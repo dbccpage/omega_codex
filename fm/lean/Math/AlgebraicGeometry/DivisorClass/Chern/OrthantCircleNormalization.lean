@@ -1,6 +1,6 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_geometry.divisor_class.chern.OrthantSmallComparison
-import algebraic_geometry.divisor_class.chern.CircleOrientationCoefficient
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicGeometry.DivisorClass.Chern.OrthantSmallComparison
+import AlgebraicGeometry.DivisorClass.Chern.CircleOrientationCoefficient
 
 /-! # Orthant Circle Normalization -/
 

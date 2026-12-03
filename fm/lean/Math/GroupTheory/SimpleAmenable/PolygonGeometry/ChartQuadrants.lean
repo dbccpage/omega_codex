@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.IntersectionControl
+import GroupTheory.SimpleAmenable.PolygonGeometry.IntersectionControl
 
 namespace OAI
 

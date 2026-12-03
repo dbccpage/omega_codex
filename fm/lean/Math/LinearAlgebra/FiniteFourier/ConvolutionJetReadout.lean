@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.ConvolutionJet
-import linear_algebra.finite_fourier.jet_reduction.ConvolutionJetReductionCircuit
+import LinearAlgebra.FiniteFourier.ConvolutionJet
+import LinearAlgebra.FiniteFourier.JetReduction.ConvolutionJetReductionCircuit
 
 /-! # Reading the reduced rows of a packed jet product
 

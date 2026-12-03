@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.matrix.MarkedWordIBP
+import Probability.SKGap.Matrix.MarkedWordIBP
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.bin_packing.computation.Machine
-import computability.bin_packing.reductions.CloneGap
+import Computability.BinPacking.Computation.Machine
+import Computability.BinPacking.Reductions.CloneGap
 
 namespace OAI
 

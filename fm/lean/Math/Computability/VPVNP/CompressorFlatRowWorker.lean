@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorFlatRowOperands
+import Computability.VPVNP.CompressorFlatRowOperands
 
 /-!
 # A fixed whole-level worker for repeated local descriptor calls

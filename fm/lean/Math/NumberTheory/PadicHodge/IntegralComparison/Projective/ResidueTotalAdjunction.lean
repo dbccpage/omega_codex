@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective.PrincipalAdjunction
-import number_theory.padic_hodge.integral_comparison.principal_residue.AdjunctionConcentration
-import number_theory.padic_hodge.integral_comparison.projective.SmoothDualPurity
+import NumberTheory.PadicHodge.IntegralComparison.Projective.PrincipalAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalResidue.AdjunctionConcentration
+import NumberTheory.PadicHodge.IntegralComparison.Projective.SmoothDualPurity
 
 /-! # Residue Total Adjunction -/
 

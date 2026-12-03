@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.MeanLevelAssembly
-import analysis.circle_domains.selection.FiniteFreeCount
+import Analysis.CircleDomains.Selection.MeanLevelAssembly
+import Analysis.CircleDomains.Selection.FiniteFreeCount
 
 namespace OAI
 

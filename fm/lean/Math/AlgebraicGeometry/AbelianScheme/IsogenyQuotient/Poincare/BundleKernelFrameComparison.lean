@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.reference.PoincareMultiplications
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PulledMultiplicationUnits
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FiberProductOrigin
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.FrameReferenceUnit
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Reference.PoincareMultiplications
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PulledMultiplicationUnits
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FiberProductOrigin
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.FrameReferenceUnit
 
 /-! # Bundle Kernel Frame Comparison -/
 

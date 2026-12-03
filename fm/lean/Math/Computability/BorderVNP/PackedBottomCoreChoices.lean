@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBottomReportBundle
-import computability.border_vnp.PackedBottomReportCursors
-import computability.border_vnp.CellGuardedObservations
+import Computability.BorderVNP.PackedBottomReportBundle
+import Computability.BorderVNP.PackedBottomReportCursors
+import Computability.BorderVNP.CellGuardedObservations
 
 /-! # Canonical weighted use choices in a fixed physical cell prefix
 

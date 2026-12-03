@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.FixedPivotPrimeChecks
-import number_theory.ostmann.construction.InsertedConstituentWords
-import number_theory.ostmann.construction.AtomTopSupport
+import NumberTheory.Ostmann.Construction.FixedPivotPrimeChecks
+import NumberTheory.Ostmann.Construction.InsertedConstituentWords
+import NumberTheory.Ostmann.Construction.AtomTopSupport
 
 namespace OAI
 

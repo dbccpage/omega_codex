@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.projective_bochner.LocalGain
-import algebraic_geometry.divisor_class.chern.projective_bochner.NestedTest
-import analysis.hodge_theory.decomposition.NestedCutoffNeighborhood
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveBochner.LocalGain
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveBochner.NestedTest
+import Analysis.HodgeTheory.Decomposition.NestedCutoffNeighborhood
 
 /-! # All Orders -/
 

@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.LocalFourier
-import representation_theory.theta.adelic.UnramifiedAnnihilator
-import representation_theory.theta.adelic.ExactFourier
-import representation_theory.weil.adelic_splitting.WeightedGaussianReciprocity
+import RepresentationTheory.Theta.Adelic.LocalFourier
+import RepresentationTheory.Theta.Adelic.UnramifiedAnnihilator
+import RepresentationTheory.Theta.Adelic.ExactFourier
+import RepresentationTheory.Weil.AdelicSplitting.WeightedGaussianReciprocity
 
 /-! # Rational Fourier -/
 

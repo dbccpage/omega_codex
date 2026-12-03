@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.functors.SectorInverse
-import topology.artin_groups.functors.CoordinateExpansion
-import topology.artin_groups.realizations.MulBlockDiagonal'Entry
+import Topology.ArtinGroups.Functors.SectorInverse
+import Topology.ArtinGroups.Functors.CoordinateExpansion
+import Topology.ArtinGroups.Realizations.MulBlockDiagonal'Entry
 
 namespace OAI
 

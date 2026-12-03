@@ -1,4 +1,4 @@
-import geometry.symplectic.morse_bounds.CapGluing
+import Geometry.Symplectic.MorseBounds.CapGluing
 
 namespace OAI
 

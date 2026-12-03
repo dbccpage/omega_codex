@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.IntersectionSupport
-import algebraic_geometry.divisors.line_bundles.line_bundle.SeparatedChowPower
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.IntersectionSupport
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.SeparatedChowPower
 
 /-! # Cycle Power -/
 

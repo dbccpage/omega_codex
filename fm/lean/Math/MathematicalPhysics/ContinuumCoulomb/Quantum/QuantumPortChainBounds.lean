@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPortChain
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPortChain
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentRotorAttachments
-import linear_algebra.spectral_books.PortWiring
+import Hierarchy.DescentRotorAttachments
+import LinearAlgebra.SpectralBooks.PortWiring
 
 namespace OAI
 /-! # The physical graph of the local attachment path -/

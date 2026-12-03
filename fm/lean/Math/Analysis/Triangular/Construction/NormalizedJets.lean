@@ -1,4 +1,4 @@
-import analysis.triangular.taylor.CoefficientSpectral
+import Analysis.Triangular.Taylor.CoefficientSpectral
 
 namespace OAI
 

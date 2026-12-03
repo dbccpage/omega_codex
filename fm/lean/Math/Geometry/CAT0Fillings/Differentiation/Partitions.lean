@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.differentiation.LargePieces
+import Geometry.CAT0Fillings.Differentiation.LargePieces
 
 namespace OAI
 

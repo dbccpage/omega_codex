@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.kernel.NoisyProjection
+import Probability.GaussianInformation.Kernel.NoisyProjection
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Metric Set

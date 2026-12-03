@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.phase.ActualBandDiagonal
-import analysis.lipschitz_hilbert.fourier.BandProjectedHigh
-import analysis.lipschitz_hilbert.estimates.PlanarPairingEnergy
+import Analysis.LipschitzHilbert.Phase.ActualBandDiagonal
+import Analysis.LipschitzHilbert.Fourier.BandProjectedHigh
+import Analysis.LipschitzHilbert.Estimates.PlanarPairingEnergy
 
 namespace OAI
 

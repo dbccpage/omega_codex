@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedEarnedStamp
+import Hierarchy.ProbeFixedEarnedStamp
 
 namespace OAI
 /-! # The classifier and the physical second radius of a chosen ballot role -/

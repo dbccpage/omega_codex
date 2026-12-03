@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.AlgebraDiagramModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.AlgebraDiagramModel
 import Mathlib.CategoryTheory.Comma.Over.Pullback
 import Mathlib.AlgebraicGeometry.Pullbacks
 

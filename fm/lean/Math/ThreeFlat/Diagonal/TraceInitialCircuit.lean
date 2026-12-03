@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceCanonical
-import three_flat.diagonal.TraceAdjacent
+import ThreeFlat.Diagonal.TraceCanonical
+import ThreeFlat.Diagonal.TraceAdjacent
 
 namespace OAI
 /-! # The initial CPU register constraint -/

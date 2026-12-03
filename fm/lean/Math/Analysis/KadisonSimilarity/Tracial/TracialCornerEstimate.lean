@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.TracialSupportedColumns
-import analysis.kadison_similarity.derivation.FinalDerivations
+import Analysis.KadisonSimilarity.Tracial.TracialSupportedColumns
+import Analysis.KadisonSimilarity.Derivation.FinalDerivations
 
 namespace OAI
 

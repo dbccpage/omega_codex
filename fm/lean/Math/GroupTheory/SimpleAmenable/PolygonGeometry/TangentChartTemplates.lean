@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.FixedChartTables
-import group_theory.simple_amenable.polygon_geometry.SpatialChartGeometry
+import GroupTheory.SimpleAmenable.PolygonGeometry.FixedChartTables
+import GroupTheory.SimpleAmenable.PolygonGeometry.SpatialChartGeometry
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionRepeatedReturnProgram
-import combinatorics.contingency_tables.rooted.RootedReturnHistoryLaw
-import combinatorics.contingency_tables.rooted.RootedReturnWords
+import Combinatorics.ContingencyTables.Counting.CompanionRepeatedReturnProgram
+import Combinatorics.ContingencyTables.Rooted.RootedReturnHistoryLaw
+import Combinatorics.ContingencyTables.Rooted.RootedReturnWords
 
 namespace OAI
 

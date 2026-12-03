@@ -1,5 +1,5 @@
 import Mathlib.Data.List.OfFn
-import geometry.nodal_sets.elliptic.RealJetErrorEquation
+import Geometry.NodalSets.Elliptic.RealJetErrorEquation
 
 namespace OAI
 

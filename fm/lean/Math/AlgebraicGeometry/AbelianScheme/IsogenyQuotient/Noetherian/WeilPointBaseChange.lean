@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.PolarizationAdapter
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.IntrinsicWeilValue
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.TorsionWeilBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicWeilBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.PolarizationAdapter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.IntrinsicWeilValue
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.TorsionWeilBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicWeilBaseChange
 
 /-! # Weil Point Base Change -/
 

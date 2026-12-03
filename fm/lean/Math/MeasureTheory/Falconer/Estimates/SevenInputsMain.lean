@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ReducedInputsMain
-import measure_theory.falconer.angular.GnomonicDischarge
+import MeasureTheory.Falconer.Estimates.ReducedInputsMain
+import MeasureTheory.Falconer.Angular.GnomonicDischarge
 
 namespace OAI
 

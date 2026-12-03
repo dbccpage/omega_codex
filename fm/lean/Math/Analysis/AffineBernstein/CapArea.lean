@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.CapPerturbation
+import Analysis.AffineBernstein.CapPerturbation
 
 namespace OAI
 

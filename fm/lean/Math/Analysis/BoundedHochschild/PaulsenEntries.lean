@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.DoubleCoordinates
-import analysis.bounded_hochschild.MatrixFunctionalDilation
+import Analysis.BoundedHochschild.DoubleCoordinates
+import Analysis.BoundedHochschild.MatrixFunctionalDilation
 
 namespace OAI
 

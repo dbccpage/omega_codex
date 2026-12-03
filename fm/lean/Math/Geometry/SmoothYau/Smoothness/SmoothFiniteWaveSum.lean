@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.PolynomialFiniteWave
-import geometry.smooth_yau.spectrum.NormIteratedFDerivConstMul
+import Geometry.SmoothYau.Smoothness.PolynomialFiniteWave
+import Geometry.SmoothYau.Spectrum.NormIteratedFDerivConstMul
 
 namespace OAI
 

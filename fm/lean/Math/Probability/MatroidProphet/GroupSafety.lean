@@ -1,6 +1,6 @@
-import probability.matroid_prophet.GroupConditioning
-import probability.matroid_prophet.SafeStatistics
-import probability.matroid_prophet.Constants
+import Probability.MatroidProphet.GroupConditioning
+import Probability.MatroidProphet.SafeStatistics
+import Probability.MatroidProphet.Constants
 
 namespace OAI
 

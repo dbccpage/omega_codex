@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.ProjectionCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.ProjectionCoordinates
 
 /-! # Projection Splitting -/
 

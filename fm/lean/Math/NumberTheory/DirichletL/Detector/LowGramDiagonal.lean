@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.LowGramPoisson
-import number_theory.dirichlet_l.moments.SecondDiagonal
+import NumberTheory.DirichletL.Detector.LowGramPoisson
+import NumberTheory.DirichletL.Moments.SecondDiagonal
 
 namespace OAI
 

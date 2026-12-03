@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.LocalColumnCertificates
-import computability.degree_rigidity.cohen_forcing.EffectiveForcing
+import Computability.DegreeRigidity.Effective.LocalColumnCertificates
+import Computability.DegreeRigidity.CohenForcing.EffectiveForcing
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.MatrixSubfactorTransfer
+import Analysis.KadisonSimilarity.Tracial.MatrixSubfactorTransfer
 
 namespace OAI
 

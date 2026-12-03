@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.IntrinsicReferenceAtlasComparison
-import algebraic_geometry.complex_multiplication.BundledAbelianBridge
-import algebraic_topology.de_rham.comparison.Projective
+import AlgebraicGeometry.ComplexMultiplication.IntrinsicReferenceAtlasComparison
+import AlgebraicGeometry.ComplexMultiplication.BundledAbelianBridge
+import AlgebraicTopology.DeRham.Comparison.Projective
 
 /-! # Intrinsic Reference Canonical Comparison -/
 

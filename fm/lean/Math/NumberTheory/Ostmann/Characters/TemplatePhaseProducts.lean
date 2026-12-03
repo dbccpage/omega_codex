@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.CRTDFT
+import NumberTheory.Ostmann.Construction.CRTDFT
 
 namespace OAI
 

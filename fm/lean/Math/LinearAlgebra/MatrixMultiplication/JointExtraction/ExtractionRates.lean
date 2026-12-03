@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.entropy.ComplexSeparationAsymptotics
-import linear_algebra.matrix_multiplication.joint_extraction.APFree
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexSeparationAsymptotics
+import LinearAlgebra.MatrixMultiplication.JointExtraction.APFree
 import Mathlib.Algebra.Order.Floor.Semiring
 import Mathlib.Analysis.SpecialFunctions.Exp
 

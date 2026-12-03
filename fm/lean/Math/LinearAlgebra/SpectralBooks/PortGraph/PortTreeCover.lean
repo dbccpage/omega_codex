@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.port_graph.PortPinning
+import LinearAlgebra.SpectralBooks.PortGraph.PortPinning
 
 /-! # Recognition of a replacement tree from its local port roles
 

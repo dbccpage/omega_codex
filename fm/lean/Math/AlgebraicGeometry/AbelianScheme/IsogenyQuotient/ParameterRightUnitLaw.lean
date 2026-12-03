@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.GroupParameterUnitLaw
-import algebraic_geometry.abelian_scheme.isogeny_quotient.RightContraction
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.GroupParameterUnitLaw
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RightContraction
 
 /-! # Parameter Right Unit Law -/
 

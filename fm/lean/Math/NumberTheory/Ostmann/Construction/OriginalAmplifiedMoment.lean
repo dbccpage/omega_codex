@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.PhysicalAmplificationBudget
-import number_theory.ostmann.arithmetic.PeriodicWeightPoisson
-import number_theory.ostmann.construction.AmplifiedRepeatRemoval
+import NumberTheory.Ostmann.Construction.PhysicalAmplificationBudget
+import NumberTheory.Ostmann.Arithmetic.PeriodicWeightPoisson
+import NumberTheory.Ostmann.Construction.AmplifiedRepeatRemoval
 
 namespace OAI
 

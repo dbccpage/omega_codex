@@ -1,5 +1,5 @@
 import Mathlib.Data.List.OfFn
-import number_theory.jacobsthal.paths.WindowHitWords
+import NumberTheory.Jacobsthal.Paths.WindowHitWords
 
 namespace OAI
 

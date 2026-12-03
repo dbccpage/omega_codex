@@ -1,5 +1,5 @@
-import hierarchy.DescentResetOriginalDonorTariff
-import hierarchy.DescentResetStemFunded
+import Hierarchy.DescentResetOriginalDonorTariff
+import Hierarchy.DescentResetStemFunded
 
 namespace OAI
 /-! # The original donor publisher has a host-linear bill at the clipped reset pitches -/

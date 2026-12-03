@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.branch.AuxiliaryParameter
+import AlgebraicGeometry.Divisors.LineBundles.Branch.AuxiliaryParameter
 import Mathlib.RingTheory.DiscreteValuationRing.TFAE
 import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
 import Mathlib.RingTheory.KrullDimension.Field

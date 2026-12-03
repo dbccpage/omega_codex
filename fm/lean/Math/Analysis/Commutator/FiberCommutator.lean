@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.CommutatorPerturbation
-import analysis.commutator.DecomposableAlgebra
-import analysis.commutator.DecomposableNorm
-import analysis.commutator.StrongContractionLimit
+import Analysis.Commutator.CommutatorPerturbation
+import Analysis.Commutator.DecomposableAlgebra
+import Analysis.Commutator.DecomposableNorm
+import Analysis.Commutator.StrongContractionLimit
 
 namespace OAI
 

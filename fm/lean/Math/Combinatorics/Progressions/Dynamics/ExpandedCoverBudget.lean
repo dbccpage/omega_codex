@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.SiteFourierHaarMean
+import Combinatorics.Progressions.Fourier.SiteFourierHaarMean
 
 namespace OAI
 

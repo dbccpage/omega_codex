@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SmallEulerProduct
-import number_theory.cubic_moment.estimates.TwistedRetainedMoment
-import number_theory.cubic_moment.estimates.PrimePowerMoments
+import NumberTheory.CubicMoment.Estimates.SmallEulerProduct
+import NumberTheory.CubicMoment.Estimates.TwistedRetainedMoment
+import NumberTheory.CubicMoment.Estimates.PrimePowerMoments
 
 namespace OAI
 

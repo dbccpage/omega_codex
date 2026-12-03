@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.SetModelPairing
-import computability.degree_rigidity.syntax.BoundedFormulaRename
+import Computability.DegreeRigidity.SetModels.SetModelPairing
+import Computability.DegreeRigidity.Syntax.BoundedFormulaRename
 
 namespace OAI
 

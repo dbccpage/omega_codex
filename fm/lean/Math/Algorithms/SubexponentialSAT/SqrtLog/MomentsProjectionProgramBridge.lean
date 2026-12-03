@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.MomentsProjectionProgramNative
-import algorithms.subexponential_sat.sqrt_log.SquarefreeIndexEncoding
-import algorithms.subexponential_sat.sqrt_log.MomentsSparse
-import algorithms.subexponential_sat.sqrt_log.SquarefreeProgramScan
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsProjectionProgramNative
+import Algorithms.SubexponentialSAT.SqrtLog.SquarefreeIndexEncoding
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsSparse
+import Algorithms.SubexponentialSAT.SqrtLog.SquarefreeProgramScan
 
 namespace OAI.Algorithms
 

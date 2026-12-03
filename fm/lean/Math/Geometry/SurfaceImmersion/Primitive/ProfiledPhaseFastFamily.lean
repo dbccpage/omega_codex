@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.ProfiledPhasePrimitive
-import geometry.surface_immersion.atlas.AtlasMetricJetMargins
-import geometry.surface_immersion.geometry.ExactFastFamily
+import Geometry.SurfaceImmersion.Primitive.ProfiledPhasePrimitive
+import Geometry.SurfaceImmersion.Atlas.AtlasMetricJetMargins
+import Geometry.SurfaceImmersion.Geometry.ExactFastFamily
 
 namespace OAI
 

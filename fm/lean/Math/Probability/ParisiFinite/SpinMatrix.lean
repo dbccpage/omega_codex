@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.FiniteMaxHamiltonian
+import Probability.ParisiFinite.FiniteMaxHamiltonian
 
 namespace OAI
 

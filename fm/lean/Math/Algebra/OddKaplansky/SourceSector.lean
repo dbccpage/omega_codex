@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.SectorStabilizer
+import Algebra.OddKaplansky.SectorStabilizer
 
 namespace OAI
 

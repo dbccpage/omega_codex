@@ -1,4 +1,4 @@
-import probability.sle.geometry.SimpleArcPlaneComplement
+import Probability.SLE.Geometry.SimpleArcPlaneComplement
 import Mathlib.Analysis.Normed.Field.Lemmas
 
 namespace OAI

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalCohortSize
-import hierarchy.DescentTerminalIssuedScale
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentTerminalCohortSize
+import Hierarchy.DescentTerminalIssuedScale
+import Hierarchy.DescentTerminalChartScale
 
 namespace OAI
 /-! # The literal capacity of all nine terminal fields at the calendar width -/

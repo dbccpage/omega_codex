@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.NeutralLeafVersion
-import number_theory.duke_prime_degree.dynamics.NoncentralReturns
+import NumberTheory.DukePrimeDegree.Geometry.NeutralLeafVersion
+import NumberTheory.DukePrimeDegree.Dynamics.NoncentralReturns
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.RestrictedAction
+import Probability.CriticalPercolation.GraphGeometry.RestrictedAction
 
 namespace OAI
 

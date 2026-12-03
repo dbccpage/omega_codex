@@ -1,5 +1,5 @@
-import hierarchy.TraceAdmissionRecoverySeed
-import three_flat.diagonal.TraceJournalWordRecovery
+import Hierarchy.TraceAdmissionRecoverySeed
+import ThreeFlat.Diagonal.TraceJournalWordRecovery
 
 namespace OAI
 /-! # Word assembly recovery along the original registered physical trace -/

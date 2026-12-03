@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ReducedDeRham
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameSource
-import number_theory.padic_hodge.geometric_comparison.MappedSquare
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ReducedDeRham
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameSource
+import NumberTheory.PadicHodge.GeometricComparison.MappedSquare
 
 /-! # Integral Source -/
 

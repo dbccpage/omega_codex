@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.NormalizedIntervalWindow
-import combinatorics.progressions.linear.KernelMixtureControl
-import combinatorics.progressions.probability.SampledWeightCellLaw
+import Combinatorics.Progressions.Estimates.NormalizedIntervalWindow
+import Combinatorics.Progressions.Linear.KernelMixtureControl
+import Combinatorics.Progressions.Probability.SampledWeightCellLaw
 
 namespace OAI
 

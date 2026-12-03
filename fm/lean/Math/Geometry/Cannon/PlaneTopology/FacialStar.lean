@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.planar_graphs.Support
-import geometry.cannon.planar_graphs.InteriorUnion
+import Geometry.Cannon.PlanarGraphs.Support
+import Geometry.Cannon.PlanarGraphs.InteriorUnion
 
 namespace OAI
 

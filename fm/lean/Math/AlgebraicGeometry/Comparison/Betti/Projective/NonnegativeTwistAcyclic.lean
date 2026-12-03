@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.projective_twist.TopCohomology
-import algebraic_geometry.comparison.betti.projective_twist.CechVanishing
-import algebraic_geometry.comparison.betti.NegativeCoefficientVanishing
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.TopCohomology
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.CechVanishing
+import AlgebraicGeometry.Comparison.Betti.NegativeCoefficientVanishing
 
 /-! # Nonnegative Twist Acyclic -/
 

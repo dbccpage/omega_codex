@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polynomial.Translation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polynomial.Translation
 import Mathlib.RingTheory.Ideal.Maps
 
 /-! # Evaluation Ideal -/

@@ -1,8 +1,8 @@
-import number_theory.dirichlet_l.descent.SecondDeletedMovingMass
-import number_theory.dirichlet_l.descent.SecondDeletedMovingEnergyUniform
-import number_theory.dirichlet_l.descent.SecondDeletedMovingEnergy
-import number_theory.dirichlet_l.descent.SecondOriginalMass
-import number_theory.dirichlet_l.descent.SecondBalancedSource
+import NumberTheory.DirichletL.Descent.SecondDeletedMovingMass
+import NumberTheory.DirichletL.Descent.SecondDeletedMovingEnergyUniform
+import NumberTheory.DirichletL.Descent.SecondDeletedMovingEnergy
+import NumberTheory.DirichletL.Descent.SecondOriginalMass
+import NumberTheory.DirichletL.Descent.SecondBalancedSource
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.paths.FullBoxPrefixLower
-import number_theory.jacobsthal.sieve.ErasedCofactorGeometry
+import NumberTheory.Jacobsthal.Paths.FullBoxPrefixLower
+import NumberTheory.Jacobsthal.Sieve.ErasedCofactorGeometry
 
 namespace OAI
 

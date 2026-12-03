@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.ChowTransport
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ChowTransport
 
 /-! # Open Cycle -/
 

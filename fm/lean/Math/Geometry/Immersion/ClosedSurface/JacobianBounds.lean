@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.SmoothCoordinates
+import Geometry.Immersion.ClosedSurface.SmoothCoordinates
 
 namespace OAI
 

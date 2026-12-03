@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalPaidReturnedSparseFields
-import computability.border_vnp.DiagonalSparseReportOrdinals
-import computability.border_vnp.DiagonalRoutedProposalGeometry
-import computability.border_vnp.DiagonalReportSlottedPublication
-import computability.border_vnp.DiagonalPrivatePathRead
+import Computability.BorderVNP.DiagonalPaidReturnedSparseFields
+import Computability.BorderVNP.DiagonalSparseReportOrdinals
+import Computability.BorderVNP.DiagonalRoutedProposalGeometry
+import Computability.BorderVNP.DiagonalReportSlottedPublication
+import Computability.BorderVNP.DiagonalPrivatePathRead
 
 namespace OAI
 namespace Computability

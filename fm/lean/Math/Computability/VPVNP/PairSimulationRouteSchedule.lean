@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationRouteCall
-import computability.vpvnp.PairSimulationRouteRange
+import Computability.VPVNP.PairSimulationRouteCall
+import Computability.VPVNP.PairSimulationRouteRange
 
 /-!
 # Control tables for the cursor routing checker

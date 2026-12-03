@@ -1,5 +1,5 @@
-import representation_theory.weil.local.SpecialLinearCommutators
-import representation_theory.weil.local.AnnihilatorDuality
+import RepresentationTheory.Weil.Local.SpecialLinearCommutators
+import RepresentationTheory.Weil.Local.AnnihilatorDuality
 
 /-! # Schur Indicators -/
 

@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarBoot
+import Hierarchy.ProtocolRAMCalendarBoot
 
 namespace OAI
 /-! # High original words and enlarged finite input tapes for the physical subdivision -/

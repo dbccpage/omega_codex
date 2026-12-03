@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.analysis.CharacterPerronIntegrable
-import number_theory.joint_dickman.analysis.CharacterPerronTails
-import number_theory.joint_dickman.analysis.SquarefreePerronTruncation
+import NumberTheory.JointDickman.Analysis.CharacterPerronIntegrable
+import NumberTheory.JointDickman.Analysis.CharacterPerronTails
+import NumberTheory.JointDickman.Analysis.SquarefreePerronTruncation
 
 namespace OAI
 

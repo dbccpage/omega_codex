@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.Quantization
+import Analysis.TriangularHilbert.Quantization
 
 namespace OAI
 

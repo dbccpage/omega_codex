@@ -1,4 +1,4 @@
-import number_theory.power_free.ThreePoles
+import NumberTheory.PowerFree.ThreePoles
 
 namespace OAI
 

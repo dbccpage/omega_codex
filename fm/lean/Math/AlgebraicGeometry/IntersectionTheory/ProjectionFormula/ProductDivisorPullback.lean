@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.CurveFlatComponents
-import algebraic_geometry.intersection_theory.projection_formula.DegreeCast
-import algebraic_geometry.intersection_theory.projection_formula.ProductDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CurveFlatComponents
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.DegreeCast
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ProductDimension
 
 /-! # Product Divisor Pullback -/
 

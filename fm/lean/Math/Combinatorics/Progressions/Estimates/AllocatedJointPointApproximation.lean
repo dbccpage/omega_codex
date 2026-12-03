@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.AllocatedPointSpectrumCap
-import combinatorics.progressions.sampling.ForecastInactiveSlicedFixedProduct
+import Combinatorics.Progressions.Fourier.AllocatedPointSpectrumCap
+import Combinatorics.Progressions.Sampling.ForecastInactiveSlicedFixedProduct
 
 namespace OAI
 

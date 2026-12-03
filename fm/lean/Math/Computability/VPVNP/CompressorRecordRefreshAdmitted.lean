@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordRefreshPrepare
-import computability.vpvnp.CompressorRecordRefreshSupplyScan
-import computability.vpvnp.CompressorTermWorkerScan
+import Computability.VPVNP.CompressorRecordRefreshPrepare
+import Computability.VPVNP.CompressorRecordRefreshSupplyScan
+import Computability.VPVNP.CompressorTermWorkerScan
 
 /-!
 # The native term choices of a degree refresh

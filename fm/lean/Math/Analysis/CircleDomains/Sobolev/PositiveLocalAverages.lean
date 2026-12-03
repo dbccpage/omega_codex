@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.BoundaryTrace
+import Analysis.CircleDomains.Rigidity.BoundaryTrace
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import Mathlib.MeasureTheory.Integral.IntegrableOn
 

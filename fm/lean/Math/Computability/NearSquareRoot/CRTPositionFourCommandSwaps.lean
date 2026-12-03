@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledFlatSwapList
-import computability.near_square_root.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.CRTControlledFlatSwapList
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
 
 /-! # Two fixed commands for the forward and reverse swap files
 

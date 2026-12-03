@@ -1,4 +1,4 @@
-import analysis.markov_type.FiniteMartingaleBasic
+import Analysis.MarkovType.FiniteMartingaleBasic
 import Mathlib.Data.Fintype.EquivFin
 
 namespace OAI

@@ -1,6 +1,6 @@
-import analysis.pureness.projections.QuotientFiniteSpectralApproximation
-import analysis.pureness.projections.QuotientPartitionRefinement
-import analysis.pureness.quasitrace.QuasitraceQuotientNormContinuity
+import Analysis.Pureness.Projections.QuotientFiniteSpectralApproximation
+import Analysis.Pureness.Projections.QuotientPartitionRefinement
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientNormContinuity
 
 namespace OAI
 noncomputable section

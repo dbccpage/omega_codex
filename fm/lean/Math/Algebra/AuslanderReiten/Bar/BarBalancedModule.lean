@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.bar.BarBalancedRaw
-import algebra.auslander_reiten.tensor.EnvelopingBimodule
-import algebra.auslander_reiten.tensor.BalancedTensorMap
+import Algebra.AuslanderReiten.Bar.BarBalancedRaw
+import Algebra.AuslanderReiten.Tensor.EnvelopingBimodule
+import Algebra.AuslanderReiten.Tensor.BalancedTensorMap
 
 namespace OAI
 

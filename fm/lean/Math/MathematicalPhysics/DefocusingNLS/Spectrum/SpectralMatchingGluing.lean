@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalGluing
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalGluing
 
 namespace OAI
 

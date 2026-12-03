@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpPolynomialIterationControl
-import algorithms.subexponential_sat.SubexpResidueInverse
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpPolynomialIterationControl
+import Algorithms.SubexponentialSAT.SubexpResidueInverse
 
 namespace OAI.Algorithms
 

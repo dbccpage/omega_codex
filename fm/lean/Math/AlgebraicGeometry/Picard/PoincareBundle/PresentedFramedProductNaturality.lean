@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.FramedProductPresentation
+import AlgebraicGeometry.Picard.PoincareBundle.FramedProductPresentation
 
 /-! # Presented Framed Product Naturality -/
 

@@ -1,9 +1,9 @@
-import probability.invariant_ising.cavity.CavityFiniteTiltedTail
-import probability.invariant_ising.cavity.CavityFinitePriorMoment
-import probability.invariant_ising.cavity.CavityLabeledRestrictedModel
-import probability.invariant_ising.cavity.CavityRestrictedFactorIndicator
-import probability.invariant_ising.cavity.CavityRestrictedAverage
-import probability.invariant_ising.cavity.CavityPriorFourthTail
+import Probability.InvariantIsing.Cavity.CavityFiniteTiltedTail
+import Probability.InvariantIsing.Cavity.CavityFinitePriorMoment
+import Probability.InvariantIsing.Cavity.CavityLabeledRestrictedModel
+import Probability.InvariantIsing.Cavity.CavityRestrictedFactorIndicator
+import Probability.InvariantIsing.Cavity.CavityRestrictedAverage
+import Probability.InvariantIsing.Cavity.CavityPriorFourthTail
 
 namespace OAI
 

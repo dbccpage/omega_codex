@@ -1,8 +1,8 @@
-import analysis.nuclearity.UnitizedCPMap
-import analysis.nuclearity.CPBlockSum
-import analysis.pure_infiniteness.ScalarComplement
-import analysis.nuclearity.UnitalCPContraction
-import analysis.nuclearity.UnitizedTensorElementary
+import Analysis.Nuclearity.UnitizedCPMap
+import Analysis.Nuclearity.CPBlockSum
+import Analysis.PureInfiniteness.ScalarComplement
+import Analysis.Nuclearity.UnitalCPContraction
+import Analysis.Nuclearity.UnitizedTensorElementary
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.ShrinkEnergy
-import computability.vpvnp.SlotSubdivision
+import Computability.VPVNP.ShrinkEnergy
+import Computability.VPVNP.SlotSubdivision
 
 /-!
 # Masses and subdivision counts of an actual packed graph

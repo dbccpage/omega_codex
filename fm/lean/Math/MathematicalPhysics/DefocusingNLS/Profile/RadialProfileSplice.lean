@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedBoundary
-import mathematical_physics.defocusing_nls.profile.RadialShootingInnerEquation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedBoundary
+import MathematicalPhysics.DefocusingNLS.Profile.RadialShootingInnerEquation
 
 namespace OAI
 

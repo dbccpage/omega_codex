@@ -14,9 +14,9 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_geometry.complex_point.ProjectiveCompact
-import algebraic_geometry.complex_point.Open
-import category_theory.concrete_category.Notation
+import AlgebraicGeometry.ComplexPoint.ProjectiveCompact
+import AlgebraicGeometry.ComplexPoint.Open
+import CategoryTheory.ConcreteCategory.Notation
 
 /-! # Projective Hausdorff -/
 

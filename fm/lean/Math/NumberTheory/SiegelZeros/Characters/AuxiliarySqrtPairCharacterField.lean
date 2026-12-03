@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.determinants.SqrtPairFrobeniusDirections
-import number_theory.siegel_zeros.structure.SumLogDivFilterDvdTwoMul
+import NumberTheory.SiegelZeros.Determinants.SqrtPairFrobeniusDirections
+import NumberTheory.SiegelZeros.Structure.SumLogDivFilterDvdTwoMul
 
 namespace OAI
 

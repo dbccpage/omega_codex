@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FirstMaskedFamily
-import number_theory.dirichlet_l.moments.AmplificationChildInput
-import number_theory.dirichlet_l.moments.OriginalCommonHarmonic
+import NumberTheory.DirichletL.Moments.FirstMaskedFamily
+import NumberTheory.DirichletL.Moments.AmplificationChildInput
+import NumberTheory.DirichletL.Moments.OriginalCommonHarmonic
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentOriginalRoleWordBits
-import hierarchy.DescentTerminalRoleInstallation
-import hierarchy.DescentPrimitivePaletteToken
+import Hierarchy.DescentOriginalRoleWordBits
+import Hierarchy.DescentTerminalRoleInstallation
+import Hierarchy.DescentPrimitivePaletteToken
 
 namespace OAI
 /-! # Installed role and arity dictionaries for the original public terminal register -/

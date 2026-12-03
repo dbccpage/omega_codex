@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelPassPartial
+import Computability.NearSquareRoot.KernelPassPartial
 
 /-! # The binary common kernel on a charged rectangle
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.AutomorphicFamilyProducts
-import representation_theory.theta.geometric.cubical.PullbackFactors
+import RepresentationTheory.Theta.Geometric.AutomorphicFamilyProducts
+import RepresentationTheory.Theta.Geometric.Cubical.PullbackFactors
 
 /-! # Families -/
 

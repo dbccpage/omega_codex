@@ -1,7 +1,7 @@
-import analysis.markov_type.FiniteCharts
-import analysis.markov_type.FiniteCoupling
-import analysis.markov_type.FiniteProbability
-import analysis.markov_type.MarkedChains
+import Analysis.MarkovType.FiniteCharts
+import Analysis.MarkovType.FiniteCoupling
+import Analysis.MarkovType.FiniteProbability
+import Analysis.MarkovType.MarkedChains
 import Mathlib.Data.Fintype.Prod
 
 namespace OAI

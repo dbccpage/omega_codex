@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.WalkMultiplicity
-import geometry.hyperbolic_groups.RelativeRawPosition
-import geometry.hyperbolic_groups.RelativeFanCapacity
-import geometry.hyperbolic_groups.RelativeInstanceAt
+import Geometry.HyperbolicGroups.WalkMultiplicity
+import Geometry.HyperbolicGroups.RelativeRawPosition
+import Geometry.HyperbolicGroups.RelativeFanCapacity
+import Geometry.HyperbolicGroups.RelativeInstanceAt
 
 namespace OAI
 

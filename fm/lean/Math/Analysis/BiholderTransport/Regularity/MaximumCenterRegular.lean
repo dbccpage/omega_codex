@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.regularity.CenterRegularCompact
-import analysis.biholder_transport.regularity.MaximumCenterSequence
+import Analysis.BiholderTransport.Regularity.CenterRegularCompact
+import Analysis.BiholderTransport.Regularity.MaximumCenterSequence
 
 namespace OAI
 

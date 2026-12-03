@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.BoundedGeometricBlock
-import mathematical_physics.boltzmann.compactness.LocalizedDampedBalance
-import mathematical_physics.boltzmann.branching.LargeOutput
+import MathematicalPhysics.Boltzmann.Branching.BoundedGeometricBlock
+import MathematicalPhysics.Boltzmann.Compactness.LocalizedDampedBalance
+import MathematicalPhysics.Boltzmann.Branching.LargeOutput
 
 namespace OAI
 

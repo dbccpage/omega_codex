@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.arithmetic.BrunUpperSieve
-import number_theory.joint_dickman.arithmetic.MertensDischarge
-import number_theory.joint_dickman.arithmetic.SieveRemainders
-import number_theory.joint_dickman.arithmetic.SieveDimension
+import NumberTheory.JointDickman.Arithmetic.BrunUpperSieve
+import NumberTheory.JointDickman.Arithmetic.MertensDischarge
+import NumberTheory.JointDickman.Arithmetic.SieveRemainders
+import NumberTheory.JointDickman.Arithmetic.SieveDimension
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedStockOperands
-import hierarchy.ProbeFixedPrefixCommit
-import hierarchy.ProtocolRAMCalendarStripBuyIdle
+import Hierarchy.ProbeFixedStockOperands
+import Hierarchy.ProbeFixedPrefixCommit
+import Hierarchy.ProtocolRAMCalendarStripBuyIdle
 
 namespace OAI
 /-! # Complete address certificate for the signed stock commit of an actual attempt -/

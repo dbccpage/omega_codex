@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.BoxNonneg
-import number_theory.ordinary_correlations.absolute_defect.Smooth
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.BoxNonneg
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Smooth
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.calculus.current.Pairs
+import Analysis.Calculus.Current.Pairs
 
 namespace OAI.Analysis.Calculus.Current
 

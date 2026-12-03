@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionChosenArena
-import computability.border_vnp.TransmissionJointProgram
+import Computability.BorderVNP.TransmissionChosenArena
+import Computability.BorderVNP.TransmissionJointProgram
 
 /-! # The chosen reader starts on the actual physical program table -/
 

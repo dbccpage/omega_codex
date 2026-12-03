@@ -1,4 +1,4 @@
-import analysis.pde.nonlinear.LocalHolder
+import Analysis.PDE.Nonlinear.LocalHolder
 
 /-! A compactly supported C²,α localization with its genuine global Hölder jets. -/
 

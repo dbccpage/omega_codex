@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPathCoordinates
-import number_theory.ostmann.arithmetic.HistorySignedResiduesMask
+import NumberTheory.Ostmann.Arithmetic.HistoryPathCoordinates
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesMask
 
 namespace OAI
 

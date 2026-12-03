@@ -1,6 +1,6 @@
-import analysis.quantum.dimension_ten.TensorSymmetry
-import analysis.quantum.dimension_ten.Veronese
-import analysis.quantum.dimension_ten.MinorData
+import Analysis.Quantum.DimensionTen.TensorSymmetry
+import Analysis.Quantum.DimensionTen.Veronese
+import Analysis.Quantum.DimensionTen.MinorData
 
 namespace OAI
 

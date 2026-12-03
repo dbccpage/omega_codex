@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CechSheafResolution
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SliceDiagram
-import number_theory.padic_hodge.geometric_comparison.cech.TotalRestriction
-import number_theory.padic_hodge.integral_comparison.bounded_frame.SheafRestriction
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CechSheafResolution
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SliceDiagram
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TotalRestriction
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.SheafRestriction
 
 /-! # Cech Total -/
 

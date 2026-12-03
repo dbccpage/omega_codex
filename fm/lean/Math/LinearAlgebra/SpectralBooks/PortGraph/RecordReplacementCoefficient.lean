@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.port_graph.RecordReplacementTemplate
-import linear_algebra.spectral_books.planar_patch.TrivalentNamedNetwork
-import linear_algebra.spectral_books.port_graph.RecordReplacementSmall
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementTemplate
+import LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentNamedNetwork
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementSmall
 
 /-! # Padded local tables on the tree selected by a patch record -/
 

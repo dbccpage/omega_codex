@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.bar.TCasimirEvaluation
+import Algebra.AuslanderReiten.Bar.TCasimirEvaluation
 import Mathlib.LinearAlgebra.TensorProduct.Associator
 
 namespace OAI

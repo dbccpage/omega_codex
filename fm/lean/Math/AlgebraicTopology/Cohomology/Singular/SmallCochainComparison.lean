@@ -1,7 +1,7 @@
-import algebraic_topology.cohomology.singular.InjectiveChainDual
-import algebraic_topology.cohomology.singular.IntegralCoefficientInjective
-import algebraic_topology.de_rham.comparison.SmallSingularCochains
-import algebraic_geometry.cycle_class.geometric.SmallSingularQuasiIso
+import AlgebraicTopology.Cohomology.Singular.InjectiveChainDual
+import AlgebraicTopology.Cohomology.Singular.IntegralCoefficientInjective
+import AlgebraicTopology.DeRham.Comparison.SmallSingularCochains
+import AlgebraicGeometry.CycleClass.Geometric.SmallSingularQuasiIso
 
 /-! # Small Cochain Comparison -/
 

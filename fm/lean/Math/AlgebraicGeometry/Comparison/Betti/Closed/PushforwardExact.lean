@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.PushforwardStalk
+import AlgebraicGeometry.Comparison.Betti.PushforwardStalk
 
 /-! # Pushforward Exact -/
 

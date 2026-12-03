@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.ResidueDenominator
+import NumberTheory.EgyptianFractions.ResidueDenominator
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import combinatorics.matrix_removal.Model
-import combinatorics.matrix_removal.Asymptotics
+import Combinatorics.MatrixRemoval.Model
+import Combinatorics.MatrixRemoval.Asymptotics
 
 namespace OAI
 

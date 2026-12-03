@@ -1,9 +1,9 @@
-import mathematical_physics.boltzmann.branching.FiveGainRank
-import mathematical_physics.boltzmann.collision.AxialBandMeasure
-import mathematical_physics.boltzmann.collision.AxialJointAnalytic
-import mathematical_physics.boltzmann.compactness.SelectedCoreSelection
-import mathematical_physics.boltzmann.jets.FreeCoreMismatch
-import mathematical_physics.boltzmann.jets.JetCoreConvergence
+import MathematicalPhysics.Boltzmann.Branching.FiveGainRank
+import MathematicalPhysics.Boltzmann.Collision.AxialBandMeasure
+import MathematicalPhysics.Boltzmann.Collision.AxialJointAnalytic
+import MathematicalPhysics.Boltzmann.Compactness.SelectedCoreSelection
+import MathematicalPhysics.Boltzmann.Jets.FreeCoreMismatch
+import MathematicalPhysics.Boltzmann.Jets.JetCoreConvergence
 
 namespace OAI
 

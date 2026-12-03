@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMSerialization
-import computability.vpvnp.RAMRecordOrder
+import Computability.VPVNP.RAMSerialization
+import Computability.VPVNP.RAMRecordOrder
 import Mathlib.Data.Fin.VecNotation
 
 namespace OAI

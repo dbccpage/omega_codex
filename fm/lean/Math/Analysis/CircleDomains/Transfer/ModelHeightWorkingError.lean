@@ -1,6 +1,6 @@
-import analysis.circle_domains.transfer.ModelHeightSourceError
-import analysis.circle_domains.transfer.ModelWorkingCoordinates
-import analysis.circle_domains.sobolev.SummableEnergyCutoffs
+import Analysis.CircleDomains.Transfer.ModelHeightSourceError
+import Analysis.CircleDomains.Transfer.ModelWorkingCoordinates
+import Analysis.CircleDomains.Sobolev.SummableEnergyCutoffs
 
 namespace OAI
 

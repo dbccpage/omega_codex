@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.HomogeneousComparison
-import algebraic_geometry.picard.poincare_bundle.product.Map
-import algebraic_geometry.picard.poincare_bundle.FamilyIdentity
-import algebraic_geometry.picard.homomorphisms.UnbundledDualData
+import AlgebraicGeometry.Picard.PoincareBundle.HomogeneousComparison
+import AlgebraicGeometry.Picard.PoincareBundle.Product.Map
+import AlgebraicGeometry.Picard.PoincareBundle.FamilyIdentity
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualData
 
 /-! # Shared Representation -/
 

@@ -1,5 +1,5 @@
-import combinatorics.crossing.FiniteAffineCover
-import combinatorics.crossing.PathSubarc
+import Combinatorics.Crossing.FiniteAffineCover
+import Combinatorics.Crossing.PathSubarc
 
 namespace OAI
 

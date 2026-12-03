@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.rectangle.Model
+import LinearAlgebra.MatrixExponent.Rectangle.Model
 
 /-! # Bilinear formulas with a private product for each output -/
 

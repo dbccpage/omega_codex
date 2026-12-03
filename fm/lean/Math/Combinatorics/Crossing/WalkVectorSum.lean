@@ -1,5 +1,5 @@
-import combinatorics.crossing.CyclicWalkDarts
-import combinatorics.crossing.RectangleAlgebra
+import Combinatorics.Crossing.CyclicWalkDarts
+import Combinatorics.Crossing.RectangleAlgebra
 
 namespace OAI
 

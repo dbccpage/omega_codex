@@ -1,5 +1,5 @@
-import analysis.pde.weak.boundary.H1WeakGradient
-import analysis.pde.weak.elliptic.SmoothGradient
+import Analysis.PDE.Weak.Boundary.H1WeakGradient
+import Analysis.PDE.Weak.Elliptic.SmoothGradient
 
 open Set _root_.MeasureTheory InnerProductSpace
 open scoped ContDiff

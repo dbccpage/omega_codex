@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.DenseRegionVolume
-import combinatorics.contingency_tables.dense.DensityLayers
+import Combinatorics.ContingencyTables.Dense.DenseRegionVolume
+import Combinatorics.ContingencyTables.Dense.DensityLayers
 import Mathlib.MeasureTheory.Constructions.Pi
 
 namespace OAI

@@ -1,4 +1,4 @@
-import probability.invariant_ising.core.Model
+import Probability.InvariantIsing.Core.Model
 import Mathlib.Analysis.Convex.Jensen
 import Mathlib.Analysis.Convex.Combination
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarTaskRoom
-import computability.border_vnp.PackedFrozenDirectoryExtent
+import Computability.BorderVNP.DiagonalCalendarTaskRoom
+import Computability.BorderVNP.PackedFrozenDirectoryExtent
 
 /-! # Address bounds for the five frozen control directories on the selected calendar -/
 

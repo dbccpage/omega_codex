@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialInnerShootingLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialInnerShootingLimit
 
 namespace OAI
 

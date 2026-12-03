@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.finite_type.PrefixPermutation
-import group_theory.finite_type.SteinbergSixThree
+import GroupTheory.FiniteType.PrefixPermutation
+import GroupTheory.FiniteType.SteinbergSixThree
 
 namespace OAI
 

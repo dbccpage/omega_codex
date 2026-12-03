@@ -1,6 +1,6 @@
-import analysis.weak_infiniteness.TensorFunctoriality
+import Analysis.WeakInfiniteness.TensorFunctoriality
 import Mathlib.MeasureTheory.Function.L2Space
-import analysis.operator_algebra.LpAlgebraicInstances
+import Analysis.OperatorAlgebra.LpAlgebraicInstances
 
 namespace OAI
 

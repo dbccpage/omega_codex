@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.punctured.SupportedClass
-import algebraic_geometry.divisors.line_bundles.punctured.Point
-import algebraic_geometry.divisors.line_bundles.finite.GradedClassZero
+import AlgebraicGeometry.Divisors.LineBundles.Punctured.SupportedClass
+import AlgebraicGeometry.Divisors.LineBundles.Punctured.Point
+import AlgebraicGeometry.Divisors.LineBundles.Finite.GradedClassZero
 
 /-! # Graded Class -/
 

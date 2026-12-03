@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedPrivateSum
-import hierarchy.DescentPrivateExponentRAM
+import Hierarchy.DescentPackedPrivateSum
+import Hierarchy.DescentPrivateExponentRAM
 
 namespace OAI
 /-! # Add whole absorbed widths from packed native site panels to the prior private-bit total -/

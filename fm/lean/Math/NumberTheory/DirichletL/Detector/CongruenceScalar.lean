@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.Sextic
+import NumberTheory.DirichletL.Detector.Sextic
 
 namespace OAI
 

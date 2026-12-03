@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.FixedIsTagged
-import number_theory.ordinary_correlations.high_trace.BitWeight
+import NumberTheory.OrdinaryCorrelations.HighTrace.FixedIsTagged
+import NumberTheory.OrdinaryCorrelations.HighTrace.BitWeight
 
 namespace OAI
 

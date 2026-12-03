@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.IndexedDiagonalField
+import Probability.Perceptron.Variational.IndexedDiagonalField
 
 namespace OAI
 

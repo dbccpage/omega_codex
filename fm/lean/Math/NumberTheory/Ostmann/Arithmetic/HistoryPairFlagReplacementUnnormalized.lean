@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairFlagReplacement
-import number_theory.ostmann.arithmetic.PolynomialFlagReplacementUnnormalized
+import NumberTheory.Ostmann.Arithmetic.HistoryPairFlagReplacement
+import NumberTheory.Ostmann.Arithmetic.PolynomialFlagReplacementUnnormalized
 
 namespace OAI
 

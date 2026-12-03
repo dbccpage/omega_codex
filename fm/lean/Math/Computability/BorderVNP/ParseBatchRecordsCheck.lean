@@ -1,4 +1,4 @@
-import computability.border_vnp.ParseBatchRecordsPacked
+import Computability.BorderVNP.ParseBatchRecordsPacked
 
 /-!
 # The child requests and local tests of a preorder block

@@ -1,4 +1,4 @@
-import computability.perfect_completeness.foundations.SourceStrategy
+import Computability.PerfectCompleteness.Foundations.SourceStrategy
 
 namespace OAI
 

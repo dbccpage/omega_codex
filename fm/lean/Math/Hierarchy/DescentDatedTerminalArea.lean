@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalChipRuntime
-import hierarchy.DescentDatedAddressBook
+import Hierarchy.DescentTerminalChipRuntime
+import Hierarchy.DescentDatedAddressBook
 
 namespace OAI
 /-! # The terminal five physical scans following the home and emitter shelves -/

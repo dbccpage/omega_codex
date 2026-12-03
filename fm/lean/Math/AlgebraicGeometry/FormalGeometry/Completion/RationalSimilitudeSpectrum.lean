@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.RationalHermitian
-import algebraic_geometry.formal_geometry.completion.Spectral
+import AlgebraicGeometry.FormalGeometry.Completion.RationalHermitian
+import AlgebraicGeometry.FormalGeometry.Completion.Spectral
 
 /-! # Rational Similitude Spectrum -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.QuantitativeMetricPartition
-import combinatorics.progressions.nilpotent.BCHSmoothChartPartition
+import Combinatorics.Progressions.Geometry.QuantitativeMetricPartition
+import Combinatorics.Progressions.Nilpotent.BCHSmoothChartPartition
 
 namespace OAI
 

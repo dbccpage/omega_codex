@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.MixedRootPathComparison
-import probability.benjamini_schramm.PeakHalfspaceTransport
+import Probability.BenjaminiSchramm.MixedRootPathComparison
+import Probability.BenjaminiSchramm.PeakHalfspaceTransport
 
 namespace OAI
 

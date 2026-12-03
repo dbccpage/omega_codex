@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.free_words.MatrixAverageBasic
-import analysis.free_words.SecondMoment
-import analysis.free_words.TraceTransferDefinitions
+import Analysis.FreeWords.MatrixAverageBasic
+import Analysis.FreeWords.SecondMoment
+import Analysis.FreeWords.TraceTransferDefinitions
 
 namespace OAI
 

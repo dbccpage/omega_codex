@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SobolevNonlinearity
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevNonlinearity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.SewnAssignment
+import Combinatorics.StripMass.SewnAssignment
 
 namespace OAI
 

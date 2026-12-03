@@ -1,6 +1,6 @@
-import hierarchy.DescentResetOriginalDonorRate
-import hierarchy.DescentDatedCandidateSheets
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentResetOriginalDonorRate
+import Hierarchy.DescentDatedCandidateSheets
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! # Uniform address exponent of the candidate, donor, and original-code sheets -/

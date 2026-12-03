@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.TriangleDrift
-import combinatorics.triangle_removal.coupling.UniformRootAtom
+import Combinatorics.TriangleRemoval.Tracking.TriangleDrift
+import Combinatorics.TriangleRemoval.Coupling.UniformRootAtom
 
 namespace OAI
 

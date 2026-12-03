@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PPTFactorLabels
-import number_theory.totient_asymptotic.PPTPrefixEquation
+import NumberTheory.TotientAsymptotic.PPTFactorLabels
+import NumberTheory.TotientAsymptotic.PPTPrefixEquation
 
 namespace OAI
 

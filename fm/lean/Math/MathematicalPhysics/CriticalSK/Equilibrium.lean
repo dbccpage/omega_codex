@@ -1,5 +1,5 @@
-import mathematical_physics.critical_sk.HeatBath
-import mathematical_physics.critical_sk.SmallBall
+import MathematicalPhysics.CriticalSK.HeatBath
+import MathematicalPhysics.CriticalSK.SmallBall
 
 namespace OAI
 

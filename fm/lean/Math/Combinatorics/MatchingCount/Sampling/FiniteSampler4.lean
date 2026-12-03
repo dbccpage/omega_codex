@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.sampling.PM
-import combinatorics.matching_count.graphs.Density
+import Combinatorics.MatchingCount.Sampling.PM
+import Combinatorics.MatchingCount.Graphs.Density
 
 namespace OAI
 

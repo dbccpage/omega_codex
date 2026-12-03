@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveProgramAdviceLayout
-import computability.vpvnp.LiveEvaluatorAdviceTag
-import computability.vpvnp.LiveStageSegments
+import Computability.VPVNP.LiveProgramAdviceLayout
+import Computability.VPVNP.LiveEvaluatorAdviceTag
+import Computability.VPVNP.LiveStageSegments
 
 /-!
 # Returning native stages in the middle-group preparation

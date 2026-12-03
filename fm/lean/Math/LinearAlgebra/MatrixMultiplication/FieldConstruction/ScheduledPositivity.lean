@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_construction.ScheduledYield
-import linear_algebra.matrix_multiplication.field_construction.InitialGibbs
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.ScheduledYield
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.InitialGibbs
 
 namespace OAI
 

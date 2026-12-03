@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.caps.HeightCapLowData
-import geometry.isometric_immersion.energy.DirectedParameterChoice
+import Geometry.IsometricImmersion.Caps.HeightCapLowData
+import Geometry.IsometricImmersion.Energy.DirectedParameterChoice
 
 namespace OAI
 

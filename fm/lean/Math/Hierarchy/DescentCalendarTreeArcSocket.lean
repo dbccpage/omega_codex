@@ -1,6 +1,6 @@
-import hierarchy.DescentInstalledTreeArc
-import hierarchy.DescentCalendarPublicSocketField
-import hierarchy.DescentClosedDeviceArgumentKeys
+import Hierarchy.DescentInstalledTreeArc
+import Hierarchy.DescentCalendarPublicSocketField
+import Hierarchy.DescentClosedDeviceArgumentKeys
 
 namespace OAI
 /-! # The reached socket of an installed internal fallback operand -/

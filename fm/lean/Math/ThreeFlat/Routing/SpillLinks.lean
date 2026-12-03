@@ -1,4 +1,4 @@
-import three_flat.routing.LocalChecks
+import ThreeFlat.Routing.LocalChecks
 
 namespace OAI
 /-! # Fixed candidate links for spill compaction

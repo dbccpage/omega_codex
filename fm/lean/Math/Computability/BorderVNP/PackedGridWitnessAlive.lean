@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedGridAlive
+import Computability.BorderVNP.PackedGridAlive
 
 /-! # Successful seed terms are precisely the passing physically stored rows -/
 

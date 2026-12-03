@@ -1,8 +1,8 @@
-import three_flat.ram.PhysicalProcedureSize
-import three_flat.ram.PhysicalInputPhases
-import three_flat.ram.PhysicalProcedureIf
-import three_flat.ram.HistoryReadyTape
-import three_flat.ram.HistorySelectedProcedure
+import ThreeFlat.RAM.PhysicalProcedureSize
+import ThreeFlat.RAM.PhysicalInputPhases
+import ThreeFlat.RAM.PhysicalProcedureIf
+import ThreeFlat.RAM.HistoryReadyTape
+import ThreeFlat.RAM.HistorySelectedProcedure
 
 namespace OAI
 /-! # Resource counts for native writes, tapes, conditionals and selected-node guards -/

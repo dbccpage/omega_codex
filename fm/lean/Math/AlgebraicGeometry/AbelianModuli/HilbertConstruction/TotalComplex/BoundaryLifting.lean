@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.total_complex.FilteredNormalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.total_complex.Row
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TotalComplex.FilteredNormalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TotalComplex.Row
 
 /-! # Boundary Lifting -/
 

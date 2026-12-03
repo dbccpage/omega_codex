@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.CompactThomOpenStage
-import algebraic_geometry.hodge_conjecture.degree_two.CompactNormalStageComparison
-import algebraic_geometry.hodge_conjecture.degree_two.SourceCompactGysin
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactThomOpenStage
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactNormalStageComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SourceCompactGysin
 
 /-! # Compact Thom Normal Open -/
 

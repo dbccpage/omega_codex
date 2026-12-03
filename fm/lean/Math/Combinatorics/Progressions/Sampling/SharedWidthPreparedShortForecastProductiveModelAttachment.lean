@@ -1,5 +1,5 @@
-import combinatorics.progressions.sampling.PreparedCenteredShortForecastProductiveGoodModel
-import combinatorics.progressions.sampling.SharedWidthPreparedShortForecastSourceModelAttachment
+import Combinatorics.Progressions.Sampling.PreparedCenteredShortForecastProductiveGoodModel
+import Combinatorics.Progressions.Sampling.SharedWidthPreparedShortForecastSourceModelAttachment
 
 namespace OAI
 

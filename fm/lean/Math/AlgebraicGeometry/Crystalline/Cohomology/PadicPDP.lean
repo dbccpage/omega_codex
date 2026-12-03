@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.EnvelopeThickeningP
+import AlgebraicGeometry.Crystalline.Cohomology.EnvelopeThickeningP
 import Mathlib.CategoryTheory.Category.Preorder
 
 /-! # Padic PDP -/

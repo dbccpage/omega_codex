@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.SupportedAtlasMetric
-import geometry.surface_immersion.correction.SurfaceMeanTensor
+import Geometry.SurfaceImmersion.Atlas.SupportedAtlasMetric
+import Geometry.SurfaceImmersion.Correction.SurfaceMeanTensor
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.BalancedDualBounds
-import combinatorics.progressions.probability.FiniteProbabilityLipschitz
+import Combinatorics.Progressions.Linear.BalancedDualBounds
+import Combinatorics.Progressions.Probability.FiniteProbabilityLipschitz
 
 namespace OAI
 

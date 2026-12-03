@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.rational.CoverScalarIso
-import number_theory.padic_hodge.integral_comparison.intrinsic.ScalarPositiveProduct
+import NumberTheory.PadicHodge.IntegralComparison.Rational.CoverScalarIso
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.ScalarPositiveProduct
 
 /-! # Scheme Iso Positive Product -/
 

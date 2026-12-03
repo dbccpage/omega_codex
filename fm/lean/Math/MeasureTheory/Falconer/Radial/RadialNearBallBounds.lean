@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.RadialBlockRadius
-import measure_theory.falconer.geometry.DyadicScaleBallBounds
+import MeasureTheory.Falconer.Incidence.RadialBlockRadius
+import MeasureTheory.Falconer.Geometry.DyadicScaleBallBounds
 
 namespace OAI
 

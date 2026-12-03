@@ -1,4 +1,4 @@
-import analysis.free_entropy.GUEBounds
+import Analysis.FreeEntropy.GUEBounds
 
 namespace OAI
 

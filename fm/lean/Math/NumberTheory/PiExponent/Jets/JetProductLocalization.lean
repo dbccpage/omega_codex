@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.jets.CompactLogJetIdeal
+import NumberTheory.PiExponent.Jets.CompactLogJetIdeal
 
 namespace OAI
 

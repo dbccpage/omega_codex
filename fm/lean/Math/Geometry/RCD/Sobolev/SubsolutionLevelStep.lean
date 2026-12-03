@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.SubsolutionLevelMoment
-import geometry.rcd.sobolev.LevelSetHolderStep
-import geometry.rcd.sobolev.NestedBallCutoff
+import Geometry.RCD.Sobolev.SubsolutionLevelMoment
+import Geometry.RCD.Sobolev.LevelSetHolderStep
+import Geometry.RCD.Sobolev.NestedBallCutoff
 
 namespace OAI
 

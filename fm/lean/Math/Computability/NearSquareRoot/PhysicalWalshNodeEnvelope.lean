@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshNodeFuel
+import Computability.NearSquareRoot.PhysicalWalshNodeFuel
 
 /-! # Accounting for local scans and the compact header of a Walsh node
 

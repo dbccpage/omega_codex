@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.ModelCompactHeightTrace
-import analysis.circle_domains.transfer.ModelHeightErrorTransport
+import Analysis.CircleDomains.Rigidity.ModelCompactHeightTrace
+import Analysis.CircleDomains.Transfer.ModelHeightErrorTransport
 
 namespace OAI
 

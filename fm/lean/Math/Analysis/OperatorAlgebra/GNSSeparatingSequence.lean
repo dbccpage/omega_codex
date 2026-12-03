@@ -1,6 +1,6 @@
-import analysis.operator_algebra.GNSSequenceAmplification
+import Analysis.OperatorAlgebra.GNSSequenceAmplification
 import Mathlib.Analysis.SpecificLimits.Basic
-import analysis.modular_theory.CommutantExpectation
+import Analysis.ModularTheory.CommutantExpectation
 
 namespace OAI
 

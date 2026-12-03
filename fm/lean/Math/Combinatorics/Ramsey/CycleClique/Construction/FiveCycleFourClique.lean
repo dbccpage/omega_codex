@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.ExteriorCounts
+import Combinatorics.Ramsey.CycleClique.Construction.ExteriorCounts
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundChronologyFieldAppend
+import SetTheory.PartitionPrinciple.Transfinite.GroundChronologyFieldAppend
 
 namespace OAI
 

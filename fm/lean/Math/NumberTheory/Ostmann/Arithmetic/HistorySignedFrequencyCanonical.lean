@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryFrequencyRealizationCanonical
-import number_theory.ostmann.arithmetic.HistorySignedFrequencyConverse
-import number_theory.ostmann.arithmetic.HistorySignedNumeratorsDivisibility
+import NumberTheory.Ostmann.Arithmetic.HistoryFrequencyRealizationCanonical
+import NumberTheory.Ostmann.Arithmetic.HistorySignedFrequencyConverse
+import NumberTheory.Ostmann.Arithmetic.HistorySignedNumeratorsDivisibility
 
 namespace OAI
 

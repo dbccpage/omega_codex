@@ -1,6 +1,6 @@
-import hierarchy.DescentScheduledLaneReset
-import hierarchy.DescentOrderedReentry
-import hierarchy.DescentPiecesSiteUnits
+import Hierarchy.DescentScheduledLaneReset
+import Hierarchy.DescentOrderedReentry
+import Hierarchy.DescentPiecesSiteUnits
 
 namespace OAI
 /-! # Reentering a group with the scalar occurrences issued by the reset -/

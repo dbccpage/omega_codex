@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.SectionRestriction
-import algebraic_geometry.sheaf_cohomology.projective.CanonicalAffineFrame
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.SectionRestriction
+import AlgebraicGeometry.SheafCohomology.Projective.CanonicalAffineFrame
 
 /-! # Restriction Top Values -/
 

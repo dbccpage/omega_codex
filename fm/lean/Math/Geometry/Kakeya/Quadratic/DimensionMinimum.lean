@@ -1,4 +1,4 @@
-import geometry.kakeya.quadratic.DimensionLower
+import Geometry.Kakeya.Quadratic.DimensionLower
 
 open Set _root_.MeasureTheory Metric Module
 open scoped Topology ENNReal

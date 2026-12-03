@@ -1,4 +1,4 @@
-import combinatorics.perfect_matching.SizeBounds
+import Combinatorics.PerfectMatching.SizeBounds
 
 namespace OAI
 

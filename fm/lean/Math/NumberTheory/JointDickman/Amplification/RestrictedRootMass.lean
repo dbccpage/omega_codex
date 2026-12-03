@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.FiniteHitMass
-import number_theory.joint_dickman.arithmetic.BlockPrimeSites
-import number_theory.joint_dickman.arithmetic.RequiredPrimeSubset
+import NumberTheory.JointDickman.Amplification.FiniteHitMass
+import NumberTheory.JointDickman.Arithmetic.BlockPrimeSites
+import NumberTheory.JointDickman.Arithmetic.RequiredPrimeSubset
 
 namespace OAI
 

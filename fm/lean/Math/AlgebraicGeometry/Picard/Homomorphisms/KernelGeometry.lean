@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.FrobeniusKernelRank
+import AlgebraicGeometry.Picard.Homomorphisms.FrobeniusKernelRank
 import Mathlib.AlgebraicGeometry.Geometrically.Connected
 
 /-! # Kernel Geometry -/

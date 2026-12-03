@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedSewnFragmentSource
-import computability.border_vnp.PackedInheritedLayerCircuit
-import computability.border_vnp.DiagonalExternalTileRows
-import computability.border_vnp.DiagonalExternalGridHosts
+import Computability.BorderVNP.PackedSewnFragmentSource
+import Computability.BorderVNP.PackedInheritedLayerCircuit
+import Computability.BorderVNP.DiagonalExternalTileRows
+import Computability.BorderVNP.DiagonalExternalGridHosts
 
 /-! # Six typed public fragment slots per original team and tile
 

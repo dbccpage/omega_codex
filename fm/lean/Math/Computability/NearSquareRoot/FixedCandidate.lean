@@ -1,7 +1,7 @@
-import computability.near_square_root.FixedCandidateAdmissible
-import computability.near_square_root.FixedCandidateInterface
-import computability.near_square_root.FixedCandidateReadout
-import computability.near_square_root.PrecisionSqrtRescale
+import Computability.NearSquareRoot.FixedCandidateAdmissible
+import Computability.NearSquareRoot.FixedCandidateInterface
+import Computability.NearSquareRoot.FixedCandidateReadout
+import Computability.NearSquareRoot.PrecisionSqrtRescale
 
 /-! # Physical composition of the fixed-exponent multiplication program
 

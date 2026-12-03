@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.CircleLocalIntegral
-import measure_theory.falconer.angular.CircleResidualDecay
+import MeasureTheory.Falconer.Angular.CircleLocalIntegral
+import MeasureTheory.Falconer.Angular.CircleResidualDecay
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.FreePrefixIsometry
-import analysis.kadison_similarity.tracial.TracialHeadCoordinates
+import Analysis.KadisonSimilarity.FreeProduct.FreePrefixIsometry
+import Analysis.KadisonSimilarity.Tracial.TracialHeadCoordinates
 
 namespace OAI
 

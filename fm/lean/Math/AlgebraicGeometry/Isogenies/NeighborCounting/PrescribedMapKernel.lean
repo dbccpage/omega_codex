@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.PrescribedKernelOf
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OperatorSpecification
+import AlgebraicGeometry.Isogenies.NeighborCounting.PrescribedKernelOf
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OperatorSpecification
 
 /-! # Prescribed Map Kernel -/
 

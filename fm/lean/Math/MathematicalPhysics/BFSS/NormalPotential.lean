@@ -1,7 +1,7 @@
 import Mathlib
-import mathematical_physics.bfss.PotentialSquares
-import mathematical_physics.bfss.ColorLie
-import mathematical_physics.bfss.NormalCocycle
+import MathematicalPhysics.BFSS.PotentialSquares
+import MathematicalPhysics.BFSS.ColorLie
+import MathematicalPhysics.BFSS.NormalCocycle
 
 namespace OAI
 

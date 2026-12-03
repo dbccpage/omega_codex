@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideCalendarTerminal
-import hierarchy.TaggedWidePrivateOrdinals
-import hierarchy.TaggedWidePurchasedFamily
-import hierarchy.TaggedWideDataWorkspace
+import Hierarchy.TaggedWideCalendarTerminal
+import Hierarchy.TaggedWidePrivateOrdinals
+import Hierarchy.TaggedWidePurchasedFamily
+import Hierarchy.TaggedWideDataWorkspace
 
 namespace OAI
 /-! # One shared four-block workspace for every signed native calendar branch -/

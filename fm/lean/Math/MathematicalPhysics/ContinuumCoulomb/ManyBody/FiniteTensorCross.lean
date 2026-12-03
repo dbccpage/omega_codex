@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.FiniteTensorResidual
-import mathematical_physics.continuum_coulomb.one_particle.ClassicalResidualPairing
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FiniteTensorResidual
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ClassicalResidualPairing
 
 namespace OAI
 

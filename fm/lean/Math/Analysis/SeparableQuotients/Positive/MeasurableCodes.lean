@@ -1,4 +1,4 @@
-import analysis.separable_quotients.positive.RowEvaluation
+import Analysis.SeparableQuotients.Positive.RowEvaluation
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaCoreLocalRellich
-import number_theory.cubic_moment.theta.CubicThetaCoreSections
-import number_theory.cubic_moment.theta.CubicThetaGlobalMultiplier
-import number_theory.cubic_moment.theta.CubicThetaChartRestrictedIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaCoreLocalRellich
+import NumberTheory.CubicMoment.Theta.CubicThetaCoreSections
+import NumberTheory.CubicMoment.Theta.CubicThetaGlobalMultiplier
+import NumberTheory.CubicMoment.Theta.CubicThetaChartRestrictedIntegral
 
 namespace OAI
 

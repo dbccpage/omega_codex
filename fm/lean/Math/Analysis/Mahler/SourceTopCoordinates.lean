@@ -1,5 +1,5 @@
-import analysis.mahler.SourceRawOrientation
-import analysis.mahler.SourceCoordinateMeasure
+import Analysis.Mahler.SourceRawOrientation
+import Analysis.Mahler.SourceCoordinateMeasure
 
 namespace OAI
 

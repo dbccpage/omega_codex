@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.SquarefreeFamilies
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.PolynomialFibers
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.SquarefreeFamilies
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.PolynomialFibers
 
 /-! # Separable Fibers Exists -/
 

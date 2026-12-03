@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.Geometry
-import linear_algebra.spectral_books.SpectralSpace
+import LinearAlgebra.FiniteFourier.Geometry
+import LinearAlgebra.SpectralBooks.SpectralSpace
 
 /-! # Single-leg and grouped bounds for phase placements
 

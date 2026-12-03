@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamSiteClockPhases
-import computability.border_vnp.TeamSiteTimedMacro
-import computability.border_vnp.TeamPrivateMeterCall
+import Computability.BorderVNP.TeamSiteClockPhases
+import Computability.BorderVNP.TeamSiteTimedMacro
+import Computability.BorderVNP.TeamPrivateMeterCall
 
 /-! # The trusted native macro call inside the actual signed site table -/
 

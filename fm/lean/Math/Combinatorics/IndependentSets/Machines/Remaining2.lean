@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachinePaddedOverlayRuntime
-import combinatorics.independent_sets.machines.Tape3
+import Combinatorics.IndependentSets.Machines.MachinePaddedOverlayRuntime
+import Combinatorics.IndependentSets.Machines.Tape3
 
 namespace OAI
 

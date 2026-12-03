@@ -1,4 +1,4 @@
-import group_theory.boone_higman.AlgebraPresentations
+import GroupTheory.BooneHigman.AlgebraPresentations
 
 namespace OAI
 

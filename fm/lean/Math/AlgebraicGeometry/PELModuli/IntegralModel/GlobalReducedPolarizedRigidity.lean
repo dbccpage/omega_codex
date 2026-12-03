@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.affine.ReducedPolarizedRigidity
-import arithmetic_geometry.models.spreading_out.FiniteAffineCover
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.ReducedPolarizedRigidity
+import ArithmeticGeometry.Models.SpreadingOut.FiniteAffineCover
 
 /-! # Global Reduced Polarized Rigidity -/
 

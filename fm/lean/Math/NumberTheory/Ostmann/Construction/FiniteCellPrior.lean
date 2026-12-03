@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.FinitePriorComparison
+import NumberTheory.Ostmann.Construction.FinitePriorComparison
 
 namespace OAI
 

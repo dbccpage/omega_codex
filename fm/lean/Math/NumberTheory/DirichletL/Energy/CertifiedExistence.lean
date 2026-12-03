@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.CappedAnalyticSuccessor
-import number_theory.dirichlet_l.energy.CappedRadialTransport
+import NumberTheory.DirichletL.Energy.CappedAnalyticSuccessor
+import NumberTheory.DirichletL.Energy.CappedRadialTransport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAOwnedRoutedStart
+import Computability.BorderVNP.CubeISAOwnedRoutedStart
 
 /-! # Preparing an ordered pair for the native team traversal
 

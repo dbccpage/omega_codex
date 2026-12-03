@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.parameter.ModelDescent
-import algebraic_geometry.isogenies.neighbor_counting.kernel.Models
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.Annihilator
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.AnnihilatorComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Parameter.ModelDescent
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.Models
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.Annihilator
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.AnnihilatorComparison
 
 /-! # Perfect Annihilator Models -/
 

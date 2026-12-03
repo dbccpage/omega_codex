@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.line.RoughAnti
-import algebraic_geometry.divisor_class.chern.line.RoughIntegrability
+import AlgebraicGeometry.DivisorClass.Chern.Line.RoughAnti
+import AlgebraicGeometry.DivisorClass.Chern.Line.RoughIntegrability
 
 /-! # Rough Divergence -/
 

@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.CubicalDefectBundle
-import arithmetic_geometry.ordinary_locus.openness.PicardMultiplication
+import ArithmeticGeometry.OrdinaryLocus.Openness.CubicalDefectBundle
+import ArithmeticGeometry.OrdinaryLocus.Openness.PicardMultiplication
 
 /-! # Triple Cube -/
 

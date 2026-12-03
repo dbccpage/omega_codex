@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.ComparableIntegralPartition
-import measure_theory.falconer.estimates.ActualComparableFarError
+import MeasureTheory.Falconer.Measures.ComparableIntegralPartition
+import MeasureTheory.Falconer.Estimates.ActualComparableFarError
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentPrivateOldDonors
-import hierarchy.DescentBundlePrivateRelabel
-import hierarchy.DescentBundleReentry
+import Hierarchy.DescentPrivateOldDonors
+import Hierarchy.DescentBundlePrivateRelabel
+import Hierarchy.DescentBundleReentry
 
 namespace OAI
 /-! # Every occupied private operand of a reset comes from one original site -/

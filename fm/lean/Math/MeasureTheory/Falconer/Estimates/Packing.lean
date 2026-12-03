@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.SphereModel
+import MeasureTheory.Falconer.Angular.SphereModel
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 namespace OAI

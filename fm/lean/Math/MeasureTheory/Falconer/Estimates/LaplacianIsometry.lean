@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.PublishedQuadraticStationary
+import MeasureTheory.Falconer.Fourier.PublishedQuadraticStationary
 
 namespace OAI
 

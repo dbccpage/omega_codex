@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.EulerCoordinates
+import NumberTheory.DirichletL.Detector.EulerCoordinates
 
 namespace OAI
 

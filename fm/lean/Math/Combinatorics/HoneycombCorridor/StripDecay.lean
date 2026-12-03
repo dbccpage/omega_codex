@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.ConvexCuts
-import combinatorics.honeycomb_corridor.RaySeparation
+import Combinatorics.HoneycombCorridor.ConvexCuts
+import Combinatorics.HoneycombCorridor.RaySeparation
 
 namespace OAI
 

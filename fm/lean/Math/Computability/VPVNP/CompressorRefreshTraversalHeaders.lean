@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRefreshArgumentPlan
-import computability.vpvnp.CompressorBlockMetadata
-import computability.vpvnp.PairTraversalArena
+import Computability.VPVNP.CompressorRefreshArgumentPlan
+import Computability.VPVNP.CompressorBlockMetadata
+import Computability.VPVNP.PairTraversalArena
 
 /-!
 # Refresh operands at a completed DFS node

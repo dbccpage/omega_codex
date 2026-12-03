@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.ExposedCorrelation
-import number_theory.egyptian_fractions.RandomProductParameters
+import NumberTheory.EgyptianFractions.ExposedCorrelation
+import NumberTheory.EgyptianFractions.RandomProductParameters
 
 namespace OAI
 noncomputable section

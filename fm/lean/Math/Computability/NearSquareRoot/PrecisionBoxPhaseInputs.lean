@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionGridLocalRulers
-import computability.near_square_root.BoxProgram
+import Computability.NearSquareRoot.PrecisionGridLocalRulers
+import Computability.NearSquareRoot.BoxProgram
 
 /-! # Computing the finite iteration domains used by a canonical box phase pass -/
 

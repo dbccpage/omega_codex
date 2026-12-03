@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.repetition.Scalar
+import Combinatorics.IndependentSets.Repetition.Scalar
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.picard.NormalizedSquares
-import algebraic_geometry.isogenies.neighbor_counting.ModulePullbackHom
-import algebraic_geometry.isogenies.neighbor_counting.NormalizationRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.NormalizedSquares
+import AlgebraicGeometry.Isogenies.NeighborCounting.ModulePullbackHom
+import AlgebraicGeometry.Isogenies.NeighborCounting.NormalizationRestriction
 
 /-! # Normalized Zero Comparison -/
 

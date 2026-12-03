@@ -1,5 +1,5 @@
-import analysis.weak_infiniteness.CrossUniverseTensorLaws
-import analysis.weak_infiniteness.TensorNorm
+import Analysis.WeakInfiniteness.CrossUniverseTensorLaws
+import Analysis.WeakInfiniteness.TensorNorm
 
 namespace OAI
 

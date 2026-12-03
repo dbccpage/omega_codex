@@ -1,4 +1,4 @@
-import geometry.kakeya.quadratic.OpenDirections
+import Geometry.Kakeya.Quadratic.OpenDirections
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 open OAI.Analysis.Fourier.Wave

@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import number_theory.ostmann.characters.PivotTargetScale
+import NumberTheory.Ostmann.Characters.PivotTargetScale
 
 namespace OAI
 

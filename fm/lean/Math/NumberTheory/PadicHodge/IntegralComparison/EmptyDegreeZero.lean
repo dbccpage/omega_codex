@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.CrystallineResidueInjection
-import number_theory.padic_hodge.integral_comparison.smooth_proper.CrystallineFiniteness
-import number_theory.padic_hodge.integral_comparison.smooth_proper.EtaleDegreeZero
-import number_theory.padic_hodge.integral_comparison.zero.ResidueVanishing
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.CrystallineResidueInjection
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.CrystallineFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.EtaleDegreeZero
+import NumberTheory.PadicHodge.IntegralComparison.Zero.ResidueVanishing
 
 /-! # Empty Degree Zero -/
 

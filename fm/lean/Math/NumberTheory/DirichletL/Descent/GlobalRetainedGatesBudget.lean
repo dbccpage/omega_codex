@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.GlobalRetainedGatesCaps
-import number_theory.dirichlet_l.descent.GlobalRetainedGatesChildren
+import NumberTheory.DirichletL.Descent.GlobalRetainedGatesCaps
+import NumberTheory.DirichletL.Descent.GlobalRetainedGatesChildren
 
 namespace OAI
 

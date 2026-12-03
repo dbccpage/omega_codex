@@ -1,5 +1,5 @@
 import Mathlib.Probability.Kernel.Composition.Prod
-import number_theory.jacobsthal.paths.HighPrefixState
+import NumberTheory.Jacobsthal.Paths.HighPrefixState
 
 namespace OAI
 

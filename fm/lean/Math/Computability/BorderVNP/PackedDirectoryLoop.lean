@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedDirectoryEval
-import computability.border_vnp.PackedDirectoryWriter
+import Computability.BorderVNP.PackedDirectoryEval
+import Computability.BorderVNP.PackedDirectoryWriter
 
 /-! # Running the compact directory loop on the shared team memory -/
 

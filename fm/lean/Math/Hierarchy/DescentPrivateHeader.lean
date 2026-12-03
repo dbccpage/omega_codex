@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMGeneratedWrite
-import three_flat.ram.PhysicalInputPhases
-import three_flat.ram.PhysicalExactRun
+import Hierarchy.ProtocolRAMGeneratedWrite
+import ThreeFlat.RAM.PhysicalInputPhases
+import ThreeFlat.RAM.PhysicalExactRun
 
 namespace OAI
 /-! # One-word native history register below the reusable per-stage arena -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line.Bundles
-import algebraic_geometry.sheaf_cohomology.projective.Dual
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Line.Bundles
+import AlgebraicGeometry.SheafCohomology.Projective.Dual
 
 /-! # Dual Line -/
 

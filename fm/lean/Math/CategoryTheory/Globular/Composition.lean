@@ -1,4 +1,4 @@
-import category_theory.globular.Fillers
+import CategoryTheory.Globular.Fillers
 
 namespace OAI
 

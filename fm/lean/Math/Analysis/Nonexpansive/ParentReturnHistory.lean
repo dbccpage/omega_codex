@@ -1,4 +1,4 @@
-import analysis.nonexpansive.CandidateSelection
+import Analysis.Nonexpansive.CandidateSelection
 import Mathlib.Data.List.OfFn
 
 namespace OAI

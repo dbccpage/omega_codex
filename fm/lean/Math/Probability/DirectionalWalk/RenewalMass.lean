@@ -1,4 +1,4 @@
-import probability.directional_walk.BridgeKernels
+import Probability.DirectionalWalk.BridgeKernels
 
 namespace OAI
 

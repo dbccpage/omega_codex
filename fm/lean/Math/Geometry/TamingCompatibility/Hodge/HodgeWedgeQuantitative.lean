@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeUnitKernelBounds
-import geometry.taming_compatibility.heat_flow.HodgeWedgeResolvent
+import Geometry.TamingCompatibility.Hodge.HodgeUnitKernelBounds
+import Geometry.TamingCompatibility.HeatFlow.HodgeWedgeResolvent
 
 namespace OAI
 

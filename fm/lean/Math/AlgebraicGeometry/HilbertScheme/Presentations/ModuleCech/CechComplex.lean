@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.module_cech.Terms
+import AlgebraicGeometry.HilbertScheme.Presentations.ModuleCech.Terms
 import Mathlib.Algebra.Homology.HomologicalComplex
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 

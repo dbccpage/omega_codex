@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.TripleComposition
-import group_theory.simple_amenable.configurations.PointFiberEvaluation
-import group_theory.simple_amenable.configurations.LabelTranslation
+import GroupTheory.SimpleAmenable.Simplicial.TripleComposition
+import GroupTheory.SimpleAmenable.Configurations.PointFiberEvaluation
+import GroupTheory.SimpleAmenable.Configurations.LabelTranslation
 
 namespace OAI
 

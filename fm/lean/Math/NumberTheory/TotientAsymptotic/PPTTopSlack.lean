@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PPTSurvivingSlack
+import NumberTheory.TotientAsymptotic.PPTSurvivingSlack
 
 namespace OAI
 

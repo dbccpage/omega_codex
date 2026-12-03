@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.screening.CoveredOutCost
-import analysis.coulomb_radii.screening.PatchComparison
+import Analysis.CoulombRadii.Screening.CoveredOutCost
+import Analysis.CoulombRadii.Screening.PatchComparison
 
 namespace OAI
 

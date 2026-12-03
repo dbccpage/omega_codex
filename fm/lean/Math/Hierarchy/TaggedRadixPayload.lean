@@ -1,5 +1,5 @@
-import hierarchy.TaggedRadixApproximation
-import hierarchy.TaggedSliceFeasible
+import Hierarchy.TaggedRadixApproximation
+import Hierarchy.TaggedSliceFeasible
 
 namespace OAI
 /-! # Exposed radix calls at the physical payload widths -/

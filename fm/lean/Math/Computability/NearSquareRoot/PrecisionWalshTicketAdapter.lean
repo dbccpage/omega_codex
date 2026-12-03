@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionGridPreparedPass
-import computability.near_square_root.PhysicalWalshGroupedRate
+import Computability.NearSquareRoot.PrecisionGridPreparedPass
+import Computability.NearSquareRoot.PhysicalWalshGroupedRate
 
 /-! # Retaining the chronological Walsh ticket during the physical branch
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.RegularAmbientHomeomorph
-import algebraic_geometry.complex_multiplication.CMFlatteningCenteredTransport
+import AlgebraicGeometry.ComplexMultiplication.Reference.RegularAmbientHomeomorph
+import AlgebraicGeometry.ComplexMultiplication.CMFlatteningCenteredTransport
 
 /-! # Regular Normal Coordinates -/
 

@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.local.AlignedFreshCoordinate
-import combinatorics.balanced_ryser.local.AlignedGlobalHistory
-import combinatorics.balanced_ryser.local.AlignedUsedTestTransport
+import Combinatorics.BalancedRyser.Local.AlignedFreshCoordinate
+import Combinatorics.BalancedRyser.Local.AlignedGlobalHistory
+import Combinatorics.BalancedRyser.Local.AlignedUsedTestTransport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.Models
+import Hierarchy.Models
 
 namespace OAI
 /-! # Scalar parameters of a formula

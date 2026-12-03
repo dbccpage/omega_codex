@@ -1,6 +1,6 @@
-import three_flat.ram.PhysicalExactRun
-import three_flat.ram.OrdinalOpLoop
-import three_flat.ram.PhysicalInputPhases
+import ThreeFlat.RAM.PhysicalExactRun
+import ThreeFlat.RAM.OrdinalOpLoop
+import ThreeFlat.RAM.PhysicalInputPhases
 
 namespace OAI
 /-! # A native indexed scatter of the two endpoints of each touched rail -/

@@ -1,4 +1,4 @@
-import probability.signed_sweeps.RowDimensionFormula
+import Probability.SignedSweeps.RowDimensionFormula
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.two_point.walks.CanonicalRoughScale
-import number_theory.two_point.bounds.PaddingBinCount
-import number_theory.two_point.bounds.ComplexFinalScale
+import NumberTheory.TwoPoint.Walks.CanonicalRoughScale
+import NumberTheory.TwoPoint.Bounds.PaddingBinCount
+import NumberTheory.TwoPoint.Bounds.ComplexFinalScale
 
 namespace OAI
 

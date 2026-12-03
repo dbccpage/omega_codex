@@ -1,9 +1,9 @@
-import combinatorics.sunflower.Fourier
-import combinatorics.sunflower.BroadcastCode
-import combinatorics.sunflower.BroadcastParameters
-import combinatorics.sunflower.Rigidity
-import combinatorics.sunflower.Prices
-import combinatorics.sunflower.Control
+import Combinatorics.Sunflower.Fourier
+import Combinatorics.Sunflower.BroadcastCode
+import Combinatorics.Sunflower.BroadcastParameters
+import Combinatorics.Sunflower.Rigidity
+import Combinatorics.Sunflower.Prices
+import Combinatorics.Sunflower.Control
 
 /-! # Controlled broadcasting by character orthogonality -/
 

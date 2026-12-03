@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.ScalarExtension
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.ScalarExtension
 import Mathlib.FieldTheory.RatFunc.Basic
 
 /-! # Bound -/

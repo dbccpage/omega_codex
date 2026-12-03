@@ -1,5 +1,5 @@
-import probability.sle.geometry.DiskPoissonPeaks
-import probability.sle.geometry.HarmonicExitProbability
+import Probability.SLE.Geometry.DiskPoissonPeaks
+import Probability.SLE.Geometry.HarmonicExitProbability
 
 namespace OAI
 

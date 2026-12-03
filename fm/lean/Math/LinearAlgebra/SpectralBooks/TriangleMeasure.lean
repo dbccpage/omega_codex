@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.TriangleDensity
-import linear_algebra.spectral_books.HemisphereMoments
+import LinearAlgebra.SpectralBooks.TriangleDensity
+import LinearAlgebra.SpectralBooks.HemisphereMoments
 import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
 
 /-! # Hemisphere projections determined by triangle supports -/

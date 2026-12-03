@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.PlanarAffineRescale
+import Analysis.CircleDomains.Topology.PlanarAffineRescale
 import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 
 namespace OAI

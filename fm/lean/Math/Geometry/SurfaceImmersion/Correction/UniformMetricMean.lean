@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.UniformFreeModeConstants
-import geometry.surface_immersion.correction.SupportedMeanError
-import geometry.surface_immersion.geometry.ScaledGradientEstimates
+import Geometry.SurfaceImmersion.Correction.UniformFreeModeConstants
+import Geometry.SurfaceImmersion.Correction.SupportedMeanError
+import Geometry.SurfaceImmersion.Geometry.ScaledGradientEstimates
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.from_prime.ModelsArithmeticComparedExistence
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.FieldFinitenessDescent
-import algebraic_geometry.pel_moduli.integral_model.integral_pel.PELFrameGeometry
+import AlgebraicGeometry.PELModuli.IntegralModel.FromPrime.ModelsArithmeticComparedExistence
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.FieldFinitenessDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPEL.PELFrameGeometry
 
 /-! # Reduced Fine Finite Type -/
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereInteriorGradientDifferenceBound
-import geometry.nodal_sets.elliptic.RealInteriorWeakDerivative
+import Geometry.NodalSets.Charts.SphereInteriorGradientDifferenceBound
+import Geometry.NodalSets.Elliptic.RealInteriorWeakDerivative
 
 namespace OAI
 

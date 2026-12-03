@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.constant_section.OpenTotal
-import number_theory.padic_hodge.integral_comparison.presheaf.ConeQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.OpenTotal
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.ConeQuasiIso
 
 /-! # Open Quasi Iso -/
 

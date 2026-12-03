@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.BoundaryWitness
-import topology.artin_groups.parabolic_intersections.PointedMultiplicityZero
-import topology.artin_groups.complexes.EmptyTestIndex
+import Topology.ArtinGroups.ParabolicIntersections.BoundaryWitness
+import Topology.ArtinGroups.ParabolicIntersections.PointedMultiplicityZero
+import Topology.ArtinGroups.Complexes.EmptyTestIndex
 
 namespace OAI
 

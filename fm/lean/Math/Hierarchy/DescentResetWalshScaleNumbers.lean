@@ -1,7 +1,7 @@
-import hierarchy.DescentWalshWordBounds
-import hierarchy.DescentResetDigits
-import hierarchy.DescentCalendarNumbers
-import hierarchy.DescentPrivateClockScale
+import Hierarchy.DescentWalshWordBounds
+import Hierarchy.DescentResetDigits
+import Hierarchy.DescentCalendarNumbers
+import Hierarchy.DescentPrivateClockScale
 
 namespace OAI
 /-! # Uniform local word width for the logarithmic epoch and every occupied age -/

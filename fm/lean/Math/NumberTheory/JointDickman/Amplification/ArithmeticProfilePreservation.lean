@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.ProfilePreservation
+import NumberTheory.JointDickman.Amplification.ProfilePreservation
 
 namespace OAI
 

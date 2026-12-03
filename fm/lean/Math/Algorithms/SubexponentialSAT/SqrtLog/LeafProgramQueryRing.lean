@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafRingSetupProgramInterpolation
-import algorithms.subexponential_sat.sqrt_log.LeafRingSetupProgramLowFrameWide
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryCleanup
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafRingSetupProgramInterpolation
+import Algorithms.SubexponentialSAT.SqrtLog.LeafRingSetupProgramLowFrameWide
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryCleanup
 
 namespace OAI.Algorithms
 

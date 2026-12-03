@@ -1,4 +1,4 @@
-import computability.vpvnp.RankQueryStack
+import Computability.VPVNP.RankQueryStack
 import Mathlib.Tactic.DeriveFintype
 
 /-!

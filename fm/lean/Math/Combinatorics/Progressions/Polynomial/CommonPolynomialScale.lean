@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.IntegerAxisPrincipalLaw
+import Combinatorics.Progressions.Lattices.IntegerAxisPrincipalLaw
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.MoserCoordinateProgram
-import mathematical_physics.continuum_coulomb.programs.GaussNodeProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.MoserCoordinateProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.GaussNodeProgram
 
 namespace OAI
 

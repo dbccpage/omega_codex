@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.convex.ConeSupport
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Convex.ConeSupport
 import Mathlib.Geometry.Convex.Cone.Pointed
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import Mathlib.Tactic

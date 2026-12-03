@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.tensor.ExternalBalancedShuffle
-import algebra.auslander_reiten.tensor.ExternalTensorFunctor
-import algebra.auslander_reiten.tensor.BalancedTensorFunctor
+import Algebra.AuslanderReiten.Tensor.ExternalBalancedShuffle
+import Algebra.AuslanderReiten.Tensor.ExternalTensorFunctor
+import Algebra.AuslanderReiten.Tensor.BalancedTensorFunctor
 
 namespace OAI
 

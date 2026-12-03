@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalForwardReachedReportCells
+import Computability.BorderVNP.DiagonalForwardReachedReportCells
 
 /-! # The actual sparse input and its original reported cells on one prefix -/
 

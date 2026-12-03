@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.FirstNeighborhood
-import number_theory.dirichlet_l.prime_rows.Origin
+import NumberTheory.DirichletL.PrimeRows.FirstNeighborhood
+import NumberTheory.DirichletL.PrimeRows.Origin
 
 namespace OAI
 

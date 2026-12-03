@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.open.ParameterCutoff
-import algebraic_geometry.comparison.betti.ParameterFamilyGermCongruence
-import algebraic_geometry.comparison.betti.OperatorMixedJetApproximation
+import AlgebraicGeometry.Comparison.Betti.Open.ParameterCutoff
+import AlgebraicGeometry.Comparison.Betti.ParameterFamilyGermCongruence
+import AlgebraicGeometry.Comparison.Betti.OperatorMixedJetApproximation
 
 /-! # Parameter Mixed Jet Approximation -/
 

@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMBoughtCatalogueROM
-import hierarchy.ProtocolRAMBoughtCatalogueSupport
-import hierarchy.ProtocolRAMBoughtTerminalPorts
+import Hierarchy.ProtocolRAMBoughtCatalogueROM
+import Hierarchy.ProtocolRAMBoughtCatalogueSupport
+import Hierarchy.ProtocolRAMBoughtTerminalPorts
 
 namespace OAI
 /-! # Exact active purchase ordinals on the priced terminal calendar -/

@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteConsistencyPaths
-import computability.border_vnp.TeamContractionWireScale
+import Computability.BorderVNP.TeamSiteConsistencyPaths
+import Computability.BorderVNP.TeamContractionWireScale
 
 /-! # Instantiating the team path bijection at the paper's exact clock and widths
 

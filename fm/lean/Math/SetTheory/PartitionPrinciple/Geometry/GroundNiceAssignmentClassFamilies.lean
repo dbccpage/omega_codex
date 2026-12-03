@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.GroundPackedRefinementFormulaData
+import SetTheory.PartitionPrinciple.Definability.GroundPackedRefinementFormulaData
 
 namespace OAI
 

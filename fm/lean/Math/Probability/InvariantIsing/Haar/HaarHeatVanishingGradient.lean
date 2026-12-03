@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.HaarHeatGradient
+import Probability.InvariantIsing.Haar.HaarHeatGradient
 
 namespace OAI
 

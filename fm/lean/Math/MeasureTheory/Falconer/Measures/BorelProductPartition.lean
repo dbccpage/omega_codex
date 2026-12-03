@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.AllDimensions
+import MeasureTheory.Falconer.Estimates.AllDimensions
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 

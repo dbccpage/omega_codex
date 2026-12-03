@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PointRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.EmbeddedGroupGraphBounds
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.GraphPowerParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.LabelEnumeration
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.GraphPowerLevelRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PointRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.EmbeddedGroupGraphBounds
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.GraphPowerParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.LabelEnumeration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.GraphPowerLevelRecovery
 
 /-! # Graph Power Intrinsic Recovery -/
 

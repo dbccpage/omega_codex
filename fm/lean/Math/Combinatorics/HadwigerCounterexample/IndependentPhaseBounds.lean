@@ -1,6 +1,6 @@
-import combinatorics.hadwiger_counterexample.ChannelFrameLaws
-import combinatorics.hadwiger_counterexample.PrimalChannelTests
-import combinatorics.hadwiger_counterexample.MatrixRankCounting
+import Combinatorics.HadwigerCounterexample.ChannelFrameLaws
+import Combinatorics.HadwigerCounterexample.PrimalChannelTests
+import Combinatorics.HadwigerCounterexample.MatrixRankCounting
 
 namespace OAI
 

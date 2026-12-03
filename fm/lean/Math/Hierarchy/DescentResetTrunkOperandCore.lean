@@ -1,6 +1,6 @@
-import hierarchy.DescentResetStemHeaders
-import hierarchy.DescentResetTrunkGather
-import hierarchy.DescentResetTrunkIssue
+import Hierarchy.DescentResetStemHeaders
+import Hierarchy.DescentResetTrunkGather
+import Hierarchy.DescentResetTrunkIssue
 
 namespace OAI
 /-! # Native lookup and cost of a signed trunk descriptor -/

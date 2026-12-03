@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.representation.FactorAssembly
-import analysis.kadison_similarity.tracial.FiniteFactorTrace
-import analysis.kadison_similarity.representation.ConcretePredualRestriction
+import Analysis.KadisonSimilarity.Representation.FactorAssembly
+import Analysis.KadisonSimilarity.Tracial.FiniteFactorTrace
+import Analysis.KadisonSimilarity.Representation.ConcretePredualRestriction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebra.finitistic.encoding.RelationVertexSequence
-import algebra.finitistic.rectification.TotalInterchange
-import algebra.finitistic.rectification.GradedVertexAcyclic
+import Algebra.Finitistic.Encoding.RelationVertexSequence
+import Algebra.Finitistic.Rectification.TotalInterchange
+import Algebra.Finitistic.Rectification.GradedVertexAcyclic
 
 namespace OAI
 noncomputable section

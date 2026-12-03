@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.QuasicoherentLocalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.LocalizationRestrictScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.QuasicoherentLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LocalizationRestrictScalars
 
 /-! # Quasicoherent Localization -/
 

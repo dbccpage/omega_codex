@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.complex.SheafCechTotal
-import algebraic_geometry.comparison.betti.algebraic.CechSectionsHypercohomology
+import AlgebraicGeometry.Comparison.Betti.Complex.SheafCechTotal
+import AlgebraicGeometry.Comparison.Betti.Algebraic.CechSectionsHypercohomology
 
 /-! # Ordinary Cech -/
 

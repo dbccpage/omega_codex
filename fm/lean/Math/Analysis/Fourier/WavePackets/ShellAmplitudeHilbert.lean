@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.ShellAmplitudeDecay
-import analysis.fourier.square_function.amplitude.Kernel
+import Analysis.Fourier.WavePackets.ShellAmplitudeDecay
+import Analysis.Fourier.SquareFunction.Amplitude.Kernel
 
 open OAI.Analysis.Fourier.Wave
 

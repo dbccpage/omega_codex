@@ -1,4 +1,4 @@
-import three_flat.ram.DeterministicBlock
+import ThreeFlat.RAM.DeterministicBlock
 
 namespace OAI
 /-! # Native zero initialization of a register frame

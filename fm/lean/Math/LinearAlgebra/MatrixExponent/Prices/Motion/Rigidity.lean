@@ -1,9 +1,9 @@
 import Mathlib.Algebra.BigOperators.Field
-import linear_algebra.matrix_exponent.prices.motion.FourArms
-import linear_algebra.matrix_exponent.prices.motion.TreePrice
-import linear_algebra.matrix_exponent.prices.Chord
+import LinearAlgebra.MatrixExponent.Prices.Motion.FourArms
+import LinearAlgebra.MatrixExponent.Prices.Motion.TreePrice
+import LinearAlgebra.MatrixExponent.Prices.Chord
 import Mathlib.Order.Filter.Cocardinal
-import linear_algebra.matrix_exponent.prices.motion.Zoom
+import LinearAlgebra.MatrixExponent.Prices.Motion.Zoom
 
 /-! # Submean tests on a valuation disk -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.ContDiffApply
-import geometry.taming_compatibility.differential_forms.FormPairing
-import geometry.taming_compatibility.differential_forms.InnerJLeft
+import Geometry.TamingCompatibility.DifferentialForms.ContDiffApply
+import Geometry.TamingCompatibility.DifferentialForms.FormPairing
+import Geometry.TamingCompatibility.DifferentialForms.InnerJLeft
 
 namespace OAI
 

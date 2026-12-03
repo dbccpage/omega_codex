@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaTangentVolume
+import NumberTheory.CubicMoment.Theta.CubicThetaTangentVolume
 import RellichKondrachov.Analysis.FunctionalSpaces.Sobolev.Euclidean.Rellich
 
 namespace OAI

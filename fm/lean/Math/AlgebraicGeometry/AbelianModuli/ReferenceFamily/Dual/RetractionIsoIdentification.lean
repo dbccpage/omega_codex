@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.pullback.RetractionIso
-import algebraic_geometry.abelian_moduli.reference_family.normalized.SmoothAffineDualProduct
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pullback.RetractionIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Normalized.SmoothAffineDualProduct
 
 /-! # Retraction Iso Identification -/
 

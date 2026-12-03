@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.harmonic.ComplexSquareScaling
+import NumberTheory.Jacobsthal.Harmonic.ComplexSquareScaling
 
 namespace OAI
 

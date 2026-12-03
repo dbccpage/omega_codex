@@ -1,5 +1,5 @@
-import computability.perfect_completeness.decoding.ProjectedFiberUpperSeed
-import computability.perfect_completeness.foundations.ProjectedFiberBackground
+import Computability.PerfectCompleteness.Decoding.ProjectedFiberUpperSeed
+import Computability.PerfectCompleteness.Foundations.ProjectedFiberBackground
 
 namespace OAI
 

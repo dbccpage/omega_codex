@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedSewnTileSemantic
+import Computability.BorderVNP.PackedSewnTileSemantic
 
 /-! # Address and width bounds of positive frozen tile operands -/
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RegularTensorGap
+import Analysis.KadisonKastler.RegularTensorGap
 
 namespace OAI
 

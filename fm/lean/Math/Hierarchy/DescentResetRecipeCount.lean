@@ -1,4 +1,4 @@
-import hierarchy.DescentResetWorldHistory
+import Hierarchy.DescentResetWorldHistory
 
 namespace OAI
 /-! # The exact number of surviving and newly installed bit-recipe nodes at a reset -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.Multiplication
-import algebraic_geometry.formal_geometry.completion.OverEffectiveDescent
+import AlgebraicGeometry.FormalGeometry.Completion.Multiplication
+import AlgebraicGeometry.FormalGeometry.Completion.OverEffectiveDescent
 
 /-! # Multiplication Descent -/
 

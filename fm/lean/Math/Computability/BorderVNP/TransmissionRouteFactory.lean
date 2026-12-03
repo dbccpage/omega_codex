@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionRouteBank
+import Computability.BorderVNP.TransmissionRouteBank
 
 /-! # Pre-scheduler layout certificates from the two native descriptor writers -/
 

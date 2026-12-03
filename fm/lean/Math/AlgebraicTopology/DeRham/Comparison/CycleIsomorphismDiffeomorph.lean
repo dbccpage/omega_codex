@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.CycleIsomorphismExtension
-import algebraic_geometry.complex_points.analytic.IntrinsicSchemeDiffeomorph
-import topology.euclidean.OpenCoordinateTransport
+import AlgebraicTopology.DeRham.Comparison.CycleIsomorphismExtension
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSchemeDiffeomorph
+import Topology.Euclidean.OpenCoordinateTransport
 
 /-! # Cycle Isomorphism Diffeomorph -/
 

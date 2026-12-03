@@ -1,6 +1,6 @@
-import number_theory.ostmann.supply.ActualCenteredBudget
-import number_theory.ostmann.supply.KernelEmpirical
-import number_theory.ostmann.supply.RetainedBandProducts
+import NumberTheory.Ostmann.Supply.ActualCenteredBudget
+import NumberTheory.Ostmann.Supply.KernelEmpirical
+import NumberTheory.Ostmann.Supply.RetainedBandProducts
 
 namespace OAI
 

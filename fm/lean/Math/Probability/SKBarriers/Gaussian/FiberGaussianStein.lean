@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.HierarchyJointMoment
-import probability.sk_barriers.gaussian.GaussianGrowth
-import probability.sk_barriers.gaussian.GaussianIntegration
-import probability.sk_barriers.gaussian.GaussianSecondStep
+import Probability.SKBarriers.Hierarchy.HierarchyJointMoment
+import Probability.SKBarriers.Gaussian.GaussianGrowth
+import Probability.SKBarriers.Gaussian.GaussianIntegration
+import Probability.SKBarriers.Gaussian.GaussianSecondStep
 
 namespace OAI
 

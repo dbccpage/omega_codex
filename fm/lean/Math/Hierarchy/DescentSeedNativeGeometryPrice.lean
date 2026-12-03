@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedNativeWideNode
-import hierarchy.DescentDatedSeedExtent
-import hierarchy.DescentSeedBitRectangle
+import Hierarchy.DescentSeedNativeWideNode
+import Hierarchy.DescentDatedSeedExtent
+import Hierarchy.DescentSeedBitRectangle
 
 namespace OAI
 /-! # Charging the program that reads the original bits and enters the first native date -/

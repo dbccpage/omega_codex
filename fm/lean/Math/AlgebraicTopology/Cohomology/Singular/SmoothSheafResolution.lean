@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.SmoothStalkComparison
-import algebraic_topology.cohomology.singular.SheafResolution
+import AlgebraicTopology.Cohomology.Singular.SmoothStalkComparison
+import AlgebraicTopology.Cohomology.Singular.SheafResolution
 
 /-! # Smooth Sheaf Resolution -/
 

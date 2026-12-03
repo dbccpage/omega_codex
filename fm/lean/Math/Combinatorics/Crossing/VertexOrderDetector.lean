@@ -1,5 +1,5 @@
-import combinatorics.crossing.CycleMatrixBlocks
-import combinatorics.crossing.HalfOrderInvertibility
+import Combinatorics.Crossing.CycleMatrixBlocks
+import Combinatorics.Crossing.HalfOrderInvertibility
 
 namespace OAI
 

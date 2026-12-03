@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SobolevEmbedding
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevEmbedding
 
 namespace OAI
 

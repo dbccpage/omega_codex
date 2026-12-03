@@ -1,4 +1,4 @@
-import hierarchy.DescentResetMiddleCalendar
+import Hierarchy.DescentResetMiddleCalendar
 
 namespace OAI
 /-! # The maximum physical result width of the four reset root instructions -/

@@ -1,6 +1,6 @@
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.incidence.AffineIncidence
-import combinatorics.balanced_ryser.profiles.Profile
+import Combinatorics.BalancedRyser.Incidence.AffineIncidence
+import Combinatorics.BalancedRyser.Profiles.Profile
 
 namespace OAI
 

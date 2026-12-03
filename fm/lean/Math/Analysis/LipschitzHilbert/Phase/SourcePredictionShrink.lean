@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.SourcePredictionMotion
-import analysis.lipschitz_hilbert.estimates.RadialShrink
+import Analysis.LipschitzHilbert.Phase.SourcePredictionMotion
+import Analysis.LipschitzHilbert.Estimates.RadialShrink
 
 namespace OAI
 

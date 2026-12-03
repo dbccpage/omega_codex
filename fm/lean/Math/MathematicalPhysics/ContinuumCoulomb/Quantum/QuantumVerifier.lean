@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.reduction.BinaryEncoding
-import mathematical_physics.continuum_coulomb.reduction.SourcePauli
-import mathematical_physics.continuum_coulomb.many_body.GlobalSinglet
+import MathematicalPhysics.ContinuumCoulomb.Reduction.BinaryEncoding
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourcePauli
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.GlobalSinglet
 import Mathlib.Computability.TuringMachine.Computable
 
 namespace OAI

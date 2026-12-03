@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.SharedTorsionType
-import algebraic_geometry.picard.poincare_bundle.SharedTorsionIsogeny
-import algebraic_geometry.picard.poincare_bundle.TypedKernelAnnihilator
+import AlgebraicGeometry.Picard.PoincareBundle.SharedTorsionType
+import AlgebraicGeometry.Picard.PoincareBundle.SharedTorsionIsogeny
+import AlgebraicGeometry.Picard.PoincareBundle.TypedKernelAnnihilator
 
 /-! # Shared Torsion Typed Isogeny -/
 

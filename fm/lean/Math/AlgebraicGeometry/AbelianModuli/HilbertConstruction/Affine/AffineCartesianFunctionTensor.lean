@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.RingPushoutTensorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RingPushoutTensorComparison
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-! # Affine Cartesian Function Tensor -/

@@ -1,5 +1,5 @@
-import probability.matroid_prophet.Main
-import probability.matroid_secretary.secretary.TripleKernelModel
+import Probability.MatroidProphet.Main
+import Probability.MatroidSecretary.Secretary.TripleKernelModel
 import Mathlib.Algebra.BigOperators.Finprod
 import Mathlib.Probability.ProbabilityMassFunction.Constructions
 import Mathlib.Tactic

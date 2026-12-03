@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FaithfulTraceGNS
+import Analysis.KadisonKastler.FaithfulTraceGNS
 
 namespace OAI
 

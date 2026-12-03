@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.StableSections
+import MathematicalPhysics.Heisenberg.StableSections
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import algebra.group_ring.Basic
-import algebra.group_ring.AbsorbCells
-import algebra.group_ring.VertexCollapse
-import algebra.group_ring.RelationSplit
+import Algebra.GroupRing.Basic
+import Algebra.GroupRing.AbsorbCells
+import Algebra.GroupRing.VertexCollapse
+import Algebra.GroupRing.RelationSplit
 
 namespace OAI
 

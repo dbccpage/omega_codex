@@ -1,6 +1,6 @@
-import hierarchy.ProbeLiveSlots
-import hierarchy.ProbeStageNeighborhood
-import hierarchy.ProbeBalls
+import Hierarchy.ProbeLiveSlots
+import Hierarchy.ProbeStageNeighborhood
+import Hierarchy.ProbeBalls
 
 namespace OAI
 /-! # Every actual purchased H-chain lies in its radius-2H stage test -/

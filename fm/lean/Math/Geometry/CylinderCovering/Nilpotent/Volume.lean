@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.nilpotent.Similarity
-import geometry.cylinder_covering.rational.TetrahedronVolume
-import geometry.cylinder_covering.convexity.TetrahedronIdentification
-import geometry.cylinder_covering.simplex.Diameter
+import Geometry.CylinderCovering.Nilpotent.Similarity
+import Geometry.CylinderCovering.Rational.TetrahedronVolume
+import Geometry.CylinderCovering.Convexity.TetrahedronIdentification
+import Geometry.CylinderCovering.Simplex.Diameter
 
 namespace OAI
 

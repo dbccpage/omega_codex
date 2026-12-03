@@ -1,6 +1,6 @@
-import hierarchy.DescentDyadicHostAt
-import hierarchy.DescentFixedRotorRates
-import hierarchy.DescentOriginalMachineRatio
+import Hierarchy.DescentDyadicHostAt
+import Hierarchy.DescentFixedRotorRates
+import Hierarchy.DescentOriginalMachineRatio
 
 namespace OAI
 /-! # Pricing the dyadic hosts on the fixed spectral rotor and the purchased native word -/

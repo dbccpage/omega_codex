@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedPostedBills
-import hierarchy.ProtocolRAMCalendarFeedLifetime
-import hierarchy.ProtocolRAMCalendarPricedPosting
-import hierarchy.ProtocolRAMCalendarSignedHistory
+import Hierarchy.ProbeFixedPostedBills
+import Hierarchy.ProtocolRAMCalendarFeedLifetime
+import Hierarchy.ProtocolRAMCalendarPricedPosting
+import Hierarchy.ProtocolRAMCalendarSignedHistory
 
 namespace OAI
 /-! # Chronological increment of the actual fixed protocol's signed bill -/

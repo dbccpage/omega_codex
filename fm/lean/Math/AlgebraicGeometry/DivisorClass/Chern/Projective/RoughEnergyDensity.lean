@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.CovectorTensorProjection
-import algebraic_geometry.divisor_class.chern.projective.TensorIntegration
+import AlgebraicGeometry.DivisorClass.Chern.CovectorTensorProjection
+import AlgebraicGeometry.DivisorClass.Chern.Projective.TensorIntegration
 
 /-! # Rough Energy Density -/
 

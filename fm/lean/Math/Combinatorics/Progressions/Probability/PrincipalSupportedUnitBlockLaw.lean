@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AllocatedResidueInterpolationMixture
+import Combinatorics.Progressions.Lattices.AllocatedResidueInterpolationMixture
 
 namespace OAI
 

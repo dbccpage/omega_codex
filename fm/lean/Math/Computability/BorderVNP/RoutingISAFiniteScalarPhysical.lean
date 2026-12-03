@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISAFiniteScalarBatch
-import computability.border_vnp.FiniteScalarLibrarySign
+import Computability.BorderVNP.RoutingISAFiniteScalarBatch
+import Computability.BorderVNP.FiniteScalarLibrarySign
 
 /-! # The native scalar suffix with the actual finite-field routine installed
 

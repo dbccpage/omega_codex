@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.DyadicSieve
+import NumberTheory.GaussianMoat.DyadicSieve
 
 namespace OAI
 

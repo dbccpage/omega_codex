@@ -1,4 +1,4 @@
-import analysis.finite_factor.sampling.Fourier
+import Analysis.FiniteFactor.Sampling.Fourier
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 import Mathlib.Algebra.Ring.GeomSum
 

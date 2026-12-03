@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrdinalSlots
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathVisitProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrdinalSlots
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathVisitProgram
 
 namespace OAI
 

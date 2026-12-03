@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.SignedProgramFields
-import linear_algebra.spectral_books.signed_program.SignedProgramUnary
+import LinearAlgebra.SpectralBooks.SignedProgramFields
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramUnary
 
 /-! # Unique local certificates for decoding the signed machine -/
 

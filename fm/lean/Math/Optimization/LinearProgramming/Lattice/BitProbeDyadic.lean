@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.BitProbeTrace
+import Optimization.LinearProgramming.Lattice.BitProbeTrace
 
 /-! The continuation's signed numerator, denominator, and chronological row at every bisection. -/
 namespace OAI

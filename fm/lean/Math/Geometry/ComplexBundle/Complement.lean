@@ -1,5 +1,5 @@
-import geometry.complex_bundle.Kernel
-import geometry.complex_bundle.Orthonormal
+import Geometry.ComplexBundle.Kernel
+import Geometry.ComplexBundle.Orthonormal
 
 namespace OAI
 

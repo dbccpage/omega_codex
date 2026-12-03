@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.DenseFamilyIsometry
-import analysis.kadison_similarity.tensor.MultiplicityClassification
+import Analysis.KadisonSimilarity.Representation.DenseFamilyIsometry
+import Analysis.KadisonSimilarity.Tensor.MultiplicityClassification
 
 namespace OAI
 

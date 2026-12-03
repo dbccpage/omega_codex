@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.StablePolynomials
+import MathematicalPhysics.Heisenberg.StablePolynomials
 
 namespace OAI
 

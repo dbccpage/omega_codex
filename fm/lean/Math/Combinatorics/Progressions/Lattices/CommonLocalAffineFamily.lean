@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.MarkedUnitOrbit
-import combinatorics.progressions.fourier.QuadraticLocalFrequency
+import Combinatorics.Progressions.Estimates.MarkedUnitOrbit
+import Combinatorics.Progressions.Fourier.QuadraticLocalFrequency
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.CompactCircleResidual
-import measure_theory.falconer.geometry.CompactMultiplierScale
-import measure_theory.falconer.angular.AngularNonstationary
+import MeasureTheory.Falconer.Angular.CompactCircleResidual
+import MeasureTheory.Falconer.Geometry.CompactMultiplierScale
+import MeasureTheory.Falconer.Angular.AngularNonstationary
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.ArithmeticRootIdentification
-import number_theory.joint_dickman.counting.BlockSquareHits
-import number_theory.joint_dickman.arithmetic.SquarefreeQuotientSite
+import NumberTheory.JointDickman.Amplification.ArithmeticRootIdentification
+import NumberTheory.JointDickman.Counting.BlockSquareHits
+import NumberTheory.JointDickman.Arithmetic.SquarefreeQuotientSite
 
 namespace OAI
 

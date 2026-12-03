@@ -1,5 +1,5 @@
-import geometry.rcd.transport.LocalSmoothEntropy
-import geometry.rcd.heat.HeatNonlinearPairingDerivative
+import Geometry.RCD.Transport.LocalSmoothEntropy
+import Geometry.RCD.Heat.HeatNonlinearPairingDerivative
 
 namespace OAI
 

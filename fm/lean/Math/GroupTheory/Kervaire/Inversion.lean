@@ -1,4 +1,4 @@
-import group_theory.kervaire.Conjugation
+import GroupTheory.Kervaire.Conjugation
 
 namespace OAI
 

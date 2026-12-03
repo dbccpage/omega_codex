@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereCovectorRestriction
-import geometry.nodal_sets.elliptic.SeedLogarithmicBranch
+import Geometry.NodalSets.Charts.SphereCovectorRestriction
+import Geometry.NodalSets.Elliptic.SeedLogarithmicBranch
 
 namespace OAI
 

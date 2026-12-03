@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.GroupedCharactersPrimitive
+import NumberTheory.Ostmann.Supply.GroupedCharactersPrimitive
 
 namespace OAI
 

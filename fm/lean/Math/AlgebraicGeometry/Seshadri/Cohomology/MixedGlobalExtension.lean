@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.TensorDivision
-import algebraic_geometry.seshadri.cohomology.MixedLocalExtension
+import AlgebraicGeometry.Seshadri.Sheaves.TensorDivision
+import AlgebraicGeometry.Seshadri.Cohomology.MixedLocalExtension
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.haar.HaarFrobeniusGeometry
-import probability.invariant_ising.haar.HaarGroupTopology
+import Probability.InvariantIsing.Haar.HaarFrobeniusGeometry
+import Probability.InvariantIsing.Haar.HaarGroupTopology
 
 namespace OAI
 

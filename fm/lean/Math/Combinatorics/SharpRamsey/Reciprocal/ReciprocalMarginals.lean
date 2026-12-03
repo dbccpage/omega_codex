@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.parameters.EndpointScales
+import Combinatorics.SharpRamsey.Parameters.EndpointScales
 
 namespace OAI
 

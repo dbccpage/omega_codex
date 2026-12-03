@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.functional.GeometricQuadraticMass
-import geometry.taming_compatibility.differential_forms.GeometricVolumeGrowth
-import geometry.taming_compatibility.charts.RiemannianChartPowerMass
+import Geometry.TamingCompatibility.Functional.GeometricQuadraticMass
+import Geometry.TamingCompatibility.DifferentialForms.GeometricVolumeGrowth
+import Geometry.TamingCompatibility.Charts.RiemannianChartPowerMass
 
 namespace OAI
 

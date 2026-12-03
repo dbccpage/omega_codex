@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSplitModulusBound
-import number_theory.ostmann.zero_density.PageRegularAverage
+import NumberTheory.Ostmann.Arithmetic.MovingSplitModulusBound
+import NumberTheory.Ostmann.ZeroDensity.PageRegularAverage
 
 namespace OAI
 

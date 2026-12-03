@@ -1,4 +1,4 @@
-import analysis.rotation_weights.Rounding
+import Analysis.RotationWeights.Rounding
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.NetworkEmissionBounds
+import Computability.QuantumFactoring.NetworkEmissionBounds
 
 namespace OAI
 

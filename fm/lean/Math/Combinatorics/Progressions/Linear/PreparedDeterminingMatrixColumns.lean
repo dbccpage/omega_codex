@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedDilatedDeterminingSlots
+import Combinatorics.Progressions.Estimates.PreparedDilatedDeterminingSlots
 
 namespace OAI
 

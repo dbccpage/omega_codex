@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.dictionary.InverseMarkedReferenceEnergy
-import number_theory.dirichlet_l.dictionary.InverseAssignedCount
+import NumberTheory.DirichletL.Dictionary.InverseMarkedReferenceEnergy
+import NumberTheory.DirichletL.Dictionary.InverseAssignedCount
 
 namespace OAI
 

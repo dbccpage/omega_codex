@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.regularity.MinMax
-import analysis.biholder_transport.convexity.BoundedConvexSecant
+import Analysis.BiholderTransport.Regularity.MinMax
+import Analysis.BiholderTransport.Convexity.BoundedConvexSecant
 
 namespace OAI
 

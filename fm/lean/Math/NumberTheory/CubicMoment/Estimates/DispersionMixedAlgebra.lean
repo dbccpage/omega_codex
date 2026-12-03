@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.DispersionAlgebra
-import number_theory.cubic_moment.angular.AngularLatticeModel
+import NumberTheory.CubicMoment.Estimates.DispersionAlgebra
+import NumberTheory.CubicMoment.Angular.AngularLatticeModel
 
 namespace OAI
 

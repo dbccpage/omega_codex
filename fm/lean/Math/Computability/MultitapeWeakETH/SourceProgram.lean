@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.SwitchOrdinal
-import computability.multitape_weak_eth.LeafSyntax
+import Computability.MultitapeWeakETH.SwitchOrdinal
+import Computability.MultitapeWeakETH.LeafSyntax
 
 /-! # Original factors on the actual sparse traversal and compression tapes -/
 

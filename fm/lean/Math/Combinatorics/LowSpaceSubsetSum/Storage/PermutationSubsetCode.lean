@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.compression.CompressionDomains
-import combinatorics.low_space_subset_sum.separators.StoredSeparatorQueries
-import combinatorics.low_space_subset_sum.representation.RepresentationSamplerCoupling
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionDomains
+import Combinatorics.LowSpaceSubsetSum.Separators.StoredSeparatorQueries
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationSamplerCoupling
 
 namespace OAI
 

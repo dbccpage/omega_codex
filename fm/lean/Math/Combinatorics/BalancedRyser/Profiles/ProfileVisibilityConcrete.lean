@@ -1,7 +1,7 @@
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.profiles.Profile
-import combinatorics.balanced_ryser.profiles.ProfilePoissonLemmas
-import combinatorics.balanced_ryser.profiles.ProfileVisibility
+import Combinatorics.BalancedRyser.Profiles.Profile
+import Combinatorics.BalancedRyser.Profiles.ProfilePoissonLemmas
+import Combinatorics.BalancedRyser.Profiles.ProfileVisibility
 
 namespace OAI
 

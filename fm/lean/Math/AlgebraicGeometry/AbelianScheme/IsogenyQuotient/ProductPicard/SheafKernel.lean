@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.SheafMap
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.SheafMap
 import Mathlib.CategoryTheory.Sites.LocallyInjective
 
 /-! # Sheaf Kernel -/

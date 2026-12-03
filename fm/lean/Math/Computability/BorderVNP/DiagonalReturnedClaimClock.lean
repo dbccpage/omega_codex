@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeTallyClock
-import computability.border_vnp.DiagonalPositiveFinishInput
+import Computability.BorderVNP.DiagonalNativeTallyClock
+import Computability.BorderVNP.DiagonalPositiveFinishInput
 
 /-! # Signed tally time and serialized words on every returning shared claim -/
 

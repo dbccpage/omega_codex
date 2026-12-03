@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.RationalSectionRestriction
-import algebraic_geometry.divisors.line_bundles.line_bundle.Intersection
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.RationalSectionRestriction
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.Intersection
 
 /-! # Canonical Rational Restriction -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.dyadic.ConditionalMoments
+import Probability.GaussianInformation.Dyadic.ConditionalMoments
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Set

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RectangularDetExpansion
-import combinatorics.progressions.linear.MatrixSupInverse
+import Combinatorics.Progressions.Estimates.RectangularDetExpansion
+import Combinatorics.Progressions.Linear.MatrixSupInverse
 
 namespace OAI
 

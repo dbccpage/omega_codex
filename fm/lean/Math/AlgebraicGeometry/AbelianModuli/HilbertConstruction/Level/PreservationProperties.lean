@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.MorphismPreservationParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.MorphismPreservationParameters
 
 /-! # Preservation Properties -/
 

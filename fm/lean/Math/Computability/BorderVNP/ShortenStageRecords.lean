@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenCatalogCertificates
-import computability.border_vnp.ShortenRetainedLoadStep
+import Computability.BorderVNP.ShortenCatalogCertificates
+import Computability.BorderVNP.ShortenRetainedLoadStep
 
 /-!
 # Keeping both physical record bounds on the selected stage path

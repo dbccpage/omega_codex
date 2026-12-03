@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalEnrichedOriginalRowOuter
-import computability.border_vnp.PackedHistoryNormalizedGrid
-import computability.border_vnp.PackedTerminalGroupedHosts
-import computability.border_vnp.PackedTerminalRoutingFields
+import Computability.BorderVNP.DiagonalEnrichedOriginalRowOuter
+import Computability.BorderVNP.PackedHistoryNormalizedGrid
+import Computability.BorderVNP.PackedTerminalGroupedHosts
+import Computability.BorderVNP.PackedTerminalRoutingFields
 
 /-! # Original site selectors on the actual selected machine above the wired grid
 

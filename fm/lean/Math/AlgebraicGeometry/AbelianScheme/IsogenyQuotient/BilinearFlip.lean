@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.BilinearPullbackAdjunction
-import algebraic_geometry.picard.poincare_bundle.line.Fibers
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.BilinearPullbackAdjunction
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Fibers
 
 /-! # Bilinear Flip -/
 

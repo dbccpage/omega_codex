@@ -1,7 +1,7 @@
-import combinatorics.hadwiger_matching.SmallBranches
-import combinatorics.hadwiger_matching.BranchGeometry
-import combinatorics.hadwiger_matching.PairingExtension
-import combinatorics.hadwiger_matching.BasicMatching
+import Combinatorics.HadwigerMatching.SmallBranches
+import Combinatorics.HadwigerMatching.BranchGeometry
+import Combinatorics.HadwigerMatching.PairingExtension
+import Combinatorics.HadwigerMatching.BasicMatching
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.NormalizedPiMeasures
-import number_theory.prime_packets.AmbientLeaves
+import NumberTheory.DukePrimeDegree.Geometry.NormalizedPiMeasures
+import NumberTheory.PrimePackets.AmbientLeaves
 
 namespace OAI
 

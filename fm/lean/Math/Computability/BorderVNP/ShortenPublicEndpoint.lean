@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedDeckScoreCost
+import Computability.BorderVNP.PackedDeckScoreCost
 
 /-!
 # Batched lookup of the two old sites of each cable

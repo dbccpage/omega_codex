@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.PrimeCount
-import number_theory.ordinary_correlations.absolute_defect.CharacterModulation
-import number_theory.ordinary_correlations.absolute_defect.Bump
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrimeCount
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.CharacterModulation
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Bump
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.ActualErrorSource
+import Analysis.LipschitzHilbert.Estimates.ActualErrorSource
 import Mathlib.Analysis.Normed.Module.Basic
 
 namespace OAI

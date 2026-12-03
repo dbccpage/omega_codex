@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.LinearRadialFits
-import geometry.rcd.coordinates.RadialFrameChange
+import Geometry.RCD.Coordinates.LinearRadialFits
+import Geometry.RCD.Coordinates.RadialFrameChange
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.CaseOne
+import Analysis.LienardCycles.CaseOne
 
 namespace OAI
 

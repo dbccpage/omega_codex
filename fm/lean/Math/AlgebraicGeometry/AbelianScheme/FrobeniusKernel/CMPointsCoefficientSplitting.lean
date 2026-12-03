@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ChosenLabels
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Integral
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ChosenLabels
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Integral
 
 /-! # CM Points Coefficient Splitting -/
 

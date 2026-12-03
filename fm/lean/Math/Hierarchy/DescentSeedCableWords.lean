@@ -1,4 +1,4 @@
-import hierarchy.DescentSeedSiteIndex
+import Hierarchy.DescentSeedSiteIndex
 
 namespace OAI
 /-! # Immutable identifiers and cable fields for a stacked copy of the original graph -/

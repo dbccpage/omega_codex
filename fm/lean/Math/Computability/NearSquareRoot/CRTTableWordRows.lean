@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledBenesRaw
-import computability.integer_multiplication.carry.Shrink
+import Computability.NearSquareRoot.CRTControlledBenesRaw
+import Computability.IntegerMultiplication.Carry.Shrink
 
 /-! # Converting a unary axis table into a raw Beneš word table -/
 

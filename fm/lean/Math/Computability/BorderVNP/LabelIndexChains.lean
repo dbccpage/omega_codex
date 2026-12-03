@@ -1,5 +1,5 @@
-import computability.border_vnp.LabelIndex
-import computability.border_vnp.CubeLabelISANodes
+import Computability.BorderVNP.LabelIndex
+import Computability.BorderVNP.CubeLabelISANodes
 
 /-! # Exact incident lists in the compressed chooser directory -/
 

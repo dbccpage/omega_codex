@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.LeftNum
+import Combinatorics.KMedianRecovery.Recovery.LeftNum
 
 namespace OAI
 

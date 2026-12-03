@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawCompiler
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawCompiler
 
 namespace OAI
 

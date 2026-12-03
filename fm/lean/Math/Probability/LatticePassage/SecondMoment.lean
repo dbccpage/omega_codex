@@ -1,6 +1,6 @@
-import probability.lattice_passage.NaturalMoment
-import probability.lattice_passage.EdgeInfluence
-import probability.lattice_passage.MetricCalibration
+import Probability.LatticePassage.NaturalMoment
+import Probability.LatticePassage.EdgeInfluence
+import Probability.LatticePassage.MetricCalibration
 import Mathlib.MeasureTheory.Function.L2Space
 
 namespace OAI

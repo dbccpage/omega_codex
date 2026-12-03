@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.machines.FinalCNFStream
+import Combinatorics.IndependentSets.Machines.FinalCNFStream
 
 namespace OAI
 

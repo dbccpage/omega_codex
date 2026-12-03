@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.ClosedFixed
-import analysis.pde.elliptic.boundary.chart.Coverage
+import Analysis.PDE.Elliptic.Boundary.ClosedFixed
+import Analysis.PDE.Elliptic.Boundary.Chart.Coverage
 
 /-! Full C²,α control on the closed sublevel set near a regular boundary
 point. The chart, its bounds, and all approach estimates are derived. -/

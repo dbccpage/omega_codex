@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.LocalGroupSourceQuery
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.LocalGroupSourceQuery
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

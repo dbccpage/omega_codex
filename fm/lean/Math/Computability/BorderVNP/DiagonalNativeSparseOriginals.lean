@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeSparseProtection
-import computability.border_vnp.CellPacketSupplementalPrepare
+import Computability.BorderVNP.DiagonalNativeSparseProtection
+import Computability.BorderVNP.CellPacketSupplementalPrepare
 
 /-! # Genuine descriptor and private-body sources remain outside the RLE stores -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.QuarticPrimitiveGowers
+import Combinatorics.Progressions.Estimates.QuarticPrimitiveGowers
 
 namespace OAI
 

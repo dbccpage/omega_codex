@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.TracePrimitivePlateau
-import analysis.circle_domains.sobolev.IncrementDerivativeBound
+import Analysis.CircleDomains.Rigidity.TracePrimitivePlateau
+import Analysis.CircleDomains.Sobolev.IncrementDerivativeBound
 
 namespace OAI
 

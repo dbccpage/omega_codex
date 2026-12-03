@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.MulLeftPow
+import RepresentationTheory.VertexAlgebra.MulLeftPow
 
 namespace OAI
 

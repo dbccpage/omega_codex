@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.FixedPivotHYEnergy
-import number_theory.ostmann.construction.ConstituentFamilyEnergy
+import NumberTheory.Ostmann.Construction.FixedPivotHYEnergy
+import NumberTheory.Ostmann.Construction.ConstituentFamilyEnergy
 
 namespace OAI
 

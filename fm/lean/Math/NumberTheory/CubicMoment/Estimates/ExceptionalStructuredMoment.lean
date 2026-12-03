@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.FirstUnweightedStructuredMoment
-import number_theory.cubic_moment.estimates.BalancedUnweightedStructuredMoment
+import NumberTheory.CubicMoment.Estimates.FirstUnweightedStructuredMoment
+import NumberTheory.CubicMoment.Estimates.BalancedUnweightedStructuredMoment
 
 namespace OAI
 

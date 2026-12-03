@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafScopeResourceBoundsReachable
-import algorithms.subexponential_sat.sqrt_log.LeafScopeResourceBoundsPolylog
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafScopeResourceBoundsReachable
+import Algorithms.SubexponentialSAT.SqrtLog.LeafScopeResourceBoundsPolylog
 
 namespace OAI.Algorithms
 

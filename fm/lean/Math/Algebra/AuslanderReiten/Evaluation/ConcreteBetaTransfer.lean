@@ -1,8 +1,8 @@
-import algebra.auslander_reiten.resolutions.ConcreteNativeResolution
-import algebra.auslander_reiten.bar.ConcreteBarFreeAugmentation
-import algebra.auslander_reiten.coordinates.TensorNormalizedTop
-import algebra.auslander_reiten.evaluation.TensorTwistEvaluation
-import algebra.auslander_reiten.resolutions.EvaluatedResolutionTerms
+import Algebra.AuslanderReiten.Resolutions.ConcreteNativeResolution
+import Algebra.AuslanderReiten.Bar.ConcreteBarFreeAugmentation
+import Algebra.AuslanderReiten.Coordinates.TensorNormalizedTop
+import Algebra.AuslanderReiten.Evaluation.TensorTwistEvaluation
+import Algebra.AuslanderReiten.Resolutions.EvaluatedResolutionTerms
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.algebras.TensorRadical
+import Algebra.AuslanderReiten.Algebras.TensorRadical
 import Mathlib.RingTheory.TensorProduct.Pi
 import Mathlib.RingTheory.Flat.Basic
 import Mathlib.LinearAlgebra.Basis.VectorSpace

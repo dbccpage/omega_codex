@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireCursorReplay
-import hierarchy.TaggedWideTimeOccupancy
+import Hierarchy.TaggedWireCursorReplay
+import Hierarchy.TaggedWideTimeOccupancy
 
 namespace OAI
 /-! # Native memories and calendar dates of the replayed prefix cursors -/

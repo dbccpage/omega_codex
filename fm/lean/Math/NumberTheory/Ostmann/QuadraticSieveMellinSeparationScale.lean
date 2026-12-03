@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveMellinSeparationGcd
+import NumberTheory.Ostmann.QuadraticSieveMellinSeparationGcd
 
 namespace OAI
 

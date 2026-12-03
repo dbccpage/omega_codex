@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.IntegralConvolutionTheorem
-import linear_algebra.finite_fourier.IntegralTensorBound
-import linear_algebra.finite_fourier.GridUpper
-import linear_algebra.finite_fourier.CyclicBounds
+import LinearAlgebra.FiniteFourier.IntegralConvolutionTheorem
+import LinearAlgebra.FiniteFourier.IntegralTensorBound
+import LinearAlgebra.FiniteFourier.GridUpper
+import LinearAlgebra.FiniteFourier.CyclicBounds
 
 /-! # Unconditional upper bounds for finite abelian Fourier transforms
 

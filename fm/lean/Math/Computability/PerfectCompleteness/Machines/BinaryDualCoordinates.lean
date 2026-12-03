@@ -1,8 +1,8 @@
 import Mathlib.LinearAlgebra.Basis.Defs
 import Mathlib.LinearAlgebra.Dimension.Free
 import Mathlib.LinearAlgebra.Dual.Defs
-import computability.perfect_completeness.algebra.OutputCharacters
-import computability.perfect_completeness.foundations.QuarterBalanceLemmas
+import Computability.PerfectCompleteness.Algebra.OutputCharacters
+import Computability.PerfectCompleteness.Foundations.QuarterBalanceLemmas
 
 namespace OAI
 

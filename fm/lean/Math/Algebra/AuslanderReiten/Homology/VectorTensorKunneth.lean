@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.homology.VectorComplexSplitting
-import algebra.auslander_reiten.homology.BifunctorHomotopyEquiv
+import Algebra.AuslanderReiten.Homology.VectorComplexSplitting
+import Algebra.AuslanderReiten.Homology.BifunctorHomotopyEquiv
 import Mathlib.Algebra.Category.ModuleCat.Colimits
 import Mathlib.Algebra.Category.ModuleCat.Products
 

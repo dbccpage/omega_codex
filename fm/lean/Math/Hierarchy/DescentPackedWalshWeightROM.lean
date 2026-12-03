@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedWalshWeights
-import hierarchy.DescentPackedWalshLayout
+import Hierarchy.DescentPackedWalshWeights
+import Hierarchy.DescentPackedWalshLayout
 
 namespace OAI
 /-! # The fixed gain and normalization dictionaries of one local Walsh reduction -/

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.BicommutantRange
-import analysis.commutator.FactorCorner
-import analysis.commutator.VonNeumannCStar
+import Analysis.Commutator.BicommutantRange
+import Analysis.Commutator.FactorCorner
+import Analysis.Commutator.VonNeumannCStar
 
 namespace OAI
 

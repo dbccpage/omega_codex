@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ProductRetainedStrip
-import measure_theory.falconer.recursion.InheritedEligibleWitness
+import MeasureTheory.Falconer.Recursion.ProductRetainedStrip
+import MeasureTheory.Falconer.Recursion.InheritedEligibleWitness
 
 namespace OAI
 

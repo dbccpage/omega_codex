@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.FirstPaperSuccessEvent
+import Combinatorics.ContingencyTables.Sampling.FirstPaperSuccessEvent
 
 namespace OAI
 

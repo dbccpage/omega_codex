@@ -1,5 +1,5 @@
-import hierarchy.DescentStageCopyRoom
-import hierarchy.DescentPrivateDonorBillNumbers
+import Hierarchy.DescentStageCopyRoom
+import Hierarchy.DescentPrivateDonorBillNumbers
 
 namespace OAI
 /-! # Uniform address rates for the actual cofinal degree and host schedule -/

@@ -1,7 +1,7 @@
-import geometry.rcd.metric.UniformInteriorLocalMass
-import geometry.rcd.transport.MeasuredTransportValues
-import geometry.rcd.metric.MeasuredEndpointLimit
-import geometry.rcd.metric.FiniteMeasureClosedBound
+import Geometry.RCD.Metric.UniformInteriorLocalMass
+import Geometry.RCD.Transport.MeasuredTransportValues
+import Geometry.RCD.Metric.MeasuredEndpointLimit
+import Geometry.RCD.Metric.FiniteMeasureClosedBound
 
 namespace OAI
 

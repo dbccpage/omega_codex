@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateAmplitudePriorStates
-import number_theory.ostmann.characters.TemplateConstituentNorm
+import NumberTheory.Ostmann.Characters.TemplateAmplitudePriorStates
+import NumberTheory.Ostmann.Characters.TemplateConstituentNorm
 
 namespace OAI
 

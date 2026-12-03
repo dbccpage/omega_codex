@@ -1,7 +1,7 @@
-import computability.border_vnp.ResidueEntryField
-import computability.quantum_factoring.ArithmeticPredicates
-import computability.quantum_factoring.BooleanFold
-import computability.vpvnp.PolynomialBounds
+import Computability.BorderVNP.ResidueEntryField
+import Computability.QuantumFactoring.ArithmeticPredicates
+import Computability.QuantumFactoring.BooleanFold
+import Computability.VPVNP.PolynomialBounds
 
 /-! # Binary selection of residue basis elements and linear projections
 

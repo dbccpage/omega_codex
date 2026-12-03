@@ -1,9 +1,9 @@
-import computability.near_square_root.CRTPositionBorrowRows
-import computability.near_square_root.CRTControlledSizes
-import computability.near_square_root.CRTControlledTrimmed
-import computability.near_square_root.CRTControlledResidues
-import computability.integer_multiplication.staff.Nat
-import computability.integer_multiplication.strip.Steps
+import Computability.NearSquareRoot.CRTPositionBorrowRows
+import Computability.NearSquareRoot.CRTControlledSizes
+import Computability.NearSquareRoot.CRTControlledTrimmed
+import Computability.NearSquareRoot.CRTControlledResidues
+import Computability.IntegerMultiplication.Staff.Nat
+import Computability.IntegerMultiplication.Strip.Steps
 
 /-! # A compiled residue pass between three contiguous chunks
 

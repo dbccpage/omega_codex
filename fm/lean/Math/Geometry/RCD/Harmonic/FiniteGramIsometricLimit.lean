@@ -1,10 +1,10 @@
-import geometry.rcd.harmonic.FiniteHarmonicLimits
-import geometry.rcd.sobolev.HarmonicEnergyRigidity
-import geometry.rcd.sobolev.SumEnergyConvergence
-import geometry.rcd.sobolev.SobolevSumValueConvergence
-import geometry.rcd.coordinates.EuclideanCovectorIsometry
-import geometry.rcd.harmonic.FiniteMeasuredHarmonicSequence
-import geometry.rcd.coordinates.UnitCoordinateDirections
+import Geometry.RCD.Harmonic.FiniteHarmonicLimits
+import Geometry.RCD.Sobolev.HarmonicEnergyRigidity
+import Geometry.RCD.Sobolev.SumEnergyConvergence
+import Geometry.RCD.Sobolev.SobolevSumValueConvergence
+import Geometry.RCD.Coordinates.EuclideanCovectorIsometry
+import Geometry.RCD.Harmonic.FiniteMeasuredHarmonicSequence
+import Geometry.RCD.Coordinates.UnitCoordinateDirections
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.MeshContraction
+import Topology.ArtinGroups.ParabolicIntersections.MeshContraction
 
 namespace OAI
 

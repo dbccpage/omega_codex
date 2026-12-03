@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.FunctionMultiplication
-import analysis.differential_forms.manifold.LocallyConstant
+import Analysis.DifferentialForms.Manifold.FunctionMultiplication
+import Analysis.DifferentialForms.Manifold.LocallyConstant
 import Mathlib.Geometry.Manifold.Sheaf.Smooth
 
 /-! # Smooth Scalar Form -/

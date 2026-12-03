@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.StalkDifferentials
-import algebraic_geometry.intersection_theory.projection_formula.stalk.OverScalars
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.StalkDifferentials
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.OverScalars
 
 /-! # Equal Dimension Etale -/
 

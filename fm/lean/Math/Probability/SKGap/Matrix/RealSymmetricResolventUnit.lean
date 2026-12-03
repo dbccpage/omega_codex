@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.TruncationGoodSet
-import probability.sk_gap.localization.IntegralAbsSet
+import Probability.SKGap.Localization.TruncationGoodSet
+import Probability.SKGap.Localization.IntegralAbsSet
 
 namespace OAI
 

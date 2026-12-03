@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsBundleWidthScatter
-import computability.vpvnp.CompressorRecordsBundleRoleIndex
+import Computability.VPVNP.CompressorRecordsBundleWidthScatter
+import Computability.VPVNP.CompressorRecordsBundleRoleIndex
 
 /-!
 # Absolute role-table identifiers in dense CD piece order

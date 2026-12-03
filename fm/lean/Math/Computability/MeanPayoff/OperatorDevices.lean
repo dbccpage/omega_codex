@@ -1,4 +1,4 @@
-import computability.mean_payoff.LoopDevices
+import Computability.MeanPayoff.LoopDevices
 
 namespace OAI
 

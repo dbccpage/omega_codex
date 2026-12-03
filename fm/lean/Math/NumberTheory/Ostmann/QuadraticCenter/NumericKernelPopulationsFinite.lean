@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.KernelFiberSelection
-import number_theory.ostmann.quadratic_center.RootCollisionRootSets
+import NumberTheory.Ostmann.QuadraticCenter.KernelFiberSelection
+import NumberTheory.Ostmann.QuadraticCenter.RootCollisionRootSets
 
 namespace OAI
 

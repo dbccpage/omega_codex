@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.CokernelCharacterWitness
-import combinatorics.progressions.fourier.IndependentCharacterEvents
+import Combinatorics.Progressions.Fourier.CokernelCharacterWitness
+import Combinatorics.Progressions.Fourier.IndependentCharacterEvents
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import combinatorics.sunflower.Comparison
-import combinatorics.sunflower.Copy
-import combinatorics.sunflower.placement.Rules
-import combinatorics.sunflower.PositiveFilter
+import Combinatorics.Sunflower.Comparison
+import Combinatorics.Sunflower.Copy
+import Combinatorics.Sunflower.Placement.Rules
+import Combinatorics.Sunflower.PositiveFilter
 
 /-! # Uniform controlled tests for the planar anchor rules
 

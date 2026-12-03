@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.cech.AugmentationMap
-import algebraic_geometry.hilbert_scheme.presentations.cech.TermTensorInclusion
-import algebraic_geometry.hilbert_scheme.presentations.cech.Singleton
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.AugmentationMap
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.TermTensorInclusion
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.Singleton
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 
 /-! # Section Map -/

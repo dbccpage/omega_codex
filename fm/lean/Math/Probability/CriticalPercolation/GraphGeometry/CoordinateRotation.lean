@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.MovingStrips
+import Probability.CriticalPercolation.GraphGeometry.MovingStrips
 
 namespace OAI
 

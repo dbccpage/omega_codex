@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.bounded_open.SectionPresheaf
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.SectionPresheaf
 
 /-! # Support -/
 

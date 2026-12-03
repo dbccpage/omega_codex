@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedSeedSchedule
-import computability.border_vnp.DiagonalEnrichedSiteWiring
+import Computability.BorderVNP.DiagonalSignedSeedSchedule
+import Computability.BorderVNP.DiagonalEnrichedSiteWiring
 
 /-! # The signed query network before the actual later literals and field advice -/
 

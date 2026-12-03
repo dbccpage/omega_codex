@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.PairApproximation
-import group_theory.polycyclic_recognition.algebra.InverseCoupling
-import group_theory.polycyclic_recognition.algebra.GeodesicWords
+import GroupTheory.PolycyclicRecognition.Algebra.PairApproximation
+import GroupTheory.PolycyclicRecognition.Algebra.InverseCoupling
+import GroupTheory.PolycyclicRecognition.Algebra.GeodesicWords
 
 namespace OAI
 

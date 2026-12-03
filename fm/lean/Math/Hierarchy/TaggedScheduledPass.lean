@@ -1,6 +1,6 @@
-import hierarchy.TaggedDigitSequence
-import hierarchy.TaggedPassSockets
-import hierarchy.TaggedRadixPassCost
+import Hierarchy.TaggedDigitSequence
+import Hierarchy.TaggedPassSockets
+import Hierarchy.TaggedRadixPassCost
 
 namespace OAI
 /-! # The native stage at each position of the finite radix schedule -/

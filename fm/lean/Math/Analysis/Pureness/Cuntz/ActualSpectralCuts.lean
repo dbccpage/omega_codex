@@ -1,5 +1,5 @@
-import analysis.pureness.divisibility.CutoffRank
-import analysis.pureness.cuntz.SmoothedIntegerCuts
+import Analysis.Pureness.Divisibility.CutoffRank
+import Analysis.Pureness.Cuntz.SmoothedIntegerCuts
 
 namespace OAI
 namespace CuntzPureness

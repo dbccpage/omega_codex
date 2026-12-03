@@ -1,5 +1,5 @@
-import algebraic_geometry.albanese.construction.SegreLocal
-import algebraic_geometry.albanese.construction.SegreAffineRing
+import AlgebraicGeometry.Albanese.Construction.SegreLocal
+import AlgebraicGeometry.Albanese.Construction.SegreAffineRing
 
 /-! # Segre Tensor Chart -/
 

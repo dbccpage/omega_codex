@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.IntervalEmbeddingFamilyCodes
+import SetTheory.PartitionPrinciple.Geometry.IntervalEmbeddingFamilyCodes
 
 namespace OAI
 

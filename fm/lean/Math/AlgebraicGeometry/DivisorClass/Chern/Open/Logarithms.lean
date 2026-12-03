@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.Logarithms
+import AlgebraicGeometry.DivisorClass.Chern.Logarithms
 import Mathlib.Topology.ContinuousOn
 
 /-! # Logarithms -/

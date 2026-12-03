@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.Cast.Order.Field
-import number_theory.ostmann.quadratic.QuadraticSieveInitial
+import NumberTheory.Ostmann.Quadratic.QuadraticSieveInitial
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.RationalPeriod
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.IntegralMaps
+import AlgebraicGeometry.AbelianScheme.TateComparison.RationalPeriod
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.IntegralMaps
 
 /-! # Rational Period Naturality -/
 

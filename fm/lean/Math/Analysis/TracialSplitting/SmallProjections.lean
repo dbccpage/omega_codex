@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.FullProjections
+import Analysis.TracialSplitting.FullProjections
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationEntrySoundness
-import combinatorics.low_space_subset_sum.streams.DictionaryCompleted
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationEntrySoundness
+import Combinatorics.LowSpaceSubsetSum.Streams.DictionaryCompleted
 
 namespace OAI
 

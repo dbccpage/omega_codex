@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.GoodRetainedWordSum
-import number_theory.two_point.walks.WordSegments
-import number_theory.two_point.walks.TupleColumnWords
+import NumberTheory.TwoPoint.Bounds.GoodRetainedWordSum
+import NumberTheory.TwoPoint.Walks.WordSegments
+import NumberTheory.TwoPoint.Walks.TupleColumnWords
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.scheme.IdealOpenGenerator
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.IdealOpenGenerator
 import Mathlib.Topology.Sheaves.Stalks
 
 /-! # Ideal Away -/

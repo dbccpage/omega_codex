@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.SiegelWalfisz
+import NumberTheory.Jacobsthal.Estimates.SiegelWalfisz
 
 namespace OAI
 

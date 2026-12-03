@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.CompressionExternalTileOverlaps
-import set_theory.partition_principle.transfinite.GroundSerializedChronologyTimeEquality
+import SetTheory.PartitionPrinciple.Geometry.CompressionExternalTileOverlaps
+import SetTheory.PartitionPrinciple.Transfinite.GroundSerializedChronologyTimeEquality
 
 namespace OAI
 

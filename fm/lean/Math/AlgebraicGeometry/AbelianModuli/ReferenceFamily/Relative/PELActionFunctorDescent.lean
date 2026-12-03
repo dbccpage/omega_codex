@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.PELActionBaseChange
-import algebraic_geometry.abelian_moduli.reference_family.integral.ActionFunctorDescent
-import algebraic_geometry.abelian_moduli.reference_family.open.BaseRosatiCondition
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.PELActionBaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.ActionFunctorDescent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.BaseRosatiCondition
 
 /-! # PEL Action Functor Descent -/
 

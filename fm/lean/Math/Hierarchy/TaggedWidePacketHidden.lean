@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireRoutedPackets
-import hierarchy.TaggedWideTraceBits
-import hierarchy.TaggedWideHost
+import Hierarchy.TaggedWireRoutedPackets
+import Hierarchy.TaggedWideTraceBits
+import Hierarchy.TaggedWideHost
 
 namespace OAI
 /-! # Actual shared intermediate bond of the packet and its installed routing -/

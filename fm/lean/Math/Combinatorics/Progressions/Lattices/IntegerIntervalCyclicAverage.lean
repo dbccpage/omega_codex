@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.CyclicIntervalSampling
+import Combinatorics.Progressions.Sampling.CyclicIntervalSampling
 
 namespace OAI
 

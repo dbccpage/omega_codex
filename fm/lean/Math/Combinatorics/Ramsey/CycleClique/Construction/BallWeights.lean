@@ -1,6 +1,6 @@
-import combinatorics.ramsey.cycle_clique.construction.BallGrowth
-import combinatorics.ramsey.cycle_clique.construction.RamseyReduction
-import combinatorics.ramsey.cycle_clique.construction.Size
+import Combinatorics.Ramsey.CycleClique.Construction.BallGrowth
+import Combinatorics.Ramsey.CycleClique.Construction.RamseyReduction
+import Combinatorics.Ramsey.CycleClique.Construction.Size
 
 namespace OAI
 

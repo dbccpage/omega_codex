@@ -1,4 +1,4 @@
-import number_theory.power_free.QuarticBoxes
+import NumberTheory.PowerFree.QuarticBoxes
 
 namespace OAI
 

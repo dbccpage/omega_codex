@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.AmpleMultiplicationBundle
-import arithmetic_geometry.ordinary_locus.openness.PushforwardSections
-import arithmetic_geometry.ordinary_locus.openness.GlobalSectionDimension
+import ArithmeticGeometry.OrdinaryLocus.Openness.AmpleMultiplicationBundle
+import ArithmeticGeometry.OrdinaryLocus.Openness.PushforwardSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.GlobalSectionDimension
 
 /-! # Multiplication Hilbert Sections -/
 

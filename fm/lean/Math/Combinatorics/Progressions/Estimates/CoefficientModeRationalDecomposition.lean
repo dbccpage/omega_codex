@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.CoefficientModeDiagonalPolynomial
+import Combinatorics.Progressions.Polynomial.CoefficientModeDiagonalPolynomial
 
 namespace OAI
 

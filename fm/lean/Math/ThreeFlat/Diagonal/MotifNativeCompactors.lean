@@ -1,7 +1,7 @@
-import three_flat.diagonal.HistogramTileNetwork
-import three_flat.diagonal.MotifSelectorChecks
-import three_flat.routing.StableCompactNative
-import three_flat.routing.StableCompactionPadRows
+import ThreeFlat.Diagonal.HistogramTileNetwork
+import ThreeFlat.Diagonal.MotifSelectorChecks
+import ThreeFlat.Routing.StableCompactNative
+import ThreeFlat.Routing.StableCompactionPadRows
 
 namespace OAI
 /-! # Dyadic physical compactor templates for tile and histogram checks -/

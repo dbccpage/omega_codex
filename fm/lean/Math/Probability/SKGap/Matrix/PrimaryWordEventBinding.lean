@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.PrimaryQuenched
-import probability.sk_gap.stability.OrdinaryWordEvent
+import Probability.SKGap.Localization.PrimaryQuenched
+import Probability.SKGap.Stability.OrdinaryWordEvent
 
 namespace OAI
 

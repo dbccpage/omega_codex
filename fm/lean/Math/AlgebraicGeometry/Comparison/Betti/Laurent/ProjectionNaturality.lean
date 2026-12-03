@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.holomorphic.LaurentSplitting
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.LaurentSplitting
 import Mathlib.Analysis.Complex.Liouville
 
 /-! # Projection Naturality -/

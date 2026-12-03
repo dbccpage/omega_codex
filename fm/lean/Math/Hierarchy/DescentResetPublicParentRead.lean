@@ -1,6 +1,6 @@
-import hierarchy.DescentResetPublicWordLookup
-import hierarchy.DescentResetNativeLocalBefore
-import hierarchy.DescentResetTrunkMeta
+import Hierarchy.DescentResetPublicWordLookup
+import Hierarchy.DescentResetNativeLocalBefore
+import Hierarchy.DescentResetTrunkMeta
 
 namespace OAI
 /-! # The compact CPU results are the original trunk and direct parent ordinals -/

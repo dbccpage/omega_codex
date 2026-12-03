@@ -1,5 +1,5 @@
-import probability.sle.geometry.CenteredFutureSlit
-import probability.sle.loewner.CapacityRadiusBound
+import Probability.SLE.Geometry.CenteredFutureSlit
+import Probability.SLE.Loewner.CapacityRadiusBound
 
 namespace OAI
 

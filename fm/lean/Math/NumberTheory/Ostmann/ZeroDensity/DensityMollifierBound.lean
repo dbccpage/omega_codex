@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.DensityMollifierProduct
-import number_theory.ostmann.zero_density.DensityDetectorAnalytic
+import NumberTheory.Ostmann.ZeroDensity.DensityMollifierProduct
+import NumberTheory.Ostmann.ZeroDensity.DensityDetectorAnalytic
 
 namespace OAI
 

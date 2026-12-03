@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.UniformFixedCrossing
-import analysis.biholder_transport.regularity.UniformMixedBound
-import analysis.biholder_transport.regularity.UniformIntervalCrossing
-import analysis.biholder_transport.coordinates.ReverseIsotropicGain
+import Analysis.BiholderTransport.Geodesics.UniformFixedCrossing
+import Analysis.BiholderTransport.Regularity.UniformMixedBound
+import Analysis.BiholderTransport.Regularity.UniformIntervalCrossing
+import Analysis.BiholderTransport.Coordinates.ReverseIsotropicGain
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.projective.Neighborhoods
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.Neighborhoods
 
 /-! # Projective Affine Neighborhoods -/
 

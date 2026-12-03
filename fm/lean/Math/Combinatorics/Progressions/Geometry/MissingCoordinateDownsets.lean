@@ -1,5 +1,5 @@
 import Mathlib.Order.UpperLower.Basic
-import combinatorics.progressions.polynomial.TotalDegreeSplitDownsets
+import Combinatorics.Progressions.Polynomial.TotalDegreeSplitDownsets
 
 namespace OAI
 

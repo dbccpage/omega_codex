@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.pro_etale.Algebras
+import AlgebraicGeometry.FormalGeometry.Completion.ProEtale.Algebras
 
 /-! # Pro Etale Representation -/
 

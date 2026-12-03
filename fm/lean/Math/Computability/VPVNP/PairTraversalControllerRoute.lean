@@ -1,5 +1,5 @@
-import computability.vpvnp.PairTraversalControllerRead
-import computability.vpvnp.PairTraversalControllerCode
+import Computability.VPVNP.PairTraversalControllerRead
+import Computability.VPVNP.PairTraversalControllerCode
 
 /-!
 # Natural-number decisions of the traversal dispatcher

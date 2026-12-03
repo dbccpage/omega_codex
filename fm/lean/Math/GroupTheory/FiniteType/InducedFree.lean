@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.CategoryTheoryShortComplex
+import GroupTheory.FiniteType.CategoryTheoryShortComplex
 
 namespace OAI
 

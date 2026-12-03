@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.paths.CanonicalHighRatioVisit
-import number_theory.jacobsthal.paths.GeometricRegularWords
+import NumberTheory.Jacobsthal.Paths.CanonicalHighRatioVisit
+import NumberTheory.Jacobsthal.Paths.GeometricRegularWords
 
 namespace OAI
 

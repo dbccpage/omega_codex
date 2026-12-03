@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RegularLocalizationAverage
+import Analysis.KadisonKastler.RegularLocalizationAverage
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.relative.SubgroupFromParameter
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Relative.SubgroupFromParameter
 
 /-! # Subgroup From Parameter Model -/
 

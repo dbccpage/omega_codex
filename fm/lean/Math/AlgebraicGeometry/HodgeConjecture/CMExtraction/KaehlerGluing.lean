@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.Kaehler
-import analysis.differential_forms.manifold.ManifoldSheaf
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Kaehler
+import Analysis.DifferentialForms.Manifold.ManifoldSheaf
 
 /-! # Kaehler Gluing -/
 

@@ -1,5 +1,5 @@
-import computability.depth_three.AsymptoticBounds
-import computability.depth_three.ReversePathRecurrence
+import Computability.DepthThree.AsymptoticBounds
+import Computability.DepthThree.ReversePathRecurrence
 import Mathlib.Algebra.Order.Floor.Semiring
 import Mathlib.Data.Nat.Choose.Bounds
 import Mathlib.Algebra.Order.Archimedean.Real.Basic

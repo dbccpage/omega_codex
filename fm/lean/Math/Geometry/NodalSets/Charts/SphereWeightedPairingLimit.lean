@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Topology.UniformSpace.UniformConvergence
-import geometry.nodal_sets.charts.SphereReferenceMeasurePositive
+import Geometry.NodalSets.Charts.SphereReferenceMeasurePositive
 
 namespace OAI
 

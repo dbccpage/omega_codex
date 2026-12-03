@@ -1,4 +1,4 @@
-import hierarchy.DescentShortBookScan
+import Hierarchy.DescentShortBookScan
 
 namespace OAI
 /-! # Cost of computing the common host rank chart -/

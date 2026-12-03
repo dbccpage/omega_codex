@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedEpochs
-import hierarchy.DescentTerminalArity
+import Hierarchy.DescentNamedEpochs
+import Hierarchy.DescentTerminalArity
 
 namespace OAI
 /-! # Scalar arity in genuine terminal nodes of the named history -/

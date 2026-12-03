@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.cavity.CavityCovarianceComparison
-import probability.perceptron.cavity.CavityPerturbationCovariance
-import probability.perceptron.variational.GaussianBlock
+import Probability.Perceptron.Cavity.CavityCovarianceComparison
+import Probability.Perceptron.Cavity.CavityPerturbationCovariance
+import Probability.Perceptron.Variational.GaussianBlock
 
 namespace OAI
 

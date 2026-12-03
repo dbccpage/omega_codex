@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.ShiftTopEdgeBase
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.SmallTrace
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.ClosedPoint
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.Connected
-import number_theory.padic_hodge.integral_comparison.intrinsic.EtaleCoverTraceBase
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.ShiftTopEdgeBase
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.SmallTrace
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.ClosedPoint
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.Connected
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.EtaleCoverTraceBase
 
 /-! # Shift Serre Trace -/
 

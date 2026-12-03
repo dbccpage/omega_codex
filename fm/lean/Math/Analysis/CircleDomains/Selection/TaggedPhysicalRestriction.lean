@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.RestrictedFragmentCosts
-import analysis.circle_domains.topology.AllowedPathRestriction
+import Analysis.CircleDomains.Modulus.RestrictedFragmentCosts
+import Analysis.CircleDomains.Topology.AllowedPathRestriction
 
 namespace OAI
 

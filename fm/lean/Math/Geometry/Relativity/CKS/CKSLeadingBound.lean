@@ -1,6 +1,6 @@
-import geometry.relativity.cks.MixedMassCompact
-import geometry.relativity.cks.CKSCoefficientRealization
-import geometry.relativity.cks.LogPhysicalTensor
+import Geometry.Relativity.CKS.MixedMassCompact
+import Geometry.Relativity.CKS.CKSCoefficientRealization
+import Geometry.Relativity.CKS.LogPhysicalTensor
 
 namespace OAI
 

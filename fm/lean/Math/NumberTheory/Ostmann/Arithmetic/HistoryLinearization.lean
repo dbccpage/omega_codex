@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.LinearReversal
-import number_theory.ostmann.construction.History
+import NumberTheory.Ostmann.Arithmetic.LinearReversal
+import NumberTheory.Ostmann.Construction.History
 
 namespace OAI
 

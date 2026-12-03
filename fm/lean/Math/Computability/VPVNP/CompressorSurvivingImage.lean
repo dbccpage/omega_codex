@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorSurvivingCells
+import Computability.VPVNP.CompressorSurvivingCells
 
 /-!
 # Closed form for the descriptor of a surviving wire

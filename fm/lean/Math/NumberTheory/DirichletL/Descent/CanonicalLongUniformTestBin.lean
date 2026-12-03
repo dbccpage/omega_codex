@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.CanonicalLongKeys
-import number_theory.dirichlet_l.descent.CanonicalLongIntegral
+import NumberTheory.DirichletL.Descent.CanonicalLongKeys
+import NumberTheory.DirichletL.Descent.CanonicalLongIntegral
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.perfect_completeness.foundations.OddLists
-import computability.perfect_completeness.foundations.RecursiveSpaceEquivLemmas
-import computability.perfect_completeness.repetition.RepetitionRateLemmas
-import computability.perfect_completeness.sampling.FiniteListSampling
+import Computability.PerfectCompleteness.Foundations.OddLists
+import Computability.PerfectCompleteness.Foundations.RecursiveSpaceEquivLemmas
+import Computability.PerfectCompleteness.Repetition.RepetitionRateLemmas
+import Computability.PerfectCompleteness.Sampling.FiniteListSampling
 
 namespace OAI
 

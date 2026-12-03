@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PrimeFactorBands
-import number_theory.totient_asymptotic.CommonPrimeMass
+import NumberTheory.TotientAsymptotic.PrimeFactorBands
+import NumberTheory.TotientAsymptotic.CommonPrimeMass
 
 namespace OAI
 

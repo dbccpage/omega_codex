@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.CircleParameters
-import analysis.irrational_rotation.model.CircleSmoothing
-import analysis.irrational_rotation.model.ContinuityCoboundary
+import Analysis.IrrationalRotation.Model.CircleParameters
+import Analysis.IrrationalRotation.Model.CircleSmoothing
+import Analysis.IrrationalRotation.Model.ContinuityCoboundary
 
 namespace OAI
 

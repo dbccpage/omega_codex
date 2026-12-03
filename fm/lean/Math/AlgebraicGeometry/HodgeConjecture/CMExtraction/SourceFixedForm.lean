@@ -1,4 +1,4 @@
-import representation_theory.theta.OneFormsIntrinsicLattice
+import RepresentationTheory.Theta.OneFormsIntrinsicLattice
 
 /-! # Source Fixed Form -/
 

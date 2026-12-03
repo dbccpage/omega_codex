@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_pel.Transport
-import algebraic_geometry.abelian_moduli.reference_family.AddedLevelRelabeling
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPEL.Transport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AddedLevelRelabeling
 
 /-! # PEL Id -/
 

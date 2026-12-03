@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.ShrinkKernelReader
+import Computability.MultitapeWeakETH.ShrinkKernelReader
 
 /-! # Private shrinking-kernel choices on the native chronological history -/
 

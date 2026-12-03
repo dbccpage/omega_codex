@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.storage.StoredPrefixController
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredPrefixController
 
 namespace OAI
 

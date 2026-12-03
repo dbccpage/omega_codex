@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.LocalColumnCertificates
+import Computability.DegreeRigidity.Effective.LocalColumnCertificates
 
 namespace OAI
 

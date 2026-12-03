@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalBSquareReferencePattern
-import number_theory.ostmann.arithmetic.HistoryPairReferenceFlagExpectationMatchedReference
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalBSquareReferencePattern
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceFlagExpectationMatchedReference
 
 namespace OAI
 

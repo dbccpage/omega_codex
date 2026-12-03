@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper_flat.SectionsProjective
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.ResidueCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProperFlat.SectionsProjective
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.ResidueCohomology
 
 /-! # Sections Projective -/
 

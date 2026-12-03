@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedBookAligned
-import hierarchy.DescentNamedLeafBookRoom
-import hierarchy.DescentTerminalWeightedBook
+import Hierarchy.DescentNamedBookAligned
+import Hierarchy.DescentNamedLeafBookRoom
+import Hierarchy.DescentTerminalWeightedBook
 
 namespace OAI
 /-! Issuing all six row-plan source banks from real measured geometry before planning. -/

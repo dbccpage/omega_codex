@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.UnitaryTransport
-import representation_theory.hecke.radial_dilation.PositionReindex
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.UnitaryTransport
+import RepresentationTheory.Hecke.RadialDilation.PositionReindex
 
 /-! # Reindex Heisenberg -/
 

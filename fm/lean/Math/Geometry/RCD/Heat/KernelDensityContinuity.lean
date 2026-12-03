@@ -1,4 +1,4 @@
-import geometry.rcd.metric.AveragedDensityFubini
+import Geometry.RCD.Metric.AveragedDensityFubini
 
 namespace OAI
 

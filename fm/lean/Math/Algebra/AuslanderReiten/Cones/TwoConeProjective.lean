@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.cones.ConeCokernel
-import algebra.auslander_reiten.modules.SplitModules
+import Algebra.AuslanderReiten.Cones.ConeCokernel
+import Algebra.AuslanderReiten.Modules.SplitModules
 import Mathlib.LinearAlgebra.Isomorphisms
 
 namespace OAI

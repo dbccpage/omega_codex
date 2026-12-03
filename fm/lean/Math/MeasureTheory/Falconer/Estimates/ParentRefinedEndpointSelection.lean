@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.RefinedEndpointSelection
+import MeasureTheory.Falconer.Estimates.RefinedEndpointSelection
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.crossing.PolygonComposition
-import combinatorics.crossing.PolygonalChainOperations
-import combinatorics.crossing.ClosedPolygonIntersection
+import Combinatorics.Crossing.PolygonComposition
+import Combinatorics.Crossing.PolygonalChainOperations
+import Combinatorics.Crossing.ClosedPolygonIntersection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.TailSieveEnergy
+import NumberTheory.Ostmann.Supply.TailSieveEnergy
 
 namespace OAI
 

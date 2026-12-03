@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.Hereditary
-import analysis.weak_infiniteness.LocalSplitting
+import Analysis.WeakInfiniteness.Hereditary
+import Analysis.WeakInfiniteness.LocalSplitting
 
 namespace OAI
 

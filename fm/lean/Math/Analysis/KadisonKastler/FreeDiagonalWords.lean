@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FreeDiagonalLetters
+import Analysis.KadisonKastler.FreeDiagonalLetters
 import Mathlib.Data.List.Chain
 import Mathlib.Data.List.ChainOfFn
 

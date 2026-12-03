@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SheafOpenCoverDetection
-import representation_theory.theta.geometric.ParameterizedHomogeneousPicard
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SheafOpenCoverDetection
+import RepresentationTheory.Theta.Geometric.ParameterizedHomogeneousPicard
 
 /-! # Line Open Locality -/
 

@@ -1,6 +1,6 @@
-import measure_theory.falconer.geometry.PlanarScalarGrid
-import measure_theory.falconer.geometry.PlanarProjectionCoordinates
-import measure_theory.falconer.estimates.ScalarResolution
+import MeasureTheory.Falconer.Geometry.PlanarScalarGrid
+import MeasureTheory.Falconer.Geometry.PlanarProjectionCoordinates
+import MeasureTheory.Falconer.Estimates.ScalarResolution
 
 namespace OAI
 

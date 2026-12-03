@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.Support
-import number_theory.ordinary_correlations.high_trace.RecordPacket
-import number_theory.ordinary_correlations.high_trace.UntaggedReferenceWeight
-import number_theory.ordinary_correlations.high_trace.GeometryGoodEdges
+import NumberTheory.OrdinaryCorrelations.HighTrace.Support
+import NumberTheory.OrdinaryCorrelations.HighTrace.RecordPacket
+import NumberTheory.OrdinaryCorrelations.HighTrace.UntaggedReferenceWeight
+import NumberTheory.OrdinaryCorrelations.HighTrace.GeometryGoodEdges
 
 namespace OAI
 

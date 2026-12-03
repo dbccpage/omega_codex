@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.theta_construction.ZeroChernHomogeneity
-import algebraic_geometry.picard.theta_construction.IntrinsicChernClassDetection
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.IntegralChernVanishing
-import algebraic_geometry.picard.homomorphisms.SchemeGroup
+import AlgebraicGeometry.Picard.ThetaConstruction.ZeroChernHomogeneity
+import AlgebraicGeometry.Picard.ThetaConstruction.IntrinsicChernClassDetection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.IntegralChernVanishing
+import AlgebraicGeometry.Picard.Homomorphisms.SchemeGroup
 
 /-! # Same Chern Homogeneity -/
 

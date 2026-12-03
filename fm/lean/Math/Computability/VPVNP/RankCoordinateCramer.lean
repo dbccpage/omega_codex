@@ -1,8 +1,8 @@
-import computability.vpvnp.RankCoordinateDimension
-import computability.vpvnp.RankQueryStackInterpretation
-import computability.vpvnp.RankQueryStackEngineSpace
-import computability.vpvnp.SliceArithmeticEncoding
-import computability.vpvnp.SliceArithmeticInverseCall
+import Computability.VPVNP.RankCoordinateDimension
+import Computability.VPVNP.RankQueryStackInterpretation
+import Computability.VPVNP.RankQueryStackEngineSpace
+import Computability.VPVNP.SliceArithmeticEncoding
+import Computability.VPVNP.SliceArithmeticInverseCall
 
 /-! # Two top-degree determinant queries for a greedy coordinate
 

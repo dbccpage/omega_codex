@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumEvenTapeProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumEvenTapeProgram
 
 namespace OAI
 

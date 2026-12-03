@@ -1,6 +1,6 @@
-import combinatorics.ryser.geometry.ProjectiveTransformAffine
-import combinatorics.ryser.geometry.ProjectiveTransformXY
-import combinatorics.ryser.geometry.ProjectiveTransformXZ
+import Combinatorics.Ryser.Geometry.ProjectiveTransformAffine
+import Combinatorics.Ryser.Geometry.ProjectiveTransformXY
+import Combinatorics.Ryser.Geometry.ProjectiveTransformXZ
 
 namespace OAI
 

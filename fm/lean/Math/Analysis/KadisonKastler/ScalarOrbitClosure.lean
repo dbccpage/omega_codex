@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ScalarNormMinimizer
-import analysis.kadison_kastler.FiniteInnerComposition
+import Analysis.KadisonKastler.ScalarNormMinimizer
+import Analysis.KadisonKastler.FiniteInnerComposition
 
 namespace OAI
 

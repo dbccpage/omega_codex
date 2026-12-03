@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.InjectiveChainDual
+import AlgebraicTopology.Cohomology.Singular.InjectiveChainDual
 import Mathlib.CategoryTheory.Linear.Yoneda
 import Mathlib.Algebra.Homology.Homotopy
 

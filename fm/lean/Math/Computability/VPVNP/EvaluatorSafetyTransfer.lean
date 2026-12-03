@@ -1,5 +1,5 @@
-import computability.vpvnp.EvaluatorRoutineSafety
-import computability.vpvnp.RoutineSpace
+import Computability.VPVNP.EvaluatorRoutineSafety
+import Computability.VPVNP.RoutineSpace
 
 /-!
 # Storage bounds for short branches and streamed queries

@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.FramedMaps
+import AlgebraicGeometry.Seshadri.Projective.FramedMaps
 
 namespace OAI
 

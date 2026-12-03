@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.symmetric_domains.WeightedUnscaleC1Error
-import analysis.symmetric_domains.AffineProductCoordinates
-import analysis.symmetric_domains.GeneratorLieAdjoint
-import analysis.symmetric_domains.AdNilpotentPositiveDilations
+import Analysis.SymmetricDomains.WeightedUnscaleC1Error
+import Analysis.SymmetricDomains.AffineProductCoordinates
+import Analysis.SymmetricDomains.GeneratorLieAdjoint
+import Analysis.SymmetricDomains.AdNilpotentPositiveDilations
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Ring.Int.Units
-import analysis.laughlin.exterior.OccupationMetric
+import Analysis.Laughlin.Exterior.OccupationMetric
 
 namespace OAI
 

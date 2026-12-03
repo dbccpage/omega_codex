@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.CorrectionBounds
+import NumberTheory.DirichletL.Detector.CorrectionBounds
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 import Mathlib.Analysis.SpecialFunctions.Complex.LogBounds
 import Mathlib.Analysis.SpecialFunctions.Exp

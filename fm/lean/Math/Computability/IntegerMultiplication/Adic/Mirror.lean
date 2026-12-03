@@ -1,4 +1,4 @@
-import computability.integer_multiplication.adic.Fibre
+import Computability.IntegerMultiplication.Adic.Fibre
 
 namespace OAI
 namespace Computability

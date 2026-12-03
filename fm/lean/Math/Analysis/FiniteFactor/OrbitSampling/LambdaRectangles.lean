@@ -1,4 +1,4 @@
-import analysis.finite_factor.orbit_sampling.LimitMeasure
+import Analysis.FiniteFactor.OrbitSampling.LimitMeasure
 
 namespace OAI
 

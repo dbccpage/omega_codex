@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.HighRowsSummability
+import NumberTheory.DirichletL.Detector.HighRowsSummability
 
 namespace OAI
 

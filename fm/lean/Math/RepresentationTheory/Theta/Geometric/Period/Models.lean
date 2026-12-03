@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.period.Algebraization
-import representation_theory.theta.geometric.AbelianScheme
-import algebraic_geometry.abelian_moduli.reference_family.complex.ComplexLevel
+import RepresentationTheory.Theta.Geometric.Period.Algebraization
+import RepresentationTheory.Theta.Geometric.AbelianScheme
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.ComplexLevel
 
 /-! # Models -/
 

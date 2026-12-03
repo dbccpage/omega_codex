@@ -1,6 +1,6 @@
-import probability.switch_chain.FiniteVarianceDecomposition
-import probability.switch_chain.FixedBlockCount
-import probability.switch_chain.TripleCountGram
+import Probability.SwitchChain.FiniteVarianceDecomposition
+import Probability.SwitchChain.FixedBlockCount
+import Probability.SwitchChain.TripleCountGram
 
 namespace OAI
 

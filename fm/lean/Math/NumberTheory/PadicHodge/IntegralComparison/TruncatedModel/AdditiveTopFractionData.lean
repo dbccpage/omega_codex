@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalTopCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.TopFractionBounded
-import number_theory.padic_hodge.integral_comparison.bounded_supported.CoefficientFactor
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalTopCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.TopFractionBounded
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSupported.CoefficientFactor
 
 /-! # Additive Top Fraction Data -/
 

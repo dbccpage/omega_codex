@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.CokernelResolution
+import GroupTheory.PolycyclicRecognition.Finiteness.CokernelResolution
 
 namespace OAI
 

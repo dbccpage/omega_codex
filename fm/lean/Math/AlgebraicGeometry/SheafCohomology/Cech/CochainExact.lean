@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.cech.InjectiveBicomplex
+import AlgebraicGeometry.SheafCohomology.Cech.InjectiveBicomplex
 
 /-! # Cochain Exact -/
 

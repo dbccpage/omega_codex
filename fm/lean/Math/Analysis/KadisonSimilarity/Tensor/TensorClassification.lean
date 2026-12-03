@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tensor.TensorDensity
-import analysis.kadison_similarity.tensor.TensorPermutations
+import Analysis.KadisonSimilarity.Tensor.TensorDensity
+import Analysis.KadisonSimilarity.Tensor.TensorPermutations
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 
 namespace OAI

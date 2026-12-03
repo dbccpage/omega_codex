@@ -1,5 +1,5 @@
-import optimization.linear_programming.contraction.MachineCore
-import optimization.linear_programming.field_transfer.Execution
+import Optimization.LinearProgramming.Contraction.MachineCore
+import Optimization.LinearProgramming.FieldTransfer.Execution
 
 namespace OAI
 namespace Optimization

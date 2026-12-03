@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AlbaneseMapCompatibility
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AlbaneseMapCompatibility
 
 /-! # Proper -/
 

@@ -1,5 +1,5 @@
-import geometry.singular_homology.SingularChainsFinsupp
-import geometry.singular_homology.SingularSmallChains
+import Geometry.SingularHomology.SingularChainsFinsupp
+import Geometry.SingularHomology.SingularSmallChains
 
 namespace OAI
 

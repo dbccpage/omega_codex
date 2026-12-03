@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.EvalTrans
-import combinatorics.k_median_recovery.recovery.Store
-import combinatorics.k_median_recovery.encoding.PushWord
+import Combinatorics.KMedianRecovery.Recovery.EvalTrans
+import Combinatorics.KMedianRecovery.Recovery.Store
+import Combinatorics.KMedianRecovery.Encoding.PushWord
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.UnramifiedJacobianCriterion
+import RepresentationTheory.Theta.Geometric.UnramifiedJacobianCriterion
 import Mathlib.LinearAlgebra.Dimension.Constructions
 
 /-! # Cotangent Relation Bound -/

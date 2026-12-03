@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_ratio.dynamics.SumPoissonMass
-import probability.sk_ratio.dynamics.GaussianPDFMoment
-import probability.sk_ratio.dynamics.IntegrableMulBounded
-import probability.sk_ratio.dynamics.TestHistogram
+import Probability.SKRatio.Dynamics.SumPoissonMass
+import Probability.SKRatio.Dynamics.GaussianPDFMoment
+import Probability.SKRatio.Dynamics.IntegrableMulBounded
+import Probability.SKRatio.Dynamics.TestHistogram
 
 namespace OAI
 

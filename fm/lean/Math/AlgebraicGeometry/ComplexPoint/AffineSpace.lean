@@ -14,9 +14,9 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_geometry.complex_point.BasicNe
+import AlgebraicGeometry.ComplexPoint.BasicNe
 import Mathlib.AlgebraicGeometry.AffineSpace
-import category_theory.concrete_category.Notation
+import CategoryTheory.ConcreteCategory.Notation
 import Mathlib.Logic.Equiv.PartialEquiv
 import Mathlib.Topology.Algebra.MvPolynomial
 

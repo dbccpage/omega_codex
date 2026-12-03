@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityPhysicalSpinCutoff
-import probability.invariant_ising.cavity.CavityHaarGibbsCappedLog
+import Probability.InvariantIsing.Cavity.CavityPhysicalSpinCutoff
+import Probability.InvariantIsing.Cavity.CavityHaarGibbsCappedLog
 
 namespace OAI
 

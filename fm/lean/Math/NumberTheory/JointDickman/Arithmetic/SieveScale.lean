@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.SieveSingleDensity
+import NumberTheory.JointDickman.Arithmetic.SieveSingleDensity
 
 namespace OAI
 

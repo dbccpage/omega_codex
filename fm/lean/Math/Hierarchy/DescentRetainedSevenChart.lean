@@ -1,6 +1,6 @@
-import hierarchy.DescentResetRetainedChart
-import hierarchy.DescentRetainedControlChart
-import hierarchy.DescentRetainedTargetPlacementChart
+import Hierarchy.DescentResetRetainedChart
+import Hierarchy.DescentRetainedControlChart
+import Hierarchy.DescentRetainedTargetPlacementChart
 
 namespace OAI
 /-! # Shared address chart of the filtered, chronologically ordered reset argument books -/

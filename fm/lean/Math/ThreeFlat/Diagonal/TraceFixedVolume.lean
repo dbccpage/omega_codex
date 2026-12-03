@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceDiagonalVolume
-import three_flat.diagonal.TraceVolumePins
-import three_flat.ram.FixedTraceProgram
+import ThreeFlat.Diagonal.TraceDiagonalVolume
+import ThreeFlat.Diagonal.TraceVolumePins
+import ThreeFlat.RAM.FixedTraceProgram
 
 namespace OAI
 /-! # Native fixed-table generation of the tick template within its full volume -/

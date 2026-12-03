@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialClampedPhase
-import mathematical_physics.defocusing_nls.profile.RadialPolarBalance
-import mathematical_physics.defocusing_nls.profile.RadialPolarEquation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialClampedPhase
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPolarBalance
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPolarEquation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.probability.PermutationSubsetLaw
+import Combinatorics.BalancedRyser.Probability.PermutationSubsetLaw
 
 namespace OAI
 

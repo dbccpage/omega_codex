@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredAcquiredReferences
-import hierarchy.DescentRegisteredPriorRoleToken
+import Hierarchy.DescentRegisteredAcquiredReferences
+import Hierarchy.DescentRegisteredPriorRoleToken
 
 namespace OAI
 /-! Readback of the original W number, through its actual low-host and group transposition. -/

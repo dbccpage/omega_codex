@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCatalogueRowBounds
+import Hierarchy.ProtocolRAMCatalogueRowBounds
 
 namespace OAI
 /-! # Scan a fixed number of consecutive equal-length operand blocks -/

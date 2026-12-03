@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.renewal.ClockTailReward
+import NumberTheory.Jacobsthal.Renewal.ClockTailReward
 
 namespace OAI
 

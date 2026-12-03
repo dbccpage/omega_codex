@@ -1,4 +1,4 @@
-import analysis.quantum.ppt_square.Mod131Reduction
+import Analysis.Quantum.PPTSquare.Mod131Reduction
 
 namespace OAI
 

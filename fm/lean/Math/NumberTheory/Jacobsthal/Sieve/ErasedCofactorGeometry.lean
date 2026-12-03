@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.partitions.SourceDenseCellContradiction
-import number_theory.jacobsthal.paths.FiniteBoxWordMass
+import NumberTheory.Jacobsthal.Partitions.SourceDenseCellContradiction
+import NumberTheory.Jacobsthal.Paths.FiniteBoxWordMass
 
 namespace OAI
 

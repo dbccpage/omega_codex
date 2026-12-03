@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorAllOrders
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorAllOrders
 
 namespace OAI
 

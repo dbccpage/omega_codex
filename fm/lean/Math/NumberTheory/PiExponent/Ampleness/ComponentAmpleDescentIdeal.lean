@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.local_algebra.IdealPowerFiltration
+import NumberTheory.PiExponent.LocalAlgebra.IdealPowerFiltration
 
 namespace OAI
 

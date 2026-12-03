@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.SmoothFlatOrder
-import geometry.perimeter.regularity.EllipticTestSpace
+import Geometry.Perimeter.Regularity.SmoothFlatOrder
+import Geometry.Perimeter.Regularity.EllipticTestSpace
 
 namespace OAI
 

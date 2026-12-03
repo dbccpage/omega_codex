@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.coverage.FiniteTemperatureBound
-import probability.sk_barriers.coverage.EquilibriumEnergy
+import Probability.SKBarriers.Coverage.FiniteTemperatureBound
+import Probability.SKBarriers.Coverage.EquilibriumEnergy
 
 namespace OAI
 

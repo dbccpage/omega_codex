@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PrescribedPointCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PrescribedPointCriterion
 
 /-! # Level Forgetful -/
 

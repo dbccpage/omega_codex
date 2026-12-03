@@ -1,6 +1,6 @@
-import analysis.ancient_flat.weighted.WeightedScaling
-import analysis.ancient_flat.evolution.CoreProfile
-import analysis.ancient_flat.geometry.AnnularCore
+import Analysis.AncientFlat.Weighted.WeightedScaling
+import Analysis.AncientFlat.Evolution.CoreProfile
+import Analysis.AncientFlat.Geometry.AnnularCore
 
 namespace OAI
 noncomputable section

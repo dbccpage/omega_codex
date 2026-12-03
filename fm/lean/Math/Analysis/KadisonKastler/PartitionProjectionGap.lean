@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PartitionSignAverage
-import analysis.kadison_kastler.UnitaryStateDefect
+import Analysis.KadisonKastler.PartitionSignAverage
+import Analysis.KadisonKastler.UnitaryStateDefect
 
 namespace OAI
 

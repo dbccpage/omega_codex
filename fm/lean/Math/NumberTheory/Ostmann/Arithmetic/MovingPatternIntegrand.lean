@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingPatternKernelNorm
+import NumberTheory.Ostmann.Arithmetic.MovingPatternKernelNorm
 
 namespace OAI
 

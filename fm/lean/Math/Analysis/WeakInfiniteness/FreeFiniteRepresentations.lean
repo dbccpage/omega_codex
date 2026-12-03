@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.FreeFiniteQuotients
+import Analysis.WeakInfiniteness.FreeFiniteQuotients
 
 namespace OAI
 

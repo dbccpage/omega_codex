@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.MomentumSeparation
-import geometry.nearby_lagrangian.RealizationRegularity
+import Geometry.NearbyLagrangian.MomentumSeparation
+import Geometry.NearbyLagrangian.RealizationRegularity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.separable_quotients.TreeBounds
+import Analysis.SeparableQuotients.TreeBounds
 
 namespace OAI
 

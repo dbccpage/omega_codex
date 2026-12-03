@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.QuantitativeOrdinaryHit
+import NumberTheory.Jacobsthal.Paths.QuantitativeOrdinaryHit
 
 namespace OAI
 

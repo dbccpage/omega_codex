@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialSolveData
-import geometry.surface_immersion.correction.CoordinateLinearizedCalculus
+import Geometry.SurfaceImmersion.Correction.PolynomialSolveData
+import Geometry.SurfaceImmersion.Correction.CoordinateLinearizedCalculus
 
 namespace OAI
 

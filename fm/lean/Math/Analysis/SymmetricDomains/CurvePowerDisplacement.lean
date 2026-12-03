@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.OneParameterJointStrict
+import Analysis.SymmetricDomains.OneParameterJointStrict
 
 namespace OAI
 

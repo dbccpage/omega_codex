@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.DomainPhysicalPaths
+import Analysis.CircleDomains.Topology.DomainPhysicalPaths
 
 namespace OAI
 

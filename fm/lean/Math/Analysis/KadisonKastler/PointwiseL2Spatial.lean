@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.L2GaugeStarTransport
-import analysis.kadison_kastler.SpatialAssociatorTransport
+import Analysis.KadisonKastler.L2GaugeStarTransport
+import Analysis.KadisonKastler.SpatialAssociatorTransport
 
 namespace OAI
 

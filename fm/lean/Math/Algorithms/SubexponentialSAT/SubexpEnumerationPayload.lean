@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpEnumerationCode
-import algorithms.subexponential_sat.SubexpLiftRing
-import algorithms.subexponential_sat.subexp.BlockCopyProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpEnumerationCode
+import Algorithms.SubexponentialSAT.SubexpLiftRing
+import Algorithms.SubexponentialSAT.Subexp.BlockCopyProgram
 
 namespace OAI.Algorithms
 

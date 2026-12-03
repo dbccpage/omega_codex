@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.reduction.DeletionGeometry
+import Combinatorics.KMedian.Reduction.DeletionGeometry
 
 namespace OAI
 

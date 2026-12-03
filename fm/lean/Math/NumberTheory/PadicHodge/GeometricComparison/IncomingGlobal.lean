@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.incoming.SectionPresheaf
-import number_theory.padic_hodge.integral_comparison.ExhaustiveSectionNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Incoming.SectionPresheaf
+import NumberTheory.PadicHodge.IntegralComparison.ExhaustiveSectionNaturality
 import Mathlib.Algebra.Category.ModuleCat.Ulift
 
 /-! # Incoming Global -/

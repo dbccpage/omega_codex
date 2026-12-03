@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.cook_levin.TableauBoundary
-import combinatorics.k_median.expanders.CloudPrograms
-import combinatorics.k_median.machines.FiniteCoordinates
+import Combinatorics.KMedian.CookLevin.TableauBoundary
+import Combinatorics.KMedian.Expanders.CloudPrograms
+import Combinatorics.KMedian.Machines.FiniteCoordinates
 
 namespace OAI
 

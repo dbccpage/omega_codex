@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CoefficientTailScaling
+import Combinatorics.Progressions.Estimates.CoefficientTailScaling
 
 namespace OAI
 

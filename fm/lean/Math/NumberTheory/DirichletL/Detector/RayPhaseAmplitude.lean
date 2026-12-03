@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.RaySlots
-import number_theory.dirichlet_l.hecke.PrimeRow
+import NumberTheory.DirichletL.Detector.RaySlots
+import NumberTheory.DirichletL.Hecke.PrimeRow
 
 namespace OAI
 

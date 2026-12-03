@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumVerifier
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumVerifier
 
 namespace OAI
 

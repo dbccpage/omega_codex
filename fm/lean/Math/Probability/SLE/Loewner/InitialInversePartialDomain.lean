@@ -1,5 +1,5 @@
-import probability.sle.loewner.InitialLimitInverse
-import probability.sle.geometry.SubarcParameter
+import Probability.SLE.Loewner.InitialLimitInverse
+import Probability.SLE.Geometry.SubarcParameter
 
 namespace OAI
 

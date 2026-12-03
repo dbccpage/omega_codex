@@ -1,4 +1,4 @@
-import representation_theory.kazhdan_lusztig.TerminalKernels
+import RepresentationTheory.KazhdanLusztig.TerminalKernels
 
 namespace OAI
 

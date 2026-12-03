@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchFlatWords
-import hierarchy.DescentPackedMatchSourceSeat
+import Hierarchy.DescentPackedMatchFlatWords
+import Hierarchy.DescentPackedMatchSourceSeat
 
 namespace OAI
 /-! # Native fields and selector ranks on the same all-key source seat -/

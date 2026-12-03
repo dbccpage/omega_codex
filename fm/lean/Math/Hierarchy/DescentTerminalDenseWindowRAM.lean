@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalDenseWindow
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentTerminalDenseWindow
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # One cheap lookup per packed port row of a genuine ordered group -/

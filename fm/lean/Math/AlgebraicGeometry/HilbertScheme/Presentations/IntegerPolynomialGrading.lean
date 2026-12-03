@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.WeightedFreeModules
+import AlgebraicGeometry.HilbertScheme.Presentations.WeightedFreeModules
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 /-! # Integer Polynomial Grading -/

@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.PolynomialThresholdBudget
-import combinatorics.progressions.polynomial.ShiftedSmoothPolynomialSublevel
+import Combinatorics.Progressions.Polynomial.PolynomialThresholdBudget
+import Combinatorics.Progressions.Polynomial.ShiftedSmoothPolynomialSublevel
 
 namespace OAI
 

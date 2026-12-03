@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.support.SixFaces
+import Geometry.Borsuk.Support.SixFaces
 
 namespace OAI
 

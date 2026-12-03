@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedInputRAMFlowRun
-import computability.vpvnp.PrimedInputRAMHeaders
+import Computability.VPVNP.PrimedInputRAMFlowRun
+import Computability.VPVNP.PrimedInputRAMHeaders
 
 /-!
 # Fixed word code for the two input passes

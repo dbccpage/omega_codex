@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteCellCopiesScan
+import Computability.BorderVNP.FiniteCellCopiesScan
 
 /-! # Cellwise tensor contraction with shared site directories
 

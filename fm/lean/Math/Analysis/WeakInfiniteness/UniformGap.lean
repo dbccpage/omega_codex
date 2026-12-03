@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.UniformModels
-import analysis.weak_infiniteness.WordTensorDensity
+import Analysis.WeakInfiniteness.UniformModels
+import Analysis.WeakInfiniteness.WordTensorDensity
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import analysis.circle_domains.selection.CountableLogarithmicCover
-import analysis.circle_domains.selection.MeanBranchBounds
-import analysis.circle_domains.selection.LiftedMeanBands
-import analysis.circle_domains.topology.MeanIndexCircle
-import analysis.circle_domains.sobolev.BoundedLocalBranches
+import Analysis.CircleDomains.Selection.CountableLogarithmicCover
+import Analysis.CircleDomains.Selection.MeanBranchBounds
+import Analysis.CircleDomains.Selection.LiftedMeanBands
+import Analysis.CircleDomains.Topology.MeanIndexCircle
+import Analysis.CircleDomains.Sobolev.BoundedLocalBranches
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.RegularUniformDirection
-import geometry.rcd.coordinates.RegularPairGradient
-import geometry.rcd.coordinates.RegularMassScale
+import Geometry.RCD.Coordinates.RegularUniformDirection
+import Geometry.RCD.Coordinates.RegularPairGradient
+import Geometry.RCD.Coordinates.RegularMassScale
 
 namespace OAI
 

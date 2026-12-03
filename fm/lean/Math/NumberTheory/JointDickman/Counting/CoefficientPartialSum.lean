@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.MultiplicativeExponentialInput
+import NumberTheory.JointDickman.Amplification.MultiplicativeExponentialInput
 
 namespace OAI
 

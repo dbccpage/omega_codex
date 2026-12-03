@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic_reference.TransportedMarking
-import representation_theory.theta.geometric.FieldMarkingKernelRank
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicReference.TransportedMarking
+import RepresentationTheory.Theta.Geometric.FieldMarkingKernelRank
 
 /-! # Transported Kernel -/
 

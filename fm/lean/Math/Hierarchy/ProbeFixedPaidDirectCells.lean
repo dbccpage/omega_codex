@@ -1,7 +1,7 @@
-import hierarchy.ProbePaidNativeRowBounds
-import hierarchy.ProbeFixedPaidSlabCell
-import hierarchy.ProbeFixedCatalystDateFrames
-import hierarchy.ProbeFixedStripSizes
+import Hierarchy.ProbePaidNativeRowBounds
+import Hierarchy.ProbeFixedPaidSlabCell
+import Hierarchy.ProbeFixedCatalystDateFrames
+import Hierarchy.ProbeFixedStripSizes
 
 namespace OAI
 /-! # Per-cell ceilings of the actual paid direct and catalyst mate records -/

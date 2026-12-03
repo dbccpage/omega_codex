@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialODEGrowthExpression
+import MathematicalPhysics.DefocusingNLS.Profile.RadialODEGrowthExpression
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.NeutralCoordinateMeasure
-import number_theory.duke_prime_degree.geometry.WeakStableFactorization
+import NumberTheory.DukePrimeDegree.Geometry.NeutralCoordinateMeasure
+import NumberTheory.DukePrimeDegree.Geometry.WeakStableFactorization
 
 namespace OAI
 

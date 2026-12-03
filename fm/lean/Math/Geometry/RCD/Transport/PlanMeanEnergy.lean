@@ -1,4 +1,4 @@
-import geometry.rcd.transport.TransportCostEnergy
+import Geometry.RCD.Transport.TransportCostEnergy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.Connections
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.Connections
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

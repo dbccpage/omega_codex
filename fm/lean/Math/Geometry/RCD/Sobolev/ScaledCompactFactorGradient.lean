@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactFactorLogGradient
-import geometry.rcd.heat.ScaledHamiltonBound
+import Geometry.RCD.Heat.CompactFactorLogGradient
+import Geometry.RCD.Heat.ScaledHamiltonBound
 
 namespace OAI
 

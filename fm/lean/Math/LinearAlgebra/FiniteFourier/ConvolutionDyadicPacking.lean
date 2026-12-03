@@ -1,8 +1,8 @@
-import linear_algebra.finite_fourier.ConvolutionDyadicSupply
-import linear_algebra.finite_fourier.ConvolutionPrimes
-import linear_algebra.finite_fourier.ConvolutionRootOrders
-import linear_algebra.finite_fourier.ConvolutionDyadicCutoff
-import linear_algebra.finite_fourier.WorkingLengths
+import LinearAlgebra.FiniteFourier.ConvolutionDyadicSupply
+import LinearAlgebra.FiniteFourier.ConvolutionPrimes
+import LinearAlgebra.FiniteFourier.ConvolutionRootOrders
+import LinearAlgebra.FiniteFourier.ConvolutionDyadicCutoff
+import LinearAlgebra.FiniteFourier.WorkingLengths
 
 /-! # Packing two smooth, separated lists of Fourier axes
 

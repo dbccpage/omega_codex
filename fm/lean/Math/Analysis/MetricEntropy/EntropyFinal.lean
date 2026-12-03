@@ -1,5 +1,5 @@
-import analysis.metric_entropy.EntropyBounds
-import analysis.metric_entropy.EntropyComparison
+import Analysis.MetricEntropy.EntropyBounds
+import Analysis.MetricEntropy.EntropyComparison
 
 namespace OAI
 

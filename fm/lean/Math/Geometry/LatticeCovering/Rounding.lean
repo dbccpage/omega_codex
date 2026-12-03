@@ -1,4 +1,4 @@
-import geometry.lattice_covering.Concentration
+import Geometry.LatticeCovering.Concentration
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.PinInjectionTests
+import Combinatorics.HadwigerCounterexample.PinInjectionTests
 
 namespace OAI
 

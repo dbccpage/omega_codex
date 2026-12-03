@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.AffinePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.AffinePullback
 import Mathlib.RingTheory.Nilpotent.Lemmas
 
 /-! # Nilpotent Fiber Ampleness -/

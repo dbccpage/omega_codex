@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.RawBits
-import combinatorics.uniform_k_server.StackPrimitive
+import Combinatorics.UniformKServer.RawBits
+import Combinatorics.UniformKServer.StackPrimitive
 
 namespace OAI
 

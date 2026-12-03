@@ -1,4 +1,4 @@
-import probability.sle.loewner.VerticalHalfPlaneUniqueness
+import Probability.SLE.Loewner.VerticalHalfPlaneUniqueness
 
 namespace OAI
 

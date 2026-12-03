@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.reflection.RevolutionTangents
+import Geometry.CubicTorus.Reflection.RevolutionTangents
 
 namespace OAI
 

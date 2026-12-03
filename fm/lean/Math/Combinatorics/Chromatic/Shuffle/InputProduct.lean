@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.HNTorusFactor
-import combinatorics.chromatic.graded_algebra.InputOrderedProduct
+import Combinatorics.Chromatic.Walls.HNTorusFactor
+import Combinatorics.Chromatic.GradedAlgebra.InputOrderedProduct
 
 namespace OAI
 

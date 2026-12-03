@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.SupportedReindexData
-import number_theory.padic_hodge.integral_comparison.truncated_model.ResidueClass
-import number_theory.padic_hodge.integral_comparison.supported.PDReindexTop
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SupportedReindexData
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.ResidueClass
+import NumberTheory.PadicHodge.IntegralComparison.Supported.PDReindexTop
 
 /-! # Residue Transport Forms -/
 

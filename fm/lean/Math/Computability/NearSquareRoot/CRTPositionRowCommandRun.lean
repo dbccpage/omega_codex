@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTPositionRowCommandScan
-import computability.near_square_root.CRTPositionRowCommandLow
-import computability.near_square_root.CRTPositionRowCommandPackets
+import Computability.NearSquareRoot.CRTPositionRowCommandScan
+import Computability.NearSquareRoot.CRTPositionRowCommandLow
+import Computability.NearSquareRoot.CRTPositionRowCommandPackets
 
 /-! # Wrapping a generated table command in a linear-space row scan
 

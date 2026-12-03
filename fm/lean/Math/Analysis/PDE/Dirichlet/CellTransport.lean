@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.moore.Flux
-import analysis.pde.weak.elliptic.classical.Divergence
+import Analysis.PDE.Dirichlet.Moore.Flux
+import Analysis.PDE.Weak.Elliptic.Classical.Divergence
 import Mathlib.Analysis.CStarAlgebra.Matrix
 
 open Set Filter

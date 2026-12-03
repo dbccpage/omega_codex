@@ -1,4 +1,4 @@
-import analysis.strict_means.RankCovariance
+import Analysis.StrictMeans.RankCovariance
 
 namespace OAI
 

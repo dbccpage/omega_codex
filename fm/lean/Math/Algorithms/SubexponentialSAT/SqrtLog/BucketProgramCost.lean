@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.BucketProgramController
-import algorithms.subexponential_sat.sqrt_log.BucketProgramLabelBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.BucketProgramController
+import Algorithms.SubexponentialSAT.SqrtLog.BucketProgramLabelBounds
 
 namespace OAI.Algorithms
 

@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.FrequencyModelFrozen
-import number_theory.ostmann.arithmetic.BulkFrequencyFactor
-import number_theory.ostmann.arithmetic.BulkSlotFieldBridge
-import number_theory.ostmann.arithmetic.BulkSpectatorNorm
+import NumberTheory.Ostmann.Arithmetic.FrequencyModelFrozen
+import NumberTheory.Ostmann.Arithmetic.BulkFrequencyFactor
+import NumberTheory.Ostmann.Arithmetic.BulkSlotFieldBridge
+import NumberTheory.Ostmann.Arithmetic.BulkSpectatorNorm
 
 namespace OAI
 

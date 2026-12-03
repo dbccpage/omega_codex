@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finitistic_asymmetry.transport.ScalarRestriction
+import Algebra.FinitisticAsymmetry.Transport.ScalarRestriction
 
 namespace OAI
 

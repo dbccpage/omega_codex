@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideLeafWorkspace
+import Hierarchy.TaggedWideLeafWorkspace
 
 namespace OAI
 /-! # Transporting the workspace contraction to the physical finite enumerations -/

@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.FrozenMarkedLeftOrbitBound
-import combinatorics.progressions.polynomial.PrescribedFastPolynomialFactorization
-import combinatorics.progressions.sampling.NativeMarkedDiagramScoreLift
+import Combinatorics.Progressions.Estimates.FrozenMarkedLeftOrbitBound
+import Combinatorics.Progressions.Polynomial.PrescribedFastPolynomialFactorization
+import Combinatorics.Progressions.Sampling.NativeMarkedDiagramScoreLift
 
 namespace OAI
 

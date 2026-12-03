@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.AmbientExternalPresheafMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.ExternalAffineFrameIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AmbientExternalPresheafMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ExternalAffineFrameIso
 
 /-! # Ambient Affine Pairing -/
 

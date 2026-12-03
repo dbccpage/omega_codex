@@ -1,5 +1,5 @@
-import combinatorics.second_neighborhood.ExtremalCompatibility
-import combinatorics.second_neighborhood.ExtremalCounting
+import Combinatorics.SecondNeighborhood.ExtremalCompatibility
+import Combinatorics.SecondNeighborhood.ExtremalCounting
 
 namespace OAI
 

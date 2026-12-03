@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityHaarFiniteCutoff
-import probability.invariant_ising.magnetic.RestrictedStrictFiniteSpin
+import Probability.InvariantIsing.Cavity.CavityHaarFiniteCutoff
+import Probability.InvariantIsing.Magnetic.RestrictedStrictFiniteSpin
 
 namespace OAI
 

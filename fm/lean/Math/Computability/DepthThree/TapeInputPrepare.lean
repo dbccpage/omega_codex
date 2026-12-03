@@ -1,6 +1,6 @@
-import computability.depth_three.LanguageInputBlockLists
-import computability.depth_three.TapeCopyAdd
-import computability.depth_three.TapeProductLength
+import Computability.DepthThree.LanguageInputBlockLists
+import Computability.DepthThree.TapeCopyAdd
+import Computability.DepthThree.TapeProductLength
 import Mathlib.Tactic.Linarith
 
 namespace OAI

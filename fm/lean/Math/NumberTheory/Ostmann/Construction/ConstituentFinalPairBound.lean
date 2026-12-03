@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ConstituentFinalPair
-import number_theory.ostmann.construction.PrimeWordEmbedding
-import number_theory.ostmann.construction.ConstituentPairFactors
+import NumberTheory.Ostmann.Construction.ConstituentFinalPair
+import NumberTheory.Ostmann.Construction.PrimeWordEmbedding
+import NumberTheory.Ostmann.Construction.ConstituentPairFactors
 
 namespace OAI
 

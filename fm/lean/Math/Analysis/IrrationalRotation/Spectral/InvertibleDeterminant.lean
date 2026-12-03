@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.ConcreteSpectral
+import Analysis.IrrationalRotation.Model.ConcreteSpectral
 
 namespace OAI
 

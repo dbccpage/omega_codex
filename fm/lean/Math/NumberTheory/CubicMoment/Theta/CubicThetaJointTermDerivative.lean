@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaVerticalSeriesDerivative
-import number_theory.cubic_moment.theta.CubicThetaHorizontalSeriesDerivative
+import NumberTheory.CubicMoment.Theta.CubicThetaVerticalSeriesDerivative
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalSeriesDerivative
 import Mathlib.Analysis.Calculus.FDeriv.Prod
 
 namespace OAI

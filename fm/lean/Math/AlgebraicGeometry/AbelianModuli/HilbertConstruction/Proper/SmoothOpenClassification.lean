@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.SmoothOpenRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.BaseOpenFactorization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.SmoothOpenRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.BaseOpenFactorization
 
 /-! # Smooth Open Classification -/
 

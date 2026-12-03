@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.SourceSelectionAngularGeometry
+import Analysis.LipschitzHilbert.Phase.SourceSelectionAngularGeometry
 
 namespace OAI
 

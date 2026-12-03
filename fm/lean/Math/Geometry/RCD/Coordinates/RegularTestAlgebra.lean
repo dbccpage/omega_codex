@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularDirichletCore
-import geometry.rcd.sobolev.WeakLaplacianProduct
+import Geometry.RCD.Coordinates.RegularDirichletCore
+import Geometry.RCD.Sobolev.WeakLaplacianProduct
 
 namespace OAI
 

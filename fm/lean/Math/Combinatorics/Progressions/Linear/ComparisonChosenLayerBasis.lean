@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.NativeSquarefreeCoefficientBases
-import combinatorics.progressions.estimates.SquarefreeLayerBases
-import combinatorics.progressions.estimates.SquarefreeStructureHeight
+import Combinatorics.Progressions.Estimates.NativeSquarefreeCoefficientBases
+import Combinatorics.Progressions.Estimates.SquarefreeLayerBases
+import Combinatorics.Progressions.Estimates.SquarefreeStructureHeight
 
 namespace OAI
 

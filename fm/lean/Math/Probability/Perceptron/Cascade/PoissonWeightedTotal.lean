@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cascade.StablePoissonTotalLogMemLpTwo
+import Probability.Perceptron.Cascade.StablePoissonTotalLogMemLpTwo
 
 namespace OAI
 

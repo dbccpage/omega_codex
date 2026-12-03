@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.BigCrystallinePrincipalTopology
+import NumberTheory.PadicHodge.IntegralComparison.BigCrystallinePrincipalTopology
 
 /-! # Ambient Continuous -/
 

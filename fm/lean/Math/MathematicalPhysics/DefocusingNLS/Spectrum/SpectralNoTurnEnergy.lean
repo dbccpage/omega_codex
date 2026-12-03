@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralOscillatoryEnergyBound
-import mathematical_physics.defocusing_nls.spectrum.SpectralForcedGronwall
-import mathematical_physics.defocusing_nls.spectrum.SpectralNoTurnGeometry
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralOscillatoryEnergyBound
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralForcedGronwall
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNoTurnGeometry
 
 namespace OAI
 

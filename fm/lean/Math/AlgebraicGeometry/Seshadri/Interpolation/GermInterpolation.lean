@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.interpolation.TorusJets
-import algebraic_geometry.seshadri.interpolation.QuadrilateralRows
-import algebraic_geometry.seshadri.interpolation.InitialBasis
+import AlgebraicGeometry.Seshadri.Interpolation.TorusJets
+import AlgebraicGeometry.Seshadri.Interpolation.QuadrilateralRows
+import AlgebraicGeometry.Seshadri.Interpolation.InitialBasis
 
 namespace OAI
 

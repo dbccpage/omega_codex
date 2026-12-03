@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.DivisionInput
-import analysis.matrix_signing.arithmetic.DivisionOutput
+import Analysis.MatrixSigning.Arithmetic.DivisionInput
+import Analysis.MatrixSigning.Arithmetic.DivisionOutput
 
 namespace OAI
 

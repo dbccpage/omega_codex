@@ -1,8 +1,8 @@
-import computability.unique_games.machines.MachineCanonicalOutputLemmas
-import computability.unique_games.machines.MachineRegularOriginalBodyBounds
-import computability.unique_games.machines.MachineRegularOwnerBodyBounds
-import computability.unique_games.machines.MachineRegularTableTrace
-import computability.unique_games.pcp.PreprocessingTablesLemmas
+import Computability.UniqueGames.Machines.MachineCanonicalOutputLemmas
+import Computability.UniqueGames.Machines.MachineRegularOriginalBodyBounds
+import Computability.UniqueGames.Machines.MachineRegularOwnerBodyBounds
+import Computability.UniqueGames.Machines.MachineRegularTableTrace
+import Computability.UniqueGames.PCP.PreprocessingTablesLemmas
 
 namespace OAI
 

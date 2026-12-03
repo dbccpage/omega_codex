@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.AnalyticNashRefinement
-import analysis.symmetric_domains.AffineBand
+import Analysis.SymmetricDomains.AnalyticNashRefinement
+import Analysis.SymmetricDomains.AffineBand
 
 namespace OAI
 

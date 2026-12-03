@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.MeasureGoodAtomTransfer
+import Combinatorics.Progressions.Probability.MeasureGoodAtomTransfer
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalExternalSew
-import computability.border_vnp.DiagonalExternalSewBlockAddress
-import computability.border_vnp.DiagonalExternalSewPorts
-import computability.border_vnp.DiagonalExternalSewAncestry
+import Computability.BorderVNP.DiagonalExternalSew
+import Computability.BorderVNP.DiagonalExternalSewBlockAddress
+import Computability.BorderVNP.DiagonalExternalSewPorts
+import Computability.BorderVNP.DiagonalExternalSewAncestry
 
 /-! # Sewing the actual partner fields on a compressed physical pack
 

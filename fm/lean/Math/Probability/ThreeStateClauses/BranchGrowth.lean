@@ -1,5 +1,5 @@
 import Mathlib
-import probability.three_state_clauses.Projection
+import Probability.ThreeStateClauses.Projection
 
 namespace OAI
 

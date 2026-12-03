@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularPrimaryLattice
-import number_theory.cubic_gram.LatticeCounts
-import number_theory.cubic_gram.CubicOperator
+import NumberTheory.CubicMoment.Angular.AngularPrimaryLattice
+import NumberTheory.CubicGram.LatticeCounts
+import NumberTheory.CubicGram.CubicOperator
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.MajorArcHistogramBound
+import NumberTheory.JointDickman.Probability.MajorArcHistogramBound
 
 namespace OAI
 

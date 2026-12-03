@@ -1,7 +1,7 @@
-import number_theory.arithmetic_groups.lattices.RestrictedStabilizerLocalImage
-import number_theory.arithmetic_groups.lattices.weight.RaisingExponential
-import number_theory.arithmetic_groups.lattices.positive.DerivationNilpotence
-import number_theory.arithmetic_groups.lattices.minkowski.LieLocalExponential
+import NumberTheory.ArithmeticGroups.Lattices.RestrictedStabilizerLocalImage
+import NumberTheory.ArithmeticGroups.Lattices.Weight.RaisingExponential
+import NumberTheory.ArithmeticGroups.Lattices.Positive.DerivationNilpotence
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.LieLocalExponential
 
 /-! # Unipotent Local Exponential -/
 

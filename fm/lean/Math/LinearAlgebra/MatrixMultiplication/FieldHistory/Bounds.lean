@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_history.Counts
-import linear_algebra.matrix_multiplication.recovery.HistorySupport
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Counts
+import LinearAlgebra.MatrixMultiplication.Recovery.HistorySupport
 
 namespace OAI
 

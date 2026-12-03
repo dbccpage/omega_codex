@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.UniformTail
-import number_theory.dirichlet_l.reflection.TruncatedSource
+import NumberTheory.DirichletL.Reflection.UniformTail
+import NumberTheory.DirichletL.Reflection.TruncatedSource
 
 namespace OAI
 

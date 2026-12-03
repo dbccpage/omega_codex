@@ -1,5 +1,5 @@
-import computability.border_vnp.CubePhysicalPaddingBalance
-import computability.border_vnp.CubeScales
+import Computability.BorderVNP.CubePhysicalPaddingBalance
+import Computability.BorderVNP.CubeScales
 
 /-! # Room for group communication at the rounded team scales
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.GammaZeroDetector
-import number_theory.dirichlet_l.hecke.DetectorWitnessArithmetic
+import NumberTheory.DirichletL.GammaZeroDetector
+import NumberTheory.DirichletL.Hecke.DetectorWitnessArithmetic
 import Mathlib.Analysis.MellinInversion
 
 namespace OAI

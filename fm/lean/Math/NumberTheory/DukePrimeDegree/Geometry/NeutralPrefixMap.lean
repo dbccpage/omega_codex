@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.NeutralCoordinateMeasure
-import number_theory.duke_prime_degree.geometry.RootPrefixLift
-import number_theory.duke_prime_degree.geometry.RestrictedCoordinateMap
+import NumberTheory.DukePrimeDegree.Geometry.NeutralCoordinateMeasure
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixLift
+import NumberTheory.DukePrimeDegree.Geometry.RestrictedCoordinateMap
 
 namespace OAI
 

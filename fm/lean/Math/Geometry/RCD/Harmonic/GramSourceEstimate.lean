@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.HarmonicSourceIntegral
-import geometry.rcd.harmonic.HarmonicGramSourceComparison
+import Geometry.RCD.Harmonic.HarmonicSourceIntegral
+import Geometry.RCD.Harmonic.HarmonicGramSourceComparison
 
 namespace OAI
 

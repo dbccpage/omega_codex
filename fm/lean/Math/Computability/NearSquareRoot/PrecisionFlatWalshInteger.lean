@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionFlatWalshBits
-import computability.integer_multiplication.grid.Value
+import Computability.NearSquareRoot.PrecisionFlatWalshBits
+import Computability.IntegerMultiplication.Grid.Value
 import Mathlib.Data.Finset.Sort
 
 /-! # Exact integer butterflies on selected packed address bits

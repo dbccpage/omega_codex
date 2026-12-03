@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.TensorPullbackSpec
-import algebraic_geometry.quotients.finite_descent.AdjointComparisonConjugate
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorPullbackSpec
+import AlgebraicGeometry.Quotients.FiniteDescent.AdjointComparisonConjugate
 
 /-! # Tensor Pullback Composition -/
 

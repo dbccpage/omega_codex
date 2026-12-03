@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBankInheritedDenseEpochs
+import Computability.BorderVNP.PackedBankInheritedDenseEpochs
 
 /-! # Fixed record multipliers for an actual installed site epoch -/
 

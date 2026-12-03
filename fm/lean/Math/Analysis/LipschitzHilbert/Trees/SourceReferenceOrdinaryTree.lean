@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.phase.SourceAngularOrdinaryTree
-import analysis.lipschitz_hilbert.trees.SourceMaskedFrozenEstimate
-import analysis.lipschitz_hilbert.trees.SourceMaskedTreeSplit
-import analysis.lipschitz_hilbert.trees.SourceReferenceMasks
+import Analysis.LipschitzHilbert.Phase.SourceAngularOrdinaryTree
+import Analysis.LipschitzHilbert.Trees.SourceMaskedFrozenEstimate
+import Analysis.LipschitzHilbert.Trees.SourceMaskedTreeSplit
+import Analysis.LipschitzHilbert.Trees.SourceReferenceMasks
 
 namespace OAI
 

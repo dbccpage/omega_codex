@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.TopFormTrace
-import number_theory.padic_hodge.integral_comparison.module_cech.IdentitySourceCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.TopFormTrace
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.IdentitySourceCoordinates
 
 /-! # Top Form Source Coordinates -/
 

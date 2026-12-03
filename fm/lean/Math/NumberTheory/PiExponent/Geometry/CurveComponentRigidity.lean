@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.GenericNormalRigidity
-import number_theory.pi_exponent.geometry.CurveContact
-import number_theory.pi_exponent.jets.PrimeNormalCotangent
+import NumberTheory.PiExponent.Approximation.GenericNormalRigidity
+import NumberTheory.PiExponent.Geometry.CurveContact
+import NumberTheory.PiExponent.Jets.PrimeNormalCotangent
 
 namespace OAI
 

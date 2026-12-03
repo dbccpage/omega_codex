@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.RelativeQuotient
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.Coherence
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.RelativeQuotient
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.Coherence
 
 /-! # Identity Subgroup -/
 

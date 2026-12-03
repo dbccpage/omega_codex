@@ -1,4 +1,4 @@
-import computability.integer_multiplication.strip.Aero
+import Computability.IntegerMultiplication.Strip.Aero
 
 namespace OAI
 namespace Computability

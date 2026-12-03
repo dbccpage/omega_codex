@@ -1,4 +1,4 @@
-import algebraic_geometry.group_schemes.ConnectedTower
+import AlgebraicGeometry.GroupSchemes.ConnectedTower
 
 /-! # Etale Tower -/
 

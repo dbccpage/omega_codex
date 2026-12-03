@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorRefreshMapOperands
-import computability.vpvnp.PairSimulationNodeFieldSpace
-import computability.vpvnp.PairNodeChildPackets
-import computability.vpvnp.PairVertexControl
+import Computability.VPVNP.CompressorRefreshMapOperands
+import Computability.VPVNP.PairSimulationNodeFieldSpace
+import Computability.VPVNP.PairNodeChildPackets
+import Computability.VPVNP.PairVertexControl
 
 /-!
 # Resident refresh arguments after guessing the unique child

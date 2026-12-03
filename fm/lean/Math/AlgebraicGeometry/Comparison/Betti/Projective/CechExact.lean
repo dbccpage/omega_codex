@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.projective.ModuleFunctor
-import algebraic_geometry.comparison.betti.module.SheafForgetAdditive
-import algebraic_geometry.comparison.betti.cech.FunctorAdditive
-import algebraic_geometry.sheaf_cohomology.AffineVanishing
+import AlgebraicGeometry.Comparison.Betti.Projective.ModuleFunctor
+import AlgebraicGeometry.Comparison.Betti.Module.SheafForgetAdditive
+import AlgebraicGeometry.Comparison.Betti.Cech.FunctorAdditive
+import AlgebraicGeometry.SheafCohomology.AffineVanishing
 
 /-! # Cech Exact -/
 

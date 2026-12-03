@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.MatchedHarmonicPrior
-import number_theory.ostmann.construction.MatchedGraphQuotient
+import NumberTheory.Ostmann.Construction.MatchedHarmonicPrior
+import NumberTheory.Ostmann.Construction.MatchedGraphQuotient
 
 namespace OAI
 

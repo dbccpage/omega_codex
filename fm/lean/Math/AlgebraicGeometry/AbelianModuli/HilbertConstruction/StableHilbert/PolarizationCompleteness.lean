@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.GraphPresentationCompleteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PolarizationFrameCoverage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.GraphPresentationCompleteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PolarizationFrameCoverage
 
 /-! # Polarization Completeness -/
 

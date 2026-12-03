@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.TurnGate
+import Combinatorics.StripMass.TurnGate
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.SiegelThetaSpanning
+import AlgebraicGeometry.ComplexMultiplication.SiegelThetaSpanning
 import Mathlib.Algebra.Module.ZLattice.Basic
 
 /-! # Theta Coordinates -/

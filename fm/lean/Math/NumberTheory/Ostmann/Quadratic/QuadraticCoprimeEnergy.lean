@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic.QuadraticGcdExpansion
-import number_theory.ostmann.quadratic.QuadraticCoprimeMask
-import number_theory.ostmann.quadratic.QuadraticSieveDivisibility
+import NumberTheory.Ostmann.Quadratic.QuadraticGcdExpansion
+import NumberTheory.Ostmann.Quadratic.QuadraticCoprimeMask
+import NumberTheory.Ostmann.Quadratic.QuadraticSieveDivisibility
 
 namespace OAI
 

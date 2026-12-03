@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.SharedWidthPreparedChoice
-import combinatorics.progressions.estimates.SharedWidthPreparedLateToleranceFreeTrimSource
-import combinatorics.progressions.polynomial.PreparedUniformDegreePrecisionBudget
+import Combinatorics.Progressions.Estimates.SharedWidthPreparedChoice
+import Combinatorics.Progressions.Estimates.SharedWidthPreparedLateToleranceFreeTrimSource
+import Combinatorics.Progressions.Polynomial.PreparedUniformDegreePrecisionBudget
 
 namespace OAI
 

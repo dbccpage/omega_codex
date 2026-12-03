@@ -1,4 +1,4 @@
-import representation_theory.theta.AdelicSupport
+import RepresentationTheory.Theta.AdelicSupport
 import Mathlib.NumberTheory.Padics.HeightOneSpectrum
 
 /-! # Integral Adeles -/

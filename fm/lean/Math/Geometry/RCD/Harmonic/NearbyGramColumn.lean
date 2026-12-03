@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.FirstOrderColumnEndpoint
-import geometry.rcd.harmonic.FirstOrderGramDefectLimit
-import geometry.rcd.harmonic.AffineSpatialSelection
+import Geometry.RCD.Harmonic.FirstOrderColumnEndpoint
+import Geometry.RCD.Harmonic.FirstOrderGramDefectLimit
+import Geometry.RCD.Harmonic.AffineSpatialSelection
 
 namespace OAI
 

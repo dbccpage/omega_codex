@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialTaylorRemainder
-import geometry.surface_immersion.atlas.WeightedMultilinearVariations
+import Geometry.SurfaceImmersion.Correction.PolynomialTaylorRemainder
+import Geometry.SurfaceImmersion.Atlas.WeightedMultilinearVariations
 
 namespace OAI
 

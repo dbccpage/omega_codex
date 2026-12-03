@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.MappedCoverCompatibility
-import algebraic_geometry.abelian_moduli.reference_family.IndexedOverIsoGluing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.MappedCoverCompatibility
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IndexedOverIsoGluing
 
 /-! # Cover Isomorphism Gluing -/
 

@@ -1,4 +1,4 @@
-import representation_theory.foulkes_howe.Multiplication
+import RepresentationTheory.FoulkesHowe.Multiplication
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentMatchedPublicOrigins
-import hierarchy.DescentNamedFreshPanelsAt
+import Hierarchy.DescentMatchedPublicOrigins
+import Hierarchy.DescentNamedFreshPanelsAt
 
 namespace OAI
 /-! Registered prior operands and original public packets share one scheduled actor memory. -/

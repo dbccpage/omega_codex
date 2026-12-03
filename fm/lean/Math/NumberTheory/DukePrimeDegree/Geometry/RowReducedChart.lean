@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RowRootBox
-import number_theory.duke_prime_degree.geometry.RowTimeSplit
+import NumberTheory.DukePrimeDegree.Geometry.RowRootBox
+import NumberTheory.DukePrimeDegree.Geometry.RowTimeSplit
 
 namespace OAI
 

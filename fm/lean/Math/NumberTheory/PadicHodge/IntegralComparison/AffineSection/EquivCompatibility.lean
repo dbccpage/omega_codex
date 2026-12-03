@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine_section.EquivReduction
-import number_theory.padic_hodge.integral_comparison.affine.RestrictionHomExt
+import NumberTheory.PadicHodge.IntegralComparison.AffineSection.EquivReduction
+import NumberTheory.PadicHodge.IntegralComparison.Affine.RestrictionHomExt
 
 /-! # Equiv Compatibility -/
 

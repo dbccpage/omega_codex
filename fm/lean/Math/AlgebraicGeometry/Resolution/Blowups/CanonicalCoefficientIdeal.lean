@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ClosedWeightedOrder
-import algebraic_geometry.resolution.blowups.DifferentialIdealTransform
+import AlgebraicGeometry.Resolution.Blowups.ClosedWeightedOrder
+import AlgebraicGeometry.Resolution.Blowups.DifferentialIdealTransform
 
 /-! # Canonical Coefficient Ideal -/
 

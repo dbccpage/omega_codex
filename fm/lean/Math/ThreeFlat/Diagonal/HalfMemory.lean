@@ -1,4 +1,4 @@
-import three_flat.diagonal.BlockEvaluation
+import ThreeFlat.Diagonal.BlockEvaluation
 
 namespace OAI
 /-! # Physical indices for a block which touches a single half of memory

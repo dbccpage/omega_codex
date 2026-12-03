@@ -1,4 +1,4 @@
-import analysis.henon_emden.CapWeights
+import Analysis.HenonEmden.CapWeights
 
 namespace OAI
 

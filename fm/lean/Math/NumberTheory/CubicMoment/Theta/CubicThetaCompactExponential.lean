@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPointMeasureLocallyFinite
+import NumberTheory.CubicMoment.Theta.CubicThetaPointMeasureLocallyFinite
 import Mathlib.Analysis.Calculus.ParametricIntegral
 import Mathlib.Analysis.Complex.Exponential
 

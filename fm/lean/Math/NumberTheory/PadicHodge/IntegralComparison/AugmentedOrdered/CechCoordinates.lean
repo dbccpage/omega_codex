@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechFunctor
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechFunctor
 import Mathlib.Data.Fintype.Sort
 
 /-! # Cech Coordinates -/

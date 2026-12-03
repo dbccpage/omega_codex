@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.StringPositiveFactor
-import combinatorics.chromatic.shuffle.HNZeroFactor
+import Combinatorics.Chromatic.Walls.StringPositiveFactor
+import Combinatorics.Chromatic.Shuffle.HNZeroFactor
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalRoleShelfData
-import hierarchy.DescentStaticWordCheap
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentTerminalRoleShelfData
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # Installing the six shared shifts and both scalar-role output tables once -/

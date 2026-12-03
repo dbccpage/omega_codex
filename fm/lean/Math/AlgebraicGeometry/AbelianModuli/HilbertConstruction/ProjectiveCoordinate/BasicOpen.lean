@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.FractionBasicOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_coordinate.GlobalSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.FractionBasicOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveCoordinate.GlobalSections
 
 /-! # Basic Open -/
 

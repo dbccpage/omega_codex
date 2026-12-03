@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.Parameters
-import combinatorics.edit_approximation.geometry.GroupSampling
+import Combinatorics.EditApproximation.Geometry.Parameters
+import Combinatorics.EditApproximation.Geometry.GroupSampling
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.SmoothImmersion
-import algebraic_geometry.cycle_class.thom.open.ClosedImmersionComposition
+import AlgebraicGeometry.CycleClass.Thom.SmoothImmersion
+import AlgebraicGeometry.CycleClass.Thom.Open.ClosedImmersionComposition
 
 /-! # Regular Immersion -/
 

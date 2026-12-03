@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittFrameReduction
-import number_theory.padic_hodge.integral_comparison.smooth_witt.FrameTransitionComposition
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittFrameReduction
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.FrameTransitionComposition
 
 /-! # Witt Frame Transition Composition -/
 

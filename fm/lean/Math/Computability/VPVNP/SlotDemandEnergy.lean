@@ -1,5 +1,5 @@
-import computability.vpvnp.SlotBundleCount
-import computability.vpvnp.WidthRounding
+import Computability.VPVNP.SlotBundleCount
+import Computability.VPVNP.WidthRounding
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 /-!

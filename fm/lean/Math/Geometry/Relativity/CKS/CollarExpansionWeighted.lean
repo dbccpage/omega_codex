@@ -1,4 +1,4 @@
-import geometry.relativity.cks.CollarExpansionJet
+import Geometry.Relativity.CKS.CollarExpansionJet
 
 namespace OAI
 

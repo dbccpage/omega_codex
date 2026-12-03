@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticOffDiagonalPairSums
-import number_theory.ostmann.quadratic.QuadraticMomentPowerSaving
+import NumberTheory.Ostmann.Quadratic.QuadraticOffDiagonalPairSums
+import NumberTheory.Ostmann.Quadratic.QuadraticMomentPowerSaving
 
 namespace OAI
 

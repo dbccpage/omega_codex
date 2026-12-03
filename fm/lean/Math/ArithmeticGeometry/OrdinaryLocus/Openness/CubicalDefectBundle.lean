@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.PicardCubicalDefect
+import ArithmeticGeometry.OrdinaryLocus.Openness.PicardCubicalDefect
 
 /-! # Cubical Defect Bundle -/
 

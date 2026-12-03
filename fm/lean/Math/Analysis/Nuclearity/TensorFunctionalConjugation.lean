@@ -1,4 +1,4 @@
-import analysis.nuclearity.NuclearTensorFunctional
+import Analysis.Nuclearity.NuclearTensorFunctional
 
 namespace OAI
 

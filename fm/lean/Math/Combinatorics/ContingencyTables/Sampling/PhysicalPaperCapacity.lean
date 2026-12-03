@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.PhysicalResidualMargins
+import Combinatorics.ContingencyTables.Sampling.PhysicalResidualMargins
 
 namespace OAI
 

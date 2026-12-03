@@ -1,5 +1,5 @@
-import hierarchy.DescentRetainedSevenRun
-import hierarchy.DescentResetRetainedResidents
+import Hierarchy.DescentRetainedSevenRun
+import Hierarchy.DescentResetRetainedResidents
 
 namespace OAI
 namespace Hierarchy.DescentRetainedSeven.Chart

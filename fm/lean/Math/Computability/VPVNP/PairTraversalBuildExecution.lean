@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTraversalLayerExecution
+import Computability.VPVNP.PairTraversalLayerExecution
 
 /-!
 # Native construction of all depth-first traversal rows

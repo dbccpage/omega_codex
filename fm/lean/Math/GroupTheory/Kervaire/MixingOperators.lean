@@ -1,4 +1,4 @@
-import group_theory.kervaire.PhaseDimension
+import GroupTheory.Kervaire.PhaseDimension
 
 namespace OAI
 

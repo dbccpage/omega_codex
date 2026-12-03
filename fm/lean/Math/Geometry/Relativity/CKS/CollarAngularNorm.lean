@@ -1,4 +1,4 @@
-import geometry.relativity.cks.ConeSupport
+import Geometry.Relativity.CKS.ConeSupport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GenerationAffinePointCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.QuotientClassification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GenerationAffinePointCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.QuotientClassification
 
 /-! # Zero Relation Locus -/
 

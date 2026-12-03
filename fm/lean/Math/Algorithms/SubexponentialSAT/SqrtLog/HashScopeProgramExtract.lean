@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.HashScopeProgramBytes
-import algorithms.subexponential_sat.ExecCNFRecords
-import algorithms.subexponential_sat.SubexpScanPrimitives
-import algorithms.subexponential_sat.subexp.TupleProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.HashScopeProgramBytes
+import Algorithms.SubexponentialSAT.ExecCNFRecords
+import Algorithms.SubexponentialSAT.SubexpScanPrimitives
+import Algorithms.SubexponentialSAT.Subexp.TupleProgram
 
 namespace OAI.Algorithms
 

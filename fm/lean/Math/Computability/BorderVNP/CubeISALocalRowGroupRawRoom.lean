@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISALocalRowGroupRoom
+import Computability.BorderVNP.CubeISALocalRowGroupRoom
 
 /-! # Histogram bounds before the physical row checks
 

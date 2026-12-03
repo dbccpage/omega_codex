@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.PhysicalGram
-import analysis.laughlin.four_body.ScaledAll
+import Analysis.Laughlin.FourBody.PhysicalGram
+import Analysis.Laughlin.FourBody.ScaledAll
 
 namespace OAI
 

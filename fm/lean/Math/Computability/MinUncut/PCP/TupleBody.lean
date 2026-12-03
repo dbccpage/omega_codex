@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.HeaderAccumulate
-import computability.min_uncut.pcp.LoopOrder
+import Computability.MinUncut.PCP.HeaderAccumulate
+import Computability.MinUncut.PCP.LoopOrder
 
 namespace OAI
 

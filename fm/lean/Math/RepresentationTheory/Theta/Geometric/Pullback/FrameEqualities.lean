@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.FactoredPullbackFrames
+import RepresentationTheory.Theta.Geometric.FactoredPullbackFrames
 
 /-! # Frame Equalities -/
 

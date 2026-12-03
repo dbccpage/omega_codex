@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.GlobalSectionUnitRepresentative
-import algebraic_geometry.cycle_class.thom.GlobalSectionBasicOpen
+import AlgebraicGeometry.CycleClass.Thom.GlobalSectionUnitRepresentative
+import AlgebraicGeometry.CycleClass.Thom.GlobalSectionBasicOpen
 
 /-! # Global Section Unit Evaluation -/
 

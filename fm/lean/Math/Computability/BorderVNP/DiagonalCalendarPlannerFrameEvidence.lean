@@ -1,10 +1,10 @@
-import computability.border_vnp.DiagonalCalendarNativeEligibility
-import computability.border_vnp.DiagonalCalendarPlannerFrameInputs
-import computability.border_vnp.DiagonalCalendarPlannerCandidateSites
-import computability.border_vnp.DiagonalCalendarHeaderCopies
-import computability.border_vnp.DiagonalSignedSelectedCandidates
+import Computability.BorderVNP.DiagonalCalendarNativeEligibility
+import Computability.BorderVNP.DiagonalCalendarPlannerFrameInputs
+import Computability.BorderVNP.DiagonalCalendarPlannerCandidateSites
+import Computability.BorderVNP.DiagonalCalendarHeaderCopies
+import Computability.BorderVNP.DiagonalSignedSelectedCandidates
 
-import computability.border_vnp.DiagonalSelectedCandidateFrameTerm
+import Computability.BorderVNP.DiagonalSelectedCandidateFrameTerm
 
 /-! # The common preparation frame of an admitted calendar header -/
 

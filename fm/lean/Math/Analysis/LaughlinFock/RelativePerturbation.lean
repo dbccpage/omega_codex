@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.LocalEnergy
+import Analysis.LaughlinFock.LocalEnergy
 
 namespace OAI
 

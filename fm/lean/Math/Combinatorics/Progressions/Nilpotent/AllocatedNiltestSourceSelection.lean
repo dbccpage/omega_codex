@@ -1,9 +1,9 @@
-import combinatorics.progressions.dynamics.SampledFullboxDetectionBudget
-import combinatorics.progressions.estimates.AllocatedOriginalCubeSelection
-import combinatorics.progressions.estimates.CommonStrideCorrelation
-import combinatorics.progressions.estimates.SourceDetectionError
-import combinatorics.progressions.geometry.SampledDenseCommonBox
-import combinatorics.progressions.polynomial.PolynomialBoxDetection
+import Combinatorics.Progressions.Dynamics.SampledFullboxDetectionBudget
+import Combinatorics.Progressions.Estimates.AllocatedOriginalCubeSelection
+import Combinatorics.Progressions.Estimates.CommonStrideCorrelation
+import Combinatorics.Progressions.Estimates.SourceDetectionError
+import Combinatorics.Progressions.Geometry.SampledDenseCommonBox
+import Combinatorics.Progressions.Polynomial.PolynomialBoxDetection
 
 namespace OAI
 

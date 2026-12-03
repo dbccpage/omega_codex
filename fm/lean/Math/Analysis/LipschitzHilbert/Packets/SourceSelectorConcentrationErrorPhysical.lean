@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.SourceSelectorConcentrationErrorRaw
-import analysis.lipschitz_hilbert.phase.SourceLabeledAngularErrorData
-import analysis.lipschitz_hilbert.estimates.SlopeTopNeighborhood
+import Analysis.LipschitzHilbert.Packets.SourceSelectorConcentrationErrorRaw
+import Analysis.LipschitzHilbert.Phase.SourceLabeledAngularErrorData
+import Analysis.LipschitzHilbert.Estimates.SlopeTopNeighborhood
 
 namespace OAI
 

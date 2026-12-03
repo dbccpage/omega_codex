@@ -1,4 +1,4 @@
-import analysis.lipschitz_free.Words
+import Analysis.LipschitzFree.Words
 
 namespace OAI
 

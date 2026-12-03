@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.Hermitian
+import Analysis.HodgeTheory.Decomposition.Hermitian
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-! # Metric Fiber -/

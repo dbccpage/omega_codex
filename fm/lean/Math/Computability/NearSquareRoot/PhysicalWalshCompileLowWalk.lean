@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshElementarySweep
+import Computability.NearSquareRoot.PhysicalWalshElementarySweep
 
 /-! # One physical elementary walker for all arities and ticket streams -/
 

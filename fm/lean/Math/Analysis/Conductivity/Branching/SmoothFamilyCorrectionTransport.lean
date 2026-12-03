@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.branching.ParametricCorrectionTransport
-import analysis.conductivity.sources.ParametricSymmetricSources
-import analysis.conductivity.variational.SmoothPhysicalMomentFamily
+import Analysis.Conductivity.Branching.ParametricCorrectionTransport
+import Analysis.Conductivity.Sources.ParametricSymmetricSources
+import Analysis.Conductivity.Variational.SmoothPhysicalMomentFamily
 
 namespace OAI
 

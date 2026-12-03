@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.renewal.DickmanFiniteDecay
+import NumberTheory.Jacobsthal.Renewal.DickmanFiniteDecay
 import Mathlib.Topology.Algebra.Order.Field
 import Mathlib.Topology.Order.LeftRight
 

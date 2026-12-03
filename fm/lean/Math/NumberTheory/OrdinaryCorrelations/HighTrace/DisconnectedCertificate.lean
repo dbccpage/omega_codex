@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.AllCoreLit
-import number_theory.ordinary_correlations.high_trace.FarFilling
-import number_theory.ordinary_correlations.high_trace.DisconnectedWitness
-import number_theory.ordinary_correlations.high_trace.SelectedUsed
+import NumberTheory.OrdinaryCorrelations.HighTrace.AllCoreLit
+import NumberTheory.OrdinaryCorrelations.HighTrace.FarFilling
+import NumberTheory.OrdinaryCorrelations.HighTrace.DisconnectedWitness
+import NumberTheory.OrdinaryCorrelations.HighTrace.SelectedUsed
 
 namespace OAI
 

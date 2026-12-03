@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.windows.WindowChoices
-import combinatorics.sharp_ramsey.windows.LogWindow
-import combinatorics.sharp_ramsey.marking.HighRankOrdered
+import Combinatorics.SharpRamsey.Windows.WindowChoices
+import Combinatorics.SharpRamsey.Windows.LogWindow
+import Combinatorics.SharpRamsey.Marking.HighRankOrdered
 
 namespace OAI
 

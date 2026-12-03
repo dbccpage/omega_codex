@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.module.RingedStalkPushforward
-import algebraic_geometry.comparison.betti.StalkPointModuleAdjunction
+import AlgebraicGeometry.Comparison.Betti.Module.RingedStalkPushforward
+import AlgebraicGeometry.Comparison.Betti.StalkPointModuleAdjunction
 import Mathlib.CategoryTheory.Whiskering
 
 /-! # Module Pushforward Stalk -/

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.programs.PhysicalNuclearProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.PhysicalNuclearProgram
 
 namespace OAI
 

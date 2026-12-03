@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalTopBounded
-import number_theory.padic_hodge.integral_comparison.truncated_model.ModelPrincipalFraction
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalTopBounded
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.ModelPrincipalFraction
 
 /-! # Principal Fraction Global -/
 

@@ -1,4 +1,4 @@
-import analysis.triangular.construction.ActualInput
+import Analysis.Triangular.Construction.ActualInput
 
 namespace OAI
 

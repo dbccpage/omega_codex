@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.ElementaryCharacters
+import AlgebraicGeometry.Picard.Homomorphisms.ElementaryCharacters
 
 /-! # Character Basis Criterion -/
 

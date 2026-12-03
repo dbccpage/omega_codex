@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Category.ModuleCat.Descent
-import algebraic_geometry.picard.poincare_bundle.affine.LineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.LineDescent
 
 /-! # Descent -/
 

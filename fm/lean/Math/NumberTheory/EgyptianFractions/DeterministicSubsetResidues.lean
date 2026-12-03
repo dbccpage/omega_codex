@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.DeterministicSubsetMean
-import number_theory.egyptian_fractions.DeterministicResidueSupply
+import NumberTheory.EgyptianFractions.DeterministicSubsetMean
+import NumberTheory.EgyptianFractions.DeterministicResidueSupply
 
 namespace OAI
 noncomputable section

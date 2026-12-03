@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.CompleteGeneratorLieAlgebra
-import analysis.symmetric_domains.GeneratorAdjointHom
+import Analysis.SymmetricDomains.CompleteGeneratorLieAlgebra
+import Analysis.SymmetricDomains.GeneratorAdjointHom
 
 namespace OAI
 

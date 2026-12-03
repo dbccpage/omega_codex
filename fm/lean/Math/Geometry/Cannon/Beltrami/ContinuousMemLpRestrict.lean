@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.boundary.Thin
-import geometry.cannon.plane_topology.Straight
-import geometry.cannon.beltrami.DirichletPullback
+import Geometry.Cannon.Boundary.Thin
+import Geometry.Cannon.PlaneTopology.Straight
+import Geometry.Cannon.Beltrami.DirichletPullback
 
 namespace OAI
 

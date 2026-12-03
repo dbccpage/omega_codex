@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.DiagonalCounterpartReindexCoefficient
-import number_theory.ostmann.construction.DiagonalCounterpartReindexPairing
+import NumberTheory.Ostmann.Construction.DiagonalCounterpartReindexCoefficient
+import NumberTheory.Ostmann.Construction.DiagonalCounterpartReindexPairing
 
 namespace OAI
 

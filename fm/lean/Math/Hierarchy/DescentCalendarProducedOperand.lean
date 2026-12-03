@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarLiveOperandQuery
-import hierarchy.DescentRotorFlatFields
-import hierarchy.DescentResetPublicOperandBook
+import Hierarchy.DescentCalendarLiveOperandQuery
+import Hierarchy.DescentRotorFlatFields
+import Hierarchy.DescentResetPublicOperandBook
 
 namespace OAI
 /-! The chronological rotor and public socket resolve their offset relative to the

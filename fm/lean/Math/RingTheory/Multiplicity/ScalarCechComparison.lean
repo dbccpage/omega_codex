@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.ScalarChartComparison
+import RingTheory.Multiplicity.ScalarChartComparison
 
 namespace OAI
 

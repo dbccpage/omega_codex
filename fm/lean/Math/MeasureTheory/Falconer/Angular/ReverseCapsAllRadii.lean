@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ReverseLawTransfer
+import MeasureTheory.Falconer.Estimates.ReverseLawTransfer
 
 namespace OAI
 

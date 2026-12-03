@@ -1,4 +1,4 @@
-import computability.star_height.StreamSplicing
+import Computability.StarHeight.StreamSplicing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.FrameFunctor
-import algebraic_geometry.crystalline.cohomology.OpenSectionGeometricPullback
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.FrameFunctor
+import AlgebraicGeometry.Crystalline.Cohomology.OpenSectionGeometricPullback
 
 /-! # Morphism Data -/
 

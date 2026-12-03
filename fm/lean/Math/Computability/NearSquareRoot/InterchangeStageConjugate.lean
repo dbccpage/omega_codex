@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeStageLift
+import Computability.NearSquareRoot.InterchangeStageLift
 
 /-!
 # Moving occupied reserve coordinates in a complete tape address

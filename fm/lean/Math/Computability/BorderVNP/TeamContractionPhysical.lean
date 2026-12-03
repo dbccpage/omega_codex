@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamContractionSiteEquiv
-import computability.border_vnp.TeamSiteTraversalSort
+import Computability.BorderVNP.TeamContractionSiteEquiv
+import Computability.BorderVNP.TeamSiteTraversalSort
 
 /-! # From the actual row replay dictionary to the whole signed team
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMSchedule
-import hierarchy.ProtocolRAMRunMemory
+import Hierarchy.ProtocolRAMSchedule
+import Hierarchy.ProtocolRAMRunMemory
 
 namespace OAI
 /-! # Independence of a native computation from its future selector fields -/

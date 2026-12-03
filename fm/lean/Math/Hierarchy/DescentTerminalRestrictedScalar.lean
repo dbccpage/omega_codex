@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalScalarPadded
-import hierarchy.DescentTerminalScalarChip
-import hierarchy.DescentTerminalRestrictedRows
+import Hierarchy.DescentTerminalScalarPadded
+import Hierarchy.DescentTerminalScalarChip
+import Hierarchy.DescentTerminalRestrictedRows
 
 namespace OAI
 /-! # Fixed proposal banks and their reached terminal scalar issues -/

@@ -1,5 +1,5 @@
-import combinatorics.crossing.TruncatedDrawingDisks
-import combinatorics.crossing.IncidentSpokePorts
+import Combinatorics.Crossing.TruncatedDrawingDisks
+import Combinatorics.Crossing.IncidentSpokePorts
 
 namespace OAI
 

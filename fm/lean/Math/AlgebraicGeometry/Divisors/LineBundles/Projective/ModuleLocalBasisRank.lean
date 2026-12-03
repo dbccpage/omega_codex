@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.projective.ModuleLocalBasis
+import AlgebraicGeometry.Divisors.LineBundles.Projective.ModuleLocalBasis
 import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 
 /-! # Module Local Basis Rank -/

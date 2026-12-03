@@ -1,9 +1,9 @@
 import Mathlib.Logic.Function.Basic
 import Mathlib.Tactic.FinCases
-import computability.perfect_completeness.machines.CircuitEmission
-import computability.perfect_completeness.machines.CircuitEncodingLemmas
-import computability.perfect_completeness.machines.CircuitLemmas
-import computability.unique_games.machines.MachineCompositionLemmas
+import Computability.PerfectCompleteness.Machines.CircuitEmission
+import Computability.PerfectCompleteness.Machines.CircuitEncodingLemmas
+import Computability.PerfectCompleteness.Machines.CircuitLemmas
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
 
 namespace OAI
 

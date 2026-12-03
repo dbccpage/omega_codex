@@ -1,5 +1,5 @@
-import analysis.calculus.current.fiber.Normal
-import analysis.calculus.quaternion.IndexedCofactor
+import Analysis.Calculus.Current.Fiber.Normal
+import Analysis.Calculus.Quaternion.IndexedCofactor
 
 /-! The genuine Moore-cofactor regularizer of the fiber defining function. -/
 

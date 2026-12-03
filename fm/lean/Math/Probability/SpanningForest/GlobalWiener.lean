@@ -1,5 +1,5 @@
-import probability.spanning_forest.SampledPathConcatenation
-import probability.spanning_forest.DenseGaussianModification
+import Probability.SpanningForest.SampledPathConcatenation
+import Probability.SpanningForest.DenseGaussianModification
 
 namespace OAI
 

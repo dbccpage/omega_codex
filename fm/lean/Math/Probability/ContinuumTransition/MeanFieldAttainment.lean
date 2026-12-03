@@ -1,4 +1,4 @@
-import probability.continuum_transition.PhysicalMeanField
+import Probability.ContinuumTransition.PhysicalMeanField
 
 namespace OAI
 

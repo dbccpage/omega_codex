@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticMainComparison
-import number_theory.ostmann.quadratic.QuadraticTotientMain
+import NumberTheory.Ostmann.Quadratic.QuadraticMainComparison
+import NumberTheory.Ostmann.Quadratic.QuadraticTotientMain
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.matching_entropy.SharpRank
+import Combinatorics.MatchingEntropy.SharpRank
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpComputation
-import algorithms.subexponential_sat.SmallInputs
-import algorithms.subexponential_sat.FixedParameters
-import algorithms.subexponential_sat.SubexpPackingParameters
-import algorithms.subexponential_sat.SubexpParameters
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpComputation
+import Algorithms.SubexponentialSAT.SmallInputs
+import Algorithms.SubexponentialSAT.FixedParameters
+import Algorithms.SubexponentialSAT.SubexpPackingParameters
+import Algorithms.SubexponentialSAT.SubexpParameters
 
 namespace OAI.Algorithms
 

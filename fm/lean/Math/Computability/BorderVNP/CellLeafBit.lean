@@ -1,6 +1,6 @@
-import computability.border_vnp.CellBitFeasible
-import computability.border_vnp.CellExpressionCall
-import computability.border_vnp.CellLeafRead
+import Computability.BorderVNP.CellBitFeasible
+import Computability.BorderVNP.CellExpressionCall
+import Computability.BorderVNP.CellLeafRead
 
 /-! # Evaluating a parameter bit during private bytecode generation -/
 

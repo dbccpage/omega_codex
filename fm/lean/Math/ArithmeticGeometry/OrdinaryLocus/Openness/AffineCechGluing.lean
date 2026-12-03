@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.AffineCech
+import ArithmeticGeometry.OrdinaryLocus.Openness.AffineCech
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 
 /-! # Affine Cech Gluing -/

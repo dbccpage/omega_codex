@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.WitnessPushCodes
+import Computability.MultitapeWeakETH.WitnessPushCodes
 
 /-! # Ordered coefficient labels of the factor expansion at a site -/
 

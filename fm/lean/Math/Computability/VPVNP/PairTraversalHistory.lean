@@ -1,5 +1,5 @@
-import computability.vpvnp.PairTraversalCost
-import computability.vpvnp.PairSimulationAssemblyBounds
+import Computability.VPVNP.PairTraversalCost
+import Computability.VPVNP.PairSimulationAssemblyBounds
 
 /-!
 # Placement histories in the native descriptor traversal

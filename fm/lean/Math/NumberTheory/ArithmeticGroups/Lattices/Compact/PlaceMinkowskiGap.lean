@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.minkowski.QuadraticInvariant
-import number_theory.arithmetic_groups.lattices.minkowski.IntegralAction
-import number_theory.arithmetic_groups.lattices.InvariantGap
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.QuadraticInvariant
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.IntegralAction
+import NumberTheory.ArithmeticGroups.Lattices.InvariantGap
 
 /-! # Place Minkowski Gap -/
 

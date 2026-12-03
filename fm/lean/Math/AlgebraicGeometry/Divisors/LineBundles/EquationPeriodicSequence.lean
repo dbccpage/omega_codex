@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.EquationPeriodicComplex
-import algebraic_geometry.divisors.line_bundles.periodic.Submodule
-import algebraic_geometry.divisors.line_bundles.periodic.FiniteLength
+import AlgebraicGeometry.Divisors.LineBundles.EquationPeriodicComplex
+import AlgebraicGeometry.Divisors.LineBundles.Periodic.Submodule
+import AlgebraicGeometry.Divisors.LineBundles.Periodic.FiniteLength
 
 /-! # Equation Periodic Sequence -/
 

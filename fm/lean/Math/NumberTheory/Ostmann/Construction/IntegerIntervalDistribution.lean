@@ -2,7 +2,7 @@ import Mathlib.Algebra.Order.Floor.Semiring
 import Mathlib.Analysis.SpecialFunctions.Exp
 import Mathlib.Data.Rat.Cast.Order
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
-import number_theory.ostmann.zero_density.ProgressionLiftCount
+import NumberTheory.Ostmann.ZeroDensity.ProgressionLiftCount
 
 namespace OAI
 

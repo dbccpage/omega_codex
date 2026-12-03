@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularOccupiedFarPartition
+import MeasureTheory.Falconer.Angular.AngularOccupiedFarPartition
 
 namespace OAI
 

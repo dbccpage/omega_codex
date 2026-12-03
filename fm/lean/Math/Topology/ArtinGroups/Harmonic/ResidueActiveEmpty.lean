@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.ResidueSingleOpen
-import topology.artin_groups.harmonic.ResidueActive
+import Topology.ArtinGroups.Harmonic.ResidueSingleOpen
+import Topology.ArtinGroups.Harmonic.ResidueActive
 
 namespace OAI
 

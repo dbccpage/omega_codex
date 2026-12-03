@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.ChartedFreeDisplacement
+import Geometry.SurfaceImmersion.Correction.ChartedFreeDisplacement
 
 namespace OAI
 

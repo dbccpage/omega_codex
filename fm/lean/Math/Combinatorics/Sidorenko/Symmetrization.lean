@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.Pinning
+import Combinatorics.Sidorenko.Pinning
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshBase
-import computability.near_square_root.PhysicalWalshLaneIndex
-import computability.near_square_root.BoundedProgramForget
-import computability.near_square_root.PhysicalWalshPacked
+import Computability.NearSquareRoot.PhysicalWalshBase
+import Computability.NearSquareRoot.PhysicalWalshLaneIndex
+import Computability.NearSquareRoot.BoundedProgramForget
+import Computability.NearSquareRoot.PhysicalWalshPacked
 
 /-! # Two active bits between arbitrary spectator fields
 

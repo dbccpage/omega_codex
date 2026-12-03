@@ -1,5 +1,5 @@
-import hierarchy.DescentReachedOrdinaryBook
-import hierarchy.DescentScannedHost
+import Hierarchy.DescentReachedOrdinaryBook
+import Hierarchy.DescentScannedHost
 
 namespace OAI
 /-! # The physically bounded donor rack for the actual reached ordinary book -/

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TypeIIIProjectionComparison
-import analysis.kadison_kastler.SymmetricSupportTransfer
+import Analysis.KadisonKastler.TypeIIIProjectionComparison
+import Analysis.KadisonKastler.SymmetricSupportTransfer
 
 namespace OAI
 

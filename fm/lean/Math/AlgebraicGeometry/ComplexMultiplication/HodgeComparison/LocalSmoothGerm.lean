@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.GlobalLocalRepresentative
-import algebraic_geometry.complex_multiplication.hodge_comparison.ChartAlmostEverywhere
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GlobalLocalRepresentative
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ChartAlmostEverywhere
 
 /-! # Local Smooth Germ -/
 

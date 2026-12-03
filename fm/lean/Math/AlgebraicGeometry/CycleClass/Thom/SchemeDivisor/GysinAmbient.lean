@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.scheme_divisor.GysinOpen
-import algebraic_geometry.cycle_class.thom.AmbientInverse
-import algebraic_geometry.cycle_class.thom.ImageInvariant
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.GysinOpen
+import AlgebraicGeometry.CycleClass.Thom.AmbientInverse
+import AlgebraicGeometry.CycleClass.Thom.ImageInvariant
 
 /-! # Gysin Ambient -/
 

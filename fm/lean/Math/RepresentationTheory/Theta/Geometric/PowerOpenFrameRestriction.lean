@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.NestedMultilinearRestriction
+import RepresentationTheory.Theta.Geometric.NestedMultilinearRestriction
 
 /-! # Power Open Frame Restriction -/
 

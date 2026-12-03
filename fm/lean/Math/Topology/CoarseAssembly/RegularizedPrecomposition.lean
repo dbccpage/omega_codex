@@ -1,5 +1,5 @@
-import topology.coarse_assembly.CycleUnitaryNormalization
-import topology.coarse_assembly.RipsScaleCompatibility
+import Topology.CoarseAssembly.CycleUnitaryNormalization
+import Topology.CoarseAssembly.RipsScaleCompatibility
 
 namespace OAI
 

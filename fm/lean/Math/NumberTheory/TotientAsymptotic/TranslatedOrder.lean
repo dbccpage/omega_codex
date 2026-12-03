@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.TranslatedPrefix
-import number_theory.totient_asymptotic.PrefixGapVolume
+import NumberTheory.TotientAsymptotic.TranslatedPrefix
+import NumberTheory.TotientAsymptotic.PrefixGapVolume
 
 namespace OAI
 

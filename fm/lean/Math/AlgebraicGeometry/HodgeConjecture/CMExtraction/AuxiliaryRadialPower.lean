@@ -1,7 +1,7 @@
-import representation_theory.hecke.radial_dilation.ScalarPowerFactorization
-import representation_theory.hecke.radial_dilation.RationalFactorization
-import algebraic_geometry.hodge_conjecture.cm_extraction.AuxiliaryTestStabilization
-import algebraic_geometry.hodge_conjecture.cm_extraction.AuxiliaryActivePhase
+import RepresentationTheory.Hecke.RadialDilation.ScalarPowerFactorization
+import RepresentationTheory.Hecke.RadialDilation.RationalFactorization
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AuxiliaryTestStabilization
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AuxiliaryActivePhase
 
 /-! # Auxiliary Radial Power -/
 

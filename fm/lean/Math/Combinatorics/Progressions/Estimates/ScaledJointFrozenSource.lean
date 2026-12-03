@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Measure.Prod
-import combinatorics.progressions.probability.SlicedRemainderDensityFamily
-import combinatorics.progressions.sampling.CanonicalRawSampler
+import Combinatorics.Progressions.Probability.SlicedRemainderDensityFamily
+import Combinatorics.Progressions.Sampling.CanonicalRawSampler
 
 namespace OAI
 

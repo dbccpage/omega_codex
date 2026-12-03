@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.ChartTrace
-import mathematical_physics.navier_stokes.velocity_detection.SmoothBump
+import MathematicalPhysics.NavierStokes.VelocityDetection.ChartTrace
+import MathematicalPhysics.NavierStokes.VelocityDetection.SmoothBump
 
 namespace OAI
 

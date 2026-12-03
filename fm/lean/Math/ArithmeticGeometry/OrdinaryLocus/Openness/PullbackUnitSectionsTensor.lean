@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.PullbackSectionsTensor
+import ArithmeticGeometry.OrdinaryLocus.Openness.PullbackSectionsTensor
 
 /-! # Pullback Unit Sections Tensor -/
 

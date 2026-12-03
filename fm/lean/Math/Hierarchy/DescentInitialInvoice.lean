@@ -1,5 +1,5 @@
-import hierarchy.DescentNativeInput
-import hierarchy.DescentInitialPackage
+import Hierarchy.DescentNativeInput
+import Hierarchy.DescentInitialPackage
 
 namespace OAI
 /-! # Width accounts for the physical initial independent copies -/

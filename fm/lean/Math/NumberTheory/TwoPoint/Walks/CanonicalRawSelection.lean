@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.RawPairSelection
-import number_theory.two_point.bounds.PrimeCostTails
-import number_theory.two_point.walks.CanonicalRetainedMass
+import NumberTheory.TwoPoint.Bounds.RawPairSelection
+import NumberTheory.TwoPoint.Bounds.PrimeCostTails
+import NumberTheory.TwoPoint.Walks.CanonicalRetainedMass
 
 namespace OAI
 

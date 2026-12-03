@@ -1,7 +1,7 @@
-import information_theory.quantum_circuit.ConditionalParity
-import information_theory.quantum_circuit.PauliExpansion
-import information_theory.quantum_circuit.LowDegreePropagation
-import information_theory.quantum_circuit.ProductStateBasis
+import InformationTheory.QuantumCircuit.ConditionalParity
+import InformationTheory.QuantumCircuit.PauliExpansion
+import InformationTheory.QuantumCircuit.LowDegreePropagation
+import InformationTheory.QuantumCircuit.ProductStateBasis
 
 namespace OAI
 

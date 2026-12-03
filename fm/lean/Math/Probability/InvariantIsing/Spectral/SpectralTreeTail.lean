@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.SpectralReplicaProduct
-import probability.invariant_ising.core.TailOrder
+import Probability.InvariantIsing.Spectral.SpectralReplicaProduct
+import Probability.InvariantIsing.Core.TailOrder
 
 namespace OAI
 

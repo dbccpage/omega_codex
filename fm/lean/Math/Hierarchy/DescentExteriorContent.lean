@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorShelfOperands
-import hierarchy.DescentExteriorShelfStore
+import Hierarchy.DescentExteriorShelfOperands
+import Hierarchy.DescentExteriorShelfStore
 
 namespace OAI
 /-! # The literal ROM, payload, and proposal words in the exterior shelf -/

@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.NormalizedSymbolFactors
+import MeasureTheory.Falconer.Fourier.NormalizedSymbolFactors
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorCubeTripleStages
-import computability.border_vnp.FiniteEvaluatorCubeTripleSound
+import Computability.BorderVNP.FiniteEvaluatorCubeTripleStages
+import Computability.BorderVNP.FiniteEvaluatorCubeTripleSound
 
 /-! # Chronological directory and memory effects of every returning strict role -/
 

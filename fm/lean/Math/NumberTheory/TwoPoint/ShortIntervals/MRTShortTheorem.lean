@@ -1,6 +1,6 @@
-import number_theory.two_point.short_intervals.MRTFullWorkingMean
-import number_theory.two_point.short_intervals.MRTShortTrivialCases
-import number_theory.two_point.halasz.HalaszShortNormalization
+import NumberTheory.TwoPoint.ShortIntervals.MRTFullWorkingMean
+import NumberTheory.TwoPoint.ShortIntervals.MRTShortTrivialCases
+import NumberTheory.TwoPoint.Halasz.HalaszShortNormalization
 
 namespace OAI
 

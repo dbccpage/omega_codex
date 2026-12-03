@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.pulses.ActualClassQForcingMoment
-import geometry.isometric_immersion.comparison.ActualUniformComparisonGradient
-import geometry.isometric_immersion.comparison.ActualComparisonSource
+import Geometry.IsometricImmersion.Pulses.ActualClassQForcingMoment
+import Geometry.IsometricImmersion.Comparison.ActualUniformComparisonGradient
+import Geometry.IsometricImmersion.Comparison.ActualComparisonSource
 
 namespace OAI
 

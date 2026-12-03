@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.RealSubspaceCoordinateRetraction
-import combinatorics.progressions.linear.ReducedProjectionBounds
+import Combinatorics.Progressions.Geometry.RealSubspaceCoordinateRetraction
+import Combinatorics.Progressions.Linear.ReducedProjectionBounds
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.absolute_defect.NormPhase
-import number_theory.ordinary_correlations.absolute_defect.FixedBudget
-import number_theory.ordinary_correlations.absolute_defect.AccuracyCancel
-import number_theory.ordinary_correlations.absolute_defect.DyadicL1LeDiscrete
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.NormPhase
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.FixedBudget
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.AccuracyCancel
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.DyadicL1LeDiscrete
 
 namespace OAI
 

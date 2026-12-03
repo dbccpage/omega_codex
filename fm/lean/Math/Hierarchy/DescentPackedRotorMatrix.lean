@@ -1,8 +1,8 @@
-import hierarchy.DescentPackedResetRotorRoles
-import hierarchy.DescentPackedLocalLookup
-import hierarchy.DescentGoodPortCoherence
-import hierarchy.DescentTrunkReadout
-import hierarchy.ProtocolRAMPurchaseSampler
+import Hierarchy.DescentPackedResetRotorRoles
+import Hierarchy.DescentPackedLocalLookup
+import Hierarchy.DescentGoodPortCoherence
+import Hierarchy.DescentTrunkReadout
+import Hierarchy.ProtocolRAMPurchaseSampler
 
 namespace OAI
 /-! # Forming the true installed good-base traffic matrix from bounded signed bundle rows -/

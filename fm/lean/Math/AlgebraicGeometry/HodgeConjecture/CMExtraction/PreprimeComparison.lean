@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.PreprimeCalibration
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.SourceTestOpenLevel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PreprimeCalibration
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.SourceTestOpenLevel
 
 /-! # Preprime Comparison -/
 

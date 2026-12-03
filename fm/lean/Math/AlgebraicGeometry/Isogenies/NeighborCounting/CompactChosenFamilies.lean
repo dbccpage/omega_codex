@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.kernel.FamilyTransport
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FiniteCartierSubgroupTransport
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.FamilyTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FiniteCartierSubgroupTransport
 
 /-! # Compact Chosen Families -/
 

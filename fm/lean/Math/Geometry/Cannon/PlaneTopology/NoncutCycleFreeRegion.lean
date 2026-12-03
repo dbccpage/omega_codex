@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.plane_topology.HalfParam
-import geometry.cannon.planar_graphs.FlatChartBoundaryPatch
+import Geometry.Cannon.PlaneTopology.HalfParam
+import Geometry.Cannon.PlanarGraphs.FlatChartBoundaryPatch
 
 namespace OAI
 

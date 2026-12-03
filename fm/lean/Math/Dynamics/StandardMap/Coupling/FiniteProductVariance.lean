@@ -1,5 +1,5 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.coupling.SequentialChunkCoupling
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Coupling.SequentialChunkCoupling
 
 namespace OAI
 

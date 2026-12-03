@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatLocalSmoothing
+import Geometry.RCD.Heat.HeatLocalSmoothing
 
 namespace OAI
 

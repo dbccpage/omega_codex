@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryWarmupProgram
-import combinatorics.edit_approximation.queries.QueryBandInputCost
-import combinatorics.edit_approximation.binary.BinaryLocalWarmupWork
+import Combinatorics.EditApproximation.Queries.QueryWarmupProgram
+import Combinatorics.EditApproximation.Queries.QueryBandInputCost
+import Combinatorics.EditApproximation.Binary.BinaryLocalWarmupWork
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.dictionary.InverseRawFourier
-import number_theory.dirichlet_l.hecke.InverseAmplificationRaw
+import NumberTheory.DirichletL.Dictionary.InverseRawFourier
+import NumberTheory.DirichletL.Hecke.InverseAmplificationRaw
 
 namespace OAI
 

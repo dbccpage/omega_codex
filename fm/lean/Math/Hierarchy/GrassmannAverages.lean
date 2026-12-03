@@ -1,4 +1,4 @@
-import computability.vpvnp.GrassmannCompactness
+import Computability.VPVNP.GrassmannCompactness
 import Mathlib.Tactic
 
 namespace OAI

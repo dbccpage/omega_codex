@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.PairChartSampling
-import group_theory.polycyclic_recognition.algebra.PolynomialGroupLaws
+import GroupTheory.PolycyclicRecognition.Analysis.PairChartSampling
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialGroupLaws
 
 namespace OAI
 

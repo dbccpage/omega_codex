@@ -1,4 +1,4 @@
-import three_flat.diagonal.SlotRefinement
+import ThreeFlat.Diagonal.SlotRefinement
 
 namespace OAI
 /-! # Placing parallel pieces and one-state pads on named physical slots -/

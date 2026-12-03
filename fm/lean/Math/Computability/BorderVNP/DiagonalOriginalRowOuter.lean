@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalOriginalRowDenseEpoch
-import computability.border_vnp.DiagonalExternalSewDenseFactory
+import Computability.BorderVNP.DiagonalOriginalRowDenseEpoch
+import Computability.BorderVNP.DiagonalExternalSewDenseFactory
 
 /-! # Fixed numeric host lookup through all outer sorted site epochs
 

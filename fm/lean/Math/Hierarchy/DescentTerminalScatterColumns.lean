@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalScatterChip
-import hierarchy.DescentTerminalScatterRows
-import hierarchy.DescentTerminalChipTapes
+import Hierarchy.DescentTerminalScatterChip
+import Hierarchy.DescentTerminalScatterRows
+import Hierarchy.DescentTerminalChipTapes
 
 namespace OAI
 /-! # The native endpoint scatter writes the exact banks read by the five-scan host -/

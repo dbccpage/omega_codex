@@ -1,6 +1,6 @@
 import Mathlib.Basic.Real.Basic
 import Mathlib.LinearAlgebra.Semisimple
-import group_theory.polycyclic_recognition.algebra.LinearInvariantInverse
+import GroupTheory.PolycyclicRecognition.Algebra.LinearInvariantInverse
 import Mathlib.LinearAlgebra.Projection
 import Mathlib.Tactic.Abel
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.surfaces.QuadricOrientation
+import Geometry.BallPacking.Surfaces.QuadricOrientation
 
 namespace OAI
 

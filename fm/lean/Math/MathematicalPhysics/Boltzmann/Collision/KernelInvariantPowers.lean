@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.approximation.PositiveSourceFormula
-import mathematical_physics.boltzmann.branching.NormalGainMeasureActions
+import MathematicalPhysics.Boltzmann.Approximation.PositiveSourceFormula
+import MathematicalPhysics.Boltzmann.Branching.NormalGainMeasureActions
 import Mathlib.Probability.Kernel.Composition.MeasureComp
 
 namespace OAI

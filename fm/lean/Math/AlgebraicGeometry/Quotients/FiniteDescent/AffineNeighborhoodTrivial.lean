@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.OpenCartesian
+import AlgebraicGeometry.Quotients.FiniteDescent.OpenCartesian
 
 /-! # Affine Neighborhood Trivial -/
 

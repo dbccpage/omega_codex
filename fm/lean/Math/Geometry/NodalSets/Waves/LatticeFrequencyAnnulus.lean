@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.MetricFrequencyBounds
-import geometry.nodal_sets.elliptic.SignScaleContinuity
+import Geometry.NodalSets.Charts.MetricFrequencyBounds
+import Geometry.NodalSets.Elliptic.SignScaleContinuity
 
 namespace OAI
 

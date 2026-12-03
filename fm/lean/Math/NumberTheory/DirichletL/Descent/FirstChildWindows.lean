@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.SecondChildWindows
-import number_theory.dirichlet_l.descent.FirstUnequalRetainedEnergy
+import NumberTheory.DirichletL.Inversion.SecondChildWindows
+import NumberTheory.DirichletL.Descent.FirstUnequalRetainedEnergy
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.unique_games.machines.MachineCopy
-import computability.unique_games.machines.MachineLemmas
-import computability.unique_games.machines.MachineLookupDiscard
-import computability.unique_games.pcp.SourceMachine
+import Computability.UniqueGames.Machines.MachineCopy
+import Computability.UniqueGames.Machines.MachineLemmas
+import Computability.UniqueGames.Machines.MachineLookupDiscard
+import Computability.UniqueGames.PCP.SourceMachine
 
 namespace OAI
 

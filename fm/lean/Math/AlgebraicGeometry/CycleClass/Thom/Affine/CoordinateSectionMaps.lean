@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.affine.DiagonalEquations
-import algebraic_geometry.cycle_class.thom.EtaleSectionVector
+import AlgebraicGeometry.CycleClass.Thom.Affine.DiagonalEquations
+import AlgebraicGeometry.CycleClass.Thom.EtaleSectionVector
 
 /-! # Coordinate Section Maps -/
 

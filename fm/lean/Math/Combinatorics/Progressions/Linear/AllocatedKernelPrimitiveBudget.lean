@@ -1,9 +1,9 @@
-import combinatorics.progressions.estimates.DiscreteMinorThreshold
-import combinatorics.progressions.estimates.FiniteEventUnion
-import combinatorics.progressions.estimates.ScalarCubeCokernelCutoff
-import combinatorics.progressions.linear.JointKernelCutoffBudget
-import combinatorics.progressions.linear.KernelBudgetEnvelope
-import combinatorics.progressions.linear.MatrixSupInverse
+import Combinatorics.Progressions.Estimates.DiscreteMinorThreshold
+import Combinatorics.Progressions.Estimates.FiniteEventUnion
+import Combinatorics.Progressions.Estimates.ScalarCubeCokernelCutoff
+import Combinatorics.Progressions.Linear.JointKernelCutoffBudget
+import Combinatorics.Progressions.Linear.KernelBudgetEnvelope
+import Combinatorics.Progressions.Linear.MatrixSupInverse
 
 namespace OAI
 

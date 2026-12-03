@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.RoundedAffineLifts
+import Combinatorics.Progressions.Lattices.RoundedAffineLifts
 
 namespace OAI
 

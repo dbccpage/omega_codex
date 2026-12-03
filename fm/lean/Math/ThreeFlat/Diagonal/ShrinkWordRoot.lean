@@ -1,4 +1,4 @@
-import three_flat.diagonal.ShrinkChildAssemblyOrder
+import ThreeFlat.Diagonal.ShrinkChildAssemblyOrder
 
 namespace OAI
 /-! # The literal shrink kernel at the archived term and packed site -/

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.growth.PolynomialGrowthDescent
-import probability.critical_percolation.growth.RealSparseDoubling
+import Probability.CriticalPercolation.Growth.PolynomialGrowthDescent
+import Probability.CriticalPercolation.Growth.RealSparseDoubling
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRouteSelectorCorrectness
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRouteSelectorCorrectness
 
 namespace OAI
 

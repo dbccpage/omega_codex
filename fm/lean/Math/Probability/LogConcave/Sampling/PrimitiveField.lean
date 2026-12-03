@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.analysis.ConditionalPotential
+import Probability.LogConcave.Analysis.ConditionalPotential
 
 namespace OAI
 

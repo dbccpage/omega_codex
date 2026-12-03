@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.GaloisCMType
-import algebraic_geometry.complex_multiplication.RealizedHodgeMaps
+import AlgebraicGeometry.ComplexMultiplication.GaloisCMType
+import AlgebraicGeometry.ComplexMultiplication.RealizedHodgeMaps
 import Mathlib.Algebra.Module.TransferInstance
 
 /-! # Realization -/

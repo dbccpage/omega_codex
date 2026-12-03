@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.GraphTables
-import combinatorics.independent_sets.pcp.Enumeration
-import combinatorics.independent_sets.pcp.FinalBooleanVerifier
-import combinatorics.independent_sets.pcp.Minimum
+import Combinatorics.IndependentSets.PCP.GraphTables
+import Combinatorics.IndependentSets.PCP.Enumeration
+import Combinatorics.IndependentSets.PCP.FinalBooleanVerifier
+import Combinatorics.IndependentSets.PCP.Minimum
 
 namespace OAI
 

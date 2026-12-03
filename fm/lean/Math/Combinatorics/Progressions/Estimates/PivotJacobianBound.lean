@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
-import combinatorics.progressions.linear.MatrixSupInverse
-import combinatorics.progressions.probability.TranslatedMixtureL1
+import Combinatorics.Progressions.Linear.MatrixSupInverse
+import Combinatorics.Progressions.Probability.TranslatedMixtureL1
 
 namespace OAI
 

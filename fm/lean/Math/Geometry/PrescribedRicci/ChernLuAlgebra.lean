@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_ricci.MatrixWirtinger
-import geometry.prescribed_ricci.MatrixWirtingerSecond
+import Geometry.PrescribedRicci.MatrixWirtinger
+import Geometry.PrescribedRicci.MatrixWirtingerSecond
 
 namespace OAI
 

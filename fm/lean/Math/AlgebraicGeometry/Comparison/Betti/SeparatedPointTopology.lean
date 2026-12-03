@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.SchemeProductTopology
-import algebraic_geometry.complex_points.analytic.SchemeClosed
-import algebraic_geometry.complex_points.analytic.FiniteTypeSchemeTopology
+import AlgebraicGeometry.Comparison.Betti.SchemeProductTopology
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeClosed
+import AlgebraicGeometry.ComplexPoints.Analytic.FiniteTypeSchemeTopology
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 import Mathlib.Topology.Metrizable.Urysohn
 

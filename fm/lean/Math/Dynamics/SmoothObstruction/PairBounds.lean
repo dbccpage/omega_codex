@@ -1,5 +1,5 @@
-import dynamics.smooth_obstruction.WordEntropy
-import dynamics.smooth_obstruction.PairLaw
+import Dynamics.SmoothObstruction.WordEntropy
+import Dynamics.SmoothObstruction.PairLaw
 
 namespace OAI
 

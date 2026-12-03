@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.PrimeWordCoefficient
-import number_theory.ostmann.arithmetic.RangedExpandedWordPairBound
+import NumberTheory.Ostmann.Construction.PrimeWordCoefficient
+import NumberTheory.Ostmann.Arithmetic.RangedExpandedWordPairBound
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.commuting_derivations.Main
-import algebraic_geometry.commuting_derivations.ExtendedExtraPartials
-import algebraic_geometry.commuting_derivations.MixedDescentFamily
+import AlgebraicGeometry.CommutingDerivations.Main
+import AlgebraicGeometry.CommutingDerivations.ExtendedExtraPartials
+import AlgebraicGeometry.CommutingDerivations.MixedDescentFamily
 
 namespace OAI
 

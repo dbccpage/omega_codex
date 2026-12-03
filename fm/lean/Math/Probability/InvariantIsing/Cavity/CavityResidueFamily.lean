@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityAffineFamily
+import Probability.InvariantIsing.Cavity.CavityAffineFamily
 
 namespace OAI
 

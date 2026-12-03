@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.NormalizerLimit
-import analysis.kadison_kastler.ConjugationComparison
+import Analysis.KadisonKastler.NormalizerLimit
+import Analysis.KadisonKastler.ConjugationComparison
 
 namespace OAI
 

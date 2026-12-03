@@ -1,5 +1,5 @@
-import combinatorics.progressions.nilpotent.CyclicNiltestApproximation
-import combinatorics.progressions.nilpotent.RealifiedBCHProductEquiv
+import Combinatorics.Progressions.Nilpotent.CyclicNiltestApproximation
+import Combinatorics.Progressions.Nilpotent.RealifiedBCHProductEquiv
 
 namespace OAI
 

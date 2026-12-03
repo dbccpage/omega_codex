@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.GnomonicLaw
+import MeasureTheory.Falconer.Angular.GnomonicLaw
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CellPacketGeometryHistoryTemplate
-import computability.border_vnp.CellPacketGeometryStoredCost
-import computability.border_vnp.CellPacketGeometryVolume
+import Computability.BorderVNP.CellPacketGeometryHistoryTemplate
+import Computability.BorderVNP.CellPacketGeometryStoredCost
+import Computability.BorderVNP.CellPacketGeometryVolume
 
 /-! # Charging the complete chronological source and the final bindings
 

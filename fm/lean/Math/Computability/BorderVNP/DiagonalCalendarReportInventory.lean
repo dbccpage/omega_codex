@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarDeployment
-import computability.border_vnp.DiagonalFrozenReportBundleRoom
-import computability.border_vnp.DiagonalSelectedFrozenTask
+import Computability.BorderVNP.DiagonalCalendarDeployment
+import Computability.BorderVNP.DiagonalFrozenReportBundleRoom
+import Computability.BorderVNP.DiagonalSelectedFrozenTask
 
 /-! # Original-bundle capacity of the deployed signed reader -/
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeScatterRawSingletonFrame
-import computability.border_vnp.CubeISAOwnedStrictScatter
-import computability.border_vnp.CubeISAOwnedStageInverse
-import computability.border_vnp.RoutingISALoops
+import Computability.BorderVNP.CubeScatterRawSingletonFrame
+import Computability.BorderVNP.CubeISAOwnedStrictScatter
+import Computability.BorderVNP.CubeISAOwnedStageInverse
+import Computability.BorderVNP.RoutingISALoops
 
 /-! # Protected words through a singleton row on arbitrary routed input -/
 

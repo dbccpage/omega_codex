@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.compress.Search
-import analysis.fourier_l_log_l.compress.Fraction
+import Analysis.FourierLLogL.Compress.Search
+import Analysis.FourierLLogL.Compress.Fraction
 /-! # Using the refinement search -/
 
 open Function Filter Set

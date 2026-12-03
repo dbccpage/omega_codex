@@ -1,4 +1,4 @@
-import dynamics.standard_map.TerminalShortfall
+import Dynamics.StandardMap.TerminalShortfall
 
 namespace OAI
 

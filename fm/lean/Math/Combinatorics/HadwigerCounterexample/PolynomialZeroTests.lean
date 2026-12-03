@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.QuadraticFourier
+import Combinatorics.HadwigerCounterexample.QuadraticFourier
 
 namespace OAI
 

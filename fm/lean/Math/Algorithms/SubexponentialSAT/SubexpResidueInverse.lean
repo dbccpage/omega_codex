@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpPolynomialCost
-import algorithms.subexponential_sat.SubexpActualRing
-import algorithms.subexponential_sat.SubexpSymbolicCost
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpPolynomialCost
+import Algorithms.SubexponentialSAT.SubexpActualRing
+import Algorithms.SubexponentialSAT.SubexpSymbolicCost
 
 namespace OAI.Algorithms
 

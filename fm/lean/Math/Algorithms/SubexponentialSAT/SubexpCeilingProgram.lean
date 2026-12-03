@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.CeilingDivisionPrograms
-import algorithms.subexponential_sat.ModularQuotientPrograms
-import algorithms.subexponential_sat.SubexpPackingParameters
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.CeilingDivisionPrograms
+import Algorithms.SubexponentialSAT.ModularQuotientPrograms
+import Algorithms.SubexponentialSAT.SubexpPackingParameters
 
 namespace OAI.Algorithms
 

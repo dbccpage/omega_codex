@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log.LeafNodeCacheProgramNative
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNativeSemantics
-import algorithms.subexponential_sat.BitProgramSpace
+import Algorithms.SubexponentialSAT.SqrtLog.LeafNodeCacheProgramNative
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNativeSemantics
+import Algorithms.SubexponentialSAT.BitProgramSpace
 
 /-! Physical reconstruction of the exact node caches, including the sparse
 ring identity and ambient shape, before accepted assignment evaluation. -/

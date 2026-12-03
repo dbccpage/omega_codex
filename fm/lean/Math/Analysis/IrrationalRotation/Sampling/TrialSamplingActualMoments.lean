@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.sampling.TrialSamplingIdealMoments
-import analysis.irrational_rotation.sampling.TrialSamplingPowers
-import analysis.irrational_rotation.sampling.ScalarSamplingPairMoments
+import Analysis.IrrationalRotation.Sampling.TrialSamplingIdealMoments
+import Analysis.IrrationalRotation.Sampling.TrialSamplingPowers
+import Analysis.IrrationalRotation.Sampling.ScalarSamplingPairMoments
 
 namespace OAI
 

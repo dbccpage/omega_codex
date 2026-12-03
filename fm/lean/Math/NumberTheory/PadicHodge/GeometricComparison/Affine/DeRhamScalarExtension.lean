@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.forms.ScalarEquivalence
-import number_theory.padic_hodge.geometric_comparison.FlatScalar
+import NumberTheory.PadicHodge.GeometricComparison.Forms.ScalarEquivalence
+import NumberTheory.PadicHodge.GeometricComparison.FlatScalar
 
 /-! # De Rham Scalar Extension -/
 

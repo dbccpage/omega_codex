@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.GenericRealParameterPolynomial
-import analysis.symmetric_domains.BoundaryFiberClosureContinuity
+import Analysis.SymmetricDomains.GenericRealParameterPolynomial
+import Analysis.SymmetricDomains.BoundaryFiberClosureContinuity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.CompactLimitGrowth
+import Analysis.RieszRectifiability.Limits.CompactLimitGrowth
 
 namespace OAI
 

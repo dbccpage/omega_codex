@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryFactorKeptFrame
-import algorithms.subexponential_sat.sqrt_log_space.QuerySelectorFrames
-import algorithms.subexponential_sat.sqrt_log_space.QueryTopFrame
-import algorithms.subexponential_sat.sqrt_log_space.HashMarkedReturn
-import algorithms.subexponential_sat.sqrt_log_space.CommandStackFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryFactorKeptFrame
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QuerySelectorFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryTopFrame
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashMarkedReturn
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CommandStackFrames
 
 /-! Concrete preservation of the retained interval744..767 by the fixed
 conditioned query. Every certificate examines actual call ports. -/

@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalOperandSlots
+import Hierarchy.DescentTerminalOperandSlots
 
 namespace OAI
 /-! # Dense ordinals in the row-major operand rectangle -/

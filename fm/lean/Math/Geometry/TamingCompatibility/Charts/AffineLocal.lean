@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.InteriorRegularity
-import geometry.taming_compatibility.charts.AffineBase
+import Geometry.TamingCompatibility.Elliptic.InteriorRegularity
+import Geometry.TamingCompatibility.Charts.AffineBase
 
 namespace OAI
 

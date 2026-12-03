@@ -1,4 +1,4 @@
-import computability.border_vnp.CrossingNetwork
+import Computability.BorderVNP.CrossingNetwork
 import Mathlib.Logic.Equiv.Fintype
 
 /-! # Splitting shared Boolean variables into bit wires

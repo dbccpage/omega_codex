@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.additive.OrderedCechQuasiIso
-import number_theory.padic_hodge.integral_comparison.principal.InjectiveIntegerCoordinates
-import algebraic_geometry.sheaf_cohomology.cech.Cochains
-import number_theory.padic_hodge.integral_comparison.relative.SupportedExtension
+import NumberTheory.PadicHodge.IntegralComparison.Additive.OrderedCechQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.Principal.InjectiveIntegerCoordinates
+import AlgebraicGeometry.SheafCohomology.Cech.Cochains
+import NumberTheory.PadicHodge.IntegralComparison.Relative.SupportedExtension
 
 /-! # Ordered Injective -/
 

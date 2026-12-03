@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CompactLieLaws
-import group_theory.polycyclic_recognition.geometry.FiniteLieNorm
+import GroupTheory.PolycyclicRecognition.Geometry.CompactLieLaws
+import GroupTheory.PolycyclicRecognition.Geometry.FiniteLieNorm
 
 namespace OAI
 

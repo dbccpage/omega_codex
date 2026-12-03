@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul.PurityLocalization
-import number_theory.padic_hodge.integral_comparison.projective_resolution.BaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.PurityLocalization
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveResolution.BaseChange
 import Mathlib.RingTheory.Regular.Flat
 
 /-! # Augmentation Base Change -/

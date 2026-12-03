@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeReach
-import combinatorics.matching_count.complexity.TreePolyTactic
+import Combinatorics.MatchingCount.Machines.TreeReach
+import Combinatorics.MatchingCount.Complexity.TreePolyTactic
 
 namespace OAI
 

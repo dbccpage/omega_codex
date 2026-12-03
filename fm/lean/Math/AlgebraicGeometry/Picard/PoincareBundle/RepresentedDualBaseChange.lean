@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.DualMapBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SharedDualMapComparison
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.DualMapBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SharedDualMapComparison
 
 /-! # Represented Dual Base Change -/
 

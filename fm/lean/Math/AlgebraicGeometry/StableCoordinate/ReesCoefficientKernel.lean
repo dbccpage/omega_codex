@@ -1,4 +1,4 @@
-import algebraic_geometry.stable_coordinate.FilteredRees
+import AlgebraicGeometry.StableCoordinate.FilteredRees
 import Mathlib.Tactic
 
 namespace OAI

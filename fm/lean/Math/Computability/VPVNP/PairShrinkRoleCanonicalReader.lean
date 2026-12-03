@@ -1,11 +1,11 @@
-import computability.vpvnp.PairShrinkCanonicalSite
-import computability.vpvnp.PairShrinkRoleMapActions
-import computability.vpvnp.PairShrinkRoleParent
-import computability.vpvnp.PairShrinkRoleTypedActions
-import computability.vpvnp.PairShrinkRoleSelectedChildren
-import computability.vpvnp.PairShrinkRolePhysicalHidden
-import computability.vpvnp.PairShrinkRoleMapStart
-import computability.vpvnp.PairShrinkSiteBank
+import Computability.VPVNP.PairShrinkCanonicalSite
+import Computability.VPVNP.PairShrinkRoleMapActions
+import Computability.VPVNP.PairShrinkRoleParent
+import Computability.VPVNP.PairShrinkRoleTypedActions
+import Computability.VPVNP.PairShrinkRoleSelectedChildren
+import Computability.VPVNP.PairShrinkRolePhysicalHidden
+import Computability.VPVNP.PairShrinkRoleMapStart
+import Computability.VPVNP.PairShrinkSiteBank
 
 /-!
 # The canonical parser for a selected shrinking site

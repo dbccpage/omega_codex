@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.grid_pin.GridPinUniformCover
-import linear_algebra.spectral_books.uniform_decorations.UniformDecorations
+import LinearAlgebra.SpectralBooks.GridPin.GridPinUniformCover
+import LinearAlgebra.SpectralBooks.UniformDecorations.UniformDecorations
 
 /-! # Pinning a finite map inside the universal spherical-map polynomial
 

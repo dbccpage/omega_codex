@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.OrderMappingCylinder
-import topology.artin_groups.realizations.WeightInsertRetract
+import Topology.ArtinGroups.Harmonic.OrderMappingCylinder
+import Topology.ArtinGroups.Realizations.WeightInsertRetract
 
 namespace OAI
 

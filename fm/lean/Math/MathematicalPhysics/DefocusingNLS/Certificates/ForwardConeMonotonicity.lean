@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.NormalizedForwardJet
+import MathematicalPhysics.DefocusingNLS.Certificates.NormalizedForwardJet
 
 namespace OAI
 

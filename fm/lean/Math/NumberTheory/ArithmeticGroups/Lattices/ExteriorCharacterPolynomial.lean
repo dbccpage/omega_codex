@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.UniversalRightTranslation
-import number_theory.arithmetic_groups.lattices.ExteriorLine
+import NumberTheory.ArithmeticGroups.Lattices.UniversalRightTranslation
+import NumberTheory.ArithmeticGroups.Lattices.ExteriorLine
 
 /-! # Exterior Character Polynomial -/
 

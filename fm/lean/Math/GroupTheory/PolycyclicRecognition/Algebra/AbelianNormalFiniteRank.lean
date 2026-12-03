@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.HigherExteriorFiniteRank
-import group_theory.polycyclic_recognition.algebra.AbelianCyclicKernelRank
+import GroupTheory.PolycyclicRecognition.Algebra.HigherExteriorFiniteRank
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianCyclicKernelRank
 import Mathlib.LinearAlgebra.Dimension.Localization
 
 namespace OAI

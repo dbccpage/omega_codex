@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.DiagonalEstimateIntegerPriorBasic
-import number_theory.ostmann.characters.TemplateAmplitudePriorDefs
+import NumberTheory.Ostmann.Characters.DiagonalEstimateIntegerPriorBasic
+import NumberTheory.Ostmann.Characters.TemplateAmplitudePriorDefs
 
 namespace OAI
 

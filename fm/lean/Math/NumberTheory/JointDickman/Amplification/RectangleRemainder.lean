@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.SieveScale
+import NumberTheory.JointDickman.Arithmetic.SieveScale
 
 namespace OAI
 

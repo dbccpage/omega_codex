@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.FiniteHistories
+import MathematicalPhysics.Heisenberg.FiniteHistories
 
 namespace OAI
 

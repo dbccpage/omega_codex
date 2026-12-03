@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.RegularizationRadialGain
-import measure_theory.falconer.radial.RelativeClasswiseRadialGain
+import MeasureTheory.Falconer.Radial.RegularizationRadialGain
+import MeasureTheory.Falconer.Radial.RelativeClasswiseRadialGain
 
 namespace OAI
 

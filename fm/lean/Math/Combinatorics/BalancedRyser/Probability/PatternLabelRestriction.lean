@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.probability.PatternTailAsymptotics
+import Combinatorics.BalancedRyser.Probability.PatternTailAsymptotics
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.AlgebraSheafScalars
-import algebraic_geometry.sheaf_cohomology.cech.SchemeModuleBaseBasic
+import NumberTheory.PadicHodge.IntegralComparison.AlgebraSheafScalars
+import AlgebraicGeometry.SheafCohomology.Cech.SchemeModuleBaseBasic
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 
 /-! # Module Coefficient Presheaf -/

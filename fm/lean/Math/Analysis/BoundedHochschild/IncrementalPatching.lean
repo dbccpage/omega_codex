@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.bounded_hochschild.MixedWords
-import analysis.bounded_hochschild.RelativeQuantization
+import Analysis.BoundedHochschild.MixedWords
+import Analysis.BoundedHochschild.RelativeQuantization
 
 namespace OAI
 

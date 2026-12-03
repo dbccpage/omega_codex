@@ -1,4 +1,4 @@
-import computability.vpvnp.SlotDemandKernel
+import Computability.VPVNP.SlotDemandKernel
 
 /-!
 # Reading the four demand words locally

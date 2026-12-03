@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryComparison
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryDiagonal
-import mathematical_physics.continuum_coulomb.quantum.QuantumGateEntryProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryComparison
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryDiagonal
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGateEntryProgram
 
 namespace OAI
 

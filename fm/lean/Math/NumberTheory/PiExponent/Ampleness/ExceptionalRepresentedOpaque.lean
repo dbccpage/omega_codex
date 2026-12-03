@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.ampleness.ExceptionalRepresentedValue
+import NumberTheory.PiExponent.Ampleness.ExceptionalRepresentedValue
 
 namespace OAI
 

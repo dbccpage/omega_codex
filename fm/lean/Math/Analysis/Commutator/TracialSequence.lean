@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.HilbertSequenceOperator
-import analysis.commutator.ReducingRepresentation
-import analysis.commutator.TracialConjugation
+import Analysis.Commutator.HilbertSequenceOperator
+import Analysis.Commutator.ReducingRepresentation
+import Analysis.Commutator.TracialConjugation
 
 namespace OAI
 

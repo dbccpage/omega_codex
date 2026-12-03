@@ -1,7 +1,7 @@
-import analysis.pde.variational.PeriodicRepresentative
-import analysis.pde.variational.CellEquation
-import analysis.pde.variational.LocalizedEquation
-import analysis.pde.variational.ShiftedGeometry
+import Analysis.PDE.Variational.PeriodicRepresentative
+import Analysis.PDE.Variational.CellEquation
+import Analysis.PDE.Variational.LocalizedEquation
+import Analysis.PDE.Variational.ShiftedGeometry
 
 open Set Filter _root_.MeasureTheory
 noncomputable section

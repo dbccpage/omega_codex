@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.RadialSatake
-import algebraic_geometry.hodge_conjecture.cm_extraction.ContragredientRadial
-import algebraic_geometry.hodge_conjecture.cm_extraction.HeckeAutomorphism
-import algebraic_geometry.hodge_conjecture.cm_extraction.Opposition
-import algebraic_geometry.hodge_conjecture.cm_extraction.DualSatakeParameters
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.RadialSatake
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ContragredientRadial
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.HeckeAutomorphism
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Opposition
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.DualSatakeParameters
 
 /-! # Dual Radial -/
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.geometric.AnnihilatorPoints
-import algebraic_geometry.abelian_moduli.reference_family.finite.SelfAnnihilatorType
-import algebraic_geometry.abelian_scheme.tate_comparison.PairingNondegeneracy
-import algebraic_geometry.abelian_scheme.isogeny_quotient.MultiplicativeUnitEquiv
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.TateFiniteness
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Geometric.AnnihilatorPoints
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Finite.SelfAnnihilatorType
+import AlgebraicGeometry.AbelianScheme.TateComparison.PairingNondegeneracy
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.MultiplicativeUnitEquiv
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.TateFiniteness
 
 /-! # Pairing Characters -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentVenueQuantityAny
-import hierarchy.DescentStageVenueTariff
+import Hierarchy.DescentVenueQuantityAny
+import Hierarchy.DescentStageVenueTariff
 
 namespace OAI
 /-! # Native compilation costs of the reached-host remap for quantities and isolated actors -/

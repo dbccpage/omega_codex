@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.thermal.Update
+import Analysis.FourierLLogL.Thermal.Update
 
 /-! # Past observation profiles and posterior lower bound -/
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryTensorResolutionComplex
+import Algebra.Finitistic.Ordinary.OrdinaryTensorResolutionComplex
 import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 
 namespace OAI

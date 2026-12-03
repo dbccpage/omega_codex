@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateCompositePivotSupportActual
-import number_theory.ostmann.characters.TemplateSupportRemovalFamily
+import NumberTheory.Ostmann.Characters.TemplateCompositePivotSupportActual
+import NumberTheory.Ostmann.Characters.TemplateSupportRemovalFamily
 
 namespace OAI
 

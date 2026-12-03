@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.HashCandidateProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashCandidateProgram
 
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.HashCandidateRank
 

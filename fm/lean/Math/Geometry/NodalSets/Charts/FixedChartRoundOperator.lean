@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereChartConformal
-import geometry.nodal_sets.elliptic.CenteredRoundOperator
+import Geometry.NodalSets.Charts.SphereChartConformal
+import Geometry.NodalSets.Elliptic.CenteredRoundOperator
 
 namespace OAI
 

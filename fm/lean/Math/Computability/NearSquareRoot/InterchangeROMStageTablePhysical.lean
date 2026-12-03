@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMStageTableCoverage
-import computability.near_square_root.InterchangeROMStageRows
-import computability.near_square_root.ScheduleRegisterLoomROM
+import Computability.NearSquareRoot.InterchangeROMStageTableCoverage
+import Computability.NearSquareRoot.InterchangeROMStageRows
+import Computability.NearSquareRoot.ScheduleRegisterLoomROM
 
 /-! # Execution of the ground rectangle matrices on packed physical rows -/
 

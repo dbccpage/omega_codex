@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.IntegralComplexComparison
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicFiber
+import AlgebraicGeometry.PELModuli.CMPoints.IntegralComplexComparison
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicFiber
 
 /-! # Integral Family -/
 

@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.ExpandingCubes
+import Analysis.Fourier.SquareFunction.ExpandingCubes
 
 /-! The global sharp-function moment estimate, with the root term removed. -/
 

@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.laughlin_fock.Sparse0906
-import analysis.laughlin_fock.Sparse0923
-import analysis.laughlin_fock.Sparse0927
-import analysis.laughlin_fock.Sparse0928
-import analysis.laughlin_fock.Sparse0929
+import Analysis.LaughlinFock.Sparse0906
+import Analysis.LaughlinFock.Sparse0923
+import Analysis.LaughlinFock.Sparse0927
+import Analysis.LaughlinFock.Sparse0928
+import Analysis.LaughlinFock.Sparse0929
 
 namespace OAI
 

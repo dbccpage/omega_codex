@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.SmallTrace
-import number_theory.padic_hodge.integral_comparison.smooth.ProjectiveSectionClass
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.SmallTrace
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ProjectiveSectionClass
 
 /-! # Point Class -/
 

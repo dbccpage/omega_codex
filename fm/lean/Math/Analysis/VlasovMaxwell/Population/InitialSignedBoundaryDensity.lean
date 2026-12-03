@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.flow.BranchIntegral
+import Analysis.VlasovMaxwell.Flow.BranchIntegral
 
 namespace OAI
 

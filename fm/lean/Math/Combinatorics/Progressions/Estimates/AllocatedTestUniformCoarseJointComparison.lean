@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.AllocatedTestUniformBudgetedComparison
+import Combinatorics.Progressions.Dynamics.AllocatedTestUniformBudgetedComparison
 
 namespace OAI
 

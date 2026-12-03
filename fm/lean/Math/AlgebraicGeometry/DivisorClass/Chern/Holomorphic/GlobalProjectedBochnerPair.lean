@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.ProjectedBochnerPair
-import algebraic_geometry.divisor_class.chern.line.EnergySupport
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ProjectedBochnerPair
+import AlgebraicGeometry.DivisorClass.Chern.Line.EnergySupport
 
 /-! # Global Projected Bochner Pair -/
 

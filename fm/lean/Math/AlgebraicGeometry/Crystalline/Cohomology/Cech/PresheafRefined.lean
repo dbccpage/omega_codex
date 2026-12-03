@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.RefinedReindex
-import algebraic_geometry.crystalline.cohomology.cech.TotalHomotopySquare
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.RefinedReindex
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.TotalHomotopySquare
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
 
 /-! # Presheaf Refined -/
 

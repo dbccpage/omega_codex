@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.variational.NormalStretch
-import analysis.conductivity.geometry.CollarLocalInverse
-import analysis.conductivity.geometry.PhysicalCollarBand
+import Analysis.Conductivity.Variational.NormalStretch
+import Analysis.Conductivity.Geometry.CollarLocalInverse
+import Analysis.Conductivity.Geometry.PhysicalCollarBand
 
 namespace OAI
 

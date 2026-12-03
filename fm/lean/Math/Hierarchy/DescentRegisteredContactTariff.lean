@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredContactCharges
-import hierarchy.DescentResetReceiptControls
+import Hierarchy.DescentRegisteredContactCharges
+import Hierarchy.DescentResetReceiptControls
 
 namespace OAI
 /-! # Cofinal registered contact costs with constants fixed before the date calendar -/

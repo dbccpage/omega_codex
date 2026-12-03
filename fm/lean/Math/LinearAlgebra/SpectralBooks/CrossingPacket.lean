@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.GroundFieldComparison
-import linear_algebra.spectral_books.CutSpectrum
+import LinearAlgebra.SpectralBooks.GroundFieldComparison
+import LinearAlgebra.SpectralBooks.CutSpectrum
 
 /-!
 # Straightening one packet of crossing wires

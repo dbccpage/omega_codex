@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.FreeSplit
-import number_theory.ordinary_correlations.high_trace.NumericalLine
-import number_theory.ordinary_correlations.high_trace.TiltedListLocalMean
-import number_theory.ordinary_correlations.high_trace.LinePrimeCode
+import NumberTheory.OrdinaryCorrelations.HighTrace.FreeSplit
+import NumberTheory.OrdinaryCorrelations.HighTrace.NumericalLine
+import NumberTheory.OrdinaryCorrelations.HighTrace.TiltedListLocalMean
+import NumberTheory.OrdinaryCorrelations.HighTrace.LinePrimeCode
 
 namespace OAI
 

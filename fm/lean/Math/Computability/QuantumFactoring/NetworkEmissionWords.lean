@@ -1,8 +1,8 @@
 import Mathlib
-import computability.quantum_factoring.ModularMultiply
-import computability.quantum_factoring.NetworkEmissionVector
-import computability.quantum_factoring.RawListRange
-import computability.quantum_factoring.BitStackTestBit
+import Computability.QuantumFactoring.ModularMultiply
+import Computability.QuantumFactoring.NetworkEmissionVector
+import Computability.QuantumFactoring.RawListRange
+import Computability.QuantumFactoring.BitStackTestBit
 
 namespace OAI
 

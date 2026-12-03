@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SeedChartScalarExtension
-import geometry.nodal_sets.coefficients.IntrinsicRealCorrection
-import geometry.nodal_sets.elliptic.IntrinsicRoundPerturbation
+import Geometry.NodalSets.Charts.SeedChartScalarExtension
+import Geometry.NodalSets.Coefficients.IntrinsicRealCorrection
+import Geometry.NodalSets.Elliptic.IntrinsicRoundPerturbation
 
 namespace OAI
 

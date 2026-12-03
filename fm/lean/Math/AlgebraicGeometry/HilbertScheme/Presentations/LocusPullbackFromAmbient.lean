@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GluedRankChartIntersections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GluedRankChartIntersections
 
 /-! # Locus Pullback From Ambient -/
 

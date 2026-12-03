@@ -4,8 +4,8 @@ Derived from AINTLIB:
 The upstream AINTLIB repository is licensed under Apache 2.0.
 This file has been modified.
 -/
-import algebraic_geometry.abelian_moduli.hilbert_construction.spec.KernelSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.localized.ModuleSquares
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Spec.KernelSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Localized.ModuleSquares
 import Mathlib.Algebra.Module.LocalizedModule.Submodule
 
 /-! # Quasicoherent Kernels -/

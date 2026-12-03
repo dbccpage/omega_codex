@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.graph.SpecializationGradedClass
-import algebraic_geometry.divisors.line_bundles.graph_normal.ComponentChowClass
+import AlgebraicGeometry.Divisors.LineBundles.Graph.SpecializationGradedClass
+import AlgebraicGeometry.Divisors.LineBundles.GraphNormal.ComponentChowClass
 
 /-! # Specialization Chow Class -/
 

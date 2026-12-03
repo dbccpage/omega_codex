@@ -1,5 +1,5 @@
-import representation_theory.theta.GaussianIntegral
-import representation_theory.theta.RealGenerators
+import RepresentationTheory.Theta.GaussianIntegral
+import RepresentationTheory.Theta.RealGenerators
 import Lean.Util.CollectAxioms
 
 /-! # Poisson Automorphy Gaussian Parabolic -/

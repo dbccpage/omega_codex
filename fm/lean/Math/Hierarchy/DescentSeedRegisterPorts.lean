@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisterTypes
-import hierarchy.DescentInitialRegisterArchive
-import hierarchy.DescentSeedRegisterLayout
+import Hierarchy.DescentRegisterTypes
+import Hierarchy.DescentInitialRegisterArchive
+import Hierarchy.DescentSeedRegisterLayout
 
 namespace OAI
 /-! Initial register page addresses, pitches and chart sizes. -/

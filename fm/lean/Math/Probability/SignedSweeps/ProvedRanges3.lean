@@ -1,4 +1,4 @@
-import probability.signed_sweeps.ProvedRanges2
+import Probability.SignedSweeps.ProvedRanges2
 
 namespace OAI
 

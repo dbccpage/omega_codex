@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.scheme_divisor.GraphImage
-import algebraic_geometry.cycle_class.thom.affine.ProductDimension
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.GraphImage
+import AlgebraicGeometry.CycleClass.Thom.Affine.ProductDimension
 
 /-! # Polynomial Graph Dimension -/
 

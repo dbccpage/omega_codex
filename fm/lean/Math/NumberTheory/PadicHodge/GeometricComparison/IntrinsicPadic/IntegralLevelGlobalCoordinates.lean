@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralLevelCompositeFactor
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralFiniteCompositeCoordinates
-import number_theory.padic_hodge.geometric_comparison.FactorEquality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralLevelCompositeFactor
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralFiniteCompositeCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.FactorEquality
 
 /-! # Integral Level Global Coordinates -/
 

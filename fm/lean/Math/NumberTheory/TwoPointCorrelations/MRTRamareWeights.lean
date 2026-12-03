@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTRamareIdentity
+import NumberTheory.TwoPointCorrelations.MRTRamareIdentity
 
 namespace OAI
 

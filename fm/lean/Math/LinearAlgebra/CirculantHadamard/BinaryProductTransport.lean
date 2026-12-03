@@ -1,5 +1,5 @@
-import linear_algebra.circulant_hadamard.AlternatingProducts
-import linear_algebra.circulant_hadamard.BinaryLocalRing
+import LinearAlgebra.CirculantHadamard.AlternatingProducts
+import LinearAlgebra.CirculantHadamard.BinaryLocalRing
 import Mathlib.Algebra.Group.Units.Hom
 
 namespace OAI

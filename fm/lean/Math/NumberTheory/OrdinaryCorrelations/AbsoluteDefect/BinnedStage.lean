@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.absolute_defect.DyadicCofactorMellin
-import number_theory.ordinary_correlations.absolute_defect.PrimeWindow
-import number_theory.ordinary_correlations.absolute_defect.WeightedSquare
-import number_theory.ordinary_correlations.absolute_defect.SquareDivGe
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.DyadicCofactorMellin
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrimeWindow
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.WeightedSquare
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SquareDivGe
 
 namespace OAI
 

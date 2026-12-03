@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedStockWindow
-import hierarchy.ProbeStageAddress
+import Hierarchy.ProbeFixedStockWindow
+import Hierarchy.ProbeStageAddress
 
 namespace OAI
 /-! # Native word bounds and the reserve table address for physical feed cells -/

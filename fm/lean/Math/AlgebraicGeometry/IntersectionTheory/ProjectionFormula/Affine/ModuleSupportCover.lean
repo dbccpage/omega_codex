@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.finite.ModuleSupportPrimes
-import algebraic_geometry.intersection_theory.projection_formula.affine.FiltrationAvoidance
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.ModuleSupportPrimes
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.FiltrationAvoidance
 
 /-! # Module Support Cover -/
 

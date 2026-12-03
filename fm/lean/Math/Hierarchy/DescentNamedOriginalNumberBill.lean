@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedOriginalNumberRoom
-import hierarchy.DescentOriginalNumberInvoice
+import Hierarchy.DescentNamedOriginalNumberRoom
+import Hierarchy.DescentOriginalNumberInvoice
 
 namespace OAI
 /-! Literal original-number CPU invoice under the actual emitted, signed operand selection. -/

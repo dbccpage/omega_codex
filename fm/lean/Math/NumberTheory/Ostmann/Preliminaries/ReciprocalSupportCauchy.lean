@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.OccupiedResidueCollision
+import NumberTheory.Ostmann.Preliminaries.OccupiedResidueCollision
 
 namespace OAI
 

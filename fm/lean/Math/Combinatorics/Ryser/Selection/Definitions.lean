@@ -1,4 +1,4 @@
-import combinatorics.ryser.geometry.Basic
+import Combinatorics.Ryser.Geometry.Basic
 import Mathlib.Algebra.Group.Prod
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic

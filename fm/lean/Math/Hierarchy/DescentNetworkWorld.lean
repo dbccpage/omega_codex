@@ -1,4 +1,4 @@
-import computability.border_vnp.CrossingNetwork
+import Computability.BorderVNP.CrossingNetwork
 
 namespace OAI
 /-! # Finite physical tensor worlds and their marked wire accounts -/

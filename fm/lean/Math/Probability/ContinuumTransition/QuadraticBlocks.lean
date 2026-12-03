@@ -1,4 +1,4 @@
-import probability.continuum_transition.BlockPartition
+import Probability.ContinuumTransition.BlockPartition
 
 namespace OAI
 

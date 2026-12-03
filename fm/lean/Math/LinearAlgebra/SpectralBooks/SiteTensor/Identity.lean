@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.exterior.Exterior
-import linear_algebra.spectral_books.PriceOrdinary
-import linear_algebra.spectral_books.site_tensor.Split
+import LinearAlgebra.SpectralBooks.Exterior.Exterior
+import LinearAlgebra.SpectralBooks.PriceOrdinary
+import LinearAlgebra.SpectralBooks.SiteTensor.Split
 
 /-! # The ordinary sum identity for an exterior split
 

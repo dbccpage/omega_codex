@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereChartTransition
-import geometry.nodal_sets.elliptic.CompactLocalCompositionBounds
+import Geometry.NodalSets.Charts.SphereChartTransition
+import Geometry.NodalSets.Elliptic.CompactLocalCompositionBounds
 
 namespace OAI
 

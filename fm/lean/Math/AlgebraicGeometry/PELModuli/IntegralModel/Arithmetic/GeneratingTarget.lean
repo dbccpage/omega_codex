@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.PointedFamilySpecialization
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.Generating
-import algebraic_geometry.quotients.finite_descent.AbelianQuotient
+import AlgebraicGeometry.PELModuli.IntegralModel.PointedFamilySpecialization
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.Generating
+import AlgebraicGeometry.Quotients.FiniteDescent.AbelianQuotient
 
 /-! # Generating Target -/
 

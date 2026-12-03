@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteDiagonalCubeHost
-import computability.border_vnp.FinitePrewireAssigned
+import Computability.BorderVNP.FiniteDiagonalCubeHost
+import Computability.BorderVNP.FinitePrewireAssigned
 
 /-! # Fully assigned cube terms of the prewired finite-field grid
 

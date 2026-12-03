@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarStripHeader
-import hierarchy.ProbeStripPortGeometry
+import Hierarchy.ProtocolRAMCalendarStripHeader
+import Hierarchy.ProbeStripPortGeometry
 
 namespace OAI
 /-! # Actual failure-ballot market assembled from the two strip forms -/

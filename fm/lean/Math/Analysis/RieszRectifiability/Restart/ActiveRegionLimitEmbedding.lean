@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionLimitModel
-import analysis.riesz_rectifiability.restart.ActiveRegionFiniteDistortion
+import Analysis.RieszRectifiability.Restart.ActiveRegionLimitModel
+import Analysis.RieszRectifiability.Restart.ActiveRegionFiniteDistortion
 
 namespace OAI
 

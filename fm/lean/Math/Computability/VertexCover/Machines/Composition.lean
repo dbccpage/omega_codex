@@ -1,8 +1,8 @@
 import Mathlib
-import computability.vertex_cover.pcp.ConstraintGraph
-import computability.vertex_cover.encoding.Runtime
-import computability.vertex_cover.encoding.MachineComposition
-import computability.vertex_cover.reduction.GridBudget
+import Computability.VertexCover.PCP.ConstraintGraph
+import Computability.VertexCover.Encoding.Runtime
+import Computability.VertexCover.Encoding.MachineComposition
+import Computability.VertexCover.Reduction.GridBudget
 
 namespace OAI
 

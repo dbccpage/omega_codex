@@ -1,6 +1,6 @@
-import hierarchy.DescentDonorNumericHeads
-import hierarchy.DescentPackedActorOwnerRAM
-import hierarchy.DescentRawCableRoles
+import Hierarchy.DescentDonorNumericHeads
+import Hierarchy.DescentPackedActorOwnerRAM
+import Hierarchy.DescentRawCableRoles
 
 namespace OAI
 /-! # An old actor and six optional born-party owners from its signed donor window -/

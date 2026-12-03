@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.integral_comparison.bounded_truncated.FrameProduct
-import number_theory.padic_hodge.integral_comparison.truncated_model.CechChartMap
-import number_theory.padic_hodge.geometric_comparison.cech.TotalRestrictionChartFactorization
-import number_theory.padic_hodge.integral_comparison.bounded_frame.SheafAugmentation
-import number_theory.padic_hodge.geometric_comparison.ChartAugmentation
-import number_theory.padic_hodge.geometric_comparison.AugmentationFactorization
+import NumberTheory.PadicHodge.IntegralComparison.BoundedTruncated.FrameProduct
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.CechChartMap
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TotalRestrictionChartFactorization
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.SheafAugmentation
+import NumberTheory.PadicHodge.GeometricComparison.ChartAugmentation
+import NumberTheory.PadicHodge.GeometricComparison.AugmentationFactorization
 
 /-! # Cech Chart Augmentation -/
 

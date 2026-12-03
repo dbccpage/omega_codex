@@ -1,5 +1,5 @@
-import computability.border_vnp.CellFragmentWords
-import computability.border_vnp.RoutingISACompactMachine
+import Computability.BorderVNP.CellFragmentWords
+import Computability.BorderVNP.RoutingISACompactMachine
 
 /-! # Private initialization of the external values from a typed sparse packet
 

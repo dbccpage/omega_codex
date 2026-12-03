@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.FiniteKernel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.FiniteKernel
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
 
 /-! # Complex Fibers -/

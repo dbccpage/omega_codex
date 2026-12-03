@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.WeightedWordLeaves
-import number_theory.ostmann.construction.WordTransferFormulaBounds
+import NumberTheory.Ostmann.Construction.WeightedWordLeaves
+import NumberTheory.Ostmann.Construction.WordTransferFormulaBounds
 
 namespace OAI
 

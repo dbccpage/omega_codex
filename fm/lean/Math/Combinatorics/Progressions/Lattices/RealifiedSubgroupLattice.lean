@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ContinuousCosetMap
-import combinatorics.progressions.estimates.PetalComparisonTree
+import Combinatorics.Progressions.Estimates.ContinuousCosetMap
+import Combinatorics.Progressions.Estimates.PetalComparisonTree
 
 namespace OAI
 

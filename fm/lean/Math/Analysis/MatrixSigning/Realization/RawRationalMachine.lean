@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.RationalCompareProgram
-import analysis.matrix_signing.arithmetic.RationalMagnitudeCorrect
-import analysis.matrix_signing.arithmetic.SignedRationalSerializer
-import analysis.matrix_signing.realization.DenseInputMachine
+import Analysis.MatrixSigning.Arithmetic.RationalCompareProgram
+import Analysis.MatrixSigning.Arithmetic.RationalMagnitudeCorrect
+import Analysis.MatrixSigning.Arithmetic.SignedRationalSerializer
+import Analysis.MatrixSigning.Realization.DenseInputMachine
 
 namespace OAI
 

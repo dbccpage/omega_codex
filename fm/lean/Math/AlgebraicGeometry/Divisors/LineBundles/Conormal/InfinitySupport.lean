@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.conormal.InfinityGluing
-import algebraic_geometry.divisors.line_bundles.conormal.SupportCover
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.InfinityGluing
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.SupportCover
 
 /-! # Infinity Support -/
 

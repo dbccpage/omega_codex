@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.surface_area.QuadricEndResidueMass
+import Geometry.BallPacking.SurfaceArea.QuadricEndResidueMass
 
 namespace OAI
 

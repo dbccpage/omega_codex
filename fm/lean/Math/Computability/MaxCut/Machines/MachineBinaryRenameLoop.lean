@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.machines.MachineBinaryNameCompare
+import Computability.MaxCut.Machines.MachineBinaryNameCompare
 
 namespace OAI
 

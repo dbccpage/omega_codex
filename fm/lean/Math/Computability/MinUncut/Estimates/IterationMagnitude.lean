@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.estimates.PolynomialRecursor
+import Computability.MinUncut.Estimates.PolynomialRecursor
 
 namespace OAI
 

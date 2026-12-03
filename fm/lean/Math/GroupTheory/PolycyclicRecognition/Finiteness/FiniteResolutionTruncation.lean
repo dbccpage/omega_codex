@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.ProjectiveResolutionSyzygies
-import group_theory.polycyclic_recognition.analysis.FiniteIntegralRepresentations
+import GroupTheory.PolycyclicRecognition.Finiteness.ProjectiveResolutionSyzygies
+import GroupTheory.PolycyclicRecognition.Analysis.FiniteIntegralRepresentations
 import Mathlib.Algebra.Homology.Embedding.TruncGEHomology
 
 namespace OAI

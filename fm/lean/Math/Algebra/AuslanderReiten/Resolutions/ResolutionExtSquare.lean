@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.ext.NatCubicExt
-import algebra.auslander_reiten.ext.ExtIsoCongr
-import algebra.auslander_reiten.tensor.ExternalTensorScalarProducts
-import algebra.auslander_reiten.tensor.ExternalTensorScalarIso
+import Algebra.AuslanderReiten.Ext.NatCubicExt
+import Algebra.AuslanderReiten.Ext.ExtIsoCongr
+import Algebra.AuslanderReiten.Tensor.ExternalTensorScalarProducts
+import Algebra.AuslanderReiten.Tensor.ExternalTensorScalarIso
 
 namespace OAI
 

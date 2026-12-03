@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionMediumScaleContraction
-import analysis.riesz_rectifiability.restart.ActiveRegionHighScaleContraction
-import analysis.riesz_rectifiability.restart.ActiveRegionLargeBallContraction
+import Analysis.RieszRectifiability.Restart.ActiveRegionMediumScaleContraction
+import Analysis.RieszRectifiability.Restart.ActiveRegionHighScaleContraction
+import Analysis.RieszRectifiability.Restart.ActiveRegionLargeBallContraction
 
 namespace OAI
 

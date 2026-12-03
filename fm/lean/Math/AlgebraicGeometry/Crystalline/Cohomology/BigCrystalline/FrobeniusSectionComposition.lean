@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.AffineFrobeniusSectionCoordinates
-import algebraic_geometry.crystalline.cohomology.big_crystalline.TwistSectionCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.AffineFrobeniusSectionCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.TwistSectionCoordinates
 
 /-! # Frobenius Section Composition -/
 

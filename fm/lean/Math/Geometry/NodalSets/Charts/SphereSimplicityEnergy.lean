@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereEnergyBilinear
-import geometry.nodal_sets.charts.SphereSimplicitySquare
-import geometry.nodal_sets.elliptic.SimplicityCoordinateEnergy
+import Geometry.NodalSets.Charts.SphereEnergyBilinear
+import Geometry.NodalSets.Charts.SphereSimplicitySquare
+import Geometry.NodalSets.Elliptic.SimplicityCoordinateEnergy
 
 namespace OAI
 

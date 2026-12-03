@@ -1,4 +1,4 @@
-import probability.first_passage.PathSubpaths
+import Probability.FirstPassage.PathSubpaths
 
 namespace OAI
 

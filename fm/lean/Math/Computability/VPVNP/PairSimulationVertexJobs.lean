@@ -1,5 +1,5 @@
-import computability.vpvnp.PairTraversalHistory
-import computability.vpvnp.PairSimulationDFSHooks
+import Computability.VPVNP.PairTraversalHistory
+import Computability.VPVNP.PairSimulationDFSHooks
 
 /-!
 # Local choices and exponent increments in DFS visit order

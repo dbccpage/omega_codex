@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.bounded.FiberwiseComplex
-import algebraic_geometry.hilbert_scheme.presentations.finite.CechKernelQuotients
-import algebraic_geometry.hilbert_scheme.presentations.cech.AugmentationDegree
-import algebraic_geometry.hilbert_scheme.presentations.cech.DimensionShift
+import AlgebraicGeometry.HilbertScheme.Presentations.Bounded.FiberwiseComplex
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.CechKernelQuotients
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.AugmentationDegree
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.DimensionShift
 
 /-! # Fiberwise Module Cech -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CoefficientJetScalar
-import combinatorics.progressions.estimates.CoveredMixedArrayImage
+import Combinatorics.Progressions.Estimates.CoefficientJetScalar
+import Combinatorics.Progressions.Estimates.CoveredMixedArrayImage
 
 namespace OAI
 

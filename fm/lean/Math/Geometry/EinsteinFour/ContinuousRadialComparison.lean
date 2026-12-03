@@ -1,6 +1,6 @@
-import geometry.einstein_four.ReferenceCompression
-import geometry.einstein_four.ModeAverageLimit
-import geometry.einstein_four.JacobiDeterminant
+import Geometry.EinsteinFour.ReferenceCompression
+import Geometry.EinsteinFour.ModeAverageLimit
+import Geometry.EinsteinFour.JacobiDeterminant
 
 namespace OAI
 

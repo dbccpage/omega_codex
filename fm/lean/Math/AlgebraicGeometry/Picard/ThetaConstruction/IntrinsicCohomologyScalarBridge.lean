@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.ZeroDimensionOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper_flat.FiberwiseCohomologyModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.ZeroDimensionOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProperFlat.FiberwiseCohomologyModel
 
 /-! # Intrinsic Cohomology Scalar Bridge -/
 

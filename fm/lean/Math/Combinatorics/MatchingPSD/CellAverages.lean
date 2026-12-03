@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.CutGeometry
+import Combinatorics.MatchingPSD.CutGeometry
 
 namespace OAI
 

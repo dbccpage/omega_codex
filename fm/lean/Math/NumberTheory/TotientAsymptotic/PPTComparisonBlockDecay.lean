@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PPTComparisonScaleDecay
+import NumberTheory.TotientAsymptotic.PPTComparisonScaleDecay
 
 namespace OAI
 

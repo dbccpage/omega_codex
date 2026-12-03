@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.CechPullbackHomology
-import algebraic_geometry.quotients.finite_descent.PullbackSectionRestrict
-import algebraic_geometry.quotients.finite_descent.BaseModule
+import AlgebraicGeometry.Quotients.FiniteDescent.CechPullbackHomology
+import AlgebraicGeometry.Quotients.FiniteDescent.PullbackSectionRestrict
+import AlgebraicGeometry.Quotients.FiniteDescent.BaseModule
 
 /-! # Module Sections -/
 

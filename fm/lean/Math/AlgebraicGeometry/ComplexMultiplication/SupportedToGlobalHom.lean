@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.GlobalNaturality
-import category_theory.SheafCohomologyPair
-import algebraic_topology.support.CohomologyInjectiveModel
+import AlgebraicGeometry.ComplexMultiplication.GlobalNaturality
+import CategoryTheory.SheafCohomologyPair
+import AlgebraicTopology.Support.CohomologyInjectiveModel
 
 /-! # Supported To Global Hom -/
 

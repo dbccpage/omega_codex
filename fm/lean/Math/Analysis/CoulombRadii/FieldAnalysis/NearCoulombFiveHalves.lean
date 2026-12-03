@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.localization.TruncatedCoulomb
+import Analysis.CoulombRadii.Localization.TruncatedCoulomb
 
 namespace OAI
 

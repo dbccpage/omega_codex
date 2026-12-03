@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedFlowPair
-import hierarchy.DescentPackedColumnBatch
+import Hierarchy.DescentPackedFlowPair
+import Hierarchy.DescentPackedColumnBatch
 
 namespace OAI
 

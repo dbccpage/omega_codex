@@ -1,12 +1,12 @@
-import computability.border_vnp.DiagonalCalendarOriginalPrograms
-import computability.border_vnp.DiagonalCalendarIssuedReportGeometry
-import computability.border_vnp.DiagonalReturnedWriterScan
-import computability.border_vnp.DiagonalCalendarPublishedPin
-import computability.border_vnp.DiagonalFrozenHeaderTransport
-import computability.border_vnp.DiagonalCalendarWriterTopology
-import computability.border_vnp.DiagonalCalendarWriterDestinations
-import computability.border_vnp.DiagonalCalendarWriterEntry
-import computability.border_vnp.DiagonalCalendarHistoryWidth
+import Computability.BorderVNP.DiagonalCalendarOriginalPrograms
+import Computability.BorderVNP.DiagonalCalendarIssuedReportGeometry
+import Computability.BorderVNP.DiagonalReturnedWriterScan
+import Computability.BorderVNP.DiagonalCalendarPublishedPin
+import Computability.BorderVNP.DiagonalFrozenHeaderTransport
+import Computability.BorderVNP.DiagonalCalendarWriterTopology
+import Computability.BorderVNP.DiagonalCalendarWriterDestinations
+import Computability.BorderVNP.DiagonalCalendarWriterEntry
+import Computability.BorderVNP.DiagonalCalendarHistoryWidth
 
 /-! # Original pinned writer operands before the directory return -/
 

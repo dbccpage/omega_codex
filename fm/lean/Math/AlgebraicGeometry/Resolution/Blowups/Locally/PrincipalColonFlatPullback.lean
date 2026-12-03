@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.FlatPrincipalColon
-import algebraic_geometry.resolution.blowups.locally.PrincipalIdealSheaf
-import algebraic_geometry.resolution.blowups.ideal_sheaf.EqualityGluing
-import algebraic_geometry.resolution.blowups.global.MonomialBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.FlatPrincipalColon
+import AlgebraicGeometry.Resolution.Blowups.Locally.PrincipalIdealSheaf
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.EqualityGluing
+import AlgebraicGeometry.Resolution.Blowups.Global.MonomialBoundaryAtlas
 
 /-! # Principal Colon Flat Pullback -/
 

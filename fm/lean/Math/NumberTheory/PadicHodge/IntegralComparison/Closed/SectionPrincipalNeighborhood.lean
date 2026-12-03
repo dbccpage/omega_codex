@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.closed.AffineNeighborhood
-import number_theory.padic_hodge.integral_comparison.intrinsic.SectionPrincipalSupport
-import number_theory.padic_hodge.integral_comparison.intrinsic.SectionCompositeEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.Closed.AffineNeighborhood
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.SectionPrincipalSupport
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.SectionCompositeEvaluation
 
 /-! # Section Principal Neighborhood -/
 

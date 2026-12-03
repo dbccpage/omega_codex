@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.ProductChartEquivalence
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.ChartProjections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.ProductChartEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.ChartProjections
 
 /-! # Chart Product Algebra -/
 

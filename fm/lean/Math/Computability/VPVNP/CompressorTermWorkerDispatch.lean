@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorTermWorkerScan
-import computability.vpvnp.CompressorRecordsOrdinalRun
-import computability.vpvnp.CompressorRecordsOnline
+import Computability.VPVNP.CompressorTermWorkerScan
+import Computability.VPVNP.CompressorRecordsOrdinalRun
+import Computability.VPVNP.CompressorRecordsOnline
 
 /-!
 # Fused term scans in the guarded descriptor dispatcher

@@ -1,6 +1,6 @@
-import computability.border_vnp.TransmissionStraight
-import computability.border_vnp.RoutingISAAddressProof
-import computability.border_vnp.TransmissionCost
+import Computability.BorderVNP.TransmissionStraight
+import Computability.BorderVNP.RoutingISAAddressProof
+import Computability.BorderVNP.TransmissionCost
 
 /-! # Executing one whole physical bit interval -/
 

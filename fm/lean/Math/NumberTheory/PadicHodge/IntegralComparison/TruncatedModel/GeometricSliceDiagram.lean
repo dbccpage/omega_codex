@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.FrameCover
-import number_theory.padic_hodge.integral_comparison.truncated_model.LocalProduct
-import number_theory.padic_hodge.geometric_comparison.frame.ChangeOnSubcategoryMap
-import number_theory.padic_hodge.integral_comparison.truncated_model.PresheafSliceDiagram
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.FrameCover
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.LocalProduct
+import NumberTheory.PadicHodge.GeometricComparison.Frame.ChangeOnSubcategoryMap
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PresheafSliceDiagram
 
 /-! # Geometric Slice Diagram -/
 

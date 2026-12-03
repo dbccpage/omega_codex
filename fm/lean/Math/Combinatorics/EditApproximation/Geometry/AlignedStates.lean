@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.PartitionIntervals
-import combinatorics.edit_approximation.geometry.BalancedIntervals
-import combinatorics.edit_approximation.geometry.SourcePrefixes
+import Combinatorics.EditApproximation.Geometry.PartitionIntervals
+import Combinatorics.EditApproximation.Geometry.BalancedIntervals
+import Combinatorics.EditApproximation.Geometry.SourcePrefixes
 
 namespace OAI
 

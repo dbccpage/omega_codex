@@ -1,4 +1,4 @@
-import analysis.calculus.quaternion.CompactAverage
+import Analysis.Calculus.Quaternion.CompactAverage
 
 /-! Smoothness of finite compact averages of translates on an invariant open set. -/
 

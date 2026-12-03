@@ -1,6 +1,6 @@
-import combinatorics.sunflower.Basic
-import combinatorics.sunflower.ColorCount
-import combinatorics.sunflower.Rounding
+import Combinatorics.Sunflower.Basic
+import Combinatorics.Sunflower.ColorCount
+import Combinatorics.Sunflower.Rounding
 import Mathlib.Data.Finset.Lattice.Union
 
 /-! # Transferring word bounds to uniform set families -/

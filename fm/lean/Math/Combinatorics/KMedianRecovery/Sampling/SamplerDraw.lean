@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.machines.ActionMachine
-import combinatorics.k_median_recovery.sampling.SamplerWeights
-import combinatorics.k_median_recovery.recovery.DyadicLookup
+import Combinatorics.KMedianRecovery.Machines.ActionMachine
+import Combinatorics.KMedianRecovery.Sampling.SamplerWeights
+import Combinatorics.KMedianRecovery.Recovery.DyadicLookup
 
 namespace OAI
 

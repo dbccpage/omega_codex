@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.ClosedEmbedding
-import algebraic_geometry.seshadri.projective.HyperplaneSection
+import AlgebraicGeometry.Seshadri.Projective.ClosedEmbedding
+import AlgebraicGeometry.Seshadri.Projective.HyperplaneSection
 
 namespace OAI
 

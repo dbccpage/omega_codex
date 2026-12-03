@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.AuxiliaryLogWeights
+import NumberTheory.JointDickman.Amplification.AuxiliaryLogWeights
 
 namespace OAI
 

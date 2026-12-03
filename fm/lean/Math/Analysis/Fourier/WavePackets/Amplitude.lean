@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.SectorMultiplier
-import analysis.fourier.wave_packets.Cubes
+import Analysis.Fourier.WavePackets.SectorMultiplier
+import Analysis.Fourier.WavePackets.Cubes
 
 namespace OAI.Analysis.Fourier.WavePackets
 

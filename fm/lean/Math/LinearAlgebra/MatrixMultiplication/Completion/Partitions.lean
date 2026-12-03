@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.completion.Scripts
+import LinearAlgebra.MatrixMultiplication.Completion.Scripts
 import Mathlib.Data.Fintype.Card
 import Mathlib.Tactic.FieldSimp
 

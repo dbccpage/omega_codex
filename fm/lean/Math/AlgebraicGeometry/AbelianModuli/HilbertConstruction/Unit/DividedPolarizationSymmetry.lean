@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DividedPolarizationSymmetry
-import algebraic_geometry.abelian_moduli.hilbert_construction.unit.GroupDivisionLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DividedPolarizationSymmetry
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Unit.GroupDivisionLocus
 
 /-! # Divided Polarization Symmetry -/
 

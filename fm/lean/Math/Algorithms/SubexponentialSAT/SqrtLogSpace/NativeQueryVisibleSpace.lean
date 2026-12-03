@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeQueryPreparation
-import algorithms.subexponential_sat.BitProgramSelectedSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeQueryPreparation
+import Algorithms.SubexponentialSAT.BitProgramSelectedSpace
 
 /-! Visible storage after the actual preparation excludes only the two
 suspended collector words. Port332 has its own frontend bound and remains

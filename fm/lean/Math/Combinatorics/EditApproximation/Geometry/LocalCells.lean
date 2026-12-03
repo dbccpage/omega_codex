@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.GroupCells
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.GroupCells
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.constructibility.RelativeModel
+import Computability.DegreeRigidity.Constructibility.RelativeModel
 
 namespace OAI
 

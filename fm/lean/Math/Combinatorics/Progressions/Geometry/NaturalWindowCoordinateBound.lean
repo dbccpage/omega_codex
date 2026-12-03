@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.NaturalScaleIntegerWindow
+import Combinatorics.Progressions.Lattices.NaturalScaleIntegerWindow
 
 namespace OAI
 

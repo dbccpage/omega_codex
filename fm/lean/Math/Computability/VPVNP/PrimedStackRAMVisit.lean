@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedStackRAMChoices
+import Computability.VPVNP.PrimedStackRAMChoices
 
 /-!
 # The native preorder visit agrees with the grammar traversal

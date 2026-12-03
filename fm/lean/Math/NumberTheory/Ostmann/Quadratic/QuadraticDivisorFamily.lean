@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticRestrictedBilinear
-import number_theory.ostmann.quadratic.QuadraticDivisorSplit
+import NumberTheory.Ostmann.Quadratic.QuadraticRestrictedBilinear
+import NumberTheory.Ostmann.Quadratic.QuadraticDivisorSplit
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentResetOriginalFees
-import hierarchy.DescentResetTrunkOperandPrefix
-import hierarchy.DescentResetTrunkRelay
+import Hierarchy.DescentResetOriginalFees
+import Hierarchy.DescentResetTrunkOperandPrefix
+import Hierarchy.DescentResetTrunkRelay
 
 namespace OAI
 /-! # Original funded source bank of the incoming stem at its true relay -/

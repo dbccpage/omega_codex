@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.amplification.ActiveVolumeBound
-import number_theory.joint_dickman.amplification.AmplifiedProfile
-import number_theory.joint_dickman.amplification.BinLabelAmplification
-import number_theory.joint_dickman.amplification.DiagonalRemoval
+import NumberTheory.JointDickman.Amplification.ActiveVolumeBound
+import NumberTheory.JointDickman.Amplification.AmplifiedProfile
+import NumberTheory.JointDickman.Amplification.BinLabelAmplification
+import NumberTheory.JointDickman.Amplification.DiagonalRemoval
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ParameterPoincareCoherence
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.ParameterPullback
-import algebraic_geometry.pel_moduli.integral_model.PolarizationPositiveTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ParameterPoincareCoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.ParameterPullback
+import AlgebraicGeometry.PELModuli.IntegralModel.PolarizationPositiveTransport
 
 /-! # Parameter Restriction -/
 

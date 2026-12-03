@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.scheme.ClosedSupportPurity
-import algebraic_geometry.divisor_class.chern.open.FlasqueComparison
+import AlgebraicGeometry.CycleClass.Thom.Scheme.ClosedSupportPurity
+import AlgebraicGeometry.DivisorClass.Chern.Open.FlasqueComparison
 
 /-! # Closed Support Sections -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.deformation.Localization
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.Localization
 
 /-! # Base Scalar Tower -/
 

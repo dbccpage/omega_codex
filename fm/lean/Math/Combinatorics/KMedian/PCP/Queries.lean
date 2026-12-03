@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.pcp.LocalReduction
+import Combinatorics.KMedian.PCP.LocalReduction
 
 namespace OAI
 

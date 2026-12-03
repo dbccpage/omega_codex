@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.Harmonic
+import Computability.DirectedFeedback.Games.Harmonic
 
 namespace OAI
 

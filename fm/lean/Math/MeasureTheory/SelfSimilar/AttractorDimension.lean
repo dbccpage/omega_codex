@@ -1,5 +1,5 @@
-import measure_theory.self_similar.Attractor
-import measure_theory.self_similar.NoOverlaps
+import MeasureTheory.SelfSimilar.Attractor
+import MeasureTheory.SelfSimilar.NoOverlaps
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetWindowSiteBefore
-import hierarchy.DescentResetWindowStemOrder
+import Hierarchy.DescentResetWindowSiteBefore
+import Hierarchy.DescentResetWindowStemOrder
 
 namespace OAI
 /-! # The full bounded local word for the actual reset parent's original order -/

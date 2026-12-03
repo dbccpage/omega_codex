@@ -1,5 +1,5 @@
-import analysis.nonexpansive.OrderedTree
-import analysis.nonexpansive.SwitchingScalar
+import Analysis.Nonexpansive.OrderedTree
+import Analysis.Nonexpansive.SwitchingScalar
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.Hessian
-import linear_algebra.moore.Boundary
+import Analysis.PDE.Dirichlet.Hessian
+import LinearAlgebra.Moore.Boundary
 
 noncomputable section
 namespace OAI.Analysis.PDE.Dirichlet

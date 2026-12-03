@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.MellinDiagonal
-import number_theory.ostmann.characters.MixedFourier
+import NumberTheory.Ostmann.Characters.MellinDiagonal
+import NumberTheory.Ostmann.Characters.MixedFourier
 
 namespace OAI
 

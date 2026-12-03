@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedPhaseMatchingGraph
-import number_theory.ostmann.characters.TemplateOneSidedPhaseTerminal
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseMatchingGraph
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseTerminal
 
 namespace OAI
 

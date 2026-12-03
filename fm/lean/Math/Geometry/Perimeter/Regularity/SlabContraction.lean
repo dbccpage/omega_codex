@@ -1,6 +1,6 @@
-import geometry.perimeter.regularity.UniformFlatness
-import geometry.perimeter.regularity.PhaseRestoration
-import geometry.perimeter.regularity.SlabScaling
+import Geometry.Perimeter.Regularity.UniformFlatness
+import Geometry.Perimeter.Regularity.PhaseRestoration
+import Geometry.Perimeter.Regularity.SlabScaling
 
 namespace OAI
 

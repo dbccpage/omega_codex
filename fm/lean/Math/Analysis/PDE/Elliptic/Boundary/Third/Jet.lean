@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.third.Schauder
+import Analysis.PDE.Elliptic.Boundary.Third.Schauder
 
 /-! The full third derivative as an actual Hölder field, reconstructed from
 tangential Schauder jets and the normal differentiated equation. -/

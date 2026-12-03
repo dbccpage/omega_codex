@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.SupportGeometry
+import Analysis.AffineBernstein.SupportGeometry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchCurveAffineDimension
-import computability.border_vnp.BranchGraph
+import Computability.BorderVNP.BranchCurveAffineDimension
+import Computability.BorderVNP.BranchGraph
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
 import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
 

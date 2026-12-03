@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.VisitCounts
-import analysis.circle_domains.probability.MomentLawBounds
+import Analysis.CircleDomains.Selection.VisitCounts
+import Analysis.CircleDomains.Probability.MomentLawBounds
 import Mathlib.Probability.Kernel.MeasurableLIntegral
 
 namespace OAI

@@ -1,4 +1,4 @@
-import probability.continuum_transition.PackingBalls
+import Probability.ContinuumTransition.PackingBalls
 
 namespace OAI
 

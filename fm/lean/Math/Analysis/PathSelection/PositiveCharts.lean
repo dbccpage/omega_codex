@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.path_selection.EqualExponentCharts
-import analysis.path_selection.LowerRatios
+import Analysis.PathSelection.EqualExponentCharts
+import Analysis.PathSelection.LowerRatios
 
 namespace OAI
 

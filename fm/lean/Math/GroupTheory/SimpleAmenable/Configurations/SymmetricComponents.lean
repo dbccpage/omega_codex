@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.SymmetricStable
-import group_theory.simple_amenable.configurations.CofinalPowers
-import group_theory.simple_amenable.configurations.PolygonComponentStable
-import group_theory.simple_amenable.simplicial.FirstBarForwardLow
+import GroupTheory.SimpleAmenable.Configurations.SymmetricStable
+import GroupTheory.SimpleAmenable.Configurations.CofinalPowers
+import GroupTheory.SimpleAmenable.Configurations.PolygonComponentStable
+import GroupTheory.SimpleAmenable.Simplicial.FirstBarForwardLow
 
 namespace OAI
 

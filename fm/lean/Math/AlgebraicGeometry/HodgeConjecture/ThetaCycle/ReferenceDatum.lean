@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.Lagrangians
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PELDatum
-import number_theory.arithmetic_groups.CongruenceLevelTrace
-import geometry.complex_torus.riemann_projectivity.ProjectivityCriterion
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Lagrangians
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PELDatum
+import NumberTheory.ArithmeticGroups.CongruenceLevelTrace
+import Geometry.ComplexTorus.RiemannProjectivity.ProjectivityCriterion
 
 /-! # Reference Datum -/
 

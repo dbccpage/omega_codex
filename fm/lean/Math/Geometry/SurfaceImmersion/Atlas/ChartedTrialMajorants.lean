@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.ChartedTrialMean
-import geometry.surface_immersion.correction.FixedMeanSubstitution
+import Geometry.SurfaceImmersion.Correction.ChartedTrialMean
+import Geometry.SurfaceImmersion.Correction.FixedMeanSubstitution
 
 namespace OAI
 

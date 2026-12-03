@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.strip_mass.PhaseAlgebra
-import combinatorics.strip_mass.TriplePatch
+import Combinatorics.StripMass.PhaseAlgebra
+import Combinatorics.StripMass.TriplePatch
 
 namespace OAI
 

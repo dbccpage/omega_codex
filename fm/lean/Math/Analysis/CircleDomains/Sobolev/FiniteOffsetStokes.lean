@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CircleFormBoundary
-import analysis.circle_domains.topology.ParallelDiskTolls
+import Analysis.CircleDomains.Topology.CircleFormBoundary
+import Analysis.CircleDomains.Topology.ParallelDiskTolls
 
 namespace OAI
 

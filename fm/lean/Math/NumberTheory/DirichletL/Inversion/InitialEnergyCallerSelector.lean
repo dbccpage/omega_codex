@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.InitialRayAttachment
-import number_theory.dirichlet_l.descent.Marks
+import NumberTheory.DirichletL.Inversion.InitialRayAttachment
+import NumberTheory.DirichletL.Descent.Marks
 
 namespace OAI
 

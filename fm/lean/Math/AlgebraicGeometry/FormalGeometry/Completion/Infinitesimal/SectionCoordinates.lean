@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.infinitesimal.CechZeroCycles
+import AlgebraicGeometry.FormalGeometry.Completion.Infinitesimal.CechZeroCycles
 
 /-! # Section Coordinates -/
 

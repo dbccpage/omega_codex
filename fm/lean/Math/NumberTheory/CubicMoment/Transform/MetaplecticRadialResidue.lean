@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticShortResidue
-import number_theory.cubic_moment.transform.MetaplecticRadialModel
+import NumberTheory.CubicMoment.Transform.MetaplecticShortResidue
+import NumberTheory.CubicMoment.Transform.MetaplecticRadialModel
 
 namespace OAI
 

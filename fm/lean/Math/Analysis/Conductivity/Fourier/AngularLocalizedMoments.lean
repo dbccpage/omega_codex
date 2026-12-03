@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sources.AngularLocalizedSources
+import Analysis.Conductivity.Sources.AngularLocalizedSources
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.machines.SignedFloorProgram
-import combinatorics.contingency_tables.machines.DyadicRootProgram
-import combinatorics.contingency_tables.transport.PowerOfTwoApproximation
+import Combinatorics.ContingencyTables.Machines.SignedFloorProgram
+import Combinatorics.ContingencyTables.Machines.DyadicRootProgram
+import Combinatorics.ContingencyTables.Transport.PowerOfTwoApproximation
 
 namespace OAI
 

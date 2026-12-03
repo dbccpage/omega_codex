@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.IntegralDivergenceEqZero
+import Geometry.Perimeter.Regularity.IntegralDivergenceEqZero
 
 namespace OAI
 

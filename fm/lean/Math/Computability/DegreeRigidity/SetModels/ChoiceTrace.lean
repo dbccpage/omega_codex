@@ -1,6 +1,6 @@
-import computability.degree_rigidity.set_models.InternalHartogs
-import computability.degree_rigidity.set_models.InternalChoice
-import computability.degree_rigidity.syntax.TermFunctionality
+import Computability.DegreeRigidity.SetModels.InternalHartogs
+import Computability.DegreeRigidity.SetModels.InternalChoice
+import Computability.DegreeRigidity.Syntax.TermFunctionality
 
 namespace OAI
 

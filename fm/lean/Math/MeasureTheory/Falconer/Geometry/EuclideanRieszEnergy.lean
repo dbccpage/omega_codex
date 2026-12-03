@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.StartingMeasures
-import measure_theory.falconer.fourier.FourierEnergy
+import MeasureTheory.Falconer.Measures.StartingMeasures
+import MeasureTheory.Falconer.Fourier.FourierEnergy
 
 namespace OAI
 

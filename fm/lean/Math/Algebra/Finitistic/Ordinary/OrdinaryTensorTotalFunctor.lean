@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryTensorInputMaps
+import Algebra.Finitistic.Ordinary.OrdinaryTensorInputMaps
 
 namespace OAI
 noncomputable section

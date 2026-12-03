@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszVinogradovTranslation
+import NumberTheory.TwoPoint.Halasz.HalaszVinogradovTranslation
 
 namespace OAI
 

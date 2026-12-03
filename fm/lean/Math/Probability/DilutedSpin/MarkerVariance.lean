@@ -1,4 +1,4 @@
-import probability.diluted_spin.MarkerConcrete
+import Probability.DilutedSpin.MarkerConcrete
 
 namespace OAI
 

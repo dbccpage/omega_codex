@@ -1,8 +1,8 @@
-import analysis.mutually_unbiased.pair_targets.ExtraPermutations
-import analysis.mutually_unbiased.pair_semantics.Nodes0
-import analysis.mutually_unbiased.pair_semantics.Nodes5
-import analysis.mutually_unbiased.pair_semantics.Nodes29
-import analysis.mutually_unbiased.pair_semantics.Nodes51
+import Analysis.MutuallyUnbiased.PairTargets.ExtraPermutations
+import Analysis.MutuallyUnbiased.PairSemantics.Nodes0
+import Analysis.MutuallyUnbiased.PairSemantics.Nodes5
+import Analysis.MutuallyUnbiased.PairSemantics.Nodes29
+import Analysis.MutuallyUnbiased.PairSemantics.Nodes51
 
 namespace OAI
 

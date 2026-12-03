@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrincipalZetaContinuation
+import NumberTheory.CubicMoment.Estimates.PrincipalZetaContinuation
 
 namespace OAI
 

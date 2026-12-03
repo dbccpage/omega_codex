@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.RAMDatum
+import Optimization.LinearProgramming.RAM.RAMDatum
 import Mathlib.Algebra.Polynomial.Eval.Defs
 import Mathlib.Tactic.GCongr
 

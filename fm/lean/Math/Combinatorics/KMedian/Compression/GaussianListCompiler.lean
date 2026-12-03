@@ -1,11 +1,11 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryPredicates
-import combinatorics.k_median.binary.BinaryListIndex
-import combinatorics.k_median.binary.BinaryListContext
-import combinatorics.k_median.binary.BinaryListSelection
-import combinatorics.k_median.binary.BinaryRationalFold
-import combinatorics.k_median.binary.BinaryListZip
-import combinatorics.k_median.compression.GaussianListOperations
+import Combinatorics.KMedian.Binary.BinaryPredicates
+import Combinatorics.KMedian.Binary.BinaryListIndex
+import Combinatorics.KMedian.Binary.BinaryListContext
+import Combinatorics.KMedian.Binary.BinaryListSelection
+import Combinatorics.KMedian.Binary.BinaryRationalFold
+import Combinatorics.KMedian.Binary.BinaryListZip
+import Combinatorics.KMedian.Compression.GaussianListOperations
 
 namespace OAI
 

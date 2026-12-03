@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstSecondCapacityLedger
-import number_theory.dirichlet_l.moments.FirstAmplificationChoice
+import NumberTheory.DirichletL.Moments.FirstSecondCapacityLedger
+import NumberTheory.DirichletL.Moments.FirstAmplificationChoice
 
 namespace OAI
 

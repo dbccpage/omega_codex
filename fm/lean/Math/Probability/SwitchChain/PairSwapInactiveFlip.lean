@@ -1,5 +1,5 @@
-import probability.switch_chain.PairSwapInactive
-import probability.switch_chain.SwitchFlip
+import Probability.SwitchChain.PairSwapInactive
+import Probability.SwitchChain.SwitchFlip
 
 namespace OAI
 

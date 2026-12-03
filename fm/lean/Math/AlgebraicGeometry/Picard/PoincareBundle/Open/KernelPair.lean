@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.open.SquareSections
+import AlgebraicGeometry.Picard.PoincareBundle.Open.SquareSections
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 import Mathlib.AlgebraicGeometry.Pullbacks
 

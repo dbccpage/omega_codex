@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedCellAddressOutputs
-import computability.border_vnp.PackedWordCircuit
-import computability.border_vnp.CellPacketGeometryLiveTemplate
-import computability.border_vnp.DiagonalTallyCellReports
+import Computability.BorderVNP.PackedCellAddressOutputs
+import Computability.BorderVNP.PackedWordCircuit
+import Computability.BorderVNP.CellPacketGeometryLiveTemplate
+import Computability.BorderVNP.DiagonalTallyCellReports
 
 /-! # Computing the scalar packet addresses of the actual gadget count bits
 

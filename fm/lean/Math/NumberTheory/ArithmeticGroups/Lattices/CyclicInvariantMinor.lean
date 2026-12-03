@@ -1,7 +1,7 @@
-import number_theory.arithmetic_groups.lattices.CyclicWordBasis
-import number_theory.arithmetic_groups.lattices.finite.WordMinors
-import number_theory.arithmetic_groups.lattices.InvariantFrameMinors
-import number_theory.arithmetic_groups.lattices.NonzeroFrameMinor
+import NumberTheory.ArithmeticGroups.Lattices.CyclicWordBasis
+import NumberTheory.ArithmeticGroups.Lattices.Finite.WordMinors
+import NumberTheory.ArithmeticGroups.Lattices.InvariantFrameMinors
+import NumberTheory.ArithmeticGroups.Lattices.NonzeroFrameMinor
 
 /-! # Cyclic Invariant Minor -/
 

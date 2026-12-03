@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.RadialReconstruction
-import geometry.taming_compatibility.differential_forms.RadialMixedDyadic
+import Geometry.TamingCompatibility.DifferentialForms.RadialReconstruction
+import Geometry.TamingCompatibility.DifferentialForms.RadialMixedDyadic
 
 namespace OAI
 

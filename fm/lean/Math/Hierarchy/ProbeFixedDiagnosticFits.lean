@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMDiagnosticFits
-import hierarchy.ProbeFixedFailureWords
+import Hierarchy.ProtocolRAMDiagnosticFits
+import Hierarchy.ProbeFixedFailureWords
 
 namespace OAI
 /-! # Historical geometric operands of the complete fixed priced chart -/

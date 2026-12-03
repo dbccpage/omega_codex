@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.PrimitiveLiftReduction
-import number_theory.ostmann.zero_density.InducedCharacterRieszDecay
+import NumberTheory.Ostmann.Characters.PrimitiveLiftReduction
+import NumberTheory.Ostmann.ZeroDensity.InducedCharacterRieszDecay
 
 namespace OAI
 

@@ -1,1 +1,1 @@
-import combinatorics.spherical_ramsey.Model
+import Combinatorics.SphericalRamsey.Model

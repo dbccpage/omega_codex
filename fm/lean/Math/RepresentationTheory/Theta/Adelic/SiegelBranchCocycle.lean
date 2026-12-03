@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.GeometricSiegelBranch
-import representation_theory.theta.adelic.SymplecticComposition
+import RepresentationTheory.Theta.Adelic.GeometricSiegelBranch
+import RepresentationTheory.Theta.Adelic.SymplecticComposition
 
 /-! # Siegel Branch Cocycle -/
 

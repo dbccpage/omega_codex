@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.PointKernelBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper_flat.FiberSectionIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.SectionTensorModelCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.PointKernelBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProperFlat.FiberSectionIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.SectionTensorModelCriterion
 
 /-! # Field Section Isomorphism -/
 

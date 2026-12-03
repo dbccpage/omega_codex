@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.GlobalCompatibility
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.ModuleSheaf
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.GlobalSectionsFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.GlobalCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.ModuleSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.GlobalSectionsFunctor
 
 /-! # Global Sections -/
 

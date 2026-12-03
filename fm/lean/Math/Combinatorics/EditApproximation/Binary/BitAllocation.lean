@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryDivisionWork
-import combinatorics.edit_approximation.binary.BinaryCanonicalWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryDivisionWork
+import Combinatorics.EditApproximation.Binary.BinaryCanonicalWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

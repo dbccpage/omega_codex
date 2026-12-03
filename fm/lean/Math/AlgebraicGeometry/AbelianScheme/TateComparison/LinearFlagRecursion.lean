@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Duality
+import AlgebraicGeometry.AbelianScheme.TateComparison.Duality
 
 /-! # Linear Flag Recursion -/
 

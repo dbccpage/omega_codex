@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.FundamentalDomain
+import NumberTheory.DirichletL.Eisenstein.FundamentalDomain
 
 namespace OAI
 

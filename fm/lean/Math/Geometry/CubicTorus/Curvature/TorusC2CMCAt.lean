@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.curvature.LinearCMCEquationNear
+import Geometry.CubicTorus.Curvature.LinearCMCEquationNear
 
 namespace OAI
 

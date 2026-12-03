@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeBQuestScript
-import computability.near_square_root.InterchangePayloadTemplate
+import Computability.NearSquareRoot.InterchangeBQuestScript
+import Computability.NearSquareRoot.InterchangePayloadTemplate
 
 /-!
 # Bounded execution of finite scripts on packed rows

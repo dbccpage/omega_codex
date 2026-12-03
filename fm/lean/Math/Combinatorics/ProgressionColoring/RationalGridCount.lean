@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.AdaptiveMesh
-import combinatorics.progression_coloring.RationalGridMultiplicity
+import Combinatorics.ProgressionColoring.AdaptiveMesh
+import Combinatorics.ProgressionColoring.RationalGridMultiplicity
 import Mathlib.Data.Int.Interval
 
 namespace OAI

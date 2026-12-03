@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.FixedResidueReduction
-import number_theory.joint_dickman.counting.DilatedWindowEnergy
+import NumberTheory.JointDickman.Probability.FixedResidueReduction
+import NumberTheory.JointDickman.Counting.DilatedWindowEnergy
 
 namespace OAI
 

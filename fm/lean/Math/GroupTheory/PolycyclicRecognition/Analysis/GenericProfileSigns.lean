@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.TemplateWeightRays
-import group_theory.polycyclic_recognition.geometry.NormalizedWeightRays
-import group_theory.polycyclic_recognition.algebra.TemplateVariationEquality
-import group_theory.polycyclic_recognition.algebra.FiniteSignOrder
+import GroupTheory.PolycyclicRecognition.Geometry.TemplateWeightRays
+import GroupTheory.PolycyclicRecognition.Geometry.NormalizedWeightRays
+import GroupTheory.PolycyclicRecognition.Algebra.TemplateVariationEquality
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteSignOrder
 
 namespace OAI
 

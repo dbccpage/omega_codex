@@ -1,9 +1,9 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import linear_algebra.matrix_exponent.batch_descent.restore.Elect
-import linear_algebra.matrix_exponent.batch_descent.stack.StartBound
-import linear_algebra.matrix_exponent.batch_descent.Encoded
-import linear_algebra.matrix_exponent.batch_descent.Sweep
-import linear_algebra.matrix_exponent.batch_descent.phase.ResetRate
+import LinearAlgebra.MatrixExponent.BatchDescent.Restore.Elect
+import LinearAlgebra.MatrixExponent.BatchDescent.Stack.StartBound
+import LinearAlgebra.MatrixExponent.BatchDescent.Encoded
+import LinearAlgebra.MatrixExponent.BatchDescent.Sweep
+import LinearAlgebra.MatrixExponent.BatchDescent.Phase.ResetRate
 
 section
 /-!

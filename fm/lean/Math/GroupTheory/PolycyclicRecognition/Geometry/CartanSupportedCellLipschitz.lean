@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanGradedGeometry
-import group_theory.polycyclic_recognition.analysis.CellProfileRestriction
+import GroupTheory.PolycyclicRecognition.Geometry.CartanGradedGeometry
+import GroupTheory.PolycyclicRecognition.Analysis.CellProfileRestriction
 
 namespace OAI
 

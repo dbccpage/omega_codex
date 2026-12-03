@@ -1,5 +1,5 @@
-import information_theory.entanglement.TraceTensor
-import information_theory.entanglement.WeakProductPrefix
+import InformationTheory.Entanglement.TraceTensor
+import InformationTheory.Entanglement.WeakProductPrefix
 
 namespace OAI
 

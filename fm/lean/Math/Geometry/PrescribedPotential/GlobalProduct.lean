@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalTransport
-import geometry.prescribed_potential.PatchCutoffs
-import geometry.prescribed_potential.SobolevProduct
+import Geometry.PrescribedPotential.GlobalTransport
+import Geometry.PrescribedPotential.PatchCutoffs
+import Geometry.PrescribedPotential.SobolevProduct
 
 namespace OAI
 

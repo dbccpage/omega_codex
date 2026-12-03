@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaExceptionalProjection
+import NumberTheory.CubicMoment.Theta.CubicThetaExceptionalProjection
 
 namespace OAI
 

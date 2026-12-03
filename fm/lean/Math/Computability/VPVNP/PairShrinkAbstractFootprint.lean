@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkRoleMapActions
-import computability.vpvnp.PairSimulationShrinkRowFootprint
+import Computability.VPVNP.PairShrinkRoleMapActions
+import Computability.VPVNP.PairSimulationShrinkRowFootprint
 
 /-! # External memory of a scheduled shrinking action
 

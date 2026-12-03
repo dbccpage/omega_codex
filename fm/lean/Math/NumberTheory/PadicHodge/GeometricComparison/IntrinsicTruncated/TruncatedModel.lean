@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.AbelianReductionSequence
-import number_theory.padic_hodge.geometric_comparison.Residue
-import number_theory.padic_hodge.integral_comparison.truncated.Witt
-import number_theory.padic_hodge.integral_comparison.NilpotentFiberAmpleness
-import algebraic_geometry.crystalline.cohomology.base_affine.ReductionRing
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.AbelianReductionSequence
+import NumberTheory.PadicHodge.GeometricComparison.Residue
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.Witt
+import NumberTheory.PadicHodge.IntegralComparison.NilpotentFiberAmpleness
+import AlgebraicGeometry.Crystalline.Cohomology.BaseAffine.ReductionRing
 import Mathlib.RingTheory.WittVector.DiscreteValuationRing
 
 /-! # Truncated Model -/

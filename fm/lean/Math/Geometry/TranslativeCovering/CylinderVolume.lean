@@ -1,4 +1,4 @@
-import geometry.translative_covering.ResidualCaps
+import Geometry.TranslativeCovering.ResidualCaps
 
 namespace OAI
 

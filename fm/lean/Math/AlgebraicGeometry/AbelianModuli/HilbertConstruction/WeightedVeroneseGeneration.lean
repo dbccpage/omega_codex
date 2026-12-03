@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.WeightedVeroneseExtraction
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.MonomialAlgebra
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.WeightedVeroneseExtraction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.MonomialAlgebra
 
 /-! # Weighted Veronese Generation -/
 

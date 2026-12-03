@@ -1,4 +1,4 @@
-import probability.first_passage.EndpointNet
+import Probability.FirstPassage.EndpointNet
 
 namespace OAI
 

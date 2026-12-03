@@ -1,4 +1,4 @@
-import optimization.linear_programming.primal_dual.CopyRAM
+import Optimization.LinearProgramming.PrimalDual.CopyRAM
 
 /-! A unit-cost streaming kernel for coordinate differences, dot products, and
 division by the certified nonzero ray objective. -/

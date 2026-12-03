@@ -1,5 +1,5 @@
-import probability.free_ising.trees.ColoredPathAverage
-import probability.free_ising.trees.Shells
+import Probability.FreeIsing.Trees.ColoredPathAverage
+import Probability.FreeIsing.Trees.Shells
 
 namespace OAI
 

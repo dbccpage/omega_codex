@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.ShellBias
+import Analysis.CoulombIonization.RadialBounds.ShellBias
 
 namespace OAI
 

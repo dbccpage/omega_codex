@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.zero.IdealDeRhamNaturality
-import number_theory.padic_hodge.integral_comparison.zero_level.DeRhamComplex
-import number_theory.padic_hodge.integral_comparison.pd.BaseQuotientNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Zero.IdealDeRhamNaturality
+import NumberTheory.PadicHodge.IntegralComparison.ZeroLevel.DeRhamComplex
+import NumberTheory.PadicHodge.IntegralComparison.PD.BaseQuotientNaturality
 
 /-! # De Rham Maps -/
 

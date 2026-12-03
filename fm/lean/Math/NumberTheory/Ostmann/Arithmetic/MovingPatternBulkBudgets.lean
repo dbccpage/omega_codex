@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternBulkData
-import number_theory.ostmann.arithmetic.MovingUnitSampleBound
-import number_theory.ostmann.construction.WordTransferFullPeriod
+import NumberTheory.Ostmann.Arithmetic.MovingPatternBulkData
+import NumberTheory.Ostmann.Arithmetic.MovingUnitSampleBound
+import NumberTheory.Ostmann.Construction.WordTransferFullPeriod
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedWalshSquare
-import hierarchy.DescentPackedWalshPrice
+import Hierarchy.DescentPackedWalshSquare
+import Hierarchy.DescentPackedWalshPrice
 
 namespace OAI
 /-! # Packed autocorrelation and the zero-frequency sum from the same original load bank -/

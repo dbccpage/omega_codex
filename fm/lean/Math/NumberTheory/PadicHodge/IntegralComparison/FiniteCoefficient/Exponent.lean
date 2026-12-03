@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.finite.CoefficientSheaf
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.CoefficientSheaf
 
 /-! # Exponent -/
 

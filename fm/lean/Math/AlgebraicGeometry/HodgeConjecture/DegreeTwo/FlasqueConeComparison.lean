@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.BoundedFlasqueSections
-import algebraic_geometry.hodge_conjecture.degree_two.ConeQuasiIso
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.BoundedFlasqueSections
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ConeQuasiIso
 import Mathlib.Algebra.Homology.HomotopyCategory.Plus
 
 /-! # Flasque Cone Comparison -/

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ComplementaryContractionLift
-import analysis.kadison_kastler.HilbertDefect
+import Analysis.KadisonKastler.ComplementaryContractionLift
+import Analysis.KadisonKastler.HilbertDefect
 
 namespace OAI
 

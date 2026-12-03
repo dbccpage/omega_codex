@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMPaidTurnPhysicalSite
-import hierarchy.ProtocolRAMPaidTurnPlacement
-import hierarchy.ProtocolRAMTurnAuthenticatedChart
-import hierarchy.TaggedWireOriginalRead
+import Hierarchy.ProtocolRAMPaidTurnPhysicalSite
+import Hierarchy.ProtocolRAMPaidTurnPlacement
+import Hierarchy.ProtocolRAMTurnAuthenticatedChart
+import Hierarchy.TaggedWireOriginalRead
 
 namespace OAI
 /-! # The native terminal record's last two words are exactly its purchased physical seat -/

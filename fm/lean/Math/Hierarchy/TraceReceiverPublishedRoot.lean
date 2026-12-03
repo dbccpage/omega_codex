@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverFramedRoot
-import hierarchy.TraceReceiverBeforeSelected
+import Hierarchy.TraceReceiverFramedRoot
+import Hierarchy.TraceReceiverBeforeSelected
 
 namespace OAI
 /-! # The elected node publications after the actual parent mount and prefix scans -/

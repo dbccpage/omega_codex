@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.HolomorphicLocallyUniformLimit
-import analysis.symmetric_domains.FiniteNashCoverVertical
+import Analysis.SymmetricDomains.HolomorphicLocallyUniformLimit
+import Analysis.SymmetricDomains.FiniteNashCoverVertical
 
 namespace OAI
 

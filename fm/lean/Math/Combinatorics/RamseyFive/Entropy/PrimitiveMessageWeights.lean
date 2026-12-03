@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.MessageWeights
-import combinatorics.ramsey_five.geometry.FourFinitePredictor
+import Combinatorics.RamseyFive.Entropy.MessageWeights
+import Combinatorics.RamseyFive.Geometry.FourFinitePredictor
 
 namespace OAI
 

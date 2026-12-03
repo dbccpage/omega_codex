@@ -1,7 +1,7 @@
-import probability.cube_shuffle.ExceptionalOperators
-import representation_theory.finite_unitary.KernelBounds
-import representation_theory.young_symmetry.UnitaryModel
-import probability.cube_shuffle.DimensionEstimates
+import Probability.CubeShuffle.ExceptionalOperators
+import RepresentationTheory.FiniteUnitary.KernelBounds
+import RepresentationTheory.YoungSymmetry.UnitaryModel
+import Probability.CubeShuffle.DimensionEstimates
 
 namespace OAI
 

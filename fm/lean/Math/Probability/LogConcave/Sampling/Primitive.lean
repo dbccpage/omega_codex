@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.sampling.ContinuousFirstOrderReply
+import Probability.LogConcave.Sampling.ContinuousFirstOrderReply
 
 namespace OAI
 

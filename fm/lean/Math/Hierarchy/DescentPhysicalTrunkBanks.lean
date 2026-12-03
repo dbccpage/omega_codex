@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalTrunkHeader
-import hierarchy.DescentResetTrunkCompactProgram
+import Hierarchy.DescentPhysicalTrunkHeader
+import Hierarchy.DescentResetTrunkCompactProgram
 
 namespace OAI
 /-! # The compact trunk uses the count, prefix and inverse from the reached actor census -/

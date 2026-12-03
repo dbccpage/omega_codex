@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.collisions.InsertionMassIntegrable
-import analysis.hard_sphere.cutoffs.CloseLabels
+import Analysis.HardSphere.Collisions.InsertionMassIntegrable
+import Analysis.HardSphere.Cutoffs.CloseLabels
 
 namespace OAI
 

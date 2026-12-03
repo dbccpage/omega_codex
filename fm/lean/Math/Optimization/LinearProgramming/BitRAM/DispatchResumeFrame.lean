@@ -1,5 +1,5 @@
-import optimization.linear_programming.bit_ram.DispatchFrame
-import optimization.linear_programming.bit_ram.DispatchResumable
+import Optimization.LinearProgramming.BitRAM.DispatchFrame
+import Optimization.LinearProgramming.BitRAM.DispatchResumable
 
 namespace OAI
 namespace Optimization

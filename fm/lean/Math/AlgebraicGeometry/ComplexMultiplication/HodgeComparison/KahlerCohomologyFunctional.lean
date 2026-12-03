@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.KahlerPowersParallel
-import analysis.hodge_theory.decomposition.ProjectiveCovariantCodifferential
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.KahlerPowersParallel
+import Analysis.HodgeTheory.Decomposition.ProjectiveCovariantCodifferential
 
 /-! # Kahler Cohomology Functional -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.RegularConormalCocycle
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.Closed
-import algebraic_geometry.abelian_moduli.reference_family.dual.ChartGauge
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.RegularConormalCocycle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.Closed
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ChartGauge
 
 /-! # Reduced Cech Cover -/
 

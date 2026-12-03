@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.BooleanPartitionMaps
+import GroupTheory.PolycyclicRecognition.Algebra.BooleanPartitionMaps
 import Mathlib.Data.Set.Countable
 
 namespace OAI

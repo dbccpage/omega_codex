@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.free_product.CommonFieldCompression
-import analysis.kadison_similarity.representation.SupportedRankOneMembership
-import analysis.kadison_similarity.representation.ScalarHilbertSeparability
+import Analysis.KadisonSimilarity.FreeProduct.CommonFieldCompression
+import Analysis.KadisonSimilarity.Representation.SupportedRankOneMembership
+import Analysis.KadisonSimilarity.Representation.ScalarHilbertSeparability
 
 namespace OAI
 

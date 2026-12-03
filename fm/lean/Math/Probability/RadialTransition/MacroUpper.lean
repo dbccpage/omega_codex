@@ -1,4 +1,4 @@
-import probability.radial_transition.InteriorGrid
+import Probability.RadialTransition.InteriorGrid
 
 namespace OAI
 

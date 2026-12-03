@@ -1,5 +1,5 @@
-import probability.signed_sweeps.SpectralAngle
-import probability.signed_sweeps.SparseUniform
+import Probability.SignedSweeps.SpectralAngle
+import Probability.SignedSweeps.SparseUniform
 
 namespace OAI
 

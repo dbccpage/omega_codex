@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ComparisonModel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ComparisonModel
 
 /-! # Albanese Map Compatibility -/
 

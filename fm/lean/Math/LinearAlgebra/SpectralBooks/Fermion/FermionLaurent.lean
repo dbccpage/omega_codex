@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.fermion.WickNormalMatrix
-import linear_algebra.spectral_books.fermion.FermionCutoff
+import LinearAlgebra.SpectralBooks.Fermion.WickNormalMatrix
+import LinearAlgebra.SpectralBooks.Fermion.FermionCutoff
 
 /-! # The equal-energy Laurent coefficient of the finite fermionic supercommutator -/
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationStackMemory
+import Computability.VPVNP.PairSimulationStackMemory
 
 /-! # Native realization of each elementary bit-stack instruction -/
 

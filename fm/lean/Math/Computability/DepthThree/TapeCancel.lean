@@ -1,4 +1,4 @@
-import computability.depth_three.TapeCancelRow
+import Computability.DepthThree.TapeCancelRow
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.packets.BandOscillation
-import analysis.coulomb_radii.random_fields.PosteriorCount
-import analysis.coulomb_radii.packets.PacketBandGeometry
+import Analysis.CoulombRadii.Packets.BandOscillation
+import Analysis.CoulombRadii.RandomFields.PosteriorCount
+import Analysis.CoulombRadii.Packets.PacketBandGeometry
 
 namespace OAI
 

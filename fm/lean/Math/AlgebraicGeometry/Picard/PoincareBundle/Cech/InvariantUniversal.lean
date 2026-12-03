@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.cech.MateNormalization
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.MateNormalization
 
 /-! # Invariant Universal -/
 

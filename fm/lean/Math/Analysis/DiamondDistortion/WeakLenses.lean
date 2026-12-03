@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.RecursiveLenses
+import Analysis.DiamondDistortion.RecursiveLenses
 
 namespace OAI
 

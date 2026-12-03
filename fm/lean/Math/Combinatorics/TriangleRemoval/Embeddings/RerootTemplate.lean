@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.RootedCompletionMax
+import Combinatorics.TriangleRemoval.Tracking.RootedCompletionMax
 
 namespace OAI
 

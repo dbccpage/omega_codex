@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.RepresentableOpenGlueData
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.GluedSheafSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.RepresentableOpenGlueData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.GluedSheafSections
 
 /-! # Local Representation Section -/
 

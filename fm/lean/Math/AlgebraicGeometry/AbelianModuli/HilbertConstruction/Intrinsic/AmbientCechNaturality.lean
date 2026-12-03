@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.AmbientCechTensor
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.CechFunctorNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.TensorHomologyNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.AmbientCechTensor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.CechFunctorNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.TensorHomologyNaturality
 
 /-! # Ambient Cech Naturality -/
 

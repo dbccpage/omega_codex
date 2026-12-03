@@ -1,5 +1,5 @@
-import geometry.nikodym.ManifoldPatch
-import geometry.nikodym.chart.Neighborhood
+import Geometry.Nikodym.ManifoldPatch
+import Geometry.Nikodym.Chart.Neighborhood
 
 open OAI.Analysis.Fourier.Wave
 

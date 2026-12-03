@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.TangentSources
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
+import RepresentationTheory.Theta.Geometric.TangentSources
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
 
 /-! # Extended Complex Points -/
 

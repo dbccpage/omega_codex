@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.TensorCompression
+import Analysis.WeakInfiniteness.TensorCompression
 
 namespace OAI
 

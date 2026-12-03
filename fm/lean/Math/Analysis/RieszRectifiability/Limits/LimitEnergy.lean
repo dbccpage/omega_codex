@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.CappedBilinearConvergence
-import analysis.riesz_rectifiability.limits.CappedWeakConvergence
-import analysis.riesz_rectifiability.limits.LimitEnergyDuality
+import Analysis.RieszRectifiability.Limits.CappedBilinearConvergence
+import Analysis.RieszRectifiability.Limits.CappedWeakConvergence
+import Analysis.RieszRectifiability.Limits.LimitEnergyDuality
 
 namespace OAI
 

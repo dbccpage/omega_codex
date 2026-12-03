@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.flux.TorusCylinderGreenReal
+import Analysis.Conductivity.Flux.TorusCylinderGreenReal
 
 namespace OAI
 

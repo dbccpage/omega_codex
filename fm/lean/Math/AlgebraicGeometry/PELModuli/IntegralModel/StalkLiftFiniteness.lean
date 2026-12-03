@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.LiftFiniteness
-import algebraic_geometry.abelian_scheme.torsion_quotient.GroupTangentsEq
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.LiftFiniteness
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.GroupTangentsEq
 import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 
 /-! # Stalk Lift Finiteness -/

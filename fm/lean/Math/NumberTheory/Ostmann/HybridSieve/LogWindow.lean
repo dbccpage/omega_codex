@@ -1,4 +1,4 @@
-import number_theory.ostmann.SchwartzCutoff
+import NumberTheory.Ostmann.SchwartzCutoff
 
 namespace OAI
 

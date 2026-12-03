@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCircularFieldDifference
-import mathematical_physics.defocusing_nls.spectrum.SpectralBackwardStability
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCircularFieldDifference
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralBackwardStability
 
 namespace OAI
 

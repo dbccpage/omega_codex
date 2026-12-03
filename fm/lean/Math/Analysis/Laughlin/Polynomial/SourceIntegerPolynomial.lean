@@ -2,7 +2,7 @@ import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Algebra.BigOperators.NatAntidiagonal
 import Mathlib.Algebra.Polynomial.Coeff
 import Mathlib.Tactic.Ring
-import analysis.laughlin.operators.Certificate
+import Analysis.Laughlin.Operators.Certificate
 
 namespace OAI
 

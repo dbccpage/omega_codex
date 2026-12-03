@@ -1,4 +1,4 @@
-import combinatorics.crossing.FinitePolygonalComposition
+import Combinatorics.Crossing.FinitePolygonalComposition
 
 namespace OAI
 

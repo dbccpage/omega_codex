@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceSelectedFamily
+import Analysis.LipschitzHilbert.Trees.SourceSelectedFamily
 
 namespace OAI
 

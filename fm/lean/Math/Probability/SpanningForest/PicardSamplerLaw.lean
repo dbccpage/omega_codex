@@ -1,5 +1,5 @@
-import probability.spanning_forest.PicardUniqueness
-import probability.spanning_forest.BitRecovery
+import Probability.SpanningForest.PicardUniqueness
+import Probability.SpanningForest.BitRecovery
 
 namespace OAI
 

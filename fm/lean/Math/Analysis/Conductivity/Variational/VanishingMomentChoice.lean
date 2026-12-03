@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.SynchronizedChartWaves
+import Analysis.Conductivity.Variational.SynchronizedChartWaves
 
 namespace OAI
 

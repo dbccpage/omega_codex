@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.mean_square.OutsideIdeals
+import NumberTheory.DirichletL.MeanSquare.OutsideIdeals
 
 namespace OAI
 

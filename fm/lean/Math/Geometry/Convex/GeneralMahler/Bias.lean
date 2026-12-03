@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.ProjMean
+import Geometry.Convex.GeneralMahler.ProjMean
 
 namespace OAI
 /-! Unique mean-bias choice (§02, biased projection lemma). We solve

@@ -1,5 +1,5 @@
-import representation_theory.vertex_algebra.StrongContinuity
-import representation_theory.vertex_algebra.ProjectiveTopology
+import RepresentationTheory.VertexAlgebra.StrongContinuity
+import RepresentationTheory.VertexAlgebra.ProjectiveTopology
 
 namespace OAI
 

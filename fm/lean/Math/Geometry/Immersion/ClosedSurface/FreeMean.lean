@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.AssembledMean
-import geometry.immersion.closed_surface.FreeAmplitude
+import Geometry.Immersion.ClosedSurface.AssembledMean
+import Geometry.Immersion.ClosedSurface.FreeAmplitude
 
 namespace OAI
 

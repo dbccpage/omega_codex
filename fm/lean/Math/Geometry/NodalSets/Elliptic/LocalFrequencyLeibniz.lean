@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.FrequencyLeibniz
+import Geometry.NodalSets.Elliptic.FrequencyLeibniz
 
 namespace OAI
 

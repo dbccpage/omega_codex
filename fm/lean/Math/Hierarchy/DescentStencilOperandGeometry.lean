@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedStencilRoom
-import hierarchy.DescentPhysicalRootSpectra
+import Hierarchy.DescentNamedStencilRoom
+import Hierarchy.DescentPhysicalRootSpectra
 
 namespace OAI
 /-! The old count, neighbor roster, hub flags and estimator columns fit the reset stencil's operand chart. -/

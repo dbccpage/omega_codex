@@ -1,5 +1,5 @@
-import mathematical_physics.critical_sk.Cavity
-import mathematical_physics.critical_sk.Covariance
+import MathematicalPhysics.CriticalSK.Cavity
+import MathematicalPhysics.CriticalSK.Covariance
 
 namespace OAI
 

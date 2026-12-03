@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.stability.OrdinaryClosure
-import probability.sk_gap.stability.ImplicitUniformControl
-import probability.sk_gap.localization.LiteralSystemBridge
+import Probability.SKGap.Stability.OrdinaryClosure
+import Probability.SKGap.Stability.ImplicitUniformControl
+import Probability.SKGap.Localization.LiteralSystemBridge
 
 namespace OAI
 

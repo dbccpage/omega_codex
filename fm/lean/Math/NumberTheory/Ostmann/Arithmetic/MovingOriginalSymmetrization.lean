@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingOriginalBulkAction
-import number_theory.ostmann.characters.MixedBulkSymmetrization
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalBulkAction
+import NumberTheory.Ostmann.Characters.MixedBulkSymmetrization
 
 namespace OAI
 

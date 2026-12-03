@@ -1,4 +1,4 @@
-import analysis.planar_packing.FiniteFull
+import Analysis.PlanarPacking.FiniteFull
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.BitCounting
+import Combinatorics.FiniteCircle.BitCounting
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTGeometricBins
+import NumberTheory.TwoPointCorrelations.MRTGeometricBins
 
 namespace OAI
 

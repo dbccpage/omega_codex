@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.CorrectedDiagonalBound
-import mathematical_physics.continuum_coulomb.many_body.ElectronSlotBound
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CorrectedDiagonalBound
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.ElectronSlotBound
 
 namespace OAI
 

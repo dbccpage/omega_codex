@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.LocalKernel
-import representation_theory.weil.unitary_splitting.LocalTest
-import representation_theory.weil.adelic_splitting.NormalizationLevi
-import group_theory.linear_groups.SpecialLinearPerfect
+import RepresentationTheory.Theta.Adelic.LocalKernel
+import RepresentationTheory.Weil.UnitarySplitting.LocalTest
+import RepresentationTheory.Weil.AdelicSplitting.NormalizationLevi
+import GroupTheory.LinearGroups.SpecialLinearPerfect
 
 /-! # Split Comparison -/
 

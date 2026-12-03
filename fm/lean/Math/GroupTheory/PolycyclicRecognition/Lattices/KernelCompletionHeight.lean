@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.lattices.NilpotentIntegralKernelCompletion
-import group_theory.polycyclic_recognition.algebra.AbelianRealSpace
-import group_theory.polycyclic_recognition.lattices.IntegralLatticeGenerators
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentIntegralKernelCompletion
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianRealSpace
+import GroupTheory.PolycyclicRecognition.Lattices.IntegralLatticeGenerators
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 
 namespace OAI

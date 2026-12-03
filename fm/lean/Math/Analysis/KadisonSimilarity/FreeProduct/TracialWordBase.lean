@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.ReducedWordModel
+import Analysis.KadisonSimilarity.FreeProduct.ReducedWordModel
 
 namespace OAI
 

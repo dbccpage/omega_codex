@@ -1,5 +1,5 @@
-import geometry.rcd.transport.ShortEndpointCompression
-import geometry.rcd.transport.CurvatureCompressionBound
+import Geometry.RCD.Transport.ShortEndpointCompression
+import Geometry.RCD.Transport.CurvatureCompressionBound
 
 namespace OAI
 

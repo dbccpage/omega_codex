@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.trace.PureFunctorNaturality
-import number_theory.padic_hodge.integral_comparison.RefinedPairingNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Trace.PureFunctorNaturality
+import NumberTheory.PadicHodge.IntegralComparison.RefinedPairingNaturality
 
 /-! # Pure Refinement -/
 

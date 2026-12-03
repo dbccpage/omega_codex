@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingBulkOriginalCoefficient
-import number_theory.ostmann.arithmetic.MovingBulkLogTrees
+import NumberTheory.Ostmann.Arithmetic.MovingBulkOriginalCoefficient
+import NumberTheory.Ostmann.Arithmetic.MovingBulkLogTrees
 
 namespace OAI
 

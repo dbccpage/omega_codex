@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedGridWitnessAlive
-import computability.border_vnp.PackedBottomWeightedValue
+import Computability.BorderVNP.PackedGridWitnessAlive
+import Computability.BorderVNP.PackedBottomWeightedValue
 
 /-! # Native repeated bottom-bank addresses read the actual conditioned seed factors -/
 

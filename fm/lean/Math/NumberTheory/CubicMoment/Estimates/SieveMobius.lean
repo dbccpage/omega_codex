@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.SieveCoefficients
+import NumberTheory.CubicMoment.Estimates.SieveCoefficients
 
 namespace OAI
 

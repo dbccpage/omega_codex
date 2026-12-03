@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.PowerRestrictionCongruence
-import representation_theory.theta.geometric.FrameGlobalIsoRestriction
+import RepresentationTheory.Theta.Geometric.PowerRestrictionCongruence
+import RepresentationTheory.Theta.Geometric.FrameGlobalIsoRestriction
 
 /-! # Nested Multilinear Restriction -/
 

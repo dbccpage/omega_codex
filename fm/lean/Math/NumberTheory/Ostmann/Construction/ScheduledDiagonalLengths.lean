@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledCellSteps
-import number_theory.ostmann.arithmetic.MovingInitialDiagonalUniform
+import NumberTheory.Ostmann.Construction.ScheduledCellSteps
+import NumberTheory.Ostmann.Arithmetic.MovingInitialDiagonalUniform
 
 namespace OAI
 

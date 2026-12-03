@@ -7,8 +7,8 @@ import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import computability.bin_packing.games.LocalSimulation
-import computability.bin_packing.information.SideInformation
+import Computability.BinPacking.Games.LocalSimulation
+import Computability.BinPacking.Information.SideInformation
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import probability.sle.gauge.ActualDenseWindow
-import probability.sle.loewner.ActualApproachAtRadius
-import probability.sle.gauge.DenseCandidateCover
-import probability.sle.mass.UniformCoverLevels
+import Probability.SLE.Gauge.ActualDenseWindow
+import Probability.SLE.Loewner.ActualApproachAtRadius
+import Probability.SLE.Gauge.DenseCandidateCover
+import Probability.SLE.Mass.UniformCoverLevels
 
 namespace OAI
 

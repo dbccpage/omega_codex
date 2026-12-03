@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.UnitaryMatrixEquiv
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.CoefficientConjugation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.UnitaryMatrixEquiv
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.CoefficientConjugation
 
 /-! # Unitary Linear -/
 

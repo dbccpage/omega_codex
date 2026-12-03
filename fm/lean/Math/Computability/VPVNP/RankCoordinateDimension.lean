@@ -1,7 +1,7 @@
-import computability.vpvnp.RankCoordinatePrefix
-import computability.vpvnp.RankQueryStackRegister
-import computability.vpvnp.RegisterTable
-import computability.vpvnp.RoutineSpace
+import Computability.VPVNP.RankCoordinatePrefix
+import Computability.VPVNP.RankQueryStackRegister
+import Computability.VPVNP.RegisterTable
+import Computability.VPVNP.RoutineSpace
 
 /-!
 # Finite register routines for slice dimension and basis-index queries

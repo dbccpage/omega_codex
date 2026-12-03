@@ -1,4 +1,4 @@
-import probability.continuum_transition.TetraVolume
+import Probability.ContinuumTransition.TetraVolume
 
 namespace OAI
 

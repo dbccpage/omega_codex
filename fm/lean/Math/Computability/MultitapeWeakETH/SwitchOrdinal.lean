@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.SwitchStage
+import Computability.MultitapeWeakETH.SwitchStage
 
 /-! # Physical preparation of the switch column from its traversal ordinal and packet -/
 

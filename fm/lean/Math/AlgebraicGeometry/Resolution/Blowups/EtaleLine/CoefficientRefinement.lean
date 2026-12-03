@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale.HypersurfaceRetraction
-import algebraic_geometry.resolution.blowups.etale_line.RetractionStep
+import AlgebraicGeometry.Resolution.Blowups.Etale.HypersurfaceRetraction
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.RetractionStep
 
 /-! # Coefficient Refinement -/
 

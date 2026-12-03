@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaEisensteinFourierRows
-import number_theory.cubic_moment.theta.CubicThetaConstantContinuation
+import NumberTheory.CubicMoment.Theta.CubicThetaEisensteinFourierRows
+import NumberTheory.CubicMoment.Theta.CubicThetaConstantContinuation
 
 namespace OAI
 

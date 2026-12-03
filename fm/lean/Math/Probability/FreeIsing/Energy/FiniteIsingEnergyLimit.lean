@@ -1,6 +1,6 @@
-import probability.free_ising.energy.DiscrepancyRowEnergy
-import probability.free_ising.gibbs.CovarianceL2Limit
-import probability.free_ising.stochastic.FiniteIsingBrownianEnergy
+import Probability.FreeIsing.Energy.DiscrepancyRowEnergy
+import Probability.FreeIsing.Gibbs.CovarianceL2Limit
+import Probability.FreeIsing.Stochastic.FiniteIsingBrownianEnergy
 
 namespace OAI
 

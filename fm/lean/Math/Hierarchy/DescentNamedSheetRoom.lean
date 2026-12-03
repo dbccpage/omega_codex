@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedResetSheetScale
-import hierarchy.DescentDatedCandidateSheetRate
-import hierarchy.DescentResetReceiverPitch
-import hierarchy.DescentDatedSmallAddress
+import Hierarchy.DescentNamedResetSheetScale
+import Hierarchy.DescentDatedCandidateSheetRate
+import Hierarchy.DescentResetReceiverPitch
+import Hierarchy.DescentDatedSmallAddress
 
 namespace OAI
 /-! # Address room for all candidate sheets in the scheduled reset -/

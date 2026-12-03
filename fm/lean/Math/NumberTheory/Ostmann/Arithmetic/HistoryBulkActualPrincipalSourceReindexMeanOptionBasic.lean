@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalSourceReindexExchange
-import number_theory.ostmann.construction.FiniteTransfer
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalSourceReindexExchange
+import NumberTheory.Ostmann.Construction.FiniteTransfer
 
 namespace OAI
 

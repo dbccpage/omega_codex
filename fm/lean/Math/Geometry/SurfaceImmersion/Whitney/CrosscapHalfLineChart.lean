@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.ClosedArcHalfChart
-import geometry.surface_immersion.whitney.CrosscapEndpoint
+import Geometry.SurfaceImmersion.Whitney.ClosedArcHalfChart
+import Geometry.SurfaceImmersion.Whitney.CrosscapEndpoint
 
 namespace OAI
 

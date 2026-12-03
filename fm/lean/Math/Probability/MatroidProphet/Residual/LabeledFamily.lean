@@ -1,4 +1,4 @@
-import probability.matroid_prophet.residual.Witnesses
+import Probability.MatroidProphet.Residual.Witnesses
 
 namespace OAI
 

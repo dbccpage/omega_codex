@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpQuarticFlatNeg
-import algorithms.subexponential_sat.SubexpCacheArgumentSerialization
-import algorithms.subexponential_sat.SubexpCacheArgumentCost
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpQuarticFlatNeg
+import Algorithms.SubexponentialSAT.SubexpCacheArgumentSerialization
+import Algorithms.SubexponentialSAT.SubexpCacheArgumentCost
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedSelectorCapture
-import hierarchy.DescentNamedProfileNumber
+import Hierarchy.DescentNamedSelectorCapture
+import Hierarchy.DescentNamedProfileNumber
 
 namespace OAI
 /-! # The actual ballot header and stored shelf selected by the date menu -/

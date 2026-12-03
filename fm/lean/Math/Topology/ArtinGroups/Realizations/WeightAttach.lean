@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.realizations.WeightLinearLinkInverse
-import topology.artin_groups.harmonic.ConeAttachmentRel
+import Topology.ArtinGroups.Realizations.WeightLinearLinkInverse
+import Topology.ArtinGroups.Harmonic.ConeAttachmentRel
 
 namespace OAI
 

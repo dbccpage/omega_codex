@@ -1,5 +1,5 @@
-import analysis.laughlin.spin.Sl2DescendantNorm
-import analysis.laughlin.spin.TotalSl2Matrix
+import Analysis.Laughlin.Spin.Sl2DescendantNorm
+import Analysis.Laughlin.Spin.TotalSl2Matrix
 
 namespace OAI
 

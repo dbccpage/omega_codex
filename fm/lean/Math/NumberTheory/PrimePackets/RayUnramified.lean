@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.RayDescent
+import NumberTheory.PrimePackets.RayDescent
 
 namespace OAI
 

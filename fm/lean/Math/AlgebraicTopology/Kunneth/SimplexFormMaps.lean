@@ -1,5 +1,5 @@
-import algebraic_topology.kunneth.SimplexFormDomain
-import algebraic_topology.kunneth.RestrictedFormPullback
+import AlgebraicTopology.Kunneth.SimplexFormDomain
+import AlgebraicTopology.Kunneth.RestrictedFormPullback
 
 /-! # Simplex Form Maps -/
 

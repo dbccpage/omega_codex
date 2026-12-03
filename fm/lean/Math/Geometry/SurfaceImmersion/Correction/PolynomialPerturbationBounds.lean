@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.ConjugatedMultilinearBounds
+import Geometry.SurfaceImmersion.Geometry.ConjugatedMultilinearBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireWordSeats
-import hierarchy.TaggedWireHistorySockets
-import hierarchy.TaggedWireRoleTableROM
+import Hierarchy.TaggedWireWordSeats
+import Hierarchy.TaggedWireHistorySockets
+import Hierarchy.TaggedWireRoleTableROM
 import Mathlib.Data.Fin.Embedding
 
 namespace OAI

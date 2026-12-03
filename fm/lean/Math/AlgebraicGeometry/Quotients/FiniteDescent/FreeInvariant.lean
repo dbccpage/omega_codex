@@ -1,7 +1,7 @@
 import Mathlib.AlgebraicGeometry.Cover.Directed
-import algebraic_geometry.quotients.finite_descent.AffineCoverExistsQuotient
-import algebraic_geometry.quotients.finite_descent.InvariantAffineEq
-import algebraic_geometry.quotients.finite_descent.AffineBasis
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineCoverExistsQuotient
+import AlgebraicGeometry.Quotients.FiniteDescent.InvariantAffineEq
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineBasis
 
 /-! # Free Invariant -/
 

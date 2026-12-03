@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.RationalCoordinates
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RationalCoordinates
 import Mathlib.Algebra.Module.ZLattice.Basic
 import Mathlib.Topology.Algebra.Group.Quotient
 import Mathlib.Topology.Algebra.Module.FiniteDimension

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCuspPeriodicity
-import number_theory.cubic_moment.theta.CubicThetaNineCusp
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspPeriodicity
+import NumberTheory.CubicMoment.Theta.CubicThetaNineCusp
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cascade.IndexedCascadeRegular
+import Probability.Perceptron.Cascade.IndexedCascadeRegular
 
 namespace OAI
 

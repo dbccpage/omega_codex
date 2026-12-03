@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveCompressedPairReportCaps
+import Computability.VPVNP.LiveCompressedPairReportCaps
 
 /-! # The three resource fields of the native compressed-pair execution -/
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundMainFinalStageThreeAction
+import SetTheory.PartitionPrinciple.Forcing.GroundMainFinalStageThreeAction
 
 namespace OAI
 

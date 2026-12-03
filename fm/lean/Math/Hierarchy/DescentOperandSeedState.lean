@@ -1,7 +1,7 @@
-import hierarchy.DescentSeedOperandStamp
-import hierarchy.DescentSeedRegisterLayout
-import hierarchy.DescentOperandStateCodec
-import hierarchy.DescentPackedSeedSigned
+import Hierarchy.DescentSeedOperandStamp
+import Hierarchy.DescentSeedRegisterLayout
+import Hierarchy.DescentOperandStateCodec
+import Hierarchy.DescentPackedSeedSigned
 
 namespace OAI
 /-! # The previous pointer shelf for the original copied seed graph -/

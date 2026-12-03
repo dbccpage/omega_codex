@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.TotientProductTruncation
-import number_theory.joint_dickman.amplification.SingularSeriesTail
+import NumberTheory.JointDickman.Arithmetic.TotientProductTruncation
+import NumberTheory.JointDickman.Amplification.SingularSeriesTail
 import Mathlib.Data.Nat.Factorial.Basic
 
 namespace OAI

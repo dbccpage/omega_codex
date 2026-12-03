@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.ProjectiveChartNaturality
-import algebraic_geometry.complex_multiplication.ProjectiveChartSchemes
+import AlgebraicGeometry.ComplexMultiplication.ProjectiveChartNaturality
+import AlgebraicGeometry.ComplexMultiplication.ProjectiveChartSchemes
 
 /-! # Projective Chart Scheme Naturality -/
 

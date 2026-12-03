@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.PolynomialGerms
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.PolynomialGerms
 
 /-! # Germ Coefficient Realization -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.elasticity.Smoothing
+import MathematicalPhysics.Elasticity.Smoothing
 
 namespace OAI
 

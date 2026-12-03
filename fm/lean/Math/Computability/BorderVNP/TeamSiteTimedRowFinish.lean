@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteTimedRowStart
+import Computability.BorderVNP.TeamSiteTimedRowStart
 
 /-! # Checked physical closure and sorting of a native timed row -/
 

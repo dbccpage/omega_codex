@@ -1,4 +1,4 @@
-import computability.integer_multiplication.cone.Brigade
+import Computability.IntegerMultiplication.Cone.Brigade
 
 namespace OAI
 namespace Computability

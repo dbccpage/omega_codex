@@ -1,4 +1,4 @@
-import probability.lattice_passage.Model
+import Probability.LatticePassage.Model
 import Mathlib.Probability.Independence.InfinitePi
 
 namespace OAI

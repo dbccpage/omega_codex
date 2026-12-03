@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.ComplexChartLocalAction
-import algebraic_geometry.cycle_class.geometric.ComplexLocalTopHomology
+import AlgebraicGeometry.CycleClass.Geometric.ComplexChartLocalAction
+import AlgebraicGeometry.CycleClass.Geometric.ComplexLocalTopHomology
 
 /-! # Complex Chart Orientation -/
 

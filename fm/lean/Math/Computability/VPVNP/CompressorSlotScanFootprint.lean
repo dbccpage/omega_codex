@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsOrdinalFootprint
-import computability.vpvnp.RAMChoicePrefix
+import Computability.VPVNP.CompressorRecordsOrdinalFootprint
+import Computability.VPVNP.RAMChoicePrefix
 
 /-!
 # External events of a dense native slot scan

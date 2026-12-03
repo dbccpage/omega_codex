@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.pointed.EtaleComparison
-import algebraic_geometry.resolution.blowups.IsomorphicCoordinateHomogenization
+import AlgebraicGeometry.Resolution.Blowups.Pointed.EtaleComparison
+import AlgebraicGeometry.Resolution.Blowups.IsomorphicCoordinateHomogenization
 
 /-! # Constructed Homogenized Comparison -/
 

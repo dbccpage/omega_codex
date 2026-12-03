@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeGroupWeightSchedule
-import computability.border_vnp.CubeGroupWeightSemantic
+import Computability.BorderVNP.CubeGroupWeightSchedule
+import Computability.BorderVNP.CubeGroupWeightSemantic
 
 /-! # Physical communication loads of the native team schedule -/
 

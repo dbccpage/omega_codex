@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarPlannerPostAtSource
+import Computability.BorderVNP.DiagonalCalendarPlannerPostAtSource
 
 /-! # The pointwise data family of the planner's physical post request -/
 

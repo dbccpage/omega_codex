@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverCofinalPrices
-import hierarchy.TraceReceiverArchivePrice
+import Hierarchy.TraceReceiverCofinalPrices
+import Hierarchy.TraceReceiverArchivePrice
 
 namespace OAI
 /-! # The native S43 tariff covers the cofinal emitter's archive allowance and stage margin -/

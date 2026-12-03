@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.InitialGapRate
+import NumberTheory.Ostmann.Construction.InitialGapRate
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.CompactLiftQuotient
+import GroupTheory.PolycyclicRecognition.Analysis.CompactLiftQuotient
 import Mathlib.Topology.MetricSpace.ProperSpace
 import Mathlib.Topology.MetricSpace.IsometricSMul
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavitySelectedDimensions
-import probability.invariant_ising.spectral.FiniteSpectralMeasure
+import Probability.InvariantIsing.Cavity.CavitySelectedDimensions
+import Probability.InvariantIsing.Spectral.FiniteSpectralMeasure
 
 namespace OAI
 

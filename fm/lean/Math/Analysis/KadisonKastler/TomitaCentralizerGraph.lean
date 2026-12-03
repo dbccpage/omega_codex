@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TomitaVectorFixed
+import Analysis.KadisonKastler.TomitaVectorFixed
 
 namespace OAI
 

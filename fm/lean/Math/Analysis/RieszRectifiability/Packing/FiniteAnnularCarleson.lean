@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.CellAnnularWitnesses
-import analysis.riesz_rectifiability.packing.HaarTopBallPacking
-import analysis.riesz_rectifiability.kernel.CommonFiniteTruncation
+import Analysis.RieszRectifiability.Nets.CellAnnularWitnesses
+import Analysis.RieszRectifiability.Packing.HaarTopBallPacking
+import Analysis.RieszRectifiability.Kernel.CommonFiniteTruncation
 
 namespace OAI
 

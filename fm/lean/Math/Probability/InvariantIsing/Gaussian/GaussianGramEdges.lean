@@ -1,8 +1,8 @@
-import probability.invariant_ising.gaussian.GaussianGramExcessBound
-import probability.invariant_ising.gaussian.GaussianTransposeLowerEdge
-import probability.invariant_ising.gaussian.GaussianSingularUpperEdge
-import probability.invariant_ising.spectral.SpectralExcessScale
-import probability.invariant_ising.spectral.SpectralExcessContinuity
+import Probability.InvariantIsing.Gaussian.GaussianGramExcessBound
+import Probability.InvariantIsing.Gaussian.GaussianTransposeLowerEdge
+import Probability.InvariantIsing.Gaussian.GaussianSingularUpperEdge
+import Probability.InvariantIsing.Spectral.SpectralExcessScale
+import Probability.InvariantIsing.Spectral.SpectralExcessContinuity
 
 namespace OAI
 

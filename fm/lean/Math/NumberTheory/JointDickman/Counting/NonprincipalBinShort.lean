@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.TwistedBinDistance
-import number_theory.joint_dickman.counting.ComplexFiniteShortAverages
+import NumberTheory.JointDickman.Amplification.TwistedBinDistance
+import NumberTheory.JointDickman.Counting.ComplexFiniteShortAverages
 
 namespace OAI
 

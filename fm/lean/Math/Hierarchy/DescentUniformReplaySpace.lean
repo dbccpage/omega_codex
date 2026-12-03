@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedAddressRate
-import hierarchy.DescentTerminalSliceShelf
-import hierarchy.DescentExteriorHopSnapshots
+import Hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentTerminalSliceShelf
+import Hierarchy.DescentExteriorHopSnapshots
 
 namespace OAI
 /-! # A fixed address exponent for the literal last projection, replay and control directory -/

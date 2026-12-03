@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.singular.EdgeOneCoverDefinitions
-import geometry.cylinder_covering.rational.RealizationDefinitions
-import geometry.cylinder_covering.convexity.GlobalDefinitions
+import Geometry.CylinderCovering.Singular.EdgeOneCoverDefinitions
+import Geometry.CylinderCovering.Rational.RealizationDefinitions
+import Geometry.CylinderCovering.Convexity.GlobalDefinitions
 
 namespace OAI
 

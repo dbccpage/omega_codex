@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.LocalBasisBatchExecution
-import algorithms.subexponential_sat.subexp.LocalBasisBatchInputBounds
-import algorithms.subexponential_sat.subexp.ConstraintMatrixBudgetBounds
-import algorithms.subexponential_sat.subexp.BlockSearchCostEnvelope
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.LocalBasisBatchExecution
+import Algorithms.SubexponentialSAT.Subexp.LocalBasisBatchInputBounds
+import Algorithms.SubexponentialSAT.Subexp.ConstraintMatrixBudgetBounds
+import Algorithms.SubexponentialSAT.Subexp.BlockSearchCostEnvelope
 
 namespace OAI.Algorithms
 

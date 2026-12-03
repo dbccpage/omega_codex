@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.CompactifiedSlowSmoothness
+import MathematicalPhysics.DefocusingNLS.Profile.CompactifiedSlowSmoothness
 import Mathlib.Analysis.Calculus.Taylor
 
 namespace OAI

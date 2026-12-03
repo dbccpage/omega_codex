@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.divided.CoordinatesModulePoincare
-import number_theory.padic_hodge.integral_comparison.crystalline.DeRham
+import NumberTheory.PadicHodge.IntegralComparison.Divided.CoordinatesModulePoincare
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.DeRham
 
 /-! # Relative Resolution -/
 

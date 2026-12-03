@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.torus.TorusCone
-import representation_theory.theta.geometric.torus.Manifold
-import geometry.complex_torus.riemann_projectivity.ConeTangentF
-import geometry.complex_torus.riemann_projectivity.BranchCoefficientsAt
+import RepresentationTheory.Theta.Geometric.Torus.TorusCone
+import RepresentationTheory.Theta.Geometric.Torus.Manifold
+import Geometry.ComplexTorus.RiemannProjectivity.ConeTangentF
+import Geometry.ComplexTorus.RiemannProjectivity.BranchCoefficientsAt
 
 /-! # Torus Cone Inverse -/
 

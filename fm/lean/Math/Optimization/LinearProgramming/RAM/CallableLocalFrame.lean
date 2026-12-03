@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.CallableLocalRun
+import Optimization.LinearProgramming.RAM.CallableLocalRun
 
 /-! A bounded RAM call can run in a finite window of a larger heap and preserve the
 surrounding heap literally. Both scalar and address registers outside the window are live. -/

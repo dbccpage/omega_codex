@@ -1,6 +1,6 @@
-import geometry.rcd.transport.GlobalLengthRootMaximality
-import geometry.rcd.transport.CompressedPlanChildren
-import geometry.rcd.transport.LengthRestrictionSubpath
+import Geometry.RCD.Transport.GlobalLengthRootMaximality
+import Geometry.RCD.Transport.CompressedPlanChildren
+import Geometry.RCD.Transport.LengthRestrictionSubpath
 
 namespace OAI
 

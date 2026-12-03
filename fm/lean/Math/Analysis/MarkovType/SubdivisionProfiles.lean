@@ -1,5 +1,5 @@
-import analysis.markov_type.SubdivisionAverage
-import analysis.markov_type.SubdivisionProfileDefs
+import Analysis.MarkovType.SubdivisionAverage
+import Analysis.MarkovType.SubdivisionProfileDefs
 
 namespace OAI
 

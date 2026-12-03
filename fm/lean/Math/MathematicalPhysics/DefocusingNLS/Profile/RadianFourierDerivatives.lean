@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzSamplingSum
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzSamplingSum
 import Mathlib.Analysis.Distribution.SchwartzSpace.Deriv
 
 namespace OAI

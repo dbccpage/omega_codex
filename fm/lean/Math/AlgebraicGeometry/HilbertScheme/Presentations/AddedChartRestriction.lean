@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.AddedCoordinateCharts
-import algebraic_geometry.hilbert_scheme.presentations.IteratedLocalizationRestriction
+import AlgebraicGeometry.HilbertScheme.Presentations.AddedCoordinateCharts
+import AlgebraicGeometry.HilbertScheme.Presentations.IteratedLocalizationRestriction
 
 /-! # Added Chart Restriction -/
 

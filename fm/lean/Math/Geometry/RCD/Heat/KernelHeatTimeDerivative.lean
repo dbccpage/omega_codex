@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatKernelRows
-import analysis.rcd_heat.ExistingAnalytic
+import Geometry.RCD.Heat.HeatKernelRows
+import Analysis.RCDHeat.ExistingAnalytic
 
 namespace OAI
 

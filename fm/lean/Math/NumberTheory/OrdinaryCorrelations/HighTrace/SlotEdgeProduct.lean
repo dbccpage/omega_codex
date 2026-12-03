@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.PivotEdges
-import number_theory.ordinary_correlations.high_trace.Unselected
-import number_theory.ordinary_correlations.high_trace.SlotWeight
+import NumberTheory.OrdinaryCorrelations.HighTrace.PivotEdges
+import NumberTheory.OrdinaryCorrelations.HighTrace.Unselected
+import NumberTheory.OrdinaryCorrelations.HighTrace.SlotWeight
 
 namespace OAI
 

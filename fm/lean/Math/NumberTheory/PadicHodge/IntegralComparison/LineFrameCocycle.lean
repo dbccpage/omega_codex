@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.LineFrame
-import algebraic_geometry.picard.poincare_bundle.recovered.OrdinaryDatum
-import algebraic_geometry.picard.poincare_bundle.geometric.PullHom
-import algebraic_geometry.picard.poincare_bundle.StructureUnitComposition
+import NumberTheory.PadicHodge.IntegralComparison.LineFrame
+import AlgebraicGeometry.Picard.PoincareBundle.Recovered.OrdinaryDatum
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.PullHom
+import AlgebraicGeometry.Picard.PoincareBundle.StructureUnitComposition
 
 /-! # Line Frame Cocycle -/
 

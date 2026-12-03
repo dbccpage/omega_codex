@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.FramedDescentIso
-import algebraic_geometry.abelian_scheme.cartier_duality.LineCharacterIndependence
+import AlgebraicGeometry.Picard.PoincareBundle.FramedDescentIso
+import AlgebraicGeometry.AbelianScheme.CartierDuality.LineCharacterIndependence
 
 /-! # Scalar Line Iso -/
 

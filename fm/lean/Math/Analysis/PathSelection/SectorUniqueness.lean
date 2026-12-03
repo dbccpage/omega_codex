@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.path_selection.AdmissibleFunctions
+import Analysis.PathSelection.AdmissibleFunctions
 
 namespace OAI
 

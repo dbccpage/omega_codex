@@ -1,5 +1,5 @@
-import combinatorics.honeycomb_chords.BoundarySystems
-import combinatorics.honeycomb_chords.ArchContinuation
+import Combinatorics.HoneycombChords.BoundarySystems
+import Combinatorics.HoneycombChords.ArchContinuation
 
 namespace OAI
 

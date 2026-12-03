@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumXZPrivate
-import mathematical_physics.continuum_coulomb.quantum.QuantumXZEnvelopes
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumXZPrivate
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumXZEnvelopes
 
 namespace OAI
 

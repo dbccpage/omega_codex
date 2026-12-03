@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.CrossNormal
-import geometry.heilbronn_triangle.NormalGroupCount
-import geometry.heilbronn_triangle.LatticeReciprocal
+import Geometry.HeilbronnTriangle.CrossNormal
+import Geometry.HeilbronnTriangle.NormalGroupCount
+import Geometry.HeilbronnTriangle.LatticeReciprocal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.single.RowCycleCoordinates
-import number_theory.padic_hodge.integral_comparison.functor.SingleTotal
+import NumberTheory.PadicHodge.IntegralComparison.Single.RowCycleCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Functor.SingleTotal
 
 /-! # Column Cycle Coordinates -/
 

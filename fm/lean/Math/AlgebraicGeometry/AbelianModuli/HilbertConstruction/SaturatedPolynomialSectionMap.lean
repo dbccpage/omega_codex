@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.DegreeSectionsEquivalence
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_twisting.SectionsCech
-import algebraic_geometry.hilbert_scheme.presentations.SaturatedCechAugmentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.DegreeSectionsEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveTwisting.SectionsCech
+import AlgebraicGeometry.HilbertScheme.Presentations.SaturatedCechAugmentation
 
 /-! # Saturated Polynomial Section Map -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global_boundary.ModelAtlas
-import algebraic_geometry.resolution.blowups.global.LogarithmicOverlap
-import algebraic_geometry.resolution.blowups.boundary.LocalSmoothness
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.ModelAtlas
+import AlgebraicGeometry.Resolution.Blowups.Global.LogarithmicOverlap
+import AlgebraicGeometry.Resolution.Blowups.Boundary.LocalSmoothness
 
 /-! # Logarithmic Affine Bounds -/
 

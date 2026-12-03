@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.Representation
-import analysis.pde.schauder.calculus.schauder.MollificationDerivatives
+import Analysis.PDE.Schauder.Calculus.Schauder.Representation
+import Analysis.PDE.Schauder.Calculus.Schauder.MollificationDerivatives
 
 /-! The sharp compact-support Schauder estimate requires only C² of the solution. -/
 

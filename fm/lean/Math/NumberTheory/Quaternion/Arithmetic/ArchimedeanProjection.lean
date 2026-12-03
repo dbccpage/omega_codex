@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.Adelic
-import number_theory.quaternion.arithmetic.RationalIntegralStabilizer
-import number_theory.arithmetic_groups.lattices.Discrete
+import NumberTheory.Quaternion.Arithmetic.Adelic
+import NumberTheory.Quaternion.Arithmetic.RationalIntegralStabilizer
+import NumberTheory.ArithmeticGroups.Lattices.Discrete
 
 /-! # Archimedean Projection -/
 

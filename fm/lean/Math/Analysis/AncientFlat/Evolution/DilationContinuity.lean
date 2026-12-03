@@ -1,4 +1,4 @@
-import analysis.ancient_flat.evolution.DilationCore
+import Analysis.AncientFlat.Evolution.DilationCore
 
 namespace OAI
 noncomputable section

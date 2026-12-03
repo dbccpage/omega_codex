@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nilpotent_charts.CentralWords
-import geometry.nilpotent_charts.RationalCoordinates
+import Geometry.NilpotentCharts.CentralWords
+import Geometry.NilpotentCharts.RationalCoordinates
 
 namespace OAI
 

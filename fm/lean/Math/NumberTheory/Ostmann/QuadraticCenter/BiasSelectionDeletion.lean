@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.DensityStability
+import NumberTheory.Ostmann.Preliminaries.DensityStability
 
 namespace OAI
 

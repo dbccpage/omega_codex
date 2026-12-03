@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMStageSelectWordState
-import computability.near_square_root.InterchangeROMStageVolume
+import Computability.NearSquareRoot.InterchangeROMStageSelectWordState
+import Computability.NearSquareRoot.InterchangeROMStageVolume
 
 /-! # One computable movement coefficient for every scalar row of a chosen stage -/
 

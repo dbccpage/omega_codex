@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.CandidateSelectionBridge
-import combinatorics.balanced_ryser.incidence.SelectionAffineAdapter
+import Combinatorics.BalancedRyser.Candidates.CandidateSelectionBridge
+import Combinatorics.BalancedRyser.Incidence.SelectionAffineAdapter
 
 namespace OAI
 

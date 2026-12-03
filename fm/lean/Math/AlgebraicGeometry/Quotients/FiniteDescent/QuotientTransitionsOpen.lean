@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.InvariantOpensEq
+import AlgebraicGeometry.Quotients.FiniteDescent.InvariantOpensEq
 
 /-! # Quotient Transitions Open -/
 

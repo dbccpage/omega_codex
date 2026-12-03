@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.SemidiskBoundaryEstimate
-import analysis.circle_domains.sobolev.HalfPlaneDerivativeBound
+import Analysis.CircleDomains.Reflection.SemidiskBoundaryEstimate
+import Analysis.CircleDomains.Sobolev.HalfPlaneDerivativeBound
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

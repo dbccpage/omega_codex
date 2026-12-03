@@ -1,6 +1,6 @@
-import geometry.surface_immersion.whitney.ControlledCollarLoop
-import geometry.surface_immersion.geometry.PositiveDensityPullback
-import geometry.immersion.closed_surface.NormalJets
+import Geometry.SurfaceImmersion.Whitney.ControlledCollarLoop
+import Geometry.SurfaceImmersion.Geometry.PositiveDensityPullback
+import Geometry.Immersion.ClosedSurface.NormalJets
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_twisting.Bundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.CoordinateSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveTwisting.Bundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.CoordinateSections
 
 /-! # Global Sections -/
 

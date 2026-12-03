@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAOwnedRowAllocation
+import Computability.BorderVNP.CubeISAOwnedRowAllocation
 
 /-! # Word bounds for the row scan from the two allocated data bank sizes -/
 

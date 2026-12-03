@@ -1,6 +1,6 @@
-import hierarchy.Catalyst
-import hierarchy.DescentFixedRotorRates
-import hierarchy.DescentChosenExteriorHeadWidths
+import Hierarchy.Catalyst
+import Hierarchy.DescentFixedRotorRates
+import Hierarchy.DescentChosenExteriorHeadWidths
 
 namespace OAI
 /-! # The fixed rotor and the actual initial and terminal dimensions of the dyadic host -/

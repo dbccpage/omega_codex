@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.PlaneCornerCoordinates
+import GroupTheory.SimpleAmenable.PolygonGeometry.PlaneCornerCoordinates
 
 namespace OAI
 

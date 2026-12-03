@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.UntruncatedMass
-import number_theory.totient_asymptotic.TupleCoefficient
+import NumberTheory.TotientAsymptotic.UntruncatedMass
+import NumberTheory.TotientAsymptotic.TupleCoefficient
 
 namespace OAI
 

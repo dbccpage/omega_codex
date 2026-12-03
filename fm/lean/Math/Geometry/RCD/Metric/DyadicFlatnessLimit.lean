@@ -1,5 +1,5 @@
-import geometry.rcd.metric.PointedScaleChange
-import geometry.rcd.coordinates.FiniteDepthNormalization
+import Geometry.RCD.Metric.PointedScaleChange
+import Geometry.RCD.Coordinates.FiniteDepthNormalization
 
 namespace OAI
 

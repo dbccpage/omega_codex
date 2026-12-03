@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.AnnularPacketGeometry
+import Analysis.LipschitzHilbert.Packets.AnnularPacketGeometry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.PhysicalRetryIteration
-import combinatorics.contingency_tables.machines.GeometricRuntime
+import Combinatorics.ContingencyTables.Sampling.PhysicalRetryIteration
+import Combinatorics.ContingencyTables.Machines.GeometricRuntime
 
 namespace OAI
 

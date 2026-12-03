@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.site_tensor.ExtensionStar
-import linear_algebra.spectral_books.DiagonalProduct
-import linear_algebra.spectral_books.SpectralSpace
+import LinearAlgebra.SpectralBooks.SiteTensor.ExtensionStar
+import LinearAlgebra.SpectralBooks.DiagonalProduct
+import LinearAlgebra.SpectralBooks.SpectralSpace
 
 /-! # Factoring the two wires incident to a new party -/
 

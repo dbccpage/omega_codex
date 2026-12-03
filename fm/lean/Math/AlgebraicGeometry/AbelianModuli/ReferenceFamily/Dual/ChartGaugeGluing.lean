@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.ChartGaugeLocalMaps
-import algebraic_geometry.abelian_moduli.reference_family.OverOpenCoverGluing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ChartGaugeLocalMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.OverOpenCoverGluing
 
 /-! # Chart Gauge Gluing -/
 

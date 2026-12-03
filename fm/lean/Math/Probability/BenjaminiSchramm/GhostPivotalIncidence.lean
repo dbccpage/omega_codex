@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.WeightedGhostIncidence
-import probability.benjamini_schramm.GhostPivotalWeight
+import Probability.BenjaminiSchramm.WeightedGhostIncidence
+import Probability.BenjaminiSchramm.GhostPivotalWeight
 
 namespace OAI
 

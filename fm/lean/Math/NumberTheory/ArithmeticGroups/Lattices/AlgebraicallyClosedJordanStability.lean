@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.SemisimpleMatrixDiagonalization
-import number_theory.arithmetic_groups.lattices.BoundedInfinitesimalRelations
-import number_theory.arithmetic_groups.lattices.JordanInvariantSubspace
+import NumberTheory.ArithmeticGroups.Lattices.SemisimpleMatrixDiagonalization
+import NumberTheory.ArithmeticGroups.Lattices.BoundedInfinitesimalRelations
+import NumberTheory.ArithmeticGroups.Lattices.JordanInvariantSubspace
 
 /-! # Algebraically Closed Jordan Stability -/
 

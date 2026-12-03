@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.TorsionCongruence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TorsionCongruence
 
 /-! # Lattice Division -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingScalar
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorForceSupport
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingScalar
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorForceSupport
 
 namespace OAI
 

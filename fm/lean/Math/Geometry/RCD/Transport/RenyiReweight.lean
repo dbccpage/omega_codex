@@ -1,4 +1,4 @@
-import geometry.rcd.transport.RenyiTangent
+import Geometry.RCD.Transport.RenyiTangent
 
 namespace OAI
 

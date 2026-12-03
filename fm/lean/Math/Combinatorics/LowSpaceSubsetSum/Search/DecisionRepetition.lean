@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.counting.FiniteRepetition
+import Combinatorics.LowSpaceSubsetSum.Counting.FiniteRepetition
 
 namespace OAI
 

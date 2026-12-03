@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralGaugeFirstMass
-import mathematical_physics.defocusing_nls.profile.RadialUniformTransportBound
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGaugeFirstMass
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformTransportBound
 
 namespace OAI
 

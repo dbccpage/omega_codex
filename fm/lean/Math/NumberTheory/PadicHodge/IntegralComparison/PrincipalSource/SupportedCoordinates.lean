@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal_source.OpenScalar
-import number_theory.padic_hodge.integral_comparison.supported.SingleCoefficientCoordinates
-import number_theory.padic_hodge.integral_comparison.principal_source.SupportConditions
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.OpenScalar
+import NumberTheory.PadicHodge.IntegralComparison.Supported.SingleCoefficientCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.SupportConditions
 
 /-! # Supported Coordinates -/
 

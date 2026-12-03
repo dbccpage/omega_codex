@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.EtaleCoverTraceBase
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.EtaleCoverTraceBase
 
 /-! # Finite Etale Trace Refinement -/
 

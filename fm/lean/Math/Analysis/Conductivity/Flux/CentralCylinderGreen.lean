@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.CentralJetIdentity
-import analysis.conductivity.flux.CylinderSlopeGreen
+import Analysis.Conductivity.Variational.CentralJetIdentity
+import Analysis.Conductivity.Flux.CylinderSlopeGreen
 
 namespace OAI
 

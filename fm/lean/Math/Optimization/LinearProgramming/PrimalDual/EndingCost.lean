@@ -1,5 +1,5 @@
-import optimization.linear_programming.primal_dual.StageJoint
-import optimization.linear_programming.primal_dual.FirstCertificate
+import Optimization.LinearProgramming.PrimalDual.StageJoint
+import Optimization.LinearProgramming.PrimalDual.FirstCertificate
 
 /-! There is one dimension polynomial for every path through the actual two-call
 suffix, for any fixed first-call workspace polynomial and second oracle budget. -/

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshResidentReads
-import computability.vpvnp.PairRefreshResidentMapExact
+import Computability.VPVNP.PairRefreshResidentReads
+import Computability.VPVNP.PairRefreshResidentMapExact
 
 /-! # A successful refresh kernel has a fixed trace and upper scratch
 

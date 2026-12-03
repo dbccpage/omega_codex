@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.SpatialEstimates
-import analysis.vlasov_maxwell.population.BulkWeightCost
-import analysis.vlasov_maxwell.retarded.DirectLorentzUniform
+import Analysis.VlasovMaxwell.Population.SpatialEstimates
+import Analysis.VlasovMaxwell.Population.BulkWeightCost
+import Analysis.VlasovMaxwell.Retarded.DirectLorentzUniform
 
 namespace OAI
 

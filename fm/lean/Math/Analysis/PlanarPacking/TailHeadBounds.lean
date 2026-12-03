@@ -1,5 +1,5 @@
-import analysis.planar_packing.TailRationalBase
-import analysis.planar_packing.TailHead
+import Analysis.PlanarPacking.TailRationalBase
+import Analysis.PlanarPacking.TailHead
 
 namespace OAI
 

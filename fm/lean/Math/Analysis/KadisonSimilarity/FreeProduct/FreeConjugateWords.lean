@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.FreePairWords
+import Analysis.KadisonSimilarity.FreeProduct.FreePairWords
 import Mathlib.Algebra.Star.Unitary
 
 namespace OAI

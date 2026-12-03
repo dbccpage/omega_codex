@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.ProductANOVAEnergyOrder
-import combinatorics.progressions.probability.ProductEmbeddingConditional
+import Combinatorics.Progressions.Linear.ProductANOVAEnergyOrder
+import Combinatorics.Progressions.Probability.ProductEmbeddingConditional
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.grid.Value
+import Computability.IntegerMultiplication.Grid.Value
 
 namespace OAI
 namespace Computability

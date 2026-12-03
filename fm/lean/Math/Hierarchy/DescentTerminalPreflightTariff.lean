@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalGeometryTariff
-import hierarchy.DescentTerminalPrimitiveNames
-import hierarchy.DescentTerminalHeaderDraftPrice
-import hierarchy.DescentTerminalControlTariff
-import hierarchy.DescentTerminalWeightShelf
+import Hierarchy.DescentTerminalGeometryTariff
+import Hierarchy.DescentTerminalPrimitiveNames
+import Hierarchy.DescentTerminalHeaderDraftPrice
+import Hierarchy.DescentTerminalControlTariff
+import Hierarchy.DescentTerminalWeightShelf
 
 namespace OAI
 /-! # Terminal preprocessing fee from the emitted instructions and their clocks -/

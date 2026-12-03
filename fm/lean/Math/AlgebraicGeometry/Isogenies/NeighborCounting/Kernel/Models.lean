@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.kernel.Base
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.Base
 
 /-! # Models -/
 

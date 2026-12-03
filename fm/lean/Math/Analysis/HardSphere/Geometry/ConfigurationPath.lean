@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.form_domain.HilbertJet
-import analysis.hard_sphere.bridges.Index
+import Analysis.HardSphere.FormDomain.HilbertJet
+import Analysis.HardSphere.Bridges.Index
 
 namespace OAI
 

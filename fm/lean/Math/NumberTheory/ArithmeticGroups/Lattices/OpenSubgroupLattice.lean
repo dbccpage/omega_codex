@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.OpenSubgroupCompactQuotient
-import number_theory.arithmetic_groups.lattices.InvariantMeasureEmbedding
-import number_theory.arithmetic_groups.lattices.AdjointIntegralQuotientCompactness
+import NumberTheory.ArithmeticGroups.Lattices.OpenSubgroupCompactQuotient
+import NumberTheory.ArithmeticGroups.Lattices.InvariantMeasureEmbedding
+import NumberTheory.ArithmeticGroups.Lattices.AdjointIntegralQuotientCompactness
 
 /-! # Open Subgroup Lattice -/
 

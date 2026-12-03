@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.SubdivisionFaces
+import CategoryTheory.Thomason.SubdivisionFaces
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.IntegerCellTests
-import number_theory.ostmann.arithmetic.LogCellPartitionGrid
+import NumberTheory.Ostmann.Arithmetic.IntegerCellTests
+import NumberTheory.Ostmann.Arithmetic.LogCellPartitionGrid
 
 namespace OAI
 

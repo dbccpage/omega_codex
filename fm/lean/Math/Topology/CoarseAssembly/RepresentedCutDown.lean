@@ -1,5 +1,5 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.SupportedNormalization
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.SupportedNormalization
 
 namespace OAI
 

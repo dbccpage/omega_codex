@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.BoundedVerticalMultiplier
-import analysis.lipschitz_hilbert.fourier.VerticalHorizontalCutoff
+import Analysis.LipschitzHilbert.Fourier.BoundedVerticalMultiplier
+import Analysis.LipschitzHilbert.Fourier.VerticalHorizontalCutoff
 
 namespace OAI
 

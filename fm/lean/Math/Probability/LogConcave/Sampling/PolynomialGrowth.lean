@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.analysis.PrimitivePotentialModeBounds
+import Probability.LogConcave.Analysis.PrimitivePotentialModeBounds
 
 namespace OAI
 

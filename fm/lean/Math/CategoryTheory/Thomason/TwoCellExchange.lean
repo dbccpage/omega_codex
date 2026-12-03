@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.BoundedCylinders
+import CategoryTheory.Thomason.BoundedCylinders
 
 namespace OAI
 

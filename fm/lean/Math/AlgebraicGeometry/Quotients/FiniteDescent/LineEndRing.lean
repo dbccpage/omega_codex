@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.LineScalarRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.Gluing
-import algebraic_geometry.quotients.finite_descent.ProperFunctionsEq
+import AlgebraicGeometry.Quotients.FiniteDescent.LineScalarRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.Gluing
+import AlgebraicGeometry.Quotients.FiniteDescent.ProperFunctionsEq
 
 /-! # Line End Ring -/
 

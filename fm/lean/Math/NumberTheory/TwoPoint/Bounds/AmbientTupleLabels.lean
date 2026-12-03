@@ -1,6 +1,6 @@
-import number_theory.two_point.walks.TupleResidueLabels
-import number_theory.two_point.bounds.ObservedReciprocalBound
-import number_theory.two_point.walks.TuplePerfectRows
+import NumberTheory.TwoPoint.Walks.TupleResidueLabels
+import NumberTheory.TwoPoint.Bounds.ObservedReciprocalBound
+import NumberTheory.TwoPoint.Walks.TuplePerfectRows
 
 namespace OAI
 

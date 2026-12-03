@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.PrincipalSmoothApproximation
-import analysis.circle_domains.selection.PrincipalExteriorGerm
-import analysis.circle_domains.selection.ExteriorDecay
+import Analysis.CircleDomains.Sobolev.PrincipalSmoothApproximation
+import Analysis.CircleDomains.Selection.PrincipalExteriorGerm
+import Analysis.CircleDomains.Selection.ExteriorDecay
 
 namespace OAI
 

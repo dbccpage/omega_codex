@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.ActualTubeMetricPositivity
+import Analysis.AffineBernstein.ActualTubeMetricPositivity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.BlockProfileCells
-import measure_theory.falconer.recursion.ProfileGeometryPower
+import MeasureTheory.Falconer.Incidence.BlockProfileCells
+import MeasureTheory.Falconer.Recursion.ProfileGeometryPower
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CubicBesselLogSlope
+import NumberTheory.CubicMoment.Estimates.CubicBesselLogSlope
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Series
 import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
 

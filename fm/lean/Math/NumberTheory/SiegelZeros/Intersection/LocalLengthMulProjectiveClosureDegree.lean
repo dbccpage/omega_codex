@@ -1,9 +1,9 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.differentials.FinrankDerivationCardTranscendenceBasis
-import number_theory.siegel_zeros.local_algebra.GradedIdealQuotient
-import number_theory.siegel_zeros.structure.ConeMapEval
-import number_theory.siegel_zeros.structure.LinearVariableBasis
+import NumberTheory.SiegelZeros.Differentials.FinrankDerivationCardTranscendenceBasis
+import NumberTheory.SiegelZeros.LocalAlgebra.GradedIdealQuotient
+import NumberTheory.SiegelZeros.Structure.ConeMapEval
+import NumberTheory.SiegelZeros.Structure.LinearVariableBasis
 
 namespace OAI
 

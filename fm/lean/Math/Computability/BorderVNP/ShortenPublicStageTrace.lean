@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenDenseFitted
-import computability.border_vnp.ShortenDenseMeasurements
+import Computability.BorderVNP.ShortenDenseFitted
+import Computability.BorderVNP.ShortenDenseMeasurements
 
 /-!
 # A publicly selected sample produces its own measured stable-order crossing

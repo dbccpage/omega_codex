@@ -1,5 +1,5 @@
-import probability.sle.loewner.SlitBoundaryBarrier
-import probability.sle.loewner.InverseBoundaryBound
+import Probability.SLE.Loewner.SlitBoundaryBarrier
+import Probability.SLE.Loewner.InverseBoundaryBound
 
 namespace OAI
 

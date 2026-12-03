@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.UniformGeometry
+import Probability.CriticalPercolation.GraphGeometry.UniformGeometry
 
 namespace OAI
 

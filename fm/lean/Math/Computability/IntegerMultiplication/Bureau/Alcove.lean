@@ -1,5 +1,5 @@
-import computability.integer_multiplication.brief.News
-import computability.integer_multiplication.scale.Stars
+import Computability.IntegerMultiplication.Brief.News
+import Computability.IntegerMultiplication.Scale.Stars
 
 namespace OAI
 namespace Computability

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.UniformError
+import NumberTheory.DirichletL.PrimeRows.UniformError
 
 namespace OAI
 

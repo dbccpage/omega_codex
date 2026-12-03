@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ThetaMellinGrowth
-import number_theory.cubic_moment.estimates.PublishedPrimitiveHecke
+import NumberTheory.CubicMoment.Estimates.ThetaMellinGrowth
+import NumberTheory.CubicMoment.Estimates.PublishedPrimitiveHecke
 
 namespace OAI
 

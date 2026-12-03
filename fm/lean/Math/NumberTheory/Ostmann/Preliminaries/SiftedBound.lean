@@ -1,6 +1,6 @@
-import number_theory.ostmann.preliminaries.SiftedActualLocal
-import number_theory.ostmann.preliminaries.SiftedEnergy
-import number_theory.ostmann.preliminaries.SiftedModuli
+import NumberTheory.Ostmann.Preliminaries.SiftedActualLocal
+import NumberTheory.Ostmann.Preliminaries.SiftedEnergy
+import NumberTheory.Ostmann.Preliminaries.SiftedModuli
 
 namespace OAI
 

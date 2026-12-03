@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.HessianL1LimitUniqueness
-import geometry.rcd.metric.RadonDensityL2Bound
+import Geometry.RCD.Sobolev.HessianL1LimitUniqueness
+import Geometry.RCD.Metric.RadonDensityL2Bound
 
 namespace OAI
 

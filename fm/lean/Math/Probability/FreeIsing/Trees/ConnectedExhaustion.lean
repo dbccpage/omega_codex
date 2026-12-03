@@ -1,5 +1,5 @@
-import probability.free_ising.trees.ConnectedHull
-import probability.free_ising.trees.Shells
+import Probability.FreeIsing.Trees.ConnectedHull
+import Probability.FreeIsing.Trees.Shells
 
 namespace OAI
 

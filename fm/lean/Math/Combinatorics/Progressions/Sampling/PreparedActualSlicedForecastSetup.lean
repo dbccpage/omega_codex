@@ -1,6 +1,6 @@
-import combinatorics.progressions.geometry.ActualFixedSpatialSlicedPrimitiveGeometry
-import combinatorics.progressions.sampling.ActualFixedSpatialSlicedForecastSourceLaw
-import combinatorics.progressions.sampling.PreparedActualForecastSetup
+import Combinatorics.Progressions.Geometry.ActualFixedSpatialSlicedPrimitiveGeometry
+import Combinatorics.Progressions.Sampling.ActualFixedSpatialSlicedForecastSourceLaw
+import Combinatorics.Progressions.Sampling.PreparedActualForecastSetup
 
 namespace OAI
 

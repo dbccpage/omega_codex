@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.HomogeneousRelations
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.ChartPresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.HomogeneousRelations
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.ChartPresentation
 
 /-! # Projective Charts -/
 

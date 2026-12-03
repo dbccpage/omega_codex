@@ -1,5 +1,5 @@
-import computability.degree_rigidity.computability.RationalCoding
-import computability.degree_rigidity.computability.BranchFrequency
+import Computability.DegreeRigidity.Computability.RationalCoding
+import Computability.DegreeRigidity.Computability.BranchFrequency
 
 namespace OAI
 

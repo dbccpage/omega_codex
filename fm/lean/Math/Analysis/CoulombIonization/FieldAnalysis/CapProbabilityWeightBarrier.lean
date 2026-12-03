@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.SharpBudgetMonotoneBarrier
-import analysis.coulomb_ionization.radial_bounds.CapBudgetHomogeneityBarrier
+import Analysis.CoulombIonization.RadialBounds.SharpBudgetMonotoneBarrier
+import Analysis.CoulombIonization.RadialBounds.CapBudgetHomogeneityBarrier
 
 namespace OAI
 

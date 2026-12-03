@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.tangent.Blowup
+import Geometry.CAT0Fillings.Tangent.Blowup
 
 namespace OAI
 

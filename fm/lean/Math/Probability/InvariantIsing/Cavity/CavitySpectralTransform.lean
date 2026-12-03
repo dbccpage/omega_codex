@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityMatrixResolventBound
-import probability.invariant_ising.cavity.CavityResolventDerivative
+import Probability.InvariantIsing.Cavity.CavityMatrixResolventBound
+import Probability.InvariantIsing.Cavity.CavityResolventDerivative
 
 namespace OAI
 

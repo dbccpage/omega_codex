@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereUniformWeakJetGain
-import geometry.nodal_sets.elliptic.RealFiniteWeakJetExtension
-import geometry.nodal_sets.elliptic.RealWeakEquationRestriction
+import Geometry.NodalSets.Charts.SphereUniformWeakJetGain
+import Geometry.NodalSets.Elliptic.RealFiniteWeakJetExtension
+import Geometry.NodalSets.Elliptic.RealWeakEquationRestriction
 
 namespace OAI
 

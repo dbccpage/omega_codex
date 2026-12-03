@@ -1,5 +1,5 @@
-import algebra.depth_five.MatrixPathPairings
-import algebra.depth_five.ImmPairingCompatibility
+import Algebra.DepthFive.MatrixPathPairings
+import Algebra.DepthFive.ImmPairingCompatibility
 
 namespace OAI
 

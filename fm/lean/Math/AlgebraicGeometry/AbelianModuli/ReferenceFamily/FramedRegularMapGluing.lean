@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.FramedUnitRestriction
+import RepresentationTheory.Theta.Geometric.FramedUnitRestriction
 
 /-! # Framed Regular Map Gluing -/
 

@@ -1,7 +1,7 @@
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
-import geometry.nodal_sets.elliptic.PolynomialJet
+import Geometry.NodalSets.Elliptic.PolynomialJet
 
 namespace OAI
 

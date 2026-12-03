@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.SmallMarginTestProgram
-import combinatorics.contingency_tables.sampling.SmallResidualTotals
+import Combinatorics.ContingencyTables.Sampling.SmallMarginTestProgram
+import Combinatorics.ContingencyTables.Sampling.SmallResidualTotals
 
 namespace OAI
 

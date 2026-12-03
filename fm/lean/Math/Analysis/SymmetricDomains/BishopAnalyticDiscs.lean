@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.BishopBoundarySolution
+import Analysis.SymmetricDomains.BishopBoundarySolution
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.fixed.ProjectiveHilbertPolynomial
-import algebraic_geometry.pel_moduli.integral_model.presentations.IntrinsicCoordinateIdeal
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Maps
+import AlgebraicGeometry.PELModuli.IntegralModel.Fixed.ProjectiveHilbertPolynomial
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.IntrinsicCoordinateIdeal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Maps
 
 /-! # Source Power Hilbert Polynomial -/
 

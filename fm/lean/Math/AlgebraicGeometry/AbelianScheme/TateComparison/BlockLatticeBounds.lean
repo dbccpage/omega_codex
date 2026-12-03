@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.BlockPreimages
-import algebraic_geometry.abelian_scheme.tate_comparison.PolarizedBlockKernel
+import AlgebraicGeometry.AbelianScheme.TateComparison.BlockPreimages
+import AlgebraicGeometry.AbelianScheme.TateComparison.PolarizedBlockKernel
 
 /-! # Block Lattice Bounds -/
 

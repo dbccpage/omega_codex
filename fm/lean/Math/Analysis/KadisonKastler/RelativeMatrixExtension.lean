@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RelativeMatrixFactorEquiv
+import Analysis.KadisonKastler.RelativeMatrixFactorEquiv
 
 namespace OAI
 

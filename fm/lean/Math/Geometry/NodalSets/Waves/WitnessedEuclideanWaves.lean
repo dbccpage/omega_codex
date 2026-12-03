@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.CoordinateNorm
-import geometry.nodal_sets.waves.ConstructedSourceWavesLemmas
+import Geometry.NodalSets.Elliptic.CoordinateNorm
+import Geometry.NodalSets.Waves.ConstructedSourceWavesLemmas
 
 namespace OAI
 

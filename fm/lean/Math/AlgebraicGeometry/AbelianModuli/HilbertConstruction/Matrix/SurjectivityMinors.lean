@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.matrix.SurjectivityBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.local.MatrixMinors
-import algebraic_geometry.hilbert_scheme.presentations.normalized.Quotients
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Matrix.SurjectivityBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Local.MatrixMinors
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.Quotients
 
 /-! # Surjectivity Minors -/
 

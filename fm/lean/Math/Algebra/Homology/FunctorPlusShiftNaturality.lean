@@ -3,9 +3,9 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebra.homology.Notation
-import algebra.homology.DerivedFunctorPlusNaturality
-import algebra.homology.DerivedFunctorPlusShift
+import Algebra.Homology.Notation
+import Algebra.Homology.DerivedFunctorPlusNaturality
+import Algebra.Homology.DerivedFunctorPlusShift
 
 /-! # Functor Plus Shift Naturality -/
 

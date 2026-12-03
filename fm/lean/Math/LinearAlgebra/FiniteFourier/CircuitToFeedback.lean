@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.ProgramEquations
-import linear_algebra.finite_fourier.FeedbackBorder
+import LinearAlgebra.FiniteFourier.ProgramEquations
+import LinearAlgebra.FiniteFourier.FeedbackBorder
 
 /-! # Acyclic circuits as uniquely solvable feedback systems
 

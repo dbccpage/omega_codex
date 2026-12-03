@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.IntegerCaps
+import MeasureTheory.Falconer.Angular.IntegerCaps
 import Mathlib.Probability.Kernel.RadonNikodym
 import Mathlib.Probability.Kernel.Composition.Prod
 import Mathlib.MeasureTheory.Function.LpSeminorm.Basic

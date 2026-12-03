@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorNodeChildren
-import three_flat.diagonal.CompressorNodeHalves
-import three_flat.diagonal.CompressorStageBlocks
+import ThreeFlat.Diagonal.CompressorNodeChildren
+import ThreeFlat.Diagonal.CompressorNodeHalves
+import ThreeFlat.Diagonal.CompressorStageBlocks
 
 namespace OAI
 /-! # Linked chronological producer of shrinking-site kernel and half records -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_controlled.Identities
-import algebraic_geometry.resolution.blowups.blowup.Complement
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.Identities
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Complement
 
 /-! # Controlled Ideal Protected Open -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.reference.FilteredCanonicalForms
-import algebraic_geometry.complex_multiplication.ManifoldFiltrationPullback
-import algebraic_geometry.complex_multiplication.reference.IntrinsicPurity
+import AlgebraicGeometry.ComplexMultiplication.Reference.FilteredCanonicalForms
+import AlgebraicGeometry.ComplexMultiplication.ManifoldFiltrationPullback
+import AlgebraicGeometry.ComplexMultiplication.Reference.IntrinsicPurity
 
 /-! # Intrinsic Filtered Forms -/
 

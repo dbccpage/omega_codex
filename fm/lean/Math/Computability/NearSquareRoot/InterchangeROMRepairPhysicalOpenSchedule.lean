@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalBounded
-import computability.near_square_root.InterchangeROMWordLedger
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalBounded
+import Computability.NearSquareRoot.InterchangeROMWordLedger
 
 /-! # The actual recursive requests of a sequential, parked repair command -/
 

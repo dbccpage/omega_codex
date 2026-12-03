@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.RecoveryPolynomial
-import computability.quantum_factoring.ContinuedFractionEmission
+import Computability.QuantumFactoring.RecoveryPolynomial
+import Computability.QuantumFactoring.ContinuedFractionEmission
 
 namespace OAI
 

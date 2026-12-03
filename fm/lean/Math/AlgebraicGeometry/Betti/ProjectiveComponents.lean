@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_points.analytic.ProjectiveComponent
-import algebraic_topology.cohomology.singular.FiniteCoproduct
-import algebraic_geometry.betti.ProjectiveCohomology
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveComponent
+import AlgebraicTopology.Cohomology.Singular.FiniteCoproduct
+import AlgebraicGeometry.Betti.ProjectiveCohomology
 
 /-! # Projective Components -/
 

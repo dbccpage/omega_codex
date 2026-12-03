@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialMovingTests
-import number_theory.ostmann.construction.InitialMovingAverage
+import NumberTheory.Ostmann.Construction.InitialMovingTests
+import NumberTheory.Ostmann.Construction.InitialMovingAverage
 
 namespace OAI
 

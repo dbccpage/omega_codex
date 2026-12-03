@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.ChartBalls
+import AlgebraicTopology.Cohomology.Singular.ChartBalls
 import Mathlib.Topology.Homotopy.LocallyContractible
 
 /-! # Chart Local Contractible -/

@@ -1,4 +1,4 @@
-import probability.sle.geometry.ReflectedRiemannSymmetry
+import Probability.SLE.Geometry.ReflectedRiemannSymmetry
 import Mathlib.Analysis.Calculus.Deriv.Slope
 
 namespace OAI

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.ArithmeticWitnessTree
+import Computability.DegreeRigidity.Computability.ArithmeticWitnessTree
 import Mathlib.Computability.Primrec.List
 
 namespace OAI

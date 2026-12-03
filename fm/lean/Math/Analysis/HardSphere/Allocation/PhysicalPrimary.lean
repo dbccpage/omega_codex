@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.conditioning.SharedTransport
-import analysis.hard_sphere.conditioning.PhysicalRoute
+import Analysis.HardSphere.Conditioning.SharedTransport
+import Analysis.HardSphere.Conditioning.PhysicalRoute
 
 namespace OAI
 

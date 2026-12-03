@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszDoubleWindow
+import NumberTheory.TwoPoint.Halasz.HalaszDoubleWindow
 
 namespace OAI
 

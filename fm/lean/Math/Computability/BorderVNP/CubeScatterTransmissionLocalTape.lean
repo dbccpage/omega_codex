@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeScatterTransmissionAssigned
+import Computability.BorderVNP.CubeScatterTransmissionAssigned
 
 /-! # Reconstructing the entire actual local transmission tape -/
 

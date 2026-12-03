@@ -1,4 +1,4 @@
-import probability.signed_sweeps.EvenWordCommutant
+import Probability.SignedSweeps.EvenWordCommutant
 
 namespace OAI
 

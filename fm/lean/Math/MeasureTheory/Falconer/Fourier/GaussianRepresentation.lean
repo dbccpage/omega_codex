@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.Energy
+import MeasureTheory.Falconer.Graphs.Energy
 import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 import Mathlib.MeasureTheory.Measure.Prod
 

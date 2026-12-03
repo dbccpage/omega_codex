@@ -1,4 +1,4 @@
-import computability.degree_rigidity.Main
+import Computability.DegreeRigidity.Main
 
 namespace OAI
 

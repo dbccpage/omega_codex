@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldLipschitzTransport
+import Probability.InvariantIsing.Fields.FieldLipschitzTransport
 
 namespace OAI
 

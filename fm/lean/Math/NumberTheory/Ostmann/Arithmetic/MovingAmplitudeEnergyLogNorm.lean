@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingAmplitudeHarmonicCost
-import number_theory.ostmann.arithmetic.MovingTemplateLogNorm
+import NumberTheory.Ostmann.Arithmetic.MovingAmplitudeHarmonicCost
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateLogNorm
 
 namespace OAI
 

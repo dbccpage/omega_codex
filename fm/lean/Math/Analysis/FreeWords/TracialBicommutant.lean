@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.free_words.BicommutantTrace
-import analysis.free_words.GNSQuotient
-import analysis.free_words.TracialClipApprox
+import Analysis.FreeWords.BicommutantTrace
+import Analysis.FreeWords.GNSQuotient
+import Analysis.FreeWords.TracialClipApprox
 
 namespace OAI
 

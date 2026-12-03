@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.amplification.PoweringObjects
-import combinatorics.k_median.expanders.GraphMix
-import combinatorics.k_median.pcp.AlphabetReduction
+import Combinatorics.KMedian.Amplification.PoweringObjects
+import Combinatorics.KMedian.Expanders.GraphMix
+import Combinatorics.KMedian.PCP.AlphabetReduction
 
 namespace OAI
 

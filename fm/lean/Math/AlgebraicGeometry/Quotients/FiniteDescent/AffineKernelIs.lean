@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.AffineRing
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineRing
 import Mathlib.Algebra.Category.Ring.Constructions
 import Mathlib.AlgebraicGeometry.Pullbacks
 

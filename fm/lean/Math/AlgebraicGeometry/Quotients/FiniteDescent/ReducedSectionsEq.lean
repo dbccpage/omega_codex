@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ZeroSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ZeroSections
 import Mathlib.AlgebraicGeometry.Properties
 
 /-! # Reduced Sections Eq -/

@@ -1,6 +1,6 @@
 import Mathlib.Data.List.NodupEquivFin
 import Mathlib.Data.List.Prime
-import number_theory.ostmann.construction.OffDiagonalParentCoprime
+import NumberTheory.Ostmann.Construction.OffDiagonalParentCoprime
 
 namespace OAI
 

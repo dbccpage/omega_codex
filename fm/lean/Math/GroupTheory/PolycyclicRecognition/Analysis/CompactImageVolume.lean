@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.QuantitativeInjectiveCover
-import group_theory.polycyclic_recognition.analysis.InjectivePatchVolume
+import GroupTheory.PolycyclicRecognition.Analysis.QuantitativeInjectiveCover
+import GroupTheory.PolycyclicRecognition.Analysis.InjectivePatchVolume
 
 namespace OAI
 

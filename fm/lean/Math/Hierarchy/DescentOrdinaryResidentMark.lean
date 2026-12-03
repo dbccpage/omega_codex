@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryParentSupport
-import hierarchy.DescentPackedPhysicalWalk
-import hierarchy.DescentOrdinaryMarkGather
+import Hierarchy.DescentOrdinaryParentSupport
+import Hierarchy.DescentPackedPhysicalWalk
+import Hierarchy.DescentOrdinaryMarkGather
 
 namespace OAI
 /-! # The old normalized source handle determines the surviving parent's core bit -/

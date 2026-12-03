@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.compactness.PeriodicInitialEntropyLimit
-import mathematical_physics.boltzmann.jets.JetEnvelopeTimeIntegral
+import MathematicalPhysics.Boltzmann.Compactness.PeriodicInitialEntropyLimit
+import MathematicalPhysics.Boltzmann.Jets.JetEnvelopeTimeIntegral
 
 namespace OAI
 

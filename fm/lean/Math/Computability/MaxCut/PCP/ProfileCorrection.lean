@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.games.GamesAdapter
-import computability.max_cut.pcp.Variation
-import computability.max_cut.games.Kernels
+import Computability.MaxCut.Games.GamesAdapter
+import Computability.MaxCut.PCP.Variation
+import Computability.MaxCut.Games.Kernels
 
 namespace OAI
 

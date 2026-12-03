@@ -1,4 +1,4 @@
-import analysis.circle_domains.transfer.FilledCoordinates
+import Analysis.CircleDomains.Transfer.FilledCoordinates
 
 namespace OAI
 

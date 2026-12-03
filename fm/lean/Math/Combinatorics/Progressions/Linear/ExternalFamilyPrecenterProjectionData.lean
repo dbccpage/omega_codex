@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ExternalPhysicalMemberPivotMasks
-import combinatorics.progressions.fourier.FrequencyProjectionBudget
+import Combinatorics.Progressions.Estimates.ExternalPhysicalMemberPivotMasks
+import Combinatorics.Progressions.Fourier.FrequencyProjectionBudget
 
 namespace OAI
 

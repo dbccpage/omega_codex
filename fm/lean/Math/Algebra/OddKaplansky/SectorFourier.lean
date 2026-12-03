@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.OrbitBlock
+import Algebra.OddKaplansky.OrbitBlock
 
 namespace OAI
 

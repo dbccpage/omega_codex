@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedInheritedRowNames
-import computability.border_vnp.PackedInheritedAddress
-import computability.border_vnp.PackedInheritedWordCircuit
-import computability.border_vnp.ShortenStaticRowHoles
-import computability.border_vnp.PackedLiveCuts
+import Computability.BorderVNP.PackedInheritedRowNames
+import Computability.BorderVNP.PackedInheritedAddress
+import Computability.BorderVNP.PackedInheritedWordCircuit
+import Computability.BorderVNP.ShortenStaticRowHoles
+import Computability.BorderVNP.PackedLiveCuts
 
 /-! # Public source fields of every inherited equality row
 

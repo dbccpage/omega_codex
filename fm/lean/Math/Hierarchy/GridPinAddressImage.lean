@@ -1,5 +1,5 @@
-import hierarchy.GridOrderedPinOrigins
-import hierarchy.GridFactorPinSchedule
+import Hierarchy.GridOrderedPinOrigins
+import Hierarchy.GridFactorPinSchedule
 
 namespace OAI
 /-! # The published physical pin number in the sparse wirer's encoding -/

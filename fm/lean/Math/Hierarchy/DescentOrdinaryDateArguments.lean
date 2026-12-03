@@ -1,8 +1,8 @@
-import hierarchy.DescentOrdinaryArgumentMount
-import hierarchy.DescentOrdinaryPriorRetile
-import hierarchy.DescentOrdinaryReferenceInputs
-import hierarchy.DescentOrdinaryVenueIngressRead
-import hierarchy.DescentDatedRoutedArguments
+import Hierarchy.DescentOrdinaryArgumentMount
+import Hierarchy.DescentOrdinaryPriorRetile
+import Hierarchy.DescentOrdinaryReferenceInputs
+import Hierarchy.DescentOrdinaryVenueIngressRead
+import Hierarchy.DescentDatedRoutedArguments
 
 namespace OAI
 /-! # The same original ordinary tape throughout reference installation, selection and resolution -/

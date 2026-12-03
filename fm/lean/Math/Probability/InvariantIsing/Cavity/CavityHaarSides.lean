@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityOrientationArrayLaw
+import Probability.InvariantIsing.Cavity.CavityOrientationArrayLaw
 import Mathlib.MeasureTheory.Group.LIntegral
 
 namespace OAI

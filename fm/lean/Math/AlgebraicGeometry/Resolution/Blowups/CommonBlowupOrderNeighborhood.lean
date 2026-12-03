@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.CommonBlowupChartMaps
-import algebraic_geometry.resolution.blowups.ComparisonRatioTangentOpen
-import algebraic_geometry.resolution.blowups.blowup.ChartOverlapCover
-import algebraic_geometry.resolution.blowups.smooth.DifferentialMap
+import AlgebraicGeometry.Resolution.Blowups.CommonBlowupChartMaps
+import AlgebraicGeometry.Resolution.Blowups.ComparisonRatioTangentOpen
+import AlgebraicGeometry.Resolution.Blowups.Blowup.ChartOverlapCover
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialMap
 
 /-! # Common Blowup Order Neighborhood -/
 

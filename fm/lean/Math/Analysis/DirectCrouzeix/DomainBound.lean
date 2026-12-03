@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.OuterApproximation
+import Analysis.DirectCrouzeix.OuterApproximation
 
 namespace OAI
 

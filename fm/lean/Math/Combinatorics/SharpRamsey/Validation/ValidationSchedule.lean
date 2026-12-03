@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.selection.SparseProductSharp
-import combinatorics.sharp_ramsey.validation.ProducedExclusion
+import Combinatorics.SharpRamsey.Selection.SparseProductSharp
+import Combinatorics.SharpRamsey.Validation.ProducedExclusion
 
 namespace OAI
 

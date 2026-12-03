@@ -1,8 +1,8 @@
-import representation_theory.theta.geometric.ConstantFamilyProjectiveEmbedding
-import algebraic_geometry.sheaf_cohomology.projective.ClosedGlobalGeneration
-import algebraic_geometry.sheaf_cohomology.projective.ScalarBundle
-import algebraic_geometry.sheaf_cohomology.projective.UniversalPowers
-import algebraic_geometry.quotients.finite_descent.LineBundleFree
+import RepresentationTheory.Theta.Geometric.ConstantFamilyProjectiveEmbedding
+import AlgebraicGeometry.SheafCohomology.Projective.ClosedGlobalGeneration
+import AlgebraicGeometry.SheafCohomology.Projective.ScalarBundle
+import AlgebraicGeometry.SheafCohomology.Projective.UniversalPowers
+import AlgebraicGeometry.Quotients.FiniteDescent.LineBundleFree
 
 /-! # Constant Family Generated Twist -/
 

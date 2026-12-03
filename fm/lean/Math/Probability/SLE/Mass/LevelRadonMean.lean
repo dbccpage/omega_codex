@@ -1,6 +1,6 @@
-import probability.sle.mass.ConvexMeanMeasure
-import probability.sle.mass.LevelRadonMoments
-import probability.sle.mass.RadonTestDetermines
+import Probability.SLE.Mass.ConvexMeanMeasure
+import Probability.SLE.Mass.LevelRadonMoments
+import Probability.SLE.Mass.RadonTestDetermines
 
 namespace OAI
 

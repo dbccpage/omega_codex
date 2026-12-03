@@ -1,6 +1,6 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.components.PowerAtomCycles
-import dynamics.standard_map.bernoulli.RohlinSinaiFinite
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Components.PowerAtomCycles
+import Dynamics.StandardMap.Bernoulli.RohlinSinaiFinite
 
 namespace OAI
 

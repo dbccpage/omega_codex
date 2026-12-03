@@ -1,6 +1,6 @@
-import hierarchy.DescentLateContactDatePrice
-import hierarchy.DescentScheduledContactRoom
-import hierarchy.DescentNamedResetSheetScale
+import Hierarchy.DescentLateContactDatePrice
+import Hierarchy.DescentScheduledContactRoom
+import Hierarchy.DescentNamedResetSheetScale
 
 namespace OAI
 /-! # Contact tariff coefficients from the measured finite candidate sheets -/

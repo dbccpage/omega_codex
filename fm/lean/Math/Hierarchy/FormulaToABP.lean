@@ -1,5 +1,5 @@
-import hierarchy.Models
-import computability.vpvnp.PolynomialBounds
+import Hierarchy.Models
+import Computability.VPVNP.PolynomialBounds
 
 namespace OAI
 /-! # From arithmetic formulas to algebraic branching programs

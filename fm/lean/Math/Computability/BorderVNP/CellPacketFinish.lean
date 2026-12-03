@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketFinishPack
-import computability.border_vnp.CellPacketFinishCount
+import Computability.BorderVNP.CellPacketFinishPack
+import Computability.BorderVNP.CellPacketFinishCount
 
 /-! # Exact packed argument and length for a native private-cell call
 

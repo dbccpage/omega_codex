@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.cubic_sieve.Ideal
-import number_theory.dirichlet_l.cubic_sieve.Initial
+import NumberTheory.DirichletL.CubicSieve.Ideal
+import NumberTheory.DirichletL.CubicSieve.Initial
 
 namespace OAI
 

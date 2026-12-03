@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimePhaseRepulsion
+import NumberTheory.JointDickman.Arithmetic.PrimePhaseRepulsion
 
 namespace OAI
 

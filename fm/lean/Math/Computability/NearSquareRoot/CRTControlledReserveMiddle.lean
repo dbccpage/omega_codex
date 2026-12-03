@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTPositionDescriptor
-import computability.integer_multiplication.strip.Header
+import Computability.NearSquareRoot.CRTPositionDescriptor
+import Computability.IntegerMultiplication.Strip.Header
 
 /-! # Restricting a matching to the unreserved middle of an address
 

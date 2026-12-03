@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryXZ
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedWeightBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryXZ
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedWeightBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.integral_means.Degree
+import Analysis.IntegralMeans.Degree
 
 namespace OAI
 

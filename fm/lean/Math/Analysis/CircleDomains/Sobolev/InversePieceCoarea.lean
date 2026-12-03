@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.InversePieceJacobian
-import analysis.circle_domains.sobolev.CoareaInput
+import Analysis.CircleDomains.Sobolev.InversePieceJacobian
+import Analysis.CircleDomains.Sobolev.CoareaInput
 
 namespace OAI
 

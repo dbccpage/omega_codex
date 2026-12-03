@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.ConnectionTrace
-import analysis.hodge_theory.decomposition.CovectorSymbolAction
+import Analysis.HodgeTheory.Decomposition.ConnectionTrace
+import Analysis.HodgeTheory.Decomposition.CovectorSymbolAction
 
 /-! # Connection Symbol Trace -/
 

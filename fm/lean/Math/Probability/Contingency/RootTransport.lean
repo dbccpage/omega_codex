@@ -1,5 +1,5 @@
 import Mathlib
-import probability.contingency.RecursiveTransport
+import Probability.Contingency.RecursiveTransport
 
 namespace OAI
 

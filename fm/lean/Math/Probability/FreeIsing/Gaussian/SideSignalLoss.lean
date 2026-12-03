@@ -1,6 +1,6 @@
-import probability.free_ising.conditioning.ShiftedLoss
-import probability.free_ising.energy.LinearTiltVariance
-import probability.free_ising.estimates.MessageFunction
+import Probability.FreeIsing.Conditioning.ShiftedLoss
+import Probability.FreeIsing.Energy.LinearTiltVariance
+import Probability.FreeIsing.Estimates.MessageFunction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.SquarefreeTaylor
-import number_theory.joint_dickman.analysis.LaplaceRemainder
+import NumberTheory.JointDickman.Arithmetic.SquarefreeTaylor
+import NumberTheory.JointDickman.Analysis.LaplaceRemainder
 
 namespace OAI
 

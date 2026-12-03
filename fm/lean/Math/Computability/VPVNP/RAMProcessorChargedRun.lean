@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMProcessorCallStartup
-import computability.vpvnp.RAMProcessorPhysicalClock
+import Computability.VPVNP.RAMProcessorCallStartup
+import Computability.VPVNP.RAMProcessorPhysicalClock
 
 /-!
 # Linking the per-instruction call simulation to the bucket loop

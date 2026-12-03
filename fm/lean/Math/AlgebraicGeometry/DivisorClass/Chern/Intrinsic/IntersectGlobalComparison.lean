@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.intrinsic.SourceGlobalComparison
-import algebraic_geometry.divisor_class.chern.NestedSupportedCochainUnit
-import algebraic_geometry.hodge_conjecture.degree_two.IntersectSupportRelativeMap
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.SourceGlobalComparison
+import AlgebraicGeometry.DivisorClass.Chern.NestedSupportedCochainUnit
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntersectSupportRelativeMap
 
 /-! # Intersect Global Comparison -/
 

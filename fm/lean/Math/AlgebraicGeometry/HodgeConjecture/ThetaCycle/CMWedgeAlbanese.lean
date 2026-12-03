@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.CommonPrincipalWedges
-import algebraic_geometry.hodge_conjecture.theta_cycle.HeckeCycles
-import algebraic_geometry.hodge_conjecture.theta_cycle.Albanese
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CommonPrincipalWedges
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.HeckeCycles
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Albanese
 
 /-! # CM Wedge Albanese -/
 

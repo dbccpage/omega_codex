@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.symmetric.BasisAffineChart
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.BasisAffineChart
 
 /-! # Rank One Projective -/
 

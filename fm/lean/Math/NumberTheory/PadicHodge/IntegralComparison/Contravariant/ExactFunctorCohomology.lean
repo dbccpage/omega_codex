@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.contravariant.ExactFunctorPositive
-import number_theory.padic_hodge.integral_comparison.contravariant.ExactFunctorZero
-import number_theory.padic_hodge.integral_comparison.contravariant.ResolutionCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.ExactFunctorPositive
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.ExactFunctorZero
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.ResolutionCohomology
 
 /-! # Exact Functor Cohomology -/
 

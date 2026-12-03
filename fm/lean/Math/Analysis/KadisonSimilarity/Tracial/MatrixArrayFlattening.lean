@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.CStarMatrixPadding
-import analysis.kadison_similarity.tracial.MatrixTracialGNS
+import Analysis.KadisonSimilarity.Tracial.CStarMatrixPadding
+import Analysis.KadisonSimilarity.Tracial.MatrixTracialGNS
 import Mathlib.Data.Matrix.Composition
 
 namespace OAI

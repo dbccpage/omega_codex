@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.estimates.UniformBoolean
-import computability.min_uncut.estimates.UniformTransport
+import Computability.MinUncut.Estimates.UniformBoolean
+import Computability.MinUncut.Estimates.UniformTransport
 
 namespace OAI
 

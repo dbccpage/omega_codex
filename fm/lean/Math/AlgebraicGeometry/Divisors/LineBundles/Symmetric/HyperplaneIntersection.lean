@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.projective.PrincipalPullback
-import algebraic_geometry.divisors.line_bundles.symmetric.DoubleHyperplane
+import AlgebraicGeometry.Divisors.LineBundles.Projective.PrincipalPullback
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.DoubleHyperplane
 
 /-! # Hyperplane Intersection -/
 

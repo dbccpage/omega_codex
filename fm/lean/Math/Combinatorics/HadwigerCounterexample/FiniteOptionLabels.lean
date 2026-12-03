@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.RelationMismatchBounds
+import Combinatorics.HadwigerCounterexample.RelationMismatchBounds
 
 namespace OAI
 

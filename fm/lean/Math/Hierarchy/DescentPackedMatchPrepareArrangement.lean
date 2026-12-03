@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchFromOld
-import hierarchy.DescentPackedMatchPrepareSpace
+import Hierarchy.DescentPackedMatchFromOld
+import Hierarchy.DescentPackedMatchPrepareSpace
 
 namespace OAI
 /-! # Scalar word and old-bank budgets imply all concrete predecessor lookup bounds -/

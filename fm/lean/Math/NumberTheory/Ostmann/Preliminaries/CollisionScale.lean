@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.CollisionStability
+import NumberTheory.Ostmann.Preliminaries.CollisionStability
 
 namespace OAI
 

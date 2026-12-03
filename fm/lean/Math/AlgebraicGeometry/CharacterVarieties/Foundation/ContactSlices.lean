@@ -1,5 +1,5 @@
-import algebraic_geometry.character_varieties.foundation.RegularStrips
-import algebraic_geometry.character_varieties.foundation.SurfacePresentation
+import AlgebraicGeometry.CharacterVarieties.Foundation.RegularStrips
+import AlgebraicGeometry.CharacterVarieties.Foundation.SurfacePresentation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.HeckeCompletedOrder
-import number_theory.cubic_moment.estimates.HeckeTruncatedDual
+import NumberTheory.CubicMoment.Estimates.HeckeCompletedOrder
+import NumberTheory.CubicMoment.Estimates.HeckeTruncatedDual
 
 namespace OAI
 

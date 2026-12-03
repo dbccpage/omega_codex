@@ -1,5 +1,5 @@
-import hierarchy.GridDescription
-import hierarchy.FactorCompiledOwners
+import Hierarchy.GridDescription
+import Hierarchy.FactorCompiledOwners
 
 namespace OAI
 /-! # Fixed allocator slices for the receiver's factor and pin tables -/

@@ -1,8 +1,8 @@
-import combinatorics.sharp_threshold.LowDegreeBounds
-import combinatorics.sharp_threshold.FourierDerivative
-import combinatorics.sharp_threshold.FourierVariance
-import combinatorics.sharp_threshold.BooleanProjection
-import combinatorics.sharp_threshold.FourierHypercontractive
+import Combinatorics.SharpThreshold.LowDegreeBounds
+import Combinatorics.SharpThreshold.FourierDerivative
+import Combinatorics.SharpThreshold.FourierVariance
+import Combinatorics.SharpThreshold.BooleanProjection
+import Combinatorics.SharpThreshold.FourierHypercontractive
 
 namespace OAI
 

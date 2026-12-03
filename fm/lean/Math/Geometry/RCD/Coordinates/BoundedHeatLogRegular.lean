@@ -1,6 +1,6 @@
-import geometry.rcd.heat.BoundedLocalLogarithm
-import geometry.rcd.heat.BoundedHeatMixedGramBounds
-import geometry.rcd.sobolev.WeakLaplacianDomain
+import Geometry.RCD.Heat.BoundedLocalLogarithm
+import Geometry.RCD.Heat.BoundedHeatMixedGramBounds
+import Geometry.RCD.Sobolev.WeakLaplacianDomain
 
 namespace OAI
 

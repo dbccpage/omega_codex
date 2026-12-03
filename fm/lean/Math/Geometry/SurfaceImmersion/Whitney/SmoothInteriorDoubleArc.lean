@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.SmoothDoubleArcParameterization
-import geometry.surface_immersion.whitney.SimpleCrosscapArc
+import Geometry.SurfaceImmersion.Whitney.SmoothDoubleArcParameterization
+import Geometry.SurfaceImmersion.Whitney.SimpleCrosscapArc
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.PointTopologies
-import algebraic_geometry.complex_points.analytic.AffineSchemePointTopology
-import algebraic_geometry.complex_point.Open
-import algebraic_geometry.complex_point.AffineSpace
+import AlgebraicGeometry.ComplexMultiplication.PointTopologies
+import AlgebraicGeometry.ComplexPoints.Analytic.AffineSchemePointTopology
+import AlgebraicGeometry.ComplexPoint.Open
+import AlgebraicGeometry.ComplexPoint.AffineSpace
 
 /-! # Point Topology Equality -/
 

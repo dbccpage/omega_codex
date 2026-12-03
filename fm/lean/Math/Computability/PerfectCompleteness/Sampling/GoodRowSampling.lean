@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.ManyGoodRowsLemmas
-import computability.perfect_completeness.foundations.RecursiveSpaceEquivLemmas
-import computability.perfect_completeness.sampling.CutSamplerReplayTransportLemmas
+import Computability.PerfectCompleteness.Foundations.ManyGoodRowsLemmas
+import Computability.PerfectCompleteness.Foundations.RecursiveSpaceEquivLemmas
+import Computability.PerfectCompleteness.Sampling.CutSamplerReplayTransportLemmas
 
 namespace OAI
 

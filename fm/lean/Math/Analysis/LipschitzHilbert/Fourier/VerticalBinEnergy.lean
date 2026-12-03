@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.FiniteVerticalBins
-import analysis.lipschitz_hilbert.fourier.SchwartzVerticalProjection
+import Analysis.LipschitzHilbert.Fourier.FiniteVerticalBins
+import Analysis.LipschitzHilbert.Fourier.SchwartzVerticalProjection
 
 namespace OAI
 

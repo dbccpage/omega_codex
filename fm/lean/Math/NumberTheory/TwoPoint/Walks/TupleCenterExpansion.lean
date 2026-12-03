@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.TupleSlice
-import number_theory.two_point.bounds.LiouvilleDivisorExtraction
+import NumberTheory.TwoPoint.Walks.TupleSlice
+import NumberTheory.TwoPoint.Bounds.LiouvilleDivisorExtraction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.SlowKernelEndpoint
-import mathematical_physics.defocusing_nls.certificates.ComplexPowerBound
+import MathematicalPhysics.DefocusingNLS.Profile.SlowKernelEndpoint
+import MathematicalPhysics.DefocusingNLS.Certificates.ComplexPowerBound
 
 namespace OAI
 

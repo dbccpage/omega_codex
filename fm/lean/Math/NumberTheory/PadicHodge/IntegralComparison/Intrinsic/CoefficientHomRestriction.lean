@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine.IntrinsicCoefficientHom
-import number_theory.padic_hodge.integral_comparison.affine.HomPrincipalExt
+import NumberTheory.PadicHodge.IntegralComparison.Affine.IntrinsicCoefficientHom
+import NumberTheory.PadicHodge.IntegralComparison.Affine.HomPrincipalExt
 
 /-! # Coefficient Hom Restriction -/
 

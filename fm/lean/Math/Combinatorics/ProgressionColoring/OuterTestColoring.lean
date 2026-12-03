@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.OuterColoring
-import combinatorics.progression_coloring.FiniteLocalLemma
+import Combinatorics.ProgressionColoring.OuterColoring
+import Combinatorics.ProgressionColoring.FiniteLocalLemma
 
 namespace OAI
 

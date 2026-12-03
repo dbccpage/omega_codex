@@ -1,4 +1,4 @@
-import geometry.hirsch.Compressed
+import Geometry.Hirsch.Compressed
 
 noncomputable section
 

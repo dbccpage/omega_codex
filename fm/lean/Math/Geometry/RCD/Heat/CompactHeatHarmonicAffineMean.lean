@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactHeatHarmonicSecondVariation
-import geometry.rcd.heat.HeatMeanStrongLimit
-import geometry.rcd.harmonic.VanishingVariationAffineLimit
+import Geometry.RCD.Heat.CompactHeatHarmonicSecondVariation
+import Geometry.RCD.Heat.HeatMeanStrongLimit
+import Geometry.RCD.Harmonic.VanishingVariationAffineLimit
 
 namespace OAI
 

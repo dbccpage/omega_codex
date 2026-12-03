@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.geometric.CechCocycle
-import algebraic_geometry.picard.poincare_bundle.CocycleEffectiveDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.CechCocycle
+import AlgebraicGeometry.Picard.PoincareBundle.CocycleEffectiveDescent
 
 /-! # Cocycle Descent -/
 

@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.BorderCircuit
-import linear_algebra.spectral_books.FormalPadding
-import linear_algebra.spectral_books.HomogeneousCircuit
+import LinearAlgebra.SpectralBooks.BorderCircuit
+import LinearAlgebra.SpectralBooks.FormalPadding
+import LinearAlgebra.SpectralBooks.HomogeneousCircuit
 
 /-! # Polynomial projections in the degree-component border model
 

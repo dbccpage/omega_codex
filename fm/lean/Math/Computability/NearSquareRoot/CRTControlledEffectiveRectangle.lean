@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTControlledEffectiveRect
+import Computability.NearSquareRoot.CRTControlledEffectiveRect
 
 /-! # Installing the binary rectangle header in a packed program
 

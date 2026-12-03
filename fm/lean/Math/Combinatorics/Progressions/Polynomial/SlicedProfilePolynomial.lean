@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ActiveProfileNoise
+import Combinatorics.Progressions.Estimates.ActiveProfileNoise
 
 namespace OAI
 

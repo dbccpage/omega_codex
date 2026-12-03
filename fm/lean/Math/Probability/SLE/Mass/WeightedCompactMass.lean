@@ -1,5 +1,5 @@
-import probability.sle.mass.CanonicalMassContinuity
-import probability.sle.geometry.ConformalRestartTransport
+import Probability.SLE.Mass.CanonicalMassContinuity
+import Probability.SLE.Geometry.ConformalRestartTransport
 
 namespace OAI
 

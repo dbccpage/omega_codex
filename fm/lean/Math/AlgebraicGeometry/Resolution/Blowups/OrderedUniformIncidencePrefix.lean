@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.finite.UniformIncidencePrefix
-import algebraic_geometry.resolution.blowups.IncidenceControlPrefix
+import AlgebraicGeometry.Resolution.Blowups.Finite.UniformIncidencePrefix
+import AlgebraicGeometry.Resolution.Blowups.IncidenceControlPrefix
 
 /-! # Ordered Uniform Incidence Prefix -/
 

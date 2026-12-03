@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldSpinDerivative
-import probability.invariant_ising.fields.FieldScalarChain
+import Probability.InvariantIsing.Fields.FieldSpinDerivative
+import Probability.InvariantIsing.Fields.FieldScalarChain
 
 namespace OAI
 

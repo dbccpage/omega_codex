@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.coordinates.MapExtend
+import Algebra.AuslanderReiten.Coordinates.MapExtend
 
 namespace OAI
 

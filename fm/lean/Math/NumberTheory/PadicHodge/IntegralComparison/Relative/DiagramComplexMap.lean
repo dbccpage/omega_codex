@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.relative.DiagramNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Relative.DiagramNaturality
 
 /-! # Diagram Complex Map -/
 

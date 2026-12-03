@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.FixedCoefficientMoment
-import number_theory.ostmann.quadratic.QuadraticArrayApproximation
+import NumberTheory.Ostmann.QuadraticCenter.FixedCoefficientMoment
+import NumberTheory.Ostmann.Quadratic.QuadraticArrayApproximation
 
 namespace OAI
 

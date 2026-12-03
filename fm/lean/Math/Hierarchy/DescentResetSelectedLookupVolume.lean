@@ -1,5 +1,5 @@
-import hierarchy.DescentResetLookupTraffic
-import hierarchy.DescentResetSelectedRankPrice
+import Hierarchy.DescentResetLookupTraffic
+import Hierarchy.DescentResetSelectedRankPrice
 
 namespace OAI
 /-! Actual local dimensions of all terminal lookup and candidate-sheet passes at the selected pitch. -/

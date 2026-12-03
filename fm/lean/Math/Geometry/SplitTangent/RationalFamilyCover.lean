@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.split_tangent.RationalFamilies
-import geometry.split_tangent.Basic
-import geometry.split_tangent.RationalAccepted
-import geometry.split_tangent.RationalEncoding
-import geometry.split_tangent.RationalReparam
-import geometry.split_tangent.ZariskiPairOpen
+import Geometry.SplitTangent.RationalFamilies
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.RationalAccepted
+import Geometry.SplitTangent.RationalEncoding
+import Geometry.SplitTangent.RationalReparam
+import Geometry.SplitTangent.ZariskiPairOpen
 
 namespace OAI
 

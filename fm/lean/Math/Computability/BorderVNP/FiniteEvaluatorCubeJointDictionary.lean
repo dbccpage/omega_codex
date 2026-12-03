@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorCubeJointChoices
-import computability.border_vnp.DiagonalNativeSequence
+import Computability.BorderVNP.FiniteEvaluatorCubeJointChoices
+import Computability.BorderVNP.DiagonalNativeSequence
 
 /-! # Equivalence between complete owned-group return tuples and private assignments
 

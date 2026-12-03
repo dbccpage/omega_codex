@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.SurrogateQueryScores
+import Combinatorics.HadwigerCounterexample.SurrogateQueryScores
 
 namespace OAI
 

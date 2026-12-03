@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.CandidateProbabilityAssembly
-import combinatorics.balanced_ryser.probability.UniformThreshold
+import Combinatorics.BalancedRyser.Candidates.CandidateProbabilityAssembly
+import Combinatorics.BalancedRyser.Probability.UniformThreshold
 
 namespace OAI
 

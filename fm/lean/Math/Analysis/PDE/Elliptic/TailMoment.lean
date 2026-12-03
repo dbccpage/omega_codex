@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.TailIntegral
+import Analysis.PDE.Elliptic.TailIntegral
 
 open Set _root_.MeasureTheory
 open scoped ENNReal

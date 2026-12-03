@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.ConeQuotientHaar
-import group_theory.polycyclic_recognition.geometry.CartanConeAction
+import GroupTheory.PolycyclicRecognition.Analysis.ConeQuotientHaar
+import GroupTheory.PolycyclicRecognition.Geometry.CartanConeAction
 
 namespace OAI
 

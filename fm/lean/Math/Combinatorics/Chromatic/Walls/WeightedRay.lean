@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.WeightedTorusSeries
-import combinatorics.chromatic.walls.QuantumTorusRaySeries
-import combinatorics.chromatic.graded_algebra.NoncommExpand
+import Combinatorics.Chromatic.GradedAlgebra.WeightedTorusSeries
+import Combinatorics.Chromatic.Walls.QuantumTorusRaySeries
+import Combinatorics.Chromatic.GradedAlgebra.NoncommExpand
 
 namespace OAI
 

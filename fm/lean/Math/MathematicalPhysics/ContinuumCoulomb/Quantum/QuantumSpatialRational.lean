@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialXZBounds
-import mathematical_physics.continuum_coulomb.quantum.QuantumPauliRounding
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialXZBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPauliRounding
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.MarketAugmentMachineAmplitude
-import optimization.linear_programming.price_game.MarketActionsMachine
+import Optimization.LinearProgramming.PriceGame.MarketAugmentMachineAmplitude
+import Optimization.LinearProgramming.PriceGame.MarketActionsMachine
 
 /-! A single finite bit-stack program for every quantity vector, bid matrix and initial
 flow/dual frame. Even noncanonical frames satisfy the ordinary unguarded fold's size bound. -/

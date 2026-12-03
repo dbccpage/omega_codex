@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveHeaderIndexInput
-import computability.vpvnp.LiveHeaderProtectedCore
-import computability.vpvnp.LiveHeaderCursorFrame
+import Computability.VPVNP.LiveHeaderIndexInput
+import Computability.VPVNP.LiveHeaderProtectedCore
+import Computability.VPVNP.LiveHeaderCursorFrame
 
 /-!
 # The initial index stage of the physical live-header program

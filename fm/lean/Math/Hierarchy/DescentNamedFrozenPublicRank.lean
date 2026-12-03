@@ -1,7 +1,7 @@
-import computability.border_vnp.FragmentBucketPrefixSteps
-import hierarchy.DescentNamedPublicGroupRank
-import hierarchy.DescentNamedFrozenRoster
-import hierarchy.DescentTerminalFrozenRelative
+import Computability.BorderVNP.FragmentBucketPrefixSteps
+import Hierarchy.DescentNamedPublicGroupRank
+import Hierarchy.DescentNamedFrozenRoster
+import Hierarchy.DescentTerminalFrozenRelative
 
 namespace OAI
 /-! # Book's public name uses the pre-existing frozen home rank and the native live cell -/

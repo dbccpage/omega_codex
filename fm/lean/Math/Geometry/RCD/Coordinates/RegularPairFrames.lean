@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularCenterRadialData
-import geometry.rcd.coordinates.NearbyExactFrames
+import Geometry.RCD.Coordinates.RegularCenterRadialData
+import Geometry.RCD.Coordinates.NearbyExactFrames
 
 namespace OAI
 

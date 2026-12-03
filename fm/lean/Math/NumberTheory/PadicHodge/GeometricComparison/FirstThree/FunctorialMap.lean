@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.first_three.MapFunctor
+import NumberTheory.PadicHodge.GeometricComparison.FirstThree.MapFunctor
 
 /-! # Functorial Map -/
 

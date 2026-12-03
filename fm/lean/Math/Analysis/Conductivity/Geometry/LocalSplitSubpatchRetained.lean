@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.PairedPotential
-import analysis.conductivity.sobolev.LocalPullbackTsupportInside
+import Analysis.Conductivity.Variational.PairedPotential
+import Analysis.Conductivity.Sobolev.LocalPullbackTsupportInside
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.bin_packing.search.SearchFinalizeMachine
-import computability.bin_packing.search.SearchInitialItemsMachine
-import computability.bin_packing.search.SearchInitialShapeMachine
-import computability.bin_packing.search.SearchPrepareMachine
-import computability.bin_packing.search.SearchUpdateMachine
+import Computability.BinPacking.Search.SearchFinalizeMachine
+import Computability.BinPacking.Search.SearchInitialItemsMachine
+import Computability.BinPacking.Search.SearchInitialShapeMachine
+import Computability.BinPacking.Search.SearchPrepareMachine
+import Computability.BinPacking.Search.SearchUpdateMachine
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.OrbitMonomialSymmetric
-import combinatorics.chromatic.quantum_torus.OrdinaryElementaryExpressions
-import combinatorics.chromatic.graded_algebra.HomogeneousElementaryExpressions
+import Combinatorics.Chromatic.QuantumTorus.OrbitMonomialSymmetric
+import Combinatorics.Chromatic.QuantumTorus.OrdinaryElementaryExpressions
+import Combinatorics.Chromatic.GradedAlgebra.HomogeneousElementaryExpressions
 
 namespace OAI
 

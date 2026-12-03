@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global.DisjointFactorBoundaryAtlas
-import algebraic_geometry.resolution.blowups.global.UniformIncidenceTransform
+import AlgebraicGeometry.Resolution.Blowups.Global.DisjointFactorBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.Global.UniformIncidenceTransform
 
 /-! # Incidence Persistence -/
 

@@ -1,4 +1,4 @@
-import analysis.hyperbolic_cones.SpectralProjection
+import Analysis.HyperbolicCones.SpectralProjection
 
 namespace OAI
 

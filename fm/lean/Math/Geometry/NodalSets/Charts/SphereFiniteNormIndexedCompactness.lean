@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereForcingJetNeighborhood
-import geometry.nodal_sets.charts.SphereGlobalNeighborhoodCompactness
-import geometry.nodal_sets.coefficients.SphereCoefficientNormConvergence
+import Geometry.NodalSets.Charts.SphereForcingJetNeighborhood
+import Geometry.NodalSets.Charts.SphereGlobalNeighborhoodCompactness
+import Geometry.NodalSets.Coefficients.SphereCoefficientNormConvergence
 
 namespace OAI
 

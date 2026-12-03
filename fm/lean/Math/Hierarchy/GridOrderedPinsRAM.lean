@@ -1,8 +1,8 @@
-import hierarchy.GridThroughOrdered
-import hierarchy.GridWiringNetwork
-import hierarchy.GridApproximationAdvice
-import hierarchy.GridRailNumeric
-import hierarchy.GridTopologyRAM
+import Hierarchy.GridThroughOrdered
+import Hierarchy.GridWiringNetwork
+import Hierarchy.GridApproximationAdvice
+import Hierarchy.GridRailNumeric
+import Hierarchy.GridTopologyRAM
 
 namespace OAI
 /-! # Native generation of the original-template port map

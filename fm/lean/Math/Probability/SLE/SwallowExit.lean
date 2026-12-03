@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.StoppedPower
+import Probability.SLE.StoppedPower
 
 namespace OAI
 

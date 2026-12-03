@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.HomogeneousGeometry
-import geometry.heilbronn_triangle.GeometricAlteration
-import geometry.heilbronn_triangle.LiftedBadEvent
+import Geometry.HeilbronnTriangle.HomogeneousGeometry
+import Geometry.HeilbronnTriangle.GeometricAlteration
+import Geometry.HeilbronnTriangle.LiftedBadEvent
 
 namespace OAI
 

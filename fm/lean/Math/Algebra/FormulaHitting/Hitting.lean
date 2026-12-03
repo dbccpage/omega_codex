@@ -1,8 +1,8 @@
-import algebra.formula_hitting.Multiplicity
-import algebra.formula_hitting.DimensionBound
-import algebra.formula_hitting.SystemOutput
-import algebra.formula_hitting.SeriesFaithfulness
-import algebra.formula_hitting.JetMatrix
+import Algebra.FormulaHitting.Multiplicity
+import Algebra.FormulaHitting.DimensionBound
+import Algebra.FormulaHitting.SystemOutput
+import Algebra.FormulaHitting.SeriesFaithfulness
+import Algebra.FormulaHitting.JetMatrix
 
 namespace OAI
 

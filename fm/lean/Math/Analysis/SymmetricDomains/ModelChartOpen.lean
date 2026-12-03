@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.SupportCayleyOpenImage
-import analysis.symmetric_domains.ComplexifyRealContinuousEquiv
+import Analysis.SymmetricDomains.SupportCayleyOpenImage
+import Analysis.SymmetricDomains.ComplexifyRealContinuousEquiv
 
 namespace OAI
 

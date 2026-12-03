@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.CollisionHeadSize
-import number_theory.totient_asymptotic.NormalFactorBands
-import number_theory.totient_asymptotic.SurvivingBlockSize
+import NumberTheory.TotientAsymptotic.CollisionHeadSize
+import NumberTheory.TotientAsymptotic.NormalFactorBands
+import NumberTheory.TotientAsymptotic.SurvivingBlockSize
 
 namespace OAI
 

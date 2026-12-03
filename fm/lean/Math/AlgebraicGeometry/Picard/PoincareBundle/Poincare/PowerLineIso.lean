@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.poincare.LineClasses
-import algebraic_geometry.picard.poincare_bundle.DiagonalLineAmpleness
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.LineClasses
+import AlgebraicGeometry.Picard.PoincareBundle.DiagonalLineAmpleness
 
 /-! # Power Line Iso -/
 

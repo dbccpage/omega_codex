@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismNewFrameCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismCommonIsoCoordinates
-import number_theory.padic_hodge.integral_comparison.module_cech.CoefficientComposite
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismNewFrameCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismCommonIsoCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.CoefficientComposite
 
 /-! # Common Reference Iso Coordinates -/
 

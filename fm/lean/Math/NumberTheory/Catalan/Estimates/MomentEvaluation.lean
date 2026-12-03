@@ -1,5 +1,5 @@
-import number_theory.catalan.analysis.ContactSeries
-import number_theory.catalan.estimates.MixedOneStart
+import NumberTheory.Catalan.Analysis.ContactSeries
+import NumberTheory.Catalan.Estimates.MixedOneStart
 
 namespace OAI
 

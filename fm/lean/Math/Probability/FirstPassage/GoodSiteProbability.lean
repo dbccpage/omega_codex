@@ -1,4 +1,4 @@
-import probability.first_passage.GoodSiteEvents
+import Probability.FirstPassage.GoodSiteEvents
 
 namespace OAI
 

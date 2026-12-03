@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.projective_bochner.TestSupport
-import algebraic_geometry.divisor_class.chern.SchwartzLpLocality
-import analysis.hodge_theory.decomposition.VectorNestedCutoffs
-import analysis.hodge_theory.decomposition.PairLocality
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveBochner.TestSupport
+import AlgebraicGeometry.DivisorClass.Chern.SchwartzLpLocality
+import Analysis.HodgeTheory.Decomposition.VectorNestedCutoffs
+import Analysis.HodgeTheory.Decomposition.PairLocality
 
 /-! # Nested Test -/
 

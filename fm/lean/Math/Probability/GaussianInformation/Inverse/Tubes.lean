@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.inverse.Ellipsoids
+import Probability.GaussianInformation.Inverse.Ellipsoids
 
 namespace OAI
 open MeasureTheory Metric

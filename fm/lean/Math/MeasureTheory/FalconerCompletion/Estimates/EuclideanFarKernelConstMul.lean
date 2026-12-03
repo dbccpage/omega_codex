@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.recursion.FarOriginalSet
+import MeasureTheory.FalconerCompletion.Recursion.FarOriginalSet
 
 namespace OAI
 

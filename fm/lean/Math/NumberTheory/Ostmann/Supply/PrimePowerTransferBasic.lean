@@ -1,5 +1,5 @@
 import Mathlib.NumberTheory.Chebyshev
-import number_theory.ostmann.zero_density.PrincipalSmoothingAbel
+import NumberTheory.Ostmann.ZeroDensity.PrincipalSmoothingAbel
 
 namespace OAI
 

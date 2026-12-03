@@ -1,4 +1,4 @@
-import group_theory.right_angled_artin.TraceWords
+import GroupTheory.RightAngledArtin.TraceWords
 
 namespace OAI
 

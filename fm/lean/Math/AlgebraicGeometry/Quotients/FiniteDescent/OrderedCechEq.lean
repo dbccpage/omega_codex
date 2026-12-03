@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.OrderedCechSquare
+import AlgebraicGeometry.Quotients.FiniteDescent.OrderedCechSquare
 
 /-! # Ordered Cech Eq -/
 

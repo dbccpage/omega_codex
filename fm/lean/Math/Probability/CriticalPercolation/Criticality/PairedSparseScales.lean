@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.growth.RealSparseDoubling
+import Probability.CriticalPercolation.Growth.RealSparseDoubling
 
 namespace OAI
 

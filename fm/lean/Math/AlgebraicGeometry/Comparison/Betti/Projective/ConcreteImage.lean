@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.ReferenceGodementAugmentationInt
-import algebraic_geometry.comparison.betti.DerivedQuasiIsoSquare
-import algebraic_geometry.comparison.betti.ImageAdjointNaturality
+import AlgebraicGeometry.Comparison.Betti.ReferenceGodementAugmentationInt
+import AlgebraicGeometry.Comparison.Betti.DerivedQuasiIsoSquare
+import AlgebraicGeometry.Comparison.Betti.ImageAdjointNaturality
 
 /-! # Concrete Image -/
 

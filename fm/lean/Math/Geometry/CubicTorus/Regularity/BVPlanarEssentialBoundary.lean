@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.BVBlowupRigidCovariance
+import Geometry.CubicTorus.Regularity.BVBlowupRigidCovariance
 
 namespace OAI
 

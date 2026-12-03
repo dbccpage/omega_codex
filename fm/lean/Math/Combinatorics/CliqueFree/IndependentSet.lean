@@ -1,6 +1,6 @@
-import combinatorics.clique_free.Deletion
-import combinatorics.clique_free.CrossBound
-import combinatorics.clique_free.TriangleBound
+import Combinatorics.CliqueFree.Deletion
+import Combinatorics.CliqueFree.CrossBound
+import Combinatorics.CliqueFree.TriangleBound
 
 namespace OAI
 

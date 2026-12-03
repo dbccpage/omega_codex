@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.transform.MetaplecticMellinShift
+import NumberTheory.CubicMoment.Transform.MetaplecticMellinShift
 import Mathlib.NumberTheory.LSeries.SumCoeff
 
 namespace OAI

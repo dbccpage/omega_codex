@@ -1,6 +1,6 @@
-import analysis.pureness.cuntz.SemigroupGrothendieck
-import analysis.pureness.cuntz.RationalizedCone
-import analysis.pureness.cuntz.SemigroupStates
+import Analysis.Pureness.Cuntz.SemigroupGrothendieck
+import Analysis.Pureness.Cuntz.RationalizedCone
+import Analysis.Pureness.Cuntz.SemigroupStates
 
 namespace OAI
 noncomputable section

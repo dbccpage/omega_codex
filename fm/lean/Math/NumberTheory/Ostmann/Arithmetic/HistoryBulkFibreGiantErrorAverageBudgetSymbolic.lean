@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualRootReferenceFamilyWitness
-import number_theory.ostmann.arithmetic.HistoryBulkFibreGiantErrorAverageBudgetDraws
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualRootReferenceFamilyWitness
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreGiantErrorAverageBudgetDraws
 
 namespace OAI
 

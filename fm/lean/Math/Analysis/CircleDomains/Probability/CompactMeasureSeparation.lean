@@ -1,7 +1,7 @@
-import analysis.circle_domains.probability.CompactMeasureMajorantCost
-import analysis.circle_domains.modulus.CompactMajorantSeparation
-import analysis.circle_domains.probability.ContinuousMeasureModulus
-import analysis.circle_domains.probability.CompactFiniteMeasureMeasurability
+import Analysis.CircleDomains.Probability.CompactMeasureMajorantCost
+import Analysis.CircleDomains.Modulus.CompactMajorantSeparation
+import Analysis.CircleDomains.Probability.ContinuousMeasureModulus
+import Analysis.CircleDomains.Probability.CompactFiniteMeasureMeasurability
 
 namespace OAI
 

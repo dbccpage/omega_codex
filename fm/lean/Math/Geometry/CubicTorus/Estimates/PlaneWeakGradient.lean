@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.DifferenceStep
+import Geometry.CubicTorus.Estimates.DifferenceStep
 
 namespace OAI
 

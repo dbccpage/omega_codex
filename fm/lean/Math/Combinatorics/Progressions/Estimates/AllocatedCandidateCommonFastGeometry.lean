@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.LieSubalgebraRepresentativeBudget
-import combinatorics.progressions.linear.ActualOrdinaryPointwiseSpanning
-import combinatorics.progressions.linear.SubmoduleQuotientSectionBasis
+import Combinatorics.Progressions.Dynamics.LieSubalgebraRepresentativeBudget
+import Combinatorics.Progressions.Linear.ActualOrdinaryPointwiseSpanning
+import Combinatorics.Progressions.Linear.SubmoduleQuotientSectionBasis
 
 namespace OAI
 

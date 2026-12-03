@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWireUsedAt
-import hierarchy.ProbeFixedWideFundedPrefix
+import Hierarchy.ProbeFixedWireUsedAt
+import Hierarchy.ProbeFixedWideFundedPrefix
 
 namespace OAI
 noncomputable section

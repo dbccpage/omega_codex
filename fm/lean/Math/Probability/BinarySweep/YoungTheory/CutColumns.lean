@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.young_theory.HookCut
+import Probability.BinarySweep.YoungTheory.HookCut
 
 namespace OAI
 

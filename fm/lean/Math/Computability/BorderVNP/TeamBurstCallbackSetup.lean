@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamBurstProbeControl
-import computability.border_vnp.TeamBurstProbeEntry
-import computability.vpvnp.RAMTapeMapWord
+import Computability.BorderVNP.TeamBurstProbeControl
+import Computability.BorderVNP.TeamBurstProbeEntry
+import Computability.VPVNP.RAMTapeMapWord
 
 /-! # Staging a private-call burst from architectural registers
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.NormalizedMasterEvent
+import Analysis.CoulombIonization.RadialBounds.NormalizedMasterEvent
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.velocity_detection.CutoffRetention
-import mathematical_physics.navier_stokes.velocity_detection.ArrayTrajectories
-import mathematical_physics.navier_stokes.velocity_detection.CutoffCutoffZeroOnUpper
+import MathematicalPhysics.NavierStokes.VelocityDetection.CutoffRetention
+import MathematicalPhysics.NavierStokes.VelocityDetection.ArrayTrajectories
+import MathematicalPhysics.NavierStokes.VelocityDetection.CutoffCutoffZeroOnUpper
 
 namespace OAI
 

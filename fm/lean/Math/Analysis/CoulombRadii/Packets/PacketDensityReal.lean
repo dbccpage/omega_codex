@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.screening.CoreScreenedField
-import analysis.coulomb_radii.form_domain.SchwartzSquareIntegrable
+import Analysis.CoulombRadii.Screening.CoreScreenedField
+import Analysis.CoulombRadii.FormDomain.SchwartzSquareIntegrable
 
 namespace OAI
 

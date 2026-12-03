@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.multiplication_character.Sheaves
-import algebraic_geometry.abelian_moduli.hilbert_construction.IdempotentSheafQuasicoherence
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.Image
-import algebraic_geometry.abelian_moduli.hilbert_construction.level_multiplication.Finite
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.Quasicoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MultiplicationCharacter.Sheaves
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IdempotentSheafQuasicoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.Image
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LevelMultiplication.Finite
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.Quasicoherence
 
 /-! # Quasicoherence -/
 

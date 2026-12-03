@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.pair_moments.PairAverage
+import Analysis.MutuallyUnbiased.PairMoments.PairAverage
 
 namespace OAI
 

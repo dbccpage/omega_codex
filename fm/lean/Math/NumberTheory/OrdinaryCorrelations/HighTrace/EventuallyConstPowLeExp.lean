@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.SourceWitnessBasicScales
+import NumberTheory.OrdinaryCorrelations.HighTrace.SourceWitnessBasicScales
 
 namespace OAI
 

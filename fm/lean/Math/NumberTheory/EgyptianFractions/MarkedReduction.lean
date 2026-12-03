@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.MarkedConstruction
-import number_theory.egyptian_fractions.MarkedQuantitative
+import NumberTheory.EgyptianFractions.MarkedConstruction
+import NumberTheory.EgyptianFractions.MarkedQuantitative
 
 namespace OAI
 noncomputable section

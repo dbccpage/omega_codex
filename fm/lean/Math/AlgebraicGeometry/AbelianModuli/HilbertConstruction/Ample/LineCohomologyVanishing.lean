@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.SerreVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.LineBundleSectionFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.SerreVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.LineBundleSectionFiniteness
 
 /-! # Line Cohomology Vanishing -/
 

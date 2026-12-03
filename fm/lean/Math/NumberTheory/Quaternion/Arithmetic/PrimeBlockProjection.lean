@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.Product
-import number_theory.quaternion.arithmetic.IntrinsicProjection
-import number_theory.quaternion.arithmetic.PrimeBlockAlgebraEmbedding
+import NumberTheory.Quaternion.Arithmetic.Product
+import NumberTheory.Quaternion.Arithmetic.IntrinsicProjection
+import NumberTheory.Quaternion.Arithmetic.PrimeBlockAlgebraEmbedding
 
 /-! # Prime Block Projection -/
 

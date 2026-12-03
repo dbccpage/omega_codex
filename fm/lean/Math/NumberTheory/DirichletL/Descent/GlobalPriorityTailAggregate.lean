@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.GlobalPriorityTail
+import NumberTheory.DirichletL.Descent.GlobalPriorityTail
 
 namespace OAI
 

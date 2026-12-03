@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ClosedForms
-import algebraic_geometry.hodge_conjecture.cm_extraction.KaehlerNaturality
-import algebraic_topology.de_rham.comparison.ProjectiveNaturality
-import algebraic_topology.de_rham.comparison.ProjectivePurePullback
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ClosedForms
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.KaehlerNaturality
+import AlgebraicTopology.DeRham.Comparison.ProjectiveNaturality
+import AlgebraicTopology.DeRham.Comparison.ProjectivePurePullback
 
 /-! # Kaehler Classes -/
 

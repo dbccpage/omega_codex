@@ -1,5 +1,5 @@
-import geometry.nikodym.MajorantLp
-import geometry.nikodym.VolumeNormalization
+import Geometry.Nikodym.MajorantLp
+import Geometry.Nikodym.VolumeNormalization
 
 open OAI.Analysis.Fourier.Wave
 

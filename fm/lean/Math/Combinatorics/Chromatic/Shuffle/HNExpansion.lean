@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.FourCellFactorization
-import combinatorics.chromatic.shuffle.RawGradedAlgebra
+import Combinatorics.Chromatic.Walls.FourCellFactorization
+import Combinatorics.Chromatic.Shuffle.RawGradedAlgebra
 
 namespace OAI
 

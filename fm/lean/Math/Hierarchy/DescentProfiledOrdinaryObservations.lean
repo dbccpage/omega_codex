@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedRegisteredObservation
-import hierarchy.DescentRegisteredReelRead
-import hierarchy.DescentNamedAllRegisterMoves
+import Hierarchy.DescentNamedRegisteredObservation
+import Hierarchy.DescentRegisteredReelRead
+import Hierarchy.DescentNamedAllRegisterMoves
 
 namespace OAI
 /-! # Public recorded observations on the registered ordinary instruction -/

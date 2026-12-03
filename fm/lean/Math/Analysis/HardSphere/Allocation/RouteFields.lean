@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.allocation.PhysicalPairedRoute
-import analysis.hard_sphere.paths.SimpleRouteGeometry
-import analysis.hard_sphere.allocation.PhysicalLabelLaw
+import Analysis.HardSphere.Allocation.PhysicalPairedRoute
+import Analysis.HardSphere.Paths.SimpleRouteGeometry
+import Analysis.HardSphere.Allocation.PhysicalLabelLaw
 
 namespace OAI
 

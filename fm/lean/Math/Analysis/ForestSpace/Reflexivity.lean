@@ -1,4 +1,4 @@
-import analysis.forest_space.Trees
+import Analysis.ForestSpace.Trees
 
 namespace OAI
 

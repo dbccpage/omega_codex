@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.repetition.DistributionMaps
-import computability.vertex_cover.repetition.ProfileBounds
+import Computability.VertexCover.Repetition.DistributionMaps
+import Computability.VertexCover.Repetition.ProfileBounds
 
 namespace OAI
 

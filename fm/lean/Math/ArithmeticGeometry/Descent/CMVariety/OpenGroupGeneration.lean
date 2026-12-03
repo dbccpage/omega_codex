@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.EmbeddedGroupCoefficients
+import ArithmeticGeometry.Descent.CMVariety.EmbeddedGroupCoefficients
 import Mathlib.AlgebraicGeometry.Group.Smooth
 
 /-! # Open Group Generation -/

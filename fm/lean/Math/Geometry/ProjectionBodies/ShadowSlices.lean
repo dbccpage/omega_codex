@@ -1,4 +1,4 @@
-import geometry.projection_bodies.WulffVariation
+import Geometry.ProjectionBodies.WulffVariation
 
 namespace OAI
 

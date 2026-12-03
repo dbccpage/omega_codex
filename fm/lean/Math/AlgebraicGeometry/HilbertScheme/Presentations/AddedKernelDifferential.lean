@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.AddedCechKernel
-import algebraic_geometry.hilbert_scheme.presentations.AddedChartRestriction
+import AlgebraicGeometry.HilbertScheme.Presentations.AddedCechKernel
+import AlgebraicGeometry.HilbertScheme.Presentations.AddedChartRestriction
 
 /-! # Added Kernel Differential -/
 

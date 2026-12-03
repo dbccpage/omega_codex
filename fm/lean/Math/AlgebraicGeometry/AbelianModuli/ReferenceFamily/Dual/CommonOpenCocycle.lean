@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.CommonOpenDerivation
-import algebraic_geometry.abelian_moduli.reference_family.affine_product.DerivationLaws
-import algebraic_geometry.abelian_moduli.reference_family.VaryingDualAffineIntersections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.CommonOpenDerivation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AffineProduct.DerivationLaws
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.VaryingDualAffineIntersections
 
 /-! # Common Open Cocycle -/
 

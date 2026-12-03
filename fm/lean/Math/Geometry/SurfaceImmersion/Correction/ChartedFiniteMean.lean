@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.ChartedMeanFamily
+import Geometry.SurfaceImmersion.Correction.ChartedMeanFamily
 
 namespace OAI
 

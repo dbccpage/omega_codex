@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalShrinkImage
-import three_flat.diagonal.CompressorPreImage
-import three_flat.diagonal.ShrinkRowScan
+import ThreeFlat.Diagonal.PhysicalShrinkImage
+import ThreeFlat.Diagonal.CompressorPreImage
+import ThreeFlat.Diagonal.ShrinkRowScan
 
 namespace OAI
 /-! # Computing the native shrinking move's old chart and paired demands -/

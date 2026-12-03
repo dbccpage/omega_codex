@@ -1,5 +1,5 @@
-import hierarchy.DescentPreparedRootInputs
-import hierarchy.DescentPhysicalRootBook
+import Hierarchy.DescentPreparedRootInputs
+import Hierarchy.DescentPhysicalRootBook
 
 namespace OAI
 /-! # The actual per-host fallback rank bank inside a completed private-root program -/

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCircleLimit
-import number_theory.cubic_moment.theta.CubicThetaArithmeticPlane
+import NumberTheory.CubicMoment.Theta.CubicThetaCircleLimit
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticPlane
 
 namespace OAI
 

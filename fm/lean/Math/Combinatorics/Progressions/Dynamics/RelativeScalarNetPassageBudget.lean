@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.DenseResidueScalarScoreNet
+import Combinatorics.Progressions.Lattices.DenseResidueScalarScoreNet
 
 namespace OAI
 

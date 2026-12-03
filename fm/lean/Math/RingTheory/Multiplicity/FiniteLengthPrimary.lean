@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.TensorGeneratorBound
+import RingTheory.Multiplicity.TensorGeneratorBound
 
 namespace OAI
 

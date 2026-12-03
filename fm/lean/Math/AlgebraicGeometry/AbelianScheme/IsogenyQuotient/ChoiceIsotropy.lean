@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SplitIsotropy
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TupleImages
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ChoiceKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SplitIsotropy
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TupleImages
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ChoiceKernel
 
 /-! # Choice Isotropy -/
 

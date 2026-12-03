@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.CoefficientJetDensityFactors
+import Combinatorics.Progressions.Probability.CoefficientJetDensityFactors
 
 namespace OAI
 

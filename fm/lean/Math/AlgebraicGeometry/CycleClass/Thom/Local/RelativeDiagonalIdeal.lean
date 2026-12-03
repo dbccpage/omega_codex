@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.tensor.BalanceIdeal
-import algebraic_geometry.cycle_class.thom.UnramifiedDiagonalLocalization
-import algebraic_geometry.cycle_class.thom.LocalizedCompositeKernel
+import AlgebraicGeometry.CycleClass.Thom.Tensor.BalanceIdeal
+import AlgebraicGeometry.CycleClass.Thom.UnramifiedDiagonalLocalization
+import AlgebraicGeometry.CycleClass.Thom.LocalizedCompositeKernel
 
 /-! # Relative Diagonal Ideal -/
 

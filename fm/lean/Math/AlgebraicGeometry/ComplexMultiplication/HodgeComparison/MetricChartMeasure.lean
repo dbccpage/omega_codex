@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.MetricIntegration
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.MetricIntegration
 import Mathlib.MeasureTheory.Measure.WithDensity
 import Mathlib.MeasureTheory.Integral.Lebesgue.Map
 

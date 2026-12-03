@@ -1,9 +1,9 @@
-import probability.diluted_spin.FullThermalAverage
-import probability.diluted_spin.FullTreeScore
-import probability.diluted_spin.GeneralPairSquare
-import probability.diluted_spin.MatrixPair
-import probability.diluted_spin.PairSquare
-import probability.diluted_spin.PhysicalSelectedConcentration
+import Probability.DilutedSpin.FullThermalAverage
+import Probability.DilutedSpin.FullTreeScore
+import Probability.DilutedSpin.GeneralPairSquare
+import Probability.DilutedSpin.MatrixPair
+import Probability.DilutedSpin.PairSquare
+import Probability.DilutedSpin.PhysicalSelectedConcentration
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progression_coloring.TernarySign
+import Combinatorics.ProgressionColoring.TernarySign
 import Mathlib.Combinatorics.SetFamily.Shatter
 import Mathlib.Data.Nat.Choose.Bounds
 import Mathlib.Data.Finset.Prod

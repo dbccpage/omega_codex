@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.FrozenPrimeArithmeticNorm
-import number_theory.ostmann.arithmetic.FrozenSpectatorNorm
-import number_theory.ostmann.arithmetic.MovingSpectatorCost
+import NumberTheory.Ostmann.Arithmetic.FrozenPrimeArithmeticNorm
+import NumberTheory.Ostmann.Arithmetic.FrozenSpectatorNorm
+import NumberTheory.Ostmann.Arithmetic.MovingSpectatorCost
 
 namespace OAI
 

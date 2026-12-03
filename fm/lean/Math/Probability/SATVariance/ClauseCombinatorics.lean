@@ -1,4 +1,4 @@
-import probability.sat_variance.Model
+import Probability.SATVariance.Model
 
 namespace OAI
 

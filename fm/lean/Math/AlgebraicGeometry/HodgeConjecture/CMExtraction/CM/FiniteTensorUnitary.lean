@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.UnitaryDet
-import algebraic_geometry.hodge_conjecture.cm_extraction.SpecialUnitaryBaseChange
-import algebraic_geometry.hodge_conjecture.cm_extraction.QuadraticTensorStar
-import algebraic_geometry.hodge_conjecture.cm_extraction.multiplicity.OneUnitary
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.LocalUnitary
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.UnitaryDet
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SpecialUnitaryBaseChange
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.QuadraticTensorStar
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Multiplicity.OneUnitary
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.LocalUnitary
 
 /-! # Finite Tensor Unitary -/
 

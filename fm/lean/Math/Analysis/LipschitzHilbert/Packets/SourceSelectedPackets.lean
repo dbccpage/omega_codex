@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.SourceSelectionRecords
+import Analysis.LipschitzHilbert.Geometry.SourceSelectionRecords
 
 namespace OAI
 

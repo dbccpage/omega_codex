@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.SpectralArrayGG
-import probability.invariant_ising.arrays.PerturbationMeasurability
+import Probability.InvariantIsing.Spectral.SpectralArrayGG
+import Probability.InvariantIsing.Arrays.PerturbationMeasurability
 
 namespace OAI
 

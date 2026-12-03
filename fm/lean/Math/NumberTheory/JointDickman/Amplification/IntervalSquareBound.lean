@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.ResidueFourierParseval
+import NumberTheory.JointDickman.Probability.ResidueFourierParseval
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 namespace OAI

@@ -31,7 +31,7 @@
     unique descended dynamics. Estate E003 remains OPEN. Not PROVEN.
 -/
 
-import projection_obstruction.factorization.projection_factor.fibers.Core
+import ProjectionObstruction.Factorization.ProjectionFactor.Fibers.Core
 
 namespace ProjectionFiber.E003
 

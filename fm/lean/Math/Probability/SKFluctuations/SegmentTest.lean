@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_fluctuations.ProjectionResidual
-import probability.sk_fluctuations.VarianceTestZeroRoot
+import Probability.SKFluctuations.ProjectionResidual
+import Probability.SKFluctuations.VarianceTestZeroRoot
 
 namespace OAI
 

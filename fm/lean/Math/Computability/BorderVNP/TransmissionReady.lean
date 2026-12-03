@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionSafe
-import computability.border_vnp.TransmissionRowSafety
+import Computability.BorderVNP.TransmissionSafe
+import Computability.BorderVNP.TransmissionRowSafety
 
 /-!
 # Actual bit acceptance on a scheduled native range

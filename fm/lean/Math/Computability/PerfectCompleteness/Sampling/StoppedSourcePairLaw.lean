@@ -1,8 +1,8 @@
-import computability.perfect_completeness.decoding.ProjectedUpperPair
-import computability.perfect_completeness.decoding.UpperCutTriangle
-import computability.perfect_completeness.foundations.SourceProjectedWholeChoices
-import computability.perfect_completeness.foundations.StoppedProjectedCoarseLemmas
-import computability.unique_games.games.CompletedSamplingLemmas
+import Computability.PerfectCompleteness.Decoding.ProjectedUpperPair
+import Computability.PerfectCompleteness.Decoding.UpperCutTriangle
+import Computability.PerfectCompleteness.Foundations.SourceProjectedWholeChoices
+import Computability.PerfectCompleteness.Foundations.StoppedProjectedCoarseLemmas
+import Computability.UniqueGames.Games.CompletedSamplingLemmas
 
 namespace OAI
 

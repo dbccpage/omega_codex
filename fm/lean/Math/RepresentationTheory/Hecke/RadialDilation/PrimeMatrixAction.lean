@@ -1,6 +1,6 @@
-import representation_theory.hecke.radial_dilation.PrimePairing
-import representation_theory.hecke.radial_dilation.FinitePhaseProjection
-import representation_theory.hecke.radial_dilation.FiniteConjugation
+import RepresentationTheory.Hecke.RadialDilation.PrimePairing
+import RepresentationTheory.Hecke.RadialDilation.FinitePhaseProjection
+import RepresentationTheory.Hecke.RadialDilation.FiniteConjugation
 
 /-! # Prime Matrix Action -/
 

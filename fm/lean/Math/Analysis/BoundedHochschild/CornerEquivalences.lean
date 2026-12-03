@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.Conditional
+import Analysis.BoundedHochschild.Conditional
 
 namespace OAI
 

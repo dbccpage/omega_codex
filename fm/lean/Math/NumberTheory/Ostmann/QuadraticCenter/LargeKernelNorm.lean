@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.DyadicShellBudget
+import NumberTheory.Ostmann.Construction.DyadicShellBudget
 
 namespace OAI
 

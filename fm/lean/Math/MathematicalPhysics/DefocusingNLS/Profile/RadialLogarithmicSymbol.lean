@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialOutgoingDerivativeBounds
+import MathematicalPhysics.DefocusingNLS.Profile.RadialOutgoingDerivativeBounds
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 
 namespace OAI

@@ -1,5 +1,5 @@
-import hierarchy.DescentCanonicalRawProgram
-import hierarchy.DescentContactPeerDirectoryReached
+import Hierarchy.DescentCanonicalRawProgram
+import Hierarchy.DescentContactPeerDirectoryReached
 
 namespace OAI
 /-! # The donor and contact programs use one set of previously issued physical operands -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.SupportedToGlobalHom
-import algebraic_geometry.complex_multiplication.SupportedInjectiveDerivedClass
+import AlgebraicGeometry.ComplexMultiplication.SupportedToGlobalHom
+import AlgebraicGeometry.ComplexMultiplication.SupportedInjectiveDerivedClass
 
 /-! # Supported Injective Global Derived -/
 

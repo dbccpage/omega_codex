@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.InitialOrderState
-import computability.quantum_factoring.FactorGuess
-import computability.quantum_factoring.MaskedPreparation
+import Computability.QuantumFactoring.InitialOrderState
+import Computability.QuantumFactoring.FactorGuess
+import Computability.QuantumFactoring.MaskedPreparation
 
 namespace OAI
 

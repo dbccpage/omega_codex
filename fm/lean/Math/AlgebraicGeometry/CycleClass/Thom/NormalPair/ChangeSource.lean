@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.NormalChartPurity
+import AlgebraicGeometry.CycleClass.Geometric.NormalChartPurity
 
 /-! # Change Source -/
 

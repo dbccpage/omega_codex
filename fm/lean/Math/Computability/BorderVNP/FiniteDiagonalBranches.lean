@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingWireSnapshots
-import computability.border_vnp.DiagonalNativeUnitWiring
+import Computability.BorderVNP.RoutingWireSnapshots
+import Computability.BorderVNP.DiagonalNativeUnitWiring
 
 /-! # The two branches of the finite-field team count
 

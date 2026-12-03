@@ -1,13 +1,13 @@
-import linear_algebra.matrix_exponent.assembly.Serial
-import linear_algebra.matrix_exponent.assembly.attachment.Frame
-import linear_algebra.matrix_exponent.assembly.attachment.Apply
-import linear_algebra.matrix_exponent.assembly.SpanTiles
-import linear_algebra.matrix_exponent.rounds.contraction.Shipment
-import linear_algebra.matrix_exponent.assembly.SpanSupplies
-import linear_algebra.matrix_exponent.assembly.merge.Program
-import linear_algebra.matrix_exponent.rounds.contraction.Access
-import linear_algebra.matrix_exponent.assembly.restore.Rate
-import linear_algebra.matrix_exponent.rounds.Sweep
+import LinearAlgebra.MatrixExponent.Assembly.Serial
+import LinearAlgebra.MatrixExponent.Assembly.Attachment.Frame
+import LinearAlgebra.MatrixExponent.Assembly.Attachment.Apply
+import LinearAlgebra.MatrixExponent.Assembly.SpanTiles
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Shipment
+import LinearAlgebra.MatrixExponent.Assembly.SpanSupplies
+import LinearAlgebra.MatrixExponent.Assembly.Merge.Program
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
+import LinearAlgebra.MatrixExponent.Assembly.Restore.Rate
+import LinearAlgebra.MatrixExponent.Rounds.Sweep
 
 /-!
 A map on border spans that respects the named bits and their offsets

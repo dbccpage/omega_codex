@@ -1,4 +1,4 @@
-import computability.vpvnp.PortMatching
+import Computability.VPVNP.PortMatching
 import Mathlib.Basic.Real.Basic
 import Mathlib.Algebra.BigOperators.Ring.Finset
 

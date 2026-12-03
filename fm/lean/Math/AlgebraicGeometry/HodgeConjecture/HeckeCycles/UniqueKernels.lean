@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BranchKernels
-import algebraic_geometry.hodge_conjecture.hecke_cycles.KernelChoiceIso
-import algebraic_geometry.hodge_conjecture.hecke_cycles.UniqueFiberTransport
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.FineKernelData
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BranchKernels
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.KernelChoiceIso
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.UniqueFiberTransport
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.FineKernelData
 
 /-! # Unique Kernels -/
 

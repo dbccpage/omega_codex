@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.Open
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.Open
 import Mathlib.AlgebraicGeometry.Geometrically.Connected
 import Mathlib.AlgebraicGeometry.Group.Abelian
 

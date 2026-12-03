@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveCorrelationBootstrap
-import number_theory.ostmann.QuadraticSieveSmoothingRecursionSupport
+import NumberTheory.Ostmann.QuadraticSieveCorrelationBootstrap
+import NumberTheory.Ostmann.QuadraticSieveSmoothingRecursionSupport
 
 namespace OAI
 

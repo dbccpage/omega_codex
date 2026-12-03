@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.MediatorProgram
-import computability.quantum_factoring.BitStackListFold
+import MathematicalPhysics.ContinuumCoulomb.Programs.MediatorProgram
+import Computability.QuantumFactoring.BitStackListFold
 
 namespace OAI
 

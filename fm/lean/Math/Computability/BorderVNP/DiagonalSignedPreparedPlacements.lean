@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedNativePacketSeeds
-import computability.border_vnp.DiagonalSignedPublishedSections
+import Computability.BorderVNP.DiagonalSignedNativePacketSeeds
+import Computability.BorderVNP.DiagonalSignedPublishedSections
 
 /-! # The signed placement table before the actual typed-task builder -/
 

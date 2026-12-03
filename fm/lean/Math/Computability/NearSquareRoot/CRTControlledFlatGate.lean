@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledFlatNumber
-import computability.near_square_root.CRTControlledFlatGateKey
+import Computability.NearSquareRoot.CRTControlledFlatNumber
+import Computability.NearSquareRoot.CRTControlledFlatGateKey
 
 /-! # Two selected bits of a flat address
 

@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.FrameVelocityError
+import Geometry.RCD.Coordinates.FrameVelocityError
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPackMass
-import hierarchy.DescentMergedSiteLoad
+import Hierarchy.DescentPackMass
+import Hierarchy.DescentMergedSiteLoad
 
 namespace OAI
 /-! # Exact marked outgoing bundles and their full old-site load -/

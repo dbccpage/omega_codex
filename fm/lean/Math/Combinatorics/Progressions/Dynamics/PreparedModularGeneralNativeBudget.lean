@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.PreparedModularCanonicalDetectorPeriodBudget
+import Combinatorics.Progressions.Dynamics.PreparedModularCanonicalDetectorPeriodBudget
 
 namespace OAI
 

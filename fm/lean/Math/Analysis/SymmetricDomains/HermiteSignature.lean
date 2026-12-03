@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.symmetric_domains.RootEvaluationSurjective
-import analysis.symmetric_domains.SignatureRootValues
-import analysis.symmetric_domains.RootSignPattern
+import Analysis.SymmetricDomains.RootEvaluationSurjective
+import Analysis.SymmetricDomains.SignatureRootValues
+import Analysis.SymmetricDomains.RootSignPattern
 
 namespace OAI
 

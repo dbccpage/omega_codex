@@ -1,7 +1,7 @@
-import analysis.hodge_theory.decomposition.LocalLaplacianBoundary
-import analysis.hodge_theory.decomposition.LocalLaplacianLocality
-import analysis.hodge_theory.decomposition.ProjectiveKahlerCommutator
-import analysis.hodge_theory.decomposition.LefschetzRotation
+import Analysis.HodgeTheory.Decomposition.LocalLaplacianBoundary
+import Analysis.HodgeTheory.Decomposition.LocalLaplacianLocality
+import Analysis.HodgeTheory.Decomposition.ProjectiveKahlerCommutator
+import Analysis.HodgeTheory.Decomposition.LefschetzRotation
 
 /-! # Projective Local -/
 

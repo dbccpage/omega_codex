@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.support.Escape
-import algebraic_geometry.intersection_theory.projection_formula.NestedSupportStalk
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.Escape
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.NestedSupportStalk
 
 /-! # Support Avoidance -/
 

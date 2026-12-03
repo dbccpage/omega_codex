@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.repetition.ActualGame
-import combinatorics.independent_sets.repetition.RepetitionUpper
+import Combinatorics.IndependentSets.Repetition.ActualGame
+import Combinatorics.IndependentSets.Repetition.RepetitionUpper
 
 namespace OAI
 

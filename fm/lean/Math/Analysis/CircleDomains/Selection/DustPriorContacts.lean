@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.PriorResidualContacts
+import Analysis.CircleDomains.Selection.PriorResidualContacts
 
 namespace OAI
 

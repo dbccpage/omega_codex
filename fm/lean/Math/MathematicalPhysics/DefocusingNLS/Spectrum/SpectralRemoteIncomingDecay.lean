@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousLogJetBound
-import mathematical_physics.defocusing_nls.linear.HomogeneousLogJetOperations
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLogJetBound
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLogJetOperations
 
 namespace OAI
 

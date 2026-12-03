@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionRestartProgram
-import combinatorics.contingency_tables.machines.FiniteVaryingObservable
+import Combinatorics.ContingencyTables.Counting.CompanionRestartProgram
+import Combinatorics.ContingencyTables.Machines.FiniteVaryingObservable
 
 namespace OAI
 

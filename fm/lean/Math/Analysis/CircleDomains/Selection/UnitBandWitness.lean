@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.ScalarCutoffEnergy
-import analysis.circle_domains.modulus.FixedCapacityCutoffs
+import Analysis.CircleDomains.Sobolev.ScalarCutoffEnergy
+import Analysis.CircleDomains.Modulus.FixedCapacityCutoffs
 
 namespace OAI
 

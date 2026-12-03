@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorExecutionLevels
+import Computability.VPVNP.CompressorExecutionLevels
 
 /-! # The block calendar of the actual mathematical compression execution
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.MarkPairRecursion
+import Probability.InvariantIsing.Fields.MarkPairRecursion
 import Mathlib.Probability.Kernel.Composition.KernelLemmas
 import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 

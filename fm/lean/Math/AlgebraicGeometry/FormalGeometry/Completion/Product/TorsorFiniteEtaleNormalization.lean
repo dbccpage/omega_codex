@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.product.TorsorIntegralComponent
-import algebraic_geometry.formal_geometry.completion.proper.SmoothFiniteEtaleNormalization
+import AlgebraicGeometry.FormalGeometry.Completion.Product.TorsorIntegralComponent
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.SmoothFiniteEtaleNormalization
 
 /-! # Torsor Finite Etale Normalization -/
 

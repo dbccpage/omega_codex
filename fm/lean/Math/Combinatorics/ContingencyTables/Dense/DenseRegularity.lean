@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.DenseCoefficients
-import combinatorics.contingency_tables.dense.DenseScales
+import Combinatorics.ContingencyTables.Dense.DenseCoefficients
+import Combinatorics.ContingencyTables.Dense.DenseScales
 
 namespace OAI
 

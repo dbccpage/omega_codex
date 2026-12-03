@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionOuterPhaseProgram
-import combinatorics.contingency_tables.counting.CompanionPhaseTrialLaw
-import combinatorics.contingency_tables.counting.CompanionInitializedRestartJoint
+import Combinatorics.ContingencyTables.Counting.CompanionOuterPhaseProgram
+import Combinatorics.ContingencyTables.Counting.CompanionPhaseTrialLaw
+import Combinatorics.ContingencyTables.Counting.CompanionInitializedRestartJoint
 
 namespace OAI
 

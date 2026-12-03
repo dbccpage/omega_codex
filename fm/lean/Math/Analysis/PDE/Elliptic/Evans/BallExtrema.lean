@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.evans.CubeOscillation
+import Analysis.PDE.Elliptic.Evans.CubeOscillation
 
 open Set Metric
 noncomputable section

@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedMeasuredTicketRows
-import hierarchy.DescentIssuedOperandKeyCore
-import hierarchy.DescentDatedTicketWords
+import Hierarchy.DescentDatedMeasuredTicketRows
+import Hierarchy.DescentIssuedOperandKeyCore
+import Hierarchy.DescentDatedTicketWords
 
 namespace OAI
 /-! # The chosen cable in the returned ordinary operand job book -/

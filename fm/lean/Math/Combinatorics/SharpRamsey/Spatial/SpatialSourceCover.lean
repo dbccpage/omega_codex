@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.spatial.SpatialActualCover
-import combinatorics.sharp_ramsey.spatial.SpatialParameters
+import Combinatorics.SharpRamsey.Spatial.SpatialActualCover
+import Combinatorics.SharpRamsey.Spatial.SpatialParameters
 
 namespace OAI
 

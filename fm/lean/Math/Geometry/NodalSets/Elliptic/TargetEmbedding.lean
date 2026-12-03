@@ -1,5 +1,5 @@
 import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
-import geometry.nodal_sets.Model
+import Geometry.NodalSets.Model
 
 namespace OAI
 

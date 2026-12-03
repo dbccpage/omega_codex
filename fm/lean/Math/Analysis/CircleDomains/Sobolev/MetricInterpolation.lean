@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.GramMetric
-import analysis.circle_domains.topology.ThinCollar
+import Analysis.CircleDomains.Sobolev.GramMetric
+import Analysis.CircleDomains.Topology.ThinCollar
 
 namespace OAI
 

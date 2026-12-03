@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RegularPacketAveraging
-import analysis.kadison_kastler.RegularPacketCompression
+import Analysis.KadisonKastler.RegularPacketAveraging
+import Analysis.KadisonKastler.RegularPacketCompression
 
 namespace OAI
 

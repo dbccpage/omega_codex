@@ -1,4 +1,4 @@
-import analysis.modular_recovery.Mean
+import Analysis.ModularRecovery.Mean
 
 namespace OAI
 

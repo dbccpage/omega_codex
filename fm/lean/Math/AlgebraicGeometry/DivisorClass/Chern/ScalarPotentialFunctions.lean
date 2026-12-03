@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.GlobalScalarConjugation
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.Change
-import algebraic_geometry.complex_multiplication.hodge_comparison.SmoothPeriodMap
+import AlgebraicGeometry.DivisorClass.Chern.GlobalScalarConjugation
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.Change
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SmoothPeriodMap
 
 /-! # Scalar Potential Functions -/
 

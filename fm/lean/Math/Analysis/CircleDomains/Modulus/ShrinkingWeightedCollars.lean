@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.NestedWeightedCollars
+import Analysis.CircleDomains.Modulus.NestedWeightedCollars
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

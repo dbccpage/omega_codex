@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPrimeNodeFactor
-import number_theory.ostmann.arithmetic.MovingRootedSum
+import NumberTheory.Ostmann.Arithmetic.MovingPrimeNodeFactor
+import NumberTheory.Ostmann.Arithmetic.MovingRootedSum
 
 namespace OAI
 

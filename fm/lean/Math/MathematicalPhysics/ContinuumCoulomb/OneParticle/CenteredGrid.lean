@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.CubeIntegral
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CubeIntegral
 
 namespace OAI
 

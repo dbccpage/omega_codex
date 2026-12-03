@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.BucketProgramProducedRankMatrix
-import algorithms.subexponential_sat.sqrt_log.LeafHeadSetupProgramLoop
-import algorithms.subexponential_sat.sqrt_log.CostAssemblyInventory
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.BucketProgramProducedRankMatrix
+import Algorithms.SubexponentialSAT.SqrtLog.LeafHeadSetupProgramLoop
+import Algorithms.SubexponentialSAT.SqrtLog.CostAssemblyInventory
 
 namespace OAI.Algorithms
 

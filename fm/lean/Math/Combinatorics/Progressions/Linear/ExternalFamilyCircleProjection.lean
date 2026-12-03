@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.FiniteFiberTest
-import combinatorics.progressions.estimates.IteratedCircleAverageIntegral
+import Combinatorics.Progressions.Estimates.FiniteFiberTest
+import Combinatorics.Progressions.Estimates.IteratedCircleAverageIntegral
 
 namespace OAI
 

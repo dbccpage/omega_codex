@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.AnalyticLocalInverseAt
+import AlgebraicGeometry.CycleClass.Thom.AnalyticLocalInverseAt
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 
 /-! # Holomorphic Homeomorph -/

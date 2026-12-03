@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.cech.CoverReindex
-import algebraic_geometry.crystalline.cohomology.base.SmallEtaleCover
-import algebraic_geometry.crystalline.cohomology.base.SmoothProperCechRegularity
-import algebraic_geometry.crystalline.cohomology.flat_base.BaseCechHypercohomology
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CoverReindex
+import AlgebraicGeometry.Crystalline.Cohomology.Base.SmallEtaleCover
+import AlgebraicGeometry.Crystalline.Cohomology.Base.SmoothProperCechRegularity
+import AlgebraicGeometry.Crystalline.Cohomology.FlatBase.BaseCechHypercohomology
 
 /-! # Small De Rham Cech -/
 

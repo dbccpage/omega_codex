@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.TrialExecutionChildren
-import optimization.linear_programming.price_game.TrialExecutionAssembleFacts
-import optimization.linear_programming.price_game.ChargingState
-import optimization.linear_programming.price_game.StatesChargingScores
+import Optimization.LinearProgramming.PriceGame.TrialExecutionChildren
+import Optimization.LinearProgramming.PriceGame.TrialExecutionAssembleFacts
+import Optimization.LinearProgramming.PriceGame.ChargingState
+import Optimization.LinearProgramming.PriceGame.StatesChargingScores
 
 /-! # The two charging groups in the actual recursive price-game schedule -/
 namespace OAI

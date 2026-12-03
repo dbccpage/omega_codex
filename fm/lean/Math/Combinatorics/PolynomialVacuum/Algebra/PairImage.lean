@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.Projectors
+import Combinatorics.PolynomialVacuum.Algebra.Projectors
 
 namespace OAI
 

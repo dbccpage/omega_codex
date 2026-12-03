@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.geometry.TorusDirectionalDerivative
-import analysis.conductivity.flux.TorusBoxFlux
-import analysis.conductivity.variational.FiniteEndPhysicalDescent
+import Analysis.Conductivity.Geometry.TorusDirectionalDerivative
+import Analysis.Conductivity.Flux.TorusBoxFlux
+import Analysis.Conductivity.Variational.FiniteEndPhysicalDescent
 
 namespace OAI
 

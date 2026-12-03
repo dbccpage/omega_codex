@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.theta_construction.DifferenceClassBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.base.PointTranslations
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointLineBundleTriviality
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.ExternalTensorBundle
+import AlgebraicGeometry.Picard.ThetaConstruction.DifferenceClassBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Base.PointTranslations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointLineBundleTriviality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.ExternalTensorBundle
 
 /-! # Line Multiplication -/
 

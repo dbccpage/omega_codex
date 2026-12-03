@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.PhaseStock
-import geometry.immersion.closed_surface.MetricBounds
+import Geometry.Immersion.ClosedSurface.PhaseStock
+import Geometry.Immersion.ClosedSurface.MetricBounds
 
 namespace OAI
 

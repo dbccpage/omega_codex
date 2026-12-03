@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMStageVolume
-import computability.near_square_root.InterchangeROMStageVolumeCoefficient
+import Computability.NearSquareRoot.InterchangeROMStageVolume
+import Computability.NearSquareRoot.InterchangeROMStageVolumeCoefficient
 
 /-! # Effective local time and space allowances for the entire grouped stage -/
 

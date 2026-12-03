@@ -1,6 +1,6 @@
-import hierarchy.DescentResetStemCalendarJob
-import hierarchy.DescentPhysicalStemRead
-import hierarchy.DescentPhysicalStemBankFits
+import Hierarchy.DescentResetStemCalendarJob
+import Hierarchy.DescentPhysicalStemRead
+import Hierarchy.DescentPhysicalStemBankFits
 
 namespace OAI
 /-! # The fixed dated front issues the genuine signed stem words on the incoming tape -/

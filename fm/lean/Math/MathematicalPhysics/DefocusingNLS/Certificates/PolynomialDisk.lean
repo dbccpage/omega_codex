@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.ParameterOpenness
+import MathematicalPhysics.DefocusingNLS.Nonlinear.ParameterOpenness
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.Tactic
 

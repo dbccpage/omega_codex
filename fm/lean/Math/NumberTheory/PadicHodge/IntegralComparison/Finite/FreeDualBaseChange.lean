@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.DualComplexHomology
-import algebraic_geometry.crystalline.cohomology.IntrinsicScalarExtensionExact
+import NumberTheory.PadicHodge.IntegralComparison.DualComplexHomology
+import AlgebraicGeometry.Crystalline.Cohomology.IntrinsicScalarExtensionExact
 import Mathlib.LinearAlgebra.Dual.BaseChange
 
 /-! # Free Dual Base Change -/

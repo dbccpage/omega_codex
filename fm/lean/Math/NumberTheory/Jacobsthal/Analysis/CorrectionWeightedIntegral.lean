@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.CorrectionEnvelope
+import NumberTheory.Jacobsthal.Estimates.CorrectionEnvelope
 
 namespace OAI
 

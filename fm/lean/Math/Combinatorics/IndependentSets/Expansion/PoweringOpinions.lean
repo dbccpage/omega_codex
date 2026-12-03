@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PoweringLazy
-import combinatorics.independent_sets.expansion.PoweringLabels
-import combinatorics.independent_sets.expansion.PoweringReturn
+import Combinatorics.IndependentSets.Expansion.PoweringLazy
+import Combinatorics.IndependentSets.Expansion.PoweringLabels
+import Combinatorics.IndependentSets.Expansion.PoweringReturn
 
 namespace OAI
 

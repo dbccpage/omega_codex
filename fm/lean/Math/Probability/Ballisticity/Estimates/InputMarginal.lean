@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.LocalStoppedSplice
-import probability.ballisticity.entropy.AnchorEntropy
+import Probability.Ballisticity.Estimates.LocalStoppedSplice
+import Probability.Ballisticity.Entropy.AnchorEntropy
 
 namespace OAI
 

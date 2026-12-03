@@ -1,4 +1,4 @@
-import geometry.rcd.metric.ComparisonModel
+import Geometry.RCD.Metric.ComparisonModel
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
 
 namespace OAI

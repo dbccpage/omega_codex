@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.CascadeRecursion
-import probability.sk_barriers.scalar.ThermalMoments
+import Probability.SKBarriers.Hierarchy.CascadeRecursion
+import Probability.SKBarriers.Scalar.ThermalMoments
 
 namespace OAI
 

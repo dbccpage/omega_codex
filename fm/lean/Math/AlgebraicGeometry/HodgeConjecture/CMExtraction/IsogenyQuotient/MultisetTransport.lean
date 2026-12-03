@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ReducedCorrespondence
-import algebraic_geometry.abelian_scheme.isogeny_quotient.CorrespondenceFibers
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ReducedCorrespondence
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CorrespondenceFibers
 
 /-! # Multiset Transport -/
 

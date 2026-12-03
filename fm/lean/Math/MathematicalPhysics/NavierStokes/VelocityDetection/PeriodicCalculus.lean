@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.velocity_detection.Periodization
+import MathematicalPhysics.NavierStokes.VelocityDetection.Periodization
 
 namespace OAI
 

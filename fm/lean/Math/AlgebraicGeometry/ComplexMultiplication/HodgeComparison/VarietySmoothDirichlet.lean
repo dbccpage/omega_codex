@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.LocalSmoothRegularity
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.LocalSmoothRegularity
 
 /-! # Variety Smooth Dirichlet -/
 

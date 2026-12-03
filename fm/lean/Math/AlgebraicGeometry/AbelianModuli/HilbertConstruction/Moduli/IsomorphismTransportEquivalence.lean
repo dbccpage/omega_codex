@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.IsomorphismUniqueness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.IsomorphismUniqueness
 
 /-! # Isomorphism Transport Equivalence -/
 

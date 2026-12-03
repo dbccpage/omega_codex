@@ -1,6 +1,6 @@
-import computability.border_vnp.FragmentTaskPublishedRanks
-import computability.border_vnp.CellPacketGeometryPublishedCell
-import computability.border_vnp.DiagonalNativeReportBindingReadback
+import Computability.BorderVNP.FragmentTaskPublishedRanks
+import Computability.BorderVNP.CellPacketGeometryPublishedCell
+import Computability.BorderVNP.DiagonalNativeReportBindingReadback
 
 /-! # The published original cell packet at each actual signed report return -/
 

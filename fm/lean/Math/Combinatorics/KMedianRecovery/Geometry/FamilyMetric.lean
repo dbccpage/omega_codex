@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.geometry.NearestImage
-import combinatorics.k_median_recovery.geometry.NearestMap
-import combinatorics.k_median_recovery.recovery.PhasesBounded
+import Combinatorics.KMedianRecovery.Geometry.NearestImage
+import Combinatorics.KMedianRecovery.Geometry.NearestMap
+import Combinatorics.KMedianRecovery.Recovery.PhasesBounded
 
 namespace OAI
 

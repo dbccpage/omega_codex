@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.AwayFaithful
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FilledPhaseOther
-import algebraic_geometry.hodge_conjecture.cm_extraction.SymplecticConjugateVector
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.PhaseBasis
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.AwayFaithful
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FilledPhaseOther
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SymplecticConjugateVector
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.PhaseBasis
 
 /-! # Away PEL Other Prime -/
 

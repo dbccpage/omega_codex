@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular.CechGenerator
-import algebraic_geometry.abelian_moduli.reference_family.cech.PairCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.CechGenerator
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.PairCoordinates
 
 /-! # Local -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.EmissionCombinators
-import computability.quantum_factoring.NetworkResizeEmission
+import Computability.QuantumFactoring.EmissionCombinators
+import Computability.QuantumFactoring.NetworkResizeEmission
 
 namespace OAI
 

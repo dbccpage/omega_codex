@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.MapDetection
-import algebraic_geometry.abelian_scheme.frobenius_kernel.DualMapBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IsogenyPolarizationUniqueness
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.MapDetection
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.DualMapBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IsogenyPolarizationUniqueness
 
 /-! # Polarization Cancellation -/
 

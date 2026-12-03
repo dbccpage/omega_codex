@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.ControlLeafAddresses
-import optimization.linear_programming.price_game.ControlLeafTags
-import optimization.linear_programming.price_game.ControlTrialStepWire
-import optimization.linear_programming.price_game.ControlAssemblyWire
+import Optimization.LinearProgramming.PriceGame.ControlLeafAddresses
+import Optimization.LinearProgramming.PriceGame.ControlLeafTags
+import Optimization.LinearProgramming.PriceGame.ControlTrialStepWire
+import Optimization.LinearProgramming.PriceGame.ControlAssemblyWire
 
 /-! A bounded terminal-price routine on the physical trial records. -/
 namespace OAI

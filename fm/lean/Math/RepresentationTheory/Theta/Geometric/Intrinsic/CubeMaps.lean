@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic.CubicalEmbedding
-import representation_theory.theta.geometric.cubical.Arguments
+import RepresentationTheory.Theta.Geometric.Intrinsic.CubicalEmbedding
+import RepresentationTheory.Theta.Geometric.Cubical.Arguments
 
 /-! # Cube Maps -/
 

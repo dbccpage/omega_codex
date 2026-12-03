@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteRestrictionNaturality
-import algebraic_geometry.cycle_class.geometric.RelativeScalarChains
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteRestrictionNaturality
+import AlgebraicGeometry.CycleClass.Geometric.RelativeScalarChains
 
 /-! # Locally Finite Scalar Restriction -/
 

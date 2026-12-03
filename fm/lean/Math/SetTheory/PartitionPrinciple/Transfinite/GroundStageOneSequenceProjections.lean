@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundStageOneNameLifting
+import SetTheory.PartitionPrinciple.Forcing.GroundStageOneNameLifting
 
 namespace OAI
 

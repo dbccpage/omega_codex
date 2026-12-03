@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.beams.ShapeCompact
-import geometry.triangular_covering.Main
+import Geometry.CylinderCovering.Beams.ShapeCompact
+import Geometry.TriangularCovering.Main
 
 namespace OAI
 

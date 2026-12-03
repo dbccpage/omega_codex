@@ -1,4 +1,4 @@
-import hierarchy.DescentOverlapTariff
+import Hierarchy.DescentOverlapTariff
 
 namespace OAI
 /-! # Cost of an overlap conversion between two occupied word formats -/

@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.CoverPullback
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CoverDerivative
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CoverPullback
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CoverDerivative
 import Mathlib.Geometry.Manifold.LocalDiffeomorph
-import analysis.differential_forms.manifold.LocalPullback
+import Analysis.DifferentialForms.Manifold.LocalPullback
 
 /-! # Cover Local M -/
 

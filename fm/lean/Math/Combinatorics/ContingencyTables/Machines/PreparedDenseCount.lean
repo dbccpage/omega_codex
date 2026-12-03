@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.dense.DenseCountProgram
-import combinatorics.contingency_tables.machines.BoundedPowerProgram
-import combinatorics.contingency_tables.dense.DenseTransitionCounts
+import Combinatorics.ContingencyTables.Dense.DenseCountProgram
+import Combinatorics.ContingencyTables.Machines.BoundedPowerProgram
+import Combinatorics.ContingencyTables.Dense.DenseTransitionCounts
 
 namespace OAI
 

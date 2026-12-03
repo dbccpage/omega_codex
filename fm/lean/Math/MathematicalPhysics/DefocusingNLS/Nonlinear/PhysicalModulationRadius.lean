@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.PhysicalReferenceModulation
+import MathematicalPhysics.DefocusingNLS.Nonlinear.PhysicalReferenceModulation
 
 namespace OAI
 

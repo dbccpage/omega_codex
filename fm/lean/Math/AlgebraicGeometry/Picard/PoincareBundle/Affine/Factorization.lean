@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.PresentedMapComposition
+import AlgebraicGeometry.Picard.PoincareBundle.PresentedMapComposition
 
 /-! # Factorization -/
 

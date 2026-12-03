@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszBandWeights
-import number_theory.two_point.halasz.HalaszTripleEstimate
+import NumberTheory.TwoPoint.Halasz.HalaszBandWeights
+import NumberTheory.TwoPoint.Halasz.HalaszTripleEstimate
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.near_square_root.CRTTableCoefficients
-import computability.near_square_root.CRTTableElimination
-import computability.near_square_root.CRTTableInput
-import computability.near_square_root.CRTTablePadded
-import computability.near_square_root.CRTTableRotation
+import Computability.NearSquareRoot.CRTTableCoefficients
+import Computability.NearSquareRoot.CRTTableElimination
+import Computability.NearSquareRoot.CRTTableInput
+import Computability.NearSquareRoot.CRTTablePadded
+import Computability.NearSquareRoot.CRTTableRotation
 
 /-! # Physical table generation for a controlled CRT tree join
 

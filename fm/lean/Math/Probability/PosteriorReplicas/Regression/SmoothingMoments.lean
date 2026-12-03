@@ -1,5 +1,5 @@
-import probability.posterior_replicas.regression.GaussianKernel
-import probability.posterior_replicas.regression.ReplicaNondegenerate
+import Probability.PosteriorReplicas.Regression.GaussianKernel
+import Probability.PosteriorReplicas.Regression.ReplicaNondegenerate
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbeCoreFootprint
-import hierarchy.TaggedShorterStageDirectory
+import Hierarchy.ProbeCoreFootprint
+import Hierarchy.TaggedShorterStageDirectory
 
 namespace OAI
 /-! # Row and address counts for the public core catalogue -/

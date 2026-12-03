@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleWeightedEnergy
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleWeightedEnergy
 
 namespace OAI
 

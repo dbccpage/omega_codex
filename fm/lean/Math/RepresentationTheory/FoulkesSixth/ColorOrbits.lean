@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.foulkes_sixth.YoungModules
+import RepresentationTheory.FoulkesSixth.YoungModules
 
 namespace OAI
 

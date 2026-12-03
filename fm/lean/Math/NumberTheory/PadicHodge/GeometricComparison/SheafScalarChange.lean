@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.PresheafScalarChange
-import number_theory.padic_hodge.period_invariants.SheafCoefficients
-import algebraic_geometry.comparison.betti.complex.Extension
+import NumberTheory.PadicHodge.GeometricComparison.PresheafScalarChange
+import NumberTheory.PadicHodge.PeriodInvariants.SheafCoefficients
+import AlgebraicGeometry.Comparison.Betti.Complex.Extension
 
 /-! # Sheaf Scalar Change -/
 

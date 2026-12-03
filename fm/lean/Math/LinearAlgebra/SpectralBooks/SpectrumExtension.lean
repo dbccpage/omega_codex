@@ -1,8 +1,8 @@
-import linear_algebra.spectral_books.SpectrumSeparation
-import linear_algebra.spectral_books.SpectrumPolynomialSeparation
-import linear_algebra.spectral_books.SpectrumComparisonExtension
-import linear_algebra.spectral_books.GroundFieldComparison
-import linear_algebra.spectral_books.TensorRestrictionDescent
+import LinearAlgebra.SpectralBooks.SpectrumSeparation
+import LinearAlgebra.SpectralBooks.SpectrumPolynomialSeparation
+import LinearAlgebra.SpectralBooks.SpectrumComparisonExtension
+import LinearAlgebra.SpectralBooks.GroundFieldComparison
+import LinearAlgebra.SpectralBooks.TensorRestrictionDescent
 
 /-! # Extending spectral evaluations
 

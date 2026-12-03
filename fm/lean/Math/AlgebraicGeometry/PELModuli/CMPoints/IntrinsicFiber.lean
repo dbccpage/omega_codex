@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.Standard
-import algebraic_geometry.pel_moduli.cm_points.Iso
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
+import AlgebraicGeometry.PELModuli.CMPoints.Standard
+import AlgebraicGeometry.PELModuli.CMPoints.Iso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
 
 /-! # Intrinsic Fiber -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.DyadicFullPlanarMeasureLimit
-import analysis.riesz_rectifiability.foundations.SourceDensityConstant
+import Analysis.RieszRectifiability.Limits.DyadicFullPlanarMeasureLimit
+import Analysis.RieszRectifiability.Foundations.SourceDensityConstant
 
 namespace OAI
 

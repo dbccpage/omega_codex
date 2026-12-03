@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.radial_bounds.SpatialAnnulus
-import analysis.coulomb_radii.random_fields.ConditionalDensity
-import analysis.coulomb_radii.field_analysis.Field
+import Analysis.CoulombRadii.RadialBounds.SpatialAnnulus
+import Analysis.CoulombRadii.RandomFields.ConditionalDensity
+import Analysis.CoulombRadii.FieldAnalysis.Field
 
 namespace OAI
 

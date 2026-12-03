@@ -1,4 +1,4 @@
-import analysis.weak_infiniteness.ChoiFactor
+import Analysis.WeakInfiniteness.ChoiFactor
 
 namespace OAI
 

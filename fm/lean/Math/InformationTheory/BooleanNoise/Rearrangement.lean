@@ -1,5 +1,5 @@
-import information_theory.boolean_noise.FiniteNoise
-import information_theory.boolean_noise.EntropyScalars
+import InformationTheory.BooleanNoise.FiniteNoise
+import InformationTheory.BooleanNoise.EntropyScalars
 import Mathlib.Tactic
 
 namespace OAI

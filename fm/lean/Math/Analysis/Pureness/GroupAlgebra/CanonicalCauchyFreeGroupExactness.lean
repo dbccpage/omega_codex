@@ -1,5 +1,5 @@
-import analysis.pureness.group_algebra.CauchyFreeGroupExactness
-import analysis.pureness.group_algebra.CanonicalCauchyFreeGroupTensor
+import Analysis.Pureness.GroupAlgebra.CauchyFreeGroupExactness
+import Analysis.Pureness.GroupAlgebra.CanonicalCauchyFreeGroupTensor
 
 namespace OAI
 noncomputable section

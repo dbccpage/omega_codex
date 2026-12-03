@@ -1,5 +1,5 @@
-import probability.sle.mass.MassCompensatorEndpoint
-import probability.sle.mass.MassCompensatorSelection
+import Probability.SLE.Mass.MassCompensatorEndpoint
+import Probability.SLE.Mass.MassCompensatorSelection
 
 namespace OAI
 

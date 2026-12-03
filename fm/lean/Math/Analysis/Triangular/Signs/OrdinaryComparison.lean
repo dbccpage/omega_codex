@@ -1,19 +1,19 @@
-import analysis.triangular.signs.Signs00
-import analysis.triangular.signs.Signs01
-import analysis.triangular.signs.Signs02
-import analysis.triangular.signs.Signs03
-import analysis.triangular.signs.Signs04
-import analysis.triangular.signs.Signs05
-import analysis.triangular.signs.Signs06
-import analysis.triangular.signs.Signs10
-import analysis.triangular.signs.Signs11
-import analysis.triangular.signs.Signs12
-import analysis.triangular.signs.Signs13
-import analysis.triangular.signs.Signs14
-import analysis.triangular.signs.Signs15
-import analysis.triangular.signs.Signs16
-import analysis.triangular.signs.DeletedAccuracy
-import analysis.triangular.signs.GaussianDeleted
+import Analysis.Triangular.Signs.Signs00
+import Analysis.Triangular.Signs.Signs01
+import Analysis.Triangular.Signs.Signs02
+import Analysis.Triangular.Signs.Signs03
+import Analysis.Triangular.Signs.Signs04
+import Analysis.Triangular.Signs.Signs05
+import Analysis.Triangular.Signs.Signs06
+import Analysis.Triangular.Signs.Signs10
+import Analysis.Triangular.Signs.Signs11
+import Analysis.Triangular.Signs.Signs12
+import Analysis.Triangular.Signs.Signs13
+import Analysis.Triangular.Signs.Signs14
+import Analysis.Triangular.Signs.Signs15
+import Analysis.Triangular.Signs.Signs16
+import Analysis.Triangular.Signs.DeletedAccuracy
+import Analysis.Triangular.Signs.GaussianDeleted
 
 namespace OAI
 

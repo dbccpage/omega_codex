@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.FiberHilbertClassifier
-import algebraic_geometry.pel_moduli.integral_model.projective.HilbertRepresentation
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.FiberHilbertClassifier
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.HilbertRepresentation
 
 /-! # Fiber Projective Classifier -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.RealRootCoordinates
+import Combinatorics.Chromatic.GradedAlgebra.RealRootCoordinates
 
 namespace OAI
 

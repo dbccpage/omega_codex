@@ -1,6 +1,6 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.towers.ScaledFiniteCoupling
-import dynamics.standard_map.coding.TypicalDecodableCoupling
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Towers.ScaledFiniteCoupling
+import Dynamics.StandardMap.Coding.TypicalDecodableCoupling
 
 namespace OAI
 

@@ -1,15 +1,15 @@
-import number_theory.ostmann.InverseGoldbach
-import number_theory.ostmann.zero_density.SmoothActualExplicitFormula
-import number_theory.ostmann.preliminaries.MertensFromFirst
-import number_theory.ostmann.characters.BonamiInput
-import number_theory.ostmann.zero_density.MertensFromProgression
-import number_theory.ostmann.zero_density.SmoothZeroCountFamily
-import number_theory.ostmann.zero_density.CharacterZeroCopies
-import number_theory.ostmann.characters.CharacterFaithfulEnumeration
-import number_theory.ostmann.zero_density.ActualRealZeroExpansion
-import number_theory.ostmann.zero_density.ActualRealZeroRegion
-import number_theory.ostmann.zero_density.ProgressionConstantRestriction
-import number_theory.ostmann.zero_density.ComplexRegionFromPage
+import NumberTheory.Ostmann.InverseGoldbach
+import NumberTheory.Ostmann.ZeroDensity.SmoothActualExplicitFormula
+import NumberTheory.Ostmann.Preliminaries.MertensFromFirst
+import NumberTheory.Ostmann.Characters.BonamiInput
+import NumberTheory.Ostmann.ZeroDensity.MertensFromProgression
+import NumberTheory.Ostmann.ZeroDensity.SmoothZeroCountFamily
+import NumberTheory.Ostmann.ZeroDensity.CharacterZeroCopies
+import NumberTheory.Ostmann.Characters.CharacterFaithfulEnumeration
+import NumberTheory.Ostmann.ZeroDensity.ActualRealZeroExpansion
+import NumberTheory.Ostmann.ZeroDensity.ActualRealZeroRegion
+import NumberTheory.Ostmann.ZeroDensity.ProgressionConstantRestriction
+import NumberTheory.Ostmann.ZeroDensity.ComplexRegionFromPage
 
 namespace OAI
 

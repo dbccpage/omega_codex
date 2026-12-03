@@ -1,4 +1,4 @@
-import geometry.rcd.transport.MidpointDimensionAlgebra
+import Geometry.RCD.Transport.MidpointDimensionAlgebra
 
 namespace OAI
 

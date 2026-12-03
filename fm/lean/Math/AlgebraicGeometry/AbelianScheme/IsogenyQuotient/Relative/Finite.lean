@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.finite.Hom
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Multiplication
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Finite.Hom
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Multiplication
 
 /-! # Finite -/
 

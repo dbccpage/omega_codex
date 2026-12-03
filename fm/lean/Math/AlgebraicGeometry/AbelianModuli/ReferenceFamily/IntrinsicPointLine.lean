@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.AbelianDifferenceBundle
-import representation_theory.theta.geometric.ConstantPicardPullback
-import representation_theory.theta.geometric.AlgebraicTranslation
+import RepresentationTheory.Theta.Geometric.AbelianDifferenceBundle
+import RepresentationTheory.Theta.Geometric.ConstantPicardPullback
+import RepresentationTheory.Theta.Geometric.AlgebraicTranslation
 
 /-! # Intrinsic Point Line -/
 

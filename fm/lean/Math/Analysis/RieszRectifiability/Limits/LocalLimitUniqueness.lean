@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.L2Pairings
-import analysis.riesz_rectifiability.kernel.TestStepApproximation
-import analysis.riesz_rectifiability.kernel.LipschitzL2Density
+import Analysis.RieszRectifiability.Kernel.L2Pairings
+import Analysis.RieszRectifiability.Kernel.TestStepApproximation
+import Analysis.RieszRectifiability.Kernel.LipschitzL2Density
 
 namespace OAI
 

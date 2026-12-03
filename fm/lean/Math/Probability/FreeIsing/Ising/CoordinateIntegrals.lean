@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.CoefficientTerminalCompletion
-import probability.free_ising.ising.InnovationIndependence
-import probability.free_ising.ising.MixedFiltering
+import Probability.FreeIsing.Estimates.CoefficientTerminalCompletion
+import Probability.FreeIsing.Ising.InnovationIndependence
+import Probability.FreeIsing.Ising.MixedFiltering
 
 namespace OAI
 

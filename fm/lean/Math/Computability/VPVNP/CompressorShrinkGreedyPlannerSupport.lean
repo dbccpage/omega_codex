@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorGreedyPlannerFootprint
-import computability.vpvnp.CompressorShrinkHeaderReads
+import Computability.VPVNP.CompressorGreedyPlannerFootprint
+import Computability.VPVNP.CompressorShrinkHeaderReads
 
 /-! # Operand footprints from the published shrinking header -/
 

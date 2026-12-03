@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.kernel.Scheme
-import algebraic_geometry.picard.poincare_bundle.CoprimeKernels
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Scheme
+import AlgebraicGeometry.Picard.PoincareBundle.CoprimeKernels
 
 /-! # Splitting -/
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkRoleCanonicalItems
-import computability.vpvnp.PairShrinkRolePhysicalSite
-import computability.vpvnp.PairShrinkRoleCanonicalData
+import Computability.VPVNP.PairShrinkRoleCanonicalItems
+import Computability.VPVNP.PairShrinkRolePhysicalSite
+import Computability.VPVNP.PairShrinkRoleCanonicalData
 
 /-!
 # The canonical shrinking parser in the installed vertex image

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCommonCubeScaling
-import number_theory.cubic_moment.theta.CubicThetaRamanujanProduct
+import NumberTheory.CubicMoment.Theta.CubicThetaCommonCubeScaling
+import NumberTheory.CubicMoment.Theta.CubicThetaRamanujanProduct
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import category_theory.thomason.simplicial.CanonicalExtensionAnodyneHorn
-import category_theory.thomason.simplicial.SieveFiberPresentation
-import category_theory.thomason.simplicial.SubdivisionFaceImages
-import category_theory.thomason.simplicial.TruncatedLocalPresentability
-import category_theory.thomason.strict.StrictPosetWeakEquivalences
-import category_theory.thomason.transfer.FiniteEmptyAttachmentFibers
+import CategoryTheory.Thomason.Simplicial.CanonicalExtensionAnodyneHorn
+import CategoryTheory.Thomason.Simplicial.SieveFiberPresentation
+import CategoryTheory.Thomason.Simplicial.SubdivisionFaceImages
+import CategoryTheory.Thomason.Simplicial.TruncatedLocalPresentability
+import CategoryTheory.Thomason.Strict.StrictPosetWeakEquivalences
+import CategoryTheory.Thomason.Transfer.FiniteEmptyAttachmentFibers
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Pullbacks
 
 namespace OAI

@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereChartCutoffApproximation
-import geometry.nodal_sets.elliptic.RealL2DifferenceLimit
-import geometry.nodal_sets.elliptic.RealSmoothDifferenceBound
+import Geometry.NodalSets.Charts.SphereChartCutoffApproximation
+import Geometry.NodalSets.Elliptic.RealL2DifferenceLimit
+import Geometry.NodalSets.Elliptic.RealSmoothDifferenceBound
 
 namespace OAI
 

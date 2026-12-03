@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.MinimalFrameQuotient
-import representation_theory.theta.geometric.MinimalNormalization
-import representation_theory.theta.geometric.Minimal
+import RepresentationTheory.Theta.Geometric.MinimalFrameQuotient
+import RepresentationTheory.Theta.Geometric.MinimalNormalization
+import RepresentationTheory.Theta.Geometric.Minimal
 
 /-! # Picard Local Equations -/
 

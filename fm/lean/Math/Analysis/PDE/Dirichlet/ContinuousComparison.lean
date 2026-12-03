@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.ComparisonLocal
+import Analysis.PDE.Dirichlet.ComparisonLocal
 
 open Set Filter Module
 open scoped Topology Matrix ComplexOrder

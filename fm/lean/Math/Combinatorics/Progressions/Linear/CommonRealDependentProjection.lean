@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.BoundedNativeDependentApproximations
+import Combinatorics.Progressions.Estimates.BoundedNativeDependentApproximations
 
 namespace OAI
 

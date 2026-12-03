@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.projective.AmbientPrincipalRestriction
-import number_theory.padic_hodge.integral_comparison.projective.LocalAdjunction
-import number_theory.padic_hodge.integral_comparison.IdealSheafPrincipalEquations
-import number_theory.padic_hodge.integral_comparison.intrinsic.ClosedQuotientRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Projective.AmbientPrincipalRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Projective.LocalAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.IdealSheafPrincipalEquations
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.ClosedQuotientRestriction
 
 /-! # Adjunction Residue Restriction -/
 

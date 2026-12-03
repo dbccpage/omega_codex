@@ -1,5 +1,5 @@
 import Mathlib.Data.Finset.Sort
-import number_theory.ostmann.construction.RichGridShell
+import NumberTheory.Ostmann.Construction.RichGridShell
 
 namespace OAI
 

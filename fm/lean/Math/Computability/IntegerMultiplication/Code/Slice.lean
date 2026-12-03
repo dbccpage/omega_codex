@@ -1,5 +1,5 @@
-import computability.integer_multiplication.code.Auto
-import computability.integer_multiplication.code.Zip
+import Computability.IntegerMultiplication.Code.Auto
+import Computability.IntegerMultiplication.Code.Zip
 
 namespace OAI
 namespace Computability

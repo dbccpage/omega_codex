@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.PeriodSequence
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.PeriodSequence
 import Mathlib.Topology.Sheaves.Stalks
 
 /-! # Sheaf Local Exact -/

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterTargetCellData
-import number_theory.ostmann.tree.CellGroupPigeonhole
+import NumberTheory.Ostmann.Characters.CharacterTargetCellData
+import NumberTheory.Ostmann.Tree.CellGroupPigeonhole
 
 namespace OAI
 

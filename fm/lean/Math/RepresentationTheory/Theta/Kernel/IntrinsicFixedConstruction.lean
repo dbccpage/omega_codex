@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicDeterminantFactorization
-import representation_theory.theta.kernel.IntrinsicCompactChoices
+import RepresentationTheory.Theta.Kernel.IntrinsicDeterminantFactorization
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactChoices
 
 /-! # Intrinsic Fixed Construction -/
 

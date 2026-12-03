@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.OuterQueryCountCore
-import algorithms.subexponential_sat.sqrt_log.OuterQueryTypedSource
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.OuterQueryCountCore
+import Algorithms.SubexponentialSAT.SqrtLog.OuterQueryTypedSource
 
 namespace OAI.Algorithms
 

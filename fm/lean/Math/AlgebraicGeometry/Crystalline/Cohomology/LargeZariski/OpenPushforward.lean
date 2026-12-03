@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.large_zariski.OpenInjectives
+import AlgebraicGeometry.Crystalline.Cohomology.LargeZariski.OpenInjectives
 import Mathlib.CategoryTheory.Adjunction.Whiskering
 import Mathlib.CategoryTheory.Adjunction.Restrict
 import Mathlib.Topology.Sheaves.Functors

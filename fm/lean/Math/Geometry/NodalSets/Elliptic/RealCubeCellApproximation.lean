@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealCubeCellPartition
-import geometry.nodal_sets.elliptic.RealScaledCubePoincare
+import Geometry.NodalSets.Elliptic.RealCubeCellPartition
+import Geometry.NodalSets.Elliptic.RealScaledCubePoincare
 
 namespace OAI
 

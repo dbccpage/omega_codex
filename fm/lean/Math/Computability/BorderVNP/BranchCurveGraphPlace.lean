@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchCurveGraphCoordinates
-import computability.border_vnp.BranchCurveRealization
+import Computability.BorderVNP.BranchCurveGraphCoordinates
+import Computability.BorderVNP.BranchCurveRealization
 
 /-!
 # The residue point on the sliced graph

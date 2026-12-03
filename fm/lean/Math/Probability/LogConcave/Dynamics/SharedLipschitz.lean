@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.dynamics.Squared
+import Probability.LogConcave.Dynamics.Squared
 
 namespace OAI
 

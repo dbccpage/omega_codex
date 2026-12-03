@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.EuclideanRieszEnergy
+import MeasureTheory.Falconer.Geometry.EuclideanRieszEnergy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.heat.TimeDerivative
+import Probability.SphericalField.Heat.TimeDerivative
 
 namespace OAI
 

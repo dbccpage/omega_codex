@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.SegreTensorChart
-import algebraic_geometry.cycle_class.thom.SegreLocal
+import AlgebraicGeometry.CycleClass.Thom.SegreTensorChart
+import AlgebraicGeometry.CycleClass.Thom.SegreLocal
 
 /-! # Segre Closed -/
 

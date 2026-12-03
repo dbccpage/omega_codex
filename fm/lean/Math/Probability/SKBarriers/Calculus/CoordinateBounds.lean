@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.calculus.HessianBounds
+import Probability.SKBarriers.Calculus.HessianBounds
 
 namespace OAI
 

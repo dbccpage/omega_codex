@@ -1,4 +1,4 @@
-import probability.matroid_prophet.density.Birth
+import Probability.MatroidProphet.Density.Birth
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.PairLawAssembly
-import group_theory.simple_amenable.central_covers.SectorDifferenceRange
-import group_theory.simple_amenable.polygon_geometry.AnchorConstants
-import group_theory.simple_amenable.polygon_geometry.AxisAnchorFamily
-import group_theory.simple_amenable.polygon_geometry.ClippedIntervals
+import GroupTheory.SimpleAmenable.CentralCovers.PairLawAssembly
+import GroupTheory.SimpleAmenable.CentralCovers.SectorDifferenceRange
+import GroupTheory.SimpleAmenable.PolygonGeometry.AnchorConstants
+import GroupTheory.SimpleAmenable.PolygonGeometry.AxisAnchorFamily
+import GroupTheory.SimpleAmenable.PolygonGeometry.ClippedIntervals
 
 namespace OAI
 

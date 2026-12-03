@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SupportedIdealCount
-import number_theory.cubic_moment.estimates.SupportedIdealParts
+import NumberTheory.CubicMoment.Estimates.SupportedIdealCount
+import NumberTheory.CubicMoment.Estimates.SupportedIdealParts
 
 namespace OAI
 

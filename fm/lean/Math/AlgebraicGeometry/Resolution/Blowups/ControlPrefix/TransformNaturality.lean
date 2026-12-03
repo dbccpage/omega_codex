@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.control_prefix.IdealTransforms
-import algebraic_geometry.resolution.blowups.control_prefix.CenterComparison
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.IdealTransforms
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.CenterComparison
 
 /-! # Transform Naturality -/
 

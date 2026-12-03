@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingRoundedCellSums
-import number_theory.ostmann.arithmetic.MovingRegularTemplate
+import NumberTheory.Ostmann.Arithmetic.MovingRoundedCellSums
+import NumberTheory.Ostmann.Arithmetic.MovingRegularTemplate
 
 namespace OAI
 

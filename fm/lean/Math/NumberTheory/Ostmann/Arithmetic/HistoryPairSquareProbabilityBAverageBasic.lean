@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryCRTIntegrationRepresentatives
-import number_theory.ostmann.arithmetic.HistoryPairSquareProbability
-import number_theory.ostmann.arithmetic.HistorySignedResidueFactorizationBlocks
+import NumberTheory.Ostmann.Arithmetic.HistoryCRTIntegrationRepresentatives
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSquareProbability
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResidueFactorizationBlocks
 
 namespace OAI
 

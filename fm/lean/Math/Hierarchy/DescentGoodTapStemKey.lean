@@ -1,8 +1,8 @@
-import hierarchy.DescentClosedResetSlotCount
-import hierarchy.DescentResetOriginalOperandSite
-import hierarchy.DescentCalendarPublicSocketField
-import hierarchy.DescentResetTrunkOperandPrefix
-import hierarchy.DescentPublicOperandPhysicalPorts
+import Hierarchy.DescentClosedResetSlotCount
+import Hierarchy.DescentResetOriginalOperandSite
+import Hierarchy.DescentCalendarPublicSocketField
+import Hierarchy.DescentResetTrunkOperandPrefix
+import Hierarchy.DescentPublicOperandPhysicalPorts
 
 namespace OAI
 /-! The incoming side of a live rotor public tap reads the chronologically

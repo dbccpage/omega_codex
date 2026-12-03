@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.ContourSums
+import NumberTheory.PrimeGaps.ContourSums
 
 namespace OAI
 

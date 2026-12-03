@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireFeedMatrix
-import hierarchy.ProbeFixedWidePaidFeedCell
+import Hierarchy.TaggedWireFeedMatrix
+import Hierarchy.ProbeFixedWidePaidFeedCell
 
 namespace OAI
 /-! # Commodity-width conservation on each original scheduled feed -/

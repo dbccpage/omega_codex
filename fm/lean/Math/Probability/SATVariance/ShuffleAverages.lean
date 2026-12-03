@@ -1,4 +1,4 @@
-import probability.sat_variance.HallSatisfiability
+import Probability.SATVariance.HallSatisfiability
 
 namespace OAI
 

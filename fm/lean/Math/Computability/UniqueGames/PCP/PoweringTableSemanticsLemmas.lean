@@ -6,11 +6,11 @@ import Mathlib.Logic.Equiv.Prod
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
-import computability.unique_games.pcp.AlphabetRetractionLemmas
-import computability.unique_games.pcp.ExpandersLemmas
-import computability.unique_games.pcp.InitialGraphLemmas
-import computability.unique_games.pcp.PoweringOpinionsLemmas
-import computability.unique_games.pcp.PoweringTablesLemmas
+import Computability.UniqueGames.PCP.AlphabetRetractionLemmas
+import Computability.UniqueGames.PCP.ExpandersLemmas
+import Computability.UniqueGames.PCP.InitialGraphLemmas
+import Computability.UniqueGames.PCP.PoweringOpinionsLemmas
+import Computability.UniqueGames.PCP.PoweringTablesLemmas
 
 namespace OAI
 

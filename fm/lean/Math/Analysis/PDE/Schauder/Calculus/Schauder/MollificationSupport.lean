@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.HolderApprox
+import Analysis.PDE.Schauder.Calculus.Schauder.HolderApprox
 
 /-! Uniform compact support and L¹ approximation for the standard mollifiers. -/
 

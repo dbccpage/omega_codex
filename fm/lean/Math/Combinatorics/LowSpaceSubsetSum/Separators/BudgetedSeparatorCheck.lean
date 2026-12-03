@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.separators.BudgetedSeparatorTraversal
-import combinatorics.low_space_subset_sum.separators.BudgetedSeparatorTerminal
-import combinatorics.low_space_subset_sum.separators.StoredSeparatorCheck
+import Combinatorics.LowSpaceSubsetSum.Separators.BudgetedSeparatorTraversal
+import Combinatorics.LowSpaceSubsetSum.Separators.BudgetedSeparatorTerminal
+import Combinatorics.LowSpaceSubsetSum.Separators.StoredSeparatorCheck
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.BookRank
-import linear_algebra.spectral_books.WireEvaluation
+import LinearAlgebra.SpectralBooks.BookRank
+import LinearAlgebra.SpectralBooks.WireEvaluation
 
 /-! # Recovering placed wires from binary distances
 

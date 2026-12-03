@@ -1,7 +1,7 @@
 import Mathlib.Data.Fintype.Sigma
-import computability.bin_packing.arithmetic.PackingRegisterUpdate
-import computability.bin_packing.packing.PackingAssignments
-import computability.bin_packing.packing.PairExpressionCompiler
+import Computability.BinPacking.Arithmetic.PackingRegisterUpdate
+import Computability.BinPacking.Packing.PackingAssignments
+import Computability.BinPacking.Packing.PairExpressionCompiler
 
 namespace OAI
 

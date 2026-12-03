@@ -1,5 +1,5 @@
-import combinatorics.crossing.TrackEndpointConnections
-import combinatorics.crossing.NormalOffsetExterior
+import Combinatorics.Crossing.TrackEndpointConnections
+import Combinatorics.Crossing.NormalOffsetExterior
 
 namespace OAI
 

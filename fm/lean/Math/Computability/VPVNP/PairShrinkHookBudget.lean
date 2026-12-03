@@ -1,7 +1,7 @@
-import computability.vpvnp.PairShrinkNodeClock
-import computability.vpvnp.PairShrinkRoleSelectedChildren
-import computability.vpvnp.PairShrinkRolePhysicalHidden
-import computability.vpvnp.PairShrinkRoleMapStart
+import Computability.VPVNP.PairShrinkNodeClock
+import Computability.VPVNP.PairShrinkRoleSelectedChildren
+import Computability.VPVNP.PairShrinkRolePhysicalHidden
+import Computability.VPVNP.PairShrinkRoleMapStart
 
 /-! # Native costs at the entry of a physical shrinking hook
 

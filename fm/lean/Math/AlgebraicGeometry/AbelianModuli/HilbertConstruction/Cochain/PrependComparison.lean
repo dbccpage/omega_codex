@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.ZeroCycles
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.HeadCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.ShortComplexOf
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.HeadFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.ZeroCycles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.HeadCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ShortComplexOf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.HeadFunctor
 
 /-! # Prepend Comparison -/
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.PlanarIncidence
+import MeasureTheory.Falconer.Incidence.PlanarIncidence
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

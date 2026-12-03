@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.branch.ImageLength
-import algebraic_geometry.divisors.line_bundles.branch.SubmoduleEuler
+import AlgebraicGeometry.Divisors.LineBundles.Branch.ImageLength
+import AlgebraicGeometry.Divisors.LineBundles.Branch.SubmoduleEuler
 
 /-! # Image Euler -/
 

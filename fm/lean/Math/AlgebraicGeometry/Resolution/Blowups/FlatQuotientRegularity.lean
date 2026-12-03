@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.ChartFlatBaseChange
+import AlgebraicGeometry.Resolution.Blowups.ChartFlatBaseChange
 import Mathlib.RingTheory.TensorProduct.Quotient
 
 /-! # Flat Quotient Regularity -/

@@ -1,9 +1,9 @@
-import hierarchy.DescentTerminalCalibratedShape
-import hierarchy.DescentNamedShellAddress
-import hierarchy.DescentTerminalEarnedTables
-import hierarchy.DescentTerminalEarnedLiteralRoom
-import hierarchy.DescentTerminalEarnedRates
-import hierarchy.DescentTerminalFieldSum
+import Hierarchy.DescentTerminalCalibratedShape
+import Hierarchy.DescentNamedShellAddress
+import Hierarchy.DescentTerminalEarnedTables
+import Hierarchy.DescentTerminalEarnedLiteralRoom
+import Hierarchy.DescentTerminalEarnedRates
+import Hierarchy.DescentTerminalFieldSum
 
 namespace OAI
 /-! # Uniform address rates of the physically placed terminal on the original purchased shell -/

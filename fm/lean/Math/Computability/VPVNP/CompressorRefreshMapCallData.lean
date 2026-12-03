@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRefreshMapCallWords
-import computability.vpvnp.PairSimulationMapWorkspace
-import computability.vpvnp.PairSimulationMapArgumentInput
+import Computability.VPVNP.CompressorRefreshMapCallWords
+import Computability.VPVNP.PairSimulationMapWorkspace
+import Computability.VPVNP.PairSimulationMapArgumentInput
 
 /-!
 # Physical input of the selected refresh map call

@@ -1,5 +1,5 @@
-import analysis.pde.nonlinear.NormalizedLimit
-import analysis.pde.schauder.calculus.schauder.DifferenceCalculus
+import Analysis.PDE.Nonlinear.NormalizedLimit
+import Analysis.PDE.Schauder.Calculus.Schauder.DifferenceCalculus
 
 /-! The normalized nonlinear bootstrap, with only C²,α lower jets assumed. -/
 

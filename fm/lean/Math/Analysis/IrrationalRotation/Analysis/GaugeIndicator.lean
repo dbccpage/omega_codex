@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.rotation.DiagonalGauge
+import Analysis.IrrationalRotation.Rotation.DiagonalGauge
 import Mathlib.MeasureTheory.Function.LpSpace.Indicator
 
 namespace OAI

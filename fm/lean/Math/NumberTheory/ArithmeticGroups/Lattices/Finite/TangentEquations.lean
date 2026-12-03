@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.CharZeroTangent
+import NumberTheory.ArithmeticGroups.Lattices.CharZeroTangent
 
 /-! # Tangent Equations -/
 

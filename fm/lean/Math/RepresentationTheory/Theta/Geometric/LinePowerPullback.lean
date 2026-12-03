@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.PowerPullbackFrames
-import representation_theory.theta.geometric.intrinsic_frame.TransitionUnits
-import representation_theory.theta.geometric.EqualFrameTransitionGluing
+import RepresentationTheory.Theta.Geometric.PowerPullbackFrames
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.TransitionUnits
+import RepresentationTheory.Theta.Geometric.EqualFrameTransitionGluing
 
 /-! # Line Power Pullback -/
 

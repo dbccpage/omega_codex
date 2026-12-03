@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.AffineConstant
-import algebraic_geometry.quotients.finite_descent.OrdinaryCechBase
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineConstant
+import AlgebraicGeometry.Quotients.FiniteDescent.OrdinaryCechBase
 
 /-! # Ordinary Constant -/
 

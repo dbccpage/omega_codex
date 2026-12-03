@@ -1,6 +1,6 @@
-import hierarchy.ProbeStripRowWork
-import hierarchy.ProtocolRAMBatchResources
-import hierarchy.ProtocolRAMRepairHistogram
+import Hierarchy.ProbeStripRowWork
+import Hierarchy.ProtocolRAMBatchResources
+import Hierarchy.ProtocolRAMRepairHistogram
 
 namespace OAI
 /-! # Uniform packet credits, debits and broadcasts at a fixed alphabet and arity -/

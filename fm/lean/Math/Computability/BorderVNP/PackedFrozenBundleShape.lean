@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBundleGeometryHeaders
-import computability.border_vnp.PackedBottomWiredSite
-import computability.border_vnp.PackedSeedCoreChoices
+import Computability.BorderVNP.PackedBundleGeometryHeaders
+import Computability.BorderVNP.PackedBottomWiredSite
+import Computability.BorderVNP.PackedSeedCoreChoices
 
 /-! # Six scalar sort fields for an original verifier slab -/
 

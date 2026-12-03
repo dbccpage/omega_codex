@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.TensorPreparation
-import computability.quantum_factoring.CompletedOrderSlots
+import Computability.QuantumFactoring.TensorPreparation
+import Computability.QuantumFactoring.CompletedOrderSlots
 
 namespace OAI
 

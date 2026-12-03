@@ -1,4 +1,4 @@
-import analysis.sphere_isometry.DiameterBounds
+import Analysis.SphereIsometry.DiameterBounds
 import Mathlib.Analysis.Normed.Module.Convex
 
 namespace OAI

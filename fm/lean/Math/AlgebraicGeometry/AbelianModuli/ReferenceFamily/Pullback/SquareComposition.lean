@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.pullback.SquareFrames
-import algebraic_geometry.abelian_moduli.reference_family.frame.ChainComposition
+import RepresentationTheory.Theta.Geometric.Pullback.SquareFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Frame.ChainComposition
 
 /-! # Square Composition -/
 

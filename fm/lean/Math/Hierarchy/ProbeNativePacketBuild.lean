@@ -1,6 +1,6 @@
-import hierarchy.ProbeNativePacketRows
-import hierarchy.ProbeNativeBatchFunds
-import hierarchy.ProtocolRAMPortPadding
+import Hierarchy.ProbeNativePacketRows
+import Hierarchy.ProbeNativeBatchFunds
+import Hierarchy.ProtocolRAMPortPadding
 
 namespace OAI
 /-! # Recover the chosen packet and all its signed width fields from a committed row -/

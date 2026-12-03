@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.IncrementDerivativeBound
+import Analysis.CircleDomains.Sobolev.IncrementDerivativeBound
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 namespace OAI

@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AllocatedDensitySourceFamily
+import Combinatorics.Progressions.Probability.AllocatedDensitySourceFamily
 
 namespace OAI
 

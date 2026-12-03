@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.WedgeMean
-import analysis.circle_domains.selection.ShiftedStaircase
+import Analysis.CircleDomains.Selection.WedgeMean
+import Analysis.CircleDomains.Selection.ShiftedStaircase
 
 namespace OAI
 

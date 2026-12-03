@@ -1,6 +1,6 @@
-import computability.vpvnp.EvaluatorBinaryMachine
-import computability.vpvnp.EvaluatorProgramInputBounds
-import computability.vpvnp.RAMTapeRoutineTotalPorts
+import Computability.VPVNP.EvaluatorBinaryMachine
+import Computability.VPVNP.EvaluatorProgramInputBounds
+import Computability.VPVNP.RAMTapeRoutineTotalPorts
 
 /-!
 # Stopping time and space for the complete binary evaluator

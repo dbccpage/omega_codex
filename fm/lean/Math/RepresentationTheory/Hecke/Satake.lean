@@ -1,5 +1,5 @@
-import representation_theory.hecke.Coefficients
-import representation_theory.hecke.DoubleCoset
+import RepresentationTheory.Hecke.Coefficients
+import RepresentationTheory.Hecke.DoubleCoset
 
 /-! # Satake -/
 

@@ -1,4 +1,4 @@
-import analysis.product_spaces.WeakNullity
+import Analysis.ProductSpaces.WeakNullity
 
 namespace OAI
 

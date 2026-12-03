@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.FrobeniusFiniteLength
+import RingTheory.Multiplicity.FrobeniusFiniteLength
 
 namespace OAI
 

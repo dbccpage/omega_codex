@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.HeavyPlateCover
-import measure_theory.falconer.radial.FinitePlateException
+import MeasureTheory.Falconer.Radial.HeavyPlateCover
+import MeasureTheory.Falconer.Radial.FinitePlateException
 
 namespace OAI
 

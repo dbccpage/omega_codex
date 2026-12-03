@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.NumericalGramPrescriptions
+import Combinatorics.HadwigerCounterexample.NumericalGramPrescriptions
 
 namespace OAI
 

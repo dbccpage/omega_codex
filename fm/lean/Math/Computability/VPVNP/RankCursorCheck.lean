@@ -1,7 +1,7 @@
-import computability.vpvnp.RankCursorPorts
-import computability.vpvnp.RankCursorLoop
-import computability.vpvnp.SliceArithmeticZero
-import computability.vpvnp.SliceArithmeticCallClear
+import Computability.VPVNP.RankCursorPorts
+import Computability.VPVNP.RankCursorLoop
+import Computability.VPVNP.SliceArithmeticZero
+import Computability.VPVNP.SliceArithmeticCallClear
 
 /-! # Checking one Schur coefficient and rolling the rank registers
 

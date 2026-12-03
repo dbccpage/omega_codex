@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.analysis.SquarefreeRieszKernel
-import number_theory.joint_dickman.analysis.ZetaContourBounds
-import number_theory.joint_dickman.analysis.RieszDenominatorBounds
+import NumberTheory.JointDickman.Analysis.SquarefreeRieszKernel
+import NumberTheory.JointDickman.Analysis.ZetaContourBounds
+import NumberTheory.JointDickman.Analysis.RieszDenominatorBounds
 
 namespace OAI
 

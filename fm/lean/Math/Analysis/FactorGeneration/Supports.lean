@@ -2,7 +2,7 @@ import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 import Mathlib.Analysis.InnerProductSpace.LinearMap
 import Mathlib.Analysis.Normed.Operator.Extend
 import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.PosPart.Basic
-import analysis.factor_generation.ProjectionLimits
+import Analysis.FactorGeneration.ProjectionLimits
 
 namespace OAI
 

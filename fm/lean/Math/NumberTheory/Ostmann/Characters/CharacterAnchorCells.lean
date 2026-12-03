@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.RichAnchorCell
-import number_theory.ostmann.characters.CharacterMeanRotation
+import NumberTheory.Ostmann.Construction.RichAnchorCell
+import NumberTheory.Ostmann.Characters.CharacterMeanRotation
 
 namespace OAI
 

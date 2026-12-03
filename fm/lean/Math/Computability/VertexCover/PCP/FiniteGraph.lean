@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.pcp.ExpanderFamily
-import computability.vertex_cover.pcp.GraphGap
-import computability.vertex_cover.pcp.InitialGraph
+import Computability.VertexCover.PCP.ExpanderFamily
+import Computability.VertexCover.PCP.GraphGap
+import Computability.VertexCover.PCP.InitialGraph
 
 namespace OAI
 

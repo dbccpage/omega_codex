@@ -1,6 +1,6 @@
-import hierarchy.DescentHostRosterOrder
-import hierarchy.DescentHaloPackedGather
-import hierarchy.DescentSortedRosterPadding
+import Hierarchy.DescentHostRosterOrder
+import Hierarchy.DescentHaloPackedGather
+import Hierarchy.DescentSortedRosterPadding
 
 namespace OAI
 /-! Embedding the old physical population into the dated host rectangle preserves the entire four-hop rotor. -/

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.unimodular_percolation.Main
-import probability.unimodular_percolation.encounter.NearestMass
-import probability.unimodular_percolation.encounter.Transport
+import Probability.UnimodularPercolation.Main
+import Probability.UnimodularPercolation.Encounter.NearestMass
+import Probability.UnimodularPercolation.Encounter.Transport
 
 namespace OAI
 

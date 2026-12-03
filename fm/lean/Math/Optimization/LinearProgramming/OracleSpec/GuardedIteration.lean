@@ -1,4 +1,4 @@
-import optimization.linear_programming.oracle_spec.PolynomialFuel
+import Optimization.LinearProgramming.OracleSpec.PolynomialFuel
 
 /-! An input-dependent bound on reachable intermediate words suffices: the physical
 program checks the cap before running another elementary state transition. -/

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistorySelectedRootFlagErrorNumerics
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedRootFlagErrorNumerics
 
 namespace OAI
 

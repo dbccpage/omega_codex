@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryTerminalResolution
+import Algebra.Finitistic.Ordinary.OrdinaryTerminalResolution
 import Mathlib.Algebra.Homology.HomologicalComplex
 import Mathlib.Algebra.Category.ModuleCat.Projective
 import Mathlib.Algebra.Category.ModuleCat.Abelian

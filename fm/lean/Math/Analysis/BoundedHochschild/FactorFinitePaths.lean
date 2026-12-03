@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.bounded_hochschild.FreeHaarFamilies
+import Analysis.BoundedHochschild.FreeHaarFamilies
 
 namespace OAI
 

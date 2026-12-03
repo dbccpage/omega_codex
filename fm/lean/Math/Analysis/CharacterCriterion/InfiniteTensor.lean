@@ -1,4 +1,4 @@
-import analysis.character_criterion.TensorComparison
+import Analysis.CharacterCriterion.TensorComparison
 
 namespace OAI
 

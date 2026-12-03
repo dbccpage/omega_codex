@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.entropy.FutureBlockInformation
-import number_theory.duke_prime_degree.geometry.KernelTransport
-import number_theory.prime_packets.LeafSupport
+import NumberTheory.DukePrimeDegree.Entropy.FutureBlockInformation
+import NumberTheory.DukePrimeDegree.Geometry.KernelTransport
+import NumberTheory.PrimePackets.LeafSupport
 
 namespace OAI
 

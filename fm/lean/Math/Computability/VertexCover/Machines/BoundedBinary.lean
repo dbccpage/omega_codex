@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.pcp.PoweringMoment
-import computability.vertex_cover.machines.ListIndex
+import Computability.VertexCover.PCP.PoweringMoment
+import Computability.VertexCover.Machines.ListIndex
 
 namespace OAI
 

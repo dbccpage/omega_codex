@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.PolynomialCurveTransport
-import number_theory.quaternion.arithmetic.SpecialLinear
+import NumberTheory.Quaternion.Arithmetic.PolynomialCurveTransport
+import NumberTheory.Quaternion.Arithmetic.SpecialLinear
 
 /-! # Special Linear Adeles -/
 

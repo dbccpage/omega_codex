@@ -1,4 +1,4 @@
-import algebra.depth_five.BalancedSchedule
+import Algebra.DepthFive.BalancedSchedule
 
 namespace OAI
 

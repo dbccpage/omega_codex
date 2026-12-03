@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.estimates.CanonicalCutoffWave
+import Geometry.SmoothYau.Estimates.CanonicalCutoffWave
 
 namespace OAI
 

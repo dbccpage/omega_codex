@@ -1,4 +1,4 @@
-import analysis.pure_infiniteness.FiniteUltrapowerSaturation
+import Analysis.PureInfiniteness.FiniteUltrapowerSaturation
 
 namespace OAI
 

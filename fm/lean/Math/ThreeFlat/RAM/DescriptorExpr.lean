@@ -1,4 +1,4 @@
-import three_flat.ram.DeterministicBlock
+import ThreeFlat.RAM.DeterministicBlock
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.Algebra.BigOperators.Fin
 

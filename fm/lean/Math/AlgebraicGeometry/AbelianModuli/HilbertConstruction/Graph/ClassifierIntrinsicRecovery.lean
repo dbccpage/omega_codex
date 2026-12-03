@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.BaseChangeEmbedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.FamilyGroupOperations
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ClosedFamilyIntrinsicPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.fixed_dimension.Family
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.BaseChangeEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.FamilyGroupOperations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ClosedFamilyIntrinsicPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FixedDimension.Family
 
 /-! # Classifier Intrinsic Recovery -/
 

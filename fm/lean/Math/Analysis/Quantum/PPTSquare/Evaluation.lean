@@ -1,5 +1,5 @@
-import analysis.quantum.ppt_square.Recurrence
-import analysis.quantum.ppt_square.EigenRows
+import Analysis.Quantum.PPTSquare.Recurrence
+import Analysis.Quantum.PPTSquare.EigenRows
 
 namespace OAI
 

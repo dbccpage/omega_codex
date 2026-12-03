@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveEvaluatorAction
-import computability.vpvnp.LiveEvaluatorRAMScheduleData
+import Computability.VPVNP.LiveEvaluatorAction
+import Computability.VPVNP.LiveEvaluatorRAMScheduleData
 
 /-!
 # Semantics of all noninitial calls of one live evaluator group

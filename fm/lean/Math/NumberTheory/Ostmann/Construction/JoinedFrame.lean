@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.CanonicalFrame
-import number_theory.ostmann.construction.JoinedRemaining
-import number_theory.ostmann.construction.PivotFrequencyReindex
+import NumberTheory.Ostmann.Construction.CanonicalFrame
+import NumberTheory.Ostmann.Construction.JoinedRemaining
+import NumberTheory.Ostmann.Construction.PivotFrequencyReindex
 
 namespace OAI
 

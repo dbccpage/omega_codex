@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousCommutatorDecay
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousCommutatorDecay
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.MeasureTheory.Integral.Prod
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.ResidualAvoidance
-import algebraic_geometry.intersection_theory.projection_formula.finite.ResidueDegree
-import algebraic_geometry.intersection_theory.projection_formula.PushforwardComposition
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ResidualAvoidance
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.ResidueDegree
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PushforwardComposition
 
 /-! # Codimension -/
 

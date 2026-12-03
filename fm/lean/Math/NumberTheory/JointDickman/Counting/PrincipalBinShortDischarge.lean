@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.amplification.CenteredBinSpectral
-import number_theory.joint_dickman.counting.ShortAffineLimit
-import number_theory.joint_dickman.counting.ShortAffineBudget
-import number_theory.joint_dickman.amplification.HalfArithmetic
+import NumberTheory.JointDickman.Amplification.CenteredBinSpectral
+import NumberTheory.JointDickman.Counting.ShortAffineLimit
+import NumberTheory.JointDickman.Counting.ShortAffineBudget
+import NumberTheory.JointDickman.Amplification.HalfArithmetic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.PeriodDuality
-import algebraic_geometry.hodge_conjecture.cm_variety.RationalAlgebraic
+import AlgebraicGeometry.HodgeConjecture.CMVariety.PeriodDuality
+import AlgebraicGeometry.HodgeConjecture.CMVariety.RationalAlgebraic
 
 /-! # Rational Periods -/
 

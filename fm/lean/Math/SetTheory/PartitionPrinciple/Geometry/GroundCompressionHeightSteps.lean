@@ -1,6 +1,6 @@
-import set_theory.partition_principle.geometry.GroundBatchHeightGraphs
-import set_theory.partition_principle.geometry.HeightColumnBoundLaws
-import set_theory.partition_principle.transfinite.GroundInitialCompressionHistory
+import SetTheory.PartitionPrinciple.Geometry.GroundBatchHeightGraphs
+import SetTheory.PartitionPrinciple.Geometry.HeightColumnBoundLaws
+import SetTheory.PartitionPrinciple.Transfinite.GroundInitialCompressionHistory
 
 namespace OAI
 

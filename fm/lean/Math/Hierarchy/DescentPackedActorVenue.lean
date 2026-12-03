@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedOwnerWord
-import hierarchy.DescentPackedActorPack
-import hierarchy.DescentPackedTypedHead
+import Hierarchy.DescentPackedOwnerWord
+import Hierarchy.DescentPackedActorPack
+import Hierarchy.DescentPackedTypedHead
 
 namespace OAI
 /-! # The resolved relative venue of each original tape site -/

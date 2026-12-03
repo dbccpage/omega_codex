@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.RegularThomRelative
-import algebraic_geometry.complex_multiplication.TransportedNormalCoclass
+import AlgebraicGeometry.ComplexMultiplication.Reference.RegularThomRelative
+import AlgebraicGeometry.ComplexMultiplication.TransportedNormalCoclass
 
 /-! # Regular Thom Section -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedWalshCalendarInput
+import Hierarchy.DescentPackedWalshCalendarInput
 
 namespace OAI
 /-! # Measured packed reset columns execute the canonical basis estimator in the same memory -/

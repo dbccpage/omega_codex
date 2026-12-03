@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.OrderedCechZeroCycles
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedCechZeroCycles
 
 /-! # Empty Support Cycle Evaluation -/
 

@@ -1,4 +1,4 @@
-import geometry.hirsch.Rays
+import Geometry.Hirsch.Rays
 
 noncomputable section
 

@@ -1,6 +1,6 @@
-import combinatorics.second_neighborhood.Reduction
-import combinatorics.second_neighborhood.Pruning
-import combinatorics.second_neighborhood.ExtremalContradiction
+import Combinatorics.SecondNeighborhood.Reduction
+import Combinatorics.SecondNeighborhood.Pruning
+import Combinatorics.SecondNeighborhood.ExtremalContradiction
 
 namespace OAI
 

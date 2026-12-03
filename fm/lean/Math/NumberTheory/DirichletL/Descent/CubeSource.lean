@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.SecondSourceTuples
+import NumberTheory.DirichletL.Descent.SecondSourceTuples
 
 namespace OAI
 

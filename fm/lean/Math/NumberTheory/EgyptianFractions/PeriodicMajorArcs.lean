@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.MinorArcApproximation
+import NumberTheory.EgyptianFractions.MinorArcApproximation
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.SmoothRelativeNeighborhoods
-import arithmetic_geometry.descent.cm_variety.ComposedSmoothCharts
+import ArithmeticGeometry.Descent.CMVariety.SmoothRelativeNeighborhoods
+import ArithmeticGeometry.Descent.CMVariety.ComposedSmoothCharts
 
 /-! # Relative Point Openness -/
 

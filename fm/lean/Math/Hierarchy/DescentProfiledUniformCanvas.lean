@@ -1,5 +1,5 @@
-import hierarchy.DescentProfiledResetArea
-import hierarchy.DescentRegisteredPackingWidth
+import Hierarchy.DescentProfiledResetArea
+import Hierarchy.DescentRegisteredPackingWidth
 
 namespace OAI
 /-! The original reset Canvas has one address aperture for all calibrated tails. -/

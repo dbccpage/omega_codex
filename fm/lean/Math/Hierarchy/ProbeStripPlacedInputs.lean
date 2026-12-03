@@ -1,5 +1,5 @@
-import hierarchy.ProbeStripPrefixBatch
-import hierarchy.ProbeStripPortBoard
+import Hierarchy.ProbeStripPrefixBatch
+import Hierarchy.ProbeStripPortBoard
 
 namespace OAI
 /-! # Operand bounds after placement of a padded strip -/

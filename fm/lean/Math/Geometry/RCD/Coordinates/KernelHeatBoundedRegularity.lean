@@ -1,5 +1,5 @@
-import geometry.rcd.heat.KernelHeatL2Representation
-import geometry.rcd.heat.BoundedHeatOrder
+import Geometry.RCD.Heat.KernelHeatL2Representation
+import Geometry.RCD.Heat.BoundedHeatOrder
 
 namespace OAI
 

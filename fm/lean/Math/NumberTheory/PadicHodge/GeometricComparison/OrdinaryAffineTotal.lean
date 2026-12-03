@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.OrdinarySection
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.Iso
-import number_theory.padic_hodge.geometric_comparison.affine.OpenProductPreservation
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.ProductBicomplex
-import number_theory.padic_hodge.geometric_comparison.integral_cech.CechQuotientTotal
+import NumberTheory.PadicHodge.GeometricComparison.OrdinarySection
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.Iso
+import NumberTheory.PadicHodge.GeometricComparison.Affine.OpenProductPreservation
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.ProductBicomplex
+import NumberTheory.PadicHodge.GeometricComparison.IntegralCech.CechQuotientTotal
 
 /-! # Ordinary Affine Total -/
 

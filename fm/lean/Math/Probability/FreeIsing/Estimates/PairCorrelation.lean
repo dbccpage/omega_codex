@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.FreeLawStationarity
-import probability.free_ising.trees.RootCorrelation
-import probability.free_ising.trees.Transitivity
+import Probability.FreeIsing.Estimates.FreeLawStationarity
+import Probability.FreeIsing.Trees.RootCorrelation
+import Probability.FreeIsing.Trees.Transitivity
 
 namespace OAI
 

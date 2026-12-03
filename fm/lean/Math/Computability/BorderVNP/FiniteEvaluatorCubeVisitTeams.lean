@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorCubeVisits
-import computability.border_vnp.FiniteDiagonalCubeTerms
-import computability.border_vnp.DiagonalTallyPacketRecipe
+import Computability.BorderVNP.FiniteEvaluatorCubeVisits
+import Computability.BorderVNP.FiniteDiagonalCubeTerms
+import Computability.BorderVNP.DiagonalTallyPacketRecipe
 
 /-! # The full cube product from actual ordered team vertex lists -/
 

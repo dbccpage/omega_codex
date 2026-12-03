@@ -1,6 +1,6 @@
-import three_flat.ram.HistoryStageJoinTariff
-import three_flat.ram.HistoryStageArmResources
-import three_flat.diagonal.HistoryStageCharges
+import ThreeFlat.RAM.HistoryStageJoinTariff
+import ThreeFlat.RAM.HistoryStageArmResources
+import ThreeFlat.Diagonal.HistoryStageCharges
 
 namespace OAI
 /-! # Instruction costs of a selected stage and its ancestors -/

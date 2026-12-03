@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.GoodShiftCohomology
-import algebraic_geometry.cycle_class.thom.immersion.SheafPurity
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.GoodShiftCohomology
+import AlgebraicGeometry.CycleClass.Thom.Immersion.SheafPurity
 
 /-! # Good Shift -/
 

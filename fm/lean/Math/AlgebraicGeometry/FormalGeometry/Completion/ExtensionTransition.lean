@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.ExtPushout
+import AlgebraicGeometry.FormalGeometry.Completion.ExtPushout
 
 /-! # Extension Transition -/
 

@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.budget.Blocks
+import Geometry.Convex.GeneralMahler.Budget.Blocks
 
 namespace OAI
 /-! Frame decomposition of layer functionals. -/

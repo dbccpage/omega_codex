@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.PreparedRelativeFinalPower
-import combinatorics.progressions.sampling.PrecenterForecastNativePartners
-import combinatorics.progressions.sampling.PreparedCenteredShortForecastProductiveGoodModel
+import Combinatorics.Progressions.Estimates.PreparedRelativeFinalPower
+import Combinatorics.Progressions.Sampling.PrecenterForecastNativePartners
+import Combinatorics.Progressions.Sampling.PreparedCenteredShortForecastProductiveGoodModel
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.EntropyPrice
+import Computability.MultitapeWeakETH.EntropyPrice
 import Mathlib.Data.Nat.Bitwise
 
 /-! # The individual and total rates of the retained payload bits -/

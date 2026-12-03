@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.pcp.CompletedSampling
+import Computability.MinUncut.PCP.CompletedSampling
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.SelectedCenteringIdentity
-import number_theory.two_point.walks.SelectedRawLowerBound
+import NumberTheory.TwoPoint.Walks.SelectedCenteringIdentity
+import NumberTheory.TwoPoint.Walks.SelectedRawLowerBound
 
 namespace OAI
 

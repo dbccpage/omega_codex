@@ -1,10 +1,10 @@
-import computability.vpvnp.PairTerminalLayout
-import computability.vpvnp.PairTraversalControllerOrdinal
-import computability.vpvnp.PairTerminalSelectedHeaders
-import computability.vpvnp.PairSimulationTerminalProgram
-import computability.vpvnp.CompressorBlockCapacity
-import computability.vpvnp.LiveCompressedPairHandoff
-import computability.vpvnp.LiveProgramCompressedPairPaths
+import Computability.VPVNP.PairTerminalLayout
+import Computability.VPVNP.PairTraversalControllerOrdinal
+import Computability.VPVNP.PairTerminalSelectedHeaders
+import Computability.VPVNP.PairSimulationTerminalProgram
+import Computability.VPVNP.CompressorBlockCapacity
+import Computability.VPVNP.LiveCompressedPairHandoff
+import Computability.VPVNP.LiveProgramCompressedPairPaths
 
 /-!
 # Resource bounds for the packed physical terminal directory

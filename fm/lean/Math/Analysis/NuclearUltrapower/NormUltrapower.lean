@@ -1,6 +1,6 @@
-import analysis.nuclear_ultrapower.Model
-import analysis.nuclear_ultrapower.TensorGap
-import analysis.nuclear_ultrapower.VariableUltraproduct
+import Analysis.NuclearUltrapower.Model
+import Analysis.NuclearUltrapower.TensorGap
+import Analysis.NuclearUltrapower.VariableUltraproduct
 
 namespace OAI
 

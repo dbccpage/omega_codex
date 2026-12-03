@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.stable.CanonicalCosyzygy
-import algebra.auslander_reiten.complete.ProjectiveCompleteResolution
+import Algebra.AuslanderReiten.Stable.CanonicalCosyzygy
+import Algebra.AuslanderReiten.Complete.ProjectiveCompleteResolution
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.SupportedExtension
-import analysis.differential_forms.manifold.ManifoldGluing
+import Analysis.DifferentialForms.Manifold.SupportedExtension
+import Analysis.DifferentialForms.Manifold.ManifoldGluing
 
 /-! # Partition Patch -/
 

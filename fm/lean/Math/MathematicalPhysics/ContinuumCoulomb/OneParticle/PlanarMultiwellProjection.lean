@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarMultiwellScale
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarMultiwellScale
 
 namespace OAI
 

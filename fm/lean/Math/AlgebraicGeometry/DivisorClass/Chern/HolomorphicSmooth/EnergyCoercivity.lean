@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.EnergyContinuousExt
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.EnergyContinuousExt
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 
 /-! # Energy Coercivity -/

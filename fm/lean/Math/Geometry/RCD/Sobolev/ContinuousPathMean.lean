@@ -1,4 +1,4 @@
-import analysis.rcd_heat.CDSubplan
+import Analysis.RCDHeat.CDSubplan
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import Mathlib.Topology.Order.ProjIcc
 

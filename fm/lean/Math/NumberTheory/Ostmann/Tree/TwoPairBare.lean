@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.PairSecondMoment
+import NumberTheory.Ostmann.Tree.PairSecondMoment
 
 namespace OAI
 

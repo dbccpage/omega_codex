@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.MeanVisitDensity
-import analysis.circle_domains.probability.CodeHitMeasures
+import Analysis.CircleDomains.Probability.MeanVisitDensity
+import Analysis.CircleDomains.Probability.CodeHitMeasures
 
 namespace OAI
 

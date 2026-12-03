@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.mumford_shah.SobolevAlgebra
+import Analysis.MumfordShah.SobolevAlgebra
 
 namespace OAI
 

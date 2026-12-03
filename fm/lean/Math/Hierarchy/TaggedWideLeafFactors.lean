@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideLeafFiniteSums
+import Hierarchy.TaggedWideLeafFiniteSums
 
 namespace OAI
 /-! # Summing the paid cuts, private endpoint tests and decoded output -/

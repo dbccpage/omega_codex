@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.FullSplittingCoordinates
-import geometry.rcd.coordinates.RegularLargeGoodSets
+import Geometry.RCD.Coordinates.FullSplittingCoordinates
+import Geometry.RCD.Coordinates.RegularLargeGoodSets
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.LearningPool
-import optimization.linear_programming.price_game.LearningBits
+import Optimization.LinearProgramming.PriceGame.LearningPool
+import Optimization.LinearProgramming.PriceGame.LearningBits
 
 /-! A common rational grid for every expert fed to every adaptive trial. -/
 

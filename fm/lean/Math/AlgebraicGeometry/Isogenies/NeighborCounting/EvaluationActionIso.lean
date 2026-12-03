@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.ConstructedEvaluation
-import algebraic_geometry.isogenies.neighbor_counting.PointDataSpecialization
+import AlgebraicGeometry.Isogenies.NeighborCounting.ConstructedEvaluation
+import AlgebraicGeometry.Isogenies.NeighborCounting.PointDataSpecialization
 
 /-! # Evaluation Action Iso -/
 

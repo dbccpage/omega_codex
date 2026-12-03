@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBottomBoxCharges
+import Computability.BorderVNP.PackedBottomBoxCharges
 
 /-! # The transmitted private bit string of an original grid site
 

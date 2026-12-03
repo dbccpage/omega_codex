@@ -1,6 +1,6 @@
-import probability.free_ising.brownian.PosteriorBareResponse
-import probability.free_ising.critical.CanonicalResponse
-import probability.free_ising.gaussian.TreeResponseObservedPosterior
+import Probability.FreeIsing.Brownian.PosteriorBareResponse
+import Probability.FreeIsing.Critical.CanonicalResponse
+import Probability.FreeIsing.Gaussian.TreeResponseObservedPosterior
 
 namespace OAI
 

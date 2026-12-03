@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.localization.ConditionalWellDefined
-import probability.sk_gap.localization.ConditionalHessianLaw
-import probability.sk_gap.gaussian.GaussianTiltMass
+import Probability.SKGap.Localization.ConditionalWellDefined
+import Probability.SKGap.Localization.ConditionalHessianLaw
+import Probability.SKGap.Gaussian.GaussianTiltMass
 
 namespace OAI
 

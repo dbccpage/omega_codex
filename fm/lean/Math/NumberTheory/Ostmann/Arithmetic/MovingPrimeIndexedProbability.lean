@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingSampledIndexedProbability
+import NumberTheory.Ostmann.Arithmetic.MovingSampledIndexedProbability
 
 namespace OAI
 

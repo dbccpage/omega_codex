@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
-import number_theory.ostmann.supply.PrimeSubsetProducts
+import NumberTheory.Ostmann.Supply.PrimeSubsetProducts
 
 namespace OAI
 

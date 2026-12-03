@@ -1,5 +1,5 @@
-import hierarchy.GridReceiverHardware
-import hierarchy.TraceReceiverScheduledSource
+import Hierarchy.GridReceiverHardware
+import Hierarchy.TraceReceiverScheduledSource
 
 namespace OAI
 /-! # The padded hardware of the complete receiving program -/

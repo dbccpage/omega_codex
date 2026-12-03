@@ -1,4 +1,4 @@
-import number_theory.zeta_five.identities.WeightedPNT
+import NumberTheory.ZetaFive.Identities.WeightedPNT
 
 namespace OAI
 

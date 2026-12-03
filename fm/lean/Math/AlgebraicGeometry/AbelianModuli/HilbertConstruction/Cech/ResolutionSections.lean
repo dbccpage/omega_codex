@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.GlobalAugmentationExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.InjectiveBicomplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.GlobalAugmentationExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.InjectiveBicomplex
 
 /-! # Resolution Sections -/
 

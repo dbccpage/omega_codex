@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.ProperEventuallyFiberSubset
+import Analysis.SymmetricDomains.ProperEventuallyFiberSubset
 
 namespace OAI
 

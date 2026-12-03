@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.TrimmedCircleSamplingGraph
-import analysis.irrational_rotation.sampling.CircleSamplingGraph
-import analysis.irrational_rotation.analysis.RationalGraphRatioCaps
-import analysis.irrational_rotation.sampling.RationalGraphSampling
+import Analysis.IrrationalRotation.Model.TrimmedCircleSamplingGraph
+import Analysis.IrrationalRotation.Sampling.CircleSamplingGraph
+import Analysis.IrrationalRotation.Analysis.RationalGraphRatioCaps
+import Analysis.IrrationalRotation.Sampling.RationalGraphSampling
 
 namespace OAI
 

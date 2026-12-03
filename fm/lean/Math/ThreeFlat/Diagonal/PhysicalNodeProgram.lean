@@ -1,10 +1,10 @@
-import three_flat.diagonal.PhysicalNodeTape
-import three_flat.diagonal.NavigationScalar
-import three_flat.diagonal.NavigationCountedLoop
-import three_flat.diagonal.PhysicalNodeBankLayout
-import three_flat.diagonal.NavigationArchiveFields
-import three_flat.ram.NavigationNodeRows
-import three_flat.ram.PackedStageArchive
+import ThreeFlat.Diagonal.PhysicalNodeTape
+import ThreeFlat.Diagonal.NavigationScalar
+import ThreeFlat.Diagonal.NavigationCountedLoop
+import ThreeFlat.Diagonal.PhysicalNodeBankLayout
+import ThreeFlat.Diagonal.NavigationArchiveFields
+import ThreeFlat.RAM.NavigationNodeRows
+import ThreeFlat.RAM.PackedStageArchive
 
 namespace OAI
 /-! # Native chronological node registers and their compact sixteen-word stage headers -/

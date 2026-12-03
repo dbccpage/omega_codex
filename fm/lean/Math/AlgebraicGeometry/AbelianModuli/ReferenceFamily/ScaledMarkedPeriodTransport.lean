@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.IntrinsicPeriodHodgeStructure
-import algebraic_geometry.abelian_moduli.reference_family.marked.ActionTransport
-import algebraic_geometry.abelian_moduli.reference_family.marked.HermitianTransport
-import algebraic_geometry.abelian_moduli.reference_family.HodgeInverse
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicPeriodHodgeStructure
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Marked.ActionTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Marked.HermitianTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HodgeInverse
 
 /-! # Scaled Marked Period Transport -/
 

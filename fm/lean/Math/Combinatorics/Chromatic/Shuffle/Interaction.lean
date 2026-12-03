@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.ExtendPolynomial
-import combinatorics.chromatic.shuffle.TaylorSCoeffHomogeneous
+import Combinatorics.Chromatic.Shuffle.ExtendPolynomial
+import Combinatorics.Chromatic.Shuffle.TaylorSCoeffHomogeneous
 
 namespace OAI
 

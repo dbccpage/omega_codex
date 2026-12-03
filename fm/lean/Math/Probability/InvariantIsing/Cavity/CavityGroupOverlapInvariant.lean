@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavitySpectralStabilizer
-import probability.invariant_ising.cavity.CavityQuadraticCompression
-import probability.invariant_ising.cavity.CavityProjectionGeometry
+import Probability.InvariantIsing.Cavity.CavitySpectralStabilizer
+import Probability.InvariantIsing.Cavity.CavityQuadraticCompression
+import Probability.InvariantIsing.Cavity.CavityProjectionGeometry
 
 namespace OAI
 

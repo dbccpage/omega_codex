@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.velocity_detection.MildScalar
-import mathematical_physics.navier_stokes.velocity_detection.TailSpaceContDiffPartialDInfty
-import mathematical_physics.navier_stokes.velocity_detection.WeakVolterraIntegrableCausal
+import MathematicalPhysics.NavierStokes.VelocityDetection.MildScalar
+import MathematicalPhysics.NavierStokes.VelocityDetection.TailSpaceContDiffPartialDInfty
+import MathematicalPhysics.NavierStokes.VelocityDetection.WeakVolterraIntegrableCausal
 
 namespace OAI
 

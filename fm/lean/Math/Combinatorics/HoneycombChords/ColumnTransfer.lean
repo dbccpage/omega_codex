@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.PlanarDiagrams
+import Combinatorics.HoneycombChords.PlanarDiagrams
 
 namespace OAI
 

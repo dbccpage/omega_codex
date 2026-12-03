@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.ComponentUniformization
-import number_theory.arithmetic_groups.lattices.IntegralLattice
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ComponentUniformization
+import NumberTheory.ArithmeticGroups.Lattices.IntegralLattice
 import Mathlib.LinearAlgebra.Matrix.BilinearForm
 import Mathlib.Topology.Algebra.Module.Star
 

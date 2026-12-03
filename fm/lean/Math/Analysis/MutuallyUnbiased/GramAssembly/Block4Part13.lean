@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.gram_assembly.Block4Data
-import analysis.mutually_unbiased.gram_assembly.Block4Part12
+import Analysis.MutuallyUnbiased.GramAssembly.Block4Data
+import Analysis.MutuallyUnbiased.GramAssembly.Block4Part12
 
 namespace OAI
 

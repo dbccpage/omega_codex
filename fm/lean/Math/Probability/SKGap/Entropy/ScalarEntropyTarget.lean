@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.entropy.EntropyTransport
-import probability.sk_gap.entropy.EntropyEll
+import Probability.SKGap.Entropy.EntropyTransport
+import Probability.SKGap.Entropy.EntropyEll
 
 namespace OAI
 

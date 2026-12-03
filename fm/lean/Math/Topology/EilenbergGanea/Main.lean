@@ -1,6 +1,6 @@
-import topology.eilenberg_ganea.Dimension
-import topology.eilenberg_ganea.CubicalCover
-import algebraic_topology.cw_complex.Presentation
+import Topology.EilenbergGanea.Dimension
+import Topology.EilenbergGanea.CubicalCover
+import AlgebraicTopology.CWComplex.Presentation
 
 namespace OAI
 

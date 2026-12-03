@@ -1,6 +1,6 @@
-import analysis.nonexpansive.TreeProducer
-import analysis.nonexpansive.TreeFiniteWitness
-import analysis.nonexpansive.BranchContradiction
+import Analysis.Nonexpansive.TreeProducer
+import Analysis.Nonexpansive.TreeFiniteWitness
+import Analysis.Nonexpansive.BranchContradiction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.PhysicalLineFubini
+import Analysis.CircleDomains.Probability.PhysicalLineFubini
 import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 
 namespace OAI

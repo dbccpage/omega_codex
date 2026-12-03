@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.RegisterEncoded
+import Computability.QuantumFactoring.RegisterEncoded
 
 namespace OAI
 

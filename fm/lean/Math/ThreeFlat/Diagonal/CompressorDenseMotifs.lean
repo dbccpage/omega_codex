@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorMotifBlocks
+import ThreeFlat.Diagonal.CompressorMotifBlocks
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

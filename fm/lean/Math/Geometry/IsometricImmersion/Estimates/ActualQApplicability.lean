@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.coordinates.ActualReferenceSegment
-import geometry.isometric_immersion.estimates.ActualQPointBounds
+import Geometry.IsometricImmersion.Coordinates.ActualReferenceSegment
+import Geometry.IsometricImmersion.Estimates.ActualQPointBounds
 
 namespace OAI
 

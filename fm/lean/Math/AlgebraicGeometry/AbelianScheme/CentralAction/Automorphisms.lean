@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.central_action.Composition
+import AlgebraicGeometry.AbelianScheme.CentralAction.Composition
 
 /-! # Automorphisms -/
 

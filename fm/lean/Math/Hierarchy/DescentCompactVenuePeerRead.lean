@@ -1,5 +1,5 @@
-import hierarchy.DescentCompactVenuePeers
-import hierarchy.DescentPackedZip
+import Hierarchy.DescentCompactVenuePeers
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 /-! # All three peer slots and the hub flag after compacting the real host directory -/

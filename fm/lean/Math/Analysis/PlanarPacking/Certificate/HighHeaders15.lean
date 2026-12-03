@@ -1,7 +1,7 @@
-import analysis.planar_packing.certificate.KernelValues20
-import analysis.planar_packing.certificate.Powers20
-import analysis.planar_packing.HighRuleBridge
-import analysis.planar_packing.certificate.MomentPowers30
+import Analysis.PlanarPacking.Certificate.KernelValues20
+import Analysis.PlanarPacking.Certificate.Powers20
+import Analysis.PlanarPacking.HighRuleBridge
+import Analysis.PlanarPacking.Certificate.MomentPowers30
 
 namespace OAI
 

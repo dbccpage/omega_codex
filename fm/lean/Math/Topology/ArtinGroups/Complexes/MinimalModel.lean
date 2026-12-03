@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.Initial
-import topology.artin_groups.quivers.LinearMatrix
+import Topology.ArtinGroups.Complexes.Initial
+import Topology.ArtinGroups.Quivers.LinearMatrix
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.foulkes_howe.ShiftInjectivity
-import representation_theory.foulkes_howe.ShiftNilpotence
+import RepresentationTheory.FoulkesHowe.ShiftInjectivity
+import RepresentationTheory.FoulkesHowe.ShiftNilpotence
 
 namespace OAI
 

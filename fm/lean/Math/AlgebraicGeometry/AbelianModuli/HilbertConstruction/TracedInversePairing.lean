@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.InversePairing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.InversePairing
 
 /-! # Traced Inverse Pairing -/
 

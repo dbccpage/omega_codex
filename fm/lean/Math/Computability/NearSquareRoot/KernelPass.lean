@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelColumn
+import Computability.NearSquareRoot.KernelColumn
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.LinearAlgebra.Matrix.Block
 

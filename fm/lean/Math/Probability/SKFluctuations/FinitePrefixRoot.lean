@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_fluctuations.MassResponseJet
-import probability.sk_fluctuations.ResidualGradientBound
+import Probability.SKFluctuations.MassResponseJet
+import Probability.SKFluctuations.ResidualGradientBound
 
 namespace OAI
 

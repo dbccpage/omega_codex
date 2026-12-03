@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularTubeMean
+import MeasureTheory.Falconer.Angular.AngularTubeMean
 
 namespace OAI
 

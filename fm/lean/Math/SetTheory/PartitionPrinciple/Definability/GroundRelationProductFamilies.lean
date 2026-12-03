@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundCountableProducts
+import SetTheory.PartitionPrinciple.Transfinite.GroundCountableProducts
 
 namespace OAI
 

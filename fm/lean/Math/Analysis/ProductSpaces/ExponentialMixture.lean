@@ -1,4 +1,4 @@
-import analysis.product_spaces.ExponentialLaw
+import Analysis.ProductSpaces.ExponentialLaw
 
 namespace OAI
 

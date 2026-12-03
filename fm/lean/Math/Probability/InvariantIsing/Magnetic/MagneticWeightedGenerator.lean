@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticFiniteFourth
+import Probability.InvariantIsing.Magnetic.MagneticFiniteFourth
 
 namespace OAI
 

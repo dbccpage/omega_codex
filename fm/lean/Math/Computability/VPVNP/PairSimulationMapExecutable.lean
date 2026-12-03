@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationMapEntryTable
-import computability.vpvnp.PairSimulationMapEntry
-import computability.vpvnp.PairSimulationEntryWork
+import Computability.VPVNP.PairSimulationMapEntryTable
+import Computability.VPVNP.PairSimulationMapEntry
+import Computability.VPVNP.PairSimulationEntryWork
 
 /-!
 # Native execution of the grouped motif map

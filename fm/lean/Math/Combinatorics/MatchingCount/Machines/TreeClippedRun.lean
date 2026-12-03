@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.sampling.TreeClippedDP
+import Combinatorics.MatchingCount.Sampling.TreeClippedDP
 
 namespace OAI
 

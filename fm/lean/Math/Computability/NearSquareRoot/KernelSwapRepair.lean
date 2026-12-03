@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeSwapSpectrum
-import linear_algebra.finite_fourier.PrimeCyclotomicRepair
+import Computability.NearSquareRoot.InterchangeSwapSpectrum
+import LinearAlgebra.FiniteFourier.PrimeCyclotomicRepair
 
 /-!
 # Full-rate repair for the interchange queries

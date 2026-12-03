@@ -1,4 +1,4 @@
-import dynamics.standard_map.BandComparison
+import Dynamics.StandardMap.BandComparison
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.picard.FaithfulPullbackUnit
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.FaithfulPullbackUnit
 import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 
 /-! # Dominant Line Pullback -/

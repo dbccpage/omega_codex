@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.CachedStepCount
+import Combinatorics.ContingencyTables.Machines.CachedStepCount
 
 namespace OAI
 

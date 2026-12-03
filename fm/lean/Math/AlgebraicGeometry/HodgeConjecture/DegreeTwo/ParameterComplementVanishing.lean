@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.DivisorWinding
-import algebraic_geometry.divisor_class.chern.LocalEquations
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.DivisorWinding
+import AlgebraicGeometry.DivisorClass.Chern.LocalEquations
 
 /-! # Parameter Complement Vanishing -/
 

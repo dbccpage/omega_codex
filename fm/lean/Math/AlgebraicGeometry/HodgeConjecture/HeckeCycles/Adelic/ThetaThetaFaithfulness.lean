@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.ThetaThetaCoordinates
-import algebraic_geometry.hodge_conjecture.hecke_cycles.theta.Fourier
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.ThetaThetaCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Theta.Fourier
 
 /-! # Theta Theta Faithfulness -/
 

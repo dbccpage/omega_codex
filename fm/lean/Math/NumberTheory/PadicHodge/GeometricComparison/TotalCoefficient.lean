@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.TotalCoefficientComposition
-import algebraic_geometry.crystalline.cohomology.finite.TotalComparison
+import NumberTheory.PadicHodge.GeometricComparison.TotalCoefficientComposition
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.TotalComparison
 
 /-! # Total Coefficient -/
 

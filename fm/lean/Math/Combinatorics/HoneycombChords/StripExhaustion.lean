@@ -1,5 +1,5 @@
-import combinatorics.honeycomb_chords.BoundarySystems
-import combinatorics.honeycomb_chords.Bridges
+import Combinatorics.HoneycombChords.BoundarySystems
+import Combinatorics.HoneycombChords.Bridges
 
 namespace OAI
 

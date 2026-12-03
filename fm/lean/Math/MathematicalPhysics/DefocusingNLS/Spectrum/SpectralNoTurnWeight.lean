@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralNoTurnBounds
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNoTurnBounds
 import Mathlib.Analysis.Real.Sqrt
 import Mathlib.Topology.Algebra.Order.Field
 

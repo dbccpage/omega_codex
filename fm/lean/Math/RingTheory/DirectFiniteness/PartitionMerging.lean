@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.CycleFactorization
+import RingTheory.DirectFiniteness.CycleFactorization
 
 namespace OAI
 

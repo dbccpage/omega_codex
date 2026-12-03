@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.WeakFieldCoefficients
+import Analysis.KadisonKastler.WeakFieldCoefficients
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.ConfigurationMeasurableEquiv
+import Analysis.CoulombRadii.FieldAnalysis.ConfigurationMeasurableEquiv
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.sunflower.placement.RuleSites
-import combinatorics.sunflower.Placement
-import combinatorics.sunflower.PlanarInput
+import Combinatorics.Sunflower.Placement.RuleSites
+import Combinatorics.Sunflower.Placement
+import Combinatorics.Sunflower.PlanarInput
 
 /-! The finite planar placement realizes the geometric condition for every anchor rule
 and has a positive global comparison deficit, all in one complex spectral point. -/

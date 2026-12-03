@@ -1,10 +1,10 @@
 import Mathlib.Data.Fin.Tuple.Basic
-import computability.perfect_completeness.algebra.HierarchicalMatrixTable
-import computability.perfect_completeness.algebra.MatrixTriangularFoldingLemmas
-import computability.perfect_completeness.construction.FactoredFunctionsLemmas
-import computability.perfect_completeness.foundations.HierarchicalArrays
-import computability.unique_games.foundations.SamplingLemmas
-import computability.unique_games.foundations.ValueLemmas
+import Computability.PerfectCompleteness.Algebra.HierarchicalMatrixTable
+import Computability.PerfectCompleteness.Algebra.MatrixTriangularFoldingLemmas
+import Computability.PerfectCompleteness.Construction.FactoredFunctionsLemmas
+import Computability.PerfectCompleteness.Foundations.HierarchicalArrays
+import Computability.UniqueGames.Foundations.SamplingLemmas
+import Computability.UniqueGames.Foundations.ValueLemmas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.ManyRelocationDepth
-import linear_algebra.spectral_books.cube_table.CubeCost
+import LinearAlgebra.SpectralBooks.ManyRelocationDepth
+import LinearAlgebra.SpectralBooks.CubeTable.CubeCost
 
 /-! # From finite exterior splits to a coupled relocation inequality
 

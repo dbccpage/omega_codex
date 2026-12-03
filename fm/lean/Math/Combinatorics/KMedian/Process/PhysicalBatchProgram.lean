@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.probability.BernoulliRunProgram
-import combinatorics.k_median.process.PhysicalBatchList
-import combinatorics.k_median.sparse.SparseMixProgram
+import Combinatorics.KMedian.Probability.BernoulliRunProgram
+import Combinatorics.KMedian.Process.PhysicalBatchList
+import Combinatorics.KMedian.Sparse.SparseMixProgram
 
 namespace OAI
 

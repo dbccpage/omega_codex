@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMPaidCatalogueBoard
-import hierarchy.ProtocolRAMBoughtCatalogueImage
-import hierarchy.ProtocolRAMBoughtCatalogueArena
+import Hierarchy.ProtocolRAMPaidCatalogueBoard
+import Hierarchy.ProtocolRAMBoughtCatalogueImage
+import Hierarchy.ProtocolRAMBoughtCatalogueArena
 
 namespace OAI
 /-! # True register ranges of the joined native catalogue at the terminal pass -/

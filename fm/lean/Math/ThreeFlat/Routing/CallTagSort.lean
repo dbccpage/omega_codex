@@ -1,5 +1,5 @@
-import three_flat.routing.BitonicSortNetwork
-import linear_algebra.spectral_books.MultisetCircuit
+import ThreeFlat.Routing.BitonicSortNetwork
+import LinearAlgebra.SpectralBooks.MultisetCircuit
 
 namespace OAI
 /-! # An ordinary tagged switch for short control words

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalNativeCorePaths
+import Computability.BorderVNP.DiagonalNativeCorePaths
 
 /-! # The padded routed domain of the physical private-cell checks -/
 

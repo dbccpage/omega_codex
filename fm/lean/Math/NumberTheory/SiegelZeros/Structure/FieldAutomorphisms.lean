@@ -4,7 +4,7 @@ import Mathlib.Tactic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum.IsSquare
-import number_theory.siegel_zeros.characters.Biquadratic
+import NumberTheory.SiegelZeros.Characters.Biquadratic
 
 namespace OAI
 

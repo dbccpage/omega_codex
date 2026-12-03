@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.DescriptorFiberBad
-import measure_theory.falconer.fourier.JetStateAntipodal
-import measure_theory.falconer.estimates.ValidDescriptors
+import MeasureTheory.Falconer.Estimates.DescriptorFiberBad
+import MeasureTheory.Falconer.Fourier.JetStateAntipodal
+import MeasureTheory.Falconer.Estimates.ValidDescriptors
 
 namespace OAI
 

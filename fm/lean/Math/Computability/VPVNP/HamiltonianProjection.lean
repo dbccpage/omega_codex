@@ -1,7 +1,7 @@
-import computability.vpvnp.Classes
-import computability.vpvnp.Pinning
-import computability.vpvnp.CycleQuery
-import computability.vpvnp.QueryPrefix
+import Computability.VPVNP.Classes
+import Computability.VPVNP.Pinning
+import Computability.VPVNP.CycleQuery
+import Computability.VPVNP.QueryPrefix
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.Linarith
 

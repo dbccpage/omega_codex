@@ -1,6 +1,6 @@
-import analysis.differential_forms.manifold.IntrinsicOpenTangent
-import analysis.differential_forms.manifold.LocalPullback
-import analysis.differential_forms.manifold.OpenDerivative
+import Analysis.DifferentialForms.Manifold.IntrinsicOpenTangent
+import Analysis.DifferentialForms.Manifold.LocalPullback
+import Analysis.DifferentialForms.Manifold.OpenDerivative
 
 /-! # Intrinsic Open Equivalence -/
 

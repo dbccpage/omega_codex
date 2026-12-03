@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.realization.RootRealization
-import analysis.matrix_signing.complexity.PolynomialMatrixFold
-import analysis.matrix_signing.complexity.QueryBits
-import analysis.matrix_signing.complexity.RationalGridBits
+import Analysis.MatrixSigning.Realization.RootRealization
+import Analysis.MatrixSigning.Complexity.PolynomialMatrixFold
+import Analysis.MatrixSigning.Complexity.QueryBits
+import Analysis.MatrixSigning.Complexity.RationalGridBits
 
 namespace OAI
 

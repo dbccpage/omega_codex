@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.CoreHistoryFieldBarrier
-import analysis.coulomb_ionization.field_analysis.CoreSubmeanSquareBarrier
+import Analysis.CoulombIonization.FieldAnalysis.CoreHistoryFieldBarrier
+import Analysis.CoulombIonization.FieldAnalysis.CoreSubmeanSquareBarrier
 
 namespace OAI
 

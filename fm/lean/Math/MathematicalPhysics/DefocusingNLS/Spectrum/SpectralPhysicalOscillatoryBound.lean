@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalOscillatoryEnergy
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalOscillatoryEnergy
 
 namespace OAI
 

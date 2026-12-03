@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.NondegeneratePhaseSubsequence
+import Analysis.CircleDomains.Uniformization.NondegeneratePhaseSubsequence
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

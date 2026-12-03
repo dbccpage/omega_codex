@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedRectanglePins
-import hierarchy.DescentPackedWalshPasses
-import hierarchy.DescentDatedImage
+import Hierarchy.DescentPackedRectanglePins
+import Hierarchy.DescentPackedWalshPasses
+import Hierarchy.DescentDatedImage
 
 namespace OAI
 /-! # Executable fixed tables for the pre-estimator site transform and rectangle -/

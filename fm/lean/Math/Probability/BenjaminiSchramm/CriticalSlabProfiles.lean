@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.CriticalPeakSurvival
-import probability.benjamini_schramm.UpwardFractionalSlabProfile
+import Probability.BenjaminiSchramm.CriticalPeakSurvival
+import Probability.BenjaminiSchramm.UpwardFractionalSlabProfile
 
 namespace OAI
 

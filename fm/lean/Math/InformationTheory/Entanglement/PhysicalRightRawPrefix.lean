@@ -1,4 +1,4 @@
-import information_theory.entanglement.PhysicalRawPrefix
+import InformationTheory.Entanglement.PhysicalRawPrefix
 
 namespace OAI
 

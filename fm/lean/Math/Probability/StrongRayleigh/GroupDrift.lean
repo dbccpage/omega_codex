@@ -1,6 +1,6 @@
-import probability.strong_rayleigh.FiniteMarginalObservation
-import probability.strong_rayleigh.GroupExhaustion
-import probability.strong_rayleigh.LimsupDrift
+import Probability.StrongRayleigh.FiniteMarginalObservation
+import Probability.StrongRayleigh.GroupExhaustion
+import Probability.StrongRayleigh.LimsupDrift
 
 namespace OAI
 

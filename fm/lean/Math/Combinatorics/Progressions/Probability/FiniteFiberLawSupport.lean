@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.FiniteGoodSupport
+import Combinatorics.Progressions.Geometry.FiniteGoodSupport
 
 namespace OAI
 

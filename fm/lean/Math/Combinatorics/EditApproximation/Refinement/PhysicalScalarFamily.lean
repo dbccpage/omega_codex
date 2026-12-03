@@ -1,8 +1,8 @@
-import combinatorics.edit_approximation.refinement.PhysicalScalarReads
-import combinatorics.edit_approximation.refinement.PhysicalRandomValue
-import combinatorics.edit_approximation.geometry.LocalOnlineMassBound
-import combinatorics.edit_approximation.refinement.PhysicalLocalJointProgram
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalScalarReads
+import Combinatorics.EditApproximation.Refinement.PhysicalRandomValue
+import Combinatorics.EditApproximation.Geometry.LocalOnlineMassBound
+import Combinatorics.EditApproximation.Refinement.PhysicalLocalJointProgram
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

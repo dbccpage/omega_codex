@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.fourier.PeriodicBandCompactness
-import analysis.conductivity.walls.EndingJoinCutoff
+import Analysis.Conductivity.Fourier.PeriodicBandCompactness
+import Analysis.Conductivity.Walls.EndingJoinCutoff
 
 namespace OAI
 

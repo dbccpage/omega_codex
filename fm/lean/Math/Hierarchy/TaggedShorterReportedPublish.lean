@@ -1,6 +1,6 @@
-import hierarchy.TaggedShorterPaddedScatter
-import hierarchy.TaggedShorterEmitMachine
-import hierarchy.ProtocolRAMReportOrdinal
+import Hierarchy.TaggedShorterPaddedScatter
+import Hierarchy.TaggedShorterEmitMachine
+import Hierarchy.ProtocolRAMReportOrdinal
 
 namespace OAI
 /-! # Transfer of native emitted report, prefix, and board words to the shorter call bank -/

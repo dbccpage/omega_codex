@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialGroupDifference
-import group_theory.polycyclic_recognition.algebra.NilpotentLangMap
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialGroupDifference
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentLangMap
 
 namespace OAI
 

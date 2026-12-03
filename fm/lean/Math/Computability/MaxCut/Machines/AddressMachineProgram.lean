@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.machines.MachineTupleOdometer
-import computability.max_cut.games.AddressGame
+import Computability.MaxCut.Machines.MachineTupleOdometer
+import Computability.MaxCut.Games.AddressGame
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkScoreOperands
-import computability.vpvnp.CompressorShrinkTermOnline
-import computability.vpvnp.CompressorPublishedHeadWindows
+import Computability.VPVNP.CompressorShrinkScoreOperands
+import Computability.VPVNP.CompressorShrinkTermOnline
+import Computability.VPVNP.CompressorPublishedHeadWindows
 
 /-! # The score packet group in the complete repeated block program
 

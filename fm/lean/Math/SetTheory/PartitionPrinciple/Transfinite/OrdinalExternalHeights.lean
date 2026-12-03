@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.ExternalHeights
+import SetTheory.PartitionPrinciple.Geometry.ExternalHeights
 
 namespace OAI
 

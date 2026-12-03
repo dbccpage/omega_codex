@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedActorHeads
-import hierarchy.DescentPackedMatchRoster
+import Hierarchy.DescentPackedActorHeads
+import Hierarchy.DescentPackedMatchRoster
 
 namespace OAI
 /-! # The physical two-hop route for each positive original cable -/

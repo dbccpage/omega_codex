@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMIndexedWrite
-import hierarchy.ProtocolRAMScan
+import Hierarchy.ProtocolRAMIndexedWrite
+import Hierarchy.ProtocolRAMScan
 
 namespace OAI
 /-! # Generating a sparse write stream from two cheap row expressions -/

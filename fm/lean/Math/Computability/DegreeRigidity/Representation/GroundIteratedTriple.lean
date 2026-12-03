@@ -1,7 +1,7 @@
-import computability.degree_rigidity.computability.ArithmeticIteratedJoin
-import computability.degree_rigidity.representation.GroundArithmeticGeneric
-import computability.degree_rigidity.cohen_forcing.CohenPrefixHull
-import computability.degree_rigidity.representation.GenericSourceTransfer
+import Computability.DegreeRigidity.Computability.ArithmeticIteratedJoin
+import Computability.DegreeRigidity.Representation.GroundArithmeticGeneric
+import Computability.DegreeRigidity.CohenForcing.CohenPrefixHull
+import Computability.DegreeRigidity.Representation.GenericSourceTransfer
 
 namespace OAI
 

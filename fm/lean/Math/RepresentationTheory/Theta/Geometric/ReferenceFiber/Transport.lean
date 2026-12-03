@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.period.Lattice
-import representation_theory.theta.geometric.torus.LinearEquiv
-import algebraic_geometry.abelian_moduli.reference_family.reference.Fiber
+import RepresentationTheory.Theta.Geometric.Period.Lattice
+import RepresentationTheory.Theta.Geometric.Torus.LinearEquiv
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.Fiber
 
 /-! # Transport -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CoverDeckDigitFrames
-import computability.border_vnp.PackedDeckScoreCost
-import computability.border_vnp.PackedLookup
+import Computability.BorderVNP.CoverDeckDigitFrames
+import Computability.BorderVNP.PackedDeckScoreCost
+import Computability.BorderVNP.PackedLookup
 
 /-!
 # Updating the bin counts after choosing a product-deck translation

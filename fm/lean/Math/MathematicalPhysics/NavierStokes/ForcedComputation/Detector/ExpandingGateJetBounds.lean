@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingGateKernels
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingGateKernels
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 
 namespace OAI

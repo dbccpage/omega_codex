@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.MatrixConditionalExpectation
-import analysis.free_words.ProjectionSmall
+import Analysis.FreeWords.MatrixConditionalExpectation
+import Analysis.FreeWords.ProjectionSmall
 
 namespace OAI
 

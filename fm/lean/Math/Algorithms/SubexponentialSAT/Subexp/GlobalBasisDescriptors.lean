@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.GlobalBasis
-import algorithms.subexponential_sat.subexp.BlockSearchEncoding
-import algorithms.subexponential_sat.subexp.GlobalBasisEntry
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.GlobalBasis
+import Algorithms.SubexponentialSAT.Subexp.BlockSearchEncoding
+import Algorithms.SubexponentialSAT.Subexp.GlobalBasisEntry
 
 namespace OAI.Algorithms
 

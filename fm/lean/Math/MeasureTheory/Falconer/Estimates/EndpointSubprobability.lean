@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.EndpointChartGain
-import measure_theory.falconer.geometry.EndpointNormalize
+import MeasureTheory.Falconer.Geometry.EndpointChartGain
+import MeasureTheory.Falconer.Geometry.EndpointNormalize
 
 namespace OAI
 

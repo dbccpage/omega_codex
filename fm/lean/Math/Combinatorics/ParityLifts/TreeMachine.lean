@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.TreeRoutines
+import Combinatorics.ParityLifts.TreeRoutines
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.boone_higman.MonoidAlgebras
-import group_theory.simple_overgroups.ContractedNormalForms
-import group_theory.simple_overgroups.FirstFamilies
-import group_theory.simple_overgroups.VariableCode
+import GroupTheory.BooneHigman.MonoidAlgebras
+import GroupTheory.SimpleOvergroups.ContractedNormalForms
+import GroupTheory.SimpleOvergroups.FirstFamilies
+import GroupTheory.SimpleOvergroups.VariableCode
 
 namespace OAI
 

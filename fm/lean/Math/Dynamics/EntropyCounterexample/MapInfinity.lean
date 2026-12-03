@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.MapData
-import dynamics.entropy_counterexample.RawInvariantInfinity
+import Dynamics.EntropyCounterexample.MapData
+import Dynamics.EntropyCounterexample.RawInvariantInfinity
 
 namespace OAI
 

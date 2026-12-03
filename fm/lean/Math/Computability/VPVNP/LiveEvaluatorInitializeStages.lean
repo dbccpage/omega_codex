@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveEvaluatorInitializeSweep
-import computability.vpvnp.PrimedCounterRename
+import Computability.VPVNP.LiveEvaluatorInitializeSweep
+import Computability.VPVNP.PrimedCounterRename
 
 /-!
 # Linkable stages for the evaluator endpoints

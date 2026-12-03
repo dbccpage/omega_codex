@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchVerifierCountArithmetic
-import computability.border_vnp.ParseBatchVerifierCountRanks
+import Computability.BorderVNP.ParseBatchVerifierCountArithmetic
+import Computability.BorderVNP.ParseBatchVerifierCountRanks
 
 /-! # Recovering occurrence counts from all sorted marker ranks -/
 

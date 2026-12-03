@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalNativeOwnerBankObserved
+import Computability.BorderVNP.DiagonalNativeOwnerBankObserved
 
 /-! # Applying an issued prefix on the positive run that owns its first-stage state -/
 

@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.ordered.SingleGlobalSource
-import number_theory.padic_hodge.integral_comparison.ordered_cech.SingleCoefficientCoordinates
-import number_theory.padic_hodge.integral_comparison.ordered_cech.RefinementCoefficients
-import number_theory.padic_hodge.integral_comparison.functor.InverseSquare
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
+import NumberTheory.PadicHodge.IntegralComparison.Ordered.SingleGlobalSource
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.SingleCoefficientCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.RefinementCoefficients
+import NumberTheory.PadicHodge.IntegralComparison.Functor.InverseSquare
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
 
 /-! # Single Global Source Coefficients -/
 

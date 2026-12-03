@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DifferentialCoordinatesEtale
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DifferentialCoordinatesEtale
 import Mathlib.RingTheory.Smooth.StandardSmoothCotangent
 
 /-! # Standard Smooth Etale Coordinates -/

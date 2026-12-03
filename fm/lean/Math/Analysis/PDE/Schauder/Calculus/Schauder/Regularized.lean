@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.PotentialDerivatives
+import Analysis.PDE.Schauder.Calculus.Schauder.PotentialDerivatives
 
 /-! Smooth regularizations of the Newtonian kernel and their actual Hessians. -/
 

@@ -1,7 +1,7 @@
-import number_theory.arithmetic_groups.lattices.minkowski.WordMinor
-import number_theory.arithmetic_groups.lattices.integral.WordMinor
-import number_theory.arithmetic_groups.lattices.lie.OrderFrame
-import number_theory.arithmetic_groups.lattices.WordMinorGap
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.WordMinor
+import NumberTheory.ArithmeticGroups.Lattices.Integral.WordMinor
+import NumberTheory.ArithmeticGroups.Lattices.Lie.OrderFrame
+import NumberTheory.ArithmeticGroups.Lattices.WordMinorGap
 
 /-! # Adjoint Faithful Gap -/
 

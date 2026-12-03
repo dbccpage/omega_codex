@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.Phase
-import number_theory.totient_asymptotic.Arithmetic
+import NumberTheory.TotientAsymptotic.Phase
+import NumberTheory.TotientAsymptotic.Arithmetic
 
 namespace OAI
 

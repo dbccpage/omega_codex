@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.principal.FrameComplexProduct
+import NumberTheory.PadicHodge.IntegralComparison.Principal.FrameComplexProduct
 
 /-! # Frame Complex Inverse Product -/
 

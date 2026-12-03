@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.thin_trees.encoding.Specification
+import Combinatorics.ThinTrees.Encoding.Specification
 
 namespace OAI
 

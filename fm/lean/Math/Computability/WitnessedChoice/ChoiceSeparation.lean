@@ -1,4 +1,4 @@
-import computability.witnessed_choice.TreeCorrection
+import Computability.WitnessedChoice.TreeCorrection
 
 namespace OAI
 

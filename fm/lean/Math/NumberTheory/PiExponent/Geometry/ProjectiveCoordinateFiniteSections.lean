@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.FrameSubopens
-import number_theory.pi_exponent.geometry.ProjectiveCoordinateSections
+import NumberTheory.PiExponent.Approximation.FrameSubopens
+import NumberTheory.PiExponent.Geometry.ProjectiveCoordinateSections
 
 namespace OAI
 

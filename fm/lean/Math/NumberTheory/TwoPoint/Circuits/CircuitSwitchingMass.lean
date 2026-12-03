@@ -1,5 +1,5 @@
-import number_theory.two_point.circuits.CircuitWalkCode
-import number_theory.two_point.circuits.CircuitFiniteCodes
+import NumberTheory.TwoPoint.Circuits.CircuitWalkCode
+import NumberTheory.TwoPoint.Circuits.CircuitFiniteCodes
 
 namespace OAI
 

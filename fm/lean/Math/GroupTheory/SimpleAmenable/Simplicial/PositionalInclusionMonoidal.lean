@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.NestedPosReindex
+import GroupTheory.SimpleAmenable.Simplicial.NestedPosReindex
 
 namespace OAI
 

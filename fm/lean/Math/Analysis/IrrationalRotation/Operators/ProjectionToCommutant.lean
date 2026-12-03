@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.operators.Commutant
-import analysis.irrational_rotation.operators.HyperinvariantProjection
-import analysis.irrational_rotation.operators.CommutantProper
-import analysis.irrational_rotation.spectral.QuasinilpotentNonscalar
+import Analysis.IrrationalRotation.Operators.Commutant
+import Analysis.IrrationalRotation.Operators.HyperinvariantProjection
+import Analysis.IrrationalRotation.Operators.CommutantProper
+import Analysis.IrrationalRotation.Spectral.QuasinilpotentNonscalar
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageCompactFast
+import Hierarchy.ProbeStageCompactFast
 
 namespace OAI
 /-! # The two native branches enter fallback with the same cursor and selected word -/

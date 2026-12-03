@@ -1,7 +1,7 @@
-import analysis.differential_forms.manifold.Charts
-import analysis.differential_forms.manifold.Transition
-import analysis.differential_forms.manifold.Algebra
-import analysis.differential_forms.manifold.ComplexLinearity
+import Analysis.DifferentialForms.Manifold.Charts
+import Analysis.DifferentialForms.Manifold.Transition
+import Analysis.DifferentialForms.Manifold.Algebra
+import Analysis.DifferentialForms.Manifold.ComplexLinearity
 
 /-! # Derivative -/
 

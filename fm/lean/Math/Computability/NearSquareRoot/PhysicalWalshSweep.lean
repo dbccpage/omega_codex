@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshSequence
-import computability.near_square_root.PhysicalWalshPieceHeaders
-import computability.near_square_root.PhysicalWalshRelease
+import Computability.NearSquareRoot.PhysicalWalshSequence
+import Computability.NearSquareRoot.PhysicalWalshPieceHeaders
+import Computability.NearSquareRoot.PhysicalWalshRelease
 
 /-! # Executing the generated base-digit agenda
 

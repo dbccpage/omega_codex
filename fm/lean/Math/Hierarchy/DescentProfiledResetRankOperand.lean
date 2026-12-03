@@ -1,11 +1,11 @@
-import hierarchy.DescentProfiledReachedResetEntry
-import hierarchy.DescentProfiledResetControls
-import hierarchy.DescentProfiledSnapshotWordRoom
-import hierarchy.DescentScheduledEstimatorWords
-import hierarchy.DescentScheduledRankControlTransport
-import hierarchy.DescentScheduledCutPower
-import hierarchy.DescentResetSlotIndex
-import hierarchy.DescentRecordedCensusMass
+import Hierarchy.DescentProfiledReachedResetEntry
+import Hierarchy.DescentProfiledResetControls
+import Hierarchy.DescentProfiledSnapshotWordRoom
+import Hierarchy.DescentScheduledEstimatorWords
+import Hierarchy.DescentScheduledRankControlTransport
+import Hierarchy.DescentScheduledCutPower
+import Hierarchy.DescentResetSlotIndex
+import Hierarchy.DescentRecordedCensusMass
 
 namespace OAI
 /-! # Transporting the selected menu to its original reset board -/

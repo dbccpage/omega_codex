@@ -1,6 +1,6 @@
-import probability.invariant_ising.spectral.CompactSpectralPartition
-import probability.invariant_ising.spectral.SpectralPartitionPressure
-import probability.invariant_ising.cavity.CavitySpectralSqueeze
+import Probability.InvariantIsing.Spectral.CompactSpectralPartition
+import Probability.InvariantIsing.Spectral.SpectralPartitionPressure
+import Probability.InvariantIsing.Cavity.CavitySpectralSqueeze
 
 namespace OAI
 

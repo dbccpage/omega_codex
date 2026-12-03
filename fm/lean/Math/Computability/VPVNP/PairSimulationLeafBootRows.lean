@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationLeafCapacity
-import computability.vpvnp.PairSimulationLeafCachedSources
-import computability.vpvnp.PairSimulationLeafIncidentReady
+import Computability.VPVNP.PairSimulationLeafCapacity
+import Computability.VPVNP.PairSimulationLeafCachedSources
+import Computability.VPVNP.PairSimulationLeafIncidentReady
 
 /-! # The linked native rows for the complete cursor-zero leaf startup -/
 

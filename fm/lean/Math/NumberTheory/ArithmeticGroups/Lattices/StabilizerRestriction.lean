@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.SubmoduleOrbit
+import NumberTheory.ArithmeticGroups.Lattices.SubmoduleOrbit
 
 /-! # Stabilizer Restriction -/
 

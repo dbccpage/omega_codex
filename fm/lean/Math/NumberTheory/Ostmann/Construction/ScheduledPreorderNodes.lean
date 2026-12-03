@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ScheduleAtomSystem
-import number_theory.ostmann.construction.PreorderTransferPaths
-import number_theory.ostmann.construction.ScheduledNodeSources
+import NumberTheory.Ostmann.Construction.ScheduleAtomSystem
+import NumberTheory.Ostmann.Construction.PreorderTransferPaths
+import NumberTheory.Ostmann.Construction.ScheduledNodeSources
 
 namespace OAI
 

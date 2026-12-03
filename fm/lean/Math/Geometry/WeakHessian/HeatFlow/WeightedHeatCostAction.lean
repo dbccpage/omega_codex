@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.measure.OptimalTimeLawSupported
-import geometry.weak_hessian.heat_flow.WeightedHeatEndpointAction
+import Geometry.WeakHessian.Measure.OptimalTimeLawSupported
+import Geometry.WeakHessian.HeatFlow.WeightedHeatEndpointAction
 
 namespace OAI
 

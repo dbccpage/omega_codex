@@ -1,4 +1,4 @@
-import probability.free_ising.brownian.IntegralHorizon
+import Probability.FreeIsing.Brownian.IntegralHorizon
 
 namespace OAI
 

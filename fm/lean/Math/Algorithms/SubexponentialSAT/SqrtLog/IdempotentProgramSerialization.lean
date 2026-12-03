@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.IdempotentProgramWords
-import algorithms.subexponential_sat.sqrt_log.RingTripleBridge
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.IdempotentProgramWords
+import Algorithms.SubexponentialSAT.SqrtLog.RingTripleBridge
 
 namespace OAI.Algorithms
 

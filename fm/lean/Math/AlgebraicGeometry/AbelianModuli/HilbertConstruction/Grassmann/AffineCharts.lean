@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.ChartRepresentability
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.ChartRepresentability
 import Mathlib.AlgebraicGeometry.Group.Affine
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 

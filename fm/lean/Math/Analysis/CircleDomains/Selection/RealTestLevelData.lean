@@ -1,8 +1,8 @@
-import analysis.circle_domains.modulus.RealBarrierTests
-import analysis.circle_domains.selection.FreeLevelSections
-import analysis.circle_domains.transfer.CountableRealTransfer
-import analysis.circle_domains.selection.FiniteTupleCompatibility
-import analysis.circle_domains.modulus.BarrierRebase
+import Analysis.CircleDomains.Modulus.RealBarrierTests
+import Analysis.CircleDomains.Selection.FreeLevelSections
+import Analysis.CircleDomains.Transfer.CountableRealTransfer
+import Analysis.CircleDomains.Selection.FiniteTupleCompatibility
+import Analysis.CircleDomains.Modulus.BarrierRebase
 
 namespace OAI
 

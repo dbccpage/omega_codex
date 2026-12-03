@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.CovariantAntiPair
-import algebraic_geometry.divisor_class.chern.holomorphic.IntegralPairZero
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CovariantAntiPair
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.IntegralPairZero
 
 /-! # Projected Codifferential Closed -/
 

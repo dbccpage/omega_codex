@@ -1,6 +1,6 @@
 import Mathlib.Topology.Algebra.Polynomial
-import mathematical_physics.transonic.exterior.WindowSound
-import mathematical_physics.transonic.shooting.AxisBarriersCore
+import MathematicalPhysics.Transonic.Exterior.WindowSound
+import MathematicalPhysics.Transonic.Shooting.AxisBarriersCore
 
 namespace OAI
 

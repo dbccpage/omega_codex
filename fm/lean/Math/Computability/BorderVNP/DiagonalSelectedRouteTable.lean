@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCubeStartupWorkspace
-import computability.border_vnp.DiagonalRouteHeaderCapacity
-import computability.border_vnp.CubeRouteWriterReadback
-import computability.border_vnp.DiagonalExternalFreeGroups
+import Computability.BorderVNP.DiagonalCubeStartupWorkspace
+import Computability.BorderVNP.DiagonalRouteHeaderCapacity
+import Computability.BorderVNP.CubeRouteWriterReadback
+import Computability.BorderVNP.DiagonalExternalFreeGroups
 
 /-! # Cutoffs and ordered route tables in the actual signed packet allocation -/
 

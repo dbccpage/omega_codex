@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.operators.BicommutantAmplification
-import analysis.irrational_rotation.operators.BicommutantCyclic
-import analysis.irrational_rotation.operators.BicommutantStrongTopology
-import analysis.irrational_rotation.model.Hyperfinite
+import Analysis.IrrationalRotation.Operators.BicommutantAmplification
+import Analysis.IrrationalRotation.Operators.BicommutantCyclic
+import Analysis.IrrationalRotation.Operators.BicommutantStrongTopology
+import Analysis.IrrationalRotation.Model.Hyperfinite
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.LowHeightZeroBounds
+import NumberTheory.Ostmann.ZeroDensity.LowHeightZeroBounds
 
 namespace OAI
 

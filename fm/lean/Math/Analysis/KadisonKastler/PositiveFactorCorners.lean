@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FactorSpatialSplit
-import analysis.kadison_similarity.representation.SpectralCutBounds
+import Analysis.KadisonKastler.FactorSpatialSplit
+import Analysis.KadisonSimilarity.Representation.SpectralCutBounds
 
 namespace OAI
 

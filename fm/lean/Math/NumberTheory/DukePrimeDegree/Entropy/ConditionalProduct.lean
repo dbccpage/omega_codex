@@ -1,4 +1,4 @@
-import number_theory.prime_packets.ZeroSeparation
+import NumberTheory.PrimePackets.ZeroSeparation
 
 namespace OAI
 

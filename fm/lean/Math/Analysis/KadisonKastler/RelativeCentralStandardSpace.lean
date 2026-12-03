@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RelativeCentralVectorDensity
-import analysis.kadison_kastler.CyclicOrbitRestriction
+import Analysis.KadisonKastler.RelativeCentralVectorDensity
+import Analysis.KadisonKastler.CyclicOrbitRestriction
 
 namespace OAI
 

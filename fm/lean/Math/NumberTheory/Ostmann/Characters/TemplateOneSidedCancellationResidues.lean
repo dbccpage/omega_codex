@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.SymbolicHistoryResidues
-import number_theory.ostmann.characters.TemplateOneSidedCancellationSubstitution
+import NumberTheory.Ostmann.Characters.SymbolicHistoryResidues
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationSubstitution
 
 namespace OAI
 

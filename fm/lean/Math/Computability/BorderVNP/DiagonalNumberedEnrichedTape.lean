@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalEnrichedTape
+import Computability.BorderVNP.DiagonalEnrichedTape
 
 /-! # Numbered formal row on the actual public bit-frame execution -/
 

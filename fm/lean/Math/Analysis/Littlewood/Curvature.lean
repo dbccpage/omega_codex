@@ -1,4 +1,4 @@
-import analysis.littlewood.BinaryPacket
+import Analysis.Littlewood.BinaryPacket
 
 namespace OAI
 

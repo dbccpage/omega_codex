@@ -1,4 +1,4 @@
-import analysis.trace_cone.FiniteIdeal
+import Analysis.TraceCone.FiniteIdeal
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 import Mathlib.Analysis.InnerProductSpace.Completion
 import Mathlib.LinearAlgebra.QuadraticForm.Basic

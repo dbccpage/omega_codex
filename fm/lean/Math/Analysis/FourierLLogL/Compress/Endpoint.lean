@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.compress.Theorem
-import analysis.fourier_l_log_l.compress.Params
+import Analysis.FourierLLogL.Compress.Theorem
+import Analysis.FourierLLogL.Compress.Params
 /-! # The compression lemma, asymptotic scales -/
 open Set Function Filter
 open scoped Topology BigOperators

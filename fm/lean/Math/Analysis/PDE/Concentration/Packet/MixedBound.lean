@@ -1,6 +1,6 @@
-import analysis.pde.concentration.packet.LogBound
-import analysis.pde.concentration.packet.Scaling
-import analysis.pde.concentration.packet.Zero
+import Analysis.PDE.Concentration.Packet.LogBound
+import Analysis.PDE.Concentration.Packet.Scaling
+import Analysis.PDE.Concentration.Packet.Zero
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

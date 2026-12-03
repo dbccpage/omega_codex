@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.CoreSliceMassIntegrable
-import analysis.coulomb_ionization.thomas_fermi.PacketFieldConstant
+import Analysis.CoulombIonization.FormDomain.CoreSliceMassIntegrable
+import Analysis.CoulombIonization.ThomasFermi.PacketFieldConstant
 
 namespace OAI
 

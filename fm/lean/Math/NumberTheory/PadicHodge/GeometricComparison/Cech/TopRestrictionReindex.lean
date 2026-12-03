@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech.TopRestriction
-import number_theory.padic_hodge.geometric_comparison.cech.IndexEquivalence
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TopRestriction
+import NumberTheory.PadicHodge.GeometricComparison.Cech.IndexEquivalence
 
 /-! # Top Restriction Reindex -/
 

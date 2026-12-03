@@ -1,7 +1,7 @@
-import measure_theory.falconer.shells.PrefixHighShell
-import measure_theory.falconer.recursion.PrefixLowMaximum
-import measure_theory.falconer.fourier.FourierBandBound
-import measure_theory.falconer.fourier.WeightedDistanceLowFrequency
+import MeasureTheory.Falconer.Shells.PrefixHighShell
+import MeasureTheory.Falconer.Recursion.PrefixLowMaximum
+import MeasureTheory.Falconer.Fourier.FourierBandBound
+import MeasureTheory.Falconer.Fourier.WeightedDistanceLowFrequency
 
 namespace OAI
 

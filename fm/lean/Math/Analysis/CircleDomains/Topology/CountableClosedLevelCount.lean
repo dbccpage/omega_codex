@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CompactLevelCount
+import Analysis.CircleDomains.Topology.CompactLevelCount
 import Mathlib.Topology.Compactness.SigmaCompact
 
 namespace OAI

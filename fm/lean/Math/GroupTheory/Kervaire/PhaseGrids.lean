@@ -1,4 +1,4 @@
-import group_theory.kervaire.PhaseNaturality
+import GroupTheory.Kervaire.PhaseNaturality
 
 namespace OAI
 

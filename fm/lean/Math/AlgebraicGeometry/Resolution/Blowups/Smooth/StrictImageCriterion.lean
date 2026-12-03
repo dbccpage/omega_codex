@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.open.ImmersionSmoothImage
-import algebraic_geometry.resolution.blowups.SchemeImageClosedComposition
+import AlgebraicGeometry.Resolution.Blowups.Open.ImmersionSmoothImage
+import AlgebraicGeometry.Resolution.Blowups.SchemeImageClosedComposition
 
 /-! # Strict Image Criterion -/
 

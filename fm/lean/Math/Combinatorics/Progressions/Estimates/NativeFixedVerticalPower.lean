@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.NiltestVerticalBounds
+import Combinatorics.Progressions.Nilpotent.NiltestVerticalBounds
 
 namespace OAI
 

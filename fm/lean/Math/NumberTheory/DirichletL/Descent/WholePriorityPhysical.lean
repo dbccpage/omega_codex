@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.WholePriorityParents
-import number_theory.dirichlet_l.inversion.PrioritySecondSource
+import NumberTheory.DirichletL.Descent.WholePriorityParents
+import NumberTheory.DirichletL.Inversion.PrioritySecondSource
 
 namespace OAI
 

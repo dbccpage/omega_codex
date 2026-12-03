@@ -1,4 +1,4 @@
-import probability.lattice_passage.PassageMGF
+import Probability.LatticePassage.PassageMGF
 import Mathlib.Analysis.Calculus.Deriv.Slope
 
 namespace OAI

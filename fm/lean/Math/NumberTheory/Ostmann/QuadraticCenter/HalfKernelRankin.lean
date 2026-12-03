@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.SquarefreeEulerBound
-import number_theory.ostmann.quadratic_center.HalfKernel
+import NumberTheory.Ostmann.Supply.SquarefreeEulerBound
+import NumberTheory.Ostmann.QuadraticCenter.HalfKernel
 
 namespace OAI
 

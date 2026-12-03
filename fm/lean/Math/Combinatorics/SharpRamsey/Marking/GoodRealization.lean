@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.selection.LiveRealization
-import combinatorics.sharp_ramsey.windows.GoodPopulation
+import Combinatorics.SharpRamsey.Selection.LiveRealization
+import Combinatorics.SharpRamsey.Windows.GoodPopulation
 
 namespace OAI
 

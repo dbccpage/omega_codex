@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedDeckCandidateMath
-import computability.border_vnp.PackedDeckMeanMath
-import computability.border_vnp.ShortenEpochConcentration
+import Computability.BorderVNP.PackedDeckCandidateMath
+import Computability.BorderVNP.PackedDeckMeanMath
+import Computability.BorderVNP.ShortenEpochConcentration
 
 /-! # The true score increment controls the next pack's contribution to (6.2)
 

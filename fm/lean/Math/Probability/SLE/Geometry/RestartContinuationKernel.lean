@@ -1,5 +1,5 @@
-import probability.sle.loewner.StoppedDriverConcatenation
-import probability.sle.geometry.RandomRestartEvents
+import Probability.SLE.Loewner.StoppedDriverConcatenation
+import Probability.SLE.Geometry.RandomRestartEvents
 
 namespace OAI
 

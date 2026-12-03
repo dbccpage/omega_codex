@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryIssuedPointers
-import hierarchy.DescentPointerDigitHeader
+import Hierarchy.DescentOrdinaryIssuedPointers
+import Hierarchy.DescentPointerDigitHeader
 
 namespace OAI
 /-! # Every ordinary output header is a pointer, including rows outside the live trace -/

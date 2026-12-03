@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.OperatorParameterJets
-import algebraic_geometry.comparison.betti.CompactFamilyDerivativeApproximation
+import AlgebraicGeometry.Comparison.Betti.OperatorParameterJets
+import AlgebraicGeometry.Comparison.Betti.CompactFamilyDerivativeApproximation
 
 /-! # Operator Mixed Jet Approximation -/
 

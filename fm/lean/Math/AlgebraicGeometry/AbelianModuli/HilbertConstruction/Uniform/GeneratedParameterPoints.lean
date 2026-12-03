@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.GeneratedReconstruction
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.FamilyClassification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.GeneratedReconstruction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.FamilyClassification
 
 /-! # Generated Parameter Points -/
 

@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.IntegralQuadraticIdeles
+import RepresentationTheory.Theta.Adelic.IntegralQuadraticIdeles
 
 /-! # Hecke Unramified -/
 

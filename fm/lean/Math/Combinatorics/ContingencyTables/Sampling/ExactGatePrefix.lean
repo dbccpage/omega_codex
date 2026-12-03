@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.ExactCoreCost
-import combinatorics.contingency_tables.sampling.PhysicalPartialSequence
+import Combinatorics.ContingencyTables.Sampling.ExactCoreCost
+import Combinatorics.ContingencyTables.Sampling.PhysicalPartialSequence
 
 namespace OAI
 

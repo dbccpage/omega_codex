@@ -1,6 +1,6 @@
-import algebra.finitistic.bimodule.BimoduleVertex
-import algebra.finitistic.rectification.InducedRectification
-import algebra.finitistic.rectification.ArrowCompatibility
+import Algebra.Finitistic.Bimodule.BimoduleVertex
+import Algebra.Finitistic.Rectification.InducedRectification
+import Algebra.Finitistic.Rectification.ArrowCompatibility
 
 namespace OAI
 open CategoryTheory HomologicalComplex

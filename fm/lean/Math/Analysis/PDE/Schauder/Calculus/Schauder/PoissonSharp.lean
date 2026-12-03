@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.Bilinear
-import analysis.pde.schauder.calculus.schauder.PoissonInverse
+import Analysis.PDE.Schauder.Calculus.Schauder.Bilinear
+import Analysis.PDE.Schauder.Calculus.Schauder.PoissonInverse
 
 /-! Exponent-preserving Schauder estimate for the genuine inverse Laplacian. -/
 

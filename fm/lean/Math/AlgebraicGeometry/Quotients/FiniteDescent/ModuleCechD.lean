@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.ModuleSections
-import algebraic_geometry.quotients.finite_descent.OpenCechShortComplex
+import AlgebraicGeometry.Quotients.FiniteDescent.ModuleSections
+import AlgebraicGeometry.Quotients.FiniteDescent.OpenCechShortComplex
 
 /-! # Module Cech D -/
 

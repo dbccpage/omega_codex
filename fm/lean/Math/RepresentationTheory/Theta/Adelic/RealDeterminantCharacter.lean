@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.RealFieldCharacters
-import representation_theory.theta.adelic.QuadraticFieldForms
-import representation_theory.weil.unitary_splitting.GenericDeterminantCharacter
+import RepresentationTheory.Theta.Adelic.RealFieldCharacters
+import RepresentationTheory.Theta.Adelic.QuadraticFieldForms
+import RepresentationTheory.Weil.UnitarySplitting.GenericDeterminantCharacter
 
 /-! # Real Determinant Character -/
 

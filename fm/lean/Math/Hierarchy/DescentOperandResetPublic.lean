@@ -1,5 +1,5 @@
-import hierarchy.DescentOperandStateCodec
-import hierarchy.DescentResetTerminalNodeFields
+import Hierarchy.DescentOperandStateCodec
+import Hierarchy.DescentResetTerminalNodeFields
 
 namespace OAI
 /-! # Public operands of the retained and newly installed reset calls -/

@@ -1,5 +1,5 @@
-import hierarchy.DescentRosterCandidate
-import hierarchy.DescentColonySearchHardware
+import Hierarchy.DescentRosterCandidate
+import Hierarchy.DescentColonySearchHardware
 
 namespace OAI
 /-! # The all-multiplier search from the rectangular neighbor bank

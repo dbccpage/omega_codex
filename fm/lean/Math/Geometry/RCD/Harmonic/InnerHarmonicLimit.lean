@@ -1,6 +1,6 @@
-import geometry.rcd.metric.InnerMeasuredSubsequence
-import geometry.rcd.harmonic.InnerHarmonicNormBound
-import geometry.rcd.harmonic.BoundedHarmonicCompactness
+import Geometry.RCD.Metric.InnerMeasuredSubsequence
+import Geometry.RCD.Harmonic.InnerHarmonicNormBound
+import Geometry.RCD.Harmonic.BoundedHarmonicCompactness
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.LocalPiolaDivergence
-import geometry.nodal_sets.charts.SphereTransitionFlux
+import Geometry.NodalSets.Charts.LocalPiolaDivergence
+import Geometry.NodalSets.Charts.SphereTransitionFlux
 
 namespace OAI
 

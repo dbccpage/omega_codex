@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.CoordinateAxisDerivative
-import geometry.surface_immersion.whitney.CrosscapDerivativeNonzero
+import Geometry.SurfaceImmersion.Atlas.CoordinateAxisDerivative
+import Geometry.SurfaceImmersion.Whitney.CrosscapDerivativeNonzero
 
 namespace OAI
 

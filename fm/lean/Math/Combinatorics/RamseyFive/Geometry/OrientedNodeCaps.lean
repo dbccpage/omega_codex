@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.ReadyRefinement
-import combinatorics.ramsey_five.trees.PivotPotential
+import Combinatorics.RamseyFive.Geometry.ReadyRefinement
+import Combinatorics.RamseyFive.Trees.PivotPotential
 
 namespace OAI
 

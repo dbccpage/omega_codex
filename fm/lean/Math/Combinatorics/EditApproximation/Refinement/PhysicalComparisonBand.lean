@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.refinement.PhysicalUnskippedComparison
-import combinatorics.edit_approximation.refinement.PhysicalNodeRegret
-import combinatorics.edit_approximation.refinement.StageComparisonEnergy
-import combinatorics.edit_approximation.refinement.ComputedBandSpacing
+import Combinatorics.EditApproximation.Refinement.PhysicalUnskippedComparison
+import Combinatorics.EditApproximation.Refinement.PhysicalNodeRegret
+import Combinatorics.EditApproximation.Refinement.StageComparisonEnergy
+import Combinatorics.EditApproximation.Refinement.ComputedBandSpacing
 
 namespace OAI
 

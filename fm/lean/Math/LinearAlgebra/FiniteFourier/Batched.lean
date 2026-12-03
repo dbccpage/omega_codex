@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.CircuitParallel
-import linear_algebra.finite_fourier.Transform
-import linear_algebra.finite_fourier.FeedbackBorder
+import LinearAlgebra.FiniteFourier.CircuitParallel
+import LinearAlgebra.FiniteFourier.Transform
+import LinearAlgebra.FiniteFourier.FeedbackBorder
 
 /-! # Independent finite abelian Fourier transforms
 

@@ -1,4 +1,4 @@
-import geometry.rcd.transport.OptimalCommonContactSet
+import Geometry.RCD.Transport.OptimalCommonContactSet
 import Mathlib.Topology.TietzeExtension
 
 namespace OAI

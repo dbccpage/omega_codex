@@ -1,7 +1,7 @@
 import Mathlib.Data.Matrix.Basic
 import Mathlib.LinearAlgebra.Matrix.PosDef
 import Mathlib.Tactic.FinCases
-import analysis.laughlin.operators.Certificate
+import Analysis.Laughlin.Operators.Certificate
 
 namespace OAI
 

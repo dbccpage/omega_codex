@@ -1,9 +1,9 @@
-import hierarchy.DescentTerminalRoleWordRoom
-import hierarchy.DescentTerminalRawSpanBound
-import hierarchy.DescentTerminalIssuedScale
-import hierarchy.DescentTerminalRoleTables
-import hierarchy.DescentTerminalPrimitiveSpace
-import hierarchy.DescentTerminalPrivateSourceChannels
+import Hierarchy.DescentTerminalRoleWordRoom
+import Hierarchy.DescentTerminalRawSpanBound
+import Hierarchy.DescentTerminalIssuedScale
+import Hierarchy.DescentTerminalRoleTables
+import Hierarchy.DescentTerminalPrimitiveSpace
+import Hierarchy.DescentTerminalPrivateSourceChannels
 
 namespace OAI
 /-! # The actual combined-role and private-count cells fit the jointly chosen terminal word -/

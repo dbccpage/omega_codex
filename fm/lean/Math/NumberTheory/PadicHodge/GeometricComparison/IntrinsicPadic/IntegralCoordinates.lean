@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralCechCoordinates
-import number_theory.padic_hodge.geometric_comparison.integral_cech.Coordinate
-import number_theory.padic_hodge.geometric_comparison.NaturalTotalImage
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralCechCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntegralCech.Coordinate
+import NumberTheory.PadicHodge.GeometricComparison.NaturalTotalImage
 
 /-! # Integral Coordinates -/
 

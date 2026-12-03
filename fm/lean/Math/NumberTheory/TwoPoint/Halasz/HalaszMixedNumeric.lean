@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszMixedDouble
-import number_theory.two_point.halasz.HalaszDoubleMean
+import NumberTheory.TwoPoint.Halasz.HalaszMixedDouble
+import NumberTheory.TwoPoint.Halasz.HalaszDoubleMean
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryStreamProgram
-import algorithms.subexponential_sat.sqrt_log_space.StreamResources
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryStreamProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StreamResources
 
 /-! The fixed node loop consumes the producer's framed cursor. Each actual
 node execution supplies its own emitted coefficient word; no uniform choice

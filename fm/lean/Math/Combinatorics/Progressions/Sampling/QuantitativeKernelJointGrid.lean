@@ -1,7 +1,7 @@
-import combinatorics.progressions.geometry.PrincipalSpatialJointTest
-import combinatorics.progressions.geometry.PrincipalSpatialL1Comparison
-import combinatorics.progressions.linear.KernelComparisonScales
-import combinatorics.progressions.linear.KernelFamilyOutputBounds
+import Combinatorics.Progressions.Geometry.PrincipalSpatialJointTest
+import Combinatorics.Progressions.Geometry.PrincipalSpatialL1Comparison
+import Combinatorics.Progressions.Linear.KernelComparisonScales
+import Combinatorics.Progressions.Linear.KernelFamilyOutputBounds
 
 namespace OAI
 

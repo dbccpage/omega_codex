@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.SchwartzSecondDifference
+import Analysis.RieszRectifiability.Kernel.SchwartzSecondDifference
 
 namespace OAI
 

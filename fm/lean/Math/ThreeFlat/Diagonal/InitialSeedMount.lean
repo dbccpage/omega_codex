@@ -1,4 +1,4 @@
-import three_flat.diagonal.InitialSeedProcedure
+import ThreeFlat.Diagonal.InitialSeedProcedure
 
 namespace OAI
 /-! # The raw parameter bits and chosen history mount the true initial cursor -/

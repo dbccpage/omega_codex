@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper_flat.AmpleFiberPowerSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.FieldProjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.PointwiseProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProperFlat.AmpleFiberPowerSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.FieldProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.PointwiseProjectivity
 
 /-! # Noetherian Affine Projectivity -/
 

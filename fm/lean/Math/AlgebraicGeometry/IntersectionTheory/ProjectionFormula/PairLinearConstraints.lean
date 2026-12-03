@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.PointFiberLinearForms
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PointFiberLinearForms
 
 /-! # Pair Linear Constraints -/
 

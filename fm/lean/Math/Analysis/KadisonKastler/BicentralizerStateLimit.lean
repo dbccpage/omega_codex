@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.BicentralizerStateCauchy
-import analysis.kadison_kastler.ReferenceStrongLimit
+import Analysis.KadisonKastler.BicentralizerStateCauchy
+import Analysis.KadisonKastler.ReferenceStrongLimit
 
 namespace OAI
 

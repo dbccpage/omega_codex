@@ -1,4 +1,4 @@
-import combinatorics.complete_crossing.DiskChords
+import Combinatorics.CompleteCrossing.DiskChords
 
 namespace OAI
 

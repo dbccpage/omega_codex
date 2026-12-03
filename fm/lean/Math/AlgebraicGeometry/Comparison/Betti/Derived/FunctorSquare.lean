@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.derived.FunctorComposition
-import algebraic_geometry.comparison.betti.derived.FunctorIso
+import AlgebraicGeometry.Comparison.Betti.Derived.FunctorComposition
+import AlgebraicGeometry.Comparison.Betti.Derived.FunctorIso
 
 /-! # Functor Square -/
 

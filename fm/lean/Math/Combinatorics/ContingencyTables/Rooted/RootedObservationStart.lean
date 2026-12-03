@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.rooted.RootedPhaseExperiment
+import Combinatorics.ContingencyTables.Rooted.RootedPhaseExperiment
 
 namespace OAI
 

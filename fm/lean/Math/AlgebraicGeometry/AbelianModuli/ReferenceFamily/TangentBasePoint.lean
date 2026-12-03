@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.TangentDualScalarTowers
-import algebraic_geometry.abelian_moduli.reference_family.normalized.SmoothAffineDualProduct
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TangentDualScalarTowers
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Normalized.SmoothAffineDualProduct
 
 /-! # Tangent Base Point -/
 

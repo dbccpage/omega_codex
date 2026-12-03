@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorLaneSplit
-import three_flat.diagonal.RefreshArrival
+import ThreeFlat.Diagonal.CompressorLaneSplit
+import ThreeFlat.Diagonal.RefreshArrival
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

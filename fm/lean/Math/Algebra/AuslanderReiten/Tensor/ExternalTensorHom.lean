@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.tensor.ExternalTensorProjective
+import Algebra.AuslanderReiten.Tensor.ExternalTensorProjective
 import Mathlib.LinearAlgebra.Pi
 
 namespace OAI

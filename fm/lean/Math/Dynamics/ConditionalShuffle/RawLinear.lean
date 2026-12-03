@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.Exchangeable
+import Dynamics.ConditionalShuffle.Exchangeable
 
 namespace OAI
 

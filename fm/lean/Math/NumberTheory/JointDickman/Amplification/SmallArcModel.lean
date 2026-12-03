@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.SmallArcEnergy
-import number_theory.joint_dickman.amplification.MajorArcApproximation
+import NumberTheory.JointDickman.Counting.SmallArcEnergy
+import NumberTheory.JointDickman.Amplification.MajorArcApproximation
 
 namespace OAI
 

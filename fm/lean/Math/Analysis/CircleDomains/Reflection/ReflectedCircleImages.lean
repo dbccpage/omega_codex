@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.ReflectedFractionalLinear
-import analysis.circle_domains.topology.CircleFixedEquation
+import Analysis.CircleDomains.Reflection.ReflectedFractionalLinear
+import Analysis.CircleDomains.Topology.CircleFixedEquation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.ReducedSectionsEq
+import AlgebraicGeometry.Quotients.FiniteDescent.ReducedSectionsEq
 
 /-! # Line Endomorphisms Comm -/
 

@@ -1,5 +1,5 @@
-import category_theory.thomason.chains.SimplexBasisHeight
-import category_theory.thomason.strict.UnderlyingCategory
+import CategoryTheory.Thomason.Chains.SimplexBasisHeight
+import CategoryTheory.Thomason.Strict.UnderlyingCategory
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.HasPullback
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPrimeOffDiagonalCoefficient
-import number_theory.ostmann.arithmetic.MovingTemplateCoefficient
+import NumberTheory.Ostmann.Arithmetic.MovingPrimeOffDiagonalCoefficient
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateCoefficient
 
 namespace OAI
 

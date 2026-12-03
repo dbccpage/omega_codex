@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.deformation.AtTwoEndpointCost
-import linear_algebra.finite_fourier.deformation.AtTwoAxisJetWords
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoEndpointCost
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoAxisJetWords
 
 /-! # Two-local circuits for the actual prime-sector product
 

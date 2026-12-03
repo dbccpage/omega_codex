@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.AllocatedFixedPathSlicedNativeAmbientComparison
+import Combinatorics.Progressions.Dynamics.AllocatedFixedPathSlicedNativeAmbientComparison
 
 namespace OAI
 

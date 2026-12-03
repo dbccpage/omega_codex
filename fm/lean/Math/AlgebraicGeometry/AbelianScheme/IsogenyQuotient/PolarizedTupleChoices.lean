@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PolarizedChoices
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.Choices
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SplitHeckeChoices
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PolarizedChoices
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.Choices
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SplitHeckeChoices
 
 /-! # Polarized Tuple Choices -/
 

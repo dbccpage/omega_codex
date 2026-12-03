@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.ConfigurationDifferences
-import geometry.periodic_tiling.ForwardDifference
+import Geometry.PeriodicTiling.ConfigurationDifferences
+import Geometry.PeriodicTiling.ForwardDifference
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 import Mathlib.Tactic.Linarith
 

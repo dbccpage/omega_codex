@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.arithmetic.ZeroPropagation
-import number_theory.duke_prime_degree.arithmetic.StarkAverage
+import NumberTheory.DukePrimeDegree.Arithmetic.ZeroPropagation
+import NumberTheory.DukePrimeDegree.Arithmetic.StarkAverage
 
 namespace OAI
 

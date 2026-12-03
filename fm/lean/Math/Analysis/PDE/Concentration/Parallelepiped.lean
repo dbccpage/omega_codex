@@ -1,4 +1,4 @@
-import analysis.pde.concentration.Piola
+import Analysis.PDE.Concentration.Piola
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

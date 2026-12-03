@@ -1,6 +1,6 @@
-import hierarchy.DescentDatePortArchiveRead
-import hierarchy.DescentOrdinaryDatedEntry
-import hierarchy.DescentOrdinaryMountedBirth
+import Hierarchy.DescentDatePortArchiveRead
+import Hierarchy.DescentOrdinaryDatedEntry
+import Hierarchy.DescentOrdinaryMountedBirth
 
 namespace OAI
 /-! Earlier numerical input words of an ordinary date, taken directly from the single archived register. -/

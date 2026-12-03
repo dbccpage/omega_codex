@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalPacketHomeInstall
+import Hierarchy.DescentTerminalPacketHomeInstall
 
 namespace OAI
 /-! # Charging the expanded public hosts against the terminal public-row allocation -/

@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.StableCMRealLattice
-import geometry.complex_ball.ArithmeticPresentation
-import number_theory.arithmetic_groups.lattices.Discrete
+import RepresentationTheory.Theta.Geometric.StableCMRealLattice
+import Geometry.ComplexBall.ArithmeticPresentation
+import NumberTheory.ArithmeticGroups.Lattices.Discrete
 
 /-! # Stable CM Arithmetic -/
 

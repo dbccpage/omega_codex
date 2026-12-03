@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTWorkingParameters
-import number_theory.two_point.short_intervals.MRTTypicalDensity
+import NumberTheory.TwoPoint.ShortIntervals.MRTWorkingParameters
+import NumberTheory.TwoPoint.ShortIntervals.MRTTypicalDensity
 
 namespace OAI
 

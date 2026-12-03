@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.AdjointMahlerRepresentatives
+import NumberTheory.ArithmeticGroups.Lattices.AdjointMahlerRepresentatives
 
 /-! # Lie Continuity -/
 

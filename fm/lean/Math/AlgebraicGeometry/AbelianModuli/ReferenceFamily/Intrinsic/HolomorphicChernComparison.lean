@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HolomorphicLineClass
-import algebraic_geometry.abelian_moduli.reference_family.holomorphic.LogClassComparison
-import algebraic_geometry.abelian_moduli.reference_family.HomogeneousChernVanishing
-import algebraic_geometry.divisor_class.chern.holomorphic.LogTransition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HolomorphicLineClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Holomorphic.LogClassComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HomogeneousChernVanishing
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.LogTransition
 
 /-! # Holomorphic Chern Comparison -/
 

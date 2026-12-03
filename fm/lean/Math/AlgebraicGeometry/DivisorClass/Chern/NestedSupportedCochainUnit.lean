@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.supported.CochainUnit
-import algebraic_geometry.divisor_class.chern.ClosedSupportIntersection
-import algebraic_topology.duality.poincare.SupportConnectingComponents
+import AlgebraicGeometry.DivisorClass.Chern.Supported.CochainUnit
+import AlgebraicGeometry.DivisorClass.Chern.ClosedSupportIntersection
+import AlgebraicTopology.Duality.Poincare.SupportConnectingComponents
 
 /-! # Nested Supported Cochain Unit -/
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.IdealQuotientEq
-import number_theory.padic_hodge.integral_comparison.module.IdealQuotientTransition
+import NumberTheory.PadicHodge.GeometricComparison.IdealQuotientEq
+import NumberTheory.PadicHodge.IntegralComparison.Module.IdealQuotientTransition
 
 /-! # Ideal Quotient Of -/
 

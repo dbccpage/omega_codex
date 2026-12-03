@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.WeightedCompletionCertificates
-import algebraic_geometry.hilbert_scheme.presentations.uniform.GroebnerCompletion
-import algebraic_geometry.hilbert_scheme.presentations.WeightedCriticalPairRemainders
-import algebraic_geometry.hilbert_scheme.presentations.BuchbergerCriterion
+import AlgebraicGeometry.HilbertScheme.Presentations.WeightedCompletionCertificates
+import AlgebraicGeometry.HilbertScheme.Presentations.Uniform.GroebnerCompletion
+import AlgebraicGeometry.HilbertScheme.Presentations.WeightedCriticalPairRemainders
+import AlgebraicGeometry.HilbertScheme.Presentations.BuchbergerCriterion
 import Mathlib.Data.Nat.Find
 
 /-! # Weighted Groebner Completion -/

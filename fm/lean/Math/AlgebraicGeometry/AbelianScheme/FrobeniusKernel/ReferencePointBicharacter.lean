@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.SectionBicharacter
-import algebraic_geometry.abelian_scheme.frobenius_kernel.DualityIntrinsicPointValues
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Prescription
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.SectionBicharacter
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.DualityIntrinsicPointValues
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Prescription
 
 /-! # Reference Point Bicharacter -/
 

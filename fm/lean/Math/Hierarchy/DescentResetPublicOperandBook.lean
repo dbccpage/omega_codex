@@ -1,7 +1,7 @@
-import hierarchy.DescentFallbackOperandBranch
-import hierarchy.DescentRotorPublicOperand
-import hierarchy.DescentRotorWindowArchive
-import hierarchy.DescentRotorOperandRanks
+import Hierarchy.DescentFallbackOperandBranch
+import Hierarchy.DescentRotorPublicOperand
+import Hierarchy.DescentRotorWindowArchive
+import Hierarchy.DescentRotorOperandRanks
 
 namespace OAI
 /-! # Joint public-tap and exceptional-tree gate operand lookup -/

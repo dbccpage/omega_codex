@@ -1,10 +1,10 @@
-import category_theory.thomason.gray.DirectedGlobeFaces
-import category_theory.thomason.gray.DirectedGlobeUniversal
-import category_theory.thomason.gray.PosetPrismEndpoints
-import category_theory.thomason.gray.PrismSimplexNaturality
-import category_theory.thomason.gray.RightCylinderPrism
-import category_theory.thomason.simplicial.SimplicialSpanFactorization
-import category_theory.thomason.strict.OrientalFiniteCells
+import CategoryTheory.Thomason.Gray.DirectedGlobeFaces
+import CategoryTheory.Thomason.Gray.DirectedGlobeUniversal
+import CategoryTheory.Thomason.Gray.PosetPrismEndpoints
+import CategoryTheory.Thomason.Gray.PrismSimplexNaturality
+import CategoryTheory.Thomason.Gray.RightCylinderPrism
+import CategoryTheory.Thomason.Simplicial.SimplicialSpanFactorization
+import CategoryTheory.Thomason.Strict.OrientalFiniteCells
 import Mathlib.AlgebraicTopology.SimplicialSet.TopAdj
 
 namespace OAI

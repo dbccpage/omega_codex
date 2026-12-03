@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.BinWeight
-import number_theory.ordinary_correlations.high_trace.PivotEdges
-import number_theory.ordinary_correlations.high_trace.CoreTupleBins
+import NumberTheory.OrdinaryCorrelations.HighTrace.BinWeight
+import NumberTheory.OrdinaryCorrelations.HighTrace.PivotEdges
+import NumberTheory.OrdinaryCorrelations.HighTrace.CoreTupleBins
 
 namespace OAI
 

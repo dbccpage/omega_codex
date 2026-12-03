@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.TAPScalarTaylor
+import Probability.SKGap.Localization.TAPScalarTaylor
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentRecordedMixer
-import hierarchy.DescentPackedCanvasRows
-import hierarchy.DescentEstimatorLiteralIssue
+import Hierarchy.DescentRecordedMixer
+import Hierarchy.DescentPackedCanvasRows
+import Hierarchy.DescentEstimatorLiteralIssue
 
 namespace OAI
 /-! # Chronological reset basis on the fixed public host and port canvas -/

@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.TagValidity
-import analysis.circle_domains.selection.ResidualConstraints
-import analysis.circle_domains.topology.PathEndpoints
+import Analysis.CircleDomains.Selection.TagValidity
+import Analysis.CircleDomains.Selection.ResidualConstraints
+import Analysis.CircleDomains.Topology.PathEndpoints
 
 namespace OAI
 

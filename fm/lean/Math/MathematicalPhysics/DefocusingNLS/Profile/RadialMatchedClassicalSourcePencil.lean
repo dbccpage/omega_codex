@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedClassicalSourceTests
-import mathematical_physics.defocusing_nls.profile.RadialMatchedWeakDerivative
-import mathematical_physics.defocusing_nls.spectrum.SpectralObservedSourceEquation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedClassicalSourceTests
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedWeakDerivative
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralObservedSourceEquation
 
 namespace OAI
 

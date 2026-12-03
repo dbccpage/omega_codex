@@ -1,6 +1,6 @@
-import hierarchy.DescentPaidSweepTargetPadding
-import hierarchy.DescentScalarVenueRaster
-import hierarchy.DescentNativeBankLookup
+import Hierarchy.DescentPaidSweepTargetPadding
+import Hierarchy.DescentScalarVenueRaster
+import Hierarchy.DescentNativeBankLookup
 
 namespace OAI
 /-! # Reading the original four-hop target names from the retained native ingress field -/

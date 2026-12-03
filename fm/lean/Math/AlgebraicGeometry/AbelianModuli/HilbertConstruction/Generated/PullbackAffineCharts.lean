@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.PullbackAmbient
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.Transport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.PullbackAmbient
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.Transport
 
 /-! # Pullback Affine Charts -/
 

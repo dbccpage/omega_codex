@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.CechPrism
-import number_theory.padic_hodge.integral_comparison.constant.ComplexPrismDiagonal
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameDiagonalIso
-import number_theory.padic_hodge.integral_comparison.cech_prism.LocalQuasiIso
-import number_theory.padic_hodge.integral_comparison.cech_prism.RegroupedLocalQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.CechPrism
+import NumberTheory.PadicHodge.IntegralComparison.Constant.ComplexPrismDiagonal
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameDiagonalIso
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.LocalQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.RegroupedLocalQuasiIso
 
 /-! # Prism Local -/
 

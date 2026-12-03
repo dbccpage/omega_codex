@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticScalarWeightedPDE
+import Probability.InvariantIsing.Magnetic.MagneticScalarWeightedPDE
 
 namespace OAI
 

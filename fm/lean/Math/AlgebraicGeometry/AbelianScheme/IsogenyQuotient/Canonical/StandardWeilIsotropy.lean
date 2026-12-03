@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.StandardWeilValue
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.PolarizationAlternating
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AlternatingOrthogonality
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.BundleSelfAnnihilator
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.StandardWeilValue
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.PolarizationAlternating
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AlternatingOrthogonality
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.BundleSelfAnnihilator
 
 /-! # Standard Weil Isotropy -/
 

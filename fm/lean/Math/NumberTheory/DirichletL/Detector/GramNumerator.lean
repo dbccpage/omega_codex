@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.LowGramFixedCoefficient
-import number_theory.dirichlet_l.detector.GramMean
+import NumberTheory.DirichletL.Detector.LowGramFixedCoefficient
+import NumberTheory.DirichletL.Detector.GramMean
 
 namespace OAI
 

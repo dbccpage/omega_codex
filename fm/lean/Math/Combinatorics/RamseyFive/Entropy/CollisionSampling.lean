@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.BlockSelected
+import Combinatorics.RamseyFive.Entropy.BlockSelected
 
 namespace OAI
 

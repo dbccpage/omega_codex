@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.PoincareUniqueness
-import algebraic_geometry.isogenies.neighbor_counting.NormalizedZeroComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.PoincareUniqueness
+import AlgebraicGeometry.Isogenies.NeighborCounting.NormalizedZeroComparison
 
 /-! # Poincare Cocycle -/
 

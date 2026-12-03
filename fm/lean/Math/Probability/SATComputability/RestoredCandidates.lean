@@ -1,4 +1,4 @@
-import probability.sat_computability.MaskDeletionTimes
+import Probability.SATComputability.MaskDeletionTimes
 
 namespace OAI
 

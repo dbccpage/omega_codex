@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.NormalizedProductPencils
-import measure_theory.falconer.incidence.RegularProductIncidence
+import MeasureTheory.Falconer.Incidence.NormalizedProductPencils
+import MeasureTheory.Falconer.Incidence.RegularProductIncidence
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.steinitz.Spectral
+import Analysis.Steinitz.Spectral
 
 namespace OAI
 

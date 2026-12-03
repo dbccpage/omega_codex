@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.DirectionalPrice
-import linear_algebra.spectral_books.PriceBlowup
+import LinearAlgebra.FiniteFourier.DirectionalPrice
+import LinearAlgebra.SpectralBooks.PriceBlowup
 import Mathlib.Analysis.SpecificLimits.Basic
 
 /-! # Simultaneously homogeneous spectral prices on a Euclidean plane

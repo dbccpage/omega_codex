@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sum_product.alignment.LeibmanSquare04
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.LeibmanSquare04
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

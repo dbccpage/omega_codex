@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.CircleTruncationEvent
-import analysis.irrational_rotation.couplings.CircleCouplingForcing
-import analysis.irrational_rotation.rotation.CanonicalCircleFiniteLower
+import Analysis.IrrationalRotation.Model.CircleTruncationEvent
+import Analysis.IrrationalRotation.Couplings.CircleCouplingForcing
+import Analysis.IrrationalRotation.Rotation.CanonicalCircleFiniteLower
 
 namespace OAI
 

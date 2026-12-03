@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceTreeSelectorError
-import analysis.lipschitz_hilbert.trees.SourceTreeErrorIntegral
-import analysis.lipschitz_hilbert.trees.SourceShortTreeGlobal
+import Analysis.LipschitzHilbert.Trees.SourceTreeSelectorError
+import Analysis.LipschitzHilbert.Trees.SourceTreeErrorIntegral
+import Analysis.LipschitzHilbert.Trees.SourceShortTreeGlobal
 
 namespace OAI
 

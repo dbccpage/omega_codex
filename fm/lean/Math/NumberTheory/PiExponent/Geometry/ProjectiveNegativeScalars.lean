@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.ProjectiveCoordinateScalars
-import number_theory.pi_exponent.geometry.ProjectiveNegativeCoordinates
+import NumberTheory.PiExponent.Geometry.ProjectiveCoordinateScalars
+import NumberTheory.PiExponent.Geometry.ProjectiveNegativeCoordinates
 
 namespace OAI
 

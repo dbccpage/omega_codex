@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
-import number_theory.siegel_zeros.local_algebra.LocalizedRadical
+import NumberTheory.SiegelZeros.LocalAlgebra.LocalizedRadical
 
 namespace OAI
 

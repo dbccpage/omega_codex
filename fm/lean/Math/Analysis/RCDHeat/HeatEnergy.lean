@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.PoissonExp
+import Analysis.RCDHeat.PoissonExp
 
 namespace OAI
 

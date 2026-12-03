@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ScheduledFrequencyHistory
-import number_theory.ostmann.construction.TransferRoundedCutoffs
-import number_theory.ostmann.construction.FinalHistoryCount
+import NumberTheory.Ostmann.Construction.ScheduledFrequencyHistory
+import NumberTheory.Ostmann.Construction.TransferRoundedCutoffs
+import NumberTheory.Ostmann.Construction.FinalHistoryCount
 
 namespace OAI
 

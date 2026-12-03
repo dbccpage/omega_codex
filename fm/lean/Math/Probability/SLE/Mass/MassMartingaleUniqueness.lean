@@ -1,5 +1,5 @@
-import probability.sle.mass.MassUniquenessMesh
-import probability.sle.mass.MassMartingaleTesting
+import Probability.SLE.Mass.MassUniquenessMesh
+import Probability.SLE.Mass.MassMartingaleTesting
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Topology.DenseEmbedding
 

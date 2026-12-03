@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.modeled.LogarithmicHypersurface
+import AlgebraicGeometry.Resolution.Blowups.Modeled.LogarithmicHypersurface
 
 /-! # Fixed Transverse Coordinates -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CellPacketGeometryRanges
-import computability.border_vnp.GeometryAdviceFrame
-import computability.border_vnp.CellPacketChunk
+import Computability.BorderVNP.CellPacketGeometryRanges
+import Computability.BorderVNP.GeometryAdviceFrame
+import Computability.BorderVNP.CellPacketChunk
 
 /-! # Reading sorted packet sections from the physical geometry return
 

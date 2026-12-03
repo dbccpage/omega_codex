@@ -1,4 +1,4 @@
-import representation_theory.theta.kernel.Factorization
+import RepresentationTheory.Theta.Kernel.Factorization
 
 /-! # Schwartz -/
 

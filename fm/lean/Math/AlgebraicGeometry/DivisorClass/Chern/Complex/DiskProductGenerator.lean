@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.CombinedComplexSphereMap
-import algebraic_geometry.divisor_class.chern.ScalarRelativeBoundaryNaturality
-import algebraic_geometry.divisor_class.chern.ProductSphereComparison
-import algebraic_geometry.divisor_class.chern.DiskProductSphereGenerator
+import AlgebraicGeometry.DivisorClass.Chern.CombinedComplexSphereMap
+import AlgebraicGeometry.DivisorClass.Chern.ScalarRelativeBoundaryNaturality
+import AlgebraicGeometry.DivisorClass.Chern.ProductSphereComparison
+import AlgebraicGeometry.DivisorClass.Chern.DiskProductSphereGenerator
 
 /-! # Disk Product Generator -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.conditioning.PhysicalPhase
-import analysis.hard_sphere.thermodynamics.PhysicalUniformModulus
+import Analysis.HardSphere.Conditioning.PhysicalPhase
+import Analysis.HardSphere.Thermodynamics.PhysicalUniformModulus
 
 namespace OAI
 

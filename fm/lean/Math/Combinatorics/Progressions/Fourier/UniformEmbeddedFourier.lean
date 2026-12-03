@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.RawWeightCellMixture
+import Combinatorics.Progressions.Probability.RawWeightCellMixture
 
 namespace OAI
 

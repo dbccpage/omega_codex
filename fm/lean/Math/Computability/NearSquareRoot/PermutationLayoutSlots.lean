@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTTableArithmetic
-import computability.near_square_root.CRTPositionDescriptor
+import Computability.NearSquareRoot.CRTTableArithmetic
+import Computability.NearSquareRoot.CRTPositionDescriptor
 import Mathlib.Tactic
 
 /-! # Prescribing the controls and sparse targets of a prepared switch stage

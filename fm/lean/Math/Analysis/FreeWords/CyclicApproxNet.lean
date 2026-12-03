@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.FiniteMomentNet
-import analysis.free_words.HaarFiniteEndpointsDefinitions
+import Analysis.FreeWords.FiniteMomentNet
+import Analysis.FreeWords.HaarFiniteEndpointsDefinitions
 
 namespace OAI
 

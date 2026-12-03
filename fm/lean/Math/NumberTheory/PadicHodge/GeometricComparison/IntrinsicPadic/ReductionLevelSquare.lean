@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameLevelRingCoordinates
-import number_theory.padic_hodge.geometric_comparison.AlgebraicRingHomCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameLevelRingCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.AlgebraicRingHomCoordinates
 
 /-! # Reduction Level Square -/
 

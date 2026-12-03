@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.KernelLocal
-import analysis.hyperbolic_cones.Coordinates
+import Analysis.HyperbolicCones.KernelLocal
+import Analysis.HyperbolicCones.Coordinates
 
 namespace OAI
 

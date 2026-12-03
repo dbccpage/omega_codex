@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.geometry.Witness
-import combinatorics.independent_sets.machines.ExprTables
-import combinatorics.independent_sets.pcp.GeometryPointTable
+import Combinatorics.IndependentSets.Geometry.Witness
+import Combinatorics.IndependentSets.Machines.ExprTables
+import Combinatorics.IndependentSets.PCP.GeometryPointTable
 
 namespace OAI
 

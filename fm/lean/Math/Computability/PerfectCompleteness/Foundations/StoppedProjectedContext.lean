@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.GeometricPrefixSplit
-import computability.perfect_completeness.foundations.StoppedProjectedExperiment
-import computability.perfect_completeness.sampling.StoppedSharedSampler
+import Computability.PerfectCompleteness.Foundations.GeometricPrefixSplit
+import Computability.PerfectCompleteness.Foundations.StoppedProjectedExperiment
+import Computability.PerfectCompleteness.Sampling.StoppedSharedSampler
 
 namespace OAI
 

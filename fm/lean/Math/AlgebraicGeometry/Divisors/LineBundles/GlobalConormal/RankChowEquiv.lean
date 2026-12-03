@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.global_conormal.OpenChowEquiv
-import algebraic_geometry.divisors.line_bundles.affine_bundle.FiberRankOpen
+import AlgebraicGeometry.Divisors.LineBundles.GlobalConormal.OpenChowEquiv
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.FiberRankOpen
 
 /-! # Rank Chow Equiv -/
 

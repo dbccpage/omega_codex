@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.RepeatedErrorScaleCombinatorial
+import NumberTheory.Ostmann.Construction.RepeatedErrorScaleCombinatorial
 
 namespace OAI
 

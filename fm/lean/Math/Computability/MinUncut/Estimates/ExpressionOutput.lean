@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.estimates.UniformRestrict
-import computability.min_uncut.encoding.DerivedResolver
-import computability.min_uncut.estimates.ExpressionEffectivity
+import Computability.MinUncut.Estimates.UniformRestrict
+import Computability.MinUncut.Encoding.DerivedResolver
+import Computability.MinUncut.Estimates.ExpressionEffectivity
 
 namespace OAI
 

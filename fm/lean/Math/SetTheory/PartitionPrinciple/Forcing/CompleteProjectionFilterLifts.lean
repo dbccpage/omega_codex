@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.CompleteProjectionPredensity
+import SetTheory.PartitionPrinciple.Geometry.CompleteProjectionPredensity
 
 namespace OAI
 

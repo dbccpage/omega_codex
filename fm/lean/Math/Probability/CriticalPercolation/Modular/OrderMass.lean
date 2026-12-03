@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.entropy.AeEvalNe
+import Probability.CriticalPercolation.Entropy.AeEvalNe
 
 namespace OAI
 

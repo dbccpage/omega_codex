@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.DiscrepancyDensityModification
-import probability.free_ising.ising.CanonicalPosteriorStops
-import probability.free_ising.ising.ContinuousRootResponse
+import Probability.FreeIsing.Estimates.DiscrepancyDensityModification
+import Probability.FreeIsing.Ising.CanonicalPosteriorStops
+import Probability.FreeIsing.Ising.ContinuousRootResponse
 
 namespace OAI
 

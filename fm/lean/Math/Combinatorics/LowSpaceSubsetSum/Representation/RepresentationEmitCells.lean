@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationKeyCells
-import combinatorics.low_space_subset_sum.counting.CountedRepresentationEmit
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationKeyCells
+import Combinatorics.LowSpaceSubsetSum.Counting.CountedRepresentationEmit
 
 namespace OAI
 

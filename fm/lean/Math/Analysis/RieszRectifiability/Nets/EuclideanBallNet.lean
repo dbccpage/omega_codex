@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.packing.EuclideanPackingBound
+import Analysis.RieszRectifiability.Packing.EuclideanPackingBound
 
 namespace OAI
 

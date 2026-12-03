@@ -1,5 +1,5 @@
-import computability.border_vnp.FragmentDirectoryInputArena
-import computability.border_vnp.FragmentRowsSparseReadback
+import Computability.BorderVNP.FragmentDirectoryInputArena
+import Computability.BorderVNP.FragmentRowsSparseReadback
 
 /-! # The real fragment emitter and stable bucket on every returning path -/
 

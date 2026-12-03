@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.CanonicalEnumeration
+import NumberTheory.Ostmann.Construction.CanonicalEnumeration
 
 namespace OAI
 

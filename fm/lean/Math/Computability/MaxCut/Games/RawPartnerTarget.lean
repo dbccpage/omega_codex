@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.IncidenceExtraction
+import Computability.MaxCut.Games.IncidenceExtraction
 
 namespace OAI
 

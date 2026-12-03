@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.separation.ComplexModularSeparation
+import LinearAlgebra.MatrixMultiplication.Separation.ComplexModularSeparation
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.LinearCombination

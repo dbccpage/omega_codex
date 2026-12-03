@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorOnlineFootprint
+import Computability.VPVNP.CompressorOnlineFootprint
 
 /-! # The operands loaded by each actual compressor-script visit
 

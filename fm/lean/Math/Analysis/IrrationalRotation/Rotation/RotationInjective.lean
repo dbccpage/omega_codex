@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.spectral.RotationQuasinilpotent
+import Analysis.IrrationalRotation.Spectral.RotationQuasinilpotent
 
 namespace OAI
 

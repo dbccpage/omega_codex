@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalFrozenSignedDeployment
-import computability.border_vnp.DiagonalReferenceReaderBanks
-import computability.border_vnp.DiagonalLeadPacketPinBounds
+import Computability.BorderVNP.DiagonalFrozenSignedDeployment
+import Computability.BorderVNP.DiagonalReferenceReaderBanks
+import Computability.BorderVNP.DiagonalLeadPacketPinBounds
 
 /-! # The actual deployed positive boot, live pins and arbitrary subtotal header -/
 

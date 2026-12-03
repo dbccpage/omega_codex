@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.gaussian.BoundedObservableCurvature
+import Probability.SKBarriers.Gaussian.BoundedObservableCurvature
 
 namespace OAI
 

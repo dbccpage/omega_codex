@@ -1,5 +1,5 @@
-import probability.matroid_secretary.secretary.SourceAssembly
-import probability.matroid_secretary.secretary.Coupling
+import Probability.MatroidSecretary.Secretary.SourceAssembly
+import Probability.MatroidSecretary.Secretary.Coupling
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_value.variation.MinimizerContact
-import probability.sk_value.variation.ContactAssembly
-import probability.sk_value.processes.DiffusionExistence
+import Probability.SKValue.Variation.MinimizerContact
+import Probability.SKValue.Variation.ContactAssembly
+import Probability.SKValue.Processes.DiffusionExistence
 
 namespace OAI
 

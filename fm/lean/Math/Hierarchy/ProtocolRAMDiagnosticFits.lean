@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMStripNativeFits
-import hierarchy.ProtocolRAMCalendarStripHistFields
-import hierarchy.ProtocolRAMCatalogueRowBounds
+import Hierarchy.ProtocolRAMStripNativeFits
+import Hierarchy.ProtocolRAMCalendarStripHistFields
+import Hierarchy.ProtocolRAMCatalogueRowBounds
 
 namespace OAI
 /-! # Address bounds for the four fields of the original catalyst diagnostic -/

@@ -1,6 +1,6 @@
-import geometry.rcd.heat.HeatCylinderEnergy
-import geometry.rcd.sobolev.InhomogeneousSobolev
-import geometry.rcd.sobolev.LevelSetHolderStep
+import Geometry.RCD.Heat.HeatCylinderEnergy
+import Geometry.RCD.Sobolev.InhomogeneousSobolev
+import Geometry.RCD.Sobolev.LevelSetHolderStep
 
 namespace OAI
 

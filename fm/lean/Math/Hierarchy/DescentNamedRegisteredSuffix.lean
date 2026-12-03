@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedRegisteredWidth
-import hierarchy.DescentDateArgumentSlots
+import Hierarchy.DescentNamedRegisteredWidth
+import Hierarchy.DescentDateArgumentSlots
 
 namespace OAI
 /-! # The actual successor operand pitch and its complete calibrated end-of-date charge -/

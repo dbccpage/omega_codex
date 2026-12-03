@@ -1,7 +1,7 @@
-import number_theory.ostmann.tree.CorrelationSymmetry
-import number_theory.ostmann.tree.QuartetFamilyPullback
-import number_theory.ostmann.tree.SamePairMajorant
-import number_theory.ostmann.tree.SquareMajorant
+import NumberTheory.Ostmann.Tree.CorrelationSymmetry
+import NumberTheory.Ostmann.Tree.QuartetFamilyPullback
+import NumberTheory.Ostmann.Tree.SamePairMajorant
+import NumberTheory.Ostmann.Tree.SquareMajorant
 
 namespace OAI
 

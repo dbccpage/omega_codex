@@ -1,4 +1,4 @@
-import geometry.rcd.transport.LengthComponentCompression
+import Geometry.RCD.Transport.LengthComponentCompression
 import Mathlib.MeasureTheory.Measure.Portmanteau
 
 namespace OAI

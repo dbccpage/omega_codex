@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.GaussianTrace
+import NumberTheory.CubicMoment.Estimates.GaussianTrace
 import Mathlib.Analysis.Distribution.TemperateGrowth
 
 namespace OAI

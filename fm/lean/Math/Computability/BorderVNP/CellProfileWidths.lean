@@ -1,4 +1,4 @@
-import computability.border_vnp.CellSparse
+import Computability.BorderVNP.CellSparse
 
 /-! # Selector-width bounds for public profile records -/
 

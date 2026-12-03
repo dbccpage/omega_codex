@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.optimization.SimplexProjection
+import Combinatorics.KMedian.Optimization.SimplexProjection
 
 namespace OAI
 

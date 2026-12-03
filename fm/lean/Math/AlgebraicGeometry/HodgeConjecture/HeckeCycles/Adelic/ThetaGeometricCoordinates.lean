@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.DataTheta
-import representation_theory.theta.adelic.GeometricFrame
+import RepresentationTheory.Theta.Adelic.DataTheta
+import RepresentationTheory.Theta.Adelic.GeometricFrame
 
 /-! # Theta Geometric Coordinates -/
 

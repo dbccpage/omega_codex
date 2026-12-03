@@ -1,5 +1,5 @@
-import computability.integer_multiplication.spindle.Orbit
-import computability.integer_multiplication.code.Altitude
+import Computability.IntegerMultiplication.Spindle.Orbit
+import Computability.IntegerMultiplication.Code.Altitude
 
 namespace OAI
 namespace Computability

@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.PolynomialThickening
-import algebraic_geometry.crystalline.cohomology.free_relative.BaseChange
-import algebraic_geometry.crystalline.cohomology.Site
+import AlgebraicGeometry.Crystalline.Cohomology.PolynomialThickening
+import AlgebraicGeometry.Crystalline.Cohomology.FreeRelative.BaseChange
+import AlgebraicGeometry.Crystalline.Cohomology.Site
 
 /-! # Polynomial Functor -/
 

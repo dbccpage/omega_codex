@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.AlignedUnusedTripleBound
-import combinatorics.balanced_ryser.local.LocalTwoReuseMean
+import Combinatorics.BalancedRyser.Local.AlignedUnusedTripleBound
+import Combinatorics.BalancedRyser.Local.LocalTwoReuseMean
 
 namespace OAI
 

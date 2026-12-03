@@ -1,4 +1,4 @@
-import geometry.translative_covering.RadialCost
+import Geometry.TranslativeCovering.RadialCost
 
 namespace OAI
 

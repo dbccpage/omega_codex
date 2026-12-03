@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.LocalSectionQuasiIso
-import number_theory.padic_hodge.geometric_comparison.bounded.ChartSectionFunctorIso
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ChartImage
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.LocalSectionQuasiIso
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.ChartSectionFunctorIso
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ChartImage
 
 /-! # Zariski Section Quasi Iso -/
 

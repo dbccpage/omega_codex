@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalRefreshWordStage
-import three_flat.diagonal.HistoryStageRefreshSourceWires
+import ThreeFlat.Diagonal.PhysicalRefreshWordStage
+import ThreeFlat.Diagonal.HistoryStageRefreshSourceWires
 
 namespace OAI
 /-! # Physical chart changes preserve the numerical addresses in an ordered join -/

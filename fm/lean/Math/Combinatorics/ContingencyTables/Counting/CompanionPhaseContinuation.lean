@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionOuterPhaseSemantics
-import combinatorics.contingency_tables.counting.CompanionTrialPadding
+import Combinatorics.ContingencyTables.Counting.CompanionOuterPhaseSemantics
+import Combinatorics.ContingencyTables.Counting.CompanionTrialPadding
 
 namespace OAI
 

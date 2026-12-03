@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.terminal.SpinLocalField
-import probability.sk_gap.terminal.PairRationalBounds
+import Probability.SKGap.Terminal.SpinLocalField
+import Probability.SKGap.Terminal.PairRationalBounds
 
 namespace OAI
 

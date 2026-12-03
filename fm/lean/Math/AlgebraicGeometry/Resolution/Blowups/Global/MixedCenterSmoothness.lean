@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.quotient.PointedOpenSmoothness
-import algebraic_geometry.resolution.blowups.global.CanonicalBoundaryAtlas
-import algebraic_geometry.resolution.blowups.global.SmoothCenterBlowup
+import AlgebraicGeometry.Resolution.Blowups.Quotient.PointedOpenSmoothness
+import AlgebraicGeometry.Resolution.Blowups.Global.CanonicalBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.Global.SmoothCenterBlowup
 
 /-! # Mixed Center Smoothness -/
 

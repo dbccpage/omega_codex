@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.ExternalColumnCodes
+import SetTheory.PartitionPrinciple.Definability.ExternalColumnCodes
 
 namespace OAI
 

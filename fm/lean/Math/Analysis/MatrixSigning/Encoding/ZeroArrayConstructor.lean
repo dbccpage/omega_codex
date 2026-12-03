@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.machines.MachineCombinators
-import analysis.matrix_signing.machines.BinaryStackMoves
-import analysis.matrix_signing.encoding.BinaryEncoding
+import Analysis.MatrixSigning.Machines.MachineCombinators
+import Analysis.MatrixSigning.Machines.BinaryStackMoves
+import Analysis.MatrixSigning.Encoding.BinaryEncoding
 
 namespace OAI
 

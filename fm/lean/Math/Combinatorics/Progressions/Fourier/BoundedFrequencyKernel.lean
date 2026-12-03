@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.BoundedSubmoduleIntersection
-import combinatorics.progressions.estimates.LinearCoefficientSplitting
-import combinatorics.progressions.fourier.PivotAnnihilatorFrequencyCode
+import Combinatorics.Progressions.Estimates.BoundedSubmoduleIntersection
+import Combinatorics.Progressions.Estimates.LinearCoefficientSplitting
+import Combinatorics.Progressions.Fourier.PivotAnnihilatorFrequencyCode
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.BitProgramSpace
-import algorithms.subexponential_sat.sqrt_log_space.HeadEvaluation
-import algorithms.subexponential_sat.sqrt_log.MomentsProjectionProgramBridge
+import Algorithms.SubexponentialSAT.BitProgramSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadEvaluation
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsProjectionProgramBridge
 import Mathlib.Data.List.Forall2
 
 /-! Immediate Boolean specialization using the actual dictionary scanner. -/

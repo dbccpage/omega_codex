@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.BalancedCoordinates
-import geometry.nearby_lagrangian.RestoredRestriction
+import Geometry.NearbyLagrangian.BalancedCoordinates
+import Geometry.NearbyLagrangian.RestoredRestriction
 
 namespace OAI
 

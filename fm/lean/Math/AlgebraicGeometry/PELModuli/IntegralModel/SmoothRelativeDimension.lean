@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.CotangentDimension
+import ArithmeticGeometry.OrdinaryLocus.Openness.CotangentDimension
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import Mathlib.AlgebraicGeometry.Properties
 

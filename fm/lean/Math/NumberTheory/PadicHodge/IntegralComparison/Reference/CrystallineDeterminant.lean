@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.reference.ScalarCupCompatibility
-import number_theory.padic_hodge.integral_comparison.reference.ScalarCupNaturality
-import number_theory.padic_hodge.integral_comparison.GradedExteriorCup
-import number_theory.padic_hodge.integral_comparison.ScalarIntrinsicEndomorphismDeterminant
+import NumberTheory.PadicHodge.IntegralComparison.Reference.ScalarCupCompatibility
+import NumberTheory.PadicHodge.IntegralComparison.Reference.ScalarCupNaturality
+import NumberTheory.PadicHodge.IntegralComparison.GradedExteriorCup
+import NumberTheory.PadicHodge.IntegralComparison.ScalarIntrinsicEndomorphismDeterminant
 
 /-! # Crystalline Determinant -/
 

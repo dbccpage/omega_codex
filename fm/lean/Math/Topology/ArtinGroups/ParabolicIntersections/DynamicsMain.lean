@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.ReducedDynamicsMain
-import topology.artin_groups.parabolic_intersections.ProperParabolicMalnormal
+import Topology.ArtinGroups.ParabolicIntersections.ReducedDynamicsMain
+import Topology.ArtinGroups.ParabolicIntersections.ProperParabolicMalnormal
 
 namespace OAI
 

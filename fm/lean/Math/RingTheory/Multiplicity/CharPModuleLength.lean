@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.NormalizationModuleLimit
-import ring_theory.multiplicity.QuotientExtension
+import RingTheory.Multiplicity.NormalizationModuleLimit
+import RingTheory.Multiplicity.QuotientExtension
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.ordered_cech.CoefficientNaturality
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.CoefficientNaturality
 
 /-! # Coefficient Homology Naturality -/
 

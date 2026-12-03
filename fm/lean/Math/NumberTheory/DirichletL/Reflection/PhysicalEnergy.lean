@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.KernelAdmissible
+import NumberTheory.DirichletL.Reflection.KernelAdmissible
 
 namespace OAI
 

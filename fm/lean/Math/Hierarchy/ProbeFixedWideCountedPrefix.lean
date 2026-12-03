@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideCountedCode
-import hierarchy.ProbeFixedWideFromCT
-import hierarchy.ProtocolRAMCalendarCompactBoot
+import Hierarchy.ProbeFixedWideCountedCode
+import Hierarchy.ProbeFixedWideFromCT
+import Hierarchy.ProtocolRAMCalendarCompactBoot
 
 namespace OAI
 /-! # Genuine short-text paid CPU from the original finite signed parent tape -/

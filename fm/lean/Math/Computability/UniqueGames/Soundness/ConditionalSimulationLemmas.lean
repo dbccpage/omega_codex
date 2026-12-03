@@ -1,7 +1,7 @@
-import computability.unique_games.foundations.ValueLemmas
-import computability.unique_games.soundness.ConditionalLocality
-import computability.unique_games.soundness.ConditionalReindex
-import computability.unique_games.soundness.RawTargetLawLemmas
+import Computability.UniqueGames.Foundations.ValueLemmas
+import Computability.UniqueGames.Soundness.ConditionalLocality
+import Computability.UniqueGames.Soundness.ConditionalReindex
+import Computability.UniqueGames.Soundness.RawTargetLawLemmas
 
 namespace OAI
 

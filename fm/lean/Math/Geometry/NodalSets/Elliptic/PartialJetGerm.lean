@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.CoordinatePartialJets
+import Geometry.NodalSets.Elliptic.CoordinatePartialJets
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.circle_action.CircleRelativeRadialMoser
+import Geometry.BallPacking.CircleAction.CircleRelativeRadialMoser
 
 namespace OAI
 

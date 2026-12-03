@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.LocalHeightFlattening
+import Analysis.CircleDomains.Selection.LocalHeightFlattening
 
 namespace OAI
 

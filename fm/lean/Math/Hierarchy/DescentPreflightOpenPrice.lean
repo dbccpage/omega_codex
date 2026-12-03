@@ -1,7 +1,7 @@
-import hierarchy.DescentEarlyMatrixBudget
-import hierarchy.DescentPreflightHostUnits
-import hierarchy.DescentPreflightOpenPages
-import hierarchy.DescentTerminalPublicHomeTariff
+import Hierarchy.DescentEarlyMatrixBudget
+import Hierarchy.DescentPreflightHostUnits
+import Hierarchy.DescentPreflightOpenPages
+import Hierarchy.DescentTerminalPublicHomeTariff
 
 namespace OAI
 /-! # Charging terminal scan rows, immutable tables and the original exterior packet hosts -/

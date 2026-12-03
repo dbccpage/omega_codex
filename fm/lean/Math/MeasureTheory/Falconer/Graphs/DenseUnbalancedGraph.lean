@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.WeakUnbalancedGraph
-import measure_theory.falconer.estimates.ScalarUnbalancedRefinement
-import measure_theory.falconer.graphs.DenseGraphComparableParameters
+import MeasureTheory.Falconer.Graphs.WeakUnbalancedGraph
+import MeasureTheory.Falconer.Estimates.ScalarUnbalancedRefinement
+import MeasureTheory.Falconer.Graphs.DenseGraphComparableParameters
 
 namespace OAI
 

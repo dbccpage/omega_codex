@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.LowHeightShiftedBound
-import number_theory.ostmann.zero_density.ZeroFreeNumerics
-import number_theory.ostmann.zero_density.RealCharacterConjugateZeros
+import NumberTheory.Ostmann.ZeroDensity.LowHeightShiftedBound
+import NumberTheory.Ostmann.ZeroDensity.ZeroFreeNumerics
+import NumberTheory.Ostmann.ZeroDensity.RealCharacterConjugateZeros
 
 namespace OAI
 

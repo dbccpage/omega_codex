@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.RotatedConeKernel
+import MeasureTheory.Falconer.Angular.RotatedConeKernel
 
 namespace OAI
 

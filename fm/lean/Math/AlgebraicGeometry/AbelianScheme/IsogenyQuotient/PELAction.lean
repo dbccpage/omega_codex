@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Action
-import algebraic_geometry.abelian_moduli.reference_family.LieRanks
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Action
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LieRanks
 
 /-! # PEL Action -/
 

@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.AttainedSignatureProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.AttainedSignatureProgram
 
 /-!
 # One full integer signature on the leaf ABI

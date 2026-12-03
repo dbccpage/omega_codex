@@ -1,6 +1,6 @@
-import analysis.markov_type.FiniteMartingaleDuality
-import analysis.markov_type.FiniteMartingaleExtrapolation
-import analysis.markov_type.DyadicCotypeDuality
+import Analysis.MarkovType.FiniteMartingaleDuality
+import Analysis.MarkovType.FiniteMartingaleExtrapolation
+import Analysis.MarkovType.DyadicCotypeDuality
 import Mathlib.Tactic.Linarith
 
 namespace OAI

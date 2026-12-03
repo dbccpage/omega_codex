@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.RightRetractions
+import RingTheory.BassTrace.RightRetractions
 
 namespace OAI
 

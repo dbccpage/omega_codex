@@ -1,4 +1,4 @@
-import computability.integer_multiplication.earth.Fire
+import Computability.IntegerMultiplication.Earth.Fire
 
 namespace OAI
 namespace Computability

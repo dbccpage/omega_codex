@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.OrdinarySums
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CommonPairImages
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.OrdinarySums
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CommonPairImages
 
 /-! # Count Images -/
 

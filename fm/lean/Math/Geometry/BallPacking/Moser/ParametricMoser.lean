@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.moser.ManifoldMoserField
+import Geometry.BallPacking.Moser.ManifoldMoserField
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.spanning_forest.ExponentialFamily
+import Probability.SpanningForest.ExponentialFamily
 
 namespace OAI
 

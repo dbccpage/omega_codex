@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedStencilFromWidth
-import hierarchy.DescentOriginalRootLawRegion
-import hierarchy.DescentOriginalPeerRegions
-import hierarchy.DescentDatedStencilRate
+import Hierarchy.DescentDatedStencilFromWidth
+import Hierarchy.DescentOriginalRootLawRegion
+import Hierarchy.DescentOriginalPeerRegions
+import Hierarchy.DescentDatedStencilRate
 
 namespace OAI
 /-! # Earlier signed, stencil, and privately allocated root arrays on the selected calendar -/

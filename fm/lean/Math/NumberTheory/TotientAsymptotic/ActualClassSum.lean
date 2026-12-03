@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.ActualFixedClass
-import number_theory.totient_asymptotic.ComparisonClassSum
-import number_theory.totient_asymptotic.CollisionChoiceBounds
+import NumberTheory.TotientAsymptotic.ActualFixedClass
+import NumberTheory.TotientAsymptotic.ComparisonClassSum
+import NumberTheory.TotientAsymptotic.CollisionChoiceBounds
 
 namespace OAI
 

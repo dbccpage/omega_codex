@@ -1,4 +1,4 @@
-import geometry.relativity.cks.SmoothOuterDEC
+import Geometry.Relativity.CKS.SmoothOuterDEC
 
 namespace OAI
 

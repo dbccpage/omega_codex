@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.integral.upper.Coefficients
-import linear_algebra.matrix_exponent.integral.upper.character.Degeneration
-import linear_algebra.matrix_exponent.integral.upper.character.DirectSum
-import linear_algebra.matrix_exponent.integral.upper.Separation
+import LinearAlgebra.MatrixExponent.Integral.Upper.Coefficients
+import LinearAlgebra.MatrixExponent.Integral.Upper.Character.Degeneration
+import LinearAlgebra.MatrixExponent.Integral.Upper.Character.DirectSum
+import LinearAlgebra.MatrixExponent.Integral.Upper.Separation
 
 open OAI.LinearAlgebra.MatrixExponent.Integral OAI.LinearAlgebra.TensorSpectrum
 

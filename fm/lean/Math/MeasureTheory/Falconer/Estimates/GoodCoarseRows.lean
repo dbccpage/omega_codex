@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.PacketGoodRegularFiber
-import measure_theory.falconer.geometry.RegularCoordinateRows
+import MeasureTheory.Falconer.Estimates.PacketGoodRegularFiber
+import MeasureTheory.Falconer.Geometry.RegularCoordinateRows
 
 namespace OAI
 

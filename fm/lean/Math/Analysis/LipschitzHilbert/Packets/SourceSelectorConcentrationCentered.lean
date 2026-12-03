@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.SourceSelectorConcentrationJets
-import analysis.lipschitz_hilbert.packets.SourceFrozenCenteredCoefficient
-import analysis.lipschitz_hilbert.trees.SourcePhysicalTail
+import Analysis.LipschitzHilbert.Packets.SourceSelectorConcentrationJets
+import Analysis.LipschitzHilbert.Packets.SourceFrozenCenteredCoefficient
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalTail
 
 namespace OAI
 

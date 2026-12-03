@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.free_words.CanonicalMatrixExtension
-import analysis.free_words.CoordinateConstantFree
-import analysis.free_words.MatrixExtendSize
-import analysis.free_words.NumericalModelDefinitions
-import analysis.free_words.UnitaryRangePreimage
-import analysis.free_words.VariableMatrixUltra
+import Analysis.FreeWords.CanonicalMatrixExtension
+import Analysis.FreeWords.CoordinateConstantFree
+import Analysis.FreeWords.MatrixExtendSize
+import Analysis.FreeWords.NumericalModelDefinitions
+import Analysis.FreeWords.UnitaryRangePreimage
+import Analysis.FreeWords.VariableMatrixUltra
 
 namespace OAI
 

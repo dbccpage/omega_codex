@@ -1,5 +1,5 @@
-import probability.invariant_ising.pressure.PressureMean
-import probability.invariant_ising.core.Ward
+import Probability.InvariantIsing.Pressure.PressureMean
+import Probability.InvariantIsing.Core.Ward
 
 namespace OAI
 

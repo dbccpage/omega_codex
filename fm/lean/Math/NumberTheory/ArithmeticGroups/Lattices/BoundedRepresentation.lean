@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.PolynomialStabilizer
+import NumberTheory.ArithmeticGroups.Lattices.PolynomialStabilizer
 
 /-! # Bounded Representation -/
 

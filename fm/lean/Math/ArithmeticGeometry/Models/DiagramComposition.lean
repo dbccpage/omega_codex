@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.DiagramBaseChange
+import ArithmeticGeometry.Models.DiagramBaseChange
 
 /-! # Diagram Composition -/
 

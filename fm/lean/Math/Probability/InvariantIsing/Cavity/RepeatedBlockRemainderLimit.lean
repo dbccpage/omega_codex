@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.RepeatedBlockRemainderSpin
+import Probability.InvariantIsing.Cavity.RepeatedBlockRemainderSpin
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.ShellRows
-import number_theory.dirichlet_l.reflection.TruncatedSource
+import NumberTheory.DirichletL.Reflection.ShellRows
+import NumberTheory.DirichletL.Reflection.TruncatedSource
 
 namespace OAI
 

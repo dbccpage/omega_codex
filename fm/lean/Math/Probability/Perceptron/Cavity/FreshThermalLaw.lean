@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.interpolation.IntegrableReplicaGibbs
-import probability.perceptron.variational.UnboundedContact
+import Probability.Perceptron.Interpolation.IntegrableReplicaGibbs
+import Probability.Perceptron.Variational.UnboundedContact
 
 namespace OAI
 

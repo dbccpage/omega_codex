@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.AdditiveSheaf
-import number_theory.padic_hodge.integral_comparison.Cohomology
-import algebraic_geometry.formal_geometry.completion.ProetalePullback
+import NumberTheory.PadicHodge.GeometricComparison.AdditiveSheaf
+import NumberTheory.PadicHodge.IntegralComparison.Cohomology
+import AlgebraicGeometry.FormalGeometry.Completion.ProetalePullback
 
 /-! # Pro Etale Coefficients -/
 

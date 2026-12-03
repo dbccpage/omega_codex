@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.LowWindowBound
-import number_theory.dirichlet_l.prime_rows.CubeNormalizer
+import NumberTheory.DirichletL.Detector.LowWindowBound
+import NumberTheory.DirichletL.PrimeRows.CubeNormalizer
 
 namespace OAI
 

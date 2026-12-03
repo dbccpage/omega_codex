@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedCanonicalUniform
-import mathematical_physics.defocusing_nls.profile.RadialMatchedPencilUniformLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedCanonicalUniform
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedPencilUniformLimit
 
 namespace OAI
 

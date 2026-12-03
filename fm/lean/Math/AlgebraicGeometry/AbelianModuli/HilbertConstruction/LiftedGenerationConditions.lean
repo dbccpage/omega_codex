@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.LiftedHomogeneousMatrices
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.IdealIncidence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LiftedHomogeneousMatrices
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.IdealIncidence
 
 /-! # Lifted Generation Conditions -/
 

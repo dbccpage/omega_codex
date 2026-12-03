@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.stationary.StationaryCompact
-import probability.ballisticity.estimates.SamplingLimit
-import probability.ballisticity.estimates.SamplingLaw
+import Probability.Ballisticity.Stationary.StationaryCompact
+import Probability.Ballisticity.Estimates.SamplingLimit
+import Probability.Ballisticity.Estimates.SamplingLaw
 
 namespace OAI
 

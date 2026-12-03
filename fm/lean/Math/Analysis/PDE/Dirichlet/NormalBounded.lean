@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.NormalCompact
+import Analysis.PDE.Dirichlet.NormalCompact
 import Mathlib.Analysis.Matrix.Normed
 
 open Set Metric

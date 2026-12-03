@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.spectral.DeterminantHomogeneity
-import analysis.irrational_rotation.spectral.VectorSpectral
+import Analysis.IrrationalRotation.Spectral.DeterminantHomogeneity
+import Analysis.IrrationalRotation.Spectral.VectorSpectral
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.FiberwiseKernelCoordinates
+import AlgebraicGeometry.Picard.PoincareBundle.FiberwiseKernelCoordinates
 
 /-! # Fiberwise Kernel Transport -/
 

@@ -1,4 +1,4 @@
-import analysis.markov_type.C00FiniteCoordinates
+import Analysis.MarkovType.C00FiniteCoordinates
 import Mathlib.Data.Finset.Union
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import Mathlib.LinearAlgebra.Pi

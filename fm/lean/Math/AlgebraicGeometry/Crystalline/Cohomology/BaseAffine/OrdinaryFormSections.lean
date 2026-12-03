@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.OrdinaryFormBase
-import algebraic_geometry.crystalline.cohomology.base_affine.SectionCoordinates
-import number_theory.padic_hodge.integral_comparison.AlgebraSheafScalars
+import AlgebraicGeometry.Crystalline.Cohomology.OrdinaryFormBase
+import AlgebraicGeometry.Crystalline.Cohomology.BaseAffine.SectionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.AlgebraSheafScalars
 
 /-! # Ordinary Form Sections -/
 

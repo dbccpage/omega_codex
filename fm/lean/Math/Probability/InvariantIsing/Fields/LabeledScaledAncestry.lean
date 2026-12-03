@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.PoissonLabeledWeights
-import probability.invariant_ising.fields.NoiseLeafAncestry
+import Probability.InvariantIsing.Fields.PoissonLabeledWeights
+import Probability.InvariantIsing.Fields.NoiseLeafAncestry
 
 namespace OAI
 

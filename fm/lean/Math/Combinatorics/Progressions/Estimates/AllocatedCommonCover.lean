@@ -1,7 +1,7 @@
 import Mathlib.Data.PNat.Defs
-import combinatorics.progressions.dynamics.AllocatedCommonScaleBudget
-import combinatorics.progressions.lattices.AllocatedIdealResidueData
-import combinatorics.progressions.sampling.AllocatedFixedSamplingCover
+import Combinatorics.Progressions.Dynamics.AllocatedCommonScaleBudget
+import Combinatorics.Progressions.Lattices.AllocatedIdealResidueData
+import Combinatorics.Progressions.Sampling.AllocatedFixedSamplingCover
 
 namespace OAI
 

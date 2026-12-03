@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FiniteInnerComposition
+import Analysis.KadisonKastler.FiniteInnerComposition
 
 namespace OAI
 

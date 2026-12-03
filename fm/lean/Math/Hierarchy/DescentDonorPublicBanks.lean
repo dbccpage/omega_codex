@@ -1,7 +1,7 @@
-import hierarchy.DescentResidentDonorClock
-import hierarchy.DescentReadyGeometryPhase
-import hierarchy.DescentDepotZipInstall
-import hierarchy.DescentDonorFreshTables
+import Hierarchy.DescentResidentDonorClock
+import Hierarchy.DescentReadyGeometryPhase
+import Hierarchy.DescentDepotZipInstall
+import Hierarchy.DescentDonorFreshTables
 
 namespace OAI
 /-! # The donor's fixed prior storage interface and numeric public address book -/

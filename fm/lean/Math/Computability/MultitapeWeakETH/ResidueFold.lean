@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.IntegralResidues
-import computability.multitape_weak_eth.WitnessWalkSpace
-import computability.integer_multiplication.code.Loop
+import Computability.MultitapeWeakETH.IntegralResidues
+import Computability.MultitapeWeakETH.WitnessWalkSpace
+import Computability.IntegerMultiplication.Code.Loop
 import Mathlib.RingTheory.Ideal.Quotient.Basic
 
 /-! # Finite sums and products of bounded integral-basis representatives -/

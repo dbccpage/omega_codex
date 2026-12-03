@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.PreparationGrowth
+import Probability.SKGap.Localization.PreparationGrowth
 
 namespace OAI
 

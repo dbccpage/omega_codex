@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.NormOneScalar
-import representation_theory.hecke.radial_dilation.SymplecticBasis
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.NormOneScalar
+import RepresentationTheory.Hecke.RadialDilation.SymplecticBasis
 
 /-! # Scalar Trace Frame -/
 

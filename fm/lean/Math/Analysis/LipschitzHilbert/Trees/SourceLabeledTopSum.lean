@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceSlottedCoefficient
-import analysis.lipschitz_hilbert.packets.PlanarPacketContinuity
+import Analysis.LipschitzHilbert.Trees.SourceSlottedCoefficient
+import Analysis.LipschitzHilbert.Packets.PlanarPacketContinuity
 
 namespace OAI
 

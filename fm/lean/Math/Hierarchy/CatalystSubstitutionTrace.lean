@@ -1,5 +1,5 @@
-import hierarchy.CatalystSubstitutionHost
-import hierarchy.CatalystSubstitution
+import Hierarchy.CatalystSubstitutionHost
+import Hierarchy.CatalystSubstitution
 
 namespace OAI
 /-! # Iterated replacement at counted physical oracle occurrences -/

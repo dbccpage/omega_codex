@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseSignedFixed
-import combinatorics.k_median.sparse.SparseOuterLaw
+import Combinatorics.KMedian.Sparse.SparseSignedFixed
+import Combinatorics.KMedian.Sparse.SparseOuterLaw
 
 namespace OAI
 

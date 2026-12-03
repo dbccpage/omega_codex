@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.GeneralFieldHomDescent
+import AlgebraicGeometry.Picard.PoincareBundle.GeneralFieldHomDescent
 
 /-! # Polarization Comparison -/
 

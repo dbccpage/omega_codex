@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.NearPairWeight
-import analysis.riesz_rectifiability.rigidity.FractionalBilinear
+import Analysis.RieszRectifiability.Kernel.NearPairWeight
+import Analysis.RieszRectifiability.Rigidity.FractionalBilinear
 
 namespace OAI
 

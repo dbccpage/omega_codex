@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.SmallCoefficientMean
-import group_theory.polycyclic_recognition.finiteness.RationalExteriorHomology
+import GroupTheory.PolycyclicRecognition.Analysis.SmallCoefficientMean
+import GroupTheory.PolycyclicRecognition.Finiteness.RationalExteriorHomology
 import Mathlib.RepresentationTheory.Coinvariants
 import Mathlib.LinearAlgebra.Dual.Lemmas
 

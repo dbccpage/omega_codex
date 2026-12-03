@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.LocalHomology
+import AlgebraicGeometry.CycleClass.Geometric.LocalHomology
 import Mathlib.Topology.Sheaves.Stalks
 
 /-! # Local Homology Presheaf -/

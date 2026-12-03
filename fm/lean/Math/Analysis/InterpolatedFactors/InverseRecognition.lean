@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.DoubleTrace
+import Analysis.InterpolatedFactors.DoubleTrace
 
 namespace OAI
 

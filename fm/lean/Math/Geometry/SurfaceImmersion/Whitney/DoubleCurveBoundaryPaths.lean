@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.FiniteDoubleCurvePieces
-import geometry.surface_immersion.geometry.CurveIncidenceBoundaryPair
+import Geometry.SurfaceImmersion.Whitney.FiniteDoubleCurvePieces
+import Geometry.SurfaceImmersion.Geometry.CurveIncidenceBoundaryPair
 
 namespace OAI
 

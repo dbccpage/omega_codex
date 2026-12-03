@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFMassRemainder
-import probability.sk_barriers.parisi.CDFMassSegment
+import Probability.SKBarriers.Parisi.CDFMassRemainder
+import Probability.SKBarriers.Parisi.CDFMassSegment
 
 namespace OAI
 

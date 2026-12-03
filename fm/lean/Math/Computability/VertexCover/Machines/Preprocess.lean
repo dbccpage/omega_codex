@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.machines.Regular
-import computability.vertex_cover.machines.Padding
-import computability.vertex_cover.machines.Lazy
+import Computability.VertexCover.Machines.Regular
+import Computability.VertexCover.Machines.Padding
+import Computability.VertexCover.Machines.Lazy
 
 namespace OAI
 

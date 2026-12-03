@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.CongruenceScalar
+import NumberTheory.DirichletL.Detector.CongruenceScalar
 
 namespace OAI
 

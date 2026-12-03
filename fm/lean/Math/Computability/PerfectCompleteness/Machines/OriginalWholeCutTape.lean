@@ -1,7 +1,7 @@
-import computability.perfect_completeness.foundations.OriginalTerminalSplitLemmas
-import computability.perfect_completeness.foundations.WholeArraySubtreeSplit
-import computability.perfect_completeness.foundations.WholeCutCallsLemmas
-import computability.perfect_completeness.sampling.WholeCutSampler
+import Computability.PerfectCompleteness.Foundations.OriginalTerminalSplitLemmas
+import Computability.PerfectCompleteness.Foundations.WholeArraySubtreeSplit
+import Computability.PerfectCompleteness.Foundations.WholeCutCallsLemmas
+import Computability.PerfectCompleteness.Sampling.WholeCutSampler
 
 namespace OAI
 

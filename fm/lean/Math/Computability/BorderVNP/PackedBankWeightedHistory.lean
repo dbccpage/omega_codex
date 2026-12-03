@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankProgramCapacity
-import computability.border_vnp.PackedHistoryOuterPrivateSites
-import computability.border_vnp.PackedSiteRecords
+import Computability.BorderVNP.PackedBankProgramCapacity
+import Computability.BorderVNP.PackedHistoryOuterPrivateSites
+import Computability.BorderVNP.PackedSiteRecords
 
 /-! # Transporting a site's storage cost through an enriched outer history -/
 

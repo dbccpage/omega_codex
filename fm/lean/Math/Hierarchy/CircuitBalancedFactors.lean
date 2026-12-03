@@ -1,4 +1,4 @@
-import hierarchy.CircuitBalancedIdeal
+import Hierarchy.CircuitBalancedIdeal
 
 namespace OAI
 /-! # A bounded balanced-product decomposition of a circuit component -/

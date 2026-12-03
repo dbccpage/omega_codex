@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryGiantUncorrectedOriginalMeanCovarianceBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantUncorrectedOriginalMeanCovarianceBasic
 
 namespace OAI
 

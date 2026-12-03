@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.WitnessPrimeSystems
-import number_theory.two_point.walks.WitnessSystemDecoding
+import NumberTheory.TwoPoint.Walks.WitnessPrimeSystems
+import NumberTheory.TwoPoint.Walks.WitnessSystemDecoding
 
 namespace OAI
 

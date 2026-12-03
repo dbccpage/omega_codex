@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireFundedCursor
-import hierarchy.TaggedWirePastGoods
+import Hierarchy.TaggedWireFundedCursor
+import Hierarchy.TaggedWirePastGoods
 
 namespace OAI
 /-! # The signed state on a partial cursor equals its original complete tape at that date -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.BaseProjectivePresentation
-import algebraic_geometry.hilbert_scheme.presentations.ExactSegrePresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.BaseProjectivePresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.ExactSegrePresentation
 
 /-! # Parameter Products -/
 

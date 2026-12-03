@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.partial_permutation.Plancherel
-import representation_theory.partial_permutation.ConvolutionKernels
-import representation_theory.partial_permutation.IsotypicProjections
+import RepresentationTheory.PartialPermutation.Plancherel
+import RepresentationTheory.PartialPermutation.ConvolutionKernels
+import RepresentationTheory.PartialPermutation.IsotypicProjections
 
 namespace OAI
 

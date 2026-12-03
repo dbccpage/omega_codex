@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryNumeratorForms
-import number_theory.ostmann.arithmetic.SafeRationalExpressions
+import NumberTheory.Ostmann.Arithmetic.HistoryNumeratorForms
+import NumberTheory.Ostmann.Arithmetic.SafeRationalExpressions
 
 namespace OAI
 

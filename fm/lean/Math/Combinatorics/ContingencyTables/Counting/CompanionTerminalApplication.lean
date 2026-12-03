@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionTerminalMass
-import combinatorics.contingency_tables.counting.CompanionTerminalParameters
-import combinatorics.contingency_tables.counting.CompanionReferenceAccuracy
+import Combinatorics.ContingencyTables.Counting.CompanionTerminalMass
+import Combinatorics.ContingencyTables.Counting.CompanionTerminalParameters
+import Combinatorics.ContingencyTables.Counting.CompanionReferenceAccuracy
 
 namespace OAI
 

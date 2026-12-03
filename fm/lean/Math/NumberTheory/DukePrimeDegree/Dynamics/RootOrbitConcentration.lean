@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.dynamics.OrbitConcentration
-import number_theory.duke_prime_degree.geometry.QuotientNeighborhoods
-import number_theory.duke_prime_degree.dynamics.StrongReturns
+import NumberTheory.DukePrimeDegree.Dynamics.OrbitConcentration
+import NumberTheory.DukePrimeDegree.Geometry.QuotientNeighborhoods
+import NumberTheory.DukePrimeDegree.Dynamics.StrongReturns
 
 namespace OAI
 

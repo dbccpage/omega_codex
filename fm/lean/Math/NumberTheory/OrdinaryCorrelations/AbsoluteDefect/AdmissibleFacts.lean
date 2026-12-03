@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.MeanC
-import number_theory.ordinary_correlations.absolute_defect.RetainedChoice
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.MeanC
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.RetainedChoice
 
 namespace OAI
 

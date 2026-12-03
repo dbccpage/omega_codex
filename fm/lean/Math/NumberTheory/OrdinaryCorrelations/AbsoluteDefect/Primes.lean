@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.InverseCubeSummable
-import number_theory.ordinary_correlations.absolute_defect.Kernel
-import number_theory.ordinary_correlations.absolute_defect.BoundaryBudget
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.InverseCubeSummable
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Kernel
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.BoundaryBudget
 
 namespace OAI
 

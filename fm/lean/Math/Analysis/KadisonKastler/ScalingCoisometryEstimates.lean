@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.StateScalingCoisometry
-import analysis.kadison_kastler.StateVectorNormComparison
+import Analysis.KadisonKastler.StateScalingCoisometry
+import Analysis.KadisonKastler.StateVectorNormComparison
 
 namespace OAI
 

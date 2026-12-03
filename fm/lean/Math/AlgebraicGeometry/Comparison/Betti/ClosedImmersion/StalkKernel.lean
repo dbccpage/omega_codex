@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.algebraic.SchemeStalkNormalization
-import algebraic_geometry.comparison.betti.closed_immersion.HolomorphicStalk
+import AlgebraicGeometry.Comparison.Betti.Algebraic.SchemeStalkNormalization
+import AlgebraicGeometry.Comparison.Betti.ClosedImmersion.HolomorphicStalk
 
 /-! # Stalk Kernel -/
 

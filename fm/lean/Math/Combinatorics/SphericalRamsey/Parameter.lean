@@ -1,4 +1,4 @@
-import combinatorics.spherical_ramsey.Specification
+import Combinatorics.SphericalRamsey.Specification
 import Mathlib.NumberTheory.Transcendental.Liouville.LiouvilleNumber
 import Mathlib.RingTheory.Localization.Integral
 

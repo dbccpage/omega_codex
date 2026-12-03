@@ -1,6 +1,6 @@
-import analysis.circle_domains.probability.ScalarPairNull
-import analysis.circle_domains.selection.BandGraph
-import analysis.circle_domains.selection.FiniteTupleCompatibility
+import Analysis.CircleDomains.Probability.ScalarPairNull
+import Analysis.CircleDomains.Selection.BandGraph
+import Analysis.CircleDomains.Selection.FiniteTupleCompatibility
 
 namespace OAI
 

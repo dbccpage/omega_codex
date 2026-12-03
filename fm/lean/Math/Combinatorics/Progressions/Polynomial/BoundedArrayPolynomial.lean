@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ArrayFunctionalSection
-import combinatorics.progressions.estimates.BoundedCoefficientExpansion
+import Combinatorics.Progressions.Estimates.ArrayFunctionalSection
+import Combinatorics.Progressions.Estimates.BoundedCoefficientExpansion
 
 namespace OAI
 

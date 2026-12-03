@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.DegreeCast
-import algebraic_geometry.intersection_theory.projection_formula.general.Divisor
-import algebraic_geometry.intersection_theory.projection_formula.ProductDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.DegreeCast
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.Divisor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ProductDimension
 
 /-! # Divisor Pullback On Cycles -/
 

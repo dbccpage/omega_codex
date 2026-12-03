@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.ParameterComparison
-import algebraic_geometry.intersection_theory.projection_formula.parameter.GeometricOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ParameterComparison
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.GeometricOrder
 
 /-! # Parameter Restriction -/
 

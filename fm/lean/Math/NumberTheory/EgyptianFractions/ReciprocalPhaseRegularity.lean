@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.ForwardDifference
+import NumberTheory.EgyptianFractions.ForwardDifference
 
 namespace OAI
 noncomputable section

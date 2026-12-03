@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityCanonicalRestrictedLaw
-import probability.invariant_ising.cavity.CavityOriginalGroupFamily
+import Probability.InvariantIsing.Cavity.CavityCanonicalRestrictedLaw
+import Probability.InvariantIsing.Cavity.CavityOriginalGroupFamily
 
 namespace OAI
 

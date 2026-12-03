@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.ZeroKernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.ZeroKernel
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 import Mathlib.Algebra.Homology.Additive
 

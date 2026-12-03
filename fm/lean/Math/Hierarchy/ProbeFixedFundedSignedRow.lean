@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedFundedSignedParty
-import hierarchy.ProbeFixedFundedOccupiedRows
-import hierarchy.ProbeFixedWideSignedRowRead
-import hierarchy.ProbeFixedWideSignedControlFields
+import Hierarchy.ProbeFixedFundedSignedParty
+import Hierarchy.ProbeFixedFundedOccupiedRows
+import Hierarchy.ProbeFixedWideSignedRowRead
+import Hierarchy.ProbeFixedWideSignedControlFields
 
 namespace OAI
 /-! # Matrix of the entire selected ballot row, including every vacant site -/

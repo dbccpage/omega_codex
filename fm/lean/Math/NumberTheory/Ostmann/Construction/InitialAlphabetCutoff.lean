@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialMovingData
-import number_theory.ostmann.arithmetic.MovingOriginalWeightRelabel
+import NumberTheory.Ostmann.Construction.InitialMovingData
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalWeightRelabel
 
 namespace OAI
 

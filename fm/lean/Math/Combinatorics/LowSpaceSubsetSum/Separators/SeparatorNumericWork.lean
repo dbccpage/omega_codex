@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.separators.SeparatorConcreteIncidence
-import combinatorics.low_space_subset_sum.separators.SeparatorExpectedWork
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorConcreteIncidence
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorExpectedWork
 
 namespace OAI
 

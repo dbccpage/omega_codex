@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.SelectableRealFamily
-import analysis.circle_domains.selection.RealSeedPresentation
+import Analysis.CircleDomains.Selection.SelectableRealFamily
+import Analysis.CircleDomains.Selection.RealSeedPresentation
 
 namespace OAI
 

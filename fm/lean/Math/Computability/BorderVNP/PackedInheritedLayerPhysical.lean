@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedLayerEndpoints
-import computability.border_vnp.PackedInheritedLayerEmit
+import Computability.BorderVNP.PackedInheritedLayerEndpoints
+import Computability.BorderVNP.PackedInheritedLayerEmit
 
 /-! # Reading a retained site's actual clipped command from the two public directories -/
 

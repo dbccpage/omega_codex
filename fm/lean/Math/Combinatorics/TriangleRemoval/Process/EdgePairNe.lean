@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.process.PowersetCardTriple
-import combinatorics.triangle_removal.spectral.LinkStarMatrix
-import combinatorics.triangle_removal.spectral.ExtendStarApply
+import Combinatorics.TriangleRemoval.Process.PowersetCardTriple
+import Combinatorics.TriangleRemoval.Spectral.LinkStarMatrix
+import Combinatorics.TriangleRemoval.Spectral.ExtendStarApply
 
 namespace OAI
 

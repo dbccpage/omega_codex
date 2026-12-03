@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeKloostermanInflation
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeKloostermanInflation
 
 namespace OAI
 

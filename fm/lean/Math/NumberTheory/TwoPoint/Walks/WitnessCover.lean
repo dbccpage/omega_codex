@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.MixedDifference
+import NumberTheory.TwoPoint.Bounds.MixedDifference
 import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
 
 namespace OAI

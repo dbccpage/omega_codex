@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.repetition.Rectangle
+import Combinatorics.IndependentSets.Repetition.Rectangle
 
 namespace OAI
 

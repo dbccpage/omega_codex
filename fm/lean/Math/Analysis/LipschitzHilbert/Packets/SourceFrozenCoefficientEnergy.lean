@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledMultiscaleEnergy
-import analysis.lipschitz_hilbert.packets.AnalyzingCoefficients
-import analysis.lipschitz_hilbert.trees.SourceLabeledCoefficientSplit
-import analysis.lipschitz_hilbert.trees.SourceSlottedCoefficient
+import Analysis.LipschitzHilbert.Trees.SourceLabeledMultiscaleEnergy
+import Analysis.LipschitzHilbert.Packets.AnalyzingCoefficients
+import Analysis.LipschitzHilbert.Trees.SourceLabeledCoefficientSplit
+import Analysis.LipschitzHilbert.Trees.SourceSlottedCoefficient
 import Mathlib.MeasureTheory.Function.L2Space
 
 namespace OAI

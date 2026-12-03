@@ -1,8 +1,8 @@
-import algebraic_geometry.picard.poincare_bundle.CocycleCoalgebra
-import algebraic_geometry.picard.poincare_bundle.CocycleNormalization
-import algebraic_geometry.picard.poincare_bundle.cech.Cocycle
-import algebraic_geometry.picard.poincare_bundle.geometric.AffineDescent
-import algebraic_geometry.picard.poincare_bundle.EffectiveCechDescent
+import AlgebraicGeometry.Picard.PoincareBundle.CocycleCoalgebra
+import AlgebraicGeometry.Picard.PoincareBundle.CocycleNormalization
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.Cocycle
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.AffineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.EffectiveCechDescent
 
 /-! # Cocycle Effective Descent -/
 

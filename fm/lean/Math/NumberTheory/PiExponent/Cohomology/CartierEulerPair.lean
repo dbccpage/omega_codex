@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.LinePowerLaws
-import number_theory.pi_exponent.cohomology.CartierMixedEuler
+import NumberTheory.PiExponent.Approximation.LinePowerLaws
+import NumberTheory.PiExponent.Cohomology.CartierMixedEuler
 
 namespace OAI
 

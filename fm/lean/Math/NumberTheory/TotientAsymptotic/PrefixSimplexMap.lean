@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PrefixWeights
-import number_theory.totient_asymptotic.PublishedConcentration
+import NumberTheory.TotientAsymptotic.PrefixWeights
+import NumberTheory.TotientAsymptotic.PublishedConcentration
 
 namespace OAI
 

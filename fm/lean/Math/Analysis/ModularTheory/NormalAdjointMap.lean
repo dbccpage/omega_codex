@@ -1,4 +1,4 @@
-import analysis.modular_theory.WeightAdjointMap
+import Analysis.ModularTheory.WeightAdjointMap
 
 namespace OAI
 

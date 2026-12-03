@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.RetardedSameTimeSeparation
-import analysis.vlasov_maxwell.retarded.SourceCellLast
+import Analysis.VlasovMaxwell.Population.RetardedSameTimeSeparation
+import Analysis.VlasovMaxwell.Retarded.SourceCellLast
 
 namespace OAI
 

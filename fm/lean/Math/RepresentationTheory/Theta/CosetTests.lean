@@ -1,5 +1,5 @@
-import representation_theory.theta.PoissonAutomorphyFiniteFourier
-import representation_theory.theta.Convergence
+import RepresentationTheory.Theta.PoissonAutomorphyFiniteFourier
+import RepresentationTheory.Theta.Convergence
 
 /-! # Coset Tests -/
 

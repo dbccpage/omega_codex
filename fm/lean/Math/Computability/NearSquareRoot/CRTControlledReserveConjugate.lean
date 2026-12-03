@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTControlledReserve
-import computability.near_square_root.CRTPositionDescriptor
-import computability.integer_multiplication.code.Loop
+import Computability.NearSquareRoot.CRTControlledReserve
+import Computability.NearSquareRoot.CRTPositionDescriptor
+import Computability.IntegerMultiplication.Code.Loop
 
 /-! # Compiling conjugation by a list of position transpositions
 

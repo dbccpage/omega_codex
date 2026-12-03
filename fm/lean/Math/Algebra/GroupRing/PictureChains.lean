@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.ConePicture
+import Algebra.GroupRing.ConePicture
 
 namespace OAI
 

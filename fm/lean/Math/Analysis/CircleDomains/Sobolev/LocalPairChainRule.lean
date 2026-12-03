@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CompactPairChainRule
-import analysis.circle_domains.sobolev.LocalSobolevSmoothing
+import Analysis.CircleDomains.Topology.CompactPairChainRule
+import Analysis.CircleDomains.Sobolev.LocalSobolevSmoothing
 
 namespace OAI
 

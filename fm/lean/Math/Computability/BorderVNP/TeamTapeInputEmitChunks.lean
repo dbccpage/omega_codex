@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamTapeInputEmit
+import Computability.BorderVNP.TeamTapeInputEmit
 
 /-! # Reassembling time-zero records across processor input segments
 

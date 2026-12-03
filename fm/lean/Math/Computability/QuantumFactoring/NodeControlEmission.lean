@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.RawTrialFieldsEmission
-import computability.quantum_factoring.ProperDivisorEmission
-import computability.quantum_factoring.StackEmission
+import Computability.QuantumFactoring.RawTrialFieldsEmission
+import Computability.QuantumFactoring.ProperDivisorEmission
+import Computability.QuantumFactoring.StackEmission
 
 namespace OAI
 

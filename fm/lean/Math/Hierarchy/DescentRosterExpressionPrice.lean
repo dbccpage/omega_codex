@@ -1,4 +1,4 @@
-import hierarchy.DescentSortedRoster
+import Hierarchy.DescentSortedRoster
 
 namespace OAI
 /-! # Space and instruction costs for sorting a bounded roster of computed neighbor reads -/

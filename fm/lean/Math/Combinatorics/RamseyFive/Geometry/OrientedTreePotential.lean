@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.OrientedPivotTree
-import combinatorics.ramsey_five.geometry.OrientedNodeCaps
-import combinatorics.ramsey_five.trees.EncodedTreePotential
+import Combinatorics.RamseyFive.Geometry.OrientedPivotTree
+import Combinatorics.RamseyFive.Geometry.OrientedNodeCaps
+import Combinatorics.RamseyFive.Trees.EncodedTreePotential
 
 namespace OAI
 

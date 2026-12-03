@@ -1,6 +1,6 @@
 import Mathlib.Data.List.Pairwise
 import Mathlib.Data.Nat.Prime.Basic
-import number_theory.ostmann.arithmetic.MovingRegularSlots
+import NumberTheory.Ostmann.Arithmetic.MovingRegularSlots
 
 namespace OAI
 

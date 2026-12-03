@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterTargetCount
-import number_theory.ostmann.characters.CharacterSelectionRate
+import NumberTheory.Ostmann.Characters.CharacterTargetCount
+import NumberTheory.Ostmann.Characters.CharacterSelectionRate
 
 namespace OAI
 

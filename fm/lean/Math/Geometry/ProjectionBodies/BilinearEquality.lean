@@ -1,4 +1,4 @@
-import geometry.projection_bodies.AffinePosition
+import Geometry.ProjectionBodies.AffinePosition
 
 namespace OAI
 

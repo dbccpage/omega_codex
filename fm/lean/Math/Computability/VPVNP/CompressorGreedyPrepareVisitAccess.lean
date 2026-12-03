@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorGreedyPrepareHeaderAccess
-import computability.vpvnp.CompressorGreedyPrepareRowsAccess
+import Computability.VPVNP.CompressorGreedyPrepareHeaderAccess
+import Computability.VPVNP.CompressorGreedyPrepareRowsAccess
 
 /-! # Memory accesses of one relocated greedy record writer
 

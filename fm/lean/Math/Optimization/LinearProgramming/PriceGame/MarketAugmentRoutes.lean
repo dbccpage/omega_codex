@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.MarketAugmentUnit
-import optimization.linear_programming.price_game.MarketPotentialsCost
+import Optimization.LinearProgramming.PriceGame.MarketAugmentUnit
+import Optimization.LinearProgramming.PriceGame.MarketPotentialsCost
 
 /-! Deterministic shortest maximizing routes, using the explicit row and column numbering. -/
 

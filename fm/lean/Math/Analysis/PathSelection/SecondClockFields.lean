@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.path_selection.RecursiveCharts
+import Analysis.PathSelection.RecursiveCharts
 
 namespace OAI
 

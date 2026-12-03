@@ -1,5 +1,5 @@
 import Mathlib.Data.ZMod.Basic
-import number_theory.catalan.estimates.PalindromicBlockInverse
+import NumberTheory.Catalan.Estimates.PalindromicBlockInverse
 
 namespace OAI
 

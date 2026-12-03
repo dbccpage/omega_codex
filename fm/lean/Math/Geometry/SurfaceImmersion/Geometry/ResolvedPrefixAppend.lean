@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.ResolvedPrefixImage
-import geometry.surface_immersion.whitney.SmoothArcTail
+import Geometry.SurfaceImmersion.Geometry.ResolvedPrefixImage
+import Geometry.SurfaceImmersion.Whitney.SmoothArcTail
 
 namespace OAI
 

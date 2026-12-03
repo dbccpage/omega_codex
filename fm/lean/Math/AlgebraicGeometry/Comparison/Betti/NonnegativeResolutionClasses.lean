@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.NonnegativeExtensionNormalization
-import algebraic_geometry.comparison.betti.NonnegativeCocycleNaturality
-import algebraic_geometry.comparison.betti.ExtCocycleNormalization
-import algebraic_geometry.comparison.betti.ResolutionCocycleNaturality
+import AlgebraicGeometry.Comparison.Betti.NonnegativeExtensionNormalization
+import AlgebraicGeometry.Comparison.Betti.NonnegativeCocycleNaturality
+import AlgebraicGeometry.Comparison.Betti.ExtCocycleNormalization
+import AlgebraicGeometry.Comparison.Betti.ResolutionCocycleNaturality
 
 /-! # Nonnegative Resolution Classes -/
 

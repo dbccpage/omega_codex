@@ -1,7 +1,7 @@
-import computability.border_vnp.TeamContractionWiresSort
-import computability.border_vnp.TeamTapeHandoffFrame
-import computability.border_vnp.TeamTapeInputRouteDispatch
-import computability.border_vnp.TeamSorting
+import Computability.BorderVNP.TeamContractionWiresSort
+import Computability.BorderVNP.TeamTapeHandoffFrame
+import Computability.BorderVNP.TeamTapeInputRouteDispatch
+import Computability.BorderVNP.TeamSorting
 
 /-! # One team's exact fixed interior wire layout
 

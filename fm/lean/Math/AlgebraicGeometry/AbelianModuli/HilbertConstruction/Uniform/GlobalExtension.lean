@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.SectionExtension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.SectionExtension
 
 /-! # Global Extension -/
 

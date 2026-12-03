@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.Transport
-import algebraic_geometry.pel_moduli.integral_model.family.PointBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.Transport
+import AlgebraicGeometry.PELModuli.IntegralModel.Family.PointBaseChange
 
 /-! # Level Sections -/
 

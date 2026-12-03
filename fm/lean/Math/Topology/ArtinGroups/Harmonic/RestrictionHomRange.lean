@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.geometry.RestrictionLength
-import topology.artin_groups.harmonic.PositivePrefix
+import Topology.ArtinGroups.Geometry.RestrictionLength
+import Topology.ArtinGroups.Harmonic.PositivePrefix
 
 namespace OAI
 

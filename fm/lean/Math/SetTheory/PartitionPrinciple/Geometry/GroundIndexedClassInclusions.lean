@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.EquivalenceClassCodes
+import SetTheory.PartitionPrinciple.Definability.EquivalenceClassCodes
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.AdditionGraphPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.GraphBundleBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.FieldSectionPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AdditionGraphPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphBundleBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.FieldSectionPolynomial
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-! # Addition Graph Field Polynomial -/

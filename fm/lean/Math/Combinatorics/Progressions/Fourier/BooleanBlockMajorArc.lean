@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.StrideProductBounds
+import Combinatorics.Progressions.Estimates.StrideProductBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.common.DegreeChartExtensions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Common.DegreeChartExtensions
 
 /-! # Extensions -/
 

@@ -4,9 +4,9 @@ import Mathlib.Tactic.Convert
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import number_theory.catalan.analysis.BlaschkeAnalytic
-import number_theory.catalan.estimates.BlaschkeScalar
-import number_theory.catalan.estimates.CauchyNumerics
+import NumberTheory.Catalan.Analysis.BlaschkeAnalytic
+import NumberTheory.Catalan.Estimates.BlaschkeScalar
+import NumberTheory.Catalan.Estimates.CauchyNumerics
 
 namespace OAI
 

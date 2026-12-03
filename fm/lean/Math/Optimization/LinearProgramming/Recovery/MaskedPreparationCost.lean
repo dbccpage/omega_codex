@@ -1,4 +1,4 @@
-import optimization.linear_programming.recovery.MaskedProgramCode
+import Optimization.LinearProgramming.Recovery.MaskedProgramCode
 import Mathlib.Tactic.GCongr
 
 /-! The ordinary support packet length and the cost of constructing its masked equation table. -/

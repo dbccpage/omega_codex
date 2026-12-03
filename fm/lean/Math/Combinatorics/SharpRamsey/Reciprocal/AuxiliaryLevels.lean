@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.reciprocal.ReciprocalCharges
+import Combinatorics.SharpRamsey.Reciprocal.ReciprocalCharges
 
 namespace OAI
 

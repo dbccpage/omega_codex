@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.affine.PolarizationEmbedding
-import algebraic_geometry.abelian_moduli.reference_family.relative.PELActionScheme
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.PolarizationEmbedding
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Relative.PELActionScheme
 
 /-! # Bounded Relative PEL Action -/
 

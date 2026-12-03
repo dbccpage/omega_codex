@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.StrongRoots
-import geometry.weak_hessian.sobolev.SobolevPairing
+import Geometry.WeakHessian.LocalBounds.StrongRoots
+import Geometry.WeakHessian.Sobolev.SobolevPairing
 
 namespace OAI
 

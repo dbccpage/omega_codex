@@ -1,4 +1,4 @@
-import three_flat.ram.DescriptorScan
+import ThreeFlat.RAM.DescriptorScan
 
 namespace OAI
 /-! # Instruction allocation for a bounded word-array generator -/

@@ -1,7 +1,7 @@
-import analysis.fourier.local_smoothing.FromLogarithmic
-import analysis.fourier.wave_packets.AllScales
-import analysis.fourier.local_smoothing.Implications
-import analysis.fourier.bochner_riesz.MainTheorem
+import Analysis.Fourier.LocalSmoothing.FromLogarithmic
+import Analysis.Fourier.WavePackets.AllScales
+import Analysis.Fourier.LocalSmoothing.Implications
+import Analysis.Fourier.BochnerRiesz.MainTheorem
 
 noncomputable section
 namespace OAI.Analysis.Fourier.LocalSmoothing

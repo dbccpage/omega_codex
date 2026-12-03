@@ -1,5 +1,5 @@
-import hierarchy.TaggedRadixFormats
-import hierarchy.TaggedRadixFeasible
+import Hierarchy.TaggedRadixFormats
+import Hierarchy.TaggedRadixFeasible
 
 namespace OAI
 /-! # Installing the schedule of padded, stable low-to-high digit passes -/

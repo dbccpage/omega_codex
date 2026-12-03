@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalEnrichedLeafPayload
-import computability.border_vnp.DiagonalDenseStagePayload
+import Computability.BorderVNP.DiagonalEnrichedLeafPayload
+import Computability.BorderVNP.DiagonalDenseStagePayload
 
 /-! # Scalar occurrence budgets through actual enriched dense program histories -/
 

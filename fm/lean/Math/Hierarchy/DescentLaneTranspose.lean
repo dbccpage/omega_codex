@@ -1,4 +1,4 @@
-import hierarchy.DescentLaneGates
+import Hierarchy.DescentLaneGates
 
 namespace OAI
 /-! # Arithmetic addresses before and after transposing a physical packed word by lane -/

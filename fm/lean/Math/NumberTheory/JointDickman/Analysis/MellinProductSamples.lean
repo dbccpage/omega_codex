@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.analysis.MellinRealScale
-import number_theory.joint_dickman.counting.SparseCofactorSampling
-import number_theory.two_point_correlations.MRTPrimeProducts
+import NumberTheory.JointDickman.Analysis.MellinRealScale
+import NumberTheory.JointDickman.Counting.SparseCofactorSampling
+import NumberTheory.TwoPointCorrelations.MRTPrimeProducts
 
 namespace OAI
 

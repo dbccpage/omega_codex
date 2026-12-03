@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.charts.Extensions
-import geometry.cat0_fillings.charts.CurrentAxioms
+import Geometry.CAT0Fillings.Charts.Extensions
+import Geometry.CAT0Fillings.Charts.CurrentAxioms
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.RankCoordinateSelectedAdvice
-import computability.vpvnp.RankCoordinatePrepare
+import Computability.VPVNP.RankCoordinateSelectedAdvice
+import Computability.VPVNP.RankCoordinatePrepare
 
 /-! # Complete preparation of the two determinant queries
 

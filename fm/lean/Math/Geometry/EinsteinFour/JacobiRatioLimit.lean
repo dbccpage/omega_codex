@@ -1,4 +1,4 @@
-import geometry.einstein_four.JacobiNormalized
+import Geometry.EinsteinFour.JacobiNormalized
 
 namespace OAI
 

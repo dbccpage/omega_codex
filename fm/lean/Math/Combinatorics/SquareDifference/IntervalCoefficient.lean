@@ -1,4 +1,4 @@
-import combinatorics.square_difference.CyclicIndicator
+import Combinatorics.SquareDifference.CyclicIndicator
 
 namespace OAI
 

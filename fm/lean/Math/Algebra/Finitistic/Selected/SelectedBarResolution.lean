@@ -1,5 +1,5 @@
-import algebra.finitistic.selected.SelectedOrdinaryModules
-import algebra.finitistic.bar.FiniteBarResolution
+import Algebra.Finitistic.Selected.SelectedOrdinaryModules
+import Algebra.Finitistic.Bar.FiniteBarResolution
 
 namespace OAI
 noncomputable section

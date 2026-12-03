@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.CycleSums
+import RingTheory.DirectFiniteness.CycleSums
 
 namespace OAI
 

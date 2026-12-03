@@ -1,4 +1,4 @@
-import three_flat.ram.Weighted
+import ThreeFlat.RAM.Weighted
 
 namespace OAI
 /-! # Comparing two contiguous external memory regions

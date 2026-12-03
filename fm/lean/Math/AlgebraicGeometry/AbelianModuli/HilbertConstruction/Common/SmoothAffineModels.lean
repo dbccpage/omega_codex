@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.AffineModelExtension
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.CoefficientUpperBounds
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.AffineModelExtension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.CoefficientUpperBounds
 
 /-! # Smooth Affine Models -/
 

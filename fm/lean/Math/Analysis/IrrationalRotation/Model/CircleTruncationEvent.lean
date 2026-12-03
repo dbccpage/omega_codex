@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.CircleTailAttenuation
+import Analysis.IrrationalRotation.Model.CircleTailAttenuation
 
 namespace OAI
 

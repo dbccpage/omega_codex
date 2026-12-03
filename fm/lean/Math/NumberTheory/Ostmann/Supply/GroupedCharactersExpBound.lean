@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.GroupedCharactersBound
-import number_theory.ostmann.supply.UnitWeightTruncation
+import NumberTheory.Ostmann.Supply.GroupedCharactersBound
+import NumberTheory.Ostmann.Supply.UnitWeightTruncation
 
 namespace OAI
 

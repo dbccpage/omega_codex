@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordsLevelCalendar
-import computability.vpvnp.CompressorRecordsDirectory
-import computability.vpvnp.CompressorRecordsRowRecipe
+import Computability.VPVNP.CompressorRecordsLevelCalendar
+import Computability.VPVNP.CompressorRecordsDirectory
+import Computability.VPVNP.CompressorRecordsRowRecipe
 
 /-!
 # Native online descriptor program

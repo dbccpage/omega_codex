@@ -1,4 +1,4 @@
-import analysis.signed_disk.PhysicalCells1
+import Analysis.SignedDisk.PhysicalCells1
 
 namespace OAI
 

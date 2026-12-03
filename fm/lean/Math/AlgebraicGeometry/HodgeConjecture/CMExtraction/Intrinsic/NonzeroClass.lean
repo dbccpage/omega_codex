@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ThetaClass
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.PeriodForms
-import algebraic_geometry.complex_multiplication.hodge_comparison.HolomorphicPrimitive
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ThetaClass
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.PeriodForms
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HolomorphicPrimitive
 
 /-! # Nonzero Class -/
 

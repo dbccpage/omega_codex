@@ -1,8 +1,8 @@
-import analysis.pde.schauder.calculus.boundary.FrozenOperator
-import analysis.pde.schauder.calculus.boundary.ScaledEquiv
-import analysis.pde.schauder.calculus.boundary.JetTransform
-import analysis.pde.schauder.calculus.interior.Nested
-import analysis.pde.schauder.calculus.interior.Unnormalize
+import Analysis.PDE.Schauder.Calculus.Boundary.FrozenOperator
+import Analysis.PDE.Schauder.Calculus.Boundary.ScaledEquiv
+import Analysis.PDE.Schauder.Calculus.Boundary.JetTransform
+import Analysis.PDE.Schauder.Calculus.Interior.Nested
+import Analysis.PDE.Schauder.Calculus.Interior.Unnormalize
 
 /-! A uniform local interior estimate for a bounded elliptic Hölder
 family. The arbitrarily small top-order error is measured on a fixed larger

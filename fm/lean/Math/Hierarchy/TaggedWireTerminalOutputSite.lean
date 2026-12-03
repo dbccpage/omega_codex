@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireTerminalOriginal
-import hierarchy.TaggedWireTerminalPorts
+import Hierarchy.TaggedWireTerminalOriginal
+import Hierarchy.TaggedWireTerminalPorts
 
 namespace OAI
 /-! # Geometric endpoints of every native output word of positive width -/

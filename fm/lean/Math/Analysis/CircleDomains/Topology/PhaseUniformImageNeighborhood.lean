@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.InjectivePhaseLimit
+import Analysis.CircleDomains.Uniformization.InjectivePhaseLimit
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Topology.UniformSpace.UniformApproximation
 

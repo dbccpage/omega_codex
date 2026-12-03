@@ -1,7 +1,7 @@
-import probability.matroid_secretary.secretary.PrefixObservationModel
-import probability.matroid_secretary.secretary.SourceMask
-import probability.matroid_secretary.secretary.Prefix
-import probability.matroid_secretary.secretary.BinomialMixture
+import Probability.MatroidSecretary.Secretary.PrefixObservationModel
+import Probability.MatroidSecretary.Secretary.SourceMask
+import Probability.MatroidSecretary.Secretary.Prefix
+import Probability.MatroidSecretary.Secretary.BinomialMixture
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

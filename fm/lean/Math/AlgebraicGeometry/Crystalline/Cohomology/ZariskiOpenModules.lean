@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.mixed_cech.CechRestriction
-import algebraic_geometry.crystalline.cohomology.OpenKan
-import algebraic_geometry.crystalline.cohomology.ZariskiColimitsCore
+import AlgebraicGeometry.Crystalline.Cohomology.MixedCech.CechRestriction
+import AlgebraicGeometry.Crystalline.Cohomology.OpenKan
+import AlgebraicGeometry.Crystalline.Cohomology.ZariskiColimitsCore
 import Mathlib.Algebra.Category.ModuleCat.AB
 import Mathlib.CategoryTheory.Preadditive.Injective.Preserves
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedWorkInstalled
+import Computability.BorderVNP.PackedInheritedWorkInstalled
 
 /-! # Transporting the computed widths with a densely saved named state -/
 

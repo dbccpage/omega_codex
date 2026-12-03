@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.PairCaptureProjection
+import NumberTheory.Jacobsthal.Paths.PairCaptureProjection
 
 namespace OAI
 

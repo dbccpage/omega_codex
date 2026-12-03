@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.finite.SectionSupportedClass
-import algebraic_geometry.divisors.line_bundles.finite.SectionCyclePoints
-import algebraic_geometry.divisors.line_bundles.finite.ParentSection
+import AlgebraicGeometry.Divisors.LineBundles.Finite.SectionSupportedClass
+import AlgebraicGeometry.Divisors.LineBundles.Finite.SectionCyclePoints
+import AlgebraicGeometry.Divisors.LineBundles.Finite.ParentSection
 
 /-! # Section Parent Class -/
 

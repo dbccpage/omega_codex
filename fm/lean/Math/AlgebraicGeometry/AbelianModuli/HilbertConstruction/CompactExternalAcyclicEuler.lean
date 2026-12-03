@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.external.AcyclicEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.External.AcyclicEuler
 
 /-! # Compact External Acyclic Euler -/
 

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.ProfileRuntimeBound
+import Combinatorics.ContingencyTables.Sampling.ProfileRuntimeBound
 
 namespace OAI
 

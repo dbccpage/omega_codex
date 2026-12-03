@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.ConstructorSearch
-import combinatorics.uniform_k_server.LiteralPartial
+import Combinatorics.UniformKServer.ConstructorSearch
+import Combinatorics.UniformKServer.LiteralPartial
 
 namespace OAI
 

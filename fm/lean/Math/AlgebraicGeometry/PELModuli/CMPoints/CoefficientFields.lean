@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.CoefficientSystem
+import ArithmeticGeometry.Models.CoefficientSystem
 import Mathlib.NumberTheory.NumberField.Basic
 import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
 

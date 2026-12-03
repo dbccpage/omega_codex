@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.FamilySections
-import number_theory.padic_hodge.geometric_comparison.DiagramSectionIsoTransfer
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.FamilySections
+import NumberTheory.PadicHodge.GeometricComparison.DiagramSectionIsoTransfer
 
 /-! # Family Iso Sections -/
 

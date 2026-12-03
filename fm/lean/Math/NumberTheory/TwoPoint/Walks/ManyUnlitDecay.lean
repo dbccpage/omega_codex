@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.LitOccurrenceWeights
-import number_theory.two_point.walks.RankDecay
+import NumberTheory.TwoPoint.Bounds.LitOccurrenceWeights
+import NumberTheory.TwoPoint.Walks.RankDecay
 
 namespace OAI
 

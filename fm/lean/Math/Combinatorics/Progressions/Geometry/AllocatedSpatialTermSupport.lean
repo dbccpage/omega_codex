@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.AllocatedSpatialKernelShift
+import Combinatorics.Progressions.Linear.AllocatedSpatialKernelShift
 
 namespace OAI
 

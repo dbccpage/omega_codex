@@ -1,4 +1,4 @@
-import probability.sle.gauge.StrictPastExpectation
+import Probability.SLE.Gauge.StrictPastExpectation
 
 namespace OAI
 

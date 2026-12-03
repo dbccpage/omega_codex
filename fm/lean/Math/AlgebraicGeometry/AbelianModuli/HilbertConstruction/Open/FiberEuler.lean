@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.FiberIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.CoefficientEuler
-import algebraic_geometry.abelian_moduli.hilbert_construction.FiberEulerGroundField
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.FiberIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.CoefficientEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiberEulerGroundField
 
 /-! # Fiber Euler -/
 

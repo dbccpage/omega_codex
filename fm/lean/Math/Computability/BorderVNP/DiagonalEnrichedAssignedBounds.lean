@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalNumberedEnrichedTape
-import computability.border_vnp.DiagonalEnrichedTerminalPayload
-import computability.border_vnp.DiagonalBottomScalarCounts
-import computability.border_vnp.DiagonalAssignedGadgetBounds
+import Computability.BorderVNP.DiagonalNumberedEnrichedTape
+import Computability.BorderVNP.DiagonalEnrichedTerminalPayload
+import Computability.BorderVNP.DiagonalBottomScalarCounts
+import Computability.BorderVNP.DiagonalAssignedGadgetBounds
 
 /-! # Real parameter and scalar counts on the public program's own assigned paths -/
 

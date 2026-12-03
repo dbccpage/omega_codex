@@ -1,5 +1,5 @@
-import three_flat.diagonal.HistoryAssembly
-import three_flat.diagonal.HistoryRelabel
+import ThreeFlat.Diagonal.HistoryAssembly
+import ThreeFlat.Diagonal.HistoryRelabel
 
 namespace OAI
 /-! # Carry a physical cell assembly through a change of source chart -/

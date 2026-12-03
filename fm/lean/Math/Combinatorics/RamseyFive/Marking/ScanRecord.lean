@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.marking.ScanChoice
+import Combinatorics.RamseyFive.Marking.ScanChoice
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.oracle_spec.PriceGame
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.OracleSpec.PriceGame
+import Optimization.LinearProgramming.RAM.Array
 
 /-! Scalar 0/1 tapes for the interleaved little-endian bit protocol. -/
 namespace OAI

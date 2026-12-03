@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.FinrankDerivationCardTranscendenceBasis
-import number_theory.jacobsthal.siegel.ParameterIdeal
+import NumberTheory.Jacobsthal.Siegel.FinrankDerivationCardTranscendenceBasis
+import NumberTheory.Jacobsthal.Siegel.ParameterIdeal
 
 namespace OAI
 

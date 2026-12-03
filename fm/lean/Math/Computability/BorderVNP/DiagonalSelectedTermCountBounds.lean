@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSelectedTermTotals
-import computability.border_vnp.DiagonalFixedSignedSites
-import computability.border_vnp.DiagonalSelectedDecodedPath
-import computability.border_vnp.DiagonalGuardedReportTransport
+import Computability.BorderVNP.DiagonalSelectedTermTotals
+import Computability.BorderVNP.DiagonalFixedSignedSites
+import Computability.BorderVNP.DiagonalSelectedDecodedPath
+import Computability.BorderVNP.DiagonalGuardedReportTransport
 
 /-! # Native word bounds and exact original columns of a selected term -/
 

@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.GroundRationalCodes
-import set_theory.partition_principle.forcing.GroundCountableFunctionForcing
-import set_theory.partition_principle.forcing.UniformGroundSizeWitnesses
+import SetTheory.PartitionPrinciple.Definability.GroundRationalCodes
+import SetTheory.PartitionPrinciple.Forcing.GroundCountableFunctionForcing
+import SetTheory.PartitionPrinciple.Forcing.UniformGroundSizeWitnesses
 
 namespace OAI
 

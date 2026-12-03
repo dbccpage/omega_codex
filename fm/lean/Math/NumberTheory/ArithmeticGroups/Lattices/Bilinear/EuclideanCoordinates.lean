@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.ContinuousBracketChange
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousBracketChange
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-! # Euclidean Coordinates -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.ManifoldFormFiltration
-import algebraic_geometry.comparison.betti.projective.Filtration
+import AlgebraicGeometry.Comparison.Betti.ManifoldFormFiltration
+import AlgebraicGeometry.Comparison.Betti.Projective.Filtration
 
 /-! # Projective Filtered Components -/
 

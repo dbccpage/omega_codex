@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleGeneratorStagedPrograms
-import computability.near_square_root.ScheduleStagingFallbackRoute
-import computability.near_square_root.ScheduleStagingStartupCandidate
+import Computability.NearSquareRoot.ScheduleGeneratorStagedPrograms
+import Computability.NearSquareRoot.ScheduleStagingFallbackRoute
+import Computability.NearSquareRoot.ScheduleStagingStartupCandidate
 
 /-! # Positive generated comparisons on the common physical bank -/
 

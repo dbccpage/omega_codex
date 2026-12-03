@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarOneAtom
+import Probability.SKBarriers.Scalar.ScalarOneAtom
 
 namespace OAI
 

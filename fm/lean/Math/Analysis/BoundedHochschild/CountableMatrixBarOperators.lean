@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.CountableMatrixAverage
-import analysis.bounded_hochschild.FiniteGroupBarOperators
+import Analysis.BoundedHochschild.CountableMatrixAverage
+import Analysis.BoundedHochschild.FiniteGroupBarOperators
 
 namespace OAI
 

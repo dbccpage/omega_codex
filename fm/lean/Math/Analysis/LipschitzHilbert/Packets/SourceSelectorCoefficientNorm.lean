@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourcePhysicalSingleScale
-import analysis.lipschitz_hilbert.packets.AnalyzingCoefficientNorm
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalSingleScale
+import Analysis.LipschitzHilbert.Packets.AnalyzingCoefficientNorm
 
 namespace OAI
 

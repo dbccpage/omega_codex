@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.immersions.BoundedHeightClasses
+import Geometry.IsometricImmersion.Immersions.BoundedHeightClasses
 import Mathlib.Topology.Baire.Lemmas
 
 namespace OAI

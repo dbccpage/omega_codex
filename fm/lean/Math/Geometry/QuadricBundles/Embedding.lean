@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.ProjectiveEquations
+import Geometry.QuadricBundles.ProjectiveEquations
 
 namespace OAI
 

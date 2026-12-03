@@ -1,5 +1,5 @@
-import hierarchy.DescentSignedGLRun
-import hierarchy.DescentFallbackGLWindow
+import Hierarchy.DescentSignedGLRun
+import Hierarchy.DescentFallbackGLWindow
 
 namespace OAI
 /-! # The reset window reads the old graph's signed cables in the selected coordinates -/

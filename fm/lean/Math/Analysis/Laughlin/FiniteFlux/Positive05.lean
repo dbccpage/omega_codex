@@ -1,5 +1,5 @@
-import analysis.laughlin.finite_flux.Error05
-import analysis.laughlin.four_body.Matrix
+import Analysis.Laughlin.FiniteFlux.Error05
+import Analysis.Laughlin.FourBody.Matrix
 
 namespace OAI
 

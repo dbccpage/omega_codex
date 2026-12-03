@@ -1,11 +1,11 @@
-import hierarchy.ProbeFixedWideBoughtSupport
-import hierarchy.ProbeFixedWideCoreCheckout
-import hierarchy.ProbeFixedWideBoughtCatalogue
-import hierarchy.ProbeFixedWideHistorySupported
-import hierarchy.ProbeFixedWideFunded
-import hierarchy.ProtocolRAMCatalogueCheckout
-import hierarchy.ProtocolRAMCatalogueInjection
-import hierarchy.ProtocolRAMCoreCatalogueLocated
+import Hierarchy.ProbeFixedWideBoughtSupport
+import Hierarchy.ProbeFixedWideCoreCheckout
+import Hierarchy.ProbeFixedWideBoughtCatalogue
+import Hierarchy.ProbeFixedWideHistorySupported
+import Hierarchy.ProbeFixedWideFunded
+import Hierarchy.ProtocolRAMCatalogueCheckout
+import Hierarchy.ProtocolRAMCatalogueInjection
+import Hierarchy.ProtocolRAMCoreCatalogueLocated
 
 namespace OAI
 /-! # Positive original catalogue identifiers on the funded wide terminal -/

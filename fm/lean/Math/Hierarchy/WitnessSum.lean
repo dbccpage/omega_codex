@@ -1,4 +1,4 @@
-import computability.vpvnp.ProjectionClosure
+import Computability.VPVNP.ProjectionClosure
 
 namespace OAI
 /-! # Arithmetic circuits as Boolean witness sums -/

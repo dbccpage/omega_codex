@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.LineEndomorphisms
-import algebraic_geometry.isogenies.neighbor_counting.RigidifiedIso
-import arithmetic_geometry.ordinary_locus.openness.UniversalGlobalSections
+import AlgebraicGeometry.Isogenies.NeighborCounting.LineEndomorphisms
+import AlgebraicGeometry.Isogenies.NeighborCounting.RigidifiedIso
+import ArithmeticGeometry.OrdinaryLocus.Openness.UniversalGlobalSections
 
 /-! # Rigidified Uniqueness -/
 

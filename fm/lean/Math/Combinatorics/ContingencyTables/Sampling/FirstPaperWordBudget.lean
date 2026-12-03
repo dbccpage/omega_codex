@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.FirstPaperOuterBudget
+import Combinatorics.ContingencyTables.Sampling.FirstPaperOuterBudget
 
 namespace OAI
 

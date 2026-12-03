@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.BookRaw
-import linear_algebra.spectral_books.SiteSliceRestriction
+import LinearAlgebra.SpectralBooks.BookRaw
+import LinearAlgebra.SpectralBooks.SiteSliceRestriction
 
 /-!
 # Collapsing two private sets in opposite directions

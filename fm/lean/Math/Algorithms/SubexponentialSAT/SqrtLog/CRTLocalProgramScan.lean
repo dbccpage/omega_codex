@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.CRTLocalProgramInclude
-import algorithms.subexponential_sat.SubexpNodeScanControl
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.CRTLocalProgramInclude
+import Algorithms.SubexponentialSAT.SubexpNodeScanControl
 
 namespace OAI.Algorithms
 

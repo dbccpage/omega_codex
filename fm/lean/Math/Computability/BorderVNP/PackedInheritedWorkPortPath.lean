@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedWorkPorts
+import Computability.BorderVNP.PackedInheritedWorkPorts
 
 /-! # Fixed argument columns on all stages of an epoch
 

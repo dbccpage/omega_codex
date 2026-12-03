@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeBQuestMixed
-import computability.near_square_root.InterchangeBQuestBranch
+import Computability.NearSquareRoot.InterchangeBQuestMixed
+import Computability.NearSquareRoot.InterchangeBQuestBranch
 
 /-! # Width dispatch for mixed-volume recursive interchanges
 

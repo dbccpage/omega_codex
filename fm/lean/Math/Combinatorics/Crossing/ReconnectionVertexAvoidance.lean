@@ -1,4 +1,4 @@
-import combinatorics.crossing.ReconnectionChords
+import Combinatorics.Crossing.ReconnectionChords
 
 namespace OAI
 

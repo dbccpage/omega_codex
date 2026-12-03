@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.ReplacementGeometry
+import RingTheory.DirectFiniteness.ReplacementGeometry
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.DiagonalEntropy
+import NumberTheory.DukePrimeDegree.Entropy.DiagonalEntropy
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 namespace OAI

@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.UltrapowerCommutators
+import Analysis.KadisonSimilarity.Tracial.UltrapowerCommutators
 
 namespace OAI
 

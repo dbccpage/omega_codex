@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TomitaResolventFaithful
+import Analysis.KadisonKastler.TomitaResolventFaithful
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.LimitConformality
-import analysis.circle_domains.topology.MarkedComponentLimits
+import Analysis.CircleDomains.Uniformization.LimitConformality
+import Analysis.CircleDomains.Topology.MarkedComponentLimits
 
 namespace OAI
 

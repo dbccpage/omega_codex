@@ -1,5 +1,5 @@
-import analysis.mahler.SourceRegularLimit
-import analysis.mahler.MassLimit
+import Analysis.Mahler.SourceRegularLimit
+import Analysis.Mahler.MassLimit
 
 namespace OAI
 

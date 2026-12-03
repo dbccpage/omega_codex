@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.boundary.C2
-import analysis.pde.dirichlet.DataGradient
-import analysis.pde.dirichlet.DataBarriers
+import Analysis.PDE.Dirichlet.Boundary.C2
+import Analysis.PDE.Dirichlet.DataGradient
+import Analysis.PDE.Dirichlet.DataBarriers
 
 open Set
 open scoped Topology Matrix ComplexOrder

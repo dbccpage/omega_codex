@@ -1,7 +1,7 @@
-import analysis.circle_domains.topology.CompactScalarModelFromCircle
-import analysis.circle_domains.sobolev.ConformalSobolevEnergyIdentity
-import analysis.circle_domains.transfer.ModelScalarPullback
-import analysis.circle_domains.sobolev.CutoffEnergyAlgebra
+import Analysis.CircleDomains.Topology.CompactScalarModelFromCircle
+import Analysis.CircleDomains.Sobolev.ConformalSobolevEnergyIdentity
+import Analysis.CircleDomains.Transfer.ModelScalarPullback
+import Analysis.CircleDomains.Sobolev.CutoffEnergyAlgebra
 
 namespace OAI
 

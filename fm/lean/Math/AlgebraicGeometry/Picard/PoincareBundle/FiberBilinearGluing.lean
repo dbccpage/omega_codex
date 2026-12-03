@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.bilinear.EquivarianceTransport
-import algebraic_geometry.picard.poincare_bundle.line.Fibers
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.EquivarianceTransport
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Fibers
 
 /-! # Fiber Bilinear Gluing -/
 

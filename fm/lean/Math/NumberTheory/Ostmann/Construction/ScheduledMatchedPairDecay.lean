@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.ConstituentMatchedSizeDecay
-import number_theory.ostmann.construction.ConstituentCoreFrequencySupport
-import number_theory.ostmann.construction.ScheduledNonanchorWitness
-import number_theory.ostmann.construction.ScheduledRootIndex
+import NumberTheory.Ostmann.Construction.ConstituentMatchedSizeDecay
+import NumberTheory.Ostmann.Construction.ConstituentCoreFrequencySupport
+import NumberTheory.Ostmann.Construction.ScheduledNonanchorWitness
+import NumberTheory.Ostmann.Construction.ScheduledRootIndex
 
 namespace OAI
 

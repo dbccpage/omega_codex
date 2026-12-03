@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.PreparedFiniteNestedSourceProjectionBudget
+import Combinatorics.Progressions.Linear.PreparedFiniteNestedSourceProjectionBudget
 
 namespace OAI
 

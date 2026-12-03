@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.CellNormalization
+import MeasureTheory.Falconer.Geometry.CellNormalization
 
 namespace OAI
 

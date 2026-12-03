@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_supported.CechOpenEquality
-import number_theory.padic_hodge.integral_comparison.bounded_supported.CechMapReindex
-import number_theory.padic_hodge.integral_comparison.bounded_supported.CechPrecompose
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSupported.CechOpenEquality
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSupported.CechMapReindex
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSupported.CechPrecompose
 
 /-! # Cech Coefficient Reindex -/
 

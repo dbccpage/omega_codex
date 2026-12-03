@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.angular.Estimates
-import geometry.cylinder_covering.cartesian.Caps
-import geometry.cylinder_covering.cartesian.DomainDefinitions
+import Geometry.CylinderCovering.Angular.Estimates
+import Geometry.CylinderCovering.Cartesian.Caps
+import Geometry.CylinderCovering.Cartesian.DomainDefinitions
 
 namespace OAI
 

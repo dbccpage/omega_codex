@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.PrimeProductMomentScalesGrowth
+import NumberTheory.Ostmann.QuadraticCenter.PrimeProductMomentScalesGrowth
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveProgramHandoffs
-import computability.vpvnp.LiveProgramPairStages
+import Computability.VPVNP.LiveProgramHandoffs
+import Computability.VPVNP.LiveProgramPairStages
 
 /-!
 # The live unit branch after header verification

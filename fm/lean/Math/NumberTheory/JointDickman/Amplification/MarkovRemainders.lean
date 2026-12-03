@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.SieveRemainderDecay
-import number_theory.joint_dickman.amplification.RegularityChernoffFactors
+import NumberTheory.JointDickman.Arithmetic.SieveRemainderDecay
+import NumberTheory.JointDickman.Amplification.RegularityChernoffFactors
 
 namespace OAI
 

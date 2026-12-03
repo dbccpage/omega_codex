@@ -1,5 +1,5 @@
-import hierarchy.DescentGlobalControlRoom
-import hierarchy.DescentOriginalPitchPages
+import Hierarchy.DescentGlobalControlRoom
+import Hierarchy.DescentOriginalPitchPages
 
 namespace OAI
 /-! # Half-word overlap pages and their shared charge over original dates -/

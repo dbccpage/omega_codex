@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.relative.ChartPullback
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.ChartPullback
 
 /-! # Projective Pullback -/
 

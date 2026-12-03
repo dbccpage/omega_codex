@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.moser.RelativeForms
+import Geometry.BallPacking.Moser.RelativeForms
 
 namespace OAI
 

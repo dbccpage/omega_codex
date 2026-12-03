@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.presentations.Parameter
-import algebraic_geometry.pel_moduli.integral_model.projective.HyperplanePowers
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.Parameter
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.HyperplanePowers
 
 /-! # Coefficient -/
 

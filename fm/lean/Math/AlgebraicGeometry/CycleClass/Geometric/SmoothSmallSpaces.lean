@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.SmoothSimplexModels
-import algebraic_topology.cohomology.singular.ManifoldSmoothSmall
+import AlgebraicGeometry.CycleClass.Geometric.SmoothSimplexModels
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothSmall
 
 /-! # Smooth Small Spaces -/
 

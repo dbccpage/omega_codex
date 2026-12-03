@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.RationalCoefficientGlobalUnits
-import algebraic_geometry.complex_multiplication.CanonicalSheafComparison
+import AlgebraicGeometry.ComplexMultiplication.Reference.RationalCoefficientGlobalUnits
+import AlgebraicGeometry.ComplexMultiplication.CanonicalSheafComparison
 
 /-! # Rational Coefficient Hypercohomology -/
 

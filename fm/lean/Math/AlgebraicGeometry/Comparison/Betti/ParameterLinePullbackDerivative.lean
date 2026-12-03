@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.VectorDbarHolomorphicPullback
+import AlgebraicGeometry.Comparison.Betti.VectorDbarHolomorphicPullback
 import Mathlib.Analysis.Calculus.FDeriv.Prod
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 

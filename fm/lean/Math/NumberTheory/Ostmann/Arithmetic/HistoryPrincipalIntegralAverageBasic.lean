@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.PrimeCellSmoothReplacement
-import number_theory.ostmann.arithmetic.ResidueHaar
+import NumberTheory.Ostmann.Arithmetic.PrimeCellSmoothReplacement
+import NumberTheory.Ostmann.Arithmetic.ResidueHaar
 
 namespace OAI
 

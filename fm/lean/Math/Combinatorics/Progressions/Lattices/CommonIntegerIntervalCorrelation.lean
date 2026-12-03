@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Algebra.Order.Floor.Ring
-import combinatorics.progressions.estimates.FixedPartnerPower
+import Combinatorics.Progressions.Estimates.FixedPartnerPower
 
 namespace OAI
 

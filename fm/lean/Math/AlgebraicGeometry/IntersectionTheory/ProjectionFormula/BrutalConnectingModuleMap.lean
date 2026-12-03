@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.BrutalConnectingMap
-import algebraic_geometry.intersection_theory.projection_formula.SingleShiftCoordinates
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BrutalConnectingMap
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SingleShiftCoordinates
 
 /-! # Brutal Connecting Module Map -/
 

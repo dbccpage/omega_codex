@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_smooth.WittResolution
-import number_theory.padic_hodge.geometric_comparison.FrameSliceQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSmooth.WittResolution
+import NumberTheory.PadicHodge.GeometricComparison.FrameSliceQuasiIso
 
 /-! # Witt Global Slice Resolution -/
 

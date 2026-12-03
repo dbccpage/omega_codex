@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityProjectedSpin
-import probability.invariant_ising.fields.FieldEnergyCoordinates
+import Probability.InvariantIsing.Cavity.CavityProjectedSpin
+import Probability.InvariantIsing.Fields.FieldEnergyCoordinates
 
 namespace OAI
 

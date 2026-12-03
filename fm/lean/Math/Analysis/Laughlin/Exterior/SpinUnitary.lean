@@ -1,4 +1,4 @@
-import analysis.laughlin.exterior.VectorAdjoint
+import Analysis.Laughlin.Exterior.VectorAdjoint
 
 namespace OAI
 

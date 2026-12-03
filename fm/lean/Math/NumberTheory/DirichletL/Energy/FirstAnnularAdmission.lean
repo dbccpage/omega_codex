@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstReferenceSource
-import number_theory.dirichlet_l.moments.FirstPhysicalLedger
+import NumberTheory.DirichletL.Moments.FirstReferenceSource
+import NumberTheory.DirichletL.Moments.FirstPhysicalLedger
 
 namespace OAI
 

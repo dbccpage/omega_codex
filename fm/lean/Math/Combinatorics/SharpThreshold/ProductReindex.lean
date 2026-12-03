@@ -1,4 +1,4 @@
-import combinatorics.sharp_threshold.InfluenceReindex
+import Combinatorics.SharpThreshold.InfluenceReindex
 
 namespace OAI
 

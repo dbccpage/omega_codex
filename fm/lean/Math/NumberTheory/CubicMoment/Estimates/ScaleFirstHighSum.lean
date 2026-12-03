@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ScaleFirstMiddleSum
-import number_theory.cubic_moment.estimates.LargeTupleHighSum
+import NumberTheory.CubicMoment.Estimates.ScaleFirstMiddleSum
+import NumberTheory.CubicMoment.Estimates.LargeTupleHighSum
 
 namespace OAI
 

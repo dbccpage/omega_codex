@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ActualSmoothRotation
+import GroupTheory.PolycyclicRecognition.Geometry.ActualSmoothRotation
 
 namespace OAI
 

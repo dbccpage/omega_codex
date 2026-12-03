@@ -1,4 +1,4 @@
-import computability.wl_identification.NumericKernel
+import Computability.WLIdentification.NumericKernel
 
 namespace OAI
 

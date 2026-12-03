@@ -1,6 +1,6 @@
-import hierarchy.TaggedSortLiftRecursive
-import hierarchy.DescentTerminalPhysicalVolume
-import hierarchy.TaggedWidthSlices
+import Hierarchy.TaggedSortLiftRecursive
+import Hierarchy.DescentTerminalPhysicalVolume
+import Hierarchy.TaggedWidthSlices
 
 namespace OAI
 /-! # Choosing and paying the actual homogeneous bank for a full native history -/

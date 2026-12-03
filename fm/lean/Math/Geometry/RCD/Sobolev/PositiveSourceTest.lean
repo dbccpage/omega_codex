@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.PositiveSourceTruncation
+import Geometry.RCD.Sobolev.PositiveSourceTruncation
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 namespace OAI

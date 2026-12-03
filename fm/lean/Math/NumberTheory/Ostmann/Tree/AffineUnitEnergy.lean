@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.AffineEnergy
+import NumberTheory.Ostmann.Tree.AffineEnergy
 
 namespace OAI
 

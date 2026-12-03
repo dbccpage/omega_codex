@@ -1,8 +1,8 @@
-import computability.near_square_root.ScheduleGeneratorSourceProgram
-import computability.near_square_root.ScheduleGeneratorAlphabetRows
-import computability.near_square_root.ScheduleGeneratorReadStart
-import computability.near_square_root.ScheduleGeneratorExpandRows
-import computability.near_square_root.ScheduleGeneratorCompactOneHot
+import Computability.NearSquareRoot.ScheduleGeneratorSourceProgram
+import Computability.NearSquareRoot.ScheduleGeneratorAlphabetRows
+import Computability.NearSquareRoot.ScheduleGeneratorReadStart
+import Computability.NearSquareRoot.ScheduleGeneratorExpandRows
+import Computability.NearSquareRoot.ScheduleGeneratorCompactOneHot
 
 /-! # Effective four-letter machine installation from arbitrary numbered source machines -/
 

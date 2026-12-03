@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.sheaf.OrientationCoefficients
-import algebraic_geometry.cycle_class.geometric.RegularThom
+import AlgebraicGeometry.DivisorClass.Chern.Sheaf.OrientationCoefficients
+import AlgebraicGeometry.CycleClass.Geometric.RegularThom
 
 /-! # Thom Orientation Coefficients -/
 

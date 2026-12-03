@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HodgeFullness
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.MultiplicationPeriods
-import representation_theory.theta.geometric.torus.Isogeny
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HodgeFullness
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.MultiplicationPeriods
+import RepresentationTheory.Theta.Geometric.Torus.Isogeny
 
 /-! # Hodge Scalar Isogenies -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ReferenceAlbanese
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ProjectivePullback
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ReferenceAlbanese
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ProjectivePullback
 
 /-! # Intrinsic Hecke -/
 

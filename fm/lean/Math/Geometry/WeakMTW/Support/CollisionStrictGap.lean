@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_mtw.support.CollisionGradient
-import geometry.weak_mtw.support.ActiveRepresentation
-import geometry.weak_mtw.support.CriticalHessianGap
-import geometry.weak_mtw.variations.ZeroActionHessian
+import Geometry.WeakMTW.Support.CollisionGradient
+import Geometry.WeakMTW.Support.ActiveRepresentation
+import Geometry.WeakMTW.Support.CriticalHessianGap
+import Geometry.WeakMTW.Variations.ZeroActionHessian
 
 namespace OAI
 

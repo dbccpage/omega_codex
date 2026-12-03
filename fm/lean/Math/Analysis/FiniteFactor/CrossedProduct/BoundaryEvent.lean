@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.FiniteCocycleBounds
-import analysis.finite_factor.biased_pairs.RealIdentity
+import Analysis.FiniteFactor.CrossedProduct.FiniteCocycleBounds
+import Analysis.FiniteFactor.BiasedPairs.RealIdentity
 
 namespace OAI
 

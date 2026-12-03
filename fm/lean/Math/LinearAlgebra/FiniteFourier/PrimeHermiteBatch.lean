@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeHermiteRows
+import LinearAlgebra.FiniteFourier.PrimeHermiteRows
 
 /-! # Extracting the independent transforms from a Hermite work array -/
 

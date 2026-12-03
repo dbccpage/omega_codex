@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.ControlledMarkedKernelNormalization
+import Combinatorics.Progressions.Linear.ControlledMarkedKernelNormalization
 
 namespace OAI
 

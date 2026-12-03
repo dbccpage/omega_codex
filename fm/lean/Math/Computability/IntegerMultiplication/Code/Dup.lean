@@ -1,4 +1,4 @@
-import computability.integer_multiplication.code.Chunk
+import Computability.IntegerMultiplication.Code.Chunk
 
 namespace OAI
 namespace Computability

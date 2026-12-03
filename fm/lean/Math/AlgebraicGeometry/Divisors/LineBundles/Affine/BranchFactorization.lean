@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine.ProperReciprocity
-import algebraic_geometry.divisors.line_bundles.branch.RegularFactorization
+import AlgebraicGeometry.Divisors.LineBundles.Affine.ProperReciprocity
+import AlgebraicGeometry.Divisors.LineBundles.Branch.RegularFactorization
 
 /-! # Branch Factorization -/
 

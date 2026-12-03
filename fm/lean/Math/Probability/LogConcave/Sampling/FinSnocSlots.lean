@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.sampling.NormalizedScoreMajorant
+import Probability.LogConcave.Sampling.NormalizedScoreMajorant
 
 namespace OAI
 

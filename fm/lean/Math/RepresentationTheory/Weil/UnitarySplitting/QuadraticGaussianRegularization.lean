@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.GaussianRegularizationProducts
-import representation_theory.weil.unitary_splitting.GaussianRegularizationTransport
-import representation_theory.weil.unitary_splitting.GaussianCutoff
+import RepresentationTheory.Weil.UnitarySplitting.GaussianRegularizationProducts
+import RepresentationTheory.Weil.UnitarySplitting.GaussianRegularizationTransport
+import RepresentationTheory.Weil.UnitarySplitting.GaussianCutoff
 
 /-! # Quadratic Gaussian Regularization -/
 

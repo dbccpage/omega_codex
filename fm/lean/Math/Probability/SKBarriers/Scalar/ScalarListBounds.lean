@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarHierarchyAverageAlgebra
-import probability.sk_barriers.scalar.ScalarSpatialAverage
-import probability.sk_barriers.scalar.ScalarWeightedVector
-import probability.sk_barriers.replicas.TripleRetainedStats
+import Probability.SKBarriers.Scalar.ScalarHierarchyAverageAlgebra
+import Probability.SKBarriers.Scalar.ScalarSpatialAverage
+import Probability.SKBarriers.Scalar.ScalarWeightedVector
+import Probability.SKBarriers.Replicas.TripleRetainedStats
 
 namespace OAI
 

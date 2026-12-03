@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedPhasePriorJoinNorm
-import number_theory.ostmann.characters.TemplateOneSidedPhaseTerminalIndexedReindex
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhasePriorJoinNorm
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseTerminalIndexedReindex
 
 namespace OAI
 

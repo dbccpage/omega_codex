@@ -1,8 +1,8 @@
-import probability.free_ising.gaussian.CutChannels
-import probability.free_ising.gaussian.InwardCutConcentration
-import probability.free_ising.ising.OrientedPathWeights
-import probability.free_ising.ising.RootGaussianCut
-import probability.free_ising.trees.InfiniteInwardCavity
+import Probability.FreeIsing.Gaussian.CutChannels
+import Probability.FreeIsing.Gaussian.InwardCutConcentration
+import Probability.FreeIsing.Ising.OrientedPathWeights
+import Probability.FreeIsing.Ising.RootGaussianCut
+import Probability.FreeIsing.Trees.InfiniteInwardCavity
 
 namespace OAI
 

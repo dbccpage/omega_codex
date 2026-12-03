@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.analysis.CubeEquiv
-import computability.max_cut.estimates.ListSum
+import Computability.MaxCut.Analysis.CubeEquiv
+import Computability.MaxCut.Estimates.ListSum
 
 namespace OAI
 

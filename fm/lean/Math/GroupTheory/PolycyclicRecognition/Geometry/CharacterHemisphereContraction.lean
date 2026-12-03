@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.InwardVectorCharacters
-import group_theory.polycyclic_recognition.algebra.RayBoundedRepresentatives
-import group_theory.polycyclic_recognition.algebra.WellFoundedModuleRelations
+import GroupTheory.PolycyclicRecognition.Algebra.InwardVectorCharacters
+import GroupTheory.PolycyclicRecognition.Algebra.RayBoundedRepresentatives
+import GroupTheory.PolycyclicRecognition.Algebra.WellFoundedModuleRelations
 
 namespace OAI
 

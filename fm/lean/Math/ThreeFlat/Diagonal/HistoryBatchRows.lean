@@ -1,4 +1,4 @@
-import three_flat.diagonal.HistoryPostorder
+import ThreeFlat.Diagonal.HistoryPostorder
 
 namespace OAI
 /-! # Closed address formulas for the two homogeneous runs in each motif batch -/

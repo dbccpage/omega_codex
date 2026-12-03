@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalBoxWalsh
+import Computability.NearSquareRoot.PhysicalBoxWalsh
 
 /-! # Effective accuracy threshold at an emitted Walsh ticket
 

@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.HarmonicHeightDescent
-import probability.benjamini_schramm.HeightOrbitConnection
+import Probability.BenjaminiSchramm.HarmonicHeightDescent
+import Probability.BenjaminiSchramm.HeightOrbitConnection
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentProfiledOrdinaryUniformAxes
-import hierarchy.DescentRegisteredOrdinarySurvivors
-import hierarchy.DescentSeedNumberRates
+import Hierarchy.DescentProfiledOrdinaryUniformAxes
+import Hierarchy.DescentRegisteredOrdinarySurvivors
+import Hierarchy.DescentSeedNumberRates
 
 namespace OAI
 /-! A common address bound for the material and signed output of an ordinary date.

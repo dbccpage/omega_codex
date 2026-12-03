@@ -1,7 +1,7 @@
-import analysis.nuclearity.TensorMultiplierAction
-import analysis.pure_infiniteness.Main
-import analysis.jiang_su.absorption.AbsorptionCriterion
-import analysis.jiang_su.tensor_products.TensorIdeal
+import Analysis.Nuclearity.TensorMultiplierAction
+import Analysis.PureInfiniteness.Main
+import Analysis.JiangSu.Absorption.AbsorptionCriterion
+import Analysis.JiangSu.TensorProducts.TensorIdeal
 
 namespace OAI
 

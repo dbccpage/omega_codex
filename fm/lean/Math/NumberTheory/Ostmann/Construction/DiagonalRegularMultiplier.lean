@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.ArithmeticCRTSeparation
+import NumberTheory.Ostmann.Arithmetic.ArithmeticCRTSeparation
 
 namespace OAI
 

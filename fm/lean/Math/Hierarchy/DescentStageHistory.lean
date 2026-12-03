@@ -1,6 +1,6 @@
-import hierarchy.DescentRecordedCore
-import hierarchy.DescentBlockGroup
-import hierarchy.DescentSeedHistogram
+import Hierarchy.DescentRecordedCore
+import Hierarchy.DescentBlockGroup
+import Hierarchy.DescentSeedHistogram
 
 namespace OAI
 /-! # Coefficient conservation through dependent physical stage histories -/

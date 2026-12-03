@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.zero_level.AffineOpenSections
+import NumberTheory.PadicHodge.IntegralComparison.ZeroLevel.AffineOpenSections
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 

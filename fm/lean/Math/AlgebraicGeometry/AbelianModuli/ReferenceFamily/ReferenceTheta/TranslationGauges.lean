@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.TranslationCover
-import algebraic_geometry.abelian_moduli.reference_family.holomorphic.NowhereZeroUnit
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.TranslationCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Holomorphic.NowhereZeroUnit
 
 /-! # Translation Gauges -/
 

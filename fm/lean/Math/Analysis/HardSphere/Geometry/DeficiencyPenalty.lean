@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.collisions.InsertionCount
-import analysis.hard_sphere.form_domain.RayleighLarger
+import Analysis.HardSphere.Collisions.InsertionCount
+import Analysis.HardSphere.FormDomain.RayleighLarger
 
 namespace OAI
 

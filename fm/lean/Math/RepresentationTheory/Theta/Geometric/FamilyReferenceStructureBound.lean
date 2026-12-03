@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.StructureBound
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.StructureBound
 
 /-! # Family Reference Structure Bound -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.PositiveMinusculeValues
-import algebraic_geometry.hodge_conjecture.cm_extraction.CentralMinuscule
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PositiveMinusculeValues
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CentralMinuscule
 
 /-! # Minuscule Values -/
 

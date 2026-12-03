@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.TypeIMixedScale
-import number_theory.cubic_moment.estimates.DispersionModelNorm
-import number_theory.cubic_moment.estimates.MixedTermIdentity
-import number_theory.cubic_moment.estimates.UniformCoreBlockMoment
+import NumberTheory.CubicMoment.Estimates.TypeIMixedScale
+import NumberTheory.CubicMoment.Estimates.DispersionModelNorm
+import NumberTheory.CubicMoment.Estimates.MixedTermIdentity
+import NumberTheory.CubicMoment.Estimates.UniformCoreBlockMoment
 
 namespace OAI
 

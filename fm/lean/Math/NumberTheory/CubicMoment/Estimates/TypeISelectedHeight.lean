@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.TypeIFinal
-import number_theory.cubic_moment.transform.MetaplecticAngularOuter
+import NumberTheory.CubicMoment.Estimates.TypeIFinal
+import NumberTheory.CubicMoment.Transform.MetaplecticAngularOuter
 
 namespace OAI
 

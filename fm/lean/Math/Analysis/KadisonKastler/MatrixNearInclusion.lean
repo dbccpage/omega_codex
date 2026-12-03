@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.RegularTensorGap
-import analysis.kadison_kastler.GraphRowApproximation
-import analysis.kadison_kastler.CompleteConjugation
-import analysis.kadison_kastler.AmenableEmbedding
+import Analysis.KadisonKastler.RegularTensorGap
+import Analysis.KadisonKastler.GraphRowApproximation
+import Analysis.KadisonKastler.CompleteConjugation
+import Analysis.KadisonKastler.AmenableEmbedding
 
 namespace OAI
 

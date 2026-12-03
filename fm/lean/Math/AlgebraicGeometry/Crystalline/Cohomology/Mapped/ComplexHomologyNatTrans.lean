@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.mapped.ComplexHomology
+import AlgebraicGeometry.Crystalline.Cohomology.Mapped.ComplexHomology
 
 /-! # Complex Homology Nat Trans -/
 

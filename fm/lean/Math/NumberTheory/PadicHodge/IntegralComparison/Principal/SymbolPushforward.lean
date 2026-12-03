@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.principal_residue.SymbolCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalResidue.SymbolCoordinates
 
 /-! # Symbol Pushforward -/
 

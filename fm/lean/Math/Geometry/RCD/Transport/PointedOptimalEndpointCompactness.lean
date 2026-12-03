@@ -1,5 +1,5 @@
-import geometry.rcd.transport.PointedOptimalLimit
-import geometry.rcd.metric.PointedEndpointCompactness
+import Geometry.RCD.Transport.PointedOptimalLimit
+import Geometry.RCD.Metric.PointedEndpointCompactness
 
 namespace OAI
 

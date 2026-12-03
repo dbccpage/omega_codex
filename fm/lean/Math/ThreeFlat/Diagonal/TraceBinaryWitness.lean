@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceSlotFormat
-import three_flat.diagonal.TraceSortReplay
+import ThreeFlat.Diagonal.TraceSlotFormat
+import ThreeFlat.Diagonal.TraceSortReplay
 
 namespace OAI
 /-! # Weighted binary witnesses on paired physical rows

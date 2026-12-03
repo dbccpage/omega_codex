@@ -1,4 +1,4 @@
-import analysis.pde.green.SmallFlux
+import Analysis.PDE.Green.SmallFlux
 
 /-! Weighted small-flux estimates for time test functions. -/
 

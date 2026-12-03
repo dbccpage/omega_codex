@@ -1,4 +1,4 @@
-import analysis.fourier.wave.Compatibility
+import Analysis.Fourier.Wave.Compatibility
 
 open _root_.MeasureTheory FourierTransform
 open scoped ContDiff ENNReal

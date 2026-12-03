@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PreprocessingRegularTables
-import combinatorics.independent_sets.expansion.ExpanderTableWords
+import Combinatorics.IndependentSets.Expansion.PreprocessingRegularTables
+import Combinatorics.IndependentSets.Expansion.ExpanderTableWords
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.iteration.CellScoreProcedure
-import combinatorics.ramsey_five.geometry.PlaneStrongExceptions
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Iteration.CellScoreProcedure
+import Combinatorics.RamseyFive.Geometry.PlaneStrongExceptions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PublishedModularSpectral
-import analysis.kadison_kastler.RegularCoreAlgebra
+import Analysis.KadisonKastler.PublishedModularSpectral
+import Analysis.KadisonKastler.RegularCoreAlgebra
 
 namespace OAI
 

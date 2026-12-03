@@ -1,6 +1,6 @@
-import analysis.nuclearity.MinimalTensorFactorRestrictions
-import analysis.nuclearity.RepresentedAlgebra
-import analysis.nuclearity.FactorTensorExtension
+import Analysis.Nuclearity.MinimalTensorFactorRestrictions
+import Analysis.Nuclearity.RepresentedAlgebra
+import Analysis.Nuclearity.FactorTensorExtension
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import category_theory.thomason.simplicial.NonsingularFaceCarriers
-import category_theory.thomason.simplicial.RealizedSimplexWeakEquivalences
-import category_theory.thomason.strict.OrientalLabelFibers
-import category_theory.thomason.strict.StrictTerminalConeFunctor
-import category_theory.thomason.transfer.StrictPushoutGeneration
+import CategoryTheory.Thomason.Simplicial.NonsingularFaceCarriers
+import CategoryTheory.Thomason.Simplicial.RealizedSimplexWeakEquivalences
+import CategoryTheory.Thomason.Strict.OrientalLabelFibers
+import CategoryTheory.Thomason.Strict.StrictTerminalConeFunctor
+import CategoryTheory.Thomason.Transfer.StrictPushoutGeneration
 import Mathlib.CategoryTheory.Limits.Over
 
 namespace OAI

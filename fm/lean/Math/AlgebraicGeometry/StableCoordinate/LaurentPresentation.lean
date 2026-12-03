@@ -1,4 +1,4 @@
-import algebraic_geometry.stable_coordinate.ObstructionDefinitions
+import AlgebraicGeometry.StableCoordinate.ObstructionDefinitions
 import Mathlib.Algebra.Polynomial.Laurent
 import Mathlib.RingTheory.Localization.Away.Basic
 import Mathlib.Tactic

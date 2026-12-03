@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.ContinuousJet
-import analysis.normed.function.holder.banach.Construct
+import Analysis.PDE.Elliptic.Boundary.ContinuousJet
+import Analysis.Normed.Function.Holder.Banach.Construct
 import Mathlib.Analysis.Calculus.MeanValue
 
 /-! The first and second stored jets are genuinely Hölder on a closed

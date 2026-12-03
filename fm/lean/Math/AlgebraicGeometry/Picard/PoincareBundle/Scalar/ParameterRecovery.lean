@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.scalar.DescentRecovery
-import algebraic_geometry.picard.poincare_bundle.ParameterLineRecovery
+import AlgebraicGeometry.Picard.PoincareBundle.Scalar.DescentRecovery
+import AlgebraicGeometry.Picard.PoincareBundle.ParameterLineRecovery
 
 /-! # Parameter Recovery -/
 

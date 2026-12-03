@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.QuadraticEnergyDivisors
-import number_theory.ostmann.quadratic_center.QuadraticEnergyExpansion
-import number_theory.ostmann.quadratic_center.QuadraticEnergyScale
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticEnergyDivisors
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticEnergyExpansion
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticEnergyScale
 
 namespace OAI
 

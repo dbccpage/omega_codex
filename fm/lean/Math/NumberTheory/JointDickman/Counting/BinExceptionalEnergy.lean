@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.AuxiliaryPowerEnergy
-import number_theory.joint_dickman.amplification.AuxiliaryBandChoice
-import number_theory.joint_dickman.amplification.BinAuxiliaryCofactor
+import NumberTheory.JointDickman.Counting.AuxiliaryPowerEnergy
+import NumberTheory.JointDickman.Amplification.AuxiliaryBandChoice
+import NumberTheory.JointDickman.Amplification.BinAuxiliaryCofactor
 
 namespace OAI
 

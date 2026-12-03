@@ -1,5 +1,5 @@
-import analysis.pde.green.EuclideanCell
-import analysis.pde.green.Periodicity
+import Analysis.PDE.Green.EuclideanCell
+import Analysis.PDE.Green.Periodicity
 
 /-! Primitive periodicity and test-function jets imply face cancellation. -/
 

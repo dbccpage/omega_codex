@@ -1,4 +1,4 @@
-import probability.sle.loewner.InitialDrivingTip
+import Probability.SLE.Loewner.InitialDrivingTip
 
 namespace OAI
 

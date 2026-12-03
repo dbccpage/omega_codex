@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.entropy.NeutralRelativeEntropy
-import number_theory.duke_prime_degree.entropy.ConditionalSigmaLimit
-import number_theory.duke_prime_degree.entropy.FiniteBlockEntropy
+import NumberTheory.DukePrimeDegree.Entropy.NeutralRelativeEntropy
+import NumberTheory.DukePrimeDegree.Entropy.ConditionalSigmaLimit
+import NumberTheory.DukePrimeDegree.Entropy.FiniteBlockEntropy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.BoundedProfileWalk
-import combinatorics.contingency_tables.sampling.OuterTrialProgram
+import Combinatorics.ContingencyTables.Transport.BoundedProfileWalk
+import Combinatorics.ContingencyTables.Sampling.OuterTrialProgram
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.finite.CochainKernelAlgebra
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.CochainKernelAlgebra
 
 /-! # Cochain Kernel Algebra Naturality -/
 

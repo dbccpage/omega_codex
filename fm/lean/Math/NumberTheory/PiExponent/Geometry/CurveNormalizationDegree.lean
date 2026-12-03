@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.approximation.ProjectionFormula
-import number_theory.pi_exponent.cohomology.EulerExact
-import number_theory.pi_exponent.geometry.FiniteCurveZeros
-import number_theory.pi_exponent.local_algebra.FiniteSupportLocalIso
+import NumberTheory.PiExponent.Approximation.ProjectionFormula
+import NumberTheory.PiExponent.Cohomology.EulerExact
+import NumberTheory.PiExponent.Geometry.FiniteCurveZeros
+import NumberTheory.PiExponent.LocalAlgebra.FiniteSupportLocalIso
 
 namespace OAI
 

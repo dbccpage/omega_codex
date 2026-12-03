@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.ExternalFamilyKernelProjectionQuantitative
-import combinatorics.progressions.linear.NativeExternalKernelQuotientTransfer
+import Combinatorics.Progressions.Linear.ExternalFamilyKernelProjectionQuantitative
+import Combinatorics.Progressions.Linear.NativeExternalKernelQuotientTransfer
 
 namespace OAI
 

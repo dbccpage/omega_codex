@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.TangentOperations
+import ArithmeticGeometry.OrdinaryLocus.Openness.TangentOperations
 import Mathlib.AlgebraicGeometry.Group.Abelian
 
 /-! # Group Tangents Eq -/

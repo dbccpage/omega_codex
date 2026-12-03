@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.ConstructibleSatisfaction
-import computability.degree_rigidity.set_models.ModelReals
+import Computability.DegreeRigidity.Constructibility.ConstructibleSatisfaction
+import Computability.DegreeRigidity.SetModels.ModelReals
 
 namespace OAI
 

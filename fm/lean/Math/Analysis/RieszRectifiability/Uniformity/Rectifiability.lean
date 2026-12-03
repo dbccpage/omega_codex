@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.CleanCellChartTargetBridge
-import analysis.riesz_rectifiability.uniformity.Growth
-import analysis.riesz_rectifiability.uniformity.SurfacePieces
-import analysis.riesz_rectifiability.uniformity.RestartBudgets
+import Analysis.RieszRectifiability.Restart.CleanCellChartTargetBridge
+import Analysis.RieszRectifiability.Uniformity.Growth
+import Analysis.RieszRectifiability.Uniformity.SurfacePieces
+import Analysis.RieszRectifiability.Uniformity.RestartBudgets
 
 namespace OAI
 

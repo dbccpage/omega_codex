@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.FactorStructure
-import analysis.free_words.VariableUltraBundle
+import Analysis.FreeWords.FactorStructure
+import Analysis.FreeWords.VariableUltraBundle
 
 namespace OAI
 

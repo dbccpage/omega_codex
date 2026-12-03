@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.StandardTracialPosition
-import analysis.kadison_kastler.ConjugateRightAlgebra
-import analysis.factor_generation.HilbertLimits
+import Analysis.KadisonKastler.StandardTracialPosition
+import Analysis.KadisonKastler.ConjugateRightAlgebra
+import Analysis.FactorGeneration.HilbertLimits
 
 namespace OAI
 

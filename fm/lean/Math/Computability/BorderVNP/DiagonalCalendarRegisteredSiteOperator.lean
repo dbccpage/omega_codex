@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarCheckedOperation
-import computability.border_vnp.DiagonalCheckedRouteReadback
-import computability.border_vnp.DiagonalSelectedLookupSites
+import Computability.BorderVNP.DiagonalCalendarCheckedOperation
+import Computability.BorderVNP.DiagonalCheckedRouteReadback
+import Computability.BorderVNP.DiagonalSelectedLookupSites
 
 /-! # Selecting the installed publication of an original issued field -/
 

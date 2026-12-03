@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.Overlap
-import computability.max_cut.pcp.DistributionMaps
+import Computability.MaxCut.PCP.Overlap
+import Computability.MaxCut.PCP.DistributionMaps
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Intervals
-import number_theory.catalan.analysis.ContactSeries
-import number_theory.catalan.determinants.RealColumnDeterminant
+import NumberTheory.Catalan.Analysis.ContactSeries
+import NumberTheory.Catalan.Determinants.RealColumnDeterminant
 
 namespace OAI
 

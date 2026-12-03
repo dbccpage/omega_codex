@@ -1,6 +1,6 @@
-import hierarchy.DescentFixedISATariff
-import hierarchy.CheapISAHostClock
-import hierarchy.CheapISABanks
+import Hierarchy.DescentFixedISATariff
+import Hierarchy.CheapISAHostClock
+import Hierarchy.CheapISABanks
 
 namespace OAI
 /-! # Physical record capacity for the fixed interpreter's expanded image and clock -/

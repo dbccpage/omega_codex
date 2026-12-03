@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.GaussianRegularizationProducts
+import RepresentationTheory.Weil.UnitarySplitting.GaussianRegularizationProducts
 
 /-! # Complex Gaussian Regularization -/
 

@@ -1,8 +1,8 @@
-import hierarchy.ProbeFixedForestTariffs
-import hierarchy.ProbePaidActualForest
-import hierarchy.ProbeSiteAddress
-import hierarchy.ProtocolRAMCatalystDateHeader
-import hierarchy.ProtocolRAMCatalystStripOwners
+import Hierarchy.ProbeFixedForestTariffs
+import Hierarchy.ProbePaidActualForest
+import Hierarchy.ProbeSiteAddress
+import Hierarchy.ProtocolRAMCatalystDateHeader
+import Hierarchy.ProtocolRAMCatalystStripOwners
 
 namespace OAI
 /-! # Physical per-edge bandwidth of the original two strip forests -/

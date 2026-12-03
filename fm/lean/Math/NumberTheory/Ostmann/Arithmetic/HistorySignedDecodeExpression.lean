@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySignedDecodeIntegral
-import number_theory.ostmann.arithmetic.HistorySmoothWeightRegular
+import NumberTheory.Ostmann.Arithmetic.HistorySignedDecodeIntegral
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightRegular
 
 namespace OAI
 

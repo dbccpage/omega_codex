@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.central_action.LinePullbackFormula
-import algebraic_geometry.abelian_scheme.central_action.NormalizedOverlap
-import algebraic_geometry.abelian_scheme.central_action.PullHomKernelPair
+import AlgebraicGeometry.AbelianScheme.CentralAction.LinePullbackFormula
+import AlgebraicGeometry.AbelianScheme.CentralAction.NormalizedOverlap
+import AlgebraicGeometry.AbelianScheme.CentralAction.PullHomKernelPair
 
 /-! # Normalized Comparison -/
 

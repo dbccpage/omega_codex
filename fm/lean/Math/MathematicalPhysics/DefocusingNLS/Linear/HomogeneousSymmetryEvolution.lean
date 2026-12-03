@@ -1,8 +1,8 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalEigenvector
-import mathematical_physics.defocusing_nls.linear.HomogeneousProfileSymmetries
-import mathematical_physics.defocusing_nls.profile.RadialPhaseMode
-import mathematical_physics.defocusing_nls.profile.RadialTranslationMode
-import mathematical_physics.defocusing_nls.profile.RadialMatchedSymbol
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalEigenvector
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousProfileSymmetries
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPhaseMode
+import MathematicalPhysics.DefocusingNLS.Profile.RadialTranslationMode
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedSymbol
 
 namespace OAI
 

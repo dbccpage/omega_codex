@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.MatrixPowerCoordinates
-import representation_theory.hecke.radial_dilation.SplitScalarCoordinates
+import RepresentationTheory.Hecke.RadialDilation.MatrixPowerCoordinates
+import RepresentationTheory.Hecke.RadialDilation.SplitScalarCoordinates
 
 /-! # Split Scalar Power Bounds -/
 

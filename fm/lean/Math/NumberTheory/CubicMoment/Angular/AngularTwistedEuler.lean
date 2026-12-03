@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.angular.AngularTwistedIdealMatch
+import NumberTheory.CubicMoment.Angular.AngularTwistedIdealMatch
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.FixedDiagramInverse
-import number_theory.padic_hodge.geometric_comparison.ConstantComplexDiagonal
+import NumberTheory.PadicHodge.GeometricComparison.FixedDiagramInverse
+import NumberTheory.PadicHodge.GeometricComparison.ConstantComplexDiagonal
 
 /-! # Fixed Frame Diagonal Naturality -/
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingOrderedPhysicalSymbol
-import mathematical_physics.defocusing_nls.linear.SchwartzPartialDerivative
-import mathematical_physics.defocusing_nls.linear.ExpandingMultiplication
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingOrderedPhysicalSymbol
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzPartialDerivative
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingMultiplication
 
 namespace OAI
 

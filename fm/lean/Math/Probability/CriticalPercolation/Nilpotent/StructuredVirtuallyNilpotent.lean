@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.nilpotent.StructuredNilpotent
-import probability.critical_percolation.graph_geometry.FiniteIndexAction
+import Probability.CriticalPercolation.Nilpotent.StructuredNilpotent
+import Probability.CriticalPercolation.GraphGeometry.FiniteIndexAction
 
 namespace OAI
 

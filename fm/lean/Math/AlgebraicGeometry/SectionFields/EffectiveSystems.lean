@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.section_fields.Recovery
+import AlgebraicGeometry.SectionFields.Recovery
 
 namespace OAI
 

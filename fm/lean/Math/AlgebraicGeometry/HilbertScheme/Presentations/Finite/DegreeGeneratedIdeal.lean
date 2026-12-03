@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.DegreeGeneratedIdeal
+import AlgebraicGeometry.HilbertScheme.Presentations.DegreeGeneratedIdeal
 import Mathlib.RingTheory.Finiteness.Basic
 
 /-! # Degree Generated Ideal -/

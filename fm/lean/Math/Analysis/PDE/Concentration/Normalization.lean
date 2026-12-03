@@ -1,4 +1,4 @@
-import analysis.pde.concentration.FrequencyCount
+import Analysis.PDE.Concentration.FrequencyCount
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialCompactness
-import number_theory.cubic_moment.theta.CubicThetaRadialGreen
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialCompactness
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialGreen
 
 namespace OAI
 

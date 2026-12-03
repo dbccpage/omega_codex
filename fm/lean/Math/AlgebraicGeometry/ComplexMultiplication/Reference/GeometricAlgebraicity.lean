@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.reference.EvenHodgeClasses
-import algebraic_geometry.complex_multiplication.reference.CMDecomposition
-import algebraic_geometry.hodge_conjecture.cm_reduction.Core
-import algebraic_geometry.cycle_class.thom.GeometricTrace
+import AlgebraicGeometry.ComplexMultiplication.Reference.EvenHodgeClasses
+import AlgebraicGeometry.ComplexMultiplication.Reference.CMDecomposition
+import AlgebraicGeometry.HodgeConjecture.CMReduction.Core
+import AlgebraicGeometry.CycleClass.Thom.GeometricTrace
 
 /-! # Geometric Algebraicity -/
 

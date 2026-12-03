@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.tracial.MatrixCornerFrames
-import analysis.kadison_similarity.tracial.FullColumnTheorem
-import analysis.kadison_similarity.representation.CStarCorner
+import Analysis.KadisonSimilarity.Tracial.MatrixCornerFrames
+import Analysis.KadisonSimilarity.Tracial.FullColumnTheorem
+import Analysis.KadisonSimilarity.Representation.CStarCorner
 
 namespace OAI
 

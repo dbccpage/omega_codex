@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.FreeCreationOperators
-import analysis.kadison_similarity.free_product.PublishedWordCreation
+import Analysis.KadisonSimilarity.FreeProduct.FreeCreationOperators
+import Analysis.KadisonSimilarity.FreeProduct.PublishedWordCreation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentPublicOperandPhysicalPorts
-import hierarchy.DescentResetLaneIssue
-import hierarchy.DescentEqualityRangeDigits
+import Hierarchy.DescentPublicOperandPhysicalPorts
+import Hierarchy.DescentResetLaneIssue
+import Hierarchy.DescentEqualityRangeDigits
 
 namespace OAI
 /-! # Range digits at a real attached public rotor operand -/

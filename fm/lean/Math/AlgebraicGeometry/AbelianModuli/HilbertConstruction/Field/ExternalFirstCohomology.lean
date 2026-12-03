@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.ExternalFactorCechTensor
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.ExternalCechFactorVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.ExternalFactorCechTensor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.ExternalCechFactorVanishing
 
 /-! # External First Cohomology -/
 

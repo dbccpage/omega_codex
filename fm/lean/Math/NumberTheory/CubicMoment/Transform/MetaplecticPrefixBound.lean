@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticPrefixAmplitude
-import number_theory.cubic_moment.transform.MetaplecticPrefixMass
+import NumberTheory.CubicMoment.Transform.MetaplecticPrefixAmplitude
+import NumberTheory.CubicMoment.Transform.MetaplecticPrefixMass
 
 namespace OAI
 

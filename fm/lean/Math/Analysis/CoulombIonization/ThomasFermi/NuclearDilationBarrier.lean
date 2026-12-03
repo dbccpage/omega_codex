@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.LaplacianCompDilation
-import analysis.coulomb_ionization.field_analysis.BarrierNuclearBarrier
+import Analysis.CoulombIonization.FieldAnalysis.LaplacianCompDilation
+import Analysis.CoulombIonization.FieldAnalysis.BarrierNuclearBarrier
 
 namespace OAI
 

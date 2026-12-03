@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.TensorFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.TensorProducts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.TensorFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.TensorProducts
 import Mathlib.Algebra.Homology.QuasiIso
 
 /-! # Extension -/

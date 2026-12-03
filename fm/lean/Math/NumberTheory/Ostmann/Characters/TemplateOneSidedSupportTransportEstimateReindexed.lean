@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedSupportTelescoping
-import number_theory.ostmann.characters.TemplateOneSidedSupportTransport
+import NumberTheory.Ostmann.Characters.TemplateOneSidedSupportTelescoping
+import NumberTheory.Ostmann.Characters.TemplateOneSidedSupportTransport
 
 namespace OAI
 

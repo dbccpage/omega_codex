@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.GlobalCoefficients
-import number_theory.padic_hodge.integral_comparison.principal.SupportedCover
+import NumberTheory.PadicHodge.IntegralComparison.Principal.GlobalCoefficients
+import NumberTheory.PadicHodge.IntegralComparison.Principal.SupportedCover
 
 /-! # Supported Global Coefficients -/
 

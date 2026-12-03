@@ -1,6 +1,6 @@
-import optimization.linear_programming.lattice.NativeRowHeight
-import optimization.linear_programming.lattice.NativeNearest
-import optimization.linear_programming.lattice.NativeColumnValidity
+import Optimization.LinearProgramming.Lattice.NativeRowHeight
+import Optimization.LinearProgramming.Lattice.NativeNearest
+import Optimization.LinearProgramming.Lattice.NativeColumnValidity
 
 /-! Temporary row heights after a single actual native size-reduction column. -/
 

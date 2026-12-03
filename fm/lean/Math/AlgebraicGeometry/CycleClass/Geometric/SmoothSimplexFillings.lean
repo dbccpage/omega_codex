@@ -1,6 +1,6 @@
-import algebraic_topology.cohomology.singular.ManifoldSmoothSimplexComposition
-import algebraic_topology.cohomology.singular.SmoothConvexComparison
-import algebraic_geometry.cycle_class.geometric.SimplexFillings
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothSimplexComposition
+import AlgebraicTopology.Cohomology.Singular.SmoothConvexComparison
+import AlgebraicGeometry.CycleClass.Geometric.SimplexFillings
 
 /-! # Smooth Simplex Fillings -/
 

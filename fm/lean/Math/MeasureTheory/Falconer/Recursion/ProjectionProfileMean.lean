@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ProjectionProfileAlgebra
-import measure_theory.falconer.geometry.ProjectionGood
+import MeasureTheory.Falconer.Recursion.ProjectionProfileAlgebra
+import MeasureTheory.Falconer.Geometry.ProjectionGood
 
 namespace OAI
 

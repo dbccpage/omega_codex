@@ -1,6 +1,6 @@
-import hierarchy.ProbeDiscrepancyScanArithmetic
-import hierarchy.ProbeFixedFailureCeilings
-import hierarchy.ProbeFixedMarketRows
+import Hierarchy.ProbeDiscrepancyScanArithmetic
+import Hierarchy.ProbeFixedFailureCeilings
+import Hierarchy.ProbeFixedMarketRows
 
 namespace OAI
 /-! # Word room for the native deposited-failure scan before the current attempt -/

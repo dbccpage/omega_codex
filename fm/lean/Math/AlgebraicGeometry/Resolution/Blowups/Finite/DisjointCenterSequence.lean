@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global.FactorCenterDrop
-import algebraic_geometry.resolution.blowups.blowup.DisjointCenter
-import algebraic_geometry.resolution.blowups.disjoint.CenterPermissibility
+import AlgebraicGeometry.Resolution.Blowups.Global.FactorCenterDrop
+import AlgebraicGeometry.Resolution.Blowups.Blowup.DisjointCenter
+import AlgebraicGeometry.Resolution.Blowups.Disjoint.CenterPermissibility
 
 /-! # Disjoint Center Sequence -/
 

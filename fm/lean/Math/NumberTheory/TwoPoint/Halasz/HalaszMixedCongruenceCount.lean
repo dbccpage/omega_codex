@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszResidueFibers
+import NumberTheory.TwoPoint.Halasz.HalaszResidueFibers
 
 namespace OAI
 

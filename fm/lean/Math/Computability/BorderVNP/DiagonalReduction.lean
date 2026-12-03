@@ -1,7 +1,7 @@
-import computability.border_vnp.BranchSpecializationParse
-import computability.border_vnp.CrossingGadgetReduction
-import computability.border_vnp.ResidueNumberedClosure
-import computability.border_vnp.ModelBaseChange
+import Computability.BorderVNP.BranchSpecializationParse
+import Computability.BorderVNP.CrossingGadgetReduction
+import Computability.BorderVNP.ResidueNumberedClosure
+import Computability.BorderVNP.ModelBaseChange
 
 /-! # One finite characteristic for all inputs to the border diagonal
 

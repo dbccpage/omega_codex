@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.ResidualScaling
-import mathematical_physics.navier_stokes.shear_flows.ForceEvaluation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.ResidualScaling
+import MathematicalPhysics.NavierStokes.ShearFlows.ForceEvaluation
 
 namespace OAI
 

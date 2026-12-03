@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.presentations.FieldEmbeddings
-import algebraic_geometry.pel_moduli.integral_model.relative.GraphPolarizationPowers
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.FieldEmbeddings
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.GraphPolarizationPowers
 
 /-! # Field Graph Embeddings -/
 

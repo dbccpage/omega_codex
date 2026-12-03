@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpRowPostfixBridge
-import algorithms.subexponential_sat.SubexpRowLiftProgram
-import algorithms.subexponential_sat.SubexpRowLiftSemantics
-import algorithms.subexponential_sat.SubexpRowSourceSemantics
-import algorithms.subexponential_sat.SubexpRowCost
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpRowPostfixBridge
+import Algorithms.SubexponentialSAT.SubexpRowLiftProgram
+import Algorithms.SubexponentialSAT.SubexpRowLiftSemantics
+import Algorithms.SubexponentialSAT.SubexpRowSourceSemantics
+import Algorithms.SubexponentialSAT.SubexpRowCost
 
 namespace OAI.Algorithms
 

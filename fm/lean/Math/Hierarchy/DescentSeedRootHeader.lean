@@ -1,10 +1,10 @@
-import hierarchy.DescentSeedChoiceBits
-import hierarchy.DescentSeedRootJoinWords
-import hierarchy.DescentSeedTokenNumbers
-import hierarchy.DescentSeedRootRows
-import three_flat.diagonal.TraceBanks
-import three_flat.diagonal.TraceWordTests
-import computability.vpvnp.RAMMemory
+import Hierarchy.DescentSeedChoiceBits
+import Hierarchy.DescentSeedRootJoinWords
+import Hierarchy.DescentSeedTokenNumbers
+import Hierarchy.DescentSeedRootRows
+import ThreeFlat.Diagonal.TraceBanks
+import ThreeFlat.Diagonal.TraceWordTests
+import Computability.VPVNP.RAMMemory
 
 namespace OAI
 /-! # Static initial-memory wires for the physical seed census and graph -/

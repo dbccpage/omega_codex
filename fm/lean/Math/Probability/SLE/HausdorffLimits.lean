@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.RetainedDyadicGeometry
+import Probability.SLE.RetainedDyadicGeometry
 
 namespace OAI
 

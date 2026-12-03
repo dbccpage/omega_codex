@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaRationalIntertwining
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaBall
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.WeilData
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.ThetaBall
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaRationalIntertwining
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaBall
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.WeilData
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.ThetaBall
 
 /-! # Theta Smooth Extension -/
 

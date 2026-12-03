@@ -1,4 +1,4 @@
-import probability.gamma_passage.TiltDensity
+import Probability.GammaPassage.TiltDensity
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import Mathlib.MeasureTheory.Integral.Lebesgue.Map
 

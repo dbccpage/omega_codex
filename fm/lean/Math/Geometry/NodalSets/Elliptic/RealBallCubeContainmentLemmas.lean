@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealDifferenceQuotientTest
+import Geometry.NodalSets.Elliptic.RealDifferenceQuotientTest
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import category_theory.globular.BoundaryCells
+import CategoryTheory.Globular.BoundaryCells
 
 namespace OAI
 

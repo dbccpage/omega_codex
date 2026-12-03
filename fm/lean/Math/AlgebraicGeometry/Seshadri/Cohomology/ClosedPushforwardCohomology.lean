@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.Frames
-import algebraic_geometry.seshadri.sheaves.CartierModule
-import algebraic_geometry.seshadri.sheaves.ClosedPushforwardExact
+import AlgebraicGeometry.Seshadri.Sheaves.Frames
+import AlgebraicGeometry.Seshadri.Sheaves.CartierModule
+import AlgebraicGeometry.Seshadri.Sheaves.ClosedPushforwardExact
 
 namespace OAI
 

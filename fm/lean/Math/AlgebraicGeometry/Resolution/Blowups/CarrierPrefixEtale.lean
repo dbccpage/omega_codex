@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.CarrierPrefixEtaleBase
-import algebraic_geometry.resolution.blowups.control_prefix.ComparisonFactorizationTo
-import algebraic_geometry.resolution.blowups.CarrierBlowupComparisonData
+import AlgebraicGeometry.Resolution.Blowups.CarrierPrefixEtaleBase
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.ComparisonFactorizationTo
+import AlgebraicGeometry.Resolution.Blowups.CarrierBlowupComparisonData
 
 /-! # Carrier Prefix Etale -/
 

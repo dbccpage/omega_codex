@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.ProjectiveFamily
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert.ParameterUniversality
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ClosedFamilyIntrinsicPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.ProjectiveFamily
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Hilbert.ParameterUniversality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ClosedFamilyIntrinsicPullback
 
 /-! # Classification -/
 

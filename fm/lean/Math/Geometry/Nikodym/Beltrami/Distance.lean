@@ -1,4 +1,4 @@
-import geometry.nikodym.beltrami.Length
+import Geometry.Nikodym.Beltrami.Length
 
 noncomputable section
 namespace OAI.Geometry.Nikodym

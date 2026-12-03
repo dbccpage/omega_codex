@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated.SmoothDividedPowers
-import number_theory.padic_hodge.integral_comparison.bounded.WittBase
-import number_theory.padic_hodge.integral_comparison.crystalline.Presentation
-import number_theory.padic_hodge.integral_comparison.truncated.ChartDeRham
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.SmoothDividedPowers
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.WittBase
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.Presentation
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.ChartDeRham
 
 /-! # Smooth Frame -/
 

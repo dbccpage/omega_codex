@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.Functor
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.Localization
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.Covers
-import algebraic_geometry.crystalline.cohomology.LocalizationSpectrumIs
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.Functor
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.Localization
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.Covers
+import AlgebraicGeometry.Crystalline.Cohomology.LocalizationSpectrumIs
 
 /-! # Principal Covers -/
 

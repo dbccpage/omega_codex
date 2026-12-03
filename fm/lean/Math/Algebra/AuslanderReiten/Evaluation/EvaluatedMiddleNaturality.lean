@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.evaluation.EvaluatedMiddleShift
+import Algebra.AuslanderReiten.Evaluation.EvaluatedMiddleShift
 
 namespace OAI
 

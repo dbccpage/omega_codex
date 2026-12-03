@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.DyadicMeasureSplitting
-import measure_theory.falconer.angular.ActualAngularTests
+import MeasureTheory.Falconer.Measures.DyadicMeasureSplitting
+import MeasureTheory.Falconer.Angular.ActualAngularTests
 
 namespace OAI
 

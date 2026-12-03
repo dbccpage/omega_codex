@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.evans.GeometricIteration
+import Analysis.PDE.Elliptic.Evans.GeometricIteration
 
 noncomputable section
 namespace OAI.Analysis.PDE.Elliptic

@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.PriceResponse
-import optimization.linear_programming.recovery.EpochSetup
+import Optimization.LinearProgramming.Recovery.PriceResponse
+import Optimization.LinearProgramming.Recovery.EpochSetup
 
 /-! Run the actual price handler at a suspended finite learner. A native interruption
 returns without deserialization. A successful call consumes exactly its computed bit. -/

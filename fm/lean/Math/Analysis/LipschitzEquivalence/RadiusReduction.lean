@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.Multipliers
+import Analysis.LipschitzEquivalence.Multipliers
 
 namespace OAI
 

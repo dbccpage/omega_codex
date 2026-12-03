@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Order.Chebyshev
-import combinatorics.progressions.fixed_density.BundleCountingRecurrence
-import combinatorics.progressions.fixed_density.CoarseAtomBridge
+import Combinatorics.Progressions.FixedDensity.BundleCountingRecurrence
+import Combinatorics.Progressions.FixedDensity.CoarseAtomBridge
 
 namespace OAI
 

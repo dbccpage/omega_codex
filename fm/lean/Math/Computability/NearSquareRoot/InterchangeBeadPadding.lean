@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeBeadRecords
+import Computability.NearSquareRoot.InterchangeBeadRecords
 
 /-!
 # Known prefixes on variable-length bead records

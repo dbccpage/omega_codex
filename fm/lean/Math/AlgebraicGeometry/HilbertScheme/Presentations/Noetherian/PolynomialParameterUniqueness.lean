@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.CanonicalFiberPolynomial
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.AffineClassification
+import AlgebraicGeometry.HilbertScheme.Presentations.CanonicalFiberPolynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.AffineClassification
 
 /-! # Polynomial Parameter Uniqueness -/
 

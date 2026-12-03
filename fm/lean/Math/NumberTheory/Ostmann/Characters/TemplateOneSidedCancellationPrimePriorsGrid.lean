@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedCancellationPrimePriorsGridDefs
-import number_theory.ostmann.characters.TemplateOneSidedSourceScalesBasic
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationPrimePriorsGridDefs
+import NumberTheory.Ostmann.Characters.TemplateOneSidedSourceScalesBasic
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import number_theory.ostmann.arithmetic.GiantCollisionErrorSupport
-import number_theory.ostmann.arithmetic.HistoryGiantPriorReplacementMixed
-import number_theory.ostmann.arithmetic.HistoryGiantPriorReplacementPrime
-import number_theory.ostmann.arithmetic.HistoryGiantXiPriorReplacementSamples
-import number_theory.ostmann.construction.OffDiagonalExpectations
+import NumberTheory.Ostmann.Arithmetic.GiantCollisionErrorSupport
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantPriorReplacementMixed
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantPriorReplacementPrime
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantXiPriorReplacementSamples
+import NumberTheory.Ostmann.Construction.OffDiagonalExpectations
 
 namespace OAI
 

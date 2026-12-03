@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.family_morphism.CoverCoboundary
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.ClassDifference
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.ClassPullback
-import algebraic_geometry.abelian_moduli.reference_family.family.BaseTangentObstruction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyMorphism.CoverCoboundary
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.ClassDifference
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.ClassPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.BaseTangentObstruction
 
 /-! # Sheaf Morphism On Cover -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorMergedHostRows
-import computability.border_vnp.PackedInheritedMergedOrdinal
+import Computability.BorderVNP.FiniteEvaluatorMergedHostRows
+import Computability.BorderVNP.PackedInheritedMergedOrdinal
 
 /-! # The post-splice native host product at the routed physical cell inputs -/
 

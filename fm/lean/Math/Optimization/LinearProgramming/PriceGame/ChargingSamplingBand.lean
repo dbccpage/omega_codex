@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ChargingQuantile
-import optimization.linear_programming.price_game.ChargingSampling
+import Optimization.LinearProgramming.PriceGame.ChargingQuantile
+import Optimization.LinearProgramming.PriceGame.ChargingSampling
 
 open scoped BigOperators
 

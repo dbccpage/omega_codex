@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.integral.Interpolation
-import linear_algebra.tensor_spectrum.additive.RankAnalysis
-import linear_algebra.matrix_exponent.LocalTensor
-import linear_algebra.matrix_multiplication.tensor.ComplexMatrixTensor
+import LinearAlgebra.MatrixExponent.Integral.Interpolation
+import LinearAlgebra.TensorSpectrum.Additive.RankAnalysis
+import LinearAlgebra.MatrixExponent.LocalTensor
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexMatrixTensor
 
 noncomputable section
 namespace OAI.LinearAlgebra.MatrixExponent.Integral.Upper

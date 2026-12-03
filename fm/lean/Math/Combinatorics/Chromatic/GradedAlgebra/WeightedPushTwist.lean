@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.QuantumTorusTrace
-import combinatorics.chromatic.graded_algebra.HNSeries
+import Combinatorics.Chromatic.Shuffle.QuantumTorusTrace
+import Combinatorics.Chromatic.GradedAlgebra.HNSeries
 
 namespace OAI
 

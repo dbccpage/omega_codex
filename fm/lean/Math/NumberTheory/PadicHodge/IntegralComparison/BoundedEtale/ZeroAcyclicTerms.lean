@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.bounded_etale.ZeroResolution
-import number_theory.padic_hodge.integral_comparison.bounded_etale.ZeroFormPresheaf
-import number_theory.padic_hodge.integral_comparison.bounded_frame.AmbientSheaf
-import number_theory.padic_hodge.integral_comparison.bounded.FiniteFreeImage
+import NumberTheory.PadicHodge.IntegralComparison.BoundedEtale.ZeroResolution
+import NumberTheory.PadicHodge.IntegralComparison.BoundedEtale.ZeroFormPresheaf
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.AmbientSheaf
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.FiniteFreeImage
 
 /-! # Zero Acyclic Terms -/
 

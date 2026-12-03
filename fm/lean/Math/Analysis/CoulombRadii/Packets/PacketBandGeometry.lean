@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.packets.PacketWidthScalar
+import Analysis.CoulombRadii.Packets.PacketWidthScalar
 
 namespace OAI
 

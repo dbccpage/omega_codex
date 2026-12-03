@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.closed.EmbeddingCycle
-import algebraic_geometry.intersection_theory.projection_formula.closed.ImmersionSupport
-import algebraic_geometry.intersection_theory.projection_formula.integral.Fundamental
-import algebraic_geometry.intersection_theory.projection_formula.smooth.Cycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.EmbeddingCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.ImmersionSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Integral.Fundamental
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.Cycle
 
 /-! # Smooth Section Geometry -/
 

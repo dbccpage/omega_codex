@@ -1,7 +1,7 @@
-import hierarchy.ProbeStagePhysicalOrdinal
-import hierarchy.ProbeStageReadback
-import hierarchy.ProbeStageProgramSize
-import hierarchy.ProbeSubdivision
+import Hierarchy.ProbeStagePhysicalOrdinal
+import Hierarchy.ProbeStageReadback
+import Hierarchy.ProbeStageProgramSize
+import Hierarchy.ProbeSubdivision
 
 namespace OAI
 /-! # Native bounded-congestion subdivision of a permutation

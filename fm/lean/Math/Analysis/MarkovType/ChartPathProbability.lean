@@ -1,9 +1,9 @@
-import analysis.markov_type.ChartChain
-import analysis.markov_type.MarkedPaths
-import analysis.markov_type.MarkedLetters
-import analysis.markov_type.PeriodicArcs
-import analysis.markov_type.WalkParameters
-import analysis.markov_type.WalkDrift
+import Analysis.MarkovType.ChartChain
+import Analysis.MarkovType.MarkedPaths
+import Analysis.MarkovType.MarkedLetters
+import Analysis.MarkovType.PeriodicArcs
+import Analysis.MarkovType.WalkParameters
+import Analysis.MarkovType.WalkDrift
 
 namespace OAI
 

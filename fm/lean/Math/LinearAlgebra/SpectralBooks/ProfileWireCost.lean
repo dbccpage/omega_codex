@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.CrossingShortening
+import LinearAlgebra.SpectralBooks.CrossingShortening
 
 /-! # Cost of the grouped wires and selector cables of one profile -/
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.CutFamilyCode
+import NumberTheory.DukePrimeDegree.Geometry.CutFamilyCode
 
 namespace OAI
 

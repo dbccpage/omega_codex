@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeScatterPacketStreams
-import computability.border_vnp.CubeScatterVisits
-import computability.border_vnp.CubeISAOwnedPacketCount
+import Computability.BorderVNP.CubeScatterPacketStreams
+import Computability.BorderVNP.CubeScatterVisits
+import Computability.BorderVNP.CubeISAOwnedPacketCount
 
 /-! # Canonical common words of each strict label-pair view
 

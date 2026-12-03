@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.graphs.TreeBagCorrect
-import combinatorics.matching_count.graphs.TreeHierarchyReindex
+import Combinatorics.MatchingCount.Graphs.TreeBagCorrect
+import Combinatorics.MatchingCount.Graphs.TreeHierarchyReindex
 
 namespace OAI
 

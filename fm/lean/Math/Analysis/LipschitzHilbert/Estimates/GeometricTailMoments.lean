@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.GeometricTailExponential
+import Analysis.LipschitzHilbert.Estimates.GeometricTailExponential
 import Mathlib.Probability.Moments.IntegrableExpMul
 
 namespace OAI

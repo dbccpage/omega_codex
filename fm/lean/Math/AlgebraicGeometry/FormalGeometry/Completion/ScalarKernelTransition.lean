@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.ScalarExtensionKernel
-import algebraic_geometry.formal_geometry.completion.KernelAlgebraNaturality
+import AlgebraicGeometry.FormalGeometry.Completion.ScalarExtensionKernel
+import AlgebraicGeometry.FormalGeometry.Completion.KernelAlgebraNaturality
 
 /-! # Scalar Kernel Transition -/
 

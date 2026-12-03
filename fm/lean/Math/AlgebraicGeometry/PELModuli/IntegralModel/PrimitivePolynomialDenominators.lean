@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.cm.Generator
+import AlgebraicGeometry.PELModuli.IntegralModel.CM.Generator
 import Mathlib.RingTheory.Localization.Integral
 
 /-! # Primitive Polynomial Denominators -/

@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.MatrixGroup
-import number_theory.quaternion.arithmetic.SplitGroup
+import NumberTheory.Quaternion.Arithmetic.MatrixGroup
+import NumberTheory.Quaternion.Arithmetic.SplitGroup
 import Mathlib.Topology.Algebra.Group.Basic
 
 /-! # Noncompact -/

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRegularSolution
-import mathematical_physics.defocusing_nls.spectrum.SpectralRegularJetOperator
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRegularSolution
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRegularJetOperator
 
 namespace OAI
 

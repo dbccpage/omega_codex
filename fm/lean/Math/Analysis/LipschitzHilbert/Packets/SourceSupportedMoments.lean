@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.SquareLineConcentration
-import analysis.lipschitz_hilbert.fourier.UniformLineMoments
+import Analysis.LipschitzHilbert.Fourier.SquareLineConcentration
+import Analysis.LipschitzHilbert.Fourier.UniformLineMoments
 
 namespace OAI
 

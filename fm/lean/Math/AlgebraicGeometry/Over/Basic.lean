@@ -15,7 +15,7 @@ limitations under the License.
 This file has been modified.
 -/
 import Mathlib.AlgebraicGeometry.Scheme
-import category_theory.concrete_category.Notation
+import CategoryTheory.ConcreteCategory.Notation
 
 /-! # Basic -/
 

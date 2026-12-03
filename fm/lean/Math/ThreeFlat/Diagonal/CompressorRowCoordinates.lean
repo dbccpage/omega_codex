@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorPhysicalPadding
-import three_flat.diagonal.CompressorTypedFiles
+import ThreeFlat.Diagonal.CompressorPhysicalPadding
+import ThreeFlat.Diagonal.CompressorTypedFiles
 
 namespace OAI
 /-! # Quotient and remainder at the physical address of a six-column row -/

@@ -1,4 +1,4 @@
-import analysis.hot_spots.Multiplicity
+import Analysis.HotSpots.Multiplicity
 
 namespace OAI
 

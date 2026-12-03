@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.MatrixGroup
-import number_theory.quaternion.arithmetic.LocalGeneration
+import NumberTheory.Quaternion.Arithmetic.MatrixGroup
+import NumberTheory.Quaternion.Arithmetic.LocalGeneration
 
 /-! # Matrix Scalar Map -/
 

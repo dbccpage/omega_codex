@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.process.EdgeIncidence
-import combinatorics.triangle_removal.process.AveragingProjectorInftyOne
-import combinatorics.triangle_removal.spectral.MatrixEuclideanAlgHom
+import Combinatorics.TriangleRemoval.Process.EdgeIncidence
+import Combinatorics.TriangleRemoval.Process.AveragingProjectorInftyOne
+import Combinatorics.TriangleRemoval.Spectral.MatrixEuclideanAlgHom
 
 namespace OAI
 

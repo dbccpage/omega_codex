@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PhysicalJetCoverCancellation
+import Combinatorics.Progressions.Estimates.PhysicalJetCoverCancellation
 
 namespace OAI
 

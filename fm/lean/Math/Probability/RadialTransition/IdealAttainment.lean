@@ -1,4 +1,4 @@
-import probability.radial_transition.CoreConvergence
+import Probability.RadialTransition.CoreConvergence
 
 namespace OAI
 

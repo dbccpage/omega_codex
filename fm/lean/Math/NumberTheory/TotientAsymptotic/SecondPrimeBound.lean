@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PreimageLoglogBound
-import number_theory.totient_asymptotic.BootstrapLargeHead
+import NumberTheory.TotientAsymptotic.PreimageLoglogBound
+import NumberTheory.TotientAsymptotic.BootstrapLargeHead
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MatrixAveraging
-import analysis.kadison_kastler.PublishedDixmier
+import Analysis.KadisonKastler.MatrixAveraging
+import Analysis.KadisonKastler.PublishedDixmier
 import Mathlib.Analysis.Convex.Combination
 
 namespace OAI

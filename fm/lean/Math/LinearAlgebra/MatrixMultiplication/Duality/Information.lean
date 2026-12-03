@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.entropy.ConditionalLabels
-import linear_algebra.matrix_multiplication.duality.EntropyHelpers
+import LinearAlgebra.MatrixMultiplication.Entropy.ConditionalLabels
+import LinearAlgebra.MatrixMultiplication.Duality.EntropyHelpers
 
 namespace OAI
 

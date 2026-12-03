@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.marking.DomainTransport
-import combinatorics.ramsey_five.entropy.SelectedRestriction
+import Combinatorics.RamseyFive.Marking.DomainTransport
+import Combinatorics.RamseyFive.Entropy.SelectedRestriction
 
 namespace OAI
 

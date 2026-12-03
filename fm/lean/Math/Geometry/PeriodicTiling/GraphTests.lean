@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.CyclicCoordinates
+import Geometry.PeriodicTiling.CyclicCoordinates
 import Mathlib.Tactic.Abel
 
 namespace OAI

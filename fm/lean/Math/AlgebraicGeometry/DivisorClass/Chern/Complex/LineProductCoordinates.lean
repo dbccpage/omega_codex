@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.positive.ComplexCoordinates
-import algebraic_geometry.divisor_class.chern.complex.DiskGenerator
+import AlgebraicGeometry.DivisorClass.Chern.Positive.ComplexCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Complex.DiskGenerator
 
 /-! # Line Product Coordinates -/
 

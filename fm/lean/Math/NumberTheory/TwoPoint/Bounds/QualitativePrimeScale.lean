@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.QualitativeSieveParameters
-import number_theory.two_point.bounds.RoughSieveProbability
+import NumberTheory.TwoPoint.Bounds.QualitativeSieveParameters
+import NumberTheory.TwoPoint.Bounds.RoughSieveProbability
 
 namespace OAI
 

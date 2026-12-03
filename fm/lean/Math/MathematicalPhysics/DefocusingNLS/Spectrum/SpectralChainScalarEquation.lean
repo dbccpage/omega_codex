@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralLowerOrderDerivative
-import mathematical_physics.defocusing_nls.spectrum.SpectralSecondTest
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLowerOrderDerivative
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralSecondTest
 
 namespace OAI
 

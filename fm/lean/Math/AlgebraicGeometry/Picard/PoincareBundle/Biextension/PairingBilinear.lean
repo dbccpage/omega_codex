@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.biextension.FramePairing
-import algebraic_geometry.picard.poincare_bundle.FrameRatioMultiplication
+import AlgebraicGeometry.Picard.PoincareBundle.Biextension.FramePairing
+import AlgebraicGeometry.Picard.PoincareBundle.FrameRatioMultiplication
 
 /-! # Pairing Bilinear -/
 

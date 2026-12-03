@@ -1,4 +1,4 @@
-import analysis.rotation_weights.MaskedEstimates
+import Analysis.RotationWeights.MaskedEstimates
 
 namespace OAI
 

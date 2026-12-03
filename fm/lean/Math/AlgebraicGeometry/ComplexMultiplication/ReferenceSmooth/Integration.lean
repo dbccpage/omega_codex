@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.SmoothIntegrationGlobalValues
-import algebraic_geometry.complex_multiplication.reference_smooth.ScalarForget
-import algebraic_geometry.hodge.Filtration
+import AlgebraicGeometry.ComplexMultiplication.SmoothIntegrationGlobalValues
+import AlgebraicGeometry.ComplexMultiplication.ReferenceSmooth.ScalarForget
+import AlgebraicGeometry.Hodge.Filtration
 import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 
 /-! # Integration -/

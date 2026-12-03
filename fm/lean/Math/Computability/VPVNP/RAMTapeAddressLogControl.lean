@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMPrivateLog
-import computability.vpvnp.RAMWordBits
-import computability.vpvnp.RAMTapeStacks
+import Computability.VPVNP.RAMPrivateLog
+import Computability.VPVNP.RAMWordBits
+import Computability.VPVNP.RAMTapeStacks
 import Mathlib.Tactic.DeriveFintype
 
 /-!

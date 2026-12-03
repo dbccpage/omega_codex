@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.ProjectivePresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SpaceBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.BaseChangeCoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.ProjectivePresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SpaceBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.BaseChangeCoherence
 
 /-! # Polarized Projectivity -/
 

@@ -1,6 +1,6 @@
-import geometry.rcd.metric.MetricLimitAbsoluteContinuity
-import geometry.rcd.transport.RestrictedMidpointContraction
-import geometry.rcd.transport.LocalMidpointDensityConstant
+import Geometry.RCD.Metric.MetricLimitAbsoluteContinuity
+import Geometry.RCD.Transport.RestrictedMidpointContraction
+import Geometry.RCD.Transport.LocalMidpointDensityConstant
 
 namespace OAI
 

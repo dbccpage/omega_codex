@@ -1,5 +1,5 @@
-import probability.sle.loewner.InitialTipHeightBound
-import probability.sle.loewner.FutureSlitRadius
+import Probability.SLE.Loewner.InitialTipHeightBound
+import Probability.SLE.Loewner.FutureSlitRadius
 
 namespace OAI
 

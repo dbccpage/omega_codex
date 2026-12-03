@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.planar_patch.PlanarTreeNames
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarTreeNames
 
 /-! # Parent edges and child order from numbered ports
 

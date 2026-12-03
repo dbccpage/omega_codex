@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.convexity.FinitePlaneHausdorff
-import geometry.cylinder_covering.convexity.RelativeCostComparison
-import geometry.cylinder_covering.convexity.CylinderSimilarity
-import geometry.triangular_covering.Main
+import Geometry.CylinderCovering.Convexity.FinitePlaneHausdorff
+import Geometry.CylinderCovering.Convexity.RelativeCostComparison
+import Geometry.CylinderCovering.Convexity.CylinderSimilarity
+import Geometry.TriangularCovering.Main
 
 namespace OAI
 

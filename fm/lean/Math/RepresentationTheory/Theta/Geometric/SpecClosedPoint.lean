@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.local.ClosedPointScalars
-import representation_theory.theta.geometric.SpecLocalRings
+import RepresentationTheory.Theta.Geometric.Local.ClosedPointScalars
+import RepresentationTheory.Theta.Geometric.SpecLocalRings
 
 /-! # Spec Closed Point -/
 

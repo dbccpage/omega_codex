@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.borsuk.support.MixedHits
-import geometry.borsuk.projectors.CoordinateSum
-import geometry.borsuk.matrix_geometry.ModelRay
-import geometry.borsuk.local_parity.RegularModel
-import geometry.borsuk.projectors.RaySet
-import geometry.borsuk.matrix_geometry.TracePatchModels
+import Geometry.Borsuk.Support.MixedHits
+import Geometry.Borsuk.Projectors.CoordinateSum
+import Geometry.Borsuk.MatrixGeometry.ModelRay
+import Geometry.Borsuk.LocalParity.RegularModel
+import Geometry.Borsuk.Projectors.RaySet
+import Geometry.Borsuk.MatrixGeometry.TracePatchModels
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import dynamics.standard_map.ArrayHalf
+import Dynamics.StandardMap.ArrayHalf
 
 namespace OAI
 

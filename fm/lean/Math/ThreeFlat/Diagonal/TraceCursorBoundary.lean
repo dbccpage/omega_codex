@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceCursorFactor
-import three_flat.diagonal.HistoryWordLayout
-import three_flat.diagonal.CompressorHalfPorts
+import ThreeFlat.Diagonal.TraceCursorFactor
+import ThreeFlat.Diagonal.HistoryWordLayout
+import ThreeFlat.Diagonal.CompressorHalfPorts
 
 namespace OAI
 /-! # The two physical native port words at each cursor -/

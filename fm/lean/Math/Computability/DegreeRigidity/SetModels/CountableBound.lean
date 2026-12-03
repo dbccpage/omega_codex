@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.UniformOracle
-import computability.degree_rigidity.computability.Joins
+import Computability.DegreeRigidity.Effective.UniformOracle
+import Computability.DegreeRigidity.Computability.Joins
 
 namespace OAI
 

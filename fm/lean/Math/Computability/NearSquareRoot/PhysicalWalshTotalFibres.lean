@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshOpen
+import Computability.NearSquareRoot.PhysicalWalshOpen
 import Mathlib.Data.Finset.Lattice.Fold
 
 /-! # Bounding a closed command on fibres with finite physical boundaries -/

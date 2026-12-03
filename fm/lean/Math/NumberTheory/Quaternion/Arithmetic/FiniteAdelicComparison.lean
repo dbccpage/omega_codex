@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.FiniteAdelicMatrices
-import number_theory.quaternion.arithmetic.AdelicPolynomialCurves
+import NumberTheory.Quaternion.Arithmetic.FiniteAdelicMatrices
+import NumberTheory.Quaternion.Arithmetic.AdelicPolynomialCurves
 
 /-! # Finite Adelic Comparison -/
 

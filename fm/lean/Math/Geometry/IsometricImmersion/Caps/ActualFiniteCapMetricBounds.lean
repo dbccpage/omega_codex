@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.pulses.ActualTwoSidedPulseSeparation
-import geometry.isometric_immersion.comparison.FiniteApproximationJets
-import geometry.isometric_immersion.calculus.FiniteUpperMetricJets
+import Geometry.IsometricImmersion.Pulses.ActualTwoSidedPulseSeparation
+import Geometry.IsometricImmersion.Comparison.FiniteApproximationJets
+import Geometry.IsometricImmersion.Calculus.FiniteUpperMetricJets
 
 namespace OAI
 

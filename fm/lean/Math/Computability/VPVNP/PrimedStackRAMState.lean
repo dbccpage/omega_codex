@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedStackRAMFrame
-import computability.vpvnp.PrimedStackRAMNodeRun
+import Computability.VPVNP.PrimedStackRAMFrame
+import Computability.VPVNP.PrimedStackRAMNodeRun
 
 /-!
 # Word-memory updates on a represented grammar visit

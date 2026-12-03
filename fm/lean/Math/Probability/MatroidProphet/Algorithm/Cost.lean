@@ -1,5 +1,5 @@
-import probability.matroid_prophet.algorithm.Expectation
-import probability.matroid_prophet.CandidateFilter
+import Probability.MatroidProphet.Algorithm.Expectation
+import Probability.MatroidProphet.CandidateFilter
 
 namespace OAI
 

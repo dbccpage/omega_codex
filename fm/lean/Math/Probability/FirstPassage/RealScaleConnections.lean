@@ -1,4 +1,4 @@
-import probability.first_passage.UniformShape
+import Probability.FirstPassage.UniformShape
 import Mathlib.Topology.Instances.Int
 
 namespace OAI

@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.MatrixSmallCorner
-import analysis.kadison_similarity.representation.FiniteAmplificationReduction
+import Analysis.KadisonSimilarity.Tracial.MatrixSmallCorner
+import Analysis.KadisonSimilarity.Representation.FiniteAmplificationReduction
 
 namespace OAI
 

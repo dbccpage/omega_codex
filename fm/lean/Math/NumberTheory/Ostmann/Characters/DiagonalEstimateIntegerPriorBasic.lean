@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrencePrimeSizeBasic
-import number_theory.ostmann.characters.TemplateSupportRemovalPrior
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrencePrimeSizeBasic
+import NumberTheory.Ostmann.Characters.TemplateSupportRemovalPrior
 
 namespace OAI
 

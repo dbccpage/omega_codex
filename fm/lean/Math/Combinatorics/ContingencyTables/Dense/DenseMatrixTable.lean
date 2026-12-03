@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.PreparedDenseCount
-import combinatorics.contingency_tables.machines.NatListEquality
+import Combinatorics.ContingencyTables.Machines.PreparedDenseCount
+import Combinatorics.ContingencyTables.Machines.NatListEquality
 
 namespace OAI
 

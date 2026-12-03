@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.NormProfileOperator
+import NumberTheory.CubicMoment.Estimates.NormProfileOperator
 
 namespace OAI
 

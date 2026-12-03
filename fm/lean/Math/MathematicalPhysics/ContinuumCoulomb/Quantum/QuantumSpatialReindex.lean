@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialTotal
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialTotal
 
 namespace OAI
 

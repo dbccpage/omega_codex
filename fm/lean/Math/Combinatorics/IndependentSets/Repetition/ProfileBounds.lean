@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.repetition.ProfileCorrection
-import combinatorics.independent_sets.repetition.Mixture
+import Combinatorics.IndependentSets.Repetition.ProfileCorrection
+import Combinatorics.IndependentSets.Repetition.Mixture
 
 namespace OAI
 

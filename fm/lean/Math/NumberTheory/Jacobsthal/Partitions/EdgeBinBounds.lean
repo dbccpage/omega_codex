@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.primes.PrimeBinRationalList
+import NumberTheory.Jacobsthal.Primes.PrimeBinRationalList
 
 namespace OAI
 

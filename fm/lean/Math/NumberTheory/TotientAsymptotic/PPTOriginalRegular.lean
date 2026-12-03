@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.PPTHeadWitness
-import number_theory.totient_asymptotic.LocalOriginalComparisonData
-import number_theory.totient_asymptotic.LocalPrimeRoughness
-import number_theory.totient_asymptotic.SuffixSize
+import NumberTheory.TotientAsymptotic.PPTHeadWitness
+import NumberTheory.TotientAsymptotic.LocalOriginalComparisonData
+import NumberTheory.TotientAsymptotic.LocalPrimeRoughness
+import NumberTheory.TotientAsymptotic.SuffixSize
 
 namespace OAI
 

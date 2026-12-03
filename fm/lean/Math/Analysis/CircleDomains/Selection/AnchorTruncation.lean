@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.FirstEntryRestriction
-import analysis.circle_domains.modulus.InteriorPhysicalCost
+import Analysis.CircleDomains.Selection.FirstEntryRestriction
+import Analysis.CircleDomains.Modulus.InteriorPhysicalCost
 
 namespace OAI
 

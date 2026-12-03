@@ -1,4 +1,4 @@
-import probability.sle.loewner.InitialCapacityAtZero
+import Probability.SLE.Loewner.InitialCapacityAtZero
 
 namespace OAI
 

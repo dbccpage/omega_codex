@@ -1,4 +1,4 @@
-import computability.integer_multiplication.fourier.Truncate
+import Computability.IntegerMultiplication.Fourier.Truncate
 
 namespace OAI
 namespace Computability

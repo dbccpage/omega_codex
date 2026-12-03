@@ -1,6 +1,6 @@
 import Mathlib.NumberTheory.Chebyshev
-import number_theory.ostmann.Endpoint
-import number_theory.ostmann.Setup
+import NumberTheory.Ostmann.Endpoint
+import NumberTheory.Ostmann.Setup
 
 namespace OAI
 

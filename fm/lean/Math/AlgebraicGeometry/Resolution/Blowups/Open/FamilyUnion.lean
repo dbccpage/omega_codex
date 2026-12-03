@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.global_boundary.ModeledNormalChart
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.ModeledNormalChart
 
 /-! # Family Union -/
 

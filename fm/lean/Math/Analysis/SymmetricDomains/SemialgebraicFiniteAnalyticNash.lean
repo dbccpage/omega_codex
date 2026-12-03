@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.FiniteNashCoverVertical
-import analysis.symmetric_domains.PolynomialSignSetFibre
+import Analysis.SymmetricDomains.FiniteNashCoverVertical
+import Analysis.SymmetricDomains.PolynomialSignSetFibre
 
 namespace OAI
 

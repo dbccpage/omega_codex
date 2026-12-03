@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.StructureOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.EnhancementParameterPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.StructureOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.EnhancementParameterPullback
 
 /-! # Structure Restriction -/
 

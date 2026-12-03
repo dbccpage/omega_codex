@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.blowup.BlowupIntegral
+import AlgebraicGeometry.Seshadri.Blowup.BlowupIntegral
 
 namespace OAI
 

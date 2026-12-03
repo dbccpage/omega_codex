@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.AnisotropicGeometry
-import geometry.heilbronn_triangle.AnisotropicPlaneData
+import Geometry.HeilbronnTriangle.AnisotropicGeometry
+import Geometry.HeilbronnTriangle.AnisotropicPlaneData
 
 namespace OAI
 

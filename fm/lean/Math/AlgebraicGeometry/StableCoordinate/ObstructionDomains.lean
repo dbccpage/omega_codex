@@ -1,6 +1,6 @@
-import algebraic_geometry.stable_coordinate.DeterminantDomain
-import algebraic_geometry.stable_coordinate.ObstructionDefinitions
-import algebraic_geometry.stable_coordinate.DeterminantRing
+import AlgebraicGeometry.StableCoordinate.DeterminantDomain
+import AlgebraicGeometry.StableCoordinate.ObstructionDefinitions
+import AlgebraicGeometry.StableCoordinate.DeterminantRing
 
 namespace OAI
 

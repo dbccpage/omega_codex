@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.PlaneHeightResidual
+import Geometry.Perimeter.Regularity.PlaneHeightResidual
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataSelectedReference
-import analysis.lipschitz_hilbert.trees.SourceReferenceOrdinaryTree
+import Analysis.LipschitzHilbert.Packets.PacketDataSelectedReference
+import Analysis.LipschitzHilbert.Trees.SourceReferenceOrdinaryTree
 
 namespace OAI
 

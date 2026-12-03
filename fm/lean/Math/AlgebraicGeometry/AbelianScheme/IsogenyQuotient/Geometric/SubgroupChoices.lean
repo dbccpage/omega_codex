@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.UniversalSubgroupEq
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.Points
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.UniversalSubgroupEq
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.Points
 
 /-! # Subgroup Choices -/
 

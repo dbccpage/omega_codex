@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.CandidateReverseMajorant
+import NumberTheory.JointDickman.Amplification.CandidateReverseMajorant
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.LocalNormalityDiscard
+import NumberTheory.TotientAsymptotic.LocalNormalityDiscard
 
 namespace OAI
 

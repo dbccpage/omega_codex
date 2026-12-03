@@ -1,8 +1,8 @@
-import hierarchy.DescentReachedDonorSlots
-import hierarchy.DescentScalarVenueEvidence
-import hierarchy.DescentScalarActorPublisher
-import hierarchy.DescentReachedScalarReshape
-import hierarchy.DescentIssuedDonors
+import Hierarchy.DescentReachedDonorSlots
+import Hierarchy.DescentScalarVenueEvidence
+import Hierarchy.DescentScalarActorPublisher
+import Hierarchy.DescentReachedScalarReshape
+import Hierarchy.DescentIssuedDonors
 
 namespace OAI
 /-! # Actual old and born tests for the chronological scalar archive -/

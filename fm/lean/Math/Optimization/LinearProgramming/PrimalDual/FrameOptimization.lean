@@ -1,5 +1,5 @@
-import optimization.linear_programming.primal_dual.FrameOptimizationCompose
-import optimization.linear_programming.primal_dual.Ending
+import Optimization.LinearProgramming.PrimalDual.FrameOptimizationCompose
+import Optimization.LinearProgramming.PrimalDual.Ending
 
 /-! The concrete Corollary 1.2 optimizer calls the chosen feasibility program at most twice. -/
 namespace OAI

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.FlagGraph
+import Combinatorics.RamseyFive.Geometry.FlagGraph
 
 namespace OAI
 

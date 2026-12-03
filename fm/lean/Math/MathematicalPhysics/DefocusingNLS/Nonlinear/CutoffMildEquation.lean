@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffForcingHistory
-import mathematical_physics.defocusing_nls.linear.ExpandingModeConverse
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffForcingHistory
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingModeConverse
 
 namespace OAI
 

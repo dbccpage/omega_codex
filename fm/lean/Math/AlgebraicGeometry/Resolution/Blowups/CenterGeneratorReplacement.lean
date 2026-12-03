@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.boundary.CenterPivot
+import AlgebraicGeometry.Resolution.Blowups.Boundary.CenterPivot
 
 /-! # Center Generator Replacement -/
 

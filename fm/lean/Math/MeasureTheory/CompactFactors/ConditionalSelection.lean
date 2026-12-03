@@ -1,4 +1,4 @@
-import analysis.plane_spectrum.PhaseCollision
+import Analysis.PlaneSpectrum.PhaseCollision
 
 namespace OAI
 

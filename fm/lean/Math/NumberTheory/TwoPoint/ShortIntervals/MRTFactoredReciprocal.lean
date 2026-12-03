@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTDivisorPairs
-import number_theory.two_point.short_intervals.MRTEulerProducts
+import NumberTheory.TwoPoint.ShortIntervals.MRTDivisorPairs
+import NumberTheory.TwoPoint.ShortIntervals.MRTEulerProducts
 import Mathlib.NumberTheory.EulerProduct.Basic
 
 namespace OAI

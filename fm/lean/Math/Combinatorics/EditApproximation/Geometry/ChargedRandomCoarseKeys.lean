@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.SourceRankedKeys
-import combinatorics.edit_approximation.geometry.ChargedRandomCoarseOracle
-import combinatorics.edit_approximation.geometry.ChargedRandomMemo
+import Combinatorics.EditApproximation.Geometry.SourceRankedKeys
+import Combinatorics.EditApproximation.Geometry.ChargedRandomCoarseOracle
+import Combinatorics.EditApproximation.Geometry.ChargedRandomMemo
 
 namespace OAI
 

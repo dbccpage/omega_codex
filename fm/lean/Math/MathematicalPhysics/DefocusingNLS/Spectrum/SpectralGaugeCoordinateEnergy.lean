@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralGaugeRobin
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGaugeRobin
 
 namespace OAI
 

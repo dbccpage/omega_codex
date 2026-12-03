@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.ExpectedWedges
+import Analysis.CircleDomains.Selection.ExpectedWedges
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
 
 namespace OAI

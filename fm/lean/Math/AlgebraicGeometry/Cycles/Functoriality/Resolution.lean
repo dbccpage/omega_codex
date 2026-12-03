@@ -1,6 +1,6 @@
-import algebraic_geometry.cycles.functoriality.DimensionPreserving
-import algebraic_geometry.cycles.functoriality.SupportClass
-import algebraic_geometry.cycles.functoriality.BirationalDegree
+import AlgebraicGeometry.Cycles.Functoriality.DimensionPreserving
+import AlgebraicGeometry.Cycles.Functoriality.SupportClass
+import AlgebraicGeometry.Cycles.Functoriality.BirationalDegree
 
 /-! # Resolution -/
 

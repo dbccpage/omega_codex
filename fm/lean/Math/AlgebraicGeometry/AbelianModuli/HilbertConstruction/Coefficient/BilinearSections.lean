@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.Bifunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.ModulePresheafFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.AlgebraPresheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.Bifunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.ModulePresheafFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.AlgebraPresheaf
 
 /-! # Bilinear Sections -/
 

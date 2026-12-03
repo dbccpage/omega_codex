@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.QuadraticMetricError
-import analysis.rcd_heat.HopfHeat
+import Geometry.RCD.Coordinates.QuadraticMetricError
+import Analysis.RCDHeat.HopfHeat
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.directional_walk.CylinderLaw
+import Probability.DirectionalWalk.CylinderLaw
 
 namespace OAI
 

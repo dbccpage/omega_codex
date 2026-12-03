@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.MatchedComponentSides
-import analysis.circle_domains.topology.ExteriorSeparation
-import analysis.circle_domains.selection.EndCluster
+import Analysis.CircleDomains.Rigidity.MatchedComponentSides
+import Analysis.CircleDomains.Topology.ExteriorSeparation
+import Analysis.CircleDomains.Selection.EndCluster
 
 namespace OAI
 

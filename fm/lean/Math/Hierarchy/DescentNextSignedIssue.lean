@@ -1,5 +1,5 @@
-import hierarchy.DescentNextSignedRAM
-import hierarchy.DescentPackedFieldGather
+import Hierarchy.DescentNextSignedRAM
+import Hierarchy.DescentPackedFieldGather
 
 namespace OAI
 /-! # Compile actual eight short per-role columns into the next physical signed RAM -/

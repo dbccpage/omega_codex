@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.UniformQuadraticGrid
-import number_theory.ostmann.quadratic.QuadraticMultiples
+import NumberTheory.Ostmann.QuadraticCenter.UniformQuadraticGrid
+import NumberTheory.Ostmann.Quadratic.QuadraticMultiples
 
 namespace OAI
 

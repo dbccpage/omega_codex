@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.DyadicErrorSource
+import Analysis.LipschitzHilbert.Estimates.DyadicErrorSource
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 namespace OAI

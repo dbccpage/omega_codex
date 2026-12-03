@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.RealShadowOperators
-import group_theory.polycyclic_recognition.algebra.RealSplitAnnihilator
-import group_theory.polycyclic_recognition.algebra.PolynomialRangeAgreement
+import GroupTheory.PolycyclicRecognition.Geometry.RealShadowOperators
+import GroupTheory.PolycyclicRecognition.Algebra.RealSplitAnnihilator
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialRangeAgreement
 
 namespace OAI
 

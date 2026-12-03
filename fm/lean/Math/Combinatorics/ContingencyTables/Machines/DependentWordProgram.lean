@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.BooleanChunkProgram
-import combinatorics.contingency_tables.dense.DenseBooleanTrial
+import Combinatorics.ContingencyTables.Machines.BooleanChunkProgram
+import Combinatorics.ContingencyTables.Dense.DenseBooleanTrial
 
 namespace OAI
 

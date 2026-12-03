@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.ComplexFullDilation
-import number_theory.two_point.bounds.MultiplicativeExtraction
-import number_theory.two_point.bounds.NearbyCutoffs
+import NumberTheory.TwoPoint.Bounds.ComplexFullDilation
+import NumberTheory.TwoPoint.Bounds.MultiplicativeExtraction
+import NumberTheory.TwoPoint.Bounds.NearbyCutoffs
 import Mathlib.Algebra.Order.Floor.Semifield
 
 namespace OAI

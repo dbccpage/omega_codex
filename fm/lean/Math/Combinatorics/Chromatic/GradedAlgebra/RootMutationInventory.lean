@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.TriangularLevelQueues
+import Combinatorics.Chromatic.Walls.TriangularLevelQueues
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.ComplexHausdorffTransport
-import analysis.circle_domains.sobolev.CoareaL2Weight
+import Analysis.CircleDomains.Transfer.ComplexHausdorffTransport
+import Analysis.CircleDomains.Sobolev.CoareaL2Weight
 
 namespace OAI
 

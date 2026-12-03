@@ -1,6 +1,6 @@
-import number_theory.ostmann.preliminaries.TransferCauchy
-import number_theory.ostmann.construction.HarmonicWordPriors
-import number_theory.ostmann.construction.FiniteEnumeration
+import NumberTheory.Ostmann.Preliminaries.TransferCauchy
+import NumberTheory.Ostmann.Construction.HarmonicWordPriors
+import NumberTheory.Ostmann.Construction.FiniteEnumeration
 
 namespace OAI
 

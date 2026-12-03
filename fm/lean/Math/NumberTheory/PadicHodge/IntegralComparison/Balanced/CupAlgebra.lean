@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.balanced.CrystallineCup
-import number_theory.padic_hodge.integral_comparison.balanced_bounded.CupAlgebra
-import number_theory.padic_hodge.integral_comparison.GradedCupDetection
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.CrystallineCup
+import NumberTheory.PadicHodge.IntegralComparison.BalancedBounded.CupAlgebra
+import NumberTheory.PadicHodge.IntegralComparison.GradedCupDetection
 
 /-! # Cup Algebra -/
 

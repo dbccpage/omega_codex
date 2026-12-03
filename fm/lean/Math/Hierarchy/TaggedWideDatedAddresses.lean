@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMScan
+import Hierarchy.ProtocolRAMScan
 
 namespace OAI
 /-! # Numeric layout and native lookup of the three dated role pages -/

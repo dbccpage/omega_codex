@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalBundleRows
-import hierarchy.DescentTerminalDenseCableFetch
-import hierarchy.DescentTerminalPublicGroup
-import hierarchy.DescentTerminalDenseWindowRAM
-import hierarchy.DescentTerminalScalarTransposes
+import Hierarchy.DescentTerminalBundleRows
+import Hierarchy.DescentTerminalDenseCableFetch
+import Hierarchy.DescentTerminalPublicGroup
+import Hierarchy.DescentTerminalDenseWindowRAM
+import Hierarchy.DescentTerminalScalarTransposes
 
 namespace OAI
 /-! # The reached two-word source for every real terminal scalar operand -/

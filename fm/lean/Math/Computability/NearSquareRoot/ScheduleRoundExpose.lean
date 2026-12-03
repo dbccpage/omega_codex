@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleRoundControl
-import computability.near_square_root.ScheduleClock
+import Computability.NearSquareRoot.ScheduleRoundControl
+import Computability.NearSquareRoot.ScheduleClock
 
 /-!
 # Exposing the round controller's head position as a unary word

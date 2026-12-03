@@ -1,4 +1,4 @@
-import group_theory.hyperbolic.Spheres
+import GroupTheory.Hyperbolic.Spheres
 
 namespace OAI
 

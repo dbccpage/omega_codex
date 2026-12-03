@@ -1,8 +1,8 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalLocal
-import computability.near_square_root.InterchangeROMRepairPhysicalBounded
-import computability.near_square_root.InterchangeROMTableDecode
-import computability.near_square_root.ScheduleRegisterLoomROM
-import computability.near_square_root.InterchangeTable
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalLocal
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalBounded
+import Computability.NearSquareRoot.InterchangeROMTableDecode
+import Computability.NearSquareRoot.ScheduleRegisterLoomROM
+import Computability.NearSquareRoot.InterchangeTable
 
 /-! # Packed execution of the five local Hermite matrices
 

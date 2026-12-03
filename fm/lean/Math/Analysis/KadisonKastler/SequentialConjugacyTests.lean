@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.MeasurableStrongTests
+import Analysis.KadisonKastler.MeasurableStrongTests
 
 namespace OAI
 

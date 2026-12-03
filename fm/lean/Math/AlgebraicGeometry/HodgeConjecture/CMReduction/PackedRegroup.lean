@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.EvenAlgebra
-import algebraic_geometry.hodge_conjecture.cm_reduction.EvenAppend
-import algebraic_geometry.hodge_conjecture.CupRegrouping
-import algebraic_geometry.hodge_conjecture.cm_reduction.CupAppend
+import AlgebraicGeometry.HodgeConjecture.CMReduction.EvenAlgebra
+import AlgebraicGeometry.HodgeConjecture.CMReduction.EvenAppend
+import AlgebraicGeometry.HodgeConjecture.CupRegrouping
+import AlgebraicGeometry.HodgeConjecture.CMReduction.CupAppend
 
 /-! # Packed Regroup -/
 

@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.ComponentGibbsLimit
-import probability.free_ising.estimates.FiniteCavityComponents
+import Probability.FreeIsing.Estimates.ComponentGibbsLimit
+import Probability.FreeIsing.Estimates.FiniteCavityComponents
 
 namespace OAI
 

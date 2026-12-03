@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.NormalizedFrameRelation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.NormalizedFrameRelation
 
 /-! # Frame Relation Left -/
 

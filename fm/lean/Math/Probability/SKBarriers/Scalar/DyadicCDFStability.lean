@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarCDFLimit
+import Probability.SKBarriers.Scalar.ScalarCDFLimit
 
 namespace OAI
 

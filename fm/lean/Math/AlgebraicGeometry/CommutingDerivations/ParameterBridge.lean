@@ -1,6 +1,6 @@
-import algebraic_geometry.commuting_derivations.ParameterBezout
-import algebraic_geometry.abhyankar_sathaye.Reconstruction
-import algebraic_geometry.abhyankar_sathaye.Quotient
+import AlgebraicGeometry.CommutingDerivations.ParameterBezout
+import AlgebraicGeometry.AbhyankarSathaye.Reconstruction
+import AlgebraicGeometry.AbhyankarSathaye.Quotient
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases
 

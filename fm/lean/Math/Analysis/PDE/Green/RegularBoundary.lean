@@ -1,5 +1,5 @@
-import analysis.pde.green.TangentialFlux
-import analysis.pde.dirichlet.LevelSet
+import Analysis.PDE.Green.TangentialFlux
+import Analysis.PDE.Dirichlet.LevelSet
 
 /-! Regular level sets give the normal quotient bound needed by cutoff Green. -/
 

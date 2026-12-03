@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.foundation.BoundaryBands
+import AlgebraicGeometry.CharacterVarieties.Foundation.BoundaryBands
 import Mathlib.GroupTheory.Perm.Cycle.Concrete
 
 namespace OAI

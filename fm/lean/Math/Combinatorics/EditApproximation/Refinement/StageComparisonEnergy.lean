@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.StageComparison
-import combinatorics.edit_approximation.refinement.ComputedComparisonBand
+import Combinatorics.EditApproximation.Refinement.StageComparison
+import Combinatorics.EditApproximation.Refinement.ComputedComparisonBand
 
 namespace OAI
 

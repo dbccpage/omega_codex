@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.NormalizedJetColumns
-import combinatorics.progressions.estimates.SplitPivotParameter
-import combinatorics.progressions.polynomial.PolynomialColumnSupport
+import Combinatorics.Progressions.Estimates.NormalizedJetColumns
+import Combinatorics.Progressions.Estimates.SplitPivotParameter
+import Combinatorics.Progressions.Polynomial.PolynomialColumnSupport
 
 namespace OAI
 

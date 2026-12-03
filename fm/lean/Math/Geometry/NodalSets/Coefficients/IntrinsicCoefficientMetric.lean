@@ -1,4 +1,4 @@
-import geometry.nodal_sets.coefficients.IntrinsicCoefficientMap
+import Geometry.NodalSets.Coefficients.IntrinsicCoefficientMap
 
 namespace OAI
 

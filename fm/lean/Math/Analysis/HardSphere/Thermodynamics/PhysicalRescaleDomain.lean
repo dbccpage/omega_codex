@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.conditioning.BathPhase
-import analysis.hard_sphere.rescaling.PhysicalUnitary
+import Analysis.HardSphere.Conditioning.BathPhase
+import Analysis.HardSphere.Rescaling.PhysicalUnitary
 
 namespace OAI
 

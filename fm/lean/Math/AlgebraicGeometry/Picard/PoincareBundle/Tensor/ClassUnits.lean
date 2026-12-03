@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.LineBundles
-import algebraic_geometry.picard.poincare_bundle.Origin
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.LineBundles
+import AlgebraicGeometry.Picard.PoincareBundle.Origin
 
 /-! # Class Units -/
 

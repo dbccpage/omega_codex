@@ -1,5 +1,5 @@
-import hierarchy.ProbeCoreWalks
-import hierarchy.TaggedWireRowGraph
+import Hierarchy.ProbeCoreWalks
+import Hierarchy.TaggedWireRowGraph
 
 namespace OAI
 /-! # Recovering a commodity or a catalyst from an unoriented physical edge -/

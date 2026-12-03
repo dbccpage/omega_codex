@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.common.SmoothBaseCharts
-import algebraic_geometry.abelian_moduli.hilbert_construction.DimensionEtaleRingMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Common.SmoothBaseCharts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DimensionEtaleRingMaps
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-! # Equal Dimension Etale Schemes -/

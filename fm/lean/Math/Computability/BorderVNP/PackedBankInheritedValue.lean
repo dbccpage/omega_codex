@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankInheritedDense
-import computability.border_vnp.PackedInheritedAddresses
-import computability.border_vnp.PackedInheritedStaging
+import Computability.BorderVNP.PackedBankInheritedDense
+import Computability.BorderVNP.PackedInheritedAddresses
+import Computability.BorderVNP.PackedInheritedStaging
 
 /-! # Retaining the contraction of a nondeterministic private site
 

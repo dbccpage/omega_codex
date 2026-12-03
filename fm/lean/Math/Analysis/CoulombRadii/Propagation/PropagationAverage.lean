@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.propagation.WeakLocality
+import Analysis.CoulombRadii.Propagation.WeakLocality
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.energy.ReferenceDeletionBudget
-import number_theory.dirichlet_l.energy.ReferenceState
-import number_theory.dirichlet_l.energy.Bands
+import NumberTheory.DirichletL.Energy.ReferenceDeletionBudget
+import NumberTheory.DirichletL.Energy.ReferenceState
+import NumberTheory.DirichletL.Energy.Bands
 
 namespace OAI
 

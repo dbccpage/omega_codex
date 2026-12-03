@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.sampling.DiscreteLadderSteps
+import Combinatorics.MatchingCount.Sampling.DiscreteLadderSteps
 
 namespace OAI
 

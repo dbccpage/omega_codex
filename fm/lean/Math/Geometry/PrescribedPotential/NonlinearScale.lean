@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.RealNonlinearDerivative
-import geometry.prescribed_potential.RealPoissonEquivalence
+import Geometry.PrescribedPotential.RealNonlinearDerivative
+import Geometry.PrescribedPotential.RealPoissonEquivalence
 
 namespace OAI
 

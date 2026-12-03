@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.ext.ExtPolynomialTransfer
+import Algebra.AuslanderReiten.Ext.ExtPolynomialTransfer
 
 namespace OAI
 

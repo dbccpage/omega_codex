@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.encoding.AdjacencyBits
+import Computability.MaxCut.Encoding.AdjacencyBits
 
 namespace OAI
 

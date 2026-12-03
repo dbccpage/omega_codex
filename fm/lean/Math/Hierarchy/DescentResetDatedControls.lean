@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedImage
-import hierarchy.DescentResetOriginalPlanes
-import hierarchy.DescentEstimatorArenaExtent
+import Hierarchy.DescentDatedImage
+import Hierarchy.DescentResetOriginalPlanes
+import Hierarchy.DescentEstimatorArenaExtent
 
 namespace OAI
 /-! # Issuing the selected-row decoder, original index planes, and gate-route tables after the estimator -/

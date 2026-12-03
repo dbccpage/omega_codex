@@ -1,4 +1,4 @@
-import hierarchy.DescentNamedEarlyRotation
+import Hierarchy.DescentNamedEarlyRotation
 
 namespace OAI
 /-! The last matrix is available directly at its dated scalar register for every number of exterior ports. -/

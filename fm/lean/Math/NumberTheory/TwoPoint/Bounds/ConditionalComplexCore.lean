@@ -1,9 +1,9 @@
-import number_theory.two_point.walks.CanonicalRawSelection
-import number_theory.two_point.walks.SelectedRawBinsLower
-import number_theory.two_point.walks.CanonicalComplexLimits
-import number_theory.two_point.bounds.QualitativeCenteringTotal
-import number_theory.two_point.bounds.PrimeDefectBias
-import number_theory.two_point.bounds.QuantitativeFinalWindows
+import NumberTheory.TwoPoint.Walks.CanonicalRawSelection
+import NumberTheory.TwoPoint.Walks.SelectedRawBinsLower
+import NumberTheory.TwoPoint.Walks.CanonicalComplexLimits
+import NumberTheory.TwoPoint.Bounds.QualitativeCenteringTotal
+import NumberTheory.TwoPoint.Bounds.PrimeDefectBias
+import NumberTheory.TwoPoint.Bounds.QuantitativeFinalWindows
 
 namespace OAI
 

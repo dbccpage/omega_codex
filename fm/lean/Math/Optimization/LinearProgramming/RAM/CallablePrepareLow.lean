@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.CallablePrepareBase
+import Optimization.LinearProgramming.RAM.CallablePrepareBase
 
 /-! Initialize the five even-bank working cells after the variable-length copy loop.
 The last address cell serves as the only pointer scratch and receives its input last. -/

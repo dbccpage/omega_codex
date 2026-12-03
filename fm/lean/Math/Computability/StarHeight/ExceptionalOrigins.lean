@@ -1,4 +1,4 @@
-import computability.star_height.AffineClock
+import Computability.StarHeight.AffineClock
 
 namespace OAI
 

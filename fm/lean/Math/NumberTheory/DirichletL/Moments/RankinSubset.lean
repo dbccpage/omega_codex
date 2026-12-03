@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.RankinCount
+import NumberTheory.DirichletL.Moments.RankinCount
 
 namespace OAI
 

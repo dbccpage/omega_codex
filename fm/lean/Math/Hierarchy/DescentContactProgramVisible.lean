@@ -1,6 +1,6 @@
-import hierarchy.DescentContactMeasuredUnits
-import hierarchy.DescentCandidateMaskRAM
-import hierarchy.DescentResetCompactedCandidates
+import Hierarchy.DescentContactMeasuredUnits
+import Hierarchy.DescentCandidateMaskRAM
+import Hierarchy.DescentResetCompactedCandidates
 
 namespace OAI
 /-! # The positive directed socket in a reached contact mask is its actual installed cable -/

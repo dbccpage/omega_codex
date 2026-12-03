@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
-import number_theory.ostmann.zero_density.RieszDirichletIntegral
-import number_theory.ostmann.characters.CharacterAbsoluteRightBound
+import NumberTheory.Ostmann.ZeroDensity.RieszDirichletIntegral
+import NumberTheory.Ostmann.Characters.CharacterAbsoluteRightBound
 
 namespace OAI
 

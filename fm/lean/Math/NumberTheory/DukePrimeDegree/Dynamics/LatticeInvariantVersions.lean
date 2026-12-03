@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.dynamics.DenseInvariantFunctions
-import number_theory.duke_prime_degree.dynamics.ExactInvariantFunctions
-import number_theory.duke_prime_degree.dynamics.InvariantMeasureGroup
+import NumberTheory.DukePrimeDegree.Dynamics.DenseInvariantFunctions
+import NumberTheory.DukePrimeDegree.Dynamics.ExactInvariantFunctions
+import NumberTheory.DukePrimeDegree.Dynamics.InvariantMeasureGroup
 import Mathlib.MeasureTheory.Measure.Haar.Basic
 
 namespace OAI

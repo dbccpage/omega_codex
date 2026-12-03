@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.cech.Contraction
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.Contraction
 
 /-! # Coefficients -/
 

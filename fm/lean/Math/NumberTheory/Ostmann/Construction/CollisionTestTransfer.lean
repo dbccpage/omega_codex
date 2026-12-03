@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.Stability
-import number_theory.ostmann.construction.OppositeBiasTransfer
+import NumberTheory.Ostmann.Preliminaries.Stability
+import NumberTheory.Ostmann.Construction.OppositeBiasTransfer
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialModelDifference
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialModelDifference
 
 namespace OAI
 

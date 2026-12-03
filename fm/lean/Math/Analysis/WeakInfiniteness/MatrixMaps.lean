@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.RectangularCStar
+import Analysis.WeakInfiniteness.RectangularCStar
 
 namespace OAI
 

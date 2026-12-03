@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.cartier.IdealAffineCover
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.IdealAffineCover
 
 /-! # Kernel Affine Image -/
 

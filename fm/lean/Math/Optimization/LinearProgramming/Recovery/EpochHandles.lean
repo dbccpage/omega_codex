@@ -1,8 +1,8 @@
-import optimization.linear_programming.recovery.PriceTransfer
-import optimization.linear_programming.recovery.OddEpochModel
-import optimization.linear_programming.recovery.BitEpoch
-import optimization.linear_programming.bit_ram.ReachablePrice
-import optimization.linear_programming.geometry.WordService
+import Optimization.LinearProgramming.Recovery.PriceTransfer
+import Optimization.LinearProgramming.Recovery.OddEpochModel
+import Optimization.LinearProgramming.Recovery.BitEpoch
+import Optimization.LinearProgramming.BitRAM.ReachablePrice
+import Optimization.LinearProgramming.Geometry.WordService
 
 /-! Service every price packet that the sealed finite bit program actually reaches,
 using the real rational geometry and RAM cache and its dimension-only call clock. -/

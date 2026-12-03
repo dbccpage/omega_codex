@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.Operator
+import NumberTheory.DirichletL.CubicSieve.Operator
 import Mathlib.Tactic.Positivity
 
 namespace OAI

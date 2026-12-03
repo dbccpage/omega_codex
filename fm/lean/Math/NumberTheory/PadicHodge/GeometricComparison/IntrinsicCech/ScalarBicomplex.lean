@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.PresheafScalarComplex
-import number_theory.padic_hodge.geometric_comparison.finite.CechCoefficientChange
-import number_theory.padic_hodge.geometric_comparison.cech.OpenBaseChangeNaturality
-import number_theory.padic_hodge.geometric_comparison.cech.TermwiseIso
-import number_theory.padic_hodge.geometric_comparison.finite.TotalIso
-import algebraic_geometry.sheaf_cohomology.cech.Cochains
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.PresheafScalarComplex
+import NumberTheory.PadicHodge.GeometricComparison.Finite.CechCoefficientChange
+import NumberTheory.PadicHodge.GeometricComparison.Cech.OpenBaseChangeNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TermwiseIso
+import NumberTheory.PadicHodge.GeometricComparison.Finite.TotalIso
+import AlgebraicGeometry.SheafCohomology.Cech.Cochains
 import Mathlib.CategoryTheory.Limits.Preserves.Lattice
 
 /-! # Scalar Bicomplex -/

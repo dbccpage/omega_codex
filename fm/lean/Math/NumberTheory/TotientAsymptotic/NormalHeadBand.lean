@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.SurvivingComparison
+import NumberTheory.TotientAsymptotic.SurvivingComparison
 
 namespace OAI
 

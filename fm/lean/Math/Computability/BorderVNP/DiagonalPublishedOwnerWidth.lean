@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalPreparedOwnedJoin
-import computability.border_vnp.FiniteEvaluatorReturnedTerminalOperands
-import computability.border_vnp.DiagonalNativeOwnedCellInputs
-import computability.border_vnp.PackedFinalReportTemplate
-import computability.border_vnp.DiagonalJointSparseReadback
+import Computability.BorderVNP.DiagonalPreparedOwnedJoin
+import Computability.BorderVNP.FiniteEvaluatorReturnedTerminalOperands
+import Computability.BorderVNP.DiagonalNativeOwnedCellInputs
+import Computability.BorderVNP.PackedFinalReportTemplate
+import Computability.BorderVNP.DiagonalJointSparseReadback
 
 /-! # Read the physical owner's private-wire width before choosing its bank -/
 

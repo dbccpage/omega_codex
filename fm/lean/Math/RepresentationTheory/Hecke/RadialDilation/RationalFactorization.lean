@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.FiniteScalarProjection
-import representation_theory.hecke.radial_dilation.FiniteWeilFactorization
+import RepresentationTheory.Hecke.RadialDilation.FiniteScalarProjection
+import RepresentationTheory.Hecke.RadialDilation.FiniteWeilFactorization
 
 /-! # Rational Factorization -/
 

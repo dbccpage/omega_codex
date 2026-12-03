@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.LinePayment
-import analysis.circle_domains.topology.HomeomorphicCoordinateRange
-import analysis.circle_domains.sobolev.ComplexCovectorEnergy
+import Analysis.CircleDomains.Modulus.LinePayment
+import Analysis.CircleDomains.Topology.HomeomorphicCoordinateRange
+import Analysis.CircleDomains.Sobolev.ComplexCovectorEnergy
 import Mathlib.MeasureTheory.Integral.CircleIntegral
 
 namespace OAI

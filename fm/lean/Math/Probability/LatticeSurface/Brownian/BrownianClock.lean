@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.brownian.BrownianClockSupport
+import Probability.LatticeSurface.Brownian.BrownianClockSupport
 
 namespace OAI
 

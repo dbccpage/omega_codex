@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.AnchorLossBudget
-import combinatorics.progressions.estimates.FixedTwoShiftBranches
+import Combinatorics.Progressions.Dynamics.AnchorLossBudget
+import Combinatorics.Progressions.Estimates.FixedTwoShiftBranches
 
 namespace OAI
 

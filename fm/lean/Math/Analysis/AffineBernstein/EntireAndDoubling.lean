@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.MaximalModelExclusion
+import Analysis.AffineBernstein.MaximalModelExclusion
 
 namespace OAI
 

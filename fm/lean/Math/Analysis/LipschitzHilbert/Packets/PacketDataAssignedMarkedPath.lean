@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedPathIntegral
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedPathIntegral
 
 namespace OAI
 

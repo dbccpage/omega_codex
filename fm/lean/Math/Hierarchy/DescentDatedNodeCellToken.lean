@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalResetNodeCells
+import Hierarchy.DescentTerminalResetNodeCells
 
 namespace OAI
 /-! # The primitive digit returned at each reached reset slot -/

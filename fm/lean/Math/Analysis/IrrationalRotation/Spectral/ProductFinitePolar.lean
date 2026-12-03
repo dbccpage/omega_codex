@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.Product
-import analysis.irrational_rotation.model.ConcreteSpectral
-import analysis.irrational_rotation.rotation.FieldDiagonal
-import analysis.irrational_rotation.analysis.FiniteOrbitAtomic
+import Analysis.IrrationalRotation.Model.Product
+import Analysis.IrrationalRotation.Model.ConcreteSpectral
+import Analysis.IrrationalRotation.Rotation.FieldDiagonal
+import Analysis.IrrationalRotation.Analysis.FiniteOrbitAtomic
 
 namespace OAI
 

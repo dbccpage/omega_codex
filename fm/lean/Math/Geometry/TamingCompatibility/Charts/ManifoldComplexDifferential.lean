@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.functional.NormalSymbol
-import geometry.taming_compatibility.differential_forms.FirstOrderAntiDdc
+import Geometry.TamingCompatibility.Functional.NormalSymbol
+import Geometry.TamingCompatibility.DifferentialForms.FirstOrderAntiDdc
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.bounded_truncated.FrameProduct
-import number_theory.padic_hodge.integral_comparison.truncated_model.CechSheafResolution
-import number_theory.padic_hodge.integral_comparison.truncated_model.GeometricSliceDiagram
-import number_theory.padic_hodge.geometric_comparison.cech.TotalRestriction
-import number_theory.padic_hodge.integral_comparison.bounded_frame.SheafRestriction
+import NumberTheory.PadicHodge.IntegralComparison.BoundedTruncated.FrameProduct
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.CechSheafResolution
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.GeometricSliceDiagram
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TotalRestriction
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.SheafRestriction
 
 /-! # Cech Geometric Total -/
 

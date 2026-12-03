@@ -1,4 +1,4 @@
-import computability.superstring.Groups
+import Computability.Superstring.Groups
 
 namespace OAI
 

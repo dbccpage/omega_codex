@@ -1,6 +1,6 @@
-import combinatorics.ramsey.cycle_clique.construction.RawOrientations
-import combinatorics.ramsey.cycle_clique.construction.TerminalRepresentative
-import combinatorics.ramsey.cycle_clique.construction.RepresentativeExtraNeighbor
+import Combinatorics.Ramsey.CycleClique.Construction.RawOrientations
+import Combinatorics.Ramsey.CycleClique.Construction.TerminalRepresentative
+import Combinatorics.Ramsey.CycleClique.Construction.RepresentativeExtraNeighbor
 
 namespace OAI
 

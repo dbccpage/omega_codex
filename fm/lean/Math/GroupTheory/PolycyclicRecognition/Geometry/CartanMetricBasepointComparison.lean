@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialBoxCompact
-import group_theory.polycyclic_recognition.geometry.CartanMetricBasepointSampling
-import group_theory.polycyclic_recognition.geometry.CartanBasepointConcentration
-import group_theory.polycyclic_recognition.analysis.CompactProfileEstimates
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialBoxCompact
+import GroupTheory.PolycyclicRecognition.Geometry.CartanMetricBasepointSampling
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBasepointConcentration
+import GroupTheory.PolycyclicRecognition.Analysis.CompactProfileEstimates
 
 namespace OAI
 

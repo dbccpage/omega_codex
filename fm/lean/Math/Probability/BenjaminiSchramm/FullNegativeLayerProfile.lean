@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.FullLayerProfile
-import probability.benjamini_schramm.BandMomentSummability
+import Probability.BenjaminiSchramm.FullLayerProfile
+import Probability.BenjaminiSchramm.BandMomentSummability
 
 namespace OAI
 

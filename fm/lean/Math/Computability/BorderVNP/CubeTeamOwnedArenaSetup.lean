@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeTeamOwnedArenaFacts
-import computability.border_vnp.CubeISALocalRowPublicBoot
+import Computability.BorderVNP.CubeTeamOwnedArenaFacts
+import Computability.BorderVNP.CubeISALocalRowPublicBoot
 
 /-! # Constructing the owned traversal input from actual native arena words -/
 

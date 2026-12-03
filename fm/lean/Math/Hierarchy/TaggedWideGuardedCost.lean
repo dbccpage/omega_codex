@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideGuardedBoard
-import hierarchy.TaggedWidePortBill
+import Hierarchy.TaggedWideGuardedBoard
+import Hierarchy.TaggedWidePortBill
 
 namespace OAI
 /-! # Exact sharing of clock storage across both physical native verifiers -/

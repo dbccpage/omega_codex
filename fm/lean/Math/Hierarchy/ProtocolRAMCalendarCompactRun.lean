@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarBoot
-import hierarchy.ProbeStageCompactRun
+import Hierarchy.ProtocolRAMCalendarBoot
+import Hierarchy.ProbeStageCompactRun
 
 namespace OAI
 /-! # A single counted subdivision over the finite mounted calendar tape -/

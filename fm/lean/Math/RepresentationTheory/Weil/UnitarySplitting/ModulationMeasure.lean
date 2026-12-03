@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.CharacterMeasure
+import RepresentationTheory.Weil.UnitarySplitting.CharacterMeasure
 
 /-! # Modulation Measure -/
 

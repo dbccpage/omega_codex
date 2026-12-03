@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.BinLowFrequency
+import NumberTheory.JointDickman.Amplification.BinLowFrequency
 
 namespace OAI
 

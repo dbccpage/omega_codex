@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.Gluing
-import computability.multitape_weak_eth.Tables
+import Computability.MultitapeWeakETH.Gluing
+import Computability.MultitapeWeakETH.Tables
 
 /-! # The network of consecutive block uses in a fixed schedule
 

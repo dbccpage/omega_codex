@@ -1,4 +1,4 @@
-import algebra.ordered_states.RationalCone
+import Algebra.OrderedStates.RationalCone
 import Lean.Elab.Tactic.Omega
 import Mathlib.Algebra.Group.Hom.Defs
 import Mathlib.Algebra.Group.Prod

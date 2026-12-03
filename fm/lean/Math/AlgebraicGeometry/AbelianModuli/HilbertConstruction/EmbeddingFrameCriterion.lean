@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.power_embedding.Sections
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.SectionFrameCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PowerEmbedding.Sections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.SectionFrameCriterion
 
 /-! # Embedding Frame Criterion -/
 

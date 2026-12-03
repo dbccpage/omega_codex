@@ -1,6 +1,6 @@
-import computability.vpvnp.LivePublicExpr
-import computability.vpvnp.RAMVirtualParameterBounds
-import computability.vpvnp.CursorBounds
+import Computability.VPVNP.LivePublicExpr
+import Computability.VPVNP.RAMVirtualParameterBounds
+import Computability.VPVNP.CursorBounds
 
 /-!
 # Computing the virtual site count from the live address width

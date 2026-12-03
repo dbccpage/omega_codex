@@ -1,5 +1,5 @@
-import probability.free_ising.gaussian.TreeCovariance
-import probability.free_ising.trees.RadialEnergy
+import Probability.FreeIsing.Gaussian.TreeCovariance
+import Probability.FreeIsing.Trees.RadialEnergy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedPhysicalLongImage
+import Combinatorics.Progressions.Estimates.AllocatedPhysicalLongImage
 
 namespace OAI
 

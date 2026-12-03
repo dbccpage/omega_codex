@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeTailProductMean
+import NumberTheory.CubicMoment.Estimates.PrimeTailProductMean
 
 namespace OAI
 

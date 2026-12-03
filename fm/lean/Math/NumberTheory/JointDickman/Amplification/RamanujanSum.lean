@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.RamanujanRoots
+import NumberTheory.JointDickman.Amplification.RamanujanRoots
 
 namespace OAI
 

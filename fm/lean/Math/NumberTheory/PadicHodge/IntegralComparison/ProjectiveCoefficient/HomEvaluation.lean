@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.projective_coefficient.HomGlobal
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveCoefficient.HomGlobal
 
 /-! # Hom Evaluation -/
 

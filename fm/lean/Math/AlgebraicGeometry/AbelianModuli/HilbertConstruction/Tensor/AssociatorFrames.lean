@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.FrameComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.FrameComparison
 
 /-! # Associator Frames -/
 

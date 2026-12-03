@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.FastCoefficientGeneratorBudget
-import combinatorics.progressions.estimates.FastGradedRelativeInvariance
-import combinatorics.progressions.geometry.GradedTopCoordinates
+import Combinatorics.Progressions.Dynamics.FastCoefficientGeneratorBudget
+import Combinatorics.Progressions.Estimates.FastGradedRelativeInvariance
+import Combinatorics.Progressions.Geometry.GradedTopCoordinates
 
 namespace OAI
 

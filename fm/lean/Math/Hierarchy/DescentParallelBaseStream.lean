@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedSumWords
-import hierarchy.DescentParallelBaseLUT
-import hierarchy.DescentHaloPackedGather
+import Hierarchy.DescentPackedSumWords
+import Hierarchy.DescentParallelBaseLUT
+import Hierarchy.DescentHaloPackedGather
 
 namespace OAI
 /-! # Streaming SIMD rank of actual incident parent starts, using two short records per lookup -/

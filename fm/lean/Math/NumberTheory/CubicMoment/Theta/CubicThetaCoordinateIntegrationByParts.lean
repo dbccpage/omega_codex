@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPositiveLocalization
-import number_theory.cubic_moment.theta.CubicThetaAxisLineDerivative
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveLocalization
+import NumberTheory.CubicMoment.Theta.CubicThetaAxisLineDerivative
 import Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts
 
 namespace OAI

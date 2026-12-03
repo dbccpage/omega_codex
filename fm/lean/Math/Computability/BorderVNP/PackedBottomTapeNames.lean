@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBottomNativeNames
+import Computability.BorderVNP.PackedBottomNativeNames
 
 /-! # Native cursor binding inside the cell's actual compact report tape
 

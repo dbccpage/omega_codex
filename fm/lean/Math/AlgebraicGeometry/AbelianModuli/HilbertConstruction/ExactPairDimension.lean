@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ShortComplexDimensionBalance
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ShortComplexDimensionBalance
 
 /-! # Exact Pair Dimension -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.sampling.ScaledMeanJet
-import probability.log_concave.jet_estimates.GadjScalar
+import Probability.LogConcave.Sampling.ScaledMeanJet
+import Probability.LogConcave.JetEstimates.GadjScalar
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.ReturnPartitionEntropy
+import NumberTheory.DukePrimeDegree.Entropy.ReturnPartitionEntropy
 
 namespace OAI
 

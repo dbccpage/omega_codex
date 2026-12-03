@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.ActivatedUnions
+import RingTheory.BassTrace.ActivatedUnions
 
 namespace OAI
 

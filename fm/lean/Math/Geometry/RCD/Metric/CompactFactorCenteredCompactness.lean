@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.ScaledCompactFactorLipschitz
-import geometry.rcd.metric.CenteredBallCompactness
+import Geometry.RCD.Sobolev.ScaledCompactFactorLipschitz
+import Geometry.RCD.Metric.CenteredBallCompactness
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentDatedRetainedRootFrame
-import hierarchy.DescentNamedVenueActorDirectory
-import hierarchy.DescentNamedCapturedActorBounds
-import hierarchy.DescentNamedCalendarRootPacket
-import hierarchy.DescentPhysicalResetActorOutput
+import Hierarchy.DescentDatedRetainedRootFrame
+import Hierarchy.DescentNamedVenueActorDirectory
+import Hierarchy.DescentNamedCapturedActorBounds
+import Hierarchy.DescentNamedCalendarRootPacket
+import Hierarchy.DescentPhysicalResetActorOutput
 
 namespace OAI
 /-! The two physically moved panels use the compact directory order of the selected reset. -/

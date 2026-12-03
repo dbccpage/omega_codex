@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.SphereWeakThirdSymmetry
+import Geometry.NodalSets.Charts.SphereWeakThirdSymmetry
 
 namespace OAI
 

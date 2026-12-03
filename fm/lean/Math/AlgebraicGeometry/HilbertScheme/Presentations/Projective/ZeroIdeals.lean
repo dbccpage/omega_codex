@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.GroebnerGenerators
-import algebraic_geometry.hilbert_scheme.presentations.saturation.Localization
+import AlgebraicGeometry.HilbertScheme.Presentations.GroebnerGenerators
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.Localization
 
 /-! # Zero Ideals -/
 

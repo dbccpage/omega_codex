@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.reference.SingularConstantCohomologyNaturality
-import algebraic_geometry.complex_multiplication.reference.CoefficientNaturality
-import algebraic_geometry.complex_multiplication.GroupPullback
-import algebraic_geometry.complex_multiplication.AbelianGroups
+import AlgebraicGeometry.ComplexMultiplication.Reference.SingularConstantCohomologyNaturality
+import AlgebraicGeometry.ComplexMultiplication.Reference.CoefficientNaturality
+import AlgebraicGeometry.ComplexMultiplication.GroupPullback
+import AlgebraicGeometry.ComplexMultiplication.AbelianGroups
 
 /-! # Betti De Rham Naturality -/
 

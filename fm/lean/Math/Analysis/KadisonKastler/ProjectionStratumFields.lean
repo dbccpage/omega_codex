@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ProjectionStrataCoordinates
+import Analysis.KadisonKastler.ProjectionStrataCoordinates
 
 namespace OAI
 

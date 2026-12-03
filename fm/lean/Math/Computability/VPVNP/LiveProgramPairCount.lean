@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveProgramPair
-import computability.vpvnp.LiveProgramPairExponent
-import computability.vpvnp.RAMFinite
+import Computability.VPVNP.LiveProgramPair
+import Computability.VPVNP.LiveProgramPairExponent
+import Computability.VPVNP.RAMFinite
 
 /-! # The contribution of the native first-half stage sequence
 

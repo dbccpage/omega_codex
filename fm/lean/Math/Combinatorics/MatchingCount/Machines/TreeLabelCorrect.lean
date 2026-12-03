@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.graphs.LabelOrder
-import combinatorics.matching_count.machines.TreeLabelTable
+import Combinatorics.MatchingCount.Graphs.LabelOrder
+import Combinatorics.MatchingCount.Machines.TreeLabelTable
 
 namespace OAI
 

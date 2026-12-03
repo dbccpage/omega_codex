@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.flux.AttachedPhysicalSmoothGreen
-import analysis.conductivity.variational.PhysicalTraceBounds
+import Analysis.Conductivity.Flux.AttachedPhysicalSmoothGreen
+import Analysis.Conductivity.Variational.PhysicalTraceBounds
 
 namespace OAI
 

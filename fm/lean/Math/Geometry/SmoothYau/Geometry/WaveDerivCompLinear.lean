@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.WaveDeriv
+import Geometry.SmoothYau.Smoothness.WaveDeriv
 
 namespace OAI
 

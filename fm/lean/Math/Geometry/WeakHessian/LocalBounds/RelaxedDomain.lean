@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.CheegerEnergySlope
-import geometry.weak_hessian.local_bounds.RelaxedProx
-import geometry.weak_hessian.measure.LocalSlopeNotMem
+import Geometry.WeakHessian.Sobolev.CheegerEnergySlope
+import Geometry.WeakHessian.LocalBounds.RelaxedProx
+import Geometry.WeakHessian.Measure.LocalSlopeNotMem
 
 namespace OAI
 

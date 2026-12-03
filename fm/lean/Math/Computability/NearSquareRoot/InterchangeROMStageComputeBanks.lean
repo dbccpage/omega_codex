@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMStageRoles
+import Computability.NearSquareRoot.InterchangeROMStageRoles
 import Mathlib.Computability.Primrec.List
 
 /-! # Primitive-recursive enumeration of the banks in a rectangle stage -/

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.hecke.InverseAmplificationFamily
-import number_theory.dirichlet_l.hecke.Conjugation
-import number_theory.dirichlet_l.hecke.InverseAmplificationScale
+import NumberTheory.DirichletL.Hecke.InverseAmplificationFamily
+import NumberTheory.DirichletL.Hecke.Conjugation
+import NumberTheory.DirichletL.Hecke.InverseAmplificationScale
 
 namespace OAI
 

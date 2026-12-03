@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.SmoothReducedOf
+import AlgebraicGeometry.Quotients.FiniteDescent.SmoothReducedOf
 import Mathlib.AlgebraicGeometry.Geometrically.Reduced
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import Mathlib.AlgebraicGeometry.Morphisms.Finite

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.growth.HomogeneousGeometry
-import probability.critical_percolation.graph_geometry.FiniteActionAverage
-import probability.critical_percolation.growth.HomogeneousTransport
+import Probability.CriticalPercolation.Growth.HomogeneousGeometry
+import Probability.CriticalPercolation.GraphGeometry.FiniteActionAverage
+import Probability.CriticalPercolation.Growth.HomogeneousTransport
 
 namespace OAI
 

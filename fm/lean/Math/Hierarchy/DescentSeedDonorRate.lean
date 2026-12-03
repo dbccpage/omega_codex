@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedFirstDonorRate
-import hierarchy.DescentDateLaneAmount
-import hierarchy.DescentSeedNumberRates
+import Hierarchy.DescentSeedFirstDonorRate
+import Hierarchy.DescentDateLaneAmount
+import Hierarchy.DescentSeedNumberRates
 
 namespace OAI
 /-! # Actual first ordinary donor width before choosing the parameter cutoff -/

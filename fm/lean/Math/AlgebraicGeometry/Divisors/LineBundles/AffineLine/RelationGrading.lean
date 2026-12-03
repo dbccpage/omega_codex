@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine_line.PointRelation
-import algebraic_geometry.divisors.line_bundles.affine_line.CycleGrading
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.PointRelation
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.CycleGrading
 
 /-! # Relation Grading -/
 

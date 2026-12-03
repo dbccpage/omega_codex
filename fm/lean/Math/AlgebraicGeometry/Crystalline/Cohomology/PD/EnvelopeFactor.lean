@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.pd.EnvelopeDp
-import algebraic_geometry.crystalline.cohomology.pd.Truncation
+import AlgebraicGeometry.Crystalline.Cohomology.PD.EnvelopeDp
+import AlgebraicGeometry.Crystalline.Cohomology.PD.Truncation
 
 /-! # Envelope Factor -/
 

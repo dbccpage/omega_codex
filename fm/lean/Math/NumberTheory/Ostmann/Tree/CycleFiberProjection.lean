@@ -1,7 +1,7 @@
-import number_theory.ostmann.tree.CycleProjection
-import number_theory.ostmann.tree.CycleQuartetActions
-import number_theory.ostmann.tree.QuartetFactorization
-import number_theory.ostmann.tree.TensorActionProjection
+import NumberTheory.Ostmann.Tree.CycleProjection
+import NumberTheory.Ostmann.Tree.CycleQuartetActions
+import NumberTheory.Ostmann.Tree.QuartetFactorization
+import NumberTheory.Ostmann.Tree.TensorActionProjection
 
 namespace OAI
 

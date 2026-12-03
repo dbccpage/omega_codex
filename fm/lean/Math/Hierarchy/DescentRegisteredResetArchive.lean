@@ -1,5 +1,5 @@
-import hierarchy.DescentResetArchiveValues
-import hierarchy.DescentResetArchiveMetadata
+import Hierarchy.DescentResetArchiveValues
+import Hierarchy.DescentResetArchiveMetadata
 
 namespace OAI
 /-! # The genuine reset return archive -/

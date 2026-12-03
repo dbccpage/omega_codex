@@ -1,4 +1,4 @@
-import analysis.allen_cahn.RegularityModel
+import Analysis.AllenCahn.RegularityModel
 
 namespace OAI
 

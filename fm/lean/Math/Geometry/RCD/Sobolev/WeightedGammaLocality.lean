@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.BoundedSplittingCoordinates
-import analysis.rcd_heat.HeatFisher
+import Geometry.RCD.Coordinates.BoundedSplittingCoordinates
+import Analysis.RCDHeat.HeatFisher
 
 namespace OAI
 

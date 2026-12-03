@@ -1,6 +1,6 @@
-import probability.invariant_ising.pressure.PositiveTemperaturePressure
-import probability.invariant_ising.pressure.GroundStateMean
-import probability.invariant_ising.pressure.ThermalLimitSqueeze
+import Probability.InvariantIsing.Pressure.PositiveTemperaturePressure
+import Probability.InvariantIsing.Pressure.GroundStateMean
+import Probability.InvariantIsing.Pressure.ThermalLimitSqueeze
 
 namespace OAI
 

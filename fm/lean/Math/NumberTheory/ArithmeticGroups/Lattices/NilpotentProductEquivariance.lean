@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.NilpotentProductDerivative
-import number_theory.arithmetic_groups.lattices.InvariantSubmoduleEquivalence
+import NumberTheory.ArithmeticGroups.Lattices.NilpotentProductDerivative
+import NumberTheory.ArithmeticGroups.Lattices.InvariantSubmoduleEquivalence
 import Mathlib.Topology.Algebra.Algebra.Equiv
 
 /-! # Nilpotent Product Equivariance -/

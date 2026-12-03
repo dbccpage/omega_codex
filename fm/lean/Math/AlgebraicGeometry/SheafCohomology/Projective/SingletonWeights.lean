@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.LaurentCechData
+import AlgebraicGeometry.SheafCohomology.Projective.LaurentCechData
 
 /-! # Singleton Weights -/
 

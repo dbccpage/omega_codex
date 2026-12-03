@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.port_graph.PortWiringClass
+import LinearAlgebra.SpectralBooks.PortGraph.PortWiringClass
 
 namespace OAI
 /-! # The graph coefficient tensor on its separate edge ends

@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.Circuit
+import Combinatorics.VariableWL.Circuit
 
 namespace OAI
 

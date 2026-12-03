@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.PolynomialLineBounds
-import number_theory.ostmann.characters.PolynomialAncestorNonvanishing
+import NumberTheory.Ostmann.Characters.PolynomialLineBounds
+import NumberTheory.Ostmann.Characters.PolynomialAncestorNonvanishing
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpQuarticCandidateLoad
-import algorithms.subexponential_sat.SubexpQuarticCandidateTest
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpQuarticCandidateLoad
+import Algorithms.SubexponentialSAT.SubexpQuarticCandidateTest
 
 namespace OAI.Algorithms
 

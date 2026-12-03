@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.PartialBatchStep
+import SetTheory.PartitionPrinciple.Geometry.PartialBatchStep
 
 namespace OAI
 

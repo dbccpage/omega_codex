@@ -1,5 +1,5 @@
-import computability.bin_packing.information.GameDecoder
-import computability.bin_packing.reductions.CloneGap
+import Computability.BinPacking.Information.GameDecoder
+import Computability.BinPacking.Reductions.CloneGap
 
 namespace OAI
 

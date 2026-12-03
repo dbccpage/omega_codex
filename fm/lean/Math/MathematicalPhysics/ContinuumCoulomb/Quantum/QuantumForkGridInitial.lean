@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkGridProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListInitialCells
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkGridProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListInitialCells
 
 namespace OAI
 

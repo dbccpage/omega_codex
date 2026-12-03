@@ -1,6 +1,6 @@
-import number_theory.ostmann.tree.RatioOrthogonality
-import number_theory.ostmann.tree.TwoPairBare
-import number_theory.ostmann.tree.TwoPairConvolution
+import NumberTheory.Ostmann.Tree.RatioOrthogonality
+import NumberTheory.Ostmann.Tree.TwoPairBare
+import NumberTheory.Ostmann.Tree.TwoPairConvolution
 
 namespace OAI
 

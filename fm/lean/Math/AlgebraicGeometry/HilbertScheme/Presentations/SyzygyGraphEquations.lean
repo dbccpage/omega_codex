@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.GraphSubstitutionIdeal
-import algebraic_geometry.hilbert_scheme.presentations.finite.VariableElimination
+import AlgebraicGeometry.HilbertScheme.Presentations.GraphSubstitutionIdeal
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.VariableElimination
 
 /-! # Syzygy Graph Equations -/
 

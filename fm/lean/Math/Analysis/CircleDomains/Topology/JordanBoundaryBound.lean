@@ -1,4 +1,4 @@
-import analysis.circle_domains.transfer.SourceAnchor
+import Analysis.CircleDomains.Transfer.SourceAnchor
 
 namespace OAI
 

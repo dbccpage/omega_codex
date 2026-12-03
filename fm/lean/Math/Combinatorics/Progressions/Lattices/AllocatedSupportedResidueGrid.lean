@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.AllocatedSupportedResidueSpectrum
+import Combinatorics.Progressions.Fourier.AllocatedSupportedResidueSpectrum
 
 namespace OAI
 

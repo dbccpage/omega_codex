@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.MagneticCompactPartition
-import probability.invariant_ising.magnetic.MagneticPartitionContinuity
-import probability.invariant_ising.spectral.SpectralApproximationSqueeze
+import Probability.InvariantIsing.Magnetic.MagneticCompactPartition
+import Probability.InvariantIsing.Magnetic.MagneticPartitionContinuity
+import Probability.InvariantIsing.Spectral.SpectralApproximationSqueeze
 
 namespace OAI
 

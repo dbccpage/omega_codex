@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageRecordROM
-import hierarchy.ProbeStageAdviceROM
+import Hierarchy.ProbeStageRecordROM
+import Hierarchy.ProbeStageAdviceROM
 
 namespace OAI
 /-! # A single fixed advised tape for the complete native subdivision -/

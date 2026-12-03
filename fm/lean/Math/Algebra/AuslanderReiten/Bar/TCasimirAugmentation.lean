@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.bar.TCasimir
+import Algebra.AuslanderReiten.Bar.TCasimir
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.Univalent
+import Analysis.Crouzeix.Univalent
 
 namespace OAI
 

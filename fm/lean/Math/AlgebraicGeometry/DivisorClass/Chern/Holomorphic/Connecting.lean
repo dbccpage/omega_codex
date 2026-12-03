@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.ShortExact
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ShortExact
 import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
 import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt
 

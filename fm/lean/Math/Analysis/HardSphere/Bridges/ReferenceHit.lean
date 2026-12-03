@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.bridges.PhysicalSuccess
-import analysis.hard_sphere.bridges.LocalReference
-import analysis.hard_sphere.bridges.EarlyTorusHit
+import Analysis.HardSphere.Bridges.PhysicalSuccess
+import Analysis.HardSphere.Bridges.LocalReference
+import Analysis.HardSphere.Bridges.EarlyTorusHit
 
 namespace OAI
 

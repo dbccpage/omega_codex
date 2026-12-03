@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.CandidateBounds
+import RingTheory.DirectFiniteness.CandidateBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.DolbeaultOpen
+import AlgebraicGeometry.DivisorClass.Chern.DolbeaultOpen
 
 /-! # Dolbeault Zero Kernel Map -/
 

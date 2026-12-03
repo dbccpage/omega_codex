@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.pulses.PulseCurvaturePrincipal
-import geometry.isometric_immersion.pulses.PulseDerivativeBounds
-import geometry.isometric_immersion.energy.WeightPrimitive
+import Geometry.IsometricImmersion.Pulses.PulseCurvaturePrincipal
+import Geometry.IsometricImmersion.Pulses.PulseDerivativeBounds
+import Geometry.IsometricImmersion.Energy.WeightPrimitive
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 
 namespace OAI

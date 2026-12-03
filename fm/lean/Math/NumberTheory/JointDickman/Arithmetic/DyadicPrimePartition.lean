@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.HyperbolaBlockBound
+import NumberTheory.JointDickman.Counting.HyperbolaBlockBound
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 namespace OAI

@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.bertini.SimultaneousHyperplanes
-import algebraic_geometry.seshadri.bertini.LinearFamilies
+import AlgebraicGeometry.Seshadri.Bertini.SimultaneousHyperplanes
+import AlgebraicGeometry.Seshadri.Bertini.LinearFamilies
 
 namespace OAI
 

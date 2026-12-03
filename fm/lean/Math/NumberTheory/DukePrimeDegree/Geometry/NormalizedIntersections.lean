@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.RemainingProjectiveEquality
+import NumberTheory.DukePrimeDegree.Geometry.RemainingProjectiveEquality
 
 namespace OAI
 

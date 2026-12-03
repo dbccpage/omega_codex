@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedDeckChoice
-import computability.border_vnp.PackedDeckCandidateWord
+import Computability.BorderVNP.PackedDeckChoice
+import Computability.BorderVNP.PackedDeckCandidateWord
 
 /-! # Comparing signed numerators by cross-adding nonnegative score channels -/
 

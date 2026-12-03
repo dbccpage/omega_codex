@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.IntegerWeightedTransport
+import Combinatorics.ContingencyTables.Transport.IntegerWeightedTransport
 
 namespace OAI
 

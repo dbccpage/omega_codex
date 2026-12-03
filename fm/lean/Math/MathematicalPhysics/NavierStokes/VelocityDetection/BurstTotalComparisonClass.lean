@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.velocity_detection.TorusClassSmoothSlice
+import MathematicalPhysics.NavierStokes.VelocityDetection.TorusClassSmoothSlice
 
 namespace OAI
 

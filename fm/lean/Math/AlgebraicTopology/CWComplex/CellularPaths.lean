@@ -1,4 +1,4 @@
-import algebraic_topology.cw_complex.Collar
+import AlgebraicTopology.CWComplex.Collar
 import Mathlib.GroupTheory.FreeGroup.NielsenSchreier
 
 namespace OAI

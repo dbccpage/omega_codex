@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceMemoryCircuit
-import three_flat.diagonal.TraceBinaryWitness
+import ThreeFlat.Diagonal.TraceMemoryCircuit
+import ThreeFlat.Diagonal.TraceBinaryWitness
 
 namespace OAI
 /-! # Putting physical memory-check sites on the shared binary messages -/

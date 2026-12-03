@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.SpatialEstimates
-import analysis.vlasov_maxwell.population.MagneticEstimates
-import analysis.vlasov_maxwell.population.BulkSpatialUniform
-import analysis.vlasov_maxwell.population.BulkReceiverScalar
+import Analysis.VlasovMaxwell.Population.SpatialEstimates
+import Analysis.VlasovMaxwell.Population.MagneticEstimates
+import Analysis.VlasovMaxwell.Population.BulkSpatialUniform
+import Analysis.VlasovMaxwell.Population.BulkReceiverScalar
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.AdaptiveCorrectionStep
-import geometry.surface_immersion.correction.AdaptiveOrderControl
-import geometry.surface_immersion.correction.ManifoldCorrectionLimit
+import Geometry.SurfaceImmersion.Correction.AdaptiveCorrectionStep
+import Geometry.SurfaceImmersion.Correction.AdaptiveOrderControl
+import Geometry.SurfaceImmersion.Correction.ManifoldCorrectionLimit
 
 namespace OAI
 

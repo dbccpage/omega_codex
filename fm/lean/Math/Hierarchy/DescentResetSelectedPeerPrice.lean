@@ -1,4 +1,4 @@
-import hierarchy.DescentResetSelectedMaskPrice
+import Hierarchy.DescentResetSelectedMaskPrice
 
 namespace OAI
 /-! # The four true compact peer rows and their broadcast at the selected pitch -/

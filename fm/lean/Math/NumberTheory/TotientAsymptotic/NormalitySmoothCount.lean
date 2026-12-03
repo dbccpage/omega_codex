@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.SmoothCountingSplit
-import number_theory.totient_asymptotic.LargeFactorNormalityCount
+import NumberTheory.TotientAsymptotic.SmoothCountingSplit
+import NumberTheory.TotientAsymptotic.LargeFactorNormalityCount
 
 namespace OAI
 

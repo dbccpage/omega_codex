@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.sampling.TreeScan
-import combinatorics.matching_count.arithmetic.TreeStateNormalize
+import Combinatorics.MatchingCount.Sampling.TreeScan
+import Combinatorics.MatchingCount.Arithmetic.TreeStateNormalize
 
 namespace OAI
 

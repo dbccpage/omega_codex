@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedTopAlternate
-import analysis.lipschitz_hilbert.packets.PacketDataReferenceProperties
-import analysis.lipschitz_hilbert.trees.SourceSlottedConcentration
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedTopAlternate
+import Analysis.LipschitzHilbert.Packets.PacketDataReferenceProperties
+import Analysis.LipschitzHilbert.Trees.SourceSlottedConcentration
 
 namespace OAI
 

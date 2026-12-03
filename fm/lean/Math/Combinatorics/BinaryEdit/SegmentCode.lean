@@ -1,6 +1,6 @@
-import combinatorics.binary_edit.SegmentCodeEstimates
-import combinatorics.binary_edit.SegmentMatchingCount
-import combinatorics.binary_edit.CodeUnionBound
+import Combinatorics.BinaryEdit.SegmentCodeEstimates
+import Combinatorics.BinaryEdit.SegmentMatchingCount
+import Combinatorics.BinaryEdit.CodeUnionBound
 
 namespace OAI
 

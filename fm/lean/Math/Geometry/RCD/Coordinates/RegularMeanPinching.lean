@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.RegularPairPinching
-import geometry.rcd.harmonic.MeanGramInverse
-import geometry.rcd.coordinates.FrozenNorms
+import Geometry.RCD.Coordinates.RegularPairPinching
+import Geometry.RCD.Harmonic.MeanGramInverse
+import Geometry.RCD.Coordinates.FrozenNorms
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.branching.PhysicalAttachedAssembly
+import Analysis.Conductivity.Branching.PhysicalAttachedAssembly
 
 namespace OAI
 

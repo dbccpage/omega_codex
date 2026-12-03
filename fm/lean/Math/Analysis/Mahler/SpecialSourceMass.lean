@@ -1,5 +1,5 @@
-import analysis.mahler.SourceRegularMass
-import analysis.mahler.RegularMassReduction
+import Analysis.Mahler.SourceRegularMass
+import Analysis.Mahler.RegularMassReduction
 
 namespace OAI
 

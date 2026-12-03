@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.open.TransitionCocycle
-import algebraic_geometry.abelian_moduli.reference_family.inverse_limit.OpenRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.TransitionCocycle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.InverseLimit.OpenRestriction
 
 /-! # Cocycle Maps -/
 

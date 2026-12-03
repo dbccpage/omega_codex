@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalSiteOffsets
-import hierarchy.DescentTerminalRowFrames
-import hierarchy.DescentTerminalSpanBook
+import Hierarchy.DescentTerminalSiteOffsets
+import Hierarchy.DescentTerminalRowFrames
+import Hierarchy.DescentTerminalSpanBook
 
 namespace OAI
 /-! # The actual occupied and empty row records presented to the shared port-book ROM -/

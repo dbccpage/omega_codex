@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalCableSlots
-import hierarchy.DescentTerminalExteriorPackets
-import hierarchy.DescentTerminalGraphPurchase
+import Hierarchy.DescentTerminalCableSlots
+import Hierarchy.DescentTerminalExteriorPackets
+import Hierarchy.DescentTerminalGraphPurchase
 
 namespace OAI
 /-! # The exact public operand slot inside its receiving home after stable packet sorting -/

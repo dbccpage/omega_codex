@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.holomorphic.CentralPeriods
-import representation_theory.theta.geometric.reference.FirstEmbedding
+import RepresentationTheory.Theta.Geometric.Holomorphic.CentralPeriods
+import RepresentationTheory.Theta.Geometric.Reference.FirstEmbedding
 import Mathlib.LinearAlgebra.Countable
 
 /-! # Reference Matrices -/

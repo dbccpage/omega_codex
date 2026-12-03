@@ -1,7 +1,7 @@
-import algebraic_geometry.quotients.finite_descent.AffineCechBaseChange
-import algebraic_geometry.quotients.finite_descent.ModuleCechPullbackShort
-import algebraic_geometry.quotients.finite_descent.CechCoefficient
-import algebraic_geometry.quotients.finite_descent.PullbackSectionCongr
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineCechBaseChange
+import AlgebraicGeometry.Quotients.FiniteDescent.ModuleCechPullbackShort
+import AlgebraicGeometry.Quotients.FiniteDescent.CechCoefficient
+import AlgebraicGeometry.Quotients.FiniteDescent.PullbackSectionCongr
 
 /-! # Cech Base Middle -/
 

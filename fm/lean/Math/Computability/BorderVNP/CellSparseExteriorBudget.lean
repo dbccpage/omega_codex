@@ -1,4 +1,4 @@
-import computability.border_vnp.CellSparseExteriorDriver
+import Computability.BorderVNP.CellSparseExteriorDriver
 
 /-! # Valid sparse exterior bursts obey the original native square-root and tape budgets -/
 

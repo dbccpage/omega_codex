@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.detector.DetectorMomentData
-import number_theory.dirichlet_l.dictionary.InverseRawFiberSource
-import number_theory.dirichlet_l.hecke.DetectorBatch
-import number_theory.dirichlet_l.inversion.InitialExcludedElement
+import NumberTheory.DirichletL.Detector.DetectorMomentData
+import NumberTheory.DirichletL.Dictionary.InverseRawFiberSource
+import NumberTheory.DirichletL.Hecke.DetectorBatch
+import NumberTheory.DirichletL.Inversion.InitialExcludedElement
 
 namespace OAI
 

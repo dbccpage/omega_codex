@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorShrinkSlotBoundary
-import computability.vpvnp.CompressorShrinkSlotLaunch
-import computability.vpvnp.CompressorShrinkSlotPacketGroup
-import computability.vpvnp.CompressorShrinkSlotOperandTransport
-import computability.vpvnp.CompressorShrinkOutputAccess
+import Computability.VPVNP.CompressorShrinkSlotBoundary
+import Computability.VPVNP.CompressorShrinkSlotLaunch
+import Computability.VPVNP.CompressorShrinkSlotPacketGroup
+import Computability.VPVNP.CompressorShrinkSlotOperandTransport
+import Computability.VPVNP.CompressorShrinkOutputAccess
 
 /-!
 # The selected shrinking slot group in the complete online script

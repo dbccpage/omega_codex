@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.control.StepControlTail
-import probability.perceptron.control.QuantileControlContinuity
-import probability.perceptron.variational.QuantileUpperTail
+import Probability.Perceptron.Control.StepControlTail
+import Probability.Perceptron.Control.QuantileControlContinuity
+import Probability.Perceptron.Variational.QuantileUpperTail
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingKernelPairRates
+import NumberTheory.Ostmann.Arithmetic.MovingKernelPairRates
 
 namespace OAI
 

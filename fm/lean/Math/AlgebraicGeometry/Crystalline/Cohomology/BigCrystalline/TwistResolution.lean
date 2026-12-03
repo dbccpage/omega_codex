@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.TwistRelativeForms
-import algebraic_geometry.crystalline.cohomology.ComplexAssemblyTrans
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.TwistRelativeForms
+import AlgebraicGeometry.Crystalline.Cohomology.ComplexAssemblyTrans
 
 /-! # Twist Resolution -/
 

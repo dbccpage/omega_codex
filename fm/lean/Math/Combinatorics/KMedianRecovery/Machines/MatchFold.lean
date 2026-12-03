@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.machines.DeleteSize
-import combinatorics.k_median_recovery.recovery.PathBounds
+import Combinatorics.KMedianRecovery.Machines.DeleteSize
+import Combinatorics.KMedianRecovery.Recovery.PathBounds
 
 namespace OAI
 

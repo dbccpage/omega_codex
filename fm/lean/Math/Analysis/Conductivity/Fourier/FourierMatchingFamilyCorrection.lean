@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.fourier.FourierMatchingLocalData
+import Analysis.Conductivity.Fourier.FourierMatchingLocalData
 
 namespace OAI
 

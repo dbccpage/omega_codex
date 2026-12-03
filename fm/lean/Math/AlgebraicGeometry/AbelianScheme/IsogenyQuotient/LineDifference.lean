@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.SchemeGroup
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.ClassMonoid
+import AlgebraicGeometry.Picard.Homomorphisms.SchemeGroup
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.ClassMonoid
 
 /-! # Line Difference -/
 

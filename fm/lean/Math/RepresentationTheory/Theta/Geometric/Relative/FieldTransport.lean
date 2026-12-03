@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.family.EmbeddingIsometry
-import representation_theory.theta.geometric.EmbeddedTransportComposition
+import RepresentationTheory.Theta.Geometric.Family.EmbeddingIsometry
+import RepresentationTheory.Theta.Geometric.EmbeddedTransportComposition
 
 /-! # Field Transport -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.JointBooleanStability
+import Combinatorics.Progressions.Estimates.JointBooleanStability
 
 namespace OAI
 

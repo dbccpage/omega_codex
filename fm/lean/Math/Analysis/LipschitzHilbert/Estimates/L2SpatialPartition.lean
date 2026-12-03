@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.PacketConvolution
-import analysis.lipschitz_hilbert.estimates.L2Indicator
-import analysis.lipschitz_hilbert.trees.SourceL2Gram
+import Analysis.LipschitzHilbert.Packets.PacketConvolution
+import Analysis.LipschitzHilbert.Estimates.L2Indicator
+import Analysis.LipschitzHilbert.Trees.SourceL2Gram
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.Topology.Algebra.InfiniteSum.Real
 

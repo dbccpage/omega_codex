@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.coordinates.ActualReferenceSegment
-import geometry.isometric_immersion.comparison.ComparisonCoefficientBounds
+import Geometry.IsometricImmersion.Coordinates.ActualReferenceSegment
+import Geometry.IsometricImmersion.Comparison.ComparisonCoefficientBounds
 
 namespace OAI
 

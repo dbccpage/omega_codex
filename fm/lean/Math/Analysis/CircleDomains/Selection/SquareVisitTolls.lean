@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.CountableVisitNorm
+import Analysis.CircleDomains.Probability.CountableVisitNorm
 
 namespace OAI
 

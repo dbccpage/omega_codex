@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.product_measure.BernoulliThinning
+import Probability.CriticalPercolation.ProductMeasure.BernoulliThinning
 
 namespace OAI
 

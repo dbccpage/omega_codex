@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.PELObject
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.RankRealization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PELObject
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.RankRealization
 
 /-! # Graph Hilbert Rank Realization -/
 

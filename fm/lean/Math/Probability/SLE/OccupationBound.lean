@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.FiniteStoppedLaw
+import Probability.SLE.FiniteStoppedLaw
 
 namespace OAI
 

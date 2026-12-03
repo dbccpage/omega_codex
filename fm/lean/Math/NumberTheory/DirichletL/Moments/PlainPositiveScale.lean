@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.PlainGlobalEnergy
+import NumberTheory.DirichletL.Moments.PlainGlobalEnergy
 
 namespace OAI
 

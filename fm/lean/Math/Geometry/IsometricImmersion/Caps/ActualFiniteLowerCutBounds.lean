@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.caps.ActualFiniteCapMetricBounds
+import Geometry.IsometricImmersion.Caps.ActualFiniteCapMetricBounds
 
 namespace OAI
 

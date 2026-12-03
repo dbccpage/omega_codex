@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorRecordsShrinkBuild
-import computability.vpvnp.CompressorShrinkLevelSpace
-import computability.vpvnp.CompressorScheduledSlotRates
-import computability.vpvnp.CompressorScheduledGreedyRates
-import computability.vpvnp.CompressorOrdinalProgress
+import Computability.VPVNP.CompressorRecordsShrinkBuild
+import Computability.VPVNP.CompressorShrinkLevelSpace
+import Computability.VPVNP.CompressorScheduledSlotRates
+import Computability.VPVNP.CompressorScheduledGreedyRates
+import Computability.VPVNP.CompressorOrdinalProgress
 
 /-!
 # Uniform traffic of a complete admitted shrinking branch

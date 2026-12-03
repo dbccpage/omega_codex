@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.isotropic.SubgroupFiberCommutativity
-import algebraic_geometry.picard.poincare_bundle.reference.FormulaSymmetry
+import AlgebraicGeometry.Picard.PoincareBundle.Isotropic.SubgroupFiberCommutativity
+import AlgebraicGeometry.Picard.PoincareBundle.Reference.FormulaSymmetry
 
 /-! # Subgroup Product Commutativity -/
 

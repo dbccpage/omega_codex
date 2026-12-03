@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.RootedTemplateEdgesCard
-import combinatorics.triangle_removal.tracking.PrefixTimeSquare
-import combinatorics.triangle_removal.process.OverlapVertices
-import combinatorics.triangle_removal.tracking.PrefixEdgeRadius
+import Combinatorics.TriangleRemoval.Tracking.RootedTemplateEdgesCard
+import Combinatorics.TriangleRemoval.Tracking.PrefixTimeSquare
+import Combinatorics.TriangleRemoval.Process.OverlapVertices
+import Combinatorics.TriangleRemoval.Tracking.PrefixEdgeRadius
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.LocalDet
+import Analysis.AffineBernstein.LocalDet
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedInactiveNaturalShort
+import Combinatorics.Progressions.Estimates.AllocatedInactiveNaturalShort
 
 namespace OAI
 

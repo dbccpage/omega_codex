@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.PictureChains
-import algebra.group_ring.GraphConePresentation
+import Algebra.GroupRing.PictureChains
+import Algebra.GroupRing.GraphConePresentation
 
 namespace OAI
 

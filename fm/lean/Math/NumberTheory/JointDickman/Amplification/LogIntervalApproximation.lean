@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.RampCutoff
+import NumberTheory.JointDickman.Amplification.RampCutoff
 import Mathlib.Topology.ContinuousMap.Polynomial
 import Mathlib.Topology.ContinuousMap.StoneWeierstrass
 import Mathlib.Algebra.Polynomial.Eval.Degree

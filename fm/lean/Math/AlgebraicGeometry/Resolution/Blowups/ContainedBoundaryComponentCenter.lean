@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.mixed.CenterEtaleBaseChange
-import algebraic_geometry.resolution.blowups.boundary.ComponentTransverseDerivation
-import algebraic_geometry.resolution.blowups.LocalContainedHypersurfaceCenter
-import algebraic_geometry.resolution.blowups.ContainedHypersurfaceBoundaryBlowup
+import AlgebraicGeometry.Resolution.Blowups.Mixed.CenterEtaleBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Boundary.ComponentTransverseDerivation
+import AlgebraicGeometry.Resolution.Blowups.LocalContainedHypersurfaceCenter
+import AlgebraicGeometry.Resolution.Blowups.ContainedHypersurfaceBoundaryBlowup
 
 /-! # Contained Boundary Component Center -/
 

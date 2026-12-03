@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTTableStageHeader
-import computability.near_square_root.CRTTableRelocate
-import computability.near_square_root.CRTTablePackedRun
+import Computability.NearSquareRoot.CRTTableStageHeader
+import Computability.NearSquareRoot.CRTTableRelocate
+import Computability.NearSquareRoot.CRTTablePackedRun
 
 /-! # The CRT queries of a prepared physical Beneš stage -/
 

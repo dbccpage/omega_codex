@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ComplexTransition
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ComplexTransition
 
 /-! # Compact Complex -/
 

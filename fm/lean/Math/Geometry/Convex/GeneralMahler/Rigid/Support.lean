@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.linear.Final
+import Geometry.Convex.GeneralMahler.Linear.Final
 
 namespace OAI
 /-! §06 equality from strict signs, support of two layer functionals. -/

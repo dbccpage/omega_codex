@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatOffDiagonalL2
+import Geometry.RCD.Heat.HeatOffDiagonalL2
 
 namespace OAI
 

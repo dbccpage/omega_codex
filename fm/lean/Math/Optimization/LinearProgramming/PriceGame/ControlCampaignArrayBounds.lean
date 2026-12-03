@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlTrialArrayTree
-import optimization.linear_programming.price_game.CampaignWeightCost
+import Optimization.LinearProgramming.PriceGame.ControlTrialArrayTree
+import Optimization.LinearProgramming.PriceGame.CampaignWeightCost
 
 namespace OAI
 namespace Optimization

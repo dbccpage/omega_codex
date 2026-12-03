@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.KernelChoice
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ElementaryModules
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.KernelChoice
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ElementaryModules
 
 /-! # Kernel Tuples -/
 

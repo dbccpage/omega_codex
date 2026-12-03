@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.SymmetricPrefixTail
+import Probability.Ballisticity.Estimates.SymmetricPrefixTail
 
 namespace OAI
 

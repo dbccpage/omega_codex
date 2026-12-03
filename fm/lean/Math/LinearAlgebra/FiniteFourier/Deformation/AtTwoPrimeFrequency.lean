@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.AtTwoPrimeBlockBasis
+import LinearAlgebra.FiniteFourier.AtTwoPrimeBlockBasis
 
 /-! # The residual prime-axis frequency blocks
 

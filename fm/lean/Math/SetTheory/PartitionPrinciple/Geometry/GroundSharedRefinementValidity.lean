@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundSharedConditionalNames
+import SetTheory.PartitionPrinciple.Forcing.GroundSharedConditionalNames
 
 namespace OAI
 

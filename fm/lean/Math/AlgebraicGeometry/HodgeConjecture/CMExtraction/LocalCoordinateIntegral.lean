@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.LocalCoordinateEntries
-import algebraic_geometry.hodge_conjecture.cm_extraction.PadicIntegralBound
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LocalCoordinateEntries
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PadicIntegralBound
 
 /-! # Local Coordinate Integral -/
 

@@ -1,5 +1,5 @@
-import combinatorics.honeycomb_chords.TransformSurjectivity
-import combinatorics.honeycomb_chords.SechResidual
+import Combinatorics.HoneycombChords.TransformSurjectivity
+import Combinatorics.HoneycombChords.SechResidual
 
 namespace OAI
 

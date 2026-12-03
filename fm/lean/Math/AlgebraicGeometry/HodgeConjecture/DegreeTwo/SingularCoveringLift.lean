@@ -1,6 +1,6 @@
-import algebraic_topology.cohomology.singular.Formulas
+import AlgebraicTopology.Cohomology.Singular.Formulas
 import Mathlib.Topology.Homotopy.Lifting
-import geometry.foundations.ConvexStdSimplexMetric
+import Geometry.Foundations.ConvexStdSimplexMetric
 import Mathlib.Topology.Homeomorph.Lemmas
 import Mathlib.Analysis.Convex.Contractible
 import Mathlib.Topology.Algebra.Module.LocallyConvex

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.FieldWeightedShiftPowers
-import analysis.irrational_rotation.rotation.WeightedShiftHalfline
+import Analysis.IrrationalRotation.Rotation.FieldWeightedShiftPowers
+import Analysis.IrrationalRotation.Rotation.WeightedShiftHalfline
 
 namespace OAI
 

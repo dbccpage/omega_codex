@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.TensorProducts
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorProducts
 import Mathlib.LinearAlgebra.TensorProduct.Tower
 
 /-! # Pure Tensor -/

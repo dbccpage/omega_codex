@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionStartupArena
-import computability.border_vnp.TransmissionPinsReplay
+import Computability.BorderVNP.TransmissionStartupArena
+import Computability.BorderVNP.TransmissionPinsReplay
 
 /-! # Physical reader words protected across the signed evaluator -/
 

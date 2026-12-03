@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ScheduledSelectedGaps
+import NumberTheory.Ostmann.Construction.ScheduledSelectedGaps
 
 namespace OAI
 

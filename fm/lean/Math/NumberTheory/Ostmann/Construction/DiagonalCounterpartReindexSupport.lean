@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.DiagonalRegrouping
-import number_theory.ostmann.construction.SourceAssignmentSupport
-import number_theory.ostmann.construction.SourceFrequencyBoundsFamily
+import NumberTheory.Ostmann.Construction.DiagonalRegrouping
+import NumberTheory.Ostmann.Construction.SourceAssignmentSupport
+import NumberTheory.Ostmann.Construction.SourceFrequencyBoundsFamily
 
 namespace OAI
 

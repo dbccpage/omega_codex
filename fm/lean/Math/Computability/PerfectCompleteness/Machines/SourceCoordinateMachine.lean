@@ -1,5 +1,5 @@
-import computability.perfect_completeness.machines.SourceClauseLookupMachine
-import computability.perfect_completeness.machines.SourceClauseReaderMachineLemmas
+import Computability.PerfectCompleteness.Machines.SourceClauseLookupMachine
+import Computability.PerfectCompleteness.Machines.SourceClauseReaderMachineLemmas
 
 namespace OAI
 

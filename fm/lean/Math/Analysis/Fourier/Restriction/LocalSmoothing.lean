@@ -1,7 +1,7 @@
-import analysis.fourier.restriction.sparse.Bound
-import analysis.fourier.restriction.Extension
-import analysis.fourier.restriction.Diagonal
-import measure_theory.kakeya.Hausdorff
+import Analysis.Fourier.Restriction.Sparse.Bound
+import Analysis.Fourier.Restriction.Extension
+import Analysis.Fourier.Restriction.Diagonal
+import MeasureTheory.Kakeya.Hausdorff
 
 open _root_.MeasureTheory Set
 open scoped ENNReal

@@ -1,5 +1,5 @@
-import computability.unique_games.machines.MachinePaddedOverlayRuntimeLemmas
-import computability.unique_games.machines.MachineRegularOwnerBody
+import Computability.UniqueGames.Machines.MachinePaddedOverlayRuntimeLemmas
+import Computability.UniqueGames.Machines.MachineRegularOwnerBody
 
 namespace OAI
 

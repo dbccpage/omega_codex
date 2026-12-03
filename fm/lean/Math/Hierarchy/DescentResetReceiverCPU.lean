@@ -1,5 +1,5 @@
-import hierarchy.DescentRetiledResetWindow
-import hierarchy.DescentResetRootAllocator
+import Hierarchy.DescentRetiledResetWindow
+import Hierarchy.DescentResetRootAllocator
 
 namespace OAI
 /-! # Fixed reset programs from measured stencil and old signed ports through all private roots -/

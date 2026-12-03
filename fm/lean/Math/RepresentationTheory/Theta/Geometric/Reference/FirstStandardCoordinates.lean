@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.reference.FirstEmbedding
-import representation_theory.theta.geometric.reference.EmbeddingDistinction
-import representation_theory.theta.geometric.ConstantPiCoordinates
+import RepresentationTheory.Theta.Geometric.Reference.FirstEmbedding
+import RepresentationTheory.Theta.Geometric.Reference.EmbeddingDistinction
+import RepresentationTheory.Theta.Geometric.ConstantPiCoordinates
 
 /-! # First Standard Coordinates -/
 

@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.OrderedDeterminants
+import Combinatorics.HoneycombChords.OrderedDeterminants
 
 namespace OAI
 

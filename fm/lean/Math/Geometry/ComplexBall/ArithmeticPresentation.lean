@@ -1,5 +1,5 @@
-import geometry.complex_ball.Archimedean
-import geometry.complex_ball.Congruence
+import Geometry.ComplexBall.Archimedean
+import Geometry.ComplexBall.Congruence
 
 /-! # Arithmetic Presentation -/
 

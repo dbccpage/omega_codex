@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingBulkLogFactors
+import NumberTheory.Ostmann.Arithmetic.MovingBulkLogFactors
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.CommonFreeSpanBounds
-import combinatorics.progressions.linear.LowerRankObservableDifference
+import Combinatorics.Progressions.Linear.CommonFreeSpanBounds
+import Combinatorics.Progressions.Linear.LowerRankObservableDifference
 
 namespace OAI
 

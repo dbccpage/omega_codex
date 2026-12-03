@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.partial_permutation.ReciprocalBounds
-import representation_theory.partial_permutation.OperatorNorm
+import RepresentationTheory.PartialPermutation.ReciprocalBounds
+import RepresentationTheory.PartialPermutation.OperatorNorm
 
 namespace OAI
 

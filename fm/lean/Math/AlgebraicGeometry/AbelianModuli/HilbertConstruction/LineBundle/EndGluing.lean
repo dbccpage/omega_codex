@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.LineBundleEndValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.MapCoverEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.LineBundleEndValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.MapCoverEquality
 
 /-! # End Gluing -/
 

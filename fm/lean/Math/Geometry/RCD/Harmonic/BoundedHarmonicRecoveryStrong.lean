@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.BoundedHarmonicScaledEnergy
-import geometry.rcd.harmonic.HarmonicRecoveryStrong
+import Geometry.RCD.Sobolev.BoundedHarmonicScaledEnergy
+import Geometry.RCD.Harmonic.HarmonicRecoveryStrong
 
 namespace OAI
 

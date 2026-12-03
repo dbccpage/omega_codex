@@ -1,7 +1,7 @@
-import geometry.triangular_covering.Main
-import geometry.cylinder_covering.angular.Taylor
-import geometry.cylinder_covering.angular.AreaRefinement
-import geometry.cylinder_covering.angular.ConstructionDefinitions
+import Geometry.TriangularCovering.Main
+import Geometry.CylinderCovering.Angular.Taylor
+import Geometry.CylinderCovering.Angular.AreaRefinement
+import Geometry.CylinderCovering.Angular.ConstructionDefinitions
 
 namespace OAI
 

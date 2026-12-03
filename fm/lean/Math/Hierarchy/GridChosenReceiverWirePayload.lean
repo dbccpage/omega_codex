@@ -1,4 +1,4 @@
-import hierarchy.GridChosenReceiverInstalledPrefix
+import Hierarchy.GridChosenReceiverInstalledPrefix
 
 namespace OAI
 /-! # Reading an original evaluator input from its elected receiver slot -/

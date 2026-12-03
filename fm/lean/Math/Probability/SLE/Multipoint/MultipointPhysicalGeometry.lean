@@ -1,4 +1,4 @@
-import probability.sle.multipoint.MultipointGeometry
+import Probability.SLE.Multipoint.MultipointGeometry
 
 namespace OAI
 

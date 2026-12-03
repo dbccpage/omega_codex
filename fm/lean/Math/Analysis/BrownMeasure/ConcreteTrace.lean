@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.brown_measure.Model
-import analysis.brown_measure.Quasinilpotent
-import analysis.finite_factor.crossed_product.Trace
-import analysis.finite_factor.crossed_product.WeightedShiftField
+import Analysis.BrownMeasure.Model
+import Analysis.BrownMeasure.Quasinilpotent
+import Analysis.FiniteFactor.CrossedProduct.Trace
+import Analysis.FiniteFactor.CrossedProduct.WeightedShiftField
 
 namespace OAI
 

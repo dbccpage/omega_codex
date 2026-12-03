@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.ParameterFreeOrdinalStage
-import computability.degree_rigidity.representation.OwnRealsLevelDefinition
+import Computability.DegreeRigidity.Constructibility.ParameterFreeOrdinalStage
+import Computability.DegreeRigidity.Representation.OwnRealsLevelDefinition
 
 namespace OAI
 

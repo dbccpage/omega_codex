@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.ResolvedPrefixAppend
-import geometry.surface_immersion.whitney.EndpointRegularArcs
-import geometry.surface_immersion.geometry.OriginalRegularSegment
+import Geometry.SurfaceImmersion.Geometry.ResolvedPrefixAppend
+import Geometry.SurfaceImmersion.Whitney.EndpointRegularArcs
+import Geometry.SurfaceImmersion.Geometry.OriginalRegularSegment
 
 namespace OAI
 

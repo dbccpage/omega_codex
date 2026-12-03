@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CoefficientJetHaar
-import combinatorics.progressions.estimates.MixedBooleanSiteValues
+import Combinatorics.Progressions.Estimates.CoefficientJetHaar
+import Combinatorics.Progressions.Estimates.MixedBooleanSiteValues
 
 namespace OAI
 

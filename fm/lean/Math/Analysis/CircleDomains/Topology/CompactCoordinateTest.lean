@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.SignedTestFamily
-import analysis.circle_domains.sobolev.CompactMollifierSampling
+import Analysis.CircleDomains.Selection.SignedTestFamily
+import Analysis.CircleDomains.Sobolev.CompactMollifierSampling
 
 namespace OAI
 

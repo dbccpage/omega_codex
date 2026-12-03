@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.BatchAttachmentRealization
-import set_theory.partition_principle.forcing.GroundNameSequenceForcingWitness
-import set_theory.partition_principle.geometry.GroundSerialOrbits
+import SetTheory.PartitionPrinciple.Definability.BatchAttachmentRealization
+import SetTheory.PartitionPrinciple.Forcing.GroundNameSequenceForcingWitness
+import SetTheory.PartitionPrinciple.Geometry.GroundSerialOrbits
 
 namespace OAI
 

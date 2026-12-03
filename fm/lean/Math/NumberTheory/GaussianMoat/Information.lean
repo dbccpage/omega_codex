@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.TimeLaw
+import NumberTheory.GaussianMoat.TimeLaw
 
 namespace OAI
 

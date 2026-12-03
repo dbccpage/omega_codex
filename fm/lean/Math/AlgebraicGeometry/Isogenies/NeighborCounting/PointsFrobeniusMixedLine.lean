@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.MixedEtaleTransport
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsLines
+import AlgebraicGeometry.Isogenies.NeighborCounting.MixedEtaleTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsLines
 
 /-! # Points Frobenius Mixed Line -/
 

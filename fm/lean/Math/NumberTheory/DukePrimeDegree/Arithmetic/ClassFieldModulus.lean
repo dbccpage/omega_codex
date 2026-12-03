@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.arithmetic.ClassFieldBridge
+import NumberTheory.DukePrimeDegree.Arithmetic.ClassFieldBridge
 
 namespace OAI
 

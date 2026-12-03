@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.fermion.WickModes
+import LinearAlgebra.SpectralBooks.Fermion.WickModes
 import Mathlib.Algebra.Polynomial.Laurent
 
 /-! # Laurent polynomial entries of mixed normal products

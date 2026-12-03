@@ -1,6 +1,6 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.differentials.TorusQuotientDimensionPosCotangentFinrankThree
+import NumberTheory.SiegelZeros.Differentials.TorusQuotientDimensionPosCotangentFinrankThree
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.crossing.SegmentSymmetries
+import Combinatorics.Crossing.SegmentSymmetries
 import Mathlib.Analysis.Convex.PathConnected
 
 namespace OAI

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.SourceComplement
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.FamilyRecovery
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.Biextension
-import algebraic_geometry.picard.poincare_bundle.poincare.CoprimeKernelIso
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.SourceComplement
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.FamilyRecovery
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.Biextension
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.CoprimeKernelIso
 
 /-! # Coprime Kernel Iso -/
 

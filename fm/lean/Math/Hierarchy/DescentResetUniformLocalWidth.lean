@@ -1,4 +1,4 @@
-import hierarchy.DescentNamedReceiverInputs
+import Hierarchy.DescentNamedReceiverInputs
 
 namespace OAI
 /-! # A common exponent chosen before the word-height multiplier -/

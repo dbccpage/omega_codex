@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.RowAssignmentOrderLaws
-import set_theory.partition_principle.transfinite.RefinementBirthEnumerationFairness
+import SetTheory.PartitionPrinciple.Geometry.RowAssignmentOrderLaws
+import SetTheory.PartitionPrinciple.Transfinite.RefinementBirthEnumerationFairness
 
 namespace OAI
 

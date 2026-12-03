@@ -1,5 +1,5 @@
-import geometry.rcd.heat.DimensionalEVI
-import geometry.rcd.metric.DimensionalRateIntegralLimit
+import Geometry.RCD.Heat.DimensionalEVI
+import Geometry.RCD.Metric.DimensionalRateIntegralLimit
 
 namespace OAI
 

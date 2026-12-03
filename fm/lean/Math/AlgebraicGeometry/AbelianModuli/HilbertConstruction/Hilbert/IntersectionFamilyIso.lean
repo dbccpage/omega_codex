@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert.IntersectionPointNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.NoetherianAffineEquivalences
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Hilbert.IntersectionPointNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.NoetherianAffineEquivalences
 
 /-! # Intersection Family Iso -/
 

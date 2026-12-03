@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SurfacePairingIntegral
-import algebraic_geometry.hodge_conjecture.theta_cycle.RechartIntegrationClass
-import algebraic_topology.kunneth.ClosedManifoldWedge
-import algebraic_topology.kunneth.ProjectiveCupPurity
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SurfacePairingIntegral
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RechartIntegrationClass
+import AlgebraicTopology.Kunneth.ClosedManifoldWedge
+import AlgebraicTopology.Kunneth.ProjectiveCupPurity
 
 /-! # Surface Projective Pairing -/
 

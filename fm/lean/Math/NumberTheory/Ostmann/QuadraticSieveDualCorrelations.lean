@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveDualCorrelationsBasic
+import NumberTheory.Ostmann.QuadraticSieveDualCorrelationsBasic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereChartScalarExtension
-import geometry.nodal_sets.charts.SphereWeightedChartL2
+import Geometry.NodalSets.Charts.SphereChartScalarExtension
+import Geometry.NodalSets.Charts.SphereWeightedChartL2
 
 namespace OAI
 

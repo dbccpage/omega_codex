@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenLayerCost
-import computability.border_vnp.PackedFrozenPrepBatch
+import Computability.BorderVNP.PackedFrozenLayerCost
+import Computability.BorderVNP.PackedFrozenPrepBatch
 
 /-! # Gate count for freshly frozen subdivision records -/
 

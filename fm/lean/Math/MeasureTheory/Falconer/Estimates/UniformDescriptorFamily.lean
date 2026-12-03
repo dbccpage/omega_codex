@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.NormalizedDescriptorFamily
+import MeasureTheory.Falconer.Geometry.NormalizedDescriptorFamily
 
 namespace OAI
 

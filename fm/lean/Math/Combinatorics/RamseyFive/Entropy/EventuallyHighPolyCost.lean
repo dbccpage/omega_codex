@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.HighPolyConstant
+import Combinatorics.RamseyFive.Geometry.HighPolyConstant
 
 namespace OAI
 

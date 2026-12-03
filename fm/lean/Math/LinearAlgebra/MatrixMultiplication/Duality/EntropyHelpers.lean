@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.completion.Laws
-import linear_algebra.matrix_multiplication.entropy.ComplexHierarchyEntropy
+import LinearAlgebra.MatrixMultiplication.Completion.Laws
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexHierarchyEntropy
 
 namespace OAI
 

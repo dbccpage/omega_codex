@@ -1,6 +1,6 @@
-import hierarchy.ProbePermutationRoute
-import hierarchy.ProbeStageTemplateSize
-import hierarchy.ProbeChainDensity
+import Hierarchy.ProbePermutationRoute
+import Hierarchy.ProbeStageTemplateSize
+import Hierarchy.ProbeChainDensity
 
 namespace OAI
 /-! # Port and ceiling estimates summed over every actual CT stage group -/

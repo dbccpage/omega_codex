@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.LiftedGenericPoints
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EvaluationGenericTest
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EvaluationFractionSquare
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.EvaluatedLift
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FieldPointDescent
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.LiftedGenericPoints
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EvaluationGenericTest
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EvaluationFractionSquare
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.EvaluatedLift
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FieldPointDescent
 
 /-! # Field Point -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CubePhysicalTally
-import computability.border_vnp.DiagonalTallyPacketRecipe
-import computability.border_vnp.DiagonalTallyRAMValues
+import Computability.BorderVNP.CubePhysicalTally
+import Computability.BorderVNP.DiagonalTallyPacketRecipe
+import Computability.BorderVNP.DiagonalTallyRAMValues
 
 /-! # Parameter rows by current physical owner and cube lookup rows by actual table ID
 

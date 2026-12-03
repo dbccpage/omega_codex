@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.thin_trees.signing.GramWhitening
-import combinatorics.thin_trees.signing.StackedSigning
+import Combinatorics.ThinTrees.Signing.GramWhitening
+import Combinatorics.ThinTrees.Signing.StackedSigning
 
 namespace OAI
 

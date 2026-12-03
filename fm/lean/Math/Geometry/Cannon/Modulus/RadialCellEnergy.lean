@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.modulus.ClosedCoverReflTrans
-import geometry.cannon.modulus.Weights
-import geometry.cannon.planar_graphs.RadialIncidenceLength
+import Geometry.Cannon.Modulus.ClosedCoverReflTrans
+import Geometry.Cannon.Modulus.Weights
+import Geometry.Cannon.PlanarGraphs.RadialIncidenceLength
 
 namespace OAI
 

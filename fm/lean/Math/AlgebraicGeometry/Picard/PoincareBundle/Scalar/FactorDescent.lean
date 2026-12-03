@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.FaithfulFactorDescent
-import algebraic_geometry.picard.poincare_bundle.MonoidalHomReflection
-import algebraic_geometry.picard.poincare_bundle.MonoidalScalarPreservation
-import algebraic_geometry.picard.poincare_bundle.scalar.PullbackCancellation
+import AlgebraicGeometry.Picard.PoincareBundle.FaithfulFactorDescent
+import AlgebraicGeometry.Picard.PoincareBundle.MonoidalHomReflection
+import AlgebraicGeometry.Picard.PoincareBundle.MonoidalScalarPreservation
+import AlgebraicGeometry.Picard.PoincareBundle.Scalar.PullbackCancellation
 
 /-! # Factor Descent -/
 

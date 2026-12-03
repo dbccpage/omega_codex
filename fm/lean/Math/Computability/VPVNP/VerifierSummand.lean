@@ -1,6 +1,6 @@
-import computability.vpvnp.BooleanTranscript
-import computability.vpvnp.ChoiceWitness
-import computability.vpvnp.PairedFamily
+import Computability.VPVNP.BooleanTranscript
+import Computability.VPVNP.ChoiceWitness
+import Computability.VPVNP.PairedFamily
 
 /-!
 # The Boolean witness sum for the paired counting polynomial

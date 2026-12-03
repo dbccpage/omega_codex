@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.profiles.ProfileFiniteScheduledLemmas
-import combinatorics.balanced_ryser.profiles.ProfileGridFiniteIdentity
-import combinatorics.balanced_ryser.profiles.ProfileMarkLimit
-import combinatorics.balanced_ryser.profiles.ProfileScheduledMargin
+import Combinatorics.BalancedRyser.Profiles.ProfileFiniteScheduledLemmas
+import Combinatorics.BalancedRyser.Profiles.ProfileGridFiniteIdentity
+import Combinatorics.BalancedRyser.Profiles.ProfileMarkLimit
+import Combinatorics.BalancedRyser.Profiles.ProfileScheduledMargin
 
 namespace OAI
 

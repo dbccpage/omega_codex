@@ -1,4 +1,4 @@
-import hierarchy.GridPassageMaskExec
+import Hierarchy.GridPassageMaskExec
 
 namespace OAI
 /-! # Loaded native procedure for direction-dependent first-passage tables -/

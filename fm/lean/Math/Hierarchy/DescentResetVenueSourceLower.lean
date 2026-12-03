@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedResetVenueRun
-import hierarchy.DescentNormalizedVenueLower
+import Hierarchy.DescentDatedResetVenueRun
+import Hierarchy.DescentNormalizedVenueLower
 
 namespace OAI
 /-! # The whole successor venue lies above the funded reset input -/

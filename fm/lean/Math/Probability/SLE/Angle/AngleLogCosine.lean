@@ -1,5 +1,5 @@
-import probability.sle.multipoint.MultipointLogAngular
-import probability.sle.angle.AnglePolynomialGenerator
+import Probability.SLE.Multipoint.MultipointLogAngular
+import Probability.SLE.Angle.AnglePolynomialGenerator
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.MachineTorus
-import mathematical_physics.navier_stokes.velocity_detection.ChartExpressions
+import MathematicalPhysics.NavierStokes.VelocityDetection.MachineTorus
+import MathematicalPhysics.NavierStokes.VelocityDetection.ChartExpressions
 
 namespace OAI
 

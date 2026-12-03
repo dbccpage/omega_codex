@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.WeightedHeatGradientTest
-import geometry.weak_hessian.heat_flow.ResolventGraphConvergence
-import geometry.weak_hessian.local_bounds.GraphGammaPairing
+import Geometry.WeakHessian.HeatFlow.WeightedHeatGradientTest
+import Geometry.WeakHessian.HeatFlow.ResolventGraphConvergence
+import Geometry.WeakHessian.LocalBounds.GraphGammaPairing
 
 namespace OAI
 

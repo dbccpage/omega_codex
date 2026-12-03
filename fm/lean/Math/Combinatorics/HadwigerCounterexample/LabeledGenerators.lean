@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.CoordinateDuality
+import Combinatorics.HadwigerCounterexample.CoordinateDuality
 
 namespace OAI
 

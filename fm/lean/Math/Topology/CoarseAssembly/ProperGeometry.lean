@@ -1,4 +1,4 @@
-import topology.coarse_assembly.ConcreteTransfer
+import Topology.CoarseAssembly.ConcreteTransfer
 import Mathlib.Topology.MetricSpace.ProperSpace
 
 namespace OAI

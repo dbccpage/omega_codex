@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.analysis.ConcretePredualComplete
-import analysis.irrational_rotation.rotation.RotationHilbert
-import analysis.irrational_rotation.product.ProductHilbert
+import Analysis.IrrationalRotation.Analysis.ConcretePredualComplete
+import Analysis.IrrationalRotation.Rotation.RotationHilbert
+import Analysis.IrrationalRotation.Product.ProductHilbert
 
 namespace OAI
 

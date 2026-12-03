@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.MixedTrivializationBound
-import analysis.biholder_transport.geodesics.NormalEndpointLog
-import analysis.biholder_transport.calculus.MixedContinuity
+import Analysis.BiholderTransport.LinearAlgebra.MixedTrivializationBound
+import Analysis.BiholderTransport.Geodesics.NormalEndpointLog
+import Analysis.BiholderTransport.Calculus.MixedContinuity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.switch_chain.CrossCellIndependence
-import probability.switch_chain.IndependentMomentProjection
-import probability.switch_chain.IndependentProjectionInteraction
+import Probability.SwitchChain.CrossCellIndependence
+import Probability.SwitchChain.IndependentMomentProjection
+import Probability.SwitchChain.IndependentProjectionInteraction
 
 namespace OAI
 

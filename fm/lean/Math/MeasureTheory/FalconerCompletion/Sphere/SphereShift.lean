@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.sphere.AngularDerivativeEventuallyEq
+import MeasureTheory.FalconerCompletion.Sphere.AngularDerivativeEventuallyEq
 
 namespace OAI
 

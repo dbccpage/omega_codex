@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalFixedSignedSites
-import computability.border_vnp.FiniteEvaluatorSignedLookupPointers
-import computability.border_vnp.CubeISALocalRowGeometrySpace
-import computability.border_vnp.CubeRouteDataLayouts
+import Computability.BorderVNP.DiagonalFixedSignedSites
+import Computability.BorderVNP.FiniteEvaluatorSignedLookupPointers
+import Computability.BorderVNP.CubeISALocalRowGeometrySpace
+import Computability.BorderVNP.CubeRouteDataLayouts
 
 /-! # Fitting the actual fixed cube dictionary on the selected signed processor -/
 

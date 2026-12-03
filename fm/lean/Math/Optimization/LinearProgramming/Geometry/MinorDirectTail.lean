@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.MinorDirectHead
-import optimization.linear_programming.geometry.MinorNativeTail
+import Optimization.LinearProgramming.Geometry.MinorDirectHead
+import Optimization.LinearProgramming.Geometry.MinorNativeTail
 
 /-! Decode the variable-length tail from its original scalar packet, leaving the
 odd caller available throughout the execution boundary of each decoded word. -/

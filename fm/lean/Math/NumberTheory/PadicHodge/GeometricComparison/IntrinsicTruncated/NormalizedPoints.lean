@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.PointValueEdges
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.PointValueEquality
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.PointNormalization
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.ShiftPointClass
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.PointValueEdges
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.PointValueEquality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.PointNormalization
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.ShiftPointClass
 
 /-! # Normalized Points -/
 

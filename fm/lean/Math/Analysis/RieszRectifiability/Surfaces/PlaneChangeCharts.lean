@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.projections.CoveredProjectionCharts
-import analysis.riesz_rectifiability.flatness.PlaneChangeCoverage
-import analysis.riesz_rectifiability.projections.ProjectionConeTransfer
+import Analysis.RieszRectifiability.Projections.CoveredProjectionCharts
+import Analysis.RieszRectifiability.Flatness.PlaneChangeCoverage
+import Analysis.RieszRectifiability.Projections.ProjectionConeTransfer
 
 namespace OAI
 

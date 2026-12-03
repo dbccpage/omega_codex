@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RootPrefixBasedMeasure
-import number_theory.duke_prime_degree.geometry.RemainingProductMass
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixBasedMeasure
+import NumberTheory.DukePrimeDegree.Geometry.RemainingProductMass
 
 namespace OAI
 

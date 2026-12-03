@@ -1,5 +1,5 @@
 import Mathlib.Analysis.InnerProductSpace.Basic
-import geometry.nodal_sets.charts.SphereDirichletBilinear
+import Geometry.NodalSets.Charts.SphereDirichletBilinear
 
 namespace OAI
 

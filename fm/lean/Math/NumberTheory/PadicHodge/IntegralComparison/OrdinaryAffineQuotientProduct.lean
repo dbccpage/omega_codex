@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.OrdinaryAffineTotal
-import number_theory.padic_hodge.integral_comparison.OrdinaryQuotientDiagramProduct
-import number_theory.padic_hodge.integral_comparison.presheaf.IdealQuotientProduct
-import number_theory.padic_hodge.integral_comparison.integral_de_rham.CechProduct
-import number_theory.padic_hodge.integral_comparison.cech.BaseChangeTotalCup
+import NumberTheory.PadicHodge.GeometricComparison.OrdinaryAffineTotal
+import NumberTheory.PadicHodge.IntegralComparison.OrdinaryQuotientDiagramProduct
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.IdealQuotientProduct
+import NumberTheory.PadicHodge.IntegralComparison.IntegralDeRham.CechProduct
+import NumberTheory.PadicHodge.IntegralComparison.Cech.BaseChangeTotalCup
 
 /-! # Ordinary Affine Quotient Product -/
 

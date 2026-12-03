@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.CircularPhaseDependence
+import Geometry.SurfaceImmersion.Primitive.CircularPhaseDependence
 
 namespace OAI
 

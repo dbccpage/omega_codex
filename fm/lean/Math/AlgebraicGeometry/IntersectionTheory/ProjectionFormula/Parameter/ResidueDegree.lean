@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.polynomial.Place
-import algebraic_geometry.intersection_theory.projection_formula.affine.ResidueDegree
-import algebraic_geometry.intersection_theory.projection_formula.LocalizationStalks
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Polynomial.Place
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ResidueDegree
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.LocalizationStalks
 
 /-! # Residue Degree -/
 

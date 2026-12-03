@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.DenseOpen
+import ArithmeticGeometry.Models.SpreadingOut.DenseOpen
 
 /-! # Good Open Fiber -/
 

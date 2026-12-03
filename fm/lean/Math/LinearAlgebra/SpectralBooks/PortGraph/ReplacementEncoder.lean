@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.ReplacementDecoder
-import linear_algebra.spectral_books.port_graph.ReplacementAssembly
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementDecoder
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementAssembly
 
 /-! # Labelling a forward tree replacement
 

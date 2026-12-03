@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkSlotPackets
-import computability.vpvnp.CompressorShrinkSlotOperandFootprint
-import computability.vpvnp.CompressorWindowPrepared
+import Computability.VPVNP.CompressorShrinkSlotPackets
+import Computability.VPVNP.CompressorShrinkSlotOperandFootprint
+import Computability.VPVNP.CompressorWindowPrepared
 
 /-! # The runtime operand bank of a globally indexed shrinking slot visit -/
 

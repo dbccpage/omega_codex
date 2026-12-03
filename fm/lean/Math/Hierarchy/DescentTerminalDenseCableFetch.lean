@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalCableSlots
+import Hierarchy.DescentTerminalCableSlots
 
 namespace OAI
 /-! # The genuine two-word cable read at a canonical terminal group -/

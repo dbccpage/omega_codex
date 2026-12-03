@@ -1,6 +1,6 @@
 import Mathlib
-import probability.unimodular_percolation.Main
-import probability.unimodular_percolation.graph.FullTopology
+import Probability.UnimodularPercolation.Main
+import Probability.UnimodularPercolation.Graph.FullTopology
 
 namespace OAI
 

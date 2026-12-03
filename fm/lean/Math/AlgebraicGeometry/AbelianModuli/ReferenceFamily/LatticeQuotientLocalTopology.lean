@@ -1,6 +1,6 @@
 import Mathlib.Topology.Algebra.OpenSubgroup
-import algebraic_geometry.abelian_moduli.reference_family.SingularPeriodEquiv
-import algebraic_topology.cohomology.singular.ChartLocalContractible
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SingularPeriodEquiv
+import AlgebraicTopology.Cohomology.Singular.ChartLocalContractible
 import Mathlib.Geometry.Manifold.Instances.Quotient
 import Mathlib.Topology.Metrizable.Urysohn
 

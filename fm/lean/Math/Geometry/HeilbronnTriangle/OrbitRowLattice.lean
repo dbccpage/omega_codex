@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.OrbitEstimate
-import geometry.heilbronn_triangle.RowLattice
+import Geometry.HeilbronnTriangle.OrbitEstimate
+import Geometry.HeilbronnTriangle.RowLattice
 
 namespace OAI
 

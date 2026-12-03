@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCommonCuspCoefficient
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeSupport
+import NumberTheory.CubicMoment.Theta.CubicThetaCommonCuspCoefficient
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeSupport
 
 namespace OAI
 

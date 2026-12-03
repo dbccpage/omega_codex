@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.HighAngularGeometry
-import mathematical_physics.defocusing_nls.profile.SlowGaugeDerivativeGrowth
+import MathematicalPhysics.DefocusingNLS.Certificates.HighAngularGeometry
+import MathematicalPhysics.DefocusingNLS.Profile.SlowGaugeDerivativeGrowth
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

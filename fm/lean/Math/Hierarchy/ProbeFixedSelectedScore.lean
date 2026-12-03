@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedFailureEconomy
-import hierarchy.ProbeFixedCatalystMask
-import hierarchy.ProtocolRAMCalendarPricedBallot
+import Hierarchy.ProbeFixedFailureEconomy
+import Hierarchy.ProbeFixedCatalystMask
+import Hierarchy.ProtocolRAMCalendarPricedBallot
 
 namespace OAI
 /-! # A paid selected row comes from the actual positive pre-guard score -/

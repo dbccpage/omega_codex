@@ -1,4 +1,4 @@
-import number_theory.single_fold.CounterMachine
+import NumberTheory.SingleFold.CounterMachine
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCosetPermutation
-import number_theory.cubic_moment.theta.CubicThetaPrimeSectionNorm
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCosetPermutation
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeSectionNorm
 
 namespace OAI
 

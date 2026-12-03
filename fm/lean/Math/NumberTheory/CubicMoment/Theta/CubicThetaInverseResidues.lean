@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaNineDualPhase
-import number_theory.cubic_moment.theta.CubicThetaRamanujanProduct
+import NumberTheory.CubicMoment.Theta.CubicThetaNineDualPhase
+import NumberTheory.CubicMoment.Theta.CubicThetaRamanujanProduct
 
 namespace OAI
 

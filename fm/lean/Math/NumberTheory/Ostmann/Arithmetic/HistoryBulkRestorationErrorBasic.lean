@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkPriorGridRestoration
-import number_theory.ostmann.arithmetic.PrimeCellMeshGrowth
-import number_theory.ostmann.construction.RepeatedPriorBoundsBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPriorGridRestoration
+import NumberTheory.Ostmann.Arithmetic.PrimeCellMeshGrowth
+import NumberTheory.Ostmann.Construction.RepeatedPriorBoundsBasic
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.IntrinsicAdjointExponential
-import group_theory.polycyclic_recognition.geometry.ExponentialIdeal
-import group_theory.polycyclic_recognition.geometry.LieIdealNormalityInput
-import group_theory.polycyclic_recognition.analysis.NilpotentHaarInput
+import GroupTheory.PolycyclicRecognition.Geometry.IntrinsicAdjointExponential
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialIdeal
+import GroupTheory.PolycyclicRecognition.Geometry.LieIdealNormalityInput
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentHaarInput
 
 namespace OAI
 

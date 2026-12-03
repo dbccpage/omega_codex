@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalIssuedObservedFields
-import computability.border_vnp.DiagonalJointPhysicalPost
+import Computability.BorderVNP.DiagonalIssuedObservedFields
+import Computability.BorderVNP.DiagonalJointPhysicalPost
 
 /-! # Full native clock on the original returned source tuples -/
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentRegisteredResetBounds
-import hierarchy.DescentScheduledResetAtPorts
-import hierarchy.DescentDateArgumentSlots
-import hierarchy.DescentResetHostPadPrice
-import hierarchy.DescentPriorNodePresenceRate
+import Hierarchy.DescentRegisteredResetBounds
+import Hierarchy.DescentScheduledResetAtPorts
+import Hierarchy.DescentDateArgumentSlots
+import Hierarchy.DescentResetHostPadPrice
+import Hierarchy.DescentPriorNodePresenceRate
 
 namespace OAI
 /-! # Complete reset address bounds from the physical endpoint of its preceding date -/

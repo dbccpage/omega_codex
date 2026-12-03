@@ -1,4 +1,4 @@
-import probability.gamma_passage.BoundaryWinding
+import Probability.GammaPassage.BoundaryWinding
 import Mathlib.GroupTheory.Perm.Cycle.Concrete
 
 namespace OAI

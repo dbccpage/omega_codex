@@ -1,4 +1,4 @@
-import probability.ising_perceptron.JointGGClosure
+import Probability.IsingPerceptron.JointGGClosure
 
 namespace OAI
 

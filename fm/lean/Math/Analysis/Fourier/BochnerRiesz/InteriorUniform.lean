@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.PacketNorm
+import Analysis.Fourier.BochnerRiesz.PacketNorm
 
 open OAI.Analysis.Fourier.Wave
 

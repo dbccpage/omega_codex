@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.affine.SchemeStalkPullbackNormalization
-import algebraic_geometry.comparison.betti.affine.OpenChartDimension
-import algebraic_geometry.comparison.betti.affine.ClosedGermKernel
-import algebraic_geometry.comparison.betti.RingKernelEquivTransport
+import AlgebraicGeometry.Comparison.Betti.Affine.SchemeStalkPullbackNormalization
+import AlgebraicGeometry.Comparison.Betti.Affine.OpenChartDimension
+import AlgebraicGeometry.Comparison.Betti.Affine.ClosedGermKernel
+import AlgebraicGeometry.Comparison.Betti.RingKernelEquivTransport
 
 /-! # Scheme Holomorphic Kernel -/
 

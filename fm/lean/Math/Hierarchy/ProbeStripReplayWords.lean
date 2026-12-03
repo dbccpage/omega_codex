@@ -1,5 +1,5 @@
-import hierarchy.ProbeStripScore
-import hierarchy.ProbeStripThreshold
+import Hierarchy.ProbeStripScore
+import Hierarchy.ProbeStripThreshold
 
 namespace OAI
 /-! # Measured discrepancy on all retained strips of the actual purchased board -/

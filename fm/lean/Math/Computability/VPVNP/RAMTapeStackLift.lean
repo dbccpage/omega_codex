@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeStacks
+import Computability.VPVNP.RAMTapeStacks
 
 /-!
 # Installing a stack routine in a larger machine

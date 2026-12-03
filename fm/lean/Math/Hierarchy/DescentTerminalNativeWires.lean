@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalRAMTrace
-import hierarchy.TaggedWideObservedBits
+import Hierarchy.DescentTerminalRAMTrace
+import Hierarchy.TaggedWideObservedBits
 
 namespace OAI
 /-! # Static initial-header wires and uniquely decoded terminal RAM workspace -/

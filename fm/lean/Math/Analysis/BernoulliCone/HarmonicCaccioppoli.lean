@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.HarmonicReplacement
+import Analysis.BernoulliCone.HarmonicReplacement
 
 namespace OAI
 

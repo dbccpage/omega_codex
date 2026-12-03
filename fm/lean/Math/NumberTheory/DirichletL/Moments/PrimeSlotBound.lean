@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.PrimeSlot
-import number_theory.dirichlet_l.moments.PrimeHeight
+import NumberTheory.DirichletL.Moments.PrimeSlot
+import NumberTheory.DirichletL.Moments.PrimeHeight
 
 namespace OAI
 

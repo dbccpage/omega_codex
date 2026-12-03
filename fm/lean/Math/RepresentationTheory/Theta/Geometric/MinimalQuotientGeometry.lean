@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.affine.QuotientPoints
-import representation_theory.theta.geometric.MinimalEquationIdeal
-import representation_theory.theta.geometric.local.AxisCechChart
+import RepresentationTheory.Theta.Geometric.Affine.QuotientPoints
+import RepresentationTheory.Theta.Geometric.MinimalEquationIdeal
+import RepresentationTheory.Theta.Geometric.Local.AxisCechChart
 
 /-! # Minimal Quotient Geometry -/
 

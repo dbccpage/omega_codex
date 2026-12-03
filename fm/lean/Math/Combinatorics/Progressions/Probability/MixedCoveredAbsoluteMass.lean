@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedCoveredSiteExpansion
+import Combinatorics.Progressions.Estimates.AllocatedCoveredSiteExpansion
 
 namespace OAI
 

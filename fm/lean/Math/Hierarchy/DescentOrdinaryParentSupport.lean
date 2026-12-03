@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryParentBlocks
-import hierarchy.DescentRawCableRoles
-import hierarchy.DescentParentGroupSlot
+import Hierarchy.DescentOrdinaryParentBlocks
+import Hierarchy.DescentRawCableRoles
+import Hierarchy.DescentParentGroupSlot
 
 namespace OAI
 /-! # Ordinary signed parent windows on exactly the surviving positive raw roles -/

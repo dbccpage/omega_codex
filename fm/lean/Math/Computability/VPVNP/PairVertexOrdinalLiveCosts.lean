@@ -1,6 +1,6 @@
-import computability.vpvnp.PairVertexOrdinalReportCosts
-import computability.vpvnp.PairNativeCacheClock
-import computability.vpvnp.CursorBranchBudget
+import Computability.VPVNP.PairVertexOrdinalReportCosts
+import Computability.VPVNP.PairNativeCacheClock
+import Computability.VPVNP.CursorBranchBudget
 
 /-! # A uniform threshold for selected vertex calls in the live circuit -/
 

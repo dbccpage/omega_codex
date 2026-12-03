@@ -1,7 +1,7 @@
-import algebraic_geometry.formal_geometry.completion.RegularTensorSection
-import algebraic_geometry.formal_geometry.completion.CoherentLineBundleTensor
-import algebraic_geometry.formal_geometry.completion.ClosedHilbertNumerics
-import algebraic_geometry.formal_geometry.completion.projective.SectionGeneration
+import AlgebraicGeometry.FormalGeometry.Completion.RegularTensorSection
+import AlgebraicGeometry.FormalGeometry.Completion.CoherentLineBundleTensor
+import AlgebraicGeometry.FormalGeometry.Completion.ClosedHilbertNumerics
+import AlgebraicGeometry.FormalGeometry.Completion.Projective.SectionGeneration
 
 /-! # Coherent Twist Injections -/
 

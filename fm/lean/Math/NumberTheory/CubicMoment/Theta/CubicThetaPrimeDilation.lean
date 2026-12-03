@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeConjugationHom
-import number_theory.cubic_moment.theta.CubicThetaEisenstein
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeConjugationHom
+import NumberTheory.CubicMoment.Theta.CubicThetaEisenstein
 
 namespace OAI
 

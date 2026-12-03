@@ -1,5 +1,5 @@
-import combinatorics.sensitivity.RecursiveDefinitions
-import combinatorics.sensitivity.Basic
+import Combinatorics.Sensitivity.RecursiveDefinitions
+import Combinatorics.Sensitivity.Basic
 
 namespace OAI
 

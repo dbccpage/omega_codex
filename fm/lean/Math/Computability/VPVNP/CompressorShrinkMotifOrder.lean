@@ -1,6 +1,6 @@
-import computability.vpvnp.ShrinkStatePass
-import computability.vpvnp.CompressorRecordsBundleLists
-import computability.vpvnp.CompressorRecordsShrink
+import Computability.VPVNP.ShrinkStatePass
+import Computability.VPVNP.CompressorRecordsBundleLists
+import Computability.VPVNP.CompressorRecordsShrink
 
 /-!
 # The physical order of shrinking terms

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.NuclearMultiplier
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.NuclearMultiplier
 
 namespace OAI
 

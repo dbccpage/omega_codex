@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialFreeInitialExistence
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeInitialExistence
 
 namespace OAI
 

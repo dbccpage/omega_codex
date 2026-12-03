@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.KaplanskyResolvent
+import Analysis.KadisonKastler.KaplanskyResolvent
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 

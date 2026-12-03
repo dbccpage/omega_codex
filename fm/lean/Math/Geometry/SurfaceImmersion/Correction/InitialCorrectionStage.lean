@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.InitialInputBounds
-import geometry.surface_immersion.correction.AdaptiveExactControl
+import Geometry.SurfaceImmersion.Geometry.InitialInputBounds
+import Geometry.SurfaceImmersion.Correction.AdaptiveExactControl
 
 namespace OAI
 

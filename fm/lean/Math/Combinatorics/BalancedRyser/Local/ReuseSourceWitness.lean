@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.local.ReusePrescriptions
+import Combinatorics.BalancedRyser.Local.ReusePrescriptions
 
 namespace OAI
 

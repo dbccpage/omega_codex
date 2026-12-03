@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.EmbeddingChartPoint
-import algebraic_geometry.cycle_class.thom.open.ProductCoordinates
-import algebraic_geometry.cycle_class.thom.supported.ProjectionDegreeNaturality
-import algebraic_geometry.cycle_class.thom.finite.PointProjection
+import AlgebraicGeometry.CycleClass.Thom.EmbeddingChartPoint
+import AlgebraicGeometry.CycleClass.Thom.Open.ProductCoordinates
+import AlgebraicGeometry.CycleClass.Thom.Supported.ProjectionDegreeNaturality
+import AlgebraicGeometry.CycleClass.Thom.Finite.PointProjection
 
 /-! # Finite Point Projection -/
 

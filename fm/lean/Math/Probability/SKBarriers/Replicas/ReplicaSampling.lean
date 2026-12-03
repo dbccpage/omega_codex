@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.interpolation.RestrictedConcentration
-import probability.sk_barriers.spin_glass.FiniteProduct
-import probability.sk_barriers.spin_glass.FiniteIndicators
+import Probability.SKBarriers.Interpolation.RestrictedConcentration
+import Probability.SKBarriers.SpinGlass.FiniteProduct
+import Probability.SKBarriers.SpinGlass.FiniteIndicators
 
 namespace OAI
 

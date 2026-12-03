@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.BoundaryMoments
+import Analysis.Crouzeix.BoundaryMoments
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.IntervalOmegaMoment
+import NumberTheory.TotientAsymptotic.IntervalOmegaMoment
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 
 namespace OAI

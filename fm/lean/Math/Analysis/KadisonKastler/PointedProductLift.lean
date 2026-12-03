@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PointedSitesTransport
+import Analysis.KadisonKastler.PointedSitesTransport
 
 namespace OAI
 

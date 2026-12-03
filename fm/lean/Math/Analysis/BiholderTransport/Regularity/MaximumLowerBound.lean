@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.regularity.FrameMetric
+import Analysis.BiholderTransport.Regularity.FrameMetric
 
 namespace OAI
 

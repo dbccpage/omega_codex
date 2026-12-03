@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyPacketEmit
+import Computability.BorderVNP.DiagonalTallyPacketEmit
 
 /-! # Native computation of each packet-relative address -/
 

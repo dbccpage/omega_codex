@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.VaryingRankFixedPatchFunction
-import combinatorics.progressions.polynomial.LowestPolynomialLayer
+import Combinatorics.Progressions.Linear.VaryingRankFixedPatchFunction
+import Combinatorics.Progressions.Polynomial.LowestPolynomialLayer
 
 namespace OAI
 

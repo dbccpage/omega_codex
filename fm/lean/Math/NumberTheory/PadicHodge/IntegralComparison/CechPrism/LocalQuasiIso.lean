@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cech_prism.LocalAugmentation
-import number_theory.padic_hodge.geometric_comparison.semilattice.SubchartModuleCechTotal
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.LocalAugmentation
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.SubchartModuleCechTotal
 
 /-! # Local Quasi Iso -/
 

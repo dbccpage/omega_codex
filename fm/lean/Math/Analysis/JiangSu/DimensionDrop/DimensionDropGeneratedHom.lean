@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.dimension_drop.SequentialCStarChain
-import analysis.jiang_su.dimension_drop.PermutationUnitary
-import analysis.jiang_su.dimension_drop.DimensionDropScalarFunctions
-import analysis.jiang_su.c_star_algebras.StarTermsNormLift
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.DimensionDrop.SequentialCStarChain
+import Analysis.JiangSu.DimensionDrop.PermutationUnitary
+import Analysis.JiangSu.DimensionDrop.DimensionDropScalarFunctions
+import Analysis.JiangSu.CStarAlgebras.StarTermsNormLift
 
 namespace OAI
 

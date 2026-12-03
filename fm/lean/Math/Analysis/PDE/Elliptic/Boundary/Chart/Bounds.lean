@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.Flattening
+import Analysis.PDE.Elliptic.Boundary.Flattening
 
 noncomputable section
 namespace OAI.Analysis.PDE.Elliptic

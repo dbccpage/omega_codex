@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.Has
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.DegreeRankProfile
+import AlgebraicGeometry.HilbertScheme.Presentations.Has
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.DegreeRankProfile
 import Mathlib.AlgebraicGeometry.ResidueField
 
 /-! # Unrealizable Polynomial Empty -/

@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.OpenOver
+import ArithmeticGeometry.Models.SpreadingOut.OpenOver
 import Mathlib.AlgebraicGeometry.FunctionField
 import Mathlib.AlgebraicGeometry.Noetherian
 

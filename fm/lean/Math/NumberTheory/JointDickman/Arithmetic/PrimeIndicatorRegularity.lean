@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimeIndicatorViolations
+import NumberTheory.JointDickman.Arithmetic.PrimeIndicatorViolations
 
 namespace OAI
 

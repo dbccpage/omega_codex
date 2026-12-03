@@ -1,5 +1,5 @@
-import computability.bin_packing.computation.FinalCNFRowTrace
-import computability.bin_packing.computation.MachineCanonicalOutput
+import Computability.BinPacking.Computation.FinalCNFRowTrace
+import Computability.BinPacking.Computation.MachineCanonicalOutput
 
 namespace OAI
 

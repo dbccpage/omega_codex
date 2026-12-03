@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.RelativeCommutatorSeries
+import GroupTheory.PolycyclicRecognition.Algebra.RelativeCommutatorSeries
 import Mathlib.GroupTheory.GroupExtension.Basic
 
 namespace OAI

@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.FreezingError
-import analysis.hodge_theory.decomposition.GradientEnergy
+import Analysis.HodgeTheory.Decomposition.FreezingError
+import Analysis.HodgeTheory.Decomposition.GradientEnergy
 
 /-! # Integrated Freezing -/
 

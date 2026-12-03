@@ -1,4 +1,4 @@
-import probability.diluted_spin.ReservoirVariance
+import Probability.DilutedSpin.ReservoirVariance
 
 namespace OAI
 

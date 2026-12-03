@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.TruncatedModel
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.ResidueAllCohomologyDimensions
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.StalkClosedFieldPoint
-import algebraic_geometry.abelian_moduli.hilbert_construction.structure.CohomologyIsomorphicFieldBase
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.TruncatedModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.ResidueAllCohomologyDimensions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.StalkClosedFieldPoint
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Structure.CohomologyIsomorphicFieldBase
 
 /-! # Cohomology Dimensions -/
 

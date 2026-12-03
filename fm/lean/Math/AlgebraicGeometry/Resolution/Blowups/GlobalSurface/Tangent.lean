@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_component.Center
-import algebraic_geometry.resolution.blowups.surface.TangentCenter
+import AlgebraicGeometry.Resolution.Blowups.GlobalComponent.Center
+import AlgebraicGeometry.Resolution.Blowups.Surface.TangentCenter
 
 /-! # Tangent -/
 

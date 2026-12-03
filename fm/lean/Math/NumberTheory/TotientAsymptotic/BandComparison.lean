@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.StructuralInput
-import number_theory.totient_asymptotic.Phase
+import NumberTheory.TotientAsymptotic.StructuralInput
+import NumberTheory.TotientAsymptotic.Phase
 
 namespace OAI
 

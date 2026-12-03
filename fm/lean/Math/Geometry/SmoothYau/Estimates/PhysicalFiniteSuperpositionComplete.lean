@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.geometry.UniformCoordinatePacketsCommonSlope
+import Geometry.SmoothYau.Geometry.UniformCoordinatePacketsCommonSlope
 
 namespace OAI
 

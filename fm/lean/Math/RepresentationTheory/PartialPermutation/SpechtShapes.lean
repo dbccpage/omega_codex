@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.partial_permutation.SpechtModules
-import representation_theory.partial_permutation.CrossTableaux
+import RepresentationTheory.PartialPermutation.SpechtModules
+import RepresentationTheory.PartialPermutation.CrossTableaux
 
 namespace OAI
 

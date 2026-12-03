@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.CalculusJointChartFields
-import analysis.pde.dirichlet.rough.boundary.MooreResidual
+import Analysis.PDE.Dirichlet.CalculusJointChartFields
+import Analysis.PDE.Dirichlet.Rough.Boundary.MooreResidual
 
 noncomputable section
 open Set Filter

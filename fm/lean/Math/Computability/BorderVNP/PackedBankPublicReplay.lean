@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankCoupledReplay
-import computability.border_vnp.PackedBankPublicSubdivision
-import computability.border_vnp.PackedHistoryFlatPrivateSites
+import Computability.BorderVNP.PackedBankCoupledReplay
+import Computability.BorderVNP.PackedBankPublicSubdivision
+import Computability.BorderVNP.PackedHistoryFlatPrivateSites
 
 /-! # Public word bounds on the original normalized private programs
 

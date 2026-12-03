@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.complex.Transpose
-import algebraic_topology.de_rham.comparison.SingularPresheaf
+import AlgebraicGeometry.Comparison.Betti.Complex.Transpose
+import AlgebraicTopology.DeRham.Comparison.SingularPresheaf
 import Mathlib.Basic.Complex.Basic
 
 /-! # Singular Presheaf Pullback -/

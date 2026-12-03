@@ -1,10 +1,10 @@
-import category_theory.thomason.gray.GrayMappingInterchangeEvaluation
-import category_theory.thomason.simplicial.ExhaustionWeakEquivalence
-import category_theory.thomason.simplicial.FinitePosetCoordinates
-import category_theory.thomason.simplicial.SingularPathSpaceAdjunction
-import category_theory.thomason.strict.StrictIsomorphisms
-import category_theory.thomason.strict.StrictPosetWeakEquivalences
-import category_theory.thomason.strict.StrictTerminalConeFunctor
+import CategoryTheory.Thomason.Gray.GrayMappingInterchangeEvaluation
+import CategoryTheory.Thomason.Simplicial.ExhaustionWeakEquivalence
+import CategoryTheory.Thomason.Simplicial.FinitePosetCoordinates
+import CategoryTheory.Thomason.Simplicial.SingularPathSpaceAdjunction
+import CategoryTheory.Thomason.Strict.StrictIsomorphisms
+import CategoryTheory.Thomason.Strict.StrictPosetWeakEquivalences
+import CategoryTheory.Thomason.Strict.StrictTerminalConeFunctor
 
 namespace OAI
 

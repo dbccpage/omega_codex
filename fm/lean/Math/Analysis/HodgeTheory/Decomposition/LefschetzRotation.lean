@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.BivectorCovectorAction
-import analysis.hodge_theory.decomposition.BivectorBasisTransport
-import analysis.hodge_theory.decomposition.MetricCovariantInsertion
+import Analysis.HodgeTheory.Decomposition.BivectorCovectorAction
+import Analysis.HodgeTheory.Decomposition.BivectorBasisTransport
+import Analysis.HodgeTheory.Decomposition.MetricCovariantInsertion
 
 /-! # Lefschetz Rotation -/
 

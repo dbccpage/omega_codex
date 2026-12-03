@@ -1,4 +1,4 @@
-import number_theory.ostmann.hybrid_sieve.ShiftedGauss
+import NumberTheory.Ostmann.HybridSieve.ShiftedGauss
 
 namespace OAI
 

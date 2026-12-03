@@ -1,4 +1,4 @@
-import probability.free_ising.trees.ConeSelectedFusion
+import Probability.FreeIsing.Trees.ConeSelectedFusion
 
 namespace OAI
 

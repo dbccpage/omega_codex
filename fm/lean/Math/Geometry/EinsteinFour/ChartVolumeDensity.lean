@@ -1,5 +1,5 @@
-import geometry.einstein_four.ChartMetricTransition
-import geometry.einstein_four.ChartMetricNondegeneracy
+import Geometry.EinsteinFour.ChartMetricTransition
+import Geometry.EinsteinFour.ChartMetricNondegeneracy
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 
 namespace OAI

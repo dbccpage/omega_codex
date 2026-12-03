@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialStepTesting
-import mathematical_physics.defocusing_nls.profile.RadialPressureStepConvergence
+import MathematicalPhysics.DefocusingNLS.Profile.RadialStepTesting
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPressureStepConvergence
 
 namespace OAI
 

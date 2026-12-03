@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.Model
-import combinatorics.k_median.probability.Conditioning
-import combinatorics.k_median.sparse.SparseIntegerLaw
-import combinatorics.k_median.sparse.SparseRealExpectation
+import Combinatorics.KMedian.Model
+import Combinatorics.KMedian.Probability.Conditioning
+import Combinatorics.KMedian.Sparse.SparseIntegerLaw
+import Combinatorics.KMedian.Sparse.SparseRealExpectation
 
 namespace OAI
 

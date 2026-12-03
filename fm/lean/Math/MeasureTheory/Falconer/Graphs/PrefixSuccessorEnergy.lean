@@ -1,7 +1,7 @@
-import measure_theory.falconer.shells.HighShellEndpointTerms
-import measure_theory.falconer.angular.AngularTerminalBound
-import measure_theory.falconer.angular.AngularCellKernels
-import measure_theory.falconer.recursion.InheritedPolicyState
+import MeasureTheory.Falconer.Shells.HighShellEndpointTerms
+import MeasureTheory.Falconer.Angular.AngularTerminalBound
+import MeasureTheory.Falconer.Angular.AngularCellKernels
+import MeasureTheory.Falconer.Recursion.InheritedPolicyState
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedLargeDivisorRows
-import number_theory.cubic_moment.estimates.PrimeSubsetBounds
+import NumberTheory.CubicMoment.Decomposition.StoppedLargeDivisorRows
+import NumberTheory.CubicMoment.Estimates.PrimeSubsetBounds
 
 namespace OAI
 

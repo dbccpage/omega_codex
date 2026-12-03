@@ -1,5 +1,5 @@
-import analysis.pde.green.SecondGreenQuaternion
-import analysis.pde.dirichlet.boundary.Hessian
+import Analysis.PDE.Green.SecondGreenQuaternion
+import Analysis.PDE.Dirichlet.Boundary.Hessian
 
 /-! The common fiber/background null direction cancels every pencil's normal cofactor. -/
 

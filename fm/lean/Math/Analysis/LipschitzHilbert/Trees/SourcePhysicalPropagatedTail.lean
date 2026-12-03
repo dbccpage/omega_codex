@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledSelectedVariation
-import analysis.lipschitz_hilbert.trees.SourcePropagatedTailBound
+import Analysis.LipschitzHilbert.Trees.SourceLabeledSelectedVariation
+import Analysis.LipschitzHilbert.Trees.SourcePropagatedTailBound
 
 namespace OAI
 

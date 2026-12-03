@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.SpinPriorFrozenGibbs
-import probability.invariant_ising.arrays.TensorReplicaAverageLaw
-import probability.invariant_ising.spectral.SpectralGG
+import Probability.InvariantIsing.Fields.SpinPriorFrozenGibbs
+import Probability.InvariantIsing.Arrays.TensorReplicaAverageLaw
+import Probability.InvariantIsing.Spectral.SpectralGG
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.growth.HomogeneousGeometry
-import probability.critical_percolation.harmonic.FiniteHilbert
-import probability.critical_percolation.harmonic.GraphWalkOperator
+import Probability.CriticalPercolation.Growth.HomogeneousGeometry
+import Probability.CriticalPercolation.Harmonic.FiniteHilbert
+import Probability.CriticalPercolation.Harmonic.GraphWalkOperator
 
 namespace OAI
 

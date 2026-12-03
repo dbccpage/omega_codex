@@ -1,6 +1,6 @@
-import number_theory.ostmann.QuadraticSieveSmoothingRecursionSupport
-import number_theory.ostmann.QuadraticSieveSmoothingSliceBootstrap
-import number_theory.ostmann.QuadraticSieveSmoothingStepDefinition
+import NumberTheory.Ostmann.QuadraticSieveSmoothingRecursionSupport
+import NumberTheory.Ostmann.QuadraticSieveSmoothingSliceBootstrap
+import NumberTheory.Ostmann.QuadraticSieveSmoothingStepDefinition
 
 namespace OAI
 

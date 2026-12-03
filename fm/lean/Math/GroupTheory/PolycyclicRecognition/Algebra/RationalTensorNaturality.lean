@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.RationalTensorHomology
-import group_theory.polycyclic_recognition.analysis.TrivialTensorChainNaturality
+import GroupTheory.PolycyclicRecognition.Finiteness.RationalTensorHomology
+import GroupTheory.PolycyclicRecognition.Analysis.TrivialTensorChainNaturality
 
 namespace OAI
 

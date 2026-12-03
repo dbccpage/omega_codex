@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityCappedSpinTest
-import probability.invariant_ising.cavity.CavityMarkedTopology
-import probability.invariant_ising.cavity.CavityCutoffRadii
+import Probability.InvariantIsing.Cavity.CavityCappedSpinTest
+import Probability.InvariantIsing.Cavity.CavityMarkedTopology
+import Probability.InvariantIsing.Cavity.CavityCutoffRadii
 
 namespace OAI
 

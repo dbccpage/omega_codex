@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ChartLift
-import algebraic_geometry.resolution.blowups.DifferentialOrder
+import AlgebraicGeometry.Resolution.Blowups.ChartLift
+import AlgebraicGeometry.Resolution.Blowups.DifferentialOrder
 import Mathlib.Algebra.DualNumber
 
 /-! # Chart Derivation -/

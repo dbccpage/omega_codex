@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.inversion.InitialCanonicalStateSource
+import NumberTheory.DirichletL.Inversion.InitialCanonicalStateSource
 
 namespace OAI
 

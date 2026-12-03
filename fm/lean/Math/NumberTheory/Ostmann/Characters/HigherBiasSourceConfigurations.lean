@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HigherBiasSourceConfigurationsFinite
-import number_theory.ostmann.characters.HigherBiasSourceConfigurationsScale
+import NumberTheory.Ostmann.Characters.HigherBiasSourceConfigurationsFinite
+import NumberTheory.Ostmann.Characters.HigherBiasSourceConfigurationsScale
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.OneCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.OneTensorComplex
-import representation_theory.hecke.radial_dilation.RationalCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.OneCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OneTensorComplex
+import RepresentationTheory.Hecke.RadialDilation.RationalCoordinates
 
 /-! # One Complex Components -/
 

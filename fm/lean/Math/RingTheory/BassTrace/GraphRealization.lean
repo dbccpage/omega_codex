@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.ProbabilityGeometry
+import RingTheory.BassTrace.ProbabilityGeometry
 
 namespace OAI
 

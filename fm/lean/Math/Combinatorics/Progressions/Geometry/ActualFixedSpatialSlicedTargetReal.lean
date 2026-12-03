@@ -1,7 +1,7 @@
-import combinatorics.progressions.lattices.BoundedPrimeDepthBudget
-import combinatorics.progressions.polynomial.ActualFixedSpatialPhysicalPolynomialRange
-import combinatorics.progressions.sampling.ActualSlicedForecastLateData
-import combinatorics.progressions.sampling.ForecastLawPhysicalTargetReal
+import Combinatorics.Progressions.Lattices.BoundedPrimeDepthBudget
+import Combinatorics.Progressions.Polynomial.ActualFixedSpatialPhysicalPolynomialRange
+import Combinatorics.Progressions.Sampling.ActualSlicedForecastLateData
+import Combinatorics.Progressions.Sampling.ForecastLawPhysicalTargetReal
 
 namespace OAI
 

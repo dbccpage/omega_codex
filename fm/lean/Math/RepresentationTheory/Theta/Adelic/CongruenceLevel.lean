@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.IntegralCompact
+import RepresentationTheory.Theta.Adelic.IntegralCompact
 
 /-! # Congruence Level -/
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereDifferenceTestEquation
-import geometry.nodal_sets.charts.SphereDifferenceTestWeak
+import Geometry.NodalSets.Charts.SphereDifferenceTestEquation
+import Geometry.NodalSets.Charts.SphereDifferenceTestWeak
 
 namespace OAI
 

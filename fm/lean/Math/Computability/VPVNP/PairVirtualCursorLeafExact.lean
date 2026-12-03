@@ -1,5 +1,5 @@
-import computability.vpvnp.PairVirtualCursorLeaf
-import computability.vpvnp.PairVertexRoleNativeLeaf
+import Computability.VPVNP.PairVirtualCursorLeaf
+import Computability.VPVNP.PairVertexRoleNativeLeaf
 
 /-! # Native leaf execution on the virtual pair's scan state -/
 

@@ -1,4 +1,4 @@
-import analysis.pde.green.WeakLaplacian
+import Analysis.PDE.Green.WeakLaplacian
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 
 /-! Measure-preserving separation of the extended-time block from spatial fibers. -/

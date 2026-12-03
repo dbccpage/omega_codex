@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.PrincipalZeroRationalForecast
+import Combinatorics.Progressions.Sampling.PrincipalZeroRationalForecast
 
 namespace OAI
 

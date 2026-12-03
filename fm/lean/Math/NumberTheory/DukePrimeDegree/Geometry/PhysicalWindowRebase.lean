@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.PhysicalPrefixWindows
-import number_theory.duke_prime_degree.geometry.RemainingFactorRebase
-import number_theory.duke_prime_degree.geometry.FiniteNormalizedRectangle
+import NumberTheory.DukePrimeDegree.Geometry.PhysicalPrefixWindows
+import NumberTheory.DukePrimeDegree.Geometry.RemainingFactorRebase
+import NumberTheory.DukePrimeDegree.Geometry.FiniteNormalizedRectangle
 
 namespace OAI
 

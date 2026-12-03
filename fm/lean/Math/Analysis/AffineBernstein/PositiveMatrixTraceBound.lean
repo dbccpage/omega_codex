@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.LogBarrierCalculus
+import Analysis.AffineBernstein.LogBarrierCalculus
 
 namespace OAI
 

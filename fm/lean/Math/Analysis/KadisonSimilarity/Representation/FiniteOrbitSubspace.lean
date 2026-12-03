@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.similarity.FiniteCyclicSimilarity
-import analysis.kadison_similarity.derivation.BoundedHomRestriction
+import Analysis.KadisonSimilarity.Similarity.FiniteCyclicSimilarity
+import Analysis.KadisonSimilarity.Derivation.BoundedHomRestriction
 
 namespace OAI
 

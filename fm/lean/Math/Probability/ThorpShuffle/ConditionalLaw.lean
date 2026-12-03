@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.MaskedResampling
+import Probability.ThorpShuffle.MaskedResampling
 
 namespace OAI
 

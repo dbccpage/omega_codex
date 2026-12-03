@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.decomposition.StoppedVarianceRemainder
-import number_theory.cubic_moment.decomposition.StoppedCommonLogScale
-import number_theory.cubic_moment.decomposition.StoppedCommonGeometry
+import NumberTheory.CubicMoment.Decomposition.StoppedVarianceRemainder
+import NumberTheory.CubicMoment.Decomposition.StoppedCommonLogScale
+import NumberTheory.CubicMoment.Decomposition.StoppedCommonGeometry
 
 namespace OAI
 

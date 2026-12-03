@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AffineKernelEndpointGeometry
+import Combinatorics.Progressions.Lattices.AffineKernelEndpointGeometry
 
 namespace OAI
 

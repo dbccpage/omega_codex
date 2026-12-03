@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.MarkedValuations
+import NumberTheory.DirichletL.Detector.MarkedValuations
 
 namespace OAI
 

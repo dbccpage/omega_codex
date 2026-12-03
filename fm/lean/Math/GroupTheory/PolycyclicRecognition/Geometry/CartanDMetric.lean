@@ -1,8 +1,8 @@
-import group_theory.polycyclic_recognition.geometry.CartanUniformGeneration
-import group_theory.polycyclic_recognition.geometry.CartanFactorCharts
-import group_theory.polycyclic_recognition.geometry.CartanSupportLegs
-import group_theory.polycyclic_recognition.analysis.NilpotentWordMetric
-import group_theory.polycyclic_recognition.analysis.RescaledMetricSmallness
+import GroupTheory.PolycyclicRecognition.Geometry.CartanUniformGeneration
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorCharts
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSupportLegs
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentWordMetric
+import GroupTheory.PolycyclicRecognition.Analysis.RescaledMetricSmallness
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismDiagonalRefinedNaturality
-import number_theory.padic_hodge.geometric_comparison.HomotopyRefined
-import number_theory.padic_hodge.geometric_comparison.PresheafComplex
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismDiagonalRefinedNaturality
+import NumberTheory.PadicHodge.GeometricComparison.HomotopyRefined
+import NumberTheory.PadicHodge.GeometricComparison.PresheafComplex
 
 /-! # Morphism Diagonal Injective Homotopy -/
 

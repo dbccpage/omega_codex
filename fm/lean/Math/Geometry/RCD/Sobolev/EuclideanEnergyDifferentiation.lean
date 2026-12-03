@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.BoundedEnergyDensity
+import Geometry.RCD.Sobolev.BoundedEnergyDensity
 import Mathlib.MeasureTheory.Covering.BesicovitchVectorSpace
 import Mathlib.MeasureTheory.Covering.Differentiation
 

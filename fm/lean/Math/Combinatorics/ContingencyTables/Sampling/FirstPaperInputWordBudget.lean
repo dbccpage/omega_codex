@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.FirstPaperWordBudget
-import combinatorics.contingency_tables.sampling.FirstPaperBinaryParameters
-import combinatorics.contingency_tables.AlgorithmStatements
+import Combinatorics.ContingencyTables.Sampling.FirstPaperWordBudget
+import Combinatorics.ContingencyTables.Sampling.FirstPaperBinaryParameters
+import Combinatorics.ContingencyTables.AlgorithmStatements
 
 namespace OAI
 

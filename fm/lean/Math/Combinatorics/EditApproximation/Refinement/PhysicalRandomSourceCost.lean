@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalRandomDataRequest
-import combinatorics.edit_approximation.geometry.LocalRandomSourceCost
+import Combinatorics.EditApproximation.Refinement.PhysicalRandomDataRequest
+import Combinatorics.EditApproximation.Geometry.LocalRandomSourceCost
 
 namespace OAI
 

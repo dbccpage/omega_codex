@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.AlgebraicForms
+import AlgebraicGeometry.Crystalline.Cohomology.AlgebraicForms
 import Mathlib.LinearAlgebra.Finsupp.LSum
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 import Mathlib.Algebra.Category.ModuleCat.Abelian

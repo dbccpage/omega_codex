@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ModularArithmetic
-import algorithms.subexponential_sat.PolynomialAlgorithm
-import algorithms.subexponential_sat.SubexpTruncatedGeometric
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ModularArithmetic
+import Algorithms.SubexponentialSAT.PolynomialAlgorithm
+import Algorithms.SubexponentialSAT.SubexpTruncatedGeometric
 
 namespace OAI.Algorithms
 

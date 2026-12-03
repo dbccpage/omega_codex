@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.hard_sphere.allocation.TargetSupply
-import analysis.hard_sphere.bridges.SupplyIntegral
-import analysis.hard_sphere.cutoffs.Mesh
-import analysis.hard_sphere.thermodynamics.TrialScale
+import Analysis.HardSphere.Allocation.TargetSupply
+import Analysis.HardSphere.Bridges.SupplyIntegral
+import Analysis.HardSphere.Cutoffs.Mesh
+import Analysis.HardSphere.Thermodynamics.TrialScale
 
 namespace OAI
 

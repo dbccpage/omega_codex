@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.ProjectedCodifferentialClosed
-import algebraic_geometry.divisor_class.chern.holomorphic.LaplacianHilbertPair
-import algebraic_geometry.divisor_class.chern.InnerLinearSeparation
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ProjectedCodifferentialClosed
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.LaplacianHilbertPair
+import AlgebraicGeometry.DivisorClass.Chern.InnerLinearSeparation
 
 /-! # Laplacian Closed Forcing -/
 

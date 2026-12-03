@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.RegionBarrier
+import Analysis.LienardCycles.RegionBarrier
 
 namespace OAI
 

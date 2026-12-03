@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshRecordNative
-import three_flat.diagonal.RefreshDenseAddress
+import ThreeFlat.Diagonal.RefreshRecordNative
+import ThreeFlat.Diagonal.RefreshDenseAddress
 
 namespace OAI
 /-! # Typed coordinates and true data at the four refresh-node arrays -/

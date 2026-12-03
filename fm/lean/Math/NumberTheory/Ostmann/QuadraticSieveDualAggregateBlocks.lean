@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveDualAggregateWeighted
+import NumberTheory.Ostmann.QuadraticSieveDualAggregateWeighted
 
 namespace OAI
 

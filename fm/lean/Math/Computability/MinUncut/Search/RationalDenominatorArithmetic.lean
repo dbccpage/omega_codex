@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.estimates.WeightedTestLaw
-import computability.min_uncut.machines.FiniteAlphabetBounds
+import Computability.MinUncut.Estimates.WeightedTestLaw
+import Computability.MinUncut.Machines.FiniteAlphabetBounds
 
 namespace OAI
 

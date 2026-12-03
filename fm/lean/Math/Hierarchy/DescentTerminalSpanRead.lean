@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalSpanCursor
+import Hierarchy.DescentTerminalSpanCursor
 
 namespace OAI
 /-! # Native owner and offset on every bounded row, including the holes between bins -/

@@ -1,6 +1,6 @@
-import hierarchy.DescentResetStemProject
-import hierarchy.DescentDyadicSpan
-import hierarchy.DescentSignedCableFields
+import Hierarchy.DescentResetStemProject
+import Hierarchy.DescentDyadicSpan
+import Hierarchy.DescentSignedCableFields
 
 namespace OAI
 /-! The public shape of an ordinary mark pass on the incoming physical SIMD pitch. -/

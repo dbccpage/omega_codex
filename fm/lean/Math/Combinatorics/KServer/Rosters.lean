@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_server.Partitions
+import Combinatorics.KServer.Partitions
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.AffineOpenFormsUnit
-import number_theory.padic_hodge.geometric_comparison.SheafFormsAdapter
-import algebraic_geometry.comparison.betti.ConcreteCech
-import algebraic_geometry.comparison.betti.affine.CechForms
-import number_theory.padic_hodge.integral_comparison.cech_coefficient.Naturality
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.AffineOpenFormsUnit
+import NumberTheory.PadicHodge.GeometricComparison.SheafFormsAdapter
+import AlgebraicGeometry.Comparison.Betti.ConcreteCech
+import AlgebraicGeometry.Comparison.Betti.Affine.CechForms
+import NumberTheory.PadicHodge.IntegralComparison.CechCoefficient.Naturality
 
 /-! # Cech Sheafification -/
 

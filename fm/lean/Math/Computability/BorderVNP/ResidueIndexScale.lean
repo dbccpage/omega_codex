@@ -1,4 +1,4 @@
-import computability.border_vnp.ParseBatchRawWord
+import Computability.BorderVNP.ParseBatchRawWord
 
 /-! # Binary multiplication of the Laurent index fields by the fixed extraction power -/
 

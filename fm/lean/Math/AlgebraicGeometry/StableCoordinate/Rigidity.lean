@@ -1,6 +1,6 @@
-import algebraic_geometry.stable_coordinate.DeterminantLeadingReduction
-import algebraic_geometry.stable_coordinate.DeterminantFinalStep
-import algebraic_geometry.stable_coordinate.VerticalLND
+import AlgebraicGeometry.StableCoordinate.DeterminantLeadingReduction
+import AlgebraicGeometry.StableCoordinate.DeterminantFinalStep
+import AlgebraicGeometry.StableCoordinate.VerticalLND
 
 namespace OAI
 

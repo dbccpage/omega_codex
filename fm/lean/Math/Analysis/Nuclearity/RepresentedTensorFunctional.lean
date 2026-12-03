@@ -1,6 +1,6 @@
-import analysis.nuclearity.TensorCoefficientFunctional
-import analysis.operator_algebra.CyclicCoefficientApproximation
-import analysis.nuclearity.UnitizedCoefficientMaps
+import Analysis.Nuclearity.TensorCoefficientFunctional
+import Analysis.OperatorAlgebra.CyclicCoefficientApproximation
+import Analysis.Nuclearity.UnitizedCoefficientMaps
 
 namespace OAI
 

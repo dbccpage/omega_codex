@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.ClosedOrbitQuotient
+import NumberTheory.ArithmeticGroups.Lattices.ClosedOrbitQuotient
 
 /-! # Stabilizer Saturation -/
 

@@ -1,8 +1,8 @@
-import probability.free_ising.critical.ClusterFactorEnvironment
-import probability.free_ising.trees.ClusterFactorEnvironment
-import probability.free_ising.trees.ClusterFactorMap
-import probability.free_ising.trees.ClusterInputSampler
-import probability.free_ising.trees.EncodedClusterLaw
+import Probability.FreeIsing.Critical.ClusterFactorEnvironment
+import Probability.FreeIsing.Trees.ClusterFactorEnvironment
+import Probability.FreeIsing.Trees.ClusterFactorMap
+import Probability.FreeIsing.Trees.ClusterInputSampler
+import Probability.FreeIsing.Trees.EncodedClusterLaw
 
 namespace OAI
 

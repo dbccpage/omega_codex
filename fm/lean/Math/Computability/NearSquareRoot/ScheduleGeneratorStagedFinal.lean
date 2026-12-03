@@ -1,7 +1,7 @@
-import computability.near_square_root.ScheduleGeneratorStagedPrograms
-import computability.near_square_root.ScheduleStagingFallback
-import computability.near_square_root.ScheduleStagingStartupCandidate
-import computability.near_square_root.FixedCandidateArenaLiteral
+import Computability.NearSquareRoot.ScheduleGeneratorStagedPrograms
+import Computability.NearSquareRoot.ScheduleStagingFallback
+import Computability.NearSquareRoot.ScheduleStagingStartupCandidate
+import Computability.NearSquareRoot.FixedCandidateArenaLiteral
 
 /-! # Literal programs for the fallback and every positive pair of parameters -/
 

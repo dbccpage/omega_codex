@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.MatrixKernelGrassmannian
-import algebraic_geometry.abelian_moduli.hilbert_construction.MorphismFromAffineTests
-import algebraic_geometry.abelian_moduli.hilbert_construction.matrix.RankAffineCriterion
-import algebraic_geometry.hilbert_scheme.presentations.relative.AffineQuotientPoint
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.MatrixKernelGrassmannian
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MorphismFromAffineTests
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Matrix.RankAffineCriterion
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.AffineQuotientPoint
 
 /-! # Scheme Flat Matrix Grassmannian -/
 

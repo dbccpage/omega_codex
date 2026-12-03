@@ -1,4 +1,4 @@
-import combinatorics.crossing.DrawingDefinition
+import Combinatorics.Crossing.DrawingDefinition
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.FieldSimp

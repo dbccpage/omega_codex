@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordsBundleInputs
+import Computability.VPVNP.CompressorRecordsBundleInputs
 
 /-!
 # Retaining the old incidence and placement directories across shrink passes

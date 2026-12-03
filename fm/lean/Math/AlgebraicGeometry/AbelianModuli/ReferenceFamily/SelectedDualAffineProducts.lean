@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.smooth.DualAffineCover
-import algebraic_geometry.abelian_moduli.reference_family.normalized_product.Existence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Smooth.DualAffineCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedProduct.Existence
 
 /-! # Selected Dual Affine Products -/
 

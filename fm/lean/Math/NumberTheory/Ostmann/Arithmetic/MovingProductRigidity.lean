@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingProductRounding
+import NumberTheory.Ostmann.Arithmetic.MovingProductRounding
 
 namespace OAI
 

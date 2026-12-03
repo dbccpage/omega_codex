@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.ExtensionSeparation
+import Computability.DegreeRigidity.SetModels.ExtensionSeparation
 
 namespace OAI
 

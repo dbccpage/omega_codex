@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.L2Coefficient
+import Analysis.PDE.Dirichlet.L2Coefficient
 import Mathlib.Analysis.InnerProductSpace.LaxMilgram
 
 open _root_.MeasureTheory Filter

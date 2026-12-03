@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.FrameEnergyError
-import geometry.rcd.harmonic.GramQuadraticDefect
+import Geometry.RCD.Coordinates.FrameEnergyError
+import Geometry.RCD.Harmonic.GramQuadraticDefect
 
 namespace OAI
 

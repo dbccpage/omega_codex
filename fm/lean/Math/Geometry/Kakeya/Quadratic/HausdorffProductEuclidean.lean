@@ -1,4 +1,4 @@
-import geometry.kakeya.quadratic.HausdorffProductDimension
+import Geometry.Kakeya.Quadratic.HausdorffProductDimension
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 open Set _root_.MeasureTheory Metric Module

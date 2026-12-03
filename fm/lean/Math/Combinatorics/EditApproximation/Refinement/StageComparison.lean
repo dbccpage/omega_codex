@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.StageWarmup
-import combinatorics.edit_approximation.refinement.PhysicalWarmupSlack
-import combinatorics.edit_approximation.geometry.ComparisonTree
+import Combinatorics.EditApproximation.Refinement.StageWarmup
+import Combinatorics.EditApproximation.Refinement.PhysicalWarmupSlack
+import Combinatorics.EditApproximation.Geometry.ComparisonTree
 
 namespace OAI
 

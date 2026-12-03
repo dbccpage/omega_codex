@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryStageGenericLeafResources
-import three_flat.ram.HistoryBoundedBody
+import ThreeFlat.RAM.HistoryStageGenericLeafResources
+import ThreeFlat.RAM.HistoryBoundedBody
 
 namespace OAI
 /-! # Static resources of the bounded join -/

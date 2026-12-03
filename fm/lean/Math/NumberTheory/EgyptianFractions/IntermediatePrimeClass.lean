@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.DivisorPrefixCounting
-import number_theory.egyptian_fractions.RankinBand
+import NumberTheory.EgyptianFractions.DivisorPrefixCounting
+import NumberTheory.EgyptianFractions.RankinBand
 
 namespace OAI
 open scoped BigOperators

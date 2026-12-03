@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometryHistoryTemplate
+import Computability.BorderVNP.CellPacketGeometryHistoryTemplate
 
 /-! # Numerical source operands for the cumulative history and final bindings -/
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshCompile
-import computability.near_square_root.KernelEffectiveFamily
+import Computability.NearSquareRoot.PhysicalWalshCompile
+import Computability.NearSquareRoot.KernelEffectiveFamily
 
 /-! # Named linear scans on bounded intermediate packets -/
 

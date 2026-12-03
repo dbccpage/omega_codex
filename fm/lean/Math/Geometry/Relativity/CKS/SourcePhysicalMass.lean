@@ -1,4 +1,4 @@
-import geometry.relativity.cks.CKSLogData
+import Geometry.Relativity.CKS.CKSLogData
 
 namespace OAI
 

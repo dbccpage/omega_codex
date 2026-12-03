@@ -1,5 +1,5 @@
-import algebraic_geometry.cycles.functoriality.UnitCap
-import algebraic_geometry.foundations.scheme.OpenFunctionField
+import AlgebraicGeometry.Cycles.Functoriality.UnitCap
+import AlgebraicGeometry.Foundations.Scheme.OpenFunctionField
 
 /-! # Cycle Resolution -/
 

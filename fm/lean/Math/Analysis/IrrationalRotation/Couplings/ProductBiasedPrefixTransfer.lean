@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.couplings.ProductCouplingPrefix
-import analysis.irrational_rotation.couplings.PrefixPairIdentity
+import Analysis.IrrationalRotation.Couplings.ProductCouplingPrefix
+import Analysis.IrrationalRotation.Couplings.PrefixPairIdentity
 
 namespace OAI
 

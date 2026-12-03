@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshCharges
+import Computability.NearSquareRoot.PhysicalWalshCharges
 
 /-! # Charging a Walsh machine on a closed set of recursive layouts
 

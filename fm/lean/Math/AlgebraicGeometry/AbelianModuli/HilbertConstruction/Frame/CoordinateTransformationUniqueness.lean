@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_frame.ScalarRigidity
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_frame.Discriminant
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveFrame.ScalarRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveFrame.Discriminant
 
 /-! # Coordinate Transformation Uniqueness -/
 

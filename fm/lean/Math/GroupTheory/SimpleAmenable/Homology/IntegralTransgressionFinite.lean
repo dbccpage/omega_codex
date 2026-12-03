@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.FiniteCentralKernel
-import group_theory.simple_amenable.homology.IntegralTransgressionHomology
+import GroupTheory.SimpleAmenable.CentralCovers.FiniteCentralKernel
+import GroupTheory.SimpleAmenable.Homology.IntegralTransgressionHomology
 
 namespace OAI
 

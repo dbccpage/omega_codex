@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul.DualFlatBaseChange
-import number_theory.padic_hodge.integral_comparison.koszul.OrientedTopCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.DualFlatBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.OrientedTopCohomology
 
 /-! # Coordinate Base Change -/
 

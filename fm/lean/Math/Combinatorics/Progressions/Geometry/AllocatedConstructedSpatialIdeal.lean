@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AllocatedScaledSpatialMixture
+import Combinatorics.Progressions.Probability.AllocatedScaledSpatialMixture
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.CircleProjectionEndpoints
-import analysis.circle_domains.sobolev.BoundedIntervalIntegral
-import analysis.circle_domains.rigidity.MatchedInnerCircleFlux
+import Analysis.CircleDomains.Topology.CircleProjectionEndpoints
+import Analysis.CircleDomains.Sobolev.BoundedIntervalIntegral
+import Analysis.CircleDomains.Rigidity.MatchedInnerCircleFlux
 
 namespace OAI
 

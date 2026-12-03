@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.bar.ExternalBarEvaluation
-import algebra.auslander_reiten.evaluation.ConcreteEvaluationCoefficient
+import Algebra.AuslanderReiten.Bar.ExternalBarEvaluation
+import Algebra.AuslanderReiten.Evaluation.ConcreteEvaluationCoefficient
 
 namespace OAI
 

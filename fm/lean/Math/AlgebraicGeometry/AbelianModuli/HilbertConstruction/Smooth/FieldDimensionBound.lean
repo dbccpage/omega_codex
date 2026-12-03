@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SchemeChainStalkDimension
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.RationalStalkDimension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SchemeChainStalkDimension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.RationalStalkDimension
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 
 /-! # Field Dimension Bound -/

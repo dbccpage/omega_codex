@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.SurfaceH1Tangency
+import Geometry.CubicTorus.Regularity.SurfaceH1Tangency
 
 namespace OAI
 

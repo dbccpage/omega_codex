@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.DistinguishedRoughness
-import number_theory.cubic_moment.estimates.ShortFactorMoments
+import NumberTheory.CubicMoment.Decomposition.DistinguishedRoughness
+import NumberTheory.CubicMoment.Estimates.ShortFactorMoments
 
 namespace OAI
 

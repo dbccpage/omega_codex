@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedCandidateCommonFastGeometry
-import combinatorics.progressions.estimates.FullRestrictedGradeMajorMatching
-import combinatorics.progressions.geometry.FullChartHomogeneousCorrection
+import Combinatorics.Progressions.Estimates.AllocatedCandidateCommonFastGeometry
+import Combinatorics.Progressions.Estimates.FullRestrictedGradeMajorMatching
+import Combinatorics.Progressions.Geometry.FullChartHomogeneousCorrection
 
 namespace OAI
 

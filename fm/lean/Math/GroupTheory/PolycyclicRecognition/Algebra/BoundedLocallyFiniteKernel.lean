@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.ElementaryAmenable
+import GroupTheory.PolycyclicRecognition.Analysis.ElementaryAmenable
 import Mathlib.GroupTheory.Index
 import Mathlib.SetTheory.Cardinal.Finite
 

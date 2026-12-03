@@ -1,7 +1,7 @@
 import Mathlib.Tactic.Ring
-import computability.perfect_completeness.Model
-import computability.perfect_completeness.reduction.Target
-import computability.unique_games.machines.MachineSubroutineLemmas
+import Computability.PerfectCompleteness.Model
+import Computability.PerfectCompleteness.Reduction.Target
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
 
 namespace OAI
 

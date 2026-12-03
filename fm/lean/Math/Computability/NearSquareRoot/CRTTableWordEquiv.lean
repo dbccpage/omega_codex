@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledBenesSplit
-import computability.near_square_root.CRTTableWordRows
+import Computability.NearSquareRoot.CRTControlledBenesSplit
+import Computability.NearSquareRoot.CRTTableWordRows
 
 /-! # Interpreting padded unary indices as fixed-width Beneš words -/
 

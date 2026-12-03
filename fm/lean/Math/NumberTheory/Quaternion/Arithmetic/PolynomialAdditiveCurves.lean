@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.UnipotentOneParameter
+import NumberTheory.Quaternion.Arithmetic.UnipotentOneParameter
 import Mathlib.Topology.Algebra.Polynomial
 
 /-! # Polynomial Additive Curves -/

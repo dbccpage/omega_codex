@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeROMOuterBank
-import computability.near_square_root.InterchangeROMExpose
-import computability.near_square_root.InterchangeMixed
-import computability.near_square_root.InterchangeFatRecursion
+import Computability.NearSquareRoot.InterchangeROMOuterBank
+import Computability.NearSquareRoot.InterchangeROMExpose
+import Computability.NearSquareRoot.InterchangeMixed
+import Computability.NearSquareRoot.InterchangeFatRecursion
 
 /-! # Geometry of the physical small-row bank and the full reserve ledger -/
 

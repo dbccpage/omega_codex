@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.GraphAngularCoordinates
+import MeasureTheory.Falconer.Angular.GraphAngularCoordinates
 import Mathlib.MeasureTheory.Function.Jacobian
 import Mathlib.LinearAlgebra.Matrix.ToLin
 

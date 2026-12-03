@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitBirdDetFormula
-import optimization.linear_programming.lattice.BitBirdGrowth
+import Optimization.LinearProgramming.Lattice.BitBirdDetFormula
+import Optimization.LinearProgramming.Lattice.BitBirdGrowth
 
 namespace OAI
 namespace Optimization

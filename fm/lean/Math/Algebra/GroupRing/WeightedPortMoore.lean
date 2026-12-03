@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.PortSubdivision
-import algebra.group_ring.WeightedCycles
+import Algebra.GroupRing.PortSubdivision
+import Algebra.GroupRing.WeightedCycles
 
 namespace OAI
 

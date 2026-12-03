@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPayloadBound
-import computability.border_vnp.DiagonalEnrichedDenseSiteReplay
-import computability.border_vnp.PackedEnrichedEpochRecords
+import Computability.BorderVNP.DiagonalPayloadBound
+import Computability.BorderVNP.DiagonalEnrichedDenseSiteReplay
+import Computability.BorderVNP.PackedEnrichedEpochRecords
 
 /-! # Scalar counts on the equality subdivisions actually installed by an enriched epoch -/
 

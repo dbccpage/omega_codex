@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.ProductCRT
+import NumberTheory.DirichletL.Moments.ProductCRT
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeStarFamily
-import computability.near_square_root.InterchangeStarGather
-import computability.near_square_root.InterchangeStarOrder
-import computability.near_square_root.InterchangePivot
+import Computability.NearSquareRoot.InterchangeStarFamily
+import Computability.NearSquareRoot.InterchangeStarGather
+import Computability.NearSquareRoot.InterchangeStarOrder
+import Computability.NearSquareRoot.InterchangePivot
 
 /-!
 # Compiling batches of rational field operations

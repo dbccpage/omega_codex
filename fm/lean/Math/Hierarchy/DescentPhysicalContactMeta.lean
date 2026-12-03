@@ -1,5 +1,5 @@
-import hierarchy.DescentContactCandidateRanks
-import hierarchy.DescentPhysicalMixedCapture
+import Hierarchy.DescentContactCandidateRanks
+import Hierarchy.DescentPhysicalMixedCapture
 
 namespace OAI
 /-! # The direct contact mask and its three native ranks in the same actor capture -/

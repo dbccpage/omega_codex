@@ -1,5 +1,5 @@
-import analysis.cotype.IndependentSigns
-import analysis.cotype.TypeCotypeDuality
+import Analysis.Cotype.IndependentSigns
+import Analysis.Cotype.TypeCotypeDuality
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite_intersection.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.FactoredBaseRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiniteIntersection.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FactoredBaseRecovery
 
 /-! # Intersection Recovery Base Factor -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryPrivateModels
+import Computability.BorderVNP.PackedHistoryPrivateModels
 
 /-! # Exact fields on the public saved lineage arrays
 

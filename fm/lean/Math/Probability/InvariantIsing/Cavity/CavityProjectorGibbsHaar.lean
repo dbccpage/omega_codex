@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityProjectorMeasurability
-import probability.invariant_ising.cavity.CavityProjectorJointHaar
-import probability.invariant_ising.cavity.CavityBaseOverlap
+import Probability.InvariantIsing.Cavity.CavityProjectorMeasurability
+import Probability.InvariantIsing.Cavity.CavityProjectorJointHaar
+import Probability.InvariantIsing.Cavity.CavityBaseOverlap
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.PolynomialOverhead
+import LinearAlgebra.SpectralBooks.PolynomialOverhead
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 import Mathlib.Data.Nat.Log
 import Mathlib.Tactic.Linarith

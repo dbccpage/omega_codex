@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedPrimePredicate
-import number_theory.cubic_moment.estimates.SieveMobius
+import NumberTheory.CubicMoment.Decomposition.StoppedPrimePredicate
+import NumberTheory.CubicMoment.Estimates.SieveMobius
 
 namespace OAI
 

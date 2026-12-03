@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
-import number_theory.pi_exponent.local_algebra.FiniteFreeExtTransfer
-import number_theory.pi_exponent.local_algebra.FreeResolutionAssociatedHeight
-import number_theory.pi_exponent.local_algebra.RegularSequenceExt
+import NumberTheory.PiExponent.LocalAlgebra.FiniteFreeExtTransfer
+import NumberTheory.PiExponent.LocalAlgebra.FreeResolutionAssociatedHeight
+import NumberTheory.PiExponent.LocalAlgebra.RegularSequenceExt
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceAmplitudeEntire
-import analysis.lipschitz_hilbert.trees.SourceExponentialIntegral
+import Analysis.LipschitzHilbert.Trees.SourceAmplitudeEntire
+import Analysis.LipschitzHilbert.Trees.SourceExponentialIntegral
 
 namespace OAI
 

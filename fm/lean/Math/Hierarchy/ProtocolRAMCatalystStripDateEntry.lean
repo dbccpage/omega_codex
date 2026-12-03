@@ -1,5 +1,5 @@
-import hierarchy.ProbeCatalystCashEntry
-import hierarchy.ProtocolRAMCatalystChargedDates
+import Hierarchy.ProbeCatalystCashEntry
+import Hierarchy.ProtocolRAMCatalystChargedDates
 
 namespace OAI
 /-! # The physical paid strip input supplies its owner and posted debit at the same date -/

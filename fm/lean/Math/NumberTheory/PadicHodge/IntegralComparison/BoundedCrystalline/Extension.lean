@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.Site
-import number_theory.padic_hodge.integral_comparison.incoming.SubsiteExtension
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.Site
+import NumberTheory.PadicHodge.IntegralComparison.Incoming.SubsiteExtension
 
 /-! # Extension -/
 

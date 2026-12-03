@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.minimizers.CriticalEnergy
+import Geometry.CAT0Fillings.Minimizers.CriticalEnergy
 
 namespace OAI
 

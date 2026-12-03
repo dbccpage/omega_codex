@@ -1,13 +1,13 @@
-import linear_algebra.matrix_exponent.routing.Round
-import linear_algebra.matrix_exponent.control.BucketNet
-import linear_algebra.matrix_exponent.control.Ranks
-import linear_algebra.matrix_exponent.control.Address
-import linear_algebra.matrix_exponent.install.Products
-import linear_algebra.matrix_exponent.routing.GeometryComparison
-import linear_algebra.matrix_exponent.routing.control.Decor
-import linear_algebra.matrix_exponent.routing.Parameters
-import linear_algebra.matrix_exponent.control.Named
-import linear_algebra.matrix_exponent.install.SumOut
+import LinearAlgebra.MatrixExponent.Routing.Round
+import LinearAlgebra.MatrixExponent.Control.BucketNet
+import LinearAlgebra.MatrixExponent.Control.Ranks
+import LinearAlgebra.MatrixExponent.Control.Address
+import LinearAlgebra.MatrixExponent.Install.Products
+import LinearAlgebra.MatrixExponent.Routing.GeometryComparison
+import LinearAlgebra.MatrixExponent.Routing.Control.Decor
+import LinearAlgebra.MatrixExponent.Routing.Parameters
+import LinearAlgebra.MatrixExponent.Control.Named
+import LinearAlgebra.MatrixExponent.Install.SumOut
 
 section
 /-! # Rounding repetition counts for a scalable substitution -/

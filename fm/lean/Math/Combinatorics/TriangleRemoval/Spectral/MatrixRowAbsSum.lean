@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.spectral.ExtendStarApply
-import combinatorics.triangle_removal.process.IncidenceDegree
+import Combinatorics.TriangleRemoval.Spectral.ExtendStarApply
+import Combinatorics.TriangleRemoval.Process.IncidenceDegree
 
 namespace OAI
 

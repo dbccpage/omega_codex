@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.CompleteMapLabelsDecode
-import linear_algebra.spectral_books.port_graph.CompleteMapLabelsTree
+import LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsDecode
+import LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsTree
 
 /-! # The tree and Euler part of the uniform vertex table -/
 

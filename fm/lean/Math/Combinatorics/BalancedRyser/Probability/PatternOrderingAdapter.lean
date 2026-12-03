@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.probability.OverlapOrdering
-import combinatorics.balanced_ryser.probability.PatternMoments
+import Combinatorics.BalancedRyser.Probability.OverlapOrdering
+import Combinatorics.BalancedRyser.Probability.PatternMoments
 
 namespace OAI
 

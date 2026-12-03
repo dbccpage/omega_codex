@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.strip_mass.GraphPath
-import combinatorics.strip_mass.TurnWideGate
+import Combinatorics.StripMass.GraphPath
+import Combinatorics.StripMass.TurnWideGate
 
 namespace OAI
 

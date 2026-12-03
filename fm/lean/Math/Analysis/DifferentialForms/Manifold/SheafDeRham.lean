@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.ManifoldSheaf
-import analysis.differential_forms.manifold.OpenDeRham
+import Analysis.DifferentialForms.Manifold.ManifoldSheaf
+import Analysis.DifferentialForms.Manifold.OpenDeRham
 import Mathlib.Algebra.Homology.Additive
 
 /-! # Sheaf De Rham -/

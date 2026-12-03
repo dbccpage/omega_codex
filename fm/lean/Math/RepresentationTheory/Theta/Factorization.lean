@@ -1,4 +1,4 @@
-import representation_theory.theta.DerivativeFactorizationAdelicLattice
+import RepresentationTheory.Theta.DerivativeFactorizationAdelicLattice
 
 /-! # Factorization -/
 

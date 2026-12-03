@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.TemplateRelators
-import group_theory.simple_amenable.configurations.DistinctSlotStars
-import group_theory.simple_amenable.central_covers.DistinctSlotFixer
-import group_theory.simple_amenable.random_fields.RecoveredConstantCovariance
+import GroupTheory.SimpleAmenable.CentralCovers.TemplateRelators
+import GroupTheory.SimpleAmenable.Configurations.DistinctSlotStars
+import GroupTheory.SimpleAmenable.CentralCovers.DistinctSlotFixer
+import GroupTheory.SimpleAmenable.RandomFields.RecoveredConstantCovariance
 
 namespace OAI
 

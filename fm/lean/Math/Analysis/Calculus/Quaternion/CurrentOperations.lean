@@ -1,4 +1,4 @@
-import analysis.calculus.quaternion.Algebra
+import Analysis.Calculus.Quaternion.Algebra
 
 /-! Actual differential product rules for quaternionic currents. -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.framed_polynomial.CycleTransitions
+import AlgebraicGeometry.Crystalline.Cohomology.FramedPolynomial.CycleTransitions
 
 /-! # Derived Vanishing -/
 

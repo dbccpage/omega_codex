@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.surface.HistorySchedule
-import algebraic_geometry.resolution.blowups.control_prefix.AuxiliaryHistoryOpen
-import algebraic_geometry.resolution.blowups.control_prefix.ComparisonOpen
-import algebraic_geometry.resolution.blowups.control_prefix.FixedLabelComposition
+import AlgebraicGeometry.Resolution.Blowups.Surface.HistorySchedule
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.AuxiliaryHistoryOpen
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.ComparisonOpen
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.FixedLabelComposition
 
 /-! # History Program -/
 

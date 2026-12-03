@@ -1,4 +1,4 @@
-import probability.sle.loewner.UnivalentInverseAnalytic
+import Probability.SLE.Loewner.UnivalentInverseAnalytic
 
 namespace OAI
 

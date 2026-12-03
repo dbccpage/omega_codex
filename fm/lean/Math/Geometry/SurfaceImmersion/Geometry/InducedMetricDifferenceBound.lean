@@ -1,7 +1,7 @@
-import geometry.surface_immersion.geometry.GlobalLinearMetricBound
-import geometry.surface_immersion.atlas.AtlasMetricBounds
-import geometry.surface_immersion.atlas.AtlasLinearMapBounds
-import geometry.surface_immersion.correction.ChartedAtlasQuadraticResidual
+import Geometry.SurfaceImmersion.Geometry.GlobalLinearMetricBound
+import Geometry.SurfaceImmersion.Atlas.AtlasMetricBounds
+import Geometry.SurfaceImmersion.Atlas.AtlasLinearMapBounds
+import Geometry.SurfaceImmersion.Correction.ChartedAtlasQuadraticResidual
 
 namespace OAI
 

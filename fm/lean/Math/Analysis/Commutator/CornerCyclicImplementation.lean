@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.ConcreteCornerVonNeumann
-import analysis.commutator.CornerCyclic
-import analysis.commutator.EmbeddedCyclicImplementation
-import analysis.commutator.MatrixCornerExtension
+import Analysis.Commutator.ConcreteCornerVonNeumann
+import Analysis.Commutator.CornerCyclic
+import Analysis.Commutator.EmbeddedCyclicImplementation
+import Analysis.Commutator.MatrixCornerExtension
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshPaddingHeader
-import computability.near_square_root.KernelComputableAddress
+import Computability.NearSquareRoot.PhysicalWalshPaddingHeader
+import Computability.NearSquareRoot.KernelComputableAddress
 import Mathlib.Analysis.Complex.ExponentialBounds
 
 /-! # Explicit cutoff for sparse spectator padding

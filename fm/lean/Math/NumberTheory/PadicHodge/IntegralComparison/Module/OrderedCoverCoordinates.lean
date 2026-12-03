@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.ordered_cech.RefinementProjection
-import number_theory.padic_hodge.integral_comparison.module_cech.CoverRefinementQuasiIso
-import number_theory.padic_hodge.integral_comparison.ordered.SingleGlobalSource
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.RefinementProjection
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.CoverRefinementQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.Ordered.SingleGlobalSource
 
 /-! # Ordered Cover Coordinates -/
 

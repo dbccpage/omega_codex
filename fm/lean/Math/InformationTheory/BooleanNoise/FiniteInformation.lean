@@ -1,4 +1,4 @@
-import information_theory.boolean_noise.Statement
+import InformationTheory.BooleanNoise.Statement
 
 namespace OAI
 

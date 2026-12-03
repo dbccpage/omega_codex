@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.realizations.NerveOrderRetractionEquiv
-import topology.artin_groups.realizations.OrderWeightsContractibleLower
+import Topology.ArtinGroups.Realizations.NerveOrderRetractionEquiv
+import Topology.ArtinGroups.Realizations.OrderWeightsContractibleLower
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalInitialGridCells
+import Computability.BorderVNP.DiagonalInitialGridCells
 
 /-! # Tagged terms at the publicly addressed grid boxes
 

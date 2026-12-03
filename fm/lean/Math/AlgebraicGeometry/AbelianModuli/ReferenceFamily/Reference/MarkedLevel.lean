@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.AlgebraicModel
-import algebraic_geometry.abelian_moduli.reference_family.reference.Discriminant
-import representation_theory.theta.geometric.TorsionLabels
-import representation_theory.theta.geometric.LevelLabels
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.AlgebraicModel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.Discriminant
+import RepresentationTheory.Theta.Geometric.TorsionLabels
+import RepresentationTheory.Theta.Geometric.LevelLabels
 
 /-! # Marked Level -/
 

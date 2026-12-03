@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumComputedAccuracy
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumComputedAccuracy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.GoldbachSieveLocal
+import NumberTheory.EgyptianFractions.GoldbachSieveLocal
 
 namespace OAI
 noncomputable section

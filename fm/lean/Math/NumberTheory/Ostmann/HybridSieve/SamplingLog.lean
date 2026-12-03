@@ -1,5 +1,5 @@
-import number_theory.ostmann.hybrid_sieve.SamplingPolynomial
-import number_theory.ostmann.hybrid_sieve.SamplingWeights
+import NumberTheory.Ostmann.HybridSieve.SamplingPolynomial
+import NumberTheory.Ostmann.HybridSieve.SamplingWeights
 
 namespace OAI
 

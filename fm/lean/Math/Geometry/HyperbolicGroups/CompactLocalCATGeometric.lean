@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.DevelopmentGeometricAction
-import geometry.hyperbolic_groups.LocalGeodesic
-import geometry.hyperbolic_groups.GeometricSpaceTransport
+import Geometry.HyperbolicGroups.DevelopmentGeometricAction
+import Geometry.HyperbolicGroups.LocalGeodesic
+import Geometry.HyperbolicGroups.GeometricSpaceTransport
 
 namespace OAI
 

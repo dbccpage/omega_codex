@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireRoleInventory
-import hierarchy.ProtocolRAMCalendarBootFrame
+import Hierarchy.TaggedWireRoleInventory
+import Hierarchy.ProtocolRAMCalendarBootFrame
 
 namespace OAI
 /-! # The signed role tables survive the original native subdivision boot -/

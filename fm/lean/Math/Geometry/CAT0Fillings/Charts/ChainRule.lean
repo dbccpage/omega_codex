@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.currents.WeightedAction
-import geometry.cat0_fillings.currents.Contraction
+import Geometry.CAT0Fillings.Currents.WeightedAction
+import Geometry.CAT0Fillings.Currents.Contraction
 
 namespace OAI
 

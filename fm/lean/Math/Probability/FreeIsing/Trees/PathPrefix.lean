@@ -1,6 +1,6 @@
-import probability.free_ising.trees.ConnectedHull
-import probability.free_ising.trees.Parents
-import probability.free_ising.trees.Transitivity
+import Probability.FreeIsing.Trees.ConnectedHull
+import Probability.FreeIsing.Trees.Parents
+import Probability.FreeIsing.Trees.Transitivity
 
 namespace OAI
 

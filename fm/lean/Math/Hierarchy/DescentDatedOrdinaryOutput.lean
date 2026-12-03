@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedOrdinaryOperands
+import Hierarchy.DescentDatedOrdinaryOperands
 
 namespace OAI
 /-! # The attained ordinary branch, through seven fields of its next argument tableau -/

@@ -1,5 +1,5 @@
-import algebra.finitistic.localization.CompletedShiftedCornerEvaluation
-import algebra.finitistic.localization.CompletedCornerEvaluation
+import Algebra.Finitistic.Localization.CompletedShiftedCornerEvaluation
+import Algebra.Finitistic.Localization.CompletedCornerEvaluation
 import Mathlib.CategoryTheory.Idempotents.Biproducts
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Biproducts
 

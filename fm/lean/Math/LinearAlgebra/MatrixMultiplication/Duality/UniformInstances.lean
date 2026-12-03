@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.duality.Uniform
+import LinearAlgebra.MatrixMultiplication.Duality.Uniform
 
 namespace OAI
 

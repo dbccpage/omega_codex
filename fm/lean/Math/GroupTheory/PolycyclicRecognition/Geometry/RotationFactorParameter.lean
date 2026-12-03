@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.RotationFactorProduct
-import group_theory.polycyclic_recognition.algebra.ComplexFactorLocalChart
-import group_theory.polycyclic_recognition.geometry.ManifoldLocalParameter
-import group_theory.polycyclic_recognition.algebra.HomeomorphicParameter
+import GroupTheory.PolycyclicRecognition.Geometry.RotationFactorProduct
+import GroupTheory.PolycyclicRecognition.Algebra.ComplexFactorLocalChart
+import GroupTheory.PolycyclicRecognition.Geometry.ManifoldLocalParameter
+import GroupTheory.PolycyclicRecognition.Algebra.HomeomorphicParameter
 
 namespace OAI
 

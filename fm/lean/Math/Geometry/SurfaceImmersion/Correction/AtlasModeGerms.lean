@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.GlobalOscillatoryModes
-import geometry.surface_immersion.atlas.CoordinateQuadraticExpansion
-import geometry.surface_immersion.atlas.AtlasFiniteCancellation
+import Geometry.SurfaceImmersion.Correction.GlobalOscillatoryModes
+import Geometry.SurfaceImmersion.Atlas.CoordinateQuadraticExpansion
+import Geometry.SurfaceImmersion.Atlas.AtlasFiniteCancellation
 
 namespace OAI
 

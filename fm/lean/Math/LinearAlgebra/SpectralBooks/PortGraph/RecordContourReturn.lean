@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.port_graph.RecordContourReturnForest
-import linear_algebra.spectral_books.port_graph.RecordReplacementContourWord
-import linear_algebra.spectral_books.planar_surgery.PlanarReturnWord
+import LinearAlgebra.SpectralBooks.PortGraph.RecordContourReturnForest
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementContourWord
+import LinearAlgebra.SpectralBooks.PlanarSurgery.PlanarReturnWord
 
 /-! # First return of a numbered record in assembly coordinates
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.affine.IntrinsicComparison
-import algebraic_geometry.picard.poincare_bundle.affine.CechCoordinates
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.IntrinsicComparison
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.CechCoordinates
 
 /-! # Endpoint Transport -/
 

@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.site_tensor.SumDef
+import LinearAlgebra.SpectralBooks.SiteTensor.SumDef
 
 /-! # Direct sums preserve tensor restrictions -/
 

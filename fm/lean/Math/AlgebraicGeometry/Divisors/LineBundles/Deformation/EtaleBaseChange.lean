@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.deformation.Tensor
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.Tensor
 import Mathlib.RingTheory.Etale.Basic
 import Mathlib.RingTheory.Smooth.Flat
 

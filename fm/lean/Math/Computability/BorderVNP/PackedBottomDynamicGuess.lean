@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBottomScalarValue
+import Computability.BorderVNP.PackedBottomScalarValue
 
 /-! # Reindexing original boxes whose report bits depend on their fine wires
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSelectedUniversalOperatorIntegral
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSelectedUniversalOperatorIntegral
 
 namespace OAI
 

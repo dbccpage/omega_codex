@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.CompactRepresentative
+import Analysis.HodgeTheory.Decomposition.CompactRepresentative
 
 /-! # Smooth Representative Support -/
 

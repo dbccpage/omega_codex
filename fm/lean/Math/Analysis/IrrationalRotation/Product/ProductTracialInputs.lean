@@ -1,9 +1,9 @@
-import analysis.irrational_rotation.product.ProductTracialVector
-import analysis.irrational_rotation.spectral.ProductQuasinilpotent
-import analysis.irrational_rotation.spectral.ProductDeterminant
-import analysis.irrational_rotation.spectral.ProductBlockQuasinilpotent
-import analysis.irrational_rotation.analysis.FieldShiftMoments
-import analysis.irrational_rotation.spectral.VectorSpectral
+import Analysis.IrrationalRotation.Product.ProductTracialVector
+import Analysis.IrrationalRotation.Spectral.ProductQuasinilpotent
+import Analysis.IrrationalRotation.Spectral.ProductDeterminant
+import Analysis.IrrationalRotation.Spectral.ProductBlockQuasinilpotent
+import Analysis.IrrationalRotation.Analysis.FieldShiftMoments
+import Analysis.IrrationalRotation.Spectral.VectorSpectral
 
 namespace OAI
 

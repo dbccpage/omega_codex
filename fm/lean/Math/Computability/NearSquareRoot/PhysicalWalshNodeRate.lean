@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshChargesOn
-import computability.near_square_root.PhysicalWalshNodeEntry
-import computability.near_square_root.PhysicalWalshNodeEnvelope
+import Computability.NearSquareRoot.PhysicalWalshChargesOn
+import Computability.NearSquareRoot.PhysicalWalshNodeEntry
+import Computability.NearSquareRoot.PhysicalWalshNodeEnvelope
 
 /-! # Time and visited cells for a recursive selected-bit Walsh piece
 

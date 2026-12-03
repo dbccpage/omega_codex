@@ -1,4 +1,4 @@
-import analysis.backward_intertwiners.WeightSeparation
+import Analysis.BackwardIntertwiners.WeightSeparation
 
 namespace OAI
 

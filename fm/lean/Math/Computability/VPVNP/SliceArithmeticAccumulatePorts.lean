@@ -1,5 +1,5 @@
-import computability.vpvnp.SliceArithmeticCallPorts
-import computability.vpvnp.SliceArithmeticAdd
+import Computability.VPVNP.SliceArithmeticCallPorts
+import Computability.VPVNP.SliceArithmeticAdd
 
 /-!
 # Operand and advice ports of the evaluator's multiply-and-add call

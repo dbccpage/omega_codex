@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.MomentsAssemblyProgram
-import algorithms.subexponential_sat.sqrt_log.MomentsReadoutProgramBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsAssemblyProgram
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsReadoutProgramBounds
 
 namespace OAI.Algorithms
 

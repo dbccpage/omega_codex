@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralAllOrders
-import mathematical_physics.defocusing_nls.spectrum.SpectralHolomorphicAllOrders
-import mathematical_physics.defocusing_nls.certificates.ContinuousHalfLineBound
-import mathematical_physics.defocusing_nls.profile.RadialExteriorAllOrders
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralAllOrders
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHolomorphicAllOrders
+import MathematicalPhysics.DefocusingNLS.Certificates.ContinuousHalfLineBound
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorAllOrders
 
 namespace OAI
 

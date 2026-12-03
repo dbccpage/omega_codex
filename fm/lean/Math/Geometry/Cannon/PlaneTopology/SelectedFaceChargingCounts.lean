@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.plane_topology.PackingNormalizedTileBudget
-import geometry.cannon.modulus.ClippedRadialEnergy
-import geometry.cannon.modulus.PreimageCarrierPostcompose
+import Geometry.Cannon.PlaneTopology.PackingNormalizedTileBudget
+import Geometry.Cannon.Modulus.ClippedRadialEnergy
+import Geometry.Cannon.Modulus.PreimageCarrierPostcompose
 
 namespace OAI
 

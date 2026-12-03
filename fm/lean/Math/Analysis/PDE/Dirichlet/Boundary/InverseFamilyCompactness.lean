@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.boundary.InverseClosedRegularity
+import Analysis.PDE.Dirichlet.Boundary.InverseClosedRegularity
 
 noncomputable section
 open Set Module Filter

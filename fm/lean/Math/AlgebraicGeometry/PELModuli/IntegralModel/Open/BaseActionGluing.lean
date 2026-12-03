@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.open.BaseGroupReflection
-import algebraic_geometry.pel_moduli.integral_model.integral.ActionScheme
+import AlgebraicGeometry.PELModuli.IntegralModel.Open.BaseGroupReflection
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.ActionScheme
 
 /-! # Base Action Gluing -/
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.IdealThetaDecay
+import NumberTheory.CubicMoment.Estimates.IdealThetaDecay
 
 namespace OAI
 

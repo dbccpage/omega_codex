@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.Lifts
-import algebraic_geometry.crystalline.cohomology.PolynomialFunctor
-import algebraic_geometry.crystalline.cohomology.divided.AffineMaps
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.Lifts
+import AlgebraicGeometry.Crystalline.Cohomology.PolynomialFunctor
+import AlgebraicGeometry.Crystalline.Cohomology.Divided.AffineMaps
 
 /-! # Map -/
 

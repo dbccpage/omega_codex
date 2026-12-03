@@ -1,4 +1,4 @@
-import probability.unimodular_percolation.kernel.TraceBounds
+import Probability.UnimodularPercolation.Kernel.TraceBounds
 
 namespace OAI
 

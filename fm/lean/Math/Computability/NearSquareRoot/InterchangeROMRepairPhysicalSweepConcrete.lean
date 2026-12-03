@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalSweepNative
-import computability.near_square_root.InterchangeROMRepairPhysicalMaskNative
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSweepNative
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalMaskNative
 
 /-! # The fully assembled numeric spectral leaf -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.MinimalIdeal
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.StalkCoefficientSupport
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.ModelFirstCycles
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.FieldFiberCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.MinimalIdeal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.StalkCoefficientSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.ModelFirstCycles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.FieldFiberCohomology
 
 /-! # Residue Cycle Support -/
 

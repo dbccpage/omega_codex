@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.planar_patch.TrivalentRoleCoefficients
-import linear_algebra.spectral_books.planar_patch.PlanarPatchEntries
+import LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentRoleCoefficients
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchEntries
 
 /-! # Coefficient contraction on the internal wires of a trivalent tree
 

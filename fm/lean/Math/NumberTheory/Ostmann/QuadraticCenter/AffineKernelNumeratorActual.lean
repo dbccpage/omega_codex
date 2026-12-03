@@ -1,7 +1,7 @@
-import number_theory.ostmann.quadratic_center.AffineKernelNumeratorBasic
-import number_theory.ostmann.quadratic_center.AffineKernelNumeratorScale
-import number_theory.ostmann.quadratic_center.CommonCenterBiasBasic
-import number_theory.ostmann.quadratic_center.KernelCoefficientParameters
+import NumberTheory.Ostmann.QuadraticCenter.AffineKernelNumeratorBasic
+import NumberTheory.Ostmann.QuadraticCenter.AffineKernelNumeratorScale
+import NumberTheory.Ostmann.QuadraticCenter.CommonCenterBiasBasic
+import NumberTheory.Ostmann.QuadraticCenter.KernelCoefficientParameters
 
 namespace OAI
 

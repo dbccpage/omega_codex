@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative_picard.Factor
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FppfSheafRestriction
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RelativePicard.Factor
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FppfSheafRestriction
 
 /-! # Factor Group -/
 

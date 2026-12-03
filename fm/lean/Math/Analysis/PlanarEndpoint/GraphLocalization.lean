@@ -1,9 +1,9 @@
-import analysis.planar_endpoint.Fourier
-import analysis.planar_endpoint.GraphDual
-import analysis.planar_endpoint.GraphScaling
-import analysis.planar_endpoint.SpatialGrid
-import analysis.planar_endpoint.SpatialOrthogonal
-import analysis.planar_endpoint.TimeSeparation
+import Analysis.PlanarEndpoint.Fourier
+import Analysis.PlanarEndpoint.GraphDual
+import Analysis.PlanarEndpoint.GraphScaling
+import Analysis.PlanarEndpoint.SpatialGrid
+import Analysis.PlanarEndpoint.SpatialOrthogonal
+import Analysis.PlanarEndpoint.TimeSeparation
 
 namespace OAI
 

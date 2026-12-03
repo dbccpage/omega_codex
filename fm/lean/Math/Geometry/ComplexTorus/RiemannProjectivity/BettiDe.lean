@@ -1,8 +1,8 @@
-import geometry.complex_torus.riemann_projectivity.TorusCohomology
-import algebraic_topology.de_rham.comparison.Manifold
-import algebraic_topology.de_rham.comparison.SmoothSimplexClass
-import algebraic_topology.cohomology.singular.GlobalSmoothComparison
-import algebraic_geometry.complex_multiplication.CohomologyBaseChange
+import Geometry.ComplexTorus.RiemannProjectivity.TorusCohomology
+import AlgebraicTopology.DeRham.Comparison.Manifold
+import AlgebraicTopology.DeRham.Comparison.SmoothSimplexClass
+import AlgebraicTopology.Cohomology.Singular.GlobalSmoothComparison
+import AlgebraicGeometry.ComplexMultiplication.CohomologyBaseChange
 
 /-! # Betti De -/
 

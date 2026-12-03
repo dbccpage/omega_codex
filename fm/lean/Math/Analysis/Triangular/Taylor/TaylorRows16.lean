@@ -1,4 +1,4 @@
-import analysis.triangular.taylor.TaylorRowsBase
+import Analysis.Triangular.Taylor.TaylorRowsBase
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.rank_graph.CellCount
+import Computability.DirectedFeedback.RankGraph.CellCount
 
 namespace OAI
 

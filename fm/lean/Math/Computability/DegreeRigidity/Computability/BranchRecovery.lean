@@ -1,6 +1,6 @@
-import computability.degree_rigidity.effective.UniformOracle
-import computability.degree_rigidity.computability.RecoverySetup
-import computability.degree_rigidity.representation.Assembly
+import Computability.DegreeRigidity.Effective.UniformOracle
+import Computability.DegreeRigidity.Computability.RecoverySetup
+import Computability.DegreeRigidity.Representation.Assembly
 
 namespace OAI
 

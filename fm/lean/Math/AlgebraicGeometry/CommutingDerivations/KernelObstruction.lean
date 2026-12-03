@@ -1,4 +1,4 @@
-import algebraic_geometry.abhyankar_sathaye.Stabilization
+import AlgebraicGeometry.AbhyankarSathaye.Stabilization
 import Mathlib.Algebra.Polynomial.AlgebraMap
 
 namespace OAI

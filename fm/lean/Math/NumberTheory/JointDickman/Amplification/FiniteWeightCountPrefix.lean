@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.FixedDivisorLogScale
-import number_theory.joint_dickman.amplification.FiniteWeightPhase
+import NumberTheory.JointDickman.Arithmetic.FixedDivisorLogScale
+import NumberTheory.JointDickman.Amplification.FiniteWeightPhase
 
 namespace OAI
 

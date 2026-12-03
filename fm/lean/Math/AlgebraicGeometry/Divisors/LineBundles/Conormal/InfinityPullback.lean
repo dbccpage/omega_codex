@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.augmented.ConormalLocalization
-import algebraic_geometry.divisors.line_bundles.conormal.GradedRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Augmented.ConormalLocalization
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.GradedRestriction
 
 /-! # Infinity Pullback -/
 

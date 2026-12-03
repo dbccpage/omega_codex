@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.open.ComplexConstants
-import algebraic_geometry.sheaf_cohomology.Scalars
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.ComplexConstants
+import AlgebraicGeometry.SheafCohomology.Scalars
 
 /-! # Structure Complex Scalars -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentMatchedPairRecord
+import Hierarchy.DescentMatchedPairRecord
 
 namespace OAI
 /-! # Dense immutable matched rows across the chronological list of whole items -/

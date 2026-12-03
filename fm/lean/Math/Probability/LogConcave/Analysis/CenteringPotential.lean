@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.sampling.ConditionalMeanArray
-import probability.log_concave.dynamics.ActualJointCenteringFlow
-import probability.log_concave.sampling.StationaryTensorVectorRms
+import Probability.LogConcave.Sampling.ConditionalMeanArray
+import Probability.LogConcave.Dynamics.ActualJointCenteringFlow
+import Probability.LogConcave.Sampling.StationaryTensorVectorRms
 
 namespace OAI
 

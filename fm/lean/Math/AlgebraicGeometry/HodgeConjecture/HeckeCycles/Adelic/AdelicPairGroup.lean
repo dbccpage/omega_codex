@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.ProductOperators
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SymplecticProduct
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.ProductOperators
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SymplecticProduct
 import Mathlib.Algebra.Group.Subgroup.Ker
 
 /-! # Adelic Pair Group -/

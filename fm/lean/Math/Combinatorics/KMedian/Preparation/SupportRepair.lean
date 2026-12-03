@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.probability.ProbabilitySupport
-import combinatorics.k_median.preparation.AssignmentRepair
+import Combinatorics.KMedian.Probability.ProbabilitySupport
+import Combinatorics.KMedian.Preparation.AssignmentRepair
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrobeniusTransport
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrobeniusFrameCoordinates
-import algebraic_geometry.crystalline.cohomology.big_crystalline.TwistLiftEvaluation
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrobeniusTransport
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrobeniusFrameCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.TwistLiftEvaluation
 
 /-! # Frobenius Lifted Coordinates -/
 

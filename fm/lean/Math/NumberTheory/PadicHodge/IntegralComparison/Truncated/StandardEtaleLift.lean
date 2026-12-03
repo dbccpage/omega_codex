@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.polynomial.StandardEtaleLift
-import number_theory.padic_hodge.integral_comparison.truncated.Witt
-import number_theory.padic_hodge.integral_comparison.smooth_witt.FrameRing
+import NumberTheory.PadicHodge.IntegralComparison.Polynomial.StandardEtaleLift
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.Witt
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.FrameRing
 
 /-! # Standard Etale Lift -/
 

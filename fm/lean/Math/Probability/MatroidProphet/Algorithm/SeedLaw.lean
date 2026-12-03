@@ -1,5 +1,5 @@
-import probability.matroid_prophet.SeedLaw
-import probability.matroid_prophet.algorithm.Rule
+import Probability.MatroidProphet.SeedLaw
+import Probability.MatroidProphet.Algorithm.Rule
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

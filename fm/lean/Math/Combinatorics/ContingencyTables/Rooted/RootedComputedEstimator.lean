@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.rooted.RootedEstimatorBlockProgram
-import combinatorics.contingency_tables.rooted.RootedCorrectionSampleLaw
-import combinatorics.contingency_tables.rooted.RootedRatioSampleLaw
-import combinatorics.contingency_tables.rooted.RootedEstimatorConfidence
+import Combinatorics.ContingencyTables.Rooted.RootedEstimatorBlockProgram
+import Combinatorics.ContingencyTables.Rooted.RootedCorrectionSampleLaw
+import Combinatorics.ContingencyTables.Rooted.RootedRatioSampleLaw
+import Combinatorics.ContingencyTables.Rooted.RootedEstimatorConfidence
 
 namespace OAI
 

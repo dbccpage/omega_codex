@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteDiagonalCubePlan
-import computability.border_vnp.CubeMeanPacked
-import computability.border_vnp.CubeCommonVolume
+import Computability.BorderVNP.FiniteDiagonalCubePlan
+import Computability.BorderVNP.CubeMeanPacked
+import Computability.BorderVNP.CubeCommonVolume
 
 /-! # The finite-field packet plan produced by the actual native mean-label scan -/
 

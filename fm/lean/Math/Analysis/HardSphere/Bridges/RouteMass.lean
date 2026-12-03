@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.SharedIdentities
+import Analysis.HardSphere.Geometry.SharedIdentities
 
 namespace OAI
 

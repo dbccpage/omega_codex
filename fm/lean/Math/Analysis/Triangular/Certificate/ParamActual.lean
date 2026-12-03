@@ -1,4 +1,4 @@
-import analysis.triangular.certificate.PolytopeInterval
+import Analysis.Triangular.Certificate.PolytopeInterval
 
 namespace OAI
 

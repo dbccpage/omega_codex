@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.de_rham.ScalarImage
-import number_theory.padic_hodge.geometric_comparison.de_rham.ImageComposition
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.ScalarImage
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.ImageComposition
 
 /-! # Constant Scalar -/
 

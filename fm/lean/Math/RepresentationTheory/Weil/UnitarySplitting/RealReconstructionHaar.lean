@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.RealWeylFourier
-import representation_theory.weil.unitary_splitting.WeylAnalysis
+import RepresentationTheory.Weil.UnitarySplitting.RealWeylFourier
+import RepresentationTheory.Weil.UnitarySplitting.WeylAnalysis
 
 /-! # Real Reconstruction Haar -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.sampling.ControlledJointGrid
-import combinatorics.progressions.sampling.JointSamplerProductivity
+import Combinatorics.Progressions.Sampling.ControlledJointGrid
+import Combinatorics.Progressions.Sampling.JointSamplerProductivity
 
 namespace OAI
 

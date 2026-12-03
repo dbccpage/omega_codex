@@ -1,4 +1,4 @@
-import analysis.free_entropy.GUEFreeLaw
+import Analysis.FreeEntropy.GUEFreeLaw
 
 namespace OAI
 

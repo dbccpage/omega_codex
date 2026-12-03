@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingFourierMomentBound
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingFourierMomentBound
 
 namespace OAI
 

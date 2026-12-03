@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingOriginalPatternMean
-import number_theory.ostmann.arithmetic.MovingOriginalWeightRelabel
-import number_theory.ostmann.arithmetic.MovingPatternBulkData
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalPatternMean
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalWeightRelabel
+import NumberTheory.Ostmann.Arithmetic.MovingPatternBulkData
 
 namespace OAI
 

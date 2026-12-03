@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenFramedPacks
-import computability.border_vnp.ShortenCatalogStep
+import Computability.BorderVNP.ShortenFramedPacks
+import Computability.BorderVNP.ShortenCatalogStep
 
 /-!
 # The sampled canonical placements implement the finite iteration pattern

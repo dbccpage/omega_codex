@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPlacedHeaderColumns
-import hierarchy.DescentTerminalPlacedChipInit
+import Hierarchy.DescentTerminalPlacedHeaderColumns
+import Hierarchy.DescentTerminalPlacedChipInit
 
 namespace OAI
 /-! # The physical row and literal arrays at both header instructions -/

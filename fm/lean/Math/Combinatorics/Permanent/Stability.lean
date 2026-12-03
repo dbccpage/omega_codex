@@ -1,4 +1,4 @@
-import combinatorics.permanent.Model
+import Combinatorics.Permanent.Model
 
 namespace OAI
 

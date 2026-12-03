@@ -1,7 +1,7 @@
-import geometry.isometric_immersion.calculus.HessianTransport
-import geometry.isometric_immersion.darboux.ActualDriftCoefficients
-import geometry.isometric_immersion.darboux.DriftTransportAlgebra
-import geometry.isometric_immersion.darboux.DarbouxJet
+import Geometry.IsometricImmersion.Calculus.HessianTransport
+import Geometry.IsometricImmersion.Darboux.ActualDriftCoefficients
+import Geometry.IsometricImmersion.Darboux.DriftTransportAlgebra
+import Geometry.IsometricImmersion.Darboux.DarbouxJet
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.superstring.Periods
+import Computability.Superstring.Periods
 
 namespace OAI
 

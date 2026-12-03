@@ -1,5 +1,5 @@
-import analysis.ancient_flat.regularity.UnitInterpolation
-import analysis.ancient_flat.evolution.DilationDerivatives
+import Analysis.AncientFlat.Regularity.UnitInterpolation
+import Analysis.AncientFlat.Evolution.DilationDerivatives
 
 namespace OAI
 noncomputable section

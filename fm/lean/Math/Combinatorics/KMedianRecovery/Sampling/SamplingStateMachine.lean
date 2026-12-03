@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.geometry.NearestLeafMachine
-import combinatorics.k_median_recovery.recovery.ReferenceBridge
-import combinatorics.k_median_recovery.encoding.RationalMenus
+import Combinatorics.KMedianRecovery.Geometry.NearestLeafMachine
+import Combinatorics.KMedianRecovery.Recovery.ReferenceBridge
+import Combinatorics.KMedianRecovery.Encoding.RationalMenus
 
 namespace OAI
 

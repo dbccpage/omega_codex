@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenRecurrence
+import Computability.BorderVNP.ShortenRecurrence
 
 /-!
 # Uniformizing the coefficients of the finitely many shortening stages

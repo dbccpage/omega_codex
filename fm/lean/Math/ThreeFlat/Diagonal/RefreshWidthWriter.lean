@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshDemandChoice
-import three_flat.diagonal.RefreshSlotRewrite
+import ThreeFlat.Diagonal.RefreshDemandChoice
+import ThreeFlat.Diagonal.RefreshSlotRewrite
 
 namespace OAI
 /-! # Public width descriptor for each numbered refresh output slot -/

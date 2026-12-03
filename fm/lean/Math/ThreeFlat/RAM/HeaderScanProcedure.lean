@@ -1,6 +1,6 @@
-import three_flat.ram.HeaderScan
-import three_flat.ram.PhysicalProcedure
-import three_flat.ram.PhysicalPinsExpr
+import ThreeFlat.RAM.HeaderScan
+import ThreeFlat.RAM.PhysicalProcedure
+import ThreeFlat.RAM.PhysicalPinsExpr
 
 namespace OAI
 /-! # Memory-only stage-header scans and sequential composition -/

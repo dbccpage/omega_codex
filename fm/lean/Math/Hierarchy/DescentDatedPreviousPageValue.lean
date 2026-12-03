@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryRangeHostPadding
-import hierarchy.DescentDatedPreviousHeaderWords
+import Hierarchy.DescentOrdinaryRangeHostPadding
+import Hierarchy.DescentDatedPreviousHeaderWords
 
 namespace OAI
 /-! A real word of the four operand headers or three retained spans at the reached host. -/

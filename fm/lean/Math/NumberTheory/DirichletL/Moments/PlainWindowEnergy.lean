@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.HeckeWindowEnergy
-import number_theory.dirichlet_l.moments.PlainEnergy
+import NumberTheory.DirichletL.Moments.HeckeWindowEnergy
+import NumberTheory.DirichletL.Moments.PlainEnergy
 
 namespace OAI
 

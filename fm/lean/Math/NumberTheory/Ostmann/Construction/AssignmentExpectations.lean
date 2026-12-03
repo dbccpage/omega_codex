@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ActualAmplitude
-import number_theory.ostmann.construction.AssignmentAppend
+import NumberTheory.Ostmann.Construction.ActualAmplitude
+import NumberTheory.Ostmann.Construction.AssignmentAppend
 
 namespace OAI
 

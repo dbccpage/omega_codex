@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.WalkBetweenSupport
-import number_theory.ordinary_correlations.high_trace.WalkVertices
-import number_theory.ordinary_correlations.high_trace.BlockEdges
-import number_theory.ordinary_correlations.high_trace.AllForward
+import NumberTheory.OrdinaryCorrelations.HighTrace.WalkBetweenSupport
+import NumberTheory.OrdinaryCorrelations.HighTrace.WalkVertices
+import NumberTheory.OrdinaryCorrelations.HighTrace.BlockEdges
+import NumberTheory.OrdinaryCorrelations.HighTrace.AllForward
 
 namespace OAI
 

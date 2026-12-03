@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.IntervalSpectrumCoefficients
+import NumberTheory.Jacobsthal.Partitions.IntervalSpectrumCoefficients
 
 namespace OAI
 

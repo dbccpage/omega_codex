@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalCommonMass
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalCommonGates
-import number_theory.dirichlet_l.moments.CommonExceptionalMass
-import number_theory.dirichlet_l.moments.CommonExceptionalGates
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalCommonMass
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalCommonGates
+import NumberTheory.DirichletL.Moments.CommonExceptionalMass
+import NumberTheory.DirichletL.Moments.CommonExceptionalGates
 
 namespace OAI
 

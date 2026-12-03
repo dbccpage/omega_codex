@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.relative.PELParameterUniqueness
-import algebraic_geometry.pel_moduli.integral_model.relative.FixedComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Relative.PELParameterUniqueness
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.FixedComparison
 
 /-! # PEL Parameter Classification -/
 

@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.CoefficientLimit
-import analysis.laughlin.operators.Certificate
+import Analysis.Laughlin.FourBody.CoefficientLimit
+import Analysis.Laughlin.Operators.Certificate
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.L2FourierNaturality
-import analysis.kadison_kastler.FrequencyCovariance
+import Analysis.KadisonKastler.L2FourierNaturality
+import Analysis.KadisonKastler.FrequencyCovariance
 
 namespace OAI
 

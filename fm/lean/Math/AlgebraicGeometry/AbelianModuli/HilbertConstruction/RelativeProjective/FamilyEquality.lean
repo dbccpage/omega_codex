@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.Pullbacks
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.AffineCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.OpenEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.Pullbacks
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.AffineCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.OpenEquality
 
 /-! # Family Equality -/
 

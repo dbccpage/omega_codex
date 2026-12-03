@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.FinePatchAtlas
-import group_theory.simple_amenable.random_fields.UniformThresholdCDF
-import group_theory.simple_amenable.arithmetic.UniformLatticeRiemann
-import group_theory.simple_amenable.polygon_geometry.DirectionStripCounts
+import GroupTheory.SimpleAmenable.PolygonGeometry.FinePatchAtlas
+import GroupTheory.SimpleAmenable.RandomFields.UniformThresholdCDF
+import GroupTheory.SimpleAmenable.Arithmetic.UniformLatticeRiemann
+import GroupTheory.SimpleAmenable.PolygonGeometry.DirectionStripCounts
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import hierarchy.TaggedWireWideSocketDirectory
-import hierarchy.ProtocolRAMCoreRouteImage
-import hierarchy.ProtocolRAMCoreCatalogueSpace
-import hierarchy.ProbePublicStageCount
-import hierarchy.TaggedWireAlignedSlots
+import Hierarchy.TaggedWireWideSocketDirectory
+import Hierarchy.ProtocolRAMCoreRouteImage
+import Hierarchy.ProtocolRAMCoreCatalogueSpace
+import Hierarchy.ProbePublicStageCount
+import Hierarchy.TaggedWireAlignedSlots
 
 namespace OAI
 /-! # Numerical group and slot addresses in the original wide paid directory -/

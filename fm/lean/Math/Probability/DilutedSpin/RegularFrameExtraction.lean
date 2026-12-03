@@ -1,4 +1,4 @@
-import probability.diluted_spin.RegularPhysicalShift
+import Probability.DilutedSpin.RegularPhysicalShift
 
 namespace OAI
 

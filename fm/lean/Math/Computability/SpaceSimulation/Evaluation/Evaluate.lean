@@ -1,5 +1,5 @@
-import computability.space_simulation.evaluation.Next
-import computability.space_simulation.evaluation.Schedule
+import Computability.SpaceSimulation.Evaluation.Next
+import Computability.SpaceSimulation.Evaluation.Schedule
 
 namespace OAI
 

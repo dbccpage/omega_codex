@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.CrosscapPairCoordinates
+import Geometry.SurfaceImmersion.Whitney.CrosscapPairCoordinates
 
 namespace OAI
 

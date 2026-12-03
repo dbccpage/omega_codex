@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.pulled.MultiplicationUnits
-import algebraic_geometry.picard.poincare_bundle.poincare.ScalarLineIso
-import algebraic_geometry.picard.poincare_bundle.biextension.OriginNormalization
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PulledMultiplicationUnits
+import AlgebraicGeometry.Picard.PoincareBundle.Pulled.MultiplicationUnits
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.ScalarLineIso
+import AlgebraicGeometry.Picard.PoincareBundle.Biextension.OriginNormalization
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PulledMultiplicationUnits
 
 /-! # Scalar Product Iso -/
 

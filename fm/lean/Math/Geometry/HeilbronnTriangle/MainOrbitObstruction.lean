@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.MainResidueSystem
-import geometry.heilbronn_triangle.OrbitSampling
-import geometry.heilbronn_triangle.LiftedBadEvent
+import Geometry.HeilbronnTriangle.MainResidueSystem
+import Geometry.HeilbronnTriangle.OrbitSampling
+import Geometry.HeilbronnTriangle.LiftedBadEvent
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.ModFiveLogGrowth
+import NumberTheory.TwoPointCorrelations.ModFiveLogGrowth
 
 namespace OAI
 

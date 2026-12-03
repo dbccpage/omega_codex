@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.repetition.SelectedMarginal
+import Computability.VertexCover.Repetition.SelectedMarginal
 
 namespace OAI
 

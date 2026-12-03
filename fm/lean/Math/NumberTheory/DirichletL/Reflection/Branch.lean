@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.Brackets
+import NumberTheory.DirichletL.Reflection.Brackets
 
 namespace OAI
 

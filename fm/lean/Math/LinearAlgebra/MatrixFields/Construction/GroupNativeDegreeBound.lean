@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.entropy.GroupProjectedEntropy
+import LinearAlgebra.MatrixFields.Entropy.GroupProjectedEntropy
 
 namespace OAI
 

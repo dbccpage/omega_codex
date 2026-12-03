@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.HeadSumSpace
-import algorithms.subexponential_sat.sqrt_log_space.HighQuerySpace
-import algorithms.subexponential_sat.sqrt_log_space.HeadSumAssembly
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadSumSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQuerySpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadSumAssembly
 
 /-! Prefix bounds for the concrete accepted-head assignment path. Every local
 physical cap is independent of the retained caller envelope. -/

@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.storage.ScalarJoinOneCells
-import combinatorics.low_space_subset_sum.storage.BudgetedOuterCells
-import combinatorics.low_space_subset_sum.search.BudgetedTieOuter
+import Combinatorics.LowSpaceSubsetSum.Storage.ScalarJoinOneCells
+import Combinatorics.LowSpaceSubsetSum.Storage.BudgetedOuterCells
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedTieOuter
 
 namespace OAI
 

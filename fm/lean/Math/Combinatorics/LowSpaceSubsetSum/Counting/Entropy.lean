@@ -2,7 +2,7 @@ import Mathlib.Analysis.SpecialFunctions.BinaryEntropy
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Tactic
-import probability.trace_reconstruction.Binomial
+import Probability.TraceReconstruction.Binomial
 
 namespace OAI
 

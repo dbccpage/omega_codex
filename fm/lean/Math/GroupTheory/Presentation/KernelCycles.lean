@@ -1,5 +1,5 @@
-import topology.eilenberg_ganea.PresentationAlignment
-import algebraic_topology.cubical.PathChains
+import Topology.EilenbergGanea.PresentationAlignment
+import AlgebraicTopology.Cubical.PathChains
 import Mathlib.GroupTheory.Abelianization.Defs
 import Mathlib.GroupTheory.FreeGroup.IsFreeGroup
 

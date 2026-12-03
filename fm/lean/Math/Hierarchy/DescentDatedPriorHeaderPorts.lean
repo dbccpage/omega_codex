@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedPriorHeaderReceipt
+import Hierarchy.DescentDatedPriorHeaderReceipt
 
 namespace OAI
 /-! Shared prior geometry windows remain usable at each later physical

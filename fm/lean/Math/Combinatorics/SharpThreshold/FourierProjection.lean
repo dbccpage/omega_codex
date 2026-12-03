@@ -1,7 +1,7 @@
-import combinatorics.sharp_threshold.FourierOrthogonality
-import combinatorics.sharp_threshold.ProjectionIdentities
-import combinatorics.sharp_threshold.LowDegreeL4
-import combinatorics.sharp_threshold.ProjectionNorm
+import Combinatorics.SharpThreshold.FourierOrthogonality
+import Combinatorics.SharpThreshold.ProjectionIdentities
+import Combinatorics.SharpThreshold.LowDegreeL4
+import Combinatorics.SharpThreshold.ProjectionNorm
 
 namespace OAI
 

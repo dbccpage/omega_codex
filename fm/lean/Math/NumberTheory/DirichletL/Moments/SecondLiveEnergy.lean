@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SecondSectorEnergy
-import number_theory.dirichlet_l.moments.SecondSourceMask
+import NumberTheory.DirichletL.Moments.SecondSectorEnergy
+import NumberTheory.DirichletL.Moments.SecondSourceMask
 
 namespace OAI
 

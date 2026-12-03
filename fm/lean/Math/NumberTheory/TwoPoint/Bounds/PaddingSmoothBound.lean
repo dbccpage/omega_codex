@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.PaddingSmoothMass
+import NumberTheory.TwoPoint.Bounds.PaddingSmoothMass
 import Mathlib.Analysis.PSeries
 
 namespace OAI

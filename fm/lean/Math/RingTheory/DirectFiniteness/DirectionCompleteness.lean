@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.ChosenCriterion
+import RingTheory.DirectFiniteness.ChosenCriterion
 
 namespace OAI
 

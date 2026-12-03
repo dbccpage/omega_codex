@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.ExteriorHomeomorphGerm
+import Analysis.CircleDomains.Topology.ExteriorHomeomorphGerm
 
 namespace OAI
 

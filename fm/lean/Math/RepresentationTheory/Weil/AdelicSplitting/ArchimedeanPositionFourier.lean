@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.ArchimedeanPositionPairing
-import representation_theory.weil.adelic_splitting.LatticePoisson
-import representation_theory.weil.adelic_splitting.TestFamilyAction
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanPositionPairing
+import RepresentationTheory.Weil.AdelicSplitting.LatticePoisson
+import RepresentationTheory.Weil.AdelicSplitting.TestFamilyAction
 import Mathlib.MeasureTheory.Integral.Pi
 
 /-! # Archimedean Position Fourier -/

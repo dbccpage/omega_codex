@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalIssuedPrivateCount
-import hierarchy.DescentTerminalMaskAllocation
+import Hierarchy.DescentTerminalIssuedPrivateCount
+import Hierarchy.DescentTerminalMaskAllocation
 
 namespace OAI
 /-! # Reading the installed private-count word in the actual restricted terminal scalar record -/

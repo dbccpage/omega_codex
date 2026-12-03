@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.SuffixFactorization
-import number_theory.totient_asymptotic.CollisionAlgebra
+import NumberTheory.TotientAsymptotic.SuffixFactorization
+import NumberTheory.TotientAsymptotic.CollisionAlgebra
 
 namespace OAI
 

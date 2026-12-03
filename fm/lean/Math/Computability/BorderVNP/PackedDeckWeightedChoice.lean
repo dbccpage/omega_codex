@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedDeckMean
-import computability.border_vnp.PackedDeckCandidateBounds
+import Computability.BorderVNP.PackedDeckMean
+import Computability.BorderVNP.PackedDeckCandidateBounds
 
 /-!
 # Finite motion choice with its actual rational mean

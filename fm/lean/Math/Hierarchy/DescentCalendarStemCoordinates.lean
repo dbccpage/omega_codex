@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalResetSceneInputs
-import hierarchy.DescentPhysicalStemOperand
-import hierarchy.DescentResetTrunkOperand
+import Hierarchy.DescentPhysicalResetSceneInputs
+import Hierarchy.DescentPhysicalStemOperand
+import Hierarchy.DescentResetTrunkOperand
 
 namespace OAI
 /-! # Transport of the published signed stem rows to the named reset date -/

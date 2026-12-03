@@ -1,6 +1,6 @@
 import PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Gamma.DigammaSeries
-import number_theory.ostmann.zero_density.GammaRealLogDerivative
-import number_theory.ostmann.zero_density.CharacterGammaRealBound
+import NumberTheory.Ostmann.ZeroDensity.GammaRealLogDerivative
+import NumberTheory.Ostmann.ZeroDensity.CharacterGammaRealBound
 
 namespace OAI
 

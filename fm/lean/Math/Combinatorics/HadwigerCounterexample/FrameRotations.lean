@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.FreeBlockLinearAction
+import Combinatorics.HadwigerCounterexample.FreeBlockLinearAction
 
 namespace OAI
 

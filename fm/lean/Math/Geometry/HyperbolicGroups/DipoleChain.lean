@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.DipoleRemove
-import geometry.hyperbolic_groups.QuotientSum
+import Geometry.HyperbolicGroups.DipoleRemove
+import Geometry.HyperbolicGroups.QuotientSum
 
 namespace OAI
 

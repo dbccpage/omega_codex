@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.SampledConvergence
+import Analysis.TriangularHilbert.SampledConvergence
 
 namespace OAI
 

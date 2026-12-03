@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.MonoidCoefficientLinear
-import group_theory.polycyclic_recognition.algebra.MonoidTensorCoordinates
-import group_theory.polycyclic_recognition.algebra.RationalWordCoproduct
+import GroupTheory.PolycyclicRecognition.Algebra.MonoidCoefficientLinear
+import GroupTheory.PolycyclicRecognition.Algebra.MonoidTensorCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.RationalWordCoproduct
 
 namespace OAI
 

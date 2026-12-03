@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryGiantWeightedPriorReplacementSamples
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantWeightedPriorReplacementSamples
 
 namespace OAI
 

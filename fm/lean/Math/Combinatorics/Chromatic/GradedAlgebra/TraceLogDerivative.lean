@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.PowerSeriesSplitLeading
-import combinatorics.chromatic.graded_algebra.NoncommSeriesCalculus
+import Combinatorics.Chromatic.GradedAlgebra.PowerSeriesSplitLeading
+import Combinatorics.Chromatic.GradedAlgebra.NoncommSeriesCalculus
 
 namespace OAI
 

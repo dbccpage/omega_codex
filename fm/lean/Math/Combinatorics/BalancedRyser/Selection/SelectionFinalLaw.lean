@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.selection.SelectionState
-import combinatorics.balanced_ryser.selection.SelectionTailCompletion
+import Combinatorics.BalancedRyser.Selection.SelectionState
+import Combinatorics.BalancedRyser.Selection.SelectionTailCompletion
 
 namespace OAI
 

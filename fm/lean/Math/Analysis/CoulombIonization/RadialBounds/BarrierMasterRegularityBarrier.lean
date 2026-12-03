@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.BoundedDensityPotential
-import analysis.coulomb_ionization.ionization.MasterJointPosterior
-import analysis.coulomb_ionization.radial_bounds.Average
+import Analysis.CoulombIonization.Variational.BoundedDensityPotential
+import Analysis.CoulombIonization.Ionization.MasterJointPosterior
+import Analysis.CoulombIonization.RadialBounds.Average
 
 namespace OAI
 

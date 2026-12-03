@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.LocalUniformity
+import NumberTheory.Ostmann.Preliminaries.LocalUniformity
 
 namespace OAI
 

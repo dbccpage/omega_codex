@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.section.Cup
-import algebraic_geometry.cycle_class.thom.section.Principal
-import algebraic_geometry.cycle_class.thom.affine.SectionFunction
-import algebraic_geometry.cycle_class.thom.affine.NormalizationSection
-import algebraic_geometry.cycle_class.thom.open.SupportTransport
+import AlgebraicGeometry.CycleClass.Thom.Section.Cup
+import AlgebraicGeometry.CycleClass.Thom.Section.Principal
+import AlgebraicGeometry.CycleClass.Thom.Affine.SectionFunction
+import AlgebraicGeometry.CycleClass.Thom.Affine.NormalizationSection
+import AlgebraicGeometry.CycleClass.Thom.Open.SupportTransport
 
 /-! # Cup Principal Local -/
 

@@ -1,5 +1,5 @@
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.Variants
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Variants
 import Mathlib.NumberTheory.NumberField.CMField
 import Mathlib.LinearAlgebra.TensorProduct.Tower
 

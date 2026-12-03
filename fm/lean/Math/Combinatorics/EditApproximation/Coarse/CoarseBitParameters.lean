@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.coarse.CoarseLevelMagnitude
+import Combinatorics.EditApproximation.Coarse.CoarseLevelMagnitude
 
 namespace OAI
 

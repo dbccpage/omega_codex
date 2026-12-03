@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.MovingSelectedInitialAmplitudeEnergy
-import number_theory.ostmann.arithmetic.MovingOriginalLeafMultiplier
-import number_theory.ostmann.construction.InitialMovingHarmonicCost
-import number_theory.ostmann.construction.SmoothGiantActiveSupport
+import NumberTheory.Ostmann.Arithmetic.MovingSelectedInitialAmplitudeEnergy
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalLeafMultiplier
+import NumberTheory.Ostmann.Construction.InitialMovingHarmonicCost
+import NumberTheory.Ostmann.Construction.SmoothGiantActiveSupport
 
 namespace OAI
 

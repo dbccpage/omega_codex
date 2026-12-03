@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshCompileBank
-import computability.near_square_root.PhysicalWalshNodeEntry
+import Computability.NearSquareRoot.PhysicalWalshCompileBank
+import Computability.NearSquareRoot.PhysicalWalshNodeEntry
 
 /-! # A fixed entry command for the compiled recursive Walsh family
 

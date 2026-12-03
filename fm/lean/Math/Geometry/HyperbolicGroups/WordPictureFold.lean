@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.BoundaryEraseList
-import geometry.hyperbolic_groups.WordPictureExist
+import Geometry.HyperbolicGroups.BoundaryEraseList
+import Geometry.HyperbolicGroups.WordPictureExist
 
 namespace OAI
 

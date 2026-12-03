@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ProjectedPacketRows
+import MeasureTheory.Falconer.Estimates.ProjectedPacketRows
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionBoundedWalkProgram
-import combinatorics.contingency_tables.counting.CompanionMetropolisWordSemantics
-import combinatorics.contingency_tables.machines.FiniteEncodedHistory
+import Combinatorics.ContingencyTables.Counting.CompanionBoundedWalkProgram
+import Combinatorics.ContingencyTables.Counting.CompanionMetropolisWordSemantics
+import Combinatorics.ContingencyTables.Machines.FiniteEncodedHistory
 
 namespace OAI
 

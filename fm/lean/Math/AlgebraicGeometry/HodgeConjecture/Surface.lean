@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.Cm
-import algebraic_geometry.hodge_conjecture.FundamentalComparison
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Cm
+import AlgebraicGeometry.HodgeConjecture.FundamentalComparison
 
 /-! # Surface -/
 

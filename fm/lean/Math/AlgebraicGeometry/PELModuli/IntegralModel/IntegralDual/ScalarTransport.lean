@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_dual.Point
-import algebraic_geometry.pel_moduli.integral_model.integral_added.ScalarChange
-import algebraic_geometry.pel_moduli.integral_model.family.PointScalarTransport
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralDual.Point
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.ScalarChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Family.PointScalarTransport
 
 /-! # Scalar Transport -/
 

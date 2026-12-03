@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveVirtualPairPreludeCharge
-import computability.vpvnp.PairTerminalPackedReplay
+import Computability.VPVNP.LiveVirtualPairPreludeCharge
+import Computability.VPVNP.PairTerminalPackedReplay
 
 /-! # Preserving every low address on the actual terminal setup reports -/
 

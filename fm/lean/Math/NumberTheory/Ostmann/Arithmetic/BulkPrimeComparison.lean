@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkSmoothRootCuts
-import number_theory.ostmann.construction.PrimeLogGrid
+import NumberTheory.Ostmann.Arithmetic.BulkSmoothRootCuts
+import NumberTheory.Ostmann.Construction.PrimeLogGrid
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.einstein_four.FlowVariationalExistence
+import Geometry.EinsteinFour.FlowVariationalExistence
 
 namespace OAI
 

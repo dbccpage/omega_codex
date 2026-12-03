@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMLocalRun
-import computability.vpvnp.RAMSuccessor
+import Computability.VPVNP.RAMLocalRun
+import Computability.VPVNP.RAMSuccessor
 
 /-!
 # Streaming the private choices of a site

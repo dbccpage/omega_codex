@@ -1,5 +1,5 @@
-import geometry.conjugate_points.Metric
-import geometry.conjugate_points.Cometric
+import Geometry.ConjugatePoints.Metric
+import Geometry.ConjugatePoints.Cometric
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveProgramCompressedPair
-import computability.vpvnp.LiveLayoutWordFit
+import Computability.VPVNP.LiveProgramCompressedPair
+import Computability.VPVNP.LiveLayoutWordFit
 
 /-!
 # Cursor startup inputs in the live pair ABI

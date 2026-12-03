@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.reference.ModuliPoints
-import algebraic_geometry.abelian_scheme.tate_comparison.IsogenyQuotientFibers
-import algebraic_geometry.abelian_scheme.tate_comparison.CorrespondencePointBaseChange
+import RepresentationTheory.Theta.Geometric.Reference.ModuliPoints
+import AlgebraicGeometry.AbelianScheme.TateComparison.IsogenyQuotientFibers
+import AlgebraicGeometry.AbelianScheme.TateComparison.CorrespondencePointBaseChange
 
 /-! # Generic PEL Family -/
 

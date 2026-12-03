@@ -1,7 +1,7 @@
-import number_theory.duke_prime_degree.geometry.CompactPhysicalRectangles
-import number_theory.duke_prime_degree.geometry.FactorSliceFreeness
-import number_theory.duke_prime_degree.geometry.PhysicalPrefixBox
-import number_theory.duke_prime_degree.geometry.PhysicalIndependentBoxes
+import NumberTheory.DukePrimeDegree.Geometry.CompactPhysicalRectangles
+import NumberTheory.DukePrimeDegree.Geometry.FactorSliceFreeness
+import NumberTheory.DukePrimeDegree.Geometry.PhysicalPrefixBox
+import NumberTheory.DukePrimeDegree.Geometry.PhysicalIndependentBoxes
 
 namespace OAI
 

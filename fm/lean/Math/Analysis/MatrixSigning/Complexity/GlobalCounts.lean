@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.complexity.NaturalPolynomial
-import analysis.matrix_signing.optimization.Transition
-import analysis.matrix_signing.optimization.UpperIndex
-import analysis.matrix_signing.potential.PenaltyParameter
+import Analysis.MatrixSigning.Complexity.NaturalPolynomial
+import Analysis.MatrixSigning.Optimization.Transition
+import Analysis.MatrixSigning.Optimization.UpperIndex
+import Analysis.MatrixSigning.Potential.PenaltyParameter
 
 namespace OAI
 

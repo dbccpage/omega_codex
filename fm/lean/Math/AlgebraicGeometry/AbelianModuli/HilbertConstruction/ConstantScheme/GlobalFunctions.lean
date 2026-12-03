@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant_scheme.Translations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConstantScheme.Translations
 import Mathlib.AlgebraicGeometry.GammaSpecAdjunction
 import Mathlib.CategoryTheory.Limits.Shapes.Opposites.Products
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products

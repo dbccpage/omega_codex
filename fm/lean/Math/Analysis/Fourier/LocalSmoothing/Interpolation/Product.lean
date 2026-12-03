@@ -1,5 +1,5 @@
-import analysis.fourier.local_smoothing.interpolation.Scale
-import analysis.fourier.local_smoothing.L2
+import Analysis.Fourier.LocalSmoothing.Interpolation.Scale
+import Analysis.Fourier.LocalSmoothing.L2
 
 open OAI.Analysis.Fourier.Wave
 

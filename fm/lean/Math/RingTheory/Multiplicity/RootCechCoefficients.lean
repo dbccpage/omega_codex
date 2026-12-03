@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.RootCechProjective
+import RingTheory.Multiplicity.RootCechProjective
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.k_median.programs.UnitRepresentativeProgram
-import combinatorics.k_median.programs.NearestListProgram
-import combinatorics.k_median.programs.OriginalMaskProgram
-import combinatorics.k_median.programs.SplitListProgram
-import combinatorics.k_median.geometry.RationalFractionalInput
+import Combinatorics.KMedian.Programs.UnitRepresentativeProgram
+import Combinatorics.KMedian.Programs.NearestListProgram
+import Combinatorics.KMedian.Programs.OriginalMaskProgram
+import Combinatorics.KMedian.Programs.SplitListProgram
+import Combinatorics.KMedian.Geometry.RationalFractionalInput
 
 namespace OAI
 

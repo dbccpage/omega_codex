@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.geometry.CurveModelGenericPoint
-import number_theory.pi_exponent.geometry.CurveModelInfinityGenericPoint
-import number_theory.pi_exponent.geometry.CurveModelPlaces
+import NumberTheory.PiExponent.Geometry.CurveModelGenericPoint
+import NumberTheory.PiExponent.Geometry.CurveModelInfinityGenericPoint
+import NumberTheory.PiExponent.Geometry.CurveModelPlaces
 
 namespace OAI
 

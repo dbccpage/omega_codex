@@ -1,4 +1,4 @@
-import linear_algebra.circulant_hadamard.LocalizationMaps
+import LinearAlgebra.CirculantHadamard.LocalizationMaps
 import Mathlib.RingTheory.IntegralClosure.Algebra.Basic
 import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 import Mathlib.Algebra.CharP.Two

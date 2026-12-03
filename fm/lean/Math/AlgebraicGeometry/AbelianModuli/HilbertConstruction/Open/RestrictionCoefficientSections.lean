@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.ModulePresheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.ModulePresheaf
 
 /-! # Restriction Coefficient Sections -/
 

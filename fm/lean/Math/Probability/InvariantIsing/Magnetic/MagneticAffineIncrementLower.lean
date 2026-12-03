@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.OffsetAffineSubsequenceTrial
-import probability.invariant_ising.magnetic.MagneticTrialBarrier
+import Probability.InvariantIsing.Cavity.OffsetAffineSubsequenceTrial
+import Probability.InvariantIsing.Magnetic.MagneticTrialBarrier
 
 namespace OAI
 

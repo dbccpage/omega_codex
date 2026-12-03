@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPublishedOriginalCut
-import computability.border_vnp.DiagonalSourceLookupWords
+import Computability.BorderVNP.DiagonalPublishedOriginalCut
+import Computability.BorderVNP.DiagonalSourceLookupWords
 
 /-! # Simultaneous owned header, reader and source lookup on the selected public return -/
 

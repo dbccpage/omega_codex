@@ -1,5 +1,5 @@
-import computability.perfect_completeness.algebra.CanonicalMatrixTable
-import computability.perfect_completeness.decoding.TwoResponseCollisionLemmas
+import Computability.PerfectCompleteness.Algebra.CanonicalMatrixTable
+import Computability.PerfectCompleteness.Decoding.TwoResponseCollisionLemmas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryPhysicalContinuationWork
-import combinatorics.edit_approximation.binary.BinaryPreparedListBounds
+import Combinatorics.EditApproximation.Binary.BinaryPhysicalContinuationWork
+import Combinatorics.EditApproximation.Binary.BinaryPreparedListBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.comparison.LabelMoment
+import Analysis.HardSphere.Comparison.LabelMoment
 
 namespace OAI
 

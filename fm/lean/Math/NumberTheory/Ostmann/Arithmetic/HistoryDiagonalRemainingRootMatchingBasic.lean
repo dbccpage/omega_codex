@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryDiagonalCorrectedOriginalMeanEnergyBasic
-import number_theory.ostmann.arithmetic.HistoryPairBulkCoordinatesPermutation
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalCorrectedOriginalMeanEnergyBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryPairBulkCoordinatesPermutation
 
 namespace OAI
 

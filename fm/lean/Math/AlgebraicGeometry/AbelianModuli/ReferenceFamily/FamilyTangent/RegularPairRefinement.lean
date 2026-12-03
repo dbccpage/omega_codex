@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.CommonOpenRegularDifference
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.Refinement
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.CommonOpenRegularDifference
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.Refinement
 
 /-! # Regular Pair Refinement -/
 

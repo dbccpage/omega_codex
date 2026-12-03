@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.PhysicalRectangleKernel
-import number_theory.duke_prime_degree.geometry.FactorAtSample
+import NumberTheory.DukePrimeDegree.Geometry.PhysicalRectangleKernel
+import NumberTheory.DukePrimeDegree.Geometry.FactorAtSample
 
 namespace OAI
 

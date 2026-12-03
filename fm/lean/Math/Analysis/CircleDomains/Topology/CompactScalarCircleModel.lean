@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CompactScalarCircleModelData
-import analysis.circle_domains.transfer.PointDustModels
+import Analysis.CircleDomains.Topology.CompactScalarCircleModelData
+import Analysis.CircleDomains.Transfer.PointDustModels
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.CompactFamilyAverages
+import Analysis.BoundedHochschild.CompactFamilyAverages
 
 namespace OAI
 

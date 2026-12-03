@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.shooting.FuchsianParametric
+import MathematicalPhysics.Transonic.Shooting.FuchsianParametric
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.harmonic.HarmonicFunctionSpace
-import probability.critical_percolation.growth.WordLengthGeometry
-import probability.critical_percolation.harmonic.CayleyPoincare
-import probability.critical_percolation.harmonic.HarmonicEnergy
+import Probability.CriticalPercolation.Harmonic.HarmonicFunctionSpace
+import Probability.CriticalPercolation.Growth.WordLengthGeometry
+import Probability.CriticalPercolation.Harmonic.CayleyPoincare
+import Probability.CriticalPercolation.Harmonic.HarmonicEnergy
 
 namespace OAI
 

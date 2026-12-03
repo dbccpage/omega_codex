@@ -1,4 +1,4 @@
-import analysis.o_infinity.CompressionTransfer
+import Analysis.OInfinity.CompressionTransfer
 
 namespace OAI
 

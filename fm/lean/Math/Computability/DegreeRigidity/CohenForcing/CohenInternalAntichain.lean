@@ -1,4 +1,4 @@
-import computability.degree_rigidity.cohen_forcing.CohenAntichainSequence
+import Computability.DegreeRigidity.CohenForcing.CohenAntichainSequence
 
 namespace OAI
 

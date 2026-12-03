@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.GeometricCycleClass
-import algebraic_topology.de_rham.comparison.ProjectiveDegreeBounds
+import AlgebraicTopology.DeRham.Comparison.GeometricCycleClass
+import AlgebraicTopology.DeRham.Comparison.ProjectiveDegreeBounds
 
 /-! # Geometric Classes -/
 

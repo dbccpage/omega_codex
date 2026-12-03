@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.SemidirectPolynomialCurves
-import group_theory.polycyclic_recognition.geometry.SemidirectAxisExponential
-import group_theory.polycyclic_recognition.algebra.CoordinateMatrixRepresentation
-import group_theory.polycyclic_recognition.algebra.NilpotentMatrixSpanning
+import GroupTheory.PolycyclicRecognition.Geometry.SemidirectPolynomialCurves
+import GroupTheory.PolycyclicRecognition.Geometry.SemidirectAxisExponential
+import GroupTheory.PolycyclicRecognition.Algebra.CoordinateMatrixRepresentation
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentMatrixSpanning
 
 namespace OAI
 

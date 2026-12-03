@@ -1,6 +1,6 @@
-import hierarchy.DescentFallbackSocketCases
-import hierarchy.DescentMeasuredTreeSocketReply
-import hierarchy.DescentMeasuredTreeRange
+import Hierarchy.DescentFallbackSocketCases
+import Hierarchy.DescentMeasuredTreeSocketReply
+import Hierarchy.DescentMeasuredTreeRange
 
 namespace OAI
 /-! Original reset-tree gate keys at every measured row and every flattened p-word. -/

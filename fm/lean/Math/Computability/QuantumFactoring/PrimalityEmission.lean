@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.NetworkModularPowerEmission
-import computability.quantum_factoring.CyclicTestEmission
-import computability.quantum_factoring.RootCircuitEmission
+import Computability.QuantumFactoring.NetworkModularPowerEmission
+import Computability.QuantumFactoring.CyclicTestEmission
+import Computability.QuantumFactoring.RootCircuitEmission
 
 namespace OAI
 

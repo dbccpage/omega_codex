@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.SourceQuotient
+import NumberTheory.DirichletL.Eisenstein.SourceQuotient
 
 namespace OAI
 

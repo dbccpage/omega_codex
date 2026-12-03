@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.complete.CompleteComparison
+import Algebra.AuslanderReiten.Complete.CompleteComparison
 import Mathlib.Algebra.Module.Injective
 import Mathlib.LinearAlgebra.Isomorphisms
 

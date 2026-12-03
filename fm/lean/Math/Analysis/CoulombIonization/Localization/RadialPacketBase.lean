@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.DiffuseSeed
+import Analysis.CoulombIonization.Variational.DiffuseSeed
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.NativeComparisonProjections
-import combinatorics.progressions.polynomial.RealComparisonPolynomialProjections
+import Combinatorics.Progressions.Linear.NativeComparisonProjections
+import Combinatorics.Progressions.Polynomial.RealComparisonPolynomialProjections
 
 namespace OAI
 

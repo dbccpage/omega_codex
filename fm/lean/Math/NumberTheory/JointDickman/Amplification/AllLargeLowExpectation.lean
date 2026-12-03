@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.LowCardinalityPartition
-import number_theory.joint_dickman.amplification.LowAlternativeExpectation
+import NumberTheory.JointDickman.Amplification.LowCardinalityPartition
+import NumberTheory.JointDickman.Amplification.LowAlternativeExpectation
 
 namespace OAI
 

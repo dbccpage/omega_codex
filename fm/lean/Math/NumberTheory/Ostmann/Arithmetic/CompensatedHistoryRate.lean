@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.CompensatedHistoryEnergy
-import number_theory.ostmann.arithmetic.HarmonicHistoryRates
+import NumberTheory.Ostmann.Arithmetic.CompensatedHistoryEnergy
+import NumberTheory.Ostmann.Arithmetic.HarmonicHistoryRates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.transonic.shooting.SourceNoReturn
-import mathematical_physics.transonic.shooting.AxisFamilyContinuation
+import MathematicalPhysics.Transonic.Shooting.SourceNoReturn
+import MathematicalPhysics.Transonic.Shooting.AxisFamilyContinuation
 
 namespace OAI
 

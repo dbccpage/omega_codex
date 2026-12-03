@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.process.RelativeCopyNoiseFirst
+import Combinatorics.TriangleRemoval.Process.RelativeCopyNoiseFirst
 
 namespace OAI
 

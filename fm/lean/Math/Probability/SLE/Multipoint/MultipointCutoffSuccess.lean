@@ -1,4 +1,4 @@
-import probability.sle.multipoint.MultipointLocalizedState
+import Probability.SLE.Multipoint.MultipointLocalizedState
 
 namespace OAI
 

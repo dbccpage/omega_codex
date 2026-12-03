@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMBinaryHeader
+import Computability.NearSquareRoot.InterchangeROMBinaryHeader
 
 /-! # Charging halo adapter tasks to the compact binary header -/
 

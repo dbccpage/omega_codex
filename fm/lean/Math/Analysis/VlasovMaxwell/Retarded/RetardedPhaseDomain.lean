@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.regularity.EnergyBump
-import analysis.vlasov_maxwell.flow.WithinFlow
+import Analysis.VlasovMaxwell.Regularity.EnergyBump
+import Analysis.VlasovMaxwell.Flow.WithinFlow
 
 namespace OAI
 

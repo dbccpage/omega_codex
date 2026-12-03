@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedPriorHeaderPaths
-import hierarchy.DescentOrdinaryRankBanks
+import Hierarchy.DescentDatedPriorHeaderPaths
+import Hierarchy.DescentOrdinaryRankBanks
 
 namespace OAI
 /-! A single measured prior adjacency gives all of the original signed

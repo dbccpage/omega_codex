@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.intrinsic_frame.TorusMap
-import arithmetic_geometry.descent.cm_variety.IntrinsicDerivativeConjugation
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.Torsion
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.TorusMap
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicDerivativeConjugation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.Torsion
 
 /-! # Presented Tangents -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.component.Action
-import algebraic_geometry.intersection_theory.projection_formula.DegreeCast
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Component.Action
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.DegreeCast
 
 /-! # Chow Zero -/
 

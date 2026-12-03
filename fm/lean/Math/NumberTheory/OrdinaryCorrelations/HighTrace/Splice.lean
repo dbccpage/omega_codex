@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.Unselected
-import number_theory.ordinary_correlations.high_trace.ArithmeticClause
-import number_theory.ordinary_correlations.high_trace.SquarefreeExpression
+import NumberTheory.OrdinaryCorrelations.HighTrace.Unselected
+import NumberTheory.OrdinaryCorrelations.HighTrace.ArithmeticClause
+import NumberTheory.OrdinaryCorrelations.HighTrace.SquarefreeExpression
 
 namespace OAI
 

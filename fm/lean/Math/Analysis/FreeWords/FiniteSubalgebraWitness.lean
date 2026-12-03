@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.FiniteDimensionalWitness
-import analysis.free_words.VariableUltraAlgebra
+import Analysis.FreeWords.FiniteDimensionalWitness
+import Analysis.FreeWords.VariableUltraAlgebra
 
 namespace OAI
 

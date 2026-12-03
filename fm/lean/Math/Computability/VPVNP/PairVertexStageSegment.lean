@@ -1,6 +1,6 @@
-import computability.vpvnp.PairVertexStageDispatch
-import computability.vpvnp.PairVertexLevelLocator
-import computability.vpvnp.PairVertexSegmentChain
+import Computability.VPVNP.PairVertexStageDispatch
+import Computability.VPVNP.PairVertexLevelLocator
+import Computability.VPVNP.PairVertexSegmentChain
 
 /-!
 # Linking the stage selector to a heterogeneous family of shrink handlers

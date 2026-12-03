@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.FreeRadialRegularity
-import mathematical_physics.defocusing_nls.certificates.FreeOutgoingSpectrum
+import MathematicalPhysics.DefocusingNLS.Certificates.FreeRadialRegularity
+import MathematicalPhysics.DefocusingNLS.Certificates.FreeOutgoingSpectrum
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.AmbientKernelLift
+import Geometry.TamingCompatibility.DifferentialForms.AmbientKernelLift
 
 namespace OAI
 

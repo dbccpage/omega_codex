@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.CappedTransformAdjoint
-import analysis.riesz_rectifiability.kernel.CappedMeanZeroTail
+import Analysis.RieszRectifiability.Foundations.CappedTransformAdjoint
+import Analysis.RieszRectifiability.Kernel.CappedMeanZeroTail
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import combinatorics.progressions.estimates.CompactSliceErrorIntegral
-import combinatorics.progressions.estimates.FiniteFiberTsum
-import combinatorics.progressions.fourier.RationalCharacterIndividualModulus
-import combinatorics.progressions.fourier.RetainedCharacterGridSum
-import combinatorics.progressions.lattices.ForecastIntegerAxisSplit
-import combinatorics.progressions.lattices.IntegerResidueLatticeSum
-import combinatorics.progressions.probability.ComplexDensityScaledQuadrature
+import Combinatorics.Progressions.Estimates.CompactSliceErrorIntegral
+import Combinatorics.Progressions.Estimates.FiniteFiberTsum
+import Combinatorics.Progressions.Fourier.RationalCharacterIndividualModulus
+import Combinatorics.Progressions.Fourier.RetainedCharacterGridSum
+import Combinatorics.Progressions.Lattices.ForecastIntegerAxisSplit
+import Combinatorics.Progressions.Lattices.IntegerResidueLatticeSum
+import Combinatorics.Progressions.Probability.ComplexDensityScaledQuadrature
 
 namespace OAI
 

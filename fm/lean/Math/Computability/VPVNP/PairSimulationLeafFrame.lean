@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationLeafHandler
-import computability.vpvnp.PairSimulationVertexJobs
-import computability.vpvnp.PairPendingArguments
-import computability.vpvnp.PairSimulationLeafArena
+import Computability.VPVNP.PairSimulationLeafHandler
+import Computability.VPVNP.PairSimulationVertexJobs
+import Computability.VPVNP.PairPendingArguments
+import Computability.VPVNP.PairSimulationLeafArena
 
 /-!
 # The private-memory frame of a cursor leaf visit

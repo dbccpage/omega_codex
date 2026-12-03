@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.period.Models
+import RepresentationTheory.Theta.Geometric.Period.Models
 
 /-! # Algebraic Translation -/
 

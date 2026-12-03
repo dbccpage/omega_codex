@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalReturnedPrefixAssembly
-import computability.border_vnp.DiagonalVisitedReaderWords
+import Computability.BorderVNP.DiagonalReturnedPrefixAssembly
+import Computability.BorderVNP.DiagonalVisitedReaderWords
 
 /-! # Preserving the owned header through the selected report and sparse calls -/
 

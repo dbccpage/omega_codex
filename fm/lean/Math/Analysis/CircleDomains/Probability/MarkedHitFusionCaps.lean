@@ -1,6 +1,6 @@
-import analysis.circle_domains.probability.MarkedHitFusionTree
-import analysis.circle_domains.selection.FiniteSupBound
-import analysis.circle_domains.sobolev.MarkedConfigurationIntegral
+import Analysis.CircleDomains.Probability.MarkedHitFusionTree
+import Analysis.CircleDomains.Selection.FiniteSupBound
+import Analysis.CircleDomains.Sobolev.MarkedConfigurationIntegral
 
 namespace OAI
 

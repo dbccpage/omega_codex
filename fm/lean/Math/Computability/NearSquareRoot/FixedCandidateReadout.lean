@@ -1,7 +1,7 @@
-import computability.near_square_root.PrecisionLayerReadout
-import computability.near_square_root.PrecisionDigitInput
-import computability.near_square_root.PrecisionRulers
-import computability.near_square_root.BoundedProgram
+import Computability.NearSquareRoot.PrecisionLayerReadout
+import Computability.NearSquareRoot.PrecisionDigitInput
+import Computability.NearSquareRoot.PrecisionRulers
+import Computability.NearSquareRoot.BoundedProgram
 
 /-! # Readout from the original length ruler and the inverse-routed grid
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.encoding.BitsInjective
+import Combinatorics.KMedianRecovery.Encoding.BitsInjective
 
 namespace OAI
 

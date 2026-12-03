@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic.KernelPairIdentification
-import number_theory.ostmann.tree.PairPopulationFibers
-import number_theory.ostmann.quadratic.KernelPairPopulationBound
+import NumberTheory.Ostmann.Quadratic.KernelPairIdentification
+import NumberTheory.Ostmann.Tree.PairPopulationFibers
+import NumberTheory.Ostmann.Quadratic.KernelPairPopulationBound
 
 namespace OAI
 

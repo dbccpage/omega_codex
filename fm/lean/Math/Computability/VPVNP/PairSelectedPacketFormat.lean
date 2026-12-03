@@ -1,5 +1,5 @@
-import computability.vpvnp.PairIndexedLevelChecks
-import computability.vpvnp.PairShrinkRoleDirectory
+import Computability.VPVNP.PairIndexedLevelChecks
+import Computability.VPVNP.PairShrinkRoleDirectory
 
 /-!
 # Typed packets at all rows of a selected traversal

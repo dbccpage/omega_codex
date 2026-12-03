@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.FillRegionPotential
+import Analysis.CircleDomains.Selection.FillRegionPotential
 
 namespace OAI
 

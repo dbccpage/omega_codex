@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.charts.GeometricCutoff
-import geometry.taming_compatibility.differential_forms.MetricPairingCLM
-import geometry.taming_compatibility.functional.CompactQuadratic
+import Geometry.TamingCompatibility.Charts.GeometricCutoff
+import Geometry.TamingCompatibility.DifferentialForms.MetricPairingCLM
+import Geometry.TamingCompatibility.Functional.CompactQuadratic
 
 namespace OAI
 

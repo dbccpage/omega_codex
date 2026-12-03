@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.SharpReturn
+import Analysis.LienardCycles.SharpReturn
 
 namespace OAI
 

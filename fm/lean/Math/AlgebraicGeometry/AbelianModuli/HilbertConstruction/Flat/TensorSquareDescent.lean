@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.NaturalTensorMapDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NaturalTensorMapDescent
 
 /-! # Tensor Square Descent -/
 

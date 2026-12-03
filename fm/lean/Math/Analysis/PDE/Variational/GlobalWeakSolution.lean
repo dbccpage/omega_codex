@@ -1,6 +1,6 @@
-import analysis.pde.variational.EquationLocality
-import analysis.pde.variational.PeriodicLocalL2
-import analysis.pde.variational.PeriodicEquation
+import Analysis.PDE.Variational.EquationLocality
+import Analysis.PDE.Variational.PeriodicLocalL2
+import Analysis.PDE.Variational.PeriodicEquation
 
 open Set Filter _root_.MeasureTheory
 noncomputable section

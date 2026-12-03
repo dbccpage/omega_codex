@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryTensorExactness
+import Algebra.Finitistic.Ordinary.OrdinaryTensorExactness
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.CategoryTheory.Abelian.Exact

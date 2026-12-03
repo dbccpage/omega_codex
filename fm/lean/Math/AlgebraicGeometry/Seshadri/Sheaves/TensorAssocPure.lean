@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.PowerExtension
-import algebraic_geometry.seshadri.sheaves.TensorPure
+import AlgebraicGeometry.Seshadri.Sheaves.PowerExtension
+import AlgebraicGeometry.Seshadri.Sheaves.TensorPure
 
 namespace OAI
 

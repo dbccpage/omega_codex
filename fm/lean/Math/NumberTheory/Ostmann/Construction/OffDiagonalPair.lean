@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.OffDiagonalParent
-import number_theory.ostmann.construction.OffDiagonalReindex
+import NumberTheory.Ostmann.Construction.OffDiagonalParent
+import NumberTheory.Ostmann.Construction.OffDiagonalReindex
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.constructibility.UniformTruthStep
+import Computability.DegreeRigidity.Constructibility.UniformTruthStep
 
 namespace OAI
 

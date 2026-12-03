@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.ShearingSignedCollision
-import number_theory.duke_prime_degree.dynamics.ShearingLogTime
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingSignedCollision
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingLogTime
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.cohomology.CrystallineComparison
-import number_theory.padic_hodge.geometric_comparison.de_rham.ScalarChange
-import number_theory.padic_hodge.geometric_comparison.ScalarFormsChange
-import number_theory.padic_hodge.geometric_comparison.de_rham.IsoCohomology
+import NumberTheory.PadicHodge.GeometricComparison.Cohomology.CrystallineComparison
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.ScalarChange
+import NumberTheory.PadicHodge.GeometricComparison.ScalarFormsChange
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.IsoCohomology
 
 /-! # Intrinsic -/
 

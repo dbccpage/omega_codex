@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.caps.UpperCapMetricJets
+import Geometry.IsometricImmersion.Caps.UpperCapMetricJets
 
 namespace OAI
 

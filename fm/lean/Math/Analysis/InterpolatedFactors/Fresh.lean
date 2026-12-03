@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.Gaussian
+import Analysis.InterpolatedFactors.Gaussian
 
 namespace OAI
 

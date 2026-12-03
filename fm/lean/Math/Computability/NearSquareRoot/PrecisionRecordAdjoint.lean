@@ -1,5 +1,5 @@
-import computability.integer_multiplication.star.Stroke
-import computability.near_square_root.PhaseProgramRelease
+import Computability.IntegerMultiplication.Star.Stroke
+import Computability.NearSquareRoot.PhaseProgramRelease
 
 /-! # Boolean-controlled conjugation of a fixed-point phase record
 

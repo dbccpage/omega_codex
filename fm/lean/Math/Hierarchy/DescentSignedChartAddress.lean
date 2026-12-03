@@ -1,6 +1,6 @@
-import hierarchy.DescentGroupPeerOrder
-import hierarchy.DescentIssuedLeafSelector
-import hierarchy.DescentBookChartTickets
+import Hierarchy.DescentGroupPeerOrder
+import Hierarchy.DescentIssuedLeafSelector
+import Hierarchy.DescentBookChartTickets
 
 namespace OAI
 /-! # The shared rank-table row selected by a real signed old-grain address -/

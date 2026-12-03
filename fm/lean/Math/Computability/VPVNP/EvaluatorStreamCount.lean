@@ -1,5 +1,5 @@
-import computability.vpvnp.EvaluatorMatrixStep
-import computability.vpvnp.EvaluatorDigitSchedule
+import Computability.VPVNP.EvaluatorMatrixStep
+import Computability.VPVNP.EvaluatorDigitSchedule
 
 /-!
 # Counting a streamed sequence of linear steps

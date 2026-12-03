@@ -1,12 +1,12 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.TruncatedModel
-import number_theory.padic_hodge.geometric_comparison.AbelianField
-import number_theory.padic_hodge.integral_comparison.NilpotentLineLifting
-import number_theory.padic_hodge.integral_comparison.NilpotentFiberProjectivity
-import number_theory.padic_hodge.integral_comparison.truncated.WittFinite
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SpaceBaseChange
-import number_theory.padic_hodge.integral_comparison.Projectivity
-import number_theory.padic_hodge.integral_comparison.projective.Padding
-import number_theory.padic_hodge.integral_comparison.projective.PresentationGeometry
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.TruncatedModel
+import NumberTheory.PadicHodge.GeometricComparison.AbelianField
+import NumberTheory.PadicHodge.IntegralComparison.NilpotentLineLifting
+import NumberTheory.PadicHodge.IntegralComparison.NilpotentFiberProjectivity
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.WittFinite
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SpaceBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Projectivity
+import NumberTheory.PadicHodge.IntegralComparison.Projective.Padding
+import NumberTheory.PadicHodge.IntegralComparison.Projective.PresentationGeometry
 
 /-! # Projectivity -/
 

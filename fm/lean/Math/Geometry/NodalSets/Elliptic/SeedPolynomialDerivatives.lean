@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Calculus.FDeriv.CompCLM
 import Mathlib.Analysis.Calculus.FDeriv.Mul
-import geometry.nodal_sets.elliptic.SphericalSeed
+import Geometry.NodalSets.Elliptic.SphericalSeed
 
 namespace OAI
 

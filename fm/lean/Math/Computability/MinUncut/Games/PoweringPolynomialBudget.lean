@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.machines.PoweringMachineVertex
+import Computability.MinUncut.Machines.PoweringMachineVertex
 
 namespace OAI
 

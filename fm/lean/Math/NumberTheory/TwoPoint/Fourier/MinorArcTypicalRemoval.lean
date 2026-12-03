@@ -1,6 +1,6 @@
-import number_theory.two_point.short_intervals.MRTTypicalDensity
-import number_theory.two_point.short_intervals.MRTTypicalCoarse
-import number_theory.two_point.bounds.SmoothWindowSum
+import NumberTheory.TwoPoint.ShortIntervals.MRTTypicalDensity
+import NumberTheory.TwoPoint.ShortIntervals.MRTTypicalCoarse
+import NumberTheory.TwoPoint.Bounds.SmoothWindowSum
 
 namespace OAI
 

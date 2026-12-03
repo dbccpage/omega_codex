@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.PenaltyEuler
+import NumberTheory.PrimePackets.PenaltyEuler
 
 namespace OAI
 

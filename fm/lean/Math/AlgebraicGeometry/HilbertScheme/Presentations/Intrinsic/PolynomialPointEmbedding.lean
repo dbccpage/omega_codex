@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.PolynomialPointComparison
-import algebraic_geometry.hilbert_scheme.presentations.closed.ImmersionFamily
-import algebraic_geometry.hilbert_scheme.presentations.saturation.Polynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.PolynomialPointComparison
+import AlgebraicGeometry.HilbertScheme.Presentations.Closed.ImmersionFamily
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.Polynomial
 
 /-! # Polynomial Point Embedding -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AllocatedSupportedSlicedFullGridSite
+import Combinatorics.Progressions.Sampling.AllocatedSupportedSlicedFullGridSite
 
 namespace OAI
 

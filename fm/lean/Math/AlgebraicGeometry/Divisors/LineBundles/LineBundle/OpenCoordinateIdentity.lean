@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.OpenCoefficient
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.OpenCoefficient
 
 /-! # Open Coordinate Identity -/
 

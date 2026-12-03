@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.LocalArgumentBranch
+import Analysis.CircleDomains.Sobolev.LocalArgumentBranch
 import Mathlib.Geometry.Manifold.Instances.Sphere
 
 namespace OAI

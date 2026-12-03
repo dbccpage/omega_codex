@@ -1,6 +1,6 @@
-import probability.invariant_ising.spectral.SpectralFubini
-import probability.invariant_ising.spectral.SpectralGroupRoots
-import probability.invariant_ising.arrays.PathSymbolAEUniqueness
+import Probability.InvariantIsing.Spectral.SpectralFubini
+import Probability.InvariantIsing.Spectral.SpectralGroupRoots
+import Probability.InvariantIsing.Arrays.PathSymbolAEUniqueness
 
 namespace OAI
 

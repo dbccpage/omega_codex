@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMProcessorReportPrefix
-import computability.vpvnp.RAMProcessorGraphProbe
+import Computability.VPVNP.RAMProcessorReportPrefix
+import Computability.VPVNP.RAMProcessorGraphProbe
 
 /-!
 # External callbacks after a bounded private segment

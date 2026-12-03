@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.FiniteConvolutionShift
-import number_theory.joint_dickman.counting.NormalizedLagCoefficient
+import NumberTheory.JointDickman.Counting.FiniteConvolutionShift
+import NumberTheory.JointDickman.Counting.NormalizedLagCoefficient
 
 namespace OAI
 

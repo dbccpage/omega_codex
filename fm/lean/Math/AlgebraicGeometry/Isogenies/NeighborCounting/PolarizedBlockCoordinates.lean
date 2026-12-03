@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.geometric.BlockCoordinates
-import algebraic_geometry.isogenies.neighbor_counting.ActionRoundTrip
+import AlgebraicGeometry.Isogenies.NeighborCounting.Geometric.BlockCoordinates
+import AlgebraicGeometry.Isogenies.NeighborCounting.ActionRoundTrip
 
 /-! # Polarized Block Coordinates -/
 

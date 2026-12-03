@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.FullDyadic
+import NumberTheory.DirichletL.Reflection.FullDyadic
 
 namespace OAI
 

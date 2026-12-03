@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.CoprimeTorsionIs
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CoprimeTorsionIs
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Equalizers
 
 /-! # Torsion Base Change -/

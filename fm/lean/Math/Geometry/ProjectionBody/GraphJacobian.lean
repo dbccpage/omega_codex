@@ -1,4 +1,4 @@
-import geometry.projection_body.GraphChart
+import Geometry.ProjectionBody.GraphChart
 import Mathlib.Analysis.InnerProductSpace.NormDet
 import Mathlib.LinearAlgebra.Matrix.SchurComplement
 

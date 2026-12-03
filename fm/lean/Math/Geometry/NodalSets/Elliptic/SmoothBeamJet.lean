@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.SmoothTransportJet
+import Geometry.NodalSets.Elliptic.SmoothTransportJet
 
 namespace OAI
 

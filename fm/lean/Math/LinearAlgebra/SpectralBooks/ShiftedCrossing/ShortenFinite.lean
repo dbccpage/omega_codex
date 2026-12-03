@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.shifted_crossing.ShortenWires
+import LinearAlgebra.SpectralBooks.ShiftedCrossing.ShortenWires
 
 /-! # The finite two-center estimate for shifted crossing -/
 

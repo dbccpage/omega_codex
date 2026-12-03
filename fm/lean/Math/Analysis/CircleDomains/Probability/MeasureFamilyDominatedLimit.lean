@@ -1,6 +1,6 @@
-import analysis.circle_domains.probability.MeasureFamilyNullRemoval
-import analysis.circle_domains.probability.MeasureFamilyExceptional
-import analysis.circle_domains.sobolev.L2DominatedAeSubsequence
+import Analysis.CircleDomains.Probability.MeasureFamilyNullRemoval
+import Analysis.CircleDomains.Probability.MeasureFamilyExceptional
+import Analysis.CircleDomains.Sobolev.L2DominatedAeSubsequence
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.FragmentRowsProgram
-import computability.border_vnp.FragmentBucketLayout
+import Computability.BorderVNP.FragmentRowsProgram
+import Computability.BorderVNP.FragmentBucketLayout
 
 /-! # The native fragment producer supplies the counting sort's tagged input
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISALink
-import computability.border_vnp.RoutingISANatural
+import Computability.BorderVNP.RoutingISALink
+import Computability.BorderVNP.RoutingISANatural
 
 /-!
 # Initializing the evaluator's shared-memory frame

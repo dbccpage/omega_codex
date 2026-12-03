@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedExternalLocalChartKeepBounds
+import Combinatorics.Progressions.Geometry.AllocatedExternalLocalChartKeepBounds
 
 namespace OAI
 

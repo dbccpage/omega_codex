@@ -1,6 +1,6 @@
-import geometry.immersion.closed_surface.MetricBounds
-import geometry.immersion.closed_surface.ProjectionStability
-import geometry.immersion.closed_surface.ForcedModes
+import Geometry.Immersion.ClosedSurface.MetricBounds
+import Geometry.Immersion.ClosedSurface.ProjectionStability
+import Geometry.Immersion.ClosedSurface.ForcedModes
 
 namespace OAI
 

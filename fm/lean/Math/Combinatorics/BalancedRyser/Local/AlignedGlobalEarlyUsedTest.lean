@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.incidence.AlignedGlobalProjectedIncidence
-import combinatorics.balanced_ryser.local.LocalInjectionFreeLaw
+import Combinatorics.BalancedRyser.Incidence.AlignedGlobalProjectedIncidence
+import Combinatorics.BalancedRyser.Local.LocalInjectionFreeLaw
 
 namespace OAI
 

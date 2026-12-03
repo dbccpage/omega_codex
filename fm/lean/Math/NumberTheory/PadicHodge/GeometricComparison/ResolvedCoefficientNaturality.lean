@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.ResolvedExactFunctor
-import number_theory.padic_hodge.geometric_comparison.LinearCoefficient
+import NumberTheory.PadicHodge.GeometricComparison.ResolvedExactFunctor
+import NumberTheory.PadicHodge.GeometricComparison.LinearCoefficient
 
 /-! # Resolved Coefficient Naturality -/
 

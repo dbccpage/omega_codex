@@ -1,5 +1,5 @@
-import probability.free_ising.conditioning.InformationTransport
-import probability.free_ising.gaussian.NoiseSlope
+import Probability.FreeIsing.Conditioning.InformationTransport
+import Probability.FreeIsing.Gaussian.NoiseSlope
 
 namespace OAI
 

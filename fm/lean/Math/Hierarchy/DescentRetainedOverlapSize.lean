@@ -1,4 +1,4 @@
-import hierarchy.DescentOverlapTables
+import Hierarchy.DescentOverlapTables
 
 namespace OAI
 /-! # Allocated width of a retained operand retile -/

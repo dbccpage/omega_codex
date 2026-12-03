@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.PreprimeComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.reference.Family
-import representation_theory.hecke.OrdinaryCharacterIntegralModelOf
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PreprimeComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Reference.Family
+import RepresentationTheory.Hecke.OrdinaryCharacterIntegralModelOf
 
 /-! # Moduli -/
 

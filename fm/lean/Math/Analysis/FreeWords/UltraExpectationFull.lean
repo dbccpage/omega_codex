@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.UltraExpectation
+import Analysis.FreeWords.UltraExpectation
 
 namespace OAI
 

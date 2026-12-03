@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.DivisorNorm
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.DivisorNorm
 
 /-! # Divisor Inverse -/
 

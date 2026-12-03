@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.integral_first.ThreeCechScalarTotal
-import number_theory.padic_hodge.geometric_comparison.integral.DeRhamOneCech
-import number_theory.padic_hodge.geometric_comparison.affine.BaseChangeCover
-import number_theory.padic_hodge.geometric_comparison.ScalarEquivTransportNaturality
-import number_theory.padic_hodge.geometric_comparison.finite.AffineCover
+import NumberTheory.PadicHodge.GeometricComparison.IntegralFirst.ThreeCechScalarTotal
+import NumberTheory.PadicHodge.GeometricComparison.Integral.DeRhamOneCech
+import NumberTheory.PadicHodge.GeometricComparison.Affine.BaseChangeCover
+import NumberTheory.PadicHodge.GeometricComparison.ScalarEquivTransportNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Finite.AffineCover
 
 /-! # Global One Base Change -/
 

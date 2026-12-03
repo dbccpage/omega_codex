@@ -1,4 +1,4 @@
-import group_theory.hyperbolic.FullChains
+import GroupTheory.Hyperbolic.FullChains
 
 namespace OAI
 

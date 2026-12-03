@@ -1,6 +1,6 @@
-import hierarchy.DescentArchiveRegisterCoordinates
-import hierarchy.DescentDatedRangeRegisters
-import hierarchy.DescentReachedLocalNodes
+import Hierarchy.DescentArchiveRegisterCoordinates
+import Hierarchy.DescentDatedRangeRegisters
+import Hierarchy.DescentReachedLocalNodes
 
 namespace OAI
 /-! # Retained operand registers on prefixes of a selected dated history -/

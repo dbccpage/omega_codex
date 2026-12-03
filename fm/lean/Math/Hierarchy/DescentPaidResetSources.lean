@@ -1,7 +1,7 @@
-import hierarchy.DescentPaidResidentCensus
-import hierarchy.DescentPaidResetWindow
-import hierarchy.DescentRecipeGroupStage
-import hierarchy.DescentResetIssuedFallback
+import Hierarchy.DescentPaidResidentCensus
+import Hierarchy.DescentPaidResetWindow
+import Hierarchy.DescentRecipeGroupStage
+import Hierarchy.DescentResetIssuedFallback
 
 namespace OAI
 /-! # Primary and relay populations from the previous funded chip and signed grain cells -/

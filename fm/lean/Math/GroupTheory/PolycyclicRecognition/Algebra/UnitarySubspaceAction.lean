@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.UnitaryCentralFixed
+import GroupTheory.PolycyclicRecognition.Algebra.UnitaryCentralFixed
 
 namespace OAI
 

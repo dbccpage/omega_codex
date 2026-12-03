@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedOriginalRetainedRecord
-import hierarchy.DescentOrdinarySignedEmission
-import hierarchy.DescentIncidentMeasuredOrder
+import Hierarchy.DescentDatedOriginalRetainedRecord
+import Hierarchy.DescentOrdinarySignedEmission
+import Hierarchy.DescentIncidentMeasuredOrder
 
 namespace OAI
 namespace Hierarchy.DescentOrdinaryParentSupport

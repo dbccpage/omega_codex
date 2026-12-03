@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.TotalComplexFunctor
-import algebraic_geometry.comparison.betti.finite.TotalDiagonal
+import AlgebraicGeometry.Comparison.Betti.TotalComplexFunctor
+import AlgebraicGeometry.Comparison.Betti.Finite.TotalDiagonal
 
 /-! # Total Exists -/
 

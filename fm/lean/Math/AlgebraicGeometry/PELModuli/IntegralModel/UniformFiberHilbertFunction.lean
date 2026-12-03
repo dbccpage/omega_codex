@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.NoetherianHilbertPolynomialBounds
+import AlgebraicGeometry.PELModuli.IntegralModel.NoetherianHilbertPolynomialBounds
 
 /-! # Uniform Fiber Hilbert Function -/
 

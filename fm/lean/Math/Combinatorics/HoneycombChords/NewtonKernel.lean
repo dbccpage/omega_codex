@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.BetaKernel
+import Combinatorics.HoneycombChords.BetaKernel
 
 namespace OAI
 

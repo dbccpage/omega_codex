@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionMetropolisWordProgram
-import combinatorics.contingency_tables.counting.CompanionMetropolisLaw
-import combinatorics.contingency_tables.machines.FiniteWordSlices
+import Combinatorics.ContingencyTables.Counting.CompanionMetropolisWordProgram
+import Combinatorics.ContingencyTables.Counting.CompanionMetropolisLaw
+import Combinatorics.ContingencyTables.Machines.FiniteWordSlices
 
 namespace OAI
 

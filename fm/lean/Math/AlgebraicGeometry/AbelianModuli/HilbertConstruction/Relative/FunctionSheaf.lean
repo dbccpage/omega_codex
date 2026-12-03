@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.AffineLineFunctions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.AffineLineFunctions
 import Mathlib.CategoryTheory.Sites.SubcanonicalOver
 
 /-! # Function Sheaf -/

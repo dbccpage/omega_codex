@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.PolynomialTailDegreeOne
-import analysis.riesz_rectifiability.flatness.DegreeOnePolynomialAffine
-import analysis.riesz_rectifiability.kernel.CommonHeightPolynomial
+import Analysis.RieszRectifiability.Kernel.PolynomialTailDegreeOne
+import Analysis.RieszRectifiability.Flatness.DegreeOnePolynomialAffine
+import Analysis.RieszRectifiability.Kernel.CommonHeightPolynomial
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import three_flat.ram.TickTerminalPinJobs
-import three_flat.ram.HistoryGeneratedStore
-import three_flat.diagonal.HistoryTerminalJoin
-import three_flat.ram.TickTerminalPadding
+import ThreeFlat.RAM.TickTerminalPinJobs
+import ThreeFlat.RAM.HistoryGeneratedStore
+import ThreeFlat.Diagonal.HistoryTerminalJoin
+import ThreeFlat.RAM.TickTerminalPadding
 
 namespace OAI
 /-! # Identifying the selected roots' terminally projected metadata records -/

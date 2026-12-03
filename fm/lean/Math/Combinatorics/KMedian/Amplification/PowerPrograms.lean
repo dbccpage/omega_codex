@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.machines.RawCSP
-import combinatorics.k_median.machines.RawWalk
-import combinatorics.k_median.pcp.PathTable
+import Combinatorics.KMedian.Machines.RawCSP
+import Combinatorics.KMedian.Machines.RawWalk
+import Combinatorics.KMedian.PCP.PathTable
 
 namespace OAI
 

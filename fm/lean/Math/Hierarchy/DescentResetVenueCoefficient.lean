@@ -1,5 +1,5 @@
-import hierarchy.DescentResetOutgoingVenueBill
-import hierarchy.DescentResetReceiptControls
+import Hierarchy.DescentResetOutgoingVenueBill
+import Hierarchy.DescentResetReceiptControls
 
 namespace OAI
 namespace Hierarchy.DescentDatedAddressBook.ResetOutput

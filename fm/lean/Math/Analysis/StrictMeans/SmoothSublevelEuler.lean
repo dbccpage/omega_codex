@@ -1,4 +1,4 @@
-import analysis.strict_means.DiscreteLaplacian
+import Analysis.StrictMeans.DiscreteLaplacian
 
 namespace OAI
 

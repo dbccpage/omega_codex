@@ -1,7 +1,7 @@
 import Mathlib.Analysis.SpecialFunctions.Exp
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.GCongr
-import algebraic_geometry.plane_curves.ThetaSeries
+import AlgebraicGeometry.PlaneCurves.ThetaSeries
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.ChronologicalTheorem
+import SetTheory.PartitionPrinciple.Transfinite.ChronologicalTheorem
 
 namespace OAI
 

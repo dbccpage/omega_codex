@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphDegrees
-import measure_theory.falconer.graphs.FinsetSchur
+import MeasureTheory.Falconer.Graphs.GraphDegrees
+import MeasureTheory.Falconer.Graphs.FinsetSchur
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 namespace OAI

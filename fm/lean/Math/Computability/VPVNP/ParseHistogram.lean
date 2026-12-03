@@ -1,5 +1,5 @@
-import computability.vpvnp.GrammarLabels
-import computability.vpvnp.ParseQuery
+import Computability.VPVNP.GrammarLabels
+import Computability.VPVNP.ParseQuery
 
 /-!
 # Production histograms for ordered grammar parses

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.RayLaurentExpansion
+import Combinatorics.Chromatic.Walls.RayLaurentExpansion
 
 namespace OAI
 

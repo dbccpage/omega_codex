@@ -1,4 +1,4 @@
-import probability.continuum_transition.SubgradientBounds
+import Probability.ContinuumTransition.SubgradientBounds
 
 namespace OAI
 

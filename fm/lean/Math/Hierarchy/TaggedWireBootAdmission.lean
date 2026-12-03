@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireOriginalAdmission
-import hierarchy.ProtocolRAMCalendarBootChoices
-import hierarchy.ProtocolRAMCalendarStripBootSize
+import Hierarchy.TaggedWireOriginalAdmission
+import Hierarchy.ProtocolRAMCalendarBootChoices
+import Hierarchy.ProtocolRAMCalendarStripBootSize
 
 namespace OAI
 /-! # Original chronological admission from the physical CT boot tape -/

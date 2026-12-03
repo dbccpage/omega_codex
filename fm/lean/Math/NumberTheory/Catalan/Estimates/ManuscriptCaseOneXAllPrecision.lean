@@ -1,5 +1,5 @@
-import number_theory.catalan.energy.ManuscriptBarrierFieldIntervals
-import number_theory.catalan.first_barrier.BarrierCaseOnePointY1
+import NumberTheory.Catalan.Energy.ManuscriptBarrierFieldIntervals
+import NumberTheory.Catalan.FirstBarrier.BarrierCaseOnePointY1
 
 namespace OAI
 

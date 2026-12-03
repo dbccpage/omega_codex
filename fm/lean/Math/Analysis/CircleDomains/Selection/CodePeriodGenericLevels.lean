@@ -1,8 +1,8 @@
-import analysis.circle_domains.rigidity.CodePeriodFreeTrace
-import analysis.circle_domains.selection.PeriodDomainIntersections
-import analysis.circle_domains.selection.PeriodDomainValues
-import analysis.circle_domains.selection.MeanLevelAssembly
-import analysis.circle_domains.probability.LevelLawQuantifiers
+import Analysis.CircleDomains.Rigidity.CodePeriodFreeTrace
+import Analysis.CircleDomains.Selection.PeriodDomainIntersections
+import Analysis.CircleDomains.Selection.PeriodDomainValues
+import Analysis.CircleDomains.Selection.MeanLevelAssembly
+import Analysis.CircleDomains.Probability.LevelLawQuantifiers
 
 namespace OAI
 

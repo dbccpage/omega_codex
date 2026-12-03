@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorSourceWalk
-import computability.vpvnp.CompressorOnlineFootprint
-import computability.vpvnp.CompressorRecordsOnlineRun
-import computability.vpvnp.CompressorRecordsOrdinalRun
+import Computability.VPVNP.CompressorSourceWalk
+import Computability.VPVNP.CompressorOnlineFootprint
+import Computability.VPVNP.CompressorRecordsOnlineRun
+import Computability.VPVNP.CompressorRecordsOrdinalRun
 
 /-!
 # Lifting a physical source scan into the online block program

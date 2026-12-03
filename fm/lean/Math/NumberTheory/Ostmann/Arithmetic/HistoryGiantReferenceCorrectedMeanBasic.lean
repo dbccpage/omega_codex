@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryGiantPriorCollision
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceCounterpart
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceMeanLaws
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantPriorCollision
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceCounterpart
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceMeanLaws
 
 namespace OAI
 

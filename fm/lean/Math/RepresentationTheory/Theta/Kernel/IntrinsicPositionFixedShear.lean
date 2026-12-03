@@ -1,4 +1,4 @@
-import representation_theory.theta.kernel.IntrinsicGraphProjector
+import RepresentationTheory.Theta.Kernel.IntrinsicGraphProjector
 
 /-! # Intrinsic Position Fixed Shear -/
 

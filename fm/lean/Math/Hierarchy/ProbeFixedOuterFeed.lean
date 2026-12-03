@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedFeedWordRoom
-import hierarchy.ProbeFixedOuterFeedWords
-import hierarchy.ProbeFixedFeedBill
+import Hierarchy.ProbeFixedFeedWordRoom
+import Hierarchy.ProbeFixedOuterFeedWords
+import Hierarchy.ProbeFixedFeedBill
 
 namespace OAI
 /-! # The measured outer injection and cooling boundaries of the billed RAM calendar -/

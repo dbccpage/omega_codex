@@ -1,4 +1,4 @@
-import hierarchy.DescentNamedWordGeometry
+import Hierarchy.DescentNamedWordGeometry
 
 namespace OAI
 /-! # Final rank inputs from the actual named geometry and physical donor columns -/

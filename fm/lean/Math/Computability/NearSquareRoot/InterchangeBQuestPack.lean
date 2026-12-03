@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeBQuestCore
-import computability.near_square_root.InterchangeBQuestProduct
+import Computability.NearSquareRoot.InterchangeBQuestCore
+import Computability.NearSquareRoot.InterchangeBQuestProduct
 
 /-!
 # Preserving a spectator during a bounded recursive call

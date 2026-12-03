@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.TypeIMixedWeights
+import NumberTheory.CubicMoment.Estimates.TypeIMixedWeights
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeBank
-import computability.near_square_root.InterchangePayloadTable
+import Computability.NearSquareRoot.InterchangeBank
+import Computability.NearSquareRoot.InterchangePayloadTable
 
 /-!
 # Banks of streams with a preserved payload axis

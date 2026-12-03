@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.Periodic
-import analysis.fourier.restriction.Bumps
+import Analysis.Fourier.WavePackets.Periodic
+import Analysis.Fourier.Restriction.Bumps
 
 open _root_.MeasureTheory Set Metric
 open scoped ENNReal BigOperators

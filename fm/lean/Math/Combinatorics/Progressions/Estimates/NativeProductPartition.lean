@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.NativeProductOrbitMetric
-import combinatorics.progressions.nilpotent.NativeNiltestPartition
+import Combinatorics.Progressions.Geometry.NativeProductOrbitMetric
+import Combinatorics.Progressions.Nilpotent.NativeNiltestPartition
 
 namespace OAI
 

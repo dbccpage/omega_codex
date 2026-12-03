@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaGramIntegralDecomposition
-import number_theory.cubic_moment.theta.CubicThetaFourierProfileNorm
+import NumberTheory.CubicMoment.Theta.CubicThetaGramIntegralDecomposition
+import NumberTheory.CubicMoment.Theta.CubicThetaFourierProfileNorm
 
 namespace OAI
 

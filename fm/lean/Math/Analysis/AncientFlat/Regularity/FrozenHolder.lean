@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.VariableRows
-import analysis.ancient_flat.regularity.LocalHolder
+import Analysis.AncientFlat.Evolution.VariableRows
+import Analysis.AncientFlat.Regularity.LocalHolder
 
 namespace OAI
 noncomputable section

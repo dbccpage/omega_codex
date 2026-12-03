@@ -1,5 +1,5 @@
-import analysis.pde.weak.boundary.chart.Linear
-import analysis.pde.green.JacobianSmooth
+import Analysis.PDE.Weak.Boundary.Chart.Linear
+import Analysis.PDE.Green.JacobianSmooth
 
 noncomputable section
 open Set Filter _root_.MeasureTheory InnerProductSpace

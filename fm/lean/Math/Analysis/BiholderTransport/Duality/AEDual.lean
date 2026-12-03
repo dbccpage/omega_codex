@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.duality.DualVariation
+import Analysis.BiholderTransport.Duality.DualVariation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.dense.CutoffMass
+import Probability.ThorpRouting.Dense.CutoffMass
 
 namespace OAI
 

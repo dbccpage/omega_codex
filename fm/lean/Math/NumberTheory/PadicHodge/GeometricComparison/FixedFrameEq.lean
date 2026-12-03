@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.FixedFrameDiagonalNaturality
+import NumberTheory.PadicHodge.GeometricComparison.FixedFrameDiagonalNaturality
 
 /-! # Fixed Frame Eq -/
 

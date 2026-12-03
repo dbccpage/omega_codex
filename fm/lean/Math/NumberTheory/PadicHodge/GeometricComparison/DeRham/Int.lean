@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.DeRhamGlobalId
-import algebraic_geometry.comparison.betti.complex.Adjunction
-import algebraic_geometry.comparison.betti.complex.Extension
+import AlgebraicGeometry.Crystalline.Cohomology.DeRhamGlobalId
+import AlgebraicGeometry.Comparison.Betti.Complex.Adjunction
+import AlgebraicGeometry.Comparison.Betti.Complex.Extension
 
 /-! # Int -/
 

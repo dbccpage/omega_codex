@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.grid_bounds.GroupedMoments
-import probability.binary_sweep.matrix_bounds.TraceDensityComparison
+import Probability.BinarySweep.GridBounds.GroupedMoments
+import Probability.BinarySweep.MatrixBounds.TraceDensityComparison
 
 namespace OAI
 

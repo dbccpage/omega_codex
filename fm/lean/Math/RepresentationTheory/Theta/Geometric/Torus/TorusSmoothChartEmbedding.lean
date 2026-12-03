@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.torus.TorusCone
-import representation_theory.theta.geometric.torus.TorusPeriodChartAlgebra
-import representation_theory.theta.geometric.torus.TorusAlgebraicPeriodCone
+import RepresentationTheory.Theta.Geometric.Torus.TorusCone
+import RepresentationTheory.Theta.Geometric.Torus.TorusPeriodChartAlgebra
+import RepresentationTheory.Theta.Geometric.Torus.TorusAlgebraicPeriodCone
 
 /-! # Torus Smooth Chart Embedding -/
 

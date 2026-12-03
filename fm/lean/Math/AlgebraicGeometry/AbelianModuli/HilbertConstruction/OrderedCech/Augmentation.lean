@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered.CoefficientCechComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ordered.CoefficientCechComplex
 
 /-! # Augmentation -/
 

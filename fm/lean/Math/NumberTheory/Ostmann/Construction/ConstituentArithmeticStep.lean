@@ -1,8 +1,8 @@
-import number_theory.ostmann.construction.ConstituentGuardedNext
-import number_theory.ostmann.construction.ConstituentFrequencySupport
-import number_theory.ostmann.construction.ConstituentDiagonal
-import number_theory.ostmann.construction.ScheduledArithmeticTransfer
-import number_theory.ostmann.construction.SupportedPivotTuples
+import NumberTheory.Ostmann.Construction.ConstituentGuardedNext
+import NumberTheory.Ostmann.Construction.ConstituentFrequencySupport
+import NumberTheory.Ostmann.Construction.ConstituentDiagonal
+import NumberTheory.Ostmann.Construction.ScheduledArithmeticTransfer
+import NumberTheory.Ostmann.Construction.SupportedPivotTuples
 
 namespace OAI
 

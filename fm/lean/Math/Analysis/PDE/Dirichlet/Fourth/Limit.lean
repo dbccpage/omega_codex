@@ -1,7 +1,7 @@
-import analysis.pde.dirichlet.path.FourthRegularity
-import analysis.pde.dirichlet.fourth.LowerJets
-import analysis.normed.function.holder.banach.Interpolation
-import analysis.pde.elliptic.boundary.fourth.Tensor
+import Analysis.PDE.Dirichlet.Path.FourthRegularity
+import Analysis.PDE.Dirichlet.Fourth.LowerJets
+import Analysis.Normed.Function.Holder.Banach.Interpolation
+import Analysis.PDE.Elliptic.Boundary.Fourth.Tensor
 
 /-! Closed C⁴ regularity of actual Banach path limits from uniform fourth
 Hölder fields. The third-order estimate is already a consequence of the

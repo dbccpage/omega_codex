@@ -1,6 +1,6 @@
-import computability.near_square_root.FixedCandidateCRTStages
-import computability.near_square_root.FixedLayerSetup
-import computability.near_square_root.FixedLayerSweep
+import Computability.NearSquareRoot.FixedCandidateCRTStages
+import Computability.NearSquareRoot.FixedLayerSetup
+import Computability.NearSquareRoot.FixedLayerSweep
 
 /-! # One prepared forest of bounded physical CRT switch calls -/
 

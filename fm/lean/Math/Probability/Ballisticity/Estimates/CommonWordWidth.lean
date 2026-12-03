@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.FixedPairSuffix
+import Probability.Ballisticity.Estimates.FixedPairSuffix
 
 namespace OAI
 

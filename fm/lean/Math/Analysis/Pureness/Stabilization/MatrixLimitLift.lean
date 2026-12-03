@@ -1,5 +1,5 @@
-import analysis.pureness.stabilization.MatrixLimit
-import analysis.pureness.stabilization.DenseStarExtension
+import Analysis.Pureness.Stabilization.MatrixLimit
+import Analysis.Pureness.Stabilization.DenseStarExtension
 
 namespace OAI
 noncomputable section

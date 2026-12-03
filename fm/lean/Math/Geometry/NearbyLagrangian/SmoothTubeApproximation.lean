@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.nearby_lagrangian.SphereCollapse
+import Geometry.NearbyLagrangian.SphereCollapse
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingWindowedSpectators
-import number_theory.ostmann.arithmetic.MovingArithmeticPrimeComparison
-import number_theory.ostmann.arithmetic.MovingRootBudget
+import NumberTheory.Ostmann.Arithmetic.MovingWindowedSpectators
+import NumberTheory.Ostmann.Arithmetic.MovingArithmeticPrimeComparison
+import NumberTheory.Ostmann.Arithmetic.MovingRootBudget
 
 namespace OAI
 

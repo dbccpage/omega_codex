@@ -1,4 +1,4 @@
-import analysis.calculus.current.ComplexDerivatives
+import Analysis.Calculus.Current.ComplexDerivatives
 
 namespace OAI.Analysis.Calculus.Current
 

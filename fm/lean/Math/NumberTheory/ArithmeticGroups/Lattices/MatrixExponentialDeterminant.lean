@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.DeterminantDerivative
-import number_theory.arithmetic_groups.lattices.ExponentialPolynomial
+import NumberTheory.ArithmeticGroups.Lattices.DeterminantDerivative
+import NumberTheory.ArithmeticGroups.Lattices.ExponentialPolynomial
 
 /-! # Matrix Exponential Determinant -/
 

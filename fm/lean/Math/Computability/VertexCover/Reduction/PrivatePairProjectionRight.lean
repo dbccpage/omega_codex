@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.reduction.CoordinateProductInvariant
-import computability.vertex_cover.reduction.RestrictionStarBudget
+import Computability.VertexCover.Reduction.CoordinateProductInvariant
+import Computability.VertexCover.Reduction.RestrictionStarBudget
 
 namespace OAI
 

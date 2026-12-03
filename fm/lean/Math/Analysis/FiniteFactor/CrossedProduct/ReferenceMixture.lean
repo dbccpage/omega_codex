@@ -1,5 +1,5 @@
-import analysis.finite_factor.FiniteProductMixture
-import analysis.finite_factor.biased_pairs.ReferenceDomination
+import Analysis.FiniteFactor.FiniteProductMixture
+import Analysis.FiniteFactor.BiasedPairs.ReferenceDomination
 
 namespace OAI
 

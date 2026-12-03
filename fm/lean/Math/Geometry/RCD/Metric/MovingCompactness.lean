@@ -1,4 +1,4 @@
-import geometry.rcd.metric.MovingPointedCompactness
+import Geometry.RCD.Metric.MovingPointedCompactness
 
 namespace OAI
 

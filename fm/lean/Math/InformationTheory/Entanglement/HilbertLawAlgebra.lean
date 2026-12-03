@@ -1,4 +1,4 @@
-import information_theory.entanglement.HilbertLawMetric
+import InformationTheory.Entanglement.HilbertLawMetric
 
 namespace OAI
 

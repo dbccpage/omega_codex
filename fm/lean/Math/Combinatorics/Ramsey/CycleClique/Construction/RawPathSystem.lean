@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.ChainCounts
-import combinatorics.ramsey.cycle_clique.construction.ListSurgery
+import Combinatorics.Ramsey.CycleClique.Construction.ChainCounts
+import Combinatorics.Ramsey.CycleClique.Construction.ListSurgery
 
 namespace OAI
 

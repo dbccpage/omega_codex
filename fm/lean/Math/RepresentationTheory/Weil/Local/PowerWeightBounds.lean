@@ -1,4 +1,4 @@
-import representation_theory.weil.local.RealPower
+import RepresentationTheory.Weil.Local.RealPower
 
 /-! # Power Weight Bounds -/
 

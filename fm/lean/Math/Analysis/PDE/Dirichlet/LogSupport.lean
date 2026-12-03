@@ -1,4 +1,4 @@
-import linear_algebra.moore.Concavity
+import LinearAlgebra.Moore.Concavity
 
 open Set
 open scoped Matrix ComplexOrder

@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.SpectrumRank
-import algebraic_geometry.intersection_theory.projection_formula.local.SupportSpectrum
-import algebraic_geometry.foundations.scheme.SupportDimensionDrop
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.SpectrumRank
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.SupportSpectrum
+import AlgebraicGeometry.Foundations.Scheme.SupportDimensionDrop
 
 /-! # Geometric Rank -/
 

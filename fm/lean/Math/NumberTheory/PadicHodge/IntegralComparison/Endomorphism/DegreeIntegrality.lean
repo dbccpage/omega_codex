@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.endomorphism.DegreePolynomial
-import number_theory.padic_hodge.integral_comparison.endomorphism.DegreeIs
-import number_theory.padic_hodge.integral_comparison.polynomial.Quotient
+import NumberTheory.PadicHodge.IntegralComparison.Endomorphism.DegreePolynomial
+import NumberTheory.PadicHodge.IntegralComparison.Endomorphism.DegreeIs
+import NumberTheory.PadicHodge.IntegralComparison.Polynomial.Quotient
 
 /-! # Degree Integrality -/
 

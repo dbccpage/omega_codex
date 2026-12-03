@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.symmetric_domains.InteriorBallsAnalyticGraphs
-import analysis.symmetric_domains.AnalyticFamilyRegraph
-import analysis.symmetric_domains.InteriorBallsChangeCoordinates
-import analysis.symmetric_domains.SmallSlopeGraphComplexification
+import Analysis.SymmetricDomains.InteriorBallsAnalyticGraphs
+import Analysis.SymmetricDomains.AnalyticFamilyRegraph
+import Analysis.SymmetricDomains.InteriorBallsChangeCoordinates
+import Analysis.SymmetricDomains.SmallSlopeGraphComplexification
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.etale.LiftCharts
-import number_theory.padic_hodge.integral_comparison.etale.LiftGluedReduction
+import NumberTheory.PadicHodge.IntegralComparison.Etale.LiftCharts
+import NumberTheory.PadicHodge.IntegralComparison.Etale.LiftGluedReduction
 
 /-! # Source Lift -/
 

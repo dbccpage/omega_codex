@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaRamifiedMissingClass
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedMissingClass
 
 namespace OAI
 

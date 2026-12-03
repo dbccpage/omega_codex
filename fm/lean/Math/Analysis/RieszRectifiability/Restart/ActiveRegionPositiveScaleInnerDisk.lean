@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveScaleBallSelection
-import analysis.riesz_rectifiability.restart.ActiveRegionPositiveScaleBiCharts
+import Analysis.RieszRectifiability.Restart.ActiveScaleBallSelection
+import Analysis.RieszRectifiability.Restart.ActiveRegionPositiveScaleBiCharts
 
 namespace OAI
 

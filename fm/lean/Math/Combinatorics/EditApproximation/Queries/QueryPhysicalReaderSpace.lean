@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.queries.QueryLocalProgramSpace
-import combinatorics.edit_approximation.binary.BitQueryKeysSpace
-import combinatorics.edit_approximation.queries.QueryPhysicalProgram
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryLocalProgramSpace
+import Combinatorics.EditApproximation.Binary.BitQueryKeysSpace
+import Combinatorics.EditApproximation.Queries.QueryPhysicalProgram
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

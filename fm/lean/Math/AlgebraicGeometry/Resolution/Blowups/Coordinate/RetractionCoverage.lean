@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.HypersurfacePointLift
+import AlgebraicGeometry.Resolution.Blowups.HypersurfacePointLift
 
 /-! # Retraction Coverage -/
 

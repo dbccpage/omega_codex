@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamPrivateTimeout
-import computability.border_vnp.TeamPrivateCall
+import Computability.BorderVNP.TeamPrivateTimeout
+import Computability.BorderVNP.TeamPrivateCall
 
 /-! # Exact branch choices of the native timeout
 

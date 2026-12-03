@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteDiagonalCubeRawGrid
-import computability.border_vnp.CubeTeamPrivateKeysPath
-import computability.border_vnp.CubeScatterPaddingBanksFold
-import computability.border_vnp.DiagonalTallyPacketEvidence
+import Computability.BorderVNP.FiniteDiagonalCubeRawGrid
+import Computability.BorderVNP.CubeTeamPrivateKeysPath
+import Computability.BorderVNP.CubeScatterPaddingBanksFold
+import Computability.BorderVNP.DiagonalTallyPacketEvidence
 
 /-! # Routed finite-field paths in the native packet banks
 

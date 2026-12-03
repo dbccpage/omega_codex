@@ -1,6 +1,6 @@
-import analysis.laughlin.GapEstimates
-import analysis.laughlin.charge.LaughlinGround
-import analysis.laughlin.charge.Overlap
+import Analysis.Laughlin.GapEstimates
+import Analysis.Laughlin.Charge.LaughlinGround
+import Analysis.Laughlin.Charge.Overlap
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.PullbackSheafMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.GeneratorNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.PullbackSheafMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.GeneratorNaturality
 
 /-! # Adjoint Frame Images -/
 

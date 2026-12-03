@@ -1,4 +1,4 @@
-import probability.matroid_prophet.Priority
+import Probability.MatroidProphet.Priority
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTCofactorWindow
+import NumberTheory.TwoPoint.ShortIntervals.MRTCofactorWindow
 
 namespace OAI
 

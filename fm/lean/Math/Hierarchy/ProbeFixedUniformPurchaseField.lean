@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedPurchaseHeaderFits
-import hierarchy.ProtocolRAMBoughtCatalogueCost
-import hierarchy.ProtocolRAMCalendarPostResources
-import hierarchy.TaggedWidePlacement
+import Hierarchy.ProbeFixedPurchaseHeaderFits
+import Hierarchy.ProtocolRAMBoughtCatalogueCost
+import Hierarchy.ProtocolRAMCalendarPostResources
+import Hierarchy.TaggedWidePlacement
 
 namespace OAI
 /-! # Uniform text of the true historical purchase-header fields -/

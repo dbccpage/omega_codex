@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.MPClippedTransform
+import Probability.InvariantIsing.Gaussian.MPClippedTransform
 
 namespace OAI
 

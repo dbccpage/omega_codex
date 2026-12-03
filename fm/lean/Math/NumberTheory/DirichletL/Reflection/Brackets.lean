@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.Static
-import number_theory.dirichlet_l.descent.Hybrid
+import NumberTheory.DirichletL.Reflection.Static
+import NumberTheory.DirichletL.Descent.Hybrid
 
 namespace OAI
 

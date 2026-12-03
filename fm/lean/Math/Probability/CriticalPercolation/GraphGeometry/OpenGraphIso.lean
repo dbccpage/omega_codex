@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.product_measure.BitMeasure
-import probability.critical_percolation.graph_geometry.VertexBall
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.ProductMeasure.BitMeasure
+import Probability.CriticalPercolation.GraphGeometry.VertexBall
 
 namespace OAI
 

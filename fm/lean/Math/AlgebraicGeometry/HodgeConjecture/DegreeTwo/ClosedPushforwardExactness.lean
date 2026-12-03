@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.PushforwardSheafStalk
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.PushforwardSheafStalk
 
 /-! # Closed Pushforward Exactness -/
 

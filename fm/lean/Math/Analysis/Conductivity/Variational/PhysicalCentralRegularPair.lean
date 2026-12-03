@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sobolev.CentralPieceRegular
-import analysis.conductivity.flux.PhysicalAttachedGreen
+import Analysis.Conductivity.Sobolev.CentralPieceRegular
+import Analysis.Conductivity.Flux.PhysicalAttachedGreen
 
 namespace OAI
 

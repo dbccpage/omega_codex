@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.FiniteBilinearAE
-import geometry.rcd.sobolev.BochnerShiftedQuadratic
-import geometry.rcd.metric.ShiftedRadonBounds
+import Geometry.RCD.Coordinates.FiniteBilinearAE
+import Geometry.RCD.Sobolev.BochnerShiftedQuadratic
+import Geometry.RCD.Metric.ShiftedRadonBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import representation_theory.hecke.SphericalActionModelInverse
-import representation_theory.hecke.SphericalAction
-import algebraic_geometry.hodge_conjecture.cm_extraction.AuxiliaryCoordinate
+import RepresentationTheory.Hecke.SphericalActionModelInverse
+import RepresentationTheory.Hecke.SphericalAction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AuxiliaryCoordinate
 
 /-! # Intrinsic Conclusion -/
 

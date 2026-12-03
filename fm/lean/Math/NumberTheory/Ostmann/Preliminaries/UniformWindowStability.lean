@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.WindowMass
+import NumberTheory.Ostmann.Preliminaries.WindowMass
 
 namespace OAI
 

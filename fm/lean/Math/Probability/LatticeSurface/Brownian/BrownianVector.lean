@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.brownian.BrownianVectorSupport
+import Probability.LatticeSurface.Brownian.BrownianVectorSupport
 
 namespace OAI
 

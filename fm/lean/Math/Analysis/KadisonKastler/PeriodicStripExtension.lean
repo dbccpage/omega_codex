@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.HorizontalStripGluing
+import Analysis.KadisonKastler.HorizontalStripGluing
 import Mathlib.Analysis.Complex.Liouville
 import Mathlib.Algebra.Order.Floor.Ring
 

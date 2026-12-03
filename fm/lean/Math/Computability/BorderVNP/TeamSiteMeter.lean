@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteLoop
+import Computability.BorderVNP.TeamSiteLoop
 
 /-! # Physical clock admission for actual adaptive RAM events
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.CountTail
-import combinatorics.k_median.sparse.SparseCountStatistic
+import Combinatorics.KMedian.Process.CountTail
+import Combinatorics.KMedian.Sparse.SparseCountStatistic
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.RootVectorDensity
+import NumberTheory.DukePrimeDegree.Geometry.RootVectorDensity
 
 namespace OAI
 

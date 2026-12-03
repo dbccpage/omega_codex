@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeAxisFiber
+import LinearAlgebra.FiniteFourier.PrimeAxisFiber
 import Mathlib.RingTheory.Ideal.Nonunits
 import Mathlib.LinearAlgebra.Basis.Defs
 

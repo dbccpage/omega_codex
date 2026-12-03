@@ -1,7 +1,7 @@
-import computability.vpvnp.RAMTapeSuccessorPowerBit
-import computability.vpvnp.RAMTapeSuccessorRecord
-import computability.vpvnp.RAMTapeCeilLog
-import computability.vpvnp.RAMTapeMapWord
+import Computability.VPVNP.RAMTapeSuccessorPowerBit
+import Computability.VPVNP.RAMTapeSuccessorRecord
+import Computability.VPVNP.RAMTapeCeilLog
+import Computability.VPVNP.RAMTapeMapWord
 
 /-!
 # Building the global cost cap on the processor's stack tape

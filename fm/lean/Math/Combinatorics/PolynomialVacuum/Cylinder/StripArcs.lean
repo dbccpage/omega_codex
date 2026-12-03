@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.cylinder.OpenCurrent
-import combinatorics.polynomial_vacuum.cylinder.ArcDecay
+import Combinatorics.PolynomialVacuum.Cylinder.OpenCurrent
+import Combinatorics.PolynomialVacuum.Cylinder.ArcDecay
 
 namespace OAI
 

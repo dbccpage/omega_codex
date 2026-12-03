@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.port_graph.CompleteMapLabelsViews
+import LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsViews
 
 /-! # Uniform one-edge tests for the face records
 

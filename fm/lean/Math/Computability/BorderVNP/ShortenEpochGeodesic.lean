@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenEpochPlacement
+import Computability.BorderVNP.ShortenEpochPlacement
 
 /-!
 # Actual oriented geodesic segments in the hyperbolic host

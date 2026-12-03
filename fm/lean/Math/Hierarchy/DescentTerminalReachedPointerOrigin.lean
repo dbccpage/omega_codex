@@ -1,6 +1,6 @@
-import hierarchy.DescentOriginalArgumentPointer
-import hierarchy.DescentTerminalPointerOrigin
-import hierarchy.DescentTerminalOperandSlotNumber
+import Hierarchy.DescentOriginalArgumentPointer
+import Hierarchy.DescentTerminalPointerOrigin
+import Hierarchy.DescentTerminalOperandSlotNumber
 
 namespace OAI
 /-! # Original argument names in the terminal rectangle -/

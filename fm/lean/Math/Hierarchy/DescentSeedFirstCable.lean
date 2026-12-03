@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedOriginIdentity
-import hierarchy.DescentOriginalArgumentPointer
+import Hierarchy.DescentSeedOriginIdentity
+import Hierarchy.DescentOriginalArgumentPointer
 
 namespace OAI
 /-! The semantic pointer for every original static seed operand on the actual initialized branch. -/

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.TaggedGrowthLayerFormulas
+import SetTheory.PartitionPrinciple.Definability.TaggedGrowthLayerFormulas
 
 namespace OAI
 

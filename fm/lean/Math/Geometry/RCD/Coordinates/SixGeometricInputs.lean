@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.SevenGeometricInputs
-import geometry.rcd.sobolev.PoissonHarmonicCompactnessConstruction
+import Geometry.RCD.Coordinates.SevenGeometricInputs
+import Geometry.RCD.Sobolev.PoissonHarmonicCompactnessConstruction
 
 namespace OAI
 

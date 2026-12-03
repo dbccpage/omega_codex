@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.projective.FrameScalarGlue
-import algebraic_geometry.divisor_class.chern.projective.ScalarExponential
-import algebraic_geometry.divisor_class.chern.projective.LogConnection
-import algebraic_geometry.divisor_class.chern.holomorphic.AdjointDerivative
+import AlgebraicGeometry.DivisorClass.Chern.Projective.FrameScalarGlue
+import AlgebraicGeometry.DivisorClass.Chern.Projective.ScalarExponential
+import AlgebraicGeometry.DivisorClass.Chern.Projective.LogConnection
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.AdjointDerivative
 
 /-! # Covector Transition -/
 

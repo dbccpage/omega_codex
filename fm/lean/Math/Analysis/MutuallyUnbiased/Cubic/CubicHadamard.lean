@@ -1,6 +1,6 @@
-import analysis.mutually_unbiased.matrix.Hadamard
-import analysis.mutually_unbiased.cubic.CubicSupportBridge
-import analysis.mutually_unbiased.cubic.CubicPattern
+import Analysis.MutuallyUnbiased.Matrix.Hadamard
+import Analysis.MutuallyUnbiased.Cubic.CubicSupportBridge
+import Analysis.MutuallyUnbiased.Cubic.CubicPattern
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarPreviousFields
-import hierarchy.DescentDatedRetainedSources
-import hierarchy.DescentPulledRetainedFee
+import Hierarchy.DescentCalendarPreviousFields
+import Hierarchy.DescentDatedRetainedSources
+import Hierarchy.DescentPulledRetainedFee
 
 namespace OAI
 /-! # The physical source-sibling ticket at the recorded reset -/

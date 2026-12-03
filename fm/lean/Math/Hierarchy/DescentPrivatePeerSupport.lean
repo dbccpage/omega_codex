@@ -1,6 +1,6 @@
-import hierarchy.DescentPrivateCandidateShelf
-import hierarchy.DescentResetPrivatePeerChip
-import hierarchy.DescentResetPeerIssued
+import Hierarchy.DescentPrivateCandidateShelf
+import Hierarchy.DescentResetPrivatePeerChip
+import Hierarchy.DescentResetPeerIssued
 
 namespace OAI
 /-! # Exact unfiltered peer tickets of the chronological private-device ROM -/

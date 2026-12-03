@@ -1,13 +1,13 @@
-import linear_algebra.matrix_exponent.sphere.print.children.Correct
-import linear_algebra.matrix_exponent.assembly.reset.child.Follow
-import linear_algebra.matrix_exponent.assembly.reset.child.Headers
-import linear_algebra.matrix_exponent.sphere.geometry.Decoding
-import linear_algebra.matrix_exponent.sphere.print.Shows
-import linear_algebra.matrix_exponent.assembly.AppendAddress
-import linear_algebra.matrix_exponent.rounds.contraction.Access
-import linear_algebra.matrix_exponent.processor.Labels
-import linear_algebra.matrix_exponent.assembly.Select
-import linear_algebra.matrix_exponent.sphere.waves.Price
+import LinearAlgebra.MatrixExponent.Sphere.Print.Children.Correct
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Follow
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Headers
+import LinearAlgebra.MatrixExponent.Sphere.Geometry.Decoding
+import LinearAlgebra.MatrixExponent.Sphere.Print.Shows
+import LinearAlgebra.MatrixExponent.Assembly.AppendAddress
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
+import LinearAlgebra.MatrixExponent.Processor.Labels
+import LinearAlgebra.MatrixExponent.Assembly.Select
+import LinearAlgebra.MatrixExponent.Sphere.Waves.Price
 
 /-! Build the next host graph from a rule reading only short per-host data. -/
 

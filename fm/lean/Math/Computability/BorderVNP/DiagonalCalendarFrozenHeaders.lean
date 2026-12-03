@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarDeployment
-import computability.border_vnp.PackedLocatedFrozenSemantics
-import computability.border_vnp.DiagonalCalendarSourceRoom
-import computability.border_vnp.PackedHistoryFrozenHeaderSelection
+import Computability.BorderVNP.DiagonalCalendarDeployment
+import Computability.BorderVNP.PackedLocatedFrozenSemantics
+import Computability.BorderVNP.DiagonalCalendarSourceRoom
+import Computability.BorderVNP.PackedHistoryFrozenHeaderSelection
 
 /-! # Real local acceptance and the clocked signed packet on calendar exteriors -/
 

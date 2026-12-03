@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.LocalizedQuotientExtension
-import number_theory.padic_hodge.integral_comparison.etale.ConormalResidue
-import number_theory.padic_hodge.integral_comparison.ConormalAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.LocalizedQuotientExtension
+import NumberTheory.PadicHodge.IntegralComparison.Etale.ConormalResidue
+import NumberTheory.PadicHodge.IntegralComparison.ConormalAdjunction
 
 /-! # Localized Conormal Residue -/
 

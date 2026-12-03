@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.machines.Sequential
-import analysis.matrix_signing.encoding.FrameDecoder
+import Analysis.MatrixSigning.Machines.Sequential
+import Analysis.MatrixSigning.Encoding.FrameDecoder
 
 namespace OAI
 

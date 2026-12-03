@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.SectionEquivalence
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.Product
-import algebraic_geometry.abelian_moduli.reference_family.dual_affine.ReductionCoefficients
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.FunctionsBaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.SectionEquivalence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.Product
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualAffine.ReductionCoefficients
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.FunctionsBaseChange
 
 /-! # Coefficient Reduction -/
 

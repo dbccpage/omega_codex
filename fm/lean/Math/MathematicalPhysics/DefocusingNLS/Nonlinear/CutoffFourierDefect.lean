@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.profile.RadianFourierDerivatives
-import mathematical_physics.defocusing_nls.linear.SchwartzSampledNonlinearity
-import mathematical_physics.defocusing_nls.nonlinear.CutoffNormalizedEquation
-import mathematical_physics.defocusing_nls.nonlinear.CutoffProfileModeDerivative
+import MathematicalPhysics.DefocusingNLS.Profile.RadianFourierDerivatives
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzSampledNonlinearity
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffNormalizedEquation
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffProfileModeDerivative
 
 namespace OAI
 

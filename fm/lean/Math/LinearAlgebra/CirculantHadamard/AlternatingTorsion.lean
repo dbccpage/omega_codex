@@ -1,8 +1,8 @@
-import linear_algebra.circulant_hadamard.AlternatingField
-import linear_algebra.circulant_hadamard.AlternatingLocalization
-import linear_algebra.circulant_hadamard.CyclotomicTorsion
-import linear_algebra.circulant_hadamard.PrimeCharacterEvaluations
-import linear_algebra.circulant_hadamard.ResidueTorsion
+import LinearAlgebra.CirculantHadamard.AlternatingField
+import LinearAlgebra.CirculantHadamard.AlternatingLocalization
+import LinearAlgebra.CirculantHadamard.CyclotomicTorsion
+import LinearAlgebra.CirculantHadamard.PrimeCharacterEvaluations
+import LinearAlgebra.CirculantHadamard.ResidueTorsion
 
 namespace OAI
 

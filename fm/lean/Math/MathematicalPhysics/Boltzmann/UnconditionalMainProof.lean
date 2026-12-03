@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.PeriodicExistenceReduction
-import mathematical_physics.boltzmann.compactness.PeriodicExistenceDischarge
+import MathematicalPhysics.Boltzmann.Branching.PeriodicExistenceReduction
+import MathematicalPhysics.Boltzmann.Compactness.PeriodicExistenceDischarge
 
 namespace OAI
 

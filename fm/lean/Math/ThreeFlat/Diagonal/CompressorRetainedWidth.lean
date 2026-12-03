@@ -1,7 +1,7 @@
-import three_flat.diagonal.CompressorDecodeWord
-import three_flat.diagonal.CompressorWidthTranslation
-import three_flat.diagonal.CompressorDenseRead
-import three_flat.diagonal.CompressorDemandPair
+import ThreeFlat.Diagonal.CompressorDecodeWord
+import ThreeFlat.Diagonal.CompressorWidthTranslation
+import ThreeFlat.Diagonal.CompressorDenseRead
+import ThreeFlat.Diagonal.CompressorDemandPair
 
 namespace OAI
 /-! # The retained physical width of each selected shrinking edge -/

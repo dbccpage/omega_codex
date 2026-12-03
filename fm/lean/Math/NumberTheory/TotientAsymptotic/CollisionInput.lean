@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FordComparisonBudget
-import number_theory.totient_asymptotic.ComparisonThreshold
+import NumberTheory.TotientAsymptotic.FordComparisonBudget
+import NumberTheory.TotientAsymptotic.ComparisonThreshold
 
 namespace OAI
 

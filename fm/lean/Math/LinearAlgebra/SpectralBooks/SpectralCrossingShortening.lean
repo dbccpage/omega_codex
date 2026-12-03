@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.GroundFieldComparison
-import linear_algebra.spectral_books.WireClassComparison
-import linear_algebra.spectral_books.WirePowerClass
-import linear_algebra.spectral_books.CrossingWireClass
+import LinearAlgebra.SpectralBooks.GroundFieldComparison
+import LinearAlgebra.SpectralBooks.WireClassComparison
+import LinearAlgebra.SpectralBooks.WirePowerClass
+import LinearAlgebra.SpectralBooks.CrossingWireClass
 
 /-! # Shortening the actual crossing from a spectral price gap -/
 

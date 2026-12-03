@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.queries.OrderedMarkedRowUnweighted
+import Combinatorics.TriangleRemoval.Queries.OrderedMarkedRowUnweighted
 
 namespace OAI
 

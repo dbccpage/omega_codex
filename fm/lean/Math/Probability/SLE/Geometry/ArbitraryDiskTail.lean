@@ -1,5 +1,5 @@
-import probability.sle.loewner.RawDiskAngleTail
-import probability.sle.gauge.CanonicalDiskMomentTails
+import Probability.SLE.Loewner.RawDiskAngleTail
+import Probability.SLE.Gauge.CanonicalDiskMomentTails
 
 namespace OAI
 

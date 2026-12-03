@@ -1,5 +1,5 @@
-import combinatorics.crossing.FiniteLineAvoidance
-import combinatorics.crossing.TriangleOrientations
+import Combinatorics.Crossing.FiniteLineAvoidance
+import Combinatorics.Crossing.TriangleOrientations
 
 namespace OAI
 

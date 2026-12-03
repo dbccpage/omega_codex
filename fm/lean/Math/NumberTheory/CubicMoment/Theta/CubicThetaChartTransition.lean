@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaLocalLifts
-import number_theory.cubic_moment.theta.CubicThetaQuotientCharts
-import number_theory.cubic_moment.theta.CubicThetaMobiusSmooth
+import NumberTheory.CubicMoment.Theta.CubicThetaLocalLifts
+import NumberTheory.CubicMoment.Theta.CubicThetaQuotientCharts
+import NumberTheory.CubicMoment.Theta.CubicThetaMobiusSmooth
 
 namespace OAI
 

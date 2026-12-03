@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.fermion.WickFinite
-import linear_algebra.spectral_books.fermion.CARWeighted
-import linear_algebra.spectral_books.fermion.WickSkew
+import LinearAlgebra.SpectralBooks.Fermion.WickFinite
+import LinearAlgebra.SpectralBooks.Fermion.CARWeighted
+import LinearAlgebra.SpectralBooks.Fermion.WickSkew
 
 /-! # Wick expansion of the truncated differentiated fields -/
 

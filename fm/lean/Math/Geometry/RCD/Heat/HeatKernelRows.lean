@@ -1,4 +1,4 @@
-import geometry.rcd.heat.ActualHeatGrams
+import Geometry.RCD.Heat.ActualHeatGrams
 
 namespace OAI
 

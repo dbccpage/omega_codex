@@ -1,5 +1,5 @@
-import computability.vpvnp.PairTraversalControllerStep
-import computability.vpvnp.PairTraversalControllerReference
+import Computability.VPVNP.PairTraversalControllerStep
+import Computability.VPVNP.PairTraversalControllerReference
 
 /-!
 # Every reference job occupies the online dispatcher's selected layer

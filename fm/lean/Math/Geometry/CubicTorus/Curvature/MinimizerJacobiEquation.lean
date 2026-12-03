@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.NormalRotationWeak
+import Geometry.CubicTorus.Regularity.NormalRotationWeak
 
 namespace OAI
 

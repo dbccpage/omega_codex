@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.support.UnionRowChecker
-import representation_theory.universal_square.finite.DegreeUnionData35
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Support.UnionRowChecker
+import RepresentationTheory.UniversalSquare.Finite.DegreeUnionData35
 
 namespace OAI
 

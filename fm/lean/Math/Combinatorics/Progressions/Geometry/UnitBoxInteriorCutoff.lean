@@ -1,6 +1,6 @@
-import combinatorics.progressions.probability.FiniteArrayMeasure
-import combinatorics.progressions.probability.RestrictedComplexChartDensityComparison
-import combinatorics.progressions.probability.ScaledCubeProductMeasure
+import Combinatorics.Progressions.Probability.FiniteArrayMeasure
+import Combinatorics.Progressions.Probability.RestrictedComplexChartDensityComparison
+import Combinatorics.Progressions.Probability.ScaledCubeProductMeasure
 
 namespace OAI
 

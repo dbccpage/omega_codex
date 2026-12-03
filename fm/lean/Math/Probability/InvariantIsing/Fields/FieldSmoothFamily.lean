@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldRealVariance
+import Probability.InvariantIsing.Fields.FieldRealVariance
 
 namespace OAI
 

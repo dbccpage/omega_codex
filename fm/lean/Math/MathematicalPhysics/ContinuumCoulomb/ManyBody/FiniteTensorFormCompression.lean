@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.many_body.FiniteTensorKineticCompression
-import mathematical_physics.continuum_coulomb.many_body.PairTensorCompression
-import mathematical_physics.continuum_coulomb.nuclei.NuclearPerturbedComplement
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FiniteTensorKineticCompression
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.PairTensorCompression
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.NuclearPerturbedComplement
 
 namespace OAI
 

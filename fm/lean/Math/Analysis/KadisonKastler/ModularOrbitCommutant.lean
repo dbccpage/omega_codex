@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ModularOrbitAverage
-import analysis.kadison_kastler.ModularBoundedEquation
-import analysis.kadison_kastler.PolarCommutantEquality
+import Analysis.KadisonKastler.ModularOrbitAverage
+import Analysis.KadisonKastler.ModularBoundedEquation
+import Analysis.KadisonKastler.PolarCommutantEquality
 
 namespace OAI
 

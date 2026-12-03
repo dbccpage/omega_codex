@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.HaarUniqueness
+import NumberTheory.PrimePackets.HaarUniqueness
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.RadialSobolevTimeMeasurable
-import geometry.rcd.sobolev.RadialLocalSobolevLimit
+import Geometry.RCD.Sobolev.RadialSobolevTimeMeasurable
+import Geometry.RCD.Sobolev.RadialLocalSobolevLimit
 
 namespace OAI
 

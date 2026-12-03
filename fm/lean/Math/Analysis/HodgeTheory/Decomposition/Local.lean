@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.LocalFlux
-import analysis.hodge_theory.decomposition.VectorTestDensity
+import Analysis.HodgeTheory.Decomposition.LocalFlux
+import Analysis.HodgeTheory.Decomposition.VectorTestDensity
 
 /-! # Local -/
 

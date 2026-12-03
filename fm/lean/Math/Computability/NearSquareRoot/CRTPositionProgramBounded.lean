@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTPositionProgram
-import computability.near_square_root.CRTControlledBoundedSchedule
+import Computability.NearSquareRoot.CRTPositionProgram
+import Computability.NearSquareRoot.CRTControlledBoundedSchedule
 
 /-! # Space-bounded physical execution of the assembled position stream -/
 

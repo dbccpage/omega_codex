@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.SampledPrimeCoincidence
+import NumberTheory.Ostmann.Arithmetic.SampledPrimeCoincidence
 
 namespace OAI
 

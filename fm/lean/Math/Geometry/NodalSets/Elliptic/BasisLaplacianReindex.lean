@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.BasisLaplacian
+import Geometry.NodalSets.Elliptic.BasisLaplacian
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.vpvnp.StarExtension
-import computability.vpvnp.PlacedTensor
-import computability.vpvnp.CubeStar
-import computability.vpvnp.SplitWires
-import computability.vpvnp.WireCATZero
+import Computability.VPVNP.StarExtension
+import Computability.VPVNP.PlacedTensor
+import Computability.VPVNP.CubeStar
+import Computability.VPVNP.SplitWires
+import Computability.VPVNP.WireCATZero
 
 /-!
 # Extracting a tensor witness on equally wide terminals

@@ -1,5 +1,5 @@
-import geometry.complex_bundle.GrassmannManifold
-import geometry.complex_bundle.Kernel
+import Geometry.ComplexBundle.GrassmannManifold
+import Geometry.ComplexBundle.Kernel
 
 namespace OAI
 

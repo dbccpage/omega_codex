@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavitySelectedCappedAverage
+import Probability.InvariantIsing.Cavity.CavitySelectedCappedAverage
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.o_infinity.CancellationTransport
-import analysis.o_infinity.JointRohlinWitness
+import Analysis.OInfinity.CancellationTransport
+import Analysis.OInfinity.JointRohlinWitness
 
 namespace OAI
 

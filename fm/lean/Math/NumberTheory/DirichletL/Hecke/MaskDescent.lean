@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.HeckeVolume
-import number_theory.dirichlet_l.hecke.ModulusRefinement
+import NumberTheory.DirichletL.Moments.HeckeVolume
+import NumberTheory.DirichletL.Hecke.ModulusRefinement
 
 namespace OAI
 

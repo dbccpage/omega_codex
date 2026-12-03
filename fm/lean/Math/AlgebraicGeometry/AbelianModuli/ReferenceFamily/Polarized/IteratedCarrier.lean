@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.Transport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.Transport
 
 /-! # Iterated Carrier -/
 

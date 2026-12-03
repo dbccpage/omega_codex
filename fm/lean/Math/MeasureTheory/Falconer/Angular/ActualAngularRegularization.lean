@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.ProjectionExceptional
+import MeasureTheory.Falconer.Radial.ProjectionExceptional
 
 namespace OAI
 

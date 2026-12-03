@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedOpenBlowup
-import mathematical_physics.defocusing_nls.nonlinear.ClassicalMaximalFlow
-import mathematical_physics.defocusing_nls.nonlinear.GaussianFullSupport
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedOpenBlowup
+import MathematicalPhysics.DefocusingNLS.Nonlinear.ClassicalMaximalFlow
+import MathematicalPhysics.DefocusingNLS.Nonlinear.GaussianFullSupport
 
 namespace OAI
 

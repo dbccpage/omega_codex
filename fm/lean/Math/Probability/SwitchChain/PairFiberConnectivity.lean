@@ -1,5 +1,5 @@
-import probability.switch_chain.HavelConnectivity
-import probability.switch_chain.PairFiberRedundancy
+import Probability.SwitchChain.HavelConnectivity
+import Probability.SwitchChain.PairFiberRedundancy
 
 namespace OAI
 

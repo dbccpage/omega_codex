@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.variational.WedgeInsert
-import analysis.coulomb_radii.propagation.PropagationMassTest
-import analysis.coulomb_radii.propagation.PosteriorPropagationData
+import Analysis.CoulombRadii.Variational.WedgeInsert
+import Analysis.CoulombRadii.Propagation.PropagationMassTest
+import Analysis.CoulombRadii.Propagation.PosteriorPropagationData
 
 namespace OAI
 

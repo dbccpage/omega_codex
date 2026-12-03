@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.ReducedFrame
-import algebraic_geometry.abelian_moduli.reference_family.dual.NormalizedLocalFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReducedFrame
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.NormalizedLocalFrames
 
 /-! # Chart Frame -/
 

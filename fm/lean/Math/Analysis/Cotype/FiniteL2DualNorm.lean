@@ -1,5 +1,5 @@
-import analysis.cotype.PrimalMomentLifts
-import analysis.cotype.CotypeAmplification
+import Analysis.Cotype.PrimalMomentLifts
+import Analysis.Cotype.CotypeAmplification
 
 namespace OAI
 

@@ -1,12 +1,12 @@
 import Mathlib
-import computability.finite_compiler.Paths
-import computability.finite_compiler.Selectors
-import computability.finite_compiler.UniformControl
-import computability.finite_compiler.UniformMachines
-import computability.finite_compiler.UniformPaths
-import group_theory.boone_higman.Basic
-import group_theory.boone_higman.Contracted
-import group_theory.simple_overgroups.TruncatedAlgebra
+import Computability.FiniteCompiler.Paths
+import Computability.FiniteCompiler.Selectors
+import Computability.FiniteCompiler.UniformControl
+import Computability.FiniteCompiler.UniformMachines
+import Computability.FiniteCompiler.UniformPaths
+import GroupTheory.BooneHigman.Basic
+import GroupTheory.BooneHigman.Contracted
+import GroupTheory.SimpleOvergroups.TruncatedAlgebra
 
 namespace OAI
 

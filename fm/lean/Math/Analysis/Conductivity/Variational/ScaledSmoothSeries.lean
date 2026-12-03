@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.SynchronizedChartWaves
-import analysis.conductivity.branching.CascadeProfile
+import Analysis.Conductivity.Variational.SynchronizedChartWaves
+import Analysis.Conductivity.Branching.CascadeProfile
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ConstructedNormalizerCorrection
-import analysis.kadison_kastler.NormalizingRepresentations
-import analysis.kadison_kastler.InvariantOperatorMean
+import Analysis.KadisonKastler.ConstructedNormalizerCorrection
+import Analysis.KadisonKastler.NormalizingRepresentations
+import Analysis.KadisonKastler.InvariantOperatorMean
 
 namespace OAI
 

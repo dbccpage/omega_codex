@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.MorphismFromAffineTests
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MorphismFromAffineTests
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Affine Test Morphisms -/

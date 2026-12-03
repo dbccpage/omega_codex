@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.holomorphic.ChartStalkGerms
-import algebraic_geometry.comparison.betti.CommRingStalkForget
-import algebraic_geometry.comparison.betti.ManifoldHolomorphicModuleSheaf
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.ChartStalkGerms
+import AlgebraicGeometry.Comparison.Betti.CommRingStalkForget
+import AlgebraicGeometry.Comparison.Betti.ManifoldHolomorphicModuleSheaf
 import Mathlib.RingTheory.LocalRing.RingHom.Basic
 
 /-! # Manifold Holomorphic Stalk -/

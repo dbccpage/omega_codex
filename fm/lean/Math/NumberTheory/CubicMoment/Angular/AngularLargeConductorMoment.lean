@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularDyadicNoncubeMoment
-import number_theory.cubic_moment.angular.AngularExceptionalResidualMoment
-import number_theory.cubic_moment.estimates.ExceptionalCubeBound
+import NumberTheory.CubicMoment.Angular.AngularDyadicNoncubeMoment
+import NumberTheory.CubicMoment.Angular.AngularExceptionalResidualMoment
+import NumberTheory.CubicMoment.Estimates.ExceptionalCubeBound
 
 namespace OAI
 

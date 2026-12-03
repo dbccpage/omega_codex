@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.ResolutionAugment
-import algebraic_geometry.cycle_class.thom.tor_algebra.Flat
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.ResolutionAugment
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.Flat
 import Mathlib.Algebra.Category.ModuleCat.ProjectiveDimension
 
 /-! # Bounded Resolution -/

@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.UniformProductAccuracy
-import combinatorics.progressions.fourier.FiniteFourierSmoothing
-import combinatorics.progressions.probability.FiniteConditionedMass
+import Combinatorics.Progressions.Estimates.UniformProductAccuracy
+import Combinatorics.Progressions.Fourier.FiniteFourierSmoothing
+import Combinatorics.Progressions.Probability.FiniteConditionedMass
 
 namespace OAI
 

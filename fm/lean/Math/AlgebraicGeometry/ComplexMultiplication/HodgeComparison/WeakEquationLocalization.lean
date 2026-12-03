@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.CutoffDifferential
-import algebraic_geometry.complex_multiplication.hodge_comparison.Elliptic
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CutoffDifferential
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Elliptic
 
 /-! # Weak Equation Localization -/
 

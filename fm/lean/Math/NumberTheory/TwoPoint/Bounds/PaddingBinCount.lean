@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.RetainedRowScale
-import number_theory.two_point.bounds.PaddingBinCoverage
+import NumberTheory.TwoPoint.Walks.RetainedRowScale
+import NumberTheory.TwoPoint.Bounds.PaddingBinCoverage
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.depth_three.LanguageParser
-import computability.depth_three.AlgebraPolynomial
-import computability.depth_three.Hash
+import Computability.DepthThree.LanguageParser
+import Computability.DepthThree.AlgebraPolynomial
+import Computability.DepthThree.Hash
 import Mathlib.Algebra.Polynomial.Div
 
 namespace OAI

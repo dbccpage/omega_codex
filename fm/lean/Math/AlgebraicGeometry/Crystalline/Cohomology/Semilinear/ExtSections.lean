@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.ext.ModuleFunctor
-import number_theory.padic_hodge.period_invariants.SemilinearExt
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ModuleFunctor
+import NumberTheory.PadicHodge.PeriodInvariants.SemilinearExt
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-! # Ext Sections -/

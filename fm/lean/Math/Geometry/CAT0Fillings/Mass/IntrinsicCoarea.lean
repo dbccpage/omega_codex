@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.slicing.IntegralBoundary
-import geometry.cat0_fillings.mass.Convolution
-import geometry.cat0_fillings.mass.Gradient
+import Geometry.CAT0Fillings.Slicing.IntegralBoundary
+import Geometry.CAT0Fillings.Mass.Convolution
+import Geometry.CAT0Fillings.Mass.Gradient
 
 namespace OAI
 

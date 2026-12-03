@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.integral.SchemeImage
-import algebraic_geometry.resolution.blowups.global.PointedSmoothCenter
-import algebraic_geometry.resolution.blowups.open.IdealSheafBaseChange
-import algebraic_geometry.resolution.blowups.smooth.IntegralOpenCover
+import AlgebraicGeometry.Resolution.Blowups.Integral.SchemeImage
+import AlgebraicGeometry.Resolution.Blowups.Global.PointedSmoothCenter
+import AlgebraicGeometry.Resolution.Blowups.Open.IdealSheafBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Smooth.IntegralOpenCover
 
 /-! # Immersion Smooth Image -/
 

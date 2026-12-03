@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.LineBundleEulerPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.FieldEulerFormula
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundleEulerPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.FieldEulerFormula
 
 /-! # Integer Euler -/
 

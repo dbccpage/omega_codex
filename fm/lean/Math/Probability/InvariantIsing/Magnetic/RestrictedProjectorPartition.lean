@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.RestrictedProjectorLog
+import Probability.InvariantIsing.Magnetic.RestrictedProjectorLog
 
 namespace OAI
 

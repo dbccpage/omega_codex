@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.NatUnionCodes
-import set_theory.partition_principle.models.RootedGluingQuotient
+import SetTheory.PartitionPrinciple.Definability.NatUnionCodes
+import SetTheory.PartitionPrinciple.Models.RootedGluingQuotient
 
 namespace OAI
 

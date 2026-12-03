@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.pulses.PulseMomentGeometry
-import geometry.isometric_immersion.pulses.PulseSecondXi
+import Geometry.IsometricImmersion.Pulses.PulseMomentGeometry
+import Geometry.IsometricImmersion.Pulses.PulseSecondXi
 
 namespace OAI
 

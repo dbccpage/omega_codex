@@ -1,7 +1,7 @@
-import probability.sle.stochastic.PlanarWienerAverage
-import probability.sle.stochastic.PlanarGaussianRegularity
-import probability.sle.stochastic.PlanarDriftError
-import probability.sle.stochastic.PlanarGeneratorRegularity
+import Probability.SLE.Stochastic.PlanarWienerAverage
+import Probability.SLE.Stochastic.PlanarGaussianRegularity
+import Probability.SLE.Stochastic.PlanarDriftError
+import Probability.SLE.Stochastic.PlanarGeneratorRegularity
 
 namespace OAI
 

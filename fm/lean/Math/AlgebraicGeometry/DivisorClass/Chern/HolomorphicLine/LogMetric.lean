@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_line.HermitianPair
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.HermitianPair
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 
 /-! # Log Metric -/

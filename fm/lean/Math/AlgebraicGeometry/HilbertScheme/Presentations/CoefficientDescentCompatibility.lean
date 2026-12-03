@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.IdealCoefficientBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.IdealCoefficientBaseChange
 
 /-! # Coefficient Descent Compatibility -/
 

@@ -1,5 +1,5 @@
-import geometry.einstein_four.BianchiCubic
-import geometry.einstein_four.MatrixSlotCubic
+import Geometry.EinsteinFour.BianchiCubic
+import Geometry.EinsteinFour.MatrixSlotCubic
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSignedSelectedCandidates
+import Computability.BorderVNP.DiagonalSignedSelectedCandidates
 
 /-! # The original preparation frame on all returned candidate sites -/
 

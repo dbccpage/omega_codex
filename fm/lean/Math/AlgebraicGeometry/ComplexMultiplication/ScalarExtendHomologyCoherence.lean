@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.HomologyFunctorCoherence
-import algebra.homology.MapExtend
+import AlgebraicGeometry.ComplexMultiplication.HomologyFunctorCoherence
+import Algebra.Homology.MapExtend
 import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 
 /-! # Scalar Extend Homology Coherence -/

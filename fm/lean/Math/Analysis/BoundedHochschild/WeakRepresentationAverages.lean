@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.RectangularWeakCompactness
-import analysis.bounded_hochschild.RepresentedRightAverages
+import Analysis.BoundedHochschild.RectangularWeakCompactness
+import Analysis.BoundedHochschild.RepresentedRightAverages
 
 namespace OAI
 

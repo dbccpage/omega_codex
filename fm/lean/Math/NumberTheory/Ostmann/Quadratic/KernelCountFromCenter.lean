@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.CommonCenterCoefficientBudget
-import number_theory.ostmann.quadratic.KernelAmplificationMargin
+import NumberTheory.Ostmann.Quadratic.CommonCenterCoefficientBudget
+import NumberTheory.Ostmann.Quadratic.KernelAmplificationMargin
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.SpecificationTemplate
-import number_theory.ordinary_correlations.high_trace.UncutTreeEdges
-import number_theory.ordinary_correlations.high_trace.IndependentTests
+import NumberTheory.OrdinaryCorrelations.HighTrace.SpecificationTemplate
+import NumberTheory.OrdinaryCorrelations.HighTrace.UncutTreeEdges
+import NumberTheory.OrdinaryCorrelations.HighTrace.IndependentTests
 
 namespace OAI
 

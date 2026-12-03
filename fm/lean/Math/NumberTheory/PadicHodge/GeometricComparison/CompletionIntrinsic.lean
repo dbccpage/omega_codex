@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.Completion
-import algebraic_geometry.formal_geometry.completion.IntrinsicWeil
+import NumberTheory.PadicHodge.GeometricComparison.Completion
+import AlgebraicGeometry.FormalGeometry.Completion.IntrinsicWeil
 
 /-! # Completion Intrinsic -/
 

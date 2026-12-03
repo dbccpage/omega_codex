@@ -1,6 +1,6 @@
 import Mathlib
-import linear_algebra.matrix_fields.parameters.ParametersContractions
-import linear_algebra.matrix_fields.tensors.CWCompleteStatistics
+import LinearAlgebra.MatrixFields.Parameters.ParametersContractions
+import LinearAlgebra.MatrixFields.Tensors.CWCompleteStatistics
 
 namespace OAI
 

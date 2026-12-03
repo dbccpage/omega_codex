@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.machines.RawCSP
-import combinatorics.k_median.amplification.LabelTransport
+import Combinatorics.KMedian.Machines.RawCSP
+import Combinatorics.KMedian.Amplification.LabelTransport
 
 namespace OAI
 

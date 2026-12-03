@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstRetainedSector
-import number_theory.dirichlet_l.moments.ActiveSource
+import NumberTheory.DirichletL.Moments.FirstRetainedSector
+import NumberTheory.DirichletL.Moments.ActiveSource
 
 namespace OAI
 

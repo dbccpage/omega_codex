@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.SchwarzReflectionInjective
+import Analysis.CircleDomains.Reflection.SchwarzReflectionInjective
 import Mathlib.Analysis.Complex.ReImTopology
 
 namespace OAI

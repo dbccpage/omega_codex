@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.koszul.Functor
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.Functor
 import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
 
 /-! # Functor Map -/

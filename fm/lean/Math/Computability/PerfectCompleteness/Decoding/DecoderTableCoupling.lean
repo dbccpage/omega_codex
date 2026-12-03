@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.TwoResponseCollisionLemmas
-import computability.perfect_completeness.foundations.FiniteProduct
-import computability.unique_games.foundations.KernelSampling
+import Computability.PerfectCompleteness.Decoding.TwoResponseCollisionLemmas
+import Computability.PerfectCompleteness.Foundations.FiniteProduct
+import Computability.UniqueGames.Foundations.KernelSampling
 
 namespace OAI
 

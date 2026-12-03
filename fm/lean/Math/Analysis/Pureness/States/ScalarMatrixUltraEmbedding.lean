@@ -1,6 +1,6 @@
-import analysis.pureness.states.NormalizedMatrixStateScalar
-import analysis.pureness.states.ScalarMatrixTrace
-import analysis.pureness.completion.FilteredQuotientLift
+import Analysis.Pureness.States.NormalizedMatrixStateScalar
+import Analysis.Pureness.States.ScalarMatrixTrace
+import Analysis.Pureness.Completion.FilteredQuotientLift
 
 namespace OAI
 noncomputable section

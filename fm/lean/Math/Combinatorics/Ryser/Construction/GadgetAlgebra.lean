@@ -1,4 +1,4 @@
-import combinatorics.ryser.geometry.Basic
+import Combinatorics.Ryser.Geometry.Basic
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.Algebra.GroupWithZero.Units.Fintype
 import Mathlib.Algebra.Polynomial.Roots

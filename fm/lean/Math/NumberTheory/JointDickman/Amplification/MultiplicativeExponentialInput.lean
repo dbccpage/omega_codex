@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.OscillatoryCoefficientLaw
+import NumberTheory.JointDickman.Counting.OscillatoryCoefficientLaw
 
 namespace OAI
 

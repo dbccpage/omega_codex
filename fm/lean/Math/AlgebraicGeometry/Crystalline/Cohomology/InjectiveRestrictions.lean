@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.SheafInjective
-import algebraic_geometry.crystalline.cohomology.SheafInjectives
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.Functor
+import AlgebraicGeometry.Crystalline.Cohomology.SheafInjective
+import AlgebraicGeometry.Crystalline.Cohomology.SheafInjectives
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.Functor
 import Mathlib.LinearAlgebra.Span.Basic
 
 /-! # Injective Restrictions -/

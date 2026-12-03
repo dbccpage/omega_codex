@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CenterAlgebra
-import analysis.kadison_kastler.AmenableEmbedding
+import Analysis.KadisonKastler.CenterAlgebra
+import Analysis.KadisonKastler.AmenableEmbedding
 
 namespace OAI
 

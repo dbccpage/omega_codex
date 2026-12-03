@@ -1,4 +1,4 @@
-import analysis.signed_disk.DiskScales1
+import Analysis.SignedDisk.DiskScales1
 
 namespace OAI
 

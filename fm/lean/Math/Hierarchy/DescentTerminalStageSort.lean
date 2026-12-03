@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalSortPad
-import hierarchy.DescentTerminalSortBank
+import Hierarchy.DescentTerminalSortPad
+import Hierarchy.DescentTerminalSortBank
 
 namespace OAI
 /-! # Fixed pin wiring for the short sorts of an arbitrary Leighton layer -/

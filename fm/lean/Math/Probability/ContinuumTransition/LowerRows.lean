@@ -1,4 +1,4 @@
-import probability.continuum_transition.KacRows
+import Probability.ContinuumTransition.KacRows
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.measure.TimeMeasure
+import Geometry.WeakHessian.Measure.TimeMeasure
 
 namespace OAI
 

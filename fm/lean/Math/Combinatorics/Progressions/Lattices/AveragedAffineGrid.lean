@@ -1,8 +1,8 @@
-import combinatorics.progressions.estimates.CoefficientAverageL1
-import combinatorics.progressions.estimates.RetainedJointUnitOrder
-import combinatorics.progressions.geometry.AveragedIdealSupport
-import combinatorics.progressions.probability.AveragedJointImageLaw
-import combinatorics.progressions.probability.RetainedGroupedDensity
+import Combinatorics.Progressions.Estimates.CoefficientAverageL1
+import Combinatorics.Progressions.Estimates.RetainedJointUnitOrder
+import Combinatorics.Progressions.Geometry.AveragedIdealSupport
+import Combinatorics.Progressions.Probability.AveragedJointImageLaw
+import Combinatorics.Progressions.Probability.RetainedGroupedDensity
 
 namespace OAI
 

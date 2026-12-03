@@ -1,10 +1,10 @@
 import Mathlib.Algebra.Lie.Prod
 import Mathlib.LinearAlgebra.Basis.Prod
-import combinatorics.progressions.dynamics.SquarefreeModelBudget
-import combinatorics.progressions.estimates.RealificationFixedSubmodule
-import combinatorics.progressions.lattices.NativeSquarefreeLattice
-import combinatorics.progressions.linear.ComparisonBasisBudget
-import combinatorics.progressions.nilpotent.BlockLayerBracket
+import Combinatorics.Progressions.Dynamics.SquarefreeModelBudget
+import Combinatorics.Progressions.Estimates.RealificationFixedSubmodule
+import Combinatorics.Progressions.Lattices.NativeSquarefreeLattice
+import Combinatorics.Progressions.Linear.ComparisonBasisBudget
+import Combinatorics.Progressions.Nilpotent.BlockLayerBracket
 
 namespace OAI
 

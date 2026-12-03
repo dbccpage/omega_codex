@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.DiagonalBadPairExpansionSmall
-import number_theory.ostmann.construction.DiagonalBadPairInversion
-import number_theory.ostmann.construction.DiagonalBadPairSmall
+import NumberTheory.Ostmann.Construction.DiagonalBadPairExpansionSmall
+import NumberTheory.Ostmann.Construction.DiagonalBadPairInversion
+import NumberTheory.Ostmann.Construction.DiagonalBadPairSmall
 
 namespace OAI
 

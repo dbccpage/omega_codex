@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingCompactFilterLimit
-import mathematical_physics.defocusing_nls.linear.ExpandingPhysicalFourier
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingCompactFilterLimit
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPhysicalFourier
 
 namespace OAI
 

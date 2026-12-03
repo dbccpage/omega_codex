@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsDemandOutput
-import computability.vpvnp.CompressorRecordsShrinkHistory
+import Computability.VPVNP.CompressorRecordsDemandOutput
+import Computability.VPVNP.CompressorRecordsShrinkHistory
 
 /-!
 # Reading resident owners in the selected shrinking layout

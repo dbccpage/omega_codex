@@ -1,4 +1,4 @@
-import computability.near_square_root.FixedLayerPermutationTickClock
+import Computability.NearSquareRoot.FixedLayerPermutationTickClock
 
 /-! # Same-exponent row clock for the effective Fourier batch schedule -/
 

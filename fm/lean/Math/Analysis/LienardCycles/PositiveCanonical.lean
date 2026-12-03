@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.PositiveEndpoints
+import Analysis.LienardCycles.PositiveEndpoints
 
 namespace OAI
 

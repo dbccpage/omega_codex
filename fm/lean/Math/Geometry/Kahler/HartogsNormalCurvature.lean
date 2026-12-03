@@ -1,4 +1,4 @@
-import geometry.kahler.HartogsTensorSymmetry
+import Geometry.Kahler.HartogsTensorSymmetry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.RootCoulomb
+import Analysis.CoulombIonization.Variational.RootCoulomb
 
 namespace OAI
 

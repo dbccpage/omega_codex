@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PairingRestriction
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SplitPairingFormula
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SplitIsotropy
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PairingRestriction
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SplitPairingFormula
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SplitIsotropy
 
 /-! # Source Pairing Formula -/
 

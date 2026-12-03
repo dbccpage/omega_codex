@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.free_words.GNSCutBridge
-import analysis.free_words.GNSSingleWords
-import analysis.free_words.ScalarExpansion
+import Analysis.FreeWords.GNSCutBridge
+import Analysis.FreeWords.GNSSingleWords
+import Analysis.FreeWords.ScalarExpansion
 
 namespace OAI
 

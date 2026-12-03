@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.machines.RuntimeSpace
-import computability.max_cut.machines.MachineProductProgram
+import Computability.MaxCut.Machines.RuntimeSpace
+import Computability.MaxCut.Machines.MachineProductProgram
 
 namespace OAI
 

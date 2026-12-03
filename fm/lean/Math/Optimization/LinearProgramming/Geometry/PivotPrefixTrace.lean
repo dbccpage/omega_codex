@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.Pivot
+import Optimization.LinearProgramming.Geometry.Pivot
 
 /-! Append the literal answered and interrupted transcripts of successive pivot stages. -/
 namespace OAI

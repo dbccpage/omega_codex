@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.estimates.CellBadEvent
-import probability.ballisticity.stationary.EpisodeFresh
-import probability.ballisticity.stationary.EpisodeRecordedAtlas
+import Probability.Ballisticity.Estimates.CellBadEvent
+import Probability.Ballisticity.Stationary.EpisodeFresh
+import Probability.Ballisticity.Stationary.EpisodeRecordedAtlas
 
 namespace OAI
 

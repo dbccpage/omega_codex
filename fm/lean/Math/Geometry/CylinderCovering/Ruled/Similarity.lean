@@ -1,5 +1,5 @@
-import geometry.ruled_covering.Model
-import geometry.cylinder_covering.convexity.CylinderSimilarity
+import Geometry.RuledCovering.Model
+import Geometry.CylinderCovering.Convexity.CylinderSimilarity
 
 namespace OAI
 

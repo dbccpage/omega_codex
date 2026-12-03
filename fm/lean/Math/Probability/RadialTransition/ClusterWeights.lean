@@ -1,4 +1,4 @@
-import probability.radial_transition.ConvolutionFock
+import Probability.RadialTransition.ConvolutionFock
 
 namespace OAI
 

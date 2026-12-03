@@ -1,5 +1,5 @@
-import probability.sle.gauge.SerpentineMarkedLocal
-import probability.sle.geometry.MarkedRouteEarlyClearance
+import Probability.SLE.Gauge.SerpentineMarkedLocal
+import Probability.SLE.Geometry.MarkedRouteEarlyClearance
 
 namespace OAI
 

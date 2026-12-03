@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ChamberBase
+import GroupTheory.PolycyclicRecognition.Algebra.ChamberBase
 
 namespace OAI
 

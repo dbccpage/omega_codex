@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.filtered.DerivedInclusion
-import algebraic_geometry.comparison.betti.holomorphic.FilteredQuasiIso
+import AlgebraicGeometry.Comparison.Betti.Filtered.DerivedInclusion
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.FilteredQuasiIso
 
 /-! # Filtered Derived Image -/
 

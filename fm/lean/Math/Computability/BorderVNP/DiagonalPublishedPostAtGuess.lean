@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPublishedPostWriter
+import Computability.BorderVNP.DiagonalPublishedPostWriter
 
 /-! # The original published writer on the recovered local guess -/
 

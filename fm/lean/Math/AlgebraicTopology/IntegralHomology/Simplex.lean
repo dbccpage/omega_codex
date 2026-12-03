@@ -1,4 +1,4 @@
-import algebraic_topology.integral_homology.TupleChains
+import AlgebraicTopology.IntegralHomology.TupleChains
 import Mathlib.Analysis.Convex.StdSimplex
 
 namespace OAI

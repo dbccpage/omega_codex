@@ -1,5 +1,5 @@
-import analysis.pureness.completion.CompletedSpatialTensorMap
-import analysis.pureness.operators.DenseKernelClosedIdeal
+import Analysis.Pureness.Completion.CompletedSpatialTensorMap
+import Analysis.Pureness.Operators.DenseKernelClosedIdeal
 
 namespace OAI
 noncomputable section

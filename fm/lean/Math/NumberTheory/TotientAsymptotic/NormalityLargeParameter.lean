@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PublishedNormality
-import number_theory.totient_asymptotic.ResidualFactorCount
+import NumberTheory.TotientAsymptotic.PublishedNormality
+import NumberTheory.TotientAsymptotic.ResidualFactorCount
 
 namespace OAI
 

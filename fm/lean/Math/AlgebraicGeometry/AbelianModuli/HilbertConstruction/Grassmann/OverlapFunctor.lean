@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.OverlapSchemes
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.PermutationTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.OverlapSchemes
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.PermutationTransitions
 
 /-! # Overlap Functor -/
 

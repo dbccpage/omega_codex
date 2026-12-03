@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationMapConsistency
-import computability.vpvnp.PrimedInputRAMHeaders
+import Computability.VPVNP.PairSimulationMapConsistency
+import Computability.VPVNP.PrimedInputRAMHeaders
 
 /-!
 # Comparing selector suffixes in their original private bit fields

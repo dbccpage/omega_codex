@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.AmpleCommonDegree
-import number_theory.pi_exponent.approximation.PowerSectionExtension
-import number_theory.pi_exponent.geometry.ProjectiveFramedSections
+import NumberTheory.PiExponent.Ampleness.AmpleCommonDegree
+import NumberTheory.PiExponent.Approximation.PowerSectionExtension
+import NumberTheory.PiExponent.Geometry.ProjectiveFramedSections
 
 namespace OAI
 

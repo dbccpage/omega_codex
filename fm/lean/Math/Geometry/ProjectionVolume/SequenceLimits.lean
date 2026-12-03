@@ -1,5 +1,5 @@
-import geometry.projection_volume.ApproximationBounds
-import geometry.projection_volume.ProjectionInterior
+import Geometry.ProjectionVolume.ApproximationBounds
+import Geometry.ProjectionVolume.ProjectionInterior
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.switch_chain.PairFiber
-import probability.switch_chain.FourVertexSwitch
-import probability.switch_chain.SwitchMultiplicity
+import Probability.SwitchChain.PairFiber
+import Probability.SwitchChain.FourVertexSwitch
+import Probability.SwitchChain.SwitchMultiplicity
 
 namespace OAI
 

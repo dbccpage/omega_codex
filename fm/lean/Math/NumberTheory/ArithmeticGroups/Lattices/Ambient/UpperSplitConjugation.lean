@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.IntrinsicUnipotentProjection
-import number_theory.arithmetic_groups.lattices.compact.TriangularConjugates
+import NumberTheory.ArithmeticGroups.Lattices.IntrinsicUnipotentProjection
+import NumberTheory.ArithmeticGroups.Lattices.Compact.TriangularConjugates
 
 /-! # Upper Split Conjugation -/
 

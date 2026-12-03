@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.geometry.PhysicalCollarBand
-import analysis.conductivity.fourier.AttachedEndPoisson
-import analysis.conductivity.geometry.AffineCylinder
+import Analysis.Conductivity.Geometry.PhysicalCollarBand
+import Analysis.Conductivity.Fourier.AttachedEndPoisson
+import Analysis.Conductivity.Geometry.AffineCylinder
 
 namespace OAI
 

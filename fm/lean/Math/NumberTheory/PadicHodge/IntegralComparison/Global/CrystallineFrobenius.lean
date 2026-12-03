@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.global.Crystalline
-import number_theory.padic_hodge.integral_comparison.BigCrystallineFrobenius
+import NumberTheory.PadicHodge.IntegralComparison.Global.Crystalline
+import NumberTheory.PadicHodge.IntegralComparison.BigCrystallineFrobenius
 
 /-! # Crystalline Frobenius -/
 

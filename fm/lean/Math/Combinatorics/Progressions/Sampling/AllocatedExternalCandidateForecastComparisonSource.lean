@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.ActualFiberSlicedBoundedTwistPrecision
-import combinatorics.progressions.estimates.AllocatedExternalCandidateDenseSliceInput
-import combinatorics.progressions.estimates.AllocatedZeroLayerFixedCenterExcess
+import Combinatorics.Progressions.Estimates.ActualFiberSlicedBoundedTwistPrecision
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateDenseSliceInput
+import Combinatorics.Progressions.Estimates.AllocatedZeroLayerFixedCenterExcess
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.GroupTheory.Perm.Fin
-import analysis.laughlin.EnergyNonnegative
+import Analysis.Laughlin.EnergyNonnegative
 
 namespace OAI
 

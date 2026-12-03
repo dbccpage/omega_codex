@@ -1,9 +1,9 @@
 import Mathlib
-import probability.perceptron.cavity.CavityLabelArray
-import probability.perceptron.variational.OrderedCode
-import probability.perceptron.variational.DepthGG
-import probability.perceptron.cascade.DepthWeights
-import probability.perceptron.interpolation.ArrayLawExt
+import Probability.Perceptron.Cavity.CavityLabelArray
+import Probability.Perceptron.Variational.OrderedCode
+import Probability.Perceptron.Variational.DepthGG
+import Probability.Perceptron.Cascade.DepthWeights
+import Probability.Perceptron.Interpolation.ArrayLawExt
 
 namespace OAI
 

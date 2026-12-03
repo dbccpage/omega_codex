@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.pcp.FinalBooleanVerifier
+import Computability.MinUncut.PCP.FinalBooleanVerifier
 
 namespace OAI
 

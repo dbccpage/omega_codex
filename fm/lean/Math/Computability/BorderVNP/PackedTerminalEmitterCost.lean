@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedHistoryRectangleRange
-import computability.border_vnp.PackedTerminalRoutingReturn
-import computability.border_vnp.PackedTerminalRoutingFields
-import computability.border_vnp.PackedRoutingControls
+import Computability.BorderVNP.PackedHistoryRectangleRange
+import Computability.BorderVNP.PackedTerminalRoutingReturn
+import Computability.BorderVNP.PackedTerminalRoutingFields
+import Computability.BorderVNP.PackedRoutingControls
 
 /-! # Cost of the terminal deck and routing emitter
 

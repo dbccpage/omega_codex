@@ -1,5 +1,5 @@
-import computability.type_system.Labelled
-import computability.type_system.Profiles
+import Computability.TypeSystem.Labelled
+import Computability.TypeSystem.Profiles
 
 namespace OAI
 

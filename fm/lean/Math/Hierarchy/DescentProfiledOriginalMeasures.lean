@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalResetMeasures
-import hierarchy.DescentProfiledResetOperandPanels
+import Hierarchy.DescentOriginalResetMeasures
+import Hierarchy.DescentProfiledResetOperandPanels
 
 namespace OAI
 /-! # Reached original inputs of the chronological reset -/

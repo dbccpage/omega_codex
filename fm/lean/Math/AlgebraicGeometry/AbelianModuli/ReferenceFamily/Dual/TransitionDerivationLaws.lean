@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.CoefficientLiftTensorMap
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.CoefficientLiftTensorMap
 
 /-! # Transition Derivation Laws -/
 

@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.Channel
+import InformationTheory.AmplitudeDamping.Channel
 
 namespace OAI
 

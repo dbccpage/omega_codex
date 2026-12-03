@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.RationalUnitRepresentatives
+import NumberTheory.JointDickman.Amplification.RationalUnitRepresentatives
 import Mathlib.Data.PNat.Basic
 
 namespace OAI

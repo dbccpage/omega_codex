@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedProfileDimensions
-import combinatorics.progressions.estimates.PhysicalActiveIdealSite
+import Combinatorics.Progressions.Estimates.AllocatedProfileDimensions
+import Combinatorics.Progressions.Estimates.PhysicalActiveIdealSite
 
 namespace OAI
 

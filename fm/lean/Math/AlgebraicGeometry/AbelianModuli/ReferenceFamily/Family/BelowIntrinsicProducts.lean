@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.BelowTensorProducts
-import algebraic_geometry.abelian_moduli.reference_family.TangentBasePoint
-import algebraic_geometry.abelian_moduli.hilbert_construction.SchemeTensorDiagramIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.BelowTensorProducts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TangentBasePoint
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SchemeTensorDiagramIso
 
 /-! # Below Intrinsic Products -/
 

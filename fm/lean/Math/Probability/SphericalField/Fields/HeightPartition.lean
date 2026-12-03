@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.fields.GridGap
+import Probability.SphericalField.Fields.GridGap
 
 namespace OAI
 

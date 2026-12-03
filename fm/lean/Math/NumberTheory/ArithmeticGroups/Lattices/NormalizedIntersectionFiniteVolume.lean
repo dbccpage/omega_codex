@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.NormalizedIntersectionSplitFactors
-import number_theory.arithmetic_groups.lattices.finite.FromCompactSplitFactors
+import NumberTheory.ArithmeticGroups.Lattices.NormalizedIntersectionSplitFactors
+import NumberTheory.ArithmeticGroups.Lattices.Finite.FromCompactSplitFactors
 
 /-! # Normalized Intersection Finite Volume -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.strictness.OpenableMap
-import combinatorics.k_median_recovery.recovery.MergeCross
+import Combinatorics.KMedianRecovery.Strictness.OpenableMap
+import Combinatorics.KMedianRecovery.Recovery.MergeCross
 
 namespace OAI
 

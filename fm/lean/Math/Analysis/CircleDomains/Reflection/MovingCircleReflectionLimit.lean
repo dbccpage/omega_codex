@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.MovingCircleReflection
-import analysis.circle_domains.uniformization.MontelProof
+import Analysis.CircleDomains.Reflection.MovingCircleReflection
+import Analysis.CircleDomains.Uniformization.MontelProof
 
 namespace OAI
 

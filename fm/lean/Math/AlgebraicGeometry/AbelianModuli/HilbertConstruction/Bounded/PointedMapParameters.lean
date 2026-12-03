@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointedMapParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointedMapBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.MonoidHomUniversalMorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointedMapParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointedMapBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.MonoidHomUniversalMorphism
 
 /-! # Pointed Map Parameters -/
 

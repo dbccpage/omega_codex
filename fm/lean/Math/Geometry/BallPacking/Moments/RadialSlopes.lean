@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.moments.ExponentialMoment
+import Geometry.BallPacking.Moments.ExponentialMoment
 
 namespace OAI
 

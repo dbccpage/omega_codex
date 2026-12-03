@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.InternalHomOpenRestriction
-import number_theory.padic_hodge.integral_comparison.affine.ChartSections
+import NumberTheory.PadicHodge.IntegralComparison.InternalHomOpenRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ChartSections
 
 /-! # Linear Hom -/
 

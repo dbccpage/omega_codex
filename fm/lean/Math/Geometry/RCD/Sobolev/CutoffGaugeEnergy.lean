@@ -1,5 +1,5 @@
-import geometry.rcd.metric.InwardLocality
-import analysis.rcd_heat.HeatFisher
+import Geometry.RCD.Metric.InwardLocality
+import Analysis.RCDHeat.HeatFisher
 
 namespace OAI
 

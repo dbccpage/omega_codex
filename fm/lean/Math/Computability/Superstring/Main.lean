@@ -1,4 +1,4 @@
-import computability.superstring.WalkOutput
+import Computability.Superstring.WalkOutput
 
 namespace OAI
 

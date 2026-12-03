@@ -1,4 +1,4 @@
-import analysis.integral_means.Eigenmeasure
+import Analysis.IntegralMeans.Eigenmeasure
 
 namespace OAI
 

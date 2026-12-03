@@ -1,5 +1,5 @@
-import hierarchy.NativePaperBounds
-import hierarchy.TaggedRadixPacking
+import Hierarchy.NativePaperBounds
+import Hierarchy.TaggedRadixPacking
 
 namespace OAI
 /-! # All-field arithmetic bounds using the constructed physical radix packing -/

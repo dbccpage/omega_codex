@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.BilinearCompression
+import Combinatorics.HadwigerCounterexample.BilinearCompression
 
 namespace OAI
 

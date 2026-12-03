@@ -1,4 +1,4 @@
-import analysis.ancient_flat.kernel.BilapNorm
+import Analysis.AncientFlat.Kernel.BilapNorm
 
 namespace OAI
 noncomputable section

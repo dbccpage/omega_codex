@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.SpectralPerturbation
+import NumberTheory.DukePrimeDegree.Geometry.SpectralPerturbation
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 namespace OAI

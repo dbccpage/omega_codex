@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.EquationValues
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.PELSource
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.Frobenius
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.EquationValues
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.PELSource
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.Frobenius
 
 /-! # Equation Values -/
 

@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireFundedExecution
-import hierarchy.ProbeFixedWideAlphabetOrigin
-import hierarchy.ProtocolRAMCalendarStripChoices
+import Hierarchy.TaggedWireFundedExecution
+import Hierarchy.ProbeFixedWideAlphabetOrigin
+import Hierarchy.ProtocolRAMCalendarStripChoices
 
 namespace OAI
 /-! # Actual signed packet ordinals before and after writing a selector word -/

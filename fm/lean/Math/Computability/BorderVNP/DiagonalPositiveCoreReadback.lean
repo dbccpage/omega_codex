@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPositiveCoreReports
-import computability.border_vnp.DiagonalTypedTallyReader
-import computability.border_vnp.DiagonalJoinedPrivateBank
+import Computability.BorderVNP.DiagonalPositiveCoreReports
+import Computability.BorderVNP.DiagonalTypedTallyReader
+import Computability.BorderVNP.DiagonalJoinedPrivateBank
 
 /-! # Exact readback on the genuine native memory of an initially unchecked assignment -/
 

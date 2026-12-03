@@ -1,8 +1,8 @@
-import geometry.surface_immersion.correction.PolynomialInputNorm
-import geometry.surface_immersion.geometry.UnperturbedSolverScale
-import geometry.surface_immersion.geometry.UnperturbedSolverFacts
-import geometry.surface_immersion.correction.FinitePolynomialCancellation
-import geometry.surface_immersion.geometry.DisplacementSum
+import Geometry.SurfaceImmersion.Correction.PolynomialInputNorm
+import Geometry.SurfaceImmersion.Geometry.UnperturbedSolverScale
+import Geometry.SurfaceImmersion.Geometry.UnperturbedSolverFacts
+import Geometry.SurfaceImmersion.Correction.FinitePolynomialCancellation
+import Geometry.SurfaceImmersion.Geometry.DisplacementSum
 
 namespace OAI
 

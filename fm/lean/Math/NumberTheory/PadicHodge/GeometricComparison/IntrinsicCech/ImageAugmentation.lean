@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.ImageNaturality
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.UnitAugmentation
-import number_theory.padic_hodge.geometric_comparison.cech.ImageAugmentation
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.ImageNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.UnitAugmentation
+import NumberTheory.PadicHodge.GeometricComparison.Cech.ImageAugmentation
 
 /-! # Image Augmentation -/
 

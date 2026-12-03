@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.GeometricFieldComponents
+import ArithmeticGeometry.Models.SpreadingOut.GeometricFieldComponents
 
 /-! # Geometric Descent -/
 

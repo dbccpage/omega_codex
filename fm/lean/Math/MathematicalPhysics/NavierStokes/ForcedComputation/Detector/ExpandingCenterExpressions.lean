@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.NonperiodicResidual
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingGateClock
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.NonperiodicResidual
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingGateClock
 
 namespace OAI
 

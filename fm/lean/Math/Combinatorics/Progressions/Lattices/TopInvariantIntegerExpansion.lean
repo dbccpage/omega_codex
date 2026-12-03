@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.UniformFrozenDescent
+import Combinatorics.Progressions.Estimates.UniformFrozenDescent
 
 namespace OAI
 

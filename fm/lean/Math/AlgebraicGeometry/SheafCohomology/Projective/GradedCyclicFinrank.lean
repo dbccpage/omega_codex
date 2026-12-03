@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.GradedCyclicDegreeSequence
-import algebraic_geometry.sheaf_cohomology.projective.ExactSequenceFinrank
+import AlgebraicGeometry.SheafCohomology.Projective.GradedCyclicDegreeSequence
+import AlgebraicGeometry.SheafCohomology.Projective.ExactSequenceFinrank
 
 /-! # Graded Cyclic Finrank -/
 

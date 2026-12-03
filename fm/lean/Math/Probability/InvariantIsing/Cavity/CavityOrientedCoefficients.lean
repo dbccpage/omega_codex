@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityOrientation
-import probability.invariant_ising.cavity.CavityCompressionFactors
-import probability.invariant_ising.cavity.CavityCoefficientSampling
+import Probability.InvariantIsing.Cavity.CavityOrientation
+import Probability.InvariantIsing.Cavity.CavityCompressionFactors
+import Probability.InvariantIsing.Cavity.CavityCoefficientSampling
 
 namespace OAI
 

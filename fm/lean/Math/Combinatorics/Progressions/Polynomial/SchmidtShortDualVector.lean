@@ -1,8 +1,8 @@
-import combinatorics.progressions.estimates.GaussianTailRadius
-import combinatorics.progressions.fourier.AffineTorusDensityIncrement
-import combinatorics.progressions.lattices.IntegerIntervalReindex
-import combinatorics.progressions.lattices.IntegerIntervalShift
-import combinatorics.progressions.polynomial.WeylStepScales
+import Combinatorics.Progressions.Estimates.GaussianTailRadius
+import Combinatorics.Progressions.Fourier.AffineTorusDensityIncrement
+import Combinatorics.Progressions.Lattices.IntegerIntervalReindex
+import Combinatorics.Progressions.Lattices.IntegerIntervalShift
+import Combinatorics.Progressions.Polynomial.WeylStepScales
 
 namespace OAI
 

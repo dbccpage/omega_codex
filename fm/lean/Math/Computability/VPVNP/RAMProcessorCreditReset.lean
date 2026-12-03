@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMProcessorCreditPorts
-import computability.vpvnp.RAMTapeWordOperands
-import computability.vpvnp.RAMTapeUnaryWordValue
+import Computability.VPVNP.RAMProcessorCreditPorts
+import Computability.VPVNP.RAMTapeWordOperands
+import Computability.VPVNP.RAMTapeUnaryWordValue
 
 /-!
 # Resetting the private interpreter's call credits

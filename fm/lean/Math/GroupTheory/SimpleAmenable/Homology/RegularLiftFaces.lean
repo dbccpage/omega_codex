@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.homology.RegularBlock
-import group_theory.simple_amenable.simplicial.MonoidFaceLabels
+import GroupTheory.SimpleAmenable.Homology.RegularBlock
+import GroupTheory.SimpleAmenable.Simplicial.MonoidFaceLabels
 
 namespace OAI
 

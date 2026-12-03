@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.couplings.CircleConditionalConvolutionData
-import analysis.irrational_rotation.operators.ProjectionTruncationMass
+import Analysis.IrrationalRotation.Couplings.CircleConditionalConvolutionData
+import Analysis.IrrationalRotation.Operators.ProjectionTruncationMass
 
 namespace OAI
 

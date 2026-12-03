@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.OpenRestriction
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.OpenRestriction
 
 /-! # Pullback Iso -/
 

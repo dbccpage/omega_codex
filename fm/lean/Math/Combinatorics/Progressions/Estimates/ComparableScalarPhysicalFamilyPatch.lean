@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.RelativeScalarNetPassageBudget
-import combinatorics.progressions.estimates.RelativePatchPositivePowerInduction
-import combinatorics.progressions.nilpotent.RelativeScalarNiltestConclusion
+import Combinatorics.Progressions.Dynamics.RelativeScalarNetPassageBudget
+import Combinatorics.Progressions.Estimates.RelativePatchPositivePowerInduction
+import Combinatorics.Progressions.Nilpotent.RelativeScalarNiltestConclusion
 
 namespace OAI
 

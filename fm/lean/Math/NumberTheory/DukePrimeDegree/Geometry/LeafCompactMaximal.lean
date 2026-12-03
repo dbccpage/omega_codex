@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.RootBoxMargins
+import NumberTheory.DukePrimeDegree.Geometry.RootBoxMargins
 
 namespace OAI
 

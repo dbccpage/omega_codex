@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.EndpointJets
+import Analysis.LienardCycles.EndpointJets
 
 namespace OAI
 

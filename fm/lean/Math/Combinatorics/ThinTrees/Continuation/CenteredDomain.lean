@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.thin_trees.metric.Hierarchy
+import Combinatorics.ThinTrees.Metric.Hierarchy
 
 namespace OAI
 

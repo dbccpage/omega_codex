@@ -1,5 +1,5 @@
-import probability.sle.gauge.CanonicalBatchSuccess
-import probability.sle.gauge.BatchProbability
+import Probability.SLE.Gauge.CanonicalBatchSuccess
+import Probability.SLE.Gauge.BatchProbability
 
 namespace OAI
 

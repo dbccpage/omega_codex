@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralAiryComplexSlope
-import mathematical_physics.defocusing_nls.spectrum.SpectralGrowingProjection
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralAiryComplexSlope
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGrowingProjection
 
 namespace OAI
 

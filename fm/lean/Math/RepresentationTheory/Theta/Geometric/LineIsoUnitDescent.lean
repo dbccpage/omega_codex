@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.ParameterOpenCharts
-import representation_theory.theta.geometric.OpenFrameTransitionCoordinates
+import RepresentationTheory.Theta.Geometric.ParameterOpenCharts
+import RepresentationTheory.Theta.Geometric.OpenFrameTransitionCoordinates
 
 /-! # Line Iso Unit Descent -/
 

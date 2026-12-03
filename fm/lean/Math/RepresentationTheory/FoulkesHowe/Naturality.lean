@@ -1,5 +1,5 @@
-import representation_theory.foulkes_howe.Actions
-import representation_theory.foulkes_howe.Spanning
+import RepresentationTheory.FoulkesHowe.Actions
+import RepresentationTheory.FoulkesHowe.Spanning
 
 namespace OAI
 

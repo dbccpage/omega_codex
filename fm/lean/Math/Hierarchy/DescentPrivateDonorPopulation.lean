@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateMeterNumbers
-import hierarchy.DescentPrivateGateScale
+import Hierarchy.DescentPrivateMeterNumbers
+import Hierarchy.DescentPrivateGateScale
 
 namespace OAI
 /-! # The physical host roster absorbs the fixed tables and scalar grain code at every age -/

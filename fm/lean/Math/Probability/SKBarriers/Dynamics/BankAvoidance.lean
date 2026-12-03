@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.replicas.ReplicaSampling
-import probability.sk_barriers.dynamics.BankCoverage
+import Probability.SKBarriers.Replicas.ReplicaSampling
+import Probability.SKBarriers.Dynamics.BankCoverage
 
 namespace OAI
 

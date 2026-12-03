@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.TwistGlobalGeneration
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.NegativeTwistCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_twisting.Shift
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.ProjectionFormula
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.TwistGlobalGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.NegativeTwistCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveTwisting.Shift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.ProjectionFormula
 
 /-! # Coherent Global Generation -/
 

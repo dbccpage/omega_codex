@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularTailHighOrdinaryNegligible
-import number_theory.cubic_moment.angular.AngularTailHighUpperNegligible
-import number_theory.cubic_moment.angular.AngularUpperLowTailUniform
-import number_theory.cubic_moment.estimates.SemiprimeGaussTailAngularFull
+import NumberTheory.CubicMoment.Angular.AngularTailHighOrdinaryNegligible
+import NumberTheory.CubicMoment.Angular.AngularTailHighUpperNegligible
+import NumberTheory.CubicMoment.Angular.AngularUpperLowTailUniform
+import NumberTheory.CubicMoment.Estimates.SemiprimeGaussTailAngularFull
 
 namespace OAI
 

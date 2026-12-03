@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.scalar.DerivativeStability
-import probability.sk_barriers.hierarchy.RootSusceptibility
+import Probability.SKBarriers.Scalar.DerivativeStability
+import Probability.SKBarriers.Hierarchy.RootSusceptibility
 
 namespace OAI
 

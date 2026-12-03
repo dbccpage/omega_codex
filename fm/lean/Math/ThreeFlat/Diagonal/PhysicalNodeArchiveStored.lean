@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalNodeArchiveChargeRun
+import ThreeFlat.Diagonal.PhysicalNodeArchiveChargeRun
 
 namespace OAI
 /-! # Native publication of the selected run's node directory and charge history -/

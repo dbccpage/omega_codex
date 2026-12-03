@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.product.ParameterProjections
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.OverIsoNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.GraphParameterCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Product.ParameterProjections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.OverIsoNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.GraphParameterCompatibility
 
 /-! # Parameter Iso Compatibility -/
 

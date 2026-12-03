@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.GlobalTwistKernel
-import algebraic_geometry.sheaf_cohomology.projective.TwistPowers
+import AlgebraicGeometry.PELModuli.IntegralModel.GlobalTwistKernel
+import AlgebraicGeometry.SheafCohomology.Projective.TwistPowers
 
 /-! # Twist Kernel -/
 

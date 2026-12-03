@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.TraceIntervalPayment
+import Analysis.CircleDomains.Rigidity.TraceIntervalPayment
 
 namespace OAI
 

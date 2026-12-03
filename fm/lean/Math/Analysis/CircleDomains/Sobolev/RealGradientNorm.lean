@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.RealGradientTransport
-import analysis.circle_domains.topology.OpenDomainRepresentative
+import Analysis.CircleDomains.Sobolev.RealGradientTransport
+import Analysis.CircleDomains.Topology.OpenDomainRepresentative
 
 namespace OAI
 

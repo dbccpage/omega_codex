@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.primes.PrimeChoiceCoordinateMass
+import NumberTheory.Jacobsthal.Primes.PrimeChoiceCoordinateMass
 
 namespace OAI
 

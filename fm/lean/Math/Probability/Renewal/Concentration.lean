@@ -1,5 +1,5 @@
-import probability.renewal.LocalInversion
-import probability.renewal.Envelope
+import Probability.Renewal.LocalInversion
+import Probability.Renewal.Envelope
 
 namespace OAI
 

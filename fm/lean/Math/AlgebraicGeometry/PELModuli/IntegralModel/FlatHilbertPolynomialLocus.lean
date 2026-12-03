@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.UniformFiberHilbertFunction
-import algebraic_geometry.hilbert_scheme.presentations.flat.ProjectiveCoordinatePieces
-import algebraic_geometry.hilbert_scheme.presentations.relative.Coordinates
-import algebraic_geometry.hilbert_scheme.presentations.saturation.Polynomial
+import AlgebraicGeometry.PELModuli.IntegralModel.UniformFiberHilbertFunction
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.ProjectiveCoordinatePieces
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.Coordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.Polynomial
 import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 
 /-! # Flat Hilbert Polynomial Locus -/

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.PrimeCRTFourier
+import NumberTheory.Ostmann.Characters.PrimeCRTFourier
 
 namespace OAI
 

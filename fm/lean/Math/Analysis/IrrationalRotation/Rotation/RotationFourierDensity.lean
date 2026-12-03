@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.Rotation
-import analysis.irrational_rotation.analysis.LpContinuousBasisDensity
+import Analysis.IrrationalRotation.Model.Rotation
+import Analysis.IrrationalRotation.Analysis.LpContinuousBasisDensity
 
 namespace OAI
 

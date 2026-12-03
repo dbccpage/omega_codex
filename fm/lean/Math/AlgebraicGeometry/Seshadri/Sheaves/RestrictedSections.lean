@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.divisors.OpenSectionsLinear
+import AlgebraicGeometry.Seshadri.Divisors.OpenSectionsLinear
 
 namespace OAI
 

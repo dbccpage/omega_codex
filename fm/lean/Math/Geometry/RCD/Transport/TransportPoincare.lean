@@ -1,7 +1,7 @@
-import geometry.rcd.sobolev.LocalMedian
-import geometry.rcd.transport.TransportLevelBound
-import geometry.rcd.metric.LowerCurvatureVolume
-import geometry.rcd.sobolev.MeanPoincareInput
+import Geometry.RCD.Sobolev.LocalMedian
+import Geometry.RCD.Transport.TransportLevelBound
+import Geometry.RCD.Metric.LowerCurvatureVolume
+import Geometry.RCD.Sobolev.MeanPoincareInput
 
 namespace OAI
 

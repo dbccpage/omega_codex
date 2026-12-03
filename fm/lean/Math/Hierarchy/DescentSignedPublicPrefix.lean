@@ -1,4 +1,4 @@
-import hierarchy.DescentNamedSignedReturn
+import Hierarchy.DescentNamedSignedReturn
 
 namespace OAI
 /-! # The four signed-return phases are one common executable even before a ticket is chosen -/

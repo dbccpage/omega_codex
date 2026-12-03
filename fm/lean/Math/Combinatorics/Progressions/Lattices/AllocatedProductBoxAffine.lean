@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.AllocatedOriginalBoxInputs
-import combinatorics.progressions.linear.AllocatedProductNormalizedKernel
+import Combinatorics.Progressions.Geometry.AllocatedOriginalBoxInputs
+import Combinatorics.Progressions.Linear.AllocatedProductNormalizedKernel
 
 namespace OAI
 

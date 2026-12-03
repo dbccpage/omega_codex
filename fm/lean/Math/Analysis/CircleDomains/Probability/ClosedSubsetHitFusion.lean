@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.MarkedHitFusion
+import Analysis.CircleDomains.Probability.MarkedHitFusion
 
 namespace OAI
 

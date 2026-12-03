@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.SplitBadWordSum
-import number_theory.two_point.bounds.BadEventDecay
+import NumberTheory.TwoPoint.Bounds.SplitBadWordSum
+import NumberTheory.TwoPoint.Bounds.BadEventDecay
 
 namespace OAI
 

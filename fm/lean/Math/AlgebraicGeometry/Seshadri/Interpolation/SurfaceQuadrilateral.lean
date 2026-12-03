@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.interpolation.AllSectionQuadrilateral
-import algebraic_geometry.seshadri.nodal.FramedNodalDivisor
+import AlgebraicGeometry.Seshadri.Interpolation.AllSectionQuadrilateral
+import AlgebraicGeometry.Seshadri.Nodal.FramedNodalDivisor
 
 namespace OAI
 

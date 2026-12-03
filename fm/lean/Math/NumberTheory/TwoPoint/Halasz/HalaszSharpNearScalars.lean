@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszCenteredEnergy
+import NumberTheory.TwoPoint.Halasz.HalaszCenteredEnergy
 
 namespace OAI
 

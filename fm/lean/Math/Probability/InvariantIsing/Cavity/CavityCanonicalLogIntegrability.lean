@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityFrameLogBound
-import probability.invariant_ising.cavity.CavityRotationLogMean
-import probability.invariant_ising.cavity.CavityProjectorPartition
-import probability.invariant_ising.cavity.CavityProjectorHaarMean
+import Probability.InvariantIsing.Cavity.CavityFrameLogBound
+import Probability.InvariantIsing.Cavity.CavityRotationLogMean
+import Probability.InvariantIsing.Cavity.CavityProjectorPartition
+import Probability.InvariantIsing.Cavity.CavityProjectorHaarMean
 
 namespace OAI
 

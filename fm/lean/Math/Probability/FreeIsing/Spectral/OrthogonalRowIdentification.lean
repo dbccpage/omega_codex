@@ -1,4 +1,4 @@
-import probability.free_ising.posterior.FilteringRepresentationClosure
+import Probability.FreeIsing.Posterior.FilteringRepresentationClosure
 
 namespace OAI
 

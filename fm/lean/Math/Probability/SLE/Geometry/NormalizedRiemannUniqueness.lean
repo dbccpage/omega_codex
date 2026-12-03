@@ -1,4 +1,4 @@
-import probability.sle.geometry.NormalizedRiemannChart
+import Probability.SLE.Geometry.NormalizedRiemannChart
 import Mathlib.Analysis.Complex.Schwarz
 
 namespace OAI

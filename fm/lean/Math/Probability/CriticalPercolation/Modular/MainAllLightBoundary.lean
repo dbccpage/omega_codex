@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.criticality.TwoPoint
-import probability.critical_percolation.modular.LightClusterNumber
-import probability.critical_percolation.graph_geometry.EncounterGeometry
-import probability.critical_percolation.modular.LightTwoPointDecay
-import probability.critical_percolation.modular.MainInfiniteLightBoundary
+import Probability.CriticalPercolation.Criticality.TwoPoint
+import Probability.CriticalPercolation.Modular.LightClusterNumber
+import Probability.CriticalPercolation.GraphGeometry.EncounterGeometry
+import Probability.CriticalPercolation.Modular.LightTwoPointDecay
+import Probability.CriticalPercolation.Modular.MainInfiniteLightBoundary
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarBoundedCoefficients
-import measure_theory.falconer.estimates.ScalarRatioFamily
+import MeasureTheory.Falconer.Estimates.ScalarBoundedCoefficients
+import MeasureTheory.Falconer.Estimates.ScalarRatioFamily
 
 namespace OAI
 

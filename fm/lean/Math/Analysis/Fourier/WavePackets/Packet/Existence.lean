@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.packet.Initialization
-import analysis.fourier.wave_packets.dirichlet.Existence
+import Analysis.Fourier.WavePackets.Packet.Initialization
+import Analysis.Fourier.WavePackets.Dirichlet.Existence
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

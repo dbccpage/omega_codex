@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialFreeSlowAsymptotic
-import mathematical_physics.defocusing_nls.profile.RadialExteriorJetLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeSlowAsymptotic
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorJetLimit
 
 namespace OAI
 

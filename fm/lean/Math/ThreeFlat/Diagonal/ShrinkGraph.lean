@@ -1,7 +1,7 @@
-import three_flat.diagonal.CompressorRegularize
-import three_flat.diagonal.CompressorMotifLanes
-import three_flat.diagonal.CompressorDistinctBases
-import three_flat.diagonal.CompressorDRoles
+import ThreeFlat.Diagonal.CompressorRegularize
+import ThreeFlat.Diagonal.CompressorMotifLanes
+import ThreeFlat.Diagonal.CompressorDistinctBases
+import ThreeFlat.Diagonal.CompressorDRoles
 
 namespace OAI
 /-! # A regular lifted graph on the surviving six-party wires -/

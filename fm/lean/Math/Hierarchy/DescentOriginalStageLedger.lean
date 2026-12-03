@@ -1,5 +1,5 @@
-import hierarchy.DescentProfiledCalibratedLedger
-import hierarchy.DescentChosenOrdinaryCharge
+import Hierarchy.DescentProfiledCalibratedLedger
+import Hierarchy.DescentChosenOrdinaryCharge
 
 namespace OAI
 /-! The signed ordinary branch and the padded reset both pay their authentic

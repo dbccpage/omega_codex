@@ -1,8 +1,8 @@
-import computability.border_vnp.TeamGuessReplay
-import computability.border_vnp.TeamLink
-import computability.border_vnp.TeamProbeEmit
-import computability.border_vnp.TeamWordAssignments
-import computability.border_vnp.TeamOpcodeDispatch
+import Computability.BorderVNP.TeamGuessReplay
+import Computability.BorderVNP.TeamLink
+import Computability.BorderVNP.TeamProbeEmit
+import Computability.BorderVNP.TeamWordAssignments
+import Computability.BorderVNP.TeamOpcodeDispatch
 
 /-! # Physical preparation and completion of an ordinary RAM probe
 

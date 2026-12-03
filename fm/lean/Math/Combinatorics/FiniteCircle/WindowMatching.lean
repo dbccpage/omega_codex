@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.AnchorRecovery
+import Combinatorics.FiniteCircle.AnchorRecovery
 
 namespace OAI
 

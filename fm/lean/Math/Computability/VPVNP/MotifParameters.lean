@@ -1,5 +1,5 @@
-import computability.vpvnp.MotifBase
-import computability.vpvnp.MotifIntegralWires
+import Computability.VPVNP.MotifBase
+import Computability.VPVNP.MotifIntegralWires
 import Mathlib.Algebra.MvPolynomial.CommRing
 import Mathlib.Algebra.MvPolynomial.Degrees
 

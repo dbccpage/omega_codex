@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.PreservationOpenLocality
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.PreservationRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.locally_noetherian.CanonicalDual
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.PreservationOpenLocality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.PreservationRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LocallyNoetherian.CanonicalDual
 
 /-! # Iso Open Locality -/
 

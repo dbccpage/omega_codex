@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.QuadraticForms
+import Analysis.LiebThirring.QuadraticForms
 
 namespace OAI
 

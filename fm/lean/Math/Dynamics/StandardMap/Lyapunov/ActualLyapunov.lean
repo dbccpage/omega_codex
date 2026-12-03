@@ -1,6 +1,6 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.lyapunov.DerivativeGrowth
-import dynamics.standard_map.lyapunov.PlaneLyapunov
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Lyapunov.DerivativeGrowth
+import Dynamics.StandardMap.Lyapunov.PlaneLyapunov
 
 namespace OAI
 

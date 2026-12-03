@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.OpenD
+import Analysis.DifferentialForms.Manifold.OpenD
 import Mathlib.Algebra.Category.ModuleCat.Basic
 import Mathlib.CategoryTheory.Preadditive.FunctorCategory
 import Mathlib.Topology.Sheaves.Presheaf

@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedOriginalArchive
-import hierarchy.DescentSeedNodeOrder
-import hierarchy.DescentBundleSeed
+import Hierarchy.DescentNamedOriginalArchive
+import Hierarchy.DescentSeedNodeOrder
+import Hierarchy.DescentBundleSeed
 
 namespace OAI
 /-! # Original sites, nodes and their physical coordinates at date zero -/

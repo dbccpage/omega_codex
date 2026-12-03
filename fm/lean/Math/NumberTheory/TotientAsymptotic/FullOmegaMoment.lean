@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.IntervalMomentBound
+import NumberTheory.TotientAsymptotic.IntervalMomentBound
 
 namespace OAI
 

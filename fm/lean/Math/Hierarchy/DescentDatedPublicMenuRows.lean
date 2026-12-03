@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOperandTableFrame
-import hierarchy.DescentPublicOperandRows
+import Hierarchy.DescentDatedOperandTableFrame
+import Hierarchy.DescentPublicOperandRows
 
 namespace OAI
 /-! # The two realized menu outputs on the final reset tape -/

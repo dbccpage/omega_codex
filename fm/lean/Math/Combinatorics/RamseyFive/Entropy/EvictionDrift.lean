@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.trees.AmbientEviction
+import Combinatorics.RamseyFive.Trees.AmbientEviction
 
 namespace OAI
 

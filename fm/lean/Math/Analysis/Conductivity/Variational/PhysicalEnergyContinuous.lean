@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.PhysicalTraceBounds
+import Analysis.Conductivity.Variational.PhysicalTraceBounds
 
 namespace OAI
 

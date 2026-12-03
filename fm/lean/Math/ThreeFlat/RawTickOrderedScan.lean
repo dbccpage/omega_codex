@@ -1,4 +1,4 @@
-import three_flat.collapse.TickLinkScan
+import ThreeFlat.Collapse.TickLinkScan
 import Mathlib.Order.Fin.Basic
 
 namespace OAI

@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.boundary.Quadratic
-import analysis.pde.dirichlet.boundary.Centered
-import analysis.pde.dirichlet.boundary.Data
+import Analysis.PDE.Dirichlet.Boundary.Quadratic
+import Analysis.PDE.Dirichlet.Boundary.Centered
+import Analysis.PDE.Dirichlet.Boundary.Data
 
 open Set Filter Metric
 open scoped Topology ComplexOrder MatrixOrder Matrix InnerProductSpace

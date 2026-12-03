@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RealPolarizedLogDiagonal
-import combinatorics.progressions.linear.RealComparisonCoefficientProjections
+import Combinatorics.Progressions.Estimates.RealPolarizedLogDiagonal
+import Combinatorics.Progressions.Linear.RealComparisonCoefficientProjections
 
 namespace OAI
 

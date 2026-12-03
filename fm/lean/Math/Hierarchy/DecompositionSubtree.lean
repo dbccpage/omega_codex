@@ -1,4 +1,4 @@
-import hierarchy.GraphContractions
+import Hierarchy.GraphContractions
 
 namespace OAI
 /-! # Intersecting rooted regions in a tree decomposition -/

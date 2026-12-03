@@ -1,5 +1,5 @@
-import information_theory.boolean_noise.Statement
-import information_theory.boolean_noise.FiniteNoise
+import InformationTheory.BooleanNoise.Statement
+import InformationTheory.BooleanNoise.FiniteNoise
 
 namespace OAI
 

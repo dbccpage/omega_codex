@@ -1,4 +1,4 @@
-import probability.matroid_prophet.Main
+import Probability.MatroidProphet.Main
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Probability.Distributions.Binomial

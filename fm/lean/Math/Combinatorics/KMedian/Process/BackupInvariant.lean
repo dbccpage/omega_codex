@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.process.CopyRound
-import combinatorics.k_median.process.CopyTransport
-import combinatorics.k_median.process.BackupGeometry
-import combinatorics.k_median.process.TaperGraph
+import Combinatorics.KMedian.Process.CopyRound
+import Combinatorics.KMedian.Process.CopyTransport
+import Combinatorics.KMedian.Process.BackupGeometry
+import Combinatorics.KMedian.Process.TaperGraph
 
 namespace OAI
 

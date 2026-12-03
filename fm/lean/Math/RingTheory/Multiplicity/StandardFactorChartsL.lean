@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.RootInvariantsWeightZero
+import RingTheory.Multiplicity.RootInvariantsWeightZero
 
 namespace OAI
 

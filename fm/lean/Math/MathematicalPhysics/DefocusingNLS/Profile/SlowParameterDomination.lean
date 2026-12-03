@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.SlowAsymptoticBound
+import MathematicalPhysics.DefocusingNLS.Profile.SlowAsymptoticBound
 import Mathlib.Analysis.Complex.Liouville
 
 namespace OAI

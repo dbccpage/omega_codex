@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.PowerSubgroup
-import combinatorics.progressions.nilpotent.BCHSubgroupGridExistence
-import combinatorics.progressions.sampling.IntegralGridFunctional
+import Combinatorics.Progressions.Estimates.PowerSubgroup
+import Combinatorics.Progressions.Nilpotent.BCHSubgroupGridExistence
+import Combinatorics.Progressions.Sampling.IntegralGridFunctional
 
 namespace OAI
 

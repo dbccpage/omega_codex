@@ -1,6 +1,6 @@
 import Mathlib.Logic.Equiv.Fin.Basic
-import hierarchy.ProtocolRAMRepairOrdinal
-import hierarchy.ProtocolRAMBinarySpan
+import Hierarchy.ProtocolRAMRepairOrdinal
+import Hierarchy.ProtocolRAMBinarySpan
 
 namespace OAI
 /-! # Static row and port lookup words for every occurrence -/

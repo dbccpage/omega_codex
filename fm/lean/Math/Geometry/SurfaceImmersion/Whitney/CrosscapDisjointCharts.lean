@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.RegularCrosscapRepresentatives
+import Geometry.SurfaceImmersion.Whitney.RegularCrosscapRepresentatives
 
 namespace OAI
 

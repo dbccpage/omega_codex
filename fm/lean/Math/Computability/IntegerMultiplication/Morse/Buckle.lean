@@ -1,4 +1,4 @@
-import computability.integer_multiplication.morse.Club
+import Computability.IntegerMultiplication.Morse.Club
 
 namespace OAI
 namespace Computability

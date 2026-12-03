@@ -1,5 +1,5 @@
-import hierarchy.DescentRecordedControlWords
-import hierarchy.DescentResetControlPackedSources
+import Hierarchy.DescentRecordedControlWords
+import Hierarchy.DescentResetControlPackedSources
 
 namespace OAI
 /-! # The reset operand sources through the padded edge of the host array -/

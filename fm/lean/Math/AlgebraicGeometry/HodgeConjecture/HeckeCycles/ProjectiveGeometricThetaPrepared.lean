@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_geometric.ThetaFiniteCoordinates
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_geometric.ThetaHolomorphy
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ReferenceAwayFixed
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ProductFixedVectors
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.ReferenceFrame
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceGeometric.ThetaFiniteCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceGeometric.ThetaHolomorphy
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ReferenceAwayFixed
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ProductFixedVectors
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.ReferenceFrame
 
 /-! # Projective Geometric Theta Prepared -/
 

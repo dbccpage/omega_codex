@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.CompletedFeatureKernel
+import Probability.SKFluctuations.CompletedFeatureKernel
 
 namespace OAI
 

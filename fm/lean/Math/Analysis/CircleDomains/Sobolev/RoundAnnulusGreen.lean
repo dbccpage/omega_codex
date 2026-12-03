@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.RoundDiskGreen
+import Analysis.CircleDomains.Topology.RoundDiskGreen
 
 namespace OAI
 

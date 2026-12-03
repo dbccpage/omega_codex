@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingMildEnergy
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingMildEnergy
 
 namespace OAI
 

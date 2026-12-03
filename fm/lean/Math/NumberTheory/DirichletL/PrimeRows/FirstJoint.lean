@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.FirstWGrowth
-import number_theory.dirichlet_l.hecke.StripActual
+import NumberTheory.DirichletL.PrimeRows.FirstWGrowth
+import NumberTheory.DirichletL.Hecke.StripActual
 
 namespace OAI
 

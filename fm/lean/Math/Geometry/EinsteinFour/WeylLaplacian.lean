@@ -1,5 +1,5 @@
-import geometry.einstein_four.GradientPairing
-import geometry.einstein_four.GradientCoordinates
+import Geometry.EinsteinFour.GradientPairing
+import Geometry.EinsteinFour.GradientCoordinates
 
 namespace OAI
 

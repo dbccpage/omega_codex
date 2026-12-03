@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.FlatFiltered
+import NumberTheory.PadicHodge.GeometricComparison.FlatFiltered
 import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 
 /-! # Natural Total Image -/

@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeRouteNativePlacement
-import computability.border_vnp.PackedRoutingTeamAgreement
+import Computability.BorderVNP.CubeRouteNativePlacement
+import Computability.BorderVNP.PackedRoutingTeamAgreement
 
 /-! # The native compact directory depends only on the actually placed private and live words -/
 

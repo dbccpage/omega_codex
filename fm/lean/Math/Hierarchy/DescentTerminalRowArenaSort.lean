@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalRowArena
-import hierarchy.DescentTerminalPacketSlotFrame
-import hierarchy.DescentTerminalSiteOffsets
+import Hierarchy.DescentTerminalRowArena
+import Hierarchy.DescentTerminalPacketSlotFrame
+import Hierarchy.DescentTerminalSiteOffsets
 
 namespace OAI
 /-! # Word addresses for site offsets and stable packet sorting in the terminal row arena -/

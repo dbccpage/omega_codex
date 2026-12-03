@@ -1,6 +1,6 @@
 import Mathlib
-import probability.three_state.RadialDerivatives
-import probability.three_state.Symmetry
+import Probability.ThreeState.RadialDerivatives
+import Probability.ThreeState.Symmetry
 
 namespace OAI
 

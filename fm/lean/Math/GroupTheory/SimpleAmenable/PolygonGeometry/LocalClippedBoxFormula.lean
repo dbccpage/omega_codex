@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.RefinedEndpointDecisions
-import group_theory.simple_amenable.polygon_geometry.ClippedGerms
+import GroupTheory.SimpleAmenable.PolygonGeometry.RefinedEndpointDecisions
+import GroupTheory.SimpleAmenable.PolygonGeometry.ClippedGerms
 
 namespace OAI
 

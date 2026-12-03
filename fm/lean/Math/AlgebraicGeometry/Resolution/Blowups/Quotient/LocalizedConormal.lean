@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.LocalizedCotangentMap
+import AlgebraicGeometry.Resolution.Blowups.LocalizedCotangentMap
 import Mathlib.RingTheory.TensorProduct.Quotient
 
 /-! # Localized Conormal -/

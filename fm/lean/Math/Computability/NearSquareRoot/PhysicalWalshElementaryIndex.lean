@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshElementarySchedule
-import computability.near_square_root.PhysicalWalshElementaryOrdinal
+import Computability.NearSquareRoot.PhysicalWalshElementarySchedule
+import Computability.NearSquareRoot.PhysicalWalshElementaryOrdinal
 import Mathlib.Data.Nat.Bitwise
 
 /-! # The effect of a physical elementary gate on an ordinal

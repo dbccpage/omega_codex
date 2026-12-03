@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.VectorSupportProjection
+import Analysis.KadisonKastler.VectorSupportProjection
 
 namespace OAI
 

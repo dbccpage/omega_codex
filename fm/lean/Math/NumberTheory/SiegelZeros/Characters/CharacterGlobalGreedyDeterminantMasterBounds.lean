@@ -1,9 +1,9 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.characters.CharacterGlobalGreedyDeterminantFullLocalBounds
-import number_theory.siegel_zeros.determinants.NormalizedMasterBound
-import number_theory.siegel_zeros.selection.GlobalRectanglePivotBounds
-import number_theory.siegel_zeros.structure.InvariantJetLinearMap
+import NumberTheory.SiegelZeros.Characters.CharacterGlobalGreedyDeterminantFullLocalBounds
+import NumberTheory.SiegelZeros.Determinants.NormalizedMasterBound
+import NumberTheory.SiegelZeros.Selection.GlobalRectanglePivotBounds
+import NumberTheory.SiegelZeros.Structure.InvariantJetLinearMap
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.TorsionPointCharacter
-import number_theory.padic_hodge.integral_comparison.finite.GroupSchemeCharacters
-import algebraic_geometry.abelian_scheme.torsion_quotient.Group
+import NumberTheory.PadicHodge.IntegralComparison.TorsionPointCharacter
+import NumberTheory.PadicHodge.IntegralComparison.Finite.GroupSchemeCharacters
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Group
 
 /-! # Multiplication Overlap Cocycles -/
 

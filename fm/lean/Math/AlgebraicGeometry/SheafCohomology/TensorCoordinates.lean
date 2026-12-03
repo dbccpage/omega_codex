@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.TensorBundles
-import algebraic_geometry.sheaf_cohomology.TensorFrames
+import AlgebraicGeometry.SheafCohomology.TensorBundles
+import AlgebraicGeometry.SheafCohomology.TensorFrames
 
 /-! # Tensor Coordinates -/
 

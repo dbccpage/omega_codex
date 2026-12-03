@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverHeckeRotation
+import Computability.BorderVNP.CoverHeckeRotation
 import Mathlib.Analysis.SpecificLimits.Normed
 import Mathlib.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup
 import Mathlib.Topology.Algebra.Group.Quotient

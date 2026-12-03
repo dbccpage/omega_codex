@@ -1,4 +1,4 @@
-import three_flat.ram.TraceBucketOperands
+import ThreeFlat.RAM.TraceBucketOperands
 
 namespace OAI
 /-! # The thirteen numerical operands of one original trivalent cell -/

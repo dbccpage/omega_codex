@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.AlgorithmLaw
-import combinatorics.matching_count.machines.Wrapper
-import combinatorics.matching_count.machines.PhysicalProgramSeal
+import Combinatorics.MatchingCount.Algorithm.AlgorithmLaw
+import Combinatorics.MatchingCount.Machines.Wrapper
+import Combinatorics.MatchingCount.Machines.PhysicalProgramSeal
 
 namespace OAI
 

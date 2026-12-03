@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BettiEndAdditivity
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ComparisonRelations
-import arithmetic_geometry.models.spreading_out.SmoothGeometricIntegrality
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BettiEndAdditivity
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ComparisonRelations
+import ArithmeticGeometry.Models.SpreadingOut.SmoothGeometricIntegrality
 
 /-! # Extending Additivity -/
 

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.PhaseBounds
+import Geometry.NodalSets.Elliptic.PhaseBounds
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.crouzeix.Amplification
-import analysis.crouzeix.MatrixEndpoint
-import analysis.crouzeix.RationalTransfer
+import Analysis.Crouzeix.Amplification
+import Analysis.Crouzeix.MatrixEndpoint
+import Analysis.Crouzeix.RationalTransfer
 
 namespace OAI
 

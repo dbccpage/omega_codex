@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.InverseWeylWitnessAbel
-import number_theory.ostmann.quadratic_center.InverseWeylWitnessAmplitude
-import number_theory.ostmann.quadratic_center.InverseWeylWitnessLength
+import NumberTheory.Ostmann.QuadraticCenter.InverseWeylWitnessAbel
+import NumberTheory.Ostmann.QuadraticCenter.InverseWeylWitnessAmplitude
+import NumberTheory.Ostmann.QuadraticCenter.InverseWeylWitnessLength
 
 namespace OAI
 

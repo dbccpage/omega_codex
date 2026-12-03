@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.machines.MachinePaddedExpanderFamily
-import computability.directed_feedback.machines.MachineCloudSelect
+import Computability.DirectedFeedback.Machines.MachinePaddedExpanderFamily
+import Computability.DirectedFeedback.Machines.MachineCloudSelect
 
 namespace OAI
 

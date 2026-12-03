@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.FullTemplateComparison
+import Combinatorics.HadwigerCounterexample.FullTemplateComparison
 
 namespace OAI
 

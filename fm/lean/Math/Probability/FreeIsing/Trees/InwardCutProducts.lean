@@ -1,5 +1,5 @@
-import probability.free_ising.trees.FinitePathCutCost
-import probability.free_ising.trees.InwardCutCost
+import Probability.FreeIsing.Trees.FinitePathCutCost
+import Probability.FreeIsing.Trees.InwardCutCost
 
 namespace OAI
 

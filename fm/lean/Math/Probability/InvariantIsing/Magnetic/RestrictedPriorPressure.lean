@@ -1,7 +1,7 @@
-import probability.invariant_ising.magnetic.RestrictedZeroTreeArrayLaw
-import probability.invariant_ising.magnetic.RestrictedOrientationLog
-import probability.invariant_ising.magnetic.RestrictedTreeLogMeasurability
-import probability.invariant_ising.fields.PriorTensorMinimum
+import Probability.InvariantIsing.Magnetic.RestrictedZeroTreeArrayLaw
+import Probability.InvariantIsing.Magnetic.RestrictedOrientationLog
+import Probability.InvariantIsing.Magnetic.RestrictedTreeLogMeasurability
+import Probability.InvariantIsing.Fields.PriorTensorMinimum
 
 namespace OAI
 

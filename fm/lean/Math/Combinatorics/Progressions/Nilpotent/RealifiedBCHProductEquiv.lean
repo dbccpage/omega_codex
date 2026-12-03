@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.TensorProduct.Pi
-import combinatorics.progressions.estimates.ControlledProductReconstruction
+import Combinatorics.Progressions.Estimates.ControlledProductReconstruction
 
 namespace OAI
 

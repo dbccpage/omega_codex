@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.uniform.GroebnerCompletion
+import AlgebraicGeometry.HilbertScheme.Presentations.Uniform.GroebnerCompletion
 
 /-! # Initial Generators -/
 

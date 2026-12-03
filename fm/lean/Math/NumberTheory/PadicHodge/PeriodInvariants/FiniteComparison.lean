@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.FiniteLattices
-import number_theory.padic_hodge.period_invariants.AdditiveCompletion
+import NumberTheory.PadicHodge.PeriodInvariants.FiniteLattices
+import NumberTheory.PadicHodge.PeriodInvariants.AdditiveCompletion
 
 /-! # Finite Comparison -/
 

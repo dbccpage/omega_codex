@@ -1,4 +1,4 @@
-import geometry.hirsch.CutLinks
+import Geometry.Hirsch.CutLinks
 
 noncomputable section
 

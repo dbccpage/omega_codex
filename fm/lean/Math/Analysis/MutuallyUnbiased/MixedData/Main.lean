@@ -1,3 +1,3 @@
-import analysis.mutually_unbiased.mixed_merge.Main
+import Analysis.MutuallyUnbiased.MixedMerge.Main
 
 

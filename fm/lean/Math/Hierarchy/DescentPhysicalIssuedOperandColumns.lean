@@ -1,7 +1,7 @@
-import hierarchy.DescentPhysicalSelectedDigits
-import hierarchy.DescentRecordedPrivateColumns
-import hierarchy.DescentResetConvertedOld
-import hierarchy.DescentPhysicalOperandBounds
+import Hierarchy.DescentPhysicalSelectedDigits
+import Hierarchy.DescentRecordedPrivateColumns
+import Hierarchy.DescentResetConvertedOld
+import Hierarchy.DescentPhysicalOperandBounds
 
 namespace OAI
 /-! Read both output channels from the same physically installed reset operand menu. -/

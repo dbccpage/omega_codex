@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticParabolicNegative
+import Probability.InvariantIsing.Magnetic.MagneticParabolicNegative
 
 namespace OAI
 

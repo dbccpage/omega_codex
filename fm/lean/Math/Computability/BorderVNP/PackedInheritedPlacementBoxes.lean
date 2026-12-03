@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedInheritedPlacement
-import computability.border_vnp.PackedBankRoundSchema
-import computability.border_vnp.PackedBottomGridSite
+import Computability.BorderVNP.PackedInheritedPlacement
+import Computability.BorderVNP.PackedBankRoundSchema
+import Computability.BorderVNP.PackedBottomGridSite
 
 /-! # Relative one-copy factors in all physically generated site programs
 

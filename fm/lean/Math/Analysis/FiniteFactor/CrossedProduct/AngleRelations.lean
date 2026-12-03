@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.AngleLaw
+import Analysis.FiniteFactor.CrossedProduct.AngleLaw
 import Mathlib.Data.Finsupp.Encodable
 
 namespace OAI

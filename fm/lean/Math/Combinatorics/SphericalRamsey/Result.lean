@@ -1,4 +1,4 @@
-import combinatorics.spherical_ramsey.Main
+import Combinatorics.SphericalRamsey.Main
 
 namespace OAI
 

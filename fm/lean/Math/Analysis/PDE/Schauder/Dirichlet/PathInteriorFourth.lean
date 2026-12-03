@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.uniform.DoubleFields
-import analysis.pde.dirichlet.fourth.PathTangent
-import analysis.pde.elliptic.boundary.fourth.Subtract
+import Analysis.PDE.Dirichlet.Uniform.DoubleFields
+import Analysis.PDE.Dirichlet.Fourth.PathTangent
+import Analysis.PDE.Elliptic.Boundary.Fourth.Subtract
 
 noncomputable section
 open Set Module Metric

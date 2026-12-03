@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.GeometricFieldComponents
-import arithmetic_geometry.models.spreading_out.GenericFaithfulness
+import ArithmeticGeometry.Models.SpreadingOut.GeometricFieldComponents
+import ArithmeticGeometry.Models.SpreadingOut.GenericFaithfulness
 
 /-! # Smooth Geometric Integrality -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_ricci.PrescribedPotential
+import Geometry.PrescribedRicci.PrescribedPotential
 
 namespace OAI
 

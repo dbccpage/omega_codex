@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.ContDiffSmoothFiniteWave
+import Geometry.SmoothYau.Smoothness.ContDiffSmoothFiniteWave
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.laughlin_fock.GramCompression
-import analysis.laughlin_fock.PairNormalization
-import analysis.laughlin_fock.RelativePerturbation
+import Analysis.LaughlinFock.GramCompression
+import Analysis.LaughlinFock.PairNormalization
+import Analysis.LaughlinFock.RelativePerturbation
 
 namespace OAI
 

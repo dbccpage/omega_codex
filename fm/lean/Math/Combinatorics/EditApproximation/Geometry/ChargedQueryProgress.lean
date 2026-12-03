@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.ChargedGlobalQuery
-import combinatorics.edit_approximation.geometry.GlobalQueryProgress
-import combinatorics.edit_approximation.queries.QueryDependencyExpansion
+import Combinatorics.EditApproximation.Geometry.ChargedGlobalQuery
+import Combinatorics.EditApproximation.Geometry.GlobalQueryProgress
+import Combinatorics.EditApproximation.Queries.QueryDependencyExpansion
 
 namespace OAI
 

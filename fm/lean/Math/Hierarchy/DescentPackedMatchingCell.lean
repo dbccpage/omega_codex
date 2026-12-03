@@ -1,4 +1,4 @@
-import hierarchy.DescentSIMDLookup
+import Hierarchy.DescentSIMDLookup
 
 namespace OAI
 /-! # Short relative input and output descriptions for a complete matching neighborhood -/

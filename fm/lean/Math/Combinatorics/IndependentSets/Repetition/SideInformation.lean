@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.repetition.Conditionals
-import combinatorics.independent_sets.repetition.Pinsker
-import combinatorics.independent_sets.encoding.LogSum
+import Combinatorics.IndependentSets.Repetition.Conditionals
+import Combinatorics.IndependentSets.Repetition.Pinsker
+import Combinatorics.IndependentSets.Encoding.LogSum
 
 namespace OAI
 

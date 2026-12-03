@@ -1,4 +1,4 @@
-import computability.mean_payoff.BitProgram
+import Computability.MeanPayoff.BitProgram
 
 namespace OAI
 

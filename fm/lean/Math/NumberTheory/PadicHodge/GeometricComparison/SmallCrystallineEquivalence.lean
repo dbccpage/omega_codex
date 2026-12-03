@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.SmallCrystallineDpow
+import NumberTheory.PadicHodge.GeometricComparison.SmallCrystallineDpow
 
 /-! # Small Crystalline Equivalence -/
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCataloguePaidSupport
-import hierarchy.ProtocolRAMCatalogueRows
+import Hierarchy.ProtocolRAMCataloguePaidSupport
+import Hierarchy.ProtocolRAMCatalogueRows
 
 namespace OAI
 /-! # Active acquired output rows have a positive physical birth flag -/

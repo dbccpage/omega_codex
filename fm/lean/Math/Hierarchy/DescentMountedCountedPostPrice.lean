@@ -1,5 +1,5 @@
-import hierarchy.DescentMountedHistoryCountReel
-import hierarchy.DescentLateReelPrice
+import Hierarchy.DescentMountedHistoryCountReel
+import Hierarchy.DescentLateReelPrice
 
 namespace OAI
 /-! Charge the terminal role mount once between count capture and the original early reel. -/

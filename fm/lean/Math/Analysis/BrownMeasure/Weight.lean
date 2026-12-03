@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.brown_measure.Model
-import analysis.finite_factor.matrix.Entries
-import analysis.finite_factor.orbit_sampling.Measures
+import Analysis.BrownMeasure.Model
+import Analysis.FiniteFactor.Matrix.Entries
+import Analysis.FiniteFactor.OrbitSampling.Measures
 
 namespace OAI
 

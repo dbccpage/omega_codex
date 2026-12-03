@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.AffineFrobeniusComparison
-import algebraic_geometry.crystalline.cohomology.big_crystalline.IntrinsicLifts
-import algebraic_geometry.crystalline.cohomology.framed_polynomial.Levels
-import algebraic_geometry.crystalline.cohomology.witt_polynomial.FrameFrobenius
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.AffineFrobeniusComparison
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.IntrinsicLifts
+import AlgebraicGeometry.Crystalline.Cohomology.FramedPolynomial.Levels
+import AlgebraicGeometry.Crystalline.Cohomology.WittPolynomial.FrameFrobenius
 
 /-! # Frobenius Morphism -/
 

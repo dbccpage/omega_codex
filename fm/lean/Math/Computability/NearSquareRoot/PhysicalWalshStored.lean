@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshGridLeaves
-import computability.near_square_root.PhysicalWalshPacked
+import Computability.NearSquareRoot.PhysicalWalshGridLeaves
+import Computability.NearSquareRoot.PhysicalWalshPacked
 
 /-! # Total physical semantics of the fixed-point leaf instructions
 

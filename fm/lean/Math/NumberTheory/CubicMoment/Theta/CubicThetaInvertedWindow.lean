@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaInvertedIncoming
-import number_theory.cubic_moment.theta.CubicThetaHighWindowSmooth
-import number_theory.cubic_moment.theta.CubicThetaHighWindowPairing
-import number_theory.cubic_moment.theta.CubicThetaInvertedTorus
+import NumberTheory.CubicMoment.Theta.CubicThetaInvertedIncoming
+import NumberTheory.CubicMoment.Theta.CubicThetaHighWindowSmooth
+import NumberTheory.CubicMoment.Theta.CubicThetaHighWindowPairing
+import NumberTheory.CubicMoment.Theta.CubicThetaInvertedTorus
 
 namespace OAI
 

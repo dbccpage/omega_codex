@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.SmallCrystallineEquivalence
+import NumberTheory.PadicHodge.GeometricComparison.SmallCrystallineEquivalence
 import Mathlib.CategoryTheory.Sites.Equivalence
 
 /-! # Small Crystalline Topology Adapter -/

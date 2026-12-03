@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normalization_affine.IntersectionProjectionSum
-import algebraic_geometry.cycle_class.thom.normalization.GraphSectionCup
+import AlgebraicGeometry.CycleClass.Thom.NormalizationAffine.IntersectionProjectionSum
+import AlgebraicGeometry.CycleClass.Thom.Normalization.GraphSectionCup
 
 /-! # Section Sum -/
 

@@ -1,8 +1,8 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.estimates.AssemblyEndpointSmooth
-import measure_theory.falconer_completion.graphs.GraphSymbolJetConj
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Estimates.AssemblyEndpointSmooth
+import MeasureTheory.FalconerCompletion.Graphs.GraphSymbolJetConj
 
 namespace OAI
 

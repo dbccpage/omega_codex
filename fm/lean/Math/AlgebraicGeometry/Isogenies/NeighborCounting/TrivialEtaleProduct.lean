@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.EtaleExtremeSubmodules
-import algebraic_geometry.isogenies.neighbor_counting.GroupProductFactorMaps
+import AlgebraicGeometry.Isogenies.NeighborCounting.EtaleExtremeSubmodules
+import AlgebraicGeometry.Isogenies.NeighborCounting.GroupProductFactorMaps
 
 /-! # Trivial Etale Product -/
 

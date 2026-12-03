@@ -1,6 +1,6 @@
-import hierarchy.DescentObservedSenderDesk
-import hierarchy.DescentRecordedRootSnapshot
-import hierarchy.DescentCalendarSenderPrior
+import Hierarchy.DescentObservedSenderDesk
+import Hierarchy.DescentRecordedRootSnapshot
+import Hierarchy.DescentCalendarSenderPrior
 
 namespace OAI
 /-! # The attained contact sender register and the original matrix with padded hosts -/

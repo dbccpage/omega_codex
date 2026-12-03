@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.probability.KMSFourthMomentZoomTransport
+import Computability.DirectedFeedback.Probability.KMSFourthMomentZoomTransport
 
 namespace OAI
 

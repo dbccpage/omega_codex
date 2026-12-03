@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.CoordinateLocalizedPrime
-import number_theory.jacobsthal.siegel.LinearShearHom
+import NumberTheory.Jacobsthal.Siegel.CoordinateLocalizedPrime
+import NumberTheory.Jacobsthal.Siegel.LinearShearHom
 
 namespace OAI
 

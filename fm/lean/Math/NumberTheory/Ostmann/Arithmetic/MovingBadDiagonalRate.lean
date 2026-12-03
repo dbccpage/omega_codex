@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingBadHarmonicScale
-import number_theory.ostmann.construction.DiagonalGapBudget
+import NumberTheory.Ostmann.Arithmetic.MovingBadHarmonicScale
+import NumberTheory.Ostmann.Construction.DiagonalGapBudget
 
 namespace OAI
 

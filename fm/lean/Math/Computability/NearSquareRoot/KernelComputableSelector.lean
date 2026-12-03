@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelComputableAddress
-import computability.near_square_root.KernelComputableDyadicCoefficient
+import Computability.NearSquareRoot.KernelComputableAddress
+import Computability.NearSquareRoot.KernelComputableDyadicCoefficient
 
 /-! # Primitive recursive evaluation of binary parity-table passes
 

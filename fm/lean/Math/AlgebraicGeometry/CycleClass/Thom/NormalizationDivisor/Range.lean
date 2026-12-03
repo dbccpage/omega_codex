@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normalization_divisor.Boundary
-import algebraic_geometry.cycle_class.thom.SmoothSupportOpenRange
+import AlgebraicGeometry.CycleClass.Thom.NormalizationDivisor.Boundary
+import AlgebraicGeometry.CycleClass.Thom.SmoothSupportOpenRange
 
 /-! # Range -/
 

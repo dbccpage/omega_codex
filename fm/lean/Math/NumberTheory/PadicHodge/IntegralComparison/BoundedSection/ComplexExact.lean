@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.AllBoundedSectionsFunctor
-import number_theory.padic_hodge.integral_comparison.bounded_section.ShortExact
+import NumberTheory.PadicHodge.IntegralComparison.AllBoundedSectionsFunctor
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSection.ShortExact
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 
 /-! # Complex Exact -/

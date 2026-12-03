@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryPriorRetile
-import hierarchy.DescentOrdinaryHostPad
+import Hierarchy.DescentOrdinaryPriorRetile
+import Hierarchy.DescentOrdinaryHostPad
 
 namespace OAI
 /-! # Crop or extend all seven physically retiled prior operand families -/

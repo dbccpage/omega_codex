@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.module.SheafLinear
-import number_theory.padic_hodge.integral_comparison.module.SheafResolutionSections
+import NumberTheory.PadicHodge.IntegralComparison.Module.SheafLinear
+import NumberTheory.PadicHodge.IntegralComparison.Module.SheafResolutionSections
 
 /-! # Sheaf Linear Sections -/
 

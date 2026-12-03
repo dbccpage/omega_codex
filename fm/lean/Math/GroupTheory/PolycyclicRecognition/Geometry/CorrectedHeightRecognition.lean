@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.HeightKernelRecognition
-import group_theory.polycyclic_recognition.geometry.RecognitionFromHeight
+import GroupTheory.PolycyclicRecognition.Geometry.HeightKernelRecognition
+import GroupTheory.PolycyclicRecognition.Geometry.RecognitionFromHeight
 
 namespace OAI
 

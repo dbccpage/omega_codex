@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.SheafInjective
+import AlgebraicGeometry.Crystalline.Cohomology.SheafInjective
 import Mathlib.CategoryTheory.Adjunction.Additive
 import Mathlib.CategoryTheory.Sites.Abelian
 

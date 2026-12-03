@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RationalUniversalLogarithm
-import group_theory.polycyclic_recognition.geometry.WeightedWordComponents
+import GroupTheory.PolycyclicRecognition.Algebra.RationalUniversalLogarithm
+import GroupTheory.PolycyclicRecognition.Geometry.WeightedWordComponents
 
 namespace OAI
 

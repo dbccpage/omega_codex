@@ -1,5 +1,5 @@
-import combinatorics.clique_free.OptimizerBounds
-import combinatorics.clique_free.MultiplierLaw
+import Combinatorics.CliqueFree.OptimizerBounds
+import Combinatorics.CliqueFree.MultiplierLaw
 
 namespace OAI
 

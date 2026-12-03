@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SpaceReindex
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.ParameterScheme
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ParameterLoci
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SpaceReindex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.ParameterScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ParameterLoci
 import Mathlib.Data.Fintype.EquivFin
 
 /-! # Projective Presentation -/

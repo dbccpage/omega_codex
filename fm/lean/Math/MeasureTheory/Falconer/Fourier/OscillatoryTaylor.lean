@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.InheritedCircleRegularity
+import MeasureTheory.Falconer.Angular.InheritedCircleRegularity
 import Mathlib.Analysis.Calculus.Taylor
 
 namespace OAI

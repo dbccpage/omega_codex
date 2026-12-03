@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.ProperTraceBase
-import number_theory.padic_hodge.integral_comparison.intrinsic.TopFormTrace
-import number_theory.padic_hodge.integral_comparison.intrinsic.ModuleTraceHomology
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.ProperTraceBase
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.TopFormTrace
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.ModuleTraceHomology
 
 /-! # Etale Proper Trace Base -/
 

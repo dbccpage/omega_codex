@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.learning.TestActualMoment
+import Combinatorics.SharpRamsey.Learning.TestActualMoment
 
 namespace OAI
 

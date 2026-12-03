@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.kernel_frame.SquareValues
-import algebraic_geometry.picard.poincare_bundle.vertical.KernelDescent
+import AlgebraicGeometry.Picard.PoincareBundle.KernelFrame.SquareValues
+import AlgebraicGeometry.Picard.PoincareBundle.Vertical.KernelDescent
 
 /-! # Parameter Kernel Frames -/
 

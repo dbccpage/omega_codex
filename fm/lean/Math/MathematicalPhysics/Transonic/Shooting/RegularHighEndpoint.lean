@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.shooting.RegularGlobalControl
+import MathematicalPhysics.Transonic.Shooting.RegularGlobalControl
 
 namespace OAI
 

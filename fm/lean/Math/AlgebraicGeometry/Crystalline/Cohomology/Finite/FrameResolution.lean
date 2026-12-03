@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.finite.WittFrames
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.Derived
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.Envelope
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.WittFrames
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.Derived
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.Envelope
 
 /-! # Frame Resolution -/
 

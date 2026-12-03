@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkProducts
-import number_theory.ostmann.arithmetic.HistoryFrequencyResidues
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkProducts
+import NumberTheory.Ostmann.Arithmetic.HistoryFrequencyResidues
 
 namespace OAI
 

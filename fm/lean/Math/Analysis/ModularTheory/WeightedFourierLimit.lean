@@ -1,5 +1,5 @@
-import analysis.modular_theory.WeightedGaussianKernel
-import analysis.modular_theory.SpectralShift
+import Analysis.ModularTheory.WeightedGaussianKernel
+import Analysis.ModularTheory.SpectralShift
 
 namespace OAI
 

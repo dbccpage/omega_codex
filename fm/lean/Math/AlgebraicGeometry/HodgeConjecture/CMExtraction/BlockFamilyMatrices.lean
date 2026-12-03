@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ActiveBlockMatrices
-import algebraic_geometry.hodge_conjecture.cm_extraction.Contragredient
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ActiveBlockMatrices
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Contragredient
 
 /-! # Block Family Matrices -/
 

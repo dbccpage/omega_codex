@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.GramShell
+import NumberTheory.DirichletL.Detector.GramShell
 
 namespace OAI
 

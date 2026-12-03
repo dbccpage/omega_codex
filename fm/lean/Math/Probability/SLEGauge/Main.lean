@@ -1,1 +1,1 @@
-import probability.sle_gauge.ExactGaugeEndpoint
+import Probability.SLEGauge.ExactGaugeEndpoint

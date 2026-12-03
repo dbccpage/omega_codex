@@ -1,5 +1,5 @@
-import probability.sle.angle.AngleSpectralPairing
-import probability.sle.angle.AngleSpectralKernel
+import Probability.SLE.Angle.AngleSpectralPairing
+import Probability.SLE.Angle.AngleSpectralKernel
 
 namespace OAI
 

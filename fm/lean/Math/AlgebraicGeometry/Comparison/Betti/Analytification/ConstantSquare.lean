@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.analytification.MateNaturality
-import algebraic_geometry.comparison.betti.AdjunctionComposition
+import AlgebraicGeometry.Comparison.Betti.Analytification.MateNaturality
+import AlgebraicGeometry.Comparison.Betti.AdjunctionComposition
 
 /-! # Constant Square -/
 

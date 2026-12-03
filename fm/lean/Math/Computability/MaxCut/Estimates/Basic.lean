@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.machines.MachineRegularOwnerProgram
+import Computability.MaxCut.Machines.MachineRegularOwnerProgram
 
 namespace OAI
 

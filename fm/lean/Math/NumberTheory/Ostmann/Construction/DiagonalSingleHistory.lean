@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ActualHistoryPairXi
-import number_theory.ostmann.construction.DiagonalSingleEnergy
+import NumberTheory.Ostmann.Construction.ActualHistoryPairXi
+import NumberTheory.Ostmann.Construction.DiagonalSingleEnergy
 
 namespace OAI
 

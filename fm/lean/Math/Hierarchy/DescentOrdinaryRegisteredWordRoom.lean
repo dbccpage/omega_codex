@@ -1,5 +1,5 @@
-import hierarchy.DescentOperandWidth
-import hierarchy.DescentRetainedArgumentLimit
+import Hierarchy.DescentOperandWidth
+import Hierarchy.DescentRetainedArgumentLimit
 
 namespace OAI
 /-! The actual flattened per-node argument count fits the uniform dated operand word. -/

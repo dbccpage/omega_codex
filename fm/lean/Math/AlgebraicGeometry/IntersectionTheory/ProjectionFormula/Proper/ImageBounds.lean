@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.proper.IntegralImage
-import algebraic_geometry.intersection_theory.projection_formula.ClosedDifferenceDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Proper.IntegralImage
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ClosedDifferenceDimension
 
 /-! # Image Bounds -/
 

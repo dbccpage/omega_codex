@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialWeightedIntegral
+import MathematicalPhysics.DefocusingNLS.Profile.RadialWeightedIntegral
 
 namespace OAI
 

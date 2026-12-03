@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteDiagonalCubeHostWeight
-import computability.border_vnp.DiagonalFixedCube
+import Computability.BorderVNP.FiniteDiagonalCubeHostWeight
+import Computability.BorderVNP.DiagonalFixedCube
 
 /-! # The fixed field cube and the deterministically balanced host labels -/
 

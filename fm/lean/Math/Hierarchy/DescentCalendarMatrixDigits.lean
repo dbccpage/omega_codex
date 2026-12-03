@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedFlowWalsh
-import hierarchy.DescentResetDigits
+import Hierarchy.DescentPackedFlowWalsh
+import Hierarchy.DescentResetDigits
 
 namespace OAI
 /-! # The previous physical header and the reset share the same low-digit order -/

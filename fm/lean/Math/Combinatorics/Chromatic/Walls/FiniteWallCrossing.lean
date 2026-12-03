@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.FiniteElementaryAdjoint
-import combinatorics.chromatic.quantum_torus.SectionMonomialExpansion
-import combinatorics.chromatic.walls.IsotropicLiteralPositive
+import Combinatorics.Chromatic.Walls.FiniteElementaryAdjoint
+import Combinatorics.Chromatic.QuantumTorus.SectionMonomialExpansion
+import Combinatorics.Chromatic.Walls.IsotropicLiteralPositive
 
 namespace OAI
 

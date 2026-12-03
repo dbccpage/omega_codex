@@ -1,5 +1,5 @@
-import computability.integer_multiplication.strip.Breeze
-import computability.near_square_root.ScheduleRegisterAlignEffectiveTask
+import Computability.IntegerMultiplication.Strip.Breeze
+import Computability.NearSquareRoot.ScheduleRegisterAlignEffectiveTask
 
 /-! # Packed computation bounds for a specified physical command -/
 

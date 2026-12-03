@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteApproximationNormalized
-import algebraic_geometry.hodge_conjecture.theta_cycle.FrameDualTransport
-import algebraic_geometry.hodge_conjecture.theta_cycle.TotalAdaptedDualSlots
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteApproximationNormalized
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.FrameDualTransport
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.TotalAdaptedDualSlots
 
 /-! # Concrete Approximation Geometric Tensor -/
 

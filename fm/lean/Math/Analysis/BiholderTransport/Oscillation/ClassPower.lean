@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.regularity.MaximumTemplateBound
-import analysis.biholder_transport.calculus.OuterDerivativeBound
-import analysis.biholder_transport.oscillation.NonpowerMaximum
+import Analysis.BiholderTransport.Regularity.MaximumTemplateBound
+import Analysis.BiholderTransport.Calculus.OuterDerivativeBound
+import Analysis.BiholderTransport.Oscillation.NonpowerMaximum
 
 namespace OAI
 

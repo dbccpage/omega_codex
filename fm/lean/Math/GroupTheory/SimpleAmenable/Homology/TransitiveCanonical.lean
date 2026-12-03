@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.TransitiveInduction
-import group_theory.simple_amenable.simplicial.ConjugationNatural
+import GroupTheory.SimpleAmenable.Configurations.TransitiveInduction
+import GroupTheory.SimpleAmenable.Simplicial.ConjugationNatural
 
 namespace OAI
 

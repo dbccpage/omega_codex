@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.NormalInductionCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.NormalInductionCoordinates
 
 namespace OAI
 

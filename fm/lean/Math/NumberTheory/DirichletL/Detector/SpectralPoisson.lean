@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.PhysicalPoisson
-import number_theory.dirichlet_l.detector.PhysicalReopen
+import NumberTheory.DirichletL.Detector.PhysicalPoisson
+import NumberTheory.DirichletL.Detector.PhysicalReopen
 
 namespace OAI
 

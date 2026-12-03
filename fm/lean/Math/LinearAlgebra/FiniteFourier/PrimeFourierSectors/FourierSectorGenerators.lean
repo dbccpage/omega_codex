@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.FourierSectors
+import LinearAlgebra.FiniteFourier.FourierSectors
 
 /-! # Fourier sectors for elementary tensor factors
 

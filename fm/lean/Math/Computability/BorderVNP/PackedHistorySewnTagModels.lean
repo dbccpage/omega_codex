@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTaggedProgramModels
-import computability.border_vnp.FiniteSewnFieldLanes
+import Computability.BorderVNP.DiagonalTaggedProgramModels
+import Computability.BorderVNP.FiniteSewnFieldLanes
 
 /-! # Tagged observation fibers after exterior sewing
 

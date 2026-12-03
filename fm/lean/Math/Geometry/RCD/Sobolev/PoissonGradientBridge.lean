@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.PoissonGradientInput
-import geometry.rcd.sobolev.PoissonSourceEstimates
+import Geometry.RCD.Sobolev.PoissonGradientInput
+import Geometry.RCD.Sobolev.PoissonSourceEstimates
 
 namespace OAI
 

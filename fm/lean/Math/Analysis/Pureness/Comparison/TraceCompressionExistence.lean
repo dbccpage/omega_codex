@@ -1,4 +1,4 @@
-import analysis.pureness.comparison.FullnessFrame
+import Analysis.Pureness.Comparison.FullnessFrame
 
 namespace OAI
 namespace CuntzComparison

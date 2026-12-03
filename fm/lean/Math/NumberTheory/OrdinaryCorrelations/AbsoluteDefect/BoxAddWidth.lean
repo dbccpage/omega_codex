@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.PrefixSet
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrefixSet
 
 namespace OAI
 

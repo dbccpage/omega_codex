@@ -1,4 +1,4 @@
-import hierarchy.DescentFallbackPeriodSchedule
+import Hierarchy.DescentFallbackPeriodSchedule
 
 namespace OAI
 /-! # Cost of the reached scalar census and the packed fallback private bank -/

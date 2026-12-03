@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalPlaceFibers
-import three_flat.diagonal.PhysicalStageProgram
+import ThreeFlat.Diagonal.PhysicalPlaceFibers
+import ThreeFlat.Diagonal.PhysicalStageProgram
 
 namespace OAI
 /-! # Oldest physical operands in a terminal history subtree -/

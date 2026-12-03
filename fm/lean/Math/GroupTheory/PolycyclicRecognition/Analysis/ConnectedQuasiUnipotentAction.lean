@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.ConnectedSolvableUnipotence
-import group_theory.polycyclic_recognition.algebra.CommonEigencharacterTorsion
-import group_theory.polycyclic_recognition.algebra.IntertwinedUnipotence
+import GroupTheory.PolycyclicRecognition.Algebra.ConnectedSolvableUnipotence
+import GroupTheory.PolycyclicRecognition.Algebra.CommonEigencharacterTorsion
+import GroupTheory.PolycyclicRecognition.Algebra.IntertwinedUnipotence
 
 namespace OAI
 

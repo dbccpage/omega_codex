@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.cech.Switch
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.Switch
 
 /-! # Diagonal -/
 

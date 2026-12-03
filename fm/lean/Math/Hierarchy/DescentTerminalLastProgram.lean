@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalLastColumns
+import Hierarchy.DescentTerminalLastColumns
 
 namespace OAI
 /-! # One physical suffix for cutoffs, scalar counts, and the accumulated failure word -/

@@ -1,5 +1,5 @@
-import computability.unique_games.machines.MachineLemmas
-import computability.unique_games.reduction.MachineTransfer
+import Computability.UniqueGames.Machines.MachineLemmas
+import Computability.UniqueGames.Reduction.MachineTransfer
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorScriptWindow
-import computability.vpvnp.CompressorSourceLaunch
-import computability.vpvnp.CompressorSourceSequence
-import computability.vpvnp.CompressorFormulaFootprint
+import Computability.VPVNP.CompressorScriptWindow
+import Computability.VPVNP.CompressorSourceLaunch
+import Computability.VPVNP.CompressorSourceSequence
+import Computability.VPVNP.CompressorFormulaFootprint
 
 /-!
 # Preparing script-window packets from their source operands

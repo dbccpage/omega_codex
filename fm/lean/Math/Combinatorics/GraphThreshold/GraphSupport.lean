@@ -1,4 +1,4 @@
-import combinatorics.graph_threshold.GraphContainment
+import Combinatorics.GraphThreshold.GraphContainment
 
 namespace OAI
 

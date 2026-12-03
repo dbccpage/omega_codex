@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.GlobalWallPositive
-import combinatorics.chromatic.walls.GeometricFinitePositive
-import combinatorics.chromatic.graded_algebra.CovectorFactor
+import Combinatorics.Chromatic.Walls.GlobalWallPositive
+import Combinatorics.Chromatic.Walls.GeometricFinitePositive
+import Combinatorics.Chromatic.GradedAlgebra.CovectorFactor
 
 namespace OAI
 

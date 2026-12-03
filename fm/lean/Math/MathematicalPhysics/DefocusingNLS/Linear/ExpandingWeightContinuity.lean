@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingScaleTransfer
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingScaleTransfer
 
 namespace OAI
 

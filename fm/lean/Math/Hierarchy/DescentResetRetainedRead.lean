@@ -1,4 +1,4 @@
-import hierarchy.DescentResetRetainedResidents
+import Hierarchy.DescentResetRetainedResidents
 
 namespace OAI
 /-! # Genuine selected source, raw donor, and retained field reads in the issued memory -/

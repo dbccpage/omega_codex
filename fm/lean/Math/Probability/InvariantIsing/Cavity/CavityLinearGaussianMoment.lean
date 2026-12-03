@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityLinearEnvelope
-import probability.invariant_ising.cavity.CavityGaussianContinuity
+import Probability.InvariantIsing.Cavity.CavityLinearEnvelope
+import Probability.InvariantIsing.Cavity.CavityGaussianContinuity
 import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Isometric
 
 namespace OAI

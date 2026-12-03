@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.conductivity.geometry.MatrixPerturbInverse
-import analysis.conductivity.variational.QuantitativePhysicalMoments
-import analysis.conductivity.variational.ParametricSpatialDerivative
-import analysis.conductivity.sobolev.UniformLocalPhysicalCorrection
+import Analysis.Conductivity.Geometry.MatrixPerturbInverse
+import Analysis.Conductivity.Variational.QuantitativePhysicalMoments
+import Analysis.Conductivity.Variational.ParametricSpatialDerivative
+import Analysis.Conductivity.Sobolev.UniformLocalPhysicalCorrection
 
 namespace OAI
 

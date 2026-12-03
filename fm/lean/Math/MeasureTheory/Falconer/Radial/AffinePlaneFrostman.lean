@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.AffinePlaneCover
-import measure_theory.falconer.measures.StartingMeasures
+import MeasureTheory.Falconer.Radial.AffinePlaneCover
+import MeasureTheory.Falconer.Measures.StartingMeasures
 
 namespace OAI
 

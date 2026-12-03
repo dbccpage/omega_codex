@@ -1,8 +1,8 @@
 import Mathlib
-import computability.quantum_factoring.AIGCompiler
-import computability.quantum_factoring.AIGBounds
-import computability.quantum_factoring.AIGInputs
-import computability.quantum_factoring.BitEncoding
+import Computability.QuantumFactoring.AIGCompiler
+import Computability.QuantumFactoring.AIGBounds
+import Computability.QuantumFactoring.AIGInputs
+import Computability.QuantumFactoring.BitEncoding
 
 namespace OAI
 

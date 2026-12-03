@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.ReplacementAssembly
-import linear_algebra.spectral_books.port_graph.RootedMap
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementAssembly
+import LinearAlgebra.SpectralBooks.PortGraph.RootedMap
 
 /-! # Relabelling occurrences in a paired assembly
 

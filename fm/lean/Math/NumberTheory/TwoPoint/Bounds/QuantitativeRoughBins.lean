@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.RoughLiouvilleShifts
-import number_theory.two_point.bounds.QualitativeRoughBins
+import NumberTheory.TwoPoint.Bounds.RoughLiouvilleShifts
+import NumberTheory.TwoPoint.Bounds.QualitativeRoughBins
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.gotsman_linial.CoordinateMultipliers
-import combinatorics.gotsman_linial.HilbertSchmidt
+import Combinatorics.GotsmanLinial.CoordinateMultipliers
+import Combinatorics.GotsmanLinial.HilbertSchmidt
 import Mathlib.InformationTheory.Hamming
 import Mathlib.Tactic
 

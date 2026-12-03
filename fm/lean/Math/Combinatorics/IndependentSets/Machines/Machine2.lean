@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PoweringLabels
-import combinatorics.independent_sets.encoding.FormulaEncoding
-import combinatorics.independent_sets.expansion.PreprocessingPaddingOffsets
-import combinatorics.independent_sets.expansion.ExpanderTableWords
+import Combinatorics.IndependentSets.Expansion.PoweringLabels
+import Combinatorics.IndependentSets.Encoding.FormulaEncoding
+import Combinatorics.IndependentSets.Expansion.PreprocessingPaddingOffsets
+import Combinatorics.IndependentSets.Expansion.ExpanderTableWords
 
 namespace OAI
 

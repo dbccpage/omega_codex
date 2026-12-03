@@ -1,4 +1,4 @@
-import combinatorics.matrix_removal.Host
+import Combinatorics.MatrixRemoval.Host
 
 namespace OAI
 

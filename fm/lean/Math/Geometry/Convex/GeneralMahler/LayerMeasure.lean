@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.MixedField
+import Geometry.Convex.GeneralMahler.MixedField
 
 namespace OAI
 /-! §02 scalar measure from the derivative of avH. Real densities here. -/

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.operators.TracialStateBounds
-import analysis.irrational_rotation.model.OperatorProperties
+import Analysis.IrrationalRotation.Operators.TracialStateBounds
+import Analysis.IrrationalRotation.Model.OperatorProperties
 
 namespace OAI
 

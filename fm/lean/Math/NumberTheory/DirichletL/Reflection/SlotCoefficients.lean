@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.SupportedChoices
-import number_theory.dirichlet_l.reflection.TupleFamily
+import NumberTheory.DirichletL.Reflection.SupportedChoices
+import NumberTheory.DirichletL.Reflection.TupleFamily
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterCrossKeys
-import computability.border_vnp.CubeScatterSharedStreams
+import Computability.BorderVNP.CubeScatterCrossKeys
+import Computability.BorderVNP.CubeScatterSharedStreams
 
 /-! # Every raw crossing word decodes to one valuation of its strict row
 

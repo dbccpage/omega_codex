@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.integral_model.NormalizedPicardLocal
-import algebraic_geometry.pel_moduli.integral_model.picard.LineHomDescent
-import algebraic_geometry.isogenies.neighbor_counting.ProductTestFactors
-import algebraic_geometry.isogenies.neighbor_counting.PullHomCommonFactor
-import algebraic_geometry.pel_moduli.integral_model.IsogenyFactorizationIs
+import AlgebraicGeometry.PELModuli.IntegralModel.NormalizedPicardLocal
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.LineHomDescent
+import AlgebraicGeometry.Isogenies.NeighborCounting.ProductTestFactors
+import AlgebraicGeometry.Isogenies.NeighborCounting.PullHomCommonFactor
+import AlgebraicGeometry.PELModuli.IntegralModel.IsogenyFactorizationIs
 
 /-! # Normalized Picard Descent -/
 

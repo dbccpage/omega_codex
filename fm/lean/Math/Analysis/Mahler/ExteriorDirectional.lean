@@ -1,4 +1,4 @@
-import analysis.mahler.ExteriorCoordinates
+import Analysis.Mahler.ExteriorCoordinates
 
 namespace OAI
 

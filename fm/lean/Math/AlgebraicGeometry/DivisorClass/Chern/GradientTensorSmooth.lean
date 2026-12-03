@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.GradientTensorCoefficient
-import algebraic_geometry.divisor_class.chern.TensorMetricUniformLower
+import AlgebraicGeometry.DivisorClass.Chern.GradientTensorCoefficient
+import AlgebraicGeometry.DivisorClass.Chern.TensorMetricUniformLower
 
 /-! # Gradient Tensor Smooth -/
 

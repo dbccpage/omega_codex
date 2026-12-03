@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_ratio.finite_chain.DiscreteDistanceNonneg
-import probability.sk_ratio.matrices.GaussianTails
-import probability.sk_ratio.gaussian.Planted
+import Probability.SKRatio.FiniteChain.DiscreteDistanceNonneg
+import Probability.SKRatio.Matrices.GaussianTails
+import Probability.SKRatio.Gaussian.Planted
 
 namespace OAI
 

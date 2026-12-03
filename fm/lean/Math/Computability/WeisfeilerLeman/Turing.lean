@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.Circuits
+import Computability.WeisfeilerLeman.Circuits
 
 namespace OAI
 

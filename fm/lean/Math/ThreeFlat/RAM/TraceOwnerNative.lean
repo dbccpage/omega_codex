@@ -1,5 +1,5 @@
-import three_flat.ram.TraceOwnerDecode
-import three_flat.diagonal.TraceSourceCapacity
+import ThreeFlat.RAM.TraceOwnerDecode
+import ThreeFlat.Diagonal.TraceSourceCapacity
 import Mathlib.Tactic.FinCases
 
 namespace OAI

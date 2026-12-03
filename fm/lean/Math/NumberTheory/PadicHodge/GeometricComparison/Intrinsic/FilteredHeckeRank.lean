@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.LocalFilteredHeckeRank
-import number_theory.padic_hodge.geometric_comparison.ComplexFilteredHeckeRank
-import number_theory.padic_hodge.geometric_comparison.AlgebraicHeckeEmbeddingRank
-import number_theory.padic_hodge.geometric_comparison.AbelianComparisonNaturality
-import number_theory.padic_hodge.geometric_comparison.AbelianDeRhamFinite
+import NumberTheory.PadicHodge.GeometricComparison.LocalFilteredHeckeRank
+import NumberTheory.PadicHodge.GeometricComparison.ComplexFilteredHeckeRank
+import NumberTheory.PadicHodge.GeometricComparison.AlgebraicHeckeEmbeddingRank
+import NumberTheory.PadicHodge.GeometricComparison.AbelianComparisonNaturality
+import NumberTheory.PadicHodge.GeometricComparison.AbelianDeRhamFinite
 
 /-! # Filtered Hecke Rank -/
 

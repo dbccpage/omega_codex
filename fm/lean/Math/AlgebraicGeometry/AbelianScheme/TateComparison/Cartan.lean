@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.CentralConvolution
-import algebraic_geometry.abelian_scheme.tate_comparison.Duality
+import AlgebraicGeometry.AbelianScheme.TateComparison.CentralConvolution
+import AlgebraicGeometry.AbelianScheme.TateComparison.Duality
 
 /-! # Cartan -/
 

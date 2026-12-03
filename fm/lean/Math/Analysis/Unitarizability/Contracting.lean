@@ -1,5 +1,5 @@
-import analysis.unitarizability.VectorMean
-import analysis.unitarizability.CompactMean
+import Analysis.Unitarizability.VectorMean
+import Analysis.Unitarizability.CompactMean
 
 namespace OAI
 

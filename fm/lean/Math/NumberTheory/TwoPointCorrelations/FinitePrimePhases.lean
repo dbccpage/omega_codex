@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.ShortSumSampling
+import NumberTheory.TwoPointCorrelations.ShortSumSampling
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.IdempotentApplyProgramStored
-import algorithms.subexponential_sat.sqrt_log.MomentsProgramValidity
-import algorithms.subexponential_sat.sqrt_log.MomentsProgramProductBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.IdempotentApplyProgramStored
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsProgramValidity
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsProgramProductBounds
 
 namespace OAI.Algorithms
 

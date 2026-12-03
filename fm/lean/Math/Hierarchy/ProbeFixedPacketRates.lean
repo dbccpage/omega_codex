@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedPhase
+import Hierarchy.ProbeFixedPhase
 
 namespace OAI
 /-! # Per-shape funding, selector widths and quote precision on the original two catalogues -/

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.FutureFiberMeasurability
-import number_theory.duke_prime_degree.entropy.ConditionalSigmaOrder
+import NumberTheory.DukePrimeDegree.Entropy.FutureFiberMeasurability
+import NumberTheory.DukePrimeDegree.Entropy.ConditionalSigmaOrder
 
 namespace OAI
 

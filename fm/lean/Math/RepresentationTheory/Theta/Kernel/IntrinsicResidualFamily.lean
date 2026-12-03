@@ -1,7 +1,7 @@
-import representation_theory.theta.kernel.IntrinsicResidualOperatorCommutation
-import representation_theory.theta.kernel.IntrinsicMultiplicityOperator
-import representation_theory.theta.kernel.IntrinsicCompactOperatorRecovery
-import representation_theory.theta.kernel.IntrinsicBallTopology
+import RepresentationTheory.Theta.Kernel.IntrinsicResidualOperatorCommutation
+import RepresentationTheory.Theta.Kernel.IntrinsicMultiplicityOperator
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactOperatorRecovery
+import RepresentationTheory.Theta.Kernel.IntrinsicBallTopology
 
 /-! # Intrinsic Residual Family -/
 

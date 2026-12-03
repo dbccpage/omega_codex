@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.UnitCyclicBounds
-import number_theory.jacobsthal.partitions.IntervalHyperbolaAdapter
+import NumberTheory.Jacobsthal.Estimates.UnitCyclicBounds
+import NumberTheory.Jacobsthal.Partitions.IntervalHyperbolaAdapter
 
 namespace OAI
 

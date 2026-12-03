@@ -1,7 +1,7 @@
-import computability.border_vnp.CellPrivateTranslateScale
-import computability.border_vnp.CellRecordEmitPhysicalCost
-import computability.border_vnp.CellSignedRangeSweepCost
-import computability.border_vnp.CellSubtotalPhysicalCost
+import Computability.BorderVNP.CellPrivateTranslateScale
+import Computability.BorderVNP.CellRecordEmitPhysicalCost
+import Computability.BorderVNP.CellSignedRangeSweepCost
+import Computability.BorderVNP.CellSubtotalPhysicalCost
 
 /-! # Resource bound for the real sparse private packet compiler
 

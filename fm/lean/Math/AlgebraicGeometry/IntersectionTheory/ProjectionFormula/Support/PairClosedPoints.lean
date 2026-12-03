@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.support.Pair
-import algebraic_geometry.intersection_theory.projection_formula.closed.FiberPoints
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.Pair
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.FiberPoints
 
 /-! # Pair Closed Points -/
 

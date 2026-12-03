@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.MarkedRun
-import optimization.linear_programming.recovery.OracleSteps
+import Optimization.LinearProgramming.Geometry.MarkedRun
+import Optimization.LinearProgramming.Recovery.OracleSteps
 
 /-! Inline a finite scalar-oracle RAM program as ordinary RAM. Data operations use the
 odd caller bank, all jumps are relocated, and every oracle opcode executes a real finite

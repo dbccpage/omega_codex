@@ -1,8 +1,8 @@
-import algebraic_geometry.sheaf_cohomology.projective.PullbackTensorMonoidal
-import algebraic_geometry.sheaf_cohomology.projective.EquivalenceRightAdjointMate
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleTensorEquivalence
-import algebraic_geometry.quotients.finite_descent.LineBundleFree
-import arithmetic_geometry.ordinary_locus.openness.SheafTensor
+import AlgebraicGeometry.SheafCohomology.Projective.PullbackTensorMonoidal
+import AlgebraicGeometry.SheafCohomology.Projective.EquivalenceRightAdjointMate
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleTensorEquivalence
+import AlgebraicGeometry.Quotients.FiniteDescent.LineBundleFree
+import ArithmeticGeometry.OrdinaryLocus.Openness.SheafTensor
 
 /-! # Line Bundle Projection Formula -/
 

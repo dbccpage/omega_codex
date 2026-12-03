@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.DiagonalShear
+import LinearAlgebra.FiniteFourier.DiagonalShear
 
 /-! # Words for additive padding and truncation
 

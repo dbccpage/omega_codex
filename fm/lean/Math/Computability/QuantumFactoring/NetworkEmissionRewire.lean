@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.NetworkEmissionPack
-import computability.quantum_factoring.RawListRange
+import Computability.QuantumFactoring.NetworkEmissionPack
+import Computability.QuantumFactoring.RawListRange
 
 namespace OAI
 

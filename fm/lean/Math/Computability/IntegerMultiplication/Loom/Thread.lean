@@ -1,4 +1,4 @@
-import computability.integer_multiplication.loom.Tracks
+import Computability.IntegerMultiplication.Loom.Tracks
 
 namespace OAI
 namespace Computability

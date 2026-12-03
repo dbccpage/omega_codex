@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.MetricL2Core
+import Geometry.TamingCompatibility.DifferentialForms.MetricL2Core
 
 namespace OAI
 

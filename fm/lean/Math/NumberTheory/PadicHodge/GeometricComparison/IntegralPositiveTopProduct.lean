@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.FieldPositiveTopProduct
-import number_theory.padic_hodge.integral_comparison.SchemeIsoPositiveProduct
-import number_theory.padic_hodge.integral_comparison.rational.CoverPositiveProduct
+import NumberTheory.PadicHodge.GeometricComparison.FieldPositiveTopProduct
+import NumberTheory.PadicHodge.IntegralComparison.SchemeIsoPositiveProduct
+import NumberTheory.PadicHodge.IntegralComparison.Rational.CoverPositiveProduct
 
 /-! # Integral Positive Top Product -/
 

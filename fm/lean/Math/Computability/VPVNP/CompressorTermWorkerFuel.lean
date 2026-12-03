@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorPayloadCall
-import computability.vpvnp.PrimedCounterKernel
-import computability.vpvnp.LiveEvaluatorRAM
+import Computability.VPVNP.CompressorPayloadCall
+import Computability.VPVNP.PrimedCounterKernel
+import Computability.VPVNP.LiveEvaluatorRAM
 
 /-!
 # Execution time of the stored motif choice

@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.multivariable.Forms
-import algebraic_geometry.crystalline.cohomology.pd.FormSurjective
-import algebraic_geometry.crystalline.cohomology.base.IdealQuotient
+import AlgebraicGeometry.Crystalline.Cohomology.Multivariable.Forms
+import AlgebraicGeometry.Crystalline.Cohomology.PD.FormSurjective
+import AlgebraicGeometry.Crystalline.Cohomology.Base.IdealQuotient
 import Mathlib.RingTheory.DividedPowers.SubDPIdeal
 
 /-! # Quotient Multivariable D -/

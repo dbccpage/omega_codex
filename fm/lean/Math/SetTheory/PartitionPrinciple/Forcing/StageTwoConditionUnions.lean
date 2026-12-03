@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundStageTwoConditionTop
+import SetTheory.PartitionPrinciple.Forcing.GroundStageTwoConditionTop
 
 namespace OAI
 

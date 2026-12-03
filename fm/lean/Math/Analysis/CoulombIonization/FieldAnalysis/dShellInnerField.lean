@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.dShellForm
+import Analysis.CoulombIonization.RadialBounds.dShellForm
 
 namespace OAI
 

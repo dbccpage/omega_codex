@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeUnitMean
-import number_theory.cubic_moment.theta.CubicThetaHorizontalDilation
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeUnitMean
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalDilation
 
 namespace OAI
 

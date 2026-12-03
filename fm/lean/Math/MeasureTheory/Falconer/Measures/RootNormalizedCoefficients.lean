@@ -1,6 +1,6 @@
-import measure_theory.falconer.fourier.RootNormalizedKernel
-import measure_theory.falconer.estimates.RootCoefficientSubpower
-import measure_theory.falconer.fourier.SpatialFourierSeparation
+import MeasureTheory.Falconer.Fourier.RootNormalizedKernel
+import MeasureTheory.Falconer.Estimates.RootCoefficientSubpower
+import MeasureTheory.Falconer.Fourier.SpatialFourierSeparation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.CompanionPaidFromProfile
+import LinearAlgebra.SpectralBooks.CompanionPaidFromProfile
 
 /-! Transport the certified one-copy decomposition to the field where the companion
 measures its image closure. Every table entry is mapped by the supplied ring homomorphism. -/

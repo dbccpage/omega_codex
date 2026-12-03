@@ -1,8 +1,8 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.RipsLocalization
-import topology.coarse_assembly.SeparableEmbedding
-import topology.coarse_assembly.CoefficientIsometry
-import topology.coarse_assembly.SeparatedFamilyBoundary
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.RipsLocalization
+import Topology.CoarseAssembly.SeparableEmbedding
+import Topology.CoarseAssembly.CoefficientIsometry
+import Topology.CoarseAssembly.SeparatedFamilyBoundary
 
 namespace OAI
 

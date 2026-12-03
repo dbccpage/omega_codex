@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_cech.FaceCompatibility
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.ProductLift
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineCech.FaceCompatibility
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.ProductLift
 
 /-! # Overlaps -/
 

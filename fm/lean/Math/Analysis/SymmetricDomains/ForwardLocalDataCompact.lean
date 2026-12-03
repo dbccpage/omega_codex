@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.ScalingExpanding
+import Analysis.SymmetricDomains.ScalingExpanding
 
 namespace OAI
 

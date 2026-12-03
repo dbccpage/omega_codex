@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.SupportedInitialMode
-import geometry.surface_immersion.geometry.GeometricPerturbedParametrix
-import geometry.surface_immersion.geometry.FiniteParametrixPowers
+import Geometry.SurfaceImmersion.Correction.SupportedInitialMode
+import Geometry.SurfaceImmersion.Geometry.GeometricPerturbedParametrix
+import Geometry.SurfaceImmersion.Geometry.FiniteParametrixPowers
 
 namespace OAI
 

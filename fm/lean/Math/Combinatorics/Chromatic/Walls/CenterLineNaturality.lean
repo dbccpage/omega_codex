@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.CenterLineSpecialization
+import Combinatorics.Chromatic.Walls.CenterLineSpecialization
 
 namespace OAI
 

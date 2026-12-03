@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.sampling.ChangingChain
+import Probability.LogConcave.Sampling.ChangingChain
 
 namespace OAI
 

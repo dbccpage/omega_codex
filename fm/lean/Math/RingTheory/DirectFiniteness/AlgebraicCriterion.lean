@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.Rectangular
+import RingTheory.DirectFiniteness.Rectangular
 
 namespace OAI
 

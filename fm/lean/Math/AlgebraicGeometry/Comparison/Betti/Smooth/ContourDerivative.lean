@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.smooth.ParameterCircleIntegral
+import AlgebraicGeometry.Comparison.Betti.Smooth.ParameterCircleIntegral
 import Mathlib.Analysis.Calculus.ContDiff.Comp
 
 /-! # Contour Derivative -/

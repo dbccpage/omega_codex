@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log.HashSelectTermination
+import Algorithms.SubexponentialSAT.SqrtLog.HashSelectTermination
 import Mathlib.Data.List.Range
 
 /-! The streamed strict argmin and its greedy invariant. Candidate indices describe

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.WordTransferCoefficient
-import number_theory.ostmann.arithmetic.RecursiveSupportExpansion
+import NumberTheory.Ostmann.Construction.WordTransferCoefficient
+import NumberTheory.Ostmann.Arithmetic.RecursiveSupportExpansion
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.taylor.TaylorQJetBounds
+import Geometry.IsometricImmersion.Taylor.TaylorQJetBounds
 
 namespace OAI
 

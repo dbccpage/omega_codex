@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.homology.FilteredEdgeReturn
+import GroupTheory.SimpleAmenable.Homology.FilteredEdgeReturn
 
 namespace OAI
 

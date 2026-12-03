@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.asymptotics.EarlyDensityOne
-import combinatorics.triangle_removal.asymptotics.DensityEdgeSafe
+import Combinatorics.TriangleRemoval.Asymptotics.EarlyDensityOne
+import Combinatorics.TriangleRemoval.Asymptotics.DensityEdgeSafe
 
 namespace OAI
 

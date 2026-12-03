@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimeChannelMarginal
+import NumberTheory.JointDickman.Arithmetic.PrimeChannelMarginal
 
 namespace OAI
 

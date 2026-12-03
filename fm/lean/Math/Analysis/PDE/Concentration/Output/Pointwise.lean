@@ -1,6 +1,6 @@
-import analysis.pde.concentration.output.Recovery
-import analysis.pde.concentration.physical.BallEnergy
-import analysis.pde.concentration.LargeBackground
+import Analysis.PDE.Concentration.Output.Recovery
+import Analysis.PDE.Concentration.Physical.BallEnergy
+import Analysis.PDE.Concentration.LargeBackground
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

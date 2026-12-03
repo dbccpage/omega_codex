@@ -1,9 +1,9 @@
-import algebraic_geometry.picard.theta_construction.DefinitionsIntegral
-import algebraic_geometry.picard.theta_construction.ProjectivePeriodData
-import representation_theory.theta.geometric.AutomorphyBundleMetric
-import representation_theory.theta.geometric.holomorphic.AutomorphyBundle
-import representation_theory.theta.geometric.DoubleLatticeAutomorphy
-import representation_theory.theta.geometric.DoubleLatticeCosets
+import AlgebraicGeometry.Picard.ThetaConstruction.DefinitionsIntegral
+import AlgebraicGeometry.Picard.ThetaConstruction.ProjectivePeriodData
+import RepresentationTheory.Theta.Geometric.AutomorphyBundleMetric
+import RepresentationTheory.Theta.Geometric.Holomorphic.AutomorphyBundle
+import RepresentationTheory.Theta.Geometric.DoubleLatticeAutomorphy
+import RepresentationTheory.Theta.Geometric.DoubleLatticeCosets
 
 /-! # Polarization Factor -/
 

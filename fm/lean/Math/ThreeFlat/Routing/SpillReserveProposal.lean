@@ -1,4 +1,4 @@
-import three_flat.concentrator.ReserveAssignment
+import ThreeFlat.Concentrator.ReserveAssignment
 import Mathlib.Order.Interval.Finset.Fin
 
 namespace OAI

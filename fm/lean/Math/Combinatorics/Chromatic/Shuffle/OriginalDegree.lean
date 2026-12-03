@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.FiltrationHomogeneousRank
-import combinatorics.chromatic.shuffle.PrimitiveSpace
-import combinatorics.chromatic.walls.LinearFiltrationFinite
+import Combinatorics.Chromatic.Walls.FiltrationHomogeneousRank
+import Combinatorics.Chromatic.Shuffle.PrimitiveSpace
+import Combinatorics.Chromatic.Walls.LinearFiltrationFinite
 
 namespace OAI
 

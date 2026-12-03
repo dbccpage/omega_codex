@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityCapTailAverage
-import probability.invariant_ising.cavity.CavityFullTightness
+import Probability.InvariantIsing.Cavity.CavityCapTailAverage
+import Probability.InvariantIsing.Cavity.CavityFullTightness
 
 namespace OAI
 

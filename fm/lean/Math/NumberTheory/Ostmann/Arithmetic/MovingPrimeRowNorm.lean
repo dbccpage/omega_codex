@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TupleCRTFourier
-import number_theory.ostmann.characters.NormalizedResidueIndicator
-import number_theory.ostmann.construction.FiniteEnumeration
+import NumberTheory.Ostmann.Characters.TupleCRTFourier
+import NumberTheory.Ostmann.Characters.NormalizedResidueIndicator
+import NumberTheory.Ostmann.Construction.FiniteEnumeration
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentReachedPrimitiveOrigin
-import hierarchy.DescentOrdinaryRetainedRangeRead
+import Hierarchy.DescentReachedPrimitiveOrigin
+import Hierarchy.DescentOrdinaryRetainedRangeRead
 
 namespace OAI
 /-! # Reached ordinary range copies selected by the authentic old halo and node rank -/

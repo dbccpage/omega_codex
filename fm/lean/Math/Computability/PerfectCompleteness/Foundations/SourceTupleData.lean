@@ -1,5 +1,5 @@
 import Mathlib.Tactic.DeriveFintype
-import computability.perfect_completeness.machines.SourceCoordinateMachine
+import Computability.PerfectCompleteness.Machines.SourceCoordinateMachine
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.saturation.BaseChangeBound
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.FlatBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.BaseChangeBound
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.FlatBaseChange
 
 /-! # Family Coordinate Bound -/
 

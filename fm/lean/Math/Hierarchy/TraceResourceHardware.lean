@@ -1,6 +1,6 @@
-import hierarchy.TraceResourceNodeRegistration
-import three_flat.diagonal.TraceNodeHardware
-import three_flat.ram.PhysicalProcedureSize
+import Hierarchy.TraceResourceNodeRegistration
+import ThreeFlat.Diagonal.TraceNodeHardware
+import ThreeFlat.RAM.PhysicalProcedureSize
 
 namespace OAI
 /-! # Hardware size of the actual root registrar at every grid width -/

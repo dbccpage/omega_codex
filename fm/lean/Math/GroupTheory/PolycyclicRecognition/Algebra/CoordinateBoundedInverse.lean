@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.CoordinateInverseSections
-import group_theory.polycyclic_recognition.algebra.BoundedGeneratorSchemes
+import GroupTheory.PolycyclicRecognition.Algebra.CoordinateInverseSections
+import GroupTheory.PolycyclicRecognition.Algebra.BoundedGeneratorSchemes
 
 namespace OAI
 

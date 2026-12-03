@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.SphereJordanCoordinates
-import analysis.circle_domains.probability.CountableCodedCollarLaws
+import Analysis.CircleDomains.Topology.SphereJordanCoordinates
+import Analysis.CircleDomains.Probability.CountableCodedCollarLaws
 
 namespace OAI
 

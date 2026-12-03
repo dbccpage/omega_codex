@@ -1,6 +1,6 @@
 import Mathlib
-import probability.spherical_field.poisson.BiasedLaw
-import probability.spherical_field.cascade.MarkedStable
+import Probability.SphericalField.Poisson.BiasedLaw
+import Probability.SphericalField.Cascade.MarkedStable
 
 namespace OAI
 

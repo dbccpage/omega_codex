@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredWindow
-import hierarchy.DescentCalendarCapacityStep
-import hierarchy.DescentOrdinaryPublicDegree
-import hierarchy.DescentDateArgumentSlots
+import Hierarchy.DescentRegisteredWindow
+import Hierarchy.DescentCalendarCapacityStep
+import Hierarchy.DescentOrdinaryPublicDegree
+import Hierarchy.DescentDateArgumentSlots
 
 namespace OAI
 /-! # The stored reserve at the output of each actual scheduled instruction -/

@@ -1,5 +1,5 @@
-import computability.fourier_transform.RootPreparation
-import computability.fourier_transform.WorkingCompiler
+import Computability.FourierTransform.RootPreparation
+import Computability.FourierTransform.WorkingCompiler
 
 namespace OAI
 

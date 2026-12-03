@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import number_theory.ostmann.construction.ScheduledFrequencyBounds
+import NumberTheory.Ostmann.Construction.ScheduledFrequencyBounds
 
 namespace OAI
 

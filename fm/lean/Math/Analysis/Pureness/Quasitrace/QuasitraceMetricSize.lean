@@ -1,5 +1,5 @@
-import analysis.pureness.operators.WeightedStarSquare
-import analysis.pureness.operators.WeightedCubeOptimization
+import Analysis.Pureness.Operators.WeightedStarSquare
+import Analysis.Pureness.Operators.WeightedCubeOptimization
 
 namespace OAI
 noncomputable section

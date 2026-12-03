@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.ActualAngularNear
-import measure_theory.falconer.angular.AngularDroppedMaximum
+import MeasureTheory.Falconer.Angular.ActualAngularNear
+import MeasureTheory.Falconer.Angular.AngularDroppedMaximum
 
 namespace OAI
 

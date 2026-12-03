@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.replicas.CommonBranch
-import probability.sk_barriers.scalar.ScalarEarlyMoment
-import probability.sk_barriers.scalar.VectorAverageRegular
-import probability.sk_barriers.gaussian.AffineCoordinateMean
+import Probability.SKBarriers.Replicas.CommonBranch
+import Probability.SKBarriers.Scalar.ScalarEarlyMoment
+import Probability.SKBarriers.Scalar.VectorAverageRegular
+import Probability.SKBarriers.Gaussian.AffineCoordinateMean
 
 namespace OAI
 

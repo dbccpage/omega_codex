@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.sampling.Components
-import combinatorics.matching_count.sampling.Sewn
+import Combinatorics.MatchingCount.Sampling.Components
+import Combinatorics.MatchingCount.Sampling.Sewn
 
 namespace OAI
 

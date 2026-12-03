@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.NormalizedSubplan
+import Analysis.RCDHeat.NormalizedSubplan
 
 namespace OAI
 

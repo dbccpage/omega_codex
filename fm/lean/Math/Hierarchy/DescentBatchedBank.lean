@@ -1,6 +1,6 @@
-import hierarchy.DescentBatchedRotor
-import hierarchy.DescentTreeLaneProgram
-import hierarchy.DescentOrderedMixedRouter
+import Hierarchy.DescentBatchedRotor
+import Hierarchy.DescentTreeLaneProgram
+import Hierarchy.DescentOrderedMixedRouter
 
 namespace OAI
 /-! # A p-column program on the actually installed ordered bank, counted by physical lanes -/

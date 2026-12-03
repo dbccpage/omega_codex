@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.recovery.InheritedMaskMargins
-import linear_algebra.matrix_multiplication.tensor.CompleteWordPair
+import LinearAlgebra.MatrixMultiplication.Recovery.InheritedMaskMargins
+import LinearAlgebra.MatrixMultiplication.Tensor.CompleteWordPair
 import Mathlib.Algebra.Group.Equiv.Basic
 
 namespace OAI

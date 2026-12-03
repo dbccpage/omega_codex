@@ -1,4 +1,4 @@
-import probability.projection_moments.BallMoments
+import Probability.ProjectionMoments.BallMoments
 
 namespace OAI
 

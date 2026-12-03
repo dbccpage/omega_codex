@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PrimeDegreeCircuit
-import number_theory.two_point.bounds.PaddingStateWeights
+import NumberTheory.TwoPoint.Bounds.PrimeDegreeCircuit
+import NumberTheory.TwoPoint.Bounds.PaddingStateWeights
 
 namespace OAI
 

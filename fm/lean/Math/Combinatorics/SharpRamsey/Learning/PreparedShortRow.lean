@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.learning.PreparedDescription
-import combinatorics.sharp_ramsey.learning.LearningScalar
-import combinatorics.sharp_ramsey.geometry.SparsePencilBounds
+import Combinatorics.SharpRamsey.Learning.PreparedDescription
+import Combinatorics.SharpRamsey.Learning.LearningScalar
+import Combinatorics.SharpRamsey.Geometry.SparsePencilBounds
 
 namespace OAI
 

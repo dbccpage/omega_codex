@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTLiouvilleTheorem
+import NumberTheory.TwoPoint.ShortIntervals.MRTLiouvilleTheorem
 
 namespace OAI
 

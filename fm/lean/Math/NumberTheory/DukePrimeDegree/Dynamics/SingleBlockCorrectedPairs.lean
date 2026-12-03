@@ -1,7 +1,7 @@
-import number_theory.duke_prime_degree.dynamics.SingleBlockClosure
-import number_theory.duke_prime_degree.geometry.CorrectedPairLimits
-import number_theory.duke_prime_degree.dynamics.GenericMatrixPairs
-import number_theory.duke_prime_degree.geometry.CompactCorrectionPatches
+import NumberTheory.DukePrimeDegree.Dynamics.SingleBlockClosure
+import NumberTheory.DukePrimeDegree.Geometry.CorrectedPairLimits
+import NumberTheory.DukePrimeDegree.Dynamics.GenericMatrixPairs
+import NumberTheory.DukePrimeDegree.Geometry.CompactCorrectionPatches
 
 namespace OAI
 

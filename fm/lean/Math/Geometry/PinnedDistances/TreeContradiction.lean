@@ -1,4 +1,4 @@
-import geometry.pinned_distances.FiberTransport
+import Geometry.PinnedDistances.FiberTransport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamPrivateFragment
+import Computability.BorderVNP.TeamPrivateFragment
 
 /-! # Installing deterministic and choice-tracked stack fragments in the team validator -/
 

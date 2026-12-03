@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.DiscreteUnipotentAbelian
-import group_theory.polycyclic_recognition.algebra.UnipotentGroupNilpotent
-import group_theory.polycyclic_recognition.finiteness.NilpotentAbelianFiniteness
+import GroupTheory.PolycyclicRecognition.Algebra.DiscreteUnipotentAbelian
+import GroupTheory.PolycyclicRecognition.Algebra.UnipotentGroupNilpotent
+import GroupTheory.PolycyclicRecognition.Finiteness.NilpotentAbelianFiniteness
 
 namespace OAI
 

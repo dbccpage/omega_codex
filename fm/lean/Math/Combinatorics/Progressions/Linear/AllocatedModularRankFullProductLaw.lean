@@ -1,8 +1,8 @@
 import Mathlib.Probability.Distributions.Uniform
-import combinatorics.progressions.estimates.FiniteMixedArrayRefresh
-import combinatorics.progressions.estimates.IndependentProductPMFSum
-import combinatorics.progressions.lattices.AllocatedCoefficientIntegerMarginal
-import combinatorics.progressions.linear.AllocatedModularRankMixedUniform
+import Combinatorics.Progressions.Estimates.FiniteMixedArrayRefresh
+import Combinatorics.Progressions.Estimates.IndependentProductPMFSum
+import Combinatorics.Progressions.Lattices.AllocatedCoefficientIntegerMarginal
+import Combinatorics.Progressions.Linear.AllocatedModularRankMixedUniform
 
 namespace OAI
 

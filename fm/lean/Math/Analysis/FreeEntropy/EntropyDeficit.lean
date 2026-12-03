@@ -1,4 +1,4 @@
-import analysis.free_entropy.RealTail
+import Analysis.FreeEntropy.RealTail
 
 namespace OAI
 

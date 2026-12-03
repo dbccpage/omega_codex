@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.BoundedTestCutoffError
+import Geometry.RCD.Sobolev.BoundedTestCutoffError
 
 namespace OAI
 

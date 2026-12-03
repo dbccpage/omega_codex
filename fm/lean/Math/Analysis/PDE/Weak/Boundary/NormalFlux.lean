@@ -1,5 +1,5 @@
-import analysis.pde.weak.boundary.weak.Mixed
-import analysis.pde.weak.elliptic.TestSupport
+import Analysis.PDE.Weak.Boundary.Weak.Mixed
+import Analysis.PDE.Weak.Elliptic.TestSupport
 
 /-! Recovery of the normal flux derivative from the weak divergence
 equation and the tangential flux derivatives. -/

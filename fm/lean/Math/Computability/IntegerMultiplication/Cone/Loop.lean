@@ -1,4 +1,4 @@
-import computability.integer_multiplication.cone.Stroke
+import Computability.IntegerMultiplication.Cone.Stroke
 
 namespace OAI
 namespace Computability

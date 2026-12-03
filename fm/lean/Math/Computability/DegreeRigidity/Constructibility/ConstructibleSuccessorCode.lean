@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.ConstructibleSatisfaction
-import computability.degree_rigidity.constructibility.ConstructibleStages
+import Computability.DegreeRigidity.Constructibility.ConstructibleSatisfaction
+import Computability.DegreeRigidity.Constructibility.ConstructibleStages
 
 namespace OAI
 

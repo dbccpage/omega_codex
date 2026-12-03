@@ -1,6 +1,6 @@
-import computability.perfect_completeness.construction.CutNodeRows
-import computability.perfect_completeness.decoding.HierarchicalUsefulCollision
-import computability.perfect_completeness.foundations.HierarchicalAgreementMean
+import Computability.PerfectCompleteness.Construction.CutNodeRows
+import Computability.PerfectCompleteness.Decoding.HierarchicalUsefulCollision
+import Computability.PerfectCompleteness.Foundations.HierarchicalAgreementMean
 
 namespace OAI
 

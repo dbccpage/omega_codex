@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.PolynomialFlagReplacementWeighted
-import number_theory.ostmann.arithmetic.ProductExpectationFinite
+import NumberTheory.Ostmann.Arithmetic.PolynomialFlagReplacementWeighted
+import NumberTheory.Ostmann.Arithmetic.ProductExpectationFinite
 
 namespace OAI
 

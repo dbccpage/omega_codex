@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalTrace
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalTrace
 
 namespace OAI
 

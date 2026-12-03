@@ -1,4 +1,4 @@
-import computability.vpvnp.ParseEvents
+import Computability.VPVNP.ParseEvents
 
 /-! # Local incidence validity of an ordered parse tree
 

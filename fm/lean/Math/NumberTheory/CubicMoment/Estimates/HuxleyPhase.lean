@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PublishedAdditiveSieve
+import NumberTheory.CubicMoment.Estimates.PublishedAdditiveSieve
 
 namespace OAI
 

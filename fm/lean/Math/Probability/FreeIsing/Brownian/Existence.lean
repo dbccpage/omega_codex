@@ -1,4 +1,4 @@
-import probability.free_ising.estimates.ProjectiveExtension
+import Probability.FreeIsing.Estimates.ProjectiveExtension
 
 namespace OAI
 

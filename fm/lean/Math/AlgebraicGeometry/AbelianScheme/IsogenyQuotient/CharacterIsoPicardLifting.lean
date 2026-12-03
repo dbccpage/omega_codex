@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard.KernelLocalClasses
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product.LineKernelCharacter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Picard.KernelLocalClasses
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Product.LineKernelCharacter
 
 /-! # Character Iso Picard Lifting -/
 

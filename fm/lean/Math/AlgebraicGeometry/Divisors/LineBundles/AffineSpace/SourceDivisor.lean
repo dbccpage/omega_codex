@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.affine_space.SourceBase
-import algebraic_geometry.divisors.line_bundles.affine_space.DivisorPullback
-import algebraic_geometry.divisors.line_bundles.integral.FiberOpen
-import algebraic_geometry.divisors.line_bundles.principal.DivisorOpenRestriction
-import algebraic_geometry.divisors.line_bundles.open.ImmersionNoetherian
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.SourceBase
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.DivisorPullback
+import AlgebraicGeometry.Divisors.LineBundles.Integral.FiberOpen
+import AlgebraicGeometry.Divisors.LineBundles.Principal.DivisorOpenRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Open.ImmersionNoetherian
 
 /-! # Source Divisor -/
 

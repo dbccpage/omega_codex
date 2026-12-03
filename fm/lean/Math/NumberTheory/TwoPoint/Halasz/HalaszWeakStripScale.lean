@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszCubicMaximum
+import NumberTheory.TwoPoint.Halasz.HalaszCubicMaximum
 
 namespace OAI
 

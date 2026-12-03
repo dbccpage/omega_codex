@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.PrincipalFrameComplex
-import number_theory.padic_hodge.integral_comparison.principal.BaseProduct
-import number_theory.padic_hodge.integral_comparison.relative_frame.Product
+import NumberTheory.PadicHodge.GeometricComparison.PrincipalFrameComplex
+import NumberTheory.PadicHodge.IntegralComparison.Principal.BaseProduct
+import NumberTheory.PadicHodge.IntegralComparison.RelativeFrame.Product
 
 /-! # Frame Complex Product -/
 

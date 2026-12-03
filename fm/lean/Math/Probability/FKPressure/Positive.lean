@@ -1,4 +1,4 @@
-import probability.fk_pressure.Polydisk
+import Probability.FKPressure.Polydisk
 
 namespace OAI
 

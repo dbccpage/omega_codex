@@ -1,4 +1,4 @@
-import computability.integer_multiplication.bureau.Valor
+import Computability.IntegerMultiplication.Bureau.Valor
 
 namespace OAI
 namespace Computability

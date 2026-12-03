@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.line.CovectorConnectionOperator
-import algebraic_geometry.divisor_class.chern.CovariantNormIntegrability
+import AlgebraicGeometry.DivisorClass.Chern.Line.CovectorConnectionOperator
+import AlgebraicGeometry.DivisorClass.Chern.CovariantNormIntegrability
 
 /-! # Derivative Integral -/
 

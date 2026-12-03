@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityQuadraticTree
-import probability.invariant_ising.cavity.CavityGaussianAffineImage
+import Probability.InvariantIsing.Cavity.CavityQuadraticTree
+import Probability.InvariantIsing.Cavity.CavityGaussianAffineImage
 
 namespace OAI
 

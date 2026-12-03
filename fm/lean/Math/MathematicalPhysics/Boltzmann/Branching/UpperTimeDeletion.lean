@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.approximation.PositiveVolterra
+import MathematicalPhysics.Boltzmann.Approximation.PositiveVolterra
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global_controlled.Identities
-import algebraic_geometry.resolution.blowups.global.ResidualNeighborhood
-import algebraic_geometry.resolution.blowups.ControlledIdealKernel
-import algebraic_geometry.resolution.blowups.ideal_sheaf.EqualityGluing
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.Identities
+import AlgebraicGeometry.Resolution.Blowups.Global.ResidualNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.ControlledIdealKernel
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.EqualityGluing
 
 /-! # Colon Disjoint Blowup Pullback -/
 

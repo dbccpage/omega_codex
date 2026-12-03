@@ -1,5 +1,5 @@
-import analysis.planar_packing.certificate.Amplitudes
-import analysis.planar_packing.certificate.Powers30
+import Analysis.PlanarPacking.Certificate.Amplitudes
+import Analysis.PlanarPacking.Certificate.Powers30
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.localization.DimensionDecay
-import probability.sk_gap.terminal.SpinSpectralMassBelow
-import probability.sk_gap.localization.PositiveRamp
+import Probability.SKGap.Localization.DimensionDecay
+import Probability.SKGap.Terminal.SpinSpectralMassBelow
+import Probability.SKGap.Localization.PositiveRamp
 
 namespace OAI
 

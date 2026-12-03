@@ -1,8 +1,8 @@
-import hierarchy.DescentExteriorCalendarTableData
+import Hierarchy.DescentExteriorCalendarTableData
 
-import hierarchy.DescentExteriorSpineMatrix
-import hierarchy.DescentOrdinaryPinStep
-import hierarchy.DescentResetPinStep
+import Hierarchy.DescentExteriorSpineMatrix
+import Hierarchy.DescentOrdinaryPinStep
+import Hierarchy.DescentResetPinStep
 
 namespace OAI
 /-! # The actual ordinary and reset matrix words use the fixed exterior advice -/

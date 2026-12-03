@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.DifferentialDerivationCore
+import NumberTheory.ArithmeticGroups.Lattices.DifferentialDerivationCore
 
 /-! # Differential Generators -/
 

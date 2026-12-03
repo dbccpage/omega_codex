@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.TripleIndex
+import Probability.Perceptron.Variational.TripleIndex
 
 namespace OAI
 

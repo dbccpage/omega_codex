@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCalendarStockBound
-import hierarchy.ProtocolRAMCalendarInventory
-import hierarchy.ProtocolRAMCalendarRemainders
+import Hierarchy.ProtocolRAMCalendarStockBound
+import Hierarchy.ProtocolRAMCalendarInventory
+import Hierarchy.ProtocolRAMCalendarRemainders
 
 namespace OAI
 /-! # Stock ceilings at actual trial entry and at every saved outer purchase -/

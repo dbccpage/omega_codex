@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.FixedChartSeedSupport
-import geometry.nodal_sets.coefficients.PositiveSphereCorrection
+import Geometry.NodalSets.Charts.FixedChartSeedSupport
+import Geometry.NodalSets.Coefficients.PositiveSphereCorrection
 
 namespace OAI
 

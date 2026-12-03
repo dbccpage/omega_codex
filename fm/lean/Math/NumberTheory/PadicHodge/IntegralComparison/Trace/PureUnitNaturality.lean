@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.trace.PureFunctorNaturality
-import number_theory.padic_hodge.integral_comparison.IndexedSerreTraceNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Trace.PureFunctorNaturality
+import NumberTheory.PadicHodge.IntegralComparison.IndexedSerreTraceNaturality
 
 /-! # Pure Unit Naturality -/
 

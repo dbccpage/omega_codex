@@ -1,9 +1,9 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ThetaClassRelations
-import algebraic_geometry.hodge_conjecture.hecke_cycles.geometric.ThetaCanonicalAction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ParameterValuations
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.SphericalCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.AuxiliaryBettiHecke
-import algebraic_geometry.hodge_conjecture.cm_extraction.ProjectedRadial
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ThetaClassRelations
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Geometric.ThetaCanonicalAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ParameterValuations
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.SphericalCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.AuxiliaryBettiHecke
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ProjectedRadial
 
 /-! # Projector Parameters -/
 

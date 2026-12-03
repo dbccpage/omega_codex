@@ -1,4 +1,4 @@
-import computability.perfect_completeness.foundations.ClauseSupportLemmas
+import Computability.PerfectCompleteness.Foundations.ClauseSupportLemmas
 
 namespace OAI
 

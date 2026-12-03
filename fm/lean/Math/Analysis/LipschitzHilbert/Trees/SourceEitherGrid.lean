@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceGridParameters
+import Analysis.LipschitzHilbert.Trees.SourceGridParameters
 
 namespace OAI
 

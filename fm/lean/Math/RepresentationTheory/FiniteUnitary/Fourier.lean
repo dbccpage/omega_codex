@@ -1,5 +1,5 @@
-import representation_theory.finite_unitary.Characters
-import representation_theory.finite_unitary.Sampling
+import RepresentationTheory.FiniteUnitary.Characters
+import RepresentationTheory.FiniteUnitary.Sampling
 
 namespace OAI
 

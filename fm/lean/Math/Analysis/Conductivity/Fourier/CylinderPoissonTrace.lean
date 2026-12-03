@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sobolev.CylinderPoissonH1
+import Analysis.Conductivity.Sobolev.CylinderPoissonH1
 
 namespace OAI
 

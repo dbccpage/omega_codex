@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.ball_maps.SixCubicInnerNormalPacking
+import Geometry.BallPacking.BallMaps.SixCubicInnerNormalPacking
 
 namespace OAI
 

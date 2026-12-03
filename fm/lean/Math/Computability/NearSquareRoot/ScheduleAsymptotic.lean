@@ -1,5 +1,5 @@
-import computability.near_square_root.Asymptotic
-import computability.near_square_root.Schedule
+import Computability.NearSquareRoot.Asymptotic
+import Computability.NearSquareRoot.Schedule
 
 /-!
 # Worst-case time of one geometric schedule

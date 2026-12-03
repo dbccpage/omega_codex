@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.TiltedMoments
+import Probability.BenjaminiSchramm.TiltedMoments
 
 namespace OAI
 

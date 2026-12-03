@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.cubic_gauss.SmoothBounds
+import NumberTheory.CubicGauss.SmoothBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentIdealDerivation
-import group_theory.polycyclic_recognition.geometry.RealNormedLieAlgebra
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentIdealDerivation
+import GroupTheory.PolycyclicRecognition.Geometry.RealNormedLieAlgebra
 
 namespace OAI
 

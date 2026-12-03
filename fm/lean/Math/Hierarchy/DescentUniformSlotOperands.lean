@@ -1,4 +1,4 @@
-import hierarchy.DescentResetHaloBroadcast
+import Hierarchy.DescentResetHaloBroadcast
 
 namespace OAI
 /-! # One mounted dictionary broadcasts every candidate's public slot number -/

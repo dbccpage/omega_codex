@@ -1,4 +1,4 @@
-import three_flat.ExpanderFiberKernel
+import ThreeFlat.ExpanderFiberKernel
 import Mathlib.Tactic.Linarith
 
 namespace OAI

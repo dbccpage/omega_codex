@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.RegularTangentNaturality
-import representation_theory.theta.geometric.SchemeTangents
+import RepresentationTheory.Theta.Geometric.RegularTangentNaturality
+import RepresentationTheory.Theta.Geometric.SchemeTangents
 
 /-! # Chart Jets -/
 

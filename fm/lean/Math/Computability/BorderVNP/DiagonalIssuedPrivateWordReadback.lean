@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedReportPrivateWords
-import computability.border_vnp.PackedFrozenRoutingNames
-import computability.border_vnp.PackedTerminalSignedHeaderDepth
-import computability.border_vnp.DiagonalFrozenCandidateReportsOnReplay
-import computability.border_vnp.PackedFrozenEnrichedPacketGeometry
+import Computability.BorderVNP.PackedReportPrivateWords
+import Computability.BorderVNP.PackedFrozenRoutingNames
+import Computability.BorderVNP.PackedTerminalSignedHeaderDepth
+import Computability.BorderVNP.DiagonalFrozenCandidateReportsOnReplay
+import Computability.BorderVNP.PackedFrozenEnrichedPacketGeometry
 
 /-! # The geometry and private words read from the original frozen packet -/
 

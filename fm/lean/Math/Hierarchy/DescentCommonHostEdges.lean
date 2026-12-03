@@ -1,7 +1,7 @@
-import hierarchy.DescentCommonHost
-import hierarchy.DescentInstalledRotorLayers
-import hierarchy.DescentRotorPhysicalMaps
-import hierarchy.DescentOldTerminalFan
+import Hierarchy.DescentCommonHost
+import Hierarchy.DescentInstalledRotorLayers
+import Hierarchy.DescentRotorPhysicalMaps
+import Hierarchy.DescentOldTerminalFan
 
 namespace OAI
 /-! # Reading every real installed-bank edge in the common trivalent host -/

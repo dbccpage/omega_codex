@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ProjectiveGluing
-import algebraic_geometry.albanese.construction.ProjectiveCover
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothClosedImmersion
-import algebraic_geometry.complex_points.analytic.ProjectiveVarietyRealization
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ProjectiveGluing
+import AlgebraicGeometry.Albanese.Construction.ProjectiveCover
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothClosedImmersion
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveVarietyRealization
 
 /-! # Projective Scheme -/
 

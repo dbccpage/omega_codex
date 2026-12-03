@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredEntryAddress
-import hierarchy.DescentFundedIngressTariff
+import Hierarchy.DescentRegisteredEntryAddress
+import Hierarchy.DescentFundedIngressTariff
 
 namespace OAI
 /-! Buying the actual entry address space from the old archive and the dated width purchase. -/

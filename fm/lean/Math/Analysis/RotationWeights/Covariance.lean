@@ -1,4 +1,4 @@
-import analysis.rotation_weights.Decomposable
+import Analysis.RotationWeights.Decomposable
 
 namespace OAI
 

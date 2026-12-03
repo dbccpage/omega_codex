@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.SupportedOpenUnit
-import algebraic_geometry.complex_multiplication.CanonicalKernelConeFunctor
+import AlgebraicGeometry.ComplexMultiplication.SupportedOpenUnit
+import AlgebraicGeometry.ComplexMultiplication.CanonicalKernelConeFunctor
 
 /-! # Open Support Unit Cone -/
 

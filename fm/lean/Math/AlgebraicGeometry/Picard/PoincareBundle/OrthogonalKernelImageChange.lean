@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.NaturalPairingOrthogonal
-import algebraic_geometry.picard.poincare_bundle.kernel.ContainmentMap
+import AlgebraicGeometry.Picard.PoincareBundle.NaturalPairingOrthogonal
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.ContainmentMap
 
 /-! # Orthogonal Kernel Image Change -/
 

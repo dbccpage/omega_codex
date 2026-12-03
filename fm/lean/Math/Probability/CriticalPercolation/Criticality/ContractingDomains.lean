@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.modular.GraphModular
-import probability.critical_percolation.modular.ModularCharacter
-import probability.critical_percolation.modular.ModularGrowth
-import probability.critical_percolation.criticality.MinimalPair
+import Probability.CriticalPercolation.Modular.GraphModular
+import Probability.CriticalPercolation.Modular.ModularCharacter
+import Probability.CriticalPercolation.Modular.ModularGrowth
+import Probability.CriticalPercolation.Criticality.MinimalPair
 
 namespace OAI
 

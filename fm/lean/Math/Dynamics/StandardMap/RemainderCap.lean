@@ -1,4 +1,4 @@
-import dynamics.standard_map.OneRayZero
+import Dynamics.StandardMap.OneRayZero
 
 namespace OAI
 

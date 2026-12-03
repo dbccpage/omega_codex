@@ -1,7 +1,7 @@
-import number_theory.ostmann.QuadraticSieveDualWindows
-import number_theory.ostmann.QuadraticSieveExponentIterationInitial
-import number_theory.ostmann.QuadraticSieveNormReciprocity
-import number_theory.ostmann.QuadraticSieveNormSupport
+import NumberTheory.Ostmann.QuadraticSieveDualWindows
+import NumberTheory.Ostmann.QuadraticSieveExponentIterationInitial
+import NumberTheory.Ostmann.QuadraticSieveNormReciprocity
+import NumberTheory.Ostmann.QuadraticSieveNormSupport
 
 namespace OAI
 

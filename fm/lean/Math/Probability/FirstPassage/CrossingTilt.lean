@@ -1,7 +1,7 @@
-import probability.first_passage.FiniteEdgeTilt
-import probability.first_passage.TiltRegionCount
-import probability.first_passage.TiltPath
-import probability.first_passage.RareFast
+import Probability.FirstPassage.FiniteEdgeTilt
+import Probability.FirstPassage.TiltRegionCount
+import Probability.FirstPassage.TiltPath
+import Probability.FirstPassage.RareFast
 
 namespace OAI
 

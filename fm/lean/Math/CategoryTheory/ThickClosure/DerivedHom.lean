@@ -1,5 +1,5 @@
-import category_theory.thick_closure.PeriodicHom
-import category_theory.thick_closure.LocalizationHom
+import CategoryTheory.ThickClosure.PeriodicHom
+import CategoryTheory.ThickClosure.LocalizationHom
 
 namespace OAI
 

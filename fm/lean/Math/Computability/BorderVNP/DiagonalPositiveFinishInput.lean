@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPositiveHeaderClaims
-import computability.border_vnp.CubePhysicalSignedClaim
-import computability.border_vnp.DiagonalNativeSignedTags
+import Computability.BorderVNP.DiagonalPositiveHeaderClaims
+import Computability.BorderVNP.CubePhysicalSignedClaim
+import Computability.BorderVNP.DiagonalNativeSignedTags
 
 /-! # The shared subtotal field at a genuine post-cell native state -/
 

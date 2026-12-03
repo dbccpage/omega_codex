@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityHaarNumeratorAverage
-import probability.invariant_ising.cavity.CavityProjectedRestrictedNumerator
-import probability.invariant_ising.cavity.CavityDisorderPrefix
+import Probability.InvariantIsing.Cavity.CavityHaarNumeratorAverage
+import Probability.InvariantIsing.Cavity.CavityProjectedRestrictedNumerator
+import Probability.InvariantIsing.Cavity.CavityDisorderPrefix
 
 namespace OAI
 

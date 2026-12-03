@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.probability.SignedChannelMass
-import number_theory.joint_dickman.probability.ResidueFourierParseval
-import number_theory.joint_dickman.amplification.AdditivePhaseBridge
+import NumberTheory.JointDickman.Probability.SignedChannelMass
+import NumberTheory.JointDickman.Probability.ResidueFourierParseval
+import NumberTheory.JointDickman.Amplification.AdditivePhaseBridge
 
 namespace OAI
 

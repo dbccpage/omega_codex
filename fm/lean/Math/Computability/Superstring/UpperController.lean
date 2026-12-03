@@ -1,4 +1,4 @@
-import computability.superstring.HostComplete
+import Computability.Superstring.HostComplete
 
 namespace OAI
 

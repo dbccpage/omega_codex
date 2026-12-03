@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.smooth.ClosedSections
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ClosedSections
 import Mathlib.RingTheory.Etale.Kaehler
 import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 

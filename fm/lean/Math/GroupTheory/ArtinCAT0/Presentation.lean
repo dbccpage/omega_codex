@@ -1,4 +1,4 @@
-import group_theory.artin_cat0.Braids
+import GroupTheory.ArtinCAT0.Braids
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMEffectiveSeries
-import computability.near_square_root.InterchangeROMRepairPhysicalBounded
+import Computability.NearSquareRoot.InterchangeROMEffectiveSeries
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalBounded
 
 /-! # A fixed-register datapath for one selected-field spectral pass
 

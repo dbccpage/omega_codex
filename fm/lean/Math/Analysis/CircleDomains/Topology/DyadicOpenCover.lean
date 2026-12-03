@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.DyadicPartition
+import Analysis.CircleDomains.Selection.DyadicPartition
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ConjugateWindowStabilization
+import GroupTheory.PolycyclicRecognition.Algebra.ConjugateWindowStabilization
 import Mathlib.GroupTheory.Finiteness
 
 namespace OAI

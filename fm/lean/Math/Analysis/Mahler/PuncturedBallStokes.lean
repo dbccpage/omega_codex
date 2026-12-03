@@ -1,5 +1,5 @@
-import analysis.mahler.FormStokes
-import analysis.mahler.CoordinateSphere
+import Analysis.Mahler.FormStokes
+import Analysis.Mahler.CoordinateSphere
 
 namespace OAI
 

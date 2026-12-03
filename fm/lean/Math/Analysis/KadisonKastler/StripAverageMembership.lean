@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.StripAverageUniqueness
-import analysis.kadison_kastler.RegularWeightedIntegral
+import Analysis.KadisonKastler.StripAverageUniqueness
+import Analysis.KadisonKastler.RegularWeightedIntegral
 
 namespace OAI
 

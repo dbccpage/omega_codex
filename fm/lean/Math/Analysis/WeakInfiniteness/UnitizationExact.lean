@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.TensorSubalgebras
-import analysis.weak_infiniteness.UnitizationTensor
+import Analysis.WeakInfiniteness.TensorSubalgebras
+import Analysis.WeakInfiniteness.UnitizationTensor
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentGraphVolumes
-import hierarchy.DescentNativeNeighbors
-import hierarchy.DescentPackMass
-import hierarchy.DescentPackingSupport
-import hierarchy.DescentColonyLayout
+import Hierarchy.DescentGraphVolumes
+import Hierarchy.DescentNativeNeighbors
+import Hierarchy.DescentPackMass
+import Hierarchy.DescentPackingSupport
+import Hierarchy.DescentColonyLayout
 
 namespace OAI
 /-! # The actual affine-colored nonhub graph achieves the sparse pairing bound -/

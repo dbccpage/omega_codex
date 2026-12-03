@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorBump
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorBlockSum
-import mathematical_physics.navier_stokes.forced_computation.detector.VelocityDetectorScales
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorBump
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorBlockSum
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.VelocityDetectorScales
 
 namespace OAI
 

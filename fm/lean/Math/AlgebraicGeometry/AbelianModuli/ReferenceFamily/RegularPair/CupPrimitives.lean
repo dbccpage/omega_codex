@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.CupSymmetry
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.Closed
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.CupSymmetry
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.Closed
 
 /-! # Cup Primitives -/
 

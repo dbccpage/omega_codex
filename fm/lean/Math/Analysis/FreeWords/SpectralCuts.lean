@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.PositiveSupport
+import Analysis.FreeWords.PositiveSupport
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalReplayPhysicalRows
-import computability.border_vnp.RoutingISASignedPrepBuilder
-import computability.border_vnp.RoutingISASignedPrepSourceRows
+import Computability.BorderVNP.DiagonalReplayPhysicalRows
+import Computability.BorderVNP.RoutingISASignedPrepBuilder
+import Computability.BorderVNP.RoutingISASignedPrepSourceRows
 
 /-! # Using the physically returned cube and report builder on the same replay -/
 

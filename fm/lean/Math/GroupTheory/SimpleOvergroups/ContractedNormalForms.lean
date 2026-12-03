@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.boone_higman.Basic
-import group_theory.boone_higman.Contracted
-import group_theory.simple_overgroups.TruncatedAlgebra
+import GroupTheory.BooneHigman.Basic
+import GroupTheory.BooneHigman.Contracted
+import GroupTheory.SimpleOvergroups.TruncatedAlgebra
 
 namespace OAI
 

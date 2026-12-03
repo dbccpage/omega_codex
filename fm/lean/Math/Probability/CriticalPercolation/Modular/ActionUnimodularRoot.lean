@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.graph_geometry.GraphActionCoordinates
-import probability.critical_percolation.modular.ActionMassTransport
-import probability.critical_percolation.modular.Unimodularity
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.GraphGeometry.GraphActionCoordinates
+import Probability.CriticalPercolation.Modular.ActionMassTransport
+import Probability.CriticalPercolation.Modular.Unimodularity
 
 namespace OAI
 

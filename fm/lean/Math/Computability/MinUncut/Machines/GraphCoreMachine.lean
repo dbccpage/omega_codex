@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.graphs.SelectedGraphEndpoint
-import computability.min_uncut.encoding.DecodedGraphCore
+import Computability.MinUncut.Graphs.SelectedGraphEndpoint
+import Computability.MinUncut.Encoding.DecodedGraphCore
 
 namespace OAI
 

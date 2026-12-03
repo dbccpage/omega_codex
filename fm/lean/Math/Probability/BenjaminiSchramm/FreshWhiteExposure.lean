@@ -1,7 +1,7 @@
-import probability.benjamini_schramm.PairedSprinkling
-import probability.benjamini_schramm.BlockExposure
-import probability.benjamini_schramm.ClusterExposure
-import probability.benjamini_schramm.SprinklingPeakGeometry
+import Probability.BenjaminiSchramm.PairedSprinkling
+import Probability.BenjaminiSchramm.BlockExposure
+import Probability.BenjaminiSchramm.ClusterExposure
+import Probability.BenjaminiSchramm.SprinklingPeakGeometry
 
 namespace OAI
 

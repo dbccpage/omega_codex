@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.functional.ScaledDual
-import geometry.taming_compatibility.differential_forms.RawJetEstimate
+import Geometry.TamingCompatibility.Functional.ScaledDual
+import Geometry.TamingCompatibility.DifferentialForms.RawJetEstimate
 
 namespace OAI
 

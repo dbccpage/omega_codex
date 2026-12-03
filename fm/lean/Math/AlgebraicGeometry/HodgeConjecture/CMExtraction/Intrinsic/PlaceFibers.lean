@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.PlaceFibers
-import algebraic_geometry.hodge_conjecture.cm_extraction.GaloisDiscrete
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.OneTheta
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.PlaceFibers
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.GaloisDiscrete
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.OneTheta
 
 /-! # Place Fibers -/
 

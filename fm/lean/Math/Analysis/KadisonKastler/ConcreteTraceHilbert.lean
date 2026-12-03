@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ConcreteFiniteTrace
-import analysis.kadison_kastler.TraceSeparability
-import analysis.factor_generation.TraceHilbert
+import Analysis.KadisonKastler.ConcreteFiniteTrace
+import Analysis.KadisonKastler.TraceSeparability
+import Analysis.FactorGeneration.TraceHilbert
 
 namespace OAI
 

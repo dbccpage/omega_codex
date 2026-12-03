@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.WeightedQuadraticInverse
-import number_theory.ostmann.quadratic_center.RationalApproximationLift
+import NumberTheory.Ostmann.QuadraticCenter.WeightedQuadraticInverse
+import NumberTheory.Ostmann.QuadraticCenter.RationalApproximationLift
 
 namespace OAI
 

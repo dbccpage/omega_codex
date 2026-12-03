@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.DirichletGrowth
-import number_theory.joint_dickman.analysis.DyadicDirichletSum
+import NumberTheory.JointDickman.Analysis.DirichletGrowth
+import NumberTheory.JointDickman.Analysis.DyadicDirichletSum
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentClosedFreshArgumentKeys
-import hierarchy.DescentMeasuredFallbackSelection
-import hierarchy.DescentMeasuredRelayRows
-import hierarchy.DescentFallbackOperandBranch
+import Hierarchy.DescentClosedFreshArgumentKeys
+import Hierarchy.DescentMeasuredFallbackSelection
+import Hierarchy.DescentMeasuredRelayRows
+import Hierarchy.DescentFallbackOperandBranch
 
 namespace OAI
 /-! # The original incoming-edge selection at a reached relay -/

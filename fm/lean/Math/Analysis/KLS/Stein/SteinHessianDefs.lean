@@ -1,4 +1,4 @@
-import analysis.kls.Model
+import Analysis.KLS.Model
 import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Matrix.PosDef

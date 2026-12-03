@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.OuterNativeKernels
-import algorithms.subexponential_sat.sqrt_log.OuterNativeQueryTrial
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.OuterNativeKernels
+import Algorithms.SubexponentialSAT.SqrtLog.OuterNativeQueryTrial
 
 namespace OAI.Algorithms
 

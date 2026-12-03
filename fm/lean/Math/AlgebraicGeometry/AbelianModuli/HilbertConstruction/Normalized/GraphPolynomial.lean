@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.EulerNormalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.FieldPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.PolynomialPowers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.EulerNormalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.FieldPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.PolynomialPowers
 
 /-! # Graph Polynomial -/
 

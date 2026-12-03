@@ -1,4 +1,4 @@
-import combinatorics.crossing.DrawingSubdivisionGraph
+import Combinatorics.Crossing.DrawingSubdivisionGraph
 
 namespace OAI
 

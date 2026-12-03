@@ -1,4 +1,4 @@
-import analysis.finite_factor.diffuse.OperatorCesaro
+import Analysis.FiniteFactor.Diffuse.OperatorCesaro
 
 namespace OAI
 

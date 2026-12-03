@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.RootSpatialTerms
+import MeasureTheory.Falconer.Estimates.RootSpatialTerms
 
 namespace OAI
 

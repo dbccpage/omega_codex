@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.DyadicCapTerms
-import measure_theory.falconer.estimates.EligibilityExcision
+import MeasureTheory.Falconer.Angular.DyadicCapTerms
+import MeasureTheory.Falconer.Estimates.EligibilityExcision
 
 namespace OAI
 

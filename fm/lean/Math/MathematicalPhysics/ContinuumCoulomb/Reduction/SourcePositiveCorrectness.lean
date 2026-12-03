@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.SourcePositiveProgram
-import mathematical_physics.continuum_coulomb.many_body.MediatorFullListCorrectness
+import MathematicalPhysics.ContinuumCoulomb.Programs.SourcePositiveProgram
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.MediatorFullListCorrectness
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RowPairing
+import Analysis.KadisonKastler.RowPairing
 
 namespace OAI
 

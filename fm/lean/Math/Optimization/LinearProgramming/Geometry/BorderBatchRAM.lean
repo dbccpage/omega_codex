@@ -1,8 +1,8 @@
-import optimization.linear_programming.geometry.BorderBatchCore
-import optimization.linear_programming.geometry.BorderBatchCode
-import optimization.linear_programming.geometry.BorderScan
-import optimization.linear_programming.geometry.BorderSchedule
-import optimization.linear_programming.geometry.PivotPrefixRAM
+import Optimization.LinearProgramming.Geometry.BorderBatchCore
+import Optimization.LinearProgramming.Geometry.BorderBatchCode
+import Optimization.LinearProgramming.Geometry.BorderScan
+import Optimization.LinearProgramming.Geometry.BorderSchedule
+import Optimization.LinearProgramming.Geometry.PivotPrefixRAM
 
 /-! The concrete signed-minor and scalar-oracle implementation of the prefix ABI. -/
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SupportedExponentCompletion
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.MonomialAlgebra
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SupportedExponentCompletion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.MonomialAlgebra
 
 /-! # Monomial Fractions -/
 

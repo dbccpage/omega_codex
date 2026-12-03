@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.ConeOffsetPacking
-import group_theory.polycyclic_recognition.analysis.ProbeAnchorHaarBounds
-import group_theory.polycyclic_recognition.analysis.FiniteProfileEnvelope
+import GroupTheory.PolycyclicRecognition.Analysis.ConeOffsetPacking
+import GroupTheory.PolycyclicRecognition.Analysis.ProbeAnchorHaarBounds
+import GroupTheory.PolycyclicRecognition.Analysis.FiniteProfileEnvelope
 
 namespace OAI
 

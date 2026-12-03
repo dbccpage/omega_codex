@@ -1,7 +1,7 @@
 import Mathlib
-import computability.finite_compiler.Quotients
-import group_theory.simple_overgroups.CommonCompiler
-import group_theory.simple_overgroups.ContractedNormalForms
+import Computability.FiniteCompiler.Quotients
+import GroupTheory.SimpleOvergroups.CommonCompiler
+import GroupTheory.SimpleOvergroups.ContractedNormalForms
 
 namespace OAI
 

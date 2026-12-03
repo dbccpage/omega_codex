@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FaithfulRepresentation
+import Analysis.KadisonKastler.FaithfulRepresentation
 import Mathlib.Tactic.FinCases
 
 namespace OAI

@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.Conjugacy
-import geometry.singular_homology.HomologyConjugacy
-import dynamics.entropy_counterexample.C1Conjugacy
-import dynamics.entropy_counterexample.EntropySection
+import Dynamics.EntropyCounterexample.Conjugacy
+import Geometry.SingularHomology.HomologyConjugacy
+import Dynamics.EntropyCounterexample.C1Conjugacy
+import Dynamics.EntropyCounterexample.EntropySection

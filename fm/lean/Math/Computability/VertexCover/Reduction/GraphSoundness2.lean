@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.reduction.Soundness
-import computability.vertex_cover.reduction.GraphSoundness
+import Computability.VertexCover.Reduction.Soundness
+import Computability.VertexCover.Reduction.GraphSoundness
 
 namespace OAI
 

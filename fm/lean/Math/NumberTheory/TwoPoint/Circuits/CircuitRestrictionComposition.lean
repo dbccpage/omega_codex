@@ -1,4 +1,4 @@
-import number_theory.two_point.circuits.CircuitRestrictionDistribution
+import NumberTheory.TwoPoint.Circuits.CircuitRestrictionDistribution
 
 namespace OAI
 

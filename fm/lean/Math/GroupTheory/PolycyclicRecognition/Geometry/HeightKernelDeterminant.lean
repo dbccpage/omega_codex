@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.HeightConjugationDifferential
-import group_theory.polycyclic_recognition.analysis.QuotientSectionRightHaar
-import group_theory.polycyclic_recognition.analysis.LinearDeterminantMeasure
+import GroupTheory.PolycyclicRecognition.Geometry.HeightConjugationDifferential
+import GroupTheory.PolycyclicRecognition.Analysis.QuotientSectionRightHaar
+import GroupTheory.PolycyclicRecognition.Analysis.LinearDeterminantMeasure
 
 namespace OAI
 

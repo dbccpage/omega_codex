@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CreationGram
-import analysis.kadison_kastler.FreeCuts
+import Analysis.KadisonKastler.CreationGram
+import Analysis.KadisonKastler.FreeCuts
 
 namespace OAI
 

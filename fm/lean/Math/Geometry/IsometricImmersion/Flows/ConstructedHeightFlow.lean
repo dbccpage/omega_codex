@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.flows.FlowHeightCoefficients
-import geometry.isometric_immersion.obstructions.PatchAdmissibility
+import Geometry.IsometricImmersion.Flows.FlowHeightCoefficients
+import Geometry.IsometricImmersion.Obstructions.PatchAdmissibility
 
 namespace OAI
 

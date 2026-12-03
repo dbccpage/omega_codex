@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.CellMeanBounds
+import Analysis.RieszRectifiability.Nets.CellMeanBounds
 
 namespace OAI
 

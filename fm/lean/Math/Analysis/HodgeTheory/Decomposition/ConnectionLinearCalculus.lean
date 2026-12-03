@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.CovectorConnection
+import Analysis.HodgeTheory.Decomposition.CovectorConnection
 
 /-! # Connection Linear Calculus -/
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.strip.Mask
+import Computability.IntegerMultiplication.Strip.Mask
 
 namespace OAI
 namespace Computability

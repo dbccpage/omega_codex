@@ -1,4 +1,4 @@
-import measure_theory.self_similar.TypedEntropy
+import MeasureTheory.SelfSimilar.TypedEntropy
 
 namespace OAI
 

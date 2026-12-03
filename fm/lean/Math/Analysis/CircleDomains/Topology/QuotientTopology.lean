@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.MooreReduction
+import Analysis.CircleDomains.Topology.MooreReduction
 
 namespace OAI
 

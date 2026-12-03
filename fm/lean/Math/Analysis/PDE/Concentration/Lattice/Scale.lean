@@ -1,4 +1,4 @@
-import analysis.pde.concentration.lattice.Chart
+import Analysis.PDE.Concentration.Lattice.Chart
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

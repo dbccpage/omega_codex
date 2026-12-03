@@ -1,5 +1,5 @@
-import algebra.finitistic.bimodule.BimoduleTensorAcross
-import algebra.finitistic.bimodule.BimoduleTotalDifferential
+import Algebra.Finitistic.Bimodule.BimoduleTensorAcross
+import Algebra.Finitistic.Bimodule.BimoduleTotalDifferential
 
 namespace OAI
 noncomputable section

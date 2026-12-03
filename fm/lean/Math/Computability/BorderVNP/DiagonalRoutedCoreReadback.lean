@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPreparedOwnedReportRows
-import computability.border_vnp.DiagonalPreparedBankTransport
-import computability.border_vnp.DiagonalReceivedCoreSound
+import Computability.BorderVNP.DiagonalPreparedOwnedReportRows
+import Computability.BorderVNP.DiagonalPreparedBankTransport
+import Computability.BorderVNP.DiagonalReceivedCoreSound
 
 /-! # Original routed source rows inside a complete native preparation -/
 

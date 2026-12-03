@@ -1,4 +1,4 @@
-import geometry.rcd.heat.CanonicalHeatTimeRatio
+import Geometry.RCD.Heat.CanonicalHeatTimeRatio
 
 namespace OAI
 

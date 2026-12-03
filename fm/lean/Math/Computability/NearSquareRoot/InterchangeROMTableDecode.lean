@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMTableEffective
-import computability.near_square_root.InterchangeROMTableSeries
-import computability.near_square_root.InterchangeROMRepairPRMatrix
+import Computability.NearSquareRoot.InterchangeROMTableEffective
+import Computability.NearSquareRoot.InterchangeROMTableSeries
+import Computability.NearSquareRoot.InterchangeROMRepairPRMatrix
 
 /-! # From a repair ROM slot to a physical matrix table
 

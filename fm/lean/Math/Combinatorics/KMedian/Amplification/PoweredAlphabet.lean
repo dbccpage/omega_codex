@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.amplification.LabelTransport
-import combinatorics.k_median.amplification.PoweringConstruction
-import combinatorics.k_median.pcp.BinaryReduction
+import Combinatorics.KMedian.Amplification.LabelTransport
+import Combinatorics.KMedian.Amplification.PoweringConstruction
+import Combinatorics.KMedian.PCP.BinaryReduction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.retracted.HypersurfaceCenters
+import AlgebraicGeometry.Resolution.Blowups.Retracted.HypersurfaceCenters
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-! # Center Quotient -/

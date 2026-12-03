@@ -1,4 +1,4 @@
-import group_theory.kervaire.ComponentFibers
+import GroupTheory.Kervaire.ComponentFibers
 
 namespace OAI
 

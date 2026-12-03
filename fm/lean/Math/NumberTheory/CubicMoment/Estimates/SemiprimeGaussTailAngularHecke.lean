@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularPrimeTailHeckeMean
-import number_theory.cubic_moment.estimates.SemiprimeGaussTailAngularWeights
+import NumberTheory.CubicMoment.Angular.AngularPrimeTailHeckeMean
+import NumberTheory.CubicMoment.Estimates.SemiprimeGaussTailAngularWeights
 
 namespace OAI
 

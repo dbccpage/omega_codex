@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.CanonicalPEL
-import algebraic_geometry.abelian_scheme.tate_comparison.PELMapReflection
-import algebraic_geometry.abelian_scheme.tate_comparison.LevelBaseChange
-import algebraic_geometry.abelian_scheme.tate_comparison.FieldAutomorphismDescent
-import algebraic_geometry.abelian_scheme.tate_comparison.PELTransport
-import algebraic_geometry.abelian_scheme.tate_comparison.PELBaseChange
+import AlgebraicGeometry.AbelianScheme.TateComparison.CanonicalPEL
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELMapReflection
+import AlgebraicGeometry.AbelianScheme.TateComparison.LevelBaseChange
+import AlgebraicGeometry.AbelianScheme.TateComparison.FieldAutomorphismDescent
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELBaseChange
 
 /-! # PEL Automorphism Descent -/
 

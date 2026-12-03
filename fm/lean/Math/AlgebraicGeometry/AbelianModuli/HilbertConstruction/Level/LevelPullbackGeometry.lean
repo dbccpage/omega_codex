@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GroupBaseChangePoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.GroupIsomorphismData
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.GeometricLevel
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GroupBaseChangePoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GroupIsomorphismData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.GeometricLevel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.BaseChange
 
 /-! # Level Pullback Geometry -/
 

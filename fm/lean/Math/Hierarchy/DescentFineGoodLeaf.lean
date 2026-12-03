@@ -1,6 +1,6 @@
-import hierarchy.DescentFineRows
-import hierarchy.DescentResetPlacementPrice
-import hierarchy.DescentBadBundles
+import Hierarchy.DescentFineRows
+import Hierarchy.DescentResetPlacementPrice
+import Hierarchy.DescentBadBundles
 
 namespace OAI
 /-! # An unmarked physical base is exactly one terminal leaf -/

@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticRootCharacter
+import NumberTheory.Ostmann.Quadratic.QuadraticRootCharacter
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedBeforeTests
-import hierarchy.ProbeFixedDatedTests
-import hierarchy.ProbeFixedPurchasedArchiveBuffers
+import Hierarchy.ProbeFixedBeforeTests
+import Hierarchy.ProbeFixedDatedTests
+import Hierarchy.ProbeFixedPurchasedArchiveBuffers
 
 namespace OAI
 /-! # Noncircular threshold admission from the live preceding chronology -/

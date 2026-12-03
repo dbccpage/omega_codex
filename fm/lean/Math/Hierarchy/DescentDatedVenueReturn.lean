@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedResetVenueRun
-import hierarchy.DescentStageVenuePeers
+import Hierarchy.DescentDatedResetVenueRun
+import Hierarchy.DescentStageVenuePeers
 
 namespace OAI
 /-! # Preserving the actual reset receipts through the complete successor program -/

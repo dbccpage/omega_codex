@@ -1,4 +1,4 @@
-import group_theory.universal_group.GraphActions
+import GroupTheory.UniversalGroup.GraphActions
 
 namespace OAI
 

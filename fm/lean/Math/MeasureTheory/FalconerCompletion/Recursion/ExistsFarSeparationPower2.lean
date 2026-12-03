@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.measures.AmbientGridCell4
+import MeasureTheory.FalconerCompletion.Measures.AmbientGridCell4
 
 namespace OAI
 

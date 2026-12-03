@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSignedDemandCapacity
-import computability.border_vnp.PackedNativeDemandLabels
-import computability.border_vnp.DiagonalSignedDemandPacket
+import Computability.BorderVNP.DiagonalSignedDemandCapacity
+import Computability.BorderVNP.PackedNativeDemandLabels
+import Computability.BorderVNP.DiagonalSignedDemandPacket
 
 /-! # Selection of the signed cube placement on every attained public history -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.FiniteDescent
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Dimension
-import algebraic_geometry.abelian_scheme.frobenius_kernel.GeometricQuotientSheafCokernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.FiniteDescent
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Dimension
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.GeometricQuotientSheafCokernel
 
 /-! # Kernel Quotient -/
 

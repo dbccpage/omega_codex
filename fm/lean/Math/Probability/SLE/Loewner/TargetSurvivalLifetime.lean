@@ -1,7 +1,7 @@
-import probability.sle.loewner.TargetSurvivalExtension
-import probability.sle.loewner.TargetInverseProperties
-import probability.sle.loewner.RawSurvivingMonotone
-import probability.sle.loewner.OpenSurvivalLifetime
+import Probability.SLE.Loewner.TargetSurvivalExtension
+import Probability.SLE.Loewner.TargetInverseProperties
+import Probability.SLE.Loewner.RawSurvivingMonotone
+import Probability.SLE.Loewner.OpenSurvivalLifetime
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.tensor.Triangulated
-import algebraic_geometry.intersection_theory.projection_formula.HomologicalSpectralObject
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.Triangulated
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.HomologicalSpectralObject
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 import Mathlib.Algebra.Homology.HomotopyCategory.SpectralObject
 import Mathlib.Algebra.Homology.HomotopyCategory.HomologicalFunctor

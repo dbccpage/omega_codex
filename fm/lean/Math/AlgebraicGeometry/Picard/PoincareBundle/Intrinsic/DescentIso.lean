@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.intrinsic.DescentOverTests
+import AlgebraicGeometry.Picard.PoincareBundle.Intrinsic.DescentOverTests
 
 /-! # Descent Iso -/
 

@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.MomentsAssemblyRelSemanticsBuckets
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsAssemblyRelSemanticsBuckets
 
 namespace OAI.Algorithms
 

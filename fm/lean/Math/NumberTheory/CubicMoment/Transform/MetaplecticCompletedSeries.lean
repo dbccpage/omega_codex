@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticEulerFactor
-import number_theory.cubic_moment.transform.MetaplecticVoronoi
+import NumberTheory.CubicMoment.Transform.MetaplecticEulerFactor
+import NumberTheory.CubicMoment.Transform.MetaplecticVoronoi
 
 namespace OAI
 

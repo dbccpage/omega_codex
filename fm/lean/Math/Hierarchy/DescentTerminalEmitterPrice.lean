@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalEmitter
+import Hierarchy.DescentTerminalEmitter
 
 namespace OAI
 /-! # One native tariff for the fixed program that issues all four terminal banks -/

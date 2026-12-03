@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.StalkLocalization
-import algebraic_geometry.divisors.line_bundles.point.SupportMap
+import AlgebraicGeometry.Divisors.LineBundles.StalkLocalization
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportMap
 
 /-! # Stalk Support Kernel -/
 

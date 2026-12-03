@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.RelationCoding
+import Computability.DegreeRigidity.SetModels.RelationCoding
 
 namespace OAI
 

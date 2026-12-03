@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.ResidualSearch
-import combinatorics.contingency_tables.transport.PathAugmentation
+import Combinatorics.ContingencyTables.Transport.ResidualSearch
+import Combinatorics.ContingencyTables.Transport.PathAugmentation
 import Mathlib.Data.List.MinMax
 
 namespace OAI

@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.AxialLineIntegral
-import analysis.circle_domains.rigidity.AxialLineDifferentiation
+import Analysis.CircleDomains.Rigidity.AxialLineIntegral
+import Analysis.CircleDomains.Rigidity.AxialLineDifferentiation
 
 namespace OAI
 

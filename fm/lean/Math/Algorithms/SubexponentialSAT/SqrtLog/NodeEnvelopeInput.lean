@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.NodeEnvelopePayload
-import algorithms.subexponential_sat.sqrt_log.LayoutProducedHeads
-import algorithms.subexponential_sat.sqrt_log.LeafHeadSetupProgramNativeInputs
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.NodeEnvelopePayload
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProducedHeads
+import Algorithms.SubexponentialSAT.SqrtLog.LeafHeadSetupProgramNativeInputs
 
 namespace OAI.Algorithms
 

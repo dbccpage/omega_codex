@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.ScalingNormalizationLimit
+import Geometry.RCD.Coordinates.ScalingNormalizationLimit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamRAM
-import computability.border_vnp.TeamTapeHandoffCapacity
+import Computability.BorderVNP.TeamRAM
+import Computability.BorderVNP.TeamTapeHandoffCapacity
 
 /-!
 # Register, program-counter, and tick handoffs between processors

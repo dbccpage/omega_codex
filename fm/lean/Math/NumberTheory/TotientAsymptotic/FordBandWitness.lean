@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.FordBandNormality
+import NumberTheory.TotientAsymptotic.FordBandNormality
 
 namespace OAI
 

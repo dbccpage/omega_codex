@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorRetainedSeedLaw
-import probability.invariant_ising.fields.CascadeSeedReplicaLaw
+import Probability.InvariantIsing.Arrays.TensorRetainedSeedLaw
+import Probability.InvariantIsing.Fields.CascadeSeedReplicaLaw
 
 namespace OAI
 

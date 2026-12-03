@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySelectedFlagBudgets
-import number_theory.ostmann.arithmetic.HistoryUnnormalizedFlagErrorGrowth
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedFlagBudgets
+import NumberTheory.Ostmann.Arithmetic.HistoryUnnormalizedFlagErrorGrowth
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 import Mathlib.Analysis.Normed.Group.Bounded
-import geometry.nodal_sets.waves.WaveEstimates
+import Geometry.NodalSets.Waves.WaveEstimates
 
 namespace OAI
 

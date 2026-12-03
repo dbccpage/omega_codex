@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.ComputedPhysicalWork
-import combinatorics.edit_approximation.refinement.PhysicalFamilyMemoCoarse
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.ComputedPhysicalWork
+import Combinatorics.EditApproximation.Refinement.PhysicalFamilyMemoCoarse
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

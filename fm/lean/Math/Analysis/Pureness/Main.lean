@@ -1,6 +1,6 @@
-import analysis.pureness.AlmostDivisibility
-import analysis.pureness.operators.FaithfulHilbertChoice
-import analysis.pureness.tensor.SpatialTraceAgreement
+import Analysis.Pureness.AlmostDivisibility
+import Analysis.Pureness.Operators.FaithfulHilbertChoice
+import Analysis.Pureness.Tensor.SpatialTraceAgreement
 
 namespace OAI
 noncomputable section

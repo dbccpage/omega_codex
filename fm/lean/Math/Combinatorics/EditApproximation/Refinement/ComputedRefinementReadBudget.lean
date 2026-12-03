@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalQueryProgress
-import combinatorics.edit_approximation.geometry.RefinementSupportBudget
-import combinatorics.edit_approximation.refinement.ComputedEarlierHistory
+import Combinatorics.EditApproximation.Refinement.PhysicalQueryProgress
+import Combinatorics.EditApproximation.Geometry.RefinementSupportBudget
+import Combinatorics.EditApproximation.Refinement.ComputedEarlierHistory
 
 namespace OAI
 

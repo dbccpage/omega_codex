@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.PublishedInputs
-import combinatorics.ramsey.cycle_clique.construction.Shortening
+import Combinatorics.Ramsey.CycleClique.Construction.PublishedInputs
+import Combinatorics.Ramsey.CycleClique.Construction.Shortening
 
 namespace OAI
 

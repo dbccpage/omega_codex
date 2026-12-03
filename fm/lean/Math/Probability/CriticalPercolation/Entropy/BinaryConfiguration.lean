@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.entropy.BinaryDescriptor
-import probability.critical_percolation.entropy.BinaryRaw
-import probability.critical_percolation.entropy.MarkedEntropy
+import Probability.CriticalPercolation.Entropy.BinaryDescriptor
+import Probability.CriticalPercolation.Entropy.BinaryRaw
+import Probability.CriticalPercolation.Entropy.MarkedEntropy
 
 namespace OAI
 

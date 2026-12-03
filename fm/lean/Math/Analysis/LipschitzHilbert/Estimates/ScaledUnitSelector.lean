@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.UnitPacketSelector
+import Analysis.LipschitzHilbert.Packets.UnitPacketSelector
 
 namespace OAI
 

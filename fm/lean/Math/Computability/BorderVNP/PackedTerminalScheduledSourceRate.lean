@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedTerminalSewnRoster
-import computability.border_vnp.PackedHistoryBoxVolume
+import Computability.BorderVNP.PackedTerminalSewnRoster
+import Computability.BorderVNP.PackedHistoryBoxVolume
 
 /-! # Uniform signed packet volume on the calibrated processor grid -/
 

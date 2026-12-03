@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.marked_tensor.ReferenceWords
-import algebra.marked_tensor.TripleProducts
+import Algebra.MarkedTensor.ReferenceWords
+import Algebra.MarkedTensor.TripleProducts
 
 namespace OAI
 

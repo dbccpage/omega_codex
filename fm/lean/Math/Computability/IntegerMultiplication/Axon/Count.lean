@@ -1,5 +1,5 @@
-import computability.integer_multiplication.earth.Bolt
-import computability.integer_multiplication.fourier.Line
+import Computability.IntegerMultiplication.Earth.Bolt
+import Computability.IntegerMultiplication.Fourier.Line
 
 namespace OAI
 namespace Computability

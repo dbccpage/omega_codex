@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalReturnedWriterReportFrame
-import computability.border_vnp.DiagonalJointSparseWindow
-import computability.border_vnp.DiagonalBootLookupOwnership
-import computability.border_vnp.DiagonalJointWriterHost
+import Computability.BorderVNP.DiagonalReturnedWriterReportFrame
+import Computability.BorderVNP.DiagonalJointSparseWindow
+import Computability.BorderVNP.DiagonalBootLookupOwnership
+import Computability.BorderVNP.DiagonalJointWriterHost
 
 /-! # The physical original writer and report frame of one issued prefix -/
 

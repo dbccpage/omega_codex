@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_line.Bundle
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.Bundle
 
 /-! # Data -/
 

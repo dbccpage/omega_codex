@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.SparseExpansion
-import computability.vpvnp.CompressorPrefixLevelScale
+import Computability.MultitapeWeakETH.SparseExpansion
+import Computability.VPVNP.CompressorPrefixLevelScale
 
 /-! # Physical descriptor passes for the formula graph at the sparse volume scale -/
 

@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.TowerMatrixUnits
+import Analysis.IrrationalRotation.Analysis.TowerMatrixUnits
 
 namespace OAI
 

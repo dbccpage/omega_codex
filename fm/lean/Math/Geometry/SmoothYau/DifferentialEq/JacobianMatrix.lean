@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.FderivCofactorApply
+import Geometry.SmoothYau.Smoothness.FderivCofactorApply
 
 namespace OAI
 

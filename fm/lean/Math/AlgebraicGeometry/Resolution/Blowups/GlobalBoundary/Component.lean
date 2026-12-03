@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global_boundary.ComponentAtlas
-import algebraic_geometry.resolution.blowups.boundary_model.PrincipalEquations
-import algebraic_geometry.resolution.blowups.locally.PrincipalIdealSheaf
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.ComponentAtlas
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.PrincipalEquations
+import AlgebraicGeometry.Resolution.Blowups.Locally.PrincipalIdealSheaf
 
 /-! # Component -/
 

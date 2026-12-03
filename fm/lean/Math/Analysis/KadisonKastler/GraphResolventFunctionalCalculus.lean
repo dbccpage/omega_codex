@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ModularLogRegularization
-import analysis.kadison_kastler.TomitaResolventDenseRange
+import Analysis.KadisonKastler.ModularLogRegularization
+import Analysis.KadisonKastler.TomitaResolventDenseRange
 
 namespace OAI
 

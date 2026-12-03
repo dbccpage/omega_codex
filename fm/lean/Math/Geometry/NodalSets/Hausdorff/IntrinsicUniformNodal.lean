@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.IntrinsicWeightedLift
-import geometry.nodal_sets.hausdorff.OriginalCoefficientNodalTransfer
+import Geometry.NodalSets.Elliptic.IntrinsicWeightedLift
+import Geometry.NodalSets.Hausdorff.OriginalCoefficientNodalTransfer
 
 namespace OAI
 

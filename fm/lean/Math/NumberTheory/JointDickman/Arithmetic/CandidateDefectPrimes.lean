@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.CandidateModularRoots
-import number_theory.joint_dickman.amplification.FiniteWeightedUnion
+import NumberTheory.JointDickman.Amplification.CandidateModularRoots
+import NumberTheory.JointDickman.Amplification.FiniteWeightedUnion
 
 namespace OAI
 

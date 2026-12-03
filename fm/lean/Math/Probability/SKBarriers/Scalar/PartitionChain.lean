@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.TimeChainSplit
+import Probability.SKBarriers.Hierarchy.TimeChainSplit
 
 namespace OAI
 

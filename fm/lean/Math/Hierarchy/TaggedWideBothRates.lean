@@ -1,8 +1,8 @@
-import hierarchy.TaggedWideInstalledRates
-import hierarchy.TaggedWideInstalledWindowText
-import hierarchy.TaggedWideInstalledCheap
-import hierarchy.TaggedWidePaidDated
-import hierarchy.TaggedWideWindowVolume
+import Hierarchy.TaggedWideInstalledRates
+import Hierarchy.TaggedWideInstalledWindowText
+import Hierarchy.TaggedWideInstalledCheap
+import Hierarchy.TaggedWidePaidDated
+import Hierarchy.TaggedWideWindowVolume
 
 namespace OAI
 /-! # Fixed native text and linear native time for both actual paid parent programs -/

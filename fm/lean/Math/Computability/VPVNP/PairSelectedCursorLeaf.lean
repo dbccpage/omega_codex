@@ -1,8 +1,8 @@
-import computability.vpvnp.PairVertexFrameWrites
-import computability.vpvnp.PairSelectedPacketOrders
-import computability.vpvnp.PairVertexSelectedReport
-import computability.vpvnp.PairSimulationLeafReads
-import computability.vpvnp.RAMProcessorReportPrefix
+import Computability.VPVNP.PairVertexFrameWrites
+import Computability.VPVNP.PairSelectedPacketOrders
+import Computability.VPVNP.PairVertexSelectedReport
+import Computability.VPVNP.PairSimulationLeafReads
+import Computability.VPVNP.RAMProcessorReportPrefix
 
 /-! # The native cursor leaves of the selected terminal history -/
 

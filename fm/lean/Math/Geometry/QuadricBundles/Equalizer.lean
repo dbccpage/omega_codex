@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.LineFactors
+import Geometry.QuadricBundles.LineFactors
 
 namespace OAI
 

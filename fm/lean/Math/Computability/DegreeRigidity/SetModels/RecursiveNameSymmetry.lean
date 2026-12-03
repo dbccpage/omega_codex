@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.NameExtension
-import computability.degree_rigidity.representation.AutomorphismName
+import Computability.DegreeRigidity.SetModels.NameExtension
+import Computability.DegreeRigidity.Representation.AutomorphismName
 
 namespace OAI
 

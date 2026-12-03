@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AffineCoefficientCoverTilt
+import Combinatorics.Progressions.Lattices.AffineCoefficientCoverTilt
 
 namespace OAI
 

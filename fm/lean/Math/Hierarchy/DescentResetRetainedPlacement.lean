@@ -1,6 +1,6 @@
-import hierarchy.DescentResetRetainedPlacementChart
-import hierarchy.DescentResetDenseOperand
-import hierarchy.DescentResetStemProjectExpr
+import Hierarchy.DescentResetRetainedPlacementChart
+import Hierarchy.DescentResetDenseOperand
+import Hierarchy.DescentResetStemProjectExpr
 
 namespace OAI
 /-! # Native sparse-to-compact relocation of retained reset operand pages -/

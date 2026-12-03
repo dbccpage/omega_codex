@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeWordShiftControl
+import Computability.VPVNP.RAMTapeWordShiftControl
 
 /-!
 # Stack transfers in the variable-shift machine

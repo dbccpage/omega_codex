@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.fixed_fiber.CoordinateProjection
-import algebraic_geometry.abelian_moduli.reference_family.fixed_fiber.RegularSections
-import algebraic_geometry.abelian_moduli.reference_family.family.FrameCoordinateUnits
-import algebraic_geometry.abelian_moduli.reference_family.affine.IsoSpecSections
-import algebraic_geometry.abelian_moduli.reference_family.affine.PresentationSectionMorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FixedFiber.CoordinateProjection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FixedFiber.RegularSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.FrameCoordinateUnits
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.IsoSpecSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.PresentationSectionMorphism
 
 /-! # Section Pullback -/
 

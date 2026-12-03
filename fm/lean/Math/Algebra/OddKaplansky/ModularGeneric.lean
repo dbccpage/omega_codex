@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.OrbitSelection
+import Algebra.OddKaplansky.OrbitSelection
 
 namespace OAI
 

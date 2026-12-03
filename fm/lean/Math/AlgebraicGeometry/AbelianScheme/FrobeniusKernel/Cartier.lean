@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierModel
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierModel
 
 /-! # Cartier -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalEpochRoutes
-import hierarchy.DescentTerminalEpochLayoutBill
-import hierarchy.DescentNormalizedBundle
+import Hierarchy.DescentTerminalEpochRoutes
+import Hierarchy.DescentTerminalEpochLayoutBill
+import Hierarchy.DescentNormalizedBundle
 
 namespace OAI
 /-! # The terminal decoder for the run with the independent-copy coefficient identity -/

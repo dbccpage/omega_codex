@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryOccurrenceLevels
-import number_theory.ostmann.arithmetic.HistorySymbolicEncoding
-import number_theory.ostmann.characters.RationalHistoryVariables
+import NumberTheory.Ostmann.Arithmetic.HistoryOccurrenceLevels
+import NumberTheory.Ostmann.Arithmetic.HistorySymbolicEncoding
+import NumberTheory.Ostmann.Characters.RationalHistoryVariables
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.BoundedPositiveSequence
-import analysis.commutator.CStarContractiveLifts
-import analysis.commutator.SpectralCutoff
-import analysis.commutator.VonNeumannCStar
+import Analysis.Commutator.BoundedPositiveSequence
+import Analysis.Commutator.CStarContractiveLifts
+import Analysis.Commutator.SpectralCutoff
+import Analysis.Commutator.VonNeumannCStar
 
 namespace OAI
 

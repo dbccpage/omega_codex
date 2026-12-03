@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.CoordinateFibers
-import algebraic_geometry.pel_moduli.cm_points.IntegralModel
-import algebraic_geometry.pel_moduli.cm_points.HodgePiFactorization
+import AlgebraicGeometry.PELModuli.CMPoints.CoordinateFibers
+import AlgebraicGeometry.PELModuli.CMPoints.IntegralModel
+import AlgebraicGeometry.PELModuli.CMPoints.HodgePiFactorization
 
 /-! # Factorization -/
 

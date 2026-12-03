@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszPrimePowerCongruences
+import NumberTheory.TwoPoint.Halasz.HalaszPrimePowerCongruences
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalDeployedFrozenBoots
-import computability.border_vnp.DiagonalPositiveExteriorHeader
+import Computability.BorderVNP.DiagonalDeployedFrozenBoots
+import Computability.BorderVNP.DiagonalPositiveExteriorHeader
 
 /-! # The chosen deployed boot on every exterior spelling the shared header -/
 

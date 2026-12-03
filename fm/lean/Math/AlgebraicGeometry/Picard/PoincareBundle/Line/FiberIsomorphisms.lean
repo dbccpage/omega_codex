@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.bilinear.TransportComposition
-import algebraic_geometry.picard.poincare_bundle.bilinear.FrameProducts
-import algebraic_geometry.picard.poincare_bundle.line.Fibers
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.TransportComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.FrameProducts
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Fibers
 
 /-! # Fiber Isomorphisms -/
 

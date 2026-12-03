@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.NormalizedQuotient
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.NormalizedQuotient
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal
 

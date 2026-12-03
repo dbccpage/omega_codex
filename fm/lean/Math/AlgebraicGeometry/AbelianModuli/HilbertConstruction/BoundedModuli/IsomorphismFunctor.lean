@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.ParameterPointMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.IsomorphismUniqueness
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.EmbeddedMorphismFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.MorphismFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.ParameterPointMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.IsomorphismUniqueness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.EmbeddedMorphismFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.MorphismFunctor
 
 /-! # Isomorphism Functor -/
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.fermion.WickNormalMatrix
-import linear_algebra.spectral_books.fermion.FermionFactor
+import LinearAlgebra.SpectralBooks.Fermion.WickNormalMatrix
+import LinearAlgebra.SpectralBooks.Fermion.FermionFactor
 
 /-! # Extracting a pair of homogeneous field modes at a fixed energy -/
 

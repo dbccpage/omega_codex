@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.BoundedNegativeQuotient
-import algebraic_geometry.sheaf_cohomology.projective.UnitHomTopSections
+import AlgebraicGeometry.SheafCohomology.Projective.BoundedNegativeQuotient
+import AlgebraicGeometry.SheafCohomology.Projective.UnitHomTopSections
 
 /-! # Twisted Sections Detect Zero -/
 

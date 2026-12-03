@@ -1,6 +1,6 @@
-import representation_theory.weil.local.ArchimedeanTestSpace
-import representation_theory.weil.local.RealFourierLp
-import representation_theory.weil.local.FourierTensor
+import RepresentationTheory.Weil.Local.ArchimedeanTestSpace
+import RepresentationTheory.Weil.Local.RealFourierLp
+import RepresentationTheory.Weil.Local.FourierTensor
 
 /-! # Complex Fourier Standard -/
 

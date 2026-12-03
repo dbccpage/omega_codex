@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.PictureFillingAlgebra
-import geometry.hyperbolic_groups.OutsideComponentFilling
-import geometry.hyperbolic_groups.WordPicturePeel
-import geometry.hyperbolic_groups.EdgeEraseCount
+import Geometry.HyperbolicGroups.PictureFillingAlgebra
+import Geometry.HyperbolicGroups.OutsideComponentFilling
+import Geometry.HyperbolicGroups.WordPicturePeel
+import Geometry.HyperbolicGroups.EdgeEraseCount
 
 namespace OAI
 

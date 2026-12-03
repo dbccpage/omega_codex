@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.ClassifyingSourceIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.product.ParameterIsoCompatibility
-import algebraic_geometry.abelian_moduli.hilbert_construction.IsomorphicFactorizationTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.ClassifyingSourceIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Product.ParameterIsoCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IsomorphicFactorizationTransport
 
 /-! # Classifier Factorization -/
 

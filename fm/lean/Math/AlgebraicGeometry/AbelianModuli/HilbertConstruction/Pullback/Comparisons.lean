@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.BaseChangeCoherence
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.PolarizationData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.BaseChangeCoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PolarizationData
 
 /-! # Comparisons -/
 

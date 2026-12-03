@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.CrossUniverseKernel
-import analysis.weak_infiniteness.CrossUniverseLeftMap
+import Analysis.WeakInfiniteness.CrossUniverseKernel
+import Analysis.WeakInfiniteness.CrossUniverseLeftMap
 
 namespace OAI
 

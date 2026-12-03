@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PreparedEndpointPerturbationPolynomial
+import Combinatorics.Progressions.Polynomial.PreparedEndpointPerturbationPolynomial
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.LineBundleEvaluation
-import algebraic_geometry.sheaf_cohomology.projective.TensorSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.LineBundleEvaluation
+import AlgebraicGeometry.SheafCohomology.Projective.TensorSections
 
 /-! # Line Internal Hom Tensor -/
 

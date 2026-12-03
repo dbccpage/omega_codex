@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.CohomologyDifference
-import number_theory.padic_hodge.integral_comparison.bounded_level.PresheafExt
-import number_theory.padic_hodge.integral_comparison.lifted.HomologyTransport
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.CohomologyDifference
+import NumberTheory.PadicHodge.IntegralComparison.BoundedLevel.PresheafExt
+import NumberTheory.PadicHodge.IntegralComparison.Lifted.HomologyTransport
 
 /-! # Inverse Transition Coordinates -/
 

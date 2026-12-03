@@ -1,4 +1,4 @@
-import analysis.calculus.current.SourceProperties
+import Analysis.Calculus.Current.SourceProperties
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

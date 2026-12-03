@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.positivity.Triangles
+import Probability.SphericalField.Positivity.Triangles
 
 namespace OAI
 

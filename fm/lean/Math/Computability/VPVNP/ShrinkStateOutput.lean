@@ -1,5 +1,5 @@
-import computability.vpvnp.ShrinkStateInput
-import computability.vpvnp.ShrinkSupplyReadout
+import Computability.VPVNP.ShrinkStateInput
+import Computability.VPVNP.ShrinkSupplyReadout
 
 /-!
 # The output state of a selected shrinking layout

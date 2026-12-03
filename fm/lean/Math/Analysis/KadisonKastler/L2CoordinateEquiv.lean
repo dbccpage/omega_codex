@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.L2LinearFields
-import analysis.kadison_kastler.HilbertSumIsometryMap
+import Analysis.KadisonKastler.L2LinearFields
+import Analysis.KadisonKastler.HilbertSumIsometryMap
 
 namespace OAI
 

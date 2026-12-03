@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.TwoFormSupportedPair
-import algebraic_geometry.complex_multiplication.hodge_comparison.ClosedOneCodifferentialParts
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.TwoFormSupportedPair
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ClosedOneCodifferentialParts
 
 /-! # Two Form Energy -/
 

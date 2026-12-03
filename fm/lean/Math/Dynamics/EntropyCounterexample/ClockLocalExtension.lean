@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.ClockCharts
-import dynamics.entropy_counterexample.C1Coordinates
+import Dynamics.EntropyCounterexample.ClockCharts
+import Dynamics.EntropyCounterexample.C1Coordinates
 
 namespace OAI
 

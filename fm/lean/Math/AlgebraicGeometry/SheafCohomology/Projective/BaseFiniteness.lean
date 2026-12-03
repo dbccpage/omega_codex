@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechBridge
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechHomotopyEquiv
-import algebraic_geometry.sheaf_cohomology.CechZeroLinear
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechBridge
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechHomotopyEquiv
+import AlgebraicGeometry.SheafCohomology.CechZeroLinear
 
 /-! # Base Finiteness -/
 

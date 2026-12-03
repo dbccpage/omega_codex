@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.ScalarFlat
+import Combinatorics.StripMass.ScalarFlat
 
 namespace OAI
 

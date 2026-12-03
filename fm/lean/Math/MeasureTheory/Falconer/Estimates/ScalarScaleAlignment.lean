@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarResolution
+import MeasureTheory.Falconer.Estimates.ScalarResolution
 
 namespace OAI
 

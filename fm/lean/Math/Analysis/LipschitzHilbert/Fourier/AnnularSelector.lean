@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.NormalizedSymbolRepresentation
+import Analysis.LipschitzHilbert.Fourier.NormalizedSymbolRepresentation
 
 namespace OAI
 

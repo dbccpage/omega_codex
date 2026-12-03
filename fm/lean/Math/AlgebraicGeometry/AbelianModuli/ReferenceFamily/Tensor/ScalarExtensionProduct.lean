@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.tensor.ScalarExtensionFiber
-import algebraic_geometry.abelian_moduli.reference_family.affine.ScalarExtensionMap
-import algebraic_geometry.abelian_moduli.reference_family.CommonFiberMapIsomorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Tensor.ScalarExtensionFiber
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.ScalarExtensionMap
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CommonFiberMapIsomorphism
 
 /-! # Scalar Extension Product -/
 

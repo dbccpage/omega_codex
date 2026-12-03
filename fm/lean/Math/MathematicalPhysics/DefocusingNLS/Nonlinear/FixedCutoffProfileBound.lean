@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.FixedCutoffProfileDerivative
-import mathematical_physics.defocusing_nls.linear.ExpandingNearbyTransfer
+import MathematicalPhysics.DefocusingNLS.Nonlinear.FixedCutoffProfileDerivative
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingNearbyTransfer
 
 namespace OAI
 

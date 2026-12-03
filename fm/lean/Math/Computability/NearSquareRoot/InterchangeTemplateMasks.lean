@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeNumericMinor
-import computability.near_square_root.InterchangeFlatAtlasTypes
+import Computability.NearSquareRoot.InterchangeNumericMinor
+import Computability.NearSquareRoot.InterchangeFlatAtlasTypes
 
 /-! # Numerical reconstruction of rectangle matrices and incidence bounds -/
 

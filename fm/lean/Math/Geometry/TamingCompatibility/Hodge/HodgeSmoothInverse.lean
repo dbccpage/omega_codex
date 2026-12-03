@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.SmoothCorrection
-import geometry.taming_compatibility.hodge.HodgeSmoothCommutator
-import geometry.taming_compatibility.hodge.HodgePairing
+import Geometry.TamingCompatibility.Hodge.SmoothCorrection
+import Geometry.TamingCompatibility.Hodge.HodgeSmoothCommutator
+import Geometry.TamingCompatibility.Hodge.HodgePairing
 
 namespace OAI
 

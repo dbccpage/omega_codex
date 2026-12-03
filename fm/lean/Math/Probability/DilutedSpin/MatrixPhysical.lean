@@ -1,5 +1,5 @@
-import probability.diluted_spin.CompleteShapeSelection
-import probability.diluted_spin.ShapeMatrixPhysical
+import Probability.DilutedSpin.CompleteShapeSelection
+import Probability.DilutedSpin.ShapeMatrixPhysical
 
 namespace OAI
 

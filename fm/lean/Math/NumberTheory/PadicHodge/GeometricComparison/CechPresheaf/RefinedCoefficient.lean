@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.RefinedFactorization
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.ProductCoefficient
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.RefinedFactorization
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.ProductCoefficient
 
 /-! # Refined Coefficient -/
 

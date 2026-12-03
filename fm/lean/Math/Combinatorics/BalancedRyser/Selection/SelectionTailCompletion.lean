@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.probability.SlotConditionedLaw
-import combinatorics.balanced_ryser.probability.TailConditioning2
-import combinatorics.balanced_ryser.selection.SelectionLaw
-import combinatorics.balanced_ryser.selection.SelectionProcess
+import Combinatorics.BalancedRyser.Probability.SlotConditionedLaw
+import Combinatorics.BalancedRyser.Probability.TailConditioning2
+import Combinatorics.BalancedRyser.Selection.SelectionLaw
+import Combinatorics.BalancedRyser.Selection.SelectionProcess
 
 namespace OAI
 

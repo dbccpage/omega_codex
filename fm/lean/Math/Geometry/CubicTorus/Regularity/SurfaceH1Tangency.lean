@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cubic_torus.estimates.SmoothScalarSeparatedTrunc
-import geometry.cubic_torus.regularity.SurfaceGraphBundleMeasure
+import Geometry.CubicTorus.Estimates.SmoothScalarSeparatedTrunc
+import Geometry.CubicTorus.Regularity.SurfaceGraphBundleMeasure
 
 namespace OAI
 

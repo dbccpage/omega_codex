@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.section.ConormalEtale
-import algebraic_geometry.divisors.line_bundles.affine.SchemeSection
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.ConormalEtale
+import AlgebraicGeometry.Divisors.LineBundles.Affine.SchemeSection
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-! # Conormal Restriction -/

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.hecke.PrimeRay
-import number_theory.dirichlet_l.hecke.RowClosure
-import number_theory.dirichlet_l.hecke.Conjugation
+import NumberTheory.DirichletL.Hecke.PrimeRay
+import NumberTheory.DirichletL.Hecke.RowClosure
+import NumberTheory.DirichletL.Hecke.Conjugation
 
 namespace OAI
 

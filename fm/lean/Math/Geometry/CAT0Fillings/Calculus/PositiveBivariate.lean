@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.calculus.PositiveExtension
-import geometry.cat0_fillings.calculus.Truncation
+import Geometry.CAT0Fillings.Calculus.PositiveExtension
+import Geometry.CAT0Fillings.Calculus.Truncation
 
 namespace OAI
 

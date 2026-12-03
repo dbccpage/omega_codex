@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.PullbackCoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.PullbackCoherence
 
 /-! # Nonvanishing Restriction Map -/
 

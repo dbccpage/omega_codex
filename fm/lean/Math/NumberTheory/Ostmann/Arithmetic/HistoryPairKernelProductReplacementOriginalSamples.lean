@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryPairReferenceFlagExpectationSelectedReference
-import number_theory.ostmann.arithmetic.HistoryPairReferenceFlagExpectationSource
-import number_theory.ostmann.arithmetic.HistoryPairSourceLawsSupportTransport
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceFlagExpectationSelectedReference
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceFlagExpectationSource
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceLawsSupportTransport
 
 namespace OAI
 

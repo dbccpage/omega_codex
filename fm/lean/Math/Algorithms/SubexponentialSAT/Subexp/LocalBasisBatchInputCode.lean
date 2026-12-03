@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.LocalBasisBatchStorage
-import algorithms.subexponential_sat.subexp.TypeFiberProgram
-import algorithms.subexponential_sat.subexp.ConstraintMatrixDimensions
-import algorithms.subexponential_sat.subexp.BlockCopyProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.LocalBasisBatchStorage
+import Algorithms.SubexponentialSAT.Subexp.TypeFiberProgram
+import Algorithms.SubexponentialSAT.Subexp.ConstraintMatrixDimensions
+import Algorithms.SubexponentialSAT.Subexp.BlockCopyProgram
 
 namespace OAI.Algorithms
 

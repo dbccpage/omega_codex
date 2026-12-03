@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.SmallUpperRootAtlas
-import number_theory.duke_prime_degree.entropy.CountableSparseFineObservation
-import number_theory.duke_prime_degree.dynamics.ReturnLiftAlignment
+import NumberTheory.DukePrimeDegree.Geometry.SmallUpperRootAtlas
+import NumberTheory.DukePrimeDegree.Entropy.CountableSparseFineObservation
+import NumberTheory.DukePrimeDegree.Dynamics.ReturnLiftAlignment
 
 namespace OAI
 

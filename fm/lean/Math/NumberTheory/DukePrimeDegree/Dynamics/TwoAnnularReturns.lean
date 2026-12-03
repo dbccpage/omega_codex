@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.SynchronizedAnnuli
-import number_theory.duke_prime_degree.dynamics.ShearingTwoAnnuli
+import NumberTheory.DukePrimeDegree.Geometry.SynchronizedAnnuli
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingTwoAnnuli
 
 namespace OAI
 

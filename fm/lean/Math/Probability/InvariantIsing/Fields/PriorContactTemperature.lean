@@ -1,7 +1,7 @@
-import probability.invariant_ising.fields.PriorContactMinimum
-import probability.invariant_ising.fields.PriorTemperatureDerivative
-import probability.invariant_ising.spectral.SpectralTemperatureFunctional
-import probability.invariant_ising.arrays.TensorContactTemperature
+import Probability.InvariantIsing.Fields.PriorContactMinimum
+import Probability.InvariantIsing.Fields.PriorTemperatureDerivative
+import Probability.InvariantIsing.Spectral.SpectralTemperatureFunctional
+import Probability.InvariantIsing.Arrays.TensorContactTemperature
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.IdealFilteredComplex
+import RingTheory.Multiplicity.IdealFilteredComplex
 
 namespace OAI
 

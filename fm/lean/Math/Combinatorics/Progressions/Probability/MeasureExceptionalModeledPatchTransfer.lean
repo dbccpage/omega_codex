@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.MeasureExceptionalBufferedScore
+import Combinatorics.Progressions.Sampling.MeasureExceptionalBufferedScore
 
 namespace OAI
 

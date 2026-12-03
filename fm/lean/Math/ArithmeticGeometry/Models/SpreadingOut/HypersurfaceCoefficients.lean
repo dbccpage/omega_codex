@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.PolynomialCoordinates
-import arithmetic_geometry.models.CoefficientSystem
+import ArithmeticGeometry.Models.SpreadingOut.PolynomialCoordinates
+import ArithmeticGeometry.Models.CoefficientSystem
 
 /-! # Hypersurface Coefficients -/
 

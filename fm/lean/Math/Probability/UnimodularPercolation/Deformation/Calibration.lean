@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.deformation.Derivatives
+import Probability.UnimodularPercolation.Deformation.Derivatives
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.Circuits
-import computability.vpvnp.GradedComponents
+import Computability.VPVNP.Circuits
+import Computability.VPVNP.GradedComponents
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 
 /-!

@@ -1,5 +1,5 @@
-import geometry.rcd.heat.GaussianVolumeMoment
-import geometry.rcd.heat.GaussianUpperHeatIncrement
+import Geometry.RCD.Heat.GaussianVolumeMoment
+import Geometry.RCD.Heat.GaussianUpperHeatIncrement
 
 namespace OAI
 

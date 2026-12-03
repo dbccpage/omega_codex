@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaEuclideanSmoothing
+import NumberTheory.CubicMoment.Theta.CubicThetaEuclideanSmoothing
 import Mathlib.Topology.MetricSpace.Thickening
 
 namespace OAI

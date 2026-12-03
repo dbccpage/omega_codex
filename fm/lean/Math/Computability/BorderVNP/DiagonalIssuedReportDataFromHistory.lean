@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalIssuedArgumentWindow
-import computability.border_vnp.DiagonalNativeInputAt
-import computability.border_vnp.DiagonalIssuedSourceGeometry
+import Computability.BorderVNP.DiagonalIssuedArgumentWindow
+import Computability.BorderVNP.DiagonalNativeInputAt
+import Computability.BorderVNP.DiagonalIssuedSourceGeometry
 
 /-! # Constructing the concrete signed report frame from the issued packet and its original history -/
 

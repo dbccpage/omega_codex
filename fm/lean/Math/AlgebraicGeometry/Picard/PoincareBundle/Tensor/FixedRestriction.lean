@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.LineIsoCoherence
-import algebraic_geometry.picard.poincare_bundle.tensor.CongrComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.LineIsoCoherence
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.CongrComposition
 
 /-! # Fixed Restriction -/
 

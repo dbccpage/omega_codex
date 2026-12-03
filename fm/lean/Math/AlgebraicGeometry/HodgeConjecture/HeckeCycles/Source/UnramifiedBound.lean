@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.UnramifiedExtension
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.PlaceExclusion
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.QadicPlace
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.UnramifiedExtension
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.PlaceExclusion
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.QadicPlace
 
 /-! # Unramified Bound -/
 

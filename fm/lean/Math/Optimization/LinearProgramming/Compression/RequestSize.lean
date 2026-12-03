@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.RequestAlgorithm
-import optimization.linear_programming.compression.ProjectionCramer
+import Optimization.LinearProgramming.Compression.RequestAlgorithm
+import Optimization.LinearProgramming.Compression.ProjectionCramer
 
 /-! Encoding bounds and the dimension-dependent oracle query count for Section 3.2. -/
 namespace OAI

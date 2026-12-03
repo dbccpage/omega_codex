@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.TensorIsoDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.TensorIsoDescent
 import Mathlib.RingTheory.Localization.BaseChange
 import Mathlib.RingTheory.Flat.Localization
 import Mathlib.RingTheory.Localization.Finiteness

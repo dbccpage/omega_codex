@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.FractionFieldHomogeneousContraction
-import algebraic_geometry.hilbert_scheme.presentations.SaturatedFlatCoordinateTorsion
-import algebraic_geometry.hilbert_scheme.presentations.projective.Saturation
+import AlgebraicGeometry.HilbertScheme.Presentations.FractionFieldHomogeneousContraction
+import AlgebraicGeometry.HilbertScheme.Presentations.SaturatedFlatCoordinateTorsion
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.Saturation
 
 /-! # Saturated Flat Generic Uniqueness -/
 

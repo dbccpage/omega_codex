@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.CompactParametricIntegral
+import Analysis.Conductivity.Variational.CompactParametricIntegral
 
 namespace OAI
 

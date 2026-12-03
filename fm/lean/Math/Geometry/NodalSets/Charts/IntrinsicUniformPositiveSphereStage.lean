@@ -1,10 +1,10 @@
-import geometry.nodal_sets.charts.IntrinsicCorrectedChart
-import geometry.nodal_sets.coefficients.PositiveSphereCorrection
-import geometry.nodal_sets.elliptic.ExteriorCorrectedEquation
-import geometry.nodal_sets.elliptic.IntrinsicUniformSmallCorrectedStage
-import geometry.nodal_sets.elliptic.InverseSquareSmallness
-import geometry.nodal_sets.elliptic.RoundTensorCoordinateBounds
-import geometry.nodal_sets.waves.LatticeSphereExtension
+import Geometry.NodalSets.Charts.IntrinsicCorrectedChart
+import Geometry.NodalSets.Coefficients.PositiveSphereCorrection
+import Geometry.NodalSets.Elliptic.ExteriorCorrectedEquation
+import Geometry.NodalSets.Elliptic.IntrinsicUniformSmallCorrectedStage
+import Geometry.NodalSets.Elliptic.InverseSquareSmallness
+import Geometry.NodalSets.Elliptic.RoundTensorCoordinateBounds
+import Geometry.NodalSets.Waves.LatticeSphereExtension
 
 namespace OAI
 

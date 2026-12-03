@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.SupportedSurvivor
-import number_theory.padic_hodge.integral_comparison.projective_point.Survivor
-import number_theory.padic_hodge.integral_comparison.projective_point.SupportedLift
+import NumberTheory.PadicHodge.IntegralComparison.Principal.SupportedSurvivor
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.Survivor
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.SupportedLift
 
 /-! # Principal Concentration -/
 

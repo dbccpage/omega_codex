@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.FixedEnhancementRigidity
-import arithmetic_geometry.descent.cm_variety.IntrinsicFamilyRigidity
+import ArithmeticGeometry.Descent.CMVariety.FixedEnhancementRigidity
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicFamilyRigidity
 
 /-! # Fixed Enhancement Periods -/
 

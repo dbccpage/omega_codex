@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeQueryInputBounds
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryCorrect
-import algorithms.subexponential_sat.sqrt_log_space.QueryStreamBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeQueryInputBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryCorrect
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryStreamBudgets
 
 /-! Time bounds for the same actual source/prepared caps used by the literal
 query provider. The resource record supplies the combinatorial exponent;

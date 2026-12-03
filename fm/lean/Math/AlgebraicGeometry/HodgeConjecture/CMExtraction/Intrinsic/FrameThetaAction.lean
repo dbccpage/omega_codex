@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ThetaTransformation
-import algebraic_geometry.hodge_conjecture.cm_extraction.MovingGradient
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FamilyTheta
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ThetaTransformation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.MovingGradient
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FamilyTheta
 
 /-! # Frame Theta Action -/
 

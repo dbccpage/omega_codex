@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TracialSequenceIdeal
+import Analysis.KadisonKastler.TracialSequenceIdeal
 
 namespace OAI
 

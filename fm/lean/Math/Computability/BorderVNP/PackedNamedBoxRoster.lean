@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedProgramBoxRoster
-import computability.border_vnp.PackedHistoryCompilerRows
-import computability.border_vnp.PackedHistoryPrivateNamedRows
-import computability.border_vnp.PackedInheritedWorkNames
-import computability.border_vnp.PackedHistoryLeafPrograms
+import Computability.BorderVNP.PackedProgramBoxRoster
+import Computability.BorderVNP.PackedHistoryCompilerRows
+import Computability.BorderVNP.PackedHistoryPrivateNamedRows
+import Computability.BorderVNP.PackedInheritedWorkNames
+import Computability.BorderVNP.PackedHistoryLeafPrograms
 
 /-! # The fixed table roster at the actual saved named rows
 

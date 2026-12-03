@@ -1,5 +1,5 @@
-import hierarchy.DescentLocalArchiveOrder
-import hierarchy.DescentIssuedDonorChart
+import Hierarchy.DescentLocalArchiveOrder
+import Hierarchy.DescentIssuedDonorChart
 
 namespace OAI
 /-! # The physical owner of each carried coefficient node or newly born role -/

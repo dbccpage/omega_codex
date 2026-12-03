@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.BochnerCutoffIdentity
-import geometry.rcd.heat.HeatGramEvolution
+import Geometry.RCD.Sobolev.BochnerCutoffIdentity
+import Geometry.RCD.Heat.HeatGramEvolution
 
 namespace OAI
 

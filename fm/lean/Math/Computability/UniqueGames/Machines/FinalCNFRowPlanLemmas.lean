@@ -1,7 +1,7 @@
-import computability.unique_games.machines.FinalCNFMachineLemmas
-import computability.unique_games.machines.FinalCNFPattern
-import computability.unique_games.machines.FinalCNFTableAdapter
-import computability.unique_games.machines.FinalCNFTemplate
+import Computability.UniqueGames.Machines.FinalCNFMachineLemmas
+import Computability.UniqueGames.Machines.FinalCNFPattern
+import Computability.UniqueGames.Machines.FinalCNFTableAdapter
+import Computability.UniqueGames.Machines.FinalCNFTemplate
 
 namespace OAI
 

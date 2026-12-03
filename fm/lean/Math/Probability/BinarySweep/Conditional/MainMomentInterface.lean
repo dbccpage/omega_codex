@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.sparse_bounds.ManySparse
-import probability.binary_sweep.grid_bounds.BalancedGrid
+import Probability.BinarySweep.SparseBounds.ManySparse
+import Probability.BinarySweep.GridBounds.BalancedGrid
 
 namespace OAI
 

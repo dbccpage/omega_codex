@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CubeLatticeBounds
-import number_theory.cubic_gram.CommonFactors
+import NumberTheory.CubicMoment.Estimates.CubeLatticeBounds
+import NumberTheory.CubicGram.CommonFactors
 
 namespace OAI
 

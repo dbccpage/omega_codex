@@ -1,5 +1,5 @@
-import algebraic_geometry.surface_cones.KummerProjCover
-import algebraic_geometry.surface_cones.CotangentSheaf
+import AlgebraicGeometry.SurfaceCones.KummerProjCover
+import AlgebraicGeometry.SurfaceCones.CotangentSheaf
 
 namespace OAI
 

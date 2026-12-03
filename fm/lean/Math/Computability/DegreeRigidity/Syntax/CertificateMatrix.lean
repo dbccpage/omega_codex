@@ -1,5 +1,5 @@
-import computability.degree_rigidity.ordinal_codes.IndexedOrder
-import computability.degree_rigidity.syntax.BoundedRecursive
+import Computability.DegreeRigidity.OrdinalCodes.IndexedOrder
+import Computability.DegreeRigidity.Syntax.BoundedRecursive
 
 namespace OAI
 

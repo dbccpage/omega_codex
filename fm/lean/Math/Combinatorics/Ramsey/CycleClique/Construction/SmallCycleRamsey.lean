@@ -1,6 +1,6 @@
-import combinatorics.ramsey.cycle_clique.construction.RamseyMainReduction
-import combinatorics.ramsey.cycle_clique.construction.SmallFourCycle
-import combinatorics.ramsey.cycle_clique.construction.SmallFiveCycle
+import Combinatorics.Ramsey.CycleClique.Construction.RamseyMainReduction
+import Combinatorics.Ramsey.CycleClique.Construction.SmallFourCycle
+import Combinatorics.Ramsey.CycleClique.Construction.SmallFiveCycle
 
 namespace OAI
 

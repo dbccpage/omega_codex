@@ -1,4 +1,4 @@
-import topology.coarse_assembly.RipsUnitaryLocalization
+import Topology.CoarseAssembly.RipsUnitaryLocalization
 
 namespace OAI
 

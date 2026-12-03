@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.SetModelInternalRelations
-import computability.degree_rigidity.set_models.SetModelArithmeticInterface
+import Computability.DegreeRigidity.SetModels.SetModelInternalRelations
+import Computability.DegreeRigidity.SetModels.SetModelArithmeticInterface
 
 namespace OAI
 

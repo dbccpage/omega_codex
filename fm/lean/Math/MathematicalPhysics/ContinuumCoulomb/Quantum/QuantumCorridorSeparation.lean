@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCorridorEndpoints
-import mathematical_physics.continuum_coulomb.quantum.QuantumInternalHalfSeparation
-import mathematical_physics.continuum_coulomb.quantum.QuantumCorridorInterior
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCorridorEndpoints
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumInternalHalfSeparation
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCorridorInterior
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ProductOccupiedCount
-import measure_theory.falconer.graphs.ProductEnergyTransfer
+import MeasureTheory.Falconer.Estimates.ProductOccupiedCount
+import MeasureTheory.Falconer.Graphs.ProductEnergyTransfer
 
 namespace OAI
 

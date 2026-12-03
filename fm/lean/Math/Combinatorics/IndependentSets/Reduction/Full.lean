@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.encoding.Normalizer
+import Combinatorics.IndependentSets.Encoding.Normalizer
 
 namespace OAI
 

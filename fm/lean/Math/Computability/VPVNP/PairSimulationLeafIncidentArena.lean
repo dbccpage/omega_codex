@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationLeafIncidentTable
-import computability.vpvnp.PairSimulationLeafPhysicalInput
-import computability.vpvnp.PairSimulationLeafIncidentScratch
-import computability.vpvnp.PairSimulationLeafArena
+import Computability.VPVNP.PairSimulationLeafIncidentTable
+import Computability.VPVNP.PairSimulationLeafPhysicalInput
+import Computability.VPVNP.PairSimulationLeafIncidentScratch
+import Computability.VPVNP.PairSimulationLeafArena
 
 /-!
 # Supplying the four private half-wire buffers of a DFS node

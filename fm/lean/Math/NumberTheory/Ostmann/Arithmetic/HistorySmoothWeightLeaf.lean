@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.InitialLogGeometry
-import number_theory.ostmann.SchwartzCutoff
-import number_theory.ostmann.Section07SmoothPartition
+import NumberTheory.Ostmann.Construction.InitialLogGeometry
+import NumberTheory.Ostmann.SchwartzCutoff
+import NumberTheory.Ostmann.Section07SmoothPartition
 
 namespace OAI
 

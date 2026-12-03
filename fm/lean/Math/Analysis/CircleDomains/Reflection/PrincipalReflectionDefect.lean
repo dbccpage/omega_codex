@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.AnalyticReflectionData
-import analysis.circle_domains.reflection.RoundReflectionMeasure
+import Analysis.CircleDomains.Reflection.AnalyticReflectionData
+import Analysis.CircleDomains.Reflection.RoundReflectionMeasure
 
 namespace OAI
 

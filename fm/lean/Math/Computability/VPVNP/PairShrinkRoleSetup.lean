@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkRoleStages
-import computability.vpvnp.PairShrinkRoleHandoff
-import computability.vpvnp.PairVertexLevelLocator
+import Computability.VPVNP.PairShrinkRoleStages
+import Computability.VPVNP.PairShrinkRoleHandoff
+import Computability.VPVNP.PairVertexLevelLocator
 
 /-!
 # Physical operand loads of a shrinking visit

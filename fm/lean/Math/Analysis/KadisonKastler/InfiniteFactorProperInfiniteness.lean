@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PublishedInfiniteType
-import analysis.kadison_kastler.CountableProjectionFamilies
+import Analysis.KadisonKastler.PublishedInfiniteType
+import Analysis.KadisonKastler.CountableProjectionFamilies
 import Mathlib.Topology.Bases
 
 namespace OAI

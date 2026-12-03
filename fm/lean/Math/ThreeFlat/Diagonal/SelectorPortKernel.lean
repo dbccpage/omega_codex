@@ -1,5 +1,5 @@
-import three_flat.diagonal.MotifPayload
-import linear_algebra.spectral_books.PortWiring
+import ThreeFlat.Diagonal.MotifPayload
+import LinearAlgebra.SpectralBooks.PortWiring
 
 namespace OAI
 /-! # Local selector and payload checks on the physical ports

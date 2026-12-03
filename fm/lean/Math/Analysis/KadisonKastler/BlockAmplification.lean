@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.BlockMatrices
-import analysis.kadison_kastler.CompletelyPositive
-import analysis.kadison_kastler.MatrixCorrection
+import Analysis.KadisonKastler.BlockMatrices
+import Analysis.KadisonKastler.CompletelyPositive
+import Analysis.KadisonKastler.MatrixCorrection
 
 namespace OAI
 

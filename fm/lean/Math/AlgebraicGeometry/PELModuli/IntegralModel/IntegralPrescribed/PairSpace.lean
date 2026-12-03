@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_prescribed.TotalSpace
-import algebraic_geometry.pel_moduli.integral_model.family.PointEq
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPrescribed.TotalSpace
+import AlgebraicGeometry.PELModuli.IntegralModel.Family.PointEq
 
 /-! # Pair Space -/
 

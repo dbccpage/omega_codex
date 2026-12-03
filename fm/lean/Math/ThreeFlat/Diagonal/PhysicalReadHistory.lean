@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalStage
+import ThreeFlat.Diagonal.PhysicalStage
 
 namespace OAI
 /-! # State observables at every stage of an admitted physical history -/

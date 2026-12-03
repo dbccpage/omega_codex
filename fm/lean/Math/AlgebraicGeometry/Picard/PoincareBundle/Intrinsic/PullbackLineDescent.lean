@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.homomorphisms.LineKernelCocycle
-import algebraic_geometry.picard.poincare_bundle.canonical.DescentReindex
-import algebraic_geometry.picard.poincare_bundle.GlobalPullbackFrame
-import algebraic_geometry.picard.poincare_bundle.line.Comparison
+import AlgebraicGeometry.Picard.Homomorphisms.LineKernelCocycle
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.DescentReindex
+import AlgebraicGeometry.Picard.PoincareBundle.GlobalPullbackFrame
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Comparison
 
 /-! # Pullback Line Descent -/
 

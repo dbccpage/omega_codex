@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.QuantileReference
-import probability.perceptron.variational.QuantileLimit
+import Probability.Perceptron.Variational.QuantileReference
+import Probability.Perceptron.Variational.QuantileLimit
 
 namespace OAI
 

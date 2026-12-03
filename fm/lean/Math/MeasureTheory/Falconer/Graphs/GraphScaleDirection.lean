@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphDirectionStability
-import measure_theory.falconer.geometry.InactiveBinScales
+import MeasureTheory.Falconer.Graphs.GraphDirectionStability
+import MeasureTheory.Falconer.Geometry.InactiveBinScales
 
 namespace OAI
 

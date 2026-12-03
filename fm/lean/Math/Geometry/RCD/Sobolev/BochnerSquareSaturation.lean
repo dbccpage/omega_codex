@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.BochnerShiftedQuadratic
+import Geometry.RCD.Sobolev.BochnerShiftedQuadratic
 
 namespace OAI
 

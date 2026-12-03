@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingCompensatedEquations
-import number_theory.ostmann.arithmetic.MovingRecursiveSupport
-import number_theory.ostmann.arithmetic.MovingFrequencyResidues
+import NumberTheory.Ostmann.Arithmetic.MovingCompensatedEquations
+import NumberTheory.Ostmann.Arithmetic.MovingRecursiveSupport
+import NumberTheory.Ostmann.Arithmetic.MovingFrequencyResidues
 
 namespace OAI
 

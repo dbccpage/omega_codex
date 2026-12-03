@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.FamilyPathRatio
+import Probability.JammingConcavity.FamilyPathRatio
 
 namespace OAI
 

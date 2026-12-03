@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.SelectedDiagonalBadBudget
-import number_theory.ostmann.construction.SelectedDiagonalBadOriginal
-import number_theory.ostmann.construction.SelectedDiagonalBadSquare
+import NumberTheory.Ostmann.Construction.SelectedDiagonalBadBudget
+import NumberTheory.Ostmann.Construction.SelectedDiagonalBadOriginal
+import NumberTheory.Ostmann.Construction.SelectedDiagonalBadSquare
 
 namespace OAI
 

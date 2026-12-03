@@ -1,5 +1,5 @@
-import analysis.calculus.current.fiber.Kernel
-import analysis.calculus.quaternion.Gram
+import Analysis.Calculus.Current.Fiber.Kernel
+import Analysis.Calculus.Quaternion.Gram
 
 namespace OAI.Analysis.Calculus.Current
 

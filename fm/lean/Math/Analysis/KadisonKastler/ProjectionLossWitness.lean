@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ProjectionNoLoss
+import Analysis.KadisonKastler.ProjectionNoLoss
 
 namespace OAI
 

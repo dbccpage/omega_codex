@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.SamplingTail
+import MeasureTheory.Falconer.Estimates.SamplingTail
 import Mathlib.MeasureTheory.Integral.Pi
 import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 

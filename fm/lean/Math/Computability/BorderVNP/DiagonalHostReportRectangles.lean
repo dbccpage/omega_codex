@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedReportCableTransport
+import Computability.BorderVNP.PackedReportCableTransport
 
 /-! # Reading original host geometry through the planner's cable rectangle -/
 

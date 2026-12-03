@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.KaplanskyTransform
+import Analysis.KadisonSimilarity.Representation.KaplanskyTransform
 import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Isometric
 
 namespace OAI

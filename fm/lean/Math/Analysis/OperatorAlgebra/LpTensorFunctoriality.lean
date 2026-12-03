@@ -1,5 +1,5 @@
-import analysis.nuclearity.MinimalCornerNorm
-import analysis.operator_algebra.CanonicalLpOperations
+import Analysis.Nuclearity.MinimalCornerNorm
+import Analysis.OperatorAlgebra.CanonicalLpOperations
 
 namespace OAI
 

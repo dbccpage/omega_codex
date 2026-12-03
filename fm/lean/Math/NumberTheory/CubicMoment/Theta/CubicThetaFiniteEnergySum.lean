@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaFunctionEnergyTransport
+import NumberTheory.CubicMoment.Theta.CubicThetaFunctionEnergyTransport
 import Mathlib.Algebra.Order.Chebyshev
 
 namespace OAI

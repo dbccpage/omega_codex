@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.AffineOpen
-import algebraic_geometry.quotients.finite_descent.CechTensorProducts
-import algebraic_geometry.quotients.finite_descent.NormalizedScalar
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineOpen
+import AlgebraicGeometry.Quotients.FiniteDescent.CechTensorProducts
+import AlgebraicGeometry.Quotients.FiniteDescent.NormalizedScalar
 
 /-! # Cech Affine Base Change -/
 

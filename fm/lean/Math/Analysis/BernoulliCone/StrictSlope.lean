@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.OuterGeometry
+import Analysis.BernoulliCone.OuterGeometry
 
 namespace OAI
 

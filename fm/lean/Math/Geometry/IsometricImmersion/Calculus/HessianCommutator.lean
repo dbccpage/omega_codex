@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.metrics.MetricSmoothness
-import geometry.isometric_immersion.immersions.InducedMetric
+import Geometry.IsometricImmersion.Metrics.MetricSmoothness
+import Geometry.IsometricImmersion.Immersions.InducedMetric
 import Mathlib.Tactic.Ring
 
 namespace OAI

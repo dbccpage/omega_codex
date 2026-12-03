@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteScalarLibrary
+import Computability.BorderVNP.FiniteScalarLibrary
 
 /-! # Two real private opcodes in the finite-field team
 

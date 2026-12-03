@@ -1,6 +1,6 @@
-import hierarchy.ProbePaidOccupancy
-import hierarchy.ProtocolRAMCalendarPaidReporter
-import hierarchy.ProtocolRAMCommittedTape
+import Hierarchy.ProbePaidOccupancy
+import Hierarchy.ProtocolRAMCalendarPaidReporter
+import Hierarchy.ProtocolRAMCommittedTape
 
 namespace OAI
 /-! # The actual paid occurrence and its owner in the disjoint strip directory -/

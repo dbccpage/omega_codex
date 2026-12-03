@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.GammaRealLogDerivative
+import NumberTheory.Ostmann.ZeroDensity.GammaRealLogDerivative
 
 namespace OAI
 

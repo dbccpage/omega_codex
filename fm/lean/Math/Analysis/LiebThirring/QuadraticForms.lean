@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.Gamma
+import Analysis.LiebThirring.Gamma
 
 namespace OAI
 

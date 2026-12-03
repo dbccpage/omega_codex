@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.convexity.GlobalDefinitions
-import geometry.triangular_covering.Main
-import geometry.ruled_covering.Main
+import Geometry.CylinderCovering.Convexity.GlobalDefinitions
+import Geometry.TriangularCovering.Main
+import Geometry.RuledCovering.Main
 
 namespace OAI
 

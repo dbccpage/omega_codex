@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.local.ReuseWitness
+import Combinatorics.BalancedRyser.Local.ReuseWitness
 
 namespace OAI
 

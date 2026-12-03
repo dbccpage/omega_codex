@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ProjectiveZariskiFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.InversePushforwardPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ProjectiveZariskiFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.InversePushforwardPullback
 
 /-! # Presentation Cohomology Pullback -/
 

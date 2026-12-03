@@ -1,5 +1,5 @@
-import analysis.pureness.quasitrace.ComplexQuasitraceBounds
-import analysis.pureness.operators.SelfCommutatorTrace
+import Analysis.Pureness.Quasitrace.ComplexQuasitraceBounds
+import Analysis.Pureness.Operators.SelfCommutatorTrace
 
 namespace OAI
 noncomputable section

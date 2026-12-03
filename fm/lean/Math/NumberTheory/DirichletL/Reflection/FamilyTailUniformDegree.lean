@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.FamilyTail
-import number_theory.dirichlet_l.inversion.ReflectedArithmeticHeight
+import NumberTheory.DirichletL.Reflection.FamilyTail
+import NumberTheory.DirichletL.Inversion.ReflectedArithmeticHeight
 
 namespace OAI
 

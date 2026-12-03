@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBundleSortSource
-import computability.border_vnp.PackedStableOffsets
+import Computability.BorderVNP.PackedBundleSortSource
+import Computability.BorderVNP.PackedStableOffsets
 
 /-! # Computing the private placement prefix from original site owners
 

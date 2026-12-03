@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.PolynomialDualBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialDualBounds
 
 namespace OAI
 

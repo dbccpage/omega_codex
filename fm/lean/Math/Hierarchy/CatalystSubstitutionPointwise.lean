@@ -1,5 +1,5 @@
-import hierarchy.CatalystSubstitutionFamily
-import hierarchy.CatalystSubstitutionPinned
+import Hierarchy.CatalystSubstitutionFamily
+import Hierarchy.CatalystSubstitutionPinned
 
 namespace OAI
 /-! # Substitution with a fixed public data word

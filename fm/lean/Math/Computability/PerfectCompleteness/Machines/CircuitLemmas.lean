@@ -1,13 +1,13 @@
 import Mathlib.Data.List.FinRange
 import Mathlib.Logic.Function.Basic
 import Mathlib.Tactic.DeriveFintype
-import computability.perfect_completeness.machines.BoundedExecution
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.machines.MachineLemmas
-import computability.unique_games.machines.MachineSubroutineLemmas
-import computability.unique_games.machines.MachineTransducerCopy
-import computability.unique_games.machines.Runtime
-import computability.unique_games.pcp.SourceMachine
+import Computability.PerfectCompleteness.Machines.BoundedExecution
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.Machines.MachineLemmas
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
+import Computability.UniqueGames.Machines.MachineTransducerCopy
+import Computability.UniqueGames.Machines.Runtime
+import Computability.UniqueGames.PCP.SourceMachine
 
 namespace OAI
 

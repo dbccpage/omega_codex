@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.WeightedCircleSmooth
-import geometry.nodal_sets.elliptic.IndependentWeightedMatrix
+import Geometry.NodalSets.Charts.WeightedCircleSmooth
+import Geometry.NodalSets.Elliptic.IndependentWeightedMatrix
 
 namespace OAI
 

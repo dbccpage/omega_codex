@@ -1,10 +1,10 @@
-import mathematical_physics.transonic.certificates.LowPolynomialCertificate
-import mathematical_physics.transonic.certificates.HighPolynomialCertificate
-import mathematical_physics.transonic.certificates.LowEndpointBox
-import mathematical_physics.transonic.certificates.HighEndpointBox
-import mathematical_physics.transonic.shooting.RegularLowEndpoint
-import mathematical_physics.transonic.shooting.RegularHighEndpoint
-import mathematical_physics.transonic.shooting.SourceFamilyEulerSeed
+import MathematicalPhysics.Transonic.Certificates.LowPolynomialCertificate
+import MathematicalPhysics.Transonic.Certificates.HighPolynomialCertificate
+import MathematicalPhysics.Transonic.Certificates.LowEndpointBox
+import MathematicalPhysics.Transonic.Certificates.HighEndpointBox
+import MathematicalPhysics.Transonic.Shooting.RegularLowEndpoint
+import MathematicalPhysics.Transonic.Shooting.RegularHighEndpoint
+import MathematicalPhysics.Transonic.Shooting.SourceFamilyEulerSeed
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PPTCoordinateAlignment
-import number_theory.totient_asymptotic.Phase
+import NumberTheory.TotientAsymptotic.PPTCoordinateAlignment
+import NumberTheory.TotientAsymptotic.Phase
 
 namespace OAI
 

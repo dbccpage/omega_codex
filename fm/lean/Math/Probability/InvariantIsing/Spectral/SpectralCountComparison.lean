@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.SpectralCountEndpoint
-import probability.invariant_ising.pressure.ThermalPressure
+import Probability.InvariantIsing.Spectral.SpectralCountEndpoint
+import Probability.InvariantIsing.Pressure.ThermalPressure
 
 namespace OAI
 

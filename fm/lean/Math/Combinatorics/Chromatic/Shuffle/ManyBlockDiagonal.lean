@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.BothTaylorB
-import combinatorics.chromatic.shuffle.DimensionEquivBTrans
-import combinatorics.chromatic.walls.HNSpanning
+import Combinatorics.Chromatic.Shuffle.BothTaylorB
+import Combinatorics.Chromatic.Shuffle.DimensionEquivBTrans
+import Combinatorics.Chromatic.Walls.HNSpanning
 
 namespace OAI
 

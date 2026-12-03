@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.AllFrequencyPowerLogarithmic
-import number_theory.ordinary_correlations.absolute_defect.AeNotNatTranslate
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.AllFrequencyPowerLogarithmic
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.AeNotNatTranslate
 
 namespace OAI
 

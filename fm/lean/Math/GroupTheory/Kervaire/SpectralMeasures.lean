@@ -1,4 +1,4 @@
-import group_theory.kervaire.StrongLimits
+import GroupTheory.Kervaire.StrongLimits
 
 namespace OAI
 

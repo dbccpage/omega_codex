@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.process.MatchingSeedEdgeRoots
-import combinatorics.triangle_removal.process.WitnessDimensions
+import Combinatorics.TriangleRemoval.Process.MatchingSeedEdgeRoots
+import Combinatorics.TriangleRemoval.Process.WitnessDimensions
 
 namespace OAI
 

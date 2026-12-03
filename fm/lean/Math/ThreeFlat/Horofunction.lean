@@ -1,4 +1,4 @@
-import geometry.hyperbolic_groups.MetricProduct
+import Geometry.HyperbolicGroups.MetricProduct
 
 namespace OAI
 /-! # Normalized distances to endpoints in a pointed ultralimit

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.selection.FamilyAverages
-import combinatorics.sharp_ramsey.selection.ScheduledBanks
+import Combinatorics.SharpRamsey.Selection.FamilyAverages
+import Combinatorics.SharpRamsey.Selection.ScheduledBanks
 
 namespace OAI
 

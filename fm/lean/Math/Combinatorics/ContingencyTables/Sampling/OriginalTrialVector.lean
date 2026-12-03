@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.ProfileTrialCountProgram
-import combinatorics.contingency_tables.sampling.OriginalBoxLaw
+import Combinatorics.ContingencyTables.Sampling.ProfileTrialCountProgram
+import Combinatorics.ContingencyTables.Sampling.OriginalBoxLaw
 
 namespace OAI
 

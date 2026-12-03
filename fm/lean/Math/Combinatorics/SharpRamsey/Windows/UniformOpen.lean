@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.trees.TreeHeight
-import combinatorics.sharp_ramsey.windows.OpenRealization
-import combinatorics.sharp_ramsey.parameters.OpenScales
+import Combinatorics.SharpRamsey.Trees.TreeHeight
+import Combinatorics.SharpRamsey.Windows.OpenRealization
+import Combinatorics.SharpRamsey.Parameters.OpenScales
 
 namespace OAI
 

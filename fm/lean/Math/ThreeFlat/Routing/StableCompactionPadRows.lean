@@ -1,5 +1,5 @@
-import three_flat.routing.StableCompactionRank
-import three_flat.bit_network.PinMap
+import ThreeFlat.Routing.StableCompactionRank
+import ThreeFlat.BitNetwork.PinMap
 import Mathlib.Data.Fin.Embedding
 import Mathlib.Data.Fin.Tuple.Basic
 

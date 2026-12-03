@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.AnchorRamp
+import Combinatorics.UniformKServer.AnchorRamp
 
 namespace OAI
 

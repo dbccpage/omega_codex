@@ -1,4 +1,4 @@
-import analysis.group_determinants.Model
+import Analysis.GroupDeterminants.Model
 
 namespace OAI
 

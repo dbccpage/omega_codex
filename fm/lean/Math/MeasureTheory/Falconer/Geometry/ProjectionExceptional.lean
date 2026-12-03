@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ProjectionProfileMean
-import measure_theory.falconer.geometry.ProjectionRescaling
+import MeasureTheory.Falconer.Recursion.ProjectionProfileMean
+import MeasureTheory.Falconer.Geometry.ProjectionRescaling
 
 namespace OAI
 

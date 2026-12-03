@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CompleteCorrectionLimit
+import Analysis.KadisonKastler.CompleteCorrectionLimit
 
 namespace OAI
 

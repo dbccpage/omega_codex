@@ -1,4 +1,4 @@
-import computability.integer_multiplication.code.FoldLeft
+import Computability.IntegerMultiplication.Code.FoldLeft
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 /-! # A single stack program for consecutive phase-table passes

@@ -1,8 +1,8 @@
 import Mathlib
-import probability.perceptron.variational.ContactGGRate
-import probability.perceptron.variational.IndexedMarkProduct
-import probability.perceptron.variational.TiltedPathProduct
-import probability.perceptron.pressure.IndexedTerminalGibbs
+import Probability.Perceptron.Variational.ContactGGRate
+import Probability.Perceptron.Variational.IndexedMarkProduct
+import Probability.Perceptron.Variational.TiltedPathProduct
+import Probability.Perceptron.Pressure.IndexedTerminalGibbs
 
 namespace OAI
 

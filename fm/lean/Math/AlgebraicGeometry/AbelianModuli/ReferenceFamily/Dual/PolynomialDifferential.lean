@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.LieRanks
-import algebraic_geometry.complex_points.analytic.PolynomialDerivative
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LieRanks
+import AlgebraicGeometry.ComplexPoints.Analytic.PolynomialDerivative
 
 /-! # Polynomial Differential -/
 

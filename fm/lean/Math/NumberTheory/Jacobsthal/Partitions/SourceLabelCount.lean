@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.jacobsthal.sieve.ActualCofactorCellData
+import NumberTheory.Jacobsthal.Sieve.ActualCofactorCellData
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.RankCoordinatePairReader
+import Computability.VPVNP.RankCoordinatePairReader
 
 /-! # Native Cramer reader for a finite reduced slice algebra
 

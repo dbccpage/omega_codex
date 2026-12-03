@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSelectedOriginalPrefixRuns
+import Computability.BorderVNP.DiagonalSelectedOriginalPrefixRuns
 
 /-! # The public frame of every issued source prefix -/
 

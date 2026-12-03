@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ReplicaCovarianceVariation
+import Probability.SKFluctuations.ReplicaCovarianceVariation
 
 namespace OAI
 

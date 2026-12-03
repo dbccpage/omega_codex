@@ -1,8 +1,8 @@
-import linear_algebra.matrix_multiplication.field_history.MaskCore
-import linear_algebra.matrix_multiplication.field_history.RawMasks
-import linear_algebra.matrix_multiplication.field_history.IncomingCore
-import linear_algebra.matrix_multiplication.joint_extraction.CanonicalMixed
-import linear_algebra.matrix_multiplication.recovery.EquivOrbitTransport
+import LinearAlgebra.MatrixMultiplication.FieldHistory.MaskCore
+import LinearAlgebra.MatrixMultiplication.FieldHistory.RawMasks
+import LinearAlgebra.MatrixMultiplication.FieldHistory.IncomingCore
+import LinearAlgebra.MatrixMultiplication.JointExtraction.CanonicalMixed
+import LinearAlgebra.MatrixMultiplication.Recovery.EquivOrbitTransport
 
 namespace OAI
 

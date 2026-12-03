@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.functional.RadialPhysicalJets
+import Geometry.TamingCompatibility.Functional.RadialPhysicalJets
 
 namespace OAI
 

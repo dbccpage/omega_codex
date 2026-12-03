@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.CommitCap
-import optimization.linear_programming.compression.ProjectionRational
-import optimization.linear_programming.compression.OfflineBudget
+import Optimization.LinearProgramming.Compression.CommitCap
+import Optimization.LinearProgramming.Compression.ProjectionRational
+import Optimization.LinearProgramming.Compression.OfflineBudget
 import Mathlib.Algebra.Polynomial.Eval.Defs
 
 /-! ## Uniform bit bounds over every possible generator completion

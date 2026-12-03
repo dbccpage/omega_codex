@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularSquarefreeTwists
-import number_theory.cubic_moment.estimates.PrimeMomentCoefficient
+import NumberTheory.CubicMoment.Angular.AngularSquarefreeTwists
+import NumberTheory.CubicMoment.Estimates.PrimeMomentCoefficient
 
 namespace OAI
 

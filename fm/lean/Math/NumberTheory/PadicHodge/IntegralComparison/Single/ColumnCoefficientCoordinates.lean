@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.single.ColumnCycleCoordinates
-import number_theory.padic_hodge.integral_comparison.single.HomologyCoefficient
-import algebraic_geometry.crystalline.cohomology.finite.TotalComparison
+import NumberTheory.PadicHodge.IntegralComparison.Single.ColumnCycleCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Single.HomologyCoefficient
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.TotalComparison
 
 /-! # Column Coefficient Coordinates -/
 

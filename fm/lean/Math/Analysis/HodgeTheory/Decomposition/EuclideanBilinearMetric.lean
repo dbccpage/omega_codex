@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.BilinearMetricInner
-import analysis.hodge_theory.decomposition.EuclideanForms
+import Analysis.HodgeTheory.Decomposition.BilinearMetricInner
+import Analysis.HodgeTheory.Decomposition.EuclideanForms
 
 /-! # Euclidean Bilinear Metric -/
 

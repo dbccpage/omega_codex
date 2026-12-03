@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.RationalPowerSeriesHom
+import GroupTheory.PolycyclicRecognition.Algebra.RationalPowerSeriesHom
 import Mathlib.RingTheory.PowerSeries.Substitution
 
 namespace OAI

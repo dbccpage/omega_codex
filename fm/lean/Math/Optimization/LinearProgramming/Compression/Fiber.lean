@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.Basic
+import Optimization.LinearProgramming.Compression.Basic
 import Mathlib.Data.Matrix.Mul
 import Mathlib.Data.Rat.Cast.CharZero
 

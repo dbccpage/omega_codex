@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterLayout
-import computability.border_vnp.CubePhysicalDeclaration
+import Computability.BorderVNP.CubeScatterLayout
+import Computability.BorderVNP.CubePhysicalDeclaration
 
 /-! # The selector and crossing streams consumed by a physical packet
 

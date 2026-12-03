@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.global_function.WittFactor
-import algebraic_geometry.formal_geometry.completion.proper.Affinization
-import algebraic_geometry.formal_geometry.completion.proper.FieldGeometricConnectedness
-import algebraic_geometry.formal_geometry.completion.ZeroDimensionalFlat
+import NumberTheory.PadicHodge.IntegralComparison.GlobalFunction.WittFactor
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.Affinization
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.FieldGeometricConnectedness
+import AlgebraicGeometry.FormalGeometry.Completion.ZeroDimensionalFlat
 
 /-! # Geometric Connectedness -/
 

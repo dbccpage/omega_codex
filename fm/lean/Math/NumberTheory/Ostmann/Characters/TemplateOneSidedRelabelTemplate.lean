@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedLeafProfilesBasic
-import number_theory.ostmann.characters.TemplateOneSidedRelabelExpr
+import NumberTheory.Ostmann.Characters.TemplateOneSidedLeafProfilesBasic
+import NumberTheory.Ostmann.Characters.TemplateOneSidedRelabelExpr
 
 namespace OAI
 

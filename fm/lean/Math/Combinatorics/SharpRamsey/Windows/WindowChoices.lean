@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.windows.WindowPacking
-import combinatorics.sharp_ramsey.parameters.BookScales
+import Combinatorics.SharpRamsey.Windows.WindowPacking
+import Combinatorics.SharpRamsey.Parameters.BookScales
 
 namespace OAI
 

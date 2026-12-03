@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.SecondSourceEncoding
+import NumberTheory.DirichletL.Descent.SecondSourceEncoding
 
 namespace OAI
 

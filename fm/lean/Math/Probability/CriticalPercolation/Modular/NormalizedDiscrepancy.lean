@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.modular.WeightedDiscrepancy
-import probability.critical_percolation.modular.PeakVolumeBand
+import Probability.CriticalPercolation.Modular.WeightedDiscrepancy
+import Probability.CriticalPercolation.Modular.PeakVolumeBand
 
 namespace OAI
 

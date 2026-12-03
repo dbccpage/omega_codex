@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszBoundedSaving
+import NumberTheory.TwoPoint.Halasz.HalaszBoundedSaving
 
 namespace OAI
 

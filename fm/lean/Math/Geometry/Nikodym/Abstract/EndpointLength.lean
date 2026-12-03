@@ -1,5 +1,5 @@
-import geometry.nikodym.abstract.Length
-import geometry.nikodym.EndpointLength
+import Geometry.Nikodym.Abstract.Length
+import Geometry.Nikodym.EndpointLength
 import Mathlib.Analysis.Calculus.Deriv.AffineMap
 
 noncomputable section

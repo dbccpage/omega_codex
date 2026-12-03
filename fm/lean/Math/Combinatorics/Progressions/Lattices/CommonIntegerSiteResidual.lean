@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ScaledLinearResidual
-import combinatorics.progressions.fourier.CommonCoveredSiteCharacter
+import Combinatorics.Progressions.Estimates.ScaledLinearResidual
+import Combinatorics.Progressions.Fourier.CommonCoveredSiteCharacter
 
 namespace OAI
 

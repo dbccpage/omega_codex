@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.GeometricIrreducibility
+import NumberTheory.ArithmeticGroups.Lattices.GeometricIrreducibility
 
 /-! # Generic Point -/
 

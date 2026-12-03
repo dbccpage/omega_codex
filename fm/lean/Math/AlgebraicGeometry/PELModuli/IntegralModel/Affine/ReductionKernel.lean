@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.ClosedReductionLayer
-import algebraic_geometry.pel_moduli.integral_model.NilpotentModuleLayer
+import AlgebraicGeometry.PELModuli.IntegralModel.ClosedReductionLayer
+import AlgebraicGeometry.PELModuli.IntegralModel.NilpotentModuleLayer
 
 /-! # Reduction Kernel -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.RestrictedDerivationDefinitions
-import analysis.free_words.ScalarMatrixCommutator
+import Analysis.FreeWords.RestrictedDerivationDefinitions
+import Analysis.FreeWords.ScalarMatrixCommutator
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.AlgebraicHeckeComparisons
-import number_theory.padic_hodge.geometric_comparison.FilteredHeckeDimensionTransport
+import NumberTheory.PadicHodge.GeometricComparison.AlgebraicHeckeComparisons
+import NumberTheory.PadicHodge.GeometricComparison.FilteredHeckeDimensionTransport
 
 /-! # Complex Filtered Hecke Rank -/
 

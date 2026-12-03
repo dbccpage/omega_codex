@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumClockAnchor
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumClockAnchor
 
 namespace OAI
 

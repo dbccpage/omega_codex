@@ -1,4 +1,4 @@
-import analysis.normed.function.holder.Moore
+import Analysis.Normed.Function.Holder.Moore
 
 open scoped Matrix.Norms.Elementwise ContDiff BoundedContinuousFunction
 noncomputable section

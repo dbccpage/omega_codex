@@ -1,7 +1,7 @@
-import computability.border_vnp.TeamOpcodeDispatch
-import computability.border_vnp.TeamTapeHandoffStartup
-import computability.vpvnp.SliceArithmeticCallClear
-import computability.vpvnp.RAMTapeSuccessorRecord
+import Computability.BorderVNP.TeamOpcodeDispatch
+import Computability.BorderVNP.TeamTapeHandoffStartup
+import Computability.VPVNP.SliceArithmeticCallClear
+import Computability.VPVNP.RAMTapeSuccessorRecord
 
 /-!
 # Processor clock and architecture on a common stack bank

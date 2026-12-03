@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaComplexLocalization
-import number_theory.cubic_moment.theta.CubicThetaCoreProfiles
+import NumberTheory.CubicMoment.Theta.CubicThetaComplexLocalization
+import NumberTheory.CubicMoment.Theta.CubicThetaCoreProfiles
 
 namespace OAI
 

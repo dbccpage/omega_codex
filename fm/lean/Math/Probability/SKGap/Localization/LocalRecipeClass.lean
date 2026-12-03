@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_gap.gaussian.SteinRecipeRegularity
-import probability.sk_gap.localization.LocalUniformWeak
-import probability.sk_gap.localization.StartedPrimary
-import probability.sk_gap.localization.UniformRecipeClass
+import Probability.SKGap.Gaussian.SteinRecipeRegularity
+import Probability.SKGap.Localization.LocalUniformWeak
+import Probability.SKGap.Localization.StartedPrimary
+import Probability.SKGap.Localization.UniformRecipeClass
 
 namespace OAI
 

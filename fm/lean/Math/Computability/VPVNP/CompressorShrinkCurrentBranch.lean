@@ -1,9 +1,9 @@
-import computability.vpvnp.CompressorCurrentGraph
-import computability.vpvnp.CompressorDefaultSelection
-import computability.vpvnp.CompressorShrinkHistoryDirectory
-import computability.vpvnp.CompressorRecordsShrinkBranch
-import computability.vpvnp.CompressorPrefixScoreFit
-import computability.vpvnp.CompressorShrinkPublishedHeader
+import Computability.VPVNP.CompressorCurrentGraph
+import Computability.VPVNP.CompressorDefaultSelection
+import Computability.VPVNP.CompressorShrinkHistoryDirectory
+import Computability.VPVNP.CompressorRecordsShrinkBranch
+import Computability.VPVNP.CompressorPrefixScoreFit
+import Computability.VPVNP.CompressorShrinkPublishedHeader
 
 /-!
 # The common physical prefix at a shrinking boundary

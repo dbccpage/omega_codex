@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.duality.RootIndependence
-import linear_algebra.matrix_multiplication.duality.UniformInstances
-import linear_algebra.matrix_multiplication.entropy.BaseConditionalReaders
+import LinearAlgebra.MatrixMultiplication.Duality.RootIndependence
+import LinearAlgebra.MatrixMultiplication.Duality.UniformInstances
+import LinearAlgebra.MatrixMultiplication.Entropy.BaseConditionalReaders
 
 namespace OAI
 

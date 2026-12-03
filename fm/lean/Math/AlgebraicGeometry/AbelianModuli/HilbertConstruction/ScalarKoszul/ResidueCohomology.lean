@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar_koszul.ResidueDifferentials
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar_koszul.TermRanks
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar_koszul.TopCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.ComplexBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ScalarKoszul.ResidueDifferentials
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ScalarKoszul.TermRanks
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ScalarKoszul.TopCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.ComplexBaseChange
 
 /-! # Residue Cohomology -/
 

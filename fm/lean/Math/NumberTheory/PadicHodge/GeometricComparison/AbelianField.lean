@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.affine.ComplementDivisor
-import number_theory.padic_hodge.geometric_comparison.Integrality
-import algebraic_geometry.abelian_scheme.tate_comparison.GroupAmple
-import algebraic_geometry.pel_moduli.integral_model.FlatAmpleDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.Schemes
+import NumberTheory.PadicHodge.GeometricComparison.Affine.ComplementDivisor
+import NumberTheory.PadicHodge.GeometricComparison.Integrality
+import AlgebraicGeometry.AbelianScheme.TateComparison.GroupAmple
+import AlgebraicGeometry.PELModuli.IntegralModel.FlatAmpleDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.Schemes
 
 /-! # Abelian Field -/
 

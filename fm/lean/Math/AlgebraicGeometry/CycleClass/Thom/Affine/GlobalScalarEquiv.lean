@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.SmoothAffineGlobalCoordinates
-import algebraic_geometry.cycle_class.thom.EtaleCoordinateTransport
+import AlgebraicGeometry.CycleClass.Thom.SmoothAffineGlobalCoordinates
+import AlgebraicGeometry.CycleClass.Thom.EtaleCoordinateTransport
 
 /-! # Global Scalar Equiv -/
 

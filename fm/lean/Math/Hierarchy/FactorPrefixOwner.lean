@@ -1,4 +1,4 @@
-import hierarchy.FactorOccurrences
+import Hierarchy.FactorOccurrences
 
 namespace OAI
 /-! # Computing a factor's tick in a single ordered pass -/

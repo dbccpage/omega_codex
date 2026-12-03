@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.PrincipalRieszIntegral
-import number_theory.ostmann.zero_density.RieszPoleRectangle
-import number_theory.ostmann.zero_density.RegularizedZeta
+import NumberTheory.Ostmann.ZeroDensity.PrincipalRieszIntegral
+import NumberTheory.Ostmann.ZeroDensity.RieszPoleRectangle
+import NumberTheory.Ostmann.ZeroDensity.RegularizedZeta
 
 namespace OAI
 

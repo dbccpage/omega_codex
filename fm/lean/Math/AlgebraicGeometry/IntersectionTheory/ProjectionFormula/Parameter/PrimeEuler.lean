@@ -1,8 +1,8 @@
-import algebraic_geometry.intersection_theory.projection_formula.principal.Order
-import algebraic_geometry.intersection_theory.projection_formula.regular.LocalTwoBound
-import algebraic_geometry.intersection_theory.projection_formula.PrimeFiltrationEuler
-import algebraic_geometry.intersection_theory.projection_formula.SurfacePrimeEuler
-import algebraic_geometry.intersection_theory.projection_formula.PrimeQuotientLocalization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.Order
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Regular.LocalTwoBound
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PrimeFiltrationEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SurfacePrimeEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PrimeQuotientLocalization
 
 /-! # Prime Euler -/
 

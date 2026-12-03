@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.InitialLogSumBins
+import NumberTheory.Ostmann.Construction.InitialLogSumBins
 
 namespace OAI
 

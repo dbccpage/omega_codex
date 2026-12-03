@@ -1,5 +1,5 @@
-import algebraic_geometry.betti.Scheme
-import algebraic_geometry.complex_points.analytic.AffinePointSpectrum
+import AlgebraicGeometry.Betti.Scheme
+import AlgebraicGeometry.ComplexPoints.Analytic.AffinePointSpectrum
 
 /-! # Base -/
 

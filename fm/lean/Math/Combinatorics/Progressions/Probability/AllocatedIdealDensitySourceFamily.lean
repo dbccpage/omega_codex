@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.AllocatedIdealSourceBudget
+import Combinatorics.Progressions.Dynamics.AllocatedIdealSourceBudget
 
 namespace OAI
 

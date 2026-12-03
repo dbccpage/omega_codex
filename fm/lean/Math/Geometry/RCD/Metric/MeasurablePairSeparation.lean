@@ -1,5 +1,5 @@
-import geometry.rcd.metric.FiniteMeasureCut
-import geometry.rcd.metric.FiniteSeparationCode
+import Geometry.RCD.Metric.FiniteMeasureCut
+import Geometry.RCD.Metric.FiniteSeparationCode
 
 namespace OAI
 

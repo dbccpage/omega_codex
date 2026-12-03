@@ -1,8 +1,8 @@
-import number_theory.cubic_moment.angular.AngularKummerAlgebra
-import number_theory.cubic_moment.angular.AngularLongPrimeBox
-import number_theory.cubic_moment.decomposition.StoppedPrimeBox
-import number_theory.cubic_moment.estimates.LongPrimeBox
-import number_theory.cubic_moment.decomposition.StoppedPrimePredicate
+import NumberTheory.CubicMoment.Angular.AngularKummerAlgebra
+import NumberTheory.CubicMoment.Angular.AngularLongPrimeBox
+import NumberTheory.CubicMoment.Decomposition.StoppedPrimeBox
+import NumberTheory.CubicMoment.Estimates.LongPrimeBox
+import NumberTheory.CubicMoment.Decomposition.StoppedPrimePredicate
 
 namespace OAI
 

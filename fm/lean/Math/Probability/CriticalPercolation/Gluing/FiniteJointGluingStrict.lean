@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.product_measure.Density
-import probability.critical_percolation.clusters.Earlier
-import probability.critical_percolation.clusters.HitValue
-import probability.critical_percolation.graph_geometry.HittingSubAvoidance
+import Probability.CriticalPercolation.ProductMeasure.Density
+import Probability.CriticalPercolation.Clusters.Earlier
+import Probability.CriticalPercolation.Clusters.HitValue
+import Probability.CriticalPercolation.GraphGeometry.HittingSubAvoidance
 
 namespace OAI
 

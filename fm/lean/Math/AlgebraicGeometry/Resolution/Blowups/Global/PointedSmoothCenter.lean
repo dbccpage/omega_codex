@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global.CenterSmooth
-import algebraic_geometry.resolution.blowups.global.AffineCenter
-import algebraic_geometry.resolution.blowups.affine.ComplexNaturality
-import algebraic_geometry.resolution.blowups.ComplexAffineDifferentialIdeal
+import AlgebraicGeometry.Resolution.Blowups.Global.CenterSmooth
+import AlgebraicGeometry.Resolution.Blowups.Global.AffineCenter
+import AlgebraicGeometry.Resolution.Blowups.Affine.ComplexNaturality
+import AlgebraicGeometry.Resolution.Blowups.ComplexAffineDifferentialIdeal
 
 /-! # Pointed Smooth Center -/
 

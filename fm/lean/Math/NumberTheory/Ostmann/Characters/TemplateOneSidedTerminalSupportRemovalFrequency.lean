@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedTerminalIntegerPrior
-import number_theory.ostmann.characters.TemplateOneSidedTerminalSupportRemovalBudget
+import NumberTheory.Ostmann.Characters.TemplateOneSidedTerminalIntegerPrior
+import NumberTheory.Ostmann.Characters.TemplateOneSidedTerminalSupportRemovalBudget
 
 namespace OAI
 

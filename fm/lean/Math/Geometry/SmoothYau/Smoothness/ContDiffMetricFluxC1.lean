@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.geometry.RoundMetricExists
+import Geometry.SmoothYau.Geometry.RoundMetricExists
 
 namespace OAI
 

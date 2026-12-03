@@ -1,5 +1,5 @@
-import hierarchy.DescentResetPeerJointPacked
-import hierarchy.DescentResetPeerJointPrice
+import Hierarchy.DescentResetPeerJointPacked
+import Hierarchy.DescentResetPeerJointPrice
 
 namespace OAI
 /-! # Actual runtime and instruction names of the four packed joint peer ranks -/

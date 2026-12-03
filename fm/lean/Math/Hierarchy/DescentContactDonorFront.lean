@@ -1,5 +1,5 @@
-import hierarchy.DescentContactDonorFrontLayout
-import hierarchy.DescentContactSenderRead
+import Hierarchy.DescentContactDonorFrontLayout
+import Hierarchy.DescentContactSenderRead
 
 namespace OAI
 /-! # One earlier RAM phase for all old sender, reciprocal, and halo operands -/

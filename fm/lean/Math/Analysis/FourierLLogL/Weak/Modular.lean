@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.fourier.Endpoint
+import Analysis.FourierLLogL.Fourier.Endpoint
 /-! # The Luxemburg gauge for the Fourier convergence class -/
 noncomputable section
 open MeasureTheory Filter Set Function

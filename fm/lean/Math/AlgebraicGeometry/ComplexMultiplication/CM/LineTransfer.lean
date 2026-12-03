@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.coefficient.LineMap
-import algebraic_geometry.complex_multiplication.GaloisCMType
+import AlgebraicGeometry.ComplexMultiplication.Coefficient.LineMap
+import AlgebraicGeometry.ComplexMultiplication.GaloisCMType
 
 /-! # Line Transfer -/
 

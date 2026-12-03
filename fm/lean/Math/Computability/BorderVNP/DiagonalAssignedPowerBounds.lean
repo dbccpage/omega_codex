@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalChosenReader
-import computability.border_vnp.TeamSorting
+import Computability.BorderVNP.DiagonalChosenReader
+import Computability.BorderVNP.TeamSorting
 
 /-! # Box and binary word bounds for the actual assigned parameter powers -/
 

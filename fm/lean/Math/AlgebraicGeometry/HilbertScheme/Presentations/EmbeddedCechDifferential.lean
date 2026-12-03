@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.EmbeddedModuleCech
+import AlgebraicGeometry.HilbertScheme.Presentations.EmbeddedModuleCech
 
 /-! # Embedded Cech Differential -/
 

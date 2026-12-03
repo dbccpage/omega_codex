@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.KernelSupportIs
+import AlgebraicGeometry.Quotients.FiniteDescent.KernelSupportIs
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 
 /-! # Field Tensor -/

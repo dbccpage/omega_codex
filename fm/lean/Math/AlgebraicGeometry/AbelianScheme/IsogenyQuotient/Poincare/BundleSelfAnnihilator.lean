@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.UnitPairingTo
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.MorphismKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SubgroupTransport
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.Groups
-import algebraic_geometry.picard.poincare_bundle.NaturalPairingOrthogonal
-import algebraic_geometry.picard.poincare_bundle.kernel.ContainmentMap
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UnitPairingTo
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.MorphismKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SubgroupTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.Groups
+import AlgebraicGeometry.Picard.PoincareBundle.NaturalPairingOrthogonal
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.ContainmentMap
 
 /-! # Bundle Self Annihilator -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISACheckLoop
+import Computability.BorderVNP.RoutingISACheckLoop
 
 /-! # Native sparse iteration on one owned symbol row
 

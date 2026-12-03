@@ -1,8 +1,8 @@
-import computability.near_square_root.KernelPassComputableLeaves
-import computability.near_square_root.KernelPassComputablePacked
-import computability.near_square_root.KernelPassComputableRelation
-import computability.near_square_root.KernelComputableMatrixProduct
-import computability.near_square_root.KernelComputableMatrixBlock
+import Computability.NearSquareRoot.KernelPassComputableLeaves
+import Computability.NearSquareRoot.KernelPassComputablePacked
+import Computability.NearSquareRoot.KernelPassComputableRelation
+import Computability.NearSquareRoot.KernelComputableMatrixProduct
+import Computability.NearSquareRoot.KernelComputableMatrixBlock
 
 /-! # Primitive-recursive execution of raw template descriptions at one width
 

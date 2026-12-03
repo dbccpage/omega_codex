@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.AtlasMetricJetFamily
-import geometry.surface_immersion.atlas.AtlasMetricReadGerms
-import geometry.surface_immersion.atlas.CenteredConvexPhase
+import Geometry.SurfaceImmersion.Atlas.AtlasMetricJetFamily
+import Geometry.SurfaceImmersion.Atlas.AtlasMetricReadGerms
+import Geometry.SurfaceImmersion.Atlas.CenteredConvexPhase
 
 namespace OAI
 

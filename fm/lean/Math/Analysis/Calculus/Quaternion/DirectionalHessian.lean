@@ -1,4 +1,4 @@
-import analysis.calculus.quaternion.ThirdDerivatives
+import Analysis.Calculus.Quaternion.ThirdDerivatives
 
 /-! Hessian conservation along arbitrary fixed real directions. -/
 

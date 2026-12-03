@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.symmetric_domains.IndependentComplexConormalRows
-import analysis.symmetric_domains.SupportDifferentialsChangeChart
-import analysis.symmetric_domains.RealDirectionsTangent
+import Analysis.SymmetricDomains.IndependentComplexConormalRows
+import Analysis.SymmetricDomains.SupportDifferentialsChangeChart
+import Analysis.SymmetricDomains.RealDirectionsTangent
 
 namespace OAI
 

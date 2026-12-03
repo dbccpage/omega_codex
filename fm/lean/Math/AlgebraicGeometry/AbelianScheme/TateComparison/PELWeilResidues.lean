@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricTorsionPairing
-import algebraic_geometry.abelian_scheme.tate_comparison.TorsionPairingCoordinates
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricTorsionPairing
+import AlgebraicGeometry.AbelianScheme.TateComparison.TorsionPairingCoordinates
 
 /-! # PEL Weil Residues -/
 

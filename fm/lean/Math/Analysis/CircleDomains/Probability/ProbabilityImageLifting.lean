@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.MeasurableRangeSection
-import analysis.circle_domains.probability.FiniteMeasureCoordinates
+import Analysis.CircleDomains.Probability.MeasurableRangeSection
+import Analysis.CircleDomains.Probability.FiniteMeasureCoordinates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.WindowLocalizedSource
+import MathematicalPhysics.Boltzmann.Branching.WindowLocalizedSource
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 namespace OAI

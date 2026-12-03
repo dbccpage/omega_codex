@@ -1,4 +1,4 @@
-import computability.near_square_root.BoundedBranch
+import Computability.NearSquareRoot.BoundedBranch
 
 /-! # Calling a bounded task on the first field of a pair -/
 

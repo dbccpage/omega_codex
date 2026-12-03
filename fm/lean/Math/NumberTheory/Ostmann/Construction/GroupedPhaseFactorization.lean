@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.GroupedResidueRow
-import number_theory.ostmann.construction.RetainedGroupedPhase
+import NumberTheory.Ostmann.Construction.GroupedResidueRow
+import NumberTheory.Ostmann.Construction.RetainedGroupedPhase
 
 namespace OAI
 

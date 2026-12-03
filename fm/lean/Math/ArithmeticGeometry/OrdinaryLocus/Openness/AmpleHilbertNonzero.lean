@@ -1,7 +1,7 @@
-import arithmetic_geometry.ordinary_locus.openness.ProperSectionFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.ZeroSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.Sections
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.PowerLocus
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProperSectionFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ZeroSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.Sections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.PowerLocus
 
 /-! # Ample Hilbert Nonzero -/
 

@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.LargeLowAdditionAvailability
-import number_theory.joint_dickman.amplification.LargeHighClass
-import number_theory.joint_dickman.counting.LargeAdditionWindow
+import NumberTheory.JointDickman.Amplification.LargeLowAdditionAvailability
+import NumberTheory.JointDickman.Amplification.LargeHighClass
+import NumberTheory.JointDickman.Counting.LargeAdditionWindow
 
 namespace OAI
 

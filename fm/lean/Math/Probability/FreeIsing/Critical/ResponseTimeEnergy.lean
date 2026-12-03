@@ -1,4 +1,4 @@
-import probability.free_ising.ising.ObservationResponseEnergy
+import Probability.FreeIsing.Ising.ObservationResponseEnergy
 
 namespace OAI
 

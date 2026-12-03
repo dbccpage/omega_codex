@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryPrivateSites
+import Computability.BorderVNP.PackedHistoryPrivateSites
 
 /-! # Cable and port names carried by the private-program replay
 

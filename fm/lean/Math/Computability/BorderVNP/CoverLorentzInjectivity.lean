@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverLorentzPlane
+import Computability.BorderVNP.CoverLorentzPlane
 
 /-!
 # Uniform local injectivity of the congruence covers

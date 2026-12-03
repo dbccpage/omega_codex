@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.ClosedWeightedOrder
-import algebraic_geometry.resolution.blowups.etale.CoordinateHypersurfaceMap
-import algebraic_geometry.resolution.blowups.etale.CoefficientStep
+import AlgebraicGeometry.Resolution.Blowups.ClosedWeightedOrder
+import AlgebraicGeometry.Resolution.Blowups.Etale.CoordinateHypersurfaceMap
+import AlgebraicGeometry.Resolution.Blowups.Etale.CoefficientStep
 
 /-! # Weighted Hypersurface Order -/
 

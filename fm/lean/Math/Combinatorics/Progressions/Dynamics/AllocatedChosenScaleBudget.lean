@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedNormalizedRefinedData
+import Combinatorics.Progressions.Estimates.AllocatedNormalizedRefinedData
 
 namespace OAI
 

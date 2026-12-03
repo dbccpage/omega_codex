@@ -1,4 +1,4 @@
-import computability.vpvnp.QueryScan
+import Computability.VPVNP.QueryScan
 
 /-!
 # Clocked simulation of a finite query program

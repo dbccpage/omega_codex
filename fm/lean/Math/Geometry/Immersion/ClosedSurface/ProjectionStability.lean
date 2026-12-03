@@ -1,6 +1,6 @@
-import geometry.immersion.closed_surface.SecondForms
-import geometry.immersion.closed_surface.PhaseGrid
-import geometry.immersion.closed_surface.ProjectionBounds
+import Geometry.Immersion.ClosedSurface.SecondForms
+import Geometry.Immersion.ClosedSurface.PhaseGrid
+import Geometry.Immersion.ClosedSurface.ProjectionBounds
 
 namespace OAI
 

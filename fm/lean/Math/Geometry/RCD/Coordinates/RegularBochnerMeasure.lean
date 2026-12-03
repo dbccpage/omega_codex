@@ -1,8 +1,8 @@
-import geometry.rcd.sobolev.BochnerCauchySchwarz
-import geometry.rcd.sobolev.CompactBochnerSobolevMeasure
-import geometry.rcd.sobolev.SignedTestFunctional
-import geometry.rcd.coordinates.LocalPositiveBilinearMeasure
-import geometry.rcd.sobolev.AnnularLipschitzCutoff
+import Geometry.RCD.Sobolev.BochnerCauchySchwarz
+import Geometry.RCD.Sobolev.CompactBochnerSobolevMeasure
+import Geometry.RCD.Sobolev.SignedTestFunctional
+import Geometry.RCD.Coordinates.LocalPositiveBilinearMeasure
+import Geometry.RCD.Sobolev.AnnularLipschitzCutoff
 
 namespace OAI
 

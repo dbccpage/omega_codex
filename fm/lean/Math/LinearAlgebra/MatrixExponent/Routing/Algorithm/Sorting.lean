@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.routing.algorithm.Hop
-import linear_algebra.matrix_exponent.routing.algorithm.Computability
-import linear_algebra.matrix_exponent.routing.algorithm.Padding
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Hop
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Computability
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Padding
 
 /-!
 # Deterministic control of the local sorting protocol

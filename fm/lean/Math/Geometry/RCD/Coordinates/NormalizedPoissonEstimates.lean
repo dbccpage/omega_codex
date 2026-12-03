@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.NormalizedSourceGradient
-import geometry.rcd.sobolev.PoissonSourceEstimates
+import Geometry.RCD.Coordinates.NormalizedSourceGradient
+import Geometry.RCD.Sobolev.PoissonSourceEstimates
 
 namespace OAI
 

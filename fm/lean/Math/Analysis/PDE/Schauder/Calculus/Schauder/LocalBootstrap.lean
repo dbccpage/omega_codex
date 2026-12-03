@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.CutoffForcing
-import analysis.pde.schauder.calculus.schauder.Cutoff
+import Analysis.PDE.Schauder.Calculus.Schauder.CutoffForcing
+import Analysis.PDE.Schauder.Calculus.Schauder.Cutoff
 
 /-! Local C² to C²,α bootstrap for small Hölder perturbations, with the exponent unchanged. -/
 

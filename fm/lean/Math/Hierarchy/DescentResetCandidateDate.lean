@@ -1,8 +1,8 @@
-import hierarchy.DescentResetCandidateShape
-import hierarchy.DescentResetCandidateBatch
-import hierarchy.DescentRelativeRank
-import hierarchy.DescentResetJoinedRank
-import hierarchy.DescentStaticTablePages
+import Hierarchy.DescentResetCandidateShape
+import Hierarchy.DescentResetCandidateBatch
+import Hierarchy.DescentRelativeRank
+import Hierarchy.DescentResetJoinedRank
+import Hierarchy.DescentStaticTablePages
 
 namespace OAI
 /-! # A mounted four-peer rank or seven-field candidate publication at one public date -/

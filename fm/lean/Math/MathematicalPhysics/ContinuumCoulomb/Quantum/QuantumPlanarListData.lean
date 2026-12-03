@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPlanarRouteData
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPlanarRouteData
 import Mathlib.Data.List.GetD
 
 namespace OAI

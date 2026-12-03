@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.free_divided.TensorBaseChange
-import algebraic_geometry.crystalline.cohomology.divided.Translations
+import AlgebraicGeometry.Crystalline.Cohomology.FreeDivided.TensorBaseChange
+import AlgebraicGeometry.Crystalline.Cohomology.Divided.Translations
 
 /-! # Affine Localization -/
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMEndpointSort
-import hierarchy.ProtocolRAMEndpointPrefixCheap
+import Hierarchy.ProtocolRAMEndpointSort
+import Hierarchy.ProtocolRAMEndpointPrefixCheap
 
 namespace OAI
 /-! # Native opcodes in the stable counting sort -/

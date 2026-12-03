@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.matrices.PivotRowLoop
-import analysis.matrix_signing.machines.SchurDimension
+import Analysis.MatrixSigning.Matrices.PivotRowLoop
+import Analysis.MatrixSigning.Machines.SchurDimension
 
 namespace OAI
 

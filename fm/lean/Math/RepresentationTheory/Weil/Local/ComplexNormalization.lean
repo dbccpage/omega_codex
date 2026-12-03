@@ -1,5 +1,5 @@
-import representation_theory.weil.local.ComplexStandardNormalization
-import representation_theory.weil.local.CharacterScaling
+import RepresentationTheory.Weil.Local.ComplexStandardNormalization
+import RepresentationTheory.Weil.Local.CharacterScaling
 
 /-! # Complex Normalization -/
 

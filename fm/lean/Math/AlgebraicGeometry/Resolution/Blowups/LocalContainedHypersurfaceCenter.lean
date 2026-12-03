@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.NamedContainedCenter
-import algebraic_geometry.resolution.blowups.mixed_boundary.CenterComposition
+import AlgebraicGeometry.Resolution.Blowups.NamedContainedCenter
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.CenterComposition
 
 /-! # Local Contained Hypersurface Center -/
 

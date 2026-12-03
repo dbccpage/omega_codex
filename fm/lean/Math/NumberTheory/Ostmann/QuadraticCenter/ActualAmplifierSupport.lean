@@ -1,6 +1,6 @@
-import number_theory.ostmann.preliminaries.Sizes
-import number_theory.ostmann.quadratic_center.BiasSelectionAuxiliary
-import number_theory.ostmann.supply.Fourier
+import NumberTheory.Ostmann.Preliminaries.Sizes
+import NumberTheory.Ostmann.QuadraticCenter.BiasSelectionAuxiliary
+import NumberTheory.Ostmann.Supply.Fourier
 
 namespace OAI
 

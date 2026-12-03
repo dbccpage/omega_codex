@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.DuttaPerfectResidue
-import ring_theory.multiplicity.MinimalComplex
+import RingTheory.Multiplicity.DuttaPerfectResidue
+import RingTheory.Multiplicity.MinimalComplex
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AuxiliaryBoxLaws
+import Combinatorics.Progressions.Probability.AuxiliaryBoxLaws
 
 namespace OAI
 

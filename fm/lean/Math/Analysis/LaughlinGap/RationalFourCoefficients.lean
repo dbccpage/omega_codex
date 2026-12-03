@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_gap.FourComparison
-import analysis.laughlin_gap.RationalCoupling
+import Analysis.LaughlinGap.FourComparison
+import Analysis.LaughlinGap.RationalCoupling
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PointBundleFaithfulness
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PointSectionTriviality
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.GlobalSectionsFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PointBundleFaithfulness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PointSectionTriviality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.GlobalSectionsFunctor
 
 /-! # Nontrivial Poincare Point Sections -/
 

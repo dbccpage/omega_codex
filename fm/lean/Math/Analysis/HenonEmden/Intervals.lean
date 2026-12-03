@@ -1,4 +1,4 @@
-import analysis.henon_emden.SpatialComponents
+import Analysis.HenonEmden.SpatialComponents
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.NaturalClosedAmbient
-import algebraic_geometry.hilbert_scheme.presentations.closed.AmbientPolynomialFunctor
-import algebraic_geometry.hilbert_scheme.presentations.RepresentedSubfunctorRange
+import AlgebraicGeometry.HilbertScheme.Presentations.NaturalClosedAmbient
+import AlgebraicGeometry.HilbertScheme.Presentations.Closed.AmbientPolynomialFunctor
+import AlgebraicGeometry.HilbertScheme.Presentations.RepresentedSubfunctorRange
 
 /-! # Ambient Representation -/
 

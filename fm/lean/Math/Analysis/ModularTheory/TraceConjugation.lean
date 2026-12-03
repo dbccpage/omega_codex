@@ -1,4 +1,4 @@
-import analysis.modular_theory.FiniteWeightDensity
+import Analysis.ModularTheory.FiniteWeightDensity
 import Mathlib.Analysis.Normed.Operator.Extend
 
 namespace OAI

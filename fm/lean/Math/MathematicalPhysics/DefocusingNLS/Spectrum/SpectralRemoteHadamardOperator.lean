@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteBlockOperator
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteBlockOperator
 import Mathlib.LinearAlgebra.Matrix.Hadamard
 
 namespace OAI

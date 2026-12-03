@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.CutoffUnitSection
-import algebraic_geometry.divisor_class.chern.holomorphic.RestrictedPairZero
-import algebraic_geometry.divisor_class.chern.compact.ForwardChart
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CutoffUnitSection
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.RestrictedPairZero
+import AlgebraicGeometry.DivisorClass.Chern.Compact.ForwardChart
 
 /-! # Cutoff Unit Source Support -/
 

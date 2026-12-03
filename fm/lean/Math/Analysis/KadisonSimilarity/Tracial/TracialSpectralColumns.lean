@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.TracialSpectralCompression
-import analysis.kadison_similarity.free_product.TracialDihedralColumns
+import Analysis.KadisonSimilarity.FreeProduct.TracialSpectralCompression
+import Analysis.KadisonSimilarity.FreeProduct.TracialDihedralColumns
 
 namespace OAI
 

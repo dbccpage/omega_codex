@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.RoughShiftBoundary
+import NumberTheory.TwoPoint.Bounds.RoughShiftBoundary
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Data.Nat.Cast.Order.Field
 import Mathlib.Order.Filter.AtTopBot.Basic

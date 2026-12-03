@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.SheafSectionComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.RelativePairing
-import algebraic_geometry.abelian_scheme.frobenius_kernel.DualityIntrinsicPointValues
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.SheafSectionComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.RelativePairing
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.DualityIntrinsicPointValues
 
 /-! # Intrinsic Weil Value -/
 

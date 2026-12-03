@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalSeedStampWidth
-import hierarchy.DescentTerminalChartScale
-import hierarchy.DescentPrivateShapeNumbers
-import hierarchy.DescentTerminalNativeLimits
-import hierarchy.DescentOperandStateCodec
+import Hierarchy.DescentTerminalSeedStampWidth
+import Hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentPrivateShapeNumbers
+import Hierarchy.DescentTerminalNativeLimits
+import Hierarchy.DescentOperandStateCodec
 
 namespace OAI
 /-! # A single short field width for all dated operand records -/

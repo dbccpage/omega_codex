@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.ReductionKernelNilpotence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.ReductionKernelNilpotence
 import Mathlib.CategoryTheory.ObjectProperty.Extensions
 
 /-! # Nilpotent Induction -/

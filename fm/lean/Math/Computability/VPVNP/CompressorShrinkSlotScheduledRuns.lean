@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorSlotBuild
-import computability.vpvnp.CompressorShrinkSlotPlan
-import computability.vpvnp.CompressorSourceWalk
-import computability.vpvnp.CompressorRecordsCopyIncidence
+import Computability.VPVNP.CompressorSlotBuild
+import Computability.VPVNP.CompressorShrinkSlotPlan
+import Computability.VPVNP.CompressorSourceWalk
+import Computability.VPVNP.CompressorRecordsCopyIncidence
 
 /-!
 # Source runs of the shrinking slot program

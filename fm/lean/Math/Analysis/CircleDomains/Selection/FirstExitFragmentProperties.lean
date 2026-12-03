@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.FirstExitFragmentArray
+import Analysis.CircleDomains.Selection.FirstExitFragmentArray
 
 namespace OAI
 

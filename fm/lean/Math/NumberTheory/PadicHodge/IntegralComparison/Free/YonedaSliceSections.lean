@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.free.YonedaAddEquiv
+import AlgebraicGeometry.Crystalline.Cohomology.Free.YonedaAddEquiv
 import Mathlib.CategoryTheory.Sites.ConstantSheaf
 import Mathlib.CategoryTheory.Sites.Over
 

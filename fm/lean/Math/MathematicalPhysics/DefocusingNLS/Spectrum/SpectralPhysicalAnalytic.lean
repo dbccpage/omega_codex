@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalCoupling
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalCoupling
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 
 namespace OAI

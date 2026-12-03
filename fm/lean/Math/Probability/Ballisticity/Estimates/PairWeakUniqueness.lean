@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.GridLinear
+import Probability.Ballisticity.Estimates.GridLinear
 
 namespace OAI
 

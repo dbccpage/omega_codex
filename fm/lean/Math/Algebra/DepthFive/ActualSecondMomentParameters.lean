@@ -1,6 +1,6 @@
-import algebra.depth_five.ConfiguredRankData
-import algebra.depth_five.SecondMomentNormalization
-import algebra.depth_five.MomentLossParameters
+import Algebra.DepthFive.ConfiguredRankData
+import Algebra.DepthFive.SecondMomentNormalization
+import Algebra.DepthFive.MomentLossParameters
 
 namespace OAI
 

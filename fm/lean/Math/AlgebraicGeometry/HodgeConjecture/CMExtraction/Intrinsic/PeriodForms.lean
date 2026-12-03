@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.GlobalPeriodComparison
-import algebraic_geometry.hodge_conjecture.cm_extraction.KaehlerClasses
-import geometry.complex_torus.riemann_projectivity.HolomorphicManifold
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.GlobalPeriodComparison
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.KaehlerClasses
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicManifold
 
 /-! # Period Forms -/
 

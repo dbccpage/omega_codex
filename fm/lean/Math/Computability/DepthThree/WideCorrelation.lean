@@ -1,6 +1,6 @@
-import computability.depth_three.Restriction
-import computability.depth_three.CorrelationTransfer
-import computability.depth_three.HardSliceSelection
+import Computability.DepthThree.Restriction
+import Computability.DepthThree.CorrelationTransfer
+import Computability.DepthThree.HardSliceSelection
 
 namespace OAI
 

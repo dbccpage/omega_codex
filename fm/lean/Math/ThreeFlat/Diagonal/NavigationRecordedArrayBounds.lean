@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalStateWidth
-import three_flat.diagonal.PhysicalRecordFamily
-import three_flat.diagonal.NavigationDirectory
+import ThreeFlat.Diagonal.PhysicalStateWidth
+import ThreeFlat.Diagonal.PhysicalRecordFamily
+import ThreeFlat.Diagonal.NavigationDirectory
 
 namespace OAI
 /-! # Address ranges for the predecessor arrays of an issued native stage -/

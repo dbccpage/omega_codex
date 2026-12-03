@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.FiniteCoveringRamifiedSection
-import analysis.symmetric_domains.PolynomialRootFiberFinite
+import Analysis.SymmetricDomains.FiniteCoveringRamifiedSection
+import Analysis.SymmetricDomains.PolynomialRootFiberFinite
 
 namespace OAI
 

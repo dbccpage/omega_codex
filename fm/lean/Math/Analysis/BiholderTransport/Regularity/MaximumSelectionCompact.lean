@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.biholder_transport.regularity.MaximumPoleCompact
-import analysis.biholder_transport.regularity.MaximumOutward
-import analysis.biholder_transport.regularity.MaximumOutwardCompact
-import analysis.biholder_transport.regularity.MaximumOuterBound
+import Analysis.BiholderTransport.Regularity.MaximumPoleCompact
+import Analysis.BiholderTransport.Regularity.MaximumOutward
+import Analysis.BiholderTransport.Regularity.MaximumOutwardCompact
+import Analysis.BiholderTransport.Regularity.MaximumOuterBound
 
 namespace OAI
 

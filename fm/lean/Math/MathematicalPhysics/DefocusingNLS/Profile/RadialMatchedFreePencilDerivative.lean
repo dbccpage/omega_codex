@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedFreeWeakDerivative
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedFreeWeakDerivative
 
 namespace OAI
 

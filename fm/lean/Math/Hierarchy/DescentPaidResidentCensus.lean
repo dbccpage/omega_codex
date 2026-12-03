@@ -1,6 +1,6 @@
-import hierarchy.DescentPaidCensusRead
-import hierarchy.DescentPaidResidentGeometry
-import hierarchy.DescentPackedCensusFromSigned
+import Hierarchy.DescentPaidCensusRead
+import Hierarchy.DescentPaidResidentGeometry
+import Hierarchy.DescentPackedCensusFromSigned
 
 namespace OAI
 /-! # Occupied and padded census coordinates for the next native chooser -/

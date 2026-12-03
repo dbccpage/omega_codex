@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.TransportJets
+import Analysis.Fourier.WavePackets.TransportJets
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

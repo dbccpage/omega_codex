@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.DenseProductPowerBudget
+import Combinatorics.Progressions.Dynamics.DenseProductPowerBudget
 
 namespace OAI
 

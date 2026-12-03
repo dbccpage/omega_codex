@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.ProductSheaf
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.Powers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.ProductSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.Powers
 
 /-! # Sheaves -/
 

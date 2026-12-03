@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkScheduledFinish
-import computability.vpvnp.CompressorShrinkOutputCharges
-import computability.vpvnp.CompressorShrinkGeometryCharge
+import Computability.VPVNP.CompressorShrinkScheduledFinish
+import Computability.VPVNP.CompressorShrinkOutputCharges
+import Computability.VPVNP.CompressorShrinkGeometryCharge
 
 /-! # Scheduled traffic of the shrinking output and DFS publications
 

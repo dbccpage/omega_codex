@@ -1,6 +1,6 @@
-import combinatorics.crossing.OrientedSimilarity
-import combinatorics.crossing.ParallelDirection
-import combinatorics.crossing.CircleParameterChart
+import Combinatorics.Crossing.OrientedSimilarity
+import Combinatorics.Crossing.ParallelDirection
+import Combinatorics.Crossing.CircleParameterChart
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.OrderwiseCorrectionLimit
-import geometry.surface_immersion.atlas.GlobalPhaseGerms
+import Geometry.SurfaceImmersion.Correction.OrderwiseCorrectionLimit
+import Geometry.SurfaceImmersion.Atlas.GlobalPhaseGerms
 
 namespace OAI
 

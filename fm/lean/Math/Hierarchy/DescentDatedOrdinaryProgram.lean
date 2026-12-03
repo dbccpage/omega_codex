@@ -1,9 +1,9 @@
-import hierarchy.DescentDatedOperandHeader
-import hierarchy.DescentDatedOrdinaryBirthArea
-import hierarchy.DescentPackedMatchInstalled
-import hierarchy.DescentPackedCensusIngress
-import hierarchy.DescentOrdinaryImageIssue
-import hierarchy.DescentExteriorRotationWord
+import Hierarchy.DescentDatedOperandHeader
+import Hierarchy.DescentDatedOrdinaryBirthArea
+import Hierarchy.DescentPackedMatchInstalled
+import Hierarchy.DescentPackedCensusIngress
+import Hierarchy.DescentOrdinaryImageIssue
+import Hierarchy.DescentExteriorRotationWord
 
 namespace OAI
 /-! # The public machine for one ordinary date -/

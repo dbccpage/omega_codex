@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.ModFiveVerticalTails
+import NumberTheory.TwoPointCorrelations.ModFiveVerticalTails
 
 namespace OAI
 

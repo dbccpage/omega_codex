@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.ValueCoverage
-import number_theory.totient_asymptotic.ValueLower
+import NumberTheory.TotientAsymptotic.ValueCoverage
+import NumberTheory.TotientAsymptotic.ValueLower
 
 namespace OAI
 

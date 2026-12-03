@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.metrics.FixedMetricRemainder
-import geometry.isometric_immersion.comparison.PulseClosureApproximation
-import geometry.isometric_immersion.metrics.MetricLocality
+import Geometry.IsometricImmersion.Metrics.FixedMetricRemainder
+import Geometry.IsometricImmersion.Comparison.PulseClosureApproximation
+import Geometry.IsometricImmersion.Metrics.MetricLocality
 
 namespace OAI
 

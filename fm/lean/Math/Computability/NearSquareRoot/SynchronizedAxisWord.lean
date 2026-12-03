@@ -1,4 +1,4 @@
-import computability.integer_multiplication.code.Iter
+import Computability.IntegerMultiplication.Code.Iter
 
 /-! # Encoded instructions for one short-axis transform
 

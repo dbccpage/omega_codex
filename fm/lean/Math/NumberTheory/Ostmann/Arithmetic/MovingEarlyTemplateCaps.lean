@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingEarlyCellCaps
-import number_theory.ostmann.arithmetic.MovingTemplateIntegerNode
+import NumberTheory.Ostmann.Arithmetic.MovingEarlyCellCaps
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateIntegerNode
 
 namespace OAI
 

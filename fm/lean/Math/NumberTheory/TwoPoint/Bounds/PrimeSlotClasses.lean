@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.PrimeSlotCode
-import number_theory.two_point.walks.WordResampling
-import number_theory.two_point.bounds.IndependentSampling
+import NumberTheory.TwoPoint.Bounds.PrimeSlotCode
+import NumberTheory.TwoPoint.Walks.WordResampling
+import NumberTheory.TwoPoint.Bounds.IndependentSampling
 
 namespace OAI
 

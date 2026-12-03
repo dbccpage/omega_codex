@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.coordinates.AffinePullback
+import Geometry.IsometricImmersion.Coordinates.AffinePullback
 import Mathlib.Topology.Algebra.Support
 
 namespace OAI

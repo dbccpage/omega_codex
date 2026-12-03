@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedScheduledSparseCell
-import computability.border_vnp.DiagonalNativeOwnedCellInputs
+import Computability.BorderVNP.PackedScheduledSparseCell
+import Computability.BorderVNP.DiagonalNativeOwnedCellInputs
 
 /-! # Resource bounds for the actually placed sparse call -/
 

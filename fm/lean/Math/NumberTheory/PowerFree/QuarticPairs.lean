@@ -1,4 +1,4 @@
-import number_theory.power_free.BoundedLifts
+import NumberTheory.PowerFree.BoundedLifts
 
 namespace OAI
 

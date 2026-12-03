@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.entropy.ConditionalLabels
+import LinearAlgebra.MatrixMultiplication.Entropy.ConditionalLabels
 
 namespace OAI
 

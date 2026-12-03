@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.taming_compatibility.charts.ChartComponent
-import geometry.taming_compatibility.elliptic.AntiChartH1
-import geometry.taming_compatibility.charts.ChartMetricComparison
-import geometry.taming_compatibility.differential_forms.AntiEnergyWeak
+import Geometry.TamingCompatibility.Charts.ChartComponent
+import Geometry.TamingCompatibility.Elliptic.AntiChartH1
+import Geometry.TamingCompatibility.Charts.ChartMetricComparison
+import Geometry.TamingCompatibility.DifferentialForms.AntiEnergyWeak
 
 namespace OAI
 

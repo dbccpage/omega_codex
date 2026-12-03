@@ -1,9 +1,9 @@
-import algebraic_geometry.pel_moduli.integral_model.picard.GlobalFunctions
-import algebraic_geometry.pel_moduli.integral_model.picard.ModuleHomSheaf
-import algebraic_geometry.isogenies.neighbor_counting.CompatibleBaseChange
-import algebraic_geometry.isogenies.neighbor_counting.ModulePullbackHom
-import algebraic_geometry.isogenies.neighbor_counting.FramedDescent
-import algebraic_geometry.pel_moduli.integral_model.picard.NormalizedSquares
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.GlobalFunctions
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.ModuleHomSheaf
+import AlgebraicGeometry.Isogenies.NeighborCounting.CompatibleBaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.ModulePullbackHom
+import AlgebraicGeometry.Isogenies.NeighborCounting.FramedDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.NormalizedSquares
 
 /-! # Intrinsic Compatible Base Change -/
 

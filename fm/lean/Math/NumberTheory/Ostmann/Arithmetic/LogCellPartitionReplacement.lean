@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.LogCellPartitionBoundary
+import NumberTheory.Ostmann.Arithmetic.LogCellPartitionBoundary
 
 namespace OAI
 

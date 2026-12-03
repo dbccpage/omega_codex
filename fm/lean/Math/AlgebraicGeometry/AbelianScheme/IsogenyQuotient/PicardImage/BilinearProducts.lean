@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.NormalizedPointProducts
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.BilinearProducts
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.NormalizedPointProducts
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.BilinearProducts
 
 /-! # Bilinear Products -/
 

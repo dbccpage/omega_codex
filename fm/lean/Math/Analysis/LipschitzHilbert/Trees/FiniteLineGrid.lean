@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.NestedAverage
+import Analysis.LipschitzHilbert.Estimates.NestedAverage
 import Mathlib.MeasureTheory.Function.Floor
 import Mathlib.Algebra.Order.Floor.Semifield
 

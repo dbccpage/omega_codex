@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.SieveProducts
+import NumberTheory.TwoPointCorrelations.SieveProducts
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Data.Nat.Prime.Basic
 

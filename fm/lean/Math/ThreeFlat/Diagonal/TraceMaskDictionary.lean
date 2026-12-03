@@ -1,5 +1,5 @@
-import three_flat.diagonal.LaneCursorCanonical
-import three_flat.ram.EffectLocation
+import ThreeFlat.Diagonal.LaneCursorCanonical
+import ThreeFlat.RAM.EffectLocation
 
 namespace OAI
 /-! # A linear-time sparse inverse for the public XOR-mask list -/

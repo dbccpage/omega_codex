@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.ComplexMomentEnergy
-import number_theory.ostmann.quadratic_center.RightJacobiMomentCorrelation
+import NumberTheory.Ostmann.QuadraticCenter.ComplexMomentEnergy
+import NumberTheory.Ostmann.QuadraticCenter.RightJacobiMomentCorrelation
 
 namespace OAI
 

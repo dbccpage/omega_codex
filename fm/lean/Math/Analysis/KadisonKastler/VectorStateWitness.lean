@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PureStateExtension
+import Analysis.KadisonKastler.PureStateExtension
 
 namespace OAI
 

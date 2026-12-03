@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.CentralBlockUnitaries
+import Analysis.BoundedHochschild.CentralBlockUnitaries
 
 namespace OAI
 

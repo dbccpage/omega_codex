@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.OuterFieldMaximum
-import analysis.coulomb_ionization.variational.WeightedCauchy
-import analysis.coulomb_ionization.field_analysis.PuncturedGreenBarrier
-import analysis.coulomb_ionization.radial_bounds.CoreSubmeanBarrier
+import Analysis.CoulombIonization.FieldAnalysis.OuterFieldMaximum
+import Analysis.CoulombIonization.Variational.WeightedCauchy
+import Analysis.CoulombIonization.FieldAnalysis.PuncturedGreenBarrier
+import Analysis.CoulombIonization.RadialBounds.CoreSubmeanBarrier
 
 namespace OAI
 

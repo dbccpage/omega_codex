@@ -1,4 +1,4 @@
-import computability.integer_multiplication.code.Iter
+import Computability.IntegerMultiplication.Code.Iter
 
 /-! # Polynomial preparation of the two cycle reflections
 

@@ -1,4 +1,4 @@
-import geometry.pinned_distances.ProductLimits
+import Geometry.PinnedDistances.ProductLimits
 
 namespace OAI
 

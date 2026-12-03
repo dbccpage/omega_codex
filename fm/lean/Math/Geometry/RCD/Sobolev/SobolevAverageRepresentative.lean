@@ -1,5 +1,5 @@
-import geometry.rcd.metric.BoundedSupportIntegralRepresentative
-import geometry.rcd.coordinates.TimeAverageLinearMap
+import Geometry.RCD.Metric.BoundedSupportIntegralRepresentative
+import Geometry.RCD.Coordinates.TimeAverageLinearMap
 
 namespace OAI
 

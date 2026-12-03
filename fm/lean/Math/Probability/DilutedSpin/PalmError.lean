@@ -1,5 +1,5 @@
-import probability.diluted_spin.FullRootPalm
-import probability.diluted_spin.FullTreeScore
+import Probability.DilutedSpin.FullRootPalm
+import Probability.DilutedSpin.FullTreeScore
 
 namespace OAI
 

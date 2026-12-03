@@ -1,7 +1,7 @@
-import computability.vpvnp.ContractionValue
-import computability.vpvnp.StarEmbedding
-import computability.vpvnp.MatrixWire
-import computability.vpvnp.WireSpectrum
+import Computability.VPVNP.ContractionValue
+import Computability.VPVNP.StarEmbedding
+import Computability.VPVNP.MatrixWire
+import Computability.VPVNP.WireSpectrum
 import Mathlib.LinearAlgebra.Matrix.Rank
 
 /-!

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.ParameterClassAddition
-import algebraic_geometry.abelian_moduli.reference_family.SchemeDualAddition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ParameterClassAddition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SchemeDualAddition
 
 /-! # Parameter Tangent Cohomology -/
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationLeafHandler
+import Computability.VPVNP.PairSimulationLeafHandler
 
 /-! # Reading the semantic occurrence at a physical cursor leaf -/
 

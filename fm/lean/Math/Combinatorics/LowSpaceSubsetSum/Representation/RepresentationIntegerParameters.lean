@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationExtraPrime
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationExtraPrime
 import Mathlib.Algebra.Order.Floor.Semifield
 
 namespace OAI

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.code.Dup
+import Computability.IntegerMultiplication.Code.Dup
 import Mathlib.Data.List.OfFn
 import Mathlib.Tactic
 

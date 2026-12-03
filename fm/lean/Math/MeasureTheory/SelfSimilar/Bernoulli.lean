@@ -1,4 +1,4 @@
-import measure_theory.self_similar.MassDimension
+import MeasureTheory.SelfSimilar.MassDimension
 
 namespace OAI
 

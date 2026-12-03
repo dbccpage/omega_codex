@@ -1,4 +1,4 @@
-import representation_theory.theta.kernel.IntrinsicGaussianUniqueness
+import RepresentationTheory.Theta.Kernel.IntrinsicGaussianUniqueness
 
 /-! # Intrinsic Jacobi Schwartz -/
 

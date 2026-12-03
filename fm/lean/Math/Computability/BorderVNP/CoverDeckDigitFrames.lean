@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverDeckDigitRead
+import Computability.BorderVNP.CoverDeckDigitRead
 
 /-!
 # Boolean circuits for a complete conditional deck-digit choice

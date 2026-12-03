@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.brownian.BrownianCoordinateTail
-import probability.sk_gap.stability.GaugeStabilityLaw
-import probability.sk_gap.stability.RootFieldTransfer
+import Probability.SKGap.Brownian.BrownianCoordinateTail
+import Probability.SKGap.Stability.GaugeStabilityLaw
+import Probability.SKGap.Stability.RootFieldTransfer
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.ModelMaps
+import Analysis.DiamondDistortion.ModelMaps
 
 namespace OAI
 

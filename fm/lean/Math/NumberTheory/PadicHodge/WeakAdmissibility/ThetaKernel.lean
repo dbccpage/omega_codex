@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.Cyclotomic
-import number_theory.padic_hodge.weak_admissibility.AdicGeneration
+import NumberTheory.PadicHodge.WeakAdmissibility.Cyclotomic
+import NumberTheory.PadicHodge.WeakAdmissibility.AdicGeneration
 
 /-! # Theta Kernel -/
 

@@ -1,4 +1,4 @@
-import geometry.hirsch.UpperHull
+import Geometry.Hirsch.UpperHull
 
 noncomputable section
 

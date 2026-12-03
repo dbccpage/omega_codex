@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedLocalExecution
-import hierarchy.DescentPackedResetImage
+import Hierarchy.DescentPackedLocalExecution
+import Hierarchy.DescentPackedResetImage
 
 namespace OAI
 

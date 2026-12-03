@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.MaximalCommutingSubspace
-import number_theory.arithmetic_groups.lattices.RegularCommutingCentralizer
+import NumberTheory.ArithmeticGroups.Lattices.MaximalCommutingSubspace
+import NumberTheory.ArithmeticGroups.Lattices.RegularCommutingCentralizer
 
 /-! # Regular Symmetric Derivation -/
 

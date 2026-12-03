@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.TypeILogCoefficients
-import number_theory.cubic_moment.estimates.TypeILow
-import number_theory.cubic_moment.theta.CubicThetaAllTypeILow
+import NumberTheory.CubicMoment.Estimates.TypeILogCoefficients
+import NumberTheory.CubicMoment.Estimates.TypeILow
+import NumberTheory.CubicMoment.Theta.CubicThetaAllTypeILow
 
 namespace OAI
 

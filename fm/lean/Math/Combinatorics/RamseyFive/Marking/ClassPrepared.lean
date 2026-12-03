@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.marking.ClassifiedStream
-import combinatorics.ramsey_five.entropy.DescriptionClean
+import Combinatorics.RamseyFive.Marking.ClassifiedStream
+import Combinatorics.RamseyFive.Entropy.DescriptionClean
 
 namespace OAI
 

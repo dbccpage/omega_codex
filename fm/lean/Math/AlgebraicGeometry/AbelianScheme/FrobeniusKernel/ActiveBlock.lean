@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ActiveEtalePoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ActiveEtalePoints
 
 /-! # Active Block -/
 

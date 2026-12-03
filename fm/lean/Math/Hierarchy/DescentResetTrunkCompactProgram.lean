@@ -1,5 +1,5 @@
-import hierarchy.DescentResetTrunkCompactGather
-import hierarchy.DescentResetTrunkPhases
+import Hierarchy.DescentResetTrunkCompactGather
+import Hierarchy.DescentResetTrunkPhases
 
 namespace OAI
 /-! # The fixed trunk suffix for the actual compact actor numbering -/

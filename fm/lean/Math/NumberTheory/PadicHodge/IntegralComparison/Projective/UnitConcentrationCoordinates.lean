@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.global.PureIndexedCoordinates
-import number_theory.padic_hodge.integral_comparison.projective.UnitPureClass
-import number_theory.padic_hodge.integral_comparison.projective_refinement.AffineTerms
+import NumberTheory.PadicHodge.IntegralComparison.Global.PureIndexedCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Projective.UnitPureClass
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveRefinement.AffineTerms
 
 /-! # Unit Concentration Coordinates -/
 

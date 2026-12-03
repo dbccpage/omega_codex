@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.support.CandidateShuffle
-import representation_theory.universal_square.band.BandPositions
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Support.CandidateShuffle
+import RepresentationTheory.UniversalSquare.Band.BandPositions
 
 namespace OAI
 

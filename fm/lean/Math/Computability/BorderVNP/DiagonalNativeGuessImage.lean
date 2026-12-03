@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionPinIndex
-import computability.border_vnp.DiagonalNativeSequence
+import Computability.BorderVNP.TransmissionPinIndex
+import Computability.BorderVNP.DiagonalNativeSequence
 
 /-! # The substituted row and original live column on every pin-preparation return
 

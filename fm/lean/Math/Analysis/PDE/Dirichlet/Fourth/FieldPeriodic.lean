@@ -1,7 +1,7 @@
-import analysis.pde.dirichlet.fourth.FieldEquation
-import analysis.pde.dirichlet.periodic.HigherJet
-import analysis.pde.elliptic.boundary.TangentField
-import analysis.normed.function.holder.C2HolderLattice
+import Analysis.PDE.Dirichlet.Fourth.FieldEquation
+import Analysis.PDE.Dirichlet.Periodic.HigherJet
+import Analysis.PDE.Elliptic.Boundary.TangentField
+import Analysis.Normed.Function.Holder.C2HolderLattice
 
 /-! Periodic second tangent derivatives have genuine Hölder forcing without
 assuming Hölder regularity of the fourth derivative. -/

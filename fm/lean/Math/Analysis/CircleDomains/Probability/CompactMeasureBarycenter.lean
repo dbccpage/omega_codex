@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.CompactMeasureMajorants
-import analysis.circle_domains.probability.CompactFiniteMeasureMeasurability
+import Analysis.CircleDomains.Probability.CompactMeasureMajorants
+import Analysis.CircleDomains.Probability.CompactFiniteMeasureMeasurability
 import Mathlib.MeasureTheory.Measure.GiryMonad
 
 namespace OAI

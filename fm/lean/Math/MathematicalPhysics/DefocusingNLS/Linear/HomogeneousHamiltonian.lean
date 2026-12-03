@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousLinearization
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLinearization
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.Analysis.Complex.RealDeriv
 

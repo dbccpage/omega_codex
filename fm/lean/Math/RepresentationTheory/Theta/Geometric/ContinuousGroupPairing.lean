@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.CrossClassEvaluation
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ProductCohomology
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CrossClassEvaluation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ProductCohomology
 
 /-! # Continuous Group Pairing -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.reference.EvenHodgeClasses
-import algebraic_geometry.complex_multiplication.reference.DimensionCycleSupports
-import algebraic_geometry.complex_multiplication.NormalCoclassComparison
-import algebraic_geometry.cycle_class.geometric.Span
+import AlgebraicGeometry.ComplexMultiplication.Reference.EvenHodgeClasses
+import AlgebraicGeometry.ComplexMultiplication.Reference.DimensionCycleSupports
+import AlgebraicGeometry.ComplexMultiplication.NormalCoclassComparison
+import AlgebraicGeometry.CycleClass.Geometric.Span
 
 /-! # Intrinsic Cycle Span -/
 

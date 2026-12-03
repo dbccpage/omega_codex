@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.ConformalCollar
+import Analysis.DirectCrouzeix.ConformalCollar
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.LieRankConormalCriterion
-import algebraic_geometry.pel_moduli.integral_model.LieRankCharacter
-import algebraic_geometry.pel_moduli.integral_model.reduced.ModuleRankLocus
-import algebraic_geometry.pel_moduli.integral_model.ReductionLocusClassification
+import AlgebraicGeometry.PELModuli.IntegralModel.LieRankConormalCriterion
+import AlgebraicGeometry.PELModuli.IntegralModel.LieRankCharacter
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.ModuleRankLocus
+import AlgebraicGeometry.PELModuli.IntegralModel.ReductionLocusClassification
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Local Character Lie Locus -/

@@ -1,4 +1,4 @@
-import probability.signed_sweeps.ShiftedRows
+import Probability.SignedSweeps.ShiftedRows
 
 namespace OAI
 

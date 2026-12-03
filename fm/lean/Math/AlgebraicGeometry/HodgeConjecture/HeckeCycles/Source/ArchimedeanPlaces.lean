@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReferenceDatum
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.QuadraticConjugation
-import representation_theory.weil.adelic_splitting.ArchimedeanAdeles
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReferenceDatum
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.QuadraticConjugation
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanAdeles
 
 /-! # Archimedean Places -/
 

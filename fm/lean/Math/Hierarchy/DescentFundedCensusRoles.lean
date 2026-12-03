@@ -1,6 +1,6 @@
-import hierarchy.DescentFundedCensus
-import hierarchy.DescentPreparedBankPay
-import hierarchy.DescentPaidResetWindow
+import Hierarchy.DescentFundedCensus
+import Hierarchy.DescentPreparedBankPay
+import Hierarchy.DescentPaidResetWindow
 
 namespace OAI
 /-! # The reset atlas uses the genuine two trunk tallies and the two fixed bank menus -/

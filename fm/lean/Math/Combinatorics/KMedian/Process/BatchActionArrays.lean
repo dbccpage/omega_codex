@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.rounding.RationalBatchData
-import combinatorics.k_median.binary.BinaryAutoFiniteLists
-import combinatorics.k_median.process.BatchActionList
-import combinatorics.k_median.process.PhysicalBatchList
+import Combinatorics.KMedian.Rounding.RationalBatchData
+import Combinatorics.KMedian.Binary.BinaryAutoFiniteLists
+import Combinatorics.KMedian.Process.BatchActionList
+import Combinatorics.KMedian.Process.PhysicalBatchList
 
 namespace OAI
 

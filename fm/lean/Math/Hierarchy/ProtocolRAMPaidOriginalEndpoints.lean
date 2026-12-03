@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMTurnEdgeData
-import hierarchy.TaggedWireCommodityGraphs
-import hierarchy.ProtocolRAMTurnRoleData
-import hierarchy.ProtocolRAMRetainedSource
+import Hierarchy.ProtocolRAMTurnEdgeData
+import Hierarchy.TaggedWireCommodityGraphs
+import Hierarchy.ProtocolRAMTurnRoleData
+import Hierarchy.ProtocolRAMRetainedSource
 
 namespace OAI
 /-! # Named original starts and normalized endpoint words of paid terminal rows -/

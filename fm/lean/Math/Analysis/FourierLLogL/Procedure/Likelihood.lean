@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.procedure.Surprisal
+import Analysis.FourierLLogL.Procedure.Surprisal
 
 /-! # Likelihood estimates through any terminal step -/
 open Function Set Filter

@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.ProbabilitySquareBounds
-import analysis.circle_domains.probability.MomentLawBounds
+import Analysis.CircleDomains.Probability.ProbabilitySquareBounds
+import Analysis.CircleDomains.Probability.MomentLawBounds
 
 namespace OAI
 

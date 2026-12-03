@@ -1,6 +1,6 @@
-import algebraic_geometry.stable_coordinate.GradedPresentationMap
-import algebraic_geometry.stable_coordinate.GradedPresentationKernel
-import algebraic_geometry.stable_coordinate.PrincipalInitialRelation
+import AlgebraicGeometry.StableCoordinate.GradedPresentationMap
+import AlgebraicGeometry.StableCoordinate.GradedPresentationKernel
+import AlgebraicGeometry.StableCoordinate.PrincipalInitialRelation
 
 namespace OAI
 

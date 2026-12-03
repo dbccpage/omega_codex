@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.point.SupportMap
-import algebraic_geometry.divisors.line_bundles.open.SupportGenericPoint
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportMap
+import AlgebraicGeometry.Divisors.LineBundles.Open.SupportGenericPoint
 
 /-! # Support Open Cycle -/
 

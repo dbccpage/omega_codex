@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.LossIntegrability
-import mathematical_physics.boltzmann.collision.CarlemanOperator
-import mathematical_physics.boltzmann.collision.GaussianFrequency
+import MathematicalPhysics.Boltzmann.Branching.LossIntegrability
+import MathematicalPhysics.Boltzmann.Collision.CarlemanOperator
+import MathematicalPhysics.Boltzmann.Collision.GaussianFrequency
 
 namespace OAI
 

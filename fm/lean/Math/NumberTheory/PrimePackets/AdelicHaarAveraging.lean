@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.AdelicAveraging
+import NumberTheory.PrimePackets.AdelicAveraging
 
 namespace OAI
 

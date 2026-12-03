@@ -1,4 +1,4 @@
-import computability.star_height.SplitLanguages
+import Computability.StarHeight.SplitLanguages
 
 namespace OAI
 

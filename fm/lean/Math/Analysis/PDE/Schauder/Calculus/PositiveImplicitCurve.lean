@@ -1,7 +1,7 @@
-import analysis.pde.schauder.calculus.ImplicitCurve
-import analysis.pde.schauder.calculus.deformation.HessianPeriodic
-import analysis.pde.schauder.calculus.HolderPositivity
-import analysis.pde.schauder.calculus.periodic.DeformationOperator
+import Analysis.PDE.Schauder.Calculus.ImplicitCurve
+import Analysis.PDE.Schauder.Calculus.Deformation.HessianPeriodic
+import Analysis.PDE.Schauder.Calculus.HolderPositivity
+import Analysis.PDE.Schauder.Calculus.Periodic.DeformationOperator
 
 open Set Metric Filter Module
 open scoped Topology ContDiff Matrix.Norms.Elementwise

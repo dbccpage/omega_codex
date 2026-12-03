@@ -1,8 +1,8 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualUniversalComparison
-import number_theory.ostmann.conclusion.ActualDiagonalGoodComparison
-import number_theory.ostmann.conclusion.ActualFourComparisonConsumer
-import number_theory.ostmann.conclusion.ActualGoodCovarianceComparison
-import number_theory.ostmann.Setup
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualUniversalComparison
+import NumberTheory.Ostmann.Conclusion.ActualDiagonalGoodComparison
+import NumberTheory.Ostmann.Conclusion.ActualFourComparisonConsumer
+import NumberTheory.Ostmann.Conclusion.ActualGoodCovarianceComparison
+import NumberTheory.Ostmann.Setup
 
 namespace OAI
 

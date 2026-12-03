@@ -1,4 +1,4 @@
-import hierarchy.DescentSIMDLookup
+import Hierarchy.DescentSIMDLookup
 
 namespace OAI
 /-! # The two native address intervals containing the previous paid rows and assembled count table -/

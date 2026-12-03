@@ -1,6 +1,6 @@
-import computability.vpvnp.EvaluatorCoordinateMachine
-import computability.vpvnp.EvaluatorNativeResources
-import computability.vpvnp.EvaluatorPhysicalBounds
+import Computability.VPVNP.EvaluatorCoordinateMachine
+import Computability.VPVNP.EvaluatorNativeResources
+import Computability.VPVNP.EvaluatorPhysicalBounds
 
 /-!
 # Counts, time and space of the literal evaluator from streamed coordinate queries

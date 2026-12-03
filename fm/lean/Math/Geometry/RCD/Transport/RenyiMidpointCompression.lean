@@ -1,5 +1,5 @@
-import geometry.rcd.transport.RenyiMidpointAbsoluteContinuity
-import geometry.rcd.transport.RenyiMeasureReplacement
+import Geometry.RCD.Transport.RenyiMidpointAbsoluteContinuity
+import Geometry.RCD.Transport.RenyiMeasureReplacement
 
 namespace OAI
 

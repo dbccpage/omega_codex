@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.pulses.PulseMoment
+import Geometry.IsometricImmersion.Pulses.PulseMoment
 import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
 
 namespace OAI

@@ -1,7 +1,7 @@
-import computability.depth_three.TapeHashClean
-import computability.depth_three.TapeHorner
-import computability.depth_three.TapeOutput
-import computability.depth_three.LanguageInputBlockWords
+import Computability.DepthThree.TapeHashClean
+import Computability.DepthThree.TapeHorner
+import Computability.DepthThree.TapeOutput
+import Computability.DepthThree.LanguageInputBlockWords
 
 namespace OAI
 

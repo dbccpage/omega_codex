@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.ampleness.CurveBlowupImageBase
+import NumberTheory.PiExponent.Ampleness.CurveBlowupImageBase
 
 namespace OAI
 

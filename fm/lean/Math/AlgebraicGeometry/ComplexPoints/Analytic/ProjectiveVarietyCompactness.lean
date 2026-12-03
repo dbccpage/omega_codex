@@ -1,6 +1,6 @@
-import algebraic_geometry.foundations.scheme.SmoothProjective
-import algebraic_geometry.complex_points.analytic.ProjectiveScheme
-import algebraic_geometry.complex_points.analytic.SchemeClosed
+import AlgebraicGeometry.Foundations.Scheme.SmoothProjective
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveScheme
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeClosed
 
 /-! # Projective Variety Compactness -/
 

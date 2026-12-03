@@ -1,8 +1,8 @@
-import computability.near_square_root.SynchronizedPermutationBudget
-import computability.near_square_root.SynchronizedPermutationBudgetClock
-import computability.near_square_root.SynchronizedPermutationBatchSemantics
-import computability.near_square_root.CRTControlledBoundedSchedule
-import computability.near_square_root.PhysicalWalshRelease
+import Computability.NearSquareRoot.SynchronizedPermutationBudget
+import Computability.NearSquareRoot.SynchronizedPermutationBudgetClock
+import Computability.NearSquareRoot.SynchronizedPermutationBatchSemantics
+import Computability.NearSquareRoot.CRTControlledBoundedSchedule
+import Computability.NearSquareRoot.PhysicalWalshRelease
 
 /-! # Releasing a batched permutation layer
 

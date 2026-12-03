@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingGates
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarCutoff
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingGates
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarCutoff
 
 namespace OAI
 

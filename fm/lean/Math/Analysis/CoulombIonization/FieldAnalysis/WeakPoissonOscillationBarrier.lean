@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.TFNonradialOscillation
+import Analysis.CoulombIonization.ThomasFermi.TFNonradialOscillation
 
 namespace OAI
 

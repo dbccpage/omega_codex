@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.Complexity
-import optimization.linear_programming.price_game.MomentConstants
-import optimization.linear_programming.price_game.StatesMass
+import Optimization.LinearProgramming.PriceGame.Complexity
+import Optimization.LinearProgramming.PriceGame.MomentConstants
+import Optimization.LinearProgramming.PriceGame.StatesMass
 
 /-! A fixed polynomial bound for the recursive tree of a price trial. -/
 namespace OAI

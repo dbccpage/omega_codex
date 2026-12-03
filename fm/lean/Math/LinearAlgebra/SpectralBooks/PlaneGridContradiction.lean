@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.BorderCircuitTransport
-import linear_algebra.spectral_books.independent_set_grid.IndependentSetGrid
-import linear_algebra.spectral_books.PlaneCompression
-import linear_algebra.spectral_books.PlaneSizeGap
+import LinearAlgebra.SpectralBooks.BorderCircuitTransport
+import LinearAlgebra.SpectralBooks.IndependentSetGrid.IndependentSetGrid
+import LinearAlgebra.SpectralBooks.PlaneCompression
+import LinearAlgebra.SpectralBooks.PlaneSizeGap
 
 /-!
 # The circuit contradiction on independent-set grids

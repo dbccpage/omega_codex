@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaCompactCuspSupport
-import number_theory.cubic_moment.theta.CubicThetaCuspCutoff
-import number_theory.cubic_moment.theta.CubicThetaCuspHardy
+import NumberTheory.CubicMoment.Theta.CubicThetaCompactCuspSupport
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspCutoff
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspHardy
 
 namespace OAI
 

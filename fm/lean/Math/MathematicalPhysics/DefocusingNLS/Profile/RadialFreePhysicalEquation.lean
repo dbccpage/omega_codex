@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialFreeExteriorSmoothness
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalJet
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeExteriorSmoothness
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalJet
 
 namespace OAI
 

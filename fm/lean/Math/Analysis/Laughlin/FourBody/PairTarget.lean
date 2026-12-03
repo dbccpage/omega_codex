@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.TargetBound
-import analysis.laughlin.pair.CoupledOne
+import Analysis.Laughlin.FourBody.TargetBound
+import Analysis.Laughlin.Pair.CoupledOne
 
 namespace OAI
 

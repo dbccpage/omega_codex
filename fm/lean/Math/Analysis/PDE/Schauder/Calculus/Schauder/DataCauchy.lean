@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.MollificationSupport
+import Analysis.PDE.Schauder.Calculus.Schauder.MollificationSupport
 
 /-! Standard mollifications are Cauchy simultaneously in C⁰, C^β and L¹. -/
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedInputRAMOpcodeFields
-import computability.vpvnp.PrimedInputRAMPortCode
+import Computability.VPVNP.PrimedInputRAMOpcodeFields
+import Computability.VPVNP.PrimedInputRAMPortCode
 import Mathlib.Tactic.Ring
 
 /-!

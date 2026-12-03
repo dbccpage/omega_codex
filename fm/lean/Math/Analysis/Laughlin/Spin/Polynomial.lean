@@ -1,5 +1,5 @@
-import analysis.laughlin.polynomial.OscillatorPolynomialLadder
-import analysis.laughlin.spin.ArrayLimit
+import Analysis.Laughlin.Polynomial.OscillatorPolynomialLadder
+import Analysis.Laughlin.Spin.ArrayLimit
 
 namespace OAI
 

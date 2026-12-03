@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.ChartedMeanFamilyData
-import geometry.surface_immersion.correction.TensorAtlasMean
+import Geometry.SurfaceImmersion.Correction.ChartedMeanFamilyData
+import Geometry.SurfaceImmersion.Correction.TensorAtlasMean
 
 namespace OAI
 

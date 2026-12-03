@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ParameterPullbackLevelCoherence
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ParameterPullbackCompatibility
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.EnhancementBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ParameterPullbackLevelCoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ParameterPullbackCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.EnhancementBaseChange
 
 /-! # Level Iso -/
 

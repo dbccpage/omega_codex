@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.ResidueFieldDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.GenerationBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.GrassmannianBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.ResidueFieldDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.GenerationBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.GrassmannianBaseChange
 import Mathlib.RingTheory.Flat.Equalizer
 
 /-! # Submodule Residue Detection -/

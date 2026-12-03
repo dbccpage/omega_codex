@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.Betti
-import algebraic_geometry.comparison.betti.projective.SmoothIsomorphism
-import algebraic_geometry.comparison.betti.projective.Components
-import algebraic_geometry.comparison.betti.smooth.Naturality
+import NumberTheory.PadicHodge.GeometricComparison.Betti
+import AlgebraicGeometry.Comparison.Betti.Projective.SmoothIsomorphism
+import AlgebraicGeometry.Comparison.Betti.Projective.Components
+import AlgebraicGeometry.Comparison.Betti.Smooth.Naturality
 
 /-! # Projective Complex -/
 

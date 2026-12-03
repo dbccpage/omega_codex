@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.BlockSiteEmbedding
-import probability.sk_barriers.scalar.TerminalPathStability
+import Probability.SKBarriers.Hierarchy.BlockSiteEmbedding
+import Probability.SKBarriers.Scalar.TerminalPathStability
 
 namespace OAI
 

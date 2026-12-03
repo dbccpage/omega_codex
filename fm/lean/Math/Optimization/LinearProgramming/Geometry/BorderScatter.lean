@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.RAM.Array
 
 /-! Register movement on either side of a bordered-minor value request. -/
 namespace OAI

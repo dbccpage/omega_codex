@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarHeatBoxCoordinates
-import mathematical_physics.continuum_coulomb.one_particle.HeatDensityModulus
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarHeatBoxCoordinates
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.HeatDensityModulus
 
 namespace OAI
 

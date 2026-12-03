@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.AngularBump
+import Analysis.VlasovMaxwell.Retarded.AngularBump
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.Clock
-import dynamics.entropy_counterexample.ClockModel
-import dynamics.entropy_counterexample.ClockRotation
-import dynamics.entropy_counterexample.ClockLiftBridge
+import Dynamics.EntropyCounterexample.Clock
+import Dynamics.EntropyCounterexample.ClockModel
+import Dynamics.EntropyCounterexample.ClockRotation
+import Dynamics.EntropyCounterexample.ClockLiftBridge

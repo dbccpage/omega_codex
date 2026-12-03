@@ -1,8 +1,8 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.PeriodTorusManifoldAgreement
-import algebraic_geometry.complex_multiplication.hodge_comparison.PeriodMap
-import analysis.differential_forms.manifold.DeRhamDiffeomorph
-import analysis.differential_forms.manifold.Holomorphic
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicAbelianTorusModel
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PeriodTorusManifoldAgreement
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PeriodMap
+import Analysis.DifferentialForms.Manifold.DeRhamDiffeomorph
+import Analysis.DifferentialForms.Manifold.Holomorphic
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicAbelianTorusModel
 
 /-! # Abelian Period Map -/
 

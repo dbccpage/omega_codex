@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.TypeISelectedHeight
-import number_theory.cubic_moment.estimates.TypeIRanges
+import NumberTheory.CubicMoment.Estimates.TypeISelectedHeight
+import NumberTheory.CubicMoment.Estimates.TypeIRanges
 
 namespace OAI
 

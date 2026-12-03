@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalGraphPositions
+import Hierarchy.DescentTerminalGraphPositions
 
 namespace OAI
 /-! # Paid row volume from the actual terminal incidences -/

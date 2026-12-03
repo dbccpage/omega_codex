@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.level_zero.CrystallineFrobenius
-import number_theory.padic_hodge.geometric_comparison.CharacteristicPD
-import number_theory.padic_hodge.integral_comparison.relative_frame.ChangeNaturality
+import NumberTheory.PadicHodge.GeometricComparison.LevelZero.CrystallineFrobenius
+import NumberTheory.PadicHodge.GeometricComparison.CharacteristicPD
+import NumberTheory.PadicHodge.IntegralComparison.RelativeFrame.ChangeNaturality
 
 /-! # Frame Frobenius Forms -/
 

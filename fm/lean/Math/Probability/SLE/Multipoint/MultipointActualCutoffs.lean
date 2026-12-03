@@ -1,4 +1,4 @@
-import probability.sle.multipoint.MultipointActualPhases
+import Probability.SLE.Multipoint.MultipointActualPhases
 
 namespace OAI
 

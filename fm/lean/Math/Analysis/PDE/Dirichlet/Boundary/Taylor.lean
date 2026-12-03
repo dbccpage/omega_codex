@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.boundary.Slope
+import Analysis.PDE.Dirichlet.Boundary.Slope
 import Mathlib.Analysis.Calculus.MeanValue
 
 open Filter Set Metric

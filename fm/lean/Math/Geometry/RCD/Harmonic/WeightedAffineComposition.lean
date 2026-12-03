@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.WeightedAffinePotential
+import Geometry.RCD.Harmonic.WeightedAffinePotential
 
 namespace OAI
 

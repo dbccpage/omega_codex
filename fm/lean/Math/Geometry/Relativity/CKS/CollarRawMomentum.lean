@@ -1,6 +1,6 @@
-import geometry.relativity.cks.FoliationCurvatureOperator
-import geometry.relativity.cks.MixedMatrixJets
-import geometry.relativity.cks.CollarLapseCoefficient
+import Geometry.Relativity.CKS.FoliationCurvatureOperator
+import Geometry.Relativity.CKS.MixedMatrixJets
+import Geometry.Relativity.CKS.CollarLapseCoefficient
 
 namespace OAI
 

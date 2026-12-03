@@ -1,6 +1,6 @@
-import probability.matroid_prophet.reverse.Certificates
-import probability.matroid_prophet.RevealContinuation
-import probability.matroid_prophet.ProductRestriction
+import Probability.MatroidProphet.Reverse.Certificates
+import Probability.MatroidProphet.RevealContinuation
+import Probability.MatroidProphet.ProductRestriction
 
 namespace OAI
 

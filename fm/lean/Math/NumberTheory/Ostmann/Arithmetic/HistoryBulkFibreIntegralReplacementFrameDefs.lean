@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFibreGiantApproximationRootPrincipals
-import number_theory.ostmann.arithmetic.HistoryBulkFibreOriginalReference
-import number_theory.ostmann.arithmetic.HistoryBulkGoodPatternPrincipalFrameDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreGiantApproximationRootPrincipals
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreOriginalReference
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGoodPatternPrincipalFrameDefs
 
 namespace OAI
 

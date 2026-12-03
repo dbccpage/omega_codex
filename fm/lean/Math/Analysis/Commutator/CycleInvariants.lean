@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.InvariantForms
+import Analysis.Commutator.InvariantForms
 
 namespace OAI
 

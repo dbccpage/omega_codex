@@ -1,4 +1,4 @@
-import analysis.backward_intertwiners.ConvolutionBounds
+import Analysis.BackwardIntertwiners.ConvolutionBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.ComponentPhiCircuit
-import computability.quantum_factoring.DistinctProductCircuit
+import Computability.QuantumFactoring.ComponentPhiCircuit
+import Computability.QuantumFactoring.DistinctProductCircuit
 
 namespace OAI
 

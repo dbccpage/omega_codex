@@ -1,4 +1,4 @@
-import hierarchy.DescentStaticUnary
+import Hierarchy.DescentStaticUnary
 
 namespace OAI
 /-! # Repacking a contact counter into the common metadata digit width -/

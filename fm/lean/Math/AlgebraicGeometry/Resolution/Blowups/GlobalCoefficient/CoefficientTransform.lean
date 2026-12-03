@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global_coefficient.CoefficientSheaf
-import algebraic_geometry.resolution.blowups.global_controlled.Sums
-import algebraic_geometry.resolution.blowups.global.PowerScaling
-import algebraic_geometry.resolution.blowups.global.DifferentialTransform
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.CoefficientSheaf
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.Sums
+import AlgebraicGeometry.Resolution.Blowups.Global.PowerScaling
+import AlgebraicGeometry.Resolution.Blowups.Global.DifferentialTransform
 
 /-! # Coefficient Transform -/
 

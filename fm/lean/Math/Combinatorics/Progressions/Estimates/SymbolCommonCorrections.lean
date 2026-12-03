@@ -1,9 +1,9 @@
-import combinatorics.progressions.dynamics.CommonCorrectionBudget
-import combinatorics.progressions.dynamics.RestrictedGradePathMembership
-import combinatorics.progressions.estimates.ControlledLinearSubspaceLift
-import combinatorics.progressions.estimates.FastCoefficientBlocks
-import combinatorics.progressions.geometry.FilteredSubalgebraCoordinates
-import combinatorics.progressions.nilpotent.BCHSubmoduleRemainder
+import Combinatorics.Progressions.Dynamics.CommonCorrectionBudget
+import Combinatorics.Progressions.Dynamics.RestrictedGradePathMembership
+import Combinatorics.Progressions.Estimates.ControlledLinearSubspaceLift
+import Combinatorics.Progressions.Estimates.FastCoefficientBlocks
+import Combinatorics.Progressions.Geometry.FilteredSubalgebraCoordinates
+import Combinatorics.Progressions.Nilpotent.BCHSubmoduleRemainder
 
 namespace OAI
 

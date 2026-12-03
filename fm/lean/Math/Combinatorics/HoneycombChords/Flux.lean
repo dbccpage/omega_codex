@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.ChordRemoval
+import Combinatorics.HoneycombChords.ChordRemoval
 
 namespace OAI
 

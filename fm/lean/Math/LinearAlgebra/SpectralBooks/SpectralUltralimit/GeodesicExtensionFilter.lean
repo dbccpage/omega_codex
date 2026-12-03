@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.PriceBlowup
-import linear_algebra.spectral_books.GeodesicExtensionTower
+import LinearAlgebra.SpectralBooks.PriceBlowup
+import LinearAlgebra.SpectralBooks.GeodesicExtensionTower
 
 /-! # Spectral ultralimits over an arbitrary index set
 

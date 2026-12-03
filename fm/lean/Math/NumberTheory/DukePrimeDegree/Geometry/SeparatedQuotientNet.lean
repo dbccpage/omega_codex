@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.QuantitativeDistanceNet
+import NumberTheory.DukePrimeDegree.Geometry.QuantitativeDistanceNet
 import Mathlib.Data.Finset.Max
 import Mathlib.Data.Set.Pairwise.Basic
 

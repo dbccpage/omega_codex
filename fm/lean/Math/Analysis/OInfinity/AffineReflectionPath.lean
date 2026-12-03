@@ -1,4 +1,4 @@
-import analysis.o_infinity.CancellationBandwidth
+import Analysis.OInfinity.CancellationBandwidth
 
 namespace OAI
 

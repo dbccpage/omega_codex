@@ -1,7 +1,7 @@
-import three_flat.diagonal.TraceBitPhysical
-import three_flat.diagonal.TraceBitRecordAtScale
-import three_flat.diagonal.TraceStartupVolume
-import three_flat.diagonal.TraceFixedVolume
+import ThreeFlat.Diagonal.TraceBitPhysical
+import ThreeFlat.Diagonal.TraceBitRecordAtScale
+import ThreeFlat.Diagonal.TraceStartupVolume
+import ThreeFlat.Diagonal.TraceFixedVolume
 
 namespace OAI
 /-! # Physical startup of the one-bit diagonal trace at its actual word and time scales -/

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSignedPreparedOperands
-import computability.border_vnp.CubePhysicalPreparedFinish
-import computability.border_vnp.CubePhysicalReceivedLedgerOrder
+import Computability.BorderVNP.DiagonalSignedPreparedOperands
+import Computability.BorderVNP.CubePhysicalPreparedFinish
+import Computability.BorderVNP.CubePhysicalReceivedLedgerOrder
 
 namespace OAI
 namespace Computability

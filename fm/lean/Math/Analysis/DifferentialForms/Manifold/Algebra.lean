@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.ExteriorDerivativeSmooth
+import Analysis.DifferentialForms.Manifold.ExteriorDerivativeSmooth
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 

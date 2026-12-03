@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.surfaces.OriginalADUniformPrecisionAreaModels
-import analysis.riesz_rectifiability.surfaces.ActualNativeSurfaceGeometry
-import analysis.riesz_rectifiability.surfaces.MatchedSurfacePrecision
+import Analysis.RieszRectifiability.Surfaces.OriginalADUniformPrecisionAreaModels
+import Analysis.RieszRectifiability.Surfaces.ActualNativeSurfaceGeometry
+import Analysis.RieszRectifiability.Surfaces.MatchedSurfacePrecision
 
 namespace OAI
 

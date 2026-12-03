@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.CosineWeight
+import Analysis.CoulombRadii.FieldAnalysis.CosineWeight
 
 namespace OAI
 

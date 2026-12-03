@@ -1,6 +1,6 @@
-import three_flat.ram.HistoryStageShapeWires
-import three_flat.ram.HistoryStageNumericTape
-import three_flat.diagonal.PhysicalWordAssembly
+import ThreeFlat.RAM.HistoryStageShapeWires
+import ThreeFlat.RAM.HistoryStageNumericTape
+import ThreeFlat.Diagonal.PhysicalWordAssembly
 
 namespace OAI
 /-! # Numerical wire addresses across an input chart and output form -/

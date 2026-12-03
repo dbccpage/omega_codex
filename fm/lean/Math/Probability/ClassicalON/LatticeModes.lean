@@ -1,4 +1,4 @@
-import probability.classical_on.SquareEstimates
+import Probability.ClassicalON.SquareEstimates
 
 namespace OAI
 

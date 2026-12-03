@@ -1,7 +1,7 @@
-import number_theory.ostmann.QuadraticSieveDualCorrelations
-import number_theory.ostmann.QuadraticSieveSmoothingGcdLattice
-import number_theory.ostmann.QuadraticSieveSmoothingGcdSupport
-import number_theory.ostmann.QuadraticSieveWeightedSmoothingNorm
+import NumberTheory.Ostmann.QuadraticSieveDualCorrelations
+import NumberTheory.Ostmann.QuadraticSieveSmoothingGcdLattice
+import NumberTheory.Ostmann.QuadraticSieveSmoothingGcdSupport
+import NumberTheory.Ostmann.QuadraticSieveWeightedSmoothingNorm
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.routing.uniform.System
-import linear_algebra.matrix_exponent.spectrum.Comparison
-import linear_algebra.matrix_exponent.spectral.Placements
+import LinearAlgebra.MatrixExponent.Routing.Uniform.System
+import LinearAlgebra.MatrixExponent.Spectrum.Comparison
+import LinearAlgebra.MatrixExponent.Spectral.Placements
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 
 /-!

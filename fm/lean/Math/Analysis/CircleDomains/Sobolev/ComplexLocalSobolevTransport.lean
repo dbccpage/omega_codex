@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.ComplexWeakDirectionalTransport
-import analysis.circle_domains.rigidity.PrincipalRealBeltrami
-import analysis.circle_domains.sobolev.PhysicalRoundIntegrals
+import Analysis.CircleDomains.Sobolev.ComplexWeakDirectionalTransport
+import Analysis.CircleDomains.Rigidity.PrincipalRealBeltrami
+import Analysis.CircleDomains.Sobolev.PhysicalRoundIntegrals
 
 namespace OAI
 

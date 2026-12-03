@@ -1,4 +1,4 @@
-import analysis.weak_infiniteness.SpectralWindows
+import Analysis.WeakInfiniteness.SpectralWindows
 
 namespace OAI
 

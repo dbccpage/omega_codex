@@ -1,5 +1,5 @@
-import analysis.markov_type.TriangularLimitSeminorm
-import analysis.markov_type.NormedC00
+import Analysis.MarkovType.TriangularLimitSeminorm
+import Analysis.MarkovType.NormedC00
 import Mathlib.Analysis.Normed.Module.Completion
 import Mathlib.Analysis.Normed.Operator.Completeness
 import Mathlib.Analysis.Normed.Operator.Extend

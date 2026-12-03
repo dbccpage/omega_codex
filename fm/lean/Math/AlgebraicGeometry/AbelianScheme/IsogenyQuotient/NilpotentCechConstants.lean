@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.TensorNilpotentDevissage
-import algebraic_geometry.quotients.finite_descent.FlatKernelProd
+import AlgebraicGeometry.HilbertScheme.Presentations.TensorNilpotentDevissage
+import AlgebraicGeometry.Quotients.FiniteDescent.FlatKernelProd
 import Mathlib.RingTheory.Flat.Stability
 
 /-! # Nilpotent Cech Constants -/

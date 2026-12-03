@@ -1,4 +1,4 @@
-import algebra.depth_five.Basic
+import Algebra.DepthFive.Basic
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TupleCharacterPoisson
+import NumberTheory.Ostmann.Characters.TupleCharacterPoisson
 
 namespace OAI
 

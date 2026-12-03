@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.SlowSpatialBoundary
+import MathematicalPhysics.DefocusingNLS.Profile.SlowSpatialBoundary
 import Mathlib.Analysis.Calculus.FDeriv.Analytic
 
 namespace OAI

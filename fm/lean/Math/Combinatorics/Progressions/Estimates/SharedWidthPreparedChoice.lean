@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.SpatialNumericEnvelopeFunctoriality
+import Combinatorics.Progressions.Geometry.SpatialNumericEnvelopeFunctoriality
 
 namespace OAI
 

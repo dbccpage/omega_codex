@@ -1,4 +1,4 @@
-import computability.wl_identification.MachineReduction
+import Computability.WLIdentification.MachineReduction
 
 namespace OAI
 

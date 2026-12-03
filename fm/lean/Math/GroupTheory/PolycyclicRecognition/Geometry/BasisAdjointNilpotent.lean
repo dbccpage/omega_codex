@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CoordinateLieBrackets
+import GroupTheory.PolycyclicRecognition.Geometry.CoordinateLieBrackets
 import Mathlib.Algebra.Lie.Nilpotent
 
 namespace OAI

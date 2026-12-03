@@ -1,6 +1,6 @@
 import Mathlib.NumberTheory.AbelSummation
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
-import number_theory.ostmann.preliminaries.MertensHarmonicBands
+import NumberTheory.Ostmann.Preliminaries.MertensHarmonicBands
 
 namespace OAI
 

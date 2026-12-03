@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionProgram
+import Computability.BorderVNP.TransmissionProgram
 
 /-! # Chronological guesses in a public transmission directory -/
 

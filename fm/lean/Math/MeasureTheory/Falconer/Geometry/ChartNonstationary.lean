@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.ChartDerivatives
-import measure_theory.falconer.fourier.NonstationaryPhase
+import MeasureTheory.Falconer.Fourier.ChartDerivatives
+import MeasureTheory.Falconer.Fourier.NonstationaryPhase
 
 namespace OAI
 

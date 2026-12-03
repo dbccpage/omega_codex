@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.scheme.SupportRegularImmersion
-import algebraic_geometry.cycle_class.thom.open.NormalPairAnalytic
-import algebraic_geometry.cycle_class.thom.immersion.IntersectionCoordinates
-import algebraic_geometry.cycle_class.thom.open.NormalNeighborhoodInverse
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SupportRegularImmersion
+import AlgebraicGeometry.CycleClass.Thom.Open.NormalPairAnalytic
+import AlgebraicGeometry.CycleClass.Thom.Immersion.IntersectionCoordinates
+import AlgebraicGeometry.CycleClass.Thom.Open.NormalNeighborhoodInverse
 
 /-! # Support Ambient Normal Pair -/
 

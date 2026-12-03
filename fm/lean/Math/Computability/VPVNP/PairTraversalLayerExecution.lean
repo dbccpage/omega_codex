@@ -1,5 +1,5 @@
-import computability.vpvnp.PairTraversalRows
-import computability.vpvnp.PairTraversalRowExecution
+import Computability.VPVNP.PairTraversalRows
+import Computability.VPVNP.PairTraversalRowExecution
 
 /-!
 # Native identifier translation over a complete descriptor layer

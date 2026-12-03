@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.branching.CompletionFillMath
-import combinatorics.k_median_recovery.branching.CategoricalOutput
+import Combinatorics.KMedianRecovery.Branching.CompletionFillMath
+import Combinatorics.KMedianRecovery.Branching.CategoricalOutput
 
 namespace OAI
 

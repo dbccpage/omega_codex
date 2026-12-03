@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.HierarchyProbability
+import Probability.SKBarriers.Hierarchy.HierarchyProbability
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import set_theory.partition_consistency.models.GraphFusion
-import set_theory.partition_consistency.forcing.EquivariantMixing
+import SetTheory.PartitionConsistency.Models.GraphFusion
+import SetTheory.PartitionConsistency.Forcing.EquivariantMixing
 
 namespace OAI
 

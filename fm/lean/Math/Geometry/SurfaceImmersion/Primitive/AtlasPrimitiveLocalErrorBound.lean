@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.AtlasPrimitiveErrorBound
-import geometry.surface_immersion.geometry.LocalSingleTensorRestoreBound
+import Geometry.SurfaceImmersion.Primitive.AtlasPrimitiveErrorBound
+import Geometry.SurfaceImmersion.Geometry.LocalSingleTensorRestoreBound
 
 namespace OAI
 

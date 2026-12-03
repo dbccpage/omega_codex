@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.SingularCoefficientImage
-import algebraic_geometry.abelian_moduli.reference_family.IntegerSheafCoefficient
-import algebraic_geometry.abelian_moduli.reference_family.IntegralSheafCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SingularCoefficientImage
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntegerSheafCoefficient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntegralSheafCoefficients
 
 /-! # Sheaf Singular Image -/
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.SpinPriorGaussianMinimum
-import probability.invariant_ising.fields.SpinPriorFiniteGG
-import probability.invariant_ising.fields.SpinPriorMinimumFluctuations
+import Probability.InvariantIsing.Fields.SpinPriorGaussianMinimum
+import Probability.InvariantIsing.Fields.SpinPriorFiniteGG
+import Probability.InvariantIsing.Fields.SpinPriorMinimumFluctuations
 
 namespace OAI
 

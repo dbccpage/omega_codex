@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.CentralDyadicWeight
+import NumberTheory.DirichletL.Detector.CentralDyadicWeight
 
 namespace OAI
 

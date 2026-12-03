@@ -1,5 +1,5 @@
-import geometry.rcd.transport.QuadraticMidpointError
-import geometry.rcd.metric.PointedLiftDistances
+import Geometry.RCD.Transport.QuadraticMidpointError
+import Geometry.RCD.Metric.PointedLiftDistances
 
 namespace OAI
 

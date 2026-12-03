@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.FiniteGroupRationalTelescope
-import group_theory.polycyclic_recognition.algebra.SubgroupInductionExact
-import group_theory.polycyclic_recognition.finiteness.CompletedCohomologyProjective
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteGroupRationalTelescope
+import GroupTheory.PolycyclicRecognition.Algebra.SubgroupInductionExact
+import GroupTheory.PolycyclicRecognition.Finiteness.CompletedCohomologyProjective
 
 namespace OAI
 

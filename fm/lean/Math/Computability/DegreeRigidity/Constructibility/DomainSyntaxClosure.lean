@@ -1,4 +1,4 @@
-import computability.degree_rigidity.constructibility.DomainParameterizedSyntax
+import Computability.DegreeRigidity.Constructibility.DomainParameterizedSyntax
 
 namespace OAI
 

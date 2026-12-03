@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.TopMaskApproximation
+import Analysis.LipschitzHilbert.Estimates.TopMaskApproximation
 
 namespace OAI
 

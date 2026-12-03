@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.QuotientPushout
+import AlgebraicGeometry.FormalGeometry.Completion.QuotientPushout
 
 /-! # Quotient Pushout Linear -/
 

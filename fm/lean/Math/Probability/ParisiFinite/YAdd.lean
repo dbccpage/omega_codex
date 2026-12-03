@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.BalancedConeEqForest
+import Probability.ParisiFinite.BalancedConeEqForest
 
 namespace OAI
 

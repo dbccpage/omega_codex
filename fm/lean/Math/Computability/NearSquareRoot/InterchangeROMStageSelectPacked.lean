@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMStageSelectBudget
-import computability.near_square_root.InterchangePackedRequest
+import Computability.NearSquareRoot.InterchangeROMStageSelectBudget
+import Computability.NearSquareRoot.InterchangePackedRequest
 
 /-! # The child domain of the selected address program -/
 

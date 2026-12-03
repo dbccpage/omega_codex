@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryCRTIntegrationRepresentatives
-import number_theory.ostmann.arithmetic.HistoryCRTProjection
+import NumberTheory.Ostmann.Arithmetic.HistoryCRTIntegrationRepresentatives
+import NumberTheory.Ostmann.Arithmetic.HistoryCRTProjection
 
 namespace OAI
 

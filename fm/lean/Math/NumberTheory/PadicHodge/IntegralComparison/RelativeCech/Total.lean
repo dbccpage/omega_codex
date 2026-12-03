@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.relative_cech.GlobalSections
-import algebraic_geometry.crystalline.cohomology.finite.TotalComparison
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.GlobalSections
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.TotalComparison
 
 /-! # Total -/
 

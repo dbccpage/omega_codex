@@ -1,7 +1,7 @@
-import combinatorics.crossing.AlternatingPaths
-import combinatorics.crossing.ExteriorChordMeeting
-import combinatorics.crossing.CrossingDiskIncidence
-import combinatorics.crossing.VertexEndpointPorts
+import Combinatorics.Crossing.AlternatingPaths
+import Combinatorics.Crossing.ExteriorChordMeeting
+import Combinatorics.Crossing.CrossingDiskIncidence
+import Combinatorics.Crossing.VertexEndpointPorts
 
 namespace OAI
 

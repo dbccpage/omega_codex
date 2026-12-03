@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ComplementaryKernelMap
-import algebraic_geometry.abelian_scheme.isogeny_quotient.CoprimeKernelAdjustment
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FppfPowerComplement
-import algebraic_geometry.picard.poincare_bundle.kernel.DecompositionQuotient
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ComplementaryKernelMap
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CoprimeKernelAdjustment
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FppfPowerComplement
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.DecompositionQuotient
 
 /-! # Complementary Kernel Iso -/
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.SourcePacketOwnDensity
+import Analysis.LipschitzHilbert.Packets.SourcePacketOwnDensity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.MetricDualForms
-import analysis.hodge_theory.decomposition.BilinearFormMetric
-import analysis.hodge_theory.decomposition.Form
+import Analysis.HodgeTheory.Decomposition.MetricDualForms
+import Analysis.HodgeTheory.Decomposition.BilinearFormMetric
+import Analysis.HodgeTheory.Decomposition.Form
 
 /-! # Metric Dual Basis Forms -/
 

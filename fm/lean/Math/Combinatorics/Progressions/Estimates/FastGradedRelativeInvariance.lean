@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.RealGradedFastCoefficientKernel
+import Combinatorics.Progressions.Linear.RealGradedFastCoefficientKernel
 
 namespace OAI
 

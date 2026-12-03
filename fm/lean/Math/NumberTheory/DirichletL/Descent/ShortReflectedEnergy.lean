@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.ShortCompletionEnergy
-import number_theory.dirichlet_l.reflection.CubeCompletedEnergy
+import NumberTheory.DirichletL.Descent.ShortCompletionEnergy
+import NumberTheory.DirichletL.Reflection.CubeCompletedEnergy
 
 namespace OAI
 

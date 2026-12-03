@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.TwoSupportedPair
-import algebraic_geometry.complex_multiplication.hodge_comparison.TwoFormEnergy
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.TwoSupportedPair
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.TwoFormEnergy
 
 /-! # Two Energy -/
 

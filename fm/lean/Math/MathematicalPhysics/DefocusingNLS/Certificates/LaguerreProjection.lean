@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.LaguerreIntegral
+import MathematicalPhysics.DefocusingNLS.Certificates.LaguerreIntegral
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 

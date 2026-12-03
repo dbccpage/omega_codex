@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.CovectorProduct
-import algebraic_geometry.complex_multiplication.hodge_comparison.OrthonormalKahlerForm
-import algebraic_geometry.complex_multiplication.hodge_comparison.HolomorphicChartPair
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CovectorProduct
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.OrthonormalKahlerForm
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HolomorphicChartPair
 
 /-! # Kahler Projective -/
 

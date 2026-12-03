@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.PPTComparisonAssembly
-import number_theory.totient_asymptotic.PPTCoordinateAlignment
-import number_theory.totient_asymptotic.PPTGridMargins
-import number_theory.totient_asymptotic.PPTLocalDimension
+import NumberTheory.TotientAsymptotic.PPTComparisonAssembly
+import NumberTheory.TotientAsymptotic.PPTCoordinateAlignment
+import NumberTheory.TotientAsymptotic.PPTGridMargins
+import NumberTheory.TotientAsymptotic.PPTLocalDimension
 
 namespace OAI
 

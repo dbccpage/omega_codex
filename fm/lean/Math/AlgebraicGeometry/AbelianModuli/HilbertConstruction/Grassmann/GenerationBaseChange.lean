@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.GenerationRecognition
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.IncidenceEquivalence
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.IncidenceUniversality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.GenerationRecognition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.IncidenceEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.IncidenceUniversality
 
 /-! # Generation Base Change -/
 

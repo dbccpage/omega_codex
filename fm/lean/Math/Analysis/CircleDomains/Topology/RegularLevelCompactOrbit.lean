@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.RegularLevelOpenOrbit
+import Analysis.CircleDomains.Topology.RegularLevelOpenOrbit
 import Mathlib.Topology.Connected.Clopen
 
 namespace OAI

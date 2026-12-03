@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.FlowImplicit
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.FlowImplicit
 
 namespace OAI
 

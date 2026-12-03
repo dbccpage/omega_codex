@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.VariablePoisson
+import Geometry.PrescribedPotential.VariablePoisson
 
 namespace OAI
 

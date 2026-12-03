@@ -1,6 +1,6 @@
-import representation_theory.restricted_tilting.RelativeTrace
-import representation_theory.restricted_tilting.ProjectiveFactor
-import representation_theory.restricted_tilting.ProjectiveRegular
+import RepresentationTheory.RestrictedTilting.RelativeTrace
+import RepresentationTheory.RestrictedTilting.ProjectiveFactor
+import RepresentationTheory.RestrictedTilting.ProjectiveRegular
 
 namespace OAI
 

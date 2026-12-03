@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.CompositeRationalSupply
-import number_theory.egyptian_fractions.DenseModularSupply
+import NumberTheory.EgyptianFractions.CompositeRationalSupply
+import NumberTheory.EgyptianFractions.DenseModularSupply
 
 namespace OAI
 noncomputable section

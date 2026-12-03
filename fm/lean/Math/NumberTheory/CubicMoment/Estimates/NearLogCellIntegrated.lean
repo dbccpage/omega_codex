@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CellHeightIntegral
+import NumberTheory.CubicMoment.Estimates.CellHeightIntegral
 
 namespace OAI
 

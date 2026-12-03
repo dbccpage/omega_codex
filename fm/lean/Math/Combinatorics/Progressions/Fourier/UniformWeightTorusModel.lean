@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.TriangularAffineReset
-import combinatorics.progressions.polynomial.PolynomialPatchResidualCell
+import Combinatorics.Progressions.Lattices.TriangularAffineReset
+import Combinatorics.Progressions.Polynomial.PolynomialPatchResidualCell
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.egyptian_fractions.MinorArcVaughan
-import number_theory.egyptian_fractions.ThreePrimeContinuousEnergy
-import number_theory.egyptian_fractions.ThreePrimeMangoldtIntegral
+import NumberTheory.EgyptianFractions.MinorArcVaughan
+import NumberTheory.EgyptianFractions.ThreePrimeContinuousEnergy
+import NumberTheory.EgyptianFractions.ThreePrimeMangoldtIntegral
 
 namespace OAI
 noncomputable section

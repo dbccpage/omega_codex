@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.ConePrimeLocalization
-import number_theory.pi_exponent.polynomials.Homogenization
+import NumberTheory.PiExponent.LocalAlgebra.ConePrimeLocalization
+import NumberTheory.PiExponent.Polynomials.Homogenization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.QuadrilinearLocalLinearity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.QuadrilinearLocalLinearity
 
 /-! # Quadrilinear Curry -/
 

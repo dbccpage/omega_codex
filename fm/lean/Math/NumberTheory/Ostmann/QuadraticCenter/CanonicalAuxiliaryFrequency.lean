@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.AmplifierFrequency
-import number_theory.ostmann.quadratic_center.CanonicalAuxiliaryProduct
-import number_theory.ostmann.quadratic_center.PositiveFrequencyDivisorExpansion
+import NumberTheory.Ostmann.QuadraticCenter.AmplifierFrequency
+import NumberTheory.Ostmann.QuadraticCenter.CanonicalAuxiliaryProduct
+import NumberTheory.Ostmann.QuadraticCenter.PositiveFrequencyDivisorExpansion
 
 namespace OAI
 

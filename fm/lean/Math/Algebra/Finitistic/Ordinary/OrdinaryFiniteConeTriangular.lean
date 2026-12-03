@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryFiniteConeReindex
+import Algebra.Finitistic.Ordinary.OrdinaryFiniteConeReindex
 
 namespace OAI
 noncomputable section

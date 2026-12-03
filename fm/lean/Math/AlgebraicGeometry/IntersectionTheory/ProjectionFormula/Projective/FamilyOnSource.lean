@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.FamilySupport
-import algebraic_geometry.intersection_theory.projection_formula.cone.MovingPosition
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.FamilySupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Cone.MovingPosition
 
 /-! # Family On Source -/
 

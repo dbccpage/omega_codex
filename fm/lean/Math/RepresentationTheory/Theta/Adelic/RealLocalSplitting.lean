@@ -1,11 +1,11 @@
-import representation_theory.theta.adelic.IntrinsicSplittingAssembly
-import representation_theory.theta.adelic.IntrinsicOpenCell
-import representation_theory.theta.adelic.RealFirstFactorScalar
-import representation_theory.theta.adelic.RealSecondFactorScalar
-import representation_theory.theta.adelic.RealFieldCoordinates
-import representation_theory.theta.adelic.RealNormWeilData
-import representation_theory.theta.adelic.IntrinsicRealLeftFactor
-import representation_theory.theta.adelic.IntrinsicRealRightFactor
+import RepresentationTheory.Theta.Adelic.IntrinsicSplittingAssembly
+import RepresentationTheory.Theta.Adelic.IntrinsicOpenCell
+import RepresentationTheory.Theta.Adelic.RealFirstFactorScalar
+import RepresentationTheory.Theta.Adelic.RealSecondFactorScalar
+import RepresentationTheory.Theta.Adelic.RealFieldCoordinates
+import RepresentationTheory.Theta.Adelic.RealNormWeilData
+import RepresentationTheory.Theta.Adelic.IntrinsicRealLeftFactor
+import RepresentationTheory.Theta.Adelic.IntrinsicRealRightFactor
 
 /-! # Real Local Splitting -/
 

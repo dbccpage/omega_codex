@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.Extend
-import topology.artin_groups.harmonic.FusionColorRegion
+import Topology.ArtinGroups.Harmonic.Extend
+import Topology.ArtinGroups.Harmonic.FusionColorRegion
 
 namespace OAI
 

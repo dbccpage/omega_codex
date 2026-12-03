@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireRowCredit
-import hierarchy.ProtocolRAMFinalInstalledWidths
-import hierarchy.ProtocolRAMCalendarCommitLayout
+import Hierarchy.TaggedWireRowCredit
+import Hierarchy.ProtocolRAMFinalInstalledWidths
+import Hierarchy.ProtocolRAMCalendarCommitLayout
 
 namespace OAI
 /-! # Original row decomposition of both archives of paid installation widths -/

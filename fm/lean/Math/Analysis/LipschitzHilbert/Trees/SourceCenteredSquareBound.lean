@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourcePhysicalReferenceSquare
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalReferenceSquare
 
 namespace OAI
 

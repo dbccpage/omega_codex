@@ -1,5 +1,5 @@
-import hierarchy.DescentOperandVectorArena
-import hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentOperandVectorArena
+import Hierarchy.DescentPrivateNativePhase
 
 namespace OAI
 /-! # One fixed native ordinary suffix for all seven retained operand fields -/

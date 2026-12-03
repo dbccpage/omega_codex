@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryArgumentWidths
-import hierarchy.DescentDatedPrimitiveExtent
+import Hierarchy.DescentOrdinaryArgumentWidths
+import Hierarchy.DescentDatedPrimitiveExtent
 
 namespace OAI
 /-! Fit the true old donor chips, printed labels and published origins at the actual funded ordinary pitches. -/

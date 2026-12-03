@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.etale_zero.ResolutionSections
-import number_theory.padic_hodge.integral_comparison.bounded.ChartEvaluationCoordinates
-import number_theory.padic_hodge.integral_comparison.etale_zero.OpenSections
+import NumberTheory.PadicHodge.IntegralComparison.EtaleZero.ResolutionSections
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.ChartEvaluationCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.EtaleZero.OpenSections
 
 /-! # Open Evaluation -/
 

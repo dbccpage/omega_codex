@@ -3,8 +3,8 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebraic_topology.sheaf.OpenRestriction
-import algebra.homology.LiftToInjective
+import AlgebraicTopology.Sheaf.OpenRestriction
+import Algebra.Homology.LiftToInjective
 import Mathlib.CategoryTheory.Abelian.Injective.Resolution
 import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.EnoughInjectives
 

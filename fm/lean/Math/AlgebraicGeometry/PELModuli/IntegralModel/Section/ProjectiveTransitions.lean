@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.section.HyperplaneCoordinates
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.HyperplaneCoordinates
 
 /-! # Projective Transitions -/
 

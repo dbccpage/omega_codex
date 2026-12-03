@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.PositiveZero
+import Analysis.LienardCycles.PositiveZero
 
 namespace OAI
 

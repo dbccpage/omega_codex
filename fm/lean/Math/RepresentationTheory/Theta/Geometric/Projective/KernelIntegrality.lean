@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.projective.RationalKernel
-import algebraic_geometry.hodge_conjecture.cm_extraction.IntegralCoordinates
+import RepresentationTheory.Theta.Geometric.Projective.RationalKernel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IntegralCoordinates
 
 /-! # Kernel Integrality -/
 

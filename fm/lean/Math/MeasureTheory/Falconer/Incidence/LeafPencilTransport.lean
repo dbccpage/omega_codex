@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.LeafCenterIncidence
-import measure_theory.falconer.recursion.ProfileEndpointBound
+import MeasureTheory.Falconer.Incidence.LeafCenterIncidence
+import MeasureTheory.Falconer.Recursion.ProfileEndpointBound
 
 namespace OAI
 

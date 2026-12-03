@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.LocalizedSquareMass
+import Analysis.CircleDomains.Probability.LocalizedSquareMass
 
 namespace OAI
 

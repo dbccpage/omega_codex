@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.growth.HomogeneousGeometry
-import probability.critical_percolation.growth.HomogeneousGrowth
-import probability.critical_percolation.growth.HomogeneousPolynomialSpace
-import probability.critical_percolation.harmonic.GramGrowthScales
+import Probability.CriticalPercolation.Growth.HomogeneousGeometry
+import Probability.CriticalPercolation.Growth.HomogeneousGrowth
+import Probability.CriticalPercolation.Growth.HomogeneousPolynomialSpace
+import Probability.CriticalPercolation.Harmonic.GramGrowthScales
 
 namespace OAI
 

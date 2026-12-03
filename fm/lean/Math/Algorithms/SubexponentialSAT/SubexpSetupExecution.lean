@@ -1,11 +1,11 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpSetupControl
-import algorithms.subexponential_sat.SubexpSetupCounters
-import algorithms.subexponential_sat.SubexpSetupInvariant
-import algorithms.subexponential_sat.SubexpSetupPhaseArithmetic
-import algorithms.subexponential_sat.SubexpSetupPhaseBlock
-import algorithms.subexponential_sat.SubexpSetupPhaseTail
-import algorithms.subexponential_sat.SubexpSetupPhaseTable
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpSetupControl
+import Algorithms.SubexponentialSAT.SubexpSetupCounters
+import Algorithms.SubexponentialSAT.SubexpSetupInvariant
+import Algorithms.SubexponentialSAT.SubexpSetupPhaseArithmetic
+import Algorithms.SubexponentialSAT.SubexpSetupPhaseBlock
+import Algorithms.SubexponentialSAT.SubexpSetupPhaseTail
+import Algorithms.SubexponentialSAT.SubexpSetupPhaseTable
 
 namespace OAI.Algorithms
 

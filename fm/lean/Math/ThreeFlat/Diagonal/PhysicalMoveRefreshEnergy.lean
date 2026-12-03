@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalStageBinary
-import three_flat.diagonal.PhysicalStateEnergy
+import ThreeFlat.Diagonal.PhysicalStageBinary
+import ThreeFlat.Diagonal.PhysicalStateEnergy
 
 namespace OAI
 /-! # The fixed-table energy bound on the actual refreshed physical state -/

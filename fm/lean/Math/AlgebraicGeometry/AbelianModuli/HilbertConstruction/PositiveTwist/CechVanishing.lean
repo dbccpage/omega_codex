@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.positive_twist.CechComplexIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.CechExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.HeadCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PositiveTwist.CechComplexIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.CechExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.HeadCohomology
 
 /-! # Cech Vanishing -/
 

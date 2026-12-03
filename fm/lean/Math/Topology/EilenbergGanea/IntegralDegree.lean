@@ -1,4 +1,4 @@
-import topology.eilenberg_ganea.UnitaryWords
+import Topology.EilenbergGanea.UnitaryWords
 import Mathlib.Analysis.Calculus.DifferentialForm.Basic
 import Mathlib.MeasureTheory.Integral.DivergenceTheorem
 import Mathlib.Analysis.BoxIntegral.DivergenceTheorem

@@ -1,14 +1,14 @@
 import Mathlib
-import combinatorics.k_median.amplification.PoweringMoment
-import combinatorics.k_median.expanders.GraphRelabel
-import combinatorics.k_median.hardness.Analysis
-import combinatorics.k_median.hardness.ProjectionReduction
-import combinatorics.k_median.hardness.Threads
-import combinatorics.k_median.machines.AdviceInstances
-import combinatorics.k_median.machines.TablePromises
-import combinatorics.k_median.pcp.UniformProjection
-import combinatorics.k_median.projection.Contraction
-import combinatorics.k_median.projection.IncidenceExpansion
+import Combinatorics.KMedian.Amplification.PoweringMoment
+import Combinatorics.KMedian.Expanders.GraphRelabel
+import Combinatorics.KMedian.Hardness.Analysis
+import Combinatorics.KMedian.Hardness.ProjectionReduction
+import Combinatorics.KMedian.Hardness.Threads
+import Combinatorics.KMedian.Machines.AdviceInstances
+import Combinatorics.KMedian.Machines.TablePromises
+import Combinatorics.KMedian.PCP.UniformProjection
+import Combinatorics.KMedian.Projection.Contraction
+import Combinatorics.KMedian.Projection.IncidenceExpansion
 
 namespace OAI
 

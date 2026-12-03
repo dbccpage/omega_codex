@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPreflightMaskRoom
-import hierarchy.DescentTerminalPlacedSocketMask
+import Hierarchy.DescentTerminalPreflightMaskRoom
+import Hierarchy.DescentTerminalPlacedSocketMask
 
 namespace OAI
 /-! # All measured primitive fields survive the intervening book and width programs -/

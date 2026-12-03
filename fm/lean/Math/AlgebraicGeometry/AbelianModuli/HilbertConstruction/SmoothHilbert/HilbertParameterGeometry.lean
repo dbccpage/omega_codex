@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth_hilbert.QuasiProjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.QuasiProjectiveParameterCuts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SmoothHilbert.QuasiProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.QuasiProjectiveParameterCuts
 
 /-! # Hilbert Parameter Geometry -/
 

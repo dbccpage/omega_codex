@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.LocalPowerSections
-import algebraic_geometry.sheaf_cohomology.projective.PositivePowerChartGenerator
+import AlgebraicGeometry.SheafCohomology.Projective.LocalPowerSections
+import AlgebraicGeometry.SheafCohomology.Projective.PositivePowerChartGenerator
 
 /-! # Distinguished Chart Cancellation -/
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.PairShrinkJobHistogram
+import Computability.VPVNP.PairShrinkJobHistogram
 
 /-! # Histogram counts of a complete shrinking resident occurrence -/
 

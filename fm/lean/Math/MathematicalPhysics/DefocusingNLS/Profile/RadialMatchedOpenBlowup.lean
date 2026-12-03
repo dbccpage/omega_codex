@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.nonlinear.PhysicalCoordinateOpen
-import mathematical_physics.defocusing_nls.nonlinear.PhysicalCutoffBlowup
-import mathematical_physics.defocusing_nls.profile.RadialMatchedCoordinateStableOrbit
-import mathematical_physics.defocusing_nls.profile.RadialMatchedBlowup
+import MathematicalPhysics.DefocusingNLS.Nonlinear.PhysicalCoordinateOpen
+import MathematicalPhysics.DefocusingNLS.Nonlinear.PhysicalCutoffBlowup
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedCoordinateStableOrbit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedBlowup
 
 namespace OAI
 

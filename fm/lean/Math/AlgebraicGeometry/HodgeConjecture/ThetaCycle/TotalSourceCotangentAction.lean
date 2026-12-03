@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteApproximationFrameAction
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallProjectiveCotangent
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteApproximationFrameAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallProjectiveCotangent
 
 /-! # Total Source Cotangent Action -/
 

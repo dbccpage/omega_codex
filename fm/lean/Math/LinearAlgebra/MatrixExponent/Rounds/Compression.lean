@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.rounds.Installation
-import linear_algebra.matrix_exponent.shaving.Stages
+import LinearAlgebra.MatrixExponent.Rounds.Installation
+import LinearAlgebra.MatrixExponent.Shaving.Stages
 
 /-!
 # A stage with arbitrary fixed polynomial label lengths

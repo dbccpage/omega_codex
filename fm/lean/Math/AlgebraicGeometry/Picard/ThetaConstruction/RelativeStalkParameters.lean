@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.RelativeFiberTriviality
-import representation_theory.theta.geometric.SpecClosedPoint
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeFiberTriviality
+import RepresentationTheory.Theta.Geometric.SpecClosedPoint
 
 /-! # Relative Stalk Parameters -/
 

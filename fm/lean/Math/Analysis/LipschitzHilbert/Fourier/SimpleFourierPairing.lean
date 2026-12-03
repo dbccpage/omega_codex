@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.FiniteInterpolation
-import analysis.lipschitz_hilbert.phase.ImprovedFourthMoment
+import Analysis.LipschitzHilbert.Phase.FiniteInterpolation
+import Analysis.LipschitzHilbert.Phase.ImprovedFourthMoment
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 namespace OAI

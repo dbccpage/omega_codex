@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeGroupTailCommonScale
+import NumberTheory.CubicMoment.Estimates.PrimeGroupTailCommonScale
 
 namespace OAI
 

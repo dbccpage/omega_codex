@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalPreflightBill
-import hierarchy.DescentTerminalPrimitiveAny
-import hierarchy.DescentTerminalPreflightPriorRun
-import hierarchy.DescentTerminalPreflightHigh
+import Hierarchy.DescentTerminalPreflightBill
+import Hierarchy.DescentTerminalPrimitiveAny
+import Hierarchy.DescentTerminalPreflightPriorRun
+import Hierarchy.DescentTerminalPreflightHigh
 
 namespace OAI
 /-! # Fixed preprocessing execution and its attained terminal memory -/

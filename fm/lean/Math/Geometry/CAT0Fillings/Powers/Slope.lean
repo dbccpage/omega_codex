@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.powers.Truncated
+import Geometry.CAT0Fillings.Powers.Truncated
 
 namespace OAI
 

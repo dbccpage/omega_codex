@@ -1,4 +1,4 @@
-import number_theory.power_free.DeformedRoots
+import NumberTheory.PowerFree.DeformedRoots
 
 namespace OAI
 

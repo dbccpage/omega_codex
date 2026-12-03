@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.local_algebra.IdealSectionRestriction
+import NumberTheory.PiExponent.LocalAlgebra.IdealSectionRestriction
 
 namespace OAI
 

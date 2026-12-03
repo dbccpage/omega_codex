@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMOuterGeometry
-import computability.near_square_root.InterchangeROMOuterSequence
-import computability.near_square_root.InterchangeROMStarsStage
+import Computability.NearSquareRoot.InterchangeROMOuterGeometry
+import Computability.NearSquareRoot.InterchangeROMOuterSequence
+import Computability.NearSquareRoot.InterchangeROMStarsStage
 
 /-!
 # Native command for banking, the cubic main swap, and the outer reserve swaps

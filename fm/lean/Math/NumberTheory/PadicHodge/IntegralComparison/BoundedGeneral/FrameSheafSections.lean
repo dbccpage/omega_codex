@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_general.FrameSectionMap
-import number_theory.padic_hodge.integral_comparison.bounded_general.FrameSheafMap
-import number_theory.padic_hodge.integral_comparison.bounded_frame.DeRhamSections
+import NumberTheory.PadicHodge.IntegralComparison.BoundedGeneral.FrameSectionMap
+import NumberTheory.PadicHodge.IntegralComparison.BoundedGeneral.FrameSheafMap
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.DeRhamSections
 
 /-! # Frame Sheaf Sections -/
 

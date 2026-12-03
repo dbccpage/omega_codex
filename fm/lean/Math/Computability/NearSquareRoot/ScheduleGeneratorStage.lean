@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleGeneratorArity
+import Computability.NearSquareRoot.ScheduleGeneratorArity
 
 /-! # Simultaneous effective tests for the paper's two call-count bounds -/
 

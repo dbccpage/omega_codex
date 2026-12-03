@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.PeriodicMildPeriodicData
-import mathematical_physics.navier_stokes.velocity_detection.PeriodicTime
+import MathematicalPhysics.NavierStokes.VelocityDetection.PeriodicMildPeriodicData
+import MathematicalPhysics.NavierStokes.VelocityDetection.PeriodicTime
 
 namespace OAI
 

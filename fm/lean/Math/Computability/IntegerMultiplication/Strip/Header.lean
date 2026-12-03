@@ -1,5 +1,5 @@
-import computability.integer_multiplication.strip.Room
-import computability.integer_multiplication.code.Loop
+import Computability.IntegerMultiplication.Strip.Room
+import Computability.IntegerMultiplication.Code.Loop
 
 namespace OAI
 namespace Computability

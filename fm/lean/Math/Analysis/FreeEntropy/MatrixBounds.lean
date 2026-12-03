@@ -1,4 +1,4 @@
-import analysis.free_entropy.MatrixPolynomial
+import Analysis.FreeEntropy.MatrixPolynomial
 
 namespace OAI
 

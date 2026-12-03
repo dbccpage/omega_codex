@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.ParameterKernels
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.ParameterKernelPullback
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.ParameterKernels
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.ParameterKernelPullback
 
 /-! # Universal Parameter Kernels -/
 

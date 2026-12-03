@@ -1,4 +1,4 @@
-import combinatorics.crossing.PolygonalExterior
+import Combinatorics.Crossing.PolygonalExterior
 
 namespace OAI
 

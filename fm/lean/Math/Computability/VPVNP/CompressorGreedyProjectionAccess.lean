@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsShrinkGreedy
-import computability.vpvnp.CompressorLogAccess
+import Computability.VPVNP.CompressorRecordsShrinkGreedy
+import Computability.VPVNP.CompressorLogAccess
 
 /-! # Memory used to prepare the shrinking tag operands
 

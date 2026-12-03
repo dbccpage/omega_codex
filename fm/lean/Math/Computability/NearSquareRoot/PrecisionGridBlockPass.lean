@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionBlockPhaseRank
-import computability.near_square_root.PrecisionGridAddressLookup
-import computability.near_square_root.PrecisionTensorPass
+import Computability.NearSquareRoot.PrecisionBlockPhaseRank
+import Computability.NearSquareRoot.PrecisionGridAddressLookup
+import Computability.NearSquareRoot.PrecisionTensorPass
 
 /-! # The tensor phase pass in the physical order of synchronized blocks -/
 

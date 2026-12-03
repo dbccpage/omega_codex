@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.ColouredPath
-import combinatorics.ramsey.cycle_clique.construction.DeletedComponent
+import Combinatorics.Ramsey.CycleClique.Construction.ColouredPath
+import Combinatorics.Ramsey.CycleClique.Construction.DeletedComponent
 
 namespace OAI
 

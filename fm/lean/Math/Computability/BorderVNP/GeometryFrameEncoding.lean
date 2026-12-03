@@ -1,4 +1,4 @@
-import computability.vpvnp.VerifierMachineNetwork
+import Computability.VPVNP.VerifierMachineNetwork
 
 /-! # A single shared Boolean gate table for a geometry frame
 

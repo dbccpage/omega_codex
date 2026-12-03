@@ -1,8 +1,8 @@
-import analysis.mutually_unbiased.gram_entries.Block3Data
-import analysis.mutually_unbiased.gram_functions.Block3
-import analysis.mutually_unbiased.gram_rows.Block86
-import analysis.mutually_unbiased.gram_rows.Block87
-import analysis.mutually_unbiased.gram_rows.Block88
+import Analysis.MutuallyUnbiased.GramEntries.Block3Data
+import Analysis.MutuallyUnbiased.GramFunctions.Block3
+import Analysis.MutuallyUnbiased.GramRows.Block86
+import Analysis.MutuallyUnbiased.GramRows.Block87
+import Analysis.MutuallyUnbiased.GramRows.Block88
 
 namespace OAI
 

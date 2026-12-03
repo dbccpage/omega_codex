@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkGridInitial
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListSpatialPackage
-import mathematical_physics.continuum_coulomb.quantum.QuantumRoutingInputActual
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkGridInitial
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListSpatialPackage
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRoutingInputActual
 
 namespace OAI
 

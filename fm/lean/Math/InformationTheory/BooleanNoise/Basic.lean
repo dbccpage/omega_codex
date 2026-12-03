@@ -1,5 +1,5 @@
-import information_theory.boolean_noise.Model
-import combinatorics.gotsman_linial.Statement
+import InformationTheory.BooleanNoise.Model
+import Combinatorics.GotsmanLinial.Statement
 import Mathlib.Analysis.SpecialFunctions.Artanh
 
 namespace OAI

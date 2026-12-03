@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big_polynomial.FrobeniusCoordinates
-import algebraic_geometry.crystalline.cohomology.big_polynomial.IntrinsicFormEvaluation
+import AlgebraicGeometry.Crystalline.Cohomology.BigPolynomial.FrobeniusCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.BigPolynomial.IntrinsicFormEvaluation
 
 /-! # Frobenius Intrinsic Square -/
 

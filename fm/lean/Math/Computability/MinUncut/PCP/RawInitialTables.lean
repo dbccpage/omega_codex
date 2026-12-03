@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.machines.Relations
-import computability.min_uncut.machines.AlphabetRetraction
-import computability.min_uncut.encoding.BinaryCoordinates
+import Computability.MinUncut.Machines.Relations
+import Computability.MinUncut.Machines.AlphabetRetraction
+import Computability.MinUncut.Encoding.BinaryCoordinates
 
 namespace OAI
 

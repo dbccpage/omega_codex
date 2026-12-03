@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.CycleTransform
+import Analysis.LienardCycles.CycleTransform
 
 namespace OAI
 

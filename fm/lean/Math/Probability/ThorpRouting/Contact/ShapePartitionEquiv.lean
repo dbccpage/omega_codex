@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.contact.ModifiedReverseEquiv
+import Probability.ThorpRouting.Contact.ModifiedReverseEquiv
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.IntrinsicFrobeniusPolynomialHeight
-import algebraic_geometry.formal_geometry.completion.PolynomialHeightSpectrum
+import AlgebraicGeometry.FormalGeometry.Completion.IntrinsicFrobeniusPolynomialHeight
+import AlgebraicGeometry.FormalGeometry.Completion.PolynomialHeightSpectrum
 
 /-! # Intrinsic Regular Spectrum -/
 

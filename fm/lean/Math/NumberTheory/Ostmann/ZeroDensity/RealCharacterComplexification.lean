@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.PublishedRealZeros
-import number_theory.ostmann.characters.CharacterFaithfulEnumeration
+import NumberTheory.Ostmann.ZeroDensity.PublishedRealZeros
+import NumberTheory.Ostmann.Characters.CharacterFaithfulEnumeration
 
 namespace OAI
 

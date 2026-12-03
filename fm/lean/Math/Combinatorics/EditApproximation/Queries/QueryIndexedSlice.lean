@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryIndexedLeaf
-import combinatorics.edit_approximation.refinement.PhysicalLeaves
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryIndexedLeaf
+import Combinatorics.EditApproximation.Refinement.PhysicalLeaves
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

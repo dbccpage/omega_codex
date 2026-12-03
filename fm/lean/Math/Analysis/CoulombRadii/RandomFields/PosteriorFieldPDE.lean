@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.PhysicalPosteriorInverse
+import Analysis.CoulombRadii.RandomFields.PhysicalPosteriorInverse
 
 namespace OAI
 

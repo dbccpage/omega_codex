@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.linear.CoordinateIdeals
-import algebraic_geometry.abelian_moduli.hilbert_construction.SaturatedFlatIdeals
-import algebraic_geometry.abelian_moduli.hilbert_construction.configuration.FrameRankInvariance
-import algebraic_geometry.hilbert_scheme.presentations.uniform.FamilyCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Linear.CoordinateIdeals
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SaturatedFlatIdeals
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Configuration.FrameRankInvariance
+import AlgebraicGeometry.HilbertScheme.Presentations.Uniform.FamilyCoordinates
 
 /-! # Saturated Coordinate Change -/
 

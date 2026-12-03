@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.SurjectiveModuleSupport
+import AlgebraicGeometry.CycleClass.Thom.SurjectiveModuleSupport
 import Mathlib.RingTheory.Regular.RegularSequence
 import Mathlib.RingTheory.LocalRing.Quotient
 

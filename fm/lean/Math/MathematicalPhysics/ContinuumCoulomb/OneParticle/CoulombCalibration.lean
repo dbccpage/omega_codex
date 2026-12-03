@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedCoulombGap
-import mathematical_physics.continuum_coulomb.one_particle.PlanarUniformCalibration
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedCoulombGap
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarUniformCalibration
 
 namespace OAI
 

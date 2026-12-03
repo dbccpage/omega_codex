@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.CommonPositivePartitionRefinement
-import combinatorics.progressions.estimates.ControlledAdaptedRebase
-import combinatorics.progressions.nilpotent.CommonVariableDimensionNiltests
+import Combinatorics.Progressions.Estimates.CommonPositivePartitionRefinement
+import Combinatorics.Progressions.Estimates.ControlledAdaptedRebase
+import Combinatorics.Progressions.Nilpotent.CommonVariableDimensionNiltests
 
 namespace OAI
 

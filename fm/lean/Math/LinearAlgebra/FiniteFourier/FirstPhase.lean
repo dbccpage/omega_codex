@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.ForceLift
-import linear_algebra.finite_fourier.LongMove
+import LinearAlgebra.FiniteFourier.ForceLift
+import LinearAlgebra.FiniteFourier.LongMove
 
 /-! # The first force of an exact two-phase weighted swap
 

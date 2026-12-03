@@ -1,6 +1,6 @@
-import measure_theory.falconer.recursion.ParentBinSelection
-import measure_theory.falconer.geometry.CellwiseDistanceForm
-import measure_theory.falconer.radial.RadialDistanceError
+import MeasureTheory.Falconer.Recursion.ParentBinSelection
+import MeasureTheory.Falconer.Geometry.CellwiseDistanceForm
+import MeasureTheory.Falconer.Radial.RadialDistanceError
 
 namespace OAI
 

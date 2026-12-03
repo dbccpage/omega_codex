@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReferenceDatum
-import algebraic_geometry.complex_multiplication.cm.TraceForm
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReferenceDatum
+import AlgebraicGeometry.ComplexMultiplication.CM.TraceForm
 
 /-! # Integral Trace -/
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbeLocalFlattening
-import hierarchy.ProbeBalls
+import Hierarchy.ProbeLocalFlattening
+import Hierarchy.ProbeBalls
 
 namespace OAI
 /-! # The actual column, catalyst and horizontal wires of a local price test -/

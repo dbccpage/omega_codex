@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.AngularBoundaryDistance
+import Analysis.LipschitzHilbert.Phase.AngularBoundaryDistance
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 
 namespace OAI

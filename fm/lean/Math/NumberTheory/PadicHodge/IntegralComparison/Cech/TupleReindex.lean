@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cech.TupleRestrictionFunctor
-import algebraic_geometry.crystalline.cohomology.cech.BaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Cech.TupleRestrictionFunctor
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.BaseChange
 
 /-! # Tuple Reindex -/
 

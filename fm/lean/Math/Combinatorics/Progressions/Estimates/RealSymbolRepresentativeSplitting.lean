@@ -1,7 +1,7 @@
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.LinearAlgebra.Quotient.Basic
-import combinatorics.progressions.linear.DualAdjointFiltration
-import combinatorics.progressions.polynomial.RealGradedSymbolPolynomial
+import Combinatorics.Progressions.Linear.DualAdjointFiltration
+import Combinatorics.Progressions.Polynomial.RealGradedSymbolPolynomial
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalStableSortRAM
-import hierarchy.ProtocolRAMBinarySpan
+import Hierarchy.DescentTerminalStableSortRAM
+import Hierarchy.ProtocolRAMBinarySpan
 
 namespace OAI
 /-! # The retained RAM frame and output range of the native relative-slot scan -/

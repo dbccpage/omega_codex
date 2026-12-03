@@ -1,5 +1,5 @@
-import analysis.pureness.tensor.SpatialTensorContinuousLegs
-import analysis.pureness.group_algebra.ReducedGroupCStarAlgebra
+import Analysis.Pureness.Tensor.SpatialTensorContinuousLegs
+import Analysis.Pureness.GroupAlgebra.ReducedGroupCStarAlgebra
 
 namespace OAI
 noncomputable section

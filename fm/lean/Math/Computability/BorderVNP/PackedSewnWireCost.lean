@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSewnWireImage
-import computability.border_vnp.PackedFrozenLayerCost
+import Computability.BorderVNP.PackedSewnWireImage
+import Computability.BorderVNP.PackedFrozenLayerCost
 
 /-! # Retained-wire fragment cost on the sparse pre-sewing and final rectangles -/
 

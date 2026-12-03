@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.SheafTensorUnit
-import algebraic_geometry.divisor_class.chern.FramesFrame
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SheafTensorUnit
+import AlgebraicGeometry.DivisorClass.Chern.FramesFrame
 
 /-! # Sheaf Tensor Frames -/
 

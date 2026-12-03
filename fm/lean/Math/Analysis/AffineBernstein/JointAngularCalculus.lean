@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.TubeInvariantSmooth
-import analysis.affine_bernstein.BilinearNewton
-import analysis.affine_bernstein.TensorFlux
+import Analysis.AffineBernstein.TubeInvariantSmooth
+import Analysis.AffineBernstein.BilinearNewton
+import Analysis.AffineBernstein.TensorFlux
 
 namespace OAI
 

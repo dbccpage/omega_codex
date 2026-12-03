@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecCNFWidthLoad
-import algorithms.subexponential_sat.ExecCNFTupleInitialize
-import algorithms.subexponential_sat.CandidatePrepareProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecCNFWidthLoad
+import Algorithms.SubexponentialSAT.ExecCNFTupleInitialize
+import Algorithms.SubexponentialSAT.CandidatePrepareProgram
 
 namespace OAI.Algorithms
 

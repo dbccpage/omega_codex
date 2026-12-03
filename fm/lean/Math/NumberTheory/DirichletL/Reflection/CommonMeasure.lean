@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.WeightedMeasurable
+import NumberTheory.DirichletL.Reflection.WeightedMeasurable
 
 namespace OAI
 

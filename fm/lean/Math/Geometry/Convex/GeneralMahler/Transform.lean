@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Cone
+import Geometry.Convex.GeneralMahler.Cone
 
 namespace OAI
 /-! Linear transformations in the paper's Cone reduction lemma. -/

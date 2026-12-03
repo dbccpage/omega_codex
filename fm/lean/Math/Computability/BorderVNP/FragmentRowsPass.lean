@@ -1,4 +1,4 @@
-import computability.border_vnp.FragmentRowsState
+import Computability.BorderVNP.FragmentRowsState
 
 /-! # Iterating one stable pass of the native sparse fragment row writer -/
 

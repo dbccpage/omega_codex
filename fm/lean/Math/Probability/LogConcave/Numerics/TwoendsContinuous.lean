@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.numerics.OrdinaryDerivativeWeight
+import Probability.LogConcave.Numerics.OrdinaryDerivativeWeight
 
 namespace OAI
 

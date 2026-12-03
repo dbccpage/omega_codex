@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTTypicalFactors
+import NumberTheory.TwoPointCorrelations.MRTTypicalFactors
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 namespace OAI

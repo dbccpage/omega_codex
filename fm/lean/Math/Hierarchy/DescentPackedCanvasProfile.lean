@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedCanvasValues
-import hierarchy.DescentPaddedProfile
-import hierarchy.DescentIssuedResidentReset
+import Hierarchy.DescentPackedCanvasValues
+import Hierarchy.DescentPaddedProfile
+import Hierarchy.DescentIssuedResidentReset
 
 namespace OAI
 /-! # Padded measured graph and the actual sorted physical port tape -/

@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.homology.SymmetricH1
-import group_theory.simple_amenable.homology.FiniteGroupHomology
+import GroupTheory.SimpleAmenable.Homology.SymmetricH1
+import GroupTheory.SimpleAmenable.Homology.FiniteGroupHomology
 
 namespace OAI
 

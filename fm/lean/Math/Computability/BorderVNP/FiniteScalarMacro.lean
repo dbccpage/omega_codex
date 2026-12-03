@@ -1,6 +1,6 @@
-import computability.border_vnp.FinitePrivateReturnTape
-import computability.border_vnp.FiniteCellPower
-import computability.border_vnp.TeamSitePrivate
+import Computability.BorderVNP.FinitePrivateReturnTape
+import Computability.BorderVNP.FiniteCellPower
+import Computability.BorderVNP.TeamSitePrivate
 
 /-! # Native field output from binary multiplicity reports
 

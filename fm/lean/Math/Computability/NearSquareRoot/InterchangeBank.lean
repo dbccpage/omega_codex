@@ -1,6 +1,6 @@
-import computability.integer_multiplication.strip.Narrow
-import computability.near_square_root.InterchangeCalls
-import computability.near_square_root.InterchangeTable
+import Computability.IntegerMultiplication.Strip.Narrow
+import Computability.NearSquareRoot.InterchangeCalls
+import Computability.NearSquareRoot.InterchangeTable
 
 /-!
 # Fixed finite banks of routed rows

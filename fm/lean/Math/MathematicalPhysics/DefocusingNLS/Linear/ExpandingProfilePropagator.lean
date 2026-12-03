@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingFiniteSlab
-import mathematical_physics.defocusing_nls.linear.ExpandingDuhamelLinear
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingFiniteSlab
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingDuhamelLinear
 
 namespace OAI
 

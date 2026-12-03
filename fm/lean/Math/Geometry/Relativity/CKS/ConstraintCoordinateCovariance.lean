@@ -1,5 +1,5 @@
-import geometry.relativity.cks.LocalConstraints
-import geometry.relativity.cks.ConstraintLocalInverse
+import Geometry.Relativity.CKS.LocalConstraints
+import Geometry.Relativity.CKS.ConstraintLocalInverse
 
 namespace OAI
 

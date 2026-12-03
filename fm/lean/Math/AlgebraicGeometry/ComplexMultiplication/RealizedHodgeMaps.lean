@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.cm.KnownRealization
-import algebraic_geometry.complex_multiplication.KnownAlgebraicity
-import algebraic_geometry.complex_multiplication.hodge.Transport
+import AlgebraicGeometry.ComplexMultiplication.CM.KnownRealization
+import AlgebraicGeometry.ComplexMultiplication.KnownAlgebraicity
+import AlgebraicGeometry.ComplexMultiplication.Hodge.Transport
 
 /-! # Realized Hodge Maps -/
 

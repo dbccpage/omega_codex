@@ -1,6 +1,6 @@
-import computability.vpvnp.HardnessModel
-import computability.vpvnp.HardnessDegrees
-import computability.vpvnp.ParseEventWeightedCNF
+import Computability.VPVNP.HardnessModel
+import Computability.VPVNP.HardnessDegrees
+import Computability.VPVNP.ParseEventWeightedCNF
 
 /-!
 # A weighted CNF representation for every VP family

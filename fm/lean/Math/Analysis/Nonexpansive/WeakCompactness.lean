@@ -1,4 +1,4 @@
-import analysis.nonexpansive.Basic
+import Analysis.Nonexpansive.Basic
 import Mathlib.Analysis.Normed.Module.WeakDual
 import Mathlib.Analysis.Normed.Module.Convex
 

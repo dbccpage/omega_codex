@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.TopHomologyKernel
+import GroupTheory.PolycyclicRecognition.Finiteness.TopHomologyKernel
 
 namespace OAI
 

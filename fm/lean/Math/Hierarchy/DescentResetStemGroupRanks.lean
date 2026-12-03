@@ -1,4 +1,4 @@
-import hierarchy.DescentResetStemGroupPlane
+import Hierarchy.DescentResetStemGroupPlane
 
 namespace OAI
 /-! # Native one-copy ranking of the old group digit for every remixed donor -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.DeRhamGlobalId
-import number_theory.padic_hodge.period_invariants.SemilinearComplexMap
+import AlgebraicGeometry.Crystalline.Cohomology.DeRhamGlobalId
+import NumberTheory.PadicHodge.PeriodInvariants.SemilinearComplexMap
 
 /-! # De Rham Semilinear A -/
 

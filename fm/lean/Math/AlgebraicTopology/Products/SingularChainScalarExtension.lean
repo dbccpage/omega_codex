@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.RationalSingularChains
-import algebraic_topology.cohomology.singular.EvaluationNaturality
-import algebraic_topology.products.IntegralScalarUnit
+import AlgebraicGeometry.CycleClass.Geometric.RationalSingularChains
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
+import AlgebraicTopology.Products.IntegralScalarUnit
 
 /-! # Singular Chain Scalar Extension -/
 

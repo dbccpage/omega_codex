@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.Open
-import arithmetic_geometry.models.spreading_out.GeometricDescent
+import ArithmeticGeometry.Models.Open
+import ArithmeticGeometry.Models.SpreadingOut.GeometricDescent
 
 /-! # Finite Open Descent -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.finite_torsor.SectionToGlued
-import algebraic_geometry.formal_geometry.completion.affine.BaseCoverFunctoriality
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.SectionToGlued
+import AlgebraicGeometry.FormalGeometry.Completion.Affine.BaseCoverFunctoriality
 
 /-! # Glued Naturality -/
 

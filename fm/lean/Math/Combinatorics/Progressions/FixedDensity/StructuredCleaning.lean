@@ -1,5 +1,5 @@
-import combinatorics.progressions.fixed_density.OrderedCounting
-import combinatorics.progressions.fixed_density.OrderedRemoval
+import Combinatorics.Progressions.FixedDensity.OrderedCounting
+import Combinatorics.Progressions.FixedDensity.OrderedRemoval
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.SharedBudget
+import Analysis.VlasovMaxwell.Population.SharedBudget
 
 namespace OAI
 

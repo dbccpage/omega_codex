@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.ZeroReflection
+import NumberTheory.PrimePackets.ZeroReflection
 
 namespace OAI
 

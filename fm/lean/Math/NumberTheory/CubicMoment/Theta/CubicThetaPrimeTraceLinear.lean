@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeTraceFiniteEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeTraceFiniteEnergy
 
 namespace OAI
 

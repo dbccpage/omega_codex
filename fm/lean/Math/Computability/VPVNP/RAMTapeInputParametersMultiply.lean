@@ -1,4 +1,4 @@
-import computability.vpvnp.TallyStacks
+import Computability.VPVNP.TallyStacks
 import Mathlib.Tactic.Ring
 
 /-!

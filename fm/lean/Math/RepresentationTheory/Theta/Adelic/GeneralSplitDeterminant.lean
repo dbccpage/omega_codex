@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.GeneralSplitAction
-import representation_theory.weil.adelic_splitting.Normalization
+import RepresentationTheory.Theta.Adelic.GeneralSplitAction
+import RepresentationTheory.Weil.AdelicSplitting.Normalization
 
 /-! # General Split Determinant -/
 

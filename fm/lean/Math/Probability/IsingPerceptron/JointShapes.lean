@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ising_perceptron.ArraySynchronization
-import probability.ising_perceptron.EnrichedGGFinite
-import probability.ising_perceptron.SamplingIndependent
+import Probability.IsingPerceptron.ArraySynchronization
+import Probability.IsingPerceptron.EnrichedGGFinite
+import Probability.IsingPerceptron.SamplingIndependent
 
 namespace OAI
 

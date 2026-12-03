@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.PolynomialRank
+import AlgebraicGeometry.Picard.Homomorphisms.PolynomialRank
 import Mathlib.RingTheory.AlgebraTower
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.RingTheory.PolynomialAlgebra

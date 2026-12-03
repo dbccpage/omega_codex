@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireEntrySource
-import hierarchy.TaggedWireCoreMatrix
-import hierarchy.TaggedWideDatedRows
+import Hierarchy.TaggedWireEntrySource
+import Hierarchy.TaggedWireCoreMatrix
+import Hierarchy.TaggedWideDatedRows
 
 namespace OAI
 /-! # The named chronological sums on the paid, commodity, and reserve rows -/

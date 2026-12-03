@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.bilinear.FiberPresentation
-import algebraic_geometry.picard.poincare_bundle.PresentedIsoRestriction
-import algebraic_geometry.picard.poincare_bundle.FramedInducingFormula
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.FiberPresentation
+import AlgebraicGeometry.Picard.PoincareBundle.PresentedIsoRestriction
+import AlgebraicGeometry.Picard.PoincareBundle.FramedInducingFormula
 
 /-! # Framed Product Presentation -/
 

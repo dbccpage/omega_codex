@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.complex.ConormalCocycle
-import algebraic_geometry.abelian_moduli.reference_family.constructed.IdentityConormalNaturality
-import algebraic_geometry.abelian_moduli.reference_family.complex.CoefficientDetection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.ConormalCocycle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Constructed.IdentityConormalNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.CoefficientDetection
 
 /-! # Conormal Cocycle -/
 

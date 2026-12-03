@@ -1,9 +1,9 @@
-import algebraic_geometry.resolution.blowups.global.SmoothHypersurfaceTransform
-import algebraic_geometry.resolution.blowups.global_controlled.Principality
-import algebraic_geometry.resolution.blowups.global.Sequence
-import algebraic_geometry.resolution.blowups.global.OrderLocusPreservation
-import algebraic_geometry.resolution.blowups.global.HomogenizedTransform
-import algebraic_geometry.resolution.blowups.global_blowup.Nonzero
+import AlgebraicGeometry.Resolution.Blowups.Global.SmoothHypersurfaceTransform
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.Principality
+import AlgebraicGeometry.Resolution.Blowups.Global.Sequence
+import AlgebraicGeometry.Resolution.Blowups.Global.OrderLocusPreservation
+import AlgebraicGeometry.Resolution.Blowups.Global.HomogenizedTransform
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.Nonzero
 
 /-! # Sequence Hypersurface -/
 

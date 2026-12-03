@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalCorrectionNative
-import computability.near_square_root.InterchangeROMRepairPhysicalMaskClock
-import computability.near_square_root.InterchangeROMRepairPhysicalSelectedIndices
-import computability.near_square_root.InterchangeROMRepairPhysicalSweepBankConcrete
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalCorrectionNative
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalMaskClock
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSelectedIndices
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSweepBankConcrete
 
 /-! # Two-bank correction on the canonical packed repair layout -/
 

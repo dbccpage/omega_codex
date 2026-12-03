@@ -1,4 +1,4 @@
-import analysis.separable_quotients.positive.TupleSampling
+import Analysis.SeparableQuotients.Positive.TupleSampling
 
 namespace OAI
 

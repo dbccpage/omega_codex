@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarPlannerFrameEvidence
-import computability.border_vnp.DiagonalSelectedCandidateWriterResult
-import computability.border_vnp.DiagonalCalendarRoutedAt
-import computability.border_vnp.DiagonalFrozenExecutionRange
+import Computability.BorderVNP.DiagonalCalendarPlannerFrameEvidence
+import Computability.BorderVNP.DiagonalSelectedCandidateWriterResult
+import Computability.BorderVNP.DiagonalCalendarRoutedAt
+import Computability.BorderVNP.DiagonalFrozenExecutionRange
 
 /-! # The physical lookup frame returned at a signed calendar header -/
 

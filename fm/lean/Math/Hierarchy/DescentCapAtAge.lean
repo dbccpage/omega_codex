@@ -1,5 +1,5 @@
-import hierarchy.DescentCapacityCalendar
-import hierarchy.DescentCalendarNumbers
+import Hierarchy.DescentCapacityCalendar
+import Hierarchy.DescentCalendarNumbers
 import Mathlib.Algebra.Order.BigOperators.Group.List
 
 namespace OAI

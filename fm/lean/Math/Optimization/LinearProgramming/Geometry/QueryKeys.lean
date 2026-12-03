@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.Query
-import optimization.linear_programming.geometry.CanonicalMinorQuery
+import Optimization.LinearProgramming.Geometry.Query
+import Optimization.LinearProgramming.Geometry.CanonicalMinorQuery
 
 /-! Route the requests of the geometric label routine to canonical nonzero minors. -/
 namespace OAI

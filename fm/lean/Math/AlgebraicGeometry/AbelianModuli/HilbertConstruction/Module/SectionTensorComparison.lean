@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.PresheafExtendedScalars
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.PullbackSectionMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.CompatibleScalarTensorMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.PresheafExtendedScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.PullbackSectionMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CompatibleScalarTensorMap
 
 /-! # Section Tensor Comparison -/
 

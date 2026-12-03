@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.interpolation.WeightedRescaling
+import AlgebraicGeometry.Seshadri.Interpolation.WeightedRescaling
 
 namespace OAI
 

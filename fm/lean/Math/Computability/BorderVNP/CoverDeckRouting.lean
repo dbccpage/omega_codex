@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverDeckRoutingWords
+import Computability.BorderVNP.CoverDeckRoutingWords
 
 /-!
 # Routing by tile addresses in the quaternion congruence covers

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.terminal.TerminalIdentity
-import probability.sk_gap.stability.StableLiteralWeak
-import probability.sk_gap.gaussian.LiteralWeakTail
+import Probability.SKGap.Terminal.TerminalIdentity
+import Probability.SKGap.Stability.StableLiteralWeak
+import Probability.SKGap.Gaussian.LiteralWeakTail
 
 namespace OAI
 

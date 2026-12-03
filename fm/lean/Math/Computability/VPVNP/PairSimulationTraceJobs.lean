@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationScanTrace
-import computability.vpvnp.PairSimulationVertexJobs
+import Computability.VPVNP.PairSimulationScanTrace
+import Computability.VPVNP.PairSimulationVertexJobs
 
 /-!
 # Recovering the selected vertex jobs from an emitted trace

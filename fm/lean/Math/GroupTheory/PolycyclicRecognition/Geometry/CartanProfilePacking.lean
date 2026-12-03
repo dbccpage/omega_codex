@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanAccessibleComparison
-import group_theory.polycyclic_recognition.analysis.SublinearAccessiblePaths
+import GroupTheory.PolycyclicRecognition.Geometry.CartanAccessibleComparison
+import GroupTheory.PolycyclicRecognition.Analysis.SublinearAccessiblePaths
 
 namespace OAI
 

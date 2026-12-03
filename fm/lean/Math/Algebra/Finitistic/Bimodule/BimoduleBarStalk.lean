@@ -1,4 +1,4 @@
-import algebra.finitistic.bimodule.BimoduleBarIteration
+import Algebra.Finitistic.Bimodule.BimoduleBarIteration
 
 namespace OAI
 noncomputable section

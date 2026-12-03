@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.DoubleComplexRelativePrimitive
-import algebraic_topology.de_rham.comparison.DoubleComplexQuasiIso
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexRelativePrimitive
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexQuasiIso
 
 /-! # Tail Quasi Iso -/
 

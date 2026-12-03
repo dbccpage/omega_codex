@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.FullThroughLabel
-import analysis.free_words.VNAModel
+import Analysis.FreeWords.FullThroughLabel
+import Analysis.FreeWords.VNAModel
 
 namespace OAI
 

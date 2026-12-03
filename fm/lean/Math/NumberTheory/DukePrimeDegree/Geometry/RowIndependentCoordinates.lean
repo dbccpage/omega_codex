@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RowLeafProduct
-import number_theory.duke_prime_degree.geometry.FiniteCoordinateIndependence
+import NumberTheory.DukePrimeDegree.Geometry.RowLeafProduct
+import NumberTheory.DukePrimeDegree.Geometry.FiniteCoordinateIndependence
 
 namespace OAI
 

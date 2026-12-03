@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTTableElimination
-import computability.integer_multiplication.code.Padding
+import Computability.NearSquareRoot.CRTTableElimination
+import Computability.IntegerMultiplication.Code.Padding
 import Mathlib.Data.ZMod.Basic
 
 /-! # Correctness of CRT table elimination

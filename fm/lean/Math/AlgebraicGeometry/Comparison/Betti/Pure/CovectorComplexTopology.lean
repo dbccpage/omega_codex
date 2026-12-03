@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.pure.CovectorComplexEquiv
+import AlgebraicGeometry.Comparison.Betti.Pure.CovectorComplexEquiv
 import Mathlib.LinearAlgebra.Multilinear.FiniteDimensional
 import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 

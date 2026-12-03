@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.LocalCuts
+import RingTheory.BassTrace.LocalCuts
 
 namespace OAI
 

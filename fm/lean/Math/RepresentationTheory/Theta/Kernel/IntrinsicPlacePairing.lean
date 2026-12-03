@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicPlaceProjection
-import representation_theory.theta.kernel.IntrinsicGaussianPlaceOrthogonality
+import RepresentationTheory.Theta.Kernel.IntrinsicPlaceProjection
+import RepresentationTheory.Theta.Kernel.IntrinsicGaussianPlaceOrthogonality
 
 /-! # Intrinsic Place Pairing -/
 

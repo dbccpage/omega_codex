@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.numerics.TwoendsContinuous
-import probability.log_concave.complexity.KernelActionNormalizedBudget
+import Probability.LogConcave.Numerics.TwoendsContinuous
+import Probability.LogConcave.Complexity.KernelActionNormalizedBudget
 
 namespace OAI
 

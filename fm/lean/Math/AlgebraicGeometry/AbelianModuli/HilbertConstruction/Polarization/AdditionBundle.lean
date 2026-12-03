@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.SquareEulerDeterminant
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.GraphPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.SquareEulerDeterminant
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.GraphPolynomial
 
 /-! # Addition Bundle -/
 

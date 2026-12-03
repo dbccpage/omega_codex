@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.UnbundledDualData
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualData
 
 /-! # Represented Picard Image Map -/
 

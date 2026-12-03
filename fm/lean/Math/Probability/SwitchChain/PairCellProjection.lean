@@ -1,5 +1,5 @@
-import probability.switch_chain.FiniteCellProjection
-import probability.switch_chain.PairProjectionCell
+import Probability.SwitchChain.FiniteCellProjection
+import Probability.SwitchChain.PairProjectionCell
 
 namespace OAI
 

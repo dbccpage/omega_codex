@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteEvaluatorTrace
+import Computability.BorderVNP.FiniteEvaluatorTrace
 
 /-! # Relocating chronological field traces within the assembled evaluator
 

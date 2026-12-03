@@ -1,5 +1,5 @@
-import probability.free_ising.posterior.FieldL2Limit
-import probability.free_ising.posterior.SelectedPosteriorField
+import Probability.FreeIsing.Posterior.FieldL2Limit
+import Probability.FreeIsing.Posterior.SelectedPosteriorField
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.metric.AnnularDerivativeComparison
+import Geometry.RCD.Metric.AnnularDerivativeComparison
 
 namespace OAI
 

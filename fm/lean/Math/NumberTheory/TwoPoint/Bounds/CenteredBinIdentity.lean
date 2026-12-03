@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.FullTupleBinIdentity
-import number_theory.two_point.walks.CanonicalPartialCentering
+import NumberTheory.TwoPoint.Bounds.FullTupleBinIdentity
+import NumberTheory.TwoPoint.Walks.CanonicalPartialCentering
 
 namespace OAI
 

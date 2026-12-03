@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalBSquareReferenceSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalBSquareReferenceSelected
 
 namespace OAI
 

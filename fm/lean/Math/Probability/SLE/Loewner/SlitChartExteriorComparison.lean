@@ -1,5 +1,5 @@
-import probability.sle.loewner.SlitChartDisplacement
-import probability.sle.loewner.CapacityRadiusBound
+import Probability.SLE.Loewner.SlitChartDisplacement
+import Probability.SLE.Loewner.CapacityRadiusBound
 
 namespace OAI
 

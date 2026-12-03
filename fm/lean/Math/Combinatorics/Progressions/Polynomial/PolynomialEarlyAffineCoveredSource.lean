@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.QuantitativeEarlyAffineCoveredSource
+import Combinatorics.Progressions.Lattices.QuantitativeEarlyAffineCoveredSource
 
 namespace OAI
 

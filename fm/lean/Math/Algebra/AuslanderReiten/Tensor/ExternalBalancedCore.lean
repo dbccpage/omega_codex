@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.tensor.BalancedTensorDoubleLift
+import Algebra.AuslanderReiten.Tensor.BalancedTensorDoubleLift
 import Mathlib.RingTheory.TensorProduct.Basic
 
 namespace OAI

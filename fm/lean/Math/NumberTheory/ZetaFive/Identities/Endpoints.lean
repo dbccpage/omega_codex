@@ -1,4 +1,4 @@
-import number_theory.zeta_five.arithmetic.LargePrimeTable
+import NumberTheory.ZetaFive.Arithmetic.LargePrimeTable
 
 namespace OAI
 

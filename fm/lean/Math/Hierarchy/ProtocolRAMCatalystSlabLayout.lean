@@ -1,9 +1,9 @@
-import hierarchy.ProtocolRAMStripSlabData
-import hierarchy.ProbeShapeMenus
-import hierarchy.ProtocolRAMPurchaseFrozenCount
-import hierarchy.ProtocolRAMCoreRouteOrder
-import hierarchy.ProtocolRAMCatalystLayoutTypes
-import hierarchy.ProtocolRAMCatalystArchiveRank
+import Hierarchy.ProtocolRAMStripSlabData
+import Hierarchy.ProbeShapeMenus
+import Hierarchy.ProtocolRAMPurchaseFrozenCount
+import Hierarchy.ProtocolRAMCoreRouteOrder
+import Hierarchy.ProtocolRAMCatalystLayoutTypes
+import Hierarchy.ProtocolRAMCatalystArchiveRank
 
 namespace OAI
 /-! # Six immutable terminal banks allocated ahead of the event arena -/

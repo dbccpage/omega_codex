@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.BaseBasisEmbedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.SectionBasis
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ProjectiveTargetIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ClosedOf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.BaseBasisEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.SectionBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ProjectiveTargetIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ClosedOf
 
 /-! # Basis Embedding Field Criterion -/
 

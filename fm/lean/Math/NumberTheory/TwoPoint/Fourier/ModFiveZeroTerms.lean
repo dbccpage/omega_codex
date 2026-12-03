@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.ModFiveLogDerivative
+import NumberTheory.TwoPoint.Fourier.ModFiveLogDerivative
 
 namespace OAI
 

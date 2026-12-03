@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRefreshBeforeGroup
-import computability.vpvnp.CompressorRecordRefreshDeterminism
+import Computability.VPVNP.CompressorRefreshBeforeGroup
+import Computability.VPVNP.CompressorRecordRefreshDeterminism
 
 /-!
 # Aligning the deterministic prefix with every selected refresh

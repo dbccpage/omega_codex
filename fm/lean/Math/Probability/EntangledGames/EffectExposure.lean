@@ -1,4 +1,4 @@
-import probability.entangled_games.Resampling
+import Probability.EntangledGames.Resampling
 
 namespace OAI
 

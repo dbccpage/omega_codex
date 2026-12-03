@@ -1,11 +1,11 @@
-import algorithms.subexponential_sat.sqrt_log_space.LayoutProgram
-import algorithms.subexponential_sat.sqrt_log.LayoutSourceRowsProgramNativeCost
-import algorithms.subexponential_sat.BitProgramSpace
-import algorithms.subexponential_sat.subexp.PackingTupleBounds
-import algorithms.subexponential_sat.sqrt_log.BucketProgramPreprocessBounds
-import algorithms.subexponential_sat.sqrt_log.LeafHeadSetupProgramBoundsPrepare
-import algorithms.subexponential_sat.sqrt_log.PackingCallerProgramQuantitative
-import algorithms.subexponential_sat.sqrt_log_space.StreamResources
+import Algorithms.SubexponentialSAT.SqrtLogSpace.LayoutProgram
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutSourceRowsProgramNativeCost
+import Algorithms.SubexponentialSAT.BitProgramSpace
+import Algorithms.SubexponentialSAT.Subexp.PackingTupleBounds
+import Algorithms.SubexponentialSAT.SqrtLog.BucketProgramPreprocessBounds
+import Algorithms.SubexponentialSAT.SqrtLog.LeafHeadSetupProgramBoundsPrepare
+import Algorithms.SubexponentialSAT.SqrtLog.PackingCallerProgramQuantitative
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StreamResources
 
 /-! Every-prefix storage for the concrete polynomial-time source-row phase.
 All 340 stacks are charged, including the caller's retained frame, both output

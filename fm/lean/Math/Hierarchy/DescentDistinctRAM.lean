@@ -1,6 +1,6 @@
-import hierarchy.DescentDistinctWindow
-import hierarchy.DescentVenueRAM
-import hierarchy.ProtocolRAMEndpointPrefix
+import Hierarchy.DescentDistinctWindow
+import Hierarchy.DescentVenueRAM
+import Hierarchy.ProtocolRAMEndpointPrefix
 
 namespace OAI
 /-! # Native first-occurrence test and a published exclusive count on the terminal port records -/

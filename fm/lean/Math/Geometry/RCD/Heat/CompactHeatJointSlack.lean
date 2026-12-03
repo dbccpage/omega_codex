@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactHeatJointLogLimit
-import geometry.rcd.transport.BrokenGeodesicCost
+import Geometry.RCD.Heat.CompactHeatJointLogLimit
+import Geometry.RCD.Transport.BrokenGeodesicCost
 
 namespace OAI
 

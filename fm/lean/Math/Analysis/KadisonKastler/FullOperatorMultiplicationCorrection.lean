@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.OperatorCochainResidual
-import analysis.kadison_kastler.MultiplicationCorrectionFromCochains
+import Analysis.KadisonKastler.OperatorCochainResidual
+import Analysis.KadisonKastler.MultiplicationCorrectionFromCochains
 import Mathlib.Analysis.Normed.Module.HahnBanach
 
 namespace OAI

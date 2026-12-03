@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.sampling.ConditionalFieldMean
-import probability.log_concave.jet_estimates.Extension
+import Probability.LogConcave.Sampling.ConditionalFieldMean
+import Probability.LogConcave.JetEstimates.Extension
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.calculus.current.MovingFrame
+import Analysis.Calculus.Current.MovingFrame
 
 namespace OAI.Analysis.Calculus.Current
 

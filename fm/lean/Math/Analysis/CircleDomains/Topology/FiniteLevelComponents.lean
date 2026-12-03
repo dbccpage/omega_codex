@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.FiniteLevelNullImage
-import analysis.circle_domains.modulus.FiniteLengthTopology
+import Analysis.CircleDomains.Probability.FiniteLevelNullImage
+import Analysis.CircleDomains.Modulus.FiniteLengthTopology
 
 namespace OAI
 

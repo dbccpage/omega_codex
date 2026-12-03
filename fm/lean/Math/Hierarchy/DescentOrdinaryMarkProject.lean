@@ -1,7 +1,7 @@
-import hierarchy.DescentOrdinaryCompactRack
-import hierarchy.DescentResetStemProjectExpr
-import hierarchy.DescentOrdinaryMarkRead
-import hierarchy.DescentPackedFieldGather
+import Hierarchy.DescentOrdinaryCompactRack
+import Hierarchy.DescentResetStemProjectExpr
+import Hierarchy.DescentOrdinaryMarkRead
+import Hierarchy.DescentPackedFieldGather
 
 namespace OAI
 /-! # Regroup the original signed mark and read it at the compact successor host -/

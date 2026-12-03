@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalBlockComponents
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OppositeSheafAnnihilator
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FiniteSubgroupCommutative
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalBlockComponents
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OppositeSheafAnnihilator
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FiniteSubgroupCommutative
 
 /-! # Canonical Opposite Sheaf -/
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalSlotsNames
-import hierarchy.DescentTerminalMeterPrice
-import hierarchy.DescentTerminalPlacedClock
-import hierarchy.DescentTerminalChipRuntime
+import Hierarchy.DescentTerminalSlotsNames
+import Hierarchy.DescentTerminalMeterPrice
+import Hierarchy.DescentTerminalPlacedClock
+import Hierarchy.DescentTerminalChipRuntime
 
 namespace OAI
 /-! # Literal instruction count for the placed terminal rows and final five scans -/

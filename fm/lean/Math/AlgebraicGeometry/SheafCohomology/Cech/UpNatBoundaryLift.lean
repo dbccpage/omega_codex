@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.cech.UpNatFilteredNormalize
-import algebraic_geometry.sheaf_cohomology.cech.ComplexUpNatRow
+import AlgebraicGeometry.SheafCohomology.Cech.UpNatFilteredNormalize
+import AlgebraicGeometry.SheafCohomology.Cech.ComplexUpNatRow
 
 /-! # Up Nat Boundary Lift -/
 

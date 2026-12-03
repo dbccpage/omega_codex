@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedGridSeedTape
-import computability.border_vnp.PackedGridSourceInventory
-import computability.border_vnp.PackedBottomTapeNames
-import computability.border_vnp.PackedGridSelectedNames
+import Computability.BorderVNP.PackedGridSeedTape
+import Computability.BorderVNP.PackedGridSourceInventory
+import Computability.BorderVNP.PackedBottomTapeNames
+import Computability.BorderVNP.PackedGridSelectedNames
 
 /-! # The real prewired seed's named bits in the native report bank
 

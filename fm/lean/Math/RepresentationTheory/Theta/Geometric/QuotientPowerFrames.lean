@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.ProductFrames
-import representation_theory.theta.geometric.PowerOpenFrameRestriction
+import RepresentationTheory.Theta.Geometric.ProductFrames
+import RepresentationTheory.Theta.Geometric.PowerOpenFrameRestriction
 
 /-! # Quotient Power Frames -/
 

@@ -1,4 +1,4 @@
-import analysis.numerical_range.DiskMapping
+import Analysis.NumericalRange.DiskMapping
 
 namespace OAI
 

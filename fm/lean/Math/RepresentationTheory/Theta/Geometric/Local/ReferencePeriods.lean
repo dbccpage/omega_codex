@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.reference.TransportedKernel
-import representation_theory.theta.geometric.KernelLineStability
+import RepresentationTheory.Theta.Geometric.Reference.TransportedKernel
+import RepresentationTheory.Theta.Geometric.KernelLineStability
 
 /-! # Reference Periods -/
 

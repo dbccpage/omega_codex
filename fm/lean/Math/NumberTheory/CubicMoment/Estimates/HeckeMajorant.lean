@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.HeckeSymmetry
+import NumberTheory.CubicMoment.Estimates.HeckeSymmetry
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.MeasureTheory.SpecificCodomains.Pi
 

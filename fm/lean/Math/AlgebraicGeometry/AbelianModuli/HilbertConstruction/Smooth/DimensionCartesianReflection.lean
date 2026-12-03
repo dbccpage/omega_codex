@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.DimensionLocalCharts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.DimensionLocalCharts
 
 /-! # Dimension Cartesian Reflection -/
 

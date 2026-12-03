@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.PhysicalBound
-import number_theory.dirichlet_l.detector.HighAbsolute
+import NumberTheory.DirichletL.PrimeRows.PhysicalBound
+import NumberTheory.DirichletL.Detector.HighAbsolute
 
 namespace OAI
 

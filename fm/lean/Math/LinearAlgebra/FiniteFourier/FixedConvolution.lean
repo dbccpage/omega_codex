@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.ToeplitzCirculant
-import linear_algebra.finite_fourier.ArithmeticSpecialization
-import computability.fourier_circuit.Triangular
+import LinearAlgebra.FiniteFourier.ToeplitzCirculant
+import LinearAlgebra.FiniteFourier.ArithmeticSpecialization
+import Computability.FourierCircuit.Triangular
 
 /-! # Specialization of polynomial multiplication to fixed Toeplitz maps
 

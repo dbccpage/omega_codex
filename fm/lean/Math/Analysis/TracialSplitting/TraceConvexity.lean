@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.PartitionCoupling
+import Analysis.TracialSplitting.PartitionCoupling
 
 namespace OAI
 

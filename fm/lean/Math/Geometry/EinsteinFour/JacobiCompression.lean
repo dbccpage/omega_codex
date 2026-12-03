@@ -1,5 +1,5 @@
-import geometry.einstein_four.DirichletMatrix
-import geometry.einstein_four.DeterminantCompression
+import Geometry.EinsteinFour.DirichletMatrix
+import Geometry.EinsteinFour.DeterminantCompression
 import Mathlib.LinearAlgebra.Matrix.Kronecker
 
 namespace OAI

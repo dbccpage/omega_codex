@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.IsogenyFrameTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.IsogenyFrameTransport
 
 /-! # Isogeny Source Frame -/
 

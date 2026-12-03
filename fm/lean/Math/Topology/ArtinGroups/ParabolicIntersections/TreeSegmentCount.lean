@@ -1,8 +1,8 @@
-import topology.artin_groups.parabolic_intersections.TreeSegmentBallCount
-import topology.artin_groups.parabolic_intersections.TreeSeparatedPaths
-import topology.artin_groups.parabolic_intersections.TreeTripod
-import topology.artin_groups.parabolic_intersections.TreeAvoidingGraph
-import topology.artin_groups.parabolic_intersections.GraphMetric
+import Topology.ArtinGroups.ParabolicIntersections.TreeSegmentBallCount
+import Topology.ArtinGroups.ParabolicIntersections.TreeSeparatedPaths
+import Topology.ArtinGroups.ParabolicIntersections.TreeTripod
+import Topology.ArtinGroups.ParabolicIntersections.TreeAvoidingGraph
+import Topology.ArtinGroups.ParabolicIntersections.GraphMetric
 
 namespace OAI
 

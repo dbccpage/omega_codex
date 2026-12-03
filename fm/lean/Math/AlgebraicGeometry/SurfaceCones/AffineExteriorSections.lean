@@ -1,5 +1,5 @@
-import algebraic_geometry.surface_cones.HomogeneousEvaluation
-import algebraic_geometry.surface_cones.CartierSupport
+import AlgebraicGeometry.SurfaceCones.HomogeneousEvaluation
+import AlgebraicGeometry.SurfaceCones.CartierSupport
 
 namespace OAI
 

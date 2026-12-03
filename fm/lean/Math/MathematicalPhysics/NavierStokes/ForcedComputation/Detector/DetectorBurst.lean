@@ -1,7 +1,7 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorReferenceBounds
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorSchedule
-import mathematical_physics.navier_stokes.forced_computation.scalar.ScalarTimeWindow
-import mathematical_physics.navier_stokes.forced_computation.scalar.ScalarBurstError
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorReferenceBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorSchedule
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.ScalarTimeWindow
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.ScalarBurstError
 
 namespace OAI
 

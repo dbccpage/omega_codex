@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.ArithmeticNormRate
-import number_theory.ostmann.characters.FourierWindowDecay
-import number_theory.ostmann.construction.SpectatorBulkScale
+import NumberTheory.Ostmann.Arithmetic.ArithmeticNormRate
+import NumberTheory.Ostmann.Characters.FourierWindowDecay
+import NumberTheory.Ostmann.Construction.SpectatorBulkScale
 
 namespace OAI
 

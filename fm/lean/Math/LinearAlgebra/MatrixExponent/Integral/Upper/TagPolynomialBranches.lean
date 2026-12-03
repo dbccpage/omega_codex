@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.integral.upper.Coefficients
-import linear_algebra.matrix_exponent.integral.upper.TagHeterogeneous
-import linear_algebra.matrix_exponent.integral.upper.PolynomialFiltration
-import linear_algebra.matrix_exponent.integral.upper.character.Permutations
-import linear_algebra.matrix_exponent.integral.upper.character.PolynomialValues
+import LinearAlgebra.MatrixExponent.Integral.Upper.Coefficients
+import LinearAlgebra.MatrixExponent.Integral.Upper.TagHeterogeneous
+import LinearAlgebra.MatrixExponent.Integral.Upper.PolynomialFiltration
+import LinearAlgebra.MatrixExponent.Integral.Upper.Character.Permutations
+import LinearAlgebra.MatrixExponent.Integral.Upper.Character.PolynomialValues
 
 open OAI.LinearAlgebra.MatrixExponent.Integral OAI.LinearAlgebra.TensorSpectrum
 

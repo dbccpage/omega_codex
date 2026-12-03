@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.SourceTArithmeticAbsoluteness
-import computability.degree_rigidity.computability.ArithmeticParameterFormula
+import Computability.DegreeRigidity.Representation.SourceTArithmeticAbsoluteness
+import Computability.DegreeRigidity.Computability.ArithmeticParameterFormula
 
 namespace OAI
 

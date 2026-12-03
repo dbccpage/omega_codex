@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.EvaluatedFormula
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FiberFormulaTransfer
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SpecialEndEvaluation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.EvaluatedFormula
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FiberFormulaTransfer
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SpecialEndEvaluation
 
 /-! # Source Special Equation -/
 

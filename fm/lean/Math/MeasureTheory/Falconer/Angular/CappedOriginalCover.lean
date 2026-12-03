@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.CappedActiveCover
+import MeasureTheory.Falconer.Angular.CappedActiveCover
 
 namespace OAI
 

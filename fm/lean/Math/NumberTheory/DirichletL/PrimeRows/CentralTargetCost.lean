@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.CentralCosts
-import number_theory.dirichlet_l.prime_rows.CentralRowCost
+import NumberTheory.DirichletL.PrimeRows.CentralCosts
+import NumberTheory.DirichletL.PrimeRows.CentralRowCost
 
 namespace OAI
 

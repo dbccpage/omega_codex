@@ -1,4 +1,4 @@
-import hierarchy.GridChosenReceiverTerminalRun
+import Hierarchy.GridChosenReceiverTerminalRun
 
 namespace OAI
 /-! # Distributing the native universal grid trace -/

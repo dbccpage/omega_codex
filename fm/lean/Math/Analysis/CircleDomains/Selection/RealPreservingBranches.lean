@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.SubordinateMaskedBranches
+import Analysis.CircleDomains.Rigidity.SubordinateMaskedBranches
 
 namespace OAI
 

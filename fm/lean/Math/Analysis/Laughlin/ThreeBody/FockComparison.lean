@@ -1,6 +1,6 @@
-import analysis.laughlin.three_body.FockNull
-import analysis.laughlin.three_body.FockTail
-import analysis.laughlin.three_body.TraceComparison
+import Analysis.Laughlin.ThreeBody.FockNull
+import Analysis.Laughlin.ThreeBody.FockTail
+import Analysis.Laughlin.ThreeBody.TraceComparison
 
 namespace OAI
 

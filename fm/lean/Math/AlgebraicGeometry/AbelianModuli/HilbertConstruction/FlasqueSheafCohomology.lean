@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.InjectiveSheafFlasqueness
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.CohomologyExact
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.InjectiveSheafFlasqueness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.CohomologyExact
 
 /-! # Flasque Sheaf Cohomology -/
 

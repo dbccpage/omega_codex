@@ -1,8 +1,8 @@
-import analysis.kadison_similarity.representation.ProjectionFieldClosure
-import analysis.kadison_similarity.representation.ConullRepresentationExtension
-import analysis.kadison_similarity.representation.CompressedFieldNorm
-import analysis.kadison_similarity.representation.SupportedFiberAlgebra
-import analysis.kadison_similarity.representation.CentralDecompositionTests
+import Analysis.KadisonSimilarity.Representation.ProjectionFieldClosure
+import Analysis.KadisonSimilarity.Representation.ConullRepresentationExtension
+import Analysis.KadisonSimilarity.Representation.CompressedFieldNorm
+import Analysis.KadisonSimilarity.Representation.SupportedFiberAlgebra
+import Analysis.KadisonSimilarity.Representation.CentralDecompositionTests
 
 namespace OAI
 

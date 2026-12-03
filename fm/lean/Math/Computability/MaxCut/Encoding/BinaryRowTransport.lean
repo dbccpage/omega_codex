@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.RawPartnerTarget
+import Computability.MaxCut.Games.RawPartnerTarget
 
 namespace OAI
 

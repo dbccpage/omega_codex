@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.coordinates.FiniteConnectingProducts
-import algebra.auslander_reiten.hom_complex.FiniteFullHomExt
-import algebra.auslander_reiten.stable.StableExtNaturality
+import Algebra.AuslanderReiten.Coordinates.FiniteConnectingProducts
+import Algebra.AuslanderReiten.HomComplex.FiniteFullHomExt
+import Algebra.AuslanderReiten.Stable.StableExtNaturality
 
 namespace OAI
 

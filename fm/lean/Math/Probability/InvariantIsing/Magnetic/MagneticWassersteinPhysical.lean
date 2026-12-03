@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticWassersteinMean
-import probability.invariant_ising.pressure.PhysicalPressureMean
+import Probability.InvariantIsing.Magnetic.MagneticWassersteinMean
+import Probability.InvariantIsing.Pressure.PhysicalPressureMean
 
 namespace OAI
 

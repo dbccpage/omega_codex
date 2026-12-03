@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.OpenPushout
-import arithmetic_geometry.models.FoundationsPullback
+import ArithmeticGeometry.Models.OpenPushout
+import ArithmeticGeometry.Models.FoundationsPullback
 
 /-! # Gluing Base Change -/
 

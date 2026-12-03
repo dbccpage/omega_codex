@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.JordanExteriors
+import Analysis.CircleDomains.Topology.JordanExteriors
 import Mathlib.Topology.MetricSpace.Thickening
 import Mathlib.Topology.UniformSpace.UniformConvergence
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.ZeroSliceLineChart
-import geometry.surface_immersion.whitney.SurfacePairLocalRegularization
-import geometry.surface_immersion.whitney.CompactDoublePairs
+import Geometry.SurfaceImmersion.Atlas.ZeroSliceLineChart
+import Geometry.SurfaceImmersion.Whitney.SurfacePairLocalRegularization
+import Geometry.SurfaceImmersion.Whitney.CompactDoublePairs
 
 namespace OAI
 

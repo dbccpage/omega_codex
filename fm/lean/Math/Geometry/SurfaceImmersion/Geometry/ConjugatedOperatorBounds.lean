@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.ConjugatedPolynomialOperator
+import Geometry.SurfaceImmersion.Correction.ConjugatedPolynomialOperator
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.moser.AnnularFinalPacking
+import Geometry.BallPacking.Moser.AnnularFinalPacking
 
 namespace OAI
 

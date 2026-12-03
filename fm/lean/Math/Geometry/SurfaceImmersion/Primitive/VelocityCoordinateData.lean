@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.VelocityPlaneBasis
+import Geometry.SurfaceImmersion.Primitive.VelocityPlaneBasis
 
 namespace OAI
 

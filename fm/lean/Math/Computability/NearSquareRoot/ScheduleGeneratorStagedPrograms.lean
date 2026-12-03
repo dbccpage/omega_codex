@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleGeneratorStagedPositive
-import computability.near_square_root.ScheduleGeneratorCandidate
-import computability.near_square_root.ScheduleStagingFallbackLayout
+import Computability.NearSquareRoot.ScheduleGeneratorStagedPositive
+import Computability.NearSquareRoot.ScheduleGeneratorCandidate
+import Computability.NearSquareRoot.ScheduleStagingFallbackLayout
 
 /-! # The indexed candidate source consumed by the physical race -/
 

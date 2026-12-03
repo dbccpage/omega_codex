@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.CochainConjugation
-import algebraic_topology.cohomology.singular.RationalComplex
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CochainConjugation
+import AlgebraicTopology.Cohomology.Singular.RationalComplex
 
 /-! # Positive Cohomology Conjugation -/
 

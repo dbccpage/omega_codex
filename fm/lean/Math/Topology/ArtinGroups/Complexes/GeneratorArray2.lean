@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.PositiveTwistFiberEquiv
-import topology.artin_groups.complexes.FiniteHomotopySetoid
-import topology.artin_groups.complexes.GeneratorArray
+import Topology.ArtinGroups.Complexes.PositiveTwistFiberEquiv
+import Topology.ArtinGroups.Complexes.FiniteHomotopySetoid
+import Topology.ArtinGroups.Complexes.GeneratorArray
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BaseChangeSquare
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AlbaneseModel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BaseChangeSquare
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AlbaneseModel
 
 /-! # Comparison Model Maps -/
 

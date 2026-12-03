@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.inversion.InitialConjugateEnergy
-import number_theory.dirichlet_l.hecke.DetectorDyadicBridge
-import number_theory.dirichlet_l.hecke.DetectorRowSpecialization
+import NumberTheory.DirichletL.Inversion.InitialConjugateEnergy
+import NumberTheory.DirichletL.Hecke.DetectorDyadicBridge
+import NumberTheory.DirichletL.Hecke.DetectorRowSpecialization
 
 namespace OAI
 

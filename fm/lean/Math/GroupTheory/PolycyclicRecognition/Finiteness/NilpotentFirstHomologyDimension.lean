@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentAbelianizedDimension
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentAbelianizedDimension
 import Mathlib.RepresentationTheory.Homological.GroupHomology.LowDegree
 
 namespace OAI

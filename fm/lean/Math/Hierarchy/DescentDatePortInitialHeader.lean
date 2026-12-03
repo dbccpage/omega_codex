@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedRegisterPorts
-import hierarchy.DescentDatePortHeaderRoom
-import hierarchy.DescentSeedSharedCountBank
+import Hierarchy.DescentSeedRegisterPorts
+import Hierarchy.DescentDatePortHeaderRoom
+import Hierarchy.DescentSeedSharedCountBank
 
 namespace OAI
 /-! # The original host count, hub bits and numbered roster fit the first date's actual header -/

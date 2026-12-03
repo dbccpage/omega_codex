@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.DirectDeficitUniform
+import Analysis.VlasovMaxwell.Retarded.DirectDeficitUniform
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianDyadicGeometry
-import measure_theory.falconer.geometry.TruncatedDyadicBalls
+import MeasureTheory.Falconer.Slicing.GaussianDyadicGeometry
+import MeasureTheory.Falconer.Geometry.TruncatedDyadicBalls
 
 namespace OAI
 

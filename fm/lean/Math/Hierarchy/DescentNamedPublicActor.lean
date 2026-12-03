@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedPublicRootRows
-import hierarchy.DescentNamedPanelPublicCapacity
+import Hierarchy.DescentNamedPublicRootRows
+import Hierarchy.DescentNamedPanelPublicCapacity
 
 namespace OAI
 /-! The original measured reset writes the full public operand table of every block. -/

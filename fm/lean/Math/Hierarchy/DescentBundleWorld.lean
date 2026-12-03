@@ -1,7 +1,7 @@
-import hierarchy.DescentArchiveWorldShape
-import hierarchy.DescentBundleSelected
-import hierarchy.DescentBundleSplit
-import hierarchy.DescentCutAlignment
+import Hierarchy.DescentArchiveWorldShape
+import Hierarchy.DescentBundleSelected
+import Hierarchy.DescentBundleSplit
+import Hierarchy.DescentCutAlignment
 
 namespace OAI
 /-! # A uniform stride and complete physical words on each reached site -/

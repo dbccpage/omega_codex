@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.SimultaneousCount
-import analysis.lipschitz_hilbert.estimates.CountGeometryParameters
+import Analysis.LipschitzHilbert.Estimates.SimultaneousCount
+import Analysis.LipschitzHilbert.Estimates.CountGeometryParameters
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.TypeIIIPrescribedRank
-import analysis.kadison_kastler.NormalizedMatrixAveraging
-import analysis.kadison_kastler.RelativeMatrixCone
+import Analysis.KadisonKastler.TypeIIIPrescribedRank
+import Analysis.KadisonKastler.NormalizedMatrixAveraging
+import Analysis.KadisonKastler.RelativeMatrixCone
 
 namespace OAI
 

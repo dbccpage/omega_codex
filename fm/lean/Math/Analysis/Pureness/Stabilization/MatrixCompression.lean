@@ -1,5 +1,5 @@
-import analysis.pureness.stabilization.MatrixLimit
-import analysis.pureness.stabilization.MatrixMasks
+import Analysis.Pureness.Stabilization.MatrixLimit
+import Analysis.Pureness.Stabilization.MatrixMasks
 
 namespace OAI
 noncomputable section

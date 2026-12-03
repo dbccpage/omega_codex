@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite.WholeSupport
-import algebraic_geometry.divisors.line_bundles.finite_affine.OpenChart
+import AlgebraicGeometry.Divisors.LineBundles.Finite.WholeSupport
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.OpenChart
 
 /-! # Whole Fibers -/
 

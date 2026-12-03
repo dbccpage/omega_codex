@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanTransformedPolarTemplates
-import group_theory.polycyclic_recognition.geometry.TemplateWeightRays
-import group_theory.polycyclic_recognition.geometry.IndependentWeightCone
+import GroupTheory.PolycyclicRecognition.Geometry.CartanTransformedPolarTemplates
+import GroupTheory.PolycyclicRecognition.Geometry.TemplateWeightRays
+import GroupTheory.PolycyclicRecognition.Geometry.IndependentWeightCone
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedSeedRetainedGrain
+import Hierarchy.DescentDatedSeedRetainedGrain
 
 namespace OAI
 /-! # The registered profile on the actual counted exterior ballot and terminal appendix -/

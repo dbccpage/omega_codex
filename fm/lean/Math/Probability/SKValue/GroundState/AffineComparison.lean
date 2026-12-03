@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.ground_state.BlockCoeff
-import probability.sk_value.ground_state.LogComparison
+import Probability.SKValue.GroundState.BlockCoeff
+import Probability.SKValue.GroundState.LogComparison
 
 namespace OAI
 

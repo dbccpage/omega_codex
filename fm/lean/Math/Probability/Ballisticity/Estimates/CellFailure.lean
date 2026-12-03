@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.ProtectionFirstFailure
-import probability.ballisticity.estimates.CellAttempt
+import Probability.Ballisticity.Estimates.ProtectionFirstFailure
+import Probability.Ballisticity.Estimates.CellAttempt
 
 namespace OAI
 

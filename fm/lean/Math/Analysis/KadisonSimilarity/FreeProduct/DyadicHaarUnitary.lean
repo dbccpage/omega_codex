@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.DyadicCornerHom
-import analysis.kadison_similarity.free_product.HaarCornerLetters
+import Analysis.KadisonSimilarity.Representation.DyadicCornerHom
+import Analysis.KadisonSimilarity.FreeProduct.HaarCornerLetters
 import Mathlib.Topology.Algebra.Star.Unitary
 
 namespace OAI

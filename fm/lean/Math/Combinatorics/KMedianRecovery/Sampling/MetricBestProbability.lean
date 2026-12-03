@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.BestFallback
-import combinatorics.k_median_recovery.geometry.MetricCost2
+import Combinatorics.KMedianRecovery.Recovery.BestFallback
+import Combinatorics.KMedianRecovery.Geometry.MetricCost2
 
 namespace OAI
 

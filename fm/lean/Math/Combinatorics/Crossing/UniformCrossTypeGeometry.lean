@@ -1,6 +1,6 @@
-import combinatorics.crossing.ChordExteriorSeparation
-import combinatorics.crossing.ConnectorTrackAvoidance
-import combinatorics.crossing.SegmentTraversalReversal
+import Combinatorics.Crossing.ChordExteriorSeparation
+import Combinatorics.Crossing.ConnectorTrackAvoidance
+import Combinatorics.Crossing.SegmentTraversalReversal
 
 namespace OAI
 

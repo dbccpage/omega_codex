@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.PositiveCostPeriodicity
-import number_theory.two_point.bounds.VariableWindowComparison
-import number_theory.two_point.bounds.SourceDeletionTerms
+import NumberTheory.TwoPoint.Bounds.PositiveCostPeriodicity
+import NumberTheory.TwoPoint.Bounds.VariableWindowComparison
+import NumberTheory.TwoPoint.Bounds.SourceDeletionTerms
 
 namespace OAI
 

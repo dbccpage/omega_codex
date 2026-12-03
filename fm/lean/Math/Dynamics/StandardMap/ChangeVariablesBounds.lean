@@ -1,4 +1,4 @@
-import dynamics.standard_map.ContractingGraphPack
+import Dynamics.StandardMap.ContractingGraphPack
 
 namespace OAI
 

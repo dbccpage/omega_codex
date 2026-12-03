@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimaryResidue
-import number_theory.cubic_moment.theta.CubicThetaPrimaryPowerCoordinates
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimaryResidue
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimaryPowerCoordinates
 
 namespace OAI
 

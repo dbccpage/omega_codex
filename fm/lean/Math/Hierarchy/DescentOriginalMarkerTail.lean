@@ -1,5 +1,5 @@
-import hierarchy.DescentResetMixedReadPitch
-import hierarchy.DescentOriginalDonorWordWidths
+import Hierarchy.DescentResetMixedReadPitch
+import Hierarchy.DescentOriginalDonorWordWidths
 
 namespace OAI
 /-! # The original marker window is covered by the physical contact projection. -/

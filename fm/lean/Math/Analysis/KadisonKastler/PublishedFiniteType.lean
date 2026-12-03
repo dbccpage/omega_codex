@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CenterAlgebra
-import analysis.factor_generation.MatrixSequence
+import Analysis.KadisonKastler.CenterAlgebra
+import Analysis.FactorGeneration.MatrixSequence
 
 namespace OAI
 

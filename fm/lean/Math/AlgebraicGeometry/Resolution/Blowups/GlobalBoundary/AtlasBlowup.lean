@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global.MonomialBoundaryAtlas
-import algebraic_geometry.resolution.blowups.NamedBoundaryIntersectionCharts
-import algebraic_geometry.resolution.blowups.global_boundary.MonomialTransform
-import algebraic_geometry.resolution.blowups.global_controlled.DifferentialBound
+import AlgebraicGeometry.Resolution.Blowups.Global.MonomialBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.NamedBoundaryIntersectionCharts
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.MonomialTransform
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.DifferentialBound
 
 /-! # Atlas Blowup -/
 

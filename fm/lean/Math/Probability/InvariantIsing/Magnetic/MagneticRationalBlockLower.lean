@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.ConsecutiveRationalConsistency
-import probability.invariant_ising.magnetic.MagneticBlockDiagonalLower
+import Probability.InvariantIsing.Cavity.ConsecutiveRationalConsistency
+import Probability.InvariantIsing.Magnetic.MagneticBlockDiagonalLower
 
 namespace OAI
 

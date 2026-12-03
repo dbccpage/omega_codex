@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarLiveOperandQuery
-import hierarchy.DescentRetainedOriginalUnit
+import Hierarchy.DescentCalendarLiveOperandQuery
+import Hierarchy.DescentRetainedOriginalUnit
 
 namespace OAI
 /-! A four-register old cable resolves to its unique true successor grain and authentic field word. -/

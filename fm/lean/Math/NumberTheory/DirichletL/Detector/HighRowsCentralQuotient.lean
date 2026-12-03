@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.HighRowsCentralSelected
+import NumberTheory.DirichletL.Detector.HighRowsCentralSelected
 
 namespace OAI
 

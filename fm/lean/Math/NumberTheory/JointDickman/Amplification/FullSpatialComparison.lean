@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.GeometricFullModelBound
-import number_theory.joint_dickman.amplification.GeometricSeriesError
+import NumberTheory.JointDickman.Amplification.GeometricFullModelBound
+import NumberTheory.JointDickman.Amplification.GeometricSeriesError
 
 namespace OAI
 

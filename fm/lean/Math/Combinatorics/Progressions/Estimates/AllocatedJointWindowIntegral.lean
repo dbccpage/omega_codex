@@ -1,5 +1,5 @@
-import combinatorics.progressions.probability.ConditionalWindowIntegral
-import combinatorics.progressions.sampling.ForecastInactiveSlicedFixedProduct
+import Combinatorics.Progressions.Probability.ConditionalWindowIntegral
+import Combinatorics.Progressions.Sampling.ForecastInactiveSlicedFixedProduct
 
 namespace OAI
 

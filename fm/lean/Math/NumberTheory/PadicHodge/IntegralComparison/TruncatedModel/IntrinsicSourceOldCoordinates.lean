@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.witt.IntrinsicCechComposite
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismSourceRefinementLeft
+import NumberTheory.PadicHodge.IntegralComparison.Witt.IntrinsicCechComposite
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismSourceRefinementLeft
 
 /-! # Intrinsic Source Old Coordinates -/
 

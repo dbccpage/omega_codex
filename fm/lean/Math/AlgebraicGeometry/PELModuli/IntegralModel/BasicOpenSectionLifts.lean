@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.GlobalBasicOpenLocalization
-import algebraic_geometry.pel_moduli.integral_model.RestrictionTopValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.Quasicoherence
+import AlgebraicGeometry.PELModuli.IntegralModel.GlobalBasicOpenLocalization
+import AlgebraicGeometry.PELModuli.IntegralModel.RestrictionTopValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.Quasicoherence
 
 /-! # Basic Open Section Lifts -/
 

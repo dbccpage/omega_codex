@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.smooth.DifferentialNaturality
-import algebraic_geometry.resolution.blowups.affine.ComplexNaturality
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialNaturality
+import AlgebraicGeometry.Resolution.Blowups.Affine.ComplexNaturality
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-! # Differential Ideal Sheaf -/

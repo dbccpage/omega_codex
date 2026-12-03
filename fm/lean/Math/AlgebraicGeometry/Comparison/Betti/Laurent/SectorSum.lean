@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.laurent.SectorTo
+import AlgebraicGeometry.Comparison.Betti.Laurent.SectorTo
 import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 

@@ -1,4 +1,4 @@
-import three_flat.ram.DescriptorScan
+import ThreeFlat.RAM.DescriptorScan
 
 namespace OAI
 /-! # A read-only early-reject loop for a row predicate -/

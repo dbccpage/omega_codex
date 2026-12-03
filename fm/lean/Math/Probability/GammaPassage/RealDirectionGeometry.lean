@@ -1,6 +1,6 @@
-import probability.first_passage.Target
-import probability.first_passage.Reversal
-import probability.first_passage.SpatialModulus
+import Probability.FirstPassage.Target
+import Probability.FirstPassage.Reversal
+import Probability.FirstPassage.SpatialModulus
 import Mathlib.Tactic.FinCases
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Topology.Instances.Int

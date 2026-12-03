@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SmoothImageScalar
-import analysis.circle_domains.sobolev.SmoothLocalWeakDerivative
+import Analysis.CircleDomains.Sobolev.SmoothImageScalar
+import Analysis.CircleDomains.Sobolev.SmoothLocalWeakDerivative
 
 namespace OAI
 

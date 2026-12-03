@@ -1,6 +1,6 @@
-import geometry.nodal_sets.coefficients.CorrectionProductBounds
-import geometry.nodal_sets.coefficients.SphereCoefficientScalarBounds
-import geometry.nodal_sets.elliptic.RealPartialJetLinearity
+import Geometry.NodalSets.Coefficients.CorrectionProductBounds
+import Geometry.NodalSets.Coefficients.SphereCoefficientScalarBounds
+import Geometry.NodalSets.Elliptic.RealPartialJetLinearity
 
 namespace OAI
 

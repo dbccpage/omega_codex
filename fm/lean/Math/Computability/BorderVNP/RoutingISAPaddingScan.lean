@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISAAddressFit
-import computability.border_vnp.RoutingISAHeader
+import Computability.BorderVNP.RoutingISAAddressFit
+import Computability.BorderVNP.RoutingISAHeader
 
 /-! # Native zero checks on the unused suffix of a physical block -/
 

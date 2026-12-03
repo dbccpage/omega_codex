@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPoleRadialScaling
-import number_theory.cubic_moment.theta.CubicThetaRadialRealPositive
+import NumberTheory.CubicMoment.Theta.CubicThetaPoleRadialScaling
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialRealPositive
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.AdelicCoefficientTopology
-import representation_theory.theta.AdelicTopology
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AdelicCoefficientTopology
+import RepresentationTheory.Theta.AdelicTopology
 
 /-! # Coefficient Topology -/
 

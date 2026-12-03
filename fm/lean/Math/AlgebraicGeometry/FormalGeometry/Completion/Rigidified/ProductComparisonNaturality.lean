@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.rigidified.ProductLine
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.ProductLine
 
 /-! # Product Comparison Naturality -/
 

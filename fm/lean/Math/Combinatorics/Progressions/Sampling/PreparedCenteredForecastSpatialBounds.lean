@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.SpatialTwoBlockEquiv
-import combinatorics.progressions.linear.SpatialMatrixBlockWideProbability
+import Combinatorics.Progressions.Geometry.SpatialTwoBlockEquiv
+import Combinatorics.Progressions.Linear.SpatialMatrixBlockWideProbability
 
 namespace OAI
 

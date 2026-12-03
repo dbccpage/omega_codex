@@ -1,5 +1,5 @@
-import hierarchy.DescentProfiledReachedResetEntry
-import hierarchy.DescentProfiledMathematicalReset
+import Hierarchy.DescentProfiledReachedResetEntry
+import Hierarchy.DescentProfiledMathematicalReset
 
 namespace OAI
 /-! # The reached native reset entry and its recorded mathematical controls -/

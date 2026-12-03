@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.semilattice.CechAugmentation
-import algebraic_geometry.sheaf_cohomology.cech.TopZeroCycles
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.CechAugmentation
+import AlgebraicGeometry.SheafCohomology.Cech.TopZeroCycles
 
 /-! # Top Restriction -/
 

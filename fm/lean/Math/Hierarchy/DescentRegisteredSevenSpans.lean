@@ -1,5 +1,5 @@
-import hierarchy.DescentResetArchiveCertificate
-import hierarchy.DescentSlotAbsentRange
+import Hierarchy.DescentResetArchiveCertificate
+import Hierarchy.DescentSlotAbsentRange
 
 namespace OAI
 /-! # The three posted range fields on original, relay and installed bank nodes -/

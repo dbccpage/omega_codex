@@ -1,4 +1,4 @@
-import measure_theory.self_similar.RetainedLoss
+import MeasureTheory.SelfSimilar.RetainedLoss
 
 namespace OAI
 

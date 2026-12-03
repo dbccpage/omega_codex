@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamSiteLayoutFrames
-import computability.border_vnp.TeamSiteEndpoint
-import computability.border_vnp.TeamClockedProgram
+import Computability.BorderVNP.TeamSiteLayoutFrames
+import Computability.BorderVNP.TeamSiteEndpoint
+import Computability.BorderVNP.TeamClockedProgram
 
 /-! # A single signed universal program for one processor
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOperandTicketValue
-import hierarchy.DescentDatedTicketDigit
+import Hierarchy.DescentDatedOperandTicketValue
+import Hierarchy.DescentDatedTicketDigit
 
 namespace OAI
 /-! # Reading the unique native selector heads at a single packed row -/

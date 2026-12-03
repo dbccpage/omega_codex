@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceCutoffBasic
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceOffDiagonal
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceCutoffBasic
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceOffDiagonal
 
 namespace OAI
 

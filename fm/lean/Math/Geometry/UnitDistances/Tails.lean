@@ -1,4 +1,4 @@
-import geometry.unit_distances.RareBudget
+import Geometry.UnitDistances.RareBudget
 
 namespace OAI
 

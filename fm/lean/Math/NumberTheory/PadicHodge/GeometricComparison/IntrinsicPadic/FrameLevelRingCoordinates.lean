@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameLevelComplexMap
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.QuotientFrameNaturalIso
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameLevelComplexMap
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.QuotientFrameNaturalIso
 
 /-! # Frame Level Ring Coordinates -/
 

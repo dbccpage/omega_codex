@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundDefinableIndexBounds
+import SetTheory.PartitionPrinciple.Geometry.GroundDefinableIndexBounds
 
 namespace OAI
 

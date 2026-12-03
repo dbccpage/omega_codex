@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.peps_move.PhaseTransfer
+import MathematicalPhysics.PEPSMove.PhaseTransfer
 
 namespace OAI
 

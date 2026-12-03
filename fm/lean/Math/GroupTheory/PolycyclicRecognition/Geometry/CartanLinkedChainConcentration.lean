@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanActualChainConcentration
-import group_theory.polycyclic_recognition.geometry.CartanLinkedProbeChains
+import GroupTheory.PolycyclicRecognition.Geometry.CartanActualChainConcentration
+import GroupTheory.PolycyclicRecognition.Geometry.CartanLinkedProbeChains
 
 namespace OAI
 

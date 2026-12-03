@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.product.ProductFields
-import analysis.irrational_rotation.product.ProductHilbert
+import Analysis.IrrationalRotation.Product.ProductFields
+import Analysis.IrrationalRotation.Product.ProductHilbert
 import Mathlib.LinearAlgebra.Dimension.Finite
 
 namespace OAI

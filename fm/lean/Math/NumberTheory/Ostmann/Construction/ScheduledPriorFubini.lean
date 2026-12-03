@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.EnumeratedSchedulePhase
-import number_theory.ostmann.construction.FiniteProductPrior
+import NumberTheory.Ostmann.Construction.EnumeratedSchedulePhase
+import NumberTheory.Ostmann.Construction.FiniteProductPrior
 
 namespace OAI
 

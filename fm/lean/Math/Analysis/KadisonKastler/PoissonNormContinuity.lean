@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PoissonKernelContinuity
+import Analysis.KadisonKastler.PoissonKernelContinuity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleGeneratorSyntaxPublicRun
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxPublicRun
 
 /-! # Direct public machines for register-bounded digit commands -/
 

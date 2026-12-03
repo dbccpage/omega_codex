@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphSignChart
-import measure_theory.falconer.graphs.GraphDirectionStability
+import MeasureTheory.Falconer.Graphs.GraphSignChart
+import MeasureTheory.Falconer.Graphs.GraphDirectionStability
 
 namespace OAI
 

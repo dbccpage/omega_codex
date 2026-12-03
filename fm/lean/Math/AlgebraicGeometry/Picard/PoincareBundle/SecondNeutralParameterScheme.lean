@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.neutral.ParameterScheme
+import AlgebraicGeometry.Picard.PoincareBundle.Neutral.ParameterScheme
 
 /-! # Second Neutral Parameter Scheme -/
 

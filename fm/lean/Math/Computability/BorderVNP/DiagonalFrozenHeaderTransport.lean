@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalBootedProfilePublication
+import Computability.BorderVNP.DiagonalBootedProfilePublication
 
 /-! # Transporting a published profile to its emitted header -/
 

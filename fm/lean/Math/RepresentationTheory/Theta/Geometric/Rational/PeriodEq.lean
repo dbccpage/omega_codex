@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.period.Algebraization
+import RepresentationTheory.Theta.Geometric.Period.Algebraization
 
 /-! # Period Eq -/
 

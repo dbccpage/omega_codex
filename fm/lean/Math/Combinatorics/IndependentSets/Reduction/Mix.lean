@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.UniformLaw
-import combinatorics.independent_sets.repetition.ScalarSampleInfluence
-import combinatorics.independent_sets.geometry.CoordinateDerivative
+import Combinatorics.IndependentSets.Reduction.UniformLaw
+import Combinatorics.IndependentSets.Repetition.ScalarSampleInfluence
+import Combinatorics.IndependentSets.Geometry.CoordinateDerivative
 
 namespace OAI
 

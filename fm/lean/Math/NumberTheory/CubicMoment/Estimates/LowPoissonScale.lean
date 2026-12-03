@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.SmallBPoissonScale
+import NumberTheory.CubicMoment.Estimates.SmallBPoissonScale
 
 namespace OAI
 noncomputable section

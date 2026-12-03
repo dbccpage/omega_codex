@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic.QuadraticFrequencyTwist
-import number_theory.ostmann.quadratic.QuadraticSqrtCoefficients
-import number_theory.ostmann.quadratic.QuadraticGaussBilinear
+import NumberTheory.Ostmann.Quadratic.QuadraticFrequencyTwist
+import NumberTheory.Ostmann.Quadratic.QuadraticSqrtCoefficients
+import NumberTheory.Ostmann.Quadratic.QuadraticGaussBilinear
 
 namespace OAI
 

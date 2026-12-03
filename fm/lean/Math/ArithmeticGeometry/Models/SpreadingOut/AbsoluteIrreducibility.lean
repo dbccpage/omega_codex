@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.FactorizationPoints
+import ArithmeticGeometry.Models.SpreadingOut.FactorizationPoints
 
 /-! # Absolute Irreducibility -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.FieldPointDetection
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.Points
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.Groups
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.FieldPointDetection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.Points
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.Groups
 
 /-! # Map Geometric Detection -/
 

@@ -1,5 +1,5 @@
-import analysis.nuclearity.FactorTensorInjection
-import analysis.jiang_su.tensor_products.FaithfulTensorExtension
+import Analysis.Nuclearity.FactorTensorInjection
+import Analysis.JiangSu.TensorProducts.FaithfulTensorExtension
 
 namespace OAI
 

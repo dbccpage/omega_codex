@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.MainSubmission
+import AlgebraicGeometry.HodgeConjecture.MainSubmission
 
 /-! # The CM Hodge conjecture -/
 

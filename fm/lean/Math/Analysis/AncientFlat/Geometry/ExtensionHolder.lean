@@ -1,6 +1,6 @@
-import analysis.ancient_flat.geometry.ExtensionBox
-import analysis.ancient_flat.geometry.ExtensionCutoffMatch
-import analysis.ancient_flat.evolution.FiniteSourceBound
+import Analysis.AncientFlat.Geometry.ExtensionBox
+import Analysis.AncientFlat.Geometry.ExtensionCutoffMatch
+import Analysis.AncientFlat.Evolution.FiniteSourceBound
 
 namespace OAI
 noncomputable section

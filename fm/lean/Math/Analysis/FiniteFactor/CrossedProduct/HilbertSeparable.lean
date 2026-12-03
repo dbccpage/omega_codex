@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.GeneratedAlgebra
+import Analysis.FiniteFactor.CrossedProduct.GeneratedAlgebra
 import Mathlib.MeasureTheory.Measure.SeparableMeasure
 
 namespace OAI

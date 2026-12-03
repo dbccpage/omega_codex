@@ -1,6 +1,6 @@
 import Mathlib
-import probability.gaussian_information.kernel.Scaling
-import probability.gaussian_information.kernel.GaussianRows
+import Probability.GaussianInformation.Kernel.Scaling
+import Probability.GaussianInformation.Kernel.GaussianRows
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Metric Set

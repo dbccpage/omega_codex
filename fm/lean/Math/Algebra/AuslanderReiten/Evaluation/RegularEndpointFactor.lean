@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.evaluation.RegularCoefficientNaturality
-import algebra.auslander_reiten.bar.AugmentedBarEvaluation
+import Algebra.AuslanderReiten.Evaluation.RegularCoefficientNaturality
+import Algebra.AuslanderReiten.Bar.AugmentedBarEvaluation
 
 namespace OAI
 

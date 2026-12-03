@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.conductivity.geometry.RegularPatch
-import analysis.conductivity.variational.FiniteEndPhysicalRegularity
-import analysis.conductivity.flux.FiniteEndPhysicalSmoothTensor
-import analysis.conductivity.flux.VariableCollarTensor
+import Analysis.Conductivity.Geometry.RegularPatch
+import Analysis.Conductivity.Variational.FiniteEndPhysicalRegularity
+import Analysis.Conductivity.Flux.FiniteEndPhysicalSmoothTensor
+import Analysis.Conductivity.Flux.VariableCollarTensor
 
 namespace OAI
 

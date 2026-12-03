@@ -1,9 +1,9 @@
-import algebraic_geometry.cycle_class.geometric.SheafClosedSupport
-import algebraic_topology.cohomology.singular.OpenSheafComparison
-import algebraic_topology.cohomology.singular.RelativeSequence
-import algebraic_topology.cohomology.singular.ShortExactQuasiIso
+import AlgebraicGeometry.CycleClass.Geometric.SheafClosedSupport
+import AlgebraicTopology.Cohomology.Singular.OpenSheafComparison
+import AlgebraicTopology.Cohomology.Singular.RelativeSequence
+import AlgebraicTopology.Cohomology.Singular.ShortExactQuasiIso
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
-import algebraic_topology.cohomology.singular.SheafQuasiIso
+import AlgebraicTopology.Cohomology.Singular.SheafQuasiIso
 
 /-! # Support Stalk Vanishes -/
 

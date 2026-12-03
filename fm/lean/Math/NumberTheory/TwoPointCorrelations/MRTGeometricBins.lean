@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTAmplificationPower
+import NumberTheory.TwoPointCorrelations.MRTAmplificationPower
 import Mathlib.Algebra.Order.Field.GeomSum
 
 namespace OAI

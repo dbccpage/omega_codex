@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarStoredOriginalReportFamily
+import Computability.BorderVNP.DiagonalCalendarStoredOriginalReportFamily
 
 /-! # Stored reports at individual original fields and teams
 

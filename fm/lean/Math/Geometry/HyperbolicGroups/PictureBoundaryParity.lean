@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.PermErase
-import geometry.hyperbolic_groups.PictureUnderlyingGraph
+import Geometry.HyperbolicGroups.PermErase
+import Geometry.HyperbolicGroups.PictureUnderlyingGraph
 
 namespace OAI
 

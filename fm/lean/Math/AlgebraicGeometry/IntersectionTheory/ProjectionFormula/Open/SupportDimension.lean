@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.StratumClosure
+import AlgebraicGeometry.CycleClass.Geometric.StratumClosure
 
 /-! # Support Dimension -/
 

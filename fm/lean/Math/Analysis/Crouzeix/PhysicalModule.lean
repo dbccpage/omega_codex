@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.crouzeix.HolomorphicAlgebra
-import analysis.crouzeix.PhysicalProjection
+import Analysis.Crouzeix.HolomorphicAlgebra
+import Analysis.Crouzeix.PhysicalProjection
 
 namespace OAI
 

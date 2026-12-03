@@ -1,4 +1,4 @@
-import information_theory.entanglement.RestrictedIntersections
+import InformationTheory.Entanglement.RestrictedIntersections
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkEmitter
-import computability.vpvnp.CompressorRefreshEmitter
-import computability.vpvnp.CompressorScheduledPassCases
+import Computability.VPVNP.CompressorShrinkEmitter
+import Computability.VPVNP.CompressorRefreshEmitter
+import Computability.VPVNP.CompressorScheduledPassCases
 
 /-! # The complete two-case descriptor compiler at a common length
 

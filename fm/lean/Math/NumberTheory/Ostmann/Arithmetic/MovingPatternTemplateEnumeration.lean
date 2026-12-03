@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingTemplateEnumeration
-import number_theory.ostmann.arithmetic.MovingOriginalDiagonalPatterns
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateEnumeration
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalDiagonalPatterns
 
 namespace OAI
 

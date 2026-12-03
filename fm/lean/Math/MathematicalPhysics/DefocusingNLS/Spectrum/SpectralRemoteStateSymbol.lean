@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteEigenpair
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteIndividualOperations
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteReconstruction
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteEigenpair
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteIndividualOperations
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteReconstruction
 
 namespace OAI
 

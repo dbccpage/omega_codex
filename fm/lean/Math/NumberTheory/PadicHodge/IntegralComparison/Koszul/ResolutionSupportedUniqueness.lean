@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul.SupportedUniqueness
-import number_theory.padic_hodge.integral_comparison.koszul_partial.SupportedMap
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.SupportedUniqueness
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPartial.SupportedMap
 
 /-! # Resolution Supported Uniqueness -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.pcp.AlphabetRetraction
-import computability.vertex_cover.pcp.BinaryCoordinates
-import computability.vertex_cover.pcp.GraphGap
+import Computability.VertexCover.PCP.AlphabetRetraction
+import Computability.VertexCover.PCP.BinaryCoordinates
+import Computability.VertexCover.PCP.GraphGap
 
 namespace OAI
 

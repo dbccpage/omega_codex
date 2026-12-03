@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.reciprocal.ReciprocalPopulation
-import combinatorics.sharp_ramsey.windows.BalancedWindows
-import combinatorics.sharp_ramsey.selection.EmptySupports
+import Combinatorics.SharpRamsey.Reciprocal.ReciprocalPopulation
+import Combinatorics.SharpRamsey.Windows.BalancedWindows
+import Combinatorics.SharpRamsey.Selection.EmptySupports
 
 namespace OAI
 

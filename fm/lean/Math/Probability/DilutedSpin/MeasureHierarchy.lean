@@ -1,4 +1,4 @@
-import probability.diluted_spin.CavityBounds
+import Probability.DilutedSpin.CavityBounds
 
 namespace OAI
 

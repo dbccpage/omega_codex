@@ -1,6 +1,6 @@
-import algebra.finitistic.selection.CharacterModule
-import algebra.finitistic.selection.SelectionCharacter
-import algebra.finitistic.selection.SelectionAlgebra
+import Algebra.Finitistic.Selection.CharacterModule
+import Algebra.Finitistic.Selection.SelectionCharacter
+import Algebra.Finitistic.Selection.SelectionAlgebra
 
 namespace OAI
 namespace LittleFinitistic

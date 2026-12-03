@@ -1,6 +1,6 @@
-import computability.vpvnp.GreedyBasis
-import computability.vpvnp.RankMinors
-import computability.vpvnp.SliceGeometryPinning
+import Computability.VPVNP.GreedyBasis
+import Computability.VPVNP.RankMinors
+import Computability.VPVNP.SliceGeometryPinning
 import Mathlib.Algebra.Polynomial.Roots
 
 /-!

@@ -1,7 +1,7 @@
-import algebraic_geometry.stable_coordinate.AssociatedGradedPresentation
-import algebraic_geometry.stable_coordinate.GradedDegeneration
-import algebraic_geometry.stable_coordinate.CoordinateLeadingDerivation
-import algebraic_geometry.stable_coordinate.FactorialClosure
+import AlgebraicGeometry.StableCoordinate.AssociatedGradedPresentation
+import AlgebraicGeometry.StableCoordinate.GradedDegeneration
+import AlgebraicGeometry.StableCoordinate.CoordinateLeadingDerivation
+import AlgebraicGeometry.StableCoordinate.FactorialClosure
 
 namespace OAI
 

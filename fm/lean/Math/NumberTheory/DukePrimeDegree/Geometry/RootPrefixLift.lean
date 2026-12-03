@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RootPrefixCompatibility
-import number_theory.duke_prime_degree.geometry.QuotientLiftMeasure
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixCompatibility
+import NumberTheory.DukePrimeDegree.Geometry.QuotientLiftMeasure
 
 namespace OAI
 

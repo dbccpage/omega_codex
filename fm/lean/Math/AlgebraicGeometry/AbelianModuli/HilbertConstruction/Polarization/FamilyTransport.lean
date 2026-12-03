@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.FamilyComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.FamilyTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.ProductBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.FamilyComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.FamilyTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.ProductBaseChange
 
 /-! # Family Transport -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.potential.SymmetricMap
-import analysis.matrix_signing.matrices.PosLower
+import Analysis.MatrixSigning.Potential.SymmetricMap
+import Analysis.MatrixSigning.Matrices.PosLower
 
 namespace OAI
 

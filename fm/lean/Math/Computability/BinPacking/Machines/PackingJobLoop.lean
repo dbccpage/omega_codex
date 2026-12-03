@@ -1,6 +1,6 @@
 import Mathlib.Data.List.FinRange
-import computability.bin_packing.inventory.PackingInventoryDescriptors
-import computability.bin_packing.machines.PackingVertexUpdate
+import Computability.BinPacking.Inventory.PackingInventoryDescriptors
+import Computability.BinPacking.Machines.PackingVertexUpdate
 
 namespace OAI
 

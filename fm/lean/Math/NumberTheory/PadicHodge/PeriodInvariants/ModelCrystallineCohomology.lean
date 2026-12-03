@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.period_invariants.CrystallineFrobenius
-import number_theory.padic_hodge.period_invariants.CrystallinePullback
-import number_theory.padic_hodge.period_invariants.ResidueCoefficients
+import NumberTheory.PadicHodge.PeriodInvariants.CrystallineFrobenius
+import NumberTheory.PadicHodge.PeriodInvariants.CrystallinePullback
+import NumberTheory.PadicHodge.PeriodInvariants.ResidueCoefficients
 
 /-! # Model Crystalline Cohomology -/
 

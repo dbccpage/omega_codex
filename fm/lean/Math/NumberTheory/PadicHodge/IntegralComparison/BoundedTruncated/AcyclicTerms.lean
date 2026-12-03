@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.bounded_truncated.Resolution
-import number_theory.padic_hodge.integral_comparison.bounded_truncated.FormPresheaf
-import number_theory.padic_hodge.integral_comparison.bounded_frame.AmbientSheaf
-import number_theory.padic_hodge.integral_comparison.bounded.FiniteFreeImage
+import NumberTheory.PadicHodge.IntegralComparison.BoundedTruncated.Resolution
+import NumberTheory.PadicHodge.IntegralComparison.BoundedTruncated.FormPresheaf
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.AmbientSheaf
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.FiniteFreeImage
 
 /-! # Acyclic Terms -/
 

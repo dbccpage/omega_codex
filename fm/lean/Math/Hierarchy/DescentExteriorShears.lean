@@ -1,4 +1,4 @@
-import hierarchy.DescentExteriorPivot
+import Hierarchy.DescentExteriorPivot
 import Mathlib.LinearAlgebra.Prod
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticLongCompletion
-import number_theory.cubic_moment.transform.MetaplecticTrivialSum
+import NumberTheory.CubicMoment.Transform.MetaplecticLongCompletion
+import NumberTheory.CubicMoment.Transform.MetaplecticTrivialSum
 
 namespace OAI
 

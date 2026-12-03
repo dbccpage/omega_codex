@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.Identity
-import topology.artin_groups.quivers.Path
-import topology.artin_groups.complexes.HomSpaceMul
+import Topology.ArtinGroups.Complexes.Identity
+import Topology.ArtinGroups.Quivers.Path
+import Topology.ArtinGroups.Complexes.HomSpaceMul
 
 namespace OAI
 

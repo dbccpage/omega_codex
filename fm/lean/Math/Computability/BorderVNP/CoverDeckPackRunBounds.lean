@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverDeckPackRunData
+import Computability.BorderVNP.CoverDeckPackRunData
 
 /-! # Capacity and mean invariants for all stages of the pack circuit -/
 

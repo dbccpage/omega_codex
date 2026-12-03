@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.ChoiceKernelBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.ComplexChoices
-import algebraic_geometry.abelian_scheme.isogeny_quotient.reference.ComplexTarget
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.ChoiceKernelBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.ComplexChoices
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Reference.ComplexTarget
 
 /-! # Complex Kernel -/
 

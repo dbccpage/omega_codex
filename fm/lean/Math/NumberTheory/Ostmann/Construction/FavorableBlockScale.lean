@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.FavorableInterior
-import number_theory.ostmann.construction.LogBlocks
+import NumberTheory.Ostmann.Construction.FavorableInterior
+import NumberTheory.Ostmann.Construction.LogBlocks
 
 namespace OAI
 

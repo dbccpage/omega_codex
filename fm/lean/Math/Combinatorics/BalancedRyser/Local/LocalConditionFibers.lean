@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.LocalConditionSpec
-import combinatorics.balanced_ryser.local.LocalFiberBounds
+import Combinatorics.BalancedRyser.Local.LocalConditionSpec
+import Combinatorics.BalancedRyser.Local.LocalFiberBounds
 
 namespace OAI
 

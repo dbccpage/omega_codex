@@ -1,5 +1,5 @@
-import combinatorics.sharp_threshold.Quantile
-import combinatorics.sharp_threshold.MeanEndpoints
+import Combinatorics.SharpThreshold.Quantile
+import Combinatorics.SharpThreshold.MeanEndpoints
 
 namespace OAI
 

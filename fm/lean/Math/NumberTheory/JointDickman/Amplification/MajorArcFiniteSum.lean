@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.MajorArcUnfolding
-import number_theory.joint_dickman.probability.LiftedResidueSum
+import NumberTheory.JointDickman.Amplification.MajorArcUnfolding
+import NumberTheory.JointDickman.Probability.LiftedResidueSum
 
 namespace OAI
 

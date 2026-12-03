@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaForcingSmooth
-import number_theory.cubic_moment.theta.CubicThetaCuspNeighborhoodCover
-import number_theory.cubic_moment.theta.CubicThetaSmoothTests
+import NumberTheory.CubicMoment.Theta.CubicThetaForcingSmooth
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspNeighborhoodCover
+import NumberTheory.CubicMoment.Theta.CubicThetaSmoothTests
 
 namespace OAI
 

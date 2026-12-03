@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.AcyclicCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.PushforwardSheafNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.PushforwardZariskiComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.AcyclicCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.PushforwardSheafNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.PushforwardZariskiComparison
 
 /-! # Cover Pushforward Cohomology -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.TotalPeriodGraphs
-import representation_theory.theta.PoissonAutomorphyNormalizationData
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.TotalPeriodGraphs
+import RepresentationTheory.Theta.PoissonAutomorphyNormalizationData
 
 /-! # Moving Total Period -/
 

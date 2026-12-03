@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.LineLowHighSpectrum
-import analysis.lipschitz_hilbert.fourier.LineKernelCancellation
+import Analysis.LipschitzHilbert.Fourier.LineLowHighSpectrum
+import Analysis.LipschitzHilbert.Fourier.LineKernelCancellation
 
 namespace OAI
 

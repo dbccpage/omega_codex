@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.Bits
+import Combinatorics.IndependentSets.Reduction.Bits
 
 namespace OAI
 

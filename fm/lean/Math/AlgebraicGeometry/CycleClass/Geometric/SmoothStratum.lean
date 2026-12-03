@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.SingularCodimension
+import AlgebraicGeometry.CycleClass.Geometric.SingularCodimension
 import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 
 /-! # Smooth Stratum -/

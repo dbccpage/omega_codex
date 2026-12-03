@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.ProperOriginCoefficients
-import algebraic_geometry.picard.poincare_bundle.FiberIsomorphismRatios
+import AlgebraicGeometry.Picard.PoincareBundle.ProperOriginCoefficients
+import AlgebraicGeometry.Picard.PoincareBundle.FiberIsomorphismRatios
 
 /-! # Proper Fiber Automorphism Scalar -/
 

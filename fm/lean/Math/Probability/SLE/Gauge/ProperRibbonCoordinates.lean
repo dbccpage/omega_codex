@@ -1,4 +1,4 @@
-import probability.sle.gauge.RibbonHistoryAdvance
+import Probability.SLE.Gauge.RibbonHistoryAdvance
 import Mathlib.Topology.Maps.Proper.CompactlyGenerated
 
 namespace OAI

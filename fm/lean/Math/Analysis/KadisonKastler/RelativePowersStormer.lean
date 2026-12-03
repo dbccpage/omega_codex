@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RelativePositiveDecomposition
+import Analysis.KadisonKastler.RelativePositiveDecomposition
 
 namespace OAI
 

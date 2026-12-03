@@ -1,7 +1,7 @@
-import computability.border_vnp.CellPacketGeometryHistoryOutput
-import computability.border_vnp.CellPacketGeometryHistoryTables
-import computability.border_vnp.PackedTerminalRetainedEmitter
-import computability.border_vnp.PackedFinalTieBinding
+import Computability.BorderVNP.CellPacketGeometryHistoryOutput
+import Computability.BorderVNP.CellPacketGeometryHistoryTables
+import Computability.BorderVNP.PackedTerminalRetainedEmitter
+import Computability.BorderVNP.PackedFinalTieBinding
 
 /-! # The terminal packet from the installed site program and genuine physical address fields -/
 

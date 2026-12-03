@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.exterior.Conv
+import MathematicalPhysics.Transonic.Exterior.Conv
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.AlgebraSpecPullbackIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.AlgebraTensorFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AlgebraSpecPullbackIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AlgebraTensorFunctor
 
 /-! # Algebra Spec Tensor Iso -/
 

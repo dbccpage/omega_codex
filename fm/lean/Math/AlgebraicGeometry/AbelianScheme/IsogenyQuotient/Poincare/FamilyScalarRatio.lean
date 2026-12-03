@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.FamilyScalarFrame
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.DescentComposite
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.DescentFrameRatio
-import algebraic_geometry.picard.homomorphisms.ProperGroupFunctions
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.FamilyScalarFrame
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.DescentComposite
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.DescentFrameRatio
+import AlgebraicGeometry.Picard.Homomorphisms.ProperGroupFunctions
 
 /-! # Family Scalar Ratio -/
 

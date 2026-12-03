@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.GeneralGridRounding
-import measure_theory.falconer.estimates.FiniteOverlap
+import MeasureTheory.Falconer.Geometry.GeneralGridRounding
+import MeasureTheory.Falconer.Estimates.FiniteOverlap
 
 namespace OAI
 

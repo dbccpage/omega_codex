@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeRouteIncidentCapacity
-import computability.border_vnp.CubeScatterTransmissionRealization
-import computability.border_vnp.RoutingISATickBudget
+import Computability.BorderVNP.CubeRouteIncidentCapacity
+import Computability.BorderVNP.CubeScatterTransmissionRealization
+import Computability.BorderVNP.RoutingISATickBudget
 
 /-! # Endpoint widths in the finite field processor's actual routing scan
 

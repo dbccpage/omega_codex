@@ -1,4 +1,4 @@
-import number_theory.single_fold.CounterRecords
+import NumberTheory.SingleFold.CounterRecords
 
 namespace OAI
 

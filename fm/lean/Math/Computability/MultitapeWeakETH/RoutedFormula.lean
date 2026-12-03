@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.IncidenceRouting
+import Computability.MultitapeWeakETH.IncidenceRouting
 
 /-! # Exact counting after one simultaneous permutation of the incidence bits -/
 

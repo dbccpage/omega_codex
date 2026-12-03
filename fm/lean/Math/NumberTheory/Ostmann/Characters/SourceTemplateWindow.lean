@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.HigherBiasSourceAmplitudeData
-import number_theory.ostmann.characters.HigherBiasSourceFixedConfigurationIdentity
-import number_theory.ostmann.characters.SourceTemplateLeafMask
+import NumberTheory.Ostmann.Characters.HigherBiasSourceAmplitudeData
+import NumberTheory.Ostmann.Characters.HigherBiasSourceFixedConfigurationIdentity
+import NumberTheory.Ostmann.Characters.SourceTemplateLeafMask
 
 namespace OAI
 

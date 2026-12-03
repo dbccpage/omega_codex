@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.positive_twist.ChartSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PowerFrameChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PowerFrameRestrictions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PositiveTwist.ChartSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PowerFrameChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PowerFrameRestrictions
 
 /-! # Chart Naturality -/
 

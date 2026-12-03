@@ -1,5 +1,5 @@
-import computability.vpvnp.OrderedParse
-import computability.vpvnp.ParseIncidenceDefs
+import Computability.VPVNP.OrderedParse
+import Computability.VPVNP.ParseIncidenceDefs
 
 /-! # Canonical interval tables of ordered parses -/
 

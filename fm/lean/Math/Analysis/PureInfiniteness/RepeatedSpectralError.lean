@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.NonunitalSampledRow
-import analysis.pure_infiniteness.SpectralCopies
+import Analysis.PureInfiniteness.NonunitalSampledRow
+import Analysis.PureInfiniteness.SpectralCopies
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.CircleRadialCalculus
+import Geometry.PrescribedPotential.CircleRadialCalculus
 
 namespace OAI
 

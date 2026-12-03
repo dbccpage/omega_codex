@@ -1,10 +1,10 @@
-import three_flat.ram.HistoryMotifJoin
-import three_flat.ram.HistoryPhysicalFamilies
-import three_flat.ram.HistoryPartyPairExec
-import three_flat.ram.HistoryGatherExecution
-import three_flat.diagonal.RefreshSiteTree
-import three_flat.diagonal.RefreshRecordImage
-import three_flat.diagonal.TickWorkspace
+import ThreeFlat.RAM.HistoryMotifJoin
+import ThreeFlat.RAM.HistoryPhysicalFamilies
+import ThreeFlat.RAM.HistoryPartyPairExec
+import ThreeFlat.RAM.HistoryGatherExecution
+import ThreeFlat.Diagonal.RefreshSiteTree
+import ThreeFlat.Diagonal.RefreshRecordImage
+import ThreeFlat.Diagonal.TickWorkspace
 
 namespace OAI
 /-! # Refresh party batch reads and cost bounds -/

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.LowMellin
+import NumberTheory.DirichletL.Detector.LowMellin
 
 namespace OAI
 

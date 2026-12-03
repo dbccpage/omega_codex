@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.cech.ForgetModules
-import algebraic_geometry.comparison.betti.sheaf.CechSectionsBicomplex
-import algebraic_geometry.comparison.betti.ComplexHypercohomologyForget
+import AlgebraicGeometry.Comparison.Betti.Cech.ForgetModules
+import AlgebraicGeometry.Comparison.Betti.Sheaf.CechSectionsBicomplex
+import AlgebraicGeometry.Comparison.Betti.ComplexHypercohomologyForget
 
 /-! # Sheaf Cech Bicomplex -/
 

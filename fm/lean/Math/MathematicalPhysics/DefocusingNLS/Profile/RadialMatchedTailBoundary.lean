@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedTailSelection
-import mathematical_physics.defocusing_nls.linear.HomogeneousOutgoingTail
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedTailSelection
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousOutgoingTail
 
 namespace OAI
 

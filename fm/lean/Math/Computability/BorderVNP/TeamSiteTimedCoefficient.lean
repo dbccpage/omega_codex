@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteTimedInstalled
+import Computability.BorderVNP.TeamSiteTimedInstalled
 
 /-! # The signed coefficient on the actual clocked processor rows -/
 

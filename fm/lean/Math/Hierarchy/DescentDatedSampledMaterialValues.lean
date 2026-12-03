@@ -1,10 +1,10 @@
-import hierarchy.DescentDatedPhysicalMatcherIndex
-import hierarchy.DescentDatedMaterialPhase
-import hierarchy.DescentDatedOperandHeadShape
-import hierarchy.DescentDatedSourcePathPages
-import hierarchy.DescentDatedDenseRankColumns
-import hierarchy.DescentOrdinaryMaterialSocket
-import hierarchy.DescentDatedOperandPages
+import Hierarchy.DescentDatedPhysicalMatcherIndex
+import Hierarchy.DescentDatedMaterialPhase
+import Hierarchy.DescentDatedOperandHeadShape
+import Hierarchy.DescentDatedSourcePathPages
+import Hierarchy.DescentDatedDenseRankColumns
+import Hierarchy.DescentOrdinaryMaterialSocket
+import Hierarchy.DescentDatedOperandPages
 
 namespace OAI
 /-! # Material values for the retained cable and the original newborn at their dated receiver -/

@@ -1,4 +1,4 @@
-import geometry.projection_bodies.VariationalMinimizers
+import Geometry.ProjectionBodies.VariationalMinimizers
 
 namespace OAI
 

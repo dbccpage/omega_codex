@@ -1,6 +1,6 @@
-import computability.border_vnp.CellStructured
-import computability.border_vnp.CellSparseGenerator
-import computability.rational_hitting.SignedArithmetic
+import Computability.BorderVNP.CellStructured
+import Computability.BorderVNP.CellSparseGenerator
+import Computability.RationalHitting.SignedArithmetic
 
 /-! # A fixed private machine for arithmetic addresses of bounded syntactic depth
 

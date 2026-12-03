@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.polynomial.IntegralComparison
-import algebraic_geometry.crystalline.cohomology.polynomial.HomologyFrobenius
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.IntegralComparison
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.HomologyFrobenius
 
 /-! # Integral Frobenius -/
 

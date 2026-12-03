@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.OpenRestriction
-import number_theory.padic_hodge.integral_comparison.relative_frame.FrameRestriction
-import number_theory.padic_hodge.integral_comparison.relative_frame.Postcompose
-import number_theory.padic_hodge.integral_comparison.relative_frame.DiagramChange
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.OpenRestriction
+import NumberTheory.PadicHodge.IntegralComparison.RelativeFrame.FrameRestriction
+import NumberTheory.PadicHodge.IntegralComparison.RelativeFrame.Postcompose
+import NumberTheory.PadicHodge.IntegralComparison.RelativeFrame.DiagramChange
 
 /-! # Open Section Map -/
 

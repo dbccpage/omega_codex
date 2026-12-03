@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.C2HolderImplicit
+import Analysis.PDE.Dirichlet.C2HolderImplicit
 
 noncomputable section
 open Set Filter Module

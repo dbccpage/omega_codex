@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.DifferencePairsProgram
-import algorithms.subexponential_sat.sqrt_log_space.StreamResources
-import algorithms.subexponential_sat.ProgramStateFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DifferencePairsProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StreamResources
+import Algorithms.SubexponentialSAT.ProgramStateFrames
 
 /-! Every source prefix of the actual pruned pair traversal. The two masks
 carry the DFS phases; the resource invariant counts all caller stacks as well

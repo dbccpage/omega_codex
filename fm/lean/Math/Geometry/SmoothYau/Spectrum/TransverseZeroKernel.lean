@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.smooth_yau.differential_eq.DirectionalCompEquiv
-import geometry.smooth_yau.geometry.LocalizeRepresentative
-import geometry.smooth_yau.geometry.ZeroInterior
-import geometry.smooth_yau.smoothness.BundleRankOne
-import geometry.smooth_yau.smoothness.ChartDerivativeNeZeroTransfer
-import geometry.smooth_yau.smoothness.CutoffExactificationSmoothNeighborhood
+import Geometry.SmoothYau.DifferentialEq.DirectionalCompEquiv
+import Geometry.SmoothYau.Geometry.LocalizeRepresentative
+import Geometry.SmoothYau.Geometry.ZeroInterior
+import Geometry.SmoothYau.Smoothness.BundleRankOne
+import Geometry.SmoothYau.Smoothness.ChartDerivativeNeZeroTransfer
+import Geometry.SmoothYau.Smoothness.CutoffExactificationSmoothNeighborhood
 
 namespace OAI
 

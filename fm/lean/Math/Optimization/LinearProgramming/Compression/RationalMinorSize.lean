@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ProjectionCramer
-import optimization.linear_programming.Specification
+import Optimization.LinearProgramming.Compression.ProjectionCramer
+import Optimization.LinearProgramming.Specification
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Nat.Log
 import Mathlib.Analysis.SpecialFunctions.Log.Base

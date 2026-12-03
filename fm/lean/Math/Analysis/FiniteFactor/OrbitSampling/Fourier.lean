@@ -1,5 +1,5 @@
-import analysis.finite_factor.sampling.Fourier
-import analysis.finite_factor.orbit_sampling.Powers
+import Analysis.FiniteFactor.Sampling.Fourier
+import Analysis.FiniteFactor.OrbitSampling.Powers
 
 namespace OAI
 

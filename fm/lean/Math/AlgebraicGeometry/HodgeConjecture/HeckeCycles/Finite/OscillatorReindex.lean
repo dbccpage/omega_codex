@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.ReindexHeisenberg
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.BareNe
-import representation_theory.hecke.radial_dilation.TensorCommutant
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.ReindexHeisenberg
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.BareNe
+import RepresentationTheory.Hecke.RadialDilation.TensorCommutant
 
 /-! # Oscillator Reindex -/
 

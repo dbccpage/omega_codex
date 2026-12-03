@@ -1,4 +1,4 @@
-import computability.vpvnp.PairNodeChildLoop
+import Computability.VPVNP.PairNodeChildLoop
 
 /-!
 # Initializing the register bank of child slot ordinals

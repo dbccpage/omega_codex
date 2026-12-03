@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MatrixPairPreparation
-import analysis.kadison_kastler.ConjugateFactor
+import Analysis.KadisonKastler.MatrixPairPreparation
+import Analysis.KadisonKastler.ConjugateFactor
 
 namespace OAI
 

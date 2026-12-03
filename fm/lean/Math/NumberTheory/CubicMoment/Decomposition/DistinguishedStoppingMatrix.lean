@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.RoughProductMatrix
-import number_theory.cubic_moment.decomposition.DistinguishedCoefficients
+import NumberTheory.CubicMoment.Estimates.RoughProductMatrix
+import NumberTheory.CubicMoment.Decomposition.DistinguishedCoefficients
 
 namespace OAI
 

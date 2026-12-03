@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedProfileObserve
-import computability.border_vnp.PackedInheritedFieldWeight
+import Computability.BorderVNP.PackedInheritedProfileObserve
+import Computability.BorderVNP.PackedInheritedFieldWeight
 
 /-! # Summing the intrinsic work at newly born profile sites
 

@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.LocalWeilSmoothness
-import representation_theory.hecke.radial_dilation.CompactPowers
+import RepresentationTheory.Hecke.RadialDilation.LocalWeilSmoothness
+import RepresentationTheory.Hecke.RadialDilation.CompactPowers
 
 /-! # Local Compact Stabilization -/
 

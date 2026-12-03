@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.FormBody
-import analysis.coulomb_ionization.localization.FermionL2
-import analysis.coulomb_ionization.localization.PacketFourier
-import analysis.coulomb_ionization.fermionic.InfiniteDensity
+import Analysis.CoulombIonization.FormDomain.FormBody
+import Analysis.CoulombIonization.Localization.FermionL2
+import Analysis.CoulombIonization.Localization.PacketFourier
+import Analysis.CoulombIonization.Fermionic.InfiniteDensity
 
 namespace OAI
 

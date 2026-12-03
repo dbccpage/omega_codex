@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.frame_cech.ExtCoordinates
-import number_theory.padic_hodge.integral_comparison.frame_cech.FunctorCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.ExtCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.FunctorCoordinates
 
 /-! # Presheaf -/
 

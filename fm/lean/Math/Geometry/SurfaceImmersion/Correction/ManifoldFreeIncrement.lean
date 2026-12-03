@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.FreeCharts
-import geometry.immersion.closed_surface.ChartModel
+import Geometry.Immersion.ClosedSurface.FreeCharts
+import Geometry.Immersion.ClosedSurface.ChartModel
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.pRapid
+import Geometry.Convex.GeneralMahler.pRapid
 
 namespace OAI
 /-! §03 scalar log-Jacobian weights. Antitonicity of W via an

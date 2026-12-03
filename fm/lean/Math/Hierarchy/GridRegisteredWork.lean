@@ -1,5 +1,5 @@
-import hierarchy.GridRegisteredRunData
-import hierarchy.TraceNativeAdmittedWork
+import Hierarchy.GridRegisteredRunData
+import Hierarchy.TraceNativeAdmittedWork
 
 namespace OAI
 /-! # Work of the actual ranks issued in the physical register -/

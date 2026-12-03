@@ -1,7 +1,7 @@
-import computability.multitape_weak_eth.HistoryVisitCases
-import computability.multitape_weak_eth.WitnessPushCodes
-import computability.vpvnp.PairSelectedKernelReaders
-import computability.vpvnp.PairSelectedPacketOrders
+import Computability.MultitapeWeakETH.HistoryVisitCases
+import Computability.MultitapeWeakETH.WitnessPushCodes
+import Computability.VPVNP.PairSelectedKernelReaders
+import Computability.VPVNP.PairSelectedPacketOrders
 
 /-! # Child jobs and private prefixes in the selected term parser's order -/
 

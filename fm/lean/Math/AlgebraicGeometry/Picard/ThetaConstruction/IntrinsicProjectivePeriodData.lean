@@ -1,8 +1,8 @@
-import algebraic_geometry.picard.theta_construction.IntrinsicPolarization
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ChernIntegralPeriods
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.Torsion
-import representation_theory.theta.geometric.torus.LinearEquiv
-import geometry.complex_torus.riemann_projectivity.HolomorphicManifold
+import AlgebraicGeometry.Picard.ThetaConstruction.IntrinsicPolarization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ChernIntegralPeriods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.Torsion
+import RepresentationTheory.Theta.Geometric.Torus.LinearEquiv
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicManifold
 
 /-! # Intrinsic Projective Period Data -/
 

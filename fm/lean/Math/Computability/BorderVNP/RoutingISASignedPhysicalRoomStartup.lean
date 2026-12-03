@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedPhysicalRoom
-import computability.border_vnp.DiagonalCubeStartupWorkspace
+import Computability.BorderVNP.RoutingISASignedPhysicalRoom
+import Computability.BorderVNP.DiagonalCubeStartupWorkspace
 
 /-! # Fitting the signed arena from the actual startup fields and geometry packet -/
 

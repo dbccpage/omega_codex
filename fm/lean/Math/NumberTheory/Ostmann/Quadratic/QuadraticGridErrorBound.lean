@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticGridApproximation
+import NumberTheory.Ostmann.Quadratic.QuadraticGridApproximation
 
 namespace OAI
 

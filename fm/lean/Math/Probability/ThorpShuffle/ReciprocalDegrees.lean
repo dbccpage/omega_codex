@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.DegreeBounds
+import Probability.ThorpShuffle.DegreeBounds
 
 namespace OAI
 

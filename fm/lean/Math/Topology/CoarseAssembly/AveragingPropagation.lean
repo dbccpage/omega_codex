@@ -1,4 +1,4 @@
-import topology.coarse_assembly.SpatialAveraging
+import Topology.CoarseAssembly.SpatialAveraging
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.mahler.RegularBoundaryAtlas
+import Analysis.Mahler.RegularBoundaryAtlas
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 

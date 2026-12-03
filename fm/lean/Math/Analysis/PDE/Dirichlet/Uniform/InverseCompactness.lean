@@ -1,4 +1,4 @@
-import analysis.normed.function.holder.banach.Composition
+import Analysis.Normed.Function.Holder.Banach.Composition
 import Mathlib.Analysis.Normed.Operator.ContinuousLinearMap
 
 /-! Uniform a priori bounds from actual operator-norm compactness.

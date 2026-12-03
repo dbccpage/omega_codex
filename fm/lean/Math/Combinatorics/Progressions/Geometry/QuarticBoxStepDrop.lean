@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.QuadraticPairStepDrop
-import combinatorics.progressions.estimates.QuarticAntisymmetricTransfer
+import Combinatorics.Progressions.Estimates.QuadraticPairStepDrop
+import Combinatorics.Progressions.Estimates.QuarticAntisymmetricTransfer
 
 namespace OAI
 

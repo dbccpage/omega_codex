@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismFrameTypedMaps
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismFrameTypedMaps
 
 /-! # Morphism Frame Typed Homology -/
 

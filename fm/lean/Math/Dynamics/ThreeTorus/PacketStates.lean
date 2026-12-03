@@ -1,4 +1,4 @@
-import dynamics.three_torus.PassageFamilies
+import Dynamics.ThreeTorus.PassageFamilies
 
 namespace OAI
 

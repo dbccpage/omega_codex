@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalChronologicalBooks
+import Hierarchy.DescentTerminalChronologicalBooks
 
 namespace OAI
 /-! # Paid row selections from the ordered little-endian book of an entire terminal site -/

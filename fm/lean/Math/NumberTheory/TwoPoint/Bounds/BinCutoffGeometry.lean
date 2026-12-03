@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ActualPaddingWeights
+import NumberTheory.TwoPoint.Bounds.ActualPaddingWeights
 import Mathlib.Algebra.Order.Floor.Semifield
 
 namespace OAI

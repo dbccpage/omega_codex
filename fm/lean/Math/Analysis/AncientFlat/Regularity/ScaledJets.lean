@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.GeneralWindows
-import analysis.ancient_flat.weighted.WeightedScaling
+import Analysis.AncientFlat.Evolution.GeneralWindows
+import Analysis.AncientFlat.Weighted.WeightedScaling
 
 namespace OAI
 noncomputable section

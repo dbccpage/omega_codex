@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.TensorRepresentatives
-import algebraic_geometry.hodge_conjecture.hecke_cycles.RestrictedTensorExpansion
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.TensorRepresentatives
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.RestrictedTensorExpansion
 
 /-! # Pure Function Ext -/
 

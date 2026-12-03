@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RealifiedMultidegree
-import combinatorics.progressions.linear.BasisGradedCoordinateBasis
+import Combinatorics.Progressions.Estimates.RealifiedMultidegree
+import Combinatorics.Progressions.Linear.BasisGradedCoordinateBasis
 
 namespace OAI
 

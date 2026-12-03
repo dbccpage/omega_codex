@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.search.BudgetedStoppedLoop
-import combinatorics.low_space_subset_sum.search.BudgetedStreamPotential
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedStoppedLoop
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedStreamPotential
 
 namespace OAI
 

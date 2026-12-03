@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketEncodeModel
-import computability.border_vnp.CellDirectoryWire
+import Computability.BorderVNP.CellPacketEncodeModel
+import Computability.BorderVNP.CellDirectoryWire
 
 /-!
 # Public address descriptors for sparse private-cell packets

@@ -1,6 +1,6 @@
-import optimization.linear_programming.lattice.OracleQuerySize
-import optimization.linear_programming.lattice.ShortSelector
-import optimization.linear_programming.lattice.QueryWire
+import Optimization.LinearProgramming.Lattice.OracleQuerySize
+import Optimization.LinearProgramming.Lattice.ShortSelector
+import Optimization.LinearProgramming.Lattice.QueryWire
 
 /-! Reachable direction bases in the finite rounding controller. -/
 namespace OAI

@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.CircuitComposition
-import linear_algebra.finite_fourier.CircuitReindex
-import linear_algebra.finite_fourier.GeometricNewton
+import LinearAlgebra.FiniteFourier.CircuitComposition
+import LinearAlgebra.FiniteFourier.CircuitReindex
+import LinearAlgebra.FiniteFourier.GeometricNewton
 
 /-! # Circuit cost of a geometric factor from fixed convolution -/
 

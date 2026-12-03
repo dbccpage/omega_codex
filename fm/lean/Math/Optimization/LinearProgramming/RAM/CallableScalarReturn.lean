@@ -1,6 +1,6 @@
-import optimization.linear_programming.ram.CallableOddCalls
-import optimization.linear_programming.ram.CallableControl
-import optimization.linear_programming.ram.CallableWindow
+import Optimization.LinearProgramming.RAM.CallableOddCalls
+import Optimization.LinearProgramming.RAM.CallableControl
+import Optimization.LinearProgramming.RAM.CallableWindow
 
 /-! A fixed native call can return a scalar computed by the callee into persistent
 caller storage. The caller's other registers and the callee's final memory are preserved. -/

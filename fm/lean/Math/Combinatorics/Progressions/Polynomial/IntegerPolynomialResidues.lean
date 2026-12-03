@@ -1,6 +1,6 @@
 import Mathlib.Algebra.MvPolynomial.Eval
-import combinatorics.progressions.estimates.BooleanCubeModeWitness
-import combinatorics.progressions.lattices.ResidueRefinedPeriod
+import Combinatorics.Progressions.Estimates.BooleanCubeModeWitness
+import Combinatorics.Progressions.Lattices.ResidueRefinedPeriod
 
 namespace OAI
 

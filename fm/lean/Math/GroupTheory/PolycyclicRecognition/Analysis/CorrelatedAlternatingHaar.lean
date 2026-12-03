@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.AlternatingHaarImage
-import group_theory.polycyclic_recognition.algebra.AlternatingTupleCoordinates
-import group_theory.polycyclic_recognition.algebra.NormalizedTupleDomain
+import GroupTheory.PolycyclicRecognition.Analysis.AlternatingHaarImage
+import GroupTheory.PolycyclicRecognition.Algebra.AlternatingTupleCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.NormalizedTupleDomain
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.einstein_four.ChartMetricSmoothness
+import Geometry.EinsteinFour.ChartMetricSmoothness
 
 namespace OAI
 

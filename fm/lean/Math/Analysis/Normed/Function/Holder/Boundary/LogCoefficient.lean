@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.C2HolderCoefficient
-import analysis.normed.function.holder.banach.Bilinear
-import linear_algebra.moore.Monotone
+import Analysis.PDE.Dirichlet.C2HolderCoefficient
+import Analysis.Normed.Function.Holder.Banach.Bilinear
+import LinearAlgebra.Moore.Monotone
 
 /-! Uniform Hölder bounds for the true logarithmic Moore coefficient.
 The only denominator bound is the actual positive determinant bound; it

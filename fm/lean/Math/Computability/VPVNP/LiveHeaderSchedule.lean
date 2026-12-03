@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveHeaderPhysical
-import computability.vpvnp.LiveHeaderPhases
-import computability.vpvnp.LiveHeaderMode
-import computability.vpvnp.PolynomialBounds
+import Computability.VPVNP.LiveHeaderPhysical
+import Computability.VPVNP.LiveHeaderPhases
+import Computability.VPVNP.LiveHeaderMode
+import Computability.VPVNP.PolynomialBounds
 
 /-!
 # Public schedule and scratch addresses for live header recovery

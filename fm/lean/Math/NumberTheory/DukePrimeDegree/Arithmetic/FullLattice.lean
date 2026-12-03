@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.arithmetic.MultiplierOrder
+import NumberTheory.DukePrimeDegree.Arithmetic.MultiplierOrder
 import Mathlib.RingTheory.Localization.Finiteness
 import Mathlib.GroupTheory.FiniteAbelian.Basic
 

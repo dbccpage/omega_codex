@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.SingleFrequencyTree
-import number_theory.ostmann.arithmetic.ArithmeticHistorySupportSum
-import number_theory.ostmann.characters.TreeProductDisintegration
+import NumberTheory.Ostmann.Arithmetic.SingleFrequencyTree
+import NumberTheory.Ostmann.Arithmetic.ArithmeticHistorySupportSum
+import NumberTheory.Ostmann.Characters.TreeProductDisintegration
 
 namespace OAI
 

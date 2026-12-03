@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.BinarySmallRelativeComparison
-import algebraic_topology.duality.poincare.SupportConnectingAmbient
-import algebraic_geometry.cycle_class.geometric.RelativeCup
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.BinarySmallRelativeComparison
+import AlgebraicTopology.Duality.Poincare.SupportConnectingAmbient
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCup
 
 /-! # Binary Small Forget Support -/
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.SplitReindex
+import NumberTheory.JointDickman.Probability.SplitReindex
 
 namespace OAI
 

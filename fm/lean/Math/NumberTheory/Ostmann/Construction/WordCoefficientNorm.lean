@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.WordUnitCoefficient
+import NumberTheory.Ostmann.Construction.WordUnitCoefficient
 
 namespace OAI
 

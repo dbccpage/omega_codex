@@ -1,7 +1,7 @@
-import hierarchy.DescentCalendarSenderCoordinates
-import hierarchy.DescentPhysicalOriginalDonorFrame
-import hierarchy.DescentResetOriginalDonorMemory
-import hierarchy.DescentCalendarStemCoordinates
+import Hierarchy.DescentCalendarSenderCoordinates
+import Hierarchy.DescentPhysicalOriginalDonorFrame
+import Hierarchy.DescentResetOriginalDonorMemory
+import Hierarchy.DescentCalendarStemCoordinates
 
 namespace OAI
 /-! The actual dated previous sender as the input to the original-number publisher. -/

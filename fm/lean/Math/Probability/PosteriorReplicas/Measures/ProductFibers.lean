@@ -1,6 +1,6 @@
-import probability.posterior_replicas.geometry.BaseContinuity
-import probability.posterior_replicas.geometry.BaseFunProp
-import probability.posterior_replicas.measures.PiTools
+import Probability.PosteriorReplicas.Geometry.BaseContinuity
+import Probability.PosteriorReplicas.Geometry.BaseFunProp
+import Probability.PosteriorReplicas.Measures.PiTools
 
 namespace OAI
 

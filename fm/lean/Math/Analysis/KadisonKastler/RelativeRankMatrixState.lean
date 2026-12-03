@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PrescribedMatrixState
-import analysis.kadison_kastler.RelativeMatrixCentralExtension
-import analysis.kadison_kastler.RelativeUnitaryStateDefect
+import Analysis.KadisonKastler.PrescribedMatrixState
+import Analysis.KadisonKastler.RelativeMatrixCentralExtension
+import Analysis.KadisonKastler.RelativeUnitaryStateDefect
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_ricci.DimensionOnePotential
-import geometry.prescribed_ricci.DimensionZeroPotential
-import geometry.prescribed_ricci.PositivePathClosedness
+import Geometry.PrescribedRicci.DimensionOnePotential
+import Geometry.PrescribedRicci.DimensionZeroPotential
+import Geometry.PrescribedRicci.PositivePathClosedness
 
 namespace OAI
 

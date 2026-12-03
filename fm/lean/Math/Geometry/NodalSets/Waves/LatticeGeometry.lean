@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Order.Floor.Ring
 import Mathlib.Data.Int.Interval
-import geometry.nodal_sets.waves.LatticeSourceWaves
+import Geometry.NodalSets.Waves.LatticeSourceWaves
 
 namespace OAI
 

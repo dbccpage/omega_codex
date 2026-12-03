@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.planar_graphs.ComponentRegion
-import geometry.cannon.plane_topology.RadialStable
-import geometry.cannon.energy.OpenPreconnectedRemovePoint
+import Geometry.Cannon.PlanarGraphs.ComponentRegion
+import Geometry.Cannon.PlaneTopology.RadialStable
+import Geometry.Cannon.Energy.OpenPreconnectedRemovePoint
 
 namespace OAI
 

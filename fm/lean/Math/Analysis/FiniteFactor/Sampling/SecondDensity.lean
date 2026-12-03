@@ -1,4 +1,4 @@
-import analysis.finite_factor.sampling.AveragedTransport
+import Analysis.FiniteFactor.Sampling.AveragedTransport
 import Mathlib.MeasureTheory.Function.AEEqOfLIntegral
 
 namespace OAI

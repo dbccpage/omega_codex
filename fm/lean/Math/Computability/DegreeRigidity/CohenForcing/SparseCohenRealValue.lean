@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.SparseCohenRealName
-import computability.degree_rigidity.cohen_forcing.SparseCohenFilter
+import Computability.DegreeRigidity.CohenForcing.SparseCohenRealName
+import Computability.DegreeRigidity.CohenForcing.SparseCohenFilter
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.geometry.CanonicalDiskTails
-import probability.sle.geometry.FiniteLawTailENN
+import Probability.SLE.Geometry.CanonicalDiskTails
+import Probability.SLE.Geometry.FiniteLawTailENN
 
 namespace OAI
 

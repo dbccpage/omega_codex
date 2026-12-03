@@ -1,4 +1,4 @@
-import analysis.pureness.operators.PositiveStateExtension
+import Analysis.Pureness.Operators.PositiveStateExtension
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Instances
 
 namespace OAI

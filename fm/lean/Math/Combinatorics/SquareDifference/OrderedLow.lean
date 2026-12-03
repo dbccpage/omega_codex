@@ -1,4 +1,4 @@
-import combinatorics.square_difference.BlockAverage
+import Combinatorics.SquareDifference.BlockAverage
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.Semantics
-import combinatorics.independent_sets.pcp.ClauseVerifier
-import combinatorics.independent_sets.machines.MachineFieldProfile
+import Combinatorics.IndependentSets.PCP.Semantics
+import Combinatorics.IndependentSets.PCP.ClauseVerifier
+import Combinatorics.IndependentSets.Machines.MachineFieldProfile
 
 namespace OAI
 

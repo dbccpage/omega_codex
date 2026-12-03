@@ -1,5 +1,5 @@
-import analysis.pde.green.BoxGreen
-import analysis.pde.green.SecondGreen
+import Analysis.PDE.Green.BoxGreen
+import Analysis.PDE.Green.SecondGreen
 
 /-! The periodic-cell divergence and Green identities in volume-preserving coordinates. -/
 

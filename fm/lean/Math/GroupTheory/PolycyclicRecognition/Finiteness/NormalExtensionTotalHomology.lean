@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.BicomplexRowHomology
-import group_theory.polycyclic_recognition.algebra.BarCoefficientNaturality
+import GroupTheory.PolycyclicRecognition.Finiteness.BicomplexRowHomology
+import GroupTheory.PolycyclicRecognition.Algebra.BarCoefficientNaturality
 
 namespace OAI
 

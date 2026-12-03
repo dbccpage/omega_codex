@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CoordinateLocalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.RingSectionBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CoordinateLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.RingSectionBasis
 import Mathlib.RingTheory.LocalProperties.Submodule
 
 /-! # Detected By Local Coefficients -/

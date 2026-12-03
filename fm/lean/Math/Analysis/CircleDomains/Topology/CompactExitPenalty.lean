@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.PhysicalExitPenalty
+import Analysis.CircleDomains.Selection.PhysicalExitPenalty
 import Mathlib.Topology.MetricSpace.HausdorffDistance
 
 namespace OAI

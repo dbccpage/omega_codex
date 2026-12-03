@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ExpandedScheduleWeight
-import number_theory.ostmann.construction.WordTransferPairBound
-import number_theory.ostmann.construction.OriginalHarmonicPair
+import NumberTheory.Ostmann.Construction.ExpandedScheduleWeight
+import NumberTheory.Ostmann.Construction.WordTransferPairBound
+import NumberTheory.Ostmann.Construction.OriginalHarmonicPair
 
 namespace OAI
 

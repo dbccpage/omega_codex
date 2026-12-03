@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.PrincipalBaseChange
-import algebraic_geometry.intersection_theory.projection_formula.affine.PrincipalCodimension
-import algebraic_geometry.intersection_theory.projection_formula.LocalizedTorEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.PrincipalBaseChange
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.PrincipalCodimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.LocalizedTorEuler
 
 /-! # Principal Weight -/
 

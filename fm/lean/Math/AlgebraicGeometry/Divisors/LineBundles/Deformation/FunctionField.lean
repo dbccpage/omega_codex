@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.support.Integrality
-import algebraic_geometry.cycles.functoriality.FunctionFields
+import AlgebraicGeometry.Divisors.LineBundles.Support.Integrality
+import AlgebraicGeometry.Cycles.Functoriality.FunctionFields
 
 /-! # Function Field -/
 

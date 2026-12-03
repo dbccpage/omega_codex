@@ -1,9 +1,9 @@
-import combinatorics.progressions.dynamics.JetOutputRadiusLogBudget
-import combinatorics.progressions.estimates.NormalizedJetL1Parameter
-import combinatorics.progressions.estimates.NormalizedJetMeasurability
-import combinatorics.progressions.estimates.SelectedProfileTranslationL1
-import combinatorics.progressions.polynomial.PolynomialDensityRiemann
-import combinatorics.progressions.probability.CoefficientDensitySplit
+import Combinatorics.Progressions.Dynamics.JetOutputRadiusLogBudget
+import Combinatorics.Progressions.Estimates.NormalizedJetL1Parameter
+import Combinatorics.Progressions.Estimates.NormalizedJetMeasurability
+import Combinatorics.Progressions.Estimates.SelectedProfileTranslationL1
+import Combinatorics.Progressions.Polynomial.PolynomialDensityRiemann
+import Combinatorics.Progressions.Probability.CoefficientDensitySplit
 
 namespace OAI
 

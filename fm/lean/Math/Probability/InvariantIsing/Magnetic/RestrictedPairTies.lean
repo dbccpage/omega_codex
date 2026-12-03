@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedBlockOverlap
-import probability.invariant_ising.fields.VectorTransitionZero
+import Probability.InvariantIsing.Magnetic.RestrictedBlockOverlap
+import Probability.InvariantIsing.Fields.VectorTransitionZero
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.EuclideanBasic
+import Geometry.PeriodicTiling.EuclideanBasic
 import Mathlib.Tactic.Linarith
 
 namespace OAI

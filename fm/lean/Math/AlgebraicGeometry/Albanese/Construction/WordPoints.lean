@@ -1,6 +1,6 @@
-import algebraic_geometry.albanese.construction.ImageWords
-import algebraic_geometry.albanese.construction.ClosedPoints
-import algebraic_geometry.albanese.construction.SetPowers
+import AlgebraicGeometry.Albanese.Construction.ImageWords
+import AlgebraicGeometry.Albanese.Construction.ClosedPoints
+import AlgebraicGeometry.Albanese.Construction.SetPowers
 
 /-! # Word Points -/
 

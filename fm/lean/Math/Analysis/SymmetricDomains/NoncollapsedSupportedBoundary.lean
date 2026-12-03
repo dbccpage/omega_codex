@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.SmallSlopeGoodSupported
-import analysis.symmetric_domains.JointZeroConeProper
+import Analysis.SymmetricDomains.SmallSlopeGoodSupported
+import Analysis.SymmetricDomains.JointZeroConeProper
 
 namespace OAI
 

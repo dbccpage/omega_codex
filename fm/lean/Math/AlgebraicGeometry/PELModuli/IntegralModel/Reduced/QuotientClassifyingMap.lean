@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.reduced.QuotientLocalClassification
-import algebraic_geometry.pel_moduli.integral_model.integral_pel.PELFrameGeometry
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.QuotientLocalClassification
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPEL.PELFrameGeometry
 
 /-! # Quotient Classifying Map -/
 

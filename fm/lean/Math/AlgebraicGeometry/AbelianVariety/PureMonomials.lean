@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_variety.ExteriorCohomologyComplexCup
-import algebraic_geometry.abelian_variety.HodgeCharacters
+import AlgebraicGeometry.AbelianVariety.ExteriorCohomologyComplexCup
+import AlgebraicGeometry.AbelianVariety.HodgeCharacters
 
 /-! # Pure Monomials -/
 

@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.LogarithmicBounds
-import mathematical_physics.navier_stokes.forced_computation.programs.ResidualScaling
-import mathematical_physics.navier_stokes.forced_computation.programs.Reparametrization
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.LogarithmicBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.ResidualScaling
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.Reparametrization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.steinberg.MonomialPresentation
+import GroupTheory.PeriodicGroups.Steinberg.MonomialPresentation
 
 namespace OAI
 

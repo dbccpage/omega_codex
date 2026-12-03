@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.weak_admissibility.Cyclotomic
+import NumberTheory.PadicHodge.WeakAdmissibility.Cyclotomic
 
 /-! # Galois -/
 

@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.DyadicNormalizedFamily
-import geometry.rcd.coordinates.ScaledCoordinates
+import Geometry.RCD.Coordinates.DyadicNormalizedFamily
+import Geometry.RCD.Coordinates.ScaledCoordinates
 
 namespace OAI
 

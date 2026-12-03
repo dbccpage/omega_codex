@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterScheduleCounts
-import number_theory.ostmann.construction.SelectedBulkCoordinates
+import NumberTheory.Ostmann.Characters.CharacterScheduleCounts
+import NumberTheory.Ostmann.Construction.SelectedBulkCoordinates
 
 namespace OAI
 

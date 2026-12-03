@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.BVBlowupNormalMeasure
+import Geometry.CubicTorus.Regularity.BVBlowupNormalMeasure
 
 namespace OAI
 

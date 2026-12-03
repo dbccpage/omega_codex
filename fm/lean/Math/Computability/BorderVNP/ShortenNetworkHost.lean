@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenNetworkIntervals
-import computability.border_vnp.ShortenEpochPlacement
+import Computability.BorderVNP.ShortenNetworkIntervals
+import Computability.BorderVNP.ShortenEpochPlacement
 
 /-!
 # Charging an actual profile replacement in the product host

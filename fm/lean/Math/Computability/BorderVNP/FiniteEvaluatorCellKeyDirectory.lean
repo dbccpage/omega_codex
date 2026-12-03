@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorCellKey
-import computability.border_vnp.PackedInheritedMergedOrdinal
+import Computability.BorderVNP.FiniteEvaluatorCellKey
+import Computability.BorderVNP.PackedInheritedMergedOrdinal
 
 /-! # Identifying the real natural-numbered packet with an arbitrarily named field cell -/
 

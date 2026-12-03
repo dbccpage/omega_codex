@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.GridAdjacency
-import combinatorics.contingency_tables.transport.MetropolisChain
+import Combinatorics.ContingencyTables.Dense.GridAdjacency
+import Combinatorics.ContingencyTables.Transport.MetropolisChain
 import Mathlib.Data.Nat.Log
 
 namespace OAI

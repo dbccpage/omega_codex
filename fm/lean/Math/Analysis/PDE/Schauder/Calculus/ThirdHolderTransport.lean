@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.ThirdIsometry
+import Analysis.PDE.Schauder.Calculus.ThirdIsometry
 
 noncomputable section
 open Set

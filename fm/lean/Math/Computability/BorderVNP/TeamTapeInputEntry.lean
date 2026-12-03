@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamTapeInputLayout
-import computability.border_vnp.TeamTapeInputEmitSetup
+import Computability.BorderVNP.TeamTapeInputLayout
+import Computability.BorderVNP.TeamTapeInputEmitSetup
 
 /-! # From the processor tape alone to its initialized record buffer
 

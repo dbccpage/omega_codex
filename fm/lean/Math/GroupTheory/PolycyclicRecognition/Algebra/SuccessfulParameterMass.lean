@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.FiniteSwitchEvents
-import group_theory.polycyclic_recognition.algebra.BackwardRecurrenceFamily
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteSwitchEvents
+import GroupTheory.PolycyclicRecognition.Algebra.BackwardRecurrenceFamily
 
 namespace OAI
 

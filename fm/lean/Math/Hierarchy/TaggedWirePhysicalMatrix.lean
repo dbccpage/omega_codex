@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireSiteMatrix
-import hierarchy.ProbeArbitraryPlacement
+import Hierarchy.TaggedWireSiteMatrix
+import Hierarchy.ProbeArbitraryPlacement
 
 namespace OAI
 /-! # The same signed packet matrix on its actual physical sites -/

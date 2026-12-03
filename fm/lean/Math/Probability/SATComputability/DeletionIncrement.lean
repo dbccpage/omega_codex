@@ -1,5 +1,5 @@
-import probability.sat_computability.VariableDeletion
-import probability.diluted_spin.FiniteLaw
+import Probability.SATComputability.VariableDeletion
+import Probability.DilutedSpin.FiniteLaw
 
 namespace OAI
 

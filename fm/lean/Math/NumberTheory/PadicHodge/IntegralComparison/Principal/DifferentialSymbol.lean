@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.PushforwardSection
-import number_theory.padic_hodge.integral_comparison.integral.FormSectionUnit
+import NumberTheory.PadicHodge.IntegralComparison.Principal.PushforwardSection
+import NumberTheory.PadicHodge.IntegralComparison.Integral.FormSectionUnit
 
 /-! # Differential Symbol -/
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.AbsoluteEnergy
+import NumberTheory.DirichletL.Moments.AbsoluteEnergy
 
 namespace OAI
 

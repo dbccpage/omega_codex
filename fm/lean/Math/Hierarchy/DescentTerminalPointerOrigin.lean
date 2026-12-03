@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalPointerInputs
-import hierarchy.DescentTerminalOperandSlots
-import hierarchy.DescentTerminalPortChart
-import hierarchy.DescentBundleTerminal
+import Hierarchy.DescentTerminalPointerInputs
+import Hierarchy.DescentTerminalOperandSlots
+import Hierarchy.DescentTerminalPortChart
+import Hierarchy.DescentBundleTerminal
 
 namespace OAI
 /-! # Private, cable, and pin origins of the reached terminal argument -/

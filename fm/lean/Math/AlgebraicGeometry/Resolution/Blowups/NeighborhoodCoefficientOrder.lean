@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.DifferentialHypersurfaceNeighborhood
-import algebraic_geometry.resolution.blowups.DifferentialCoefficientOrder
+import AlgebraicGeometry.Resolution.Blowups.DifferentialHypersurfaceNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.DifferentialCoefficientOrder
 
 /-! # Neighborhood Coefficient Order -/
 

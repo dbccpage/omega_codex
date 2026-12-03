@@ -1,4 +1,4 @@
-import dynamics.three_torus.SpectralTransport
+import Dynamics.ThreeTorus.SpectralTransport
 
 namespace OAI
 

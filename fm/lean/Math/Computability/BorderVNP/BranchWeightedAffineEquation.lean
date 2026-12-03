@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchAffineDescent
-import computability.border_vnp.BranchFiniteCuts
+import Computability.BorderVNP.BranchAffineDescent
+import Computability.BorderVNP.BranchFiniteCuts
 
 /-! # Reading the actual weighted affine equations
 

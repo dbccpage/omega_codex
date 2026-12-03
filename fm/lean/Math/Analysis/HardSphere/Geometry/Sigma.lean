@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.BinaryValue
+import Analysis.HardSphere.Geometry.BinaryValue
 
 namespace OAI
 

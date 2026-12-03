@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.CanonicalZeroSpatialDensity
+import Combinatorics.Progressions.Probability.CanonicalZeroSpatialDensity
 
 namespace OAI
 

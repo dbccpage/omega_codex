@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.KernelIteration
-import computability.max_cut.games.ActualAdviceStochasticBridge
+import Computability.MaxCut.PCP.KernelIteration
+import Computability.MaxCut.Games.ActualAdviceStochasticBridge
 
 namespace OAI
 

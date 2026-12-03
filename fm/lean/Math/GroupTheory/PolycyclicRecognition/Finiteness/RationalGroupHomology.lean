@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RationalRepresentationFunctor
-import group_theory.polycyclic_recognition.finiteness.RationalHomologyDimension
+import GroupTheory.PolycyclicRecognition.Algebra.RationalRepresentationFunctor
+import GroupTheory.PolycyclicRecognition.Finiteness.RationalHomologyDimension
 
 namespace OAI
 

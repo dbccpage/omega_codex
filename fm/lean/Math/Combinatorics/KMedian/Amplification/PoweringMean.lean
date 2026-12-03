@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.amplification.Majority
+import Combinatorics.KMedian.Amplification.Majority
 
 namespace OAI
 

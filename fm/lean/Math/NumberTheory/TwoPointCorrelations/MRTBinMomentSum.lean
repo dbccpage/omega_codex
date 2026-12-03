@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTBandCostSum
+import NumberTheory.TwoPointCorrelations.MRTBandCostSum
 
 namespace OAI
 

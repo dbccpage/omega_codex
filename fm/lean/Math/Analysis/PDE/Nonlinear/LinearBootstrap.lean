@@ -1,4 +1,4 @@
-import analysis.pde.nonlinear.LinearDirectional
+import Analysis.PDE.Nonlinear.LinearDirectional
 
 /-! C³ regularity from the actual linear elliptic equation and Hölder jets. -/
 

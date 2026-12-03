@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.HNSpanning
-import combinatorics.chromatic.shuffle.ShuffleUnits
-import combinatorics.chromatic.graded_algebra.GradedBuilders
+import Combinatorics.Chromatic.Walls.HNSpanning
+import Combinatorics.Chromatic.Shuffle.ShuffleUnits
+import Combinatorics.Chromatic.GradedAlgebra.GradedBuilders
 
 namespace OAI
 

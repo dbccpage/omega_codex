@@ -1,4 +1,4 @@
-import group_theory.universal_group.ControlledHomotopies
+import GroupTheory.UniversalGroup.ControlledHomotopies
 
 namespace OAI
 

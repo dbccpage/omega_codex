@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.product_measure.ProbOr
-import probability.critical_percolation.product_measure.Potential
+import Probability.CriticalPercolation.ProductMeasure.ProbOr
+import Probability.CriticalPercolation.ProductMeasure.Potential
 
 namespace OAI
 

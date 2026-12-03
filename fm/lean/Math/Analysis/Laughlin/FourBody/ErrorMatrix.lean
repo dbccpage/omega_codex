@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.ErrorCertificate
-import analysis.laughlin.four_body.Scaled
+import Analysis.Laughlin.FourBody.ErrorCertificate
+import Analysis.Laughlin.FourBody.Scaled
 
 namespace OAI
 

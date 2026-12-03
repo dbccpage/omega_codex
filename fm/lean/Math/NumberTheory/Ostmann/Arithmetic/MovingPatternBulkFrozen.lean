@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternBulkData
-import number_theory.ostmann.arithmetic.FrozenSupportedArithmetic
+import NumberTheory.Ostmann.Arithmetic.MovingPatternBulkData
+import NumberTheory.Ostmann.Arithmetic.FrozenSupportedArithmetic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.geometry.SmallImageSemicircle
-import probability.sle.AngularLaws
+import Probability.SLE.Geometry.SmallImageSemicircle
+import Probability.SLE.AngularLaws
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.peps_move.LogCompression
+import MathematicalPhysics.PEPSMove.LogCompression
 
 namespace OAI
 

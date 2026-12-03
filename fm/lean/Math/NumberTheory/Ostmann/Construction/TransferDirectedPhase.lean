@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.RetainedGroupedPhase
+import NumberTheory.Ostmann.Construction.RetainedGroupedPhase
 
 namespace OAI
 

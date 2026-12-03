@@ -1,4 +1,4 @@
-import geometry.nikodym.GeodesicLinearization
+import Geometry.Nikodym.GeodesicLinearization
 
 noncomputable section
 namespace OAI.Geometry.Nikodym

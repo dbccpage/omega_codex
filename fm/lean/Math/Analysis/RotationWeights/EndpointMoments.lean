@@ -1,4 +1,4 @@
-import analysis.rotation_weights.RadixDigits
+import Analysis.RotationWeights.RadixDigits
 
 namespace OAI
 

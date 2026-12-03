@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.PairSupportedCupIso
-import algebraic_geometry.hodge_conjecture.degree_two.NormalPairCompactSupport
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.PairSupportedCupIso
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalPairCompactSupport
 
 /-! # Normal Pair Compact Gysin -/
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RegularTensorGap
-import analysis.kadison_kastler.GraphRowApproximation
+import Analysis.KadisonKastler.RegularTensorGap
+import Analysis.KadisonKastler.GraphRowApproximation
 
 namespace OAI
 

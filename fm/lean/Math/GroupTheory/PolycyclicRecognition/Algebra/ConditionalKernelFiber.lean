@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.InvariantFactor
+import GroupTheory.PolycyclicRecognition.Algebra.InvariantFactor
 
 namespace OAI
 

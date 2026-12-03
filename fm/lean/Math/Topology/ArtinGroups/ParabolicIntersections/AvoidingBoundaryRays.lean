@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.AvoidingRealization
-import topology.artin_groups.parabolic_intersections.TreeBoundaryRays
-import topology.artin_groups.parabolic_intersections.TreePeriodicGrowth
+import Topology.ArtinGroups.ParabolicIntersections.AvoidingRealization
+import Topology.ArtinGroups.ParabolicIntersections.TreeBoundaryRays
+import Topology.ArtinGroups.ParabolicIntersections.TreePeriodicGrowth
 
 namespace OAI
 

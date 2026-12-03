@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.GraphExistence
+import Geometry.Perimeter.Regularity.GraphExistence
 
 namespace OAI
 

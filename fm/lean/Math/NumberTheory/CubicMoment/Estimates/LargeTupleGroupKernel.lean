@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LargeTupleRestrictedSmoothed
-import number_theory.cubic_moment.estimates.LargeTupleLogScale
+import NumberTheory.CubicMoment.Estimates.LargeTupleRestrictedSmoothed
+import NumberTheory.CubicMoment.Estimates.LargeTupleLogScale
 
 namespace OAI
 

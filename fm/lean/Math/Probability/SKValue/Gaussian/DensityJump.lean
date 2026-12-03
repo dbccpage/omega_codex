@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.equations.ForwardDensity
+import Probability.SKValue.Equations.ForwardDensity
 
 namespace OAI
 

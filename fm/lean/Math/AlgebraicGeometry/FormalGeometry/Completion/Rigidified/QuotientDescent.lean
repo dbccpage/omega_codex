@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.rigidified.QuotientNaturality
-import algebraic_geometry.formal_geometry.completion.EffectiveLineDescent
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.QuotientNaturality
+import AlgebraicGeometry.FormalGeometry.Completion.EffectiveLineDescent
 
 /-! # Quotient Descent -/
 

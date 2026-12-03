@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.normalized.SectionPullback
-import algebraic_geometry.formal_geometry.completion.frame.AxisRigidity
-import algebraic_geometry.formal_geometry.completion.NormalizedFrameClassification
+import RepresentationTheory.Theta.Geometric.Normalized.SectionPullback
+import AlgebraicGeometry.FormalGeometry.Completion.Frame.AxisRigidity
+import AlgebraicGeometry.FormalGeometry.Completion.NormalizedFrameClassification
 
 /-! # Constant Family Frames -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.FamilyDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.OpenEquality
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.FamilyDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.OpenEquality
 
 /-! # Family Descent Uniqueness -/
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentPaidResetBankSites
-import hierarchy.DescentPaidResetRecorded
-import hierarchy.DescentFallbackMeasuredWindow
-import hierarchy.DescentIssuedGoodHeaders
+import Hierarchy.DescentPaidResetBankSites
+import Hierarchy.DescentPaidResetRecorded
+import Hierarchy.DescentFallbackMeasuredWindow
+import Hierarchy.DescentIssuedGoodHeaders
 
 namespace OAI
 /-! # The paid count at a bank actor from the retained original root-gather word -/

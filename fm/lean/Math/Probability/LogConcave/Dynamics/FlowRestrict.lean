@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.sampling.SkewCenteringFieldSmooth
+import Probability.LogConcave.Sampling.SkewCenteringFieldSmooth
 
 namespace OAI
 

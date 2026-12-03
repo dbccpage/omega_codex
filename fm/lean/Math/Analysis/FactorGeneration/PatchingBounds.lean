@@ -1,4 +1,4 @@
-import analysis.factor_generation.PatchingWords
+import Analysis.FactorGeneration.PatchingWords
 
 namespace OAI
 

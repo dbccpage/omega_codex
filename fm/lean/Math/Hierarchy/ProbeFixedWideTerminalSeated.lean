@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideTerminalWalk
-import hierarchy.ProtocolRAMPaidTurnCoordinates
+import Hierarchy.ProbeFixedWideTerminalWalk
+import Hierarchy.ProtocolRAMPaidTurnCoordinates
 
 namespace OAI
 /-! # Stored age, role and offset selectors at the original paid site and seat -/

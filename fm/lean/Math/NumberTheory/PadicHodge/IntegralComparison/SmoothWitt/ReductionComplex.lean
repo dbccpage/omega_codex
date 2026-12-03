@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.StructuralQuotientDeRham
-import number_theory.padic_hodge.integral_comparison.smooth_witt.DeRham
+import NumberTheory.PadicHodge.IntegralComparison.StructuralQuotientDeRham
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.DeRham
 
 /-! # Reduction Complex -/
 

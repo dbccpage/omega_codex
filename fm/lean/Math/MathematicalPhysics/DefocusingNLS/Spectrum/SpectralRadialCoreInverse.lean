@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialObservation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialObservation
 import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 
 namespace OAI

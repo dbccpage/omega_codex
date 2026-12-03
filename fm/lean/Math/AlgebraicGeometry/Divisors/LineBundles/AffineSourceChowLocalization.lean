@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.affine_source.ChowRetraction
-import algebraic_geometry.divisors.line_bundles.ChowLocalization
-import algebraic_geometry.divisors.line_bundles.affine_space.ChowVanishing
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.ChowRetraction
+import AlgebraicGeometry.Divisors.LineBundles.ChowLocalization
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.ChowVanishing
 
 /-! # Affine Source Chow Localization -/
 

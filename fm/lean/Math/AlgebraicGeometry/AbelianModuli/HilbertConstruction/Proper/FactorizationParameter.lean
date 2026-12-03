@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.IdealParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.FactorizationIdeal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.IdealParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.FactorizationIdeal
 
 /-! # Factorization Parameter -/
 

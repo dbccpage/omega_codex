@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundRecursiveRowCompleteProjection
+import SetTheory.PartitionPrinciple.Transfinite.GroundRecursiveRowCompleteProjection
 
 namespace OAI
 

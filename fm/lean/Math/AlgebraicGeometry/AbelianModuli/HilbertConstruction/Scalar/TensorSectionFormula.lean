@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.ProductSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.ProductSections
 
 /-! # Tensor Section Formula -/
 

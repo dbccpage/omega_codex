@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.compact.MetricDomination
-import algebraic_geometry.cycle_class.geometric.CompactChartCover
+import AlgebraicGeometry.DivisorClass.Chern.Compact.MetricDomination
+import AlgebraicGeometry.CycleClass.Geometric.CompactChartCover
 
 /-! # Curvature Domination -/
 

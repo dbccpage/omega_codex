@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FixedPointGap
-import analysis.kadison_kastler.AveragedRangeDescent
+import Analysis.KadisonKastler.FixedPointGap
+import Analysis.KadisonKastler.AveragedRangeDescent
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.thin_trees.arithmetic.UnaryRoot
-import combinatorics.thin_trees.continuation.Loop
-import combinatorics.thin_trees.pencil.PointPrograms
-import combinatorics.thin_trees.pencil.SearchRealization
+import Combinatorics.ThinTrees.Arithmetic.UnaryRoot
+import Combinatorics.ThinTrees.Continuation.Loop
+import Combinatorics.ThinTrees.Pencil.PointPrograms
+import Combinatorics.ThinTrees.Pencil.SearchRealization
 
 namespace OAI
 

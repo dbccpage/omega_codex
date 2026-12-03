@@ -1,9 +1,9 @@
 import Mathlib.Data.Finset.Powerset
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.deletion.ExponentialDomination
-import combinatorics.balanced_ryser.probability.WitnessCounting
-import combinatorics.balanced_ryser.profiles.Profile
-import combinatorics.balanced_ryser.profiles.WitnessDetection
+import Combinatorics.BalancedRyser.Deletion.ExponentialDomination
+import Combinatorics.BalancedRyser.Probability.WitnessCounting
+import Combinatorics.BalancedRyser.Profiles.Profile
+import Combinatorics.BalancedRyser.Profiles.WitnessDetection
 
 namespace OAI
 

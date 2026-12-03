@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.holomorphic.ZeroFunctions
-import algebraic_geometry.comparison.betti.holomorphic.CoefficientIndependence
-import algebraic_geometry.comparison.betti.pure.OneCovectorDual
-import algebraic_geometry.comparison.betti.holomorphic.SectionManifold
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.ZeroFunctions
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.CoefficientIndependence
+import AlgebraicGeometry.Comparison.Betti.Pure.OneCovectorDual
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.SectionManifold
 
 /-! # Function Differential -/
 

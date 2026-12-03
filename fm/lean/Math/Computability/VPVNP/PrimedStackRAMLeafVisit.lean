@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedStackRAMState
+import Computability.VPVNP.PrimedStackRAMState
 
 /-!
 # Terminal visits of the primed counter

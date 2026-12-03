@@ -1,4 +1,4 @@
-import probability.sat_computability.ReplacementEstimate
+import Probability.SATComputability.ReplacementEstimate
 
 namespace OAI
 

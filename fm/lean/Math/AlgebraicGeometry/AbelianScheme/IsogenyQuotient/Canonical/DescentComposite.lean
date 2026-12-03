@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.DescentSquare
-import algebraic_geometry.abelian_scheme.cartier_duality.LineCharacterIndependence
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.DescentSquare
+import AlgebraicGeometry.AbelianScheme.CartierDuality.LineCharacterIndependence
 
 /-! # Descent Composite -/
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.FixedProgramRealization
-import computability.vpvnp.LiveVirtualPairContinuation
-import computability.vpvnp.FixedProgramTailContinuation
-import computability.vpvnp.FixedProgramTailCaps
+import Computability.VPVNP.FixedProgramRealization
+import Computability.VPVNP.LiveVirtualPairContinuation
+import Computability.VPVNP.FixedProgramTailContinuation
+import Computability.VPVNP.FixedProgramTailCaps
 
 /-!
 # The two native routes of the fixed program

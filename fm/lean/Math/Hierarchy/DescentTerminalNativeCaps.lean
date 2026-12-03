@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalNativeLimits
-import hierarchy.DescentTerminalCohortMemory
-import hierarchy.DescentTerminalLocalGrain
-import hierarchy.DescentTerminalFrozenRosterRAM
-import hierarchy.DescentTerminalSiteBill
+import Hierarchy.DescentTerminalNativeLimits
+import Hierarchy.DescentTerminalCohortMemory
+import Hierarchy.DescentTerminalLocalGrain
+import Hierarchy.DescentTerminalFrozenRosterRAM
+import Hierarchy.DescentTerminalSiteBill
 
 namespace OAI
 /-! # Fixed scalar row, site and frozen-roster capacities on the actual terminal epoch -/

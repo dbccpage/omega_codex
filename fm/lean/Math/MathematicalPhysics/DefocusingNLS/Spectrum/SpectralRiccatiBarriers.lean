@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarBarrier
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarBarrier
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 
 namespace OAI

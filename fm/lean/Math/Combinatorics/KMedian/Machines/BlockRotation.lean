@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.machines.ListCompiler
-import combinatorics.k_median.machines.RawRotation
+import Combinatorics.KMedian.Machines.ListCompiler
+import Combinatorics.KMedian.Machines.RawRotation
 
 namespace OAI
 

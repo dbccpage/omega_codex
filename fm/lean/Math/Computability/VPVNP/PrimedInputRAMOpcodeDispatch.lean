@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedInputRAMOpcodePortResult
-import computability.vpvnp.PrimedInputRAMPortRun
+import Computability.VPVNP.PrimedInputRAMOpcodePortResult
+import Computability.VPVNP.PrimedInputRAMPortRun
 
 /-!
 # Word-level correctness of the rectangular input dispatcher

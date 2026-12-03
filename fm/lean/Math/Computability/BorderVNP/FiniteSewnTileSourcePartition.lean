@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteSewnTileCount
-import computability.border_vnp.FiniteSewnPortWordDisjoint
-import computability.border_vnp.DiagonalExternalTileDisjoint
+import Computability.BorderVNP.FiniteSewnTileCount
+import Computability.BorderVNP.FiniteSewnPortWordDisjoint
+import Computability.BorderVNP.DiagonalExternalTileDisjoint
 
 /-! # The exact old-input partition of every grouped physical exterior-sewn host -/
 

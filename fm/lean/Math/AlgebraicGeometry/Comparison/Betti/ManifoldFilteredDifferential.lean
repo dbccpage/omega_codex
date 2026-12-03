@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.ManifoldFormFiltration
-import analysis.hodge_theory.decomposition.Dolbeault
+import AlgebraicGeometry.Comparison.Betti.ManifoldFormFiltration
+import Analysis.HodgeTheory.Decomposition.Dolbeault
 
 /-! # Manifold Filtered Differential -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.SimpleFields
+import Probability.SLE.SimpleFields
 
 namespace OAI
 

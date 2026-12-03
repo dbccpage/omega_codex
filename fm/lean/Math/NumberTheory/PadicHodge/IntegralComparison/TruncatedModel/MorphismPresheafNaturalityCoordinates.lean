@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismPresheafRefinement
-import algebraic_geometry.crystalline.cohomology.cech.PresheafRefined
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismDiagonalRefinement
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismPresheafRefinement
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.PresheafRefined
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismDiagonalRefinement
 
 /-! # Morphism Presheaf Naturality Coordinates -/
 

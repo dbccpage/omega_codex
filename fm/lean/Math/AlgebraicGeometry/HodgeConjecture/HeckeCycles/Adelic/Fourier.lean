@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.Integrability
-import algebraic_geometry.hodge_conjecture.hecke_cycles.real.Fourier
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.FourierHeisenberg
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.ProductOperators
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.Integrability
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Real.Fourier
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.FourierHeisenberg
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.ProductOperators
 
 /-! # Fourier -/
 

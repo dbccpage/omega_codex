@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.RegularGiantMultiplier
-import number_theory.ostmann.arithmetic.MovingFullModulus
+import NumberTheory.Ostmann.Construction.RegularGiantMultiplier
+import NumberTheory.Ostmann.Arithmetic.MovingFullModulus
 
 namespace OAI
 

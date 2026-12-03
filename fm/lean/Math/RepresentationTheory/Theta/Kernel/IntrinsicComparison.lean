@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicJacobiComparison
-import representation_theory.theta.kernel.IntrinsicQuadraticPhase
+import RepresentationTheory.Theta.Kernel.IntrinsicJacobiComparison
+import RepresentationTheory.Theta.Kernel.IntrinsicQuadraticPhase
 
 /-! # Intrinsic Comparison -/
 

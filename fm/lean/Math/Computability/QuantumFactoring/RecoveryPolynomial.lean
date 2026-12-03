@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.ExpressionAt
-import computability.quantum_factoring.NetworkAtArithmetic
+import Computability.QuantumFactoring.ExpressionAt
+import Computability.QuantumFactoring.NetworkAtArithmetic
 
 namespace OAI
 

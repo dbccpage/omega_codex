@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.TransformedGaugeTransitions
-import representation_theory.theta.geometric.TranslatedHyperplaneGluing
+import RepresentationTheory.Theta.Geometric.TransformedGaugeTransitions
+import RepresentationTheory.Theta.Geometric.TranslatedHyperplaneGluing
 
 /-! # Transformed Hyperplane Iso -/
 

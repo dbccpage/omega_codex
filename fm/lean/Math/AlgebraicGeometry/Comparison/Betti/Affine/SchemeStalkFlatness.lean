@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.affine.SchemeStalkNormalization
-import algebraic_geometry.comparison.betti.affine.ChartGermFlatness
+import AlgebraicGeometry.Comparison.Betti.Affine.SchemeStalkNormalization
+import AlgebraicGeometry.Comparison.Betti.Affine.ChartGermFlatness
 
 /-! # Scheme Stalk Flatness -/
 

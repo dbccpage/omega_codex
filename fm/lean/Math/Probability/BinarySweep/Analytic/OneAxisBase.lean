@@ -1,7 +1,7 @@
 import Mathlib
-import probability.binary_sweep.analytic.OneAxisPerturbation
-import probability.binary_sweep.finite_laws.QuantitativeMoment
-import probability.binary_sweep.conditional.MainEasyCases
+import Probability.BinarySweep.Analytic.OneAxisPerturbation
+import Probability.BinarySweep.FiniteLaws.QuantitativeMoment
+import Probability.BinarySweep.Conditional.MainEasyCases
 
 namespace OAI
 

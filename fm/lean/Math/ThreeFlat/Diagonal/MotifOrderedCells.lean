@@ -1,6 +1,6 @@
-import three_flat.bit_network.OrderedGlue
-import three_flat.diagonal.ConstantKernelLUT
-import three_flat.routing.StableCompactionRank
+import ThreeFlat.BitNetwork.OrderedGlue
+import ThreeFlat.Diagonal.ConstantKernelLUT
+import ThreeFlat.Routing.StableCompactionRank
 
 namespace OAI
 /-! # Ordinal trivalent records for a product of tiled port entries

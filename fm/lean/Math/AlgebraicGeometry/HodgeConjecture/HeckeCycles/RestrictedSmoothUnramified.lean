@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.RestrictedOpenFactors
-import representation_theory.theta.adelic.TensorProjective
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.RestrictedOpenFactors
+import RepresentationTheory.Theta.Adelic.TensorProjective
 
 /-! # Restricted Smooth Unramified -/
 

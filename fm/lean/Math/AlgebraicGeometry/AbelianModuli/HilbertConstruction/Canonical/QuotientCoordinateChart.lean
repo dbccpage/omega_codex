@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.SingletonChartRingMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.CoefficientRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_coordinate.SectionFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.StandardChartEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.SingletonChartRingMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.CoefficientRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveCoordinate.SectionFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.StandardChartEvaluation
 
 /-! # Quotient Coordinate Chart -/
 

@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.Bounds
-import linear_algebra.finite_fourier.InverseBorder
+import LinearAlgebra.FiniteFourier.Bounds
+import LinearAlgebra.FiniteFourier.InverseBorder
 
 /-! # Uniform Fourier complexity, its inverse and the logarithmic exponent
 

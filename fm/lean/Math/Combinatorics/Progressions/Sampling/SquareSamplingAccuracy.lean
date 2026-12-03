@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AffineSourceAccuracy
+import Combinatorics.Progressions.Lattices.AffineSourceAccuracy
 
 namespace OAI
 

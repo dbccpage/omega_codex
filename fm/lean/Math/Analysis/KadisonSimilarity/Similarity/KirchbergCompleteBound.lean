@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.similarity.ExponentialSimilarity
-import analysis.kadison_similarity.similarity.AmplifyExponential
-import analysis.kadison_similarity.similarity.KirchbergIntegral
+import Analysis.KadisonSimilarity.Similarity.ExponentialSimilarity
+import Analysis.KadisonSimilarity.Similarity.AmplifyExponential
+import Analysis.KadisonSimilarity.Similarity.KirchbergIntegral
 
 namespace OAI
 

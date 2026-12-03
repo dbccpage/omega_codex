@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondOriginalBound
-import number_theory.dirichlet_l.descent.SecondSectorAssembly
+import NumberTheory.DirichletL.Descent.SecondOriginalBound
+import NumberTheory.DirichletL.Descent.SecondSectorAssembly
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.matching_entropy.Continuity
+import Combinatorics.MatchingEntropy.Continuity
 
 namespace OAI
 

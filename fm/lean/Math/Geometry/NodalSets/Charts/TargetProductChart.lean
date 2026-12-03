@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.ManifoldCompactExtension
-import geometry.nodal_sets.elliptic.PolynomialEvaluation
-import geometry.nodal_sets.elliptic.TargetAmbientMeasure
+import Geometry.NodalSets.Charts.ManifoldCompactExtension
+import Geometry.NodalSets.Elliptic.PolynomialEvaluation
+import Geometry.NodalSets.Elliptic.TargetAmbientMeasure
 
 namespace OAI
 

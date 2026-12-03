@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedWideCorrectedSpillSource
+import Hierarchy.ProbeFixedWideCorrectedSpillSource
 
 namespace OAI
 /-! # Return of the genuine post-pruning spill machine, including all dated outputs -/

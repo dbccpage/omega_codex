@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.NormalThomStage
-import algebraic_geometry.divisor_class.chern.FixedNormalThomTrace
+import AlgebraicGeometry.DivisorClass.Chern.NormalThomStage
+import AlgebraicGeometry.DivisorClass.Chern.FixedNormalThomTrace
 
 /-! # Global Thom Trace -/
 

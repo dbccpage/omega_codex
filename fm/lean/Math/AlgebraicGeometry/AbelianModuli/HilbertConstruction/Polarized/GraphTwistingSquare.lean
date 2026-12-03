@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.GraphTwistingBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Classes
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.GraphTwistingBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Classes
 
 /-! # Graph Twisting Square -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.simplicial.F2
+import Geometry.Borsuk.Simplicial.F2
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeClippedRun
-import combinatorics.matching_count.complexity.TreeChoiceCosts
-import combinatorics.matching_count.sampling.TreeUnitDraw
+import Combinatorics.MatchingCount.Machines.TreeClippedRun
+import Combinatorics.MatchingCount.Complexity.TreeChoiceCosts
+import Combinatorics.MatchingCount.Sampling.TreeUnitDraw
 
 namespace OAI
 

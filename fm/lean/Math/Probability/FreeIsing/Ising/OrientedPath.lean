@@ -1,5 +1,5 @@
-import probability.free_ising.ising.LogWeightedOrbitCut
-import probability.free_ising.trees.PathReverseRerooting
+import Probability.FreeIsing.Ising.LogWeightedOrbitCut
+import Probability.FreeIsing.Trees.PathReverseRerooting
 
 namespace OAI
 

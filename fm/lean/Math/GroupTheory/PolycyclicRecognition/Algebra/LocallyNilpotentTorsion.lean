@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentTorsionSubgroup
-import group_theory.polycyclic_recognition.algebra.BoundedLocallyFiniteKernel
-import group_theory.polycyclic_recognition.algebra.FinitelyGeneratedLift
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentTorsionSubgroup
+import GroupTheory.PolycyclicRecognition.Algebra.BoundedLocallyFiniteKernel
+import GroupTheory.PolycyclicRecognition.Algebra.FinitelyGeneratedLift
 
 namespace OAI
 

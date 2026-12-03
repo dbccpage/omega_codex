@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedGroupedPortFrame
-import computability.border_vnp.PackedHistoryScheduleBudget
+import Computability.BorderVNP.PackedGroupedPortFrame
+import Computability.BorderVNP.PackedHistoryScheduleBudget
 
 /-! # Physical numbering of the true grouped seed ports -/
 

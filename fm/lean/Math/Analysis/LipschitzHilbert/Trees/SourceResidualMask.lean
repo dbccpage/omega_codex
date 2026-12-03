@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceMaskTail
+import Analysis.LipschitzHilbert.Trees.SourceMaskTail
 
 namespace OAI
 

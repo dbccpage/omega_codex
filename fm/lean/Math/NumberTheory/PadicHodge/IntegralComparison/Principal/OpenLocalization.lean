@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.ClosedScalars
-import number_theory.padic_hodge.integral_comparison.principal_source.OpenRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_open.QuasicoherentLocalization
+import NumberTheory.PadicHodge.IntegralComparison.Principal.ClosedScalars
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.OpenRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineOpen.QuasicoherentLocalization
 
 /-! # Open Localization -/
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundMainPrefixSelectedStepTotality
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainPrefixSelectedStepTotality
 
 namespace OAI
 

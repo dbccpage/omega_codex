@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeDependentRepresentativeFamily
+import Combinatorics.Progressions.Estimates.NativeDependentRepresentativeFamily
 
 namespace OAI
 

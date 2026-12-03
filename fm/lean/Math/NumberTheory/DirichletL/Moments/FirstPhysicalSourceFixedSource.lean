@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FirstPhysicalSourceFixedFamily
-import number_theory.dirichlet_l.moments.FirstPhysicalSourceWindowCanonical
-import number_theory.dirichlet_l.moments.FirstNonexceptionalPrefactor
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourceFixedFamily
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourceWindowCanonical
+import NumberTheory.DirichletL.Moments.FirstNonexceptionalPrefactor
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.BorderCircuitShapes
-import linear_algebra.spectral_books.BorderBaseChange
+import LinearAlgebra.SpectralBooks.BorderCircuitShapes
+import LinearAlgebra.SpectralBooks.BorderBaseChange
 
 /-! # Scalar extension for degree-component border circuits -/
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CountingOracleScheduleProgram
-import combinatorics.contingency_tables.transport.FiniteMedianConfidence
+import Combinatorics.ContingencyTables.Counting.CountingOracleScheduleProgram
+import Combinatorics.ContingencyTables.Transport.FiniteMedianConfidence
 
 namespace OAI
 

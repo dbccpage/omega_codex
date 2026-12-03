@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedOrdinaryVenueRoom
-import hierarchy.DescentNamedPurchasedOrdinaryBooks
+import Hierarchy.DescentNamedOrdinaryVenueRoom
+import Hierarchy.DescentNamedPurchasedOrdinaryBooks
 
 namespace OAI
 /-! # Address bounds for the ordinary venue at the published funded clip -/

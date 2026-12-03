@@ -3,8 +3,8 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebraic_topology.local_homology.NormalProjectionTop
-import algebraic_topology.local_homology.HolomorphicNormalTransition
+import AlgebraicTopology.LocalHomology.NormalProjectionTop
+import AlgebraicTopology.LocalHomology.HolomorphicNormalTransition
 
 /-! # Normal Projection Overlap -/
 

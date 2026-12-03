@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.ActiveFinitePhase
-import algebraic_geometry.hodge_conjecture.cm_extraction.AuxiliaryRadialHecke
+import RepresentationTheory.Hecke.RadialDilation.ActiveFinitePhase
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AuxiliaryRadialHecke
 
 /-! # Auxiliary Active Phase -/
 

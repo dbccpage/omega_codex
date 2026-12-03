@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.framed_polynomial.TowerDiagram
-import algebraic_geometry.crystalline.cohomology.polynomial.EnvelopeForms
-import algebraic_geometry.crystalline.cohomology.base.IdealQuotient
+import AlgebraicGeometry.Crystalline.Cohomology.FramedPolynomial.TowerDiagram
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.EnvelopeForms
+import AlgebraicGeometry.Crystalline.Cohomology.Base.IdealQuotient
 
 /-! # Polynomial Frame Derivatives -/
 

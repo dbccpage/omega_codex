@@ -1,8 +1,8 @@
-import combinatorics.low_space_subset_sum.storage.StoredEntryTerminal
-import combinatorics.low_space_subset_sum.separators.StoredSeparatorQueries
-import combinatorics.low_space_subset_sum.separators.StoredIncidenceBuild
-import combinatorics.low_space_subset_sum.separators.MeasuredSeparatorTraversal
-import combinatorics.low_space_subset_sum.separators.SeparatorExecutionMap
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredEntryTerminal
+import Combinatorics.LowSpaceSubsetSum.Separators.StoredSeparatorQueries
+import Combinatorics.LowSpaceSubsetSum.Separators.StoredIncidenceBuild
+import Combinatorics.LowSpaceSubsetSum.Separators.MeasuredSeparatorTraversal
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorExecutionMap
 
 namespace OAI
 

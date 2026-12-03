@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.ActualFineCaps
-import combinatorics.uniform_k_server.StarSchedules
-import combinatorics.uniform_k_server.StarConstants
+import Combinatorics.UniformKServer.ActualFineCaps
+import Combinatorics.UniformKServer.StarSchedules
+import Combinatorics.UniformKServer.StarConstants
 
 namespace OAI
 

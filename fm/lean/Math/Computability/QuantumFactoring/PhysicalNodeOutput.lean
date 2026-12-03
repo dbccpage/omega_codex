@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalNodeCompletion
-import computability.quantum_factoring.SortedEncoding
-import computability.quantum_factoring.TensorList
+import Computability.QuantumFactoring.PhysicalNodeCompletion
+import Computability.QuantumFactoring.SortedEncoding
+import Computability.QuantumFactoring.TensorList
 
 namespace OAI
 

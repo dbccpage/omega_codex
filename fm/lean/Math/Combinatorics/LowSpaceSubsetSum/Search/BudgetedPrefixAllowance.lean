@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.search.BudgetedPrefixWork
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedPrefixWork
 
 namespace OAI
 

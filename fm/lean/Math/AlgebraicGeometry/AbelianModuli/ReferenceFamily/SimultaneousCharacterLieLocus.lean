@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.global.CharacterLieLocus
-import algebraic_geometry.abelian_moduli.reference_family.finite.ClopenLocusIntersection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Global.CharacterLieLocus
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Finite.ClopenLocusIntersection
 
 /-! # Simultaneous Character Lie Locus -/
 

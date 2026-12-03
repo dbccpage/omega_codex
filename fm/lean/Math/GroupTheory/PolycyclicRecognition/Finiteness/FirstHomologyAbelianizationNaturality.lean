@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.NilpotentFirstHomologyDimension
+import GroupTheory.PolycyclicRecognition.Finiteness.NilpotentFirstHomologyDimension
 import Mathlib.RepresentationTheory.Homological.GroupHomology.Functoriality
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.SourceWitnessDelta
-import number_theory.ordinary_correlations.high_trace.WitnessEntropyBase
+import NumberTheory.OrdinaryCorrelations.HighTrace.SourceWitnessDelta
+import NumberTheory.OrdinaryCorrelations.HighTrace.WitnessEntropyBase
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.UnitBinEnergy
+import NumberTheory.JointDickman.Counting.UnitBinEnergy
 
 namespace OAI
 

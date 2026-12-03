@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.HankelBounds
+import Analysis.KadisonSimilarity.FreeProduct.HankelBounds
 
 namespace OAI
 

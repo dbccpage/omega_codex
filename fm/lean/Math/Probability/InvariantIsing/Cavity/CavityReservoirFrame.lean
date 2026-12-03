@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityBaseSpectralSum
+import Probability.InvariantIsing.Cavity.CavityBaseSpectralSum
 
 namespace OAI
 

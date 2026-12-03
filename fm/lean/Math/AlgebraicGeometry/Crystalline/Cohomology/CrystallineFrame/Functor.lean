@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.Map
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.Map
 
 /-! # Functor -/
 

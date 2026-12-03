@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityLabeledModel
+import Probability.InvariantIsing.Cavity.CavityLabeledModel
 
 namespace OAI
 

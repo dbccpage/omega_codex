@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.CurveEdgeWitness
+import Geometry.SurfaceImmersion.Geometry.CurveEdgeWitness
 import Mathlib.Combinatorics.SimpleGraph.DegreeSum
 import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
 

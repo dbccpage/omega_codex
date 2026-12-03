@@ -1,5 +1,5 @@
-import algebraic_topology.kunneth.CovectorWedge
-import analysis.differential_forms.manifold.CovectorAction
+import AlgebraicTopology.Kunneth.CovectorWedge
+import Analysis.DifferentialForms.Manifold.CovectorAction
 
 /-! # Manifold Wedge -/
 

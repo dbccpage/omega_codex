@@ -1,6 +1,6 @@
-import analysis.circle_domains.transfer.PeriodicFilling
-import analysis.circle_domains.modulus.NormalizedArgument
-import analysis.circle_domains.topology.JordanContours
+import Analysis.CircleDomains.Transfer.PeriodicFilling
+import Analysis.CircleDomains.Modulus.NormalizedArgument
+import Analysis.CircleDomains.Topology.JordanContours
 import Mathlib.MeasureTheory.Integral.CircleIntegral
 
 namespace OAI

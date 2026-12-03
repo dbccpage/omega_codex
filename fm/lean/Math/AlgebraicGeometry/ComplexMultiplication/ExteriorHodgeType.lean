@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.DecompositionEmbeddingBasis
-import algebraic_geometry.complex_multiplication.ExteriorTypedBasis
-import algebraic_geometry.complex_multiplication.ExteriorBalance
+import AlgebraicGeometry.ComplexMultiplication.DecompositionEmbeddingBasis
+import AlgebraicGeometry.ComplexMultiplication.ExteriorTypedBasis
+import AlgebraicGeometry.ComplexMultiplication.ExteriorBalance
 
 /-! # Exterior Hodge Type -/
 

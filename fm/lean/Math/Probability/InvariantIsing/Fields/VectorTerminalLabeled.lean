@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.VectorTerminalNoise
-import probability.invariant_ising.pressure.GibbsMap
-import probability.invariant_ising.core.ReferenceInfiniteReplicas
+import Probability.InvariantIsing.Fields.VectorTerminalNoise
+import Probability.InvariantIsing.Pressure.GibbsMap
+import Probability.InvariantIsing.Core.ReferenceInfiniteReplicas
 
 namespace OAI
 

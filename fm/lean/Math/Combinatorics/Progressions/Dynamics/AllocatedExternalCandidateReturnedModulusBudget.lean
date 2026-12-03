@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedExternalCandidateDenseSliceInput
-import combinatorics.progressions.estimates.RetainedPatchCutoffChoice
-import combinatorics.progressions.geometry.ActualFixedSpatialRetainedModulusBudget
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateDenseSliceInput
+import Combinatorics.Progressions.Estimates.RetainedPatchCutoffChoice
+import Combinatorics.Progressions.Geometry.ActualFixedSpatialRetainedModulusBudget
 
 namespace OAI
 

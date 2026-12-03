@@ -1,4 +1,4 @@
-import analysis.pde.weak.elliptic.H1
+import Analysis.PDE.Weak.Elliptic.H1
 
 /-! Extending the actual distributional equation to all zero-trace H¹
 tests, by continuity of the L² pairings and the defining graph closure. -/

@@ -1,5 +1,5 @@
-import probability.invariant_ising.haar.Rotation
-import probability.ising_perceptron.ArraySynchronization
+import Probability.InvariantIsing.Haar.Rotation
+import Probability.IsingPerceptron.ArraySynchronization
 
 namespace OAI
 

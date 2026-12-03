@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.DoubledPeriodLattice
+import RepresentationTheory.Theta.Geometric.DoubledPeriodLattice
 import Mathlib.LinearAlgebra.FreeModule.Finite.Quotient
 
 /-! # Double Lattice Cosets -/

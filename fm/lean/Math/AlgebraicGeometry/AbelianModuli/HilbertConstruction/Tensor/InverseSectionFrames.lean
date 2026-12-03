@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.FiberEndRing
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.SectionNonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.FiberEndRing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.SectionNonvanishing
 
 /-! # Inverse Section Frames -/
 

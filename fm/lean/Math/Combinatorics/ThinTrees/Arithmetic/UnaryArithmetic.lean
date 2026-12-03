@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.complexity.PolynomialCoordinates
-import combinatorics.thin_trees.arithmetic.BinaryArithmetic
+import Analysis.MatrixSigning.Complexity.PolynomialCoordinates
+import Combinatorics.ThinTrees.Arithmetic.BinaryArithmetic
 
 namespace OAI
 

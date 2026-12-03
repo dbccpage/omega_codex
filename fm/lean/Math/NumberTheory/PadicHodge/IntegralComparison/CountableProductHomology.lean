@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.CountableModuleProduct
+import NumberTheory.PadicHodge.IntegralComparison.CountableModuleProduct
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 import Mathlib.CategoryTheory.Abelian.FunctorCategory

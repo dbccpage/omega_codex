@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactHeatJointGeodesic
-import geometry.rcd.heat.CompactHeatJointLimit
-import geometry.rcd.transport.CompactCouplingAmbientCost
+import Geometry.RCD.Heat.CompactHeatJointGeodesic
+import Geometry.RCD.Heat.CompactHeatJointLimit
+import Geometry.RCD.Transport.CompactCouplingAmbientCost
 
 namespace OAI
 

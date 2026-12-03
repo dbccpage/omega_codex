@@ -1,7 +1,7 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.transfer.RealPresentationTransfer
-import analysis.circle_domains.topology.PresentedMixedExhaustion
-import analysis.circle_domains.selection.RestrictedCoordinateMarks
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Transfer.RealPresentationTransfer
+import Analysis.CircleDomains.Topology.PresentedMixedExhaustion
+import Analysis.CircleDomains.Selection.RestrictedCoordinateMarks
 
 namespace OAI
 

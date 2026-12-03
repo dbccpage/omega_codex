@@ -1,5 +1,5 @@
-import computability.border_vnp.ResidueEntryBudgetFamily
-import computability.border_vnp.DiagonalResidueRAMPhysical
+import Computability.BorderVNP.ResidueEntryBudgetFamily
+import Computability.BorderVNP.DiagonalResidueRAMPhysical
 
 /-!
 # A uniform resource bound for the residue reader

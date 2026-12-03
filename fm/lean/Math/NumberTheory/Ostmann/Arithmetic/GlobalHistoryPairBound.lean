@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.HistoryCoefficientData
-import number_theory.ostmann.arithmetic.ReconstructedPairGraphBound
-import number_theory.ostmann.construction.OriginalHarmonicPair
+import NumberTheory.Ostmann.Construction.HistoryCoefficientData
+import NumberTheory.Ostmann.Arithmetic.ReconstructedPairGraphBound
+import NumberTheory.Ostmann.Construction.OriginalHarmonicPair
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.cubic_gauss.PowerBounds
-import number_theory.cubic_gauss.ScalarBounds
+import NumberTheory.CubicGauss.PowerBounds
+import NumberTheory.CubicGauss.ScalarBounds
 
 namespace OAI
 

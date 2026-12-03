@@ -1,4 +1,4 @@
-import three_flat.TabulatedRouting
+import ThreeFlat.TabulatedRouting
 import Mathlib.Algebra.Order.Archimedean.Basic
 
 namespace OAI

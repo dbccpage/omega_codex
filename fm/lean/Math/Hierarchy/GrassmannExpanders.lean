@@ -1,5 +1,5 @@
-import hierarchy.NonlinearKernelFamily
-import hierarchy.GrassmannSampling
+import Hierarchy.NonlinearKernelFamily
+import Hierarchy.GrassmannSampling
 
 namespace OAI
 /-! # Nonlinear expanders from a strict mid-dimensional Grassmann gap -/

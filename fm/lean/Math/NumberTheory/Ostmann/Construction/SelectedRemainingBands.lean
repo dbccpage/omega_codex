@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.DiagonalCounterpartReindexBands
-import number_theory.ostmann.construction.DiagonalTransformSmall
-import number_theory.ostmann.construction.SelectedRemainingBandsMetadata
+import NumberTheory.Ostmann.Construction.DiagonalCounterpartReindexBands
+import NumberTheory.Ostmann.Construction.DiagonalTransformSmall
+import NumberTheory.Ostmann.Construction.SelectedRemainingBandsMetadata
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.RecursiveSuffixEmbedding
+import Algebra.Finitistic.Bar.RecursiveSuffixEmbedding
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 namespace OAI

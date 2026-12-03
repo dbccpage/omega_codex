@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalPrimitiveReceipts
+import Hierarchy.DescentTerminalPrimitiveReceipts
 
 namespace OAI
 /-! # Transport of the eight observed fields along equal birth ordinals -/

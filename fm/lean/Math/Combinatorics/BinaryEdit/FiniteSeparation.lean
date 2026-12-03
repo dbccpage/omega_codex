@@ -1,8 +1,8 @@
-import combinatorics.binary_edit.FiniteTreeInstantiation
-import combinatorics.binary_edit.FiniteWordPrimeSeparation
-import combinatorics.binary_edit.FiniteTreeTags
-import combinatorics.binary_edit.FiniteSeparationArithmetic
-import combinatorics.binary_edit.TaggedArrays
+import Combinatorics.BinaryEdit.FiniteTreeInstantiation
+import Combinatorics.BinaryEdit.FiniteWordPrimeSeparation
+import Combinatorics.BinaryEdit.FiniteTreeTags
+import Combinatorics.BinaryEdit.FiniteSeparationArithmetic
+import Combinatorics.BinaryEdit.TaggedArrays
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.PlanarFilledJump
-import analysis.circle_domains.sobolev.LocalGradientMajorant
-import analysis.circle_domains.sobolev.VerticalFilledDerivative
+import Analysis.CircleDomains.Topology.PlanarFilledJump
+import Analysis.CircleDomains.Sobolev.LocalGradientMajorant
+import Analysis.CircleDomains.Sobolev.VerticalFilledDerivative
 
 namespace OAI
 

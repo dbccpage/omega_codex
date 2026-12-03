@@ -1,4 +1,4 @@
-import geometry.harmonic_growth.Variation
+import Geometry.HarmonicGrowth.Variation
 
 namespace OAI
 

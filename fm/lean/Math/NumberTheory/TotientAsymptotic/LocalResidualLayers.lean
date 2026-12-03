@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.LocalSuffixBounds
-import number_theory.totient_asymptotic.LocalSquareNormality
-import number_theory.totient_asymptotic.DyadicLogGeometry
-import number_theory.totient_asymptotic.MovingSmoothDyadic
+import NumberTheory.TotientAsymptotic.LocalSuffixBounds
+import NumberTheory.TotientAsymptotic.LocalSquareNormality
+import NumberTheory.TotientAsymptotic.DyadicLogGeometry
+import NumberTheory.TotientAsymptotic.MovingSmoothDyadic
 
 namespace OAI
 

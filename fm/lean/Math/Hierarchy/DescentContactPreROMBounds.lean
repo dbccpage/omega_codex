@@ -1,5 +1,5 @@
-import hierarchy.DescentContactPreROMLayout
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentContactPreROMLayout
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! # Address bounds for the contact marker's three finite dictionary families -/

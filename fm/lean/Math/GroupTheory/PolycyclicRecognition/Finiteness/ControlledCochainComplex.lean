@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.ControlledFaceSupport
+import GroupTheory.PolycyclicRecognition.Analysis.ControlledFaceSupport
 import Mathlib.RepresentationTheory.Homological.Resolution
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 

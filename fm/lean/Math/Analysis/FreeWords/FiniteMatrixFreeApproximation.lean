@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.TransportLimits
-import analysis.free_words.TransportTests
+import Analysis.FreeWords.TransportLimits
+import Analysis.FreeWords.TransportTests
 
 namespace OAI
 

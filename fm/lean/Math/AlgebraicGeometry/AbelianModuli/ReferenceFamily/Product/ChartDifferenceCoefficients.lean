@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.smooth.DualChartDifferences
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Smooth.DualChartDifferences
 
 /-! # Chart Difference Coefficients -/
 

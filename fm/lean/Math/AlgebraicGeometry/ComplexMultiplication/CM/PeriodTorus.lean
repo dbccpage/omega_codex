@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.cm.PeriodRiemannForm
+import AlgebraicGeometry.ComplexMultiplication.CM.PeriodRiemannForm
 import Mathlib.Topology.Covering.Quotient
 import Mathlib.Geometry.Manifold.IsManifold.Basic
 import Mathlib.Geometry.Manifold.ContMDiff.Basic

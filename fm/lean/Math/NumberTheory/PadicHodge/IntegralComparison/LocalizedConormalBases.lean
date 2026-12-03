@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.quotient.LocalizedConormal
+import AlgebraicGeometry.Resolution.Blowups.Quotient.LocalizedConormal
 import Mathlib.RingTheory.Etale.Kaehler
 import Mathlib.LinearAlgebra.TensorProduct.Basis
-import algebraic_geometry.resolution.blowups.smooth.TransformedCoordinateHypersurface
+import AlgebraicGeometry.Resolution.Blowups.Smooth.TransformedCoordinateHypersurface
 
 /-! # Localized Conormal Bases -/
 

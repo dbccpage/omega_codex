@@ -1,7 +1,7 @@
-import hierarchy.DescentDyadicSpan
-import hierarchy.DescentResetPeerProgram
-import hierarchy.DescentResetSelfPortsRAM
-import hierarchy.DescentResetTrunkPalette
+import Hierarchy.DescentDyadicSpan
+import Hierarchy.DescentResetPeerProgram
+import Hierarchy.DescentResetSelfPortsRAM
+import Hierarchy.DescentResetTrunkPalette
 
 namespace OAI
 /-! # The true union of the predecessor's three neighbors with the receiving host -/

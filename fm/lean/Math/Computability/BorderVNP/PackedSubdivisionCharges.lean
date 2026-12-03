@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedSubdivisionIncoming
-import computability.border_vnp.PackedSubdivisionPrivatePrograms
-import computability.border_vnp.CoverLorentzSubdivisionRecords
+import Computability.BorderVNP.PackedSubdivisionIncoming
+import Computability.BorderVNP.PackedSubdivisionPrivatePrograms
+import Computability.BorderVNP.CoverLorentzSubdivisionRecords
 
 /-! # Regional load of the actual private programs installed by subdivision
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.AlgebraAutomorphismNaturality
-import algebraic_geometry.abelian_moduli.reference_family.open.ImmersionGlobalSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.AlgebraAutomorphismNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.ImmersionGlobalSections
 
 /-! # Presentation Regular Sections -/
 

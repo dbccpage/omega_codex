@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Calculus.UniformLimitsDeriv
-import geometry.nodal_sets.smooth_limit.UniformSummableIncrements
+import Geometry.NodalSets.SmoothLimit.UniformSummableIncrements
 
 namespace OAI
 

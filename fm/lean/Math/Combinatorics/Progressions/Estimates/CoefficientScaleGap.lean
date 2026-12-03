@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.ShiftedSmoothLawBounds
+import Combinatorics.Progressions.Probability.ShiftedSmoothLawBounds
 
 namespace OAI
 

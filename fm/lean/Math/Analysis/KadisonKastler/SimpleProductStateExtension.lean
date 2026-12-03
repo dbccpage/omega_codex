@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SimpleCommutingProductState
-import analysis.kadison_kastler.StrongProductStateExtension
+import Analysis.KadisonKastler.SimpleCommutingProductState
+import Analysis.KadisonKastler.StrongProductStateExtension
 
 namespace OAI
 

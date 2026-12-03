@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.MollifiedCloseCountMultiplier
+import Analysis.HardSphere.Geometry.MollifiedCloseCountMultiplier
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.PriorArrayResidualBound
-import probability.invariant_ising.arrays.TensorLimitingGG
+import Probability.InvariantIsing.Fields.PriorArrayResidualBound
+import Probability.InvariantIsing.Arrays.TensorLimitingGG
 
 namespace OAI
 

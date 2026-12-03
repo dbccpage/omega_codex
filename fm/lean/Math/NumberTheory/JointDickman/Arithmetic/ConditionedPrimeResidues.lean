@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.UniformResidueFibers
-import number_theory.joint_dickman.amplification.OutsideCandidateMass
+import NumberTheory.JointDickman.Probability.UniformResidueFibers
+import NumberTheory.JointDickman.Amplification.OutsideCandidateMass
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.bimodule.BimoduleBalancedTensor
+import Algebra.Finitistic.Bimodule.BimoduleBalancedTensor
 
 namespace OAI
 noncomputable section

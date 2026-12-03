@@ -1,4 +1,4 @@
-import analysis.separable_quotients.NegativeComplex
+import Analysis.SeparableQuotients.NegativeComplex
 
 namespace OAI
 

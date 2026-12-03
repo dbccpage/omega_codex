@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.section_fields.TensorAlgebra
+import AlgebraicGeometry.SectionFields.TensorAlgebra
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import dynamics.standard_map.ObservationExponential
+import Dynamics.StandardMap.ObservationExponential
 
 namespace OAI
 

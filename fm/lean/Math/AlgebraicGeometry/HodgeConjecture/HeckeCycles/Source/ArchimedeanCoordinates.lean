@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ArchimedeanPlaces
-import algebraic_geometry.hodge_conjecture.hecke_cycles.real.QuadraticCoordinates
-import representation_theory.weil.adelic_splitting.Rational
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ArchimedeanPlaces
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Real.QuadraticCoordinates
+import RepresentationTheory.Weil.AdelicSplitting.Rational
 
 /-! # Archimedean Coordinates -/
 

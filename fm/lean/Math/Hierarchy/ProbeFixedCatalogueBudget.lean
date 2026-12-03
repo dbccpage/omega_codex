@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedTermBudget
-import hierarchy.ProtocolRAMCalendarOpeningChronology
+import Hierarchy.ProbeFixedTermBudget
+import Hierarchy.ProtocolRAMCalendarOpeningChronology
 
 namespace OAI
 /-! # Charged live core and bought-edge catalogue on each actual terminal selector -/

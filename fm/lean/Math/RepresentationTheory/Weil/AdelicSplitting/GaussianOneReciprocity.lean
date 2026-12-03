@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.FresnelOperators
-import representation_theory.weil.adelic_splitting.ThetaFourierPositive
-import representation_theory.weil.adelic_splitting.PositiveScalarProduct
+import RepresentationTheory.Weil.AdelicSplitting.FresnelOperators
+import RepresentationTheory.Weil.AdelicSplitting.ThetaFourierPositive
+import RepresentationTheory.Weil.AdelicSplitting.PositiveScalarProduct
 
 /-! # Gaussian One Reciprocity -/
 

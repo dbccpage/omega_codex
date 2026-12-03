@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.AffineRectifiableLength
-import analysis.circle_domains.selection.AffinePhysicalRestriction
+import Analysis.CircleDomains.Modulus.AffineRectifiableLength
+import Analysis.CircleDomains.Selection.AffinePhysicalRestriction
 
 namespace OAI
 

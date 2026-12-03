@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.real.PeriodHodgeTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Real.PeriodHodgeTransport
 import Mathlib.Algebra.Star.Module
 
 /-! # Period Embedding Changes -/

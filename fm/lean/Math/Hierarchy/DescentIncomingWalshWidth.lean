@@ -1,5 +1,5 @@
-import hierarchy.DescentResetWalshScale
-import hierarchy.DescentSeedEpochRoom
+import Hierarchy.DescentResetWalshScale
+import Hierarchy.DescentSeedEpochRoom
 
 namespace OAI
 /-! # Walsh precision at every actual age of the fixed calendar -/

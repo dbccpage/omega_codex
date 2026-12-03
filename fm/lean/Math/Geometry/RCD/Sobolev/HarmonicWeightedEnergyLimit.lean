@@ -1,9 +1,9 @@
-import geometry.rcd.harmonic.BoundedHarmonicStrongRecovery
-import geometry.rcd.sobolev.BoundedHarmonicScaledEnergy
-import geometry.rcd.sobolev.CutoffEnergyCoreConvergence
-import geometry.rcd.sobolev.LocalScaledGammaL1
-import geometry.rcd.sobolev.WeightedEnergyDifference
-import geometry.rcd.sobolev.PointedTestLocalization
+import Geometry.RCD.Harmonic.BoundedHarmonicStrongRecovery
+import Geometry.RCD.Sobolev.BoundedHarmonicScaledEnergy
+import Geometry.RCD.Sobolev.CutoffEnergyCoreConvergence
+import Geometry.RCD.Sobolev.LocalScaledGammaL1
+import Geometry.RCD.Sobolev.WeightedEnergyDifference
+import Geometry.RCD.Sobolev.PointedTestLocalization
 
 namespace OAI
 

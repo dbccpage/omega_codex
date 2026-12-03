@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.integral_cech.CechQuotientTotal
-import number_theory.padic_hodge.geometric_comparison.integral_cech.QuotientLevel
-import number_theory.padic_hodge.geometric_comparison.first_three.MappedTotalNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntegralCech.CechQuotientTotal
+import NumberTheory.PadicHodge.GeometricComparison.IntegralCech.QuotientLevel
+import NumberTheory.PadicHodge.GeometricComparison.FirstThree.MappedTotalNaturality
 
 /-! # Cech Quotient Level -/
 

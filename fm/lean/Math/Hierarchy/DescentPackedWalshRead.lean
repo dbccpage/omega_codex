@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedWalshNumerator
-import hierarchy.DescentIntegerScale
+import Hierarchy.DescentPackedWalshNumerator
+import Hierarchy.DescentIntegerScale
 
 namespace OAI
 /-! # Genuine measured correlation and traffic total in the true forward/square/inverse output -/

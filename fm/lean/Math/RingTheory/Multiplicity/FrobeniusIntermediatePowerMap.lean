@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.LechFiniteFree
-import ring_theory.multiplicity.LechLengthLe
+import RingTheory.Multiplicity.LechFiniteFree
+import RingTheory.Multiplicity.LechLengthLe
 
 namespace OAI
 

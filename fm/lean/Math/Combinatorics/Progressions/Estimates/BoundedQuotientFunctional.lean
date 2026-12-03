@@ -1,6 +1,6 @@
 import Mathlib.LinearAlgebra.Matrix.ToLin
-import combinatorics.progressions.estimates.QuotientSubspaceFunctional
-import combinatorics.progressions.sampling.RationalSpanGrid
+import Combinatorics.Progressions.Estimates.QuotientSubspaceFunctional
+import Combinatorics.Progressions.Sampling.RationalSpanGrid
 
 namespace OAI
 

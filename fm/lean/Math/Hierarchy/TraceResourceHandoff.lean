@@ -1,5 +1,5 @@
-import hierarchy.TraceResourceRoom
-import three_flat.ram.PhysicalInputCopy
+import Hierarchy.TraceResourceRoom
+import ThreeFlat.RAM.PhysicalInputCopy
 
 namespace OAI
 /-! # Publish the true per-factor resource rows to the grid register

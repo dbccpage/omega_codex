@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.negative_twist.CechComplexIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.TwistedCoordinateCechFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NegativeTwist.CechComplexIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TwistedCoordinateCechFiniteness
 
 /-! # Cech Homology Finiteness -/
 

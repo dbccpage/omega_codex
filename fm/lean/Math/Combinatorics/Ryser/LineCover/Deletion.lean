@@ -1,5 +1,5 @@
-import combinatorics.ryser.line_cover.DeletionDefinitions
-import combinatorics.ryser.probability.Product
+import Combinatorics.Ryser.LineCover.DeletionDefinitions
+import Combinatorics.Ryser.Probability.Product
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Tactic.NormNum
 

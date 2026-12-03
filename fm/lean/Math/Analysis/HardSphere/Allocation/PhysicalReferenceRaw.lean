@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.hard_sphere.allocation.PhysicalMixedObservation
-import analysis.hard_sphere.conditioning.TagPushforward
-import analysis.hard_sphere.allocation.PhysicalProjectedPrimary
-import analysis.hard_sphere.conditioning.PrimaryProduct
+import Analysis.HardSphere.Allocation.PhysicalMixedObservation
+import Analysis.HardSphere.Conditioning.TagPushforward
+import Analysis.HardSphere.Allocation.PhysicalProjectedPrimary
+import Analysis.HardSphere.Conditioning.PrimaryProduct
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.matroid_prophet.residual.Encoding
+import Probability.MatroidProphet.Residual.Encoding
 
 namespace OAI
 

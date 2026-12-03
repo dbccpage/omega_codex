@@ -1,8 +1,8 @@
-import combinatorics.progressions.dynamics.ScalarCubeBoundaryLogBudget
-import combinatorics.progressions.estimates.BoundedInequalityGoodCutoff
-import combinatorics.progressions.estimates.PrincipalCoefficientSource
-import combinatorics.progressions.geometry.BlockCubeCoordinates
-import combinatorics.progressions.sampling.CanonicalSamplerTuple
+import Combinatorics.Progressions.Dynamics.ScalarCubeBoundaryLogBudget
+import Combinatorics.Progressions.Estimates.BoundedInequalityGoodCutoff
+import Combinatorics.Progressions.Estimates.PrincipalCoefficientSource
+import Combinatorics.Progressions.Geometry.BlockCubeCoordinates
+import Combinatorics.Progressions.Sampling.CanonicalSamplerTuple
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_points.analytic.PolynomialImplicit
+import AlgebraicGeometry.ComplexPoints.Analytic.PolynomialImplicit
 import Mathlib.Algebra.MvPolynomial.PDeriv
 import Mathlib.Analysis.Calculus.FDeriv.Pi
 import Mathlib.Analysis.Calculus.FDeriv.Mul

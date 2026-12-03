@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.nilpotent.ApexPhysical
-import geometry.cylinder_covering.nilpotent.FiniteDefinitions
+import Geometry.CylinderCovering.Nilpotent.ApexPhysical
+import Geometry.CylinderCovering.Nilpotent.FiniteDefinitions
 
 namespace OAI
 

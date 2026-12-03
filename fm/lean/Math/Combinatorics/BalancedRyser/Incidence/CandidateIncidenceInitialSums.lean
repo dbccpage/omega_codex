@@ -1,8 +1,8 @@
-import combinatorics.balanced_ryser.incidence.CandidateConditionalFreshIncidence
-import combinatorics.balanced_ryser.incidence.CandidatePartialPointIncidence
-import combinatorics.balanced_ryser.incidence.PartialIncidenceCounts
-import combinatorics.balanced_ryser.probability.FullyExposedTargets
-import combinatorics.balanced_ryser.probability.RootSuccess
+import Combinatorics.BalancedRyser.Incidence.CandidateConditionalFreshIncidence
+import Combinatorics.BalancedRyser.Incidence.CandidatePartialPointIncidence
+import Combinatorics.BalancedRyser.Incidence.PartialIncidenceCounts
+import Combinatorics.BalancedRyser.Probability.FullyExposedTargets
+import Combinatorics.BalancedRyser.Probability.RootSuccess
 
 namespace OAI
 

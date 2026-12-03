@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic.QuadraticRoughBound
-import number_theory.ostmann.quadratic.QuadraticDivisorMomentBound
-import number_theory.ostmann.quadratic.QuadraticMomentMainComparison
+import NumberTheory.Ostmann.Quadratic.QuadraticRoughBound
+import NumberTheory.Ostmann.Quadratic.QuadraticDivisorMomentBound
+import NumberTheory.Ostmann.Quadratic.QuadraticMomentMainComparison
 
 namespace OAI
 

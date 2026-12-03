@@ -1,6 +1,6 @@
-import analysis.nuclearity.NuclearCommutingRepresentation
-import analysis.weak_infiniteness.CrossUniverseTensorLaws
-import analysis.nuclearity.UnitalMinimalTensor
+import Analysis.Nuclearity.NuclearCommutingRepresentation
+import Analysis.WeakInfiniteness.CrossUniverseTensorLaws
+import Analysis.Nuclearity.UnitalMinimalTensor
 
 namespace OAI
 

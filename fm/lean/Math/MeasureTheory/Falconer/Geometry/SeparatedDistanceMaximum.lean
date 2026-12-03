@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.ComparableCellCounting
-import measure_theory.falconer.estimates.PositiveDistanceRebinBound
+import MeasureTheory.Falconer.Geometry.ComparableCellCounting
+import MeasureTheory.Falconer.Estimates.PositiveDistanceRebinBound
 
 namespace OAI
 

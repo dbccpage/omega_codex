@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.Parameter
-import geometry.convex.general_mahler.HMatrix
+import Geometry.Convex.GeneralMahler.Parameter
+import Geometry.Convex.GeneralMahler.HMatrix
 
 namespace OAI
 /-! §02 covariance equation from scalar inequalities of §01. -/

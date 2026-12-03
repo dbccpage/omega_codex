@@ -1,4 +1,4 @@
-import analysis.henon_emden.DirectionalPressure
+import Analysis.HenonEmden.DirectionalPressure
 
 namespace OAI
 

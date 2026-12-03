@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.triangular.ConvertedStructure
+import Algebra.AuslanderReiten.Triangular.ConvertedStructure
 import Mathlib.RingTheory.Flat.Basic
 
 namespace OAI

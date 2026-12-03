@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.CountableAlgebra
-import algebraic_geometry.albanese.construction.ClosedPoints
-import arithmetic_geometry.descent.cm_variety.AlgebraicPoints
+import AlgebraicGeometry.PELModuli.IntegralModel.CountableAlgebra
+import AlgebraicGeometry.Albanese.Construction.ClosedPoints
+import ArithmeticGeometry.Descent.CMVariety.AlgebraicPoints
 import Mathlib.RingTheory.Artinian.Module
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.Analysis.Real.Cardinality

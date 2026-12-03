@@ -1,5 +1,5 @@
-import hierarchy.GridRegisteredRoom
-import hierarchy.GridRegisteredWork
+import Hierarchy.GridRegisteredRoom
+import Hierarchy.GridRegisteredWork
 
 namespace OAI
 /-! # The actual archive tariff supplies the selected registered grid setting -/

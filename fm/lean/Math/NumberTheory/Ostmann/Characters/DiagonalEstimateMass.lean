@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateDiagonalMatchingUnary
+import NumberTheory.Ostmann.Characters.TemplateDiagonalMatchingUnary
 
 namespace OAI
 

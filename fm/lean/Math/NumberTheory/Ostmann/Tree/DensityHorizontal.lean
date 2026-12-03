@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.DensityCut
-import number_theory.ostmann.tree.DensityDomination
+import NumberTheory.Ostmann.Tree.DensityCut
+import NumberTheory.Ostmann.Tree.DensityDomination
 
 namespace OAI
 

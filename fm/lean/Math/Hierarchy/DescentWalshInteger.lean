@@ -1,4 +1,4 @@
-import hierarchy.DescentWalshCorrelation
+import Hierarchy.DescentWalshCorrelation
 
 namespace OAI
 /-! # Integer butterfly tables for the compiler's prefix scorer -/

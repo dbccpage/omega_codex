@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.MultiplicationPELIsogeny
-import algebraic_geometry.abelian_scheme.tate_comparison.IsoPreimages
-import algebraic_geometry.abelian_scheme.tate_comparison.ComplexIsogenyDetermination
+import AlgebraicGeometry.AbelianScheme.TateComparison.MultiplicationPELIsogeny
+import AlgebraicGeometry.AbelianScheme.TateComparison.IsoPreimages
+import AlgebraicGeometry.AbelianScheme.TateComparison.ComplexIsogenyDetermination
 
 /-! # Multiplication Factor Rigidity -/
 

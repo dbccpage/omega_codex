@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedMatchFlatWords
+import Hierarchy.DescentPackedMatchFlatWords
 
 namespace OAI
 /-! # A complete packed matching pass from the physically read neighborhood fields -/

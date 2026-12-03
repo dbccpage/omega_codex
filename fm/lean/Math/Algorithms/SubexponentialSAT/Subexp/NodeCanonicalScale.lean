@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.NodePreludeSum
-import algorithms.subexponential_sat.SubexpNodeCostAssembly
-import algorithms.subexponential_sat.SubexpNodeCacheTyped
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.NodePreludeSum
+import Algorithms.SubexponentialSAT.SubexpNodeCostAssembly
+import Algorithms.SubexponentialSAT.SubexpNodeCacheTyped
 
 namespace OAI.Algorithms
 

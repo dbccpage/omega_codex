@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.CharacterPageComparison
+import NumberTheory.Ostmann.Characters.CharacterPageComparison
 
 namespace OAI
 

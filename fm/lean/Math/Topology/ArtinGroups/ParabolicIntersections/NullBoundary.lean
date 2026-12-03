@@ -1,4 +1,4 @@
-import topology.artin_groups.harmonic.Stage
+import Topology.ArtinGroups.Harmonic.Stage
 
 namespace OAI
 

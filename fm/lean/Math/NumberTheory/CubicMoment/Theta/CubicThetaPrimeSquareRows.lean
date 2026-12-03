@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeShiftRows
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeShiftRows
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalBSquareReplacementBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalBSquareReplacementBasic
 
 namespace OAI
 

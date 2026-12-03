@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine.PrimeSupport
-import algebraic_geometry.divisors.line_bundles.SurfaceRationalOrderIntersection
+import AlgebraicGeometry.Divisors.LineBundles.Affine.PrimeSupport
+import AlgebraicGeometry.Divisors.LineBundles.SurfaceRationalOrderIntersection
 
 /-! # Local Divisor -/
 

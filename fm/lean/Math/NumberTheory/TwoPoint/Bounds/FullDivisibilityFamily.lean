@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.FullDivisibility
+import NumberTheory.TwoPoint.Bounds.FullDivisibility
 
 namespace OAI
 

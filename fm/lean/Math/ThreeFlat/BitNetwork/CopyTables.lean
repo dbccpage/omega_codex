@@ -1,5 +1,5 @@
-import three_flat.bit_network.CopyGraph
-import three_flat.CopyChain
+import ThreeFlat.BitNetwork.CopyGraph
+import ThreeFlat.CopyChain
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

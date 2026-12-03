@@ -1,6 +1,6 @@
 import Mathlib
-import probability.lattice_surface.brownian.BrownianClock
-import probability.lattice_surface.brownian.BrownianFacet
+import Probability.LatticeSurface.Brownian.BrownianClock
+import Probability.LatticeSurface.Brownian.BrownianFacet
 
 namespace OAI
 

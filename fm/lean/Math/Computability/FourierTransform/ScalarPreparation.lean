@@ -1,5 +1,5 @@
-import computability.fourier_transform.IntervalPrograms
-import computability.fourier_transform.BinaryFFT
+import Computability.FourierTransform.IntervalPrograms
+import Computability.FourierTransform.BinaryFFT
 
 namespace OAI
 

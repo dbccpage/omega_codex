@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.equations.ForcedGenerator
+import Probability.SKValue.Equations.ForcedGenerator
 
 namespace OAI
 

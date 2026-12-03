@@ -1,6 +1,6 @@
-import measure_theory.falconer.recursion.RetainedProfileBounds
-import measure_theory.falconer.incidence.UpperBlockBracket
-import measure_theory.falconer.geometry.HalfSlopeGrid
+import MeasureTheory.Falconer.Recursion.RetainedProfileBounds
+import MeasureTheory.Falconer.Incidence.UpperBlockBracket
+import MeasureTheory.Falconer.Geometry.HalfSlopeGrid
 
 namespace OAI
 

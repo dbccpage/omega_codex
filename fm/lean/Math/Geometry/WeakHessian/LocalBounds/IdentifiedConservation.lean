@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.FormGeneratorSymmetric
-import geometry.weak_hessian.heat_flow.CheegerResolventDavies
-import geometry.weak_hessian.sobolev.Integral
-import geometry.weak_hessian.heat_flow.CheegerHeatContinuous
-import geometry.weak_hessian.measure.DecayCutoffLp
-import geometry.weak_hessian.local_bounds.EnergyIdentification
+import Geometry.WeakHessian.HeatFlow.FormGeneratorSymmetric
+import Geometry.WeakHessian.HeatFlow.CheegerResolventDavies
+import Geometry.WeakHessian.Sobolev.Integral
+import Geometry.WeakHessian.HeatFlow.CheegerHeatContinuous
+import Geometry.WeakHessian.Measure.DecayCutoffLp
+import Geometry.WeakHessian.LocalBounds.EnergyIdentification
 
 namespace OAI
 

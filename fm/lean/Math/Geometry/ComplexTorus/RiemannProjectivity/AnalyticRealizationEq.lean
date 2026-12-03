@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.ConjugationEq
-import geometry.complex_torus.riemann_projectivity.Fin
+import Geometry.ComplexTorus.RiemannProjectivity.ConjugationEq
+import Geometry.ComplexTorus.RiemannProjectivity.Fin
 
 /-! # Analytic Realization Eq -/
 

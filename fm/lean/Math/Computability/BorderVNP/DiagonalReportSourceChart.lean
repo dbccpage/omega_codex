@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalMatchingSourceThroughReports
+import Computability.BorderVNP.DiagonalMatchingSourceThroughReports
 
 /-! # The actual signed source words before the argument writer -/
 

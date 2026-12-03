@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.ImmersionLocalInjectivity
+import Geometry.SurfaceImmersion.Geometry.ImmersionLocalInjectivity
 
 namespace OAI
 

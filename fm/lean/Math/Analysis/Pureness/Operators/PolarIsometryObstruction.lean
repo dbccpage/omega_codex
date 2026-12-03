@@ -1,4 +1,4 @@
-import analysis.pureness.operators.NearIsometryObstruction
+import Analysis.Pureness.Operators.NearIsometryObstruction
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
 

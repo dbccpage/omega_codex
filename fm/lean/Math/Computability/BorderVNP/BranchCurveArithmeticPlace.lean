@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchCurveDVR
-import computability.border_vnp.BranchCurveSeparable
+import Computability.BorderVNP.BranchCurveDVR
+import Computability.BorderVNP.BranchCurveSeparable
 import Mathlib.RingTheory.Jacobson.Ring
 import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
 

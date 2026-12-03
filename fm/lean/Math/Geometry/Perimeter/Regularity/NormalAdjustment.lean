@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.NormalCoordinates
+import Geometry.Perimeter.Regularity.NormalCoordinates
 
 namespace OAI
 

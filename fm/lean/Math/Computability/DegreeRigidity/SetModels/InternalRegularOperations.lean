@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.RegularCompletion
-import computability.degree_rigidity.cohen_forcing.CohenInternalDecision
+import Computability.DegreeRigidity.SetModels.RegularCompletion
+import Computability.DegreeRigidity.CohenForcing.CohenInternalDecision
 
 namespace OAI
 

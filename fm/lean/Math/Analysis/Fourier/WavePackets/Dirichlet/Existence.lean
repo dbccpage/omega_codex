@@ -1,6 +1,6 @@
-import analysis.fourier.wave_packets.dirichlet.C4
-import analysis.pde.dirichlet.rough.moore.SmoothUpgrade
-import analysis.fourier.wave_packets.dirichlet.Descent
+import Analysis.Fourier.WavePackets.Dirichlet.C4
+import Analysis.PDE.Dirichlet.Rough.Moore.SmoothUpgrade
+import Analysis.Fourier.WavePackets.Dirichlet.Descent
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ReferencePointBicharacter
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescriptionActions
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.PolarizationAdapter
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ReferencePointBicharacter
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescriptionActions
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.PolarizationAdapter
 
 /-! # Reference Point Field Pairing -/
 

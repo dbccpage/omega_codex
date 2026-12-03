@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.SourceFrozenDensitySum
-import analysis.lipschitz_hilbert.trees.SourceTreeCellGluing
-import analysis.lipschitz_hilbert.trees.SourceCellPolynomial
+import Analysis.LipschitzHilbert.Packets.SourceFrozenDensitySum
+import Analysis.LipschitzHilbert.Trees.SourceTreeCellGluing
+import Analysis.LipschitzHilbert.Trees.SourceCellPolynomial
 
 namespace OAI
 

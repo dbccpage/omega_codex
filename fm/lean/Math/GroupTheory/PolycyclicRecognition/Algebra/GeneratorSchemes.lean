@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.GeneratorConjugation
-import group_theory.polycyclic_recognition.geometry.ExponentialProductChart
+import GroupTheory.PolycyclicRecognition.Algebra.GeneratorConjugation
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialProductChart
 
 namespace OAI
 

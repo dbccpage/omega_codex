@@ -7,7 +7,7 @@ import Mathlib.LinearAlgebra.Matrix.DotProduct
 import Mathlib.LinearAlgebra.Matrix.ToLin
 import Mathlib.LinearAlgebra.Pi
 import Mathlib.LinearAlgebra.Prod
-import computability.unique_games.inverse.KMSFoundationLemmas
+import Computability.UniqueGames.Inverse.KMSFoundationLemmas
 
 namespace OAI
 

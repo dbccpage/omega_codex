@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.ExactPublicPrefix
-import combinatorics.contingency_tables.sampling.ExactPhysicalCost
-import combinatorics.contingency_tables.sampling.ExactPrintCost
+import Combinatorics.ContingencyTables.Sampling.ExactPublicPrefix
+import Combinatorics.ContingencyTables.Sampling.ExactPhysicalCost
+import Combinatorics.ContingencyTables.Sampling.ExactPrintCost
 
 namespace OAI
 

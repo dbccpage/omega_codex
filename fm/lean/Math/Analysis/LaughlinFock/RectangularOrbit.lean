@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.Rotations
+import Analysis.LaughlinFock.Rotations
 
 namespace OAI
 

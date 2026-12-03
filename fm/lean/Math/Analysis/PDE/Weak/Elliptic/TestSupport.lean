@@ -1,4 +1,4 @@
-import analysis.pde.weak.elliptic.Pairing
+import Analysis.PDE.Weak.Elliptic.Pairing
 
 noncomputable section
 open Set _root_.MeasureTheory InnerProductSpace

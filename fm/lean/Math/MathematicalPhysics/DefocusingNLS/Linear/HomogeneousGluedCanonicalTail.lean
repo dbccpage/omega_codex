@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousGluedTail
-import mathematical_physics.defocusing_nls.spectrum.SpectralHolomorphicSingularLimit
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousGluedTail
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHolomorphicSingularLimit
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.CapCovariance
-import analysis.affine_bernstein.QuadraticIntegration
+import Analysis.AffineBernstein.CapCovariance
+import Analysis.AffineBernstein.QuadraticIntegration
 
 namespace OAI
 

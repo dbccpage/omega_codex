@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionArithmeticStep
-import combinatorics.contingency_tables.machines.FiniteTraceSlowdown
+import Combinatorics.ContingencyTables.Counting.CompanionArithmeticStep
+import Combinatorics.ContingencyTables.Machines.FiniteTraceSlowdown
 
 namespace OAI
 

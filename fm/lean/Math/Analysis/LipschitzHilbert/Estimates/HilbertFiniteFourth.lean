@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.HilbertSignFourth
-import analysis.lipschitz_hilbert.estimates.HilbertFiniteL2
-import analysis.lipschitz_hilbert.fourier.LineProjectionFourth
+import Analysis.LipschitzHilbert.Estimates.HilbertSignFourth
+import Analysis.LipschitzHilbert.Estimates.HilbertFiniteL2
+import Analysis.LipschitzHilbert.Fourier.LineProjectionFourth
 
 namespace OAI
 

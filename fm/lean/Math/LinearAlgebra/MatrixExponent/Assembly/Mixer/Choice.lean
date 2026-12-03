@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.assembly.template.Presents
-import linear_algebra.matrix_exponent.assembly.Matching
-import linear_algebra.matrix_exponent.packing.ResetLocation
-import linear_algebra.matrix_exponent.assembly.mixer.Apply
+import LinearAlgebra.MatrixExponent.Assembly.Template.Presents
+import LinearAlgebra.MatrixExponent.Assembly.Matching
+import LinearAlgebra.MatrixExponent.Packing.ResetLocation
+import LinearAlgebra.MatrixExponent.Assembly.Mixer.Apply
 
 /-!
 # Reading contact loads from local patterns

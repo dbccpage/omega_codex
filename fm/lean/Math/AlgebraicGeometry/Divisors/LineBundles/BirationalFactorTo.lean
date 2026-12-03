@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.relative.NormalizationFields
-import algebraic_geometry.divisors.line_bundles.NormalizationFunctorTo
-import algebraic_geometry.intersection_theory.projection_formula.CyclePushforward
+import AlgebraicGeometry.Divisors.LineBundles.Relative.NormalizationFields
+import AlgebraicGeometry.Divisors.LineBundles.NormalizationFunctorTo
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CyclePushforward
 
 /-! # Birational Factor To -/
 

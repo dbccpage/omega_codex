@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialCrossingSupport
-import mathematical_physics.continuum_coulomb.quantum.QuantumFinalRoutingProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialCrossingSupport
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFinalRoutingProgram
 
 namespace OAI
 

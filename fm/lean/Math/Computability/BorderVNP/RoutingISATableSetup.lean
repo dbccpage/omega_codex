@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISATableBounds
+import Computability.BorderVNP.RoutingISATableBounds
 import Mathlib.Tactic.IntervalCases
 
 /-! # Loading and validating the fixed scheduling frame -/

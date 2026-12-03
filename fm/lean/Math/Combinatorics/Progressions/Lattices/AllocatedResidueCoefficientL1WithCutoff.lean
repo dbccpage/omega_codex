@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedFiniteCoefficientComparisonWithCutoff
-import combinatorics.progressions.estimates.AllocatedFiniteCoefficientL1
+import Combinatorics.Progressions.Estimates.AllocatedFiniteCoefficientComparisonWithCutoff
+import Combinatorics.Progressions.Estimates.AllocatedFiniteCoefficientL1
 
 namespace OAI
 

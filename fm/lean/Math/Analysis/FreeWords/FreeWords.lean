@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.free_words.GNSCutNorms
-import analysis.free_words.GNSProjectionRemainder
-import analysis.free_words.NumericCuts
+import Analysis.FreeWords.GNSCutNorms
+import Analysis.FreeWords.GNSProjectionRemainder
+import Analysis.FreeWords.NumericCuts
 
 namespace OAI
 

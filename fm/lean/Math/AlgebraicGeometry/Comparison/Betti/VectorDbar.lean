@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.CauchyPolarIntegral
+import AlgebraicGeometry.DivisorClass.Chern.CauchyPolarIntegral
 
 /-! # Vector Dbar -/
 

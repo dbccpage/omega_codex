@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.FixedJoinSmooth
-import analysis.biholder_transport.linear_algebra.EigenOrder
-import analysis.biholder_transport.regularity.FixedJoinMiddle
+import Analysis.BiholderTransport.Coordinates.FixedJoinSmooth
+import Analysis.BiholderTransport.LinearAlgebra.EigenOrder
+import Analysis.BiholderTransport.Regularity.FixedJoinMiddle
 
 namespace OAI
 

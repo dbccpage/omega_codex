@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleRegisterConstructors
-import computability.integer_multiplication.code.Fold
+import Computability.NearSquareRoot.ScheduleRegisterConstructors
+import Computability.IntegerMultiplication.Code.Fold
 
 /-! # Register-preserving map and fold -/
 

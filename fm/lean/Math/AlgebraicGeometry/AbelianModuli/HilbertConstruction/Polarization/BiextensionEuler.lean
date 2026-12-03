@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PolarizationCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.TestFamilyPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PolarizationCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.TestFamilyPullback
 
 /-! # Biextension Euler -/
 

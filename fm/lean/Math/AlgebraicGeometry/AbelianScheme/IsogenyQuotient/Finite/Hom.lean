@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.finite.EqualDimensionSurjectivity
-import algebraic_geometry.abelian_scheme.isogeny_quotient.finite.GroupHomFlat
-import arithmetic_geometry.ordinary_locus.openness.SmoothRelativeDimension
-import algebraic_geometry.abelian_moduli.hilbert_construction.Isogenies
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Finite.EqualDimensionSurjectivity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Finite.GroupHomFlat
+import ArithmeticGeometry.OrdinaryLocus.Openness.SmoothRelativeDimension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogenies
 
 /-! # Hom -/
 

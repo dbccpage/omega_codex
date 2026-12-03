@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.TypicalEndpoints
+import NumberTheory.Ostmann.Construction.TypicalEndpoints
 
 namespace OAI
 

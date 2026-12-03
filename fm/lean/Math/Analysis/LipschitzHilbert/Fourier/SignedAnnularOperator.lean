@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.SignedAnnularSymbol
-import analysis.lipschitz_hilbert.fourier.VerticalSymbolBound
-import analysis.lipschitz_hilbert.estimates.FiniteCommutatorSquare
+import Analysis.LipschitzHilbert.Fourier.SignedAnnularSymbol
+import Analysis.LipschitzHilbert.Fourier.VerticalSymbolBound
+import Analysis.LipschitzHilbert.Estimates.FiniteCommutatorSquare
 
 namespace OAI
 

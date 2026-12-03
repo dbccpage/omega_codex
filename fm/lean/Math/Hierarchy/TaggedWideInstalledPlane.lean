@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideCalendarPlane
-import hierarchy.TaggedWideParentFullTariffs
-import hierarchy.TaggedWideCalendarFrame
+import Hierarchy.TaggedWideCalendarPlane
+import Hierarchy.TaggedWideParentFullTariffs
+import Hierarchy.TaggedWideCalendarFrame
 
 namespace OAI
 /-! # Common output labels and the physical decoder in the full paid parent -/

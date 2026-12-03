@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.dynamics.FullProbabilityFlow
-import probability.log_concave.sampling.JointMeanMaterial
-import probability.log_concave.analysis.InterpolationHessianBudget
+import Probability.LogConcave.Dynamics.FullProbabilityFlow
+import Probability.LogConcave.Sampling.JointMeanMaterial
+import Probability.LogConcave.Analysis.InterpolationHessianBudget
 
 namespace OAI
 

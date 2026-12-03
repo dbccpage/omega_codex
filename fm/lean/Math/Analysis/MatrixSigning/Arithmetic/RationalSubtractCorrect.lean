@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.RationalSubtractProgram
+import Analysis.MatrixSigning.Arithmetic.RationalSubtractProgram
 
 namespace OAI
 

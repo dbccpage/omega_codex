@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Fourier.FourierTransformDeriv
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
-import number_theory.cubic_moment.estimates.FourierSmoothing
+import NumberTheory.CubicMoment.Estimates.FourierSmoothing
 
 namespace OAI
 

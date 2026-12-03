@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.NormalScaleBound
+import Analysis.SymmetricDomains.NormalScaleBound
 
 namespace OAI
 

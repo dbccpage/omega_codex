@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.closed.PushforwardInjectiveResolution
-import algebraic_geometry.comparison.betti.PushforwardGlobalSections
-import algebraic_geometry.sheaf_cohomology.cech.DerivedGlobalSections
+import AlgebraicGeometry.Comparison.Betti.Closed.PushforwardInjectiveResolution
+import AlgebraicGeometry.Comparison.Betti.PushforwardGlobalSections
+import AlgebraicGeometry.SheafCohomology.Cech.DerivedGlobalSections
 
 /-! # Pushforward Cohomology -/
 

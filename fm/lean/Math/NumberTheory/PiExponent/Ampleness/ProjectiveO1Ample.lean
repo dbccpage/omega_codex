@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.AmpleFromCover
-import number_theory.pi_exponent.geometry.ProjectiveO1Identity
-import number_theory.pi_exponent.geometry.ProjectiveSpaceIntegral
+import NumberTheory.PiExponent.Ampleness.AmpleFromCover
+import NumberTheory.PiExponent.Geometry.ProjectiveO1Identity
+import NumberTheory.PiExponent.Geometry.ProjectiveSpaceIntegral
 
 namespace OAI
 

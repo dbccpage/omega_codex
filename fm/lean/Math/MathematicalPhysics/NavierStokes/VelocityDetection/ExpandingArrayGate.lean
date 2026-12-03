@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.ExpandingArray
-import mathematical_physics.navier_stokes.velocity_detection.GateBounds
+import MathematicalPhysics.NavierStokes.VelocityDetection.ExpandingArray
+import MathematicalPhysics.NavierStokes.VelocityDetection.GateBounds
 
 namespace OAI
 

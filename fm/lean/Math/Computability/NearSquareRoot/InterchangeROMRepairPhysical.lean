@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairStage
-import computability.near_square_root.InterchangeRepairPhysical
+import Computability.NearSquareRoot.InterchangeROMRepairStage
+import Computability.NearSquareRoot.InterchangeRepairPhysical
 
 /-! # The selected ground-field repair on a physical interchange layout
 

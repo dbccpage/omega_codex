@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.ordered_cech.Augmentation
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.Augmentation
 import Mathlib.Algebra.Category.ModuleCat.EpiMono
 
 /-! # Structure Unit -/

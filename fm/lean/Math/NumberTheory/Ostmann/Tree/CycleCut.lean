@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.DensityCut
+import NumberTheory.Ostmann.Tree.DensityCut
 
 namespace OAI
 

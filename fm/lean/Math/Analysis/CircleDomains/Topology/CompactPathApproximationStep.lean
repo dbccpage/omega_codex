@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.LocalApproximatePaths
-import analysis.circle_domains.topology.DyadicPathReplacement
+import Analysis.CircleDomains.Topology.LocalApproximatePaths
+import Analysis.CircleDomains.Topology.DyadicPathReplacement
 
 namespace OAI
 

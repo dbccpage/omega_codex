@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.rounding.RationalTaperData
-import combinatorics.k_median.binary.BinaryAutoFiniteLists
-import combinatorics.k_median.process.RoundingListOperations
-import combinatorics.k_median.process.TaperListProgram
+import Combinatorics.KMedian.Rounding.RationalTaperData
+import Combinatorics.KMedian.Binary.BinaryAutoFiniteLists
+import Combinatorics.KMedian.Process.RoundingListOperations
+import Combinatorics.KMedian.Process.TaperListProgram
 
 namespace OAI
 

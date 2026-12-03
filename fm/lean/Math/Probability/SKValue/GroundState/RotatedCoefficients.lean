@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.ground_state.StandardGaussian
+import Probability.SKValue.GroundState.StandardGaussian
 
 namespace OAI
 

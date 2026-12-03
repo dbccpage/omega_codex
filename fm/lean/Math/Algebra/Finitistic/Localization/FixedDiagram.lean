@@ -1,5 +1,5 @@
-import algebra.finitistic.localization.FormalSummandAction
-import algebra.finitistic.localization.DiagramLifting
+import Algebra.Finitistic.Localization.FormalSummandAction
+import Algebra.Finitistic.Localization.DiagramLifting
 
 namespace OAI
 

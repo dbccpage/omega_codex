@@ -1,4 +1,4 @@
-import computability.degree_rigidity.constructibility.RelativeSigmaWitness
+import Computability.DegreeRigidity.Constructibility.RelativeSigmaWitness
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.cubic_gram.GramMellin
+import NumberTheory.CubicGram.GramMellin
 
 namespace OAI
 

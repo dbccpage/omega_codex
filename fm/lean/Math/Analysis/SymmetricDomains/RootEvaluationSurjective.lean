@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.InterpolateRealUpper
+import Analysis.SymmetricDomains.InterpolateRealUpper
 
 namespace OAI
 

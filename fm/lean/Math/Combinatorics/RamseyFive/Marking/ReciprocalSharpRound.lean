@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.ramsey_five.iteration.CodedWindowStage
-import combinatorics.ramsey_five.entropy.AllWindowCost
-import combinatorics.ramsey_five.marking.WindowSmallFailure
-import combinatorics.ramsey_five.marking.WindowCodeDomains
-import combinatorics.ramsey_five.entropy.PreparedWindows
+import Combinatorics.RamseyFive.Iteration.CodedWindowStage
+import Combinatorics.RamseyFive.Entropy.AllWindowCost
+import Combinatorics.RamseyFive.Marking.WindowSmallFailure
+import Combinatorics.RamseyFive.Marking.WindowCodeDomains
+import Combinatorics.RamseyFive.Entropy.PreparedWindows
 
 namespace OAI
 

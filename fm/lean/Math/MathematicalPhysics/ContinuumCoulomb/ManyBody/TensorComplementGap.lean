@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.CoreTensorFiber
-import mathematical_physics.continuum_coulomb.one_particle.CoreOrbitalCongruence
-import mathematical_physics.continuum_coulomb.one_particle.FullTensorComplement
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoreTensorFiber
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoreOrbitalCongruence
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.FullTensorComplement
 
 namespace OAI
 

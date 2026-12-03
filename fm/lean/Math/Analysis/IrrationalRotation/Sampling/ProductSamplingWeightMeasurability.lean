@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.sampling.ProductSamplingWeights
-import analysis.irrational_rotation.sampling.ScalarSamplingVariation
+import Analysis.IrrationalRotation.Sampling.ProductSamplingWeights
+import Analysis.IrrationalRotation.Sampling.ScalarSamplingVariation
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import hierarchy.DescentSeedWideBundleRead
-import hierarchy.DescentWideSeedRoleCode
+import Hierarchy.DescentSeedWideBundleRead
+import Hierarchy.DescentWideSeedRoleCode
 
-import hierarchy.DescentWideSeedHeader
-import hierarchy.DescentSeedCensusScan
-import hierarchy.DescentDatedImage
+import Hierarchy.DescentWideSeedHeader
+import Hierarchy.DescentSeedCensusScan
+import Hierarchy.DescentDatedImage
 
 namespace OAI
 /-! # Mounted census role tables for short seed lanes on a wide machine -/

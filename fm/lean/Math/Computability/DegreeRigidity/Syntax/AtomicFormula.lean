@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.InternalFixedPoint
+import Computability.DegreeRigidity.SetModels.InternalFixedPoint
 
 namespace OAI
 

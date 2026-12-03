@@ -1,4 +1,4 @@
-import probability.posterior_replicas.information.RandomProjectionInformation
+import Probability.PosteriorReplicas.Information.RandomProjectionInformation
 
 namespace OAI
 

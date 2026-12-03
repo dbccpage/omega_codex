@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumListRouteNextPosition
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListRouteNextPosition
 
 namespace OAI
 

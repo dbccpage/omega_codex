@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedOriginalExponentialCover
-import combinatorics.progressions.sampling.AllocatedFullGridRefinedMixture
+import Combinatorics.Progressions.Estimates.AllocatedOriginalExponentialCover
+import Combinatorics.Progressions.Sampling.AllocatedFullGridRefinedMixture
 
 namespace OAI
 

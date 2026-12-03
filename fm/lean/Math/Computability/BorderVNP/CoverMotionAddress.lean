@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverLorentzFrames
-import computability.border_vnp.CoverHeckeDenominators
+import Computability.BorderVNP.CoverLorentzFrames
+import Computability.BorderVNP.CoverHeckeDenominators
 
 /-!
 # Moving a frame with a finite tile-address table

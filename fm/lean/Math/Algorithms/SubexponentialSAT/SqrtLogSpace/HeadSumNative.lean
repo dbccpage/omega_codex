@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.sqrt_log_space.HeadSumCorrect
-import algorithms.subexponential_sat.sqrt_log_space.HeadSumFrames
-import algorithms.subexponential_sat.sqrt_log_space.HeadAcceptedCorrect
-import algorithms.subexponential_sat.sqrt_log_space.QueryJetSemantics
-import algorithms.subexponential_sat.sqrt_log_space.HeadSourceLocality
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadSumCorrect
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadSumFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadAcceptedCorrect
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryJetSemantics
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadSourceLocality
 
 /-! Correctness of the fixed head rescan. The invariant retains the current
 normalized dictionary and the actual immutable source words. Its compact

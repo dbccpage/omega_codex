@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.FrozenCoefficientBounds
+import Geometry.SurfaceImmersion.Geometry.FrozenCoefficientBounds
 
 namespace OAI
 

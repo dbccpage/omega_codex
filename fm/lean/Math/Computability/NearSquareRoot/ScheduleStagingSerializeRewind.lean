@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleStagingSerializeTape
+import Computability.NearSquareRoot.ScheduleStagingSerializeTape
 
 /-! # Returning the two serialization heads to their literal starting cells -/
 

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.couplings.ConditionalDistributionEvents
-import analysis.irrational_rotation.couplings.ProductConditionalKernels
+import Analysis.IrrationalRotation.Couplings.ConditionalDistributionEvents
+import Analysis.IrrationalRotation.Couplings.ProductConditionalKernels
 
 namespace OAI
 

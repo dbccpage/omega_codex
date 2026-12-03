@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedCatalystBirth
-import hierarchy.ProbeFixedBirthFees
-import hierarchy.ProtocolRAMCalendarPrefixInterval
-import hierarchy.ProtocolRAMCalendarEventPrices
+import Hierarchy.ProbeFixedCatalystBirth
+import Hierarchy.ProbeFixedBirthFees
+import Hierarchy.ProtocolRAMCalendarPrefixInterval
+import Hierarchy.ProtocolRAMCalendarEventPrices
 
 namespace OAI
 /-! # Purchased parent archive reconstructed from strictly earlier calendar events -/

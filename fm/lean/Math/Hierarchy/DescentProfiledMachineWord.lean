@@ -1,6 +1,6 @@
-import hierarchy.DescentNormalizedSeedEntry
-import hierarchy.DescentProfiledUniformRates
-import hierarchy.DescentProfiledObservationScalars
+import Hierarchy.DescentNormalizedSeedEntry
+import Hierarchy.DescentProfiledUniformRates
+import Hierarchy.DescentProfiledObservationScalars
 
 namespace OAI
 /-! # Simultaneous machine-word purchase for the initial state and dated RAM -/

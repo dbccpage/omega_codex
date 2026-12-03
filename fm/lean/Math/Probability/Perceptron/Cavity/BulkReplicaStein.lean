@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.BulkParameterDeviation
-import probability.perceptron.interpolation.FiniteVectorReplica
+import Probability.Perceptron.Cavity.BulkParameterDeviation
+import Probability.Perceptron.Interpolation.FiniteVectorReplica
 
 namespace OAI
 

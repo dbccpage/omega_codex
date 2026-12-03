@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.Phases
+import Analysis.FiniteFactor.CrossedProduct.Phases
 
 namespace OAI
 

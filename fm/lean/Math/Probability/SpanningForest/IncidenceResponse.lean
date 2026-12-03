@@ -1,5 +1,5 @@
-import probability.spanning_forest.TransferCurrentLipschitz
-import probability.spanning_forest.ReducedLaplacian
+import Probability.SpanningForest.TransferCurrentLipschitz
+import Probability.SpanningForest.ReducedLaplacian
 
 namespace OAI
 

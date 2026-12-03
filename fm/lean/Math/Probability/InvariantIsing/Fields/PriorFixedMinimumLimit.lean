@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.PriorFixedGeometricLimit
-import probability.invariant_ising.fields.PriorGGWardExistence
+import Probability.InvariantIsing.Fields.PriorFixedGeometricLimit
+import Probability.InvariantIsing.Fields.PriorGGWardExistence
 
 namespace OAI
 

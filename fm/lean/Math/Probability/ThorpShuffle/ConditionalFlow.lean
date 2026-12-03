@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.SpectralDecay
+import Probability.ThorpShuffle.SpectralDecay
 
 namespace OAI
 

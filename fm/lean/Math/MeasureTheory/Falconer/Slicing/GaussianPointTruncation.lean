@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianPointCloseBound
-import measure_theory.falconer.slicing.GaussianBallTruncation
+import MeasureTheory.Falconer.Slicing.GaussianPointCloseBound
+import MeasureTheory.Falconer.Slicing.GaussianBallTruncation
 
 namespace OAI
 

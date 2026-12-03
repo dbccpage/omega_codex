@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ProductDolbeaultDerivatives
-import algebraic_geometry.divisor_class.chern.DolbeaultOneFormCorrection
+import AlgebraicGeometry.DivisorClass.Chern.ProductDolbeaultDerivatives
+import AlgebraicGeometry.DivisorClass.Chern.DolbeaultOneFormCorrection
 
 /-! # One Form Cauchy Elimination -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeTeamOwnedPublicPrefix
-import computability.border_vnp.CubeGroupDirectoryBalances
-import computability.border_vnp.CubeGroupDirectoryVolume
+import Computability.BorderVNP.CubeTeamOwnedPublicPrefix
+import Computability.BorderVNP.CubeGroupDirectoryBalances
+import Computability.BorderVNP.CubeGroupDirectoryVolume
 
 /-! # Capacity of the greedy teams with the actual public label and delivery arrays
 

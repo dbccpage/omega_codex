@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeWindowSize
+import LinearAlgebra.FiniteFourier.PrimeWindowSize
 
 /-! # Width of the spectral-repair window
 

@@ -1,4 +1,4 @@
-import geometry.rcd.metric.FiniteDensityMeasure
+import Geometry.RCD.Metric.FiniteDensityMeasure
 import Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym
 
 namespace OAI

@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.triangular.TriangularHom
+import Algebra.AuslanderReiten.Triangular.TriangularHom
 import Mathlib.Algebra.Module.PUnit
 
 namespace OAI

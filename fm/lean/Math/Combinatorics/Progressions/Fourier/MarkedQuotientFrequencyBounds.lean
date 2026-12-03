@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.MarkedProjectionBounds
-import combinatorics.progressions.polynomial.MarkedPolynomialFunctionalBounds
+import Combinatorics.Progressions.Linear.MarkedProjectionBounds
+import Combinatorics.Progressions.Polynomial.MarkedPolynomialFunctionalBounds
 
 namespace OAI
 

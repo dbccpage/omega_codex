@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.L2ToL1Averages
+import NumberTheory.DukePrimeDegree.Dynamics.L2ToL1Averages
 
 namespace OAI
 

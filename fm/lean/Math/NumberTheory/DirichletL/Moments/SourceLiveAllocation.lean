@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.RemainingBox
-import number_theory.dirichlet_l.moments.CommonPuncture
+import NumberTheory.DirichletL.Moments.RemainingBox
+import NumberTheory.DirichletL.Moments.CommonPuncture
 
 namespace OAI
 

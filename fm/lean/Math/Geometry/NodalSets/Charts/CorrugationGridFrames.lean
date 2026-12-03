@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.CorrugationCubePartition
-import geometry.nodal_sets.elliptic.CorrugationOldData
+import Geometry.NodalSets.Elliptic.CorrugationCubePartition
+import Geometry.NodalSets.Elliptic.CorrugationOldData
 
 namespace OAI
 

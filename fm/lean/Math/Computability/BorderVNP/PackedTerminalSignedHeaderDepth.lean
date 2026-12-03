@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedTerminalSignedIndexRange
-import computability.border_vnp.PackedBundleSortPhysical
+import Computability.BorderVNP.PackedTerminalSignedIndexRange
+import Computability.BorderVNP.PackedBundleSortPhysical
 
 /-! # Actual marked-sort dimensions of the resident original bundle banks -/
 

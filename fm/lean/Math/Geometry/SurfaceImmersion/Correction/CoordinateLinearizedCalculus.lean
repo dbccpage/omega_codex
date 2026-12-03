@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.CoordinateLinearizedSupport
-import geometry.surface_immersion.geometry.QuadraticInteraction
+import Geometry.SurfaceImmersion.Correction.CoordinateLinearizedSupport
+import Geometry.SurfaceImmersion.Geometry.QuadraticInteraction
 
 namespace OAI
 

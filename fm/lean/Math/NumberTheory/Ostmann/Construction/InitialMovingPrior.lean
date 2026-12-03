@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.InitialMovingAmplitude
+import NumberTheory.Ostmann.Construction.InitialMovingAmplitude
 
 namespace OAI
 

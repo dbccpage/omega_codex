@@ -1,7 +1,7 @@
-import analysis.pde.concentration.ExtendedEnergy
-import analysis.pde.concentration.physical.CellPeriod
-import analysis.pde.concentration.physical.RankOne
-import analysis.pde.green.physical.Propagation
+import Analysis.PDE.Concentration.ExtendedEnergy
+import Analysis.PDE.Concentration.Physical.CellPeriod
+import Analysis.PDE.Concentration.Physical.RankOne
+import Analysis.PDE.Green.Physical.Propagation
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

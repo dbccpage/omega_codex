@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.EuclideanWeakHarmonicRegularity
+import Geometry.RCD.Coordinates.EuclideanWeakHarmonicRegularity
 
 namespace OAI
 

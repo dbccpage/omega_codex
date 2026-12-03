@@ -1,6 +1,6 @@
-import computability.near_square_root.KernelPassRectBudget
-import computability.near_square_root.KernelPencilDyadicMix
-import linear_algebra.finite_fourier.PrimeRectangleSystem
+import Computability.NearSquareRoot.KernelPassRectBudget
+import Computability.NearSquareRoot.KernelPencilDyadicMix
+import LinearAlgebra.FiniteFourier.PrimeRectangleSystem
 
 /-! # Signed binary rectangle weights and the one-pencil call bound -/
 

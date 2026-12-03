@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.OneCovectorAntiPair
-import algebraic_geometry.divisor_class.chern.line.RoughDivergence
-import algebraic_geometry.divisor_class.chern.line.CovectorTypes
+import AlgebraicGeometry.DivisorClass.Chern.OneCovectorAntiPair
+import AlgebraicGeometry.DivisorClass.Chern.Line.RoughDivergence
+import AlgebraicGeometry.DivisorClass.Chern.Line.CovectorTypes
 
 /-! # Anti Test Energy -/
 

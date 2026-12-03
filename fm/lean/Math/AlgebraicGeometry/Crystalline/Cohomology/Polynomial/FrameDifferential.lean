@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.free_divided.Derivation
-import algebraic_geometry.crystalline.cohomology.koszul.TensorMap
+import AlgebraicGeometry.Crystalline.Cohomology.FreeDivided.Derivation
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.TensorMap
 
 /-! # Frame Differential -/
 

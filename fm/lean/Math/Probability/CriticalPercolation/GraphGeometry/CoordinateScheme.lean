@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.criticality.GrowthProcess
-import probability.critical_percolation.gluing.CorridorNormalization
-import probability.critical_percolation.gluing.RelayScales
+import Probability.CriticalPercolation.Criticality.GrowthProcess
+import Probability.CriticalPercolation.Gluing.CorridorNormalization
+import Probability.CriticalPercolation.Gluing.RelayScales
 
 namespace OAI
 

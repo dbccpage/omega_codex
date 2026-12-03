@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousRadialDefect
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRadialDefect
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 
 namespace OAI

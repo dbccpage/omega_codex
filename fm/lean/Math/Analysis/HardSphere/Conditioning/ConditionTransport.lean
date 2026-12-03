@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.bridges.LocalReference
-import analysis.hard_sphere.conditioning.ProductNormalize
+import Analysis.HardSphere.Bridges.LocalReference
+import Analysis.HardSphere.Conditioning.ProductNormalize
 
 namespace OAI
 

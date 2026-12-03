@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.RealCharacterPairEuler
-import number_theory.ostmann.zero_density.NonprincipalLogDerivative
+import NumberTheory.Ostmann.ZeroDensity.RealCharacterPairEuler
+import NumberTheory.Ostmann.ZeroDensity.NonprincipalLogDerivative
 
 namespace OAI
 

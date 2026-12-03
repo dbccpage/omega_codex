@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireEarnedPhysical
-import hierarchy.TaggedWireStockOrdinals
+import Hierarchy.TaggedWireEarnedPhysical
+import Hierarchy.TaggedWireStockOrdinals
 
 namespace OAI
 /-! # Transport of native named inventory totals and unordered acquired-row observations -/

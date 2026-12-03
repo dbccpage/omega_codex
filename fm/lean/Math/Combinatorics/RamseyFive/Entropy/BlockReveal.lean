@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.UnusedRepresentative
+import Combinatorics.RamseyFive.Entropy.UnusedRepresentative
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedSourceNormalization
+import Combinatorics.Progressions.Estimates.AllocatedSourceNormalization
 
 namespace OAI
 

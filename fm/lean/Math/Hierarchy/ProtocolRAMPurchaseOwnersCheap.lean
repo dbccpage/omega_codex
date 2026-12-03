@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPurchaseOwners
-import hierarchy.ProtocolRAMGeneratedWriteCheap
+import Hierarchy.ProtocolRAMPurchaseOwners
+import Hierarchy.ProtocolRAMGeneratedWriteCheap
 
 namespace OAI
 /-! # Cheap native opcodes for constructing the input-socket owner table -/

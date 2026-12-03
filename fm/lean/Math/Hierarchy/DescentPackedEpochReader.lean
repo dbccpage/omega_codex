@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPairedOrders
-import hierarchy.DescentPackedProfileTape
+import Hierarchy.DescentTerminalPairedOrders
+import Hierarchy.DescentPackedProfileTape
 
 namespace OAI
 /-! # Complete incoming selector stream for a chronological native stage -/

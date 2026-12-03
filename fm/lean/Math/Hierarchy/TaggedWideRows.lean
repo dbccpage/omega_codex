@@ -1,6 +1,6 @@
-import hierarchy.TaggedWidePartialSlices
-import hierarchy.ProtocolRAMReportOrdinal
-import computability.vpvnp.LiveHeaderBits
+import Hierarchy.TaggedWidePartialSlices
+import Hierarchy.ProtocolRAMReportOrdinal
+import Computability.VPVNP.LiveHeaderBits
 
 namespace OAI
 /-! # All actual link words from the stack labels of a heterogeneous menu -/

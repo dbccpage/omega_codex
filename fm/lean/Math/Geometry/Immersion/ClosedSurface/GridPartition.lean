@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.MeanSupport
-import geometry.immersion.closed_surface.GridCover
+import Geometry.Immersion.ClosedSurface.MeanSupport
+import Geometry.Immersion.ClosedSurface.GridCover
 
 namespace OAI
 

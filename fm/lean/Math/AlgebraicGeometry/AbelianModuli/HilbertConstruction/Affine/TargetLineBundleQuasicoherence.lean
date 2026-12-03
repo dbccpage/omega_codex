@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ImageLineBundleLocalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.LocalizationRestrictScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ImageLineBundleLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LocalizationRestrictScalars
 import Mathlib.AlgebraicGeometry.Modules.Tilde
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 

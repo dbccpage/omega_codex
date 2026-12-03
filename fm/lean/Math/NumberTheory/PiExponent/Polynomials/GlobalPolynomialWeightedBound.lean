@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.approximation.WeightedFrameDegree
-import number_theory.pi_exponent.jets.AffineJetCoefficientFrame
-import number_theory.pi_exponent.jets.AffineJetCoefficientInterface
-import number_theory.pi_exponent.polynomials.GlobalPolynomialCoefficientLaw
+import NumberTheory.PiExponent.Approximation.WeightedFrameDegree
+import NumberTheory.PiExponent.Jets.AffineJetCoefficientFrame
+import NumberTheory.PiExponent.Jets.AffineJetCoefficientInterface
+import NumberTheory.PiExponent.Polynomials.GlobalPolynomialCoefficientLaw
 
 namespace OAI
 

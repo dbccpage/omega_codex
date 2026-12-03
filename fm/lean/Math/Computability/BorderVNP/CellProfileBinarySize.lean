@@ -1,5 +1,5 @@
-import computability.border_vnp.CellCompactFields
-import computability.border_vnp.CellProfileBudget
+import Computability.BorderVNP.CellCompactFields
+import Computability.BorderVNP.CellProfileBudget
 
 /-! # Logarithmic numeric fields of the sparse profile descriptor -/
 

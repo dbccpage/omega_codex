@@ -1,7 +1,7 @@
-import algebraic_topology.de_rham.comparison.ManifoldSimplexCube
-import algebraic_topology.de_rham.comparison.CubePullbackLocality
-import algebraic_topology.de_rham.comparison.ManifoldCubeIntegration
-import algebraic_topology.cohomology.singular.ManifoldSmoothFunctor
+import AlgebraicTopology.DeRham.Comparison.ManifoldSimplexCube
+import AlgebraicTopology.DeRham.Comparison.CubePullbackLocality
+import AlgebraicTopology.DeRham.Comparison.ManifoldCubeIntegration
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothFunctor
 
 /-! # Smooth Simplex Integration -/
 

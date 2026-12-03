@@ -1,5 +1,5 @@
-import probability.free_ising.martingales.PredictableMeshApproximation
-import probability.free_ising.martingales.SquareMaximal
+import Probability.FreeIsing.Martingales.PredictableMeshApproximation
+import Probability.FreeIsing.Martingales.SquareMaximal
 
 namespace OAI
 

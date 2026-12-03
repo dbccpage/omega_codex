@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.StrictSlope
+import Analysis.BernoulliCone.StrictSlope
 
 namespace OAI
 

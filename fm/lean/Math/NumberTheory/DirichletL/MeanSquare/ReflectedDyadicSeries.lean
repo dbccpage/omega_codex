@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.DyadicKernel
+import NumberTheory.DirichletL.CubicSieve.DyadicKernel
 
 namespace OAI
 

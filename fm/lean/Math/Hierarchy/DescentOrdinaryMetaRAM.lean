@@ -1,4 +1,4 @@
-import hierarchy.DescentResetFieldAssembler
+import Hierarchy.DescentResetFieldAssembler
 
 namespace OAI
 /-! # Native two-table evaluation of the ordinary signed metadata word -/

@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.HalfspaceUnitSlope
+import Analysis.BernoulliCone.HalfspaceUnitSlope
 
 namespace OAI
 

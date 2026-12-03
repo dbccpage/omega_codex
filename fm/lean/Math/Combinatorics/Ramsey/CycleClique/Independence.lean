@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey.cycle_clique.Basic
-import combinatorics.ramsey.cycle_clique.ColouredPaths
+import Combinatorics.Ramsey.CycleClique.Basic
+import Combinatorics.Ramsey.CycleClique.ColouredPaths
 
 namespace OAI
 

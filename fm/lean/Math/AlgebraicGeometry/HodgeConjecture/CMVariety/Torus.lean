@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.TorusRealManifold
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicForms
-import geometry.complex_torus.riemann_projectivity.PrimitiveEq
-import algebraic_topology.de_rham.comparison.RadialOne
-import analysis.differential_forms.manifold.ClassRepresentatives
+import AlgebraicGeometry.HodgeConjecture.CMVariety.TorusRealManifold
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicForms
+import Geometry.ComplexTorus.RiemannProjectivity.PrimitiveEq
+import AlgebraicTopology.DeRham.Comparison.RadialOne
+import Analysis.DifferentialForms.Manifold.ClassRepresentatives
 
 /-! # Torus -/
 

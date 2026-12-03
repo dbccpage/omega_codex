@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.Gram
+import Probability.GaussianPropeller.Gram
 
 namespace OAI
 

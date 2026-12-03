@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.ReconstructionProgramCalls
-import algorithms.subexponential_sat.sqrt_log.HornerProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.ReconstructionProgramCalls
+import Algorithms.SubexponentialSAT.SqrtLog.HornerProgram
 
 namespace OAI.Algorithms
 

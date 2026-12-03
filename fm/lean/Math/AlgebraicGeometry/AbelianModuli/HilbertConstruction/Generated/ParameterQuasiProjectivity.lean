@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.GrassmannImmersion
-import algebraic_geometry.abelian_moduli.hilbert_construction.QuasiProjectiveImmersions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.GrassmannImmersion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.QuasiProjectiveImmersions
 
 /-! # Parameter Quasi Projectivity -/
 

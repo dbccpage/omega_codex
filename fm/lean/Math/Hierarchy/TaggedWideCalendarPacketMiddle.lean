@@ -1,6 +1,6 @@
-import hierarchy.ProbePackedPartyRead
-import hierarchy.TaggedWideCalendarDateCost
-import hierarchy.TaggedWideTimeOccupancy
+import Hierarchy.ProbePackedPartyRead
+import Hierarchy.TaggedWideCalendarDateCost
+import Hierarchy.TaggedWideTimeOccupancy
 
 namespace OAI
 /-! # Gathering the actual role digits into the signed packet's local half words -/

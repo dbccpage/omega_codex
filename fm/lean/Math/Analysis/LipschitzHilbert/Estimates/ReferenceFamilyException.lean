@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.ReferenceLineCount
-import analysis.lipschitz_hilbert.estimates.CountParameters
+import Analysis.LipschitzHilbert.Fourier.ReferenceLineCount
+import Analysis.LipschitzHilbert.Estimates.CountParameters
 
 namespace OAI
 

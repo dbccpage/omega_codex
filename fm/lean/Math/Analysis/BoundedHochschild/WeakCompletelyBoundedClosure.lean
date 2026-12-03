@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.MatrixRightAveraging
-import analysis.bounded_hochschild.MinimalRightAverages
+import Analysis.BoundedHochschild.MatrixRightAveraging
+import Analysis.BoundedHochschild.MinimalRightAverages
 
 namespace OAI
 

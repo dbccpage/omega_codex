@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTBandLogGrowth
+import NumberTheory.TwoPoint.ShortIntervals.MRTBandLogGrowth
 
 namespace OAI
 

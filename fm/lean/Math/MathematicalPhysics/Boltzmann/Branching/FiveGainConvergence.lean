@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.ControlledParameterPath
-import mathematical_physics.boltzmann.branching.FiveGainPullback
-import mathematical_physics.boltzmann.branching.WeightedThermalChain
-import mathematical_physics.boltzmann.jets.ThermalParameterChain
+import MathematicalPhysics.Boltzmann.Branching.ControlledParameterPath
+import MathematicalPhysics.Boltzmann.Branching.FiveGainPullback
+import MathematicalPhysics.Boltzmann.Branching.WeightedThermalChain
+import MathematicalPhysics.Boltzmann.Jets.ThermalParameterChain
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import information_theory.entanglement.HermitianInstrument
+import InformationTheory.Entanglement.HermitianInstrument
 
 namespace OAI
 

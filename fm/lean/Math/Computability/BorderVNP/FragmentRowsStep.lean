@@ -1,4 +1,4 @@
-import computability.border_vnp.FragmentRowsCable
+import Computability.BorderVNP.FragmentRowsCable
 
 /-! # Native transition for each actual populated delivery or cable -/
 

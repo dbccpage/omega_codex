@@ -1,4 +1,4 @@
-import measure_theory.self_similar.TailConvolution
+import MeasureTheory.SelfSimilar.TailConvolution
 
 namespace OAI
 

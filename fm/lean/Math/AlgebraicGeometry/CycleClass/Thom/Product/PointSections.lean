@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.product.PresentationPoints
-import algebraic_geometry.cycle_class.thom.scheme.SmoothRetract
+import AlgebraicGeometry.CycleClass.Thom.Product.PresentationPoints
+import AlgebraicGeometry.CycleClass.Thom.Scheme.SmoothRetract
 
 /-! # Point Sections -/
 

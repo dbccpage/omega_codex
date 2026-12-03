@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.DiagonalTransformSmall
-import number_theory.ostmann.construction.DiagonalTransformTags
+import NumberTheory.Ostmann.Construction.DiagonalTransformSmall
+import NumberTheory.Ostmann.Construction.DiagonalTransformTags
 
 namespace OAI
 

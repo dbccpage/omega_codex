@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.LearningPaths
+import Optimization.LinearProgramming.PriceGame.LearningPaths
 import Mathlib.Data.Nat.Size
 import Mathlib.Tactic.Ring
 

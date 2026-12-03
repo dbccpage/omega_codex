@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.StabilizerClosedGraph
-import number_theory.duke_prime_degree.dynamics.VelocityMembershipMeasurable
+import NumberTheory.DukePrimeDegree.Dynamics.StabilizerClosedGraph
+import NumberTheory.DukePrimeDegree.Dynamics.VelocityMembershipMeasurable
 import Mathlib.Topology.MetricSpace.HausdorffDistance
 import Mathlib.Topology.Semicontinuity.Basic
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialMassDivergence
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMassDivergence
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 namespace OAI

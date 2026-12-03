@@ -1,8 +1,8 @@
-import geometry.rcd.coordinates.RegularCoreMixedHessian
-import geometry.rcd.sobolev.BochnerSourceLocality
-import geometry.rcd.coordinates.BoundedRegularLocalization
-import geometry.rcd.sobolev.GoodCutoffFromResolvent
-import geometry.rcd.sobolev.HessianActionLocality
+import Geometry.RCD.Coordinates.RegularCoreMixedHessian
+import Geometry.RCD.Sobolev.BochnerSourceLocality
+import Geometry.RCD.Coordinates.BoundedRegularLocalization
+import Geometry.RCD.Sobolev.GoodCutoffFromResolvent
+import Geometry.RCD.Sobolev.HessianActionLocality
 
 namespace OAI
 

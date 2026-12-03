@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.projective.ResolutionAnalyticAcyclicity
-import algebraic_geometry.comparison.betti.projective.ResolutionStep
-import algebraic_geometry.comparison.betti.projective.CechExact
+import AlgebraicGeometry.Comparison.Betti.Projective.ResolutionAnalyticAcyclicity
+import AlgebraicGeometry.Comparison.Betti.Projective.ResolutionStep
+import AlgebraicGeometry.Comparison.Betti.Projective.CechExact
 
 /-! # Resolution -/
 

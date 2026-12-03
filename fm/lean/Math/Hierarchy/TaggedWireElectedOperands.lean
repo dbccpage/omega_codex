@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireEarnedQuantities
-import hierarchy.TaggedWireElectedSource
-import hierarchy.TaggedWireEarnedTenderAt
-import hierarchy.ProbeFixedEarnedCross
+import Hierarchy.TaggedWireEarnedQuantities
+import Hierarchy.TaggedWireElectedSource
+import Hierarchy.TaggedWireEarnedTenderAt
+import Hierarchy.ProbeFixedEarnedCross
 
 namespace OAI
 /-! # Reading one fixed elected installation at the checkout of another histogram branch -/

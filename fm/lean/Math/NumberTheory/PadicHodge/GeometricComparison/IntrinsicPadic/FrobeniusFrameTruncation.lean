@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrobeniusFrameSource
-import number_theory.padic_hodge.geometric_comparison.TruncationMapZero
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrobeniusFrameSource
+import NumberTheory.PadicHodge.GeometricComparison.TruncationMapZero
 
 /-! # Frobenius Frame Truncation -/
 

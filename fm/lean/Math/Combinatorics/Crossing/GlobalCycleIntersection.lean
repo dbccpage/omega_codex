@@ -1,4 +1,4 @@
-import combinatorics.crossing.CycleBlockIntersections
+import Combinatorics.Crossing.CycleBlockIntersections
 
 namespace OAI
 

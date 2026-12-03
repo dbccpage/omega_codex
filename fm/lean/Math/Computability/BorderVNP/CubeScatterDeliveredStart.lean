@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeScatterTransmissionPayload
-import computability.border_vnp.RoutingISACubeConstantArena
-import computability.border_vnp.RoutingISACheckLoop
-import computability.border_vnp.CubeISALocalRowFrame
+import Computability.BorderVNP.CubeScatterTransmissionPayload
+import Computability.BorderVNP.RoutingISACubeConstantArena
+import Computability.BorderVNP.RoutingISACheckLoop
+import Computability.BorderVNP.CubeISALocalRowFrame
 
 /-! # Carrying the returned transmission words through the actual cube installation
 

@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.TraceExtraction
+import Geometry.QuadricBundles.TraceExtraction
 
 namespace OAI
 

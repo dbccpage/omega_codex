@@ -1,4 +1,4 @@
-import analysis.free_entropy.WickTensor
+import Analysis.FreeEntropy.WickTensor
 
 namespace OAI
 

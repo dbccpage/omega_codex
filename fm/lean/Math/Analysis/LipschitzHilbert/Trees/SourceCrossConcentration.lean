@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourcePolarizedInterval
+import Analysis.LipschitzHilbert.Trees.SourcePolarizedInterval
 
 namespace OAI
 

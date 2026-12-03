@@ -1,4 +1,4 @@
-import analysis.disk_maximal.Approximation
+import Analysis.DiskMaximal.Approximation
 
 namespace OAI
 

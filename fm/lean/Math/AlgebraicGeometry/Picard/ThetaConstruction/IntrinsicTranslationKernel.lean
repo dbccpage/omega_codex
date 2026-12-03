@@ -1,8 +1,8 @@
-import algebraic_geometry.picard.theta_construction.SameChernTranslationStabilizer
-import algebraic_geometry.picard.theta_construction.ComplexPicardConstruction
-import representation_theory.theta.geometric.DifferencePicardClasses
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.BaseBundleTriviality
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.KernelScheme
+import AlgebraicGeometry.Picard.ThetaConstruction.SameChernTranslationStabilizer
+import AlgebraicGeometry.Picard.ThetaConstruction.ComplexPicardConstruction
+import RepresentationTheory.Theta.Geometric.DifferencePicardClasses
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.BaseBundleTriviality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.KernelScheme
 
 /-! # Intrinsic Translation Kernel -/
 

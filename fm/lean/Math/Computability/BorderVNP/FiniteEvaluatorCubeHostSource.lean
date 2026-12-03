@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeHostScatterPhysicalEnds
-import computability.border_vnp.CubeISALocalRowSpace
-import computability.border_vnp.RoutingISACubeArena
+import Computability.BorderVNP.CubeHostScatterPhysicalEnds
+import Computability.BorderVNP.CubeISALocalRowSpace
+import Computability.BorderVNP.RoutingISACubeArena
 
 /-! # Packed ordinal and source addresses of an owned host-scatter row
 

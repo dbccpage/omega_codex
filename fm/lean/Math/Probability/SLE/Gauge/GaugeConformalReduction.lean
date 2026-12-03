@@ -1,7 +1,7 @@
-import probability.sle.gauge.GaugeTraceDischarge
-import probability.sle.geometry.HalfPlaneCompactnessFromGrowth
-import probability.sle.geometry.HalfPlaneCompactnessBloch
-import probability.sle.stochastic.PlanarDiskOpenness
+import Probability.SLE.Gauge.GaugeTraceDischarge
+import Probability.SLE.Geometry.HalfPlaneCompactnessFromGrowth
+import Probability.SLE.Geometry.HalfPlaneCompactnessBloch
+import Probability.SLE.Stochastic.PlanarDiskOpenness
 
 namespace OAI
 

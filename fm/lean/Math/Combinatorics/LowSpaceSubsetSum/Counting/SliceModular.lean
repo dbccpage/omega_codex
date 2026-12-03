@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.streams.SliceCursor
-import combinatorics.low_space_subset_sum.streams.ModularCursor
+import Combinatorics.LowSpaceSubsetSum.Streams.SliceCursor
+import Combinatorics.LowSpaceSubsetSum.Streams.ModularCursor
 
 namespace OAI
 

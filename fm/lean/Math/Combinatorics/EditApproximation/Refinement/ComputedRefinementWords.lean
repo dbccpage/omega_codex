@@ -1,9 +1,9 @@
-import combinatorics.edit_approximation.refinement.ComputedBinaryOnlineParameters
-import combinatorics.edit_approximation.binary.BinaryRefinementParameters
-import combinatorics.edit_approximation.binary.BinaryGroupSetup
-import combinatorics.edit_approximation.refinement.PhysicalSeedSchedule
-import combinatorics.edit_approximation.geometry.ParameterLocalAsymptotics
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.ComputedBinaryOnlineParameters
+import Combinatorics.EditApproximation.Binary.BinaryRefinementParameters
+import Combinatorics.EditApproximation.Binary.BinaryGroupSetup
+import Combinatorics.EditApproximation.Refinement.PhysicalSeedSchedule
+import Combinatorics.EditApproximation.Geometry.ParameterLocalAsymptotics
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

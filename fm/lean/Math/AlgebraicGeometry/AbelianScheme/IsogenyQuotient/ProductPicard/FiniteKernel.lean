@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.RelativeValue
-import algebraic_geometry.abelian_scheme.isogeny_quotient.RigidifiedPicardKernelFinite
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.RelativeValue
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RigidifiedPicardKernelFinite
 
 /-! # Finite Kernel -/
 

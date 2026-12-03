@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.scheme.OpenSupportRemoval
-import algebraic_geometry.cycle_class.thom.proper_image.Open
-import algebraic_geometry.cycle_class.geometric.Extension
+import AlgebraicGeometry.CycleClass.Thom.Scheme.OpenSupportRemoval
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.Open
+import AlgebraicGeometry.CycleClass.Geometric.Extension
 
 /-! # Good Open Restriction -/
 

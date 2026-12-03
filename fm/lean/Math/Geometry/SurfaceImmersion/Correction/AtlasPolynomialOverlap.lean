@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.QuadraticOverlapSupports
-import geometry.surface_immersion.correction.AtlasCombinedModes
+import Geometry.SurfaceImmersion.Geometry.QuadraticOverlapSupports
+import Geometry.SurfaceImmersion.Correction.AtlasCombinedModes
 
 namespace OAI
 

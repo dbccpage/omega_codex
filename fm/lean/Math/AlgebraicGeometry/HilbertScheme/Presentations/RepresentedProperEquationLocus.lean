@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.ProperEquationLoci
-import algebraic_geometry.hilbert_scheme.presentations.RepresentedSubfunctorRange
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.ProperEquationLoci
+import AlgebraicGeometry.HilbertScheme.Presentations.RepresentedSubfunctorRange
 
 /-! # Represented Proper Equation Locus -/
 

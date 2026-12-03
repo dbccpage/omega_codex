@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.JointRationalSpaceGenerators
+import Combinatorics.Progressions.Estimates.JointRationalSpaceGenerators
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.SubmersionFiberLineChart
-import geometry.surface_immersion.correction.CompactSmoothCutoffs
+import Geometry.SurfaceImmersion.Atlas.SubmersionFiberLineChart
+import Geometry.SurfaceImmersion.Correction.CompactSmoothCutoffs
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.ScheduledResidualProgram
-import combinatorics.contingency_tables.sampling.CompiledResidualCorrection
+import Combinatorics.ContingencyTables.Machines.ScheduledResidualProgram
+import Combinatorics.ContingencyTables.Sampling.CompiledResidualCorrection
 
 namespace OAI
 

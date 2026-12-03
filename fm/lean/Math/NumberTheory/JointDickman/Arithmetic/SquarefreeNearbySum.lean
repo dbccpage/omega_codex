@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.RationalPartialSums
-import number_theory.joint_dickman.amplification.NearbyAdditiveSums
+import NumberTheory.JointDickman.Amplification.RationalPartialSums
+import NumberTheory.JointDickman.Amplification.NearbyAdditiveSums
 
 namespace OAI
 

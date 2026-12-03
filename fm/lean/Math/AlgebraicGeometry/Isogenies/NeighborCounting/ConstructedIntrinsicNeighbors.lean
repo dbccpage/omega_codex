@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.PositivePEL
-import algebraic_geometry.isogenies.neighbor_counting.ClassifiedFieldTarget
-import algebraic_geometry.isogenies.neighbor_counting.PELKernelTargetTransport
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.PositivePEL
+import AlgebraicGeometry.Isogenies.NeighborCounting.ClassifiedFieldTarget
+import AlgebraicGeometry.Isogenies.NeighborCounting.PELKernelTargetTransport
 
 /-! # Constructed Intrinsic Neighbors -/
 

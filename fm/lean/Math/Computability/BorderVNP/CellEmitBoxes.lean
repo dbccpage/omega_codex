@@ -1,7 +1,7 @@
-import computability.border_vnp.CellEmitLists
-import computability.border_vnp.CellSparseSweep
-import computability.quantum_factoring.BitStackListFlatten
-import computability.quantum_factoring.BitStackListLength
+import Computability.BorderVNP.CellEmitLists
+import Computability.BorderVNP.CellSparseSweep
+import Computability.QuantumFactoring.BitStackListFlatten
+import Computability.QuantumFactoring.BitStackListLength
 
 /-! # Resolving private box references on actual bit stacks -/
 

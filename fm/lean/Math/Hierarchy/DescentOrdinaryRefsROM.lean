@@ -1,8 +1,8 @@
-import hierarchy.DescentOrdinaryRefsShape
-import hierarchy.DescentPackedNodeDigit
-import hierarchy.DescentScalarBookROMPages
-import hierarchy.DescentHaloWalkRAM
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentOrdinaryRefsShape
+import Hierarchy.DescentPackedNodeDigit
+import Hierarchy.DescentScalarBookROMPages
+import Hierarchy.DescentHaloWalkRAM
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! The three compactor operators, per-node field insertion, and old node digits share one fixed installation. -/

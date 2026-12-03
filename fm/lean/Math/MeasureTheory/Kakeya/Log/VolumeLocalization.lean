@@ -1,4 +1,4 @@
-import measure_theory.kakeya.log.VolumeExtension
+import MeasureTheory.Kakeya.Log.VolumeExtension
 import Mathlib.MeasureTheory.Group.LIntegral
 
 open OAI.Analysis.Fourier.Wave

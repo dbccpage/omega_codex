@@ -1,6 +1,6 @@
-import topology.coarse_assembly.ExplicitCutDown
-import topology.coarse_assembly.EssentialToeplitz
-import topology.coarse_assembly.RepresentedIndex
+import Topology.CoarseAssembly.ExplicitCutDown
+import Topology.CoarseAssembly.EssentialToeplitz
+import Topology.CoarseAssembly.RepresentedIndex
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.RecursiveSpaceEquivLemmas
-import computability.perfect_completeness.foundations.ReducedDomains
+import Computability.PerfectCompleteness.Foundations.RecursiveSpaceEquivLemmas
+import Computability.PerfectCompleteness.Foundations.ReducedDomains
 
 namespace OAI
 

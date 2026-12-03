@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.matrix.RecipeTraceBudget
+import Probability.SKGap.Matrix.RecipeTraceBudget
 
 namespace OAI
 

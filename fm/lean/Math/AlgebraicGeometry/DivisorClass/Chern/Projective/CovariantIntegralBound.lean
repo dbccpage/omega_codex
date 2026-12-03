@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective.EnergyLower
-import algebraic_geometry.divisor_class.chern.CovariantNormIntegrability
+import AlgebraicGeometry.DivisorClass.Chern.Projective.EnergyLower
+import AlgebraicGeometry.DivisorClass.Chern.CovariantNormIntegrability
 
 /-! # Covariant Integral Bound -/
 

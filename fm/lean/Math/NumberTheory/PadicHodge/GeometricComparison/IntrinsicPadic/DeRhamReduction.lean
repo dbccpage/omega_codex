@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.QuotientOneCoordinates
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralReductionCoordinates
-import number_theory.padic_hodge.geometric_comparison.integral_cech.ReducedDeRhamNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.QuotientOneCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralReductionCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntegralCech.ReducedDeRhamNaturality
 
 /-! # De Rham Reduction -/
 

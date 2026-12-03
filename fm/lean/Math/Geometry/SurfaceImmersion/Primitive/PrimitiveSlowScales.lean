@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.FixedOrderThreshold
+import Geometry.SurfaceImmersion.Geometry.FixedOrderThreshold
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenSeedIntervalsNetwork
-import computability.border_vnp.ShortenSeedIntervalsPools
-import computability.border_vnp.ShortenAddressPartition
+import Computability.BorderVNP.ShortenSeedIntervalsNetwork
+import Computability.BorderVNP.ShortenSeedIntervalsPools
+import Computability.BorderVNP.ShortenAddressPartition
 import Mathlib.Data.Sigma.Order
 
 /-!

@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.ext.ExternalNativeBarInclusion
-import algebra.auslander_reiten.ext.ExternalFreeEvaluation
+import Algebra.AuslanderReiten.Ext.ExternalNativeBarInclusion
+import Algebra.AuslanderReiten.Ext.ExternalFreeEvaluation
 
 namespace OAI
 

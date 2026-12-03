@@ -3,8 +3,8 @@ import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.Data.Int.Lemmas
 import Mathlib.Data.ZMod.Units
 import Mathlib.RingTheory.Int.Basic
-import combinatorics.progressions.fixed_density.PolynomialApproximation
-import combinatorics.progressions.fixed_density.SimplexTelescoping
+import Combinatorics.Progressions.FixedDensity.PolynomialApproximation
+import Combinatorics.Progressions.FixedDensity.SimplexTelescoping
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideDualControlRows
-import hierarchy.TaggedWidePortBill
-import hierarchy.TaggedWideControl
-import hierarchy.TaggedGapScale
+import Hierarchy.TaggedWideDualControlRows
+import Hierarchy.TaggedWidePortBill
+import Hierarchy.TaggedWideControl
+import Hierarchy.TaggedGapScale
 
 namespace OAI
 /-! # Uniform pricing of the two native controllers and the purchased cuts -/

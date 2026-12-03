@@ -1,5 +1,5 @@
-import geometry.relativity.cks.ComparatorDefinitions
-import geometry.relativity.cks.FoliationReconstruction
+import Geometry.Relativity.CKS.ComparatorDefinitions
+import Geometry.Relativity.CKS.FoliationReconstruction
 
 namespace OAI
 

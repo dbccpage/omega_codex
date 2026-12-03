@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.GridCutoffSupport
-import geometry.surface_immersion.correction.PolynomialBudgetAlgebra
+import Geometry.SurfaceImmersion.Atlas.GridCutoffSupport
+import Geometry.SurfaceImmersion.Correction.PolynomialBudgetAlgebra
 
 namespace OAI
 

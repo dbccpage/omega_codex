@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Polarization
-import algebraic_geometry.picard.homomorphisms.UnbundledDualPullback
-import algebraic_geometry.picard.homomorphisms.UnbundledDualData
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Polarization
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualPullback
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualData
 
 /-! # Unbundled Picard Comparison -/
 

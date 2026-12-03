@@ -1,4 +1,4 @@
-import combinatorics.ryser.selection.PoolCounts
+import Combinatorics.Ryser.Selection.PoolCounts
 
 namespace OAI
 

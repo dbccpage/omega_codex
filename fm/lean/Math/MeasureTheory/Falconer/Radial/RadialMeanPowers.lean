@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.RadialCollisionMean
-import measure_theory.falconer.angular.AngularUniformAbsorption
+import MeasureTheory.Falconer.Radial.RadialCollisionMean
+import MeasureTheory.Falconer.Angular.AngularUniformAbsorption
 
 namespace OAI
 

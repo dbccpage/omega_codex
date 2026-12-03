@@ -1,5 +1,5 @@
-import hierarchy.GridChosenReceiverTariff
-import hierarchy.PhysicalTraceDistribution
+import Hierarchy.GridChosenReceiverTariff
+import Hierarchy.PhysicalTraceDistribution
 
 namespace OAI
 /-! # From selected RAM rows to flats in every characteristic -/

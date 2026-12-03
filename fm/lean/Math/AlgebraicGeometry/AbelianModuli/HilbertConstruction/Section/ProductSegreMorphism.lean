@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.ProductSegreMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.MorphismOpenFrame
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.PairSectionFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.ProductSegreMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.MorphismOpenFrame
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.PairSectionFrames
 
 /-! # Product Segre Morphism -/
 

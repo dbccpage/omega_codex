@@ -1,4 +1,4 @@
-import analysis.mahler.CoordinateBall
+import Analysis.Mahler.CoordinateBall
 import Mathlib.Tactic.Ring
 
 namespace OAI

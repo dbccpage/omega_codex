@@ -1,6 +1,6 @@
-import computability.vpvnp.UniversalCountStackBounds
-import computability.vpvnp.RAMTapeRoutinePorts
-import computability.vpvnp.LiveHeaderBits
+import Computability.VPVNP.UniversalCountStackBounds
+import Computability.VPVNP.RAMTapeRoutinePorts
+import Computability.VPVNP.LiveHeaderBits
 
 /-!
 # Prepending the equation address to a packed scalar query

@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer_completion.angular.AngularDerivativeStar
-import measure_theory.falconer_completion.graphs.SphereAxisSmoothIntegrable
-import measure_theory.falconer_completion.sphere.SphereMeasureTransport2
+import MeasureTheory.FalconerCompletion.Angular.AngularDerivativeStar
+import MeasureTheory.FalconerCompletion.Graphs.SphereAxisSmoothIntegrable
+import MeasureTheory.FalconerCompletion.Sphere.SphereMeasureTransport2
 
 namespace OAI
 

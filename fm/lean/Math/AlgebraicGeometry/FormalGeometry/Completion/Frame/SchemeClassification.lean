@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.ClassifiedFrameCriterion
-import algebraic_geometry.formal_geometry.completion.OpenFamilyPoints
-import algebraic_geometry.formal_geometry.completion.IsomorphismHomSubtype
+import AlgebraicGeometry.FormalGeometry.Completion.ClassifiedFrameCriterion
+import AlgebraicGeometry.FormalGeometry.Completion.OpenFamilyPoints
+import AlgebraicGeometry.FormalGeometry.Completion.IsomorphismHomSubtype
 
 /-! # Scheme Classification -/
 

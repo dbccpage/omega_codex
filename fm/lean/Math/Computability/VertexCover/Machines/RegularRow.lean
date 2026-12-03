@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.machines.CloudIndex
-import computability.vertex_cover.machines.CloudFamily
+import Computability.VertexCover.Machines.CloudIndex
+import Computability.VertexCover.Machines.CloudFamily
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorVoteImage
-import hierarchy.DescentExteriorInitialWires
+import Hierarchy.DescentExteriorVoteImage
+import Hierarchy.DescentExteriorInitialWires
 
 namespace OAI
 /-! # One original input for the packed seed, chronological profiles, public exterior and both proposals -/

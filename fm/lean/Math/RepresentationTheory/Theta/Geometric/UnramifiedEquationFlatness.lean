@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.CotangentRelationBound
+import RepresentationTheory.Theta.Geometric.CotangentRelationBound
 import Mathlib.RingTheory.Smooth.Flat
 import Mathlib.RingTheory.Etale.Basic
 

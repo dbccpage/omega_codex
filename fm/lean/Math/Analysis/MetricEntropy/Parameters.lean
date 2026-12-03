@@ -1,4 +1,4 @@
-import analysis.metric_entropy.FormDimension
+import Analysis.MetricEntropy.FormDimension
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Algebra.Order.Floor.Ring
 import Mathlib.Tactic.FieldSimp

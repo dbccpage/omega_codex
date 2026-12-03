@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.GeneralFieldHomDescent
-import algebraic_geometry.picard.poincare_bundle.geometric.PolarizationComparison
-import algebraic_geometry.picard.poincare_bundle.PolarizationTypeDescent
-import algebraic_geometry.picard.poincare_bundle.FiberFormulaRecovery
+import AlgebraicGeometry.Picard.PoincareBundle.GeneralFieldHomDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.PolarizationComparison
+import AlgebraicGeometry.Picard.PoincareBundle.PolarizationTypeDescent
+import AlgebraicGeometry.Picard.PoincareBundle.FiberFormulaRecovery
 
 /-! # General Field Polarization Descent -/
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.LineKernelCancellation
-import analysis.lipschitz_hilbert.fourier.LineConvolutionLocal
+import Analysis.LipschitzHilbert.Fourier.LineKernelCancellation
+import Analysis.LipschitzHilbert.Fourier.LineConvolutionLocal
 
 namespace OAI
 

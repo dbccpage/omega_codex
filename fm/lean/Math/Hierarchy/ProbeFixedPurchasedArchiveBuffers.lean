@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedPurchasedArchiveRows
-import hierarchy.ProbeFixedCatalystBirth
-import hierarchy.ProbeFixedQuoteFrames
+import Hierarchy.ProbeFixedPurchasedArchiveRows
+import Hierarchy.ProbeFixedCatalystBirth
+import Hierarchy.ProbeFixedQuoteFrames
 
 namespace OAI
 /-! # Live archive reads through the purchased guard, ballot and commit -/

@@ -1,5 +1,5 @@
-import analysis.pureness.quasitrace.QuasitraceSqrtAddition
-import analysis.pureness.quasitrace.QuasitraceNormBounds
+import Analysis.Pureness.Quasitrace.QuasitraceSqrtAddition
+import Analysis.Pureness.Quasitrace.QuasitraceNormBounds
 import Mathlib.Tactic.Module
 
 namespace OAI

@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorMinimumPenalty
-import probability.invariant_ising.arrays.TensorZeroFieldPressure
+import Probability.InvariantIsing.Arrays.TensorMinimumPenalty
+import Probability.InvariantIsing.Arrays.TensorZeroFieldPressure
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.NilpotentReducedCohomology
-import group_theory.polycyclic_recognition.algebra.UnitaryMautner
+import GroupTheory.PolycyclicRecognition.Finiteness.NilpotentReducedCohomology
+import GroupTheory.PolycyclicRecognition.Algebra.UnitaryMautner
 
 namespace OAI
 

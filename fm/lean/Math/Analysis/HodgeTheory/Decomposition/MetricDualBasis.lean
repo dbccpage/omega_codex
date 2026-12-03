@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.KoszulConnection
-import analysis.hodge_theory.decomposition.SymbolDifferential
+import Analysis.HodgeTheory.Decomposition.KoszulConnection
+import Analysis.HodgeTheory.Decomposition.SymbolDifferential
 
 /-! # Metric Dual Basis -/
 

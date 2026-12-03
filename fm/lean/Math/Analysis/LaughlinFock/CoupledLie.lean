@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.WedgeLie
+import Analysis.LaughlinFock.WedgeLie
 
 namespace OAI
 

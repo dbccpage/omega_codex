@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.FiniteNormalRadical
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteNormalRadical
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AdaptedDiagramNativeExternalNet
-import combinatorics.progressions.geometry.AntisymmetricBoxPrecision
-import combinatorics.progressions.linear.BiasedChosenBasisStepDrop
+import Combinatorics.Progressions.Estimates.AdaptedDiagramNativeExternalNet
+import Combinatorics.Progressions.Geometry.AntisymmetricBoxPrecision
+import Combinatorics.Progressions.Linear.BiasedChosenBasisStepDrop
 
 namespace OAI
 

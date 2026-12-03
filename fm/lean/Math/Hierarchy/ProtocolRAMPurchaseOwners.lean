@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.ProbeStageResident
-import hierarchy.ProtocolRAMPurchaseSuccessor
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProbeStageResident
+import Hierarchy.ProtocolRAMPurchaseSuccessor
 
 namespace OAI
 /-! # Building the input-socket owner table for a native tile stage

@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.rigidified.ProductComparisonNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.PicardSheaf
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.ProductComparisonNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.PicardSheaf
 import Mathlib.CategoryTheory.Sites.SubcanonicalOver
 
 /-! # Product Picard -/

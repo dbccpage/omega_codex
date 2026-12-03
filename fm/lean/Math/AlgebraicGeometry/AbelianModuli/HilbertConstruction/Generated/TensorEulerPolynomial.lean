@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.KoszulEulerDifference
-import algebraic_geometry.abelian_moduli.hilbert_construction.CommutingDifferenceAnnihilation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.KoszulEulerDifference
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CommutingDifferenceAnnihilation
 
 /-! # Tensor Euler Polynomial -/
 

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.SourceTTreeAbsoluteness
-import computability.degree_rigidity.set_models.SetModelArithmeticDischarge
+import Computability.DegreeRigidity.Representation.SourceTTreeAbsoluteness
+import Computability.DegreeRigidity.SetModels.SetModelArithmeticDischarge
 
 namespace OAI
 

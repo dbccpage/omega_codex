@@ -1,7 +1,7 @@
-import hierarchy.CatalystSubstitutionHost
-import hierarchy.CatalystSubstitutionNetwork
-import hierarchy.TaggedOracleCut
-import three_flat.bit_network.PinMap
+import Hierarchy.CatalystSubstitutionHost
+import Hierarchy.CatalystSubstitutionNetwork
+import Hierarchy.TaggedOracleCut
+import ThreeFlat.BitNetwork.PinMap
 
 namespace OAI
 /-! # A physical host built from open shorter and control networks -/

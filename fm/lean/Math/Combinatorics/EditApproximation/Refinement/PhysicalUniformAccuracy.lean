@@ -1,9 +1,9 @@
-import combinatorics.edit_approximation.refinement.PhysicalFamilyRuntime
-import combinatorics.edit_approximation.geometry.AccuracyPrefixInspection
-import combinatorics.edit_approximation.geometry.AccuracyCutoff
-import combinatorics.edit_approximation.probability.ExactSuffixDP
-import combinatorics.edit_approximation.refinement.ComputedSourceAddressBits
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalFamilyRuntime
+import Combinatorics.EditApproximation.Geometry.AccuracyPrefixInspection
+import Combinatorics.EditApproximation.Geometry.AccuracyCutoff
+import Combinatorics.EditApproximation.Probability.ExactSuffixDP
+import Combinatorics.EditApproximation.Refinement.ComputedSourceAddressBits
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

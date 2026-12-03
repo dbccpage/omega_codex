@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionGridPassFold
-import computability.near_square_root.BoundedBranch
+import Computability.NearSquareRoot.PrecisionGridPassFold
+import Computability.NearSquareRoot.BoundedBranch
 
 /-! # Space of the phase-table sweep
 

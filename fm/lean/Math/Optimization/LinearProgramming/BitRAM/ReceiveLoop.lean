@@ -1,4 +1,4 @@
-import optimization.linear_programming.bit_ram.ReceiveBody
+import Optimization.LinearProgramming.BitRAM.ReceiveBody
 
 /-! The reply bits are scanned from right to left so the stack reads in their original order. -/
 namespace OAI

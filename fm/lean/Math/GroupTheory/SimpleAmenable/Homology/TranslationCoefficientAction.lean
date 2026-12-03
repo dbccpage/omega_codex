@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.homology.Coefficient
-import group_theory.simple_amenable.simplicial.CoefficientNaturality
+import GroupTheory.SimpleAmenable.Homology.Coefficient
+import GroupTheory.SimpleAmenable.Simplicial.CoefficientNaturality
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.LinearClockMassDifference
+import Probability.SKFluctuations.LinearClockMassDifference
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.StoppedMartingaleChain
+import Analysis.LipschitzHilbert.Estimates.StoppedMartingaleChain
 import Mathlib.Probability.Process.HittingTime
 
 namespace OAI

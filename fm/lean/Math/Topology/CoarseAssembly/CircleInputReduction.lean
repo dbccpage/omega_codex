@@ -1,5 +1,5 @@
-import topology.coarse_assembly.WindingIndexEvaluation
-import topology.coarse_assembly.PublishedInputReduction
+import Topology.CoarseAssembly.WindingIndexEvaluation
+import Topology.CoarseAssembly.PublishedInputReduction
 
 namespace OAI
 

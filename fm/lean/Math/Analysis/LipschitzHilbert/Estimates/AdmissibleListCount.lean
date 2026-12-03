@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.SeparatedWitnessCount
+import Analysis.LipschitzHilbert.Estimates.SeparatedWitnessCount
 
 namespace OAI
 

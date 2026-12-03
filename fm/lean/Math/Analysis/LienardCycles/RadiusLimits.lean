@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.CharacteristicJets
+import Analysis.LienardCycles.CharacteristicJets
 
 namespace OAI
 

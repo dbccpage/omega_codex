@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.HarmonicInteriorRepresentative
-import geometry.rcd.sobolev.HarmonicGradientConstruction
-import geometry.rcd.harmonic.HomogeneousAffineImprovement
+import Geometry.RCD.Harmonic.HarmonicInteriorRepresentative
+import Geometry.RCD.Sobolev.HarmonicGradientConstruction
+import Geometry.RCD.Harmonic.HomogeneousAffineImprovement
 
 namespace OAI
 

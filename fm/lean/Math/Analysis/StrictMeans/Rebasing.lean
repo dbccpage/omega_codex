@@ -1,4 +1,4 @@
-import analysis.strict_means.HalfPlane
+import Analysis.StrictMeans.HalfPlane
 
 namespace OAI
 

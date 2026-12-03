@@ -1,7 +1,7 @@
-import geometry.nodal_sets.charts.SphereFiniteJetCompactness
-import geometry.nodal_sets.charts.SphereFiniteNeighborhoodBounds
-import geometry.nodal_sets.charts.SphereUniformDensityPairingLimit
-import geometry.nodal_sets.elliptic.RealBallCubeContainmentLemmas
+import Geometry.NodalSets.Charts.SphereFiniteJetCompactness
+import Geometry.NodalSets.Charts.SphereFiniteNeighborhoodBounds
+import Geometry.NodalSets.Charts.SphereUniformDensityPairingLimit
+import Geometry.NodalSets.Elliptic.RealBallCubeContainmentLemmas
 
 namespace OAI
 

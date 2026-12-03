@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMCatalystStripLedgerReads
-import hierarchy.ProtocolRAMCatalystStripOwners
-import hierarchy.ProtocolRAMStoredColumnFits
-import hierarchy.ProtocolRAMPurchaseAllocation
+import Hierarchy.ProtocolRAMCatalystStripLedgerReads
+import Hierarchy.ProtocolRAMCatalystStripOwners
+import Hierarchy.ProtocolRAMStoredColumnFits
+import Hierarchy.ProtocolRAMPurchaseAllocation
 
 namespace OAI
 /-! # Localizing the owner decoder to the public originating trial -/

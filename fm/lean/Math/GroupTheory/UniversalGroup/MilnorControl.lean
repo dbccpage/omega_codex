@@ -1,4 +1,4 @@
-import group_theory.universal_group.CellularLifting
+import GroupTheory.UniversalGroup.CellularLifting
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.PlanarRectangleGreen
-import analysis.circle_domains.sobolev.PolarDiskIntegral
-import analysis.circle_domains.topology.PolarFormBoundary
+import Analysis.CircleDomains.Topology.PlanarRectangleGreen
+import Analysis.CircleDomains.Sobolev.PolarDiskIntegral
+import Analysis.CircleDomains.Topology.PolarFormBoundary
 
 namespace OAI
 

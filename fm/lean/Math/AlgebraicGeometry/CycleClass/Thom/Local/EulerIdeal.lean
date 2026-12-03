@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.local.Euler
+import AlgebraicGeometry.CycleClass.Thom.Local.Euler
 
 /-! # Euler Ideal -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetActorClassShape
-import hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentResetActorClassShape
+import Hierarchy.DescentPrivateNativePhase
 
 namespace OAI
 /-! # Installed finite actor classifications in the role-checkpoint packing -/

@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationBucketProbability
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationBucketProbability
 
 namespace OAI
 

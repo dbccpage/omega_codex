@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionSmallRadiusLowerArea
-import analysis.riesz_rectifiability.restart.ActiveRegionLargeRadiusLowerArea
+import Analysis.RieszRectifiability.Restart.ActiveRegionSmallRadiusLowerArea
+import Analysis.RieszRectifiability.Restart.ActiveRegionLargeRadiusLowerArea
 
 namespace OAI
 

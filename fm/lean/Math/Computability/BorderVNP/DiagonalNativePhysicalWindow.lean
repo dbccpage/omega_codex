@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeRouteWindow
-import computability.border_vnp.DiagonalNativeSignedWindow
+import Computability.BorderVNP.DiagonalNativeRouteWindow
+import Computability.BorderVNP.DiagonalNativeSignedWindow
 
 /-! # Phase charges on the actual signed evaluator after a positive common tag -/
 

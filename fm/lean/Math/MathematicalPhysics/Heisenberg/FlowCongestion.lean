@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.FlowRouting
+import MathematicalPhysics.Heisenberg.FlowRouting
 
 namespace OAI
 

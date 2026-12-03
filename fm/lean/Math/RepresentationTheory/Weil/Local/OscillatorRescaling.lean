@@ -1,5 +1,5 @@
-import representation_theory.weil.local.Generators
-import representation_theory.weil.local.OscillatorProjection
+import RepresentationTheory.Weil.Local.Generators
+import RepresentationTheory.Weil.Local.OscillatorProjection
 
 /-! # Oscillator Rescaling -/
 

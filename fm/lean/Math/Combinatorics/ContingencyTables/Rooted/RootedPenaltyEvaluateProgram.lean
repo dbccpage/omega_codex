@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedForestPrepareProgram
-import combinatorics.contingency_tables.rooted.RootedOracleRational
+import Combinatorics.ContingencyTables.Rooted.RootedForestPrepareProgram
+import Combinatorics.ContingencyTables.Rooted.RootedOracleRational
 
 namespace OAI
 

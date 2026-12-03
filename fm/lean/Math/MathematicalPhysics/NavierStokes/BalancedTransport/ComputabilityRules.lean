@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.balanced_transport.NumericPrograms
+import MathematicalPhysics.NavierStokes.BalancedTransport.NumericPrograms
 
 namespace OAI
 

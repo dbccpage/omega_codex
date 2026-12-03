@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.cech.Hypercohomology
-import algebraic_geometry.comparison.betti.EmbeddedHolomorphicAcyclicity
-import algebraic_geometry.comparison.betti.holomorphic.Hypercohomology
+import AlgebraicGeometry.Comparison.Betti.Cech.Hypercohomology
+import AlgebraicGeometry.Comparison.Betti.EmbeddedHolomorphicAcyclicity
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.Hypercohomology
 
 /-! # Cech Hypercohomology -/
 

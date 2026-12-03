@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.RealRestoredMetric
-import geometry.surface_immersion.correction.GlobalQuadraticModes
+import Geometry.SurfaceImmersion.Geometry.RealRestoredMetric
+import Geometry.SurfaceImmersion.Correction.GlobalQuadraticModes
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.holomorphic.ManifoldSelection
-import representation_theory.theta.geometric.rational.DomainSmooth
-import representation_theory.theta.geometric.reference.ModuliOrbits
-import representation_theory.theta.geometric.period.DomainTopology
+import RepresentationTheory.Theta.Geometric.Holomorphic.ManifoldSelection
+import RepresentationTheory.Theta.Geometric.Rational.DomainSmooth
+import RepresentationTheory.Theta.Geometric.Reference.ModuliOrbits
+import RepresentationTheory.Theta.Geometric.Period.DomainTopology
 
 /-! # Moduli Map Rigidity -/
 

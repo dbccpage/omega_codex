@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.AntiholomorphicContraction
-import analysis.differential_forms.manifold.Bidegree
+import AlgebraicGeometry.Comparison.Betti.AntiholomorphicContraction
+import Analysis.DifferentialForms.Manifold.Bidegree
 
 /-! # Antiholomorphic Contraction Purity -/
 

@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Real.Sqrt
-import number_theory.ostmann.preliminaries.DivisorPowerBound
+import NumberTheory.Ostmann.Preliminaries.DivisorPowerBound
 
 namespace OAI
 

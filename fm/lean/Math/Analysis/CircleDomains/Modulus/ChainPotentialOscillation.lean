@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.FiniteChainPotential
-import analysis.circle_domains.uniformization.BandLimits
+import Analysis.CircleDomains.Selection.FiniteChainPotential
+import Analysis.CircleDomains.Uniformization.BandLimits
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPriorOperandFragment
-import hierarchy.DescentOrdinaryFragmentImage
+import Hierarchy.DescentPriorOperandFragment
+import Hierarchy.DescentOrdinaryFragmentImage
 
 namespace OAI
 /-! # Execution of the measured previous operand and its genuine local cable motion -/

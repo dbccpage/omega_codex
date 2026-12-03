@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.ProxyRangeMachine
+import Optimization.LinearProgramming.Compression.ProxyRangeMachine
 import Mathlib.Tactic.IntervalCases
 
 /-! Composition interface for the adaptive range-search kernel. -/

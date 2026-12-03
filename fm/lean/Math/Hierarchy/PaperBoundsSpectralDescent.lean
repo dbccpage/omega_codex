@@ -1,4 +1,4 @@
-import hierarchy.PaperBoundsAfterRadix
+import Hierarchy.PaperBoundsAfterRadix
 
 namespace OAI
 /-! # Oracle descent is needed only on a prime possessing the missing-flat expander family -/

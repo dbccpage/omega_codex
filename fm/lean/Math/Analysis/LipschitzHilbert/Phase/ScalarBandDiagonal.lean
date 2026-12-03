@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.BandDiagonalBasicL1
-import analysis.lipschitz_hilbert.phase.BandDiagonalReverseL1
+import Analysis.LipschitzHilbert.Phase.BandDiagonalBasicL1
+import Analysis.LipschitzHilbert.Phase.BandDiagonalReverseL1
 
 namespace OAI
 

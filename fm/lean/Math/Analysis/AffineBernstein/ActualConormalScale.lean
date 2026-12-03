@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.SupportOrientation
-import analysis.affine_bernstein.ActualInverseMetric
+import Analysis.AffineBernstein.SupportOrientation
+import Analysis.AffineBernstein.ActualInverseMetric
 
 namespace OAI
 

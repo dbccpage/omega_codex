@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.BicentralizerProjection
-import analysis.kadison_kastler.StateBicentralizerVonNeumann
-import analysis.kadison_kastler.StatePreservingWeakLimit
+import Analysis.KadisonKastler.BicentralizerProjection
+import Analysis.KadisonKastler.StateBicentralizerVonNeumann
+import Analysis.KadisonKastler.StatePreservingWeakLimit
 
 namespace OAI
 

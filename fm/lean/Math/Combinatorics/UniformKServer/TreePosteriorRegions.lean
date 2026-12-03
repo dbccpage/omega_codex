@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.TreeCountData
-import combinatorics.uniform_k_server.ParkCapacity
+import Combinatorics.UniformKServer.TreeCountData
+import Combinatorics.UniformKServer.ParkCapacity
 
 namespace OAI
 

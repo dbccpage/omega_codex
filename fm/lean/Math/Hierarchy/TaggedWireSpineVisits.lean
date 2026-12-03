@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireStitches
+import Hierarchy.TaggedWireStitches
 
 namespace OAI
 /-! # The site at each boundary of the actual word spine -/

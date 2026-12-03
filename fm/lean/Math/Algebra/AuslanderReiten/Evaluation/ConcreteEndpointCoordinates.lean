@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.coordinates.TensorNormalizedTop
-import algebra.auslander_reiten.tensor.ExternalTensorZeroEquiv
+import Algebra.AuslanderReiten.Coordinates.TensorNormalizedTop
+import Algebra.AuslanderReiten.Tensor.ExternalTensorZeroEquiv
 
 namespace OAI
 

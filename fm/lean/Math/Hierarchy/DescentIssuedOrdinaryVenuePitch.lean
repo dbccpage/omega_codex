@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedOrdinaryVenue
-import hierarchy.DescentFundedClipChoice
-import hierarchy.DescentPhysicalSignedFormat
+import Hierarchy.DescentNamedOrdinaryVenue
+import Hierarchy.DescentFundedClipChoice
+import Hierarchy.DescentPhysicalSignedFormat
 
 namespace OAI
 /-! # The clipped and signed ordinary constructors retain the same actual venue -/

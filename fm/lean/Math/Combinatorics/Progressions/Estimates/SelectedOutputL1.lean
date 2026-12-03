@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Integral.Prod
-import combinatorics.progressions.geometry.ContinuousOutputBox
-import combinatorics.progressions.probability.SelectedDensityNormalization
+import Combinatorics.Progressions.Geometry.ContinuousOutputBox
+import Combinatorics.Progressions.Probability.SelectedDensityNormalization
 
 namespace OAI
 

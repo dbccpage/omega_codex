@@ -1,6 +1,6 @@
-import algebra.formula_hitting.ScaledDerivatives
-import algebra.formula_hitting.WronskianBound
-import algebra.formula_hitting.MinorFactor
+import Algebra.FormulaHitting.ScaledDerivatives
+import Algebra.FormulaHitting.WronskianBound
+import Algebra.FormulaHitting.MinorFactor
 import Mathlib.RingTheory.PowerSeries.NoZeroDivisors
 import Mathlib.Data.Nat.Choose.Basic
 import Mathlib.Algebra.BigOperators.Intervals

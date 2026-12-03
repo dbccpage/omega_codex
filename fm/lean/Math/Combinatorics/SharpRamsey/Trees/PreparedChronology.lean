@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.windows.BalancedWindows
-import combinatorics.sharp_ramsey.windows.PreparedWindows
+import Combinatorics.SharpRamsey.Windows.BalancedWindows
+import Combinatorics.SharpRamsey.Windows.PreparedWindows
 
 namespace OAI
 

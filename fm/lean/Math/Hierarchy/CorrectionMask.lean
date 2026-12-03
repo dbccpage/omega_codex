@@ -1,5 +1,5 @@
-import three_flat.routing.UnaryCountNetwork
-import three_flat.bit_network.PinMap
+import ThreeFlat.Routing.UnaryCountNetwork
+import ThreeFlat.BitNetwork.PinMap
 
 namespace OAI
 /-! # The sparse correction selector cardinality check

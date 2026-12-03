@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationSweepEffectiveChoice
-import computability.near_square_root.SynchronizedPermutationConjugateCompiled
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffectiveChoice
+import Computability.NearSquareRoot.SynchronizedPermutationConjugateCompiled
 
 /-! # A single emitted batch program for both unrestricted and fast executions -/
 

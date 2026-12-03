@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicHodgeSplit
-import representation_theory.theta.kernel.IntrinsicPhaseTransport
+import RepresentationTheory.Theta.Kernel.IntrinsicHodgeSplit
+import RepresentationTheory.Theta.Kernel.IntrinsicPhaseTransport
 
 /-! # Intrinsic Complex Transport -/
 

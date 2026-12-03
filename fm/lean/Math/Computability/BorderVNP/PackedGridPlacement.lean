@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedGridWalks
-import computability.border_vnp.PackedGridDeck
-import computability.border_vnp.PackedGridRepeat
+import Computability.BorderVNP.PackedGridWalks
+import Computability.BorderVNP.PackedGridDeck
+import Computability.BorderVNP.PackedGridRepeat
 
 /-! # Routing a degree-three bit network into a fixed public grid
 

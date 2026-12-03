@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.EmbeddedGraphFamilies
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth_hilbert.UniversalProperty
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.EmbeddedGraphFamilies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SmoothHilbert.UniversalProperty
 
 /-! # Embedded Graph Classification -/
 

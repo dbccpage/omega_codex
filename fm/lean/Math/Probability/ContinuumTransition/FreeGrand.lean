@@ -1,4 +1,4 @@
-import probability.continuum_transition.FreeFamily
+import Probability.ContinuumTransition.FreeFamily
 
 namespace OAI
 

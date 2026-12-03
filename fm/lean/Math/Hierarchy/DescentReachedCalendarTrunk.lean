@@ -1,7 +1,7 @@
-import hierarchy.DescentReachedCalendarPeers
-import hierarchy.DescentPhysicalCalendarStem
-import hierarchy.DescentPhysicalTrunkRead
-import hierarchy.DescentPhysicalTrunkCensus
+import Hierarchy.DescentReachedCalendarPeers
+import Hierarchy.DescentPhysicalCalendarStem
+import Hierarchy.DescentPhysicalTrunkRead
+import Hierarchy.DescentPhysicalTrunkCensus
 
 namespace OAI
 /-! # Reading the trunk operand from a reached reset date -/

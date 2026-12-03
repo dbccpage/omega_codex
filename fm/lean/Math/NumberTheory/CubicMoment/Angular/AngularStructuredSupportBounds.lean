@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularStructuredPartition
-import number_theory.cubic_moment.estimates.StructuredSupportBounds
+import NumberTheory.CubicMoment.Angular.AngularStructuredPartition
+import NumberTheory.CubicMoment.Estimates.StructuredSupportBounds
 
 namespace OAI
 

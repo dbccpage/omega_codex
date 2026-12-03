@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.ContinuousSampledFrame
-import mathematical_physics.defocusing_nls.certificates.CorrectedTorusFrame
+import MathematicalPhysics.DefocusingNLS.Certificates.ContinuousSampledFrame
+import MathematicalPhysics.DefocusingNLS.Certificates.CorrectedTorusFrame
 
 namespace OAI
 

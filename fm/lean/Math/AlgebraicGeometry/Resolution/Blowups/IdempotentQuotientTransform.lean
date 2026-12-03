@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.coefficient.UnitBlowup
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.UnitBlowup
 
 /-! # Idempotent Quotient Transform -/
 

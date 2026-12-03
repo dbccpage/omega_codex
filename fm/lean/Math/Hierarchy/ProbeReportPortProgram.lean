@@ -1,6 +1,6 @@
-import hierarchy.ProbeReportSockets
-import hierarchy.ProtocolRAMSupergroupDirectory
-import hierarchy.ProtocolRAMHistogram
+import Hierarchy.ProbeReportSockets
+import Hierarchy.ProtocolRAMSupergroupDirectory
+import Hierarchy.ProtocolRAMHistogram
 
 namespace OAI
 /-! # Native lookup and addressing for the reported stage sockets -/

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.LinearPurityBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.LinearPurityBaseChange
 
 /-! # Purity Base Change Ideals -/
 

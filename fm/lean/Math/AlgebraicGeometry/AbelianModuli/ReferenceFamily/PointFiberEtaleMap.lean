@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.PointFiberTensorRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PointFiberTensorRestriction
 import Mathlib.RingTheory.RingHom.Etale
 
 /-! # Point Fiber Etale Map -/

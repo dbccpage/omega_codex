@@ -1,7 +1,7 @@
 import Mathlib
-import ring_theory.multiplicity.CompleteQuotient
-import ring_theory.multiplicity.TensorEuler
-import ring_theory.multiplicity.ZeroHomologyScalarExtension
+import RingTheory.Multiplicity.CompleteQuotient
+import RingTheory.Multiplicity.TensorEuler
+import RingTheory.Multiplicity.ZeroHomologyScalarExtension
 
 namespace OAI
 

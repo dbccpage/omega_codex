@@ -1,6 +1,6 @@
-import hierarchy.DescentResetTrunkMeta
-import hierarchy.DescentResetTrunkIssue
-import hierarchy.DescentResetStencilActors
+import Hierarchy.DescentResetTrunkMeta
+import Hierarchy.DescentResetTrunkIssue
+import Hierarchy.DescentResetStencilActors
 
 namespace OAI
 /-! # The measured reset actor selects the two ends of the unique raw trunk -/

@@ -1,4 +1,4 @@
-import analysis.pde.concentration.AngularCutoff
+import Analysis.PDE.Concentration.AngularCutoff
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 
 noncomputable section

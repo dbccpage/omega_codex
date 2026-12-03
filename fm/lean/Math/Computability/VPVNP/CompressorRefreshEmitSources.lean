@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorRefreshBeforeMatch
-import computability.vpvnp.CompressorRefreshEmitCost
-import computability.vpvnp.CompressorCompiledResident
-import computability.vpvnp.CompressorPassTimeline
+import Computability.VPVNP.CompressorRefreshBeforeMatch
+import Computability.VPVNP.CompressorRefreshEmitCost
+import Computability.VPVNP.CompressorCompiledResident
+import Computability.VPVNP.CompressorPassTimeline
 
 /-! # Source packets of a complete refresh occurrence -/
 

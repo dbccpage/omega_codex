@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.AllDimensionalRegularizationLabels
+import MeasureTheory.Falconer.Estimates.AllDimensionalRegularizationLabels
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 
 namespace OAI

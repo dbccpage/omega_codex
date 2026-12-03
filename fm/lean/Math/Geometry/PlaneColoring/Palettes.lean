@@ -1,4 +1,4 @@
-import geometry.plane_coloring.Transitions
+import Geometry.PlaneColoring.Transitions
 
 namespace OAI
 

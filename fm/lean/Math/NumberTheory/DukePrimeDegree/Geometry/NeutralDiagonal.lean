@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.CentralizerFlow
-import number_theory.duke_prime_degree.geometry.QuotientNeighborhoods
+import NumberTheory.DukePrimeDegree.Dynamics.CentralizerFlow
+import NumberTheory.DukePrimeDegree.Geometry.QuotientNeighborhoods
 
 namespace OAI
 

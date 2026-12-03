@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainNodeSetupScheduleBounds
-import algorithms.subexponential_sat.SubexpOrderedRawLayoutInitialBounds
-import algorithms.subexponential_sat.SubexpOrderedRawParameterValues
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainNodeSetupScheduleBounds
+import Algorithms.SubexponentialSAT.SubexpOrderedRawLayoutInitialBounds
+import Algorithms.SubexponentialSAT.SubexpOrderedRawParameterValues
 
 namespace OAI.Algorithms
 

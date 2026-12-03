@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.resolutions.EvaluatedOrdinaryResolution
-import algebra.auslander_reiten.coordinates.FiniteExtSourceCoordinates
+import Algebra.AuslanderReiten.Resolutions.EvaluatedOrdinaryResolution
+import Algebra.AuslanderReiten.Coordinates.FiniteExtSourceCoordinates
 
 namespace OAI
 

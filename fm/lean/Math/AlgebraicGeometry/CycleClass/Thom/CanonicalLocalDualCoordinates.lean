@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.CanonicalLocalDual
-import algebraic_geometry.hodge_conjecture.degree_two.CompactPointNormalization
-import algebraic_topology.duality.poincare.ComplexManifoldCap
+import AlgebraicGeometry.CycleClass.Thom.CanonicalLocalDual
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactPointNormalization
+import AlgebraicTopology.Duality.Poincare.ComplexManifoldCap
 
 /-! # Canonical Local Dual Coordinates -/
 

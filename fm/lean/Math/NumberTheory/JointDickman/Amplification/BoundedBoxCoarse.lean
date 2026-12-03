@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.BoundedBoxSpatial
+import NumberTheory.JointDickman.Amplification.BoundedBoxSpatial
 
 namespace OAI
 

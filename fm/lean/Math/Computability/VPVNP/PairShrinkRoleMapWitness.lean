@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkHiddenParser
-import computability.vpvnp.PairSimulationRecordedMapCalls
+import Computability.VPVNP.PairShrinkHiddenParser
+import Computability.VPVNP.PairSimulationRecordedMapCalls
 
 /-!
 # Syntactic acceptance at the resident shrinking maps

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetContactFactor
-import hierarchy.DescentDatedCanonicalFront
+import Hierarchy.DescentResetContactFactor
+import Hierarchy.DescentDatedCanonicalFront
 
 namespace OAI
 /-! # The original public capacity and old-block window pay both contact components -/

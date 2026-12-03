@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.functional.QuadraticBound
-import geometry.taming_compatibility.differential_forms.MetricTensor
+import Geometry.TamingCompatibility.Functional.QuadraticBound
+import Geometry.TamingCompatibility.DifferentialForms.MetricTensor
 
 namespace OAI
 

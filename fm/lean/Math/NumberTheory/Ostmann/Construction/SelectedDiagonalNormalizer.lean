@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.CounterpartNormalizationBound
-import number_theory.ostmann.construction.SelectedDiagonalEnvironment
+import NumberTheory.Ostmann.Construction.CounterpartNormalizationBound
+import NumberTheory.Ostmann.Construction.SelectedDiagonalEnvironment
 
 namespace OAI
 

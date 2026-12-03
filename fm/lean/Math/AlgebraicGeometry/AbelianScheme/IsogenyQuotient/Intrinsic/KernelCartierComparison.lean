@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.RepresentedGroupIsoReflection
-import algebraic_geometry.picard.homomorphisms.KernelGroup
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RepresentedGroupIsoReflection
+import AlgebraicGeometry.Picard.Homomorphisms.KernelGroup
 
 /-! # Kernel Cartier Comparison -/
 

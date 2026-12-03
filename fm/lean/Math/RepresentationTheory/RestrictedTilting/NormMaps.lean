@@ -1,5 +1,5 @@
-import representation_theory.restricted_tilting.NormDefinitions
-import representation_theory.restricted_tilting.RegularSplitting
+import RepresentationTheory.RestrictedTilting.NormDefinitions
+import RepresentationTheory.RestrictedTilting.RegularSplitting
 
 namespace OAI
 

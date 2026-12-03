@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.Metric
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Metric
 
 /-! # Metric Jacobian -/
 

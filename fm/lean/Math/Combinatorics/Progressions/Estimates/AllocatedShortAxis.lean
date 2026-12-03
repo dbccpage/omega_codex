@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.AllocatedArraySupport
-import combinatorics.progressions.sampling.LayerSamplerWitnessScale
+import Combinatorics.Progressions.Geometry.AllocatedArraySupport
+import Combinatorics.Progressions.Sampling.LayerSamplerWitnessScale
 
 namespace OAI
 

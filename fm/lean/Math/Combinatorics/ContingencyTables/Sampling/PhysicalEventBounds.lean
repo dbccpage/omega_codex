@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.PhysicalPrefixTail
-import combinatorics.matching_count.machines.PhysicalProgramSeal
+import Combinatorics.ContingencyTables.Sampling.PhysicalPrefixTail
+import Combinatorics.MatchingCount.Machines.PhysicalProgramSeal
 
 namespace OAI
 

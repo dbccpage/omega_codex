@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.MixedCircuitRetention
-import analysis.circle_domains.rigidity.MaskedStageEnergy
+import Analysis.CircleDomains.Selection.MixedCircuitRetention
+import Analysis.CircleDomains.Rigidity.MaskedStageEnergy
 
 namespace OAI
 

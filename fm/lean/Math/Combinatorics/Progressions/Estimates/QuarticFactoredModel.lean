@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.QuarticAntisymmetricBox
-import combinatorics.progressions.geometry.QuarticBoxFactorizationTransport
+import Combinatorics.Progressions.Geometry.QuarticAntisymmetricBox
+import Combinatorics.Progressions.Geometry.QuarticBoxFactorizationTransport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.LocalScaledGammaDifference
+import Geometry.RCD.Sobolev.LocalScaledGammaDifference
 
 namespace OAI
 

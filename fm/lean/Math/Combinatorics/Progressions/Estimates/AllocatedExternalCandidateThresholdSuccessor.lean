@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.AllocatedExternalCandidatePrimitivePhysicalBudget
-import combinatorics.progressions.lattices.CertifiedAffineCutoffCost
+import Combinatorics.Progressions.Dynamics.AllocatedExternalCandidatePrimitivePhysicalBudget
+import Combinatorics.Progressions.Lattices.CertifiedAffineCutoffCost
 
 namespace OAI
 

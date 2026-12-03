@@ -1,4 +1,4 @@
-import analysis.integral_means.BoundaryTail
+import Analysis.IntegralMeans.BoundaryTail
 
 namespace OAI
 

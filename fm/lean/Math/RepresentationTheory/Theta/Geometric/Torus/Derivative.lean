@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.torus.Manifold
+import RepresentationTheory.Theta.Geometric.Torus.Manifold
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 
 /-! # Derivative -/

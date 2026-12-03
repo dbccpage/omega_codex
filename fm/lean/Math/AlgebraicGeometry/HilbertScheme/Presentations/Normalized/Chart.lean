@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized.Matrices
-import algebraic_geometry.hilbert_scheme.presentations.grassmannian.Chart
-import algebraic_geometry.hilbert_scheme.presentations.SectionZeroLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.Matrices
+import AlgebraicGeometry.HilbertScheme.Presentations.Grassmannian.Chart
+import AlgebraicGeometry.HilbertScheme.Presentations.SectionZeroLocus
 
 /-! # Chart -/
 

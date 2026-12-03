@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.processes.DiffusionGradientWeakMartingaleLocal
+import Probability.SKValue.Processes.DiffusionGradientWeakMartingaleLocal
 
 namespace OAI
 

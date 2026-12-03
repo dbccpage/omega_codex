@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.Admissibility
+import MathematicalPhysics.Boltzmann.Admissibility
 
 namespace OAI
 

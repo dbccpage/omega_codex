@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ShortComplexDimensionBalance
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.ZeroKernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ShortComplexDimensionBalance
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.ZeroKernel
 
 /-! # Dimension Balance -/
 

@@ -1,5 +1,5 @@
-import algebra.depth_five.ProductCost
-import algebra.depth_five.LowDegreeWeights
+import Algebra.DepthFive.ProductCost
+import Algebra.DepthFive.LowDegreeWeights
 
 namespace OAI
 

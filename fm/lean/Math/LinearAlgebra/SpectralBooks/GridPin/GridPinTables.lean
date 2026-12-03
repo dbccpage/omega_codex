@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.grid_pin.GridPinGeometry
-import linear_algebra.spectral_books.independent_set_grid.IndependentSetGrid
+import LinearAlgebra.SpectralBooks.GridPin.GridPinGeometry
+import LinearAlgebra.SpectralBooks.IndependentSetGrid.IndependentSetGrid
 
 /-! # Local entries of the independent-set grid -/
 

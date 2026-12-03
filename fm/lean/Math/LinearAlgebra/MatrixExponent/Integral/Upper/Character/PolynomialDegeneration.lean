@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.integral.upper.Coefficients
-import linear_algebra.matrix_exponent.integral.upper.character.Degeneration
-import linear_algebra.matrix_exponent.integral.upper.character.DotsPower
-import linear_algebra.matrix_exponent.integral.upper.PolynomialFiltrationFamily
-import linear_algebra.matrix_exponent.integral.upper.PolynomialSectorFamily
+import LinearAlgebra.MatrixExponent.Integral.Upper.Coefficients
+import LinearAlgebra.MatrixExponent.Integral.Upper.Character.Degeneration
+import LinearAlgebra.MatrixExponent.Integral.Upper.Character.DotsPower
+import LinearAlgebra.MatrixExponent.Integral.Upper.PolynomialFiltrationFamily
+import LinearAlgebra.MatrixExponent.Integral.Upper.PolynomialSectorFamily
 
 open OAI.LinearAlgebra.MatrixExponent.Integral OAI.LinearAlgebra.TensorSpectrum
 

@@ -1,4 +1,4 @@
-import analysis.laughlin.spin.ScaleLimit
+import Analysis.Laughlin.Spin.ScaleLimit
 
 namespace OAI
 

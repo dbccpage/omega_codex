@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.PointedProductFiberNormalization
-import algebraic_geometry.abelian_moduli.reference_family.MonoidalReductionMultiplication
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PointedProductFiberNormalization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.MonoidalReductionMultiplication
 
 /-! # Reduced Group Map -/
 

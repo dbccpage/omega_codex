@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.ConvolutionBounds
+import Probability.ThorpShuffle.ConvolutionBounds
 
 namespace OAI
 

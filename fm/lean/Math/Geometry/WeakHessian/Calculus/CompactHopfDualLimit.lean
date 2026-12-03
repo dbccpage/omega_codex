@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.transport.BoundedHopfMapNorm
+import Geometry.WeakHessian.Transport.BoundedHopfMapNorm
 
 namespace OAI
 

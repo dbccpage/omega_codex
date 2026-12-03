@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.TrainEvaluation
+import Combinatorics.PolynomialVacuum.Algebra.TrainEvaluation
 
 namespace OAI
 

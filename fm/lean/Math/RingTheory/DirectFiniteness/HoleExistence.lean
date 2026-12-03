@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.HoleNumerics
+import RingTheory.DirectFiniteness.HoleNumerics
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.kahler.BaseMinorant
+import Geometry.Kahler.BaseMinorant
 
 namespace OAI
 

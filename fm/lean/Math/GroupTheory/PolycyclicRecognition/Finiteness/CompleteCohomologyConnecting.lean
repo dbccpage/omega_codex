@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.CompleteCohomologyStableMaps
-import group_theory.polycyclic_recognition.algebra.PresentationKernelMap
+import GroupTheory.PolycyclicRecognition.Finiteness.CompleteCohomologyStableMaps
+import GroupTheory.PolycyclicRecognition.Algebra.PresentationKernelMap
 
 namespace OAI
 

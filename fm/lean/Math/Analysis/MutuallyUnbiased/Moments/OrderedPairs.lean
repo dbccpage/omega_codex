@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.mixed_moments.MixedMoments
-import analysis.mutually_unbiased.moments.NormalizedPartitions
+import Analysis.MutuallyUnbiased.MixedMoments.MixedMoments
+import Analysis.MutuallyUnbiased.Moments.NormalizedPartitions
 
 namespace OAI
 

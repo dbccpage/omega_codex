@@ -1,6 +1,6 @@
-import computability.degree_rigidity.set_models.RegularDecisionPartition
-import computability.degree_rigidity.set_models.InternalProjectedGeneric
-import computability.degree_rigidity.cohen_forcing.CohenProductSplitting
+import Computability.DegreeRigidity.SetModels.RegularDecisionPartition
+import Computability.DegreeRigidity.SetModels.InternalProjectedGeneric
+import Computability.DegreeRigidity.CohenForcing.CohenProductSplitting
 
 namespace OAI
 

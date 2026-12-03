@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.SparsePrimeReciprocal
+import NumberTheory.JointDickman.Arithmetic.SparsePrimeReciprocal
 
 namespace OAI
 

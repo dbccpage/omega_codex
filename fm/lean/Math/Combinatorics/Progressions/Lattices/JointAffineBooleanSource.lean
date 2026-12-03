@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.DiagonalSliceBounds
-import combinatorics.progressions.lattices.AffineBooleanCubeComparison
+import Combinatorics.Progressions.Estimates.DiagonalSliceBounds
+import Combinatorics.Progressions.Lattices.AffineBooleanCubeComparison
 
 namespace OAI
 

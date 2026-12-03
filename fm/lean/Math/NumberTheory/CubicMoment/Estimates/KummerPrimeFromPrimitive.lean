@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.KummerChebyshevFromPrimitive
-import number_theory.cubic_moment.estimates.PrimeChebyshevDeweight
-import number_theory.cubic_moment.estimates.PublishedKummerPrime
-import number_theory.cubic_moment.estimates.CubicSupplementaryPeriodicityProof
+import NumberTheory.CubicMoment.Estimates.KummerChebyshevFromPrimitive
+import NumberTheory.CubicMoment.Estimates.PrimeChebyshevDeweight
+import NumberTheory.CubicMoment.Estimates.PublishedKummerPrime
+import NumberTheory.CubicMoment.Estimates.CubicSupplementaryPeriodicityProof
 
 namespace OAI
 

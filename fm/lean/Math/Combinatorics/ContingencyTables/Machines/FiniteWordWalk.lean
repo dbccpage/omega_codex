@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.RationalWalks
-import combinatorics.contingency_tables.machines.FiniteFairBits
+import Combinatorics.ContingencyTables.Transport.RationalWalks
+import Combinatorics.ContingencyTables.Machines.FiniteFairBits
 
 namespace OAI
 

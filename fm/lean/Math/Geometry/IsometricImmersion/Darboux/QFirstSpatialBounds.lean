@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.metrics.LocalMetricQActive
+import Geometry.IsometricImmersion.Metrics.LocalMetricQActive
 
 namespace OAI
 

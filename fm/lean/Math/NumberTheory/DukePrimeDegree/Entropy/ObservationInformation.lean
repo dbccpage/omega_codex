@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.ConditionalSigmaLimit
-import number_theory.prime_packets.DisintegrationEntropy
+import NumberTheory.DukePrimeDegree.Entropy.ConditionalSigmaLimit
+import NumberTheory.PrimePackets.DisintegrationEntropy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMPurchaseDirectory
-import hierarchy.ProtocolRAMPurchasePathWords
-import hierarchy.ProbeStageColumnScan
+import Hierarchy.ProtocolRAMPurchaseDirectory
+import Hierarchy.ProtocolRAMPurchasePathWords
+import Hierarchy.ProbeStageColumnScan
 import Mathlib.Data.List.Forall2
 
 namespace OAI

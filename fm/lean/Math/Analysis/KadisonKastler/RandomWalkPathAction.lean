@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CountableRandomWalkLaw
-import analysis.kadison_kastler.NonsingularBoundary
+import Analysis.KadisonKastler.CountableRandomWalkLaw
+import Analysis.KadisonKastler.NonsingularBoundary
 import Mathlib.Probability.ProductMeasure
 
 namespace OAI

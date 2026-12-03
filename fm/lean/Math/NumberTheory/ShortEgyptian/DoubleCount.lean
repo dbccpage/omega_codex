@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.Holder
+import NumberTheory.ShortEgyptian.Holder
 
 namespace OAI
 

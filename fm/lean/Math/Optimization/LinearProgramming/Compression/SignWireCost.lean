@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.AllSmallCacheCall
-import optimization.linear_programming.compression.SymbolicQueryTime
+import Optimization.LinearProgramming.Compression.AllSmallCacheCall
+import Optimization.LinearProgramming.Compression.SymbolicQueryTime
 
 /-! The operation counts and scalar bit bounds used by the cached sign comparator. -/
 namespace OAI

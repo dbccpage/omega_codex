@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.BooleanSelectedDerivativeBound
+import Combinatorics.Progressions.Estimates.BooleanSelectedDerivativeBound
 
 namespace OAI
 

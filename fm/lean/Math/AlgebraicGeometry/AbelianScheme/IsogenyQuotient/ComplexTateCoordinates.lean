@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ComplexPeriodAction
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.TensorCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.PELMarking
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ComplexPeriodAction
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.TensorCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.PELMarking
 
 /-! # Complex Tate Coordinates -/
 

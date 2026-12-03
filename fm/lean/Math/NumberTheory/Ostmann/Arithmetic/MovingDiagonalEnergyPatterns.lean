@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingOriginalDiagonalEnergy
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalDiagonalEnergy
 
 namespace OAI
 

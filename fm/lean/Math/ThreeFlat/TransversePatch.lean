@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.PricePlanePatch
+import LinearAlgebra.SpectralBooks.PricePlanePatch
 
 namespace OAI
 /-! # A third Euclidean dimension from a transverse distance gradient

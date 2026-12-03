@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.UnfoldedFullWordMem
-import topology.artin_groups.complexes.CanonicalLowReflectedHigh
-import topology.artin_groups.complexes.NegativeTwistModern
+import Topology.ArtinGroups.Harmonic.UnfoldedFullWordMem
+import Topology.ArtinGroups.Complexes.CanonicalLowReflectedHigh
+import Topology.ArtinGroups.Complexes.NegativeTwistModern
 
 namespace OAI
 

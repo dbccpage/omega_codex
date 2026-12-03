@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.pure.Fine
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.GraphPowerPointRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.SaturatedEmbeddingCoverage
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.Fine
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.GraphPowerPointRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.SaturatedEmbeddingCoverage
 
 /-! # Uniform Stable Chart Point -/
 

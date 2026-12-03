@@ -1,5 +1,5 @@
-import hierarchy.ProbeSplit
-import hierarchy.ProbeTransverse
+import Hierarchy.ProbeSplit
+import Hierarchy.ProbeTransverse
 
 namespace OAI
 /-! # A common Euclidean realization of all lifted columns -/

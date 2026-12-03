@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.tensor.ExternalTensorFunctor
+import Algebra.AuslanderReiten.Tensor.ExternalTensorFunctor
 import Mathlib.Algebra.Homology.Bifunctor
 import Mathlib.Algebra.Category.ModuleCat.Colimits
 import Mathlib.Algebra.Category.ModuleCat.Products

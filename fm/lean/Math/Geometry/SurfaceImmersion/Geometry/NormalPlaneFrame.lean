@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.CrosscapFrameHomotopy
+import Geometry.SurfaceImmersion.Whitney.CrosscapFrameHomotopy
 
 namespace OAI
 

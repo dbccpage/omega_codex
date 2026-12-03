@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.ProjectionEnergy
+import Combinatorics.HadwigerCounterexample.ProjectionEnergy
 
 namespace OAI
 

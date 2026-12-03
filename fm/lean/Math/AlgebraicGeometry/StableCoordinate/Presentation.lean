@@ -1,5 +1,5 @@
-import algebraic_geometry.stable_coordinate.Definitions
-import algebraic_geometry.stable_coordinate.MatrixChange
+import AlgebraicGeometry.StableCoordinate.Definitions
+import AlgebraicGeometry.StableCoordinate.MatrixChange
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.Tactic.FinCases
 

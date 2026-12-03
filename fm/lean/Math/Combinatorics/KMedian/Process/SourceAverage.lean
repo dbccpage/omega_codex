@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.geometry.TimeAdvance
-import combinatorics.k_median.process.SourceGenerator
-import combinatorics.k_median.process.AveragedGenerator
+import Combinatorics.KMedian.Geometry.TimeAdvance
+import Combinatorics.KMedian.Process.SourceGenerator
+import Combinatorics.KMedian.Process.AveragedGenerator
 
 namespace OAI
 

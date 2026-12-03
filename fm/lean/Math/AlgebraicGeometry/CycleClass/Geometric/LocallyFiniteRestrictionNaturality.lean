@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteCompactRestriction
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteComparisonNaturality
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteCompactRestriction
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteComparisonNaturality
 
 /-! # Locally Finite Restriction Naturality -/
 

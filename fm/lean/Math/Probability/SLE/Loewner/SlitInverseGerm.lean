@@ -1,4 +1,4 @@
-import probability.sle.geometry.StrictRealLocalChart
+import Probability.SLE.Geometry.StrictRealLocalChart
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.MatrixSpectralTail
+import NumberTheory.TwoPoint.Bounds.MatrixSpectralTail
 import Mathlib.Topology.Algebra.Module.Spaces.ContinuousLinearMap
 
 namespace OAI

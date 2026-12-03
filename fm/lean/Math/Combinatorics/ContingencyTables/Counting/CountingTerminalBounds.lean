@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.counting.CountingCoefficientBounds
+import Combinatorics.ContingencyTables.Counting.CountingCoefficientBounds
 
 namespace OAI
 

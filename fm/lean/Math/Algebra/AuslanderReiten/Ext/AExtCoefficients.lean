@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.ext.AExtRightActions
-import algebra.auslander_reiten.ext.AExtCoefficientCore
-import algebra.auslander_reiten.ext.TTensorActions
+import Algebra.AuslanderReiten.Ext.AExtRightActions
+import Algebra.AuslanderReiten.Ext.AExtCoefficientCore
+import Algebra.AuslanderReiten.Ext.TTensorActions
 
 namespace OAI
 

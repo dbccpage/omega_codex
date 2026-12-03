@@ -1,5 +1,5 @@
-import topology.coarse_assembly.CirclePairing
-import topology.coarse_assembly.RipsWindingTest
+import Topology.CoarseAssembly.CirclePairing
+import Topology.CoarseAssembly.RipsWindingTest
 
 namespace OAI
 

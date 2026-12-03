@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPublicSegmentJoin
-import computability.border_vnp.ShortenPublicPopulationInput
+import Computability.BorderVNP.ShortenPublicSegmentJoin
+import Computability.BorderVNP.ShortenPublicPopulationInput
 
 /-!
 # Public reconstruction for a family of physically placed packs

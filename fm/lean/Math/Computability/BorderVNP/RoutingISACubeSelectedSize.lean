@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISACubeArenaRate
-import computability.border_vnp.CubePhysicalDeclarationWords
-import computability.border_vnp.CubePhysicalPaddingBalance
+import Computability.BorderVNP.RoutingISACubeArenaRate
+import Computability.BorderVNP.CubePhysicalDeclarationWords
+import Computability.BorderVNP.CubePhysicalPaddingBalance
 
 /-! # The actual padded cube dimensions in the arena word estimate -/
 

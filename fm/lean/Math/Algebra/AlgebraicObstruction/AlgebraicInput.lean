@@ -1,8 +1,8 @@
 import Mathlib
-import algebra.frobenius_obstruction.Obstruction
-import algebra.algebraic_obstruction.AlgebraicData
-import algebra.algebraic_obstruction.RadicalPrimitives
-import algebra.algebraic_obstruction.PotentialReplacement
+import Algebra.FrobeniusObstruction.Obstruction
+import Algebra.AlgebraicObstruction.AlgebraicData
+import Algebra.AlgebraicObstruction.RadicalPrimitives
+import Algebra.AlgebraicObstruction.PotentialReplacement
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.TaggedWirePrefixCursor
+import Hierarchy.TaggedWirePrefixCursor
 
 namespace OAI
 /-! # Branch reindexing preserves both the private tape and the actual final cursor -/

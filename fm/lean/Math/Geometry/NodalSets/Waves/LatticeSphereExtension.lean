@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SeedChartScalarExtension
-import geometry.nodal_sets.coefficients.LatticeResidualSupport
+import Geometry.NodalSets.Charts.SeedChartScalarExtension
+import Geometry.NodalSets.Coefficients.LatticeResidualSupport
 
 namespace OAI
 

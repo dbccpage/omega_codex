@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.CyclicDetectionBudget
-import combinatorics.progressions.estimates.CommonNativeSquareFactors
-import combinatorics.progressions.estimates.CyclicIntervalCubeComparison
+import Combinatorics.Progressions.Dynamics.CyclicDetectionBudget
+import Combinatorics.Progressions.Estimates.CommonNativeSquareFactors
+import Combinatorics.Progressions.Estimates.CyclicIntervalCubeComparison
 
 namespace OAI
 

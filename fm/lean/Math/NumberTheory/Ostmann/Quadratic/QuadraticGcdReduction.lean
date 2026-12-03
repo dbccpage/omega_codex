@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticMainWeightBound
-import number_theory.ostmann.quadratic.QuadraticSieveDivisibility
+import NumberTheory.Ostmann.Quadratic.QuadraticMainWeightBound
+import NumberTheory.Ostmann.Quadratic.QuadraticSieveDivisibility
 
 namespace OAI
 

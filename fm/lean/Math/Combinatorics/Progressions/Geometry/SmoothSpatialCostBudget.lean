@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.JointPivotProfileBudget
-import combinatorics.progressions.probability.SmoothSpatialProbability
+import Combinatorics.Progressions.Dynamics.JointPivotProfileBudget
+import Combinatorics.Progressions.Probability.SmoothSpatialProbability
 
 namespace OAI
 

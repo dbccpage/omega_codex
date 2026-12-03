@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryDescriptorInverse
-import computability.border_vnp.CellPacketGeometryRate
+import Computability.BorderVNP.CellPacketGeometryDescriptorInverse
+import Computability.BorderVNP.CellPacketGeometryRate
 
 /-! # The actual two physical task-marker indices in a site-major packet sort -/
 

@@ -1,6 +1,6 @@
-import analysis.markov_type.FailureJApproximation
-import analysis.markov_type.FiniteTailCorrection
-import analysis.markov_type.TriangularBasic
+import Analysis.MarkovType.FailureJApproximation
+import Analysis.MarkovType.FiniteTailCorrection
+import Analysis.MarkovType.TriangularBasic
 import Mathlib.Analysis.Normed.Module.HahnBanach
 import Mathlib.Algebra.Module.Submodule.Equiv
 import Mathlib.Tactic.FieldSimp

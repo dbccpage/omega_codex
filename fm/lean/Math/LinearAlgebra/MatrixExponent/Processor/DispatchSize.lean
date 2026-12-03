@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.diagonal.Physical
-import linear_algebra.matrix_exponent.processor.Guard
-import linear_algebra.matrix_exponent.processor.Capacity
+import LinearAlgebra.MatrixExponent.Diagonal.Physical
+import LinearAlgebra.MatrixExponent.Processor.Guard
+import LinearAlgebra.MatrixExponent.Processor.Capacity
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import linear_algebra.matrix_exponent.install.ControlWeight
+import LinearAlgebra.MatrixExponent.Install.ControlWeight
 
 /-!
 # Reading encoded symbols at a worker

@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.SplitPeriods
+import ArithmeticGeometry.Descent.CMVariety.SplitPeriods
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 import Mathlib.Analysis.Complex.Polynomial.Basic
 

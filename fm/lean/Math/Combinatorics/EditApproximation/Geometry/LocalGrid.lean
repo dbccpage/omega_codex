@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.Grid
-import combinatorics.edit_approximation.geometry.DomainCounts
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.Grid
+import Combinatorics.EditApproximation.Geometry.DomainCounts
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

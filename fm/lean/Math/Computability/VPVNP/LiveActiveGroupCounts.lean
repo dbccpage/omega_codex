@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveHeaderPaddingCount
+import Computability.VPVNP.LiveHeaderPaddingCount
 
 /-!
 # Incoming checks on the active branches

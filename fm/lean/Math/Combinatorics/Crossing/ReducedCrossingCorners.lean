@@ -1,7 +1,7 @@
-import combinatorics.crossing.LocalLineBends
-import combinatorics.crossing.ReducedPolygonalPresentation
-import combinatorics.crossing.LocallyStraightNormalization
-import combinatorics.crossing.DrawingRangeCrossings
+import Combinatorics.Crossing.LocalLineBends
+import Combinatorics.Crossing.ReducedPolygonalPresentation
+import Combinatorics.Crossing.LocallyStraightNormalization
+import Combinatorics.Crossing.DrawingRangeCrossings
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.geometry.ParticleTame
+import Analysis.VlasovMaxwell.Geometry.ParticleTame
 
 namespace OAI
 

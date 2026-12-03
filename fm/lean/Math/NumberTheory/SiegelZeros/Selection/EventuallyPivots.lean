@@ -3,8 +3,8 @@ import Mathlib.Algebra.Order.Floor.Ring
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic
-import number_theory.siegel_zeros.estimates.AsymptoticAssembly
-import number_theory.siegel_zeros.structure.FiberCount
+import NumberTheory.SiegelZeros.Estimates.AsymptoticAssembly
+import NumberTheory.SiegelZeros.Structure.FiberCount
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.partial_permutation.TableauWeights
+import RepresentationTheory.PartialPermutation.TableauWeights
 
 namespace OAI
 

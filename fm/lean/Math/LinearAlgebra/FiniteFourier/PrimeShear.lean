@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeKernel
-import linear_algebra.finite_fourier.GridInputs
+import LinearAlgebra.FiniteFourier.PrimeKernel
+import LinearAlgebra.FiniteFourier.GridInputs
 
 /-! # The binary Fourier word for the unit shear
 

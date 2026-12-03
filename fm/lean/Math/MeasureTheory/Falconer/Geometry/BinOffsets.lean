@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.Bins
+import MeasureTheory.Falconer.Geometry.Bins
 import Mathlib.MeasureTheory.Integral.MeanInequalities
 import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
 import Mathlib.Algebra.Order.Floor.Ring

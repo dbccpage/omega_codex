@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.machines.PoweringMachineRelation
-import computability.min_uncut.pcp.PoweringRowData
+import Computability.MinUncut.Machines.PoweringMachineRelation
+import Computability.MinUncut.PCP.PoweringRowData
 
 namespace OAI
 

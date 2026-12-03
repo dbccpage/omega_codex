@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.charts.ChartEnergyIntegral
-import geometry.taming_compatibility.differential_forms.GeometricFrameTest
+import Geometry.TamingCompatibility.Charts.ChartEnergyIntegral
+import Geometry.TamingCompatibility.DifferentialForms.GeometricFrameTest
 
 namespace OAI
 

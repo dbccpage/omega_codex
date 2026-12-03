@@ -1,10 +1,10 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterGroupSheaf
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterMultiplicationMul
-import algebraic_geometry.abelian_scheme.cartier_duality.GroupMap
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterGroupPoint
-import algebraic_geometry.abelian_scheme.cartier_duality.GroupRepresentatives
-import algebraic_geometry.abelian_scheme.cartier_duality.AffineSheafIso
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterGroups
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterGroupSheaf
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterMultiplicationMul
+import AlgebraicGeometry.AbelianScheme.CartierDuality.GroupMap
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterGroupPoint
+import AlgebraicGeometry.AbelianScheme.CartierDuality.GroupRepresentatives
+import AlgebraicGeometry.AbelianScheme.CartierDuality.AffineSheafIso
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterGroups
 
 /-! # Affine Character Groups -/
 

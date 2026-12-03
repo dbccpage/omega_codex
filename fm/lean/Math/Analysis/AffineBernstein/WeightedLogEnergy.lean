@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.LinearLogTrace
+import Analysis.AffineBernstein.LinearLogTrace
 
 namespace OAI
 

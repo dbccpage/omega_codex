@@ -1,5 +1,5 @@
-import hierarchy.DescentObservedTreeRange
-import hierarchy.DescentNumberedFallbackNode
+import Hierarchy.DescentObservedTreeRange
+import Hierarchy.DescentNumberedFallbackNode
 
 namespace OAI
 /-! # Directly reading an installed physical fallback gate at its funded node number -/

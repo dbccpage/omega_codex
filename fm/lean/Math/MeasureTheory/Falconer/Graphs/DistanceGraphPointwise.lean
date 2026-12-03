@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.DistanceOccupiedSum
-import measure_theory.falconer.estimates.DistanceWeightSum
+import MeasureTheory.Falconer.Estimates.DistanceOccupiedSum
+import MeasureTheory.Falconer.Estimates.DistanceWeightSum
 
 namespace OAI
 

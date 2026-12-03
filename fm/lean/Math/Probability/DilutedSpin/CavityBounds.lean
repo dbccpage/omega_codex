@@ -1,4 +1,4 @@
-import probability.diluted_spin.HierarchyBasic
+import Probability.DilutedSpin.HierarchyBasic
 
 namespace OAI
 

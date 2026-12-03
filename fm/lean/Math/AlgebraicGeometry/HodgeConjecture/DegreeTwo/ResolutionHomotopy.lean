@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ThomResolutionDiagram
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ThomResolutionDiagram
 import Mathlib.CategoryTheory.Abelian.Injective.Resolution
 
 /-! # Resolution Homotopy -/

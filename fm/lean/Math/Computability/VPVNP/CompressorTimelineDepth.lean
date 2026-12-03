@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorPassTimeline
+import Computability.VPVNP.CompressorPassTimeline
 
 /-! # The stored level number of each chronological block visit
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityTreeRestrictedAverage
+import Probability.InvariantIsing.Cavity.CavityTreeRestrictedAverage
 
 namespace OAI
 

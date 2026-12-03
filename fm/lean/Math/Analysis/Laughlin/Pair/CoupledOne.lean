@@ -1,5 +1,5 @@
-import analysis.laughlin.pair.CoupledParity
-import analysis.laughlin.pair.LadderIntertwining
+import Analysis.Laughlin.Pair.CoupledParity
+import Analysis.Laughlin.Pair.LadderIntertwining
 
 namespace OAI
 

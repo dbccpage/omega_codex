@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.volterra.VolterraJointSmooth
-import geometry.isometric_immersion.volterra.VolterraPositive
-import geometry.isometric_immersion.flows.Existence
+import Geometry.IsometricImmersion.Volterra.VolterraJointSmooth
+import Geometry.IsometricImmersion.Volterra.VolterraPositive
+import Geometry.IsometricImmersion.Flows.Existence
 import Mathlib.Analysis.Calculus.Deriv.Prod
 
 namespace OAI

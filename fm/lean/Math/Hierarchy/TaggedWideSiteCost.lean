@@ -1,4 +1,4 @@
-import hierarchy.TaggedGapScale
+import Hierarchy.TaggedGapScale
 
 namespace OAI
 /-! # Cost of all fixed finite signed site templates on the native calendar -/

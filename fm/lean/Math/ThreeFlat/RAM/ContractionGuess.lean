@@ -1,5 +1,5 @@
-import three_flat.ram.ContractionCells
-import three_flat.ram.GuessPrefix
+import ThreeFlat.RAM.ContractionCells
+import ThreeFlat.RAM.GuessPrefix
 
 namespace OAI
 /-! # Correctness and instruction count of the network contraction RAM -/

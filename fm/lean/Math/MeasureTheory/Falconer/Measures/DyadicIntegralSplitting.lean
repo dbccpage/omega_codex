@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.SpatialAnchorMasks
+import MeasureTheory.Falconer.Estimates.SpatialAnchorMasks
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 namespace OAI

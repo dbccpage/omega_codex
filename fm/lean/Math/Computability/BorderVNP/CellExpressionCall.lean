@@ -1,4 +1,4 @@
-import computability.border_vnp.CellMoveWord
+import Computability.BorderVNP.CellMoveWord
 
 /-! # Calling binary address procedures with an enclosing loop environment
 

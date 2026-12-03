@@ -1,5 +1,5 @@
-import hierarchy.DescentPreparedPrimitiveRole
-import hierarchy.DescentPrimitiveBirthCases
+import Hierarchy.DescentPreparedPrimitiveRole
+import Hierarchy.DescentPrimitiveBirthCases
 
 namespace OAI
 /-! # A compact root gate evaluates the rotation of its actual installed circuit -/

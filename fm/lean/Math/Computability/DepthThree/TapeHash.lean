@@ -1,5 +1,5 @@
-import computability.depth_three.TapeHashInitialize
-import computability.depth_three.TapeHashOuter
+import Computability.DepthThree.TapeHashInitialize
+import Computability.DepthThree.TapeHashOuter
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.SphereLevels
+import Analysis.CircleDomains.Topology.SphereLevels
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 
 namespace OAI

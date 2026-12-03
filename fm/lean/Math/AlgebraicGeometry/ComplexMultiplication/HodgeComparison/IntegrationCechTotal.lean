@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.RationalConstantIntegration
-import algebraic_geometry.complex_multiplication.hodge_comparison.RationalSmoothCechAugmentation
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RationalConstantIntegration
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RationalSmoothCechAugmentation
 
 /-! # Integration Cech Total -/
 

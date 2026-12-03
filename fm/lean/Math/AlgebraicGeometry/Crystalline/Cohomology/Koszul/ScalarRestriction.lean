@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.KoszulBaseChangeCoordinates
-import number_theory.padic_hodge.period_invariants.SemilinearComplexRestriction
+import NumberTheory.PadicHodge.PeriodInvariants.KoszulBaseChangeCoordinates
+import NumberTheory.PadicHodge.PeriodInvariants.SemilinearComplexRestriction
 import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
 
 /-! # Scalar Restriction -/

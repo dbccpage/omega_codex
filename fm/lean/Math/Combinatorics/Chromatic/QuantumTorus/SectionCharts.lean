@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.ChartRefinement
-import combinatorics.chromatic.walls.TranslatedCompletion
-import combinatorics.chromatic.quantum_torus.SectionTrace
+import Combinatorics.Chromatic.Walls.ChartRefinement
+import Combinatorics.Chromatic.Walls.TranslatedCompletion
+import Combinatorics.Chromatic.QuantumTorus.SectionTrace
 
 namespace OAI
 

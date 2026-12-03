@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.MPDensityTransform
+import Probability.InvariantIsing.Gaussian.MPDensityTransform
 import Mathlib.Analysis.Calculus.ParametricIntegral
 
 namespace OAI

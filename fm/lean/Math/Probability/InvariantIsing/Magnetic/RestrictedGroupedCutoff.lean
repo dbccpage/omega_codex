@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityGroupedCoordinates
-import probability.invariant_ising.magnetic.RestrictedProjectorCutoffLaw
+import Probability.InvariantIsing.Cavity.CavityGroupedCoordinates
+import Probability.InvariantIsing.Magnetic.RestrictedProjectorCutoffLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPositiveHeaderProfile
+import Computability.BorderVNP.DiagonalPositiveHeaderProfile
 
 /-! # Positive header fields in every actual residual native evaluator -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.derived.CocycleFunctor
-import algebraic_geometry.comparison.betti.acyclic.HomNaturality
+import AlgebraicGeometry.Comparison.Betti.Derived.CocycleFunctor
+import AlgebraicGeometry.Comparison.Betti.Acyclic.HomNaturality
 
 /-! # Cocycle -/
 

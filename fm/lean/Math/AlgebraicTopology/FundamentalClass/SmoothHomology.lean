@@ -1,6 +1,6 @@
-import algebraic_topology.cohomology.singular.GlobalSmoothComparison
-import algebraic_topology.cohomology.singular.EvaluationNaturality
-import algebraic_topology.cohomology.singular.UniversalCoefficient
+import AlgebraicTopology.Cohomology.Singular.GlobalSmoothComparison
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
+import AlgebraicTopology.Cohomology.Singular.UniversalCoefficient
 
 /-! # Smooth Homology -/
 

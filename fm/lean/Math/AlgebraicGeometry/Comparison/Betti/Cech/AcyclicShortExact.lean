@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.ExtVanishing
-import algebraic_geometry.sheaf_cohomology.cech.VerticalComparison
+import AlgebraicGeometry.Comparison.Betti.ExtVanishing
+import AlgebraicGeometry.SheafCohomology.Cech.VerticalComparison
 import Mathlib.Topology.Sheaves.Abelian
 
 /-! # Acyclic Short Exact -/

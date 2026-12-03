@@ -1,4 +1,4 @@
-import analysis.pureness.operators.SelfCommutatorSeparation
+import Analysis.Pureness.Operators.SelfCommutatorSeparation
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

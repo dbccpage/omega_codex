@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.RealPeriodCoe
+import RepresentationTheory.Theta.Geometric.RealPeriodCoe
 
 /-! # Real Rational Equivalence -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CrossingSplitRate
-import computability.border_vnp.CrossingFusionEnergy
-import computability.vpvnp.PolynomialBounds
+import Computability.BorderVNP.CrossingSplitRate
+import Computability.BorderVNP.CrossingFusionEnergy
+import Computability.VPVNP.PolynomialBounds
 
 /-!
 # Fitting signed crossing programs into the universal clocked input

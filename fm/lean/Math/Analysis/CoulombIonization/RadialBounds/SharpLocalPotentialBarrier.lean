@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.SelectedMasterComparison
-import analysis.coulomb_ionization.radial_bounds.LocalBallTraceBarrier
+import Analysis.CoulombIonization.Variational.SelectedMasterComparison
+import Analysis.CoulombIonization.RadialBounds.LocalBallTraceBarrier
 
 namespace OAI
 

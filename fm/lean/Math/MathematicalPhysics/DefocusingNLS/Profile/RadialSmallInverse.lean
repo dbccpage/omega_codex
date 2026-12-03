@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialSmoothBarrierRegular
-import mathematical_physics.defocusing_nls.profile.RadialLinearOperator
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSmoothBarrierRegular
+import MathematicalPhysics.DefocusingNLS.Profile.RadialLinearOperator
 
 namespace OAI
 

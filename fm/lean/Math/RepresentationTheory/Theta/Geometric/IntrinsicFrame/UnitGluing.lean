@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.FramedUnitGluing
-import representation_theory.theta.geometric.intrinsic.TwistOverFrames
+import RepresentationTheory.Theta.Geometric.FramedUnitGluing
+import RepresentationTheory.Theta.Geometric.Intrinsic.TwistOverFrames
 
 /-! # Unit Gluing -/
 

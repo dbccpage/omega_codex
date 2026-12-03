@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.EndpointCut
+import Analysis.RCDHeat.EndpointCut
 
 namespace OAI
 

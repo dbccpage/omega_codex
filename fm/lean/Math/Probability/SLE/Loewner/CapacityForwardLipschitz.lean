@@ -1,5 +1,5 @@
-import probability.sle.loewner.InitialForwardIncrement
-import probability.sle.loewner.InitialCapacityClock
+import Probability.SLE.Loewner.InitialForwardIncrement
+import Probability.SLE.Loewner.InitialCapacityClock
 import Mathlib.Topology.MetricSpace.Lipschitz
 
 namespace OAI

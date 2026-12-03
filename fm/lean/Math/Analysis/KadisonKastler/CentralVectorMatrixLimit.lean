@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.CentralVectorSpace
-import analysis.kadison_kastler.DecreasingHilbertProjections
-import analysis.kadison_kastler.MatrixClosureExpectation
+import Analysis.KadisonKastler.CentralVectorSpace
+import Analysis.KadisonKastler.DecreasingHilbertProjections
+import Analysis.KadisonKastler.MatrixClosureExpectation
 
 namespace OAI
 

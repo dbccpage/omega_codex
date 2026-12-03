@@ -1,6 +1,6 @@
-import probability.matroid_prophet.algorithm.WeightedPayoff
-import probability.matroid_prophet.CompletePayoff
-import probability.matroid_prophet.Reduction
+import Probability.MatroidProphet.Algorithm.WeightedPayoff
+import Probability.MatroidProphet.CompletePayoff
+import Probability.MatroidProphet.Reduction
 
 namespace OAI
 

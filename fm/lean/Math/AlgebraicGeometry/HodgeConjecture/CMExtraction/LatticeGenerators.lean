@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.LatticeCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.PrincipalLatticeGenerators
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LatticeCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PrincipalLatticeGenerators
 
 /-! # Lattice Generators -/
 

@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.LeftSandwichAverages
+import Analysis.BoundedHochschild.LeftSandwichAverages
 
 namespace OAI
 

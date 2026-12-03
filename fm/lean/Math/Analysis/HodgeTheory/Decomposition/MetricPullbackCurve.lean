@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.BilinearMetricTransport
-import analysis.hodge_theory.decomposition.CovectorConnection
+import Analysis.HodgeTheory.Decomposition.BilinearMetricTransport
+import Analysis.HodgeTheory.Decomposition.CovectorConnection
 import Mathlib.Analysis.Calculus.Deriv.Mul
 
 /-! # Metric Pullback Curve -/

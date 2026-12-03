@@ -1,5 +1,5 @@
-import hierarchy.ProbeStagePhysicalOrdinal
-import hierarchy.ProbeStageVisitFrame
+import Hierarchy.ProbeStagePhysicalOrdinal
+import Hierarchy.ProbeStageVisitFrame
 
 namespace OAI
 /-! # Fixed allocator row at the bottom of the original zero group bank -/

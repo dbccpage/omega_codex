@@ -1,5 +1,5 @@
-import probability.gamma_passage.EndpointMesh
-import probability.gamma_passage.GridVerticalPaths
+import Probability.GammaPassage.EndpointMesh
+import Probability.GammaPassage.GridVerticalPaths
 
 namespace OAI
 

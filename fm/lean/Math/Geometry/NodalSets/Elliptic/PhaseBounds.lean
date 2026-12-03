@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealPhaseJet
+import Geometry.NodalSets.Elliptic.RealPhaseJet
 
 namespace OAI
 

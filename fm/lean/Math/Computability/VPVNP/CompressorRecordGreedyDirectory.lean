@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordGreedyPrepare
+import Computability.VPVNP.CompressorRecordGreedyPrepare
 
 /-!
 # Installing the greedy directory in external memory

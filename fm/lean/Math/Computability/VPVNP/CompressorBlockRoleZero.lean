@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsBlockPlanner
-import computability.vpvnp.CompressorRecordsShrinkFrame
+import Computability.VPVNP.CompressorRecordsBlockPlanner
+import Computability.VPVNP.CompressorRecordsShrinkFrame
 
 /-!
 # Publishing the initial cursor role

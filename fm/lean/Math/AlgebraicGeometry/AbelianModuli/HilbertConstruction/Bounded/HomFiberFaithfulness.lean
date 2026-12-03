@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.MonoidHomRepresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.MorphismEquality
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.HomFiberFaithfulness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.MonoidHomRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.MorphismEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.HomFiberFaithfulness
 
 /-! # Hom Fiber Faithfulness -/
 

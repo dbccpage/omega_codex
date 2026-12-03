@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.GlobalDensityBarrier
+import Analysis.CoulombIonization.RadialBounds.GlobalDensityBarrier
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import optimization.linear_programming.geometry.UniformGramLayout
-import optimization.linear_programming.geometry.FrankWolfeRAMGradient
-import optimization.linear_programming.ram.RAMIndex
-import optimization.linear_programming.ram.UniformFootprint
+import Optimization.LinearProgramming.Geometry.UniformGramLayout
+import Optimization.LinearProgramming.Geometry.FrankWolfeRAMGradient
+import Optimization.LinearProgramming.RAM.RAMIndex
+import Optimization.LinearProgramming.RAM.UniformFootprint
 
 /-! Route the completed Gram projector to a fresh residual table and initialize the
 permanent addresses of the Frank–Wolfe label test. -/

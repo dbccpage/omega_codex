@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.HighWeightQuadraticWaves
+import NumberTheory.Ostmann.QuadraticCenter.HighWeightQuadraticWaves
 
 namespace OAI
 

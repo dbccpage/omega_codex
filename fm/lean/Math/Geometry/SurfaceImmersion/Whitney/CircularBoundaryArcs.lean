@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.CircularBoundaryParam
+import Geometry.SurfaceImmersion.Primitive.CircularBoundaryParam
 
 namespace OAI
 

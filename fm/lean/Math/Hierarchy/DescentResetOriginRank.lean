@@ -1,6 +1,6 @@
-import hierarchy.DescentReachedNodeCells
-import hierarchy.DescentLocalNodeOwners
-import hierarchy.DescentResetPrimitiveWords
+import Hierarchy.DescentReachedNodeCells
+import Hierarchy.DescentLocalNodeOwners
+import Hierarchy.DescentResetPrimitiveWords
 
 namespace OAI
 /-! # Every chosen raw reset role keeps its actual compact local ordinal -/

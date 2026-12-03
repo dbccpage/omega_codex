@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.CountDFS
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CountDFS
 
 /-! A completed concrete transition history determines a proof-only branch
 forest backwards. This transfers the sharp tree-node bound to the actual

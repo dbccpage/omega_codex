@@ -1,7 +1,7 @@
-import geometry.rcd.harmonic.HarmonicReplacementFamily
-import geometry.rcd.sobolev.CompactRecoveryGlobalBounds
-import geometry.rcd.sobolev.SharpWeightedTestRecovery
-import geometry.rcd.sobolev.SmoothRecoveryGradientBound
+import Geometry.RCD.Harmonic.HarmonicReplacementFamily
+import Geometry.RCD.Sobolev.CompactRecoveryGlobalBounds
+import Geometry.RCD.Sobolev.SharpWeightedTestRecovery
+import Geometry.RCD.Sobolev.SmoothRecoveryGradientBound
 
 namespace OAI
 

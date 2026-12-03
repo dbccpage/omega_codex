@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.PositiveProjectiveAmbient
-import algebraic_geometry.comparison.betti.EmbeddedHolomorphicAcyclicity
+import AlgebraicGeometry.Comparison.Betti.PositiveProjectiveAmbient
+import AlgebraicGeometry.Comparison.Betti.EmbeddedHolomorphicAcyclicity
 
 /-! # Presentation -/
 

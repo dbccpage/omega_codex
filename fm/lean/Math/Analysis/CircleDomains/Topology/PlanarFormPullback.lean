@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.CircleDifferentialClosed
-import analysis.circle_domains.sobolev.ComplexCovectorWedge
+import Analysis.CircleDomains.Sobolev.CircleDifferentialClosed
+import Analysis.CircleDomains.Sobolev.ComplexCovectorWedge
 
 namespace OAI
 

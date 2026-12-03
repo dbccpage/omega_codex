@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.RotationFiniteReturnTowers
-import analysis.irrational_rotation.rotation.RotationRecursiveTowerAssembly
+import Analysis.IrrationalRotation.Rotation.RotationFiniteReturnTowers
+import Analysis.IrrationalRotation.Rotation.RotationRecursiveTowerAssembly
 
 namespace OAI
 

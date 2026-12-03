@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafScopeInputBounds
-import algorithms.subexponential_sat.sqrt_log.LeafQueryFrontendCore
-import algorithms.subexponential_sat.sqrt_log.HashScopeProgramNativeCost
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafScopeInputBounds
+import Algorithms.SubexponentialSAT.SqrtLog.LeafQueryFrontendCore
+import Algorithms.SubexponentialSAT.SqrtLog.HashScopeProgramNativeCost
 
 namespace OAI.Algorithms
 

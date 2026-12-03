@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityRationalBaseCounts
-import probability.invariant_ising.cavity.CavityRationalWindows
-import probability.invariant_ising.cavity.CavityLimitingComplement
+import Probability.InvariantIsing.Cavity.CavityRationalBaseCounts
+import Probability.InvariantIsing.Cavity.CavityRationalWindows
+import Probability.InvariantIsing.Cavity.CavityLimitingComplement
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.SheafBasisBijectivity
-import algebraic_geometry.divisors.line_bundles.scheme.SchemeIdealModule
+import AlgebraicGeometry.Divisors.LineBundles.SheafBasisBijectivity
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SchemeIdealModule
 import Mathlib.CategoryTheory.ConcreteCategory.EpiMono
 
 /-! # Module Basis Iso -/

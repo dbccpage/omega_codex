@@ -1,4 +1,4 @@
-import number_theory.power_free.DegreeBudgets
+import NumberTheory.PowerFree.DegreeBudgets
 
 namespace OAI
 

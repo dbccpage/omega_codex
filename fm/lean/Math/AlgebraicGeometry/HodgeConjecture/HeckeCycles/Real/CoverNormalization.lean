@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.constructed.RealCover
-import algebraic_geometry.hodge_conjecture.hecke_cycles.constructed.Vacuum
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Constructed.RealCover
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Constructed.Vacuum
 
 /-! # Cover Normalization -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer_completion.graphs.SuffixDescendants
-import measure_theory.falconer_completion.sphere.SphereShift2
+import MeasureTheory.Falconer.Model
+import MeasureTheory.FalconerCompletion.Graphs.SuffixDescendants
+import MeasureTheory.FalconerCompletion.Sphere.SphereShift2
 
 namespace OAI
 

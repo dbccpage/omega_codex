@@ -14,9 +14,9 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_topology.local_homology.FundamentalClassBoundary
-import algebraic_topology.local_homology.SphereSimplicial
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicTopology.LocalHomology.FundamentalClassBoundary
+import AlgebraicTopology.LocalHomology.SphereSimplicial
 import Mathlib.AlgebraicTopology.SimplicialSet.TopAdj
 
 /-! # Sphere Affine Boundary -/

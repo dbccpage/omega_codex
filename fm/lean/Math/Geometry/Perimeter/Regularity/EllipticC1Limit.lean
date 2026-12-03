@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.EllipticContraction
-import geometry.perimeter.regularity.EllipticCompactGradient
+import Geometry.Perimeter.Regularity.EllipticContraction
+import Geometry.Perimeter.Regularity.EllipticCompactGradient
 
 namespace OAI
 

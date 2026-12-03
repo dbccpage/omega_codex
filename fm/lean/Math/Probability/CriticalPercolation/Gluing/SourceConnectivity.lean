@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.HitEvent
-import probability.critical_percolation.criticality.FiniteEnergy
-import probability.critical_percolation.product_measure.ProductEmbedding
-import probability.critical_percolation.gluing.SourceGraph
-import probability.critical_percolation.gluing.SourceLift
+import Probability.CriticalPercolation.GraphGeometry.HitEvent
+import Probability.CriticalPercolation.Criticality.FiniteEnergy
+import Probability.CriticalPercolation.ProductMeasure.ProductEmbedding
+import Probability.CriticalPercolation.Gluing.SourceGraph
+import Probability.CriticalPercolation.Gluing.SourceLift
 
 namespace OAI
 

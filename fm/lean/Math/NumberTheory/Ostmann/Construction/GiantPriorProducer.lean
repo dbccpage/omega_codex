@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.GiantCellPriorIdentity
-import number_theory.ostmann.construction.GiantCellSelection
+import NumberTheory.Ostmann.Construction.GiantCellPriorIdentity
+import NumberTheory.Ostmann.Construction.GiantCellSelection
 
 namespace OAI
 

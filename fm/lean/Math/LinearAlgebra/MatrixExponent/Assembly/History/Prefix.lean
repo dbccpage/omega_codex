@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.spectral.Path
-import linear_algebra.matrix_exponent.spectral.Rule
+import LinearAlgebra.MatrixExponent.Spectral.Path
+import LinearAlgebra.MatrixExponent.Spectral.Rule
 import Mathlib.Data.Nat.Log
-import linear_algebra.matrix_exponent.assembly.Neighborhood
-import linear_algebra.matrix_exponent.assembly.history.Dense
-import linear_algebra.matrix_exponent.assembly.history.Entry
-import linear_algebra.matrix_exponent.transcript.match.Reciprocal
-import linear_algebra.matrix_exponent.assembly.history.Checks
+import LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+import LinearAlgebra.MatrixExponent.Assembly.History.Dense
+import LinearAlgebra.MatrixExponent.Assembly.History.Entry
+import LinearAlgebra.MatrixExponent.Transcript.Match.Reciprocal
+import LinearAlgebra.MatrixExponent.Assembly.History.Checks
 
 /-! # Eliminating the private join variables of a routed wire -/
 

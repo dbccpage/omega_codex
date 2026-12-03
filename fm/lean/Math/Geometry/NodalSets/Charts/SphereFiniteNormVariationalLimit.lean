@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereFiniteNormMixedLimit
-import geometry.nodal_sets.spectral.SphereVariationalResolvent
+import Geometry.NodalSets.Charts.SphereFiniteNormMixedLimit
+import Geometry.NodalSets.Spectral.SphereVariationalResolvent
 
 namespace OAI
 

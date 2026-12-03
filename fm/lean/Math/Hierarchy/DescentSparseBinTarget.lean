@@ -1,4 +1,4 @@
-import hierarchy.DescentSparseNeighborPorts
+import Hierarchy.DescentSparseNeighborPorts
 
 namespace OAI
 /-! # Inverse lookup of an authentic live edge in its source's sorted aperture -/

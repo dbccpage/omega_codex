@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.Stack
+import Combinatorics.VariableWL.Stack
 
 namespace OAI
 

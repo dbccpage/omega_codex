@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.LocalCompactness
-import analysis.pde.dirichlet.LocalEquicontinuity
+import Analysis.PDE.Dirichlet.LocalCompactness
+import Analysis.PDE.Dirichlet.LocalEquicontinuity
 
 open Set Metric Filter
 open scoped Topology

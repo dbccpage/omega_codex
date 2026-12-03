@@ -1,7 +1,7 @@
 import Mathlib
-import algebra.frobenius_obstruction.Obstruction
-import algebra.algebraic_obstruction.Specialization
-import algebra.algebraic_obstruction.IdealVanishing
+import Algebra.FrobeniusObstruction.Obstruction
+import Algebra.AlgebraicObstruction.Specialization
+import Algebra.AlgebraicObstruction.IdealVanishing
 
 namespace OAI
 

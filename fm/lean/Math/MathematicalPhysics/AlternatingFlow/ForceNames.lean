@@ -1,5 +1,5 @@
-import mathematical_physics.alternating_flow.VelocityNames
-import mathematical_physics.alternating_flow.MixedPrograms
+import MathematicalPhysics.AlternatingFlow.VelocityNames
+import MathematicalPhysics.AlternatingFlow.MixedPrograms
 
 namespace OAI
 

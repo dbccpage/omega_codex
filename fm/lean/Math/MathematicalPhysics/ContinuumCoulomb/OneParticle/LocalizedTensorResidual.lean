@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.many_body.SpinTensorResidual
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedFockStates
-import mathematical_physics.continuum_coulomb.one_particle.CorrectedManufacturedResidual
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.SpinTensorResidual
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedFockStates
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CorrectedManufacturedResidual
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.WeightedModerateIntegerApproximation
-import combinatorics.progressions.sampling.ForecastInactiveFiberLaw
+import Combinatorics.Progressions.Lattices.WeightedModerateIntegerApproximation
+import Combinatorics.Progressions.Sampling.ForecastInactiveFiberLaw
 
 namespace OAI
 

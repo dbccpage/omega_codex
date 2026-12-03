@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryBandGuardWork
-import combinatorics.edit_approximation.numerics.RationalWideStep
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryBandGuardWork
+import Combinatorics.EditApproximation.Numerics.RationalWideStep
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

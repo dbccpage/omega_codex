@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.ActionDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
+import AlgebraicGeometry.PELModuli.IntegralModel.ActionDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
 import Mathlib.AlgebraicGeometry.Gluing
 
 /-! # Base Group Reflection -/

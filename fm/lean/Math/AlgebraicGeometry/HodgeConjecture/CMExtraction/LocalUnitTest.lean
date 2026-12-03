@@ -1,4 +1,4 @@
-import representation_theory.weil.local.NonarchimedeanTestSpace
+import RepresentationTheory.Weil.Local.NonarchimedeanTestSpace
 import Mathlib.NumberTheory.Padics.ProperSpace
 
 /-! # Local Unit Test -/

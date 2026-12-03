@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.RationalQuantileIntervals
+import Analysis.CircleDomains.Topology.RationalQuantileIntervals
 import Mathlib.MeasureTheory.Group.AddCircle
 import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 

@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.routing.uniform.System
-import linear_algebra.matrix_exponent.coloring.Pad
+import LinearAlgebra.MatrixExponent.Routing.Uniform.System
+import LinearAlgebra.MatrixExponent.Coloring.Pad
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.GroupTheory.Perm.ViaEmbedding
-import linear_algebra.matrix_exponent.routing.uniform.Colours
-import linear_algebra.matrix_exponent.coloring.Chart
+import LinearAlgebra.MatrixExponent.Routing.Uniform.Colours
+import LinearAlgebra.MatrixExponent.Coloring.Chart
 import Batteries.Tactic.OpenPrivate
 
 section

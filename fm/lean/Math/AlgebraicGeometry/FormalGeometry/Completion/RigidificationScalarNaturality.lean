@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.RigidificationComparisonPasting
-import algebraic_geometry.formal_geometry.completion.frame.SchemeNaturality
+import AlgebraicGeometry.FormalGeometry.Completion.RigidificationComparisonPasting
+import AlgebraicGeometry.FormalGeometry.Completion.Frame.SchemeNaturality
 
 /-! # Rigidification Scalar Naturality -/
 

@@ -1,5 +1,5 @@
-import combinatorics.crossing.DiskFillingContainment
-import combinatorics.crossing.SegmentIntersectionUnique
+import Combinatorics.Crossing.DiskFillingContainment
+import Combinatorics.Crossing.SegmentIntersectionUnique
 
 namespace OAI
 

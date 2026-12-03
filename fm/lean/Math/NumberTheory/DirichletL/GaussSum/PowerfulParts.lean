@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.cubic_sieve.SquarefreeTransfer
-import number_theory.dirichlet_l.cubic_sieve.CubeBlocks
+import NumberTheory.DirichletL.CubicSieve.SquarefreeTransfer
+import NumberTheory.DirichletL.CubicSieve.CubeBlocks
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.frame.SheafSectionNaturality
-import number_theory.padic_hodge.geometric_comparison.ConstantExt
+import NumberTheory.PadicHodge.GeometricComparison.Frame.SheafSectionNaturality
+import NumberTheory.PadicHodge.GeometricComparison.ConstantExt
 
 /-! # Ext Section Naturality -/
 

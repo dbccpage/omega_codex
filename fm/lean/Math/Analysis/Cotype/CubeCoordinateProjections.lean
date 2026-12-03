@@ -1,5 +1,5 @@
-import analysis.cotype.ProjectionL2Gap
-import analysis.cotype.WalshSymmetry
+import Analysis.Cotype.ProjectionL2Gap
+import Analysis.Cotype.WalshSymmetry
 
 namespace OAI
 

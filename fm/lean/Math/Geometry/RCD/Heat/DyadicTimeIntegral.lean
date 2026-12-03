@@ -1,6 +1,6 @@
-import geometry.rcd.heat.GaussianTimeConvolution
-import geometry.rcd.heat.HeatBlockIntegrals
-import geometry.rcd.heat.DyadicHeatFamily
+import Geometry.RCD.Heat.GaussianTimeConvolution
+import Geometry.RCD.Heat.HeatBlockIntegrals
+import Geometry.RCD.Heat.DyadicHeatFamily
 
 namespace OAI
 

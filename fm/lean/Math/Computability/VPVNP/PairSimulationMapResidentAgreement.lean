@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationMapPortScan
-import computability.vpvnp.PairSimulationMapPortAgreement
-import computability.vpvnp.PairSimulationMapTagBits
+import Computability.VPVNP.PairSimulationMapPortScan
+import Computability.VPVNP.PairSimulationMapPortAgreement
+import Computability.VPVNP.PairSimulationMapTagBits
 
 /-!
 # Agreement of all selector tags on the resident incident fields

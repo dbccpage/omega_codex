@@ -1,5 +1,5 @@
-import analysis.finite_factor.orbit_sampling.CutoffMass
-import analysis.finite_factor.orbit_sampling.RectangleApproximation
+import Analysis.FiniteFactor.OrbitSampling.CutoffMass
+import Analysis.FiniteFactor.OrbitSampling.RectangleApproximation
 
 namespace OAI
 

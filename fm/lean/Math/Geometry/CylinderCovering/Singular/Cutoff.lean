@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.singular.CutoffDefinitions
+import Geometry.CylinderCovering.Singular.CutoffDefinitions
 
 namespace OAI
 

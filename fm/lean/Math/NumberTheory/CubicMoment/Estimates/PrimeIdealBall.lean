@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.IdealPrimeReplacement
+import NumberTheory.CubicMoment.Estimates.IdealPrimeReplacement
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_ricci.ChernLuAlgebra
-import geometry.prescribed_ricci.CurvatureCompactBounds
-import geometry.prescribed_ricci.VolumePathRicci
-import geometry.prescribed_potential.VolumePath
+import Geometry.PrescribedRicci.ChernLuAlgebra
+import Geometry.PrescribedRicci.CurvatureCompactBounds
+import Geometry.PrescribedRicci.VolumePathRicci
+import Geometry.PrescribedPotential.VolumePath
 
 namespace OAI
 

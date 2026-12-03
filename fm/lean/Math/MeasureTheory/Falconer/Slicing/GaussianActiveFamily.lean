@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianActiveCount
+import MeasureTheory.Falconer.Slicing.GaussianActiveCount
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.SingularGlobalNaturality
-import algebraic_geometry.complex_multiplication.SingularDualMap
+import AlgebraicGeometry.ComplexMultiplication.Reference.SingularGlobalNaturality
+import AlgebraicGeometry.ComplexMultiplication.SingularDualMap
 
 /-! # Singular Naturality -/
 

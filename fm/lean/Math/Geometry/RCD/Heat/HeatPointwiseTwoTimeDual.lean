@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatAverageTwoTimeDual
-import geometry.rcd.harmonic.AverageQuadraticError
+import Geometry.RCD.Heat.HeatAverageTwoTimeDual
+import Geometry.RCD.Harmonic.AverageQuadraticError
 
 namespace OAI
 

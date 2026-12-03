@@ -1,6 +1,6 @@
-import hierarchy.DescentResetWindowTicketCount
-import hierarchy.DescentResetWindowStemOrder
-import hierarchy.DescentClosedLocalRoster
+import Hierarchy.DescentResetWindowTicketCount
+import Hierarchy.DescentResetWindowStemOrder
+import Hierarchy.DescentClosedLocalRoster
 
 namespace OAI
 /-! # The measured source rank of an incoming stem is its retained trunk offset -/

@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.PeriodBases
+import ArithmeticGeometry.Descent.CMVariety.PeriodBases
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Analysis.Calculus.FDeriv.Pi
 

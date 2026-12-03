@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceL2Gram
+import Analysis.LipschitzHilbert.Trees.SourceL2Gram
 import Mathlib.MeasureTheory.Function.LpSeminorm.Indicator
 
 namespace OAI

@@ -1,5 +1,5 @@
-import hierarchy.ProbeOuterCharges
-import hierarchy.ProbeOuterStock
+import Hierarchy.ProbeOuterCharges
+import Hierarchy.ProbeOuterStock
 
 namespace OAI
 /-! # The signed account on actual whole-bit inventory -/

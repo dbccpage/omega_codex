@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.RoundCircleParametrization
+import Analysis.CircleDomains.Topology.RoundCircleParametrization
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
 

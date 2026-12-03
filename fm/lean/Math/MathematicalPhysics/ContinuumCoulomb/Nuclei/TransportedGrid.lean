@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.CubeGeometry
-import mathematical_physics.continuum_coulomb.nuclei.MoserIntegralBound
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CubeGeometry
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserIntegralBound
 
 namespace OAI
 

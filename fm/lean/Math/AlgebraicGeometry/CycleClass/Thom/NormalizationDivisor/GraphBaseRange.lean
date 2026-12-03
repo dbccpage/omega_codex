@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normalization_divisor.AffineCoordinates
-import algebraic_geometry.cycle_class.thom.integral.IntrinsicFiniteSurjective
+import AlgebraicGeometry.CycleClass.Thom.NormalizationDivisor.AffineCoordinates
+import AlgebraicGeometry.CycleClass.Thom.Integral.IntrinsicFiniteSurjective
 
 /-! # Graph Base Range -/
 

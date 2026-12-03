@@ -1,4 +1,4 @@
-import analysis.factor_generation.CoordinatePerturbation
+import Analysis.FactorGeneration.CoordinatePerturbation
 
 namespace OAI
 

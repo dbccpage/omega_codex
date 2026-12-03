@@ -1,6 +1,6 @@
-import hierarchy.DescentChronologicalFee
-import hierarchy.DescentPrivateOwnerRows
-import computability.vpvnp.RAMExecution
+import Hierarchy.DescentChronologicalFee
+import Hierarchy.DescentPrivateOwnerRows
+import Computability.VPVNP.RAMExecution
 import Mathlib.Data.Fin.Basic
 
 namespace OAI

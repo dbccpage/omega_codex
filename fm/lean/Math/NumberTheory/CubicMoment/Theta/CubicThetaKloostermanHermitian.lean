@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaFiniteKloostermanIntertwiner
+import NumberTheory.CubicMoment.Theta.CubicThetaFiniteKloostermanIntertwiner
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.RichHyperplaneVariance
+import Combinatorics.RamseyFive.Geometry.RichHyperplaneVariance
 
 namespace OAI
 

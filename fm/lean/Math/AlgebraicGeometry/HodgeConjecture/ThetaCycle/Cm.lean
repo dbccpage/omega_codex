@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.GeometricSource
-import algebraic_geometry.complex_multiplication.RealizedHodgeMaps
-import algebraic_geometry.cycle_class.geometric.CompactManifoldFundamental
-import algebraic_topology.duality.poincare.IntegralHomologyCoefficients
-import algebraic_topology.products.CupCohomology
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.GeometricSource
+import AlgebraicGeometry.ComplexMultiplication.RealizedHodgeMaps
+import AlgebraicGeometry.CycleClass.Geometric.CompactManifoldFundamental
+import AlgebraicTopology.Duality.Poincare.IntegralHomologyCoefficients
+import AlgebraicTopology.Products.CupCohomology
 
 /-! # Cm -/
 

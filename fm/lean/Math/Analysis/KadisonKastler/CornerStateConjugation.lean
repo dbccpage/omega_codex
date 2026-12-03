@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ComplementaryCornerUnitary
-import analysis.kadison_kastler.CornerStateWeights
+import Analysis.KadisonKastler.ComplementaryCornerUnitary
+import Analysis.KadisonKastler.CornerStateWeights
 
 namespace OAI
 

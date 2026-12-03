@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.evolution.TimeWeightedIntervalIntegrable
-import probability.sk_value.processes.WeightedTerminalExpectation
+import Probability.SKValue.Evolution.TimeWeightedIntervalIntegrable
+import Probability.SKValue.Processes.WeightedTerminalExpectation
 
 namespace OAI
 

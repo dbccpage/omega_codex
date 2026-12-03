@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded_moduli.ClassifierConditions
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.LevelIsomorphismParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BoundedModuli.ClassifierConditions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.LevelIsomorphismParameters
 
 /-! # Locus Classifiers -/
 

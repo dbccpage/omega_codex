@@ -1,9 +1,9 @@
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.LinearAlgebra.Basis.Defs
-import algebraic_geometry.plane_curves.AnalyticTaylor
-import algebraic_geometry.plane_curves.CoefficientSpaces
-import algebraic_geometry.plane_curves.Collision
-import algebraic_geometry.plane_curves.FrechetMultiplicity
+import AlgebraicGeometry.PlaneCurves.AnalyticTaylor
+import AlgebraicGeometry.PlaneCurves.CoefficientSpaces
+import AlgebraicGeometry.PlaneCurves.Collision
+import AlgebraicGeometry.PlaneCurves.FrechetMultiplicity
 
 namespace OAI
 

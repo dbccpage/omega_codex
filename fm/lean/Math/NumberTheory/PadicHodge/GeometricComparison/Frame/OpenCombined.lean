@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.frame.OpenNaturality
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.PullbackCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.Frame.OpenNaturality
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.PullbackCoordinates
 
 /-! # Open Combined -/
 

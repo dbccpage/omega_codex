@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideInstalledPurchase
-import hierarchy.TaggedWideFundedCutPins
+import Hierarchy.TaggedWideInstalledPurchase
+import Hierarchy.TaggedWideFundedCutPins
 
 namespace OAI
 /-! # Terminal value of the cut bought on each real funded transport class -/

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.FourAffineKernel
-import combinatorics.chromatic.walls.LaurentProjectionFormula
+import Combinatorics.Chromatic.Shuffle.FourAffineKernel
+import Combinatorics.Chromatic.Walls.LaurentProjectionFormula
 
 namespace OAI
 

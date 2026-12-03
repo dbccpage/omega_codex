@@ -1,5 +1,5 @@
-import probability.sle.multipoint.MultipointStoppedProduct
-import probability.sle.multipoint.MultipointSwitchPatterns
+import Probability.SLE.Multipoint.MultipointStoppedProduct
+import Probability.SLE.Multipoint.MultipointSwitchPatterns
 
 namespace OAI
 

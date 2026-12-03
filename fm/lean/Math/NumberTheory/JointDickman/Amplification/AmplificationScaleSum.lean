@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.DyadicTailSum
+import NumberTheory.JointDickman.Amplification.DyadicTailSum
 
 namespace OAI
 

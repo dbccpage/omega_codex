@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.field.Extension
-import algebraic_geometry.picard.poincare_bundle.MonoidalHomReflection
-import algebraic_geometry.picard.homomorphisms.DualGroupComparison
+import AlgebraicGeometry.Picard.PoincareBundle.Field.Extension
+import AlgebraicGeometry.Picard.PoincareBundle.MonoidalHomReflection
+import AlgebraicGeometry.Picard.Homomorphisms.DualGroupComparison
 
 /-! # Group Rigidity -/
 

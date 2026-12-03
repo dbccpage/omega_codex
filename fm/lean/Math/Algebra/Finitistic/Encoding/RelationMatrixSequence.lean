@@ -1,5 +1,5 @@
-import algebra.finitistic.encoding.FiniteBasisIso
-import algebra.finitistic.encoding.RelationPathCoordinates
+import Algebra.Finitistic.Encoding.FiniteBasisIso
+import Algebra.Finitistic.Encoding.RelationPathCoordinates
 
 namespace OAI
 noncomputable section

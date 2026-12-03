@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittPresentationResolution
-import number_theory.padic_hodge.integral_comparison.bounded_frame.ResolutionCohomology
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittPresentationResolution
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.ResolutionCohomology
 
 /-! # Witt Frame Cohomology -/
 

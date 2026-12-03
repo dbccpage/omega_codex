@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.TreePermutationHaar
+import NumberTheory.Ostmann.Arithmetic.TreePermutationHaar
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.LocalSobolevHeightModulus
-import analysis.circle_domains.rigidity.ConductivityEnergyBounds
+import Analysis.CircleDomains.Sobolev.LocalSobolevHeightModulus
+import Analysis.CircleDomains.Rigidity.ConductivityEnergyBounds
 import Mathlib.Topology.MetricSpace.Equicontinuity
 
 namespace OAI

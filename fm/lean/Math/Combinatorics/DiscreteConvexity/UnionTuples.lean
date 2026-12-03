@@ -1,4 +1,4 @@
-import combinatorics.discrete_convexity.Basic
+import Combinatorics.DiscreteConvexity.Basic
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

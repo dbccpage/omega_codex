@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedRoutingImage
+import Computability.BorderVNP.PackedRoutingImage
 
 /-! # The routing image at the issued directory's destination -/
 

@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.AllocatedCoveredFixedTest
-import combinatorics.progressions.estimates.ComplexSampledSquarePerturbation
-import combinatorics.progressions.estimates.CoveredJetSampleMeasurable
-import combinatorics.progressions.geometry.PrincipalCubeSupportedCell
+import Combinatorics.Progressions.Estimates.AllocatedCoveredFixedTest
+import Combinatorics.Progressions.Estimates.ComplexSampledSquarePerturbation
+import Combinatorics.Progressions.Estimates.CoveredJetSampleMeasurable
+import Combinatorics.Progressions.Geometry.PrincipalCubeSupportedCell
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.nonunital.QuotientSurjective
-import analysis.jiang_su.central_sequences.SmallTraceNormUltrapower
-import analysis.jiang_su.nonunital.ScalarStrictComparison
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Nonunital.QuotientSurjective
+import Analysis.JiangSu.CentralSequences.SmallTraceNormUltrapower
+import Analysis.JiangSu.Nonunital.ScalarStrictComparison
 
 namespace OAI
 

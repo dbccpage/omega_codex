@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.Algebra
-import analysis.kadison_kastler.PublishedPointedOperations
-import analysis.kadison_kastler.CyclicGramEquivalence
-import analysis.factor_generation.HilbertLimits
+import Analysis.KadisonKastler.Algebra
+import Analysis.KadisonKastler.PublishedPointedOperations
+import Analysis.KadisonKastler.CyclicGramEquivalence
+import Analysis.FactorGeneration.HilbertLimits
 
 namespace OAI
 

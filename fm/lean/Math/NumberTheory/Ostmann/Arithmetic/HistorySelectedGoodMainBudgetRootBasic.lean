@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistorySelectedGoodMainBudgetActual
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedGoodMainBudgetActual
 
 namespace OAI
 

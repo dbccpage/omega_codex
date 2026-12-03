@@ -1,9 +1,9 @@
-import hierarchy.DescentSeedTokenRun
-import hierarchy.DescentSeedCompleteImage
-import hierarchy.DescentSeedNativeReadout
-import hierarchy.DescentSeedRegisterPorts
-import hierarchy.DescentArchiveRegisterCoordinates
-import hierarchy.DescentPreviousOperandLayout
+import Hierarchy.DescentSeedTokenRun
+import Hierarchy.DescentSeedCompleteImage
+import Hierarchy.DescentSeedNativeReadout
+import Hierarchy.DescentSeedRegisterPorts
+import Hierarchy.DescentArchiveRegisterCoordinates
+import Hierarchy.DescentPreviousOperandLayout
 
 namespace OAI
 /-! # Every initial operand page in the original, fully loaded memory -/

@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.BilinearFourierCoordinates
+import RepresentationTheory.Weil.UnitarySplitting.BilinearFourierCoordinates
 
 /-! # Bilinear Fourier Pairing -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.repetition.Conditionals
+import Combinatorics.IndependentSets.Repetition.Conditionals
 
 namespace OAI
 

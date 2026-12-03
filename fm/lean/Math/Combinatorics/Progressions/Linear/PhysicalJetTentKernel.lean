@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AllocatedEarlyCoverCoefficientMass
+import Combinatorics.Progressions.Probability.AllocatedEarlyCoverCoefficientMass
 
 namespace OAI
 

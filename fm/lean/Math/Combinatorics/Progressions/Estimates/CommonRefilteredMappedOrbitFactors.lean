@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.AnchoredKernelInvariance
-import combinatorics.progressions.polynomial.ControlledPolynomialGroupMapBounds
+import Combinatorics.Progressions.Linear.AnchoredKernelInvariance
+import Combinatorics.Progressions.Polynomial.ControlledPolynomialGroupMapBounds
 
 namespace OAI
 

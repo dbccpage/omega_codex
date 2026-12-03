@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.ReferenceProductsBasics
+import NumberTheory.Jacobsthal.Estimates.ReferenceProductsBasics
 
 namespace OAI
 

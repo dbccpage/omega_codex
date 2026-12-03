@@ -1,7 +1,7 @@
 import Mathlib.AlgebraicTopology.SimplicialSet.Homology.Basic
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
-import algebraic_geometry.cycle_class.geometric.RationalScalarExtension
-import algebraic_geometry.cycle_class.geometric.RelativeScalarChains
+import AlgebraicGeometry.CycleClass.Geometric.RationalScalarExtension
+import AlgebraicGeometry.CycleClass.Geometric.RelativeScalarChains
 
 /-! # Rational Singular Chains -/
 

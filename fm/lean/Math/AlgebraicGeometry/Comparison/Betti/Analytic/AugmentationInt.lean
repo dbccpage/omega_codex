@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.analytic.PullbackExtension
-import algebraic_geometry.comparison.betti.AugmentationExtension
-import algebraic_geometry.comparison.betti.analytic.De
+import AlgebraicGeometry.Comparison.Betti.Analytic.PullbackExtension
+import AlgebraicGeometry.Comparison.Betti.AugmentationExtension
+import AlgebraicGeometry.Comparison.Betti.Analytic.De
 
 /-! # Augmentation Int -/
 

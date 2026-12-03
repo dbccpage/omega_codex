@@ -1,8 +1,8 @@
-import probability.sle.loewner.SlitConstantDriverTail
-import probability.sle.loewner.SlitBoundaryTip
-import probability.sle.loewner.RawConstantTailTrace
-import probability.sle.geometry.ConcatenatedSlitGeometry
-import probability.sle.loewner.SmoothRawGeometry
+import Probability.SLE.Loewner.SlitConstantDriverTail
+import Probability.SLE.Loewner.SlitBoundaryTip
+import Probability.SLE.Loewner.RawConstantTailTrace
+import Probability.SLE.Geometry.ConcatenatedSlitGeometry
+import Probability.SLE.Loewner.SmoothRawGeometry
 
 namespace OAI
 

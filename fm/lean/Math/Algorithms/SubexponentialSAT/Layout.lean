@@ -1,17 +1,17 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.Types
-import algorithms.subexponential_sat.Factor
-import algorithms.subexponential_sat.SlotAssignment
-import algorithms.subexponential_sat.BlockPacking
-import algorithms.subexponential_sat.RowInterpolation
-import algorithms.subexponential_sat.Annihilation
-import algorithms.subexponential_sat.LayoutSpec
-import algorithms.subexponential_sat.DirectSums
-import algorithms.subexponential_sat.TypeDistribution
-import algorithms.subexponential_sat.SpectralRank
-import algorithms.subexponential_sat.LayoutParameters
-import algorithms.subexponential_sat.BinomialInterpolation
-import algorithms.subexponential_sat.LocalExpectation
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Types
+import Algorithms.SubexponentialSAT.Factor
+import Algorithms.SubexponentialSAT.SlotAssignment
+import Algorithms.SubexponentialSAT.BlockPacking
+import Algorithms.SubexponentialSAT.RowInterpolation
+import Algorithms.SubexponentialSAT.Annihilation
+import Algorithms.SubexponentialSAT.LayoutSpec
+import Algorithms.SubexponentialSAT.DirectSums
+import Algorithms.SubexponentialSAT.TypeDistribution
+import Algorithms.SubexponentialSAT.SpectralRank
+import Algorithms.SubexponentialSAT.LayoutParameters
+import Algorithms.SubexponentialSAT.BinomialInterpolation
+import Algorithms.SubexponentialSAT.LocalExpectation
 
 namespace OAI.Algorithms
 

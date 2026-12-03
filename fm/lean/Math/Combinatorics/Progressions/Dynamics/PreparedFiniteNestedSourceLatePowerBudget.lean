@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.EmptyLayerPrescribedScale
-import combinatorics.progressions.estimates.PreparedFiniteScheduleWitnessScalarPower
-import combinatorics.progressions.polynomial.PreparedFiniteNestedForwardAllDegreePaddedSource
+import Combinatorics.Progressions.Estimates.EmptyLayerPrescribedScale
+import Combinatorics.Progressions.Estimates.PreparedFiniteScheduleWitnessScalarPower
+import Combinatorics.Progressions.Polynomial.PreparedFiniteNestedForwardAllDegreePaddedSource
 
 namespace OAI
 

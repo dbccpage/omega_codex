@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.BoundedIteration
-import computability.near_square_root.PrecisionPlacedSlot
+import Computability.MultitapeWeakETH.BoundedIteration
+import Computability.NearSquareRoot.PrecisionPlacedSlot
 
 /-! # Depth-first tape traversal of the placed child packets in a local witness -/
 

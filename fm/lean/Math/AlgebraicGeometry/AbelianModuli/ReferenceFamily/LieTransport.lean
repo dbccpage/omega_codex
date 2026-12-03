@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.LieRanks
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.Transport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LieRanks
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.Transport
 
 /-! # Lie Transport -/
 

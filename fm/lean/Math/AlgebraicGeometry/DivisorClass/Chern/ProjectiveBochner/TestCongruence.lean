@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective_bochner.Functional
-import algebraic_geometry.divisor_class.chern.SchwartzCutoffIdentity
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveBochner.Functional
+import AlgebraicGeometry.DivisorClass.Chern.SchwartzCutoffIdentity
 
 /-! # Test Congruence -/
 

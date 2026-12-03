@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.SymmetrizedMgf
+import Probability.Ballisticity.Estimates.SymmetrizedMgf
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.IntegralSmallDescent
-import algebraic_geometry.hodge_conjecture.degree_two.RationalDualComplex
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntegralSmallDescent
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RationalDualComplex
 
 /-! # Binary Small Cochains -/
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.SliceMass
+import MeasureTheory.Falconer.Slicing.SliceMass
 import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
 
 namespace OAI

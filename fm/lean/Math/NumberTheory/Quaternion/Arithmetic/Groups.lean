@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.ApproximationTopology
+import NumberTheory.Quaternion.Arithmetic.ApproximationTopology
 
 /-! # Groups -/
 

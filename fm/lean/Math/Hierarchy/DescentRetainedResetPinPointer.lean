@@ -1,6 +1,6 @@
-import hierarchy.DescentClosedResetFreshWires
-import hierarchy.DescentNamedPublicBlock
-import hierarchy.DescentOperandResetPublic
+import Hierarchy.DescentClosedResetFreshWires
+import Hierarchy.DescentNamedPublicBlock
+import Hierarchy.DescentOperandResetPublic
 
 namespace OAI
 /-! # Original exterior argument slots through the two cuts and the ordered reset -/

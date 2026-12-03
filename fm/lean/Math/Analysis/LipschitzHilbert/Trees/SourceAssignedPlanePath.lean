@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceAssignedMarkedBound
-import analysis.lipschitz_hilbert.trees.SourceAssignedMarkedPath
+import Analysis.LipschitzHilbert.Trees.SourceAssignedMarkedBound
+import Analysis.LipschitzHilbert.Trees.SourceAssignedMarkedPath
 
 namespace OAI
 

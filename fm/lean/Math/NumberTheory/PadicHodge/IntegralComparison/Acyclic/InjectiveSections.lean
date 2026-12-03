@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.acyclic.MapQuasiIso
-import number_theory.padic_hodge.integral_comparison.InjectiveSectionCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.MapQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.InjectiveSectionCohomology
 
 /-! # Injective Sections -/
 

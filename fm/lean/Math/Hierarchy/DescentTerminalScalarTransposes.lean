@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalBinSliceCheap
-import hierarchy.DescentTerminalRowBooks
+import Hierarchy.DescentTerminalBinSliceCheap
+import Hierarchy.DescentTerminalRowBooks
 
 namespace OAI
 /-! # Unique physical witnesses for both fixed terminal word transposes -/

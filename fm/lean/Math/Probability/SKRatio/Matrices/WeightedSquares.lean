@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.matrices.PlantedSquares
+import Probability.SKRatio.Matrices.PlantedSquares
 
 namespace OAI
 

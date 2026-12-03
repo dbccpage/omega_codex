@@ -1,4 +1,4 @@
-import combinatorics.crossing.Interpolation
+import Combinatorics.Crossing.Interpolation
 import Mathlib.LinearAlgebra.Finsupp.Defs
 import Mathlib.Tactic.Ring
 

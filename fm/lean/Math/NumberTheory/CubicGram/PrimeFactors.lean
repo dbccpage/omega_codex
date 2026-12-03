@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.cubic_gram.EuclideanDomain
+import NumberTheory.CubicGram.EuclideanDomain
 
 namespace OAI
 

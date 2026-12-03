@@ -1,4 +1,4 @@
-import analysis.laughlin.finite_flux.Data23
+import Analysis.Laughlin.FiniteFlux.Data23
 
 namespace OAI
 

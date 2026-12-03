@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.EntryProgram
-import computability.multitape_weak_eth.DispatchProgram
-import computability.near_square_root.InterchangeROMAffineMask
+import Computability.MultitapeWeakETH.EntryProgram
+import Computability.MultitapeWeakETH.DispatchProgram
+import Computability.NearSquareRoot.InterchangeROMAffineMask
 
 /-! # Latest-write lookup over the initialized descriptor memory -/
 

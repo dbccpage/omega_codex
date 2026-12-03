@@ -1,6 +1,6 @@
-import geometry.nikodym.CovariantOscillator
-import geometry.nikodym.MetricGeodesic
-import geometry.nikodym.jacobi.Variation
+import Geometry.Nikodym.CovariantOscillator
+import Geometry.Nikodym.MetricGeodesic
+import Geometry.Nikodym.Jacobi.Variation
 
 noncomputable section
 namespace OAI.Geometry.Nikodym

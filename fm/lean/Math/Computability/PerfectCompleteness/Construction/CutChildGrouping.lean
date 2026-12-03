@@ -1,5 +1,5 @@
-import computability.perfect_completeness.repetition.CleanTreeFactors
-import computability.perfect_completeness.sampling.UniformChildSum
+import Computability.PerfectCompleteness.Repetition.CleanTreeFactors
+import Computability.PerfectCompleteness.Sampling.UniformChildSum
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularMassSmallness
+import Geometry.RCD.Coordinates.RegularMassSmallness
 
 namespace OAI
 

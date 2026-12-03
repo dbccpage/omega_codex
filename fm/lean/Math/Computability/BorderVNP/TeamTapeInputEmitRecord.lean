@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamTapeInputEmitWord
+import Computability.BorderVNP.TeamTapeInputEmitWord
 import Mathlib.Tactic.FinCases
 
 /-! # Building the two physical slots for a time-zero team input word -/

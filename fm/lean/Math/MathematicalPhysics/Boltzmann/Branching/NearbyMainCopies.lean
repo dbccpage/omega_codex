@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.MainCoreScaleWindow
+import MathematicalPhysics.Boltzmann.Branching.MainCoreScaleWindow
 
 namespace OAI
 

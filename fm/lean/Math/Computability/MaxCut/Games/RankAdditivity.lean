@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.Deletion
-import computability.max_cut.games.MatrixFourier
+import Computability.MaxCut.Games.Deletion
+import Computability.MaxCut.Games.MatrixFourier
 
 namespace OAI
 

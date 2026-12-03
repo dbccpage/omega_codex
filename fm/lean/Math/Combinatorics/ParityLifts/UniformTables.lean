@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.UniformDFS
+import Combinatorics.ParityLifts.UniformDFS
 
 namespace OAI
 

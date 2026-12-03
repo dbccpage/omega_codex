@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.FinitePairCells
+import NumberTheory.Ostmann.Construction.FinitePairCells
 
 namespace OAI
 

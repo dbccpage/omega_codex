@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.CountableLevels
-import arithmetic_geometry.descent.cm_variety.CanonicalDualComparisons
-import arithmetic_geometry.descent.cm_variety.CountablePolarizationMaps
+import AlgebraicGeometry.PELModuli.CMPoints.CountableLevels
+import ArithmeticGeometry.Descent.CMVariety.CanonicalDualComparisons
+import ArithmeticGeometry.Descent.CMVariety.CountablePolarizationMaps
 
 /-! # Enhancement Transport Codes -/
 

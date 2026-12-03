@@ -1,6 +1,6 @@
-import geometry.rcd.transport.CompactFactorMidpoint
-import geometry.rcd.heat.KernelHeatLogarithmicEquation
-import geometry.rcd.heat.HeatLogarithmicSlopeBound
+import Geometry.RCD.Transport.CompactFactorMidpoint
+import Geometry.RCD.Heat.KernelHeatLogarithmicEquation
+import Geometry.RCD.Heat.HeatLogarithmicSlopeBound
 
 namespace OAI
 

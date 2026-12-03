@@ -1,5 +1,5 @@
-import computability.integer_multiplication.net.First
-import computability.integer_multiplication.net.Stamp
+import Computability.IntegerMultiplication.Net.First
+import Computability.IntegerMultiplication.Net.Stamp
 
 namespace OAI
 namespace Computability

@@ -1,9 +1,9 @@
-import analysis.irrational_rotation.model.ParameterSmoothing
-import analysis.irrational_rotation.rotation.CircleSmoothing
-import analysis.irrational_rotation.analysis.ContinuityCoboundary
-import analysis.irrational_rotation.sampling.CirclePhaseSummability
+import Analysis.IrrationalRotation.Model.ParameterSmoothing
+import Analysis.IrrationalRotation.Rotation.CircleSmoothing
+import Analysis.IrrationalRotation.Analysis.ContinuityCoboundary
+import Analysis.IrrationalRotation.Sampling.CirclePhaseSummability
 import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
-import analysis.irrational_rotation.analysis.BackgroundCost
+import Analysis.IrrationalRotation.Analysis.BackgroundCost
 
 namespace OAI
 

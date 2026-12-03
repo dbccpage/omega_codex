@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.OriginalPriorOneSidedBound
-import number_theory.ostmann.construction.HarmonicWordPriors
+import NumberTheory.Ostmann.Construction.OriginalPriorOneSidedBound
+import NumberTheory.Ostmann.Construction.HarmonicWordPriors
 
 namespace OAI
 

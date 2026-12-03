@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.IntegrableIntegralAeTendsto
-import analysis.coulomb_radii.field_analysis.DeterminantWave
+import Analysis.CoulombRadii.FieldAnalysis.IntegrableIntegralAeTendsto
+import Analysis.CoulombRadii.FieldAnalysis.DeterminantWave
 
 namespace OAI
 

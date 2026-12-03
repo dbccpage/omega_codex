@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.EllipticC1Test
-import geometry.perimeter.regularity.EllipticCaccioppoliAlgebra
+import Geometry.Perimeter.Regularity.EllipticC1Test
+import Geometry.Perimeter.Regularity.EllipticCaccioppoliAlgebra
 
 namespace OAI
 

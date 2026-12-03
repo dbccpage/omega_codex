@@ -1,4 +1,4 @@
-import number_theory.ostmann.Result
+import NumberTheory.Ostmann.Result
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.MostowskiCollapse
+import Computability.DegreeRigidity.SetModels.MostowskiCollapse
 import Mathlib.SetTheory.ZFC.Ordinal
 
 namespace OAI

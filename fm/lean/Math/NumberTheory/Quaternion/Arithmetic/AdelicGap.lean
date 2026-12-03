@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.AdelicInvariantGap
-import number_theory.quaternion.arithmetic.SplitCriterion
+import NumberTheory.Quaternion.Arithmetic.AdelicInvariantGap
+import NumberTheory.Quaternion.Arithmetic.SplitCriterion
 
 /-! # Adelic Gap -/
 

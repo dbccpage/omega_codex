@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.local.NormalizedFrames
-import representation_theory.theta.geometric.KernelTransportNaturality
+import RepresentationTheory.Theta.Geometric.Local.NormalizedFrames
+import RepresentationTheory.Theta.Geometric.KernelTransportNaturality
 
 /-! # Kernel Axis Normalization -/
 

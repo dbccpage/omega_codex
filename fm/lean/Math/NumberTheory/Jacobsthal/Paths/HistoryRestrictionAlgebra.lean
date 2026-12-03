@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.PairTraceBridge
+import NumberTheory.Jacobsthal.Estimates.PairTraceBridge
 
 namespace OAI
 

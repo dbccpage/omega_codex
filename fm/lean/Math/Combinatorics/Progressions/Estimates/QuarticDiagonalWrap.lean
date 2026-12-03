@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.DiagonalWrapComparison
-import combinatorics.progressions.lattices.QuarticIntegerTranslation
+import Combinatorics.Progressions.Estimates.DiagonalWrapComparison
+import Combinatorics.Progressions.Lattices.QuarticIntegerTranslation
 
 namespace OAI
 

@@ -1,11 +1,11 @@
-import geometry.surface_immersion.geometry.PreparedBoundaryStartingFamily
-import geometry.surface_immersion.primitive.CircularFamilyGeometry
-import geometry.surface_immersion.geometry.ScaledInitialMap
-import geometry.surface_immersion.atlas.PhaseSphericalGeometry
-import geometry.surface_immersion.primitive.PhasePreparedCrossings
-import geometry.surface_immersion.geometry.FiniteBoundaryGeometry
-import geometry.surface_immersion.geometry.PositiveTensorMetric
-import geometry.surface_immersion.atlas.MetricGoodPhaseData
+import Geometry.SurfaceImmersion.Geometry.PreparedBoundaryStartingFamily
+import Geometry.SurfaceImmersion.Primitive.CircularFamilyGeometry
+import Geometry.SurfaceImmersion.Geometry.ScaledInitialMap
+import Geometry.SurfaceImmersion.Atlas.PhaseSphericalGeometry
+import Geometry.SurfaceImmersion.Primitive.PhasePreparedCrossings
+import Geometry.SurfaceImmersion.Geometry.FiniteBoundaryGeometry
+import Geometry.SurfaceImmersion.Geometry.PositiveTensorMetric
+import Geometry.SurfaceImmersion.Atlas.MetricGoodPhaseData
 
 namespace OAI
 

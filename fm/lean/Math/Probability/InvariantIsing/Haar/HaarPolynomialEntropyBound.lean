@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.HaarHeatFisherBound
+import Probability.InvariantIsing.Haar.HaarHeatFisherBound
 
 namespace OAI
 

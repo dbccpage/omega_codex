@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredResetCharges
-import hierarchy.DescentResetSelectedActorInvoice
+import Hierarchy.DescentRegisteredResetCharges
+import Hierarchy.DescentResetSelectedActorInvoice
 
 namespace OAI
 /-! The registered reset opcode pays the actor selected from its own preceding date. -/

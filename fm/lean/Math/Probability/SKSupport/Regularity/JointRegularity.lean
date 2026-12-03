@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_support.regularity.Regularity
-import probability.sk_support.control.FiniteContinuity
-import probability.sk_support.regularity.FamilyDifferentiation
+import Probability.SKSupport.Regularity.Regularity
+import Probability.SKSupport.Control.FiniteContinuity
+import Probability.SKSupport.Regularity.FamilyDifferentiation
 
 namespace OAI
 

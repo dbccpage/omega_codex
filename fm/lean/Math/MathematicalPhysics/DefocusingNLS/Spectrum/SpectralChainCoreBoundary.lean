@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralChainClosedBoundary
-import mathematical_physics.defocusing_nls.spectrum.SpectralForcedEdgeBoundary
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralChainClosedBoundary
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralForcedEdgeBoundary
 
 namespace OAI
 

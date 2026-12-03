@@ -1,4 +1,4 @@
-import hierarchy.DescentOrderedWords
+import Hierarchy.DescentOrderedWords
 
 namespace OAI
 /-! # Sparse-key evaluator of each literal binary contact node -/

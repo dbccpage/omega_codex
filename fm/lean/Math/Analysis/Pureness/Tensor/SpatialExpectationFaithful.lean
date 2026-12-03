@@ -1,6 +1,6 @@
-import analysis.pureness.tensor.SpatialGroupMatrixSlices
-import analysis.pureness.tensor.SpatialSliceCompression
-import analysis.pureness.tensor.SpatialHilbertBasisDensity
+import Analysis.Pureness.Tensor.SpatialGroupMatrixSlices
+import Analysis.Pureness.Tensor.SpatialSliceCompression
+import Analysis.Pureness.Tensor.SpatialHilbertBasisDensity
 
 namespace OAI
 noncomputable section

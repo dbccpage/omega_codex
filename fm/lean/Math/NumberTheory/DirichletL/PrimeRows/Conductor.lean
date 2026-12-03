@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.Euler
-import number_theory.dirichlet_l.ConductorBounds
+import NumberTheory.DirichletL.PrimeRows.Euler
+import NumberTheory.DirichletL.ConductorBounds
 
 namespace OAI
 

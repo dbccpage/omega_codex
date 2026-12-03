@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.Curvature
-import algebraic_geometry.divisor_class.chern.ScalarOpenConnection
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.Curvature
+import AlgebraicGeometry.DivisorClass.Chern.ScalarOpenConnection
 
 /-! # Change -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.FacePoint
-import combinatorics.k_median_recovery.recovery.Pack4
-import combinatorics.k_median_recovery.recovery.FaceSelection
+import Combinatorics.KMedianRecovery.Recovery.FacePoint
+import Combinatorics.KMedianRecovery.Recovery.Pack4
+import Combinatorics.KMedianRecovery.Recovery.FaceSelection
 
 namespace OAI
 

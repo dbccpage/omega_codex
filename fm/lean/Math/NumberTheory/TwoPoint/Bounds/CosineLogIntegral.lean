@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.OscillatoryThetaError
+import NumberTheory.TwoPoint.Bounds.OscillatoryThetaError
 
 namespace OAI
 

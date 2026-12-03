@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.Mem
+import RepresentationTheory.Hecke.RadialDilation.Mem
 
 /-! # Haar -/
 

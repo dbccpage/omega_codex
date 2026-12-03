@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.InwardMaskSelection
-import analysis.circle_domains.topology.BoundedJordanExtension
-import analysis.circle_domains.topology.BoundaryCollarLift
+import Analysis.CircleDomains.Rigidity.InwardMaskSelection
+import Analysis.CircleDomains.Topology.BoundedJordanExtension
+import Analysis.CircleDomains.Topology.BoundaryCollarLift
 
 namespace OAI
 

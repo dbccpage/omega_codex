@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AllocatedExternalCandidateForecastComparisonSource
+import Combinatorics.Progressions.Sampling.AllocatedExternalCandidateForecastComparisonSource
 
 namespace OAI
 

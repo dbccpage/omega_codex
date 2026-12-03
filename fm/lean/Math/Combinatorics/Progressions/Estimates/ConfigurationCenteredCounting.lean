@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.CharacterCenteredCounting
-import combinatorics.progressions.fourier.ConfigurationCharacters
+import Combinatorics.Progressions.Fourier.CharacterCenteredCounting
+import Combinatorics.Progressions.Fourier.ConfigurationCharacters
 
 namespace OAI
 

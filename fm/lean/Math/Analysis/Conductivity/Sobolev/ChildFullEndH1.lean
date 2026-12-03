@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.branching.ParentFullEndEnergy
-import analysis.conductivity.branching.ChildEndPartition
+import Analysis.Conductivity.Branching.ParentFullEndEnergy
+import Analysis.Conductivity.Branching.ChildEndPartition
 
 namespace OAI
 

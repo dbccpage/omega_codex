@@ -1,5 +1,5 @@
-import measure_theory.dyadic_avoidance.StableRoutingBridge
-import measure_theory.dyadic_avoidance.FiniteTableModel
+import MeasureTheory.DyadicAvoidance.StableRoutingBridge
+import MeasureTheory.DyadicAvoidance.FiniteTableModel
 
 namespace OAI
 

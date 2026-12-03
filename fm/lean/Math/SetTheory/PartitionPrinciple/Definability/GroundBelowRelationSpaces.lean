@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundProductSizeWitnesses
+import SetTheory.PartitionPrinciple.Forcing.GroundProductSizeWitnesses
 
 namespace OAI
 

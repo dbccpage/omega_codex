@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.heat_flow.FlatHeat
+import Geometry.TamingCompatibility.HeatFlow.FlatHeat
 
 namespace OAI
 

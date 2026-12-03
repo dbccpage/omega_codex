@@ -1,6 +1,6 @@
-import hierarchy.DescentObservedContactMask
-import hierarchy.DescentCalendarContactField
-import hierarchy.DescentCalendarSenderProbes
+import Hierarchy.DescentObservedContactMask
+import Hierarchy.DescentCalendarContactField
+import Hierarchy.DescentCalendarSenderProbes
 
 namespace OAI
 /-! # Actual contact fields and ranks on the common receiver calendar -/

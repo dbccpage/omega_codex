@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.LevelAnchorRelease
-import combinatorics.uniform_k_server.HeavyLabelParks
+import Combinatorics.UniformKServer.LevelAnchorRelease
+import Combinatorics.UniformKServer.HeavyLabelParks
 
 namespace OAI
 

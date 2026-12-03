@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.MaskedDisorder
+import Probability.ParisiFinite.MaskedDisorder
 
 namespace OAI
 

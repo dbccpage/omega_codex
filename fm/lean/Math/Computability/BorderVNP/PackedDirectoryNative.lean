@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedDirectoryRoom
-import computability.border_vnp.PackedDirectoryBudget
-import computability.border_vnp.RoutingISATableEvents
+import Computability.BorderVNP.PackedDirectoryRoom
+import Computability.BorderVNP.PackedDirectoryBudget
+import Computability.BorderVNP.RoutingISATableEvents
 
 /-! # Native execution and uniqueness of the populated delivery table -/
 

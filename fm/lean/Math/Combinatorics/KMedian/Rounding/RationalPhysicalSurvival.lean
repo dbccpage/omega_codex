@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.rounding.RationalPhysicalGraphInstance
-import combinatorics.k_median.rounding.RationalPhysicalReplay
-import combinatorics.k_median.rounding.RationalProposalSurvival
+import Combinatorics.KMedian.Rounding.RationalPhysicalGraphInstance
+import Combinatorics.KMedian.Rounding.RationalPhysicalReplay
+import Combinatorics.KMedian.Rounding.RationalProposalSurvival
 
 namespace OAI
 

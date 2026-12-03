@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.Diagonal
+import Analysis.Fourier.Restriction.Diagonal
 
 open _root_.MeasureTheory Set
 open scoped ENNReal

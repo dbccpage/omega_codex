@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.ExactProfileTransport
-import group_theory.polycyclic_recognition.analysis.LinearProfilesOnBall
+import GroupTheory.PolycyclicRecognition.Analysis.ExactProfileTransport
+import GroupTheory.PolycyclicRecognition.Analysis.LinearProfilesOnBall
 
 namespace OAI
 

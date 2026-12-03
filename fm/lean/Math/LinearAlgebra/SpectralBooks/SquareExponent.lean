@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.FormalRecursion
-import linear_algebra.spectral_books.AbsoluteTensorRank
-import linear_algebra.spectral_books.MatrixPower
+import LinearAlgebra.SpectralBooks.FormalRecursion
+import LinearAlgebra.SpectralBooks.AbsoluteTensorRank
+import LinearAlgebra.SpectralBooks.MatrixPower
 
 /-! # Tensor powers and the square arithmetic exponent -/
 

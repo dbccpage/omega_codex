@@ -1,6 +1,6 @@
-import hierarchy.TraceNodeLocationAdmission
-import hierarchy.TraceNativeAdmittedWork
-import three_flat.diagonal.PhysicalNodeWordFits
+import Hierarchy.TraceNodeLocationAdmission
+import Hierarchy.TraceNativeAdmittedWork
+import ThreeFlat.Diagonal.PhysicalNodeWordFits
 
 namespace OAI
 /-! # Both tariff columns of the compact S43/S44 publisher fit their native words -/

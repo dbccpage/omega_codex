@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.FiniteGroupMultimodularity
+import Analysis.BoundedHochschild.FiniteGroupMultimodularity
 
 namespace OAI
 

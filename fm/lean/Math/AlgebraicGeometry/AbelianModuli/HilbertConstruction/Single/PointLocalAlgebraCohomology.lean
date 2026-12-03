@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.CochainBicomplex
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.FlatClosedPointCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.ResidueScalarIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.CochainBicomplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.FlatClosedPointCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.ResidueScalarIso
 
 /-! # Point Local Algebra Cohomology -/
 

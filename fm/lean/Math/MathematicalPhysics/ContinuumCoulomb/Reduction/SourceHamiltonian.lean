@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.many_body.Spin
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.Spin
 import Mathlib.Basic.Complex.BigOperators
 import Mathlib.Data.EReal.Basic
 import Mathlib.Data.Fintype.Pi

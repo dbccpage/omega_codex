@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Code
+import Optimization.LinearProgramming.RAM.Code
 
 namespace OAI
 namespace Optimization

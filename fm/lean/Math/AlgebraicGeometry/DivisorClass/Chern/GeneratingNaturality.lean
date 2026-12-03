@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.regular.FrameNaturality
-import algebraic_geometry.divisor_class.chern.GeneratingPointTransitions
+import AlgebraicGeometry.DivisorClass.Chern.Regular.FrameNaturality
+import AlgebraicGeometry.DivisorClass.Chern.GeneratingPointTransitions
 
 /-! # Generating Naturality -/
 

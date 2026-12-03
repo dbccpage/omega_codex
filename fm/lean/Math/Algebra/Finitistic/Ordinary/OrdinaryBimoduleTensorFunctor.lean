@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryBimoduleCoefficients
-import algebra.finitistic.ordinary.OrdinaryTwoSidedTensor
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleCoefficients
+import Algebra.Finitistic.Ordinary.OrdinaryTwoSidedTensor
 import Mathlib.Algebra.Homology.Additive
 
 namespace OAI

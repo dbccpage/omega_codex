@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.coppersmith_winograd.CWZeroGeometry
-import linear_algebra.matrix_multiplication.field_history.Tensors
-import linear_algebra.matrix_multiplication.field_construction.InitialLeafRates
-import linear_algebra.matrix_multiplication.field_construction.Terminal
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.CWZeroGeometry
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Tensors
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.InitialLeafRates
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.Terminal
 
 namespace OAI
 

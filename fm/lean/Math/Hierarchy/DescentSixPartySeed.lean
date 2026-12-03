@@ -1,5 +1,5 @@
-import computability.vpvnp.WireCATZero
-import computability.vpvnp.MotifBase
+import Computability.VPVNP.WireCATZero
+import Computability.VPVNP.MotifBase
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases
 

@@ -1,4 +1,4 @@
-import geometry.lattice_covering.Chains
+import Geometry.LatticeCovering.Chains
 
 namespace OAI
 

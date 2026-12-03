@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.ClosedAmpleRestriction
-import number_theory.pi_exponent.ampleness.ProjectiveO1Ample
-import number_theory.pi_exponent.geometry.WeightedProjectiveEmbedding
+import NumberTheory.PiExponent.Ampleness.ClosedAmpleRestriction
+import NumberTheory.PiExponent.Ampleness.ProjectiveO1Ample
+import NumberTheory.PiExponent.Geometry.WeightedProjectiveEmbedding
 
 namespace OAI
 

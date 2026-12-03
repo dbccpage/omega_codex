@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.geometry.LineBundleGluingSections
-import number_theory.pi_exponent.geometry.ProjectiveCoordinates
-import number_theory.pi_exponent.geometry.ProjectiveRatioCocycle
+import NumberTheory.PiExponent.Geometry.LineBundleGluingSections
+import NumberTheory.PiExponent.Geometry.ProjectiveCoordinates
+import NumberTheory.PiExponent.Geometry.ProjectiveRatioCocycle
 
 namespace OAI
 

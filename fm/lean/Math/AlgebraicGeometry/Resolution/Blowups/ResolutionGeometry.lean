@@ -1,5 +1,5 @@
-import algebraic_geometry.foundations.scheme.IntegralProjective
-import algebraic_geometry.foundations.scheme.ClosedProjective
+import AlgebraicGeometry.Foundations.Scheme.IntegralProjective
+import AlgebraicGeometry.Foundations.Scheme.ClosedProjective
 import Mathlib.AlgebraicGeometry.Birational.Birational
 
 /-! # Resolution Geometry -/

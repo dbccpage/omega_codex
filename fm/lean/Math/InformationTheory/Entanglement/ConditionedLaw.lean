@@ -1,5 +1,5 @@
-import information_theory.entanglement.FactorizedLawGap
-import information_theory.entanglement.DefaultNull
+import InformationTheory.Entanglement.FactorizedLawGap
+import InformationTheory.Entanglement.DefaultNull
 
 namespace OAI
 

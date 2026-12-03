@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.operators.BicommutantDensity
+import Analysis.IrrationalRotation.Operators.BicommutantDensity
 
 namespace OAI
 

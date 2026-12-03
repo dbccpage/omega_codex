@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.SmoothGeometricCurves
-import analysis.pde.dirichlet.rough.boundary.HigherParameterJets
+import Analysis.PDE.Dirichlet.Rough.SmoothGeometricCurves
+import Analysis.PDE.Dirichlet.Rough.Boundary.HigherParameterJets
 
 noncomputable section
 open Set Filter Metric Module

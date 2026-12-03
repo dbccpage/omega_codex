@@ -1,4 +1,4 @@
-import probability.posterior_replicas.regression.PiLast
+import Probability.PosteriorReplicas.Regression.PiLast
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.estimates.WeakVaryingParameter
-import probability.ballisticity.estimates.WeightedTestPerturbation
-import probability.ballisticity.geometry.FinitePastCoordinates
+import Probability.Ballisticity.Estimates.WeakVaryingParameter
+import Probability.Ballisticity.Estimates.WeightedTestPerturbation
+import Probability.Ballisticity.Geometry.FinitePastCoordinates
 
 namespace OAI
 

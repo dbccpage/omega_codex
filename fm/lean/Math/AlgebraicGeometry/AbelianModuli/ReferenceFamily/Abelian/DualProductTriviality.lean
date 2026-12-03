@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.abelian.DualObstructionCriterion
-import algebraic_geometry.abelian_moduli.reference_family.product.IsoReidentifiedFiber
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.DualObstructionCriterion
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Product.IsoReidentifiedFiber
 
 /-! # Dual Product Triviality -/
 

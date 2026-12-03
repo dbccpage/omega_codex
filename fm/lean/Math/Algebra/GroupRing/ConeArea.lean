@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.FramedLoopIdentities
-import algebra.group_ring.ConeSigned
+import Algebra.GroupRing.FramedLoopIdentities
+import Algebra.GroupRing.ConeSigned
 
 namespace OAI
 

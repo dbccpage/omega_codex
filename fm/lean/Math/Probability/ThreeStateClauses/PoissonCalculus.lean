@@ -1,6 +1,6 @@
 import Mathlib
-import probability.three_state_clauses.PositiveFixed
-import probability.three_state_clauses.PoissonLaw
+import Probability.ThreeStateClauses.PositiveFixed
+import Probability.ThreeStateClauses.PoissonLaw
 
 namespace OAI
 

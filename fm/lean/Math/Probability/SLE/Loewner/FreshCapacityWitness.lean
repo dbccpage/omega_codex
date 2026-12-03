@@ -1,4 +1,4 @@
-import probability.sle.geometry.CanonicalRestartWitness
+import Probability.SLE.Geometry.CanonicalRestartWitness
 
 namespace OAI
 

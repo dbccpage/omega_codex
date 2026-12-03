@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.NormalizedGeneration
-import group_theory.polycyclic_recognition.algebra.GeneratorOrbit
+import GroupTheory.PolycyclicRecognition.Algebra.NormalizedGeneration
+import GroupTheory.PolycyclicRecognition.Algebra.GeneratorOrbit
 
 namespace OAI
 

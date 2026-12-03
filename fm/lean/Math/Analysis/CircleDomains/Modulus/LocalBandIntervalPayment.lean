@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.LocalBandPathPayment
-import analysis.circle_domains.probability.TagPaymentMeasure
-import analysis.circle_domains.topology.IntervalPath
+import Analysis.CircleDomains.Modulus.LocalBandPathPayment
+import Analysis.CircleDomains.Probability.TagPaymentMeasure
+import Analysis.CircleDomains.Topology.IntervalPath
 
 namespace OAI
 

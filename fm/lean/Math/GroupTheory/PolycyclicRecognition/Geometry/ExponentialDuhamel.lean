@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.AlgebraExponential
+import GroupTheory.PolycyclicRecognition.Geometry.AlgebraExponential
 import Mathlib.Analysis.SpecialFunctions.Exponential
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus

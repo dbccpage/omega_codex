@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ModularPositiveReal
-import analysis.kadison_kastler.StandardTypeIIIVector
-import analysis.kadison_kastler.CommonRightProjection
+import Analysis.KadisonKastler.ModularPositiveReal
+import Analysis.KadisonKastler.StandardTypeIIIVector
+import Analysis.KadisonKastler.CommonRightProjection
 
 namespace OAI
 

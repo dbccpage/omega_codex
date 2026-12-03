@@ -1,4 +1,4 @@
-import category_theory.thomason.simplicial.RealizationTopology
+import CategoryTheory.Thomason.Simplicial.RealizationTopology
 
 namespace OAI
 

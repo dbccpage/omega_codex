@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarNativeRegisteredGeometry
+import Computability.BorderVNP.DiagonalCalendarNativeRegisteredGeometry
 
 /-! # The planner geometry application at an issued native site -/
 

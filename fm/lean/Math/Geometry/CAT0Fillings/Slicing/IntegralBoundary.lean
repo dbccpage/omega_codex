@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.slicing.Superlevels
+import Geometry.CAT0Fillings.Slicing.Superlevels
 
 namespace OAI
 

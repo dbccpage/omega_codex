@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalFundedNativePlacementCast
-import computability.border_vnp.DiagonalFundedReportWordPlacement
-import computability.border_vnp.DiagonalFundedCableRows
+import Computability.BorderVNP.DiagonalFundedNativePlacementCast
+import Computability.BorderVNP.DiagonalFundedReportWordPlacement
+import Computability.BorderVNP.DiagonalFundedCableRows
 
 /-! # The original funded return at the two observed cable placements -/
 

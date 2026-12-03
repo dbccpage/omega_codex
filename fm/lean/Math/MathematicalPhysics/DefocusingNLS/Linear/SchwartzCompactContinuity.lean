@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzSamplingSum
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzSamplingSum
 import Mathlib.Topology.UniformSpace.HeineCantor
 
 namespace OAI

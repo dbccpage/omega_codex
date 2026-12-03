@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.residue.EquivalenceLift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Residue.EquivalenceLift
 
 /-! # Matrix -/
 

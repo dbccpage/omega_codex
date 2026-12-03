@@ -1,4 +1,4 @@
-import algebra.formula_hitting.Minors
+import Algebra.FormulaHitting.Minors
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
 namespace OAI

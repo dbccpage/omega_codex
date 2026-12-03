@@ -1,5 +1,5 @@
-import probability.sle.gauge.BatchEntryOrder
-import probability.sle.gauge.BatchAdaptedFailure
+import Probability.SLE.Gauge.BatchEntryOrder
+import Probability.SLE.Gauge.BatchAdaptedFailure
 
 namespace OAI
 

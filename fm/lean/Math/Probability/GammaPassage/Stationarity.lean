@@ -1,6 +1,6 @@
-import probability.gamma_passage.Environment
-import probability.gamma_passage.PathIntegrability
-import probability.first_passage.Translation
+import Probability.GammaPassage.Environment
+import Probability.GammaPassage.PathIntegrability
+import Probability.FirstPassage.Translation
 
 namespace OAI
 

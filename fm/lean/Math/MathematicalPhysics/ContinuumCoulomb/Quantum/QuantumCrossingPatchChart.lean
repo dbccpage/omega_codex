@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingPlacement
-import mathematical_physics.continuum_coulomb.quantum.QuantumPatchPhysical
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingPlacement
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPatchPhysical
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.MonotoneIntegral
+import Analysis.LienardCycles.MonotoneIntegral
 
 namespace OAI
 

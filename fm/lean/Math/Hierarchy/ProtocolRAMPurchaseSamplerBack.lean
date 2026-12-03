@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPurchaseSampler
-import hierarchy.TaggedShorterPathPorts
+import Hierarchy.ProtocolRAMPurchaseSampler
+import Hierarchy.TaggedShorterPathPorts
 
 namespace OAI
 /-! # Static reverse digits for reconstructing purchased sampler paths -/

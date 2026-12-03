@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.LevelSeparation
-import combinatorics.uniform_k_server.FirstEdits
+import Combinatorics.UniformKServer.LevelSeparation
+import Combinatorics.UniformKServer.FirstEdits
 
 namespace OAI
 

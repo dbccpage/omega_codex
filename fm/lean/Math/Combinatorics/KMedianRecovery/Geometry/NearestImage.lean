@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.geometry.NearestInsertEqual
-import combinatorics.k_median_recovery.recovery.ImagePhaseUnion
+import Combinatorics.KMedianRecovery.Geometry.NearestInsertEqual
+import Combinatorics.KMedianRecovery.Recovery.ImagePhaseUnion
 
 namespace OAI
 

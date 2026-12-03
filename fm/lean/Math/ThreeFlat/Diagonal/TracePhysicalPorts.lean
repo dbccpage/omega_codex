@@ -1,7 +1,7 @@
-import three_flat.diagonal.TraceBinaryWitness
-import three_flat.diagonal.TraceCpuBits
-import three_flat.diagonal.TracePhysicalAddress
-import three_flat.diagonal.TraceClockSites
+import ThreeFlat.Diagonal.TraceBinaryWitness
+import ThreeFlat.Diagonal.TraceCpuBits
+import ThreeFlat.Diagonal.TracePhysicalAddress
+import ThreeFlat.Diagonal.TraceClockSites
 
 namespace OAI
 /-! # Physical shared-bit addresses and local CPU/sort input pins -/

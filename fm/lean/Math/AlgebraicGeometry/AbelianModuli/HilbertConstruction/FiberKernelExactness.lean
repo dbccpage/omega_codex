@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.FiberResidueModelExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.residue.KernelBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.FaithfulScalarExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiberResidueModelExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Residue.KernelBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FaithfulScalarExactness
 
 /-! # Fiber Kernel Exactness -/
 

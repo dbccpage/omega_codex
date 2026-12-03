@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorRootImage
-import hierarchy.DescentPackedEpochSeedImage
+import Hierarchy.DescentExteriorRootImage
+import Hierarchy.DescentPackedEpochSeedImage
 
 namespace OAI
 /-! # The true compact count and chronological selector pins in the joint exterior input -/

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.WeightedConditioned
+import Probability.Ballisticity.Estimates.WeightedConditioned
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.PrincipalRieszNearby
-import number_theory.ostmann.zero_density.RieszPositiveRecovery
+import NumberTheory.Ostmann.ZeroDensity.PrincipalRieszNearby
+import NumberTheory.Ostmann.ZeroDensity.RieszPositiveRecovery
 
 namespace OAI
 

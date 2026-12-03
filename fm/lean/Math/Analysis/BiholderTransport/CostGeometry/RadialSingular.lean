@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.CongruenceSpectrum
-import analysis.biholder_transport.linear_algebra.MiddleScaling
+import Analysis.BiholderTransport.LinearAlgebra.CongruenceSpectrum
+import Analysis.BiholderTransport.LinearAlgebra.MiddleScaling
 
 namespace OAI
 

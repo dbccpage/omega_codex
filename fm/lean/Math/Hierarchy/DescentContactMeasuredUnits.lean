@@ -1,8 +1,8 @@
-import hierarchy.DescentContactSenderMass
-import hierarchy.DescentContactDonorReached
-import hierarchy.DescentResetPublicDonorRead
-import hierarchy.DescentResetContactShapePayload
-import hierarchy.DescentFallbackOperandRead
+import Hierarchy.DescentContactSenderMass
+import Hierarchy.DescentContactDonorReached
+import Hierarchy.DescentResetPublicDonorRead
+import Hierarchy.DescentResetContactShapePayload
+import Hierarchy.DescentFallbackOperandRead
 
 namespace OAI
 /-! # The multiplicity on a directed socket is the true granular width of its contact -/

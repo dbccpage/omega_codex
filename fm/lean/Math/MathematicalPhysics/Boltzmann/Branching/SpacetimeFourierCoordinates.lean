@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.collision.VelocityFourierMultiplier
+import MathematicalPhysics.Boltzmann.Collision.VelocityFourierMultiplier
 import Mathlib.Analysis.Fourier.LpSpace
 
 namespace OAI

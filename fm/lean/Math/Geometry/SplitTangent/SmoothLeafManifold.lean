@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.split_tangent.LeafJetAtlas
-import geometry.split_tangent.Basic
-import geometry.split_tangent.SmoothLeafQuotient
+import Geometry.SplitTangent.LeafJetAtlas
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.SmoothLeafQuotient
 
 namespace OAI
 

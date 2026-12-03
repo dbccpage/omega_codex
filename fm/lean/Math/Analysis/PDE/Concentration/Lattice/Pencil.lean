@@ -1,6 +1,6 @@
-import analysis.pde.concentration.lattice.Quaternion
-import analysis.pde.concentration.lattice.Periodicity
-import analysis.pde.green.CellPencil
+import Analysis.PDE.Concentration.Lattice.Quaternion
+import Analysis.PDE.Concentration.Lattice.Periodicity
+import Analysis.PDE.Green.CellPencil
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

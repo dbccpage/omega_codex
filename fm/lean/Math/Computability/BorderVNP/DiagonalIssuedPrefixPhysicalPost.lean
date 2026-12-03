@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalIssuedArgumentWindow
-import computability.border_vnp.DiagonalIssuedSourcePost
-import computability.border_vnp.DiagonalPublishedPostInputs
-import computability.border_vnp.DiagonalDeployedFeasiblePost
+import Computability.BorderVNP.DiagonalIssuedArgumentWindow
+import Computability.BorderVNP.DiagonalIssuedSourcePost
+import Computability.BorderVNP.DiagonalPublishedPostInputs
+import Computability.BorderVNP.DiagonalDeployedFeasiblePost
 
 /-! # Passing the native issued report and published election to the actual post-call bound -/
 

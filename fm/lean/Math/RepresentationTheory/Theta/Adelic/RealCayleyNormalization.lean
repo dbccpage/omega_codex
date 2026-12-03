@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.RealWeakUnitary
-import representation_theory.weil.adelic_splitting.CorrectedNormalizationAnalysis
-import representation_theory.weil.unitary_splitting.RealCanonicalCayley
+import RepresentationTheory.Weil.AdelicSplitting.RealWeakUnitary
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedNormalizationAnalysis
+import RepresentationTheory.Weil.UnitarySplitting.RealCanonicalCayley
 
 /-! # Real Cayley Normalization -/
 

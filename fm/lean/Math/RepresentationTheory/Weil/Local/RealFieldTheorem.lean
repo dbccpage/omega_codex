@@ -1,9 +1,9 @@
-import representation_theory.weil.local.RealBareKernel
-import representation_theory.weil.local.RealFieldAnalytic
-import representation_theory.weil.local.FieldOscillator
-import representation_theory.weil.local.FieldCoordinates
-import representation_theory.weil.local.FieldGeneratorMatrices
-import representation_theory.weil.local.ArchimedeanKernel
+import RepresentationTheory.Weil.Local.RealBareKernel
+import RepresentationTheory.Weil.Local.RealFieldAnalytic
+import RepresentationTheory.Weil.Local.FieldOscillator
+import RepresentationTheory.Weil.Local.FieldCoordinates
+import RepresentationTheory.Weil.Local.FieldGeneratorMatrices
+import RepresentationTheory.Weil.Local.ArchimedeanKernel
 
 /-! # Real Field Theorem -/
 

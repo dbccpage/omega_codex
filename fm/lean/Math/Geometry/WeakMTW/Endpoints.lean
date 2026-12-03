@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_mtw.Convexity
-import geometry.weak_mtw.potentials.IntermediateTheorem
-import geometry.weak_mtw.support.CriticalLocalTheorem
+import Geometry.WeakMTW.Convexity
+import Geometry.WeakMTW.Potentials.IntermediateTheorem
+import Geometry.WeakMTW.Support.CriticalLocalTheorem
 
 namespace OAI
 

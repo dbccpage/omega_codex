@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.abelian.SheafLocalExact
-import algebraic_geometry.divisor_class.chern.holomorphic.ExponentialEpi
+import AlgebraicGeometry.DivisorClass.Chern.Abelian.SheafLocalExact
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ExponentialEpi
 import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 
 /-! # Short Exact -/

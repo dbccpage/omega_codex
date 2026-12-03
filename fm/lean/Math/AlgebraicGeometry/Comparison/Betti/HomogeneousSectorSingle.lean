@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.laurent.SectorNew
-import algebraic_geometry.comparison.betti.HomogeneousLaurent
+import AlgebraicGeometry.Comparison.Betti.Laurent.SectorNew
+import AlgebraicGeometry.Comparison.Betti.HomogeneousLaurent
 
 /-! # Homogeneous Sector Single -/
 

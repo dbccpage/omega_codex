@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialFreeFluxGauge
-import mathematical_physics.defocusing_nls.spectrum.SpectralRegularUniqueness
-import mathematical_physics.defocusing_nls.spectrum.SpectralClosedStateExtension
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeFluxGauge
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRegularUniqueness
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralClosedStateExtension
 
 namespace OAI
 

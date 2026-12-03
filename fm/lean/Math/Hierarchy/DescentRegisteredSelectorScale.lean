@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisteredArgumentScale
-import hierarchy.DescentRegisteredSelectorFee
-import hierarchy.DescentFundedTailDensity
+import Hierarchy.DescentRegisteredArgumentScale
+import Hierarchy.DescentRegisteredSelectorFee
+import Hierarchy.DescentFundedTailDensity
 
 namespace OAI
 /-! # Fixed local factors of the attained chronological original-operand selector -/

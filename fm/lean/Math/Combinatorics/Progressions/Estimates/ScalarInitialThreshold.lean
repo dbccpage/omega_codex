@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.OriginalParameterReferenceBudget
-import combinatorics.progressions.polynomial.ScalarInitialPolynomialBudget
-import combinatorics.progressions.polynomial.ScalarThresholdPolynomial
+import Combinatorics.Progressions.Dynamics.OriginalParameterReferenceBudget
+import Combinatorics.Progressions.Polynomial.ScalarInitialPolynomialBudget
+import Combinatorics.Progressions.Polynomial.ScalarThresholdPolynomial
 
 namespace OAI
 

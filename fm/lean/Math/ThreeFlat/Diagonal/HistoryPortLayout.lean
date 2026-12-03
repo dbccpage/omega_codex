@@ -1,6 +1,6 @@
 import Mathlib.Data.Fin.Tuple.Take
-import three_flat.diagonal.HistoryAssembly
-import three_flat.diagonal.MotifBinaryPacking
+import ThreeFlat.Diagonal.HistoryAssembly
+import ThreeFlat.Diagonal.MotifBinaryPacking
 
 namespace OAI
 /-! # Explicit boundary encoding and child wiring for a history stage

@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshBoundary
-import computability.near_square_root.PhysicalWalshOdd
+import Computability.NearSquareRoot.PhysicalWalshBoundary
+import Computability.NearSquareRoot.PhysicalWalshOdd
 
 /-! # End-to-end ordered selected-Walsh traversal
 

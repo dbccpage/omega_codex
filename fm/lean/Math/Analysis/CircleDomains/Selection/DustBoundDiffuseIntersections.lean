@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.DustPriorContacts
-import analysis.circle_domains.selection.ResidualTagContacts
-import analysis.circle_domains.selection.TagPairAvoidance
+import Analysis.CircleDomains.Selection.DustPriorContacts
+import Analysis.CircleDomains.Selection.ResidualTagContacts
+import Analysis.CircleDomains.Selection.TagPairAvoidance
 
 namespace OAI
 

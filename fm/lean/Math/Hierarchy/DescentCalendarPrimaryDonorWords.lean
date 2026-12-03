@@ -1,6 +1,6 @@
-import hierarchy.DescentScheduledDonorCensus
-import hierarchy.DescentArchiveOriginalSlot
-import hierarchy.DescentCalendarPrimarySpans
+import Hierarchy.DescentScheduledDonorCensus
+import Hierarchy.DescentArchiveOriginalSlot
+import Hierarchy.DescentCalendarPrimarySpans
 
 namespace OAI
 /-! # Retained donor fields at each true previous host, group and block -/

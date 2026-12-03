@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.RegularRelativeCharts
-import arithmetic_geometry.descent.cm_variety.RelativePointOpenness
-import arithmetic_geometry.descent.cm_variety.SectionCoordinates
+import ArithmeticGeometry.Descent.CMVariety.RegularRelativeCharts
+import ArithmeticGeometry.Descent.CMVariety.RelativePointOpenness
+import ArithmeticGeometry.Descent.CMVariety.SectionCoordinates
 
 /-! # Regular Section Charts -/
 

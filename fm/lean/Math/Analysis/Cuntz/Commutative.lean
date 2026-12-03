@@ -1,5 +1,5 @@
-import analysis.cuntz.Content
-import analysis.cuntz.RegularizedState
+import Analysis.Cuntz.Content
+import Analysis.Cuntz.RegularizedState
 
 namespace OAI
 

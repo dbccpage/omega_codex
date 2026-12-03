@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshCompileNode
-import computability.near_square_root.PhysicalWalshCompileNodeRate
-import computability.near_square_root.PhysicalWalshCompileSelected
+import Computability.NearSquareRoot.PhysicalWalshCompileNode
+import Computability.NearSquareRoot.PhysicalWalshCompileNodeRate
+import Computability.NearSquareRoot.PhysicalWalshCompileSelected
 
 /-! # Effective generation and resource bounds of the selected recursive Walsh pieces -/
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.MinorExactPacket
-import optimization.linear_programming.geometry.MinorDirectPark
-import optimization.linear_programming.geometry.MinorDirectBody
+import Optimization.LinearProgramming.Geometry.MinorExactPacket
+import Optimization.LinearProgramming.Geometry.MinorDirectPark
+import Optimization.LinearProgramming.Geometry.MinorDirectBody
 
 /-! Exact in-place refinement of the geometric scalar query request. The input and every
 odd caller register are restored before entering the persistent even-bank service. -/

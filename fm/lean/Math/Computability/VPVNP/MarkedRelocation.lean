@@ -1,7 +1,7 @@
-import computability.vpvnp.MarkedExteriorBound
-import computability.vpvnp.MarkedPowers
-import computability.vpvnp.MarkedMove
-import computability.vpvnp.WireGeodesic
+import Computability.VPVNP.MarkedExteriorBound
+import Computability.VPVNP.MarkedPowers
+import Computability.VPVNP.MarkedMove
+import Computability.VPVNP.WireGeodesic
 
 /-!
 # Relocation of one marked tensor index

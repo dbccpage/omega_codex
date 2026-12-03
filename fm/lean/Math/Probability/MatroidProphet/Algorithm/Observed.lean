@@ -1,4 +1,4 @@
-import probability.matroid_prophet.algorithm.Feasible
+import Probability.MatroidProphet.Algorithm.Feasible
 
 namespace OAI
 

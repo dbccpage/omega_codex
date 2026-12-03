@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.fixed_fiber.IntrinsicChartRange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.FrameOpenTransportSquare
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FixedFiber.IntrinsicChartRange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.FrameOpenTransportSquare
 
 /-! # Intrinsic Chart Transport -/
 

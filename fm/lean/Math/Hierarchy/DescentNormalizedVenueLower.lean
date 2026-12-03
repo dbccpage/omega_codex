@@ -1,5 +1,5 @@
-import hierarchy.DescentStageVenueChange
-import hierarchy.DescentDatedVenueFrame
+import Hierarchy.DescentStageVenueChange
+import Hierarchy.DescentDatedVenueFrame
 
 namespace OAI
 /-! # Lower endpoints of every bank in a physically repacked successor venue -/

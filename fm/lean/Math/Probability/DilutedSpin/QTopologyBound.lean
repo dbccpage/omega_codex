@@ -1,5 +1,5 @@
-import probability.diluted_spin.FiniteLogExpansion
-import probability.diluted_spin.QTreeLaw
+import Probability.DilutedSpin.FiniteLogExpansion
+import Probability.DilutedSpin.QTreeLaw
 
 namespace OAI
 

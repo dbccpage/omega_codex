@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.geometry.RationalInstanceCost
-import combinatorics.k_median.geometry.RationalImageCost
-import combinatorics.k_median.optimization.IndexedInstanceLP
+import Combinatorics.KMedian.Geometry.RationalInstanceCost
+import Combinatorics.KMedian.Geometry.RationalImageCost
+import Combinatorics.KMedian.Optimization.IndexedInstanceLP
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.PrimeSlotShift
-import number_theory.dirichlet_l.moments.PrimeSlotUniform
+import NumberTheory.DirichletL.Moments.PrimeSlotShift
+import NumberTheory.DirichletL.Moments.PrimeSlotUniform
 
 namespace OAI
 

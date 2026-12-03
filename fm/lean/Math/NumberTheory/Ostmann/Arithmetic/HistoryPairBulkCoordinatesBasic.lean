@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryGiantSourceBoundsPair
-import number_theory.ostmann.arithmetic.HistoryPairGiantCoordinatesBasic
-import number_theory.ostmann.conclusion.BulkPositionShape
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportSources
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantSourceBoundsPair
+import NumberTheory.Ostmann.Arithmetic.HistoryPairGiantCoordinatesBasic
+import NumberTheory.Ostmann.Conclusion.BulkPositionShape
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportSources
 
 namespace OAI
 

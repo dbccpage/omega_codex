@@ -1,4 +1,4 @@
-import combinatorics.square_difference.WalshMoments
+import Combinatorics.SquareDifference.WalshMoments
 
 namespace OAI
 

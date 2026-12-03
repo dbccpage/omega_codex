@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.HessianBounds
-import analysis.biholder_transport.linear_algebra.SchurCalculus
-import analysis.biholder_transport.regularity.NormMinMax
-import analysis.biholder_transport.linear_algebra.JoinOperator
-import analysis.biholder_transport.linear_algebra.ShearConvexity
+import Analysis.BiholderTransport.LinearAlgebra.HessianBounds
+import Analysis.BiholderTransport.LinearAlgebra.SchurCalculus
+import Analysis.BiholderTransport.Regularity.NormMinMax
+import Analysis.BiholderTransport.LinearAlgebra.JoinOperator
+import Analysis.BiholderTransport.LinearAlgebra.ShearConvexity
 
 namespace OAI
 

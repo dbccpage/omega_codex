@@ -1,7 +1,7 @@
-import computability.vpvnp.PairVertexRatedSelection
-import computability.vpvnp.LiveSelectedVertexCounters
-import computability.vpvnp.LiveTerminalWorkerTransport
-import computability.vpvnp.PairTerminalFootprint
+import Computability.VPVNP.PairVertexRatedSelection
+import Computability.VPVNP.LiveSelectedVertexCounters
+import Computability.VPVNP.LiveTerminalWorkerTransport
+import Computability.VPVNP.PairTerminalFootprint
 
 /-! # Counter deposits of the rated canonical vertex branch
 

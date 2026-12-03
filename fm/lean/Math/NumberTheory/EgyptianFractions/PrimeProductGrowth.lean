@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.PrimeTripleAsymptotics
-import number_theory.egyptian_fractions.PrimeProductBound
+import NumberTheory.EgyptianFractions.PrimeTripleAsymptotics
+import NumberTheory.EgyptianFractions.PrimeProductBound
 
 namespace OAI
 noncomputable section

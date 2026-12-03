@@ -1,5 +1,5 @@
-import dynamics.smooth_obstruction.InvariantMeasure
-import dynamics.smooth_obstruction.Coordinates
+import Dynamics.SmoothObstruction.InvariantMeasure
+import Dynamics.SmoothObstruction.Coordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.CompactThomZero
-import algebraic_geometry.hodge_conjecture.degree_two.IntrinsicGysinAdjunction
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactThomZero
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntrinsicGysinAdjunction
 
 /-! # Compact Top Open Generation -/
 

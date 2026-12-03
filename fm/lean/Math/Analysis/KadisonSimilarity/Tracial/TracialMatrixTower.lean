@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.TracialMatrixRealization
-import analysis.kadison_similarity.tensor.EndpointClassification
+import Analysis.KadisonSimilarity.Tracial.TracialMatrixRealization
+import Analysis.KadisonSimilarity.Tensor.EndpointClassification
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryHistoryOutput
-import computability.border_vnp.CellSparseExteriorSupplementalSources
+import Computability.BorderVNP.CellPacketGeometryHistoryOutput
+import Computability.BorderVNP.CellSparseExteriorSupplementalSources
 
 /-! # The native supplemental reader's inputs in every physically published sparse cell -/
 

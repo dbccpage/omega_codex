@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.WeakEulerRigidity
-import geometry.rcd.sobolev.FiniteMomentConvergence
+import Geometry.RCD.Sobolev.WeakEulerRigidity
+import Geometry.RCD.Sobolev.FiniteMomentConvergence
 
 namespace OAI
 

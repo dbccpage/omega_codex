@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CoefficientModeRationalDecomposition
+import Combinatorics.Progressions.Estimates.CoefficientModeRationalDecomposition
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedStageObserved
-import hierarchy.DescentNamedProfileSeatFit
-import hierarchy.DescentPackedMatchPins
-import hierarchy.DescentTerminalEpochLocalProfiles
+import Hierarchy.DescentDatedStageObserved
+import Hierarchy.DescentNamedProfileSeatFit
+import Hierarchy.DescentPackedMatchPins
+import Hierarchy.DescentTerminalEpochLocalProfiles
 
 namespace OAI
 /-! # Equality of the original selected profile and the scores read at padded physical hosts -/

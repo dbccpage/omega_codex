@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTallyAllocatedInputs
-import computability.border_vnp.RoutingISACellControlMemory
-import computability.border_vnp.PackedBundleDirectoryRun
+import Computability.BorderVNP.DiagonalTallyAllocatedInputs
+import Computability.BorderVNP.RoutingISACellControlMemory
+import Computability.BorderVNP.PackedBundleDirectoryRun
 
 /-! # Recovering the scanner input from the actual grouped directory and owned-row producers -/
 

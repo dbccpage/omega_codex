@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.ChainRepresentatives
+import AlgebraicTopology.Cohomology.Singular.ChainRepresentatives
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.Algebra.Module.Projective
 import Mathlib.Algebra.Homology.Homotopy

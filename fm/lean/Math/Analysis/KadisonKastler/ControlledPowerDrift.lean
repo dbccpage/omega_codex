@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RandomizedRMS
+import Analysis.KadisonKastler.RandomizedRMS
 
 namespace OAI
 

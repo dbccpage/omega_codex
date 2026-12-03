@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.SmoothLocalFiber
+import AlgebraicGeometry.CycleClass.Thom.SmoothLocalFiber
 import Mathlib.RingTheory.Artinian.Algebra
 import Mathlib.RingTheory.Algebraic.Integral
 import Mathlib.RingTheory.Flat.TorsionFree

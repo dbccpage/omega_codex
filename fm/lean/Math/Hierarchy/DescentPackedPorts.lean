@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedZip
-import hierarchy.ProtocolRAMSchedule
+import Hierarchy.DescentPackedZip
+import Hierarchy.ProtocolRAMSchedule
 
 namespace OAI
 /-! # Actual native bounded-degree neighbor lookups on packed rows -/

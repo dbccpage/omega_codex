@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.SegreHyperplaneComparison
-import algebraic_geometry.pel_moduli.integral_model.HyperplanePullbackPowers
-import algebraic_geometry.pel_moduli.integral_model.presentations.GraphPolarizationPowers
+import AlgebraicGeometry.PELModuli.IntegralModel.SegreHyperplaneComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.HyperplanePullbackPowers
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.GraphPolarizationPowers
 
 /-! # Segre Section Powers -/
 

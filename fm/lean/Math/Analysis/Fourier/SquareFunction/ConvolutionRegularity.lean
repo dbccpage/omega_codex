@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.KernelTail
+import Analysis.Fourier.SquareFunction.KernelTail
 
 open OAI.Analysis.Fourier.Wave
 

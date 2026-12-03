@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorReference
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorDivergence
-import mathematical_physics.navier_stokes.forced_computation.scalar.ScalarMassSolution
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorReference
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorDivergence
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.ScalarMassSolution
 
 namespace OAI
 

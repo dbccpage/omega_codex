@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedTerminalRoutingReturn
-import computability.border_vnp.PackedRoutingControls
+import Computability.BorderVNP.PackedTerminalRoutingReturn
+import Computability.BorderVNP.PackedRoutingControls
 
 /-! # Terminal routing and packet output with the separately retained chronological tape
 

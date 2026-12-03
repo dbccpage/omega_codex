@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyAllocatedInputsCell
-import computability.border_vnp.DiagonalTallyReportAllocatedWrites
+import Computability.BorderVNP.DiagonalTallyAllocatedInputsCell
+import Computability.BorderVNP.DiagonalTallyReportAllocatedWrites
 
 /-! # The native owned-cell scanner on its allocated physical inputs -/
 

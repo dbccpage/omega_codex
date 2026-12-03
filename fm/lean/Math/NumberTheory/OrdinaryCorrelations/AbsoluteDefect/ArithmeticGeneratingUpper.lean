@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.BernoulliWeight
-import number_theory.ordinary_correlations.absolute_defect.FloorIntersectionError
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.BernoulliWeight
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.FloorIntersectionError
 
 namespace OAI
 

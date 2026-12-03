@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.SmoothSpatialKernelRegularity
+import Combinatorics.Progressions.Linear.SmoothSpatialKernelRegularity
 
 namespace OAI
 

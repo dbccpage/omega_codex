@@ -1,8 +1,8 @@
-import algebraic_geometry.complex_multiplication.reference.TensorComparison
-import algebraic_geometry.complex_multiplication.reference.Canonical
-import algebraic_geometry.complex_multiplication.CanonicalAbelianWeightOne
-import algebraic_geometry.complex_multiplication.reference.FiltrationPullback
-import algebraic_geometry.hodge_conjecture.degree_two.Transport
+import AlgebraicGeometry.ComplexMultiplication.Reference.TensorComparison
+import AlgebraicGeometry.ComplexMultiplication.Reference.Canonical
+import AlgebraicGeometry.ComplexMultiplication.CanonicalAbelianWeightOne
+import AlgebraicGeometry.ComplexMultiplication.Reference.FiltrationPullback
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.Transport
 
 /-! # Canonical Hodge Maps -/
 

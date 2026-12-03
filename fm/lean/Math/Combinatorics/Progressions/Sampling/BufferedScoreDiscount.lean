@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.BufferedIntegerLift
+import Combinatorics.Progressions.Lattices.BufferedIntegerLift
 
 namespace OAI
 

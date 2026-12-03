@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSignedProducedSections
+import Computability.BorderVNP.DiagonalSignedProducedSections
 
 /-! # Disjoint signed task ranges on the native owner scan -/
 

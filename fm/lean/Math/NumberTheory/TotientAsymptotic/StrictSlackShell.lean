@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.StrictSlackCost
+import NumberTheory.TotientAsymptotic.StrictSlackCost
 
 namespace OAI
 

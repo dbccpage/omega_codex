@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.InternalInfinity
-import computability.degree_rigidity.set_models.SetPresentationDecoding
+import Computability.DegreeRigidity.SetModels.InternalInfinity
+import Computability.DegreeRigidity.SetModels.SetPresentationDecoding
 
 namespace OAI
 

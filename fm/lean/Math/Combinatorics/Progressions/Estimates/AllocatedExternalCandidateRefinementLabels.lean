@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedExternalCandidateOptionJointConclusion
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateOptionJointConclusion
 
 namespace OAI
 

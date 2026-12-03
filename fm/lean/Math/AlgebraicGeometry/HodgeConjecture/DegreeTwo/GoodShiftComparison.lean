@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.GoodShiftFunctor
-import algebraic_geometry.hodge_conjecture.degree_two.SheafComplexLift
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.GoodShiftFunctor
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SheafComplexLift
 
 /-! # Good Shift Comparison -/
 

@@ -1,4 +1,4 @@
-import analysis.triangular.certificate.MatrixInterval
+import Analysis.Triangular.Certificate.MatrixInterval
 
 namespace OAI
 

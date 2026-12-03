@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedReservationColumn
-import hierarchy.DescentResetSignedStencilRun
-import hierarchy.DescentInstalledFallbackHeader
+import Hierarchy.DescentPackedReservationColumn
+import Hierarchy.DescentResetSignedStencilRun
+import Hierarchy.DescentInstalledFallbackHeader
 
 namespace OAI
 /-! # Reading source and destination packet digits from the real old signed stencil -/

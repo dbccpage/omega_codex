@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.TensorCompositionUnits
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.PullbackUnits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.TensorCompositionUnits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.PullbackUnits
 
 /-! # Structure Frame Composition -/
 

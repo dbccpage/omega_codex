@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.UnitaryPeriod
-import algebraic_geometry.hodge_conjecture.cm_extraction.HolomorphicFrameRoot
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.UnitaryPeriod
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.HolomorphicFrameRoot
 
 /-! # Half Cocycle -/
 

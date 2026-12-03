@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.AtomicGlobalScale
+import Analysis.CoulombRadii.FieldAnalysis.AtomicGlobalScale
 
 namespace OAI
 

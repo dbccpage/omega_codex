@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.ComplexCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.EmbeddedLinearGroup
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.ComplexCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EmbeddedLinearGroup
 
 /-! # Ambient Action -/
 

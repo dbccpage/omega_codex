@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveNormSupport
+import NumberTheory.Ostmann.QuadraticSieveNormSupport
 
 namespace OAI
 

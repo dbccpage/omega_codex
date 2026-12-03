@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.FractionalSlabFromTruncation
-import probability.benjamini_schramm.PeakRateCancellation
+import Probability.BenjaminiSchramm.FractionalSlabFromTruncation
+import Probability.BenjaminiSchramm.PeakRateCancellation
 
 namespace OAI
 

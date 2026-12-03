@@ -1,4 +1,4 @@
-import analysis.integral_means.Model
+import Analysis.IntegralMeans.Model
 
 namespace OAI
 

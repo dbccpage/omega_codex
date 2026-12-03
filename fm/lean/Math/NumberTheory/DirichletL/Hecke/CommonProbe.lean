@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.hecke.SignalIdentity
-import number_theory.dirichlet_l.hecke.PrimitiveSupremum
-import number_theory.dirichlet_l.hecke.Dirichlet
+import NumberTheory.DirichletL.Hecke.SignalIdentity
+import NumberTheory.DirichletL.Hecke.PrimitiveSupremum
+import NumberTheory.DirichletL.Hecke.Dirichlet
 
 namespace OAI
 

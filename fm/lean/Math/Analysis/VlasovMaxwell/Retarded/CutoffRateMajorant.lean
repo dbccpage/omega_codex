@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.flow.BranchCutoffStateContinuous
+import Analysis.VlasovMaxwell.Flow.BranchCutoffStateContinuous
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalMask
-import computability.near_square_root.InterchangeROMRepairPhysicalMaskCompile
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalMask
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalMaskCompile
 
 /-! # The shape-compiled mask for one chosen interchange field
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalSplitLaunch
+import Computability.QuantumFactoring.PhysicalSplitLaunch
 
 namespace OAI
 

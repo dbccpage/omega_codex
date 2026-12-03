@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarNonporousFraction
+import MeasureTheory.Falconer.Estimates.ScalarNonporousFraction
 
 namespace OAI
 

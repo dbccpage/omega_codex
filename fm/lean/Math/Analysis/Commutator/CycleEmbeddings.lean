@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.CycleInvariants
-import analysis.commutator.MatrixClassification
-import analysis.commutator.RectangularTensors
+import Analysis.Commutator.CycleInvariants
+import Analysis.Commutator.MatrixClassification
+import Analysis.Commutator.RectangularTensors
 
 namespace OAI
 

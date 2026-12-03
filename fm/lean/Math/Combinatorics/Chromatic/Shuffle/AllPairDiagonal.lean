@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.histories.TwoLeafDiagonal
+import Combinatorics.Chromatic.Histories.TwoLeafDiagonal
 
 namespace OAI
 

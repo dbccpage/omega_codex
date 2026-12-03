@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.FourthMoment
+import Analysis.LipschitzHilbert.Phase.FourthMoment
 import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.MeasureTheory.Integral.Bochner.Set

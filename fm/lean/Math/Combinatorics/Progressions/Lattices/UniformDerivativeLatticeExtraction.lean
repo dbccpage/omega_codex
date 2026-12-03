@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
-import combinatorics.progressions.estimates.DerivativeHorizontalLifts
+import Combinatorics.Progressions.Estimates.DerivativeHorizontalLifts
 
 namespace OAI
 

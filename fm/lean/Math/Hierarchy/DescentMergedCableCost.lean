@@ -1,6 +1,6 @@
-import hierarchy.DescentGadgetNetwork
-import hierarchy.DescentMotifClasses
-import hierarchy.DescentNetworkPartition
+import Hierarchy.DescentGadgetNetwork
+import Hierarchy.DescentMotifClasses
+import Hierarchy.DescentNetworkPartition
 
 namespace OAI
 /-! # Cable width of the contracted six-party network -/

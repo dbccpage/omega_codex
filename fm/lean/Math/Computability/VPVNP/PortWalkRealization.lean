@@ -1,6 +1,6 @@
-import computability.vpvnp.CloudReplacement
-import computability.vpvnp.PortDenominator
-import computability.vpvnp.PortMatching
+import Computability.VPVNP.CloudReplacement
+import Computability.VPVNP.PortDenominator
+import Computability.VPVNP.PortMatching
 
 /-!
 # Realizing a lazy Cesàro walk by a matching

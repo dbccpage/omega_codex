@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.PrimeProductMatching
-import number_theory.ostmann.characters.PivotSquareSplit
+import NumberTheory.Ostmann.Construction.PrimeProductMatching
+import NumberTheory.Ostmann.Characters.PivotSquareSplit
 
 namespace OAI
 

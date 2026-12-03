@@ -1,4 +1,4 @@
-import analysis.pure_infiniteness.RelativeCoefficientEnlargement
+import Analysis.PureInfiniteness.RelativeCoefficientEnlargement
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeRun
+import Computability.VPVNP.RAMTapeRun
 
 /-!
 # Signed head displacement in a two-tape routine

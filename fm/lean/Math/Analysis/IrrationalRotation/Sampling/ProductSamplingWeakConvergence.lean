@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.ProductSampling
-import analysis.irrational_rotation.analysis.FiniteMeasureCylinderConvergence
-import analysis.irrational_rotation.sampling.SamplingCylinderError
+import Analysis.IrrationalRotation.Model.ProductSampling
+import Analysis.IrrationalRotation.Analysis.FiniteMeasureCylinderConvergence
+import Analysis.IrrationalRotation.Sampling.SamplingCylinderError
 
 namespace OAI
 

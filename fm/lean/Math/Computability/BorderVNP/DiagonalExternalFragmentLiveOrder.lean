@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalFragmentStream
-import computability.border_vnp.DiagonalExternalFreeCell
+import Computability.BorderVNP.DiagonalExternalFragmentStream
+import Computability.BorderVNP.DiagonalExternalFreeCell
 
 /-! # Chronological order of positive public literal and pin pieces
 

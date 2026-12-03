@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.RealPolynomialQuadraticBounds
-import geometry.surface_immersion.geometry.TensorPerturbationOperator
-import geometry.surface_immersion.correction.PerturbationTaylorBounds
+import Geometry.SurfaceImmersion.Correction.RealPolynomialQuadraticBounds
+import Geometry.SurfaceImmersion.Geometry.TensorPerturbationOperator
+import Geometry.SurfaceImmersion.Correction.PerturbationTaylorBounds
 
 namespace OAI
 

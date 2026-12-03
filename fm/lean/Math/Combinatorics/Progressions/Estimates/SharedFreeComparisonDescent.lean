@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.SharedFreeComparisonKernel
+import Combinatorics.Progressions.Linear.SharedFreeComparisonKernel
 
 namespace OAI
 

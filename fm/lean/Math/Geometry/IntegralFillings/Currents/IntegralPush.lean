@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.integral_fillings.geometry.Comparison
-import geometry.integral_fillings.currents.PushBoundary
-import geometry.integral_fillings.charts.Postcompose
+import Geometry.IntegralFillings.Geometry.Comparison
+import Geometry.IntegralFillings.Currents.PushBoundary
+import Geometry.IntegralFillings.Charts.Postcompose
 
 namespace OAI
 

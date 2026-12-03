@@ -1,7 +1,7 @@
 import Mathlib
-import ring_theory.multiplicity.ExactSequenceTransport
-import ring_theory.multiplicity.RootCoordinateMultiplication
-import ring_theory.multiplicity.RootRestriction
+import RingTheory.Multiplicity.ExactSequenceTransport
+import RingTheory.Multiplicity.RootCoordinateMultiplication
+import RingTheory.Multiplicity.RootRestriction
 
 namespace OAI
 

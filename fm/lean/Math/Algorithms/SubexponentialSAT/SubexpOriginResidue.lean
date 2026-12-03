@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ModularRingPrograms
-import algorithms.subexponential_sat.SubexpTaylorRowCorrectness
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ModularRingPrograms
+import Algorithms.SubexponentialSAT.SubexpTaylorRowCorrectness
 
 namespace OAI.Algorithms
 

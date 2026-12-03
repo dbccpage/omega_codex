@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.CompletedPathIndependence
-import combinatorics.chromatic.graded_algebra.RationalShearEmbedding
+import Combinatorics.Chromatic.Walls.CompletedPathIndependence
+import Combinatorics.Chromatic.GradedAlgebra.RationalShearEmbedding
 
 namespace OAI
 

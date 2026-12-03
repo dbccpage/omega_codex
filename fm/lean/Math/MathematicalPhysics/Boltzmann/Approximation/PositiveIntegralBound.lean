@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.approximation.MildCharacteristics
+import MathematicalPhysics.Boltzmann.Approximation.MildCharacteristics
 
 namespace OAI
 

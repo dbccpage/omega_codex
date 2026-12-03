@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.eisenstein.ArbitraryCuspPullback
-import number_theory.dirichlet_l.reciprocity.CubeCorrespondence
+import NumberTheory.DirichletL.Eisenstein.ArbitraryCuspPullback
+import NumberTheory.DirichletL.Reciprocity.CubeCorrespondence
 
 namespace OAI
 

@@ -3,7 +3,7 @@ import Mathlib.Analysis.Complex.Basic
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Data.Nat.Choose.Basic
 import Mathlib.Data.Nat.Factorial.Basic
-import analysis.laughlin.Model
+import Analysis.Laughlin.Model
 
 namespace OAI
 

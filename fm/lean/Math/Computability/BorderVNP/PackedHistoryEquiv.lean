@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenAdaptiveTree
-import computability.border_vnp.PackedHistoryCircuitCost
+import Computability.BorderVNP.ShortenAdaptiveTree
+import Computability.BorderVNP.PackedHistoryCircuitCost
 
 /-! # Fixed public profile slots for an adaptive dependent history
 

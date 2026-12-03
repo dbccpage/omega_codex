@@ -1,4 +1,4 @@
-import computability.mean_payoff.CountedRecursion
+import Computability.MeanPayoff.CountedRecursion
 
 namespace OAI
 

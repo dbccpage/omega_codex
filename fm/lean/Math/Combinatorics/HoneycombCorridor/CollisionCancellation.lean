@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.CollisionHistories
-import combinatorics.honeycomb_corridor.PolygonGeometry
+import Combinatorics.HoneycombCorridor.CollisionHistories
+import Combinatorics.HoneycombCorridor.PolygonGeometry
 
 namespace OAI
 

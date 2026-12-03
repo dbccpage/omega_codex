@@ -1,4 +1,4 @@
-import analysis.forest_space.Completion
+import Analysis.ForestSpace.Completion
 
 namespace OAI
 

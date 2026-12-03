@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.projection.ChartPolynomialExtension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.ChartPolynomialExtension
 import Mathlib.RingTheory.Smooth.StandardSmoothOfFree
 import Mathlib.RingTheory.Kaehler.Polynomial
 import Mathlib.RingTheory.RingHom.StandardSmooth

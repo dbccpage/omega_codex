@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.KernelPairing
-import analysis.lipschitz_hilbert.fourier.ShortSlopeLinearity
-import analysis.lipschitz_hilbert.trees.SourceL2Gram
+import Analysis.LipschitzHilbert.Fourier.KernelPairing
+import Analysis.LipschitzHilbert.Fourier.ShortSlopeLinearity
+import Analysis.LipschitzHilbert.Trees.SourceL2Gram
 import Mathlib.Analysis.Normed.Operator.Extend
 
 namespace OAI

@@ -1,7 +1,7 @@
-import algebra.finitistic.ordinary.OrdinaryOffDiagonalComplexMaps
-import algebra.finitistic.ordinary.OrdinaryRetainedRestriction
-import algebra.finitistic.ordinary.OrdinaryPairQuasiIso
-import algebra.finitistic.ordinary.OrdinaryRestrictionHomology
+import Algebra.Finitistic.Ordinary.OrdinaryOffDiagonalComplexMaps
+import Algebra.Finitistic.Ordinary.OrdinaryRetainedRestriction
+import Algebra.Finitistic.Ordinary.OrdinaryPairQuasiIso
+import Algebra.Finitistic.Ordinary.OrdinaryRestrictionHomology
 
 namespace OAI
 noncomputable section

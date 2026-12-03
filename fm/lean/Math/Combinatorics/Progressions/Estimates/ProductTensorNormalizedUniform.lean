@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.ProductANOVALpBound
+import Combinatorics.Progressions.Linear.ProductANOVALpBound
 
 namespace OAI
 

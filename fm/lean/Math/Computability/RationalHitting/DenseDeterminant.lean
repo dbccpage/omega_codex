@@ -1,4 +1,4 @@
-import computability.rational_hitting.SignedArithmetic
+import Computability.RationalHitting.SignedArithmetic
 
 namespace OAI
 

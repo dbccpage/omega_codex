@@ -1,5 +1,5 @@
-import analysis.fourier.local_smoothing.interpolation.Endpoints
-import analysis.fourier.local_smoothing.interpolation.High
+import Analysis.Fourier.LocalSmoothing.Interpolation.Endpoints
+import Analysis.Fourier.LocalSmoothing.Interpolation.High
 
 open OAI.Analysis.Fourier.Wave
 

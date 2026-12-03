@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.LeftExactHomology
+import NumberTheory.PadicHodge.IntegralComparison.LeftExactHomology
 
 /-! # Homology Compose -/
 

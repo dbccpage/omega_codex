@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteDiagonalCellTracePower
-import computability.border_vnp.FiniteProcessorWeightEvents
-import computability.border_vnp.RoutingISACompactFrame
-import computability.border_vnp.RoutingISACallPrivate
+import Computability.BorderVNP.FiniteDiagonalCellTracePower
+import Computability.BorderVNP.FiniteProcessorWeightEvents
+import Computability.BorderVNP.RoutingISACompactFrame
+import Computability.BorderVNP.RoutingISACallPrivate
 
 /-! # A one-tape private field multiplier for the bit-major report burst
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityCanonicalRestrictedLaw
+import Probability.InvariantIsing.Cavity.CavityCanonicalRestrictedLaw
 
 namespace OAI
 

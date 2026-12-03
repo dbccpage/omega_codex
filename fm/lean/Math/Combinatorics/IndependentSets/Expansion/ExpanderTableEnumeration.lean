@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.ExpanderRowControl
-import combinatorics.independent_sets.expansion.ExpanderTableWords
+import Combinatorics.IndependentSets.Expansion.ExpanderRowControl
+import Combinatorics.IndependentSets.Expansion.ExpanderTableWords
 
 namespace OAI
 

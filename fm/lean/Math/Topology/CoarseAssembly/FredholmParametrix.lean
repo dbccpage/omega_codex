@@ -1,4 +1,4 @@
-import topology.coarse_assembly.InvolutiveNormalization
+import Topology.CoarseAssembly.InvolutiveNormalization
 import Mathlib.Analysis.Normed.Operator.Fredholm.Open
 
 namespace OAI

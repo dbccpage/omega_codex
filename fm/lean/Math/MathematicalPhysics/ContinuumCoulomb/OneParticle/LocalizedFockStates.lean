@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.ClassicalSlaterSynthesis
-import mathematical_physics.continuum_coulomb.many_body.OrthonormalLocalizedModes
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ClassicalSlaterSynthesis
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.OrthonormalLocalizedModes
 
 namespace OAI
 

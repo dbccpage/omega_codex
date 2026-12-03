@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkDiagramParametersDecode
-import number_theory.ostmann.conclusion.BulkPositionPermutation
-import number_theory.ostmann.construction.ActualAmplitude
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkDiagramParametersDecode
+import NumberTheory.Ostmann.Conclusion.BulkPositionPermutation
+import NumberTheory.Ostmann.Construction.ActualAmplitude
 
 namespace OAI
 

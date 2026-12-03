@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairRosati
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairLieRanks
-import algebraic_geometry.pel_moduli.integral_model.integral_pel.CoefficientExtension
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairRosati
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairLieRanks
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPEL.CoefficientExtension
 
 /-! # Pair Object -/
 

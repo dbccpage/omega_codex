@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.ParameterIntegralDerivatives
-import geometry.surface_immersion.correction.SmoothPeriodicPrimitive
+import Geometry.SurfaceImmersion.Geometry.ParameterIntegralDerivatives
+import Geometry.SurfaceImmersion.Correction.SmoothPeriodicPrimitive
 
 namespace OAI
 

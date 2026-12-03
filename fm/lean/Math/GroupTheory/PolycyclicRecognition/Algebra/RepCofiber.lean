@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.NormalInductionDimension
+import GroupTheory.PolycyclicRecognition.Finiteness.NormalInductionDimension
 import Mathlib.Algebra.Homology.HomotopyCofiber
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 

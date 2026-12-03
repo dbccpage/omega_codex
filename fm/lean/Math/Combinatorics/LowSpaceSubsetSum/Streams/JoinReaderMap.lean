@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.streams.JoinUserMap
+import Combinatorics.LowSpaceSubsetSum.Streams.JoinUserMap
 
 namespace OAI
 

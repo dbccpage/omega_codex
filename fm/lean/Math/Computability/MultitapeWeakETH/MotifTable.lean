@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.MotifSelectors
+import Computability.MultitapeWeakETH.MotifSelectors
 
 /-! # Finite dependent tables for a fixed motif -/
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.ShortenCompiledChildChoice
-import computability.border_vnp.ShortenPublicStageTrace
-import computability.border_vnp.CoverDeckPackWidth
-import computability.border_vnp.ParseBatchVerifierCountWords
+import Computability.BorderVNP.ShortenCompiledChildChoice
+import Computability.BorderVNP.ShortenPublicStageTrace
+import Computability.BorderVNP.CoverDeckPackWidth
+import Computability.BorderVNP.ParseBatchVerifierCountWords
 
 /-!
 # Calibrating the compiled pack choices before the cover depth

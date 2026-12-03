@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.weak_infiniteness.FixedRows
-import analysis.weak_infiniteness.MatrixHilbert
-import analysis.weak_infiniteness.MatrixMaps
-import analysis.weak_infiniteness.SupportedCorner
+import Analysis.WeakInfiniteness.FixedRows
+import Analysis.WeakInfiniteness.MatrixHilbert
+import Analysis.WeakInfiniteness.MatrixMaps
+import Analysis.WeakInfiniteness.SupportedCorner
 
 namespace OAI
 

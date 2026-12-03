@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSwapConjugation
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSwapConjugation
 
 namespace OAI
 

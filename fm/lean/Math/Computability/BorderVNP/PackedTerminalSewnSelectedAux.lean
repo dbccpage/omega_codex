@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedTerminalAugmentedPins
-import computability.border_vnp.PackedTerminalStagedFields
-import computability.border_vnp.PackedTerminalEmitterCost
+import Computability.BorderVNP.PackedTerminalAugmentedPins
+import Computability.BorderVNP.PackedTerminalStagedFields
+import Computability.BorderVNP.PackedTerminalEmitterCost
 
 /-! # Cost of the staged private extent on the frozen terminal input -/
 

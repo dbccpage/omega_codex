@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ProjectivePresentations
-import algebraic_geometry.hilbert_scheme.presentations.Has
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ProjectivePresentations
+import AlgebraicGeometry.HilbertScheme.Presentations.Has
 
 /-! # Construction Projective Presentation Comparison -/
 

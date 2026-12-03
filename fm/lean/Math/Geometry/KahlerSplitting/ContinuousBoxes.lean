@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.BlockMaps
+import Geometry.KahlerSplitting.BlockMaps
 
 namespace OAI
 

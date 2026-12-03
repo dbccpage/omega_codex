@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.GeodesicExtensionTower
-import linear_algebra.spectral_books.SpectralMetricLimit
+import LinearAlgebra.SpectralBooks.GeodesicExtensionTower
+import LinearAlgebra.SpectralBooks.SpectralMetricLimit
 
 /-! # The increasing union of finite spectral extensions
 

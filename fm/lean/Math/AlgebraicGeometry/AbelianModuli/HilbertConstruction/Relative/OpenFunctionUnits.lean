@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.OpenFunctionScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.OpenFunctionScalars
 
 /-! # Open Function Units -/
 

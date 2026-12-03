@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactHeatDensityKernelBound
-import geometry.rcd.heat.CompactEndpointKernelBounds
-import geometry.rcd.heat.GaussianBridgeKernelBound
+import Geometry.RCD.Heat.CompactHeatDensityKernelBound
+import Geometry.RCD.Heat.CompactEndpointKernelBounds
+import Geometry.RCD.Heat.GaussianBridgeKernelBound
 
 namespace OAI
 

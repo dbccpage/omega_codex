@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.witt_polynomial.Evaluation
-import algebraic_geometry.crystalline.cohomology.witt_polynomial.PolynomialFrameFrobenius
-import algebraic_geometry.crystalline.cohomology.polynomial.PolynomialAbsoluteFrobenius
-import algebraic_geometry.crystalline.cohomology.semilinear.CompletionDensity
+import AlgebraicGeometry.Crystalline.Cohomology.WittPolynomial.Evaluation
+import AlgebraicGeometry.Crystalline.Cohomology.WittPolynomial.PolynomialFrameFrobenius
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.PolynomialAbsoluteFrobenius
+import AlgebraicGeometry.Crystalline.Cohomology.Semilinear.CompletionDensity
 
 /-! # Frame Frobenius Compatibility -/
 

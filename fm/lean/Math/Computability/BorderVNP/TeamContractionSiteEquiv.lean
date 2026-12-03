@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamContractionSpelling
+import Computability.BorderVNP.TeamContractionSpelling
 
 /-! # Signed reindexing from actual finite site leaves to checked native executions
 

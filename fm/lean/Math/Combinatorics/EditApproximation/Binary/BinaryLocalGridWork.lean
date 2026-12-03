@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.binary.BinaryLocalGrid
+import Combinatorics.EditApproximation.Binary.BinaryLocalGrid
 
 namespace OAI
 

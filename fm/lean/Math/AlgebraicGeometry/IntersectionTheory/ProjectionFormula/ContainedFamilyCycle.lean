@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.ContainedHorizontalFamilyFiber
-import algebraic_geometry.intersection_theory.projection_formula.GlobalHorizontalCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ContainedHorizontalFamilyFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GlobalHorizontalCycle
 
 /-! # Contained Family Cycle -/
 

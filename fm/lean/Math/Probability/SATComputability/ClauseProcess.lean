@@ -1,6 +1,6 @@
-import probability.sat_computability.ActiveMaskCounts
-import probability.sat_computability.PoissonGrid
-import probability.sat_computability.FiniteProductPushforward
+import Probability.SATComputability.ActiveMaskCounts
+import Probability.SATComputability.PoissonGrid
+import Probability.SATComputability.FiniteProductPushforward
 
 namespace OAI
 

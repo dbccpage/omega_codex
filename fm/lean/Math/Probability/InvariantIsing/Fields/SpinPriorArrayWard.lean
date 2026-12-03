@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.SpinPriorPrincipalWard
-import probability.invariant_ising.fields.SpinPriorArrayLaw
-import probability.invariant_ising.arrays.TensorArrayWard
+import Probability.InvariantIsing.Fields.SpinPriorPrincipalWard
+import Probability.InvariantIsing.Fields.SpinPriorArrayLaw
+import Probability.InvariantIsing.Arrays.TensorArrayWard
 
 namespace OAI
 noncomputable section

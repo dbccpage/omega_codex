@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.FrameVelocityError
-import geometry.rcd.coordinates.NormalizedL2ProductError
+import Geometry.RCD.Coordinates.FrameVelocityError
+import Geometry.RCD.Coordinates.NormalizedL2ProductError
 
 namespace OAI
 

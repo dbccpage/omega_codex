@@ -1,4 +1,4 @@
-import probability.posterior_replicas.geometry.FrameTubes
+import Probability.PosteriorReplicas.Geometry.FrameTubes
 
 namespace OAI
 

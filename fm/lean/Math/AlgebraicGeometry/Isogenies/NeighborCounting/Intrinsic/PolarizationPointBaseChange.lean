@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.TorsionPointBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ReducedPolarizationAdapter
-import algebraic_geometry.abelian_scheme.frobenius_kernel.DualBaseChangeComparison
-import algebraic_geometry.abelian_scheme.frobenius_kernel.DualityIntrinsicPointValues
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.TorsionPointBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ReducedPolarizationAdapter
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.DualBaseChangeComparison
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.DualityIntrinsicPointValues
 
 /-! # Polarization Point Base Change -/
 

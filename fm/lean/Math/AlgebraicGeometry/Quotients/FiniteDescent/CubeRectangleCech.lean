@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.CubeProductCechMixed
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeProductCechMixed
 
 /-! # Cube Rectangle Cech -/
 

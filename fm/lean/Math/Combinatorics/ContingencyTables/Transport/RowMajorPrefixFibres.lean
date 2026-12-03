@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.ChoiceContextEnumeration
-import combinatorics.contingency_tables.transport.FinitePrefixVariance
-import combinatorics.contingency_tables.transport.RowMajorEnumeration
+import Combinatorics.ContingencyTables.Transport.ChoiceContextEnumeration
+import Combinatorics.ContingencyTables.Transport.FinitePrefixVariance
+import Combinatorics.ContingencyTables.Transport.RowMajorEnumeration
 
 namespace OAI
 

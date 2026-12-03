@@ -1,7 +1,7 @@
-import computability.perfect_completeness.decoding.CleanDecoderOddLists
-import computability.perfect_completeness.decoding.CleanEndpointProjection
-import computability.perfect_completeness.machines.CleanRecordDecoderInput
-import computability.perfect_completeness.repetition.CleanRecordObservation
+import Computability.PerfectCompleteness.Decoding.CleanDecoderOddLists
+import Computability.PerfectCompleteness.Decoding.CleanEndpointProjection
+import Computability.PerfectCompleteness.Machines.CleanRecordDecoderInput
+import Computability.PerfectCompleteness.Repetition.CleanRecordObservation
 
 namespace OAI
 

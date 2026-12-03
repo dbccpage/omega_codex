@@ -1,5 +1,5 @@
-import analysis.operator_algebra.VectorLpStrongConvergence
-import analysis.operator_algebra.ScalarLpSuperlevel
+import Analysis.OperatorAlgebra.VectorLpStrongConvergence
+import Analysis.OperatorAlgebra.ScalarLpSuperlevel
 
 namespace OAI
 

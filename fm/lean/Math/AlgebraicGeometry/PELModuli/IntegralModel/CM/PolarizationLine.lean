@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.cm.ActionGeneratorFaithfulness
-import algebraic_geometry.pel_moduli.integral_model.PoincareClass
-import algebraic_geometry.pel_moduli.integral_model.AmpleTensor
+import AlgebraicGeometry.PELModuli.IntegralModel.CM.ActionGeneratorFaithfulness
+import AlgebraicGeometry.PELModuli.IntegralModel.PoincareClass
+import AlgebraicGeometry.PELModuli.IntegralModel.AmpleTensor
 
 /-! # Polarization Line -/
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFieldPath
-import probability.invariant_ising.spectral.SpectralFubini
+import Probability.InvariantIsing.Cavity.CavityFieldPath
+import Probability.InvariantIsing.Spectral.SpectralFubini
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.ContinuousInnerDerivations
-import number_theory.arithmetic_groups.lattices.bracket.EuclideanRepresentation
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousInnerDerivations
+import NumberTheory.ArithmeticGroups.Lattices.Bracket.EuclideanRepresentation
 
 /-! # Cartan Automorphism -/
 

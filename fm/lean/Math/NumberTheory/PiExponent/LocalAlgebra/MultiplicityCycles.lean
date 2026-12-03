@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.EquidimensionalRetainedCut
-import number_theory.pi_exponent.local_algebra.NaturalMultiplicityPropagation
+import NumberTheory.PiExponent.LocalAlgebra.EquidimensionalRetainedCut
+import NumberTheory.PiExponent.LocalAlgebra.NaturalMultiplicityPropagation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.programs.PolynomialResidualBudget
+import MathematicalPhysics.ContinuumCoulomb.Programs.PolynomialResidualBudget
 
 namespace OAI
 

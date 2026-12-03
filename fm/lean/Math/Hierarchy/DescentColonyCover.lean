@@ -1,4 +1,4 @@
-import hierarchy.DescentColonyOrigins
+import Hierarchy.DescentColonyOrigins
 
 namespace OAI
 /-! # A finite cover of all propagated split addresses -/

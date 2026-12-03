@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.PivotAnnihilatorFrequencyCode
-import combinatorics.progressions.nilpotent.LocalNiltestFixedNativePartners
+import Combinatorics.Progressions.Fourier.PivotAnnihilatorFrequencyCode
+import Combinatorics.Progressions.Nilpotent.LocalNiltestFixedNativePartners
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingProductCommutatorLinear
-import mathematical_physics.defocusing_nls.linear.ExpandingSmoothCutoff
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProductCommutatorLinear
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingSmoothCutoff
 
 namespace OAI
 

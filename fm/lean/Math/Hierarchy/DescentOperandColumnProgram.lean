@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedColumnBatch
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentPackedColumnBatch
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # Code size of fixed counted packed-column passes -/

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.Dyadic
-import number_theory.dirichlet_l.hecke.StripActual
+import NumberTheory.DirichletL.Hecke.Dyadic
+import NumberTheory.DirichletL.Hecke.StripActual
 
 namespace OAI
 

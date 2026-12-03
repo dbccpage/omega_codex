@@ -1,4 +1,4 @@
-import analysis.pde.weak.elliptic.Localization
+import Analysis.PDE.Weak.Elliptic.Localization
 
 noncomputable section
 open Set _root_.MeasureTheory

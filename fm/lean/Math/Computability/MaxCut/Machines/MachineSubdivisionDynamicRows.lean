@@ -1,8 +1,8 @@
 import Mathlib
-import computability.max_cut.machines.MachineUnaryAffine
-import computability.max_cut.encoding.BinaryCoordinates
-import computability.max_cut.encoding.Encoding
-import computability.max_cut.machines.MachineSubdivisionRows
+import Computability.MaxCut.Machines.MachineUnaryAffine
+import Computability.MaxCut.Encoding.BinaryCoordinates
+import Computability.MaxCut.Encoding.Encoding
+import Computability.MaxCut.Machines.MachineSubdivisionRows
 
 namespace OAI
 

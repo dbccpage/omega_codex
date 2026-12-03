@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.local.Local
-import combinatorics.balanced_ryser.probability.ConfigurationStructure
-import combinatorics.balanced_ryser.probability.TupleExposure
+import Combinatorics.BalancedRyser.Local.Local
+import Combinatorics.BalancedRyser.Probability.ConfigurationStructure
+import Combinatorics.BalancedRyser.Probability.TupleExposure
 
 namespace OAI
 

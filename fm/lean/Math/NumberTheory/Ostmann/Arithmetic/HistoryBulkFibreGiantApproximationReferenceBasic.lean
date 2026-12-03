@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFibreOriginalReference
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceMeanMetadata
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreOriginalReference
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceMeanMetadata
 
 namespace OAI
 

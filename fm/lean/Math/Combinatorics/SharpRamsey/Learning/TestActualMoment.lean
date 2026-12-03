@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.TestRadialWeights
+import Combinatorics.SharpRamsey.Geometry.TestRadialWeights
 
 namespace OAI
 

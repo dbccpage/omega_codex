@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.probability.AdaptiveMarginalLaw
-import combinatorics.edit_approximation.probability.FiniteKeyRestriction
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Probability.AdaptiveMarginalLaw
+import Combinatorics.EditApproximation.Probability.FiniteKeyRestriction
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarNumbers
-import hierarchy.DescentPrivateDonorBillNumbers
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentCalendarNumbers
+import Hierarchy.DescentPrivateDonorBillNumbers
+import Hierarchy.DescentTerminalChartScale
 
 namespace OAI
 /-! # One uniform address exponent for the selected initial directory -/

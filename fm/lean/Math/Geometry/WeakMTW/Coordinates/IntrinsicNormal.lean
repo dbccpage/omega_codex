@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.coordinates.NormalRigidity
-import geometry.weak_mtw.coordinates.NormalMetricSpeed
+import Geometry.WeakMTW.Coordinates.NormalRigidity
+import Geometry.WeakMTW.Coordinates.NormalMetricSpeed
 
 namespace OAI
 

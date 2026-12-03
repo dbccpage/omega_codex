@@ -1,4 +1,4 @@
-import combinatorics.progression_coloring.FiniteGaps
+import Combinatorics.ProgressionColoring.FiniteGaps
 import Mathlib.Data.Int.Basic
 
 namespace OAI

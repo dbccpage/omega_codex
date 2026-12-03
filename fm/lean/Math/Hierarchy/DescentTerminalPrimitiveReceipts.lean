@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalClippedFields
+import Hierarchy.DescentTerminalClippedFields
 
 namespace OAI
 /-! # A live scalar book is certified by its eight native field families -/

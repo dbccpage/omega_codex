@@ -1,7 +1,7 @@
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
-import combinatorics.progressions.linear.ExternalFamilyPrecenterProjectionData
-import combinatorics.progressions.linear.LieKernelRealificationMark
-import combinatorics.progressions.probability.ProbabilityIntegralThresholdPoint
+import Combinatorics.Progressions.Linear.ExternalFamilyPrecenterProjectionData
+import Combinatorics.Progressions.Linear.LieKernelRealificationMark
+import Combinatorics.Progressions.Probability.ProbabilityIntegralThresholdPoint
 
 namespace OAI
 

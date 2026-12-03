@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tensor.TensorMatrixAlgebra
+import Analysis.KadisonSimilarity.Tensor.TensorMatrixAlgebra
 import Mathlib.RingTheory.RootsOfUnity.Complex
 
 namespace OAI

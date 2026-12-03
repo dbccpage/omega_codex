@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.incidence.ProjectiveModel
+import Combinatorics.BalancedRyser.Incidence.ProjectiveModel
 
 namespace OAI
 

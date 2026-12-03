@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationReaderCells
-import combinatorics.low_space_subset_sum.storage.BudgetedFillCells
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationReaderCells
+import Combinatorics.LowSpaceSubsetSum.Storage.BudgetedFillCells
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PreparedPairCyclicity
-import analysis.factor_generation.LocalizedStates
+import Analysis.KadisonKastler.PreparedPairCyclicity
+import Analysis.FactorGeneration.LocalizedStates
 
 namespace OAI
 

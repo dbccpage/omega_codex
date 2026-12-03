@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.etale.MonomialStep
-import algebraic_geometry.resolution.blowups.smooth.SubsetCenter
-import algebraic_geometry.resolution.blowups.smooth.TransformedCoordinateHypersurface
+import AlgebraicGeometry.Resolution.Blowups.Etale.MonomialStep
+import AlgebraicGeometry.Resolution.Blowups.Smooth.SubsetCenter
+import AlgebraicGeometry.Resolution.Blowups.Smooth.TransformedCoordinateHypersurface
 
 /-! # Monomial -/
 

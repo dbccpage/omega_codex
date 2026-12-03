@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.GlobalGauss
+import Analysis.BiholderTransport.Geodesics.GlobalGauss
 
 namespace OAI
 

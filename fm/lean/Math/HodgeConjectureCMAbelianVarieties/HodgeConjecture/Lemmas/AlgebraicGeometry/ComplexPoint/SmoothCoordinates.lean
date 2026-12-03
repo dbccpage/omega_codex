@@ -16,12 +16,12 @@ limitations under the License.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.algebraic_geometry.over.Basic
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.complex_point.Etale
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.complex_point.Open
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Mathlib.AlgebraicGeometry.Over.Basic
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicGeometry.ComplexPoint.Etale
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicGeometry.ComplexPoint.Open
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.category_theory.concrete_category.Notation
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Mathlib.CategoryTheory.ConcreteCategory.Notation
 
 namespace OAI.AlgebraicGeometry.ComplexPoint.SmoothCoordinates
 

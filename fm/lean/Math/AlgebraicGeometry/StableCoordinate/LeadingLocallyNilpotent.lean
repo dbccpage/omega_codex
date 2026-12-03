@@ -1,5 +1,5 @@
-import algebraic_geometry.stable_coordinate.LeadingComponent
-import algebraic_geometry.stable_coordinate.DerivationTopShift
+import AlgebraicGeometry.StableCoordinate.LeadingComponent
+import AlgebraicGeometry.StableCoordinate.DerivationTopShift
 
 namespace OAI
 

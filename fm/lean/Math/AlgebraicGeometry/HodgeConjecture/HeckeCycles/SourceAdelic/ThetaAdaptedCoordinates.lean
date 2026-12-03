@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaCompactComponents
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaRationalFrame
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaCompactComponents
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaRationalFrame
 
 /-! # Theta Adapted Coordinates -/
 

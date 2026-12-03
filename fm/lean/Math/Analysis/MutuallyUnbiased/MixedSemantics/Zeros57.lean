@@ -1,6 +1,6 @@
-import analysis.mutually_unbiased.mixed_semantics.Nodes57
-import analysis.mutually_unbiased.mixed_semantics.Rules
-import analysis.mutually_unbiased.mixed_semantics.Permutations
+import Analysis.MutuallyUnbiased.MixedSemantics.Nodes57
+import Analysis.MutuallyUnbiased.MixedSemantics.Rules
+import Analysis.MutuallyUnbiased.MixedSemantics.Permutations
 
 namespace OAI
 

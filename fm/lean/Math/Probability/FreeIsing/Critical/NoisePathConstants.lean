@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.ThresholdArithmetic
-import probability.free_ising.gaussian.ComponentSignalAttenuation
+import Probability.FreeIsing.Estimates.ThresholdArithmetic
+import Probability.FreeIsing.Gaussian.ComponentSignalAttenuation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingMaskedOriginalIntegral
-import number_theory.ostmann.characters.MixedExternalPartition
+import NumberTheory.Ostmann.Arithmetic.MovingMaskedOriginalIntegral
+import NumberTheory.Ostmann.Characters.MixedExternalPartition
 
 namespace OAI
 

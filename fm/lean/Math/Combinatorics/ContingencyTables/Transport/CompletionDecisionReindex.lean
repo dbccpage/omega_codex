@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.StarReindex
-import combinatorics.contingency_tables.transport.CompletionStepApproximation
-import combinatorics.contingency_tables.machines.FiniteFairBits
+import Combinatorics.ContingencyTables.Transport.StarReindex
+import Combinatorics.ContingencyTables.Transport.CompletionStepApproximation
+import Combinatorics.ContingencyTables.Machines.FiniteFairBits
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousWeakObservation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousWeakObservation
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.rearrangement.Energy
-import geometry.cat0_fillings.rearrangement.Euclidean
+import Geometry.CAT0Fillings.Rearrangement.Energy
+import Geometry.CAT0Fillings.Rearrangement.Euclidean
 
 namespace OAI
 

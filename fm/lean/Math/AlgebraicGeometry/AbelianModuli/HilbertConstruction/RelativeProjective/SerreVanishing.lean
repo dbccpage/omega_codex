@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ProjectiveSerreVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.TwistingSectionsFinite
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ProjectiveSerreVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.TwistingSectionsFinite
 
 /-! # Serre Vanishing -/
 

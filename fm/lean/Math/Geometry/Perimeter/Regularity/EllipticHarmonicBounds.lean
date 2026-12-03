@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.EllipticLocalNorm
-import geometry.perimeter.regularity.HarmonicTaylor
+import Geometry.Perimeter.Regularity.EllipticLocalNorm
+import Geometry.Perimeter.Regularity.HarmonicTaylor
 
 namespace OAI
 

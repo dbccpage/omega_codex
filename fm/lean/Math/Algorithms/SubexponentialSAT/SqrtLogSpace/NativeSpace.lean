@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeCorrect
-import algorithms.subexponential_sat.sqrt_log_space.StreamResources
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeCorrect
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StreamResources
 
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.Native
 

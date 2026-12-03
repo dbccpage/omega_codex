@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedLocatedFrozenTable
+import Computability.BorderVNP.PackedLocatedFrozenTable
 
 /-! # The output shape of the located signed gate table -/
 

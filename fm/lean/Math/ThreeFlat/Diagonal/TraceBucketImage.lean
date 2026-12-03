@@ -1,7 +1,7 @@
-import three_flat.diagonal.TraceBitSourceOwner
-import three_flat.diagonal.TraceBucketLUT
-import three_flat.diagonal.TraceBucketInitial
-import three_flat.ram.TraceBucketOperands
+import ThreeFlat.Diagonal.TraceBitSourceOwner
+import ThreeFlat.Diagonal.TraceBucketLUT
+import ThreeFlat.Diagonal.TraceBucketInitial
+import ThreeFlat.RAM.TraceBucketOperands
 
 namespace OAI
 /-! # Specialization of the native original-atom descriptor to the paired trace -/

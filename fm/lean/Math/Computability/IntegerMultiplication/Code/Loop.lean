@@ -1,6 +1,6 @@
-import computability.integer_multiplication.code.CodePolyBasic
-import computability.integer_multiplication.code.FoldLeft
-import computability.integer_multiplication.code.Slice
+import Computability.IntegerMultiplication.Code.CodePolyBasic
+import Computability.IntegerMultiplication.Code.FoldLeft
+import Computability.IntegerMultiplication.Code.Slice
 
 namespace OAI
 namespace Computability

@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.MeanGramControl
+import Geometry.RCD.Harmonic.MeanGramControl
 
 namespace OAI
 

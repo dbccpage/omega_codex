@@ -1,5 +1,5 @@
-import number_theory.ostmann.conclusion.RegularNormCellEstimate
-import number_theory.ostmann.conclusion.RegularNormResidue
+import NumberTheory.Ostmann.Conclusion.RegularNormCellEstimate
+import NumberTheory.Ostmann.Conclusion.RegularNormResidue
 
 namespace OAI
 

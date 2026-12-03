@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.CoverIsolation
-import algebraic_geometry.intersection_theory.projection_formula.affine.PrincipalBaseChange
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.CoverIsolation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.PrincipalBaseChange
 
 /-! # Principal Isolation -/
 

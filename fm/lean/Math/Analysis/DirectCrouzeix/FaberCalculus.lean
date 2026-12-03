@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.FaberEnergy
+import Analysis.DirectCrouzeix.FaberEnergy
 
 namespace OAI
 

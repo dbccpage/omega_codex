@@ -1,5 +1,5 @@
-import probability.sle.geometry.ActualMarkedCell
-import probability.sle.mass.StoppedInverseMass
+import Probability.SLE.Geometry.ActualMarkedCell
+import Probability.SLE.Mass.StoppedInverseMass
 
 namespace OAI
 

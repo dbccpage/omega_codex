@@ -1,8 +1,8 @@
-import probability.free_ising.estimates.ArrayInnovationLaw
-import probability.free_ising.estimates.BoundedInnovationDrift
-import probability.free_ising.estimates.FilteredFutureIndependence
-import probability.free_ising.posterior.FiniteIsingFilteringRepresentation
-import probability.free_ising.stochastic.FiniteIsingBrownianHistory
+import Probability.FreeIsing.Estimates.ArrayInnovationLaw
+import Probability.FreeIsing.Estimates.BoundedInnovationDrift
+import Probability.FreeIsing.Estimates.FilteredFutureIndependence
+import Probability.FreeIsing.Posterior.FiniteIsingFilteringRepresentation
+import Probability.FreeIsing.Stochastic.FiniteIsingBrownianHistory
 
 namespace OAI
 

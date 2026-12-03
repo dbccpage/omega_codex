@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularPinchingSmallness
-import geometry.rcd.coordinates.RegularFrozenMetrics
+import Geometry.RCD.Coordinates.RegularPinchingSmallness
+import Geometry.RCD.Coordinates.RegularFrozenMetrics
 
 namespace OAI
 

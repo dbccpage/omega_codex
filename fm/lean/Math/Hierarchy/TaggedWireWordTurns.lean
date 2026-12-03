@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireWordSpine
-import hierarchy.TaggedWireSiteTurns
+import Hierarchy.TaggedWireWordSpine
+import Hierarchy.TaggedWireSiteTurns
 
 namespace OAI
 /-! # Per-word turns before the bit lanes are expanded -/

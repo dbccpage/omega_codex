@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.FiniteParametrixPowers
+import Geometry.SurfaceImmersion.Geometry.FiniteParametrixPowers
 
 namespace OAI
 

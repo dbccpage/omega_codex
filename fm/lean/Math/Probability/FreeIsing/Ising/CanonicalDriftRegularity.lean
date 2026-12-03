@@ -1,4 +1,4 @@
-import probability.free_ising.ising.CanonicalArtanh
+import Probability.FreeIsing.Ising.CanonicalArtanh
 
 namespace OAI
 

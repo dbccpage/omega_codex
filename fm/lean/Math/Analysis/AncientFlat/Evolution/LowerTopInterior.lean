@@ -1,5 +1,5 @@
-import analysis.ancient_flat.regularity.LowerNestedEstimate
-import analysis.ancient_flat.regularity.GeometricAbsorption
+import Analysis.AncientFlat.Regularity.LowerNestedEstimate
+import Analysis.AncientFlat.Regularity.GeometricAbsorption
 
 namespace OAI
 noncomputable section

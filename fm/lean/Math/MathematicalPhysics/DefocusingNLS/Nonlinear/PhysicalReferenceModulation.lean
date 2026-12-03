@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.PhysicalStartingFunction
-import mathematical_physics.defocusing_nls.nonlinear.PhysicalModulationTaylor
+import MathematicalPhysics.DefocusingNLS.Nonlinear.PhysicalStartingFunction
+import MathematicalPhysics.DefocusingNLS.Nonlinear.PhysicalModulationTaylor
 
 namespace OAI
 

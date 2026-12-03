@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.SupportedCubeUnitBounds
-import combinatorics.progressions.lattices.NativeIntegerBoxInverse
+import Combinatorics.Progressions.Geometry.SupportedCubeUnitBounds
+import Combinatorics.Progressions.Lattices.NativeIntegerBoxInverse
 
 namespace OAI
 

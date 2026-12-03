@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.AlgebraicallyClosedJordanStability
-import number_theory.arithmetic_groups.lattices.SemisimpleMatrixDiagonalization
-import number_theory.arithmetic_groups.lattices.CharZeroTangent
+import NumberTheory.ArithmeticGroups.Lattices.AlgebraicallyClosedJordanStability
+import NumberTheory.ArithmeticGroups.Lattices.SemisimpleMatrixDiagonalization
+import NumberTheory.ArithmeticGroups.Lattices.CharZeroTangent
 
 /-! # Jordan Descent -/
 

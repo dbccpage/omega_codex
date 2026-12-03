@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactHeatMeanLawLimit
-import geometry.rcd.heat.HeatBridgeSecondDerivative
+import Geometry.RCD.Heat.CompactHeatMeanLawLimit
+import Geometry.RCD.Heat.HeatBridgeSecondDerivative
 
 namespace OAI
 

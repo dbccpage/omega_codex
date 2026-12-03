@@ -1,4 +1,4 @@
-import combinatorics.crossing.DrawingDefinition
+import Combinatorics.Crossing.DrawingDefinition
 
 namespace OAI
 

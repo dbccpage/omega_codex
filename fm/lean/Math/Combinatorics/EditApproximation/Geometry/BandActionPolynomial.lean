@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryBandAction
-import combinatorics.edit_approximation.probability.FiniteBitPolynomial
+import Combinatorics.EditApproximation.Binary.BinaryBandAction
+import Combinatorics.EditApproximation.Probability.FiniteBitPolynomial
 
 namespace OAI
 

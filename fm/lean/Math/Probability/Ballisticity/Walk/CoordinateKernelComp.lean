@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.crossings.FirstHitUpward
+import Probability.Ballisticity.Crossings.FirstHitUpward
 
 namespace OAI
 

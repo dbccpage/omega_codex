@@ -1,5 +1,5 @@
-import geometry.rcd.heat.TwoTimeCostLimit
-import geometry.rcd.sobolev.LocalSlopeRateLimit
+import Geometry.RCD.Heat.TwoTimeCostLimit
+import Geometry.RCD.Sobolev.LocalSlopeRateLimit
 
 namespace OAI
 

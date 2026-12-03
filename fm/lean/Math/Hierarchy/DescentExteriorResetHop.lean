@@ -1,7 +1,7 @@
-import hierarchy.DescentResetPinStep
-import hierarchy.DescentExteriorReplay
-import hierarchy.DescentInstalledPublicHeader
-import hierarchy.DescentDenseHostTape
+import Hierarchy.DescentResetPinStep
+import Hierarchy.DescentExteriorReplay
+import Hierarchy.DescentInstalledPublicHeader
+import Hierarchy.DescentDenseHostTape
 
 namespace OAI
 /-! # A genuine re-entry attachment read through the issued compacted-host directory -/

@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.algebras.Radical
+import Algebra.AuslanderReiten.Algebras.Radical
 import Mathlib.LinearAlgebra.TensorProduct.RightExactness
 import Mathlib.RingTheory.Artinian.Module
 

@@ -1,4 +1,4 @@
-import computability.logspace.ConfigurationEvaluation
+import Computability.Logspace.ConfigurationEvaluation
 
 namespace OAI
 

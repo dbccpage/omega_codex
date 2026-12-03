@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedFilteredCore
-import number_theory.cubic_moment.estimates.CoreIndexLogCount
+import NumberTheory.CubicMoment.Decomposition.StoppedFilteredCore
+import NumberTheory.CubicMoment.Estimates.CoreIndexLogCount
 
 namespace OAI
 

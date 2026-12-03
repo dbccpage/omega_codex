@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.SignWireNumericService
-import optimization.linear_programming.compression.SignWireBounds
+import Optimization.LinearProgramming.Compression.SignWireNumericService
+import Optimization.LinearProgramming.Compression.SignWireBounds
 
 /-! Fixed, three-way, finite-window sign callback for the lattice bit program. -/
 namespace OAI

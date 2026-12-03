@@ -1,5 +1,5 @@
-import representation_theory.weil.local.SiegelGaussian
-import representation_theory.weil.local.DiagonalAlgebra
+import RepresentationTheory.Weil.Local.SiegelGaussian
+import RepresentationTheory.Weil.Local.DiagonalAlgebra
 import Mathlib.LinearAlgebra.QuadraticForm.Basic
 import Mathlib.LinearAlgebra.Matrix.BilinearForm
 

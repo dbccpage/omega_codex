@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.ProfileTaylorStep
+import MathematicalPhysics.DefocusingNLS.Profile.ProfileTaylorStep
 
 namespace OAI
 

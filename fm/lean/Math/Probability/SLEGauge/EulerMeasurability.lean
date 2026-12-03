@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle.MomentGauge
-import probability.sle_gauge.BrownianNodes
+import Probability.SLE.MomentGauge
+import Probability.SLEGauge.BrownianNodes
 
 namespace OAI
 

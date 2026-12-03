@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaFullGaussianLimit
-import number_theory.cubic_moment.theta.CubicThetaGaussianPowerBound
+import NumberTheory.CubicMoment.Theta.CubicThetaFullGaussianLimit
+import NumberTheory.CubicMoment.Theta.CubicThetaGaussianPowerBound
 
 namespace OAI
 

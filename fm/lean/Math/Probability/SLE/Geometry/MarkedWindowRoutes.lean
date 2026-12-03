@@ -1,5 +1,5 @@
-import probability.sle.geometry.MarkedTubeLocalSides
-import probability.sle.geometry.PhysicalRouteProbability
+import Probability.SLE.Geometry.MarkedTubeLocalSides
+import Probability.SLE.Geometry.PhysicalRouteProbability
 
 namespace OAI
 

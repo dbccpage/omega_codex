@@ -1,20 +1,20 @@
 import Mathlib
-import linear_algebra.matrix_fields.certificates.InitialProbabilities
-import linear_algebra.matrix_fields.certificates.SplitA1_1_14
-import linear_algebra.matrix_fields.certificates.SplitA1_4_11
-import linear_algebra.matrix_fields.certificates.SplitA1_7_8
-import linear_algebra.matrix_fields.certificates.SplitA2_2_12
-import linear_algebra.matrix_fields.certificates.SplitA2_3_11
-import linear_algebra.matrix_fields.certificates.SplitA2_4_10
-import linear_algebra.matrix_fields.certificates.SplitA2_5_9
-import linear_algebra.matrix_fields.certificates.SplitA2_6_8
-import linear_algebra.matrix_fields.certificates.SplitA2_7_7
-import linear_algebra.matrix_fields.certificates.SplitA3_3_10
-import linear_algebra.matrix_fields.certificates.SplitA3_4_9
-import linear_algebra.matrix_fields.certificates.SplitA3_5_8
-import linear_algebra.matrix_fields.certificates.SplitA3_6_7
-import linear_algebra.matrix_fields.certificates.SplitA4_5_7
-import linear_algebra.matrix_fields.certificates.SplitA4_6_6
+import LinearAlgebra.MatrixFields.Certificates.InitialProbabilities
+import LinearAlgebra.MatrixFields.Certificates.SplitA1_1_14
+import LinearAlgebra.MatrixFields.Certificates.SplitA1_4_11
+import LinearAlgebra.MatrixFields.Certificates.SplitA1_7_8
+import LinearAlgebra.MatrixFields.Certificates.SplitA2_2_12
+import LinearAlgebra.MatrixFields.Certificates.SplitA2_3_11
+import LinearAlgebra.MatrixFields.Certificates.SplitA2_4_10
+import LinearAlgebra.MatrixFields.Certificates.SplitA2_5_9
+import LinearAlgebra.MatrixFields.Certificates.SplitA2_6_8
+import LinearAlgebra.MatrixFields.Certificates.SplitA2_7_7
+import LinearAlgebra.MatrixFields.Certificates.SplitA3_3_10
+import LinearAlgebra.MatrixFields.Certificates.SplitA3_4_9
+import LinearAlgebra.MatrixFields.Certificates.SplitA3_5_8
+import LinearAlgebra.MatrixFields.Certificates.SplitA3_6_7
+import LinearAlgebra.MatrixFields.Certificates.SplitA4_5_7
+import LinearAlgebra.MatrixFields.Certificates.SplitA4_6_6
 
 namespace OAI
 

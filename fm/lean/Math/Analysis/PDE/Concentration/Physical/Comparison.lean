@@ -1,5 +1,5 @@
-import analysis.pde.concentration.SpatialBarrier
-import analysis.pde.concentration.SpatialSplit
+import Analysis.PDE.Concentration.SpatialBarrier
+import Analysis.PDE.Concentration.SpatialSplit
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

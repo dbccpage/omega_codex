@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.LocalBoundaryProperty
+import AlgebraicGeometry.Resolution.Blowups.LocalBoundaryProperty
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 
 /-! # Chart Etale Base Change -/

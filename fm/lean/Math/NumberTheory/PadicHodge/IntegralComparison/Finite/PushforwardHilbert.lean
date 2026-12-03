@@ -1,9 +1,9 @@
-import algebraic_geometry.sheaf_cohomology.projective.FiniteNormalHilbertBounds
-import algebraic_geometry.sheaf_cohomology.projective.IntrinsicDegree
-import algebraic_geometry.sheaf_cohomology.projective.ClosedTwistSections
-import algebraic_geometry.formal_geometry.completion.ClosedHilbertNumerics
-import algebraic_geometry.formal_geometry.completion.PolynomialComparison
-import number_theory.padic_hodge.integral_comparison.finite.PushforwardCoherence
+import AlgebraicGeometry.SheafCohomology.Projective.FiniteNormalHilbertBounds
+import AlgebraicGeometry.SheafCohomology.Projective.IntrinsicDegree
+import AlgebraicGeometry.SheafCohomology.Projective.ClosedTwistSections
+import AlgebraicGeometry.FormalGeometry.Completion.ClosedHilbertNumerics
+import AlgebraicGeometry.FormalGeometry.Completion.PolynomialComparison
+import NumberTheory.PadicHodge.IntegralComparison.Finite.PushforwardCoherence
 
 /-! # Pushforward Hilbert -/
 

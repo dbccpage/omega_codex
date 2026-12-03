@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.geometry.CurveNormalizationDimension
-import number_theory.pi_exponent.geometry.CurveNormalizationLocalRing
-import number_theory.pi_exponent.geometry.CurveNormalizationOverlap
-import number_theory.pi_exponent.geometry.PlaceParameterModel
+import NumberTheory.PiExponent.Geometry.CurveNormalizationDimension
+import NumberTheory.PiExponent.Geometry.CurveNormalizationLocalRing
+import NumberTheory.PiExponent.Geometry.CurveNormalizationOverlap
+import NumberTheory.PiExponent.Geometry.PlaceParameterModel
 
 namespace OAI
 

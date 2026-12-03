@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.ProperResidueFamily
-import algebraic_geometry.divisors.line_bundles.open.SupportPointCycle
-import algebraic_geometry.divisors.line_bundles.open.SupportGenericPoint
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ProperResidueFamily
+import AlgebraicGeometry.Divisors.LineBundles.Open.SupportPointCycle
+import AlgebraicGeometry.Divisors.LineBundles.Open.SupportGenericPoint
 
 /-! # Proper Residue Support -/
 

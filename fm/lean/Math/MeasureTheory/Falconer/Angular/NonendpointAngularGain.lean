@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.NonendpointChartGain
-import measure_theory.falconer.slicing.SmallGaussianChart
+import MeasureTheory.Falconer.Geometry.NonendpointChartGain
+import MeasureTheory.Falconer.Slicing.SmallGaussianChart
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.InitialCompressionAccounting
+import SetTheory.PartitionPrinciple.Geometry.InitialCompressionAccounting
 
 namespace OAI
 

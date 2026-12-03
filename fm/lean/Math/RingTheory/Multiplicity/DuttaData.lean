@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.CharPModuleLength
+import RingTheory.Multiplicity.CharPModuleLength
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.SecondAdmissible
+import NumberTheory.DirichletL.Descent.SecondAdmissible
 
 namespace OAI
 

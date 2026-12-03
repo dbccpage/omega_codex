@@ -1,5 +1,5 @@
-import computability.depth_three.TapeMultiRoutines
-import computability.depth_three.TapeWordRewind
+import Computability.DepthThree.TapeMultiRoutines
+import Computability.DepthThree.TapeWordRewind
 
 namespace OAI
 

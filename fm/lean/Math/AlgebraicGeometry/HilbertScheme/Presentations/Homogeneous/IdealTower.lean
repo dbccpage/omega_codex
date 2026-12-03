@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.graded.BaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.BaseChange
 
 /-! # Ideal Tower -/
 

@@ -1,5 +1,5 @@
-import analysis.pde.wave_equation.LowEstimate
-import analysis.pde.wave_equation.VelocitySymbol
+import Analysis.PDE.WaveEquation.LowEstimate
+import Analysis.PDE.WaveEquation.VelocitySymbol
 
 open OAI.Analysis.Fourier.Wave
 

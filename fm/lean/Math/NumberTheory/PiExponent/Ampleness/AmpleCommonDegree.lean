@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.LinePowerLaws
-import number_theory.pi_exponent.approximation.SectionPowerOpens
+import NumberTheory.PiExponent.Approximation.LinePowerLaws
+import NumberTheory.PiExponent.Approximation.SectionPowerOpens
 
 namespace OAI
 

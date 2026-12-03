@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.DualOpenFrames
-import algebraic_geometry.sheaf_cohomology.projective.OverFrameTransitions
-import algebraic_geometry.sheaf_cohomology.projective.DualFrameTransition
+import AlgebraicGeometry.SheafCohomology.Projective.DualOpenFrames
+import AlgebraicGeometry.SheafCohomology.Projective.OverFrameTransitions
+import AlgebraicGeometry.SheafCohomology.Projective.DualFrameTransition
 
 /-! # Over Frame -/
 

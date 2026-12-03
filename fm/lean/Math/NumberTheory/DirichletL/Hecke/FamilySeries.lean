@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.hecke.Family
-import number_theory.dirichlet_l.hecke.ThetaSeries
-import number_theory.dirichlet_l.Continuation
+import NumberTheory.DirichletL.Hecke.Family
+import NumberTheory.DirichletL.Hecke.ThetaSeries
+import NumberTheory.DirichletL.Continuation
 
 namespace OAI
 

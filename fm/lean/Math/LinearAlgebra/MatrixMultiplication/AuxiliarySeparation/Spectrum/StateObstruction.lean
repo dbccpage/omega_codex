@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.spectrum.NormalizedStates
-import linear_algebra.matrix_multiplication.auxiliary_separation.convex.Farkas
-import linear_algebra.matrix_multiplication.auxiliary_separation.spectrum.Catalyst
-import linear_algebra.matrix_multiplication.auxiliary_separation.spectrum.Coordinates
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Spectrum.NormalizedStates
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Convex.Farkas
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Spectrum.Catalyst
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Spectrum.Coordinates
 import Mathlib.GroupTheory.MonoidLocalization.GrothendieckGroup
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 import Mathlib.Tactic

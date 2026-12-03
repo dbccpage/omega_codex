@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.ReplacementReconstruction
-import linear_algebra.spectral_books.port_graph.ReplacementOldMap
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementReconstruction
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementOldMap
 
 /-! # Root and connectivity of the expanded old map
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianMultiband
+import MeasureTheory.Falconer.Slicing.GaussianMultiband
 import Mathlib.Analysis.InnerProductSpace.NormDet
 
 namespace OAI

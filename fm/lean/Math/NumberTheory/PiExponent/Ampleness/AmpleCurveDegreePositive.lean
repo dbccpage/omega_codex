@@ -1,8 +1,8 @@
-import number_theory.pi_exponent.approximation.SectionZeroSupport
-import number_theory.pi_exponent.cohomology.AmpleCohomologyFinite
-import number_theory.pi_exponent.cohomology.LineCohomologyDimension
-import number_theory.pi_exponent.geometry.CurveDegreeAdditivity
-import number_theory.pi_exponent.geometry.CurveMorphismFinite
+import NumberTheory.PiExponent.Approximation.SectionZeroSupport
+import NumberTheory.PiExponent.Cohomology.AmpleCohomologyFinite
+import NumberTheory.PiExponent.Cohomology.LineCohomologyDimension
+import NumberTheory.PiExponent.Geometry.CurveDegreeAdditivity
+import NumberTheory.PiExponent.Geometry.CurveMorphismFinite
 
 namespace OAI
 

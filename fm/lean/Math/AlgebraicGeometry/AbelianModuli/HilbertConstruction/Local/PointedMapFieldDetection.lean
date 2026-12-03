@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.BoundedPointedMapDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.ProjectiveCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.FieldPullbackEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.BoundedPointedMapDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.ProjectiveCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.FieldPullbackEquality
 
 /-! # Pointed Map Field Detection -/
 

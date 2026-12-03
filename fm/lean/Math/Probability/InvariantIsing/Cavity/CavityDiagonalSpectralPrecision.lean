@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavitySpectralTransform
-import probability.invariant_ising.cavity.CavitySpectralGap
-import probability.invariant_ising.cavity.CavityGaussianRecursion
+import Probability.InvariantIsing.Cavity.CavitySpectralTransform
+import Probability.InvariantIsing.Cavity.CavitySpectralGap
+import Probability.InvariantIsing.Cavity.CavityGaussianRecursion
 
 namespace OAI
 

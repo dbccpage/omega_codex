@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.ManuscriptHistogramFourier
+import NumberTheory.JointDickman.Probability.ManuscriptHistogramFourier
 
 namespace OAI
 

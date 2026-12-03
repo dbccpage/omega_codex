@@ -1,5 +1,5 @@
-import analysis.separable_quotients.positive.ComplexSequences
-import analysis.separable_quotients.positive.RealWitness
+import Analysis.SeparableQuotients.Positive.ComplexSequences
+import Analysis.SeparableQuotients.Positive.RealWitness
 
 namespace OAI
 

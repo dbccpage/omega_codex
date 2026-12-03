@@ -1,5 +1,5 @@
-import three_flat.diagonal.NavigationHistoryWindow
-import three_flat.ram.TerminalWireArchive
+import ThreeFlat.Diagonal.NavigationHistoryWindow
+import ThreeFlat.RAM.TerminalWireArchive
 
 namespace OAI
 /-! # The original bit window and terminal width-scan room of a navigation archive -/

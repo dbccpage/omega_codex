@@ -1,8 +1,8 @@
-import computability.near_square_root.CRTPositionChunkView
-import computability.near_square_root.CRTPositionGuardRuler
-import computability.near_square_root.CRTPositionProgramStream
-import computability.near_square_root.CRTPositionProgramPassAction
-import computability.near_square_root.InterchangeRectangular
+import Computability.NearSquareRoot.CRTPositionChunkView
+import Computability.NearSquareRoot.CRTPositionGuardRuler
+import Computability.NearSquareRoot.CRTPositionProgramStream
+import Computability.NearSquareRoot.CRTPositionProgramPassAction
+import Computability.NearSquareRoot.InterchangeRectangular
 
 /-! # P192 dispatch of a packed position opcode on a native binary word
 

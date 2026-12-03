@@ -1,5 +1,5 @@
-import hierarchy.DescentDyadicReductionSchedule
-import hierarchy.DescentWalshScalarReduction
+import Hierarchy.DescentDyadicReductionSchedule
+import Hierarchy.DescentWalshScalarReduction
 
 namespace OAI
 /-! # Complete chronological packed reduction over the real host population -/

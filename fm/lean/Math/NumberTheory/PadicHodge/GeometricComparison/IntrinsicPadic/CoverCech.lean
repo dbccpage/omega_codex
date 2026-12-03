@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.Cover
-import number_theory.padic_hodge.geometric_comparison.affine.MapPairProducts
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalRefinedReindex
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.Cover
+import NumberTheory.PadicHodge.GeometricComparison.Affine.MapPairProducts
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalRefinedReindex
 
 /-! # Cover Cech -/
 

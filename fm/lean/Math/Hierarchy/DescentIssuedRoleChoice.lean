@@ -1,4 +1,4 @@
-import hierarchy.DescentPhysicalSelectedDigits
+import Hierarchy.DescentPhysicalSelectedDigits
 
 namespace OAI
 /-! The same dated row supplies both an ordinal and its retained correction. -/

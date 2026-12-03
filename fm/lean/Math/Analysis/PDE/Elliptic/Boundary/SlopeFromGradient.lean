@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.LocalExtension
+import Analysis.PDE.Elliptic.Boundary.LocalExtension
 
 noncomputable section
 namespace OAI.Analysis.PDE.Elliptic

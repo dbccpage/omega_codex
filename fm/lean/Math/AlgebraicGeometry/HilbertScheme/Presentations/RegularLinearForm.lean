@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.RegularInitialIdeal
+import AlgebraicGeometry.HilbertScheme.Presentations.RegularInitialIdeal
 import Mathlib.RingTheory.Ideal.AssociatedPrime.Finiteness
 import Mathlib.RingTheory.Regular.IsSMulRegular
 import Mathlib.RingTheory.Polynomial.Basic

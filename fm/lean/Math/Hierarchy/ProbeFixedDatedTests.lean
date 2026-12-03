@@ -1,9 +1,9 @@
-import hierarchy.ProtocolRAMCalendarTestsReady
-import hierarchy.ProtocolRAMCatalystPostExtent
-import hierarchy.ProbeFixedCatalystMask
-import hierarchy.ProbeFixedGlobalWordRoom
-import hierarchy.ProbeFixedDiscrepancyScan
-import hierarchy.ProbeFixedDatedMarket
+import Hierarchy.ProtocolRAMCalendarTestsReady
+import Hierarchy.ProtocolRAMCatalystPostExtent
+import Hierarchy.ProbeFixedCatalystMask
+import Hierarchy.ProbeFixedGlobalWordRoom
+import Hierarchy.ProbeFixedDiscrepancyScan
+import Hierarchy.ProbeFixedDatedMarket
 
 namespace OAI
 /-! # The dated stock and failure tests of the actual installed ballot -/

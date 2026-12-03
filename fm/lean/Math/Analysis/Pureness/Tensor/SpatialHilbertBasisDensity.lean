@@ -1,5 +1,5 @@
-import analysis.pureness.tensor.SpatialVectorSlice
-import analysis.pureness.group_algebra.GroupRegularRepresentation
+import Analysis.Pureness.Tensor.SpatialVectorSlice
+import Analysis.Pureness.GroupAlgebra.GroupRegularRepresentation
 
 namespace OAI
 noncomputable section

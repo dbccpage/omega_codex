@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.BarrierRebase
-import analysis.circle_domains.modulus.CompatibleLevelBarrier
+import Analysis.CircleDomains.Modulus.BarrierRebase
+import Analysis.CircleDomains.Modulus.CompatibleLevelBarrier
 
 namespace OAI
 

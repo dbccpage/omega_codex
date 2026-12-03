@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.evolution.HeatContinuity
+import Probability.SKValue.Evolution.HeatContinuity
 
 namespace OAI
 

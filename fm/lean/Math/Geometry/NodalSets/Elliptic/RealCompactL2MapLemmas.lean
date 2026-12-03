@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealCompactL2Product
+import Geometry.NodalSets.Elliptic.RealCompactL2Product
 
 namespace OAI
 

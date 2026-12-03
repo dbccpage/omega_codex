@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.FiniteCoefficientDiagram
+import ArithmeticGeometry.Descent.CMVariety.FiniteCoefficientDiagram
 import Mathlib.RingTheory.Extension.Presentation.Core
 import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
 import Mathlib.AlgebraicGeometry.Pullbacks

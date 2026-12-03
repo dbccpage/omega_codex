@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.ProfileGrid
-import measure_theory.falconer.estimates.IntermediateProfiles
+import MeasureTheory.Falconer.Geometry.ProfileGrid
+import MeasureTheory.Falconer.Estimates.IntermediateProfiles
 
 namespace OAI
 

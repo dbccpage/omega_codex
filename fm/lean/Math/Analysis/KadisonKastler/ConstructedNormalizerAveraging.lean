@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.TypeIIISmallNormalizer
-import analysis.kadison_kastler.NormalizerTopology
-import analysis.kadison_kastler.BoundaryBoundedTransport
+import Analysis.KadisonKastler.TypeIIISmallNormalizer
+import Analysis.KadisonKastler.NormalizerTopology
+import Analysis.KadisonKastler.BoundaryBoundedTransport
 
 namespace OAI
 

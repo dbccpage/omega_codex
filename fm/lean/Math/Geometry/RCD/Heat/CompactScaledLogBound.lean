@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.ScaledCompactFactorGradient
+import Geometry.RCD.Sobolev.ScaledCompactFactorGradient
 
 namespace OAI
 

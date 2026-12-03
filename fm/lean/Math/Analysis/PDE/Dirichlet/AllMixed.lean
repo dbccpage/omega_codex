@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.uniform.Mixed
+import Analysis.PDE.Dirichlet.Uniform.Mixed
 
 open Set Metric
 open scoped Topology ComplexOrder MatrixOrder

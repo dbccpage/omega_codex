@@ -1,4 +1,4 @@
-import analysis.henon_emden.Model
+import Analysis.HenonEmden.Model
 
 namespace OAI
 

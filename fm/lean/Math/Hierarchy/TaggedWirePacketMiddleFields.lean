@@ -1,6 +1,6 @@
-import hierarchy.TaggedWirePacketMiddleColumns
-import hierarchy.TaggedWirePacketBanks
-import hierarchy.TaggedWirePacketFieldCost
+import Hierarchy.TaggedWirePacketMiddleColumns
+import Hierarchy.TaggedWirePacketBanks
+import Hierarchy.TaggedWirePacketFieldCost
 
 namespace OAI
 /-! # Native widths, marks and offsets for the intermediate signed roles -/

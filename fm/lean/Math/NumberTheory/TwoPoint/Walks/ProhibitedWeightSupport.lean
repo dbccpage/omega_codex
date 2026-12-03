@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.ProhibitedWordIdentity
-import number_theory.two_point.bounds.DepartureWeightBounds
+import NumberTheory.TwoPoint.Walks.ProhibitedWordIdentity
+import NumberTheory.TwoPoint.Bounds.DepartureWeightBounds
 
 namespace OAI
 

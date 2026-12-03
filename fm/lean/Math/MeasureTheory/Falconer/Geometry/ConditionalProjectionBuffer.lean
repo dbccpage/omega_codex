@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.ProjectionBuffer
-import measure_theory.falconer.estimates.RescaledConditional
+import MeasureTheory.Falconer.Geometry.ProjectionBuffer
+import MeasureTheory.Falconer.Estimates.RescaledConditional
 
 namespace OAI
 

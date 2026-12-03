@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SupportedMetric
+import Analysis.CircleDomains.Sobolev.SupportedMetric
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ReducingRestriction
-import analysis.factor_generation.Bicommutant
+import Analysis.KadisonKastler.ReducingRestriction
+import Analysis.FactorGeneration.Bicommutant
 
 namespace OAI
 

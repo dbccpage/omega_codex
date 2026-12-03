@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.equations.ParabolicComparison
+import Probability.SKValue.Equations.ParabolicComparison
 
 namespace OAI
 

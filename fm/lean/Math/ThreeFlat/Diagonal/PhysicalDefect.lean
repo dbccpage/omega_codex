@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalBlock
+import ThreeFlat.Diagonal.PhysicalBlock
 
 namespace OAI
 /-! # Rank defect on the actual external halves

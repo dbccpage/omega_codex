@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.TfIncreasingData
+import Analysis.CoulombIonization.ThomasFermi.TfIncreasingData
 
 namespace OAI
 

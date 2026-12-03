@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.MertensDischarge
-import number_theory.joint_dickman.amplification.ChebyshevDischarge
+import NumberTheory.JointDickman.Arithmetic.MertensDischarge
+import NumberTheory.JointDickman.Amplification.ChebyshevDischarge
 
 namespace OAI
 

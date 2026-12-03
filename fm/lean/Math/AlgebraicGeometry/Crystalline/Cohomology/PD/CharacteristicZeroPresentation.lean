@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.free_divided.Universal
+import AlgebraicGeometry.Crystalline.Cohomology.FreeDivided.Universal
 import Mathlib.Algebra.Ring.Hom.InjSurj
 
 /-! # Characteristic Zero Presentation -/

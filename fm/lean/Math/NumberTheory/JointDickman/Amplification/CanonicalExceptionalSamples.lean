@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.LastBandSamples
+import NumberTheory.JointDickman.Amplification.LastBandSamples
 
 namespace OAI
 

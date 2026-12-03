@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.CriticalRescale
-import geometry.taming_compatibility.elliptic.SobolevBounded
+import Geometry.TamingCompatibility.DifferentialForms.CriticalRescale
+import Geometry.TamingCompatibility.Elliptic.SobolevBounded
 
 namespace OAI
 

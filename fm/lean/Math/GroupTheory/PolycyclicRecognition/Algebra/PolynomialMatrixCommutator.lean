@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialMatrixGroup
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialMatrixGroup
 import Mathlib.GroupTheory.Commutator.Basic
 
 namespace OAI

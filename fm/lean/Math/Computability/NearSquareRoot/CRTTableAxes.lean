@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTTableLayerIndex
+import Computability.NearSquareRoot.CRTTableLayerIndex
 
 /-! # Coordinates supplied by a CRT table at one depth
 

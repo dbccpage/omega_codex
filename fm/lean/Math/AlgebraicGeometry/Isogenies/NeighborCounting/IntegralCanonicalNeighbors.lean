@@ -1,8 +1,8 @@
-import algebraic_geometry.isogenies.neighbor_counting.ReducedKernelModels
-import algebraic_geometry.isogenies.neighbor_counting.EmbeddedActiveFamilies
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ModeledQuotient
-import algebraic_geometry.isogenies.neighbor_counting.kernel.Stability
-import algebraic_geometry.isogenies.neighbor_counting.CompactKernelRecovery
+import AlgebraicGeometry.Isogenies.NeighborCounting.ReducedKernelModels
+import AlgebraicGeometry.Isogenies.NeighborCounting.EmbeddedActiveFamilies
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ModeledQuotient
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.Stability
+import AlgebraicGeometry.Isogenies.NeighborCounting.CompactKernelRecovery
 
 /-! # Integral Canonical Neighbors -/
 

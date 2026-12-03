@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledBenesCompiler
-import computability.near_square_root.CRTControlledBenesSplit
+import Computability.NearSquareRoot.CRTControlledBenesCompiler
+import Computability.NearSquareRoot.CRTControlledBenesSplit
 
 /-! # Correctness of the switch decisions produced by the charged table compiler
 

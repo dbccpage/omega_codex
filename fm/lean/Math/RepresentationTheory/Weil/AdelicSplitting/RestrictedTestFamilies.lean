@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.RationalFourier
-import representation_theory.weil.adelic_splitting.FiniteCosets
+import RepresentationTheory.Weil.AdelicSplitting.RationalFourier
+import RepresentationTheory.Weil.AdelicSplitting.FiniteCosets
 
 /-! # Restricted Test Families -/
 

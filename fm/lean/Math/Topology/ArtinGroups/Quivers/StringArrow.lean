@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.Crossing
-import topology.artin_groups.quivers.VertexIdMulPath
+import Topology.ArtinGroups.Harmonic.Crossing
+import Topology.ArtinGroups.Quivers.VertexIdMulPath
 
 namespace OAI
 

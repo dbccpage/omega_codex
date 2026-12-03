@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.LocalArithmeticBudget
-import combinatorics.edit_approximation.geometry.DependencyPathEnvelope
-import combinatorics.edit_approximation.geometry.SubexponentialTransfer
+import Combinatorics.EditApproximation.Geometry.LocalArithmeticBudget
+import Combinatorics.EditApproximation.Geometry.DependencyPathEnvelope
+import Combinatorics.EditApproximation.Geometry.SubexponentialTransfer
 
 namespace OAI
 

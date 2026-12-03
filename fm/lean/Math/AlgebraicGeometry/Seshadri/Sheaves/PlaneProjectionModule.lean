@@ -1,9 +1,9 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.PencilCharts
-import algebraic_geometry.seshadri.geometry.ChartCoherence
-import algebraic_geometry.seshadri.sheaves.PlaneModules
-import algebraic_geometry.seshadri.geometry.PlaneCoordinates
-import algebraic_geometry.seshadri.cohomology.SurfaceCech
+import AlgebraicGeometry.Seshadri.Geometry.PencilCharts
+import AlgebraicGeometry.Seshadri.Geometry.ChartCoherence
+import AlgebraicGeometry.Seshadri.Sheaves.PlaneModules
+import AlgebraicGeometry.Seshadri.Geometry.PlaneCoordinates
+import AlgebraicGeometry.Seshadri.Cohomology.SurfaceCech
 
 namespace OAI
 

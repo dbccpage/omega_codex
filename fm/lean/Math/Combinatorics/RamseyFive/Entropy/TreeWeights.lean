@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.PrimitiveMessageWeights
-import combinatorics.ramsey_five.geometry.OrientedPivotTree
+import Combinatorics.RamseyFive.Entropy.PrimitiveMessageWeights
+import Combinatorics.RamseyFive.Geometry.OrientedPivotTree
 
 namespace OAI
 

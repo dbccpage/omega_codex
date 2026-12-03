@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.decomposition.DistinguishedCoordinateReindex
-import number_theory.cubic_moment.decomposition.DistinguishedPrimeCollection
-import number_theory.cubic_moment.estimates.PrimeComplementFibers
+import NumberTheory.CubicMoment.Decomposition.DistinguishedCoordinateReindex
+import NumberTheory.CubicMoment.Decomposition.DistinguishedPrimeCollection
+import NumberTheory.CubicMoment.Estimates.PrimeComplementFibers
 
 namespace OAI
 

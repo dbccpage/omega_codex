@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine.BaseHomology
-import number_theory.padic_hodge.integral_comparison.HomologyCompose
+import NumberTheory.PadicHodge.IntegralComparison.Affine.BaseHomology
+import NumberTheory.PadicHodge.IntegralComparison.HomologyCompose
 import Mathlib.Algebra.Homology.ShortComplex.FunctorEquivalence
 
 /-! # Homology Presheaf -/

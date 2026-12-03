@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.FreshSlabConcatenation
-import probability.benjamini_schramm.SubcriticalUpward
+import Probability.BenjaminiSchramm.FreshSlabConcatenation
+import Probability.BenjaminiSchramm.SubcriticalUpward
 
 namespace OAI
 

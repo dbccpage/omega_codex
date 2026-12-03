@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.ConeProbeRestrictionPacking
-import group_theory.polycyclic_recognition.analysis.ProbeRestrictionComposition
+import GroupTheory.PolycyclicRecognition.Analysis.ConeProbeRestrictionPacking
+import GroupTheory.PolycyclicRecognition.Analysis.ProbeRestrictionComposition
 
 namespace OAI
 

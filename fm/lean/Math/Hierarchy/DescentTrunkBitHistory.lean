@@ -1,5 +1,5 @@
-import hierarchy.DescentTrunkBitRefs
-import hierarchy.DescentBitHistoryCombine
+import Hierarchy.DescentTrunkBitRefs
+import Hierarchy.DescentBitHistoryCombine
 
 namespace OAI
 /-! # The old tensors, trunk equalities and physical router histories through a reset -/

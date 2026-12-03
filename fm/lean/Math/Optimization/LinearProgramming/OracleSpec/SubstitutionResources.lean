@@ -1,4 +1,4 @@
-import optimization.linear_programming.oracle_spec.CompilerProof
+import Optimization.LinearProgramming.OracleSpec.CompilerProof
 import Lean.Elab.Tactic.Omega
 
 namespace OAI

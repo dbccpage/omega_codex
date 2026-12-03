@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedBoxPhysicalLayout
-import computability.near_square_root.SynchronizedBoxDecode
-import computability.near_square_root.SynchronizedRowMembership
+import Computability.NearSquareRoot.SynchronizedBoxPhysicalLayout
+import Computability.NearSquareRoot.SynchronizedBoxDecode
+import Computability.NearSquareRoot.SynchronizedRowMembership
 
 /-! # Walsh operator of a row on the emitted directory tape
 

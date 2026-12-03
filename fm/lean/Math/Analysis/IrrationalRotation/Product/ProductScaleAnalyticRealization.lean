@@ -1,8 +1,8 @@
-import analysis.irrational_rotation.product.ProductScaleRealization
-import analysis.irrational_rotation.spectral.ProductSpectralBundle
-import analysis.irrational_rotation.product.ProductScalarity
-import analysis.irrational_rotation.product.ProductTracialVector
-import analysis.irrational_rotation.product.ProductBaseDynamics
+import Analysis.IrrationalRotation.Product.ProductScaleRealization
+import Analysis.IrrationalRotation.Spectral.ProductSpectralBundle
+import Analysis.IrrationalRotation.Product.ProductScalarity
+import Analysis.IrrationalRotation.Product.ProductTracialVector
+import Analysis.IrrationalRotation.Product.ProductBaseDynamics
 
 namespace OAI
 

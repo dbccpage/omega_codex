@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.MediatorIteration
-import mathematical_physics.continuum_coulomb.one_particle.ContactGadgetStability
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.MediatorIteration
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactGadgetStability
 
 namespace OAI
 

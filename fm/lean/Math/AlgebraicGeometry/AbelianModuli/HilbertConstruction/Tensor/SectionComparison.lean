@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.AlgebraPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.AlgebraSectionModules
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.AlgebraPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AlgebraSectionModules
 import Mathlib.Algebra.Category.CommAlgCat.Monoidal
 
 /-! # Section Comparison -/

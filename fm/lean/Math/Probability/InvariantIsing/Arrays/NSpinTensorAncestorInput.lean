@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.NSpinTensorRetained
-import probability.ising_perceptron.NormalizedRestrictionPi
-import probability.ising_perceptron.SamplingIndependent
+import Probability.InvariantIsing.Arrays.NSpinTensorRetained
+import Probability.IsingPerceptron.NormalizedRestrictionPi
+import Probability.IsingPerceptron.SamplingIndependent
 
 namespace OAI
 

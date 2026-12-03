@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularScaleFirstStoppedLate
-import number_theory.cubic_moment.angular.AngularScaleFirstStoppedAggregation
-import number_theory.cubic_moment.estimates.LogPowerSaving
+import NumberTheory.CubicMoment.Angular.AngularScaleFirstStoppedLate
+import NumberTheory.CubicMoment.Angular.AngularScaleFirstStoppedAggregation
+import NumberTheory.CubicMoment.Estimates.LogPowerSaving
 
 namespace OAI
 

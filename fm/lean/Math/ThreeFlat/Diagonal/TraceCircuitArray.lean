@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceCircuit
+import ThreeFlat.Diagonal.TraceCircuit
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

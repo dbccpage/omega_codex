@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundCertificateProfileImageFamilies
+import SetTheory.PartitionPrinciple.Geometry.GroundCertificateProfileImageFamilies
 
 namespace OAI
 

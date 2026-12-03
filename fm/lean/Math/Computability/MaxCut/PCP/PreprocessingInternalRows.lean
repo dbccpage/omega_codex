@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.pcp.PreprocessingPaddingOffsets
+import Computability.MaxCut.PCP.PreprocessingPaddingOffsets
 
 namespace OAI
 

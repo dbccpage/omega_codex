@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.BoundedRegularBochnerMass
-import geometry.rcd.heat.BoundedHeatSobolevData
-import geometry.rcd.sobolev.BochnerMeasureFromSource
+import Geometry.RCD.Coordinates.BoundedRegularBochnerMass
+import Geometry.RCD.Heat.BoundedHeatSobolevData
+import Geometry.RCD.Sobolev.BochnerMeasureFromSource
 
 namespace OAI
 

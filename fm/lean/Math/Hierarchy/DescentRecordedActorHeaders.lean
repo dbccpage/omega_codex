@@ -1,5 +1,5 @@
-import hierarchy.DescentRecordedActorProgram
-import hierarchy.DescentDatedActorGate
+import Hierarchy.DescentRecordedActorProgram
+import Hierarchy.DescentDatedActorGate
 
 namespace OAI
 /-! The literal actor header, read from the attained reset's actual RAM, issues its successor raster. -/

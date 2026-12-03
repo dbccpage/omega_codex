@@ -1,1 +1,1 @@
-import probability.spanning_forest.USTPosteriorResponse
+import Probability.SpanningForest.USTPosteriorResponse

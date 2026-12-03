@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.MetadataRepeat
-import optimization.linear_programming.contraction.DyadicRange
+import Optimization.LinearProgramming.Compression.MetadataRepeat
+import Optimization.LinearProgramming.Contraction.DyadicRange
 
 /-! Emit the price-game's potentially exponential natural range using only its
 polynomially bounded binary exponent. Each loop iteration emits a pair of scalar bits. -/

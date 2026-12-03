@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.BundleNormalization
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.PoincarePullbackLine
-import algebraic_geometry.isogenies.neighbor_counting.PoincareNormalization
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Polarization
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.BundleNormalization
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.PoincarePullbackLine
+import AlgebraicGeometry.Isogenies.NeighborCounting.PoincareNormalization
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Polarization
 
 /-! # Dual Poincare -/
 

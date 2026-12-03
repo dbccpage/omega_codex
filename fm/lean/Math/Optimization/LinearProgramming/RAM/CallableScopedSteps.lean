@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.CallableLocalFrame
-import optimization.linear_programming.ram.CallableScopedClamp
+import Optimization.LinearProgramming.RAM.CallableLocalFrame
+import Optimization.LinearProgramming.RAM.CallableScopedClamp
 
 /-! Index growth and memory-window simulation at the accessed instruction. Scalar operations
 reuse the original step proof. Branches read only their two compared registers. -/

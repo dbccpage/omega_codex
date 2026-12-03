@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.probability.PatternMomentsLemmas
+import Combinatorics.BalancedRyser.Probability.PatternMomentsLemmas
 
 namespace OAI
 

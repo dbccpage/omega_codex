@@ -6,7 +6,7 @@ This file has been modified.
 -/
 import Mathlib.CategoryTheory.Abelian.Injective.Resolution
 import Mathlib.Topology.Sheaves.Flasque
-import algebraic_geometry.sheaf_cohomology.AffineVanishing
+import AlgebraicGeometry.SheafCohomology.AffineVanishing
 
 /-! # Compat -/
 

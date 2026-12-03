@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.SortedLabelRepetition
+import NumberTheory.Jacobsthal.Partitions.SortedLabelRepetition
 
 namespace OAI
 

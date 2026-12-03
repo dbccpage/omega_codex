@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.OrderedLeibniz
-import measure_theory.falconer.angular.InheritedCircleRegularity
-import measure_theory.falconer.shells.HighShellNormalization
+import MeasureTheory.Falconer.Estimates.OrderedLeibniz
+import MeasureTheory.Falconer.Angular.InheritedCircleRegularity
+import MeasureTheory.Falconer.Shells.HighShellNormalization
 
 namespace OAI
 

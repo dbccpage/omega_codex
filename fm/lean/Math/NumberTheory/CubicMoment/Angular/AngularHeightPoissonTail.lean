@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularHeightCoefficient
-import number_theory.cubic_moment.estimates.HighPoissonLogSaving
+import NumberTheory.CubicMoment.Angular.AngularHeightCoefficient
+import NumberTheory.CubicMoment.Estimates.HighPoissonLogSaving
 
 namespace OAI
 

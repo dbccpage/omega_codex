@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.BoundaryCokernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.BoundaryCokernel
 
 /-! # Boundary Naturality -/
 

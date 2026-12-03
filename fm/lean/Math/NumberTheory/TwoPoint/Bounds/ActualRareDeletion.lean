@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.ProhibitedRowComparison
-import number_theory.two_point.bounds.PrimePairCatalog
+import NumberTheory.TwoPoint.Walks.ProhibitedRowComparison
+import NumberTheory.TwoPoint.Bounds.PrimePairCatalog
 
 namespace OAI
 

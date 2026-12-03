@@ -1,5 +1,5 @@
-import analysis.modular_recovery.TomitaResolvent
-import analysis.nuclearity.CPWeakOperatorUltralimit
+import Analysis.ModularRecovery.TomitaResolvent
+import Analysis.Nuclearity.CPWeakOperatorUltralimit
 
 namespace OAI
 

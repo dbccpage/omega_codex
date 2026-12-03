@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedVenueActorDirectory
-import hierarchy.DescentRecordedOperandActors
+import Hierarchy.DescentNamedVenueActorDirectory
+import Hierarchy.DescentRecordedOperandActors
 
 namespace OAI
 /-! # The four measured reset actor arrays on the original operand snapshot -/

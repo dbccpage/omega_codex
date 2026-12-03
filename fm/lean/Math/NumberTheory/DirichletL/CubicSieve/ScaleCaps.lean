@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.quadratic_sieve.CommonMasks
-import number_theory.dirichlet_l.eisenstein.QuotientTopology
+import NumberTheory.DirichletL.QuadraticSieve.CommonMasks
+import NumberTheory.DirichletL.Eisenstein.QuotientTopology
 
 namespace OAI
 

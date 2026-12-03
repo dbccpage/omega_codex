@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.coarse.CoarseInitial
-import combinatorics.edit_approximation.coarse.CoarseWork
+import Combinatorics.EditApproximation.Coarse.CoarseInitial
+import Combinatorics.EditApproximation.Coarse.CoarseWork
 import Mathlib.NumberTheory.Harmonic.Bounds
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

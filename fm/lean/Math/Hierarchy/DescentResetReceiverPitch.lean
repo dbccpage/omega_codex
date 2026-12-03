@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedResetOutput
-import hierarchy.DescentResetStencilPitch
-import hierarchy.DescentIssuedRootWidths
+import Hierarchy.DescentNamedResetOutput
+import Hierarchy.DescentResetStencilPitch
+import Hierarchy.DescentIssuedRootWidths
 
 namespace OAI
 /-! # A common SIMD pitch for original reset roots and the four signed endpoint families -/

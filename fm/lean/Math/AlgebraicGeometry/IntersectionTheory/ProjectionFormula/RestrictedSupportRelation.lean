@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.divisor.SupportCycle
-import algebraic_geometry.intersection_theory.projection_formula.NestedCycleRelation
-import algebraic_geometry.intersection_theory.projection_formula.support.LocalFraction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.SupportCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.NestedCycleRelation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.LocalFraction
 
 /-! # Restricted Support Relation -/
 

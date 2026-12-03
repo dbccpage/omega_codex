@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.LocalHolomorphicLogarithm
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.LocalHolomorphicLogarithm
 
 /-! # Continuous Logarithm Smooth -/
 

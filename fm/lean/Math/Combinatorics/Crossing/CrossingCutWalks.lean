@@ -1,6 +1,6 @@
-import combinatorics.crossing.CrossingPortClearance
-import combinatorics.crossing.DrawingWalkCutTraces
-import combinatorics.crossing.ExteriorSegmentGraph
+import Combinatorics.Crossing.CrossingPortClearance
+import Combinatorics.Crossing.DrawingWalkCutTraces
+import Combinatorics.Crossing.ExteriorSegmentGraph
 
 namespace OAI
 

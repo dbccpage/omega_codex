@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.SupportedCochains
+import AlgebraicGeometry.Comparison.Betti.SupportedCochains
 import Mathlib.Data.Fin.Basic
 
 /-! # Supported Zero Cycles -/

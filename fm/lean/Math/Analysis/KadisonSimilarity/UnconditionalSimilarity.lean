@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.UnconditionalMain
-import analysis.kadison_similarity.similarity.KirchbergEndgame
+import Analysis.KadisonSimilarity.UnconditionalMain
+import Analysis.KadisonSimilarity.Similarity.KirchbergEndgame
 
 namespace OAI
 

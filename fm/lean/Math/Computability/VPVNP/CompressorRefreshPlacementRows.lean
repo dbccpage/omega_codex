@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordsBundleLists
-import computability.vpvnp.CompressorRecordsSchedule
-import computability.vpvnp.CompressorSourceTransport
+import Computability.VPVNP.CompressorRecordsBundleLists
+import Computability.VPVNP.CompressorRecordsSchedule
+import Computability.VPVNP.CompressorSourceTransport
 
 /-!
 # Physical immediate-preimage rows of a degree refresh

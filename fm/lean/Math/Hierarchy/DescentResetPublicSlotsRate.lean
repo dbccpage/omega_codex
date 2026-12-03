@@ -1,5 +1,5 @@
-import hierarchy.DescentResetRosterFunctions
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentResetRosterFunctions
+import Hierarchy.DescentTerminalChartScale
 
 namespace OAI
 /-! # Dated candidate capacity including the complete contact and private cable rosters -/

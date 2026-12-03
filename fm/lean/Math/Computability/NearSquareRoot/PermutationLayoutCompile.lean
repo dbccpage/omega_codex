@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTControlledReserveConjugate
+import Computability.NearSquareRoot.CRTControlledReserveConjugate
 
 /-! # Extending disjoint position constraints to forward and inverse layout tables -/
 

@@ -1,4 +1,4 @@
-import three_flat.routing.StableCompactRows
+import ThreeFlat.Routing.StableCompactRows
 import Mathlib.Data.Fin.Init
 
 namespace OAI

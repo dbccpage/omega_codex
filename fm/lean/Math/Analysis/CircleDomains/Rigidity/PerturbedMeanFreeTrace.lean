@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.MeanIndexCircle
-import analysis.circle_domains.rigidity.TraceBandLevel
+import Analysis.CircleDomains.Topology.MeanIndexCircle
+import Analysis.CircleDomains.Rigidity.TraceBandLevel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.DenseExponentListProgram
-import combinatorics.matching_count.machines.TreeIndex
+import Combinatorics.ContingencyTables.Dense.DenseExponentListProgram
+import Combinatorics.MatchingCount.Machines.TreeIndex
 
 namespace OAI
 

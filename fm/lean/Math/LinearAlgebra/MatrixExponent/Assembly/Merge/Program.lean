@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.assembly.template.Presents
-import linear_algebra.matrix_exponent.assembly.AppendAddress
-import linear_algebra.matrix_exponent.assembly.Volumes
-import linear_algebra.matrix_exponent.assembly.SpanSupplies
-import linear_algebra.matrix_exponent.assembly.Serial
+import LinearAlgebra.MatrixExponent.Assembly.Template.Presents
+import LinearAlgebra.MatrixExponent.Assembly.AppendAddress
+import LinearAlgebra.MatrixExponent.Assembly.Volumes
+import LinearAlgebra.MatrixExponent.Assembly.SpanSupplies
+import LinearAlgebra.MatrixExponent.Assembly.Serial
 
 /-!
 # Concatenating spans at one station

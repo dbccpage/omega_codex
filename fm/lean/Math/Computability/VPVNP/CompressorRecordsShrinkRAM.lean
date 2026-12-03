@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsShrink
-import computability.vpvnp.PrimedStackRAMCode
+import Computability.VPVNP.CompressorRecordsShrink
+import Computability.VPVNP.PrimedStackRAMCode
 
 /-!
 # Native computation of shrinking placement rows

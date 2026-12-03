@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.periodic.HigherJet
+import Analysis.PDE.Dirichlet.Periodic.HigherJet
 
 /-! Fixed smooth periodic fields provide bounded Hölder jets before any
 unknown solution is chosen. -/

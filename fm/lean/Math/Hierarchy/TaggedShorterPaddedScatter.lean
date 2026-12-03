@@ -1,4 +1,4 @@
-import hierarchy.TaggedShorterScatter
+import Hierarchy.TaggedShorterScatter
 
 namespace OAI
 /-! # Fixed-length publication over all potential transport positions -/

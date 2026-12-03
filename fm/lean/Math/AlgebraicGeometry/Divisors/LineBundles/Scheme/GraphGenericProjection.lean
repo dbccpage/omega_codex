@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.scheme.GraphOpenProjection
-import algebraic_geometry.divisors.line_bundles.scheme.SupportGoodOpenMap
-import algebraic_geometry.cycle_class.thom.product.SmallerOpenProjection
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.GraphOpenProjection
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SupportGoodOpenMap
+import AlgebraicGeometry.CycleClass.Thom.Product.SmallerOpenProjection
 
 /-! # Graph Generic Projection -/
 

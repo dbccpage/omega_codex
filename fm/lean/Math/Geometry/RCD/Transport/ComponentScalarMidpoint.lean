@@ -1,7 +1,7 @@
-import geometry.rcd.metric.ComponentDistanceNodes
-import geometry.rcd.transport.GlobalRenyiLeftComponent
-import geometry.rcd.transport.GlobalRenyiRightComponent
-import geometry.rcd.coordinates.RenyiScalarNormalization
+import Geometry.RCD.Metric.ComponentDistanceNodes
+import Geometry.RCD.Transport.GlobalRenyiLeftComponent
+import Geometry.RCD.Transport.GlobalRenyiRightComponent
+import Geometry.RCD.Coordinates.RenyiScalarNormalization
 
 namespace OAI
 

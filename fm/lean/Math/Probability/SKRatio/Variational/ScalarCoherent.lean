@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.variational.ScalarHilbert
+import Probability.SKRatio.Variational.ScalarHilbert
 
 namespace OAI
 

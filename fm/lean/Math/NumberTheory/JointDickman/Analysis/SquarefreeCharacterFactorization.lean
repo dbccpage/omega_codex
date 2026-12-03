@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.SquarefreeCharacterDirichletSeries
+import NumberTheory.JointDickman.Analysis.SquarefreeCharacterDirichletSeries
 import Mathlib.NumberTheory.LSeries.DirichletContinuation
 
 namespace OAI

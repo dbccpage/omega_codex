@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.CoordinateTransport
-import analysis.pde.dirichlet.RealOperator
+import Analysis.PDE.Dirichlet.CoordinateTransport
+import Analysis.PDE.Dirichlet.RealOperator
 
 /-! The real coordinate matrix represents exactly the same elliptic operator. -/
 

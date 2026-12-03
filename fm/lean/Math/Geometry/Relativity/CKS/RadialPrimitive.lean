@@ -1,4 +1,4 @@
-import geometry.relativity.cks.CKSCollarCoordinates
+import Geometry.Relativity.CKS.CKSCollarCoordinates
 
 namespace OAI
 

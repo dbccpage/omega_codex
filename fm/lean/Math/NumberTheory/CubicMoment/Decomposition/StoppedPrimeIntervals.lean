@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeIntervalGeometry
-import number_theory.cubic_moment.estimates.PrimeMoebiusExtraction
+import NumberTheory.CubicMoment.Estimates.PrimeIntervalGeometry
+import NumberTheory.CubicMoment.Estimates.PrimeMoebiusExtraction
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.intrinsic.FamilyFrames
-import representation_theory.theta.geometric.MovingLatticeAction
-import representation_theory.theta.geometric.intrinsic.ChartLatticeAction
-import arithmetic_geometry.descent.cm_variety.IntrinsicFamilyEndomorphismDerivative
+import RepresentationTheory.Theta.Geometric.Intrinsic.FamilyFrames
+import RepresentationTheory.Theta.Geometric.MovingLatticeAction
+import RepresentationTheory.Theta.Geometric.Intrinsic.ChartLatticeAction
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicFamilyEndomorphismDerivative
 
 /-! # Family Frame Actions -/
 

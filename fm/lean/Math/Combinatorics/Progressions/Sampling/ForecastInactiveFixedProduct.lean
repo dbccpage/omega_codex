@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedInactiveJointSite
+import Combinatorics.Progressions.Estimates.AllocatedInactiveJointSite
 
 namespace OAI
 

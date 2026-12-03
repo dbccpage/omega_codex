@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionNodeRecursion
-import computability.near_square_root.KernelComputableTemplateSearch
+import Computability.NearSquareRoot.PrecisionNodeRecursion
+import Computability.NearSquareRoot.KernelComputableTemplateSearch
 
 /-! # A computable numerical error budget from the raw template
 

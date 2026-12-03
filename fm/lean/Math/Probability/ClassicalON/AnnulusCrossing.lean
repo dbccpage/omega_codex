@@ -1,4 +1,4 @@
-import probability.classical_on.PoleCrossing
+import Probability.ClassicalON.PoleCrossing
 
 namespace OAI
 

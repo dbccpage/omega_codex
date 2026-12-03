@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometrySignedReceipt
-import computability.border_vnp.TransmissionJointProgram
+import Computability.BorderVNP.CellPacketGeometrySignedReceipt
+import Computability.BorderVNP.TransmissionJointProgram
 
 /-! # The original private tape at its emitted address on the fixed interpreter -/
 

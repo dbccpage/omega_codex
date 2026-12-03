@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.young_theory.YoungResolution
-import probability.binary_sweep.tensor_bounds.SignedWhitening
+import Probability.BinarySweep.YoungTheory.YoungResolution
+import Probability.BinarySweep.TensorBounds.SignedWhitening
 
 namespace OAI
 

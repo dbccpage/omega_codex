@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.DuttaPerfectionValue
+import RingTheory.Multiplicity.DuttaPerfectionValue
 
 namespace OAI
 

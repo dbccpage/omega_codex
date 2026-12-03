@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.PhysicalOccupationPushforward
-import analysis.circle_domains.topology.DyadicOpenCover
+import Analysis.CircleDomains.Probability.PhysicalOccupationPushforward
+import Analysis.CircleDomains.Topology.DyadicOpenCover
 
 namespace OAI
 

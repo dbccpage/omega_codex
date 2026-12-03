@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.FiniteDirectedBFS
+import Combinatorics.ContingencyTables.Transport.FiniteDirectedBFS
 import Mathlib.Data.List.OfFn
 
 namespace OAI

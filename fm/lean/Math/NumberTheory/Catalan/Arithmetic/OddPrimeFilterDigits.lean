@@ -1,8 +1,8 @@
 import Mathlib.Data.Nat.Choose.Lucas
 import Mathlib.FieldTheory.Finite.Basic
-import number_theory.catalan.arithmetic.OddPrimeOddBoundaryValuation
-import number_theory.catalan.arithmetic.OddPrimeWeight
-import number_theory.catalan.determinants.RealColumnDeterminant
+import NumberTheory.Catalan.Arithmetic.OddPrimeOddBoundaryValuation
+import NumberTheory.Catalan.Arithmetic.OddPrimeWeight
+import NumberTheory.Catalan.Determinants.RealColumnDeterminant
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.FragmentDirectoryInputArena
+import Computability.BorderVNP.FragmentDirectoryInputArena
 
 /-! # The argument clock input of a genuine routing geometry publication -/
 

@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.integral.Model
-import linear_algebra.spectral_books.ArithmeticExponent
+import LinearAlgebra.MatrixExponent.Integral.Model
+import LinearAlgebra.SpectralBooks.ArithmeticExponent
 
 /-! # Cost-preserving translation between two division-free circuit models
 

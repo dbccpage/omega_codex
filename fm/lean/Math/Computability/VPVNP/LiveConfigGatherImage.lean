@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveConfigGather
-import computability.vpvnp.LiveEvaluatorRAMImage
-import computability.vpvnp.PrimedInputRAMChoices
-import computability.vpvnp.RAMChain
+import Computability.VPVNP.LiveConfigGather
+import Computability.VPVNP.LiveEvaluatorRAMImage
+import Computability.VPVNP.PrimedInputRAMChoices
+import Computability.VPVNP.RAMChain
 
 /-!
 # Memory image of gathered configuration words

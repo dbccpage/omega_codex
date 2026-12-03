@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.TreeRootVariation
+import Probability.SKFluctuations.TreeRootVariation
 
 namespace OAI
 

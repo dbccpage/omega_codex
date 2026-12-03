@@ -1,6 +1,6 @@
-import computability.border_vnp.CrossingWordAmplitude
-import computability.border_vnp.CrossingWordPhase
-import computability.border_vnp.CrossingCoefficientFrame
+import Computability.BorderVNP.CrossingWordAmplitude
+import Computability.BorderVNP.CrossingWordPhase
+import Computability.BorderVNP.CrossingCoefficientFrame
 
 /-!
 # Boolean signed verifier for an entire fermionic word

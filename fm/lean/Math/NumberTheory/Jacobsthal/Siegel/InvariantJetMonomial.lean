@@ -1,8 +1,8 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.FinrankDegreePiecePosPrimeVariableNotMem
-import number_theory.jacobsthal.siegel.TorusDerivationOverRat
-import number_theory.jacobsthal.siegel.TorusRectangleJetIdealParametersProjectiveDegreeBound
+import NumberTheory.Jacobsthal.Siegel.FinrankDegreePiecePosPrimeVariableNotMem
+import NumberTheory.Jacobsthal.Siegel.TorusDerivationOverRat
+import NumberTheory.Jacobsthal.Siegel.TorusRectangleJetIdealParametersProjectiveDegreeBound
 
 namespace OAI
 

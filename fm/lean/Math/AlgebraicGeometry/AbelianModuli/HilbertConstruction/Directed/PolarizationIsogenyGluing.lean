@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.directed.PolarizedSchemeGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.OpenDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.TargetTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Directed.PolarizedSchemeGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.OpenDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.TargetTransport
 
 /-! # Polarization Isogeny Gluing -/
 

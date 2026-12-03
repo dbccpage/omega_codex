@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.ConductorKernelCandidates
-import number_theory.ostmann.characters.FiniteKernelExclusion
+import NumberTheory.Ostmann.QuadraticCenter.ConductorKernelCandidates
+import NumberTheory.Ostmann.Characters.FiniteKernelExclusion
 
 namespace OAI
 

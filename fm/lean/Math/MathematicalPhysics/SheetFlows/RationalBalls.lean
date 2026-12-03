@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.sheet_flows.JetCalculus
+import MathematicalPhysics.SheetFlows.JetCalculus
 
 namespace OAI
 

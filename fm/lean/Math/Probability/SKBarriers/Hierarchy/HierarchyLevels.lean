@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.HierarchyPenalty
-import probability.sk_barriers.hierarchy.CascadeRecursion
+import Probability.SKBarriers.Hierarchy.HierarchyPenalty
+import Probability.SKBarriers.Hierarchy.CascadeRecursion
 
 namespace OAI
 

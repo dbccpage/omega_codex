@@ -1,6 +1,6 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.LocallyFinite
-import topology.coarse_assembly.CirclePairing
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.LocallyFinite
+import Topology.CoarseAssembly.CirclePairing
 import Mathlib.Topology.Algebra.Support
 
 namespace OAI

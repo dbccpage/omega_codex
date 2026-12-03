@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.ArchNormRegularization
-import representation_theory.weil.unitary_splitting.HermitianGaussianDistribution
+import RepresentationTheory.Weil.UnitarySplitting.ArchNormRegularization
+import RepresentationTheory.Weil.UnitarySplitting.HermitianGaussianDistribution
 
 /-! # Hermitian Gaussian Regularization -/
 

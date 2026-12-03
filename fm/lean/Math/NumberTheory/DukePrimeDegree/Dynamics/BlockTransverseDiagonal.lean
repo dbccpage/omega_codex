@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.BlockEliminationSchedule
+import NumberTheory.DukePrimeDegree.Dynamics.BlockEliminationSchedule
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 namespace OAI

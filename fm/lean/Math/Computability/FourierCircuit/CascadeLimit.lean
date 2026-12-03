@@ -1,4 +1,4 @@
-import computability.fourier_circuit.Boundary
+import Computability.FourierCircuit.Boundary
 
 namespace OAI
 

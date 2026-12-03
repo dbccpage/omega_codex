@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.transform.MetaplecticUniformShort
-import number_theory.cubic_moment.transform.MetaplecticUniformLong
-import number_theory.cubic_moment.transform.MetaplecticUniformNegativeLong
-import number_theory.cubic_moment.transform.MetaplecticNegativeShort
+import NumberTheory.CubicMoment.Transform.MetaplecticUniformShort
+import NumberTheory.CubicMoment.Transform.MetaplecticUniformLong
+import NumberTheory.CubicMoment.Transform.MetaplecticUniformNegativeLong
+import NumberTheory.CubicMoment.Transform.MetaplecticNegativeShort
 
 namespace OAI
 

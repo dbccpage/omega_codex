@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.StatusCharts
+import Combinatorics.HadwigerCounterexample.StatusCharts
 
 namespace OAI
 

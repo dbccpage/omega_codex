@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.ResidueGaussianPoisson
-import number_theory.cubic_moment.estimates.PublishedPrimitiveHecke
-import number_theory.cubic_moment.estimates.SchwartzLattice
+import NumberTheory.CubicMoment.Estimates.ResidueGaussianPoisson
+import NumberTheory.CubicMoment.Estimates.PublishedPrimitiveHecke
+import NumberTheory.CubicMoment.Estimates.SchwartzLattice
 
 namespace OAI
 

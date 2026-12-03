@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeSharedRowsSetup
-import computability.border_vnp.CubeISAOwnedTrace
-import computability.border_vnp.RoutingISARegisterFrame
+import Computability.BorderVNP.CubeSharedRowsSetup
+import Computability.BorderVNP.CubeISAOwnedTrace
+import Computability.BorderVNP.RoutingISARegisterFrame
 
 /-! # Opening the routed selector and crossing streams of a physical symbol row
 

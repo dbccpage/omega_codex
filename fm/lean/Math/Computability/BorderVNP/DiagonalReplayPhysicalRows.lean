@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalReturnedRouteState
-import computability.border_vnp.RoutingISASignedPrepFrame
+import Computability.BorderVNP.DiagonalReturnedRouteState
+import Computability.BorderVNP.RoutingISASignedPrepFrame
 
 /-! # Canonical delivery of a length-correct shared word on the replayed exterior -/
 

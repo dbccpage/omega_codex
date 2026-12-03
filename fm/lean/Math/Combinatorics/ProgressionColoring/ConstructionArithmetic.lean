@@ -1,7 +1,7 @@
-import combinatorics.progression_coloring.PrimeScale
-import combinatorics.progression_coloring.Dilation
-import combinatorics.progression_coloring.CyclicModel
-import combinatorics.progression_coloring.Asymptotics
+import Combinatorics.ProgressionColoring.PrimeScale
+import Combinatorics.ProgressionColoring.Dilation
+import Combinatorics.ProgressionColoring.CyclicModel
+import Combinatorics.ProgressionColoring.Asymptotics
 import Mathlib.Analysis.Complex.ExponentialBounds
 
 namespace OAI

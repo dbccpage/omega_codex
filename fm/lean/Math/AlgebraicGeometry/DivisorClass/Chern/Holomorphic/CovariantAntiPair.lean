@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.VariableMetricAdjoint
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.Projection
-import algebraic_geometry.divisor_class.chern.CovariantDolbeaultCompatibility
-import analysis.hodge_theory.decomposition.AdjointManifold
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.VariableMetricAdjoint
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.Projection
+import AlgebraicGeometry.DivisorClass.Chern.CovariantDolbeaultCompatibility
+import Analysis.HodgeTheory.Decomposition.AdjointManifold
 
 /-! # Covariant Anti Pair -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.KnownAlgebraicity
-import algebraic_geometry.complex_multiplication.CohomologyBaseChange
-import algebraic_topology.cohomology.singular.EvaluationNaturality
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothSchemeManifold
+import AlgebraicGeometry.ComplexMultiplication.KnownAlgebraicity
+import AlgebraicGeometry.ComplexMultiplication.CohomologyBaseChange
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothSchemeManifold
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 import Mathlib.Geometry.Manifold.MFDeriv.Basic
 import Mathlib.LinearAlgebra.TensorProduct.Tower

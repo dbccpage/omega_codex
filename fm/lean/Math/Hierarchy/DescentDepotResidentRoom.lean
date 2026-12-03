@@ -1,5 +1,5 @@
-import hierarchy.DescentDepotRoom
-import hierarchy.DescentDepotKeep
+import Hierarchy.DescentDepotRoom
+import Hierarchy.DescentDepotKeep
 
 namespace OAI
 /-! # Authentic resident-source addresses and the common ordinary-date geometry -/

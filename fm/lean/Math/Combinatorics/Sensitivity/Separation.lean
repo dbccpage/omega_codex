@@ -1,4 +1,4 @@
-import combinatorics.sensitivity.SeedAmplification
+import Combinatorics.Sensitivity.SeedAmplification
 
 namespace OAI
 

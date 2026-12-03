@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.witt.DividedPowers
+import AlgebraicGeometry.Crystalline.Cohomology.Witt.DividedPowers
 import Mathlib.Algebra.Category.Ring.Basic
 import Mathlib.RingTheory.DividedPowers.DPMorphism
 

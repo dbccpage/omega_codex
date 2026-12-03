@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.NaturalRotation
+import Combinatorics.PolynomialVacuum.Algebra.NaturalRotation
 
 namespace OAI
 

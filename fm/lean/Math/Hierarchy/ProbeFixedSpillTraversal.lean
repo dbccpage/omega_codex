@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMCoreSpillRoom
-import hierarchy.ProtocolRAMCatalogueCoreMount
-import hierarchy.ProbeFixedSpillCost
-import hierarchy.ProbeFixedEventCosts
+import Hierarchy.ProtocolRAMCoreSpillRoom
+import Hierarchy.ProtocolRAMCatalogueCoreMount
+import Hierarchy.ProbeFixedSpillCost
+import Hierarchy.ProbeFixedEventCosts
 
 namespace OAI
 /-! # Repeated native early spills on the same immutable priced catalogue -/

@@ -1,7 +1,7 @@
-import analysis.hyperbolic_cones.KernelTangent
-import analysis.hyperbolic_cones.TangentLimit
-import analysis.hyperbolic_cones.OperatorEntries
-import analysis.hyperbolic_cones.NormIdentity
+import Analysis.HyperbolicCones.KernelTangent
+import Analysis.HyperbolicCones.TangentLimit
+import Analysis.HyperbolicCones.OperatorEntries
+import Analysis.HyperbolicCones.NormIdentity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISAPaddingCommon
+import Computability.BorderVNP.RoutingISAPaddingCommon
 
 /-! # Checking a complete zero block on the unit branch
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.common.SmoothAlgebraModels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Common.SmoothAlgebraModels
 
 /-! # Nested Noetherian Coefficients -/
 

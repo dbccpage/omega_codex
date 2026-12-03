@@ -1,4 +1,4 @@
-import analysis.pureness.comparison.ThinSpectralSupport
+import Analysis.Pureness.Comparison.ThinSpectralSupport
 
 namespace OAI
 open scoped BigOperators

@@ -1,7 +1,7 @@
-import analysis.circle_domains.selection.SparseBaseCodes
-import analysis.circle_domains.probability.SparseTupleMeasure
-import analysis.circle_domains.selection.TupleExclusions
-import analysis.circle_domains.selection.CodeConstraints
+import Analysis.CircleDomains.Selection.SparseBaseCodes
+import Analysis.CircleDomains.Probability.SparseTupleMeasure
+import Analysis.CircleDomains.Selection.TupleExclusions
+import Analysis.CircleDomains.Selection.CodeConstraints
 
 namespace OAI
 

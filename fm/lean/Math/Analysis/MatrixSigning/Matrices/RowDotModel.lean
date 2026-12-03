@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.machines.FixedDotModel
-import analysis.matrix_signing.matrices.DenseMatrixSerialization
+import Analysis.MatrixSigning.Machines.FixedDotModel
+import Analysis.MatrixSigning.Matrices.DenseMatrixSerialization
 
 namespace OAI
 

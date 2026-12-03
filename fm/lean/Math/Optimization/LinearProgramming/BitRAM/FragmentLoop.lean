@@ -1,5 +1,5 @@
-import optimization.linear_programming.bit_ram.DispatchLoop
-import optimization.linear_programming.ram.CallableControl
+import Optimization.LinearProgramming.BitRAM.DispatchLoop
+import Optimization.LinearProgramming.RAM.CallableControl
 
 /-! The finite bit-program loop linked to an arbitrary relocatable ordinary RAM fragment. -/
 namespace OAI

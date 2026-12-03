@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.NearRectangleSection
+import Analysis.LipschitzHilbert.Geometry.NearRectangleSection
 
 namespace OAI
 

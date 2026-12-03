@@ -1,4 +1,4 @@
-import representation_theory.kazhdan_lusztig.Support
+import RepresentationTheory.KazhdanLusztig.Support
 
 namespace OAI
 

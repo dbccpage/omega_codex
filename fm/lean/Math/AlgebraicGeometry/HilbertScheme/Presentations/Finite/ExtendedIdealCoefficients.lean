@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.ideal_tensor.BaseChange
-import algebraic_geometry.hilbert_scheme.presentations.finite.CoefficientExtension
+import AlgebraicGeometry.HilbertScheme.Presentations.IdealTensor.BaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.CoefficientExtension
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 
 /-! # Extended Ideal Coefficients -/

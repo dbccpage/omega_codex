@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MatrixLiftConjugation
-import analysis.kadison_kastler.FiniteModelEmbedding
+import Analysis.KadisonKastler.MatrixLiftConjugation
+import Analysis.KadisonKastler.FiniteModelEmbedding
 
 namespace OAI
 

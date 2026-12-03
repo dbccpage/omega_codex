@@ -1,7 +1,7 @@
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 import Mathlib.RingTheory.KrullDimension.Regular
 import Mathlib.RingTheory.LocalRing.Quotient
-import number_theory.siegel_zeros.local_algebra.RegularPrefixLocalization
+import NumberTheory.SiegelZeros.LocalAlgebra.RegularPrefixLocalization
 
 namespace OAI
 

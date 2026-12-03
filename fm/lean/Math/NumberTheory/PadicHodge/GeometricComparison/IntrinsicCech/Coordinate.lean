@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.SectionTotalNaturality
-import number_theory.padic_hodge.geometric_comparison.intrinsic.AffineCechCoordinateUnit
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.TruncatedSections
-import number_theory.padic_hodge.geometric_comparison.FlatFiltered
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.ScalarTotal
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.SectionTotalNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.AffineCechCoordinateUnit
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.TruncatedSections
+import NumberTheory.PadicHodge.GeometricComparison.FlatFiltered
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.ScalarTotal
 
 /-! # Coordinate -/
 

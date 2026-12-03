@@ -1,4 +1,4 @@
-import combinatorics.binary_edit.Model
+import Combinatorics.BinaryEdit.Model
 import Mathlib.Tactic
 
 namespace OAI

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeFrozenEnergy
+import Geometry.TamingCompatibility.Hodge.HodgeFrozenEnergy
 
 namespace OAI
 

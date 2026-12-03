@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SelectedInitialWindowRate
-import number_theory.ostmann.arithmetic.MovingProductInitialCutoff
+import NumberTheory.Ostmann.Construction.SelectedInitialWindowRate
+import NumberTheory.Ostmann.Arithmetic.MovingProductInitialCutoff
 
 namespace OAI
 

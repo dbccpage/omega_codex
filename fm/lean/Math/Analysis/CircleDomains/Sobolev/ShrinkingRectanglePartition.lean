@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.ShrinkingRectangleCover
-import analysis.circle_domains.sobolev.LocalSmoothPartition
+import Analysis.CircleDomains.Sobolev.ShrinkingRectangleCover
+import Analysis.CircleDomains.Sobolev.LocalSmoothPartition
 
 namespace OAI
 

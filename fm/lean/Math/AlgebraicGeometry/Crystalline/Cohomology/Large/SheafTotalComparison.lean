@@ -1,8 +1,8 @@
-import algebraic_geometry.crystalline.cohomology.large_zariski.Fibers
-import algebraic_geometry.crystalline.cohomology.large_zariski.TotalExists
-import algebraic_geometry.comparison.betti.TotalComplexEdge
-import algebraic_geometry.comparison.betti.TotalComplexDegreeZero
-import algebraic_geometry.sheaf_cohomology.cech.ComplexUpNatComparison
+import AlgebraicGeometry.Crystalline.Cohomology.LargeZariski.Fibers
+import AlgebraicGeometry.Crystalline.Cohomology.LargeZariski.TotalExists
+import AlgebraicGeometry.Comparison.Betti.TotalComplexEdge
+import AlgebraicGeometry.Comparison.Betti.TotalComplexDegreeZero
+import AlgebraicGeometry.SheafCohomology.Cech.ComplexUpNatComparison
 
 /-! # Sheaf Total Comparison -/
 

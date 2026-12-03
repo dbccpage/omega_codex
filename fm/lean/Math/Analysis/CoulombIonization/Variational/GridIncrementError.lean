@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.ionization.IntegratedStability
+import Analysis.CoulombIonization.Ionization.IntegratedStability
 
 namespace OAI
 

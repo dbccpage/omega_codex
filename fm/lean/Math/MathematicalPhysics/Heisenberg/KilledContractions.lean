@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.LayerEnergy
+import MathematicalPhysics.Heisenberg.LayerEnergy
 
 namespace OAI
 

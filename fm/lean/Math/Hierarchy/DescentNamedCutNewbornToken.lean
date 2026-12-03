@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedCutResolverKeys
-import hierarchy.DescentSelectedBoardPaletteStock
+import Hierarchy.DescentNamedCutResolverKeys
+import Hierarchy.DescentSelectedBoardPaletteStock
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.SeedNamed.Branch

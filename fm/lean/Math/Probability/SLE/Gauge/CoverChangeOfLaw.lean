@@ -1,5 +1,5 @@
-import probability.sle.FiniteStoppedLaw
-import probability.sle.gauge.DenseCoverCore
+import Probability.SLE.FiniteStoppedLaw
+import Probability.SLE.Gauge.DenseCoverCore
 
 namespace OAI
 

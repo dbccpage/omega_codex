@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.BorderLayout
-import optimization.linear_programming.geometry.BorderScatter
+import Optimization.LinearProgramming.Geometry.BorderLayout
+import Optimization.LinearProgramming.Geometry.BorderScatter
 
 /-! Persistent array invariants for streaming signed minors, prices, and online replies into
 the actual three-word layout consumed by the deterministic pivot maximization loop. -/

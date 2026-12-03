@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.ProjectionPairIdentity
+import Analysis.FiniteFactor.CrossedProduct.ProjectionPairIdentity
 
 namespace OAI
 

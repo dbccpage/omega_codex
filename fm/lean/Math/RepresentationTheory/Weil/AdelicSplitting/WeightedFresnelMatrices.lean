@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.ScalarLeviNormalization
-import representation_theory.weil.adelic_splitting.QuadraticGenerators
+import RepresentationTheory.Weil.AdelicSplitting.ScalarLeviNormalization
+import RepresentationTheory.Weil.AdelicSplitting.QuadraticGenerators
 
 /-! # Weighted Fresnel Matrices -/
 

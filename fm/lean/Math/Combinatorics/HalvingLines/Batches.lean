@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.CrossingEstimate
+import Combinatorics.HalvingLines.CrossingEstimate
 
 namespace OAI
 

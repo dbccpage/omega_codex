@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.uniform.SaturatedCoordinates
-import algebraic_geometry.hilbert_scheme.presentations.TensorBoundedComplex
-import algebraic_geometry.hilbert_scheme.presentations.TensorIrrelevantTorsion
+import AlgebraicGeometry.HilbertScheme.Presentations.Uniform.SaturatedCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.TensorBoundedComplex
+import AlgebraicGeometry.HilbertScheme.Presentations.TensorIrrelevantTorsion
 
 /-! # Saturated Tensor -/
 

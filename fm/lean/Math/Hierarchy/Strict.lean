@@ -1,5 +1,5 @@
-import hierarchy.PrimeFlats
-import hierarchy.ValiantSeparation
+import Hierarchy.PrimeFlats
+import Hierarchy.ValiantSeparation
 
 namespace OAI
 namespace Hierarchy

@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.PolynomialOverhead
+import LinearAlgebra.SpectralBooks.PolynomialOverhead
 import Mathlib.RingTheory.PowerSeries.Basic
 import Mathlib.Data.Finset.Sort
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.blowup.Iteration
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Iteration
 
 /-! # Inverse Restriction -/
 

@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.TensorProjective
+import RepresentationTheory.Theta.Adelic.TensorProjective
 
 /-! # Product Fixed Vectors -/
 

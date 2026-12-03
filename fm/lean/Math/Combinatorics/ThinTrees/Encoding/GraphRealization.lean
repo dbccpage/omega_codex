@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.complexity.PolynomialFaceChoice
-import combinatorics.thin_trees.arithmetic.UnaryArithmetic
-import combinatorics.thin_trees.continuation.Iteration
+import Analysis.MatrixSigning.Complexity.PolynomialFaceChoice
+import Combinatorics.ThinTrees.Arithmetic.UnaryArithmetic
+import Combinatorics.ThinTrees.Continuation.Iteration
 
 namespace OAI
 

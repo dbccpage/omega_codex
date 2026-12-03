@@ -1,4 +1,4 @@
-import geometry.rcd.metric.IntegratedRCDVolume
+import Geometry.RCD.Metric.IntegratedRCDVolume
 
 namespace OAI
 

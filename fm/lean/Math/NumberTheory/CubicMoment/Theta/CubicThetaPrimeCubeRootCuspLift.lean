@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootCuspRestriction
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootLiftL2
-import number_theory.cubic_moment.theta.CubicThetaPrimeEnergyValue
-import number_theory.cubic_moment.theta.CubicThetaCuspRestriction
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootCuspRestriction
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootLiftL2
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeEnergyValue
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspRestriction
 
 namespace OAI
 

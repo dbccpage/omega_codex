@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.finite.AffineMapRefinement
-import number_theory.padic_hodge.geometric_comparison.affine.MapPairs
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CechSliceResolution
+import NumberTheory.PadicHodge.GeometricComparison.Finite.AffineMapRefinement
+import NumberTheory.PadicHodge.GeometricComparison.Affine.MapPairs
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CechSliceResolution
 
 /-! # Cover -/
 

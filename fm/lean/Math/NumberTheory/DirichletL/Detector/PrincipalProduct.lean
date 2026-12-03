@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.EulerHolomorphic
-import number_theory.dirichlet_l.detector.NormalProduct
+import NumberTheory.DirichletL.Detector.EulerHolomorphic
+import NumberTheory.DirichletL.Detector.NormalProduct
 
 namespace OAI
 

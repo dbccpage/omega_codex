@@ -1,5 +1,5 @@
-import hierarchy.DescentFromNativeStageHosts
-import hierarchy.DescentDyadicOpenNetworks
+import Hierarchy.DescentFromNativeStageHosts
+import Hierarchy.DescentDyadicOpenNetworks
 
 namespace OAI
 /-! # Native terminal host construction may use the same dyadic site count at every date -/

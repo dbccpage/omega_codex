@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.PolynomialMomentBound
+import Analysis.LipschitzHilbert.Estimates.PolynomialMomentBound
 import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
 
 namespace OAI

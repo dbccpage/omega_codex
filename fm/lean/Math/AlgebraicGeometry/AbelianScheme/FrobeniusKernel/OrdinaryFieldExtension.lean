@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryReducedPointCount
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.Splitting
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.BaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryReducedPointCount
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.Splitting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.BaseChange
 
 /-! # Ordinary Field Extension -/
 

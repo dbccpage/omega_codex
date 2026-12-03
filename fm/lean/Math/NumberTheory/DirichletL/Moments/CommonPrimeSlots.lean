@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.CommonAllocationSum
+import NumberTheory.DirichletL.Moments.CommonAllocationSum
 
 namespace OAI
 

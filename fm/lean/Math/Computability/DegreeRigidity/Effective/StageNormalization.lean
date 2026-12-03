@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.StageLimits
+import Computability.DegreeRigidity.Effective.StageLimits
 
 namespace OAI
 

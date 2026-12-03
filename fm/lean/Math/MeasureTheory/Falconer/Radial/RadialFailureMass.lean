@@ -1,6 +1,6 @@
-import measure_theory.falconer.radial.RadialCapMass
-import measure_theory.falconer.measures.TotalVariation
-import measure_theory.falconer.measures.DistanceMeasure
+import MeasureTheory.Falconer.Radial.RadialCapMass
+import MeasureTheory.Falconer.Measures.TotalVariation
+import MeasureTheory.Falconer.Measures.DistanceMeasure
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenNativeInputs
-import computability.border_vnp.PackedNamedResultPresence
-import computability.border_vnp.PackedInheritedWorkReceipt
+import Computability.BorderVNP.PackedFrozenNativeInputs
+import Computability.BorderVNP.PackedNamedResultPresence
+import Computability.BorderVNP.PackedInheritedWorkReceipt
 
 /-! # Returning the physical endpoint and occupancy columns from a named shortening step -/
 

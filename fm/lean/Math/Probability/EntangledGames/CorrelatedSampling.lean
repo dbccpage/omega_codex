@@ -1,4 +1,4 @@
-import probability.entangled_games.SamplingStrategy
+import Probability.EntangledGames.SamplingStrategy
 
 namespace OAI
 

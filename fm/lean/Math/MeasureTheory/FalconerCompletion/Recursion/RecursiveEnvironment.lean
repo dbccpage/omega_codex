@@ -1,14 +1,14 @@
 import Mathlib
-import measure_theory.falconer.estimates.ActualFarBuffer
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.DirectPolicyWitness
-import measure_theory.falconer.recursion.Ledger
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.fourier.StationaryInverseUnit3
-import measure_theory.falconer_completion.graphs.GraphCapScaleInvCrude
-import measure_theory.falconer_completion.graphs.LiteralDyadicPaths
-import measure_theory.falconer_completion.recursion.MaskScale2
-import measure_theory.falconer_completion.recursion.TreeCellMembershipConstantOnFinerGrid
+import MeasureTheory.Falconer.Estimates.ActualFarBuffer
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.DirectPolicyWitness
+import MeasureTheory.Falconer.Recursion.Ledger
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Fourier.StationaryInverseUnit3
+import MeasureTheory.FalconerCompletion.Graphs.GraphCapScaleInvCrude
+import MeasureTheory.FalconerCompletion.Graphs.LiteralDyadicPaths
+import MeasureTheory.FalconerCompletion.Recursion.MaskScale2
+import MeasureTheory.FalconerCompletion.Recursion.TreeCellMembershipConstantOnFinerGrid
 
 namespace OAI
 

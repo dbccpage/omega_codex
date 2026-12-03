@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.HydrogenInput
-import mathematical_physics.continuum_coulomb.nuclei.NuclearPromise
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.HydrogenInput
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.NuclearPromise
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.unique_games.pcp.ExpanderRowControlLemmas
-import computability.unique_games.pcp.PreprocessingLazyWords
+import Computability.UniqueGames.PCP.ExpanderRowControlLemmas
+import Computability.UniqueGames.PCP.PreprocessingLazyWords
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenStaticRows
-import computability.border_vnp.ShortenSeedDescriptorEndpoints
+import Computability.BorderVNP.ShortenStaticRows
+import Computability.BorderVNP.ShortenSeedDescriptorEndpoints
 
 /-!
 # Accessing the static rows of the sewn pack

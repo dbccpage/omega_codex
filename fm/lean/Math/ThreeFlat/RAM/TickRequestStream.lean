@@ -1,6 +1,6 @@
-import three_flat.ram.TickAuxRequestWord
-import three_flat.ram.ExpressionScan
-import three_flat.ram.TickBitAddress
+import ThreeFlat.RAM.TickAuxRequestWord
+import ThreeFlat.RAM.ExpressionScan
+import ThreeFlat.RAM.TickBitAddress
 
 namespace OAI
 /-! # Streaming two four-word records per bit for native comparison -/

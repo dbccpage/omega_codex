@@ -1,7 +1,7 @@
-import number_theory.quaternion.arithmetic.LocalExpIntegration
-import number_theory.quaternion.arithmetic.LogTangent
-import number_theory.quaternion.arithmetic.MatrixOpenness
-import number_theory.quaternion.arithmetic.TangentBracket
+import NumberTheory.Quaternion.Arithmetic.LocalExpIntegration
+import NumberTheory.Quaternion.Arithmetic.LogTangent
+import NumberTheory.Quaternion.Arithmetic.MatrixOpenness
+import NumberTheory.Quaternion.Arithmetic.TangentBracket
 
 /-! # Local Tangent -/
 

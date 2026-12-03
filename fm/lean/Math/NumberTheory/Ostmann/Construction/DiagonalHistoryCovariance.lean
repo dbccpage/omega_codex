@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.DiagonalEnvironment
-import number_theory.ostmann.construction.DiagonalHistoryExpansion
+import NumberTheory.Ostmann.Construction.DiagonalEnvironment
+import NumberTheory.Ostmann.Construction.DiagonalHistoryExpansion
 
 namespace OAI
 

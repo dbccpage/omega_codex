@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.module.TotalOneMap
-import number_theory.padic_hodge.geometric_comparison.module.HomologyBoundaryEquality
+import NumberTheory.PadicHodge.GeometricComparison.Module.TotalOneMap
+import NumberTheory.PadicHodge.GeometricComparison.Module.HomologyBoundaryEquality
 import Mathlib.Algebra.Homology.Homotopy
 
 /-! # Total Homotopy One -/

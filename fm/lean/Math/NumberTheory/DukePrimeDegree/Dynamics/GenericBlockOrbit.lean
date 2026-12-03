@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.GenericRootCommutant
-import number_theory.duke_prime_degree.dynamics.OrbitMeasureTransfer
+import NumberTheory.DukePrimeDegree.Dynamics.GenericRootCommutant
+import NumberTheory.DukePrimeDegree.Dynamics.OrbitMeasureTransfer
 
 namespace OAI
 

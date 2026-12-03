@@ -1,4 +1,4 @@
-import analysis.hilbert_crouzeix.NumericalRange
+import Analysis.HilbertCrouzeix.NumericalRange
 
 namespace OAI
 

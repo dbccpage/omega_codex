@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeArgumentCells
-import computability.border_vnp.DiagonalProducedRoster
+import Computability.BorderVNP.DiagonalNativeArgumentCells
+import Computability.BorderVNP.DiagonalProducedRoster
 
 /-! # Private cells at the actual sparse argument producer -/
 

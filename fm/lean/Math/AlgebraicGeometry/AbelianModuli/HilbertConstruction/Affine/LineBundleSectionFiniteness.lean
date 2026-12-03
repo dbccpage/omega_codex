@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.QuasicoherentFiniteTypeSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.Quasicoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.QuasicoherentFiniteTypeSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.Quasicoherence
 
 /-! # Line Bundle Section Finiteness -/
 

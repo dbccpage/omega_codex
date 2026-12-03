@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAPacketTally
-import computability.border_vnp.CubeISAOwnedRows
+import Computability.BorderVNP.CubeISAPacketTally
+import Computability.BorderVNP.CubeISAOwnedRows
 
 /-! # Actual crossing contributions over prefixes of the owned packet scan -/
 

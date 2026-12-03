@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.nuclei.TransportedFarQuadrature
-import mathematical_physics.continuum_coulomb.nuclei.MoserFlowRegularity
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.TransportedFarQuadrature
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserFlowRegularity
 
 namespace OAI
 

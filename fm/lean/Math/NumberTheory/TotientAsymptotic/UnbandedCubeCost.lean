@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.UnbandedCube
-import number_theory.totient_asymptotic.RenewalInput
-import number_theory.totient_asymptotic.RenewalLower
-import number_theory.totient_asymptotic.UniformPrefactor
+import NumberTheory.TotientAsymptotic.UnbandedCube
+import NumberTheory.TotientAsymptotic.RenewalInput
+import NumberTheory.TotientAsymptotic.RenewalLower
+import NumberTheory.TotientAsymptotic.UniformPrefactor
 
 namespace OAI
 

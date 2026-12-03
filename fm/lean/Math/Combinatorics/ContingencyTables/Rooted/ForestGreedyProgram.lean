@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.ForestJoinProgram
-import combinatorics.contingency_tables.rooted.LargeEdgeCatalogProgram
+import Combinatorics.ContingencyTables.Rooted.ForestJoinProgram
+import Combinatorics.ContingencyTables.Rooted.LargeEdgeCatalogProgram
 
 namespace OAI
 

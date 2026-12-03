@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.ProjectiveBlocks
-import algebraic_geometry.pel_moduli.integral_model.affine.ProjectivePresentation
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.ProjectiveBlocks
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.ProjectivePresentation
 
 /-! # Partition Presentation -/
 

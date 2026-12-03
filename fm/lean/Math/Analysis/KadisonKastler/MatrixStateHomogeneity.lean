@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PositiveProjectionState
-import analysis.kadison_kastler.TwoCornerHomogeneity
-import analysis.kadison_kastler.ConjugatedMatrixInsertion
+import Analysis.KadisonKastler.PositiveProjectionState
+import Analysis.KadisonKastler.TwoCornerHomogeneity
+import Analysis.KadisonKastler.ConjugatedMatrixInsertion
 
 namespace OAI
 

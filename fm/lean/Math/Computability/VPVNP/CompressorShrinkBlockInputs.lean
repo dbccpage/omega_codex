@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorShrinkBundlePlan
-import computability.vpvnp.CompressorShrinkSelectedPlan
-import computability.vpvnp.CompressorShrinkSlotPlan
-import computability.vpvnp.CompressorBlockHeaderPlan
+import Computability.VPVNP.CompressorShrinkBundlePlan
+import Computability.VPVNP.CompressorShrinkSelectedPlan
+import Computability.VPVNP.CompressorShrinkSlotPlan
+import Computability.VPVNP.CompressorBlockHeaderPlan
 
 /-!
 # Connecting the shrinking passes to the fixed block

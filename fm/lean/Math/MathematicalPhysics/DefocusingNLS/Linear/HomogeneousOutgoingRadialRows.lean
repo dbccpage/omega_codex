@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousOutgoingComparison
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousOutgoingComparison
 
 namespace OAI
 

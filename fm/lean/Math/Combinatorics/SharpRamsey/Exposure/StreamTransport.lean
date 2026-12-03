@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.exposure.HighRankMixture
+import Combinatorics.SharpRamsey.Exposure.HighRankMixture
 
 namespace OAI
 

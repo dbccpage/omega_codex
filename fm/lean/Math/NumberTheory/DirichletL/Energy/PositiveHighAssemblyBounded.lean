@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.energy.OriginalHighReflectionSymmetricBounded
-import number_theory.dirichlet_l.energy.PositiveHighAssembly
-import number_theory.dirichlet_l.energy.PositiveHighSourceBounded
+import NumberTheory.DirichletL.Energy.OriginalHighReflectionSymmetricBounded
+import NumberTheory.DirichletL.Energy.PositiveHighAssembly
+import NumberTheory.DirichletL.Energy.PositiveHighSourceBounded
 
 namespace OAI
 

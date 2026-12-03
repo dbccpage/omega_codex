@@ -1,4 +1,4 @@
-import probability.free_ising.brownian.IntegralProperties
+import Probability.FreeIsing.Brownian.IntegralProperties
 
 namespace OAI
 

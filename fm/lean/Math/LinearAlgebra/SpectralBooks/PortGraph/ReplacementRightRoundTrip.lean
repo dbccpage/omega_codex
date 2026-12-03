@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.port_graph.ReplacementChosenPairing
-import linear_algebra.spectral_books.port_graph.ReplacementForwardMap
-import linear_algebra.spectral_books.port_graph.ReplacementAcceptedRep
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementChosenPairing
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementForwardMap
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementAcceptedRep
 
 /-! # The reverse-then-forward round trip on the smaller map
 

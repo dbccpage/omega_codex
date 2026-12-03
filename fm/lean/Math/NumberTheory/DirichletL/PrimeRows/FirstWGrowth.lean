@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.prime_rows.SelectedFirstBounds
-import number_theory.dirichlet_l.prime_rows.PrincipalMask
-import number_theory.dirichlet_l.hecke.LogarithmicInput
-import number_theory.dirichlet_l.hecke.DyadicReflectedFamily
+import NumberTheory.DirichletL.PrimeRows.SelectedFirstBounds
+import NumberTheory.DirichletL.PrimeRows.PrincipalMask
+import NumberTheory.DirichletL.Hecke.LogarithmicInput
+import NumberTheory.DirichletL.Hecke.DyadicReflectedFamily
 
 namespace OAI
 

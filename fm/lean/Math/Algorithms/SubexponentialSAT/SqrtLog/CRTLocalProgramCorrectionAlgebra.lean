@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.CRTLocalProgramHorner
-import algorithms.subexponential_sat.SubexpLocalCorrectionAlgebra
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.CRTLocalProgramHorner
+import Algorithms.SubexponentialSAT.SubexpLocalCorrectionAlgebra
 
 namespace OAI.Algorithms
 

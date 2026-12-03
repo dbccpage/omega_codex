@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.MihlinTimeCommutator
-import analysis.lipschitz_hilbert.estimates.PrincipalValueProfileCommutator
+import Analysis.LipschitzHilbert.Estimates.MihlinTimeCommutator
+import Analysis.LipschitzHilbert.Estimates.PrincipalValueProfileCommutator
 
 namespace OAI
 

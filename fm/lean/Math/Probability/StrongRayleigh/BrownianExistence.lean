@@ -1,6 +1,6 @@
-import probability.strong_rayleigh.PreBrownianExistence
-import probability.strong_rayleigh.BrownianContinuability
-import probability.strong_rayleigh.BrownianStochasticContinuity
+import Probability.StrongRayleigh.PreBrownianExistence
+import Probability.StrongRayleigh.BrownianContinuability
+import Probability.StrongRayleigh.BrownianStochasticContinuity
 
 namespace OAI
 

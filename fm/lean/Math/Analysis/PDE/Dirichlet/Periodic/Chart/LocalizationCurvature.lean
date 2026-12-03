@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.schauder.Hessian
+import Analysis.PDE.Elliptic.Boundary.Schauder.Hessian
 
 open Set InnerProductSpace
 noncomputable section

@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SmallProductComparison
-import algebraic_geometry.hodge_conjecture.degree_two.TensorDescent
-import algebraic_geometry.hodge_conjecture.degree_two.QuotientHomotopy
-import algebraic_geometry.hodge_conjecture.degree_two.ProductHomotopySupport
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SmallProductComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.TensorDescent
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.QuotientHomotopy
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ProductHomotopySupport
 import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-! # Relative Cross Nonvanishing -/

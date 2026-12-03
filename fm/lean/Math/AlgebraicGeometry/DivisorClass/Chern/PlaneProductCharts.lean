@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.PlaneHalf
-import geometry.foundations.ConvexStdSimplexMetric
+import AlgebraicGeometry.DivisorClass.Chern.PlaneHalf
+import Geometry.Foundations.ConvexStdSimplexMetric
 
 /-! # Plane Product Charts -/
 

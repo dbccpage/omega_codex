@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.deformation.LocalizationSmooth
-import algebraic_geometry.divisors.line_bundles.deformation.SpecialPrime
-import algebraic_geometry.divisors.line_bundles.LocalizedSectionDeformationSmooth
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.LocalizationSmooth
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.SpecialPrime
+import AlgebraicGeometry.Divisors.LineBundles.LocalizedSectionDeformationSmooth
 
 /-! # Deformation Special Smooth -/
 

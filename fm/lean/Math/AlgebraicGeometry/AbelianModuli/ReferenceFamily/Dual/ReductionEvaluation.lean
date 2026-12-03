@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.complex.TopSectionValues
-import representation_theory.theta.geometric.dual.BaseChangeReduction
-import representation_theory.theta.geometric.dual.OpenSectionValues
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.TopSectionValues
+import RepresentationTheory.Theta.Geometric.Dual.BaseChangeReduction
+import RepresentationTheory.Theta.Geometric.Dual.OpenSectionValues
 
 /-! # Reduction Evaluation -/
 

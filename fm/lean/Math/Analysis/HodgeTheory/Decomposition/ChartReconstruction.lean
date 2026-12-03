@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.ChartReconstructionSmooth
-import analysis.hodge_theory.decomposition.ChartTestAbsorption
-import analysis.hodge_theory.decomposition.VectorEnergyLocalization
+import Analysis.HodgeTheory.Decomposition.ChartReconstructionSmooth
+import Analysis.HodgeTheory.Decomposition.ChartTestAbsorption
+import Analysis.HodgeTheory.Decomposition.VectorEnergyLocalization
 
 /-! # Chart Reconstruction -/
 

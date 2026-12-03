@@ -1,5 +1,5 @@
-import hierarchy.DescentActorCompactRAM
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentActorCompactRAM
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # Dense padded coordinates for genuine reset actor pages -/

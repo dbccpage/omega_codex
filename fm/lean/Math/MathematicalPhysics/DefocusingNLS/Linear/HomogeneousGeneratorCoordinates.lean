@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousGeneratorPerturbation
-import mathematical_physics.defocusing_nls.linear.HomogeneousGeneratorEigenvector
-import mathematical_physics.defocusing_nls.linear.HomogeneousComplexSemigroup
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousGeneratorPerturbation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousGeneratorEigenvector
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousComplexSemigroup
 import Mathlib.Analysis.Calculus.Deriv.Comp
 import Mathlib.Analysis.Calculus.Deriv.Mul
 

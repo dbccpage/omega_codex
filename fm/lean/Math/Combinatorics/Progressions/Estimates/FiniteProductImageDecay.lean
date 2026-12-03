@@ -1,7 +1,7 @@
 import Mathlib.Algebra.GCDMonoid.FinsetLemmas
-import combinatorics.progressions.dynamics.ModularDecayBudget
-import combinatorics.progressions.fourier.FiniteFourierSmoothing
-import combinatorics.progressions.fourier.PrimePowerCharacterScaling
+import Combinatorics.Progressions.Dynamics.ModularDecayBudget
+import Combinatorics.Progressions.Fourier.FiniteFourierSmoothing
+import Combinatorics.Progressions.Fourier.PrimePowerCharacterScaling
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CoordinateReduction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.TorsionCounts
-import algebraic_geometry.picard.homomorphisms.ElementaryCharacters
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CoordinateReduction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.TorsionCounts
+import AlgebraicGeometry.Picard.Homomorphisms.ElementaryCharacters
 
 /-! # Torsion Coordinates -/
 

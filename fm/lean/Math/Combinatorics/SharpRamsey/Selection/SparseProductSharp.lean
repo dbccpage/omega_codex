@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.learning.TestLearningIncidence
+import Combinatorics.SharpRamsey.Learning.TestLearningIncidence
 
 namespace OAI
 

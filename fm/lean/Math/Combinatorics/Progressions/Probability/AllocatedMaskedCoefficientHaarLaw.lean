@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedMaskedCoefficientSampleAE
-import combinatorics.progressions.estimates.CoefficientDeckMaskedIntegral
+import Combinatorics.Progressions.Estimates.AllocatedMaskedCoefficientSampleAE
+import Combinatorics.Progressions.Estimates.CoefficientDeckMaskedIntegral
 
 namespace OAI
 

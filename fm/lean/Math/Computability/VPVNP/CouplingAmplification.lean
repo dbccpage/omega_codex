@@ -1,5 +1,5 @@
-import computability.vpvnp.ExteriorLevelRates
-import computability.vpvnp.SpectralGeometry
+import Computability.VPVNP.ExteriorLevelRates
+import Computability.VPVNP.SpectralGeometry
 
 /-!
 # Amplification of the endpoint-coupling estimate

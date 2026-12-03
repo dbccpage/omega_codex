@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.SubspaceDimension
-import algorithms.subexponential_sat.subexp.ElementaryMatrix
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.SubspaceDimension
+import Algorithms.SubexponentialSAT.Subexp.ElementaryMatrix
 
 namespace OAI.Algorithms
 

@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.install.ControlWeight
-import linear_algebra.matrix_exponent.protocol.Alignment
-import linear_algebra.matrix_exponent.transport.System
-import linear_algebra.matrix_exponent.tagged.Tags
-import linear_algebra.matrix_exponent.coloring.VectorSort
-import linear_algebra.matrix_exponent.install.SumOut
-import linear_algebra.matrix_exponent.install.Products
+import LinearAlgebra.MatrixExponent.Install.ControlWeight
+import LinearAlgebra.MatrixExponent.Protocol.Alignment
+import LinearAlgebra.MatrixExponent.Transport.System
+import LinearAlgebra.MatrixExponent.Tagged.Tags
+import LinearAlgebra.MatrixExponent.Coloring.VectorSort
+import LinearAlgebra.MatrixExponent.Install.SumOut
+import LinearAlgebra.MatrixExponent.Install.Products
 
 /-! # A finite menu of masked local kernels -/
 

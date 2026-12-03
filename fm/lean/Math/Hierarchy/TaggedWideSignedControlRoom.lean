@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideSpillDates
-import hierarchy.TaggedWideCalendarPartyWords
+import Hierarchy.TaggedWideSpillDates
+import Hierarchy.TaggedWideCalendarPartyWords
 
 namespace OAI
 /-! # Word ranges used on an actual corrected signed date -/

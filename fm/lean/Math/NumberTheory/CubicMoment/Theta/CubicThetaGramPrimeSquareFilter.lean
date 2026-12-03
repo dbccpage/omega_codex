@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaGramPrimeMismatch
-import number_theory.cubic_moment.theta.CubicThetaGramKloosterman
-import number_theory.cubic_moment.theta.CubicThetaPrimeValuation
+import NumberTheory.CubicMoment.Theta.CubicThetaGramPrimeMismatch
+import NumberTheory.CubicMoment.Theta.CubicThetaGramKloosterman
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeValuation
 
 namespace OAI
 

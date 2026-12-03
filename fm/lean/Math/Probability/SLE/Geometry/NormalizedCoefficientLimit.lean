@@ -1,5 +1,5 @@
-import probability.sle.geometry.NormalizedPotentialIncrement
-import probability.sle.angle.TargetLevelDensity
+import Probability.SLE.Geometry.NormalizedPotentialIncrement
+import Probability.SLE.Angle.TargetLevelDensity
 
 namespace OAI
 

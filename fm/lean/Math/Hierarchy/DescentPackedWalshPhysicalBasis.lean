@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedWalshMount
+import Hierarchy.DescentPackedWalshMount
 
 namespace OAI
 /-! # The basis of the chronological reset is read from the original two count families -/

@@ -1,6 +1,6 @@
-import computability.border_vnp.CubePhysicalReportLedger
-import computability.border_vnp.DiagonalNativeNumbering
-import computability.border_vnp.DiagonalNumberedTape
+import Computability.BorderVNP.CubePhysicalReportLedger
+import Computability.BorderVNP.DiagonalNativeNumbering
+import Computability.BorderVNP.DiagonalNumberedTape
 
 /-! # Numbering the original unary occurrences in a processor's assigned cells -/
 

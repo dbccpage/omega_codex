@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.DensityMixtureAELaw
+import Combinatorics.Progressions.Probability.DensityMixtureAELaw
 
 namespace OAI
 

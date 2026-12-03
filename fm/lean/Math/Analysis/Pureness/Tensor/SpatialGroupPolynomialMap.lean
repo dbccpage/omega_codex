@@ -1,5 +1,5 @@
-import analysis.pureness.tensor.SpatialFourierCoefficients
-import analysis.pureness.tensor.SpatialGroupPolynomialDensity
+import Analysis.Pureness.Tensor.SpatialFourierCoefficients
+import Analysis.Pureness.Tensor.SpatialGroupPolynomialDensity
 import Mathlib.LinearAlgebra.Finsupp.LSum
 
 namespace OAI

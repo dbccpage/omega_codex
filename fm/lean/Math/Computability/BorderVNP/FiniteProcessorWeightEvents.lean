@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteProcessorWeightRun
-import computability.border_vnp.TeamContractionReadout
-import computability.border_vnp.TeamSiteEvents
-import computability.border_vnp.TeamSiteChunk
+import Computability.BorderVNP.FiniteProcessorWeightRun
+import Computability.BorderVNP.TeamContractionReadout
+import Computability.BorderVNP.TeamSiteEvents
+import Computability.BorderVNP.TeamSiteChunk
 
 /-! # Native finite-field path weights with the actual adaptive routine identifier
 

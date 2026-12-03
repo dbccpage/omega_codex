@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.DenseBooleanWalk
-import combinatorics.contingency_tables.dense.DenseBooleanOffsets
+import Combinatorics.ContingencyTables.Dense.DenseBooleanWalk
+import Combinatorics.ContingencyTables.Dense.DenseBooleanOffsets
 
 namespace OAI
 

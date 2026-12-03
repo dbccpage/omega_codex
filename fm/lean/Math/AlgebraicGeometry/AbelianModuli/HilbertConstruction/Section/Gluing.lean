@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.Sections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.Sections
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 
 /-! # Gluing -/

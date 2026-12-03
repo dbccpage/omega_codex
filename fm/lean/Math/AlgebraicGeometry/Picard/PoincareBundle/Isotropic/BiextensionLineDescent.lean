@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.biextension.QuotientCommutation
-import algebraic_geometry.picard.poincare_bundle.RectangularLineDescent
-import algebraic_geometry.picard.poincare_bundle.product.Covers
-import algebraic_geometry.picard.poincare_bundle.ordinary.LineDescentUniqueness
+import AlgebraicGeometry.Picard.PoincareBundle.Biextension.QuotientCommutation
+import AlgebraicGeometry.Picard.PoincareBundle.RectangularLineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Product.Covers
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.LineDescentUniqueness
 
 /-! # Biextension Line Descent -/
 

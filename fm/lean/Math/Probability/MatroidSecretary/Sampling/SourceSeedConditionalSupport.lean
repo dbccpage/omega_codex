@@ -1,5 +1,5 @@
-import probability.matroid_secretary.sampling.SourceSeedSupport
-import probability.matroid_secretary.secretary.Coupling
+import Probability.MatroidSecretary.Sampling.SourceSeedSupport
+import Probability.MatroidSecretary.Secretary.Coupling
 
 namespace OAI
 

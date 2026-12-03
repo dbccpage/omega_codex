@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedPrincipalSourceScale
-import combinatorics.progressions.lattices.ContainedFullIntervalResidueIdentity
+import Combinatorics.Progressions.Estimates.AllocatedPrincipalSourceScale
+import Combinatorics.Progressions.Lattices.ContainedFullIntervalResidueIdentity
 
 namespace OAI
 

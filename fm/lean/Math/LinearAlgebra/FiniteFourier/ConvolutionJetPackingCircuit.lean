@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.ConvolutionJet
+import LinearAlgebra.FiniteFourier.ConvolutionJet
 
 /-! # Circuit for sparse packing and quadratic projections of a jet
 

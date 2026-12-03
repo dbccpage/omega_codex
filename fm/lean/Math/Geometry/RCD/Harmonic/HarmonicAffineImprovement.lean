@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.HarmonicSequenceEnergy
+import Geometry.RCD.Sobolev.HarmonicSequenceEnergy
 
 namespace OAI
 

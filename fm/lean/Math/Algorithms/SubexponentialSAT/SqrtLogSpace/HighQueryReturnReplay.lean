@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryEntryShadow
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryEntryShadow
 
 /-! The complete fixed query has an actual same-step replay after erasing its
 five suspended caller words. These lemmas transport the exact output contracts

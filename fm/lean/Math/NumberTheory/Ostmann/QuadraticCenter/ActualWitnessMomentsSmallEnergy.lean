@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.ActualWitnessMomentsGrid
-import number_theory.ostmann.quadratic_center.PositiveFrequencyNumericUniform
+import NumberTheory.Ostmann.QuadraticCenter.ActualWitnessMomentsGrid
+import NumberTheory.Ostmann.QuadraticCenter.PositiveFrequencyNumericUniform
 
 namespace OAI
 

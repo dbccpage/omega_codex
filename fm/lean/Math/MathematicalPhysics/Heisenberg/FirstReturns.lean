@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.DeterminantExposure
+import MathematicalPhysics.Heisenberg.DeterminantExposure
 
 namespace OAI
 

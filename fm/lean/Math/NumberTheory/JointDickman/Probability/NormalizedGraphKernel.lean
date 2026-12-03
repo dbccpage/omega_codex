@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.FiniteGraphFluctuation
-import number_theory.joint_dickman.counting.ArithmeticBlockMatrix
+import NumberTheory.JointDickman.Amplification.FiniteGraphFluctuation
+import NumberTheory.JointDickman.Counting.ArithmeticBlockMatrix
 
 namespace OAI
 

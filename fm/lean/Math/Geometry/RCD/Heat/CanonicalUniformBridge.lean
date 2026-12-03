@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CanonicalKernelConstruction
-import geometry.rcd.sobolev.CompactRestrictedLaw
-import geometry.rcd.heat.CompactHeatFactors
+import Geometry.RCD.Heat.CanonicalKernelConstruction
+import Geometry.RCD.Sobolev.CompactRestrictedLaw
+import Geometry.RCD.Heat.CompactHeatFactors
 
 namespace OAI
 

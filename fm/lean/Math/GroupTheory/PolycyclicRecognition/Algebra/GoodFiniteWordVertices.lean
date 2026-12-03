@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.SuccessfulSampleBlockPaths
+import GroupTheory.PolycyclicRecognition.Analysis.SuccessfulSampleBlockPaths
 
 namespace OAI
 

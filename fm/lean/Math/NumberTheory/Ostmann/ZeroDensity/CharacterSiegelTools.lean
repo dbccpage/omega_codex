@@ -1,5 +1,5 @@
-import number_theory.prime_gaps.SiegelBounds
-import number_theory.ostmann.zero_density.RealCharacterComplexification
+import NumberTheory.PrimeGaps.SiegelBounds
+import NumberTheory.Ostmann.ZeroDensity.RealCharacterComplexification
 
 namespace OAI
 

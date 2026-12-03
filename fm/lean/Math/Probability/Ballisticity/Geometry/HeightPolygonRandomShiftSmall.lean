@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.geometry.HeightPolygonTranslateApply
-import probability.ballisticity.walk.CompactPathModulus
+import Probability.Ballisticity.Geometry.HeightPolygonTranslateApply
+import Probability.Ballisticity.Walk.CompactPathModulus
 
 namespace OAI
 

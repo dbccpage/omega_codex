@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.localized.NegativePowerFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.PowerFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Localized.NegativePowerFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.PowerFrames
 
 /-! # Negative Chart Frames -/
 

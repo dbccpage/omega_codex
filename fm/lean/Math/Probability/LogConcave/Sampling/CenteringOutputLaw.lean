@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.dynamics.FlowRestrict
+import Probability.LogConcave.Dynamics.FlowRestrict
 
 namespace OAI
 

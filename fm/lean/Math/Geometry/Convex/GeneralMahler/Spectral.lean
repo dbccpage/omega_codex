@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Matrix
+import Geometry.Convex.GeneralMahler.Matrix
 
 namespace OAI
 /-! Order and functional calculus for real symmetric matrices. -/

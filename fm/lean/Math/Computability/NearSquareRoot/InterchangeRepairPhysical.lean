@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeRepairSchedule
-import computability.near_square_root.InterchangeCompiledPivot
-import computability.near_square_root.InterchangeSpectralFibre
+import Computability.NearSquareRoot.InterchangeRepairSchedule
+import Computability.NearSquareRoot.InterchangeCompiledPivot
+import Computability.NearSquareRoot.InterchangeSpectralFibre
 
 /-!
 # Exact batch swap on the native records of a compiled frame

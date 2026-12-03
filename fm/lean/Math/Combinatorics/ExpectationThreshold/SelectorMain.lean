@@ -1,6 +1,6 @@
-import combinatorics.expectation_threshold.SelectorFeasibility
-import combinatorics.expectation_threshold.SelectorGlobalCost
-import combinatorics.expectation_threshold.SelectorAverageColor
+import Combinatorics.ExpectationThreshold.SelectorFeasibility
+import Combinatorics.ExpectationThreshold.SelectorGlobalCost
+import Combinatorics.ExpectationThreshold.SelectorAverageColor
 import Mathlib.Tactic.Linarith
 
 namespace OAI

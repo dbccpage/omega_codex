@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.BitProbeMaximum
+import Optimization.LinearProgramming.Lattice.BitProbeMaximum
 
 /-! Finite stack instructions for starting, orienting, and comparing probe rows. -/
 namespace OAI

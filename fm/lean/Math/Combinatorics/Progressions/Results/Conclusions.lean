@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.PreparedRelativePositivePassage
-import combinatorics.progressions.estimates.RelativePatchScalarBaseFin
-import combinatorics.progressions.estimates.UniformRelativePatchSource
+import Combinatorics.Progressions.Estimates.PreparedRelativePositivePassage
+import Combinatorics.Progressions.Estimates.RelativePatchScalarBaseFin
+import Combinatorics.Progressions.Estimates.UniformRelativePatchSource
 
 namespace OAI
 

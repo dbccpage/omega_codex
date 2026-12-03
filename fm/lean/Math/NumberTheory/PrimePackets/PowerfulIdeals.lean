@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.DivisorBounds
+import NumberTheory.PrimePackets.DivisorBounds
 
 namespace OAI
 

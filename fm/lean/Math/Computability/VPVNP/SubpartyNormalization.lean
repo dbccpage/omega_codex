@@ -1,6 +1,6 @@
-import computability.vpvnp.SubpartyEmbedding
-import computability.vpvnp.Normalization
-import computability.vpvnp.TensorRestrictionSemiring
+import Computability.VPVNP.SubpartyEmbedding
+import Computability.VPVNP.Normalization
+import Computability.VPVNP.TensorRestrictionSemiring
 
 /-!
 # Normalizing a spectral point on fewer parties

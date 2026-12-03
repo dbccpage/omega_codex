@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CollisionCutoff
-import number_theory.totient_asymptotic.Mass
+import NumberTheory.TotientAsymptotic.CollisionCutoff
+import NumberTheory.TotientAsymptotic.Mass
 
 namespace OAI
 

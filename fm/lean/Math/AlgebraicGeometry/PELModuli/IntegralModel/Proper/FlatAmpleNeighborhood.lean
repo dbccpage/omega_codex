@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.AmpleFiberPowerGeneration
-import algebraic_geometry.pel_moduli.integral_model.cartesian.SectionAmpleness
-import algebraic_geometry.pel_moduli.integral_model.open.CartesianRestriction
-import algebraic_geometry.pel_moduli.integral_model.open.ImageAmpleness
+import AlgebraicGeometry.PELModuli.IntegralModel.AmpleFiberPowerGeneration
+import AlgebraicGeometry.PELModuli.IntegralModel.Cartesian.SectionAmpleness
+import AlgebraicGeometry.PELModuli.IntegralModel.Open.CartesianRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.Open.ImageAmpleness
 
 /-! # Flat Ample Neighborhood -/
 

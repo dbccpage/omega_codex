@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.amenability.BarrierChartRefinement
+import GroupTheory.SimpleAmenable.Amenability.BarrierChartRefinement
 
 namespace OAI
 

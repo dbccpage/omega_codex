@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.OutwardSpectralCuts
+import Analysis.KadisonKastler.OutwardSpectralCuts
 
 namespace OAI
 

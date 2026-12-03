@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.ConcreteClippedDrift
-import analysis.kadison_kastler.MatrixUnitsExistence
-import analysis.kadison_kastler.ThroughLabelBounds
-import analysis.kadison_kastler.FreeWordConstants
-import analysis.kadison_kastler.PhaseCoefficients
+import Analysis.KadisonKastler.ConcreteClippedDrift
+import Analysis.KadisonKastler.MatrixUnitsExistence
+import Analysis.KadisonKastler.ThroughLabelBounds
+import Analysis.KadisonKastler.FreeWordConstants
+import Analysis.KadisonKastler.PhaseCoefficients
 
 namespace OAI
 

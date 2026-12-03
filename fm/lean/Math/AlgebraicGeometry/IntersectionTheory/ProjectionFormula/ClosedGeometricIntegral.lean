@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.ClosedTensorDomain
-import algebraic_geometry.intersection_theory.projection_formula.affine.ProductChart
-import algebraic_geometry.intersection_theory.projection_formula.smooth.LocalFiber
-import algebraic_geometry.foundations.scheme.AffineSectionFiniteType
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ClosedTensorDomain
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ProductChart
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.LocalFiber
+import AlgebraicGeometry.Foundations.Scheme.AffineSectionFiniteType
 import Mathlib.AlgebraicGeometry.Geometrically.Integral
 
 /-! # Closed Geometric Integral -/

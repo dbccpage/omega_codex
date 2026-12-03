@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.RecursiveSpaceEquivLemmas
-import computability.unique_games.foundations.SamplingLemmas
+import Computability.PerfectCompleteness.Foundations.RecursiveSpaceEquivLemmas
+import Computability.UniqueGames.Foundations.SamplingLemmas
 
 namespace OAI
 

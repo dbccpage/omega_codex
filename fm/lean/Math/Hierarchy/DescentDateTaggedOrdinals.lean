@@ -1,4 +1,4 @@
-import hierarchy.DescentResetRegisteredOperandRows
+import Hierarchy.DescentResetRegisteredOperandRows
 
 namespace OAI
 /-! The seven original operand fields on an attained reset actor memory. -/

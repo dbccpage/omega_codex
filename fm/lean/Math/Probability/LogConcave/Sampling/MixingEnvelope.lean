@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.oracle_programs.PrimitiveProducer
-import probability.log_concave.oracle_programs.TopProgram
-import probability.log_concave.sampling.TopScale
+import Probability.LogConcave.OraclePrograms.PrimitiveProducer
+import Probability.LogConcave.OraclePrograms.TopProgram
+import Probability.LogConcave.Sampling.TopScale
 
 namespace OAI
 

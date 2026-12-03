@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.LocalArithmeticAsymptotics
-import combinatorics.edit_approximation.coarse.CoarseWorkEnvelope
+import Combinatorics.EditApproximation.Geometry.LocalArithmeticAsymptotics
+import Combinatorics.EditApproximation.Coarse.CoarseWorkEnvelope
 
 namespace OAI
 

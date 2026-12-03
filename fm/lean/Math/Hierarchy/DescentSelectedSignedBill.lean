@@ -1,5 +1,5 @@
-import hierarchy.DescentSelectedSignedRates
-import hierarchy.DescentPhysicalSignedFormat
+import Hierarchy.DescentSelectedSignedRates
+import Hierarchy.DescentPhysicalSignedFormat
 
 namespace OAI
 /-! # Charge the native signed successor to the two real host populations -/

@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.MorphismOpenReductionSquare
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.SectionEquivalence
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.CoefficientPullback
-import algebraic_geometry.abelian_moduli.reference_family.open.TopSectionMorphism
-import algebraic_geometry.abelian_moduli.reference_family.open.ImmersionSectionMorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.MorphismOpenReductionSquare
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.SectionEquivalence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.CoefficientPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.TopSectionMorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.ImmersionSectionMorphism
 
 /-! # Morphism Coefficients -/
 

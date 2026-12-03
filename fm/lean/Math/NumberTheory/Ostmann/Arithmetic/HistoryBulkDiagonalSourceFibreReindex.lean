@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFibreOriginalReferencePermutation
-import number_theory.ostmann.arithmetic.HistoryBulkFibreOriginalReferenceWeightedDefs
-import number_theory.ostmann.arithmetic.HistoryDiagonalSmallOriginalMeanEnergySum
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreOriginalReferencePermutation
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreOriginalReferenceWeightedDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalSmallOriginalMeanEnergySum
 
 namespace OAI
 

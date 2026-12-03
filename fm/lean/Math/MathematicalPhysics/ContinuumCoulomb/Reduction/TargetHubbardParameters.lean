@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.reduction.UniformHubbardParameters
+import MathematicalPhysics.ContinuumCoulomb.Reduction.UniformHubbardParameters
 
 namespace OAI
 

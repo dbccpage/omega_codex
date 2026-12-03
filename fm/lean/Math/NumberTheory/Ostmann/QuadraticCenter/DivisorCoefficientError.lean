@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.FullQuadraticCoefficient
+import NumberTheory.Ostmann.QuadraticCenter.FullQuadraticCoefficient
 
 namespace OAI
 

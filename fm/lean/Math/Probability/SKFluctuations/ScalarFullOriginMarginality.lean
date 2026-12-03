@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ScalarFlattenCurvature
+import Probability.SKFluctuations.ScalarFlattenCurvature
 
 namespace OAI
 

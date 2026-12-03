@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.Edit
+import Combinatorics.FiniteCircle.Edit
 
 namespace OAI
 

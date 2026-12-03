@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorProgram
-import computability.border_vnp.FragmentRows
-import computability.border_vnp.RoutingISASignedProgram
+import Computability.BorderVNP.FiniteEvaluatorProgram
+import Computability.BorderVNP.FragmentRows
+import Computability.BorderVNP.RoutingISASignedProgram
 
 /-! # Closed finite-field evaluator with the real sparse exterior encoder -/
 

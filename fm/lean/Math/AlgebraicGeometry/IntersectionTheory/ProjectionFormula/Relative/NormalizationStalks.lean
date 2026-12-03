@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.relative.NormalizationCharts
-import algebraic_geometry.intersection_theory.projection_formula.normalization.Localization
-import algebraic_geometry.intersection_theory.projection_formula.LocalizationDivisor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.NormalizationCharts
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.Localization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.LocalizationDivisor
 
 /-! # Normalization Stalks -/
 

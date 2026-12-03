@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.DetectorBins
-import number_theory.dirichlet_l.hecke.DyadicControl
+import NumberTheory.DirichletL.PrimeRows.DetectorBins
+import NumberTheory.DirichletL.Hecke.DyadicControl
 
 namespace OAI
 

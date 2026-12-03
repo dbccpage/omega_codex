@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.bilinear.PullbackComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.PullbackComposition
 
 /-! # Restriction Composition -/
 

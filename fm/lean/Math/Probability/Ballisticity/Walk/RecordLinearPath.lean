@@ -1,8 +1,8 @@
 import Mathlib
-import probability.ballisticity.coupling.WeakLimitBoundedFreshMap
-import probability.ballisticity.estimates.NoDropApproxError
-import probability.ballisticity.estimates.HighRecordCount
-import probability.ballisticity.geometry.HeightPolygonRandomShiftSmall
+import Probability.Ballisticity.Coupling.WeakLimitBoundedFreshMap
+import Probability.Ballisticity.Estimates.NoDropApproxError
+import Probability.Ballisticity.Estimates.HighRecordCount
+import Probability.Ballisticity.Geometry.HeightPolygonRandomShiftSmall
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.TensorGroupRaw
+import LinearAlgebra.SpectralBooks.TensorGroupRaw
 
 /-! # Identity and composition of tensor groupings -/
 

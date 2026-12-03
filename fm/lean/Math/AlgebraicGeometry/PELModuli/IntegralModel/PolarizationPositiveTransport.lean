@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.PositiveBiextensionTransport
-import algebraic_geometry.pel_moduli.integral_model.PolarizationBiextensionPairComparison
-import algebraic_geometry.pel_moduli.integral_model.InverseLinePullback
-import algebraic_geometry.pel_moduli.integral_model.finite.TypeGeometricPointLift
+import AlgebraicGeometry.PELModuli.IntegralModel.PositiveBiextensionTransport
+import AlgebraicGeometry.PELModuli.IntegralModel.PolarizationBiextensionPairComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.InverseLinePullback
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.TypeGeometricPointLift
 
 /-! # Polarization Positive Transport -/
 

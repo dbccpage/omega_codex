@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.GlobalFrame
-import number_theory.padic_hodge.integral_comparison.truncated_model.OrdinaryBaseIso
-import number_theory.padic_hodge.integral_comparison.small.OrdinaryCechTotal
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.CechComplex
-import number_theory.padic_hodge.integral_comparison.truncated_model.OrdinaryCechCoordinates
-import number_theory.padic_hodge.integral_comparison.witt.CoefficientCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.GlobalFrame
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.OrdinaryBaseIso
+import NumberTheory.PadicHodge.IntegralComparison.Small.OrdinaryCechTotal
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.CechComplex
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.OrdinaryCechCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Witt.CoefficientCoordinates
 
 /-! # Global De Rham -/
 

@@ -1,4 +1,4 @@
-import analysis.strict_means.GridEuler
+import Analysis.StrictMeans.GridEuler
 
 namespace OAI
 

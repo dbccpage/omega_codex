@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.port_graph.PlanarAssemblyForest
-import linear_algebra.spectral_books.port_graph.PlanarAssemblyReturn
-import linear_algebra.spectral_books.port_graph.PlanarPortEuler
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyForest
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyReturn
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarPortEuler
 
 /-! # Sphericity of a single replacement disk
 

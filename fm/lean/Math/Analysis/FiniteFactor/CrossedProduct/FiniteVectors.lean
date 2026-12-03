@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.FiberEnergy
+import Analysis.FiniteFactor.CrossedProduct.FiberEnergy
 import Mathlib.MeasureTheory.Integral.Bochner.SumMeasure
 
 namespace OAI

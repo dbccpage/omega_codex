@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DescendedTensorSurjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.NaturalTensorMapDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DescendedTensorSurjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NaturalTensorMapDescent
 
 /-! # Descended Tensor Isomorphisms -/
 

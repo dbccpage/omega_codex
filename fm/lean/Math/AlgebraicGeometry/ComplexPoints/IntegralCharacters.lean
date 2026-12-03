@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_points.IntegralTopology
-import algebraic_geometry.complex_points.analytic.AffinePointSpectrum
+import AlgebraicGeometry.ComplexPoints.IntegralTopology
+import AlgebraicGeometry.ComplexPoints.Analytic.AffinePointSpectrum
 import Mathlib.RingTheory.Ideal.GoingUp
 import Mathlib.RingTheory.Jacobson.Ring
 import Mathlib.FieldTheory.Minpoly.IsIntegrallyClosed

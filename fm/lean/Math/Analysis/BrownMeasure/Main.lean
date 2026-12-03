@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.brown_measure.Determinant
-import analysis.brown_measure.Dirac
-import analysis.brown_measure.Orbit
-import analysis.brown_measure.Resolvent
-import analysis.finite_factor.Main
+import Analysis.BrownMeasure.Determinant
+import Analysis.BrownMeasure.Dirac
+import Analysis.BrownMeasure.Orbit
+import Analysis.BrownMeasure.Resolvent
+import Analysis.FiniteFactor.Main
 
 namespace OAI
 

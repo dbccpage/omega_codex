@@ -1,7 +1,7 @@
-import geometry.surface_immersion.whitney.CrosscapEndArcs
-import geometry.surface_immersion.whitney.SmoothInteriorDoubleArc
-import geometry.surface_immersion.whitney.PairArcJoin
-import geometry.surface_immersion.whitney.UnitIntervalArcImages
+import Geometry.SurfaceImmersion.Whitney.CrosscapEndArcs
+import Geometry.SurfaceImmersion.Whitney.SmoothInteriorDoubleArc
+import Geometry.SurfaceImmersion.Whitney.PairArcJoin
+import Geometry.SurfaceImmersion.Whitney.UnitIntervalArcImages
 
 namespace OAI
 

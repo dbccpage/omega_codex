@@ -1,8 +1,8 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.support.ProductInduction
-import representation_theory.universal_square.specht.CyclicRestriction
-import representation_theory.universal_square.support.CoindProduct
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Support.ProductInduction
+import RepresentationTheory.UniversalSquare.Specht.CyclicRestriction
+import RepresentationTheory.UniversalSquare.Support.CoindProduct
 
 namespace OAI
 

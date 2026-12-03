@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.SmallCoordinateSums
-import combinatorics.contingency_tables.sampling.PhysicalOriginalResiduals
+import Combinatorics.ContingencyTables.Sampling.SmallCoordinateSums
+import Combinatorics.ContingencyTables.Sampling.PhysicalOriginalResiduals
 
 namespace OAI
 

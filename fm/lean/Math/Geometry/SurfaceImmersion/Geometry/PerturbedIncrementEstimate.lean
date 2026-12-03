@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.FreeForcedIncrementIdentity
-import geometry.surface_immersion.correction.FreeForcedSegment
-import geometry.surface_immersion.correction.PolynomialMeanCoefficient
+import Geometry.SurfaceImmersion.Correction.FreeForcedIncrementIdentity
+import Geometry.SurfaceImmersion.Correction.FreeForcedSegment
+import Geometry.SurfaceImmersion.Correction.PolynomialMeanCoefficient
 
 namespace OAI
 

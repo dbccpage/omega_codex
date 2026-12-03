@@ -1,5 +1,5 @@
-import computability.loop_matching.Model
-import computability.matching_count.BinaryParser
+import Computability.LoopMatching.Model
+import Computability.MatchingCount.BinaryParser
 
 namespace OAI
 

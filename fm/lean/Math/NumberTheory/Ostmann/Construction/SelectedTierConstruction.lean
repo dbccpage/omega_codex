@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.SelectedCellTiers
+import NumberTheory.Ostmann.Construction.SelectedCellTiers
 
 namespace OAI
 

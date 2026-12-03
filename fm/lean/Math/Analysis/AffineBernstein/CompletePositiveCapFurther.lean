@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.GeneralPositiveCap
+import Analysis.AffineBernstein.GeneralPositiveCap
 
 namespace OAI
 

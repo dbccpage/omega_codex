@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.CharacterLinePowers
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.CharacterLineRecovery
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.CharacterLinePowers
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.CharacterLineRecovery
 
 /-! # Pullback Trivial Line Torsion -/
 

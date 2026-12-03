@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMBitTranscript
-import computability.vpvnp.RAMValidatorLocality
+import Computability.VPVNP.RAMBitTranscript
+import Computability.VPVNP.RAMValidatorLocality
 
 /-!
 # The incident-bit input of a single RAM validator

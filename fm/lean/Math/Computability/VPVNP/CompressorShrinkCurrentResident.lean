@@ -1,9 +1,9 @@
-import computability.vpvnp.CompressorShrinkHistoryDirectory
-import computability.vpvnp.CompressorShrinkScheduledTail
-import computability.vpvnp.CompressorBlockMetadataShrinkReadback
-import computability.vpvnp.CompressorBlockMetadataGraphFrame
-import computability.vpvnp.CompressorSelectedDirectoryEmission
-import computability.vpvnp.CompressorCurrentResident
+import Computability.VPVNP.CompressorShrinkHistoryDirectory
+import Computability.VPVNP.CompressorShrinkScheduledTail
+import Computability.VPVNP.CompressorBlockMetadataShrinkReadback
+import Computability.VPVNP.CompressorBlockMetadataGraphFrame
+import Computability.VPVNP.CompressorSelectedDirectoryEmission
+import Computability.VPVNP.CompressorCurrentResident
 
 /-!
 # The resident boundary after a shrinking pass

@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.SmallArcModel
-import number_theory.joint_dickman.amplification.WeightedFourierTruncation
-import number_theory.joint_dickman.amplification.MajorArcErrorSum
+import NumberTheory.JointDickman.Amplification.SmallArcModel
+import NumberTheory.JointDickman.Amplification.WeightedFourierTruncation
+import NumberTheory.JointDickman.Amplification.MajorArcErrorSum
 
 namespace OAI
 

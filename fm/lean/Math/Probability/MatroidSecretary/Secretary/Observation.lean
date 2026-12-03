@@ -1,5 +1,5 @@
-import probability.matroid_prophet.Main
-import probability.matroid_secretary.secretary.PrefixObservationModel
+import Probability.MatroidProphet.Main
+import Probability.MatroidSecretary.Secretary.PrefixObservationModel
 
 namespace OAI
 

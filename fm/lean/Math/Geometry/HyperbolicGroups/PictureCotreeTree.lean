@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.MappedPicture
-import geometry.hyperbolic_groups.PairingForest
-import geometry.hyperbolic_groups.SubpairingTree
-import geometry.hyperbolic_groups.PictureCotreeColor
+import Geometry.HyperbolicGroups.MappedPicture
+import Geometry.HyperbolicGroups.PairingForest
+import Geometry.HyperbolicGroups.SubpairingTree
+import Geometry.HyperbolicGroups.PictureCotreeColor
 
 namespace OAI
 

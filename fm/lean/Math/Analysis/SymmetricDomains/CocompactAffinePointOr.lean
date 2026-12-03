@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.PositivePureDimension
+import Analysis.SymmetricDomains.PositivePureDimension
 
 namespace OAI
 

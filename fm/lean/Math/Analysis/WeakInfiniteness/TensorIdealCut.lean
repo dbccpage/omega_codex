@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.AlgebraicTensorSpan
-import analysis.weak_infiniteness.TensorCut
-import analysis.weak_infiniteness.UniformKernelConvergence
+import Analysis.WeakInfiniteness.AlgebraicTensorSpan
+import Analysis.WeakInfiniteness.TensorCut
+import Analysis.WeakInfiniteness.UniformKernelConvergence
 
 namespace OAI
 

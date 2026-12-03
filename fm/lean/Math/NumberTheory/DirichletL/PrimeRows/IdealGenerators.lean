@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.gauss_sum.SexticRadialPoisson
+import NumberTheory.DirichletL.GaussSum.SexticRadialPoisson
 
 namespace OAI
 

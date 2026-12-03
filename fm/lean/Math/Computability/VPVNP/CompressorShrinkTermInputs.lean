@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorRecordsDemandWidths
-import computability.vpvnp.CompressorShrinkDemandGather
-import computability.vpvnp.CompressorShrinkMotifOrder
-import computability.vpvnp.CompressorTermRecordScan
+import Computability.VPVNP.CompressorRecordsDemandWidths
+import Computability.VPVNP.CompressorShrinkDemandGather
+import Computability.VPVNP.CompressorShrinkMotifOrder
+import Computability.VPVNP.CompressorTermRecordScan
 
 /-!
 # Physical AB/CD demand inputs of a shrinking pass

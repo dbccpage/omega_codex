@@ -1,5 +1,5 @@
-import combinatorics.crossing.VertexTruncationGeometry
-import combinatorics.crossing.SpokeTrackDirections
+import Combinatorics.Crossing.VertexTruncationGeometry
+import Combinatorics.Crossing.SpokeTrackDirections
 
 namespace OAI
 

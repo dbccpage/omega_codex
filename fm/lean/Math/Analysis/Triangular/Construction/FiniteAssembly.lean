@@ -1,4 +1,4 @@
-import analysis.triangular.construction.FiniteProjection
+import Analysis.Triangular.Construction.FiniteProjection
 
 namespace OAI
 

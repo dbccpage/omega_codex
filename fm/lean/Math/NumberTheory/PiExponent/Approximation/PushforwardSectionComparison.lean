@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.approximation.PushforwardOpenSections
+import NumberTheory.PiExponent.Approximation.PushforwardOpenSections
 
 namespace OAI
 

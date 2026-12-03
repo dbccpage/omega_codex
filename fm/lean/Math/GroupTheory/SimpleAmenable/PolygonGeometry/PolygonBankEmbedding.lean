@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.PolygonPiecewiseSlots
+import GroupTheory.SimpleAmenable.PolygonGeometry.PolygonPiecewiseSlots
 
 namespace OAI
 

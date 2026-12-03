@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.variational.ContDiffClmDet
-import analysis.conductivity.sobolev.LocalPiolaFluxPotentialPairing
-import analysis.conductivity.variational.AdaptedSpatialBasis
+import Analysis.Conductivity.Variational.ContDiffClmDet
+import Analysis.Conductivity.Sobolev.LocalPiolaFluxPotentialPairing
+import Analysis.Conductivity.Variational.AdaptedSpatialBasis
 
 namespace OAI
 

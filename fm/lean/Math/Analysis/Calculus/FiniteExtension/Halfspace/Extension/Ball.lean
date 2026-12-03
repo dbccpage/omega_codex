@@ -1,4 +1,4 @@
-import analysis.calculus.finite_extension.halfspace.extension.Local
+import Analysis.Calculus.FiniteExtension.Halfspace.Extension.Local
 
 /-! A local half-chart has a genuine global Cᴺ representative after
 shrinking the chart. -/

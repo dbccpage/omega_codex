@@ -1,10 +1,10 @@
-import analysis.hodge_theory.decomposition.SchwartzLocalization
-import analysis.hodge_theory.decomposition.VectorEnergy
-import analysis.hodge_theory.decomposition.ManifoldGarding
-import analysis.hodge_theory.decomposition.GraphMultiplier
-import analysis.hodge_theory.decomposition.RellichEnergy
-import analysis.hodge_theory.decomposition.SmoothEnergyInclusion
-import analysis.hodge_theory.decomposition.LocalRellich
+import Analysis.HodgeTheory.Decomposition.SchwartzLocalization
+import Analysis.HodgeTheory.Decomposition.VectorEnergy
+import Analysis.HodgeTheory.Decomposition.ManifoldGarding
+import Analysis.HodgeTheory.Decomposition.GraphMultiplier
+import Analysis.HodgeTheory.Decomposition.RellichEnergy
+import Analysis.HodgeTheory.Decomposition.SmoothEnergyInclusion
+import Analysis.HodgeTheory.Decomposition.LocalRellich
 
 /-! # Vector Energy Localization -/
 

@@ -1,5 +1,5 @@
 import Mathlib.Logic.Equiv.Prod
-import number_theory.ostmann.tree.RationalTreeLeaves
+import NumberTheory.Ostmann.Tree.RationalTreeLeaves
 
 namespace OAI
 

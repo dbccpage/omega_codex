@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.variations.ActionHessian
-import geometry.weak_mtw.variations.ParametricTaylor
+import Geometry.WeakMTW.Variations.ActionHessian
+import Geometry.WeakMTW.Variations.ParametricTaylor
 
 namespace OAI
 

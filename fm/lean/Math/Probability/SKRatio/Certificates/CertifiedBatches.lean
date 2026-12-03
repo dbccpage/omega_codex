@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.certificates.CertifiedQuadrature
-import probability.sk_ratio.certificates.CertifiedGaussian
+import Probability.SKRatio.Certificates.CertifiedQuadrature
+import Probability.SKRatio.Certificates.CertifiedGaussian
 
 namespace OAI
 

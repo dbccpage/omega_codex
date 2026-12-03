@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.ScaledMaxMoment
-import probability.ballisticity.estimates.MaxTailDecomposition
+import Probability.Ballisticity.Estimates.ScaledMaxMoment
+import Probability.Ballisticity.Estimates.MaxTailDecomposition
 
 namespace OAI
 

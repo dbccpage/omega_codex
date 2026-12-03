@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.split_tangent.TensorVanishing
+import Geometry.SplitTangent.TensorVanishing
 
 namespace OAI
 

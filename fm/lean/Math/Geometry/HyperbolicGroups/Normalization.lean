@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.GeometricAction
-import geometry.hyperbolic_groups.Moment
+import Geometry.HyperbolicGroups.GeometricAction
+import Geometry.HyperbolicGroups.Moment
 
 namespace OAI
 

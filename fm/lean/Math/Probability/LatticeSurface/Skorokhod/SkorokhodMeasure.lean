@@ -1,6 +1,6 @@
 import Mathlib
-import probability.lattice_surface.brownian.VectorRiemannIntegral
-import probability.lattice_surface.skorokhod.BVVectorSupport
+import Probability.LatticeSurface.Brownian.VectorRiemannIntegral
+import Probability.LatticeSurface.Skorokhod.BVVectorSupport
 
 namespace OAI
 

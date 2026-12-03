@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.functors.ProbeEmbeddingMap
-import topology.artin_groups.complexes.HomDimensionDual
+import Topology.ArtinGroups.Functors.ProbeEmbeddingMap
+import Topology.ArtinGroups.Complexes.HomDimensionDual
 
 namespace OAI
 

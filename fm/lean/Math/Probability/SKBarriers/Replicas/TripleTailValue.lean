@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.replicas.MergedBranch
-import probability.sk_barriers.replicas.CommonBranch
-import probability.sk_barriers.replicas.TripleSchedule
+import Probability.SKBarriers.Replicas.MergedBranch
+import Probability.SKBarriers.Replicas.CommonBranch
+import Probability.SKBarriers.Replicas.TripleSchedule
 
 namespace OAI
 

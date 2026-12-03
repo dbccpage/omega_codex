@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticPairComparison
-import probability.invariant_ising.magnetic.MagneticBlockConvergence
+import Probability.InvariantIsing.Magnetic.MagneticPairComparison
+import Probability.InvariantIsing.Magnetic.MagneticBlockConvergence
 
 namespace OAI
 

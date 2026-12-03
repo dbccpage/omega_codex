@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.SecondBlockEnergyWindowOrder
-import number_theory.dirichlet_l.descent.SecondDeletedMovingMassUniform
-import number_theory.dirichlet_l.inversion.SecondChildWindows
+import NumberTheory.DirichletL.Descent.SecondBlockEnergyWindowOrder
+import NumberTheory.DirichletL.Descent.SecondDeletedMovingMassUniform
+import NumberTheory.DirichletL.Inversion.SecondChildWindows
 
 namespace OAI
 

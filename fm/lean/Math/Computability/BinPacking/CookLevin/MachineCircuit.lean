@@ -1,4 +1,4 @@
-import computability.bin_packing.cook_levin.ConfigIndex
+import Computability.BinPacking.CookLevin.ConfigIndex
 
 namespace OAI
 

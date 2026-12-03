@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenBundleCost
-import computability.border_vnp.ShortenAddressReplacement
+import Computability.BorderVNP.ShortenBundleCost
+import Computability.BorderVNP.ShortenAddressReplacement
 
 /-!
 # Charged length of a simultaneous profile replacement

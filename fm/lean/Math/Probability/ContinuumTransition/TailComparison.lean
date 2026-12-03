@@ -1,4 +1,4 @@
-import probability.continuum_transition.GibbsMonotonicity
+import Probability.ContinuumTransition.GibbsMonotonicity
 
 namespace OAI
 

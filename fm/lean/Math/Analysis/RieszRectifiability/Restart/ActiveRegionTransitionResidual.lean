@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionTransitionDistortion
+import Analysis.RieszRectifiability.Restart.ActiveRegionTransitionDistortion
 
 namespace OAI
 

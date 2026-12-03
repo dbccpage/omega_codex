@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeSiteCore
-import computability.vpvnp.RAMTapeOwnPrefixOperands
-import computability.vpvnp.RAMProcessorPhysicalClock
+import Computability.VPVNP.RAMTapeSiteCore
+import Computability.VPVNP.RAMTapeOwnPrefixOperands
+import Computability.VPVNP.RAMProcessorPhysicalClock
 
 /-!
 # Clock and input capacity of the linked live coefficient program

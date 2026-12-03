@@ -1,7 +1,7 @@
-import computability.vpvnp.PairVertexControl
-import computability.vpvnp.PairVertexSegmentChain
-import computability.vpvnp.CompressorRecordsPhaseRecipe
-import computability.vpvnp.PairTerminalLayout
+import Computability.VPVNP.PairVertexControl
+import Computability.VPVNP.PairVertexSegmentChain
+import Computability.VPVNP.CompressorRecordsPhaseRecipe
+import Computability.VPVNP.PairTerminalLayout
 
 /-!
 # Refresh map workspace at the actual DFS call boundary

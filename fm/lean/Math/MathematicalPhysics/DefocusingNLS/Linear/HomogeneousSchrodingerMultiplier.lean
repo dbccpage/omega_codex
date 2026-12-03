@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousFreeOperator
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalMap
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFreeOperator
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalMap
 
 namespace OAI
 

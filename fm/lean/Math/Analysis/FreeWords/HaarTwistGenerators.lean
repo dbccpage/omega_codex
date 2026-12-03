@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.HaarTwistEndpoints
+import Analysis.FreeWords.HaarTwistEndpoints
 
 namespace OAI
 

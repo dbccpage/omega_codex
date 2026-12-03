@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.VerticalSpectralInput
-import mathematical_physics.continuum_coulomb.one_particle.ExplicitVerticalCutoff
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.VerticalSpectralInput
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ExplicitVerticalCutoff
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.Analysis.Calculus.Deriv.Support
 

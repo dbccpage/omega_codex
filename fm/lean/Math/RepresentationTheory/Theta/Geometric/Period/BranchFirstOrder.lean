@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.period.ChartGerm
-import representation_theory.theta.geometric.dual.BranchReduction
+import RepresentationTheory.Theta.Geometric.Period.ChartGerm
+import RepresentationTheory.Theta.Geometric.Dual.BranchReduction
 
 /-! # Branch First Order -/
 

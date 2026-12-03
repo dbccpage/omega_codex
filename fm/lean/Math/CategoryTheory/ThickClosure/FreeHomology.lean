@@ -1,5 +1,5 @@
-import category_theory.thick_closure.FiniteTower
-import category_theory.thick_closure.HomologyBridge
+import CategoryTheory.ThickClosure.FiniteTower
+import CategoryTheory.ThickClosure.HomologyBridge
 
 namespace OAI
 

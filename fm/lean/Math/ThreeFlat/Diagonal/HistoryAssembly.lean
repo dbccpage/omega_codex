@@ -1,5 +1,5 @@
-import three_flat.bit_network.OrderedGlue
-import three_flat.diagonal.HistoryContraction
+import ThreeFlat.BitNetwork.OrderedGlue
+import ThreeFlat.Diagonal.HistoryContraction
 
 namespace OAI
 /-! # Ordered descriptor assembly for the sites of a compression history

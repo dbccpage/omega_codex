@@ -1,5 +1,5 @@
-import probability.sle.KernelExpectation
-import probability.sle.mass.DenseCoverMassTests
+import Probability.SLE.KernelExpectation
+import Probability.SLE.Mass.DenseCoverMassTests
 
 namespace OAI
 

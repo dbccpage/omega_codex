@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.GrassmannChartLoci
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.PullbackLocusRecognition
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.TargetProperties
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.GrassmannChartLoci
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.PullbackLocusRecognition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.TargetProperties
 
 /-! # Grassmann Immersion -/
 

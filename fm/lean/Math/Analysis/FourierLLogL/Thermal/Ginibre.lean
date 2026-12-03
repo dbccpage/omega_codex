@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.thermal.Positive
+import Analysis.FourierLLogL.Thermal.Positive
 
 /-! # Cosine covariance. On an even cyclic group the two-copy change of variables
 uses two branches (one of them half-translated). -/

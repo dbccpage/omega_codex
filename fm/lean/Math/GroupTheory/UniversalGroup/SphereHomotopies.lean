@@ -1,4 +1,4 @@
-import group_theory.universal_group.Cylinders
+import GroupTheory.UniversalGroup.Cylinders
 
 namespace OAI
 

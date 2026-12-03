@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.SquareCharacterMass
-import number_theory.ostmann.characters.DifferenceMoment
+import NumberTheory.Ostmann.Characters.SquareCharacterMass
+import NumberTheory.Ostmann.Characters.DifferenceMoment
 
 namespace OAI
 

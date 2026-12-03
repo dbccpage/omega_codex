@@ -1,4 +1,4 @@
-import analysis.strict_means.TransportBasic
+import Analysis.StrictMeans.TransportBasic
 
 namespace OAI
 

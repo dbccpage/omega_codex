@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSortGather
-import computability.vpvnp.RAMTapeSuccessorRecord
+import Computability.VPVNP.RAMTapeSortGather
+import Computability.VPVNP.RAMTapeSuccessorRecord
 
 /-! # Indexed sort lookup preserving the row counter
 

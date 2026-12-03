@@ -1,5 +1,5 @@
-import probability.sat_computability.MaskPermutations
-import probability.sat_computability.GridBlockLaw
+import Probability.SATComputability.MaskPermutations
+import Probability.SATComputability.GridBlockLaw
 
 namespace OAI
 

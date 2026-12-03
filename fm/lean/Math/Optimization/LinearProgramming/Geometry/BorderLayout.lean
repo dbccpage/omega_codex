@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.MinorBatchHeader
-import optimization.linear_programming.geometry.Pivot
+import Optimization.LinearProgramming.Compression.MinorBatchHeader
+import Optimization.LinearProgramming.Geometry.Pivot
 
 /-! Storage for one signed border-determinant batch in the geometric label oracle. -/
 namespace OAI

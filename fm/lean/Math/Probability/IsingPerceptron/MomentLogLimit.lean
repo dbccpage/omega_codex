@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ising_perceptron.CascadeFreshMoments
-import probability.ising_perceptron.FieldChain
+import Probability.IsingPerceptron.CascadeFreshMoments
+import Probability.IsingPerceptron.FieldChain
 
 namespace OAI
 

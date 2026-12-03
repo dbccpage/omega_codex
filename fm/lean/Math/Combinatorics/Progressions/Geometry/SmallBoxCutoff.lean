@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.BufferedSiteExpansion
+import Combinatorics.Progressions.Estimates.BufferedSiteExpansion
 
 namespace OAI
 

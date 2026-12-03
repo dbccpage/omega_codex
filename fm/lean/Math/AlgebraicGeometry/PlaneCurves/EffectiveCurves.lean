@@ -1,5 +1,5 @@
-import algebraic_geometry.plane_curves.IdealCycles
-import algebraic_geometry.plane_curves.ProjectiveMultiplicity
+import AlgebraicGeometry.PlaneCurves.IdealCycles
+import AlgebraicGeometry.PlaneCurves.ProjectiveMultiplicity
 
 namespace OAI
 

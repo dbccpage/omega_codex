@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanPolarSourceCells
-import group_theory.polycyclic_recognition.geometry.CartanTiledOffsetRates
-import group_theory.polycyclic_recognition.geometry.CartanTiledSourceCell
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPolarSourceCells
+import GroupTheory.PolycyclicRecognition.Geometry.CartanTiledOffsetRates
+import GroupTheory.PolycyclicRecognition.Geometry.CartanTiledSourceCell
 
 namespace OAI
 

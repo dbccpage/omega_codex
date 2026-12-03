@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.PolydiscCoefficientElimination
-import algebraic_geometry.comparison.betti.coordinate.ContractionVanishing
+import AlgebraicGeometry.Comparison.Betti.PolydiscCoefficientElimination
+import AlgebraicGeometry.Comparison.Betti.Coordinate.ContractionVanishing
 
 /-! # Higher Polydisc Iteration -/
 

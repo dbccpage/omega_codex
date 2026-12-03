@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.IntegerIntervalCoordinates
-import number_theory.ostmann.characters.SparsePairSizeBound
+import NumberTheory.Ostmann.Construction.IntegerIntervalCoordinates
+import NumberTheory.Ostmann.Characters.SparsePairSizeBound
 
 namespace OAI
 

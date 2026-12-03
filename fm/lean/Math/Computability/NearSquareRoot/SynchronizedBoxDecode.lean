@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedBoxRow
-import computability.near_square_root.SynchronizedBoxPlanDepth
-import computability.near_square_root.SynchronizedBoxWord
+import Computability.NearSquareRoot.SynchronizedBoxRow
+import Computability.NearSquareRoot.SynchronizedBoxPlanDepth
+import Computability.NearSquareRoot.SynchronizedBoxWord
 
 /-! # Exact semantics of the full finite-tape box program -/
 

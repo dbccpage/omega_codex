@@ -1,5 +1,5 @@
-import computability.integer_multiplication.toom.Evaluate
-import computability.integer_multiplication.code.Children
+import Computability.IntegerMultiplication.Toom.Evaluate
+import Computability.IntegerMultiplication.Code.Children
 
 namespace OAI
 namespace Computability

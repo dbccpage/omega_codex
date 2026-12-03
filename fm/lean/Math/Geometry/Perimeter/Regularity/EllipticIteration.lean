@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.EllipticContraction
+import Geometry.Perimeter.Regularity.EllipticContraction
 
 namespace OAI
 

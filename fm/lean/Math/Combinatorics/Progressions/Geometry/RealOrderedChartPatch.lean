@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RealOrderedSlots
-import combinatorics.progressions.lattices.ChartLatticePeriodization
+import Combinatorics.Progressions.Estimates.RealOrderedSlots
+import Combinatorics.Progressions.Lattices.ChartLatticePeriodization
 
 namespace OAI
 

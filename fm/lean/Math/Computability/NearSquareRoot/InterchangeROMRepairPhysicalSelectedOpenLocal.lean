@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalSelectedOpen
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSelectedOpen
 
 /-! # Discharging ordinary phases of the open recursive selected command -/
 

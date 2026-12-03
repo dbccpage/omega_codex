@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.BulkLogSliceComparison
+import NumberTheory.Ostmann.Arithmetic.BulkLogSliceComparison
 
 namespace OAI
 

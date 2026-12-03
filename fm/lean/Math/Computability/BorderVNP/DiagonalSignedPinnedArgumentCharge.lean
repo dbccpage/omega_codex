@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedPinnedArgumentRows
-import computability.border_vnp.DiagonalJointArgumentAssembly
+import Computability.BorderVNP.DiagonalSignedPinnedArgumentRows
+import Computability.BorderVNP.DiagonalJointArgumentAssembly
 
 /-! # Select the genuine public schedule before charging a signed sparse call -/
 

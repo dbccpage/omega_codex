@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.cech.AdjunctionChange
-import algebraic_geometry.picard.poincare_bundle.EqualizerCongr
-import algebraic_geometry.picard.poincare_bundle.EqualizerTargetChange
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.AdjunctionChange
+import AlgebraicGeometry.Picard.PoincareBundle.EqualizerCongr
+import AlgebraicGeometry.Picard.PoincareBundle.EqualizerTargetChange
 
 /-! # Adjunction Invariant -/
 

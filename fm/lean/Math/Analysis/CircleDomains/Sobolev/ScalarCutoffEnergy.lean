@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SmoothScalarCutoffWitness
+import Analysis.CircleDomains.Sobolev.SmoothScalarCutoffWitness
 
 namespace OAI
 

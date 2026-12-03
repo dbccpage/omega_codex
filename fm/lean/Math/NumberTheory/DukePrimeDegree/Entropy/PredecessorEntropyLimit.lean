@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.PredecessorEntropySum
+import NumberTheory.DukePrimeDegree.Entropy.PredecessorEntropySum
 
 namespace OAI
 

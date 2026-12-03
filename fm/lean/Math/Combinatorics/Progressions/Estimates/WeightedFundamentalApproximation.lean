@@ -1,6 +1,6 @@
-import combinatorics.progressions.probability.WeightedFundamentalMass
-import combinatorics.progressions.sampling.JointGridAccuracy
-import combinatorics.progressions.sampling.WeightedUniformGridDensity
+import Combinatorics.Progressions.Probability.WeightedFundamentalMass
+import Combinatorics.Progressions.Sampling.JointGridAccuracy
+import Combinatorics.Progressions.Sampling.WeightedUniformGridDensity
 
 namespace OAI
 

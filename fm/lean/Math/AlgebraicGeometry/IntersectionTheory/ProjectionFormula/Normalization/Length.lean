@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.CokernelLength
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CokernelLength
 import Mathlib.RingTheory.OrderOfVanishing.Basic
 import Mathlib.RingTheory.LocalRing.Length
 

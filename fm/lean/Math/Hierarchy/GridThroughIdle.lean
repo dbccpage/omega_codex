@@ -1,4 +1,4 @@
-import hierarchy.GridThroughSelect
+import Hierarchy.GridThroughSelect
 
 namespace OAI
 /-! # The physical identity setting on a legal system of rail lines -/

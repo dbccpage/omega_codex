@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.matrix.PrimaryWordEventBinding
+import Probability.SKGap.Matrix.PrimaryWordEventBinding
 
 namespace OAI
 

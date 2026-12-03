@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkRoleSetup
-import computability.vpvnp.PairShrinkVertexLinks
+import Computability.VPVNP.PairShrinkRoleSetup
+import Computability.VPVNP.PairShrinkVertexLinks
 
 /-! # Canonical DFS prefix at the selected shrinking stage -/
 

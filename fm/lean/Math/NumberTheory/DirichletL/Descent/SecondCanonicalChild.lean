@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.ActualSecondEnergy
-import number_theory.dirichlet_l.descent.SecondFixedFamily
+import NumberTheory.DirichletL.Descent.ActualSecondEnergy
+import NumberTheory.DirichletL.Descent.SecondFixedFamily
 
 namespace OAI
 

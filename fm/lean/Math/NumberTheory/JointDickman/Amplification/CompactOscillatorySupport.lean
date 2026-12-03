@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.ScaledOscillatoryTests
+import NumberTheory.JointDickman.Amplification.ScaledOscillatoryTests
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.Topology.Algebra.InfiniteSum.Basic
 

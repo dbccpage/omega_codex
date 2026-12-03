@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarStockTables
+import Hierarchy.ProtocolRAMCalendarStockTables
 
 namespace OAI
 /-! # Mounting signed-scatter row ordinals before running the priced commit -/

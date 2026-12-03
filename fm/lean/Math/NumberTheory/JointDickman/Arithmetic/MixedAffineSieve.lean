@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.MixedTwoFormSieve
+import NumberTheory.JointDickman.Arithmetic.MixedTwoFormSieve
 
 namespace OAI
 

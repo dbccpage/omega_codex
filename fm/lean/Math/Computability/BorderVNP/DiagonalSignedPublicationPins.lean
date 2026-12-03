@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeRouteProfileInputs
-import computability.border_vnp.CubeISALocalRowPinnedBoot
+import Computability.BorderVNP.CubeRouteProfileInputs
+import Computability.BorderVNP.CubeISALocalRowPinnedBoot
 
 /-! # The signed scheduler's genuine boot operands on the profile memory -/
 

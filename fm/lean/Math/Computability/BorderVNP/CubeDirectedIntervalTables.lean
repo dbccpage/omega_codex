@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeDirectedIntervalPhysical
-import computability.border_vnp.CubeMeanPhysicalTables
+import Computability.BorderVNP.CubeDirectedIntervalPhysical
+import Computability.BorderVNP.CubeMeanPhysicalTables
 
 /-! # Constructing the ordered physical intervals from the chooser's real cable table -/
 

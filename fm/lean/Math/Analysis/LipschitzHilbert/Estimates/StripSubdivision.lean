@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.FarSlabGeometry
-import analysis.lipschitz_hilbert.estimates.BinaryDensityBound
+import Analysis.LipschitzHilbert.Geometry.FarSlabGeometry
+import Analysis.LipschitzHilbert.Estimates.BinaryDensityBound
 
 namespace OAI
 

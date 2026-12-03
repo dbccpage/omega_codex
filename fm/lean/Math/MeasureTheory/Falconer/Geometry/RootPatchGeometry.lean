@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ParentConeGeometry
-import measure_theory.falconer.geometry.DyadicPacking
+import MeasureTheory.Falconer.Recursion.ParentConeGeometry
+import MeasureTheory.Falconer.Geometry.DyadicPacking
 
 namespace OAI
 

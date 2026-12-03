@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.LocalizedPD
-import algebraic_geometry.crystalline.cohomology.Site
+import AlgebraicGeometry.Crystalline.Cohomology.LocalizedPD
+import AlgebraicGeometry.Crystalline.Cohomology.Site
 
 /-! # Opens -/
 

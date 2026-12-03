@@ -1,5 +1,5 @@
-import analysis.triangular.construction.L1Kernel
-import analysis.triangular.auxiliary.MatrixNorm
+import Analysis.Triangular.Construction.L1Kernel
+import Analysis.Triangular.Auxiliary.MatrixNorm
 
 namespace OAI
 

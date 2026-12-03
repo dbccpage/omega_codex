@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.AffineNeighborhoodCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.AffineNeighborhoodCohomology
 
 /-! # Affine Cohomology Formula -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.PolynomialSubstitutionDegree
-import algebraic_geometry.sheaf_cohomology.projective.PolynomialBoxDimension
+import AlgebraicGeometry.SheafCohomology.Projective.PolynomialSubstitutionDegree
+import AlgebraicGeometry.SheafCohomology.Projective.PolynomialBoxDimension
 import Mathlib.LinearAlgebra.Dimension.Constructions
 
 /-! # Polynomial Filtered Algebra -/

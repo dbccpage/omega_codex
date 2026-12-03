@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalSobolev
-import geometry.prescribed_potential.SmoothPotentialDifference
-import geometry.prescribed_ricci.KahlerEnergyChain
-import geometry.prescribed_ricci.KahlerGreenIdentity
-import geometry.prescribed_ricci.MongeAmpereEnergy
+import Geometry.PrescribedPotential.GlobalSobolev
+import Geometry.PrescribedPotential.SmoothPotentialDifference
+import Geometry.PrescribedRicci.KahlerEnergyChain
+import Geometry.PrescribedRicci.KahlerGreenIdentity
+import Geometry.PrescribedRicci.MongeAmpereEnergy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.integer_multiplication.brief.Mantissa
-import computability.integer_multiplication.grid.Faith
-import computability.near_square_root.ShortWordCall
+import Computability.IntegerMultiplication.Brief.Mantissa
+import Computability.IntegerMultiplication.Grid.Faith
+import Computability.NearSquareRoot.ShortWordCall
 
 /-! # Computing scaled sums of quantized roots
 

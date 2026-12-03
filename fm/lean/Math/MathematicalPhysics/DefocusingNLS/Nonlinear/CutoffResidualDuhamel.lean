@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffMovingPath
-import mathematical_physics.defocusing_nls.linear.ExpandingDecayingDuhamel
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffMovingPath
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingDecayingDuhamel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.TwoPointCoefficientEnergy
-import geometry.nodal_sets.waves.LatticeTwoPointGap
+import Geometry.NodalSets.Coefficients.TwoPointCoefficientEnergy
+import Geometry.NodalSets.Waves.LatticeTwoPointGap
 
 namespace OAI
 

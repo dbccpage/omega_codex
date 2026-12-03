@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.IntrinsicGraphImageRestriction
-import algebraic_geometry.cycle_class.thom.PolynomialNormalizationGraph
-import algebraic_geometry.cycle_class.thom.normalization_affine.PrimeGraphRange
+import AlgebraicGeometry.CycleClass.Thom.IntrinsicGraphImageRestriction
+import AlgebraicGeometry.CycleClass.Thom.PolynomialNormalizationGraph
+import AlgebraicGeometry.CycleClass.Thom.NormalizationAffine.PrimeGraphRange
 
 /-! # Parent Graph Image -/
 

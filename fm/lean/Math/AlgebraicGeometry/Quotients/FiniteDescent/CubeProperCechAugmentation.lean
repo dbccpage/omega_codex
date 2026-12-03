@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.CubeRelativeModuleSheaf
-import algebraic_geometry.quotients.finite_descent.CubeKunnethDegreeOne
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeRelativeModuleSheaf
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeKunnethDegreeOne
 
 /-! # Cube Proper Cech Augmentation -/
 

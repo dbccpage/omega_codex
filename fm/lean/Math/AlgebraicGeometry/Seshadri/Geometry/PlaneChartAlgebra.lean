@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.LaurentPlane
+import AlgebraicGeometry.Seshadri.Cohomology.LaurentPlane
 
 namespace OAI
 

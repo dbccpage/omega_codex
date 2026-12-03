@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireHopBits
+import Hierarchy.TaggedWireHopBits
 
 namespace OAI
 /-! # The orientation of a native word route is independent of its bit index -/

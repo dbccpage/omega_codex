@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.PresentedFramedProductNaturality
-import algebraic_geometry.picard.poincare_bundle.FramedSubgroupFiberProducts
+import AlgebraicGeometry.Picard.PoincareBundle.PresentedFramedProductNaturality
+import AlgebraicGeometry.Picard.PoincareBundle.FramedSubgroupFiberProducts
 
 /-! # Inducing Product Presentation -/
 

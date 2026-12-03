@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.TransferTupleCoordinates
+import NumberTheory.Ostmann.Construction.TransferTupleCoordinates
 
 namespace OAI
 

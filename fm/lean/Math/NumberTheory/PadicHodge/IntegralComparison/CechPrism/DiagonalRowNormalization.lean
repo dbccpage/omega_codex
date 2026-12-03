@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.cech_prism.LocalAugmentation
-import number_theory.padic_hodge.integral_comparison.cech_prism.DiagonalOuterProjection
-import number_theory.padic_hodge.integral_comparison.cech_prism.DiagonalAugmentation
-import number_theory.padic_hodge.integral_comparison.DoubleCechRegrouping
-import number_theory.padic_hodge.integral_comparison.triple_total.VerticalEdge
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.LocalAugmentation
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.DiagonalOuterProjection
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.DiagonalAugmentation
+import NumberTheory.PadicHodge.IntegralComparison.DoubleCechRegrouping
+import NumberTheory.PadicHodge.IntegralComparison.TripleTotal.VerticalEdge
 
 /-! # Diagonal Row Normalization -/
 

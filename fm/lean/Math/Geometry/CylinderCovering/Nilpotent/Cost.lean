@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.nilpotent.CostDefinitions
-import geometry.cylinder_covering.angular.Taylor
+import Geometry.CylinderCovering.Nilpotent.CostDefinitions
+import Geometry.CylinderCovering.Angular.Taylor
 
 namespace OAI
 

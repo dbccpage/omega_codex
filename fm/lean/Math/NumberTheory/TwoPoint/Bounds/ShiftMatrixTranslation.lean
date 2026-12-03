@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ShiftedIntegerPaths
+import NumberTheory.TwoPoint.Bounds.ShiftedIntegerPaths
 
 namespace OAI
 

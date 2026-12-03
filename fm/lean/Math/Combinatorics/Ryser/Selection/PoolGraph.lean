@@ -1,5 +1,5 @@
-import combinatorics.ryser.selection.Definitions
-import combinatorics.ryser.domination.Main
+import Combinatorics.Ryser.Selection.Definitions
+import Combinatorics.Ryser.Domination.Main
 
 namespace OAI
 

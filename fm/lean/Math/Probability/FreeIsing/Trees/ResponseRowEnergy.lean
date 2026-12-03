@@ -1,4 +1,4 @@
-import probability.free_ising.energy.CoupledResponseRows
+import Probability.FreeIsing.Energy.CoupledResponseRows
 
 namespace OAI
 

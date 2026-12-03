@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.NoetherianAmpleProjectiveSections
-import number_theory.pi_exponent.cohomology.AmpleCohomologyFinite
-import number_theory.pi_exponent.geometry.ProjectiveSectionReindex
+import NumberTheory.PiExponent.Ampleness.NoetherianAmpleProjectiveSections
+import NumberTheory.PiExponent.Cohomology.AmpleCohomologyFinite
+import NumberTheory.PiExponent.Geometry.ProjectiveSectionReindex
 
 namespace OAI
 

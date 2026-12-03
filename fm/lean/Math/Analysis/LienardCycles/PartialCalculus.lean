@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.GlobalODE
+import Analysis.LienardCycles.GlobalODE
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.algebras.TensorSimple
-import algebra.auslander_reiten.bar.TCasimirSquare
+import Algebra.AuslanderReiten.Algebras.TensorSimple
+import Algebra.AuslanderReiten.Bar.TCasimirSquare
 
 namespace OAI
 

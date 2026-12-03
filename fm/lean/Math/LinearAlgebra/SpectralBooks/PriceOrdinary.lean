@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.TensorSemiring
-import linear_algebra.spectral_books.SiteSpectrum
+import LinearAlgebra.SpectralBooks.TensorSemiring
+import LinearAlgebra.SpectralBooks.SiteSpectrum
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 import Mathlib.Data.Fintype.Lattice
 import Mathlib.Tactic

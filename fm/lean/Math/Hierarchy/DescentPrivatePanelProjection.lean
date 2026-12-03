@@ -1,9 +1,9 @@
-import hierarchy.DescentPrivateReachedMask
-import hierarchy.DescentPrivateMaskPeriod
-import hierarchy.DescentResetPeerRootOrigins
-import hierarchy.DescentResetOriginalFees
-import hierarchy.DescentResetPeerCorrectionRoom
-import hierarchy.DescentResetPeerActorChart
+import Hierarchy.DescentPrivateReachedMask
+import Hierarchy.DescentPrivateMaskPeriod
+import Hierarchy.DescentResetPeerRootOrigins
+import Hierarchy.DescentResetOriginalFees
+import Hierarchy.DescentResetPeerCorrectionRoom
+import Hierarchy.DescentResetPeerActorChart
 
 namespace OAI
 /-! # The physically mounted private panel, the original grain count and both pointed-to shapes -/

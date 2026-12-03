@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_finite.Oscillator
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SpecialLinearOscillatorLift
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_finite.Topology
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceFinite.Oscillator
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SpecialLinearOscillatorLift
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceFinite.Topology
 
 /-! # Active Metaplectic -/
 

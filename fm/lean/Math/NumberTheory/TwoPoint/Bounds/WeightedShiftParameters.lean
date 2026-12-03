@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.WeightedShiftAverage
-import number_theory.two_point.bounds.RoughShiftScale
+import NumberTheory.TwoPoint.Bounds.WeightedShiftAverage
+import NumberTheory.TwoPoint.Bounds.RoughShiftScale
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.gauge.GaugeEntrySmallness
-import probability.sle.gauge.CoverNumerics
+import Probability.SLE.Gauge.GaugeEntrySmallness
+import Probability.SLE.Gauge.CoverNumerics
 
 namespace OAI
 

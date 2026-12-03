@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeFrontend
-import algorithms.subexponential_sat.sqrt_log_space.ScheduleProgram
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseBudgetProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeFrontend
+import Algorithms.SubexponentialSAT.SqrtLogSpace.ScheduleProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseBudgetProgram
 
 /-! Concrete canonical startup through the disjoint sparsification parameters.
 The only large-instance premises concern the numeric schedule. All parsing,

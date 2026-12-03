@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitSwapPrefix
-import optimization.linear_programming.lattice.BitSwap
+import Optimization.LinearProgramming.Lattice.BitSwapPrefix
+import Optimization.LinearProgramming.Lattice.BitSwap
 
 /-! Pointwise agreement of the serialized swap with every coefficient computed
 by the native table mutation, including entries on or above the diagonal. -/

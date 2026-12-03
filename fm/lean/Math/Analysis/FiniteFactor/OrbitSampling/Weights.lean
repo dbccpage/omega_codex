@@ -1,5 +1,5 @@
-import analysis.finite_factor.sampling.Weights
-import analysis.finite_factor.orbit_sampling.Discrepancy
+import Analysis.FiniteFactor.Sampling.Weights
+import Analysis.FiniteFactor.OrbitSampling.Discrepancy
 
 namespace OAI
 

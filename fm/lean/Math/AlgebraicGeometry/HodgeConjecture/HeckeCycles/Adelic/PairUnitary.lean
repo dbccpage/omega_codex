@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.Pairing
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.AdelicPairGroup
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.Pairing
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.AdelicPairGroup
 
 /-! # Pair Unitary -/
 

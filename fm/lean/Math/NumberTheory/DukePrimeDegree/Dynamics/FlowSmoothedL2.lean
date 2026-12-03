@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.dynamics.FlowWindowAverages
-import number_theory.duke_prime_degree.dynamics.FiniteKoopmanAverages
-import number_theory.duke_prime_degree.dynamics.OrbitAverageFunctions
+import NumberTheory.DukePrimeDegree.Dynamics.FlowWindowAverages
+import NumberTheory.DukePrimeDegree.Dynamics.FiniteKoopmanAverages
+import NumberTheory.DukePrimeDegree.Dynamics.OrbitAverageFunctions
 
 namespace OAI
 

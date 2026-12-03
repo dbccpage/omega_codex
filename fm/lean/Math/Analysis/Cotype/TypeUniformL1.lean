@@ -1,5 +1,5 @@
-import analysis.cotype.TypeExtrapolation
-import analysis.cotype.BConvexBlocking
+import Analysis.Cotype.TypeExtrapolation
+import Analysis.Cotype.BConvexBlocking
 
 namespace OAI
 

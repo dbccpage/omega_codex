@@ -1,5 +1,5 @@
-import analysis.cuntz.Measure
-import analysis.quasitrace.Compactness
+import Analysis.Cuntz.Measure
+import Analysis.Quasitrace.Compactness
 import Mathlib.Analysis.CStarAlgebra.Hom
 
 namespace OAI

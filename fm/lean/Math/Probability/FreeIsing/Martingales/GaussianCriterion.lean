@@ -1,6 +1,6 @@
-import probability.free_ising.conditioning.InnovationConditionalMoments
-import probability.free_ising.estimates.CharacteristicRecurrence
-import probability.free_ising.martingales.CharacteristicStep
+import Probability.FreeIsing.Conditioning.InnovationConditionalMoments
+import Probability.FreeIsing.Estimates.CharacteristicRecurrence
+import Probability.FreeIsing.Martingales.CharacteristicStep
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import computability.min_uncut.encoding.PortTableEncoding
-import computability.min_uncut.search.UniformRational
-import computability.min_uncut.machines.GraphCoreMachine
-import computability.min_uncut.encoding.BitOutputBound
+import Computability.MinUncut.Encoding.PortTableEncoding
+import Computability.MinUncut.Search.UniformRational
+import Computability.MinUncut.Machines.GraphCoreMachine
+import Computability.MinUncut.Encoding.BitOutputBound
 
 namespace OAI
 

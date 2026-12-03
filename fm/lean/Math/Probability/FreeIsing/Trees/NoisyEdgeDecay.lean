@@ -1,6 +1,6 @@
-import probability.free_ising.conditioning.NoisyCopyDifference
-import probability.free_ising.spectral.DifferenceKoopman
-import probability.free_ising.trees.ColoredEdgeDecay
+import Probability.FreeIsing.Conditioning.NoisyCopyDifference
+import Probability.FreeIsing.Spectral.DifferenceKoopman
+import Probability.FreeIsing.Trees.ColoredEdgeDecay
 
 namespace OAI
 

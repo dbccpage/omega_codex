@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordPreimageScan
-import computability.vpvnp.PackingPreimages
+import Computability.VPVNP.CompressorRecordPreimageScan
+import Computability.VPVNP.PackingPreimages
 import Mathlib.Data.Nat.Count
 
 /-!

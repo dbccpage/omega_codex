@@ -1,4 +1,4 @@
-import geometry.symplectic.morse_bounds.ManifoldModel
+import Geometry.Symplectic.MorseBounds.ManifoldModel
 
 namespace OAI
 

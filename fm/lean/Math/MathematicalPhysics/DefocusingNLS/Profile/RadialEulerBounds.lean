@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialEulerJet
-import mathematical_physics.defocusing_nls.profile.RadialSignedSymbol
+import MathematicalPhysics.DefocusingNLS.Profile.RadialEulerJet
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSignedSymbol
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.integral.ProductOpen
-import algebraic_geometry.cycle_class.thom.supported.ProductRestriction
-import algebraic_geometry.cycle_class.thom.open.SupportedExcision
+import AlgebraicGeometry.CycleClass.Thom.Integral.ProductOpen
+import AlgebraicGeometry.CycleClass.Thom.Supported.ProductRestriction
+import AlgebraicGeometry.CycleClass.Thom.Open.SupportedExcision
 
 /-! # Supported Product -/
 

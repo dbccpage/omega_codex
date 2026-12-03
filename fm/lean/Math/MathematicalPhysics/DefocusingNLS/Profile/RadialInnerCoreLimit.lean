@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialInnerDerivative
+import MathematicalPhysics.DefocusingNLS.Profile.RadialInnerDerivative
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 
 namespace OAI

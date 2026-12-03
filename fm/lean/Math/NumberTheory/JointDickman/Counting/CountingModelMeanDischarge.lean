@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.CountingModelMean
-import number_theory.joint_dickman.counting.CountingPeriodicEnergyDischarge
+import NumberTheory.JointDickman.Counting.CountingModelMean
+import NumberTheory.JointDickman.Counting.CountingPeriodicEnergyDischarge
 
 namespace OAI
 

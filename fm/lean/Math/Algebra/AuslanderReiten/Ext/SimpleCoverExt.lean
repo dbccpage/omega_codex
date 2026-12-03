@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.resolutions.SimpleCoverClasses
-import algebra.auslander_reiten.evaluation.EvaluatedCoverCanonical
-import algebra.auslander_reiten.hom_complex.TensorFullHomPositive
-import algebra.auslander_reiten.evaluation.ConcreteEvaluatedBase
+import Algebra.AuslanderReiten.Resolutions.SimpleCoverClasses
+import Algebra.AuslanderReiten.Evaluation.EvaluatedCoverCanonical
+import Algebra.AuslanderReiten.HomComplex.TensorFullHomPositive
+import Algebra.AuslanderReiten.Evaluation.ConcreteEvaluatedBase
 
 namespace OAI
 

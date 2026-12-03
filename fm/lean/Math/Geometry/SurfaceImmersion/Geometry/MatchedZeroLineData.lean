@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.ZeroSliceLineChart
+import Geometry.SurfaceImmersion.Atlas.ZeroSliceLineChart
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.realization.StoredPSDRealization
-import analysis.matrix_signing.optimization.RealVector
-import analysis.matrix_signing.realization.PencilArrayRealization
+import Analysis.MatrixSigning.Realization.StoredPSDRealization
+import Analysis.MatrixSigning.Optimization.RealVector
+import Analysis.MatrixSigning.Realization.PencilArrayRealization
 
 namespace OAI
 

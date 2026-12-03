@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SemiprimeSmoothWeights
-import number_theory.cubic_moment.estimates.UniformWeightCoordinates
+import NumberTheory.CubicMoment.Estimates.SemiprimeSmoothWeights
+import NumberTheory.CubicMoment.Estimates.UniformWeightCoordinates
 
 namespace OAI
 

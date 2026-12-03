@@ -1,6 +1,6 @@
-import analysis.bounded_hochschild.FiniteGroupMultimodularity
-import analysis.bounded_hochschild.CountableMatrixGroups
-import analysis.bounded_hochschild.FiniteGroupCochainChainMap
+import Analysis.BoundedHochschild.FiniteGroupMultimodularity
+import Analysis.BoundedHochschild.CountableMatrixGroups
+import Analysis.BoundedHochschild.FiniteGroupCochainChainMap
 
 namespace OAI
 

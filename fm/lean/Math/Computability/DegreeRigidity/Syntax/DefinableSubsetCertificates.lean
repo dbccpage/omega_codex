@@ -1,4 +1,4 @@
-import computability.degree_rigidity.constructibility.UniformInternalSatisfaction
+import Computability.DegreeRigidity.Constructibility.UniformInternalSatisfaction
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.complexes.GeneratorArray2
-import topology.artin_groups.complexes.MinimalModel
-import topology.artin_groups.complexes.BasedComplexComplex
-import topology.artin_groups.functors.TestIndex2
+import Topology.ArtinGroups.Complexes.GeneratorArray2
+import Topology.ArtinGroups.Complexes.MinimalModel
+import Topology.ArtinGroups.Complexes.BasedComplexComplex
+import Topology.ArtinGroups.Functors.TestIndex2
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.IntegerResidues
-import number_theory.ordinary_correlations.high_trace.PrivateFamily
-import number_theory.ordinary_correlations.high_trace.Test
+import NumberTheory.OrdinaryCorrelations.HighTrace.IntegerResidues
+import NumberTheory.OrdinaryCorrelations.HighTrace.PrivateFamily
+import NumberTheory.OrdinaryCorrelations.HighTrace.Test
 
 namespace OAI
 

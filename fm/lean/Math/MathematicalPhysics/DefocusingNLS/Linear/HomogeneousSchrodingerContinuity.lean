@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousSchrodingerMultiplier
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSchrodingerMultiplier
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

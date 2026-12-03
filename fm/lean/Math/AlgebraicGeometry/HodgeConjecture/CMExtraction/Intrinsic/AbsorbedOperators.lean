@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.NeighborOperators
-import number_theory.padic_hodge.IntrinsicModel
-import algebraic_geometry.hodge_conjecture.hecke_cycles.Realization
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.NeighborOperators
+import NumberTheory.PadicHodge.IntrinsicModel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Realization
 
 /-! # Absorbed Operators -/
 

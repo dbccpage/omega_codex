@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.BoundedEvaluation
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.Augmentation
-import algebraic_geometry.crystalline.cohomology.cech.TotalQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.BoundedEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.Augmentation
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.TotalQuasiIso
 
 /-! # Bounded Cech -/
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialLargeValueSet
-import group_theory.polycyclic_recognition.algebra.SubexponentialOperations
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialLargeValueSet
+import GroupTheory.PolycyclicRecognition.Algebra.SubexponentialOperations
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.ZeroGlobalCount
-import geometry.heilbronn_triangle.AuxiliaryZeroWeights
+import Geometry.HeilbronnTriangle.ZeroGlobalCount
+import Geometry.HeilbronnTriangle.AuxiliaryZeroWeights
 
 namespace OAI
 

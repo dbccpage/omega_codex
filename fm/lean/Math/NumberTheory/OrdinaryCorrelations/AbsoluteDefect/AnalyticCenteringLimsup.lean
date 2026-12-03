@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.AnalyticCentering
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.AnalyticCentering
 
 namespace OAI
 

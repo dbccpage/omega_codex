@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.ActualDistanceDegrees
+import MeasureTheory.Falconer.Graphs.ActualDistanceDegrees
 
 namespace OAI
 

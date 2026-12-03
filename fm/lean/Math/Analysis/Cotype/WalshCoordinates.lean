@@ -1,4 +1,4 @@
-import analysis.cotype.WalshNorm
+import Analysis.Cotype.WalshNorm
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fin.Tuple.Basic
 

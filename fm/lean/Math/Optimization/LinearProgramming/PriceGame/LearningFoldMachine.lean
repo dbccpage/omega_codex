@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.LearningPathMachine
+import Optimization.LinearProgramming.PriceGame.LearningPathMachine
 
 /-! # Compiling an unbounded list of observed comparisons on the bit machine
 

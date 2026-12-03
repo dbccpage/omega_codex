@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.FlowCongestion
+import MathematicalPhysics.Heisenberg.FlowCongestion
 
 namespace OAI
 

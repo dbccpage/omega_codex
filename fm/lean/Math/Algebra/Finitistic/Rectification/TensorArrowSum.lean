@@ -1,4 +1,4 @@
-import algebra.finitistic.encoding.ArrowBasisIso
+import Algebra.Finitistic.Encoding.ArrowBasisIso
 
 namespace OAI
 noncomputable section

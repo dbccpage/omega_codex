@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.PolarizationAdapter
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.IntrinsicAdjoints
-import algebraic_geometry.abelian_scheme.frobenius_kernel.SourcePolarizationAdjoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.PolarizationAdapter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.IntrinsicAdjoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.SourcePolarizationAdjoints
 
 /-! # Pairing Adjoints -/
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.RetainedTestCrossings
-import analysis.circle_domains.topology.VerticalFrontierCrossings
+import Analysis.CircleDomains.Transfer.RetainedTestCrossings
+import Analysis.CircleDomains.Topology.VerticalFrontierCrossings
 
 namespace OAI
 

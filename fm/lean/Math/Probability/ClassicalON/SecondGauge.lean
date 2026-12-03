@@ -1,4 +1,4 @@
-import probability.classical_on.ModeCommutator
+import Probability.ClassicalON.ModeCommutator
 
 namespace OAI
 

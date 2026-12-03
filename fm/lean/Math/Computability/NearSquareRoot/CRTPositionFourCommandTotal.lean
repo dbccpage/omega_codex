@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTPositionFourCommandLarge
-import computability.near_square_root.CRTPositionRowCommandRaw
-import computability.near_square_root.PhysicalWalshXorRowTotal
+import Computability.NearSquareRoot.CRTPositionFourCommandLarge
+import Computability.NearSquareRoot.CRTPositionRowCommandRaw
+import Computability.NearSquareRoot.PhysicalWalshXorRowTotal
 
 /-! # Arithmetic correctness of four position stages at every reserve width
 

@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpRawTemplateGroupLoop
-import algorithms.subexponential_sat.SubexpRawTemplateOuter
-import algorithms.subexponential_sat.SubexpRawTemplateControl
-import algorithms.subexponential_sat.SubexpFactorRoutingControl
-import algorithms.subexponential_sat.subexp.SupportSelectionProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpRawTemplateGroupLoop
+import Algorithms.SubexponentialSAT.SubexpRawTemplateOuter
+import Algorithms.SubexponentialSAT.SubexpRawTemplateControl
+import Algorithms.SubexponentialSAT.SubexpFactorRoutingControl
+import Algorithms.SubexponentialSAT.Subexp.SupportSelectionProgram
 
 namespace OAI.Algorithms
 

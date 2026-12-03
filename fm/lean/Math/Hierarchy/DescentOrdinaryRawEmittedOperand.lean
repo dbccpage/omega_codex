@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryRawPublicBlock
-import hierarchy.DescentNamedPublicEmission
+import Hierarchy.DescentOrdinaryRawPublicBlock
+import Hierarchy.DescentNamedPublicEmission
 
 namespace OAI
 /-! An occupied public argument and the signed successor schedule identify the same

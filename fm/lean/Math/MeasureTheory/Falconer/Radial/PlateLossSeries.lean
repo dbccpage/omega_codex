@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.PlateScales
+import MeasureTheory.Falconer.Radial.PlateScales
 import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
 
 namespace OAI

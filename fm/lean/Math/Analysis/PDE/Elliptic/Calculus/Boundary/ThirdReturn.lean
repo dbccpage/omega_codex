@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.calculus.boundary.ThirdEstimate
-import analysis.pde.schauder.calculus.ThirdHolderTransport
+import Analysis.PDE.Elliptic.Calculus.Boundary.ThirdEstimate
+import Analysis.PDE.Schauder.Calculus.ThirdHolderTransport
 
 noncomputable section
 open Set Metric

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataModelBound
-import analysis.lipschitz_hilbert.packets.PacketDataModelDegenerateCases
+import Analysis.LipschitzHilbert.Packets.PacketDataModelBound
+import Analysis.LipschitzHilbert.Packets.PacketDataModelDegenerateCases
 
 namespace OAI
 

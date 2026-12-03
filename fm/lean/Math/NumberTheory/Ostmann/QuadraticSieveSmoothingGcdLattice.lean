@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveComplementError
-import number_theory.ostmann.QuadraticSieveWeightedSmoothing
+import NumberTheory.Ostmann.QuadraticSieveComplementError
+import NumberTheory.Ostmann.QuadraticSieveWeightedSmoothing
 
 namespace OAI
 

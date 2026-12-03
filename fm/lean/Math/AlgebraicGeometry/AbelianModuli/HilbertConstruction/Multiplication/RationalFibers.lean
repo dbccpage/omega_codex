@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.RationalFiberFiniteMorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.Quadratic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.RationalFiberFiniteMorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.Quadratic
 
 /-! # Rational Fibers -/
 

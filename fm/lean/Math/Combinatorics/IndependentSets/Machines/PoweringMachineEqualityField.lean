@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineUnaryEqualityBit
-import combinatorics.independent_sets.machines.PoweringMachineTapes
+import Combinatorics.IndependentSets.Machines.MachineUnaryEqualityBit
+import Combinatorics.IndependentSets.Machines.PoweringMachineTapes
 
 namespace OAI
 

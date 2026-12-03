@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.IntegrableCoboundary
+import NumberTheory.DukePrimeDegree.Dynamics.IntegrableCoboundary
 
 namespace OAI
 

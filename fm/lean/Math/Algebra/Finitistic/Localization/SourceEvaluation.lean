@@ -1,5 +1,5 @@
-import algebra.finitistic.localization.SourceModelBridge
-import algebra.finitistic.localization.VerdierEvaluationExact
+import Algebra.Finitistic.Localization.SourceModelBridge
+import Algebra.Finitistic.Localization.VerdierEvaluationExact
 
 namespace OAI
 noncomputable section

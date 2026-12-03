@@ -1,5 +1,5 @@
-import hierarchy.TaggedWidePooledSpill
-import hierarchy.TaggedWideCalendarSpillGather
+import Hierarchy.TaggedWidePooledSpill
+import Hierarchy.TaggedWideCalendarSpillGather
 
 namespace OAI
 /-! # The full fixed dated spill row on the two actual history words -/

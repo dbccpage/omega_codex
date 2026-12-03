@@ -1,7 +1,7 @@
-import set_theory.partition_principle.geometry.GroundInitialCompressionCompletion
-import set_theory.partition_principle.geometry.GroundRecognizedInitialOrigin
-import set_theory.partition_principle.transfinite.GroundCanonicalCompressionHistory
-import set_theory.partition_principle.transfinite.MainStageTaskCodes
+import SetTheory.PartitionPrinciple.Geometry.GroundInitialCompressionCompletion
+import SetTheory.PartitionPrinciple.Geometry.GroundRecognizedInitialOrigin
+import SetTheory.PartitionPrinciple.Transfinite.GroundCanonicalCompressionHistory
+import SetTheory.PartitionPrinciple.Transfinite.MainStageTaskCodes
 
 namespace OAI
 

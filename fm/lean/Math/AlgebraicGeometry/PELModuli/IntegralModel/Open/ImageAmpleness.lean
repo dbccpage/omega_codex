@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.BaseChange
 import Mathlib.AlgebraicGeometry.Restrict
 
 /-! # Image Ampleness -/

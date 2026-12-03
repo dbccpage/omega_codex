@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalBootedLeadPacket
+import Computability.BorderVNP.DiagonalBootedLeadPacket
 
 /-! # The pin reader specialized at a returned physical boot -/
 

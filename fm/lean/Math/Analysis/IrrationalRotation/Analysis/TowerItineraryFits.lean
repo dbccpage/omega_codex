@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.TowerItineraryRefinement
-import analysis.irrational_rotation.analysis.NestedReturnSegments
+import Analysis.IrrationalRotation.Analysis.TowerItineraryRefinement
+import Analysis.IrrationalRotation.Analysis.NestedReturnSegments
 
 namespace OAI
 

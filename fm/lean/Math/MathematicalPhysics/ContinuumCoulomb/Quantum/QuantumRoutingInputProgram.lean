@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumLaneUnaryProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumPortRankActual
-import mathematical_physics.continuum_coulomb.quantum.QuantumBufferedListProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLaneUnaryProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPortRankActual
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBufferedListProgram
 
 namespace OAI
 

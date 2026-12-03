@@ -1,4 +1,4 @@
-import geometry.einstein_four.SphericalIntegralDerivative
+import Geometry.EinsteinFour.SphericalIntegralDerivative
 
 namespace OAI
 

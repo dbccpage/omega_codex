@@ -1,6 +1,6 @@
-import computability.vpvnp.PairRefreshTraversalLabels
-import computability.vpvnp.RefreshProcedureWitness
-import computability.vpvnp.PairSimulationPrivateLabels
+import Computability.VPVNP.PairRefreshTraversalLabels
+import Computability.VPVNP.RefreshProcedureWitness
+import Computability.VPVNP.PairSimulationPrivateLabels
 
 /-!
 # Evaluation of the local refresh action

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.SmallCellIndexProgram
-import combinatorics.matching_count.machines.TreeFiniteCollections
+import Combinatorics.ContingencyTables.Sampling.SmallCellIndexProgram
+import Combinatorics.MatchingCount.Machines.TreeFiniteCollections
 
 namespace OAI
 

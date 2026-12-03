@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.SmallGraphProfiles
+import Combinatorics.ContingencyTables.Sampling.SmallGraphProfiles
 
 namespace OAI
 

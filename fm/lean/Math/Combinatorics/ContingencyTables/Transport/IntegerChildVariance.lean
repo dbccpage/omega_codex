@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.IntegerChildLogConcavity
+import Combinatorics.ContingencyTables.Transport.IntegerChildLogConcavity
 
 namespace OAI
 

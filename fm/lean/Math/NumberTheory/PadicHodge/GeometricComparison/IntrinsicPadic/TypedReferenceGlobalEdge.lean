@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.TypedReferenceEdgeData
-import number_theory.padic_hodge.geometric_comparison.functor.Inverse
-import number_theory.padic_hodge.geometric_comparison.CochainInverse
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.TypedReferenceEdgeData
+import NumberTheory.PadicHodge.GeometricComparison.Functor.Inverse
+import NumberTheory.PadicHodge.GeometricComparison.CochainInverse
 
 /-! # Typed Reference Global Edge -/
 

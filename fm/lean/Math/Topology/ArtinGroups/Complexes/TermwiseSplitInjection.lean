@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.PureCoefficientCohomology
-import topology.artin_groups.complexes.CoefficientSocle
-import topology.artin_groups.complexes.GeneratorVector
+import Topology.ArtinGroups.Complexes.PureCoefficientCohomology
+import Topology.ArtinGroups.Complexes.CoefficientSocle
+import Topology.ArtinGroups.Complexes.GeneratorVector
 
 namespace OAI
 

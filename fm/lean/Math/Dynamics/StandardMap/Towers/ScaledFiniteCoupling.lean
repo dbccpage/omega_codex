@@ -1,6 +1,6 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.coupling.ConditionalRefinementInformation
-import dynamics.standard_map.towers.PhaseAveraging
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Coupling.ConditionalRefinementInformation
+import Dynamics.StandardMap.Towers.PhaseAveraging
 
 namespace OAI
 

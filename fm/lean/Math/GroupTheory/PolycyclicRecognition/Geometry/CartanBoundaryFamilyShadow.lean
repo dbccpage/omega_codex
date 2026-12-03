@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanBoundaryShadow
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoundaryShadow
 
 namespace OAI
 

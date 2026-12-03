@@ -1,6 +1,6 @@
-import number_theory.two_point_correlations.MRTTypicalCoarse
-import number_theory.two_point_correlations.MRTCofactorMean
-import number_theory.two_point_correlations.MRTRestrictedEnergy
+import NumberTheory.TwoPointCorrelations.MRTTypicalCoarse
+import NumberTheory.TwoPointCorrelations.MRTCofactorMean
+import NumberTheory.TwoPointCorrelations.MRTRestrictedEnergy
 
 namespace OAI
 

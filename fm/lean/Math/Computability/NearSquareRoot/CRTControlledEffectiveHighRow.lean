@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledEffectiveSelection
-import computability.near_square_root.CRTControlledRowControls
+import Computability.NearSquareRoot.CRTControlledEffectiveSelection
+import Computability.NearSquareRoot.CRTControlledRowControls
 
 /-! # The named prepared switch mask below a fixed high prefix -/
 

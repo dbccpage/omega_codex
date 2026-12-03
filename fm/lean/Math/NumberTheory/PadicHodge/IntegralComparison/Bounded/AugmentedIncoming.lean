@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.augmented_cech.FromIncomingSquare
-import number_theory.padic_hodge.integral_comparison.bounded_open.IncomingReindex
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.FromIncomingSquare
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.IncomingReindex
 
 /-! # Augmented Incoming -/
 

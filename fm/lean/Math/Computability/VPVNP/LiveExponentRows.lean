@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveExponentBuffers
+import Computability.VPVNP.LiveExponentBuffers
 
 /-!
 # The complete first-half exponent phase

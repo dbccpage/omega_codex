@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.FiniteModelEnds
+import Analysis.CircleDomains.Uniformization.FiniteModelEnds
 
 namespace OAI
 

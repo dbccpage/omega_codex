@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.AffineNeighborhoodOpen
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineNeighborhoodOpen
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 

@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactScalingBoundary
-import geometry.rcd.heat.ScaledHeatActionLimit
-import geometry.rcd.sobolev.UniformCenteredConvergence
+import Geometry.RCD.Heat.CompactScalingBoundary
+import Geometry.RCD.Heat.ScaledHeatActionLimit
+import Geometry.RCD.Sobolev.UniformCenteredConvergence
 
 namespace OAI
 

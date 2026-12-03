@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.HilbertSequence
-import analysis.commutator.LittleGrothendieck
+import Analysis.Commutator.HilbertSequence
+import Analysis.Commutator.LittleGrothendieck
 
 namespace OAI
 

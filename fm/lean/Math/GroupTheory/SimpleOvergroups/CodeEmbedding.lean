@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.finite_type.HomotopyFunctor
-import group_theory.simple_overgroups.FamilyTables
+import GroupTheory.FiniteType.HomotopyFunctor
+import GroupTheory.SimpleOvergroups.FamilyTables
 
 namespace OAI
 

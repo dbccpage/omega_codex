@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.ComplexNormalizedIntegration
-import algebraic_topology.de_rham.comparison.CubicalLocalCochains
-import algebraic_topology.de_rham.comparison.DegreeZeroExactness
+import AlgebraicTopology.DeRham.Comparison.ComplexNormalizedIntegration
+import AlgebraicTopology.DeRham.Comparison.CubicalLocalCochains
+import AlgebraicTopology.DeRham.Comparison.DegreeZeroExactness
 import Mathlib.MeasureTheory.Constructions.Pi
 
 /-! # Zero Integration -/

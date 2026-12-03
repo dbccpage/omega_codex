@@ -1,4 +1,4 @@
-import computability.near_square_root.BoundedProgram
+import Computability.NearSquareRoot.BoundedProgram
 
 /-!
 # Exact space certificates for root constructors and branches

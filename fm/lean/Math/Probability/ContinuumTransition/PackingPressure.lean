@@ -1,4 +1,4 @@
-import probability.continuum_transition.PackingLower
+import Probability.ContinuumTransition.PackingLower
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedFlowBatch
-import hierarchy.ProtocolRAMUniformWork
+import Hierarchy.DescentPackedFlowBatch
+import Hierarchy.ProtocolRAMUniformWork
 
 namespace OAI
 /-! # Execute the complete native directed-count and reciprocal-pair publication -/

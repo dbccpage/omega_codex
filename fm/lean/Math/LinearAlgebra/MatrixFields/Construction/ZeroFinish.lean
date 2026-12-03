@@ -1,7 +1,7 @@
 import Mathlib
-import linear_algebra.matrix_fields.entropy.TerminalRates
-import linear_algebra.matrix_fields.parameters.ParametersHalfComplement
-import linear_algebra.matrix_fields.tensors.CWZeroGeometry
+import LinearAlgebra.MatrixFields.Entropy.TerminalRates
+import LinearAlgebra.MatrixFields.Parameters.ParametersHalfComplement
+import LinearAlgebra.MatrixFields.Tensors.CWZeroGeometry
 
 namespace OAI
 

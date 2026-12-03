@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideFinalDatedValue
-import hierarchy.TaggedWideNumberedBranchRoles
+import Hierarchy.TaggedWideFinalDatedValue
+import Hierarchy.TaggedWideNumberedBranchRoles
 
 namespace OAI
 /-! # Amounts in the physical chronological role order at the final boundary -/

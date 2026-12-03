@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.finite.RegularWeightOrderings
-import number_theory.arithmetic_groups.lattices.compact.QRChamberBound
-import number_theory.arithmetic_groups.lattices.ambient.QRBasisComparison
+import NumberTheory.ArithmeticGroups.Lattices.Finite.RegularWeightOrderings
+import NumberTheory.ArithmeticGroups.Lattices.Compact.QRChamberBound
+import NumberTheory.ArithmeticGroups.Lattices.Ambient.QRBasisComparison
 
 /-! # From Compact Split Factors -/
 

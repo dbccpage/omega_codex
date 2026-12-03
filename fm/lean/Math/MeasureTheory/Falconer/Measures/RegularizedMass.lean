@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.BlockLeafCounts
-import measure_theory.falconer.measures.PrefixMass
+import MeasureTheory.Falconer.Incidence.BlockLeafCounts
+import MeasureTheory.Falconer.Measures.PrefixMass
 import Mathlib.Tactic.FieldSimp
 
 namespace OAI

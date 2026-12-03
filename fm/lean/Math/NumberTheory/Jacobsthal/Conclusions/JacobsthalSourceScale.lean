@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.MovingLocalReference
+import NumberTheory.Jacobsthal.Estimates.MovingLocalReference
 
 namespace OAI
 

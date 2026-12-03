@@ -1,6 +1,6 @@
-import hierarchy.DescentDonorScale
-import hierarchy.DescentCompilerSlack
-import hierarchy.DescentCalendarNumbers
+import Hierarchy.DescentDonorScale
+import Hierarchy.DescentCompilerSlack
+import Hierarchy.DescentCalendarNumbers
 
 namespace OAI
 /-! # The actual radix and the per-age capacity of donor inputs are uniformly short -/

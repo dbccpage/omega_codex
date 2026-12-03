@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentClassBound
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentClassBound
 
 namespace OAI
 

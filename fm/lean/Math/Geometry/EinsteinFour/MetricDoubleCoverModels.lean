@@ -1,5 +1,5 @@
-import geometry.einstein_four.MetricDoubleCover
-import geometry.einstein_four.CP2InvolutionFixed
+import Geometry.EinsteinFour.MetricDoubleCover
+import Geometry.EinsteinFour.CP2InvolutionFixed
 
 namespace OAI
 

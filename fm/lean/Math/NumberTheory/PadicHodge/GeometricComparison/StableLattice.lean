@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.LatticeBound
-import number_theory.padic_hodge.geometric_comparison.FiltrationBounds
+import NumberTheory.PadicHodge.GeometricComparison.LatticeBound
+import NumberTheory.PadicHodge.GeometricComparison.FiltrationBounds
 
 /-! # Stable Lattice -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.HeavyEditRamp
-import combinatorics.uniform_k_server.LevelSerial
-import combinatorics.uniform_k_server.LevelKeyLedger
+import Combinatorics.UniformKServer.HeavyEditRamp
+import Combinatorics.UniformKServer.LevelSerial
+import Combinatorics.UniformKServer.LevelKeyLedger
 
 namespace OAI
 

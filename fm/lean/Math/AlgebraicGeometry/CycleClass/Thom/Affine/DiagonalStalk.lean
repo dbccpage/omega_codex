@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.affine.ProductIs
-import algebraic_geometry.cycle_class.thom.tor_algebra.LocalDiagonalEuler
+import AlgebraicGeometry.CycleClass.Thom.Affine.ProductIs
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.LocalDiagonalEuler
 
 /-! # Diagonal Stalk -/
 

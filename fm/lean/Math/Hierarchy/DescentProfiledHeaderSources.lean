@@ -1,12 +1,12 @@
-import hierarchy.ProofField
-import hierarchy.DescentRegisteredSpanReturn
-import hierarchy.DescentAcceptedOrdinaryTagSources
-import hierarchy.DescentRegisteredAcceptedArguments
-import hierarchy.DescentNamedProfiledOrdinaryAdvance
-import hierarchy.DescentProfiledOrdinaryArchiveEntry
-import hierarchy.DescentProfiledOrdinaryArgumentTables
-import hierarchy.DescentRegisteredHeaderReturn
-import hierarchy.DescentRegisteredHeaderArity
+import Hierarchy.ProofField
+import Hierarchy.DescentRegisteredSpanReturn
+import Hierarchy.DescentAcceptedOrdinaryTagSources
+import Hierarchy.DescentRegisteredAcceptedArguments
+import Hierarchy.DescentNamedProfiledOrdinaryAdvance
+import Hierarchy.DescentProfiledOrdinaryArchiveEntry
+import Hierarchy.DescentProfiledOrdinaryArgumentTables
+import Hierarchy.DescentRegisteredHeaderReturn
+import Hierarchy.DescentRegisteredHeaderArity
 
 namespace OAI
 /-! The clocked ordinary register transition, selected board and operand returns on the original accepted profile. -/

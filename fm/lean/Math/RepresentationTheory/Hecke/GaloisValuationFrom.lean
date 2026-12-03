@@ -1,8 +1,8 @@
-import representation_theory.hecke.Geometric
-import representation_theory.hecke.Family
-import representation_theory.hecke.Dilation
-import representation_theory.hecke.Analytic
-import representation_theory.hecke.Geometry
+import RepresentationTheory.Hecke.Geometric
+import RepresentationTheory.Hecke.Family
+import RepresentationTheory.Hecke.Dilation
+import RepresentationTheory.Hecke.Analytic
+import RepresentationTheory.Hecke.Geometry
 
 /-! # Galois Valuation From -/
 

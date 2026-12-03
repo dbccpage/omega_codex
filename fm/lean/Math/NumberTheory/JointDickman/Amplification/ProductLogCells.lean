@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimeSiteLocalLaw
+import NumberTheory.JointDickman.Arithmetic.PrimeSiteLocalLaw
 
 namespace OAI
 

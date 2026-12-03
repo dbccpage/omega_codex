@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.PointModuleFunctor
+import AlgebraicGeometry.Comparison.Betti.PointModuleFunctor
 
 /-! # Stalk To Point Module -/
 

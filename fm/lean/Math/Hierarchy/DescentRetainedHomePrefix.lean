@@ -1,7 +1,7 @@
-import hierarchy.DescentPaidResetWindow
-import hierarchy.DescentRetainedHomeMask
-import hierarchy.DescentResetLocalNodes
-import hierarchy.DescentRotorWindowTicketRead
+import Hierarchy.DescentPaidResetWindow
+import Hierarchy.DescentRetainedHomeMask
+import Hierarchy.DescentResetLocalNodes
+import Hierarchy.DescentRotorWindowTicketRead
 
 namespace OAI
 /-! # Chronological retained-node offsets at the actual reset home -/

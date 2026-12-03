@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.conformal.AffineRegion
-import geometry.cannon.modulus.CompleteSquare
+import Geometry.Cannon.Conformal.AffineRegion
+import Geometry.Cannon.Modulus.CompleteSquare
 
 namespace OAI
 

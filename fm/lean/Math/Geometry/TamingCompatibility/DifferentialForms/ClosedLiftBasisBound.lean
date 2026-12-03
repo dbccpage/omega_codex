@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.charts.ShrinkingCutoff
-import geometry.taming_compatibility.differential_forms.GeometricScaledJet
-import geometry.taming_compatibility.differential_forms.JetBasis
+import Geometry.TamingCompatibility.Charts.ShrinkingCutoff
+import Geometry.TamingCompatibility.DifferentialForms.GeometricScaledJet
+import Geometry.TamingCompatibility.DifferentialForms.JetBasis
 
 namespace OAI
 

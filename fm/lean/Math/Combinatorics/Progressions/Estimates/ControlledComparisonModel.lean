@@ -1,6 +1,6 @@
-import combinatorics.progressions.fourier.ControlledReplicatedFrequency
-import combinatorics.progressions.lattices.ComparisonLattice
-import combinatorics.progressions.linear.ScaledPairBasisHeight
+import Combinatorics.Progressions.Fourier.ControlledReplicatedFrequency
+import Combinatorics.Progressions.Lattices.ComparisonLattice
+import Combinatorics.Progressions.Linear.ScaledPairBasisHeight
 
 namespace OAI
 

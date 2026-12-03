@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairKernelProductReplacementMatchedRootSupport
-import number_theory.ostmann.conclusion.SelectedPermutation
+import NumberTheory.Ostmann.Arithmetic.HistoryPairKernelProductReplacementMatchedRootSupport
+import NumberTheory.Ostmann.Conclusion.SelectedPermutation
 
 namespace OAI
 

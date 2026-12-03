@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSelectedGoodOperator
-import number_theory.ostmann.arithmetic.HistoryBulkSelectedGoodOperatorCorrectedReference
-import number_theory.ostmann.arithmetic.HistoryBulkSelectedGoodOperatorPlainReference
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSelectedGoodOperator
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSelectedGoodOperatorCorrectedReference
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSelectedGoodOperatorPlainReference
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.unique_games.machines.MachineInitialHeaders
+import Computability.UniqueGames.Machines.MachineInitialHeaders
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.entropy.FiniteLogStability
+import Probability.Ballisticity.Entropy.FiniteLogStability
 
 namespace OAI
 

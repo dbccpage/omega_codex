@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.CappedTestSymmetry
-import analysis.riesz_rectifiability.rigidity.FractionalGradientBounds
+import Analysis.RieszRectifiability.Foundations.CappedTestSymmetry
+import Analysis.RieszRectifiability.Rigidity.FractionalGradientBounds
 
 namespace OAI
 

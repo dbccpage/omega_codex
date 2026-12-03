@@ -1,5 +1,5 @@
-import algebraic_geometry.albanese.construction.SegreClosed
-import algebraic_geometry.albanese.construction.GeneratedClosed
+import AlgebraicGeometry.Albanese.Construction.SegreClosed
+import AlgebraicGeometry.Albanese.Construction.GeneratedClosed
 
 /-! # Common Refinement -/
 

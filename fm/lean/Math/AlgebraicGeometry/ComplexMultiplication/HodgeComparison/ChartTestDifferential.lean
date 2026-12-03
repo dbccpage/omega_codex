@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ChartTestFunction
-import analysis.differential_forms.manifold.ManifoldLocallyFiniteSum
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ChartTestFunction
+import Analysis.DifferentialForms.Manifold.ManifoldLocallyFiniteSum
 
 /-! # Chart Test Differential -/
 

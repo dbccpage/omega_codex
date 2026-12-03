@@ -1,5 +1,5 @@
-import hierarchy.FlatPrices
-import linear_algebra.spectral_books.SpectralFlatLaw
+import Hierarchy.FlatPrices
+import LinearAlgebra.SpectralBooks.SpectralFlatLaw
 import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.Tactic
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CrystallineMonoidAction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.Polynomial
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CrystallineMonoidAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.Polynomial
 import Mathlib.Algebra.Algebra.Opposite
 
 /-! # Crystalline End Action -/

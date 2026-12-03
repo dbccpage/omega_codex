@@ -1,6 +1,6 @@
-import hierarchy.DescentResetTrunkShapeRead
-import hierarchy.DescentResetTrunkGather
-import hierarchy.DescentResetRankedCandidates
+import Hierarchy.DescentResetTrunkShapeRead
+import Hierarchy.DescentResetTrunkGather
+import Hierarchy.DescentResetRankedCandidates
 
 namespace OAI
 /-! # The actual seven-field trunk word on every group of the reset candidate sheet -/

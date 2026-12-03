@@ -1,8 +1,8 @@
-import representation_theory.theta.adelic.IntrinsicSplittingAssembly
-import representation_theory.theta.adelic.IntrinsicOpenCell
-import representation_theory.theta.adelic.FirstFactorScalar
-import representation_theory.theta.adelic.SecondFactorScalar
-import representation_theory.theta.adelic.QuadraticFieldAction
+import RepresentationTheory.Theta.Adelic.IntrinsicSplittingAssembly
+import RepresentationTheory.Theta.Adelic.IntrinsicOpenCell
+import RepresentationTheory.Theta.Adelic.FirstFactorScalar
+import RepresentationTheory.Theta.Adelic.SecondFactorScalar
+import RepresentationTheory.Theta.Adelic.QuadraticFieldAction
 
 /-! # Nonsplit Local Splitting -/
 

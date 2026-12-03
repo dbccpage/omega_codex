@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.rectangle.border.Surplus
+import LinearAlgebra.MatrixExponent.Rectangle.Border.Surplus
 import Mathlib.Data.Nat.Sqrt
 
 /-! # Square output of side s and inner width proportional to its square root -/

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.gaussian.FiberGaussianStein
+import Probability.SKBarriers.Gaussian.FiberGaussianStein
 
 namespace OAI
 

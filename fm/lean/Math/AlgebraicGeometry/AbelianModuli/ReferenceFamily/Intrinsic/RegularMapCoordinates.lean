@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.RegularMapGluing
-import algebraic_geometry.abelian_moduli.reference_family.LineFrameAtlas
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.RegularMapGluing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LineFrameAtlas
 
 /-! # Regular Map Coordinates -/
 

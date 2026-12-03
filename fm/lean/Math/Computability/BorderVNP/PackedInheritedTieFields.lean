@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedPlacementTies
-import computability.border_vnp.CellPacketFields
+import Computability.BorderVNP.PackedInheritedPlacementTies
+import Computability.BorderVNP.CellPacketFields
 
 /-! # Numeric fields of the installed final incidence ties
 

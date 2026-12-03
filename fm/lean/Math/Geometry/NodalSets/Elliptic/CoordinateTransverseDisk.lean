@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.BallPacking
-import geometry.nodal_sets.hausdorff.NodalProjection
+import Geometry.NodalSets.Elliptic.BallPacking
+import Geometry.NodalSets.Hausdorff.NodalProjection
 
 namespace OAI
 

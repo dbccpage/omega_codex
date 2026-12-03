@@ -1,4 +1,4 @@
-import geometry.arnold.Quotient
+import Geometry.Arnold.Quotient
 
 namespace OAI
 

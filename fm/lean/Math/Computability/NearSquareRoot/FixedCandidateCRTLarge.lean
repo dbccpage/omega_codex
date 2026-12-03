@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedCandidateCRTKernelCases
-import computability.near_square_root.FixedCandidateCRTHalfStage
+import Computability.NearSquareRoot.FixedCandidateCRTKernelCases
+import Computability.NearSquareRoot.FixedCandidateCRTHalfStage
 
 /-! # Linear-space CRT and inverse CRT on arbitrary padded records -/
 

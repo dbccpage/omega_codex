@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme.NormalizedFunction
-import algebraic_geometry.divisors.line_bundles.finite_affine.PrincipalCoefficients
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.NormalizedFunction
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.PrincipalCoefficients
 
 /-! # Normalized Section -/
 

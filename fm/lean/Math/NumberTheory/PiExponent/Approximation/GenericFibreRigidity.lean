@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.FibreNormalRigidity
-import number_theory.pi_exponent.approximation.GenericNormalRigidity
+import NumberTheory.PiExponent.Approximation.FibreNormalRigidity
+import NumberTheory.PiExponent.Approximation.GenericNormalRigidity
 
 namespace OAI
 

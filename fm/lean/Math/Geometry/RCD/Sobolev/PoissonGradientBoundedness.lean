@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.sobolev.PoissonInteriorSmallRadii
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Sobolev.PoissonInteriorSmallRadii
 
 namespace OAI
 

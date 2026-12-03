@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hypersurface_germs.Orders
-import geometry.hypersurface_germs.PlaneIsolation
-import geometry.hypersurface_germs.Reducedness
+import Geometry.HypersurfaceGerms.Orders
+import Geometry.HypersurfaceGerms.PlaneIsolation
+import Geometry.HypersurfaceGerms.Reducedness
 
 namespace OAI
 

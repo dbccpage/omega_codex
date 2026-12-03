@@ -1,5 +1,5 @@
-import analysis.o_infinity.ConnectedCocycleGluing
-import analysis.o_infinity.VacuumSplit
+import Analysis.OInfinity.ConnectedCocycleGluing
+import Analysis.OInfinity.VacuumSplit
 
 namespace OAI
 

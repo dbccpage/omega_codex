@@ -1,5 +1,5 @@
 import Mathlib.Tactic.Ring
-import computability.perfect_completeness.foundations.CanonicalDictionaryNames
+import Computability.PerfectCompleteness.Foundations.CanonicalDictionaryNames
 
 namespace OAI
 

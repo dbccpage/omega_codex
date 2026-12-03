@@ -1,4 +1,4 @@
-import probability.signed_sweeps.TraceDecomposition
+import Probability.SignedSweeps.TraceDecomposition
 
 namespace OAI
 

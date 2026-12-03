@@ -1,4 +1,4 @@
-import computability.border_vnp.CrossingNetwork
+import Computability.BorderVNP.CrossingNetwork
 
 /-!
 # Combining the external bit strings of a parallel network

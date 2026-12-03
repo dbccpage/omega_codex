@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankHookWordRoom
-import computability.border_vnp.PackedFrozenCompiledInner
-import computability.border_vnp.PackedInheritedWorkSelected
+import Computability.BorderVNP.PackedBankHookWordRoom
+import Computability.BorderVNP.PackedFrozenCompiledInner
+import Computability.BorderVNP.PackedInheritedWorkSelected
 
 /-! # Reading the selected outer history's complete executable site programs -/
 

@@ -1,8 +1,8 @@
-import analysis.irrational_rotation.analysis.MultiplicationPurePoint
-import analysis.irrational_rotation.operators.JointEigenspaceAlgebra
-import analysis.irrational_rotation.analysis.GeneratedVonNeumann
-import analysis.irrational_rotation.model.OperatorProperties
-import analysis.irrational_rotation.model.FieldDiagonal
+import Analysis.IrrationalRotation.Analysis.MultiplicationPurePoint
+import Analysis.IrrationalRotation.Operators.JointEigenspaceAlgebra
+import Analysis.IrrationalRotation.Analysis.GeneratedVonNeumann
+import Analysis.IrrationalRotation.Model.OperatorProperties
+import Analysis.IrrationalRotation.Model.FieldDiagonal
 
 namespace OAI
 

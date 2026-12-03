@@ -1,5 +1,5 @@
-import analysis.sphere_isometry.ChordSecant
-import analysis.sphere_isometry.RadialPerturbation
+import Analysis.SphereIsometry.ChordSecant
+import Analysis.SphereIsometry.RadialPerturbation
 
 namespace OAI
 

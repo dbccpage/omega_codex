@@ -1,7 +1,7 @@
-import algebraic_topology.cubical.Realization
-import algebraic_topology.cubical.ArtinChains
-import topology.eilenberg_ganea.Model
-import topology.eilenberg_ganea.SeedConnection
+import AlgebraicTopology.Cubical.Realization
+import AlgebraicTopology.Cubical.ArtinChains
+import Topology.EilenbergGanea.Model
+import Topology.EilenbergGanea.SeedConnection
 import Mathlib.Topology.Covering.Quotient
 import Mathlib.Topology.Covering.Deck
 import Mathlib.Topology.Homotopy.Lifting

@@ -1,6 +1,6 @@
-import probability.sle.geometry.SimplePathConcatenation
-import probability.sle.geometry.SimpleArcPlaneComplement
-import probability.sle.geometry.SimpleSlitConnected
+import Probability.SLE.Geometry.SimplePathConcatenation
+import Probability.SLE.Geometry.SimpleArcPlaneComplement
+import Probability.SLE.Geometry.SimpleSlitConnected
 
 namespace OAI
 

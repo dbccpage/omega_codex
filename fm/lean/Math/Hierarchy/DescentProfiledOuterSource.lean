@@ -1,6 +1,6 @@
-import hierarchy.DescentProfiledOfferInvoice
-import hierarchy.DescentNamedFundedBaseWidth
-import hierarchy.DescentPaidPitchCalendar
+import Hierarchy.DescentProfiledOfferInvoice
+import Hierarchy.DescentNamedFundedBaseWidth
+import Hierarchy.DescentPaidPitchCalendar
 
 namespace OAI
 /-! # The original purchased input and date quantum on an ordinary offer -/

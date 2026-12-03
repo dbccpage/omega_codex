@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.LocalPeriodicFamilyAlgebra
+import Geometry.SurfaceImmersion.Primitive.LocalPeriodicFamilyAlgebra
 
 namespace OAI
 

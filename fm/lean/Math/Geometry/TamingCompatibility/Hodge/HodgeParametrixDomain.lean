@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeCompactExtension
-import geometry.taming_compatibility.hodge.HodgeNormalInverse
+import Geometry.TamingCompatibility.Hodge.HodgeCompactExtension
+import Geometry.TamingCompatibility.Hodge.HodgeNormalInverse
 
 namespace OAI
 

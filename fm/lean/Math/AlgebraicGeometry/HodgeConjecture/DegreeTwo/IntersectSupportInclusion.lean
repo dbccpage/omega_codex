@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.IntersectSupportComplex
-import algebraic_geometry.hodge_conjecture.degree_two.ClosedSourceRelativeMap
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntersectSupportComplex
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ClosedSourceRelativeMap
 
 /-! # Intersect Support Inclusion -/
 

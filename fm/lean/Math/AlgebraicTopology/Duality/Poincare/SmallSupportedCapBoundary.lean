@@ -1,4 +1,4 @@
-import algebraic_topology.duality.poincare.SmallSupportedCap
+import AlgebraicTopology.Duality.Poincare.SmallSupportedCap
 
 /-! # Small Supported Cap Boundary -/
 

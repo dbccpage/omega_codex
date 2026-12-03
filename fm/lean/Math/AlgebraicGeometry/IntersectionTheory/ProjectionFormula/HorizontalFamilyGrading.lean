@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.HorizontalFiberDimension
-import algebraic_geometry.intersection_theory.projection_formula.SourceEndpointFiber
-import algebraic_geometry.intersection_theory.projection_formula.Grading
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.HorizontalFiberDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SourceEndpointFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Grading
 
 /-! # Horizontal Family Grading -/
 

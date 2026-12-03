@@ -1,4 +1,4 @@
-import analysis.disk_maximal.RunCancellation
+import Analysis.DiskMaximal.RunCancellation
 
 namespace OAI
 

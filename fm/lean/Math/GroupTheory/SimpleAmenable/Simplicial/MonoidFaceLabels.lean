@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.MonoidNerveCoordinates
+import GroupTheory.SimpleAmenable.Simplicial.MonoidNerveCoordinates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeInputParametersWidth
+import Computability.VPVNP.RAMTapeInputParametersWidth
 
 /-!
 # Cost of computing the incident width

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.bounded_hochschild.MomentNorms
+import Analysis.BoundedHochschild.MomentNorms
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.MainPrefixTraceStepFormulas
+import SetTheory.PartitionPrinciple.Definability.MainPrefixTraceStepFormulas
 
 namespace OAI
 

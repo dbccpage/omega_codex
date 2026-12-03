@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphActualMixedDerivatives
-import measure_theory.falconer.estimates.FrechetProductScale
+import MeasureTheory.Falconer.Graphs.GraphActualMixedDerivatives
+import MeasureTheory.Falconer.Estimates.FrechetProductScale
 
 namespace OAI
 

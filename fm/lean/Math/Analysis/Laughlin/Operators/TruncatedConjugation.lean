@@ -1,4 +1,4 @@
-import analysis.laughlin.asymptotics.TruncatedScaling
+import Analysis.Laughlin.Asymptotics.TruncatedScaling
 
 namespace OAI
 

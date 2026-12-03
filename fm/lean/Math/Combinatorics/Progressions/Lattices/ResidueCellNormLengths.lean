@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.StableReferenceMean
-import combinatorics.progressions.lattices.AffineResidueAccuracy
-import combinatorics.progressions.polynomial.CappedSectionLowDegree
+import Combinatorics.Progressions.Estimates.StableReferenceMean
+import Combinatorics.Progressions.Lattices.AffineResidueAccuracy
+import Combinatorics.Progressions.Polynomial.CappedSectionLowDegree
 
 namespace OAI
 

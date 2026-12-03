@@ -1,8 +1,8 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.AffineFrobeniusSheaves
-import algebraic_geometry.crystalline.cohomology.SheafSectionHomEquiv
-import algebraic_geometry.crystalline.cohomology.SheafificationMap
-import algebraic_geometry.crystalline.cohomology.ExtZero
-import number_theory.padic_hodge.integral_comparison.ext.ZeroPresheafSections
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.AffineFrobeniusSheaves
+import AlgebraicGeometry.Crystalline.Cohomology.SheafSectionHomEquiv
+import AlgebraicGeometry.Crystalline.Cohomology.SheafificationMap
+import AlgebraicGeometry.Crystalline.Cohomology.ExtZero
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ZeroPresheafSections
 
 /-! # Affine Frobenius Section Coordinates -/
 

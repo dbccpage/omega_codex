@@ -1,4 +1,4 @@
-import algebraic_geometry.abhyankar_sathaye.LiftingIdentities
+import AlgebraicGeometry.AbhyankarSathaye.LiftingIdentities
 
 namespace OAI
 

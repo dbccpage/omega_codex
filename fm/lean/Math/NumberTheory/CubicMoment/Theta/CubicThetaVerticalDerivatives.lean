@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaQuadraticDerivatives
+import NumberTheory.CubicMoment.Theta.CubicThetaQuadraticDerivatives
 
 namespace OAI
 

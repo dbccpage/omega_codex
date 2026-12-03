@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.PositiveBilinearIntegralLower
+import Geometry.RCD.Coordinates.PositiveBilinearIntegralLower
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 

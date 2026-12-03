@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedTreeMarginal
-import combinatorics.contingency_tables.rooted.TreeFeasibleMass
+import Combinatorics.ContingencyTables.Rooted.RootedTreeMarginal
+import Combinatorics.ContingencyTables.Rooted.TreeFeasibleMass
 
 namespace OAI
 

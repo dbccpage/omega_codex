@@ -1,4 +1,4 @@
-import measure_theory.self_similar.FiniteRefinement
+import MeasureTheory.SelfSimilar.FiniteRefinement
 
 namespace OAI
 

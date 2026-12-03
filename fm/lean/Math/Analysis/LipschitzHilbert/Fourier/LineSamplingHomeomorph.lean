@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.LineDerivativeCommutatorL2
+import Analysis.LipschitzHilbert.Fourier.LineDerivativeCommutatorL2
 import Mathlib.Topology.Order.IntermediateValue
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 

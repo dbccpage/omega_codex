@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.GreedyPublicProgram
-import combinatorics.contingency_tables.dense.DenseMatrixLayoutProgram
-import combinatorics.contingency_tables.transport.NetworkVertexCode
+import Combinatorics.ContingencyTables.Sampling.GreedyPublicProgram
+import Combinatorics.ContingencyTables.Dense.DenseMatrixLayoutProgram
+import Combinatorics.ContingencyTables.Transport.NetworkVertexCode
 
 namespace OAI
 

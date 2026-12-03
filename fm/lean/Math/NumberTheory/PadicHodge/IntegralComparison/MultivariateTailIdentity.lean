@@ -1,5 +1,5 @@
 import Mathlib.Algebra.MvPolynomial.Funext
-import algebraic_geometry.sheaf_cohomology.projective.EventualPolynomialIdentity
+import AlgebraicGeometry.SheafCohomology.Projective.EventualPolynomialIdentity
 
 /-! # Multivariate Tail Identity -/
 

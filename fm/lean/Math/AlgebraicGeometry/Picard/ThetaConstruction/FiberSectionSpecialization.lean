@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.IntrinsicCohomologyScalarBridge
-import algebraic_geometry.quotients.finite_descent.FieldPoint
+import AlgebraicGeometry.Picard.ThetaConstruction.IntrinsicCohomologyScalarBridge
+import AlgebraicGeometry.Quotients.FiniteDescent.FieldPoint
 
 /-! # Fiber Section Specialization -/
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.AdelicSupport
-import representation_theory.theta.PoissonAutomorphyNormalizationData
+import RepresentationTheory.Theta.AdelicSupport
+import RepresentationTheory.Theta.PoissonAutomorphyNormalizationData
 
 /-! # Convergence -/
 

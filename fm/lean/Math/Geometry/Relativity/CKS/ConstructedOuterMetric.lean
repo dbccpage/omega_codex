@@ -1,11 +1,11 @@
-import geometry.relativity.cks.ComparatorDefinitions
-import geometry.relativity.cks.PhysicalFoliationConstraints
-import geometry.relativity.cks.PhysicalAccelerationNorm
-import geometry.relativity.cks.PhysicalLeafConnection
-import geometry.relativity.cks.SourcePhysicalFoliation
-import geometry.relativity.cks.CollarRadialFields
-import geometry.relativity.cks.OuterBounds
-import geometry.relativity.cks.OuterMetricComparison
+import Geometry.Relativity.CKS.ComparatorDefinitions
+import Geometry.Relativity.CKS.PhysicalFoliationConstraints
+import Geometry.Relativity.CKS.PhysicalAccelerationNorm
+import Geometry.Relativity.CKS.PhysicalLeafConnection
+import Geometry.Relativity.CKS.SourcePhysicalFoliation
+import Geometry.Relativity.CKS.CollarRadialFields
+import Geometry.Relativity.CKS.OuterBounds
+import Geometry.Relativity.CKS.OuterMetricComparison
 
 namespace OAI
 

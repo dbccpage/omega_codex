@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.SourceDensityCompactEquation
-import analysis.riesz_rectifiability.rigidity.BoundedFractionalRigidity
+import Analysis.RieszRectifiability.Limits.SourceDensityCompactEquation
+import Analysis.RieszRectifiability.Rigidity.BoundedFractionalRigidity
 
 namespace OAI
 

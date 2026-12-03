@@ -1,6 +1,6 @@
-import algebraic_geometry.stable_coordinate.ChartLNDConstant
-import algebraic_geometry.stable_coordinate.DeterminantIntersection
-import algebraic_geometry.stable_coordinate.RigidityCoefficients
+import AlgebraicGeometry.StableCoordinate.ChartLNDConstant
+import AlgebraicGeometry.StableCoordinate.DeterminantIntersection
+import AlgebraicGeometry.StableCoordinate.RigidityCoefficients
 import Mathlib.Tactic.FinCases
 
 namespace OAI

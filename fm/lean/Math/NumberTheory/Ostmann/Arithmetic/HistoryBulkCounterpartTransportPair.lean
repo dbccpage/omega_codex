@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkCounterpartTransportRoot
-import number_theory.ostmann.arithmetic.HistoryPairMixedReplacementCorrectedSample
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkCounterpartTransportRoot
+import NumberTheory.Ostmann.Arithmetic.HistoryPairMixedReplacementCorrectedSample
 
 namespace OAI
 

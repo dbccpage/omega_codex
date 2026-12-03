@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.EventuallyHighPolyCost
-import combinatorics.ramsey_five.geometry.MomentOrder
-import combinatorics.ramsey_five.entropy.LowBudgetPoly
+import Combinatorics.RamseyFive.Entropy.EventuallyHighPolyCost
+import Combinatorics.RamseyFive.Geometry.MomentOrder
+import Combinatorics.RamseyFive.Entropy.LowBudgetPoly
 
 namespace OAI
 

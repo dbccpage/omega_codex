@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialPoleBound
-import number_theory.cubic_moment.theta.CubicThetaRadialLow
-import number_theory.cubic_moment.transform.MetaplecticRetainedContinuity
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialPoleBound
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialLow
+import NumberTheory.CubicMoment.Transform.MetaplecticRetainedContinuity
 
 namespace OAI
 

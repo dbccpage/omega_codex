@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.contact.Coins
+import Probability.ThorpRouting.Contact.Coins
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryTensorMixedSign
-import algebra.finitistic.ordinary.OrdinaryFiniteTotal
+import Algebra.Finitistic.Ordinary.OrdinaryTensorMixedSign
+import Algebra.Finitistic.Ordinary.OrdinaryFiniteTotal
 
 namespace OAI
 noncomputable section

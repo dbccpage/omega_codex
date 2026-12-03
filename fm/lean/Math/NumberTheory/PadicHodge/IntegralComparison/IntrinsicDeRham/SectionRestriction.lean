@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.SectionUnit
-import number_theory.padic_hodge.integral_comparison.OrdinaryDeRhamFunctor
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.SectionUnit
+import NumberTheory.PadicHodge.IntegralComparison.OrdinaryDeRhamFunctor
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-! # Section Restriction -/

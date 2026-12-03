@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.FilteredAlgebraLowerGrowth
-import arithmetic_geometry.ordinary_locus.openness.FilteredAlgebraUpperGrowth
-import arithmetic_geometry.ordinary_locus.openness.PolynomialGrowthDegree
+import ArithmeticGeometry.OrdinaryLocus.Openness.FilteredAlgebraLowerGrowth
+import ArithmeticGeometry.OrdinaryLocus.Openness.FilteredAlgebraUpperGrowth
+import ArithmeticGeometry.OrdinaryLocus.Openness.PolynomialGrowthDegree
 
 /-! # Filtered Hilbert Dimension -/
 

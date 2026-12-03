@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_potential.BoundedPathContinuation
-import geometry.prescribed_potential.CompletedResolvent
-import geometry.prescribed_potential.PathLaplacianSobolev
-import geometry.prescribed_potential.PointPoisson
-import geometry.prescribed_potential.RealSmoothOperator
+import Geometry.PrescribedPotential.BoundedPathContinuation
+import Geometry.PrescribedPotential.CompletedResolvent
+import Geometry.PrescribedPotential.PathLaplacianSobolev
+import Geometry.PrescribedPotential.PointPoisson
+import Geometry.PrescribedPotential.RealSmoothOperator
 
 namespace OAI
 

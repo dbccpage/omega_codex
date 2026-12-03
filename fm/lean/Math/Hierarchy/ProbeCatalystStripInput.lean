@@ -1,5 +1,5 @@
-import hierarchy.ProbeCatalystPortSupport
-import hierarchy.ProbeCatalystPlacedDebit
+import Hierarchy.ProbeCatalystPortSupport
+import Hierarchy.ProbeCatalystPlacedDebit
 
 namespace OAI
 /-! # Physical inputs of a posted strip and its finite menu -/

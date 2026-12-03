@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.ClosedChart
-import analysis.pde.elliptic.boundary.FixedChart
+import Analysis.PDE.Elliptic.Boundary.ClosedChart
+import Analysis.PDE.Elliptic.Boundary.FixedChart
 
 /-! Full closed-chart Hölder control using only physical operator bounds;
 the transformed ellipticity constants are derived from inverse Jacobians. -/

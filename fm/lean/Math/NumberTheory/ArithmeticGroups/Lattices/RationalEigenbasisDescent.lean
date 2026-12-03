@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.split.Annihilator
-import number_theory.arithmetic_groups.lattices.SemisimpleMatrixDiagonalization
+import NumberTheory.ArithmeticGroups.Lattices.Split.Annihilator
+import NumberTheory.ArithmeticGroups.Lattices.SemisimpleMatrixDiagonalization
 
 /-! # Rational Eigenbasis Descent -/
 

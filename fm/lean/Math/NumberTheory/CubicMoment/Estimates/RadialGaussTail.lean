@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.TailHighOrdinaryNegligible
-import number_theory.cubic_moment.estimates.TailHighUpperNegligible
-import number_theory.cubic_moment.estimates.UpperLowTailUniform
-import number_theory.cubic_moment.estimates.SemiprimeGaussTail
+import NumberTheory.CubicMoment.Estimates.TailHighOrdinaryNegligible
+import NumberTheory.CubicMoment.Estimates.TailHighUpperNegligible
+import NumberTheory.CubicMoment.Estimates.UpperLowTailUniform
+import NumberTheory.CubicMoment.Estimates.SemiprimeGaussTail
 
 namespace OAI
 

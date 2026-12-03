@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.MainMatrix
-import analysis.commutator.RectangularColumn
-import analysis.commutator.VonNeumannCStar
+import Analysis.Commutator.MainMatrix
+import Analysis.Commutator.RectangularColumn
+import Analysis.Commutator.VonNeumannCStar
 
 namespace OAI
 

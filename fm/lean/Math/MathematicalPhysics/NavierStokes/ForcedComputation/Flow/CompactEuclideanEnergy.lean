@@ -1,5 +1,5 @@
-import mathematical_physics.alternating_flow.EnergyUniqueness
-import mathematical_physics.navier_stokes.forced_computation.programs.CompactRapidCoordinates
+import MathematicalPhysics.AlternatingFlow.EnergyUniqueness
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.CompactRapidCoordinates
 
 namespace OAI
 

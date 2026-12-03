@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeScatterPhysicalDeclaration
-import computability.border_vnp.CubeScatterReturnedOwnedViews
-import computability.border_vnp.CubeTeamOwnedReturnedAssignment
+import Computability.BorderVNP.CubeScatterPhysicalDeclaration
+import Computability.BorderVNP.CubeScatterReturnedOwnedViews
+import Computability.BorderVNP.CubeTeamOwnedReturnedAssignment
 
 /-! # Recovering the routed assignment from the returning native machines
 

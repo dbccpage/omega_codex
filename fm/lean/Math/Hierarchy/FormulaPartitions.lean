@@ -1,5 +1,5 @@
-import hierarchy.FormulaPartitionAssembly
-import hierarchy.FormulaPartitionWalkSupport
+import Hierarchy.FormulaPartitionAssembly
+import Hierarchy.FormulaPartitionWalkSupport
 
 namespace OAI
 /-! # Grouped coefficient rank of an arbitrary commutative formula -/

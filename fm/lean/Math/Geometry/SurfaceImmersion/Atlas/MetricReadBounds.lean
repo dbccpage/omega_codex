@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.MetricAtlasReference
-import geometry.immersion.closed_surface.MetricBounds
-import geometry.surface_immersion.geometry.CompactSectionBounds
+import Geometry.SurfaceImmersion.Atlas.MetricAtlasReference
+import Geometry.Immersion.ClosedSurface.MetricBounds
+import Geometry.SurfaceImmersion.Geometry.CompactSectionBounds
 
 namespace OAI
 

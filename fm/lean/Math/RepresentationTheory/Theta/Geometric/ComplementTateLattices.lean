@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.IsogenySourceFrame
-import representation_theory.theta.geometric.MarkedPELComplement
-import representation_theory.theta.geometric.PowerTatePreimages
+import RepresentationTheory.Theta.Geometric.IsogenySourceFrame
+import RepresentationTheory.Theta.Geometric.MarkedPELComplement
+import RepresentationTheory.Theta.Geometric.PowerTatePreimages
 
 /-! # Complement Tate Lattices -/
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.transform.MetaplecticTailScale
+import NumberTheory.CubicMoment.Transform.MetaplecticTailScale
 
 namespace OAI
 

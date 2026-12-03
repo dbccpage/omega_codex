@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.Fibers
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.GenerationBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.GeneratedPolynomialTest
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.Fibers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.GenerationBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.GeneratedPolynomialTest
 
 /-! # Polynomial Test -/
 

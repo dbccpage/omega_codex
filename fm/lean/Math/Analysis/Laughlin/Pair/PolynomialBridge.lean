@@ -1,5 +1,5 @@
-import analysis.laughlin.pair.CoefficientSquare
-import analysis.laughlin.pair.LoweringAlgebra
+import Analysis.Laughlin.Pair.CoefficientSquare
+import Analysis.Laughlin.Pair.LoweringAlgebra
 
 namespace OAI
 

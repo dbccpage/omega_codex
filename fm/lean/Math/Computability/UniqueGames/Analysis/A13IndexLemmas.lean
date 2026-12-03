@@ -4,11 +4,11 @@ import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
-import computability.unique_games.analysis.CompressionCountLemmas
-import computability.unique_games.analysis.FiberEnergyLemmas
-import computability.unique_games.analysis.MatrixCharactersLemmas
-import computability.unique_games.analysis.MatrixRestrictions
-import computability.unique_games.analysis.SubspaceCountingLemmas
+import Computability.UniqueGames.Analysis.CompressionCountLemmas
+import Computability.UniqueGames.Analysis.FiberEnergyLemmas
+import Computability.UniqueGames.Analysis.MatrixCharactersLemmas
+import Computability.UniqueGames.Analysis.MatrixRestrictions
+import Computability.UniqueGames.Analysis.SubspaceCountingLemmas
 
 namespace OAI
 

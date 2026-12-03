@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.SeedCoordAdmissibility
+import Geometry.NodalSets.Elliptic.SeedCoordAdmissibility
 
 namespace OAI
 

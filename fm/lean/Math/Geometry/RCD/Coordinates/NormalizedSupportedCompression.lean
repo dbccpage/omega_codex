@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.NormalizedLocalL1Domination
+import Geometry.RCD.Coordinates.NormalizedLocalL1Domination
 
 namespace OAI
 

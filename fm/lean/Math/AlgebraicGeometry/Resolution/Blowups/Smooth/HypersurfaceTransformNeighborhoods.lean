@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.smooth.RegularHypersurfaceNormal
-import algebraic_geometry.resolution.blowups.smooth.CenterNormalFrame
-import algebraic_geometry.resolution.blowups.FramedHypersurfaceTransformSmooth
-import algebraic_geometry.resolution.blowups.IdempotentBlowupCharts
+import AlgebraicGeometry.Resolution.Blowups.Smooth.RegularHypersurfaceNormal
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CenterNormalFrame
+import AlgebraicGeometry.Resolution.Blowups.FramedHypersurfaceTransformSmooth
+import AlgebraicGeometry.Resolution.Blowups.IdempotentBlowupCharts
 
 /-! # Hypersurface Transform Neighborhoods -/
 

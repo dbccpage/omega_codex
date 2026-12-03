@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.crouzeix.AngularRadius
-import analysis.crouzeix.ExteriorContour
+import Analysis.Crouzeix.AngularRadius
+import Analysis.Crouzeix.ExteriorContour
 
 namespace OAI
 

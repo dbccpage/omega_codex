@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.GraphIsomorphismTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.Products
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.GraphIsomorphismTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.Products
 
 /-! # Embedding Compatibility -/
 

@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CountingOracleWordBounds
-import combinatorics.contingency_tables.rooted.RootedCountingWords
-import combinatorics.contingency_tables.counting.CompanionScaleSizes
+import Combinatorics.ContingencyTables.Counting.CountingOracleWordBounds
+import Combinatorics.ContingencyTables.Rooted.RootedCountingWords
+import Combinatorics.ContingencyTables.Counting.CompanionScaleSizes
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.nearby_lagrangian.StandardNegative
-import geometry.nearby_lagrangian.CylinderRegularity
-import geometry.nearby_lagrangian.IntrinsicRealization
+import Geometry.NearbyLagrangian.StandardNegative
+import Geometry.NearbyLagrangian.CylinderRegularity
+import Geometry.NearbyLagrangian.IntrinsicRealization
 
 namespace OAI
 

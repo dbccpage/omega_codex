@@ -1,7 +1,7 @@
-import computability.border_vnp.ParseBatchTwoReads
-import computability.border_vnp.ParseBatchRowFrame
-import computability.border_vnp.ParseBatchChildValidity
-import computability.border_vnp.ParseBatchVerifierTreesStructure
+import Computability.BorderVNP.ParseBatchTwoReads
+import Computability.BorderVNP.ParseBatchRowFrame
+import Computability.BorderVNP.ParseBatchChildValidity
+import Computability.BorderVNP.ParseBatchVerifierTreesStructure
 
 /-! # The physical child-address verifier for an ordered parse block
 

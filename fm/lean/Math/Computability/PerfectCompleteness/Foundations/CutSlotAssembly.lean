@@ -1,4 +1,4 @@
-import computability.perfect_completeness.foundations.WholeCutReplayKeys
+import Computability.PerfectCompleteness.Foundations.WholeCutReplayKeys
 
 namespace OAI
 

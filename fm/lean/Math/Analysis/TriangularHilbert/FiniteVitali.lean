@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.TotalJump
+import Analysis.TriangularHilbert.TotalJump
 
 namespace OAI
 

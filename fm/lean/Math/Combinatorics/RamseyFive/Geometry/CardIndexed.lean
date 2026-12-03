@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.CardMul
-import combinatorics.ramsey_five.decoding.ScalarConditions
+import Combinatorics.RamseyFive.Geometry.CardMul
+import Combinatorics.RamseyFive.Decoding.ScalarConditions
 
 namespace OAI
 

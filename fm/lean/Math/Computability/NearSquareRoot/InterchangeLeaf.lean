@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeCalls
-import computability.near_square_root.BoundedBranch
-import computability.integer_multiplication.thin.Exchange
-import computability.integer_multiplication.bits.Small
+import Computability.NearSquareRoot.InterchangeCalls
+import Computability.NearSquareRoot.BoundedBranch
+import Computability.IntegerMultiplication.Thin.Exchange
+import Computability.IntegerMultiplication.Bits.Small
 
 /-! # Linear-time bounded-width interchange on the recursive wire format
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.AnalyticTransitions
-import algebraic_geometry.cycle_class.thom.proper_image.AnalyticRestriction
+import AlgebraicGeometry.DivisorClass.Chern.AnalyticTransitions
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.AnalyticRestriction
 
 /-! # Section Evaluation -/
 

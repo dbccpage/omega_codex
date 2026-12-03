@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.split_tangent.TensorVanishing
-import geometry.split_tangent.HolomorphicCommonZeros
-import geometry.split_tangent.LeafJetAtlas
-import geometry.split_tangent.Basic
-import geometry.split_tangent.ProjectiveHypersurfaces
+import Geometry.SplitTangent.TensorVanishing
+import Geometry.SplitTangent.HolomorphicCommonZeros
+import Geometry.SplitTangent.LeafJetAtlas
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.ProjectiveHypersurfaces
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentFundedSparseAtlas
-import hierarchy.DescentFundedTrunkReceipts
-import hierarchy.DescentClosedFallbackPay
+import Hierarchy.DescentFundedSparseAtlas
+import Hierarchy.DescentFundedTrunkReceipts
+import Hierarchy.DescentClosedFallbackPay
 
 namespace OAI
 /-! # Native reset funding at every sparse host and common block -/

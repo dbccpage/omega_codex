@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.OriginRampShift
+import NumberTheory.JointDickman.Counting.OriginRampShift
 
 namespace OAI
 

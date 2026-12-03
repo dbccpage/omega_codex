@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeDigits
-import linear_algebra.finite_fourier.PrimeQueryTuple
+import LinearAlgebra.FiniteFourier.PrimeDigits
+import LinearAlgebra.FiniteFourier.PrimeQueryTuple
 
 /-! # Positive Fourier phases on paired digit tuples -/
 

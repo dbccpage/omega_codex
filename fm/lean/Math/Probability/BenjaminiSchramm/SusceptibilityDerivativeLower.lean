@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.SmallWalkKernel
+import Probability.BenjaminiSchramm.SmallWalkKernel
 
 namespace OAI
 

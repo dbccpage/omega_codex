@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.OracleQuerySize
+import Optimization.LinearProgramming.Lattice.OracleQuerySize
 
 /-! A uniform, implementation-independent statement of the sign-query result. -/
 

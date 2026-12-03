@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.SectorOrbit
+import Algebra.OddKaplansky.SectorOrbit
 
 namespace OAI
 

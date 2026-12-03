@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.RelativeZeroScheme
-import algebraic_geometry.formal_geometry.completion.RepresentedSubfunctorCharts
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeZeroScheme
+import AlgebraicGeometry.FormalGeometry.Completion.RepresentedSubfunctorCharts
 
 /-! # Relative Finite Type -/
 

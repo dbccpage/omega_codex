@@ -1,4 +1,4 @@
-import analysis.forest_space.Diamonds
+import Analysis.ForestSpace.Diamonds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstSourceReduction
-import number_theory.dirichlet_l.moments.SecondActivePhysicalDictionary
+import NumberTheory.DirichletL.Moments.FirstSourceReduction
+import NumberTheory.DirichletL.Moments.SecondActivePhysicalDictionary
 
 namespace OAI
 

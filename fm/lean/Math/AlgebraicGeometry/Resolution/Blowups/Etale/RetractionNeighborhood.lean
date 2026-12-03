@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.UnramifiedCongruenceNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.UnramifiedCongruenceNeighborhood
 import Mathlib.RingTheory.Localization.Away.Basic
 
 /-! # Retraction Neighborhood -/

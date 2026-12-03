@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootSecondIntegral
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootTracePairing
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootL2Algebra
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootSecondIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootTracePairing
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootL2Algebra
 
 namespace OAI
 

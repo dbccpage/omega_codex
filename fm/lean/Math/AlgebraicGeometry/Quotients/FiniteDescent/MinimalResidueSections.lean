@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.MinimalResidueCohomology
-import algebraic_geometry.quotients.finite_descent.ShortComplexFirstCycles
+import AlgebraicGeometry.Quotients.FiniteDescent.MinimalResidueCohomology
+import AlgebraicGeometry.Quotients.FiniteDescent.ShortComplexFirstCycles
 
 /-! # Minimal Residue Sections -/
 

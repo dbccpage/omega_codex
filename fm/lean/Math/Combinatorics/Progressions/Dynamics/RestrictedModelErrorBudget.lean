@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ModelTransferPrecision
-import combinatorics.progressions.probability.RestrictedWeightedLawModeledTransfer
+import Combinatorics.Progressions.Estimates.ModelTransferPrecision
+import Combinatorics.Progressions.Probability.RestrictedWeightedLawModeledTransfer
 
 namespace OAI
 

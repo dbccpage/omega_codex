@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.sphere.TableMotion
+import LinearAlgebra.MatrixExponent.Sphere.TableMotion
 
 /-!
 # Fusion terms of definite energy

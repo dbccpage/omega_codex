@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceBucketMasks
+import ThreeFlat.Diagonal.TraceBucketMasks
 
 namespace OAI
 /-! # Canonical receiver addresses for the physical displacement masks -/

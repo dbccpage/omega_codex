@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PolynomialCoordinateFreezeBounds
+import Combinatorics.Progressions.Polynomial.PolynomialCoordinateFreezeBounds
 
 namespace OAI
 

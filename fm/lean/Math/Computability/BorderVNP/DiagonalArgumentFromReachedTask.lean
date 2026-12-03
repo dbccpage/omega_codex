@@ -1,4 +1,4 @@
-import computability.border_vnp.FragmentArgumentInputArena
+import Computability.BorderVNP.FragmentArgumentInputArena
 
 /-! # Preparing an argument input from its reached task-builder memory
 

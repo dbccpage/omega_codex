@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.HypersurfaceChart
+import AlgebraicGeometry.Resolution.Blowups.HypersurfaceChart
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
-import algebraic_geometry.resolution.blowups.PolynomialTranslation
+import AlgebraicGeometry.Resolution.Blowups.PolynomialTranslation
 
 /-! # Polynomial Etale -/
 

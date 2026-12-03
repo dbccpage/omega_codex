@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTCountMask
-import number_theory.two_point.halasz.HalaszGeneralTwist
+import NumberTheory.TwoPoint.ShortIntervals.MRTCountMask
+import NumberTheory.TwoPoint.Halasz.HalaszGeneralTwist
 
 namespace OAI
 

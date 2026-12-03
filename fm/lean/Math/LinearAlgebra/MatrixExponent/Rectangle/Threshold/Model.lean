@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.rectangle.FiniteModel
+import LinearAlgebra.MatrixExponent.Rectangle.FiniteModel
 
 /-! # Scaling the inner dimension at the harmonic threshold -/
 

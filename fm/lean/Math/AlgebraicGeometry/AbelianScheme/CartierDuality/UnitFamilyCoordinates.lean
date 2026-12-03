@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.HomogeneousCoverCriterion
+import AlgebraicGeometry.AbelianScheme.CartierDuality.HomogeneousCoverCriterion
 
 /-! # Unit Family Coordinates -/
 

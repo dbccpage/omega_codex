@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.HalaszSmoothSeries
-import number_theory.two_point_correlations.HalaszDoubleConvolution
+import NumberTheory.TwoPointCorrelations.HalaszSmoothSeries
+import NumberTheory.TwoPointCorrelations.HalaszDoubleConvolution
 
 namespace OAI
 

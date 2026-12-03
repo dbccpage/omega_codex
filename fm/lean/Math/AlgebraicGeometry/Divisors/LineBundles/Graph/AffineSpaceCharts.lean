@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.global.SectionAffineSpaceCharts
-import algebraic_geometry.divisors.line_bundles.global.GraphNormalCone
+import AlgebraicGeometry.Divisors.LineBundles.Global.SectionAffineSpaceCharts
+import AlgebraicGeometry.Divisors.LineBundles.Global.GraphNormalCone
 
 /-! # Affine Space Charts -/
 

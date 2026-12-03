@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.Projective
-import analysis.differential_forms.manifold.DimensionVanishing
-import algebraic_geometry.cycle_class.geometric.Span
+import AlgebraicTopology.DeRham.Comparison.Projective
+import Analysis.DifferentialForms.Manifold.DimensionVanishing
+import AlgebraicGeometry.CycleClass.Geometric.Span
 
 /-! # Projective Degree Bounds -/
 

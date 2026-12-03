@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.amenability.BarrierCore
+import GroupTheory.SimpleAmenable.Amenability.BarrierCore
 
 namespace OAI
 

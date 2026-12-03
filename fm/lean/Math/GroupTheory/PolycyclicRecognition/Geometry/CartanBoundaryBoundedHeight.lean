@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanBoundaryLeafComparison
-import group_theory.polycyclic_recognition.geometry.CartanBoundaryAveraging
-import group_theory.polycyclic_recognition.geometry.CartanBoundedHeightEndgame
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoundaryLeafComparison
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoundaryAveraging
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoundedHeightEndgame
 
 namespace OAI
 

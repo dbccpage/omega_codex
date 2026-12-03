@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.TwoSidedWeight
+import Algebra.Finitistic.Bar.TwoSidedWeight
 import Mathlib.Algebra.BigOperators.Module
 
 namespace OAI

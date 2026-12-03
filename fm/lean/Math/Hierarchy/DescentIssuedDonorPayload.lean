@@ -1,5 +1,5 @@
-import hierarchy.DescentDonorGroupedPrice
-import hierarchy.DescentIssuedDonorRegister
+import Hierarchy.DescentDonorGroupedPrice
+import Hierarchy.DescentIssuedDonorRegister
 
 namespace OAI
 /-! # A short payload controls both actual donor ROMs inside a larger address word -/

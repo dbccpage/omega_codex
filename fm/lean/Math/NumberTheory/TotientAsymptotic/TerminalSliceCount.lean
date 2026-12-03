@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.TerminalBandCount
+import NumberTheory.TotientAsymptotic.TerminalBandCount
 
 namespace OAI
 

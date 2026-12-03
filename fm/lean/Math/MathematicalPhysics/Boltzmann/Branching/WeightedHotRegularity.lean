@@ -1,9 +1,9 @@
-import mathematical_physics.boltzmann.approximation.PositiveIntegralFixedPoint
-import mathematical_physics.boltzmann.branching.PhaseDecompositionNorm
-import mathematical_physics.boltzmann.branching.VaryingBoundedMultiplier
-import mathematical_physics.boltzmann.branching.WeightedJetSolutions
-import mathematical_physics.boltzmann.compactness.StrongMassClip
-import mathematical_physics.boltzmann.compactness.WeakL1Operations
+import MathematicalPhysics.Boltzmann.Approximation.PositiveIntegralFixedPoint
+import MathematicalPhysics.Boltzmann.Branching.PhaseDecompositionNorm
+import MathematicalPhysics.Boltzmann.Branching.VaryingBoundedMultiplier
+import MathematicalPhysics.Boltzmann.Branching.WeightedJetSolutions
+import MathematicalPhysics.Boltzmann.Compactness.StrongMassClip
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1Operations
 
 namespace OAI
 

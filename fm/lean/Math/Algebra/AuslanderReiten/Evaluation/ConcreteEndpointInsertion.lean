@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.evaluation.ConcreteEndpointCoordinates
-import algebra.auslander_reiten.evaluation.ConcreteEvaluatedBase
-import algebra.auslander_reiten.ext.ExternalEvaluationTerms
-import algebra.auslander_reiten.tensor.ExternalTensorScalarPure
+import Algebra.AuslanderReiten.Evaluation.ConcreteEndpointCoordinates
+import Algebra.AuslanderReiten.Evaluation.ConcreteEvaluatedBase
+import Algebra.AuslanderReiten.Ext.ExternalEvaluationTerms
+import Algebra.AuslanderReiten.Tensor.ExternalTensorScalarPure
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPauliThird
-import mathematical_physics.continuum_coulomb.quantum.QuantumLocalPauli
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPauliThird
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLocalPauli
 
 namespace OAI
 

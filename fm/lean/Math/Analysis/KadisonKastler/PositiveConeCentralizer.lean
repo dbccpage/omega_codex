@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PositiveConeFaithfulUniqueness
-import analysis.kadison_kastler.ProjectionPinchedState
+import Analysis.KadisonKastler.PositiveConeFaithfulUniqueness
+import Analysis.KadisonKastler.ProjectionPinchedState
 
 namespace OAI
 

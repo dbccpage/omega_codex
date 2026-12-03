@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeSpectralStep
+import Computability.NearSquareRoot.InterchangeSpectralStep
 
 /-!
 # Spectral lookup on contiguous payloads

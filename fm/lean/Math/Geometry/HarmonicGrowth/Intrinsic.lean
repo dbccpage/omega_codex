@@ -1,4 +1,4 @@
-import geometry.harmonic_growth.PolarGeometry
+import Geometry.HarmonicGrowth.PolarGeometry
 
 namespace OAI
 

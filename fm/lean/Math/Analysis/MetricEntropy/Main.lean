@@ -1,7 +1,7 @@
-import analysis.metric_entropy.EntropyFinal
-import analysis.metric_entropy.FormCardinality
-import analysis.metric_entropy.Construction
-import analysis.metric_entropy.EntropyPairLimits
+import Analysis.MetricEntropy.EntropyFinal
+import Analysis.MetricEntropy.FormCardinality
+import Analysis.MetricEntropy.Construction
+import Analysis.MetricEntropy.EntropyPairLimits
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity

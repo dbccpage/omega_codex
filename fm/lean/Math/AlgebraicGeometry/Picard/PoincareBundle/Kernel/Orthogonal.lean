@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.SplitKernelPairing
-import algebraic_geometry.picard.poincare_bundle.CoprimeOrthogonalRepresented
+import AlgebraicGeometry.Picard.PoincareBundle.SplitKernelPairing
+import AlgebraicGeometry.Picard.PoincareBundle.CoprimeOrthogonalRepresented
 
 /-! # Orthogonal -/
 

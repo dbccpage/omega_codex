@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.reciprocal.CanonicalAuxiliaryLaw
+import Combinatorics.SharpRamsey.Reciprocal.CanonicalAuxiliaryLaw
 
 namespace OAI
 

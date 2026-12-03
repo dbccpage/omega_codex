@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.AbelianSingleRowTotal
-import number_theory.padic_hodge.geometric_comparison.TotalFlip
+import NumberTheory.PadicHodge.IntegralComparison.AbelianSingleRowTotal
+import NumberTheory.PadicHodge.GeometricComparison.TotalFlip
 
 /-! # Single Total -/
 

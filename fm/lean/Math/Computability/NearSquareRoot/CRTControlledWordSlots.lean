@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTControlledMask
+import Computability.NearSquareRoot.CRTControlledMask
 
 /-! # Little-endian positions of the controlled XOR
 

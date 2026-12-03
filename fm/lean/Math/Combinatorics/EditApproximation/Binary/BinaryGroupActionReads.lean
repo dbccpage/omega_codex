@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryGroupReads
-import combinatorics.edit_approximation.binary.BinaryDyadicSampledGroups
+import Combinatorics.EditApproximation.Binary.BinaryGroupReads
+import Combinatorics.EditApproximation.Binary.BinaryDyadicSampledGroups
 
 namespace OAI
 

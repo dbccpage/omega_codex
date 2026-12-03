@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Integral.Pi
-import combinatorics.balanced_ryser.probability.ConditionalRestriction
+import Combinatorics.BalancedRyser.Probability.ConditionalRestriction
 
 namespace OAI
 

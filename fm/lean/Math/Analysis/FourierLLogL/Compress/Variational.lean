@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.compress.Cost
+import Analysis.FourierLLogL.Compress.Cost
 /-! # Noisy variational construction -/
 
 open Set Function Filter

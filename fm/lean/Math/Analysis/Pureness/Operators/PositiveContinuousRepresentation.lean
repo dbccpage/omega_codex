@@ -1,5 +1,5 @@
-import analysis.pureness.operators.ContinuousPositiveEmbedding
-import analysis.pureness.operators.StarHomOrderReflection
+import Analysis.Pureness.Operators.ContinuousPositiveEmbedding
+import Analysis.Pureness.Operators.StarHomOrderReflection
 
 namespace OAI
 noncomputable section

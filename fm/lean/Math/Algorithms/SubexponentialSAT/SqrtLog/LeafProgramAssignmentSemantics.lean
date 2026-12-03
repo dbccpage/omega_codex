@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramAssignmentSemanticsDenote
-import algorithms.subexponential_sat.sqrt_log.LeafWeightProgramModel
-import algorithms.subexponential_sat.sqrt_log.MomentsAssemblySemantics
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramAssignmentSemanticsDenote
+import Algorithms.SubexponentialSAT.SqrtLog.LeafWeightProgramModel
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsAssemblySemantics
 
 namespace OAI.Algorithms
 

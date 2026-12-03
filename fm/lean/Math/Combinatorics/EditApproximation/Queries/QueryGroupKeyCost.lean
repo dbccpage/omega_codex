@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.queries.QueryCellCost
+import Combinatorics.EditApproximation.Queries.QueryCellCost
 
 namespace OAI
 

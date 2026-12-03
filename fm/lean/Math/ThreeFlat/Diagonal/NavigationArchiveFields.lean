@@ -1,5 +1,5 @@
-import three_flat.diagonal.NavigationDirectory
-import three_flat.ram.NavigationNodeFields
+import ThreeFlat.Diagonal.NavigationDirectory
+import ThreeFlat.RAM.NavigationNodeFields
 
 namespace OAI
 /-! # Chronological layer addresses issued by the native compressor -/

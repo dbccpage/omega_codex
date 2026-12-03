@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.exploration.QueryGeometry
-import probability.critical_percolation.entropy.BinaryForest
+import Probability.CriticalPercolation.Exploration.QueryGeometry
+import Probability.CriticalPercolation.Entropy.BinaryForest
 
 namespace OAI
 

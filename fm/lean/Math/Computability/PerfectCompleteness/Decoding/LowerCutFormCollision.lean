@@ -1,4 +1,4 @@
-import computability.perfect_completeness.decoding.LowerCutScalarProjectionLemmas
+import Computability.PerfectCompleteness.Decoding.LowerCutScalarProjectionLemmas
 
 namespace OAI
 

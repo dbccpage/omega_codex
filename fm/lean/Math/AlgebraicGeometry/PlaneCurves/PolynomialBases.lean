@@ -1,6 +1,6 @@
-import algebraic_geometry.plane_curves.RowData
-import algebraic_geometry.plane_curves.SectionKernels
-import algebraic_geometry.plane_curves.ThetaPolynomialBases
+import AlgebraicGeometry.PlaneCurves.RowData
+import AlgebraicGeometry.PlaneCurves.SectionKernels
+import AlgebraicGeometry.PlaneCurves.ThetaPolynomialBases
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.CubeGeometry
-import mathematical_physics.continuum_coulomb.nuclei.SlabCoordinates
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CubeGeometry
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabCoordinates
 
 namespace OAI
 

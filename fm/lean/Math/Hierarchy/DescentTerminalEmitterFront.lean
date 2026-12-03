@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalEmitterAllocatedRun
+import Hierarchy.DescentTerminalEmitterAllocatedRun
 
 namespace OAI
 /-! # A genuine numeric lower boundary of all writers in the terminal emitter -/

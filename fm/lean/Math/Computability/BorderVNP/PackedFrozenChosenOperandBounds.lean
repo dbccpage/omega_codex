@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenSignedPacketGeometry
-import computability.border_vnp.PackedFrozenAttachedOperandBounds
-import computability.border_vnp.CellPacketGeometryHistoryTables
+import Computability.BorderVNP.PackedFrozenSignedPacketGeometry
+import Computability.BorderVNP.PackedFrozenAttachedOperandBounds
+import Computability.BorderVNP.CellPacketGeometryHistoryTables
 
 /-! # Per-cell operand bounds on the actual emitted signed geometry -/
 

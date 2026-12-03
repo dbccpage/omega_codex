@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_ricci.TraceCauchySchwarz
+import Geometry.PrescribedRicci.TraceCauchySchwarz
 
 namespace OAI
 

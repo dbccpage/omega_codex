@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.RetainedBudget
-import number_theory.dirichlet_l.reflection.FullEnergyBasic
+import NumberTheory.DirichletL.Reflection.RetainedBudget
+import NumberTheory.DirichletL.Reflection.FullEnergyBasic
 
 namespace OAI
 

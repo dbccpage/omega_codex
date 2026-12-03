@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.CommBaseChange
+import AlgebraicGeometry.FormalGeometry.Completion.CommBaseChange
 import Mathlib.Algebra.Category.ModuleCat.Descent
 import Mathlib.Algebra.Category.AlgCat.Limits
 import Mathlib.Algebra.Category.Ring.Limits

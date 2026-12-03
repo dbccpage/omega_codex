@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.SymplecticLocal
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SubringBigCellDeterminant
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.SymplecticLocal
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SubringBigCellDeterminant
 
 /-! # Big Cell Choices -/
 

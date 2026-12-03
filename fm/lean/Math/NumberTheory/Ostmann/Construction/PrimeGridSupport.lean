@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.PrimeLogGrid
+import NumberTheory.Ostmann.Construction.PrimeLogGrid
 
 namespace OAI
 

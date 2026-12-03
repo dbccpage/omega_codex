@@ -1,4 +1,4 @@
-import probability.radial_transition.PressureBall
+import Probability.RadialTransition.PressureBall
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.DifferenceQuotients
-import algebraic_geometry.complex_multiplication.hodge_comparison.SobolevDifferential
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.DifferenceQuotients
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SobolevDifferential
 
 /-! # Difference Bounds -/
 

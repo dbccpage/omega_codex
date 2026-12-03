@@ -1,4 +1,4 @@
-import analysis.o_infinity.RelativeCocycle
+import Analysis.OInfinity.RelativeCocycle
 
 namespace OAI
 

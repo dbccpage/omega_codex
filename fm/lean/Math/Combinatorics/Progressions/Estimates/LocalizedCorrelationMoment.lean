@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.BohrLocalizedAverage
-import combinatorics.progressions.fourier.TranslatedBohrDifference
+import Combinatorics.Progressions.Fourier.BohrLocalizedAverage
+import Combinatorics.Progressions.Fourier.TranslatedBohrDifference
 
 namespace OAI
 

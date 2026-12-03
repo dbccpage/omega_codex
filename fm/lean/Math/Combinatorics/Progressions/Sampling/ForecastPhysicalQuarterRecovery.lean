@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.AllocatedNormalizedTorusCutoff
+import Combinatorics.Progressions.Fourier.AllocatedNormalizedTorusCutoff
 
 namespace OAI
 

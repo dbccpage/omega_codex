@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.ReferenceCircularAtlas
-import geometry.surface_immersion.primitive.IndependentCircularRealization
-import geometry.surface_immersion.primitive.AtlasPrimitiveOperator
+import Geometry.SurfaceImmersion.Primitive.ReferenceCircularAtlas
+import Geometry.SurfaceImmersion.Primitive.IndependentCircularRealization
+import Geometry.SurfaceImmersion.Primitive.AtlasPrimitiveOperator
 
 namespace OAI
 

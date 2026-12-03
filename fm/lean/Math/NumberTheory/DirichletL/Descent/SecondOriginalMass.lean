@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.SecondActualMass
+import NumberTheory.DirichletL.Descent.SecondActualMass
 
 namespace OAI
 

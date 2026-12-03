@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.BaseSectionPullbackRestriction
+import AlgebraicGeometry.FormalGeometry.Completion.BaseSectionPullbackRestriction
 
 /-! # Section Scalar Composition -/
 

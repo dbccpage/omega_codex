@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.SupportedAtlasMetric
+import Geometry.SurfaceImmersion.Atlas.SupportedAtlasMetric
 
 namespace OAI
 

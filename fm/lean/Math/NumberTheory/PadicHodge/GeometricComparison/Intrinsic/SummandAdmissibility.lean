@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.HeckeFrobenius
-import number_theory.padic_hodge.geometric_comparison.AbelianDeRhamFiltration
-import number_theory.padic_hodge.geometric_comparison.CoefficientHeckeAdmissibility
-import number_theory.padic_hodge.geometric_comparison.WeakAdmissibilityCoefficientExtension
-import number_theory.padic_hodge.geometric_comparison.SubspaceBaseChangeStability
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.HeckeFrobenius
+import NumberTheory.PadicHodge.GeometricComparison.AbelianDeRhamFiltration
+import NumberTheory.PadicHodge.GeometricComparison.CoefficientHeckeAdmissibility
+import NumberTheory.PadicHodge.GeometricComparison.WeakAdmissibilityCoefficientExtension
+import NumberTheory.PadicHodge.GeometricComparison.SubspaceBaseChangeStability
 
 /-! # Summand Admissibility -/
 

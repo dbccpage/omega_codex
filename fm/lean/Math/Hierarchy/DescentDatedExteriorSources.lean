@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSliceShelfRate
-import hierarchy.DescentDatedPostReelSourcesRate
+import Hierarchy.DescentDatedSliceShelfRate
+import Hierarchy.DescentDatedPostReelSourcesRate
 
 namespace OAI
 /-! # The terminal field decoder, ancestor snapshots, packet homes, control tables and output -/

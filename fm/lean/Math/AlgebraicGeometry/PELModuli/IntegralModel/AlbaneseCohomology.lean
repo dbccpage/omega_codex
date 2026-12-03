@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.Albanese
-import algebraic_geometry.complex_multiplication.WeightOne
-import algebraic_geometry.complex_multiplication.CohomologyBaseChange
-import algebraic_topology.de_rham.comparison.Projective
+import AlgebraicGeometry.PELModuli.IntegralModel.Albanese
+import AlgebraicGeometry.ComplexMultiplication.WeightOne
+import AlgebraicGeometry.ComplexMultiplication.CohomologyBaseChange
+import AlgebraicTopology.DeRham.Comparison.Projective
 
 /-! # Albanese Cohomology -/
 

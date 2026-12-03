@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionPreparedPhase
-import computability.near_square_root.PrecisionGridStream
+import Computability.NearSquareRoot.PrecisionPreparedPhase
+import Computability.NearSquareRoot.PrecisionGridStream
 
 /-! # Emitting prepared phase coefficients on the streamed multiplier's grid -/
 

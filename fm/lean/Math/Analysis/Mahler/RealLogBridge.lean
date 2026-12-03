@@ -1,5 +1,5 @@
-import analysis.mahler.SourceSphereLimit
-import analysis.mahler.SourceLogC2
+import Analysis.Mahler.SourceSphereLimit
+import Analysis.Mahler.SourceLogC2
 
 namespace OAI
 

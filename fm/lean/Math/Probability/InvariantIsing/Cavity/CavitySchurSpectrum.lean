@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavitySchurDeterminant
-import probability.invariant_ising.cavity.CavitySpecialBlocks
+import Probability.InvariantIsing.Cavity.CavitySchurDeterminant
+import Probability.InvariantIsing.Cavity.CavitySpecialBlocks
 
 namespace OAI
 

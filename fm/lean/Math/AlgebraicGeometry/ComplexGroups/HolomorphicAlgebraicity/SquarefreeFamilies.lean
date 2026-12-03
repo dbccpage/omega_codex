@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.GenericSquarefree
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.GenericDegree
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.GenericSquarefree
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.GenericDegree
 
 /-! # Squarefree Families -/
 

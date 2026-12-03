@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.PairLie
+import Analysis.LaughlinFock.PairLie
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.CandidateConstituentMoments
-import combinatorics.balanced_ryser.candidates.OppositeFreshMean
+import Combinatorics.BalancedRyser.Candidates.CandidateConstituentMoments
+import Combinatorics.BalancedRyser.Candidates.OppositeFreshMean
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.geometry.BoundFreeCompression
-import combinatorics.k_median.sparse.SparseAlgorithm
+import Combinatorics.KMedian.Geometry.BoundFreeCompression
+import Combinatorics.KMedian.Sparse.SparseAlgorithm
 
 namespace OAI
 

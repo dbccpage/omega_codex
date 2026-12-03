@@ -1,7 +1,7 @@
-import hierarchy.TaggedWidePortPartition
-import hierarchy.TaggedWideOverlap
-import hierarchy.ProbeBroadcastReadout
-import hierarchy.TaggedWideHost
+import Hierarchy.TaggedWidePortPartition
+import Hierarchy.TaggedWideOverlap
+import Hierarchy.ProbeBroadcastReadout
+import Hierarchy.TaggedWideHost
 
 namespace OAI
 /-! # Fixed role pairs compare precisely the passive factor of the signed pass -/

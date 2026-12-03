@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.NormalizedLocalField
-import algebraic_geometry.divisors.line_bundles.NormalizationFiber
+import AlgebraicGeometry.Divisors.LineBundles.NormalizedLocalField
+import AlgebraicGeometry.Divisors.LineBundles.NormalizationFiber
 
 /-! # Normalized Divisor Fiber -/
 

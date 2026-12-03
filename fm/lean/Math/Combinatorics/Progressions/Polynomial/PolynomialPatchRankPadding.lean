@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.VaryingRankFixedPatchFunction
+import Combinatorics.Progressions.Linear.VaryingRankFixedPatchFunction
 
 namespace OAI
 

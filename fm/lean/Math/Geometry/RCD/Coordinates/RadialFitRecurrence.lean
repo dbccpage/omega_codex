@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RadialFitCoordinates
+import Geometry.RCD.Coordinates.RadialFitCoordinates
 
 namespace OAI
 

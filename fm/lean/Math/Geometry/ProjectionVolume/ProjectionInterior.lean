@@ -1,5 +1,5 @@
-import geometry.projection_volume.FiniteApproximation
-import geometry.projection_volume.SimplexAffine
+import Geometry.ProjectionVolume.FiniteApproximation
+import Geometry.ProjectionVolume.SimplexAffine
 import Mathlib.Analysis.Convex.Measure
 
 namespace OAI

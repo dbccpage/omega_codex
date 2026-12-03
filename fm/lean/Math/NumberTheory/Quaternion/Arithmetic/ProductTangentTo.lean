@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.EmbeddedCommensurability
-import number_theory.quaternion.arithmetic.LocalProductTangent
+import NumberTheory.Quaternion.Arithmetic.EmbeddedCommensurability
+import NumberTheory.Quaternion.Arithmetic.LocalProductTangent
 
 /-! # Product Tangent To -/
 

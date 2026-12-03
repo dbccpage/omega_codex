@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SmoothContours
+import Analysis.CircleDomains.Sobolev.SmoothContours
 
 namespace OAI
 

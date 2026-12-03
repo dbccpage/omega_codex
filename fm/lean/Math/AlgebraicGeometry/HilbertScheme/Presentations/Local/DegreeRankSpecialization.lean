@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.GeneratorsBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.QuotientFinitePresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.GeneratorsBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.QuotientFinitePresentation
 import Mathlib.RingTheory.LocalRing.Module
 import Mathlib.LinearAlgebra.Dimension.Constructions
 

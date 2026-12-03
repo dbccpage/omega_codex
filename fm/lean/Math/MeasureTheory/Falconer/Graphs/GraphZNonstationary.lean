@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.GraphSliceDerivatives
-import measure_theory.falconer.graphs.GraphNonedgeGradient
-import measure_theory.falconer.estimates.LinearNonstationary
+import MeasureTheory.Falconer.Graphs.GraphSliceDerivatives
+import MeasureTheory.Falconer.Graphs.GraphNonedgeGradient
+import MeasureTheory.Falconer.Estimates.LinearNonstationary
 
 namespace OAI
 

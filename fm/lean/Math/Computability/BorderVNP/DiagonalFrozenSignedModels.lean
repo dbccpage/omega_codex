@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedFrozenNativePort
-import computability.border_vnp.PackedSeedBirthTagModels
-import computability.border_vnp.DiagonalEnrichedSewnTagModels
-import computability.border_vnp.PackedSelectedPrivateFieldRows
-import computability.border_vnp.DiagonalEnrichedTape
+import Computability.BorderVNP.PackedFrozenNativePort
+import Computability.BorderVNP.PackedSeedBirthTagModels
+import Computability.BorderVNP.DiagonalEnrichedSewnTagModels
+import Computability.BorderVNP.PackedSelectedPrivateFieldRows
+import Computability.BorderVNP.DiagonalEnrichedTape
 
 /-! # The signed private program on the same frozen grid as the public compiler -/
 

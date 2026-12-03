@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCubePublicationRoom
-import computability.border_vnp.DiagonalExternalFreeGroups
-import computability.border_vnp.DiagonalCubeStartupWorkspace
+import Computability.BorderVNP.DiagonalCubePublicationRoom
+import Computability.BorderVNP.DiagonalExternalFreeGroups
+import Computability.BorderVNP.DiagonalCubeStartupWorkspace
 
 /-! # Seven-word directory placement and the complete selected cell stride -/
 

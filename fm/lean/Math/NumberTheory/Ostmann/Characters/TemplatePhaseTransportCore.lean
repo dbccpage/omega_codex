@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TransferAlgebra
-import number_theory.ostmann.supply.FiniteParseval
+import NumberTheory.Ostmann.Characters.TransferAlgebra
+import NumberTheory.Ostmann.Supply.FiniteParseval
 
 namespace OAI
 

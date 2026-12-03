@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternUniformBudget
-import number_theory.ostmann.arithmetic.ArithmeticErrorRates
+import NumberTheory.Ostmann.Arithmetic.MovingPatternUniformBudget
+import NumberTheory.Ostmann.Arithmetic.ArithmeticErrorRates
 
 namespace OAI
 

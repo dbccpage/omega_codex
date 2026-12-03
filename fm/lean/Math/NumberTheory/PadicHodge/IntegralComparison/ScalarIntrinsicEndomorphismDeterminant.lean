@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.ScalarGradedCupProjection
-import number_theory.padic_hodge.integral_comparison.GradedExteriorCup
+import NumberTheory.PadicHodge.IntegralComparison.ScalarGradedCupProjection
+import NumberTheory.PadicHodge.IntegralComparison.GradedExteriorCup
 
 /-! # Scalar Intrinsic Endomorphism Determinant -/
 

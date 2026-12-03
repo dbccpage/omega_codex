@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.GreedyExistence
+import NumberTheory.ShortEgyptian.GreedyExistence
 
 namespace OAI
 

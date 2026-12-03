@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.regular.ProductIso
-import algebraic_geometry.cycle_class.thom.AnalyticProductMaps
+import AlgebraicGeometry.CycleClass.Thom.Regular.ProductIso
+import AlgebraicGeometry.CycleClass.Thom.AnalyticProductMaps
 
 /-! # Product Projections -/
 

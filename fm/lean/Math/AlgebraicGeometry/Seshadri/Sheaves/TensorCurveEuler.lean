@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.TensorDivision
+import AlgebraicGeometry.Seshadri.Sheaves.TensorDivision
 
 namespace OAI
 

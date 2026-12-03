@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.UniversalCompatibility
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.FamilyDescent
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.UniversalCompatibility
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.FamilyDescent
 
 /-! # Universal Family -/
 

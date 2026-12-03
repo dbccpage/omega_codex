@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.EncodedCoefficients
-import number_theory.two_point.circuits.CircuitEncoding
+import NumberTheory.TwoPoint.Bounds.EncodedCoefficients
+import NumberTheory.TwoPoint.Circuits.CircuitEncoding
 
 namespace OAI
 

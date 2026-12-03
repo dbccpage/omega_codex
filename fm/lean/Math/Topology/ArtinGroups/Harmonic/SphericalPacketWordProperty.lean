@@ -1,9 +1,9 @@
 import Mathlib
-import topology.artin_groups.coxeter.ReducedWordProperty
-import topology.artin_groups.harmonic.UnfoldedInclusion
-import topology.artin_groups.coxeter.AltListMap
-import topology.artin_groups.coxeter.OrdinaryTwistBraid
-import topology.artin_groups.harmonic.FusionExpandedWordPerm
+import Topology.ArtinGroups.Coxeter.ReducedWordProperty
+import Topology.ArtinGroups.Harmonic.UnfoldedInclusion
+import Topology.ArtinGroups.Coxeter.AltListMap
+import Topology.ArtinGroups.Coxeter.OrdinaryTwistBraid
+import Topology.ArtinGroups.Harmonic.FusionExpandedWordPerm
 
 namespace OAI
 

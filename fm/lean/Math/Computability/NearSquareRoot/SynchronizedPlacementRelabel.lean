@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedPlacedWord
+import Computability.NearSquareRoot.SynchronizedPlacedWord
 
 /-! # Relabelling a parallel placement at its two boundaries -/
 

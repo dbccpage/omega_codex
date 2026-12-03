@@ -1,9 +1,9 @@
-import mathematical_physics.boltzmann.branching.NormalGainMeasureActions
-import mathematical_physics.boltzmann.branching.NormalOutgoingSymmetry
-import mathematical_physics.boltzmann.branching.PerturbedFiniteBlock
-import mathematical_physics.boltzmann.compactness.PhysicalGainTransport
-import mathematical_physics.boltzmann.jets.GeometricDampedRetention
-import mathematical_physics.boltzmann.jets.GeometricPositiveCompact
+import MathematicalPhysics.Boltzmann.Branching.NormalGainMeasureActions
+import MathematicalPhysics.Boltzmann.Branching.NormalOutgoingSymmetry
+import MathematicalPhysics.Boltzmann.Branching.PerturbedFiniteBlock
+import MathematicalPhysics.Boltzmann.Compactness.PhysicalGainTransport
+import MathematicalPhysics.Boltzmann.Jets.GeometricDampedRetention
+import MathematicalPhysics.Boltzmann.Jets.GeometricPositiveCompact
 
 namespace OAI
 

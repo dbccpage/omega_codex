@@ -1,7 +1,7 @@
 import Mathlib
-import probability.thorp_compatibility.PermutationCount
-import probability.thorp_compatibility.FactorialBounds
-import probability.thorp_compatibility.Entropy
+import Probability.ThorpCompatibility.PermutationCount
+import Probability.ThorpCompatibility.FactorialBounds
+import Probability.ThorpCompatibility.Entropy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.pi_exponent.geometry.IntegralCurveExistence
+import NumberTheory.PiExponent.Geometry.IntegralCurveExistence
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.bin_packing.inventory.InventoryCoverage
-import computability.bin_packing.trees.KeyGeometry
+import Computability.BinPacking.Inventory.InventoryCoverage
+import Computability.BinPacking.Trees.KeyGeometry
 
 namespace OAI
 

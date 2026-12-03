@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.RotationMatrix
+import Probability.InvariantIsing.Haar.RotationMatrix
 import Mathlib.Data.List.Induction
 
 namespace OAI

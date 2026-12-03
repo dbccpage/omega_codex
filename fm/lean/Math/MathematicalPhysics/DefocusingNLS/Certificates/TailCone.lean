@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.FreeMatching
+import MathematicalPhysics.DefocusingNLS.Certificates.FreeMatching
 import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
 
 namespace OAI

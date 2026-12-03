@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Add
+import AlgebraicGeometry.AbelianScheme.TateComparison.Add
 import Mathlib.GroupTheory.Sylow
 
 /-! # Primary Torsion Card -/

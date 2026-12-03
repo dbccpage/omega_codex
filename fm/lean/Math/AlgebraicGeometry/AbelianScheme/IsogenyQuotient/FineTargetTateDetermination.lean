@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.PELTateAdapter
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.FineTargetUniqueness
-import algebraic_geometry.abelian_scheme.tate_comparison.KernelDetermination
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.PELTateAdapter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.FineTargetUniqueness
+import AlgebraicGeometry.AbelianScheme.TateComparison.KernelDetermination
 
 /-! # Fine Target Tate Determination -/
 

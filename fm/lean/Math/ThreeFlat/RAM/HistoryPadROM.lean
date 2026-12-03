@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryPadDriver
-import three_flat.ram.TickGenerateTable
+import ThreeFlat.RAM.HistoryPadDriver
+import ThreeFlat.RAM.TickGenerateTable
 
 namespace OAI
 /-! # Installed padding table with a dynamic lower bound -/

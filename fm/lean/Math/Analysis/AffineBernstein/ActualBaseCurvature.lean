@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ActualAngularSupport
-import analysis.affine_bernstein.BaseConcavity
+import Analysis.AffineBernstein.ActualAngularSupport
+import Analysis.AffineBernstein.BaseConcavity
 
 namespace OAI
 

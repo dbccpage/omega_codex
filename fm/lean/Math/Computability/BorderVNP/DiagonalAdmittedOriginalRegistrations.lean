@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalAdmittedOwnedSourceState
-import computability.border_vnp.DiagonalOriginalPrefixRegistration
+import Computability.BorderVNP.DiagonalAdmittedOwnedSourceState
+import Computability.BorderVNP.DiagonalOriginalPrefixRegistration
 
 /-! # Evaluating all issued original-prefix registrations on the admitted route decoder -/
 

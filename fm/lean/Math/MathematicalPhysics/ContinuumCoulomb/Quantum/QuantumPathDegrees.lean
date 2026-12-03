@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumGraphDegree
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathsGraph
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGraphDegree
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathsGraph
 
 namespace OAI
 

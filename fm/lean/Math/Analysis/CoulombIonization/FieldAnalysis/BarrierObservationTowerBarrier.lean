@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.Conditional
-import analysis.coulomb_ionization.radial_bounds.BarrierMasterRegularityBarrier
+import Analysis.CoulombIonization.FieldAnalysis.Conditional
+import Analysis.CoulombIonization.RadialBounds.BarrierMasterRegularityBarrier
 
 namespace OAI
 

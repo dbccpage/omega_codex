@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.Prices
-import linear_algebra.spectral_books.site_tensor.Split
+import LinearAlgebra.SpectralBooks.Prices
+import LinearAlgebra.SpectralBooks.SiteTensor.Split
 
 /-! # A finite marked basis for tensor powers
 

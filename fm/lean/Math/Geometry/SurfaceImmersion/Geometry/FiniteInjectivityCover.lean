@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.SurfaceInjectivityPatch
+import Geometry.SurfaceImmersion.Geometry.SurfaceInjectivityPatch
 
 namespace OAI
 

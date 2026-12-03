@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_points.analytic.OpenImmersion
-import algebraic_geometry.complex_points.analytic.AffineSchemePointTopology
-import algebraic_geometry.foundations.scheme.SpecScalarTransport
+import AlgebraicGeometry.ComplexPoints.Analytic.OpenImmersion
+import AlgebraicGeometry.ComplexPoints.Analytic.AffineSchemePointTopology
+import AlgebraicGeometry.Foundations.Scheme.SpecScalarTransport
 import Mathlib.AlgebraicGeometry.Cover.Open
 import Mathlib.AlgebraicGeometry.AffineScheme
 import Mathlib.Topology.Maps.OpenQuotient

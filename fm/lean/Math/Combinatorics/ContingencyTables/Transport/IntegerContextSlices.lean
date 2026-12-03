@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.IntegerSliceRestriction
+import Combinatorics.ContingencyTables.Transport.IntegerSliceRestriction
 
 namespace OAI
 

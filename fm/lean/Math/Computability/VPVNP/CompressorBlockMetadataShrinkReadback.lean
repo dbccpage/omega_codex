@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorBlockMetadataWindows
-import computability.vpvnp.CompressorShrinkSelectedReadback
+import Computability.VPVNP.CompressorBlockMetadataWindows
+import Computability.VPVNP.CompressorShrinkSelectedReadback
 
 /-! # Reading the installed DFS operands of a selected shrinking substep -/
 

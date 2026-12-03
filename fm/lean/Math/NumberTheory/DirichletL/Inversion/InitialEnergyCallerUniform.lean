@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.InitialEnergyCallerClipping
-import number_theory.dirichlet_l.descent.ClippedUniform
+import NumberTheory.DirichletL.Inversion.InitialEnergyCallerClipping
+import NumberTheory.DirichletL.Descent.ClippedUniform
 
 namespace OAI
 

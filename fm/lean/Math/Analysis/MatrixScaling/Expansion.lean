@@ -1,4 +1,4 @@
-import analysis.matrix_scaling.Canonical
+import Analysis.MatrixScaling.Canonical
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.Matrix.Basis

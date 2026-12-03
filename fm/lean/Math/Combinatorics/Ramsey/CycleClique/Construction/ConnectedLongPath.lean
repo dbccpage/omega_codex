@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.GlobalLongest
-import combinatorics.ramsey.cycle_clique.construction.PathRotation
+import Combinatorics.Ramsey.CycleClique.Construction.GlobalLongest
+import Combinatorics.Ramsey.CycleClique.Construction.PathRotation
 
 namespace OAI
 

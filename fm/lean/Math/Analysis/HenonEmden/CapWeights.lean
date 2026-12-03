@@ -1,4 +1,4 @@
-import analysis.henon_emden.CapGeometry
+import Analysis.HenonEmden.CapGeometry
 
 namespace OAI
 

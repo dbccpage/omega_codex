@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.bridges.ConfinedLift
-import analysis.hard_sphere.conditioning.ConditionTransport
-import analysis.hard_sphere.allocation.AllocationJoint
+import Analysis.HardSphere.Bridges.ConfinedLift
+import Analysis.HardSphere.Conditioning.ConditionTransport
+import Analysis.HardSphere.Allocation.AllocationJoint
 
 namespace OAI
 

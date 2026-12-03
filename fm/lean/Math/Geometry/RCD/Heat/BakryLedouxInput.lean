@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.ScalarDimensionalBochner
+import Geometry.RCD.Sobolev.ScalarDimensionalBochner
 
 namespace OAI
 

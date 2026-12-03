@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.SurfaceCech
+import AlgebraicGeometry.Seshadri.Cohomology.SurfaceCech
 
 namespace OAI
 

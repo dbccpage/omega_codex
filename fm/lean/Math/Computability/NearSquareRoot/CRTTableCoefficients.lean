@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTTableArithmetic
-import computability.near_square_root.CRTIsomorphism
+import Computability.NearSquareRoot.CRTTableArithmetic
+import Computability.NearSquareRoot.CRTIsomorphism
 
 /-! # Bounded setup for the triangular CRT coefficient table
 

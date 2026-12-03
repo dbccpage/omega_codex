@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeLabelBudget
+import Computability.NearSquareRoot.InterchangeLabelBudget
 
 /-!
 # Recursive calls for the shared sum-of-swaps stage

@@ -1,4 +1,4 @@
-import hierarchy.TraceReceiverGatherSafe
+import Hierarchy.TraceReceiverGatherSafe
 
 namespace OAI
 /-! # From the issued S12 and map rows to a sequentially executable gather -/

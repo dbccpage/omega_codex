@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.PlanarSliceFourierAngular
-import analysis.lipschitz_hilbert.fourier.PlanarCovariantJet
+import Analysis.LipschitzHilbert.Phase.PlanarSliceFourierAngular
+import Analysis.LipschitzHilbert.Fourier.PlanarCovariantJet
 
 namespace OAI
 

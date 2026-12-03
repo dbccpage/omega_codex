@@ -1,4 +1,4 @@
-import probability.continuum_transition.DensityUniform
+import Probability.ContinuumTransition.DensityUniform
 
 namespace OAI
 

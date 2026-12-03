@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.CrossUniverseTensorLaws
+import Analysis.WeakInfiniteness.CrossUniverseTensorLaws
 
 namespace OAI
 

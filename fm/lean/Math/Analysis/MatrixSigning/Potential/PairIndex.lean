@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.potential.QuadGram
-import analysis.matrix_signing.potential.WhitenWeighted
+import Analysis.MatrixSigning.Potential.QuadGram
+import Analysis.MatrixSigning.Potential.WhitenWeighted
 
 namespace OAI
 

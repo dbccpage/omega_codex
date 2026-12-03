@@ -1,4 +1,4 @@
-import probability.classical_on.BlockReduction
+import Probability.ClassicalON.BlockReduction
 
 namespace OAI
 

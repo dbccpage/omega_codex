@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.TensorSemiring
-import linear_algebra.spectral_books.Spectrum
+import LinearAlgebra.SpectralBooks.TensorSemiring
+import LinearAlgebra.SpectralBooks.Spectrum
 
 /-! # Restricting spectral points along scalar extension
 

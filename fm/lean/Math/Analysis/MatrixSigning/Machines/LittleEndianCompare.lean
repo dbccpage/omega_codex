@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.machines.Sequential
-import analysis.matrix_signing.arithmetic.BinaryDivision
+import Analysis.MatrixSigning.Machines.Sequential
+import Analysis.MatrixSigning.Arithmetic.BinaryDivision
 
 namespace OAI
 

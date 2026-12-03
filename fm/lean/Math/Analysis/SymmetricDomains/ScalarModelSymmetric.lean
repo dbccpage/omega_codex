@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.symmetric_domains.QuadraticModelDomain
-import analysis.symmetric_domains.Model
-import analysis.symmetric_domains.ScalarPointSymmetryMap
-import analysis.symmetric_domains.TransferSymmetries
+import Analysis.SymmetricDomains.QuadraticModelDomain
+import Analysis.SymmetricDomains.Model
+import Analysis.SymmetricDomains.ScalarPointSymmetryMap
+import Analysis.SymmetricDomains.TransferSymmetries
 
 namespace OAI
 

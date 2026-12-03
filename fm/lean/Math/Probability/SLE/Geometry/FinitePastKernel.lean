@@ -1,5 +1,5 @@
-import probability.sle.geometry.FiniteCenteredPast
-import probability.sle.geometry.FinitePastEvents
+import Probability.SLE.Geometry.FiniteCenteredPast
+import Probability.SLE.Geometry.FinitePastEvents
 
 namespace OAI
 

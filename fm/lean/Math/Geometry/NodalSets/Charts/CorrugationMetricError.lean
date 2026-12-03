@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.CorrugationScaledJetsLemmas
+import Geometry.NodalSets.Elliptic.CorrugationScaledJetsLemmas
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.TaggedGuard
-import three_flat.routing.AddWords
-import three_flat.routing.CompareWord
+import Hierarchy.TaggedGuard
+import ThreeFlat.Routing.AddWords
+import ThreeFlat.Routing.CompareWord
 import Mathlib.Tactic
 
 namespace OAI

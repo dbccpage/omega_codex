@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceBucketGeometry
+import ThreeFlat.Diagonal.TraceBucketGeometry
 
 namespace OAI
 /-! # Native arithmetic inverses of the tag and cell enumerations -/

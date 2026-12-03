@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.augmented.ProjectiveLocalProperty
-import algebraic_geometry.divisors.line_bundles.symmetric_projective.IntegralFibers
+import AlgebraicGeometry.Divisors.LineBundles.Augmented.ProjectiveLocalProperty
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricProjective.IntegralFibers
 
 /-! # Projective Properties -/
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedCatalogStep
-import combinatorics.contingency_tables.dense.DenseMetropolisSemantics
+import Combinatorics.ContingencyTables.Rooted.RootedCatalogStep
+import Combinatorics.ContingencyTables.Dense.DenseMetropolisSemantics
 
 namespace OAI
 

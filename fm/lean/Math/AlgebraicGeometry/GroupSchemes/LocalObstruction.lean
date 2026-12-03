@@ -1,5 +1,5 @@
-import algebraic_geometry.group_schemes.Verschiebung
-import algebraic_geometry.group_schemes.DualMaps
+import AlgebraicGeometry.GroupSchemes.Verschiebung
+import AlgebraicGeometry.GroupSchemes.DualMaps
 
 /-! # Local Obstruction -/
 

@@ -1,5 +1,5 @@
-import analysis.pde.concentration.lattice.Quaternion
-import analysis.pde.energy.CellComparison
+import Analysis.PDE.Concentration.Lattice.Quaternion
+import Analysis.PDE.Energy.CellComparison
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

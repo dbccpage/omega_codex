@@ -4,8 +4,8 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Chris Birkbeck
 This file has been modified.
 -/
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.CoefficientCechComplex
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered.CoefficientCechComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.CoefficientCechComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ordered.CoefficientCechComplex
 
 /-! # Formal Projection -/
 

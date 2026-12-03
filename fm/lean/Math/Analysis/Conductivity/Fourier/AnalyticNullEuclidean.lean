@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.fourier.AnalyticNull
+import Analysis.Conductivity.Fourier.AnalyticNull
 
 namespace OAI
 

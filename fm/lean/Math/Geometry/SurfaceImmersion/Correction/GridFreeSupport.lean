@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.GridCutoffSupport
-import geometry.surface_immersion.atlas.GridRestoredGeometry
-import geometry.surface_immersion.correction.FiniteAtlasFreeMetric
+import Geometry.SurfaceImmersion.Atlas.GridCutoffSupport
+import Geometry.SurfaceImmersion.Atlas.GridRestoredGeometry
+import Geometry.SurfaceImmersion.Correction.FiniteAtlasFreeMetric
 
 namespace OAI
 

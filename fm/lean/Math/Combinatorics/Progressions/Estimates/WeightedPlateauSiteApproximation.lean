@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AffineModeratePlateauModel
+import Combinatorics.Progressions.Lattices.AffineModeratePlateauModel
 
 namespace OAI
 

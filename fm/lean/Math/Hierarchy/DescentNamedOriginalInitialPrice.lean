@@ -1,8 +1,8 @@
-import hierarchy.DescentCalibratedPhysicalStartup
-import hierarchy.DescentNamedInitialCircuit
-import hierarchy.DescentNamedWideOriginalInvoice
-import hierarchy.DescentNamedShellAddress
-import hierarchy.DescentWideInitialDimensions
+import Hierarchy.DescentCalibratedPhysicalStartup
+import Hierarchy.DescentNamedInitialCircuit
+import Hierarchy.DescentNamedWideOriginalInvoice
+import Hierarchy.DescentNamedShellAddress
+import Hierarchy.DescentWideInitialDimensions
 
 namespace OAI
 /-! # Initial physical host costs on the same cofinal input and compiler width -/

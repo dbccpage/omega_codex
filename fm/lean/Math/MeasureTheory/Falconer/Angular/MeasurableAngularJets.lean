@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularStationaryRadialError
+import MeasureTheory.Falconer.Angular.AngularStationaryRadialError
 import Mathlib.Analysis.Calculus.Deriv.Slope
 
 namespace OAI

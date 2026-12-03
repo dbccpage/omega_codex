@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.SequenceProfileSampling
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceProfileSampling
 
 namespace OAI
 

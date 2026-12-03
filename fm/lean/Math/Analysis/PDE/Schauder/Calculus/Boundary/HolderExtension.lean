@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.boundary.EvenExtension
-import analysis.normed.function.holder.banach.Construct
+import Analysis.PDE.Schauder.Calculus.Boundary.EvenExtension
+import Analysis.Normed.Function.Holder.Banach.Construct
 
 /-! Bounded Hölder extension of vector-valued halfspace data by normal folding. -/
 

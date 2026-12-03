@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.ResidueSingleCoordinates
-import number_theory.padic_hodge.integral_comparison.augmented.SingleTopNaturality
-import number_theory.padic_hodge.integral_comparison.principal_residue.SymbolCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ResidueSingleCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Augmented.SingleTopNaturality
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalResidue.SymbolCoordinates
 
 /-! # Section Coordinates -/
 

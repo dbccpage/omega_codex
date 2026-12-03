@@ -1,8 +1,8 @@
 import Mathlib
-import computability.min_uncut.search.UniformFiniteSum
-import computability.min_uncut.estimates.SamplerAssembly
-import computability.min_uncut.search.ParameterFields
-import computability.min_uncut.encoding.DerivedResolver
+import Computability.MinUncut.Search.UniformFiniteSum
+import Computability.MinUncut.Estimates.SamplerAssembly
+import Computability.MinUncut.Search.ParameterFields
+import Computability.MinUncut.Encoding.DerivedResolver
 
 namespace OAI
 

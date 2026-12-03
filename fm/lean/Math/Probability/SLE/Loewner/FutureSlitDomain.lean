@@ -1,4 +1,4 @@
-import probability.sle.loewner.MappedFutureRange
+import Probability.SLE.Loewner.MappedFutureRange
 
 namespace OAI
 

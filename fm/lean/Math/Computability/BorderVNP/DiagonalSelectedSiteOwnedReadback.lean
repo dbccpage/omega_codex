@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSelectedLookupSites
-import computability.border_vnp.DiagonalCandidateOwnedReadback
-import computability.border_vnp.DiagonalReferenceDeclaredGroup
-import computability.border_vnp.DiagonalPositiveHeaderClaims
+import Computability.BorderVNP.DiagonalSelectedLookupSites
+import Computability.BorderVNP.DiagonalCandidateOwnedReadback
+import Computability.BorderVNP.DiagonalReferenceDeclaredGroup
+import Computability.BorderVNP.DiagonalPositiveHeaderClaims
 
 /-! # Native lookup and header at the calendar's attained signed sites -/
 

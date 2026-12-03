@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.thin_trees.continuation.Encoding
-import combinatorics.thin_trees.continuation.Feasibility
-import combinatorics.thin_trees.continuation.SpectralSize
+import Combinatorics.ThinTrees.Continuation.Encoding
+import Combinatorics.ThinTrees.Continuation.Feasibility
+import Combinatorics.ThinTrees.Continuation.SpectralSize
 
 namespace OAI
 

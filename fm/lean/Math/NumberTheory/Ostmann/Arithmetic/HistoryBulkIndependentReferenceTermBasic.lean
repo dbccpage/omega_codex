@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceTestsActualSelected
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceMeanLaws
-import number_theory.ostmann.arithmetic.HistorySignedSpectatorDiagramActual
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceTestsActualSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceMeanLaws
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSpectatorDiagramActual
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.UltrafilterIndexBound
+import GroupTheory.PolycyclicRecognition.Algebra.UltrafilterIndexBound
 import Mathlib.Order.Filter.AtTopBot.Finset
 
 namespace OAI

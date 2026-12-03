@@ -1,6 +1,6 @@
-import algebraic_geometry.character_varieties.frames.Endpoints
-import algebraic_geometry.character_varieties.frames.CutFrames
-import algebraic_geometry.character_varieties.cutting.GraftValues
+import AlgebraicGeometry.CharacterVarieties.Frames.Endpoints
+import AlgebraicGeometry.CharacterVarieties.Frames.CutFrames
+import AlgebraicGeometry.CharacterVarieties.Cutting.GraftValues
 
 namespace OAI
 

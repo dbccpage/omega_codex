@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.algebras.TSimple
-import algebra.auslander_reiten.cocycles.CocycleTwist
+import Algebra.AuslanderReiten.Algebras.TSimple
+import Algebra.AuslanderReiten.Cocycles.CocycleTwist
 
 namespace OAI
 

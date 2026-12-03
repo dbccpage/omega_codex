@@ -1,6 +1,6 @@
-import computability.perfect_completeness.reduction.FixedStoppedActualBounds
-import computability.perfect_completeness.reduction.FixedStoppedMeetingEquality
-import computability.perfect_completeness.sampling.FixedSourcePairVariation
+import Computability.PerfectCompleteness.Reduction.FixedStoppedActualBounds
+import Computability.PerfectCompleteness.Reduction.FixedStoppedMeetingEquality
+import Computability.PerfectCompleteness.Sampling.FixedSourcePairVariation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.nilpotent.Finite
-import geometry.cylinder_covering.nilpotent.RadialIntegral
-import geometry.cylinder_covering.nilpotent.Cost
+import Geometry.CylinderCovering.Nilpotent.Finite
+import Geometry.CylinderCovering.Nilpotent.RadialIntegral
+import Geometry.CylinderCovering.Nilpotent.Cost
 
 namespace OAI
 

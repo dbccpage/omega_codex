@@ -1,4 +1,4 @@
-import computability.degree_rigidity.representation.SourceTheory
+import Computability.DegreeRigidity.Representation.SourceTheory
 
 namespace OAI
 

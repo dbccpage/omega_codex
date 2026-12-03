@@ -1,5 +1,5 @@
 import Mathlib
-import probability.coordinate_sweeps.Kernel
+import Probability.CoordinateSweeps.Kernel
 
 namespace OAI
 

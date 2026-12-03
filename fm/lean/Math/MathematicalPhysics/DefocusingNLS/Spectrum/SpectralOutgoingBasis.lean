@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCanonicalOutgoing
-import mathematical_physics.defocusing_nls.spectrum.SpectralColumnRank
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCanonicalOutgoing
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralColumnRank
 
 namespace OAI
 

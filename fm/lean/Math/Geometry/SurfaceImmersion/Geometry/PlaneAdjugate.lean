@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.JacobianBounds
+import Geometry.Immersion.ClosedSurface.JacobianBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LargeTupleKernelRegroup
-import number_theory.cubic_moment.estimates.CenteredProductHeight
+import NumberTheory.CubicMoment.Estimates.LargeTupleKernelRegroup
+import NumberTheory.CubicMoment.Estimates.CenteredProductHeight
 
 namespace OAI
 

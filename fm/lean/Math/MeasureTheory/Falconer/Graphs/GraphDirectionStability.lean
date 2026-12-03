@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.ScaledDyadicPacking
-import measure_theory.falconer.radial.RadialDensity
+import MeasureTheory.Falconer.Geometry.ScaledDyadicPacking
+import MeasureTheory.Falconer.Radial.RadialDensity
 import Mathlib.Tactic.FieldSimp
 
 namespace OAI

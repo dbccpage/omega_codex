@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.QuadraticTransport
-import combinatorics.matroid_counting.CommonBases
+import Combinatorics.ContingencyTables.Transport.QuadraticTransport
+import Combinatorics.MatroidCounting.CommonBases
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.ShortComplexEndpointHomotopy
+import AlgebraicGeometry.Quotients.FiniteDescent.ShortComplexEndpointHomotopy
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 
 /-! # Short Complex First Cycles -/

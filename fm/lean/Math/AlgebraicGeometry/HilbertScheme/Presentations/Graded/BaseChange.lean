@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.graded.Quotient
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.MonomialBasis
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.Quotient
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.MonomialBasis
 import Mathlib.RingTheory.TensorProduct.MvPolynomial
 import Mathlib.RingTheory.TensorProduct.Quotient
 import Mathlib.RingTheory.GradedAlgebra.TensorProduct

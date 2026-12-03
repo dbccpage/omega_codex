@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.EulerShifts
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.ClassGroup
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.EulerShifts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.ClassGroup
 import Mathlib.Algebra.Group.ForwardDiff
 
 /-! # Integer Euler Difference Orbit -/

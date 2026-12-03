@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.compress.Endpoint
-import analysis.fourier_l_log_l.thermal.Power
+import Analysis.FourierLLogL.Compress.Endpoint
+import Analysis.FourierLLogL.Thermal.Power
 
 /-! # Iterated spectral compression -/
 open Function Set Filter

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CofactorExceptions
-import number_theory.totient_asymptotic.ElementaryExceptions
+import NumberTheory.TotientAsymptotic.CofactorExceptions
+import NumberTheory.TotientAsymptotic.ElementaryExceptions
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.normalization.AmbientTopology
-import algebraic_geometry.cycle_class.thom.scheme.PrincipalDivisorComparison
-import algebraic_geometry.cycle_class.thom.PrincipalNormalization
+import AlgebraicGeometry.CycleClass.Thom.Normalization.AmbientTopology
+import AlgebraicGeometry.CycleClass.Thom.Scheme.PrincipalDivisorComparison
+import AlgebraicGeometry.CycleClass.Thom.PrincipalNormalization
 
 /-! # Principal Boundary -/
 

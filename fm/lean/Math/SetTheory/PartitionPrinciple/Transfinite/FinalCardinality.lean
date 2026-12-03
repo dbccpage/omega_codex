@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.FinalProfilePersistence
+import SetTheory.PartitionPrinciple.Geometry.FinalProfilePersistence
 
 namespace OAI
 

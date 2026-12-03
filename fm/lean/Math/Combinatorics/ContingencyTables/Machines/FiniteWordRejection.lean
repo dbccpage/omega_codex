@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.RationalMapProducts
-import combinatorics.contingency_tables.transport.RejectionLaw
+import Combinatorics.ContingencyTables.Transport.RationalMapProducts
+import Combinatorics.ContingencyTables.Transport.RejectionLaw
 
 namespace OAI
 

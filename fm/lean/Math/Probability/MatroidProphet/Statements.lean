@@ -1,4 +1,4 @@
-import probability.matroid_prophet.Information
+import Probability.MatroidProphet.Information
 
 /-!
 # Hidden-vector matroid selection

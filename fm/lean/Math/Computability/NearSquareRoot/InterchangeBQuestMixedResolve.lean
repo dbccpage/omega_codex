@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeBQuestMixed
+import Computability.NearSquareRoot.InterchangeBQuestMixed
 
 /-! # Closing mixed-volume recursive interchange commands
 

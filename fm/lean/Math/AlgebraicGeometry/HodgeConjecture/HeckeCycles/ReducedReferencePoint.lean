@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReducedBranchMaps
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReducedBranchMaps
 
 /-! # Reduced Reference Point -/
 

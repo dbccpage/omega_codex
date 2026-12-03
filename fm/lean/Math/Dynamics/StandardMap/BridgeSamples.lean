@@ -1,4 +1,4 @@
-import dynamics.standard_map.BridgeRealBound
+import Dynamics.StandardMap.BridgeRealBound
 
 namespace OAI
 

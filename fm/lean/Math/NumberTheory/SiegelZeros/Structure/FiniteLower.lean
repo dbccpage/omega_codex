@@ -1,6 +1,6 @@
-import number_theory.siegel_zeros.determinants.ThetaDivisibility
-import number_theory.siegel_zeros.estimates.FloorExponents
-import number_theory.siegel_zeros.estimates.PrimeBounds
+import NumberTheory.SiegelZeros.Determinants.ThetaDivisibility
+import NumberTheory.SiegelZeros.Estimates.FloorExponents
+import NumberTheory.SiegelZeros.Estimates.PrimeBounds
 
 namespace OAI
 

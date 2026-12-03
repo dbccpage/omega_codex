@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.ChainResolutionOpposite
+import NumberTheory.PadicHodge.IntegralComparison.ChainResolutionOpposite
 
 /-! # Chain Resolution Opposite Naturality -/
 

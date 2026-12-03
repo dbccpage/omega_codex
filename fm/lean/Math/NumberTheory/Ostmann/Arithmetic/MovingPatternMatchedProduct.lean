@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternMatchedObservable
-import number_theory.ostmann.arithmetic.MovingMatchedRegularProduct
+import NumberTheory.Ostmann.Arithmetic.MovingPatternMatchedObservable
+import NumberTheory.Ostmann.Arithmetic.MovingMatchedRegularProduct
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Polynomial.Eval.Coeff
 import Mathlib.Algebra.Polynomial.Eval.Degree
 import Mathlib.FieldTheory.Finite.Basic
-import number_theory.catalan.estimates.PalindromicStarParameters
+import NumberTheory.Catalan.Estimates.PalindromicStarParameters
 
 namespace OAI
 

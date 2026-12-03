@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.flux.AntisymmetricFlux
+import Analysis.Conductivity.Flux.AntisymmetricFlux
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.sampling.ProductSamplingTestIntegrability
-import analysis.irrational_rotation.sampling.ProductSamplingNumericalMajorant
-import analysis.irrational_rotation.sampling.ProductInfiniteSamplingMoments
+import Analysis.IrrationalRotation.Sampling.ProductSamplingTestIntegrability
+import Analysis.IrrationalRotation.Sampling.ProductSamplingNumericalMajorant
+import Analysis.IrrationalRotation.Sampling.ProductInfiniteSamplingMoments
 
 namespace OAI
 

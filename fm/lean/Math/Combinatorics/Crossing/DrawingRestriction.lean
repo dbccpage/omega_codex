@@ -1,4 +1,4 @@
-import combinatorics.crossing.RowCrossingCount
+import Combinatorics.Crossing.RowCrossingCount
 import Mathlib.Order.Fin.Basic
 
 namespace OAI

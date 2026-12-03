@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.theta.Matching
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CoverFactor
-import algebraic_geometry.abelian_moduli.reference_family.Datum
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Theta.Matching
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CoverFactor
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Datum
 
 /-! # Vanishing Reference Theta -/
 

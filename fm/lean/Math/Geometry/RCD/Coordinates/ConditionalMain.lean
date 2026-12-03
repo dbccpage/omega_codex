@@ -1,10 +1,10 @@
-import geometry.rcd.coordinates.ActualRegularFlatness
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.coordinates.ScaledChartPinching
-import geometry.rcd.coordinates.ScaledPatchIteration
-import geometry.rcd.coordinates.RegularLimitChart
-import geometry.rcd.coordinates.PatchBudget
-import geometry.rcd.coordinates.PatchGeometryMonotone
+import Geometry.RCD.Coordinates.ActualRegularFlatness
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Coordinates.ScaledChartPinching
+import Geometry.RCD.Coordinates.ScaledPatchIteration
+import Geometry.RCD.Coordinates.RegularLimitChart
+import Geometry.RCD.Coordinates.PatchBudget
+import Geometry.RCD.Coordinates.PatchGeometryMonotone
 
 namespace OAI
 

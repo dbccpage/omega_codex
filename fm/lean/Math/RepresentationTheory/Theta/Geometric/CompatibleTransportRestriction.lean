@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.intrinsic.CompatibleTransport
+import RepresentationTheory.Theta.Geometric.Intrinsic.CompatibleTransport
 
 /-! # Compatible Transport Restriction -/
 

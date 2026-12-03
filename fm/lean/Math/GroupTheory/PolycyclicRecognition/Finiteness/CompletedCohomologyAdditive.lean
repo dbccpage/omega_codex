@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.NormalizedStableSyzygyMap
-import group_theory.polycyclic_recognition.algebra.RationalCompleteIdentity
+import GroupTheory.PolycyclicRecognition.Finiteness.NormalizedStableSyzygyMap
+import GroupTheory.PolycyclicRecognition.Algebra.RationalCompleteIdentity
 
 namespace OAI
 

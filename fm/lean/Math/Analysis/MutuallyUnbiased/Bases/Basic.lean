@@ -1,6 +1,6 @@
 import Mathlib.Analysis.InnerProductSpace.PiL2
-import analysis.mutually_unbiased.matrix.Definitions
-import analysis.mutually_unbiased.Model
+import Analysis.MutuallyUnbiased.Matrix.Definitions
+import Analysis.MutuallyUnbiased.Model
 
 namespace OAI
 

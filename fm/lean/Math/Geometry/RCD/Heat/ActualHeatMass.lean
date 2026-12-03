@@ -1,5 +1,5 @@
-import geometry.rcd.heat.ActualHeatGrams
-import geometry.rcd.coordinates.WeightedBilinearMeasure
+import Geometry.RCD.Heat.ActualHeatGrams
+import Geometry.RCD.Coordinates.WeightedBilinearMeasure
 
 namespace OAI
 

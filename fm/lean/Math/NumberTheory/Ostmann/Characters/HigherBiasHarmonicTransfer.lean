@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HigherBiasHarmonicThreshold
-import number_theory.ostmann.quadratic_center.QuadraticBiasLittleOHarmonic
+import NumberTheory.Ostmann.Characters.HigherBiasHarmonicThreshold
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticBiasLittleOHarmonic
 
 namespace OAI
 

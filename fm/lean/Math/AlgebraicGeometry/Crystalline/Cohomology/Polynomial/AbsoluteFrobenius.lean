@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.RationalPolynomial
+import AlgebraicGeometry.Crystalline.Cohomology.RationalPolynomial
 
 /-! # Absolute Frobenius -/
 

@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.rectangle.Bounds
-import linear_algebra.matrix_exponent.integral.upper.character.DotsPower
+import LinearAlgebra.MatrixExponent.Rectangle.Bounds
+import LinearAlgebra.MatrixExponent.Integral.Upper.Character.DotsPower
 
 /-!
 # From the character estimate to rectangular algorithms

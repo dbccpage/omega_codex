@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.CandidateGoodPrimes
-import number_theory.joint_dickman.amplification.RestrictedRootComparison
+import NumberTheory.JointDickman.Arithmetic.CandidateGoodPrimes
+import NumberTheory.JointDickman.Amplification.RestrictedRootComparison
 
 namespace OAI
 

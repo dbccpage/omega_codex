@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.EllipticOneScale
-import geometry.perimeter.regularity.EllipticC1Parts
+import Geometry.Perimeter.Regularity.EllipticOneScale
+import Geometry.Perimeter.Regularity.EllipticC1Parts
 
 namespace OAI
 

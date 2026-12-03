@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.SlowSlitDomination
+import MathematicalPhysics.DefocusingNLS.Profile.SlowSlitDomination
 
 namespace OAI
 

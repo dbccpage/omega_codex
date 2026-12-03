@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.StationaryIntegerSequences
+import Combinatorics.Chromatic.Walls.StationaryIntegerSequences
 
 namespace OAI
 

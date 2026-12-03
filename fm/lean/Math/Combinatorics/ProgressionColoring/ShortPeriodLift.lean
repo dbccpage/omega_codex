@@ -1,7 +1,7 @@
-import combinatorics.progression_coloring.ShortPeriodCut
-import combinatorics.progression_coloring.Dichotomy
-import combinatorics.progression_coloring.AdaptiveMesh
-import combinatorics.progression_coloring.ModelGeometry
+import Combinatorics.ProgressionColoring.ShortPeriodCut
+import Combinatorics.ProgressionColoring.Dichotomy
+import Combinatorics.ProgressionColoring.AdaptiveMesh
+import Combinatorics.ProgressionColoring.ModelGeometry
 
 namespace OAI
 

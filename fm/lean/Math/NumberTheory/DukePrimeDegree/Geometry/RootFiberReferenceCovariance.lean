@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RootFiberReference
-import number_theory.duke_prime_degree.dynamics.RootOrbitRebase
+import NumberTheory.DukePrimeDegree.Geometry.RootFiberReference
+import NumberTheory.DukePrimeDegree.Dynamics.RootOrbitRebase
 
 namespace OAI
 

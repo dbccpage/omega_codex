@@ -1,4 +1,4 @@
-import computability.integer_multiplication.net.Account
+import Computability.IntegerMultiplication.Net.Account
 
 namespace OAI
 namespace Computability

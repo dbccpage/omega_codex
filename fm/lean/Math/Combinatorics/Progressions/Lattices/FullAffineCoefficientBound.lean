@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.JointPolynomialDilationGrid
+import Combinatorics.Progressions.Polynomial.JointPolynomialDilationGrid
 
 namespace OAI
 

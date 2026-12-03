@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global.DifferentialTransform
-import algebraic_geometry.resolution.blowups.blowup.Complement
-import algebraic_geometry.resolution.blowups.ideal.ImageCongruence
+import AlgebraicGeometry.Resolution.Blowups.Global.DifferentialTransform
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Complement
+import AlgebraicGeometry.Resolution.Blowups.Ideal.ImageCongruence
 
 /-! # Order Locus Preservation -/
 

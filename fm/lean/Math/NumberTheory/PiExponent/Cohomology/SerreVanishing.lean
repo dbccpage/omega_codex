@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.cohomology.FiniteCoverCohomology
+import NumberTheory.PiExponent.Cohomology.FiniteCoverCohomology
 
 namespace OAI
 

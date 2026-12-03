@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.FilledCoordinates
-import analysis.circle_domains.sobolev.LocalCoordinateMetric
+import Analysis.CircleDomains.Transfer.FilledCoordinates
+import Analysis.CircleDomains.Sobolev.LocalCoordinateMetric
 
 namespace OAI
 

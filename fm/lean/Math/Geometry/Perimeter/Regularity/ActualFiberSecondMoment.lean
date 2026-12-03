@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.WeightedFiberMoment
-import geometry.perimeter.regularity.WeightedWrongWayFlux
+import Geometry.Perimeter.Regularity.WeightedFiberMoment
+import Geometry.Perimeter.Regularity.WeightedWrongWayFlux
 
 namespace OAI
 

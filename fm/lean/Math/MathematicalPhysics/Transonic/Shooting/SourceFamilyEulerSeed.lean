@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.shooting.SourceFamilyStrongSeed
+import MathematicalPhysics.Transonic.Shooting.SourceFamilyStrongSeed
 
 namespace OAI
 

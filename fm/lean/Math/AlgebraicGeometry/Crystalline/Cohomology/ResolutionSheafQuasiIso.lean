@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.functor.ResolutionTotal
-import algebraic_geometry.crystalline.cohomology.module.SheafTotalEdge
+import NumberTheory.PadicHodge.GeometricComparison.Functor.ResolutionTotal
+import AlgebraicGeometry.Crystalline.Cohomology.Module.SheafTotalEdge
 
 /-! # Resolution Sheaf Quasi Iso -/
 

@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.IncidenceKernels
+import Combinatorics.MatchingPSD.IncidenceKernels
 
 namespace OAI
 

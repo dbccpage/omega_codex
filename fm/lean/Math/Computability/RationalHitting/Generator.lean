@@ -1,4 +1,4 @@
-import computability.rational_hitting.Certificates
+import Computability.RationalHitting.Certificates
 
 namespace OAI
 

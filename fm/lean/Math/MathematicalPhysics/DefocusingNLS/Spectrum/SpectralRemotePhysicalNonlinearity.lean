@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemotePhysicalCoefficientScale
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemotePhysicalCoefficientScale
 
 namespace OAI
 

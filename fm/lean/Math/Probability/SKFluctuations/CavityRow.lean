@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.MarkedAttachPreserves
+import Probability.SKFluctuations.MarkedAttachPreserves
 
 namespace OAI
 

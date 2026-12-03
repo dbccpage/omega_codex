@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.UniformRegularDistanceReplacements
-import geometry.rcd.sobolev.PoissonDefectBudget
+import Geometry.RCD.Coordinates.UniformRegularDistanceReplacements
+import Geometry.RCD.Sobolev.PoissonDefectBudget
 
 namespace OAI
 

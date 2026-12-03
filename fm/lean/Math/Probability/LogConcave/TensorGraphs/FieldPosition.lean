@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.tensor_graphs.Chain
+import Probability.LogConcave.TensorGraphs.Chain
 
 namespace OAI
 

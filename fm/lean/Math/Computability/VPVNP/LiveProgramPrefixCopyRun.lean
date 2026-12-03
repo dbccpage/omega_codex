@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveLinkedEvaluatorFrame
-import computability.vpvnp.LiveEvaluatorInitializeStages
+import Computability.VPVNP.LiveLinkedEvaluatorFrame
+import Computability.VPVNP.LiveEvaluatorInitializeStages
 
 /-! # Linked copying of the midpoint's active evaluator input prefix -/
 

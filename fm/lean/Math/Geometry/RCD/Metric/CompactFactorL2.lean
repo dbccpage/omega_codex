@@ -1,7 +1,7 @@
-import geometry.rcd.heat.CompactHeatFactors
-import geometry.rcd.metric.CompactWeightedDensityIntegral
-import geometry.rcd.metric.CompactWeightedDensityL2
-import geometry.rcd.heat.KernelHeatGeneratorDerivative
+import Geometry.RCD.Heat.CompactHeatFactors
+import Geometry.RCD.Metric.CompactWeightedDensityIntegral
+import Geometry.RCD.Metric.CompactWeightedDensityL2
+import Geometry.RCD.Heat.KernelHeatGeneratorDerivative
 
 namespace OAI
 

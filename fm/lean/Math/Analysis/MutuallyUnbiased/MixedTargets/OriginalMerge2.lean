@@ -1,19 +1,19 @@
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock33
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock36
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock37
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock38
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock39
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock40
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock41
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock42
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock43
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock44
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock45
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock46
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock47
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock48
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock49
-import analysis.mutually_unbiased.mixed_targets.OriginalMerge1
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock33
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock36
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock37
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock38
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock39
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock40
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock41
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock42
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock43
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock44
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock45
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock46
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock47
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock48
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock49
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalMerge1
 
 namespace OAI
 

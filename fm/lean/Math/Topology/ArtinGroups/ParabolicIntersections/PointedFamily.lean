@@ -1,6 +1,6 @@
-import topology.artin_groups.harmonic.ArtinAction
-import topology.artin_groups.harmonic.FusionQuiverSimpleEdge
-import topology.artin_groups.complexes.ScalarExactNotZero
+import Topology.ArtinGroups.Harmonic.ArtinAction
+import Topology.ArtinGroups.Harmonic.FusionQuiverSimpleEdge
+import Topology.ArtinGroups.Complexes.ScalarExactNotZero
 
 namespace OAI
 

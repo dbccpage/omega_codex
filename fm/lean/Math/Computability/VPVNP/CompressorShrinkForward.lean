@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorBlockGroups
-import computability.vpvnp.CompressorSourceGroups
+import Computability.VPVNP.CompressorBlockGroups
+import Computability.VPVNP.CompressorSourceGroups
 
 /-!
 # Joining the scheduled shrinking visit windows

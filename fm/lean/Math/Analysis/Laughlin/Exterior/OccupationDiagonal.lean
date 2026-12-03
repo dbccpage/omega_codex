@@ -1,6 +1,6 @@
 import Mathlib.LinearAlgebra.ExteriorAlgebra.Basis
 import Mathlib.LinearAlgebra.StdBasis
-import analysis.laughlin.exterior.ScalingWedge
+import Analysis.Laughlin.Exterior.ScalingWedge
 
 namespace OAI
 

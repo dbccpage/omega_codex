@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.PeriodComparison
-import algebraic_geometry.complex_points.analytic.OpenImmersion
+import AlgebraicGeometry.PELModuli.CMPoints.PeriodComparison
+import AlgebraicGeometry.ComplexPoints.Analytic.OpenImmersion
 
 /-! # Clopen -/
 

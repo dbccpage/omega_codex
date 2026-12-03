@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.UnitPullbackScalars
+import AlgebraicGeometry.Picard.Homomorphisms.UnitPullbackScalars
 
 /-! # Unit Pullback Coherence -/
 

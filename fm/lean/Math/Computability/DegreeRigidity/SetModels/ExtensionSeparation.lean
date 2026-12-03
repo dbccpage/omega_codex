@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.BoundedSeparationName
+import Computability.DegreeRigidity.Syntax.BoundedSeparationName
 
 namespace OAI
 

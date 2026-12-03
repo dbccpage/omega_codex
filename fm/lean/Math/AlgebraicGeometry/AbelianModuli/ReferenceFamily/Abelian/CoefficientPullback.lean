@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.AdjunctionExtCoefficient
-import algebraic_geometry.abelian_moduli.reference_family.ExactFunctorResolutionComparison
-import arithmetic_geometry.ordinary_locus.openness.PushforwardCohomology
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AdjunctionExtCoefficient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ExactFunctorResolutionComparison
+import ArithmeticGeometry.OrdinaryLocus.Openness.PushforwardCohomology
 
 /-! # Coefficient Pullback -/
 

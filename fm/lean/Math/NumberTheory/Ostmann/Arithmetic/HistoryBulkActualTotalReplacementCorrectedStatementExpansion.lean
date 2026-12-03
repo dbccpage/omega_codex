@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualTotalReplacementCorrectedDefs
-import number_theory.ostmann.arithmetic.HistoryBulkActualTotalReplacementCorrectedStatement
-import number_theory.ostmann.construction.SelectedDiagonalEnvironment
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualTotalReplacementCorrectedDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualTotalReplacementCorrectedStatement
+import NumberTheory.Ostmann.Construction.SelectedDiagonalEnvironment
 
 namespace OAI
 

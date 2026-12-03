@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.Characters
+import RepresentationTheory.Weil.AdelicSplitting.Characters
 
 /-! # Unramified Character -/
 

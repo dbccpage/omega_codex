@@ -1,4 +1,4 @@
-import information_theory.entanglement.ProbeDensity
+import InformationTheory.Entanglement.ProbeDensity
 
 namespace OAI
 

@@ -1,11 +1,11 @@
 import Mathlib
-import geometry.split_tangent.BoxRelationLocus
-import geometry.split_tangent.CompactPolynomialRelations
-import geometry.split_tangent.LeafJetAtlas
-import geometry.split_tangent.Basic
-import geometry.split_tangent.PolynomialRelationLocus
-import geometry.split_tangent.ProjectiveLinearCoordinates
-import geometry.split_tangent.LeafCompactLimits
+import Geometry.SplitTangent.BoxRelationLocus
+import Geometry.SplitTangent.CompactPolynomialRelations
+import Geometry.SplitTangent.LeafJetAtlas
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.PolynomialRelationLocus
+import Geometry.SplitTangent.ProjectiveLinearCoordinates
+import Geometry.SplitTangent.LeafCompactLimits
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.RoundDiskGreenProof
-import analysis.circle_domains.topology.CollarExtension
+import Analysis.CircleDomains.Topology.RoundDiskGreenProof
+import Analysis.CircleDomains.Topology.CollarExtension
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.jets.FormalLogJet
-import number_theory.pi_exponent.polynomials.AuxiliaryPolynomial
+import NumberTheory.PiExponent.Jets.FormalLogJet
+import NumberTheory.PiExponent.Polynomials.AuxiliaryPolynomial
 
 namespace OAI
 

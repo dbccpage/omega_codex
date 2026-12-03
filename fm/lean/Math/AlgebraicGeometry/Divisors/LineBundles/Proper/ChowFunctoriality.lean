@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.proper.ChowNe
-import algebraic_geometry.divisors.line_bundles.closed.ChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.Proper.ChowNe
+import AlgebraicGeometry.Divisors.LineBundles.Closed.ChowPointClass
 
 /-! # Chow Functoriality -/
 

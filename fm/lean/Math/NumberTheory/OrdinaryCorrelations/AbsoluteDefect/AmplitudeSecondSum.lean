@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.CardTreeVerticesLe
-import number_theory.ordinary_correlations.absolute_defect.WeightMean
+import NumberTheory.OrdinaryCorrelations.HighTrace.CardTreeVerticesLe
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.WeightMean
 
 namespace OAI
 

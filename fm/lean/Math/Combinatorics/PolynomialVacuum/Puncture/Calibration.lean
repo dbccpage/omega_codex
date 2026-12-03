@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.puncture.MomentWeight
-import combinatorics.polynomial_vacuum.puncture.ThermalIntegral
+import Combinatorics.PolynomialVacuum.Puncture.MomentWeight
+import Combinatorics.PolynomialVacuum.Puncture.ThermalIntegral
 
 namespace OAI
 

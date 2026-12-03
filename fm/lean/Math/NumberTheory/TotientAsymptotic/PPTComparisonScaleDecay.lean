@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PPTComparisonAssembly
-import number_theory.totient_asymptotic.PPTComparisonDecay
+import NumberTheory.TotientAsymptotic.PPTComparisonAssembly
+import NumberTheory.TotientAsymptotic.PPTComparisonDecay
 
 namespace OAI
 

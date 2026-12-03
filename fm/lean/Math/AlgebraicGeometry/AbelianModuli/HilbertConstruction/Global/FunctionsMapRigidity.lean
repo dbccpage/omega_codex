@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.FieldBaseChangeConstants
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.FieldBaseChangeConstants
 
 /-! # Functions Map Rigidity -/
 

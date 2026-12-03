@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.learning.TestRowEmpty
+import Combinatorics.SharpRamsey.Learning.TestRowEmpty
 
 namespace OAI
 

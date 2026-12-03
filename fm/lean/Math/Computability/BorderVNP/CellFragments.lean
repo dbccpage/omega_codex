@@ -1,6 +1,6 @@
-import computability.border_vnp.CellAddressEvaluator
-import computability.vpvnp.RAMTapeRoutinePorts
-import computability.vpvnp.StructuredStackLoop
+import Computability.BorderVNP.CellAddressEvaluator
+import Computability.VPVNP.RAMTapeRoutinePorts
+import Computability.VPVNP.StructuredStackLoop
 
 /-! # Private scratch banks for the sparse generator's returning routines -/
 

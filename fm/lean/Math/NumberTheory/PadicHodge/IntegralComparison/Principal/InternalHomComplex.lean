@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.InternalHom
-import number_theory.padic_hodge.integral_comparison.SchemeInternalHom
-import number_theory.padic_hodge.integral_comparison.affine.ModuleExactSections
+import NumberTheory.PadicHodge.IntegralComparison.Principal.InternalHom
+import NumberTheory.PadicHodge.IntegralComparison.SchemeInternalHom
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ModuleExactSections
 
 /-! # Internal Hom Complex -/
 

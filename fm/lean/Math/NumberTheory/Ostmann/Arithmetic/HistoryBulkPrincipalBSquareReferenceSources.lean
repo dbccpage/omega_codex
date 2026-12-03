@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalBSquareReferenceBasic
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceSourceBounds
-import number_theory.ostmann.arithmetic.HistoryPairSourceLawsSupportMatched
-import number_theory.ostmann.construction.SourceAssignmentSupport
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalBSquareReferenceBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceSourceBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceLawsSupportMatched
+import NumberTheory.Ostmann.Construction.SourceAssignmentSupport
 
 namespace OAI
 

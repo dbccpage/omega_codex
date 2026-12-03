@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.TwistedConductor
+import NumberTheory.CubicMoment.Estimates.TwistedConductor
 
 namespace OAI
 

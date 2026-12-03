@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.BatchOrdinalCodes
-import combinatorics.k_median.process.BatchGraphData
+import Combinatorics.KMedian.Process.BatchOrdinalCodes
+import Combinatorics.KMedian.Process.BatchGraphData
 
 namespace OAI
 

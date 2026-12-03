@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.OverlapTestTransport
-import probability.invariant_ising.cavity.CavitySlowDepth
+import Probability.InvariantIsing.Arrays.OverlapTestTransport
+import Probability.InvariantIsing.Cavity.CavitySlowDepth
 import Mathlib.Topology.ContinuousMap.SecondCountableSpace
 
 namespace OAI

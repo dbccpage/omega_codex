@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.InverseSmallRepair
-import combinatorics.contingency_tables.sampling.PhysicalGraphDegree
+import Combinatorics.ContingencyTables.Sampling.InverseSmallRepair
+import Combinatorics.ContingencyTables.Sampling.PhysicalGraphDegree
 
 namespace OAI
 

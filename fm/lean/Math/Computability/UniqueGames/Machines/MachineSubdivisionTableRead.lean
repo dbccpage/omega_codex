@@ -1,5 +1,5 @@
-import computability.unique_games.machines.MachineSubdivisionDynamicRowsLemmas
-import computability.unique_games.reduction.GameEncodingSizeLemmas
+import Computability.UniqueGames.Machines.MachineSubdivisionDynamicRowsLemmas
+import Computability.UniqueGames.Reduction.GameEncodingSizeLemmas
 
 namespace OAI
 

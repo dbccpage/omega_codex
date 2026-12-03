@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.GroupConormalMap
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.TranslatedConormal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.GroupConormalMap
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.TranslatedConormal
 
 /-! # Group Conormal Lift Naturality -/
 

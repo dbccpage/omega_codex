@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.LabelledCoreCorrespondence
+import Analysis.CircleDomains.Uniformization.LabelledCoreCorrespondence
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.SphereNormalization
-import measure_theory.falconer.estimates.TroublesomePair
+import MeasureTheory.Falconer.Angular.SphereNormalization
+import MeasureTheory.Falconer.Estimates.TroublesomePair
 
 namespace OAI
 

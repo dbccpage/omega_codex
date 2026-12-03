@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.FinitePaidConcatenation
+import Analysis.CircleDomains.Selection.FinitePaidConcatenation
 
 namespace OAI
 

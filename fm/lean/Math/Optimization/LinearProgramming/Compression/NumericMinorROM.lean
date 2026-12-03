@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.NumericROMCore
-import optimization.linear_programming.compression.NumericROMScatter
-import optimization.linear_programming.compression.InnerNativeInput
+import Optimization.LinearProgramming.Compression.NumericROMCore
+import Optimization.LinearProgramming.Compression.NumericROMScatter
+import Optimization.LinearProgramming.Compression.InnerNativeInput
 
 /-! The closed native minor subroutine. Its only inputs are the four ordinary address
 words and the positive rational magnitudes. It computes all proxies, constructs and

@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticAdjacentCurvature
-import probability.invariant_ising.magnetic.MagneticSquareInitial
+import Probability.InvariantIsing.Magnetic.MagneticAdjacentCurvature
+import Probability.InvariantIsing.Magnetic.MagneticSquareInitial
 
 namespace OAI
 

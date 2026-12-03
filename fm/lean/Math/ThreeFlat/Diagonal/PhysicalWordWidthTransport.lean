@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalWordAssembly
+import ThreeFlat.Diagonal.PhysicalWordAssembly
 
 namespace OAI
 /-! # Transporting physical word and pin layouts across equal history shapes -/

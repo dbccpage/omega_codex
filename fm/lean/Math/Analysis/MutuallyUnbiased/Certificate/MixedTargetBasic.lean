@@ -1,7 +1,7 @@
-import analysis.mutually_unbiased.mixed_semantics.NumericVector
-import analysis.mutually_unbiased.mixed_semantics.ExtraNodes
-import analysis.mutually_unbiased.certificate.CompareMerge
-import analysis.mutually_unbiased.moments.GramNormalization
+import Analysis.MutuallyUnbiased.MixedSemantics.NumericVector
+import Analysis.MutuallyUnbiased.MixedSemantics.ExtraNodes
+import Analysis.MutuallyUnbiased.Certificate.CompareMerge
+import Analysis.MutuallyUnbiased.Moments.GramNormalization
 
 namespace OAI
 

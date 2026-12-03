@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.TruncatedNuclearForm
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.TruncatedNuclearForm
 
 namespace OAI
 

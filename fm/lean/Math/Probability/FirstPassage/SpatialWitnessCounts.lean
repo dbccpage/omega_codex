@@ -1,4 +1,4 @@
-import probability.first_passage.ContiguousWitnesses
+import Probability.FirstPassage.ContiguousWitnesses
 
 namespace OAI
 

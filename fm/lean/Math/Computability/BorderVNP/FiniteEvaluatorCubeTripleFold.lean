@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteEvaluatorCubeTriple
-import computability.border_vnp.FiniteEvaluatorCubeVisitTeams
-import computability.border_vnp.CubeScatterPaddingBanksSide
-import computability.border_vnp.CubeTeamOwnedRun
+import Computability.BorderVNP.FiniteEvaluatorCubeTriple
+import Computability.BorderVNP.FiniteEvaluatorCubeVisitTeams
+import Computability.BorderVNP.CubeScatterPaddingBanksSide
+import Computability.BorderVNP.CubeTeamOwnedRun
 
 /-! # Complete chronological owned-vertex triple column
 

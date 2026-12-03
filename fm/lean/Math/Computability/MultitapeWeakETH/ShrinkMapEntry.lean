@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.ShrinkMapRecord
-import computability.multitape_weak_eth.MotifBuffers
-import computability.vpvnp.PairShrinkRoleMapWitness
+import Computability.MultitapeWeakETH.ShrinkMapRecord
+import Computability.MultitapeWeakETH.MotifBuffers
+import Computability.VPVNP.PairShrinkRoleMapWitness
 
 /-! # Running a selected resident shrinking map with its incident bit fields -/
 

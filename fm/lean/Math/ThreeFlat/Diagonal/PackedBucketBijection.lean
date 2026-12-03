@@ -1,4 +1,4 @@
-import three_flat.diagonal.BucketIntervalCodes
+import ThreeFlat.Diagonal.BucketIntervalCodes
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

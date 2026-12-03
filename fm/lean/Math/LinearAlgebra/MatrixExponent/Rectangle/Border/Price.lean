@@ -1,19 +1,19 @@
 import Mathlib.Algebra.MvPolynomial.Eval
 import Mathlib.RingTheory.Valuation.LocalSubring
 import Mathlib.RingTheory.LocalRing.ResidueField.Basic
-import linear_algebra.matrix_exponent.rectangle.Rows
-import linear_algebra.matrix_exponent.spectrum.Comparison
-import linear_algebra.matrix_exponent.rectangle.border.Model
+import LinearAlgebra.MatrixExponent.Rectangle.Rows
+import LinearAlgebra.MatrixExponent.Spectrum.Comparison
+import LinearAlgebra.MatrixExponent.Rectangle.Border.Model
 import Mathlib.Algebra.MvPolynomial.Funext
 import Mathlib.Algebra.MvPolynomial.Monad
-import linear_algebra.matrix_exponent.rectangle.Mask
+import LinearAlgebra.MatrixExponent.Rectangle.Mask
 import Mathlib.Algebra.Polynomial.Roots
-import linear_algebra.matrix_exponent.spectral.Span
+import LinearAlgebra.MatrixExponent.Spectral.Span
 import Mathlib.Algebra.BigOperators.Fin
-import linear_algebra.tensor_spectrum.TagGrowth
-import linear_algebra.matrix_exponent.rectangle.border.WeightedModel
-import linear_algebra.matrix_exponent.rectangle.speedup.Dense
-import linear_algebra.matrix_exponent.rectangle.sparse.Law
+import LinearAlgebra.TensorSpectrum.TagGrowth
+import LinearAlgebra.MatrixExponent.Rectangle.Border.WeightedModel
+import LinearAlgebra.MatrixExponent.Rectangle.Speedup.Dense
+import LinearAlgebra.MatrixExponent.Rectangle.Sparse.Law
 
 universe u
 

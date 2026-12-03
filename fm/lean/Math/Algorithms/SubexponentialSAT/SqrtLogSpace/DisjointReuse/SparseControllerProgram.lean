@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.StructuredSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StructuredSpace
 
 /-! Concrete control composition for fixed finite bit commands. -/
 

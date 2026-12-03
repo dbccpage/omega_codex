@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.RowAnalytic
+import NumberTheory.DirichletL.Detector.RowAnalytic
 
 namespace OAI
 

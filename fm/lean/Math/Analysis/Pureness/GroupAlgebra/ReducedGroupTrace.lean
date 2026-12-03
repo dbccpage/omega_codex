@@ -1,5 +1,5 @@
-import analysis.pureness.group_algebra.ReducedGroupCStarAlgebra
-import analysis.pureness.traces.TracialStates
+import Analysis.Pureness.GroupAlgebra.ReducedGroupCStarAlgebra
+import Analysis.Pureness.Traces.TracialStates
 import Mathlib.Analysis.InnerProductSpace.StarOrder
 
 namespace OAI

@@ -1,4 +1,4 @@
-import three_flat.diagonal.InitialMetadataScan
+import ThreeFlat.Diagonal.InitialMetadataScan
 
 namespace OAI
 /-! # Exact degree-dependent instruction coefficient of the cursor directory -/

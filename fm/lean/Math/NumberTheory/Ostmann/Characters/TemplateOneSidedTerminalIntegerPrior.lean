@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateOneSidedTerminalIntegerPriorAtoms
+import NumberTheory.Ostmann.Characters.TemplateOneSidedTerminalIntegerPriorAtoms
 
 namespace OAI
 

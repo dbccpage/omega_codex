@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISATableIntervalPass
+import Computability.BorderVNP.RoutingISATableIntervalPass
 import Mathlib.Data.Nat.Choose.Basic
 
 /-! # Shared routing intervals for distinct symbol groups

@@ -1,8 +1,8 @@
-import computability.integer_multiplication.grid.Bond
-import computability.near_square_root.ShortWord
-import computability.near_square_root.ShortWordCall
-import computability.near_square_root.PrecisionGrid
-import computability.integer_multiplication.code.Padding
+import Computability.IntegerMultiplication.Grid.Bond
+import Computability.NearSquareRoot.ShortWord
+import Computability.NearSquareRoot.ShortWordCall
+import Computability.NearSquareRoot.PrecisionGrid
+import Computability.IntegerMultiplication.Code.Padding
 
 /-! # Tape cost of signed complex fixed-point multiplication
 

@@ -1,4 +1,4 @@
-import probability.first_passage.PathConcatenation
+import Probability.FirstPassage.PathConcatenation
 import Mathlib.Analysis.Convex.Segment
 
 namespace OAI

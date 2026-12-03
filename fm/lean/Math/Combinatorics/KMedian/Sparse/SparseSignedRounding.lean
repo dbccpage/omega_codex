@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseSignedPartial
-import combinatorics.k_median.rounding.RationalSignedTerminal
-import combinatorics.k_median.sparse.SparseBind
+import Combinatorics.KMedian.Sparse.SparseSignedPartial
+import Combinatorics.KMedian.Rounding.RationalSignedTerminal
+import Combinatorics.KMedian.Sparse.SparseBind
 
 namespace OAI
 

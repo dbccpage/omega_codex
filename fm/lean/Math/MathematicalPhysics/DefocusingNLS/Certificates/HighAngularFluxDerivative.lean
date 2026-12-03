@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.HighAngularFlux
+import MathematicalPhysics.DefocusingNLS.Certificates.HighAngularFlux
 import Mathlib.Analysis.Calculus.Deriv.Star
 import Mathlib.Analysis.Complex.RealDeriv
 import Mathlib.Analysis.Calculus.Deriv.Mul

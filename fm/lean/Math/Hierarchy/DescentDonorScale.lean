@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentTerminalChartScale
 
 namespace OAI
 /-! # Fixed exponent estimates for data fields of the compiler's packed donor tables -/

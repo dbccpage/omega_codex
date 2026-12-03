@@ -1,4 +1,4 @@
-import geometry.rcd.heat.ExponentialIntegralBounds
+import Geometry.RCD.Heat.ExponentialIntegralBounds
 import Mathlib.MeasureTheory.Measure.Support
 import Mathlib.Topology.Order.Compact
 import Mathlib.Topology.MetricSpace.Lipschitz

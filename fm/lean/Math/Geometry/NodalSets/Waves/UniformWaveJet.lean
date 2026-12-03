@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.SmoothBeamJet
-import geometry.nodal_sets.elliptic.UniformEikonal
-import geometry.nodal_sets.elliptic.UniformTransportPolynomial
+import Geometry.NodalSets.Elliptic.SmoothBeamJet
+import Geometry.NodalSets.Elliptic.UniformEikonal
+import Geometry.NodalSets.Elliptic.UniformTransportPolynomial
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import group_theory.polycyclic_recognition.analysis.ScaleExtension
-import group_theory.polycyclic_recognition.geometry.CartanOccupationInvariance
-import group_theory.polycyclic_recognition.geometry.CartanNormalOccupation
-import group_theory.polycyclic_recognition.geometry.CartanDensityOccupation
-import group_theory.polycyclic_recognition.algebra.FactorOccupationLimit
-import group_theory.polycyclic_recognition.analysis.PairErgodic
+import GroupTheory.PolycyclicRecognition.Analysis.ScaleExtension
+import GroupTheory.PolycyclicRecognition.Geometry.CartanOccupationInvariance
+import GroupTheory.PolycyclicRecognition.Geometry.CartanNormalOccupation
+import GroupTheory.PolycyclicRecognition.Geometry.CartanDensityOccupation
+import GroupTheory.PolycyclicRecognition.Algebra.FactorOccupationLimit
+import GroupTheory.PolycyclicRecognition.Analysis.PairErgodic
 
 namespace OAI
 

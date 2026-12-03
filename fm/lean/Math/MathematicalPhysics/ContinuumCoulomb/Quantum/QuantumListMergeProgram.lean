@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumListMerge
-import mathematical_physics.continuum_coulomb.quantum.QuantumFiniteMembership
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawFamilyProgram
-import mathematical_physics.continuum_coulomb.programs.RationalSumProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListMerge
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFiniteMembership
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawFamilyProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.RationalSumProgram
 
 namespace OAI
 

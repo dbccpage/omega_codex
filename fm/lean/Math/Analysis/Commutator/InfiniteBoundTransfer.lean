@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.CommutatorPerturbation
-import analysis.commutator.InfiniteCenter
-import analysis.commutator.RepresentationMatrixNorm
-import analysis.commutator.IntertwinerMatrixTransfer
+import Analysis.Commutator.CommutatorPerturbation
+import Analysis.Commutator.InfiniteCenter
+import Analysis.Commutator.RepresentationMatrixNorm
+import Analysis.Commutator.IntertwinerMatrixTransfer
 
 namespace OAI
 

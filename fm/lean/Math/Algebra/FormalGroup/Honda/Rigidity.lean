@@ -1,4 +1,4 @@
-import algebra.formal_group.honda.HondaDifferential
+import Algebra.FormalGroup.Honda.HondaDifferential
 
 namespace OAI
 

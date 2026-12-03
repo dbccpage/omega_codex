@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.OperatorConjugation
-import analysis.lipschitz_hilbert.trees.SourceLatticePolarizationSpectrum
+import Analysis.LipschitzHilbert.Estimates.OperatorConjugation
+import Analysis.LipschitzHilbert.Trees.SourceLatticePolarizationSpectrum
 
 namespace OAI
 

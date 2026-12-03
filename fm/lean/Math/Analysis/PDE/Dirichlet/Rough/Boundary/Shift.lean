@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.rough.boundary.Implicit
+import Analysis.PDE.Dirichlet.Rough.Boundary.Implicit
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ApproximatesLinearOn
 
 noncomputable section

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarFeasiblePost
+import Computability.BorderVNP.DiagonalCalendarFeasiblePost
 
 /-! # Finish windows at the dimensions read by the physical writer -/
 

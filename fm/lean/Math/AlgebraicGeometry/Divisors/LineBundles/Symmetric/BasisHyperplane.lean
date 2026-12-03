@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.symmetric.BasisAffineChart
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.Inclusion
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.BasisAffineChart
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.Inclusion
 
 /-! # Basis Hyperplane -/
 

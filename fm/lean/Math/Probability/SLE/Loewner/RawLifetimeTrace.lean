@@ -1,5 +1,5 @@
-import probability.sle.loewner.RawLifetimeFlowLimit
-import probability.sle.geometry.OpenBoundaryTrace
+import Probability.SLE.Loewner.RawLifetimeFlowLimit
+import Probability.SLE.Geometry.OpenBoundaryTrace
 
 namespace OAI
 

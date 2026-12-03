@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.simplicial.SubdivSimplex
+import Geometry.Borsuk.Simplicial.SubdivSimplex
 
 namespace OAI
 

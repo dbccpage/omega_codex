@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveProjectionSurfaceBounds
+import Analysis.RieszRectifiability.Restart.ActiveProjectionSurfaceBounds
 
 namespace OAI
 

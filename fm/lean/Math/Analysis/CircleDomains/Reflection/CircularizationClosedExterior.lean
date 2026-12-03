@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.ClosedExteriorBoundaryValues
-import analysis.circle_domains.reflection.AnalyticCircularization
+import Analysis.CircleDomains.Reflection.ClosedExteriorBoundaryValues
+import Analysis.CircleDomains.Reflection.AnalyticCircularization
 
 namespace OAI
 

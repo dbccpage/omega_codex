@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.BrunTruncation
+import NumberTheory.JointDickman.Arithmetic.BrunTruncation
 import Mathlib.Data.Nat.Choose.Bounds
 
 namespace OAI

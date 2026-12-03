@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedNativeBoards
-import hierarchy.ProbeStripDirectory
+import Hierarchy.ProbeFixedNativeBoards
+import Hierarchy.ProbeStripDirectory
 
 namespace OAI
 /-! # The stored inventory operands for a payload or a purchased ballot -/

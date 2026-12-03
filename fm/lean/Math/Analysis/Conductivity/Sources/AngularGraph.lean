@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.variational.PhysicalTestEnergy
-import analysis.conductivity.fourier.CylinderFourierGraph
-import analysis.conductivity.sources.AngularJet
+import Analysis.Conductivity.Variational.PhysicalTestEnergy
+import Analysis.Conductivity.Fourier.CylinderFourierGraph
+import Analysis.Conductivity.Sources.AngularJet
 
 namespace OAI
 

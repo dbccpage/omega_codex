@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.FiniteBracketWords
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteBracketWords
 
 namespace OAI
 

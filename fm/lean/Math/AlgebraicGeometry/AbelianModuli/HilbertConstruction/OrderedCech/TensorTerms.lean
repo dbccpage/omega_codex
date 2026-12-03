@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered.CoefficientCechTerms
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.TensorFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ordered.CoefficientCechTerms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.TensorFunctor
 
 /-! # Tensor Terms -/
 

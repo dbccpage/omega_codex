@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecificLimits.Normed
-import analysis.factor_generation.MonotoneTrace
-import analysis.factor_generation.PredualRange
+import Analysis.FactorGeneration.MonotoneTrace
+import Analysis.FactorGeneration.PredualRange
 
 namespace OAI
 

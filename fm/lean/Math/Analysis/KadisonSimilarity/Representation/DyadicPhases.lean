@@ -1,4 +1,4 @@
-import analysis.factor_generation.ProjectionLimits
+import Analysis.FactorGeneration.ProjectionLimits
 import Mathlib.RingTheory.RootsOfUnity.Complex
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 

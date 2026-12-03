@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.DeterminantNormalization
+import Combinatorics.MatchingPSD.DeterminantNormalization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.scheme.IdealModule
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.IdealModule
 
 /-! # Kernel Square -/
 

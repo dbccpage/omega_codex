@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.IsolatedEuler
-import algebraic_geometry.cycle_class.thom.tor_algebra.Symmetry
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.IsolatedEuler
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.Symmetry
 import Mathlib.RingTheory.Regular.Category
 
 /-! # Left Bound Euler -/

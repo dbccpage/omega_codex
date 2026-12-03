@@ -1,4 +1,4 @@
-import analysis.mahler.ConformalInverse
+import Analysis.Mahler.ConformalInverse
 
 namespace OAI
 

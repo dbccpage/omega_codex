@@ -1,4 +1,4 @@
-import combinatorics.matching_entropy.ExpansionSequences
+import Combinatorics.MatchingEntropy.ExpansionSequences
 
 /-!
 # Sharp analytic bounds for perfect-matching entropy

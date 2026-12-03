@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CanonicalScalarSourceEnvelope
-import combinatorics.progressions.lattices.AffineCubeCoordinates
+import Combinatorics.Progressions.Estimates.CanonicalScalarSourceEnvelope
+import Combinatorics.Progressions.Lattices.AffineCubeCoordinates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.determinantal.HomogeneousPadding
+import Algebra.Determinantal.HomogeneousPadding
 
 namespace OAI
 

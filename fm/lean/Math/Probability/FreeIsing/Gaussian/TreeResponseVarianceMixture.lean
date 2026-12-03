@@ -1,4 +1,4 @@
-import probability.free_ising.gaussian.TreeResponseVarianceComparison
+import Probability.FreeIsing.Gaussian.TreeResponseVarianceComparison
 
 namespace OAI
 

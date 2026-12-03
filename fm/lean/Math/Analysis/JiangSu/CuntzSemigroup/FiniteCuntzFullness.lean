@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.cuntz_semigroup.FiniteCuntzSums
-import analysis.jiang_su.matrix_algebras.MatrixSimplicity
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.CuntzSemigroup.FiniteCuntzSums
+import Analysis.JiangSu.MatrixAlgebras.MatrixSimplicity
 
 namespace OAI
 

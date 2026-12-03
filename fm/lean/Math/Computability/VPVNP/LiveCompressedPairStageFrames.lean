@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveCompressedPairReindex
-import computability.vpvnp.LiveCompressedPairStartupFootprint
+import Computability.VPVNP.LiveCompressedPairReindex
+import Computability.VPVNP.LiveCompressedPairStartupFootprint
 
 /-! # The outer live tag along actual compressed-pair continuations -/
 

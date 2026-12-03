@@ -1,5 +1,5 @@
-import analysis.markov_type.WalkPrefixLevels
-import analysis.markov_type.InterleavedCuts
+import Analysis.MarkovType.WalkPrefixLevels
+import Analysis.MarkovType.InterleavedCuts
 
 namespace OAI
 

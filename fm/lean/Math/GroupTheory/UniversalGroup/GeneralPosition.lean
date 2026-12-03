@@ -1,4 +1,4 @@
-import group_theory.universal_group.CellRetractions
+import GroupTheory.UniversalGroup.CellRetractions
 
 namespace OAI
 

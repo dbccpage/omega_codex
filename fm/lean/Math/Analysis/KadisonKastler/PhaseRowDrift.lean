@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RandomizedRows
-import analysis.kadison_kastler.ClippedLimits
+import Analysis.KadisonKastler.RandomizedRows
+import Analysis.KadisonKastler.ClippedLimits
 
 namespace OAI
 

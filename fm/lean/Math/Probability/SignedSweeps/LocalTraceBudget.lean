@@ -1,6 +1,6 @@
-import probability.signed_sweeps.LocalStabilizerTrace
-import probability.signed_sweeps.PartitionCount
-import probability.signed_sweeps.OccupiedCounts
+import Probability.SignedSweeps.LocalStabilizerTrace
+import Probability.SignedSweeps.PartitionCount
+import Probability.SignedSweeps.OccupiedCounts
 
 namespace OAI
 

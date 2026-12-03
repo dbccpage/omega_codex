@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.cohomology.LaurentExtFinite
-import number_theory.pi_exponent.geometry.ProjectiveNegativeScalars
-import number_theory.pi_exponent.local_algebra.CoherentInverseFinite
+import NumberTheory.PiExponent.Cohomology.LaurentExtFinite
+import NumberTheory.PiExponent.Geometry.ProjectiveNegativeScalars
+import NumberTheory.PiExponent.LocalAlgebra.CoherentInverseFinite
 
 namespace OAI
 

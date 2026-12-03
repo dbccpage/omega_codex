@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.CoherentOrbitals
+import Analysis.CoulombIonization.Variational.CoherentOrbitals
 
 namespace OAI
 

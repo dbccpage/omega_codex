@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.multiplicity.Odd
-import algebraic_geometry.abelian_moduli.reference_family.Datum
-import representation_theory.hecke.radial_dilation.SymplecticBasis
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Multiplicity.Odd
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Datum
+import RepresentationTheory.Hecke.RadialDilation.SymplecticBasis
 
 /-! # Multiplicity -/
 

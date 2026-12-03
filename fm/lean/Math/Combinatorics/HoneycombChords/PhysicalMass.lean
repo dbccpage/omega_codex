@@ -1,5 +1,5 @@
-import combinatorics.honeycomb_chords.ObliqueBounds
-import combinatorics.honeycomb_chords.PhysicalFunctional
+import Combinatorics.HoneycombChords.ObliqueBounds
+import Combinatorics.HoneycombChords.PhysicalFunctional
 
 namespace OAI
 

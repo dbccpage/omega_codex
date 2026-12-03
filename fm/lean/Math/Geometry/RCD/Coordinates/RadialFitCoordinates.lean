@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.ActualCovectorFit
-import geometry.rcd.harmonic.AffineChange
+import Geometry.RCD.Coordinates.ActualCovectorFit
+import Geometry.RCD.Harmonic.AffineChange
 
 namespace OAI
 

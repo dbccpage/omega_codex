@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameDiagonalLevel
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.DiagonalInjectiveLevelHomotopy
-import number_theory.padic_hodge.geometric_comparison.HomotopyPrecomposition
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameDiagonalLevel
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.DiagonalInjectiveLevelHomotopy
+import NumberTheory.PadicHodge.GeometricComparison.HomotopyPrecomposition
 
 /-! # Frame Injective Level Homotopy -/
 

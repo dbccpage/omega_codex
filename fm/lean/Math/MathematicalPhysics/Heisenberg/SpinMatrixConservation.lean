@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.PhysicalSpectral
+import MathematicalPhysics.Heisenberg.PhysicalSpectral
 
 namespace OAI
 

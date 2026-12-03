@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.CollisionFactorHeights
-import number_theory.totient_asymptotic.CollisionEndpointDomain
-import number_theory.totient_asymptotic.SurvivingCollision
+import NumberTheory.TotientAsymptotic.CollisionFactorHeights
+import NumberTheory.TotientAsymptotic.CollisionEndpointDomain
+import NumberTheory.TotientAsymptotic.SurvivingCollision
 
 namespace OAI
 

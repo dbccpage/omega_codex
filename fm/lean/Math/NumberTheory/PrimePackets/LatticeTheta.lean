@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.CoordinateLattices
+import NumberTheory.PrimePackets.CoordinateLattices
 
 namespace OAI
 

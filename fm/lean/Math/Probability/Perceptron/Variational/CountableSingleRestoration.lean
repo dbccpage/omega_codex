@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.interpolation.TripleGaussianReplica
-import probability.perceptron.variational.SingleRestorationLaw
+import Probability.Perceptron.Interpolation.TripleGaussianReplica
+import Probability.Perceptron.Variational.SingleRestorationLaw
 
 namespace OAI
 

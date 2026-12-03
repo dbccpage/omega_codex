@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainRowPreclear
-import algorithms.subexponential_sat.SubexpMainRowSetup
-import algorithms.subexponential_sat.SubexpDenseRowTableExecution
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainRowPreclear
+import Algorithms.SubexponentialSAT.SubexpMainRowSetup
+import Algorithms.SubexponentialSAT.SubexpDenseRowTableExecution
 
 namespace OAI.Algorithms
 

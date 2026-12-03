@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkSurvivingOperands
-import computability.vpvnp.CompressorSlotWidth
-import computability.vpvnp.CompressorRecordsPhaseRecipe
+import Computability.VPVNP.PairShrinkSurvivingOperands
+import Computability.VPVNP.CompressorSlotWidth
+import Computability.VPVNP.CompressorRecordsPhaseRecipe
 
 /-!
 # Runtime pointers for surviving supply slices

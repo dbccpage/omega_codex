@@ -1,6 +1,6 @@
-import probability.cube_shuffle.NetworkSpectral
-import probability.cube_shuffle.Physical
-import representation_theory.young_symmetry.ShapeBounds
+import Probability.CubeShuffle.NetworkSpectral
+import Probability.CubeShuffle.Physical
+import RepresentationTheory.YoungSymmetry.ShapeBounds
 
 namespace OAI
 

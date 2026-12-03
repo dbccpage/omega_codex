@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorStageMachine
-import three_flat.ram.PhysicalPinsNat
+import ThreeFlat.Diagonal.CompressorStageMachine
+import ThreeFlat.RAM.PhysicalPinsNat
 
 namespace OAI
 /-! # Selecting the native row of each of the six dense graph columns -/

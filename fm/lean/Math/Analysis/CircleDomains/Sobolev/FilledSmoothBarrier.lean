@@ -1,8 +1,8 @@
-import analysis.circle_domains.modulus.FilledFirstArrivalBarrier
-import analysis.circle_domains.sobolev.SmoothedBarrierPlateaus
-import analysis.circle_domains.sobolev.SmoothedBarrierCompatibility
-import analysis.circle_domains.probability.LocalizedDensityNorm
-import analysis.circle_domains.sobolev.LocalizedRealGradientNorm
+import Analysis.CircleDomains.Modulus.FilledFirstArrivalBarrier
+import Analysis.CircleDomains.Sobolev.SmoothedBarrierPlateaus
+import Analysis.CircleDomains.Sobolev.SmoothedBarrierCompatibility
+import Analysis.CircleDomains.Probability.LocalizedDensityNorm
+import Analysis.CircleDomains.Sobolev.LocalizedRealGradientNorm
 
 namespace OAI
 

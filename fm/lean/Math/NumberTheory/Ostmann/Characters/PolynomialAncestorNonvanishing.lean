@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.PolynomialGiantTests
+import NumberTheory.Ostmann.Characters.PolynomialGiantTests
 
 namespace OAI
 

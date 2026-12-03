@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.GenericFiber
-import algebraic_geometry.divisors.line_bundles.affine.Specialization
-import algebraic_geometry.divisors.line_bundles.laurent.FiberGenericPoint
+import AlgebraicGeometry.Divisors.LineBundles.GenericFiber
+import AlgebraicGeometry.Divisors.LineBundles.Affine.Specialization
+import AlgebraicGeometry.Divisors.LineBundles.Laurent.FiberGenericPoint
 
 /-! # Punctured Deformation -/
 

@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeROMStageVerifyIndex
-import computability.near_square_root.InterchangeTemplateData
-import computability.near_square_root.InterchangeFlatAtlasCodec
-import computability.near_square_root.InterchangeVerifiedAtlas
+import Computability.NearSquareRoot.InterchangeROMStageVerifyIndex
+import Computability.NearSquareRoot.InterchangeTemplateData
+import Computability.NearSquareRoot.InterchangeFlatAtlasCodec
+import Computability.NearSquareRoot.InterchangeVerifiedAtlas
 
 /-! # Canonical native rectangle geometry of a verified raw template -/
 

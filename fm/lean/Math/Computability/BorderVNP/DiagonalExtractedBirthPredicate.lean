@@ -1,6 +1,6 @@
-import computability.border_vnp.CubePhysicalRetainedBottom
-import computability.border_vnp.PackedFinalCellTaggedGuard
-import computability.border_vnp.DiagonalTaggedProgramModels
+import Computability.BorderVNP.CubePhysicalRetainedBottom
+import Computability.BorderVNP.PackedFinalCellTaggedGuard
+import Computability.BorderVNP.DiagonalTaggedProgramModels
 
 /-! # The predicate recovered from arbitrary raw physical private bits -/
 

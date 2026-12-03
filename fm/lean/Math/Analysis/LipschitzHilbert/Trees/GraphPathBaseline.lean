@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.phase.GraphPredictionFactor
-import analysis.lipschitz_hilbert.estimates.RadialShrink
-import analysis.lipschitz_hilbert.phase.ScalarPhase
-import analysis.lipschitz_hilbert.trees.PathCoefficient
+import Analysis.LipschitzHilbert.Phase.GraphPredictionFactor
+import Analysis.LipschitzHilbert.Estimates.RadialShrink
+import Analysis.LipschitzHilbert.Phase.ScalarPhase
+import Analysis.LipschitzHilbert.Trees.PathCoefficient
 
 namespace OAI
 

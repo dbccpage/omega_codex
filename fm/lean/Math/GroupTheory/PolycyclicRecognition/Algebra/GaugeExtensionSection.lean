@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.GroupExtensionFactorSystem
-import group_theory.polycyclic_recognition.algebra.FactorSystemGauge
+import GroupTheory.PolycyclicRecognition.Algebra.GroupExtensionFactorSystem
+import GroupTheory.PolycyclicRecognition.Algebra.FactorSystemGauge
 
 namespace OAI
 

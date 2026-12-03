@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.counting.CoarseBinShort
-import number_theory.joint_dickman.counting.FixedResidueEnergy
-import number_theory.joint_dickman.arithmetic.PrimeFeatureInvariance
-import number_theory.joint_dickman.arithmetic.ResidueDivisorRepresentation
+import NumberTheory.JointDickman.Counting.CoarseBinShort
+import NumberTheory.JointDickman.Counting.FixedResidueEnergy
+import NumberTheory.JointDickman.Arithmetic.PrimeFeatureInvariance
+import NumberTheory.JointDickman.Arithmetic.ResidueDivisorRepresentation
 
 namespace OAI
 

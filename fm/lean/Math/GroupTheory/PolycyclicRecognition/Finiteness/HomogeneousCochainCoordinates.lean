@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.ControlledCochains
+import GroupTheory.PolycyclicRecognition.Finiteness.ControlledCochains
 import Mathlib.Data.Finsupp.Defs
 import Mathlib.LinearAlgebra.Finsupp.Defs
 import Mathlib.Data.Fintype.Pi

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.StageTwoConditionUnions
+import SetTheory.PartitionPrinciple.Forcing.StageTwoConditionUnions
 
 namespace OAI
 

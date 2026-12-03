@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.BoundedBoxContainment
-import analysis.riesz_rectifiability.limits.FiniteAffineVectorLimit
-import analysis.riesz_rectifiability.packing.NormalFrameExcessLimit
-import analysis.riesz_rectifiability.kernel.NormalCoordinateMoments
+import Analysis.RieszRectifiability.Kernel.BoundedBoxContainment
+import Analysis.RieszRectifiability.Limits.FiniteAffineVectorLimit
+import Analysis.RieszRectifiability.Packing.NormalFrameExcessLimit
+import Analysis.RieszRectifiability.Kernel.NormalCoordinateMoments
 
 namespace OAI
 

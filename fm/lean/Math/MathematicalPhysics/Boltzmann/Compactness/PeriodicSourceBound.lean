@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.jets.PeriodicJetFamilies
-import mathematical_physics.boltzmann.branching.WeightedNetLoss
+import MathematicalPhysics.Boltzmann.Jets.PeriodicJetFamilies
+import MathematicalPhysics.Boltzmann.Branching.WeightedNetLoss
 
 namespace OAI
 

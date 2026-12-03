@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.OrderLocus
+import AlgebraicGeometry.Resolution.Blowups.OrderLocus
 import Mathlib.RingTheory.Smooth.StandardSmoothCotangent
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalRouteSources
-import hierarchy.DescentTerminalReachedBooks
+import Hierarchy.DescentTerminalRouteSources
+import Hierarchy.DescentTerminalReachedBooks
 
 namespace OAI
 /-! # Read the eight actual table domains used to request a terminal route -/

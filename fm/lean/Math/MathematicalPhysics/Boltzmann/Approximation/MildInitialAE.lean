@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.jets.ColdMildRepresentative
+import MathematicalPhysics.Boltzmann.Jets.ColdMildRepresentative
 
 namespace OAI
 

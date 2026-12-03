@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshNodeMachine
-import computability.near_square_root.PhysicalWalshNodeRate
+import Computability.NearSquareRoot.PhysicalWalshNodeMachine
+import Computability.NearSquareRoot.PhysicalWalshNodeRate
 
 /-! # Releasing the routed recursive Walsh machine at the selected-piece rate
 

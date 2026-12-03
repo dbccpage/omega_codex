@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.HarmonicCoordinatePair
-import geometry.rcd.sobolev.HarmonicLinearEnergyL1
-import geometry.rcd.harmonic.MixedGramL1
+import Geometry.RCD.Coordinates.HarmonicCoordinatePair
+import Geometry.RCD.Sobolev.HarmonicLinearEnergyL1
+import Geometry.RCD.Harmonic.MixedGramL1
 
 namespace OAI
 

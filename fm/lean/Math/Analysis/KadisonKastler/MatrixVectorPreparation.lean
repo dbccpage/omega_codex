@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MatrixStatePreparation
-import analysis.kadison_kastler.PositiveConePowersStormer
+import Analysis.KadisonKastler.MatrixStatePreparation
+import Analysis.KadisonKastler.PositiveConePowersStormer
 
 namespace OAI
 

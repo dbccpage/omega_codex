@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.proper.ChowNe
-import algebraic_geometry.divisors.line_bundles.line_bundle.ChowOpenPower
-import algebraic_geometry.divisors.line_bundles.affine_source.ChowOpenSquare
-import algebraic_geometry.divisors.line_bundles.line_bundle.ChowOverProjection
+import AlgebraicGeometry.Divisors.LineBundles.Proper.ChowNe
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ChowOpenPower
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.ChowOpenSquare
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ChowOverProjection
 
 /-! # Chow Degree Open -/
 

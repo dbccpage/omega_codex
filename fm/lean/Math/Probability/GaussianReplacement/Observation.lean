@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.ConditionalLaw
+import Probability.GaussianReplacement.ConditionalLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationInlinePublic
+import Computability.VPVNP.PairSimulationInlinePublic
 
 /-!
 # Linking lowered table prefixes into a larger native machine

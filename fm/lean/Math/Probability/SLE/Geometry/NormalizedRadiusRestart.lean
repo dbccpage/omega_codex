@@ -1,5 +1,5 @@
-import probability.sle.loewner.RestartDomainEquality
-import probability.sle.mass.RestartStoppedMass
+import Probability.SLE.Loewner.RestartDomainEquality
+import Probability.SLE.Mass.RestartStoppedMass
 
 namespace OAI
 

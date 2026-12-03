@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedFailurePlacement
-import hierarchy.ProbeFixedStripFunds
+import Hierarchy.ProbeFixedFailurePlacement
+import Hierarchy.ProbeFixedStripFunds
 
 namespace OAI
 /-! # Applying the actual payload and selected DFS placements to signed settlement -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.TopCompactOpenCover
-import algebraic_geometry.cycle_class.thom.normal.SourceTrace
+import AlgebraicGeometry.DivisorClass.Chern.TopCompactOpenCover
+import AlgebraicGeometry.CycleClass.Thom.Normal.SourceTrace
 
 /-! # Fixed Normal Cover -/
 

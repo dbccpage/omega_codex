@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective.TopFormMap
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.SectionUnit
+import NumberTheory.PadicHodge.IntegralComparison.Projective.TopFormMap
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.SectionUnit
 import Mathlib.RingTheory.Etale.Basic
 
 /-! # Form Section Iso -/

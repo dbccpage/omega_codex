@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedWideSpillFeedSector
-import hierarchy.ProbeFixedWideSpillFundedChart
-import hierarchy.ProbeFixedWideSpillOffsetFits
-import hierarchy.TaggedWideWorkspaceTariff
+import Hierarchy.ProbeFixedWideSpillFeedSector
+import Hierarchy.ProbeFixedWideSpillFundedChart
+import Hierarchy.ProbeFixedWideSpillOffsetFits
+import Hierarchy.TaggedWideWorkspaceTariff
 
 namespace OAI
 /-! # Both measured same-chord prior terms for the funded physical spill circuit -/

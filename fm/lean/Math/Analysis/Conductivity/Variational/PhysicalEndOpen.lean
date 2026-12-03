@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.CentralHarmonicOpen
-import analysis.conductivity.flux.VariableBlockTensor
+import Analysis.Conductivity.Variational.CentralHarmonicOpen
+import Analysis.Conductivity.Flux.VariableBlockTensor
 
 namespace OAI
 

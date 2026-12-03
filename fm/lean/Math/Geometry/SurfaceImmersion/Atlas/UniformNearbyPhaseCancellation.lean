@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.UniformCompactPhaseFamily
-import geometry.surface_immersion.primitive.ProfiledSplitCancellation
+import Geometry.SurfaceImmersion.Atlas.UniformCompactPhaseFamily
+import Geometry.SurfaceImmersion.Primitive.ProfiledSplitCancellation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.echo.Pad
+import Computability.IntegerMultiplication.Echo.Pad
 
 namespace OAI
 namespace Computability

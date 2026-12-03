@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ExponentialLocal
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ExponentialLocal
 import Mathlib.Geometry.Manifold.VectorBundle.Basic
 
 /-! # Exponential Smooth -/

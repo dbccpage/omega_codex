@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.JumpProperties
+import Computability.DegreeRigidity.Computability.JumpProperties
 
 namespace OAI
 

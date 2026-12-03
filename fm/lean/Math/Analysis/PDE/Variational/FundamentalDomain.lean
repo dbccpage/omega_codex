@@ -1,4 +1,4 @@
-import analysis.pde.variational.PeriodizedTests
+import Analysis.PDE.Variational.PeriodizedTests
 
 open Set _root_.MeasureTheory
 open scoped Pointwise

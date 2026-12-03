@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.SetModelArithmeticTree
-import computability.degree_rigidity.syntax.SetRankCertificate
+import Computability.DegreeRigidity.SetModels.SetModelArithmeticTree
+import Computability.DegreeRigidity.Syntax.SetRankCertificate
 
 namespace OAI
 

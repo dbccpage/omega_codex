@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.SourceFrozenCellIntegral
-import analysis.lipschitz_hilbert.trees.SourceLongCellMask
-import analysis.lipschitz_hilbert.geometry.SourceTransverseTail
+import Analysis.LipschitzHilbert.Packets.SourceFrozenCellIntegral
+import Analysis.LipschitzHilbert.Trees.SourceLongCellMask
+import Analysis.LipschitzHilbert.Geometry.SourceTransverseTail
 
 namespace OAI
 

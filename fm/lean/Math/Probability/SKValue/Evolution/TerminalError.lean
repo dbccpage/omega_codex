@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.control.ControlPayoffConvex
+import Probability.SKValue.Control.ControlPayoffConvex
 
 namespace OAI
 

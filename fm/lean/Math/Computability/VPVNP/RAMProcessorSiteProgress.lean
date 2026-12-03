@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMProcessorLoopTests
+import Computability.VPVNP.RAMProcessorLoopTests
 
 /-!
 # State and record accounting between bucket calls

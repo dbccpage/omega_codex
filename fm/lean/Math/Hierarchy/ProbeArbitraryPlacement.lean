@@ -1,6 +1,6 @@
-import hierarchy.ProbeTreeBroadcast
-import hierarchy.ProbeColumnWires
-import linear_algebra.spectral_books.WireSymmetry
+import Hierarchy.ProbeTreeBroadcast
+import Hierarchy.ProbeColumnWires
+import LinearAlgebra.SpectralBooks.WireSymmetry
 
 namespace OAI
 /-! # Arbitrary physical placements of the signed wire identity -/

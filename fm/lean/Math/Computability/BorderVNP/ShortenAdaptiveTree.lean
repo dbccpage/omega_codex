@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedProfiles
-import computability.border_vnp.ShortenRecurrence
+import Computability.BorderVNP.PackedProfiles
+import Computability.BorderVNP.ShortenRecurrence
 
 /-!
 # The actual adaptive K-ary history tree inside one shortening epoch

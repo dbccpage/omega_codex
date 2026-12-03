@@ -1,9 +1,9 @@
 import Mathlib
-import probability.log_concave.numerics.RowTape
-import probability.log_concave.oracle_programs.TerminalMeanProgram
-import probability.log_concave.sampling.SampleCorrelation
-import probability.log_concave.oracle_programs.NoisyCircuit
-import probability.log_concave.sampling.AnchorGauge
+import Probability.LogConcave.Numerics.RowTape
+import Probability.LogConcave.OraclePrograms.TerminalMeanProgram
+import Probability.LogConcave.Sampling.SampleCorrelation
+import Probability.LogConcave.OraclePrograms.NoisyCircuit
+import Probability.LogConcave.Sampling.AnchorGauge
 
 namespace OAI
 

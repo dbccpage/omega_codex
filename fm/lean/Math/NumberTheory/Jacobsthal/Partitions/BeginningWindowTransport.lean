@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.renewal.ClockWindowPassage
+import NumberTheory.Jacobsthal.Renewal.ClockWindowPassage
 
 namespace OAI
 

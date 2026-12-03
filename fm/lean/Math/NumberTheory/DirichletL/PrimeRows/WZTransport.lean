@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.prime_rows.ZShift
-import number_theory.dirichlet_l.prime_rows.FixedIntegral
-import number_theory.dirichlet_l.prime_rows.IteratedShift
+import NumberTheory.DirichletL.PrimeRows.ZShift
+import NumberTheory.DirichletL.PrimeRows.FixedIntegral
+import NumberTheory.DirichletL.PrimeRows.IteratedShift
 
 namespace OAI
 

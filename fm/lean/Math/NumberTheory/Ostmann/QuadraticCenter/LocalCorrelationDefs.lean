@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.LocalCorrelationPhase
+import NumberTheory.Ostmann.QuadraticCenter.LocalCorrelationPhase
 
 namespace OAI
 

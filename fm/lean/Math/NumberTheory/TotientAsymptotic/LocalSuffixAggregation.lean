@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.LocalSuffixFamily
-import number_theory.totient_asymptotic.GeometricCandidateCount
-import number_theory.totient_asymptotic.NormalInternalDiscard
+import NumberTheory.TotientAsymptotic.LocalSuffixFamily
+import NumberTheory.TotientAsymptotic.GeometricCandidateCount
+import NumberTheory.TotientAsymptotic.NormalInternalDiscard
 
 namespace OAI
 

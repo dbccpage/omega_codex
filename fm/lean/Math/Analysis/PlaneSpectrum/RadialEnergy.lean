@@ -1,5 +1,5 @@
-import analysis.plane_spectrum.Energy
-import analysis.plane_spectrum.Selections
+import Analysis.PlaneSpectrum.Energy
+import Analysis.PlaneSpectrum.Selections
 
 namespace OAI
 

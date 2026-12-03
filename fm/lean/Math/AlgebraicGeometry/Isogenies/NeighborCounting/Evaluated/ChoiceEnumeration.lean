@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.parameter.Enumeration
-import algebraic_geometry.abelian_scheme.isogeny_quotient.CorrespondenceFibers
+import AlgebraicGeometry.Isogenies.NeighborCounting.Parameter.Enumeration
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CorrespondenceFibers
 
 /-! # Choice Enumeration -/
 

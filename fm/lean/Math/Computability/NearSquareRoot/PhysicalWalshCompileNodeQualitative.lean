@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshCompileNode
-import computability.near_square_root.PhysicalWalshAgendaOps
+import Computability.NearSquareRoot.PhysicalWalshCompileNode
+import Computability.NearSquareRoot.PhysicalWalshAgendaOps
 
 /-! # Finite execution budgets for every admitted recursive Walsh piece -/
 

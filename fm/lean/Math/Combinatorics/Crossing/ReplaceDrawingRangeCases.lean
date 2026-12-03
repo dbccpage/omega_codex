@@ -1,4 +1,4 @@
-import combinatorics.crossing.ReplaceDrawingEdges
+import Combinatorics.Crossing.ReplaceDrawingEdges
 
 namespace OAI
 

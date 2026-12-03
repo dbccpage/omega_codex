@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinarySelectedMeasure
-import hierarchy.ProtocolRAMPrefixAgreement
+import Hierarchy.DescentOrdinarySelectedMeasure
+import Hierarchy.ProtocolRAMPrefixAgreement
 
 namespace OAI
 /-! The ordinary gather's original input-address bounds, before inspecting any memory. -/

@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.SelectedCandidateFixedLaw
-import combinatorics.balanced_ryser.deletion.SelectedDeletionAssembly
+import Combinatorics.BalancedRyser.Candidates.SelectedCandidateFixedLaw
+import Combinatorics.BalancedRyser.Deletion.SelectedDeletionAssembly
 
 namespace OAI
 

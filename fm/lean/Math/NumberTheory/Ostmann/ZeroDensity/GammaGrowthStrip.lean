@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Real.Pi.Bounds
-import number_theory.ostmann.zero_density.GammaRealContourBound
+import NumberTheory.Ostmann.ZeroDensity.GammaRealContourBound
 
 namespace OAI
 

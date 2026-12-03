@@ -1,6 +1,6 @@
-import measure_theory.falconer.radial.RadialScaleWindow
-import measure_theory.falconer.recursion.RelativeScaleBudget
-import measure_theory.falconer.radial.RadialDyadicBracket
+import MeasureTheory.Falconer.Radial.RadialScaleWindow
+import MeasureTheory.Falconer.Recursion.RelativeScaleBudget
+import MeasureTheory.Falconer.Radial.RadialDyadicBracket
 
 namespace OAI
 

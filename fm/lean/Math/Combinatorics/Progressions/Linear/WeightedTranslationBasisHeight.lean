@@ -1,6 +1,6 @@
 import Mathlib.LinearAlgebra.Basis.Prod
-import combinatorics.progressions.estimates.WeightedTranslationShearExponential
-import combinatorics.progressions.linear.BasisGradedCoordinateBasis
+import Combinatorics.Progressions.Estimates.WeightedTranslationShearExponential
+import Combinatorics.Progressions.Linear.BasisGradedCoordinateBasis
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.integral_fillings.charts.MultiplicityRestriction
-import geometry.integral_fillings.currents.ActionSeries
+import Geometry.IntegralFillings.Charts.MultiplicityRestriction
+import Geometry.IntegralFillings.Currents.ActionSeries
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.duke_prime_degree.entropy.ContractingCutItineraries
-import number_theory.duke_prime_degree.geometry.QuotientLogTopology
-import number_theory.duke_prime_degree.geometry.UpperRootLogContraction
-import number_theory.duke_prime_degree.geometry.UpperRootBasedMeasure
+import NumberTheory.DukePrimeDegree.Entropy.ContractingCutItineraries
+import NumberTheory.DukePrimeDegree.Geometry.QuotientLogTopology
+import NumberTheory.DukePrimeDegree.Geometry.UpperRootLogContraction
+import NumberTheory.DukePrimeDegree.Geometry.UpperRootBasedMeasure
 
 namespace OAI
 

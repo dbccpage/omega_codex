@@ -11,8 +11,8 @@ import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import computability.unique_games.pcp.AlphabetReductionLemmas
-import computability.unique_games.pcp.NameCompaction
+import Computability.UniqueGames.PCP.AlphabetReductionLemmas
+import Computability.UniqueGames.PCP.NameCompaction
 
 namespace OAI
 

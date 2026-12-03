@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.AugmentedRegularJet
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.AugmentedRegularJet
 import Mathlib.RingTheory.Unramified.LocalRing
 
 /-! # Augmented Residue Map -/

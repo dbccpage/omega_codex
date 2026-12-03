@@ -1,4 +1,4 @@
-import combinatorics.sensitivity.ComparisonSequences
+import Combinatorics.Sensitivity.ComparisonSequences
 
 namespace OAI
 

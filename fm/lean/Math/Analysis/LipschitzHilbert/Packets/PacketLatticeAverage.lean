@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.ShearedLatticePeriodization
+import Analysis.LipschitzHilbert.Estimates.ShearedLatticePeriodization
 
 namespace OAI
 

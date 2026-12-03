@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered.CoefficientCechHomotopyEquivalence
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cech.ZariskiLinearity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ordered.CoefficientCechHomotopyEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCech.ZariskiLinearity
 
 /-! # Zariski Comparison -/
 

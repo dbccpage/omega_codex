@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.LocalSupportCup
-import algebraic_geometry.hodge_conjecture.degree_two.NormalSupportRelative
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LocalSupportCup
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalSupportRelative
 
 /-! # Regular Normal Thom Stage -/
 

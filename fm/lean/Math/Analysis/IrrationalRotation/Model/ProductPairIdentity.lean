@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.ProductFactorStructure
-import analysis.irrational_rotation.model.ProductCocycle
-import analysis.irrational_rotation.model.ProductSampling
-import analysis.irrational_rotation.model.UnrestrictedDiagonal
+import Analysis.IrrationalRotation.Model.ProductFactorStructure
+import Analysis.IrrationalRotation.Model.ProductCocycle
+import Analysis.IrrationalRotation.Model.ProductSampling
+import Analysis.IrrationalRotation.Model.UnrestrictedDiagonal
 
 namespace OAI
 

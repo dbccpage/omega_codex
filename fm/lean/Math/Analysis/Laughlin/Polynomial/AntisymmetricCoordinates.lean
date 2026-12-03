@@ -1,4 +1,4 @@
-import analysis.laughlin.pair.CoupledParity
+import Analysis.Laughlin.Pair.CoupledParity
 
 namespace OAI
 

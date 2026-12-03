@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.GenericFieldTest
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EvaluationBaseSquare
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.GenericFieldTest
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EvaluationBaseSquare
 
 /-! # Evaluation Generic Test -/
 

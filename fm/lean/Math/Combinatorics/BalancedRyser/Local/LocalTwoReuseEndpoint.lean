@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.local.AlignedGlobalEarlyUsedTest
-import combinatorics.balanced_ryser.local.AlignedProjectedCollinearTest
-import combinatorics.balanced_ryser.local.LocalExposureTiming
-import combinatorics.balanced_ryser.local.LocalInjectionBudget
+import Combinatorics.BalancedRyser.Local.AlignedGlobalEarlyUsedTest
+import Combinatorics.BalancedRyser.Local.AlignedProjectedCollinearTest
+import Combinatorics.BalancedRyser.Local.LocalExposureTiming
+import Combinatorics.BalancedRyser.Local.LocalInjectionBudget
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.plane_curves.ThetaSections
+import AlgebraicGeometry.PlaneCurves.ThetaSections
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import geometry.rcd.harmonic.FirstOrderVelocityErrorLimit
-import geometry.rcd.coordinates.FrameVelocityErrorLocality
-import geometry.rcd.heat.BoundedHeatFullSource
-import geometry.rcd.coordinates.BoundedRegularLocalization
-import geometry.rcd.heat.HeatFullMassBound
-import geometry.rcd.sobolev.GoodCutoffFromResolvent
+import Geometry.RCD.Harmonic.FirstOrderVelocityErrorLimit
+import Geometry.RCD.Coordinates.FrameVelocityErrorLocality
+import Geometry.RCD.Heat.BoundedHeatFullSource
+import Geometry.RCD.Coordinates.BoundedRegularLocalization
+import Geometry.RCD.Heat.HeatFullMassBound
+import Geometry.RCD.Sobolev.GoodCutoffFromResolvent
 
 namespace OAI
 

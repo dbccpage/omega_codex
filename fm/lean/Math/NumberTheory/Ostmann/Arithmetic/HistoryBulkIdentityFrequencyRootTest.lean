@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkIdentityFrequency
-import number_theory.ostmann.arithmetic.HistoryBulkSelectedIntegralReplacementTests
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkIdentityFrequency
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSelectedIntegralReplacementTests
 
 namespace OAI
 

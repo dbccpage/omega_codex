@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkCorrectedXiBoundsActual
-import number_theory.ostmann.arithmetic.HistoryBulkIntegralReplacementBounds
-import number_theory.ostmann.arithmetic.HistoryGiantXiReplacementActualDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkCorrectedXiBoundsActual
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkIntegralReplacementBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantXiReplacementActualDefs
 
 namespace OAI
 

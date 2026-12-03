@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.HyperplaneFiber
+import MeasureTheory.Falconer.Radial.HyperplaneFiber
 
 namespace OAI
 

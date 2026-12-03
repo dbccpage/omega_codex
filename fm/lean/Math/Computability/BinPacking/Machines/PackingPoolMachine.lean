@@ -1,6 +1,6 @@
 import Mathlib.Data.List.TakeDrop
 import Mathlib.Tactic.DeriveFintype
-import computability.bin_packing.arithmetic.GraphTallyMachine
+import Computability.BinPacking.Arithmetic.GraphTallyMachine
 
 namespace OAI
 

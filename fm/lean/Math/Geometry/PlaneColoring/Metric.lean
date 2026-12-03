@@ -1,4 +1,4 @@
-import geometry.plane_coloring.Basic
+import Geometry.PlaneColoring.Basic
 
 namespace OAI
 

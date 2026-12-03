@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CenteredDeterminantWeights
-import algebraic_geometry.abelian_moduli.hilbert_construction.InteriorPositiveCoefficientRelation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CenteredDeterminantWeights
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.InteriorPositiveCoefficientRelation
 
 /-! # Positive Real Determinant Balance -/
 

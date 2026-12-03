@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalExternalSewFieldImage
-import computability.border_vnp.DiagonalExternalFineView
-import computability.vpvnp.VerifierMachineSplice
+import Computability.BorderVNP.DiagonalExternalSewFieldImage
+import Computability.BorderVNP.DiagonalExternalFineView
+import Computability.VPVNP.VerifierMachineSplice
 
 /-! # Composition of the public sewn fields with the retained-history Boolean frame -/
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeResidueImage
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeResidueImage
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.DiskRayJordan
-import analysis.circle_domains.topology.CrosscutSeparationInput
+import Analysis.CircleDomains.Topology.DiskRayJordan
+import Analysis.CircleDomains.Topology.CrosscutSeparationInput
 
 namespace OAI
 

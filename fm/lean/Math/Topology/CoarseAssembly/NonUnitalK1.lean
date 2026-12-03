@@ -1,5 +1,5 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.TopologicalK1
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.TopologicalK1
 import Mathlib.Analysis.CStarAlgebra.Spectrum
 
 namespace OAI

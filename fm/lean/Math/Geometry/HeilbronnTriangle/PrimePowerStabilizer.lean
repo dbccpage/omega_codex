@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.DiagonalStabilizer
-import geometry.heilbronn_triangle.ZModAnnihilator
+import Geometry.HeilbronnTriangle.DiagonalStabilizer
+import Geometry.HeilbronnTriangle.ZModAnnihilator
 
 namespace OAI
 

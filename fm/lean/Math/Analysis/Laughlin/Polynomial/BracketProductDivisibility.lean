@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.Coprime.Lemmas
-import analysis.laughlin.polynomial.BracketCoprime
-import analysis.laughlin.polynomial.Polynomial
+import Analysis.Laughlin.Polynomial.BracketCoprime
+import Analysis.Laughlin.Polynomial.Polynomial
 
 namespace OAI
 

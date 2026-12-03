@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.IntegralRationalPeriodIso
-import representation_theory.theta.geometric.rational.PeriodCM
-import representation_theory.theta.geometric.reference.LevelTransport
-import algebraic_geometry.abelian_moduli.reference_family.level.Stabilizers
+import RepresentationTheory.Theta.Geometric.IntegralRationalPeriodIso
+import RepresentationTheory.Theta.Geometric.Rational.PeriodCM
+import RepresentationTheory.Theta.Geometric.Reference.LevelTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Level.Stabilizers
 
 /-! # Integral Rational Compatibility -/
 

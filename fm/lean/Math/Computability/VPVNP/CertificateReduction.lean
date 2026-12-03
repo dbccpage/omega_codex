@@ -1,6 +1,6 @@
-import computability.vpvnp.GreedyBasis
-import computability.vpvnp.RankMinors
-import computability.vpvnp.SmallPrime
+import Computability.VPVNP.GreedyBasis
+import Computability.VPVNP.RankMinors
+import Computability.VPVNP.SmallPrime
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.LinearAlgebra.Matrix.AbsoluteValue
 

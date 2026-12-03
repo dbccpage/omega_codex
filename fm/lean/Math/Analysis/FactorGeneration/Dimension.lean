@@ -1,5 +1,5 @@
 import Mathlib.Data.Finset.Max
-import analysis.factor_generation.DyadicComparison
+import Analysis.FactorGeneration.DyadicComparison
 
 namespace OAI
 

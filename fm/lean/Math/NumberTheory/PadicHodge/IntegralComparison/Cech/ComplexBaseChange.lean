@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.cech.OpenBaseChangeNaturality
-import number_theory.padic_hodge.integral_comparison.cech_coefficient.Total
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.OpenBaseChangeNaturality
+import NumberTheory.PadicHodge.IntegralComparison.CechCoefficient.Total
 
 /-! # Complex Base Change -/
 

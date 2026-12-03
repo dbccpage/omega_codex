@@ -1,5 +1,5 @@
-import hierarchy.DescentResetControlRegisterRun
-import hierarchy.DescentPackedZip
+import Hierarchy.DescentResetControlRegisterRun
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 namespace Hierarchy.DescentResetControlRegisters.Chart

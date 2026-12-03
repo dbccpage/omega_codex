@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.affine.StructureCoordinates
+import RepresentationTheory.Theta.Geometric.Affine.StructureCoordinates
 import Mathlib.AlgebraicGeometry.Pullbacks
 
 /-! # Base Change Coordinates -/

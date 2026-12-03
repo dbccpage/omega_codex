@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.FullCircleStationaryExpansion
-import measure_theory.falconer.angular.AngularNonstationaryPower
+import MeasureTheory.Falconer.Angular.FullCircleStationaryExpansion
+import MeasureTheory.Falconer.Angular.AngularNonstationaryPower
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.CechHomologyMaps
-import number_theory.padic_hodge.integral_comparison.crystalline.CechCover
-import number_theory.padic_hodge.integral_comparison.cech.Local
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.CechHomologyMaps
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.CechCover
+import NumberTheory.PadicHodge.IntegralComparison.Cech.Local
 
 /-! # Cech Homology -/
 

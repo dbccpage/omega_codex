@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedDirectoryScan
-import computability.border_vnp.PackedDirectoryFrame
-import computability.border_vnp.PackedDirectoryBits
+import Computability.BorderVNP.PackedDirectoryScan
+import Computability.BorderVNP.PackedDirectoryFrame
+import Computability.BorderVNP.PackedDirectoryBits
 
 /-! # The executable public placement directory in Proposition 7.2 -/
 

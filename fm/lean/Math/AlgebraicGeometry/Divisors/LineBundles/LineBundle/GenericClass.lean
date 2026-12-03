@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.ChowTransport
-import algebraic_geometry.divisors.line_bundles.line_bundle.SeparatedChow
-import algebraic_geometry.divisors.line_bundles.integral.ClosedImage
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ChowTransport
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.SeparatedChow
+import AlgebraicGeometry.Divisors.LineBundles.Integral.ClosedImage
 
 /-! # Generic Class -/
 

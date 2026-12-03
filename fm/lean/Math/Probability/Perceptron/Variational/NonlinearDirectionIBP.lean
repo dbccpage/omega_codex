@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.interpolation.CountableGaussianReplicaIBP
-import probability.perceptron.interpolation.NonlinearReplicaIBP
+import Probability.Perceptron.Interpolation.CountableGaussianReplicaIBP
+import Probability.Perceptron.Interpolation.NonlinearReplicaIBP
 
 namespace OAI
 

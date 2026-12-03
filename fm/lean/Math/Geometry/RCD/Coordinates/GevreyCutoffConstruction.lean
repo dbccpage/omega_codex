@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.GevreyCompactBump
-import geometry.rcd.coordinates.GevreyConvolution
-import geometry.rcd.coordinates.EuclideanGevreyCutoff
+import Geometry.RCD.Coordinates.GevreyCompactBump
+import Geometry.RCD.Coordinates.GevreyConvolution
+import Geometry.RCD.Coordinates.EuclideanGevreyCutoff
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 namespace OAI

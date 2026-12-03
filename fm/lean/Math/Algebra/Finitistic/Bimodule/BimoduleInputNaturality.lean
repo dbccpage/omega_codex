@@ -1,5 +1,5 @@
-import algebra.finitistic.bimodule.BimoduleInputFunctor
-import algebra.finitistic.bimodule.BimoduleTotalTermMaps
+import Algebra.Finitistic.Bimodule.BimoduleInputFunctor
+import Algebra.Finitistic.Bimodule.BimoduleTotalTermMaps
 
 namespace OAI
 noncomputable section

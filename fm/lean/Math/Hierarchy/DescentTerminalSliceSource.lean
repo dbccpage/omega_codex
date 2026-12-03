@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalSliceDated
-import hierarchy.DescentTerminalEmittedArity
+import Hierarchy.DescentTerminalSliceDated
+import Hierarchy.DescentTerminalEmittedArity
 
 namespace OAI
 /-! # Reached per-node readback of the five retained span and metadata observables -/

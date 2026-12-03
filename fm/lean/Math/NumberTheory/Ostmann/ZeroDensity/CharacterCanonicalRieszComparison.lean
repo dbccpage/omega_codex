@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.CanonicalRieszKernelBound
+import NumberTheory.Ostmann.ZeroDensity.CanonicalRieszKernelBound
 
 namespace OAI
 

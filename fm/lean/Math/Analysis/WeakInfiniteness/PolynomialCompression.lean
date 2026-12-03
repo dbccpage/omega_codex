@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.UniversalFreeEmbedding
-import analysis.weak_infiniteness.WordCompression
+import Analysis.WeakInfiniteness.UniversalFreeEmbedding
+import Analysis.WeakInfiniteness.WordCompression
 
 namespace OAI
 

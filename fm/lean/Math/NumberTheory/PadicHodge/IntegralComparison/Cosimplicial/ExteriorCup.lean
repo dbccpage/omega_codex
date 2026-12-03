@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.cosimplicial.CohomologyRing
+import NumberTheory.PadicHodge.IntegralComparison.Cosimplicial.CohomologyRing
 import Mathlib.LinearAlgebra.ExteriorPower.Basic
 
 /-! # Exterior Cup -/

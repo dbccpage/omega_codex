@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecCNFWidthDriverCosts
-import algorithms.subexponential_sat.ExecCNFTupleInitializeBounds
-import algorithms.subexponential_sat.DyadicNodeBudget
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecCNFWidthDriverCosts
+import Algorithms.SubexponentialSAT.ExecCNFTupleInitializeBounds
+import Algorithms.SubexponentialSAT.DyadicNodeBudget
 
 namespace OAI.Algorithms
 

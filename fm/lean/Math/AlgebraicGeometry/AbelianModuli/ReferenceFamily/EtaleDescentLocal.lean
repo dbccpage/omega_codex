@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.SchemeSplitting
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SchemeSplitting
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 import Mathlib.AlgebraicGeometry.Morphisms.FlatDescent
 

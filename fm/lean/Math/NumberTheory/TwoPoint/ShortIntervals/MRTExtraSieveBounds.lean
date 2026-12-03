@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTExtraPrimeMass
+import NumberTheory.TwoPoint.ShortIntervals.MRTExtraPrimeMass
 
 namespace OAI
 

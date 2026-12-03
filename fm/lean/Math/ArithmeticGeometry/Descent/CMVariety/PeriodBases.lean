@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.FundamentalPeriodCube
-import arithmetic_geometry.descent.cm_variety.LatticeCubeBasis
+import ArithmeticGeometry.Descent.CMVariety.FundamentalPeriodCube
+import ArithmeticGeometry.Descent.CMVariety.LatticeCubeBasis
 
 /-! # Period Bases -/
 

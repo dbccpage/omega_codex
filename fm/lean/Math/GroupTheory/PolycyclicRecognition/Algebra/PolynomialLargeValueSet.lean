@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.RemezInput
+import GroupTheory.PolycyclicRecognition.Analysis.RemezInput
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.MeasureTheory.Measure.Regular
 import Mathlib.MeasureTheory.Measure.Real

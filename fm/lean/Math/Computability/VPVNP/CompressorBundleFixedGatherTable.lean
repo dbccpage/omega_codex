@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorBundleGatherCoordinates
-import computability.vpvnp.CompressorBundleFixedGatherScan
+import Computability.VPVNP.CompressorBundleGatherCoordinates
+import Computability.VPVNP.CompressorBundleFixedGatherScan
 
 /-!
 # The complete key rectangle built by a single fixed native scan

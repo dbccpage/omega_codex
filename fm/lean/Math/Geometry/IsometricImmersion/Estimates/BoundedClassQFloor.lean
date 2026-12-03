@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.darboux.QPositiveFloor
-import geometry.isometric_immersion.estimates.BoundedClassHyperbolicity
+import Geometry.IsometricImmersion.Darboux.QPositiveFloor
+import Geometry.IsometricImmersion.Estimates.BoundedClassHyperbolicity
 
 namespace OAI
 

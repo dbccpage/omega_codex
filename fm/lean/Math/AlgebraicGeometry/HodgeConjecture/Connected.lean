@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.Surface
-import algebraic_geometry.hodge_conjecture.FourProduct
-import algebraic_geometry.abelian_variety.PowerImage
+import AlgebraicGeometry.HodgeConjecture.Surface
+import AlgebraicGeometry.HodgeConjecture.FourProduct
+import AlgebraicGeometry.AbelianVariety.PowerImage
 import Mathlib.Analysis.Convex.PathConnected
 
 /-! # Connected -/

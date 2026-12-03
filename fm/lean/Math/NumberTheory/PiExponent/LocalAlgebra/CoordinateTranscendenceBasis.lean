@@ -1,6 +1,6 @@
 import Mathlib.Algebra.MvPolynomial.Degrees
-import number_theory.pi_exponent.jets.NormalBasisRigidity
-import number_theory.pi_exponent.jets.PolynomialTangentDifferential
+import NumberTheory.PiExponent.Jets.NormalBasisRigidity
+import NumberTheory.PiExponent.Jets.PolynomialTangentDifferential
 
 namespace OAI
 

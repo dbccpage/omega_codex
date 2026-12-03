@@ -1,4 +1,4 @@
-import analysis.calculus.coefficients.Derivative
+import Analysis.Calculus.Coefficients.Derivative
 
 open Set Filter _root_.MeasureTheory Metric
 open scoped Topology ContDiff

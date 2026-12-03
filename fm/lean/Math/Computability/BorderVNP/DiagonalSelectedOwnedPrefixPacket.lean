@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalOwnedReportOutput
-import computability.border_vnp.DiagonalSelectedIssuedPrefix
-import computability.border_vnp.DiagonalIssuedPrefixReceipt
+import Computability.BorderVNP.DiagonalOwnedReportOutput
+import Computability.BorderVNP.DiagonalSelectedIssuedPrefix
+import Computability.BorderVNP.DiagonalIssuedPrefixReceipt
 
 /-! # The actual frozen prefix packet with its physical owner table and retained shape -/
 

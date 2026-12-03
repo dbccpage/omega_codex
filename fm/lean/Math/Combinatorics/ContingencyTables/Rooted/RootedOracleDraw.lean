@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.RootedOracleFiniteStep
-import combinatorics.contingency_tables.counting.CompanionOracleDraw
-import combinatorics.contingency_tables.machines.FiniteWordDependent
+import Combinatorics.ContingencyTables.Rooted.RootedOracleFiniteStep
+import Combinatorics.ContingencyTables.Counting.CompanionOracleDraw
+import Combinatorics.ContingencyTables.Machines.FiniteWordDependent
 
 namespace OAI
 

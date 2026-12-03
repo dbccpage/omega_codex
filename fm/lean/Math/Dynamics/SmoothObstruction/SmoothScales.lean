@@ -1,5 +1,5 @@
-import dynamics.smooth_obstruction.ShortDerivative
-import dynamics.smooth_obstruction.ExteriorPowers
+import Dynamics.SmoothObstruction.ShortDerivative
+import Dynamics.SmoothObstruction.ExteriorPowers
 
 namespace OAI
 

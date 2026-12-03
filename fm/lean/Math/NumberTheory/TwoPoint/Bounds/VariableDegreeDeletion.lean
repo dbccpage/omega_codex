@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.TupleDegreeDeletion
-import number_theory.two_point.bounds.DeletionRowSplit
+import NumberTheory.TwoPoint.Walks.TupleDegreeDeletion
+import NumberTheory.TwoPoint.Bounds.DeletionRowSplit
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalRoleNumerals
-import hierarchy.DescentTerminalRoleShape
-import hierarchy.DescentTerminalRoleChannelRead
+import Hierarchy.DescentTerminalRoleNumerals
+import Hierarchy.DescentTerminalRoleShape
+import Hierarchy.DescentTerminalRoleChannelRead
 
 namespace OAI
 /-! # Joining the six actual issued scalar strips, even when inactive native digits are unspecified -/

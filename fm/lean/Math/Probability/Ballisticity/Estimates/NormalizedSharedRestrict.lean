@@ -1,8 +1,8 @@
 import Mathlib
-import probability.ballisticity.estimates.SharedConditionedPairLawFst
-import probability.ballisticity.crossings.HitWord
-import probability.ballisticity.estimates.NormalizedRestrictionContact
-import probability.ballisticity.crossings.CrossTranslation
+import Probability.Ballisticity.Estimates.SharedConditionedPairLawFst
+import Probability.Ballisticity.Crossings.HitWord
+import Probability.Ballisticity.Estimates.NormalizedRestrictionContact
+import Probability.Ballisticity.Crossings.CrossTranslation
 
 namespace OAI
 

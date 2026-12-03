@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Group.Prod
-import combinatorics.progressions.probability.DiagonalDensityTransport
+import Combinatorics.Progressions.Probability.DiagonalDensityTransport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.CommonTubeKernel
+import MeasureTheory.Falconer.Estimates.CommonTubeKernel
 
 namespace OAI
 

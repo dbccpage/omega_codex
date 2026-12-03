@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SmallBConductorSieve
-import number_theory.cubic_moment.estimates.CoreBlockGeometry
+import NumberTheory.CubicMoment.Estimates.SmallBConductorSieve
+import NumberTheory.CubicMoment.Estimates.CoreBlockGeometry
 
 namespace OAI
 

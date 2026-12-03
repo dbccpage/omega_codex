@@ -1,6 +1,6 @@
-import computability.degree_rigidity.representation.PrescribedGenericRestriction
-import computability.degree_rigidity.representation.GenericOneRealNames
-import computability.degree_rigidity.set_models.NoNewOrdinals
+import Computability.DegreeRigidity.Representation.PrescribedGenericRestriction
+import Computability.DegreeRigidity.Representation.GenericOneRealNames
+import Computability.DegreeRigidity.SetModels.NoNewOrdinals
 
 namespace OAI
 

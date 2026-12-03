@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AffineDetection
-import algebraic_geometry.quotients.finite_descent.InvariantAffineHas
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AffineDetection
+import AlgebraicGeometry.Quotients.FiniteDescent.InvariantAffineHas
 
 /-! # Invariant Affine -/
 

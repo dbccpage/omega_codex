@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.chart.Source
-import analysis.pde.elliptic.boundary.ChainRule
+import Analysis.PDE.Elliptic.Boundary.Chart.Source
+import Analysis.PDE.Elliptic.Boundary.ChainRule
 
 /-! The drift in a differentiated curved-chart equation is controlled by
 the original C²,α jets. It does not cost a third derivative. -/

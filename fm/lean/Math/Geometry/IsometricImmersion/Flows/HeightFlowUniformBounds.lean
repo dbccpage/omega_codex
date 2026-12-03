@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.flows.HeightFlowBoundTools
-import geometry.isometric_immersion.flows.ConstructedHeightFlow
+import Geometry.IsometricImmersion.Flows.HeightFlowBoundTools
+import Geometry.IsometricImmersion.Flows.ConstructedHeightFlow
 
 namespace OAI
 

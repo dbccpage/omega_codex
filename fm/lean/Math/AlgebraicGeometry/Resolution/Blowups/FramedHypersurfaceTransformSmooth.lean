@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.DualFrameBlowupSmooth
-import algebraic_geometry.resolution.blowups.smooth.BlowupDimension
-import algebraic_geometry.resolution.blowups.coordinate.BoundaryTransform
-import algebraic_geometry.resolution.blowups.smooth.DifferentialHypersurface
-import algebraic_geometry.resolution.blowups.relative.DifferentialBlowup
+import AlgebraicGeometry.Resolution.Blowups.DualFrameBlowupSmooth
+import AlgebraicGeometry.Resolution.Blowups.Smooth.BlowupDimension
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.BoundaryTransform
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialHypersurface
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialBlowup
 
 /-! # Framed Hypersurface Transform Smooth -/
 

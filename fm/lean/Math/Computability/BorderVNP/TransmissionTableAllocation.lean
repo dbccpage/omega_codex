@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedDirectoryRoom
-import computability.border_vnp.TransmissionLegCapacity
-import computability.border_vnp.TransmissionImageDirectory
-import computability.border_vnp.TransmissionSafeAllocation
+import Computability.BorderVNP.PackedDirectoryRoom
+import Computability.BorderVNP.TransmissionLegCapacity
+import Computability.BorderVNP.TransmissionImageDirectory
+import Computability.BorderVNP.TransmissionSafeAllocation
 
 /-! # Deterministic physical placement of the routing tables
 

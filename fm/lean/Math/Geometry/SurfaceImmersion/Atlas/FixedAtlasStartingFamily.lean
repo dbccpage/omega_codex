@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.SmallMetricStartingFamily
+import Geometry.SurfaceImmersion.Geometry.SmallMetricStartingFamily
 
 namespace OAI
 

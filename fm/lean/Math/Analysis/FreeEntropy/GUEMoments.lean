@@ -1,4 +1,4 @@
-import analysis.free_entropy.GUEGradient
+import Analysis.FreeEntropy.GUEGradient
 
 namespace OAI
 

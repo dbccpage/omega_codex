@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.SourceErasure
-import combinatorics.edit_approximation.probability.FiniteQueryCostOrder
+import Combinatorics.EditApproximation.Geometry.SourceErasure
+import Combinatorics.EditApproximation.Probability.FiniteQueryCostOrder
 
 namespace OAI
 

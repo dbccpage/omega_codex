@@ -1,5 +1,5 @@
-import probability.sle.geometry.NormalizedRestartGoodSet
-import probability.sle.mass.PositiveMassContinuity
+import Probability.SLE.Geometry.NormalizedRestartGoodSet
+import Probability.SLE.Mass.PositiveMassContinuity
 
 namespace OAI
 

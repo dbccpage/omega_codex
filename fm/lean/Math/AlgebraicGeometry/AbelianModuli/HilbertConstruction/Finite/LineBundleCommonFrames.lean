@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.Frames
-import algebraic_geometry.abelian_moduli.hilbert_construction.MixedKoszulPullbackComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.Frames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MixedKoszulPullbackComplex
 
 /-! # Line Bundle Common Frames -/
 

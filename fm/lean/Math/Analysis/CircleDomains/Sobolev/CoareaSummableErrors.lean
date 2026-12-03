@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SobolevScalarCoarea
+import Analysis.CircleDomains.Sobolev.SobolevScalarCoarea
 import Mathlib.MeasureTheory.Integral.Lebesgue.Add
 import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
 

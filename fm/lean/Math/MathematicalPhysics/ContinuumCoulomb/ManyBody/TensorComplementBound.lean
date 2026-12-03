@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.OrbitalComplementCount
-import analysis.coulomb_radii.field_analysis.HighProjection
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.OrbitalComplementCount
+import Analysis.CoulombRadii.FieldAnalysis.HighProjection
 
 namespace OAI
 

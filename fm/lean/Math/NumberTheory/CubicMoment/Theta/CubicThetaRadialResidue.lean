@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialDirichlet
-import number_theory.cubic_moment.theta.CubicThetaProjectedConstant
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialDirichlet
+import NumberTheory.CubicMoment.Theta.CubicThetaProjectedConstant
 
 namespace OAI
 

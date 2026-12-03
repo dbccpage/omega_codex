@@ -1,9 +1,9 @@
-import combinatorics.contingency_tables.sampling.AllSmallRational
-import combinatorics.contingency_tables.sampling.FirstPaperBooleanProposal
-import combinatorics.contingency_tables.machines.FiniteWordWalk
-import combinatorics.contingency_tables.dense.DenseBooleanWalk
-import combinatorics.contingency_tables.transport.FiniteDeterministicJoint
-import combinatorics.contingency_tables.sampling.FirstPaperIdealRejection
+import Combinatorics.ContingencyTables.Sampling.AllSmallRational
+import Combinatorics.ContingencyTables.Sampling.FirstPaperBooleanProposal
+import Combinatorics.ContingencyTables.Machines.FiniteWordWalk
+import Combinatorics.ContingencyTables.Dense.DenseBooleanWalk
+import Combinatorics.ContingencyTables.Transport.FiniteDeterministicJoint
+import Combinatorics.ContingencyTables.Sampling.FirstPaperIdealRejection
 
 namespace OAI
 

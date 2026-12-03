@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.programs.GreedyPackingProgram
-import combinatorics.k_median.preparation.RationalRepresentatives
+import Combinatorics.KMedian.Programs.GreedyPackingProgram
+import Combinatorics.KMedian.Preparation.RationalRepresentatives
 
 namespace OAI
 

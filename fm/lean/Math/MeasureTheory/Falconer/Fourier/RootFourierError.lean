@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.RootNormalizedError
-import measure_theory.falconer.estimates.RootWeightedDistance
+import MeasureTheory.Falconer.Measures.RootNormalizedError
+import MeasureTheory.Falconer.Estimates.RootWeightedDistance
 
 namespace OAI
 

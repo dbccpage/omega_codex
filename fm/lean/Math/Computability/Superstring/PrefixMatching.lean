@@ -1,4 +1,4 @@
-import computability.superstring.Tables
+import Computability.Superstring.Tables
 
 namespace OAI
 

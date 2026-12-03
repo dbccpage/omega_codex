@@ -1,11 +1,11 @@
-import algebraic_geometry.cycle_class.thom.ThomOpenRestriction
-import algebraic_geometry.cycle_class.thom.closed.ImmersionOpenRestriction
-import algebraic_geometry.cycle_class.thom.Equation
-import algebraic_geometry.cycle_class.thom.normal_pair.Differential
-import algebraic_geometry.cycle_class.thom.immersion.IntersectionCoordinates
-import algebraic_geometry.cycle_class.thom.immersion.SheafPurity
-import algebraic_geometry.cycle_class.thom.normal.Product
-import algebraic_geometry.cycle_class.thom.ExteriorImageCup
+import AlgebraicGeometry.CycleClass.Thom.ThomOpenRestriction
+import AlgebraicGeometry.CycleClass.Thom.Closed.ImmersionOpenRestriction
+import AlgebraicGeometry.CycleClass.Thom.Equation
+import AlgebraicGeometry.CycleClass.Thom.NormalPair.Differential
+import AlgebraicGeometry.CycleClass.Thom.Immersion.IntersectionCoordinates
+import AlgebraicGeometry.CycleClass.Thom.Immersion.SheafPurity
+import AlgebraicGeometry.CycleClass.Thom.Normal.Product
+import AlgebraicGeometry.CycleClass.Thom.ExteriorImageCup
 
 /-! # Image Equality -/
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.LowFixedMember
-import number_theory.dirichlet_l.reflection.DyadCompletionEnergy
+import NumberTheory.DirichletL.Reflection.LowFixedMember
+import NumberTheory.DirichletL.Reflection.DyadCompletionEnergy
 
 namespace OAI
 

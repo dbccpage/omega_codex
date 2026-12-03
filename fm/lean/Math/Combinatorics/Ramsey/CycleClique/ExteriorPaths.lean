@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey.cycle_clique.Basic
-import combinatorics.ramsey.cycle_clique.CycleShortening
+import Combinatorics.Ramsey.CycleClique.Basic
+import Combinatorics.Ramsey.CycleClique.CycleShortening
 
 namespace OAI
 

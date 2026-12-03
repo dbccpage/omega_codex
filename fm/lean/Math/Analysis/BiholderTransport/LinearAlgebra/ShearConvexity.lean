@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.ActualRadial
+import Analysis.BiholderTransport.LinearAlgebra.ActualRadial
 
 namespace OAI
 

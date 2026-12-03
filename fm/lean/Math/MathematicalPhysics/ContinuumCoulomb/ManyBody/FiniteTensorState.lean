@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.ClassicalTensor
-import analysis.coulomb_radii.field_analysis.TsumFixed
-import analysis.coulomb_radii.form_domain.Pullback
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ClassicalTensor
+import Analysis.CoulombRadii.FieldAnalysis.TsumFixed
+import Analysis.CoulombRadii.FormDomain.Pullback
 
 namespace OAI
 

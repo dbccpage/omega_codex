@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.FixedTuples
-import number_theory.dirichlet_l.descent.Dyadic
+import NumberTheory.DirichletL.Reflection.FixedTuples
+import NumberTheory.DirichletL.Descent.Dyadic
 
 namespace OAI
 

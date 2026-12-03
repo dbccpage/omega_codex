@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.sphere.layout.Load
-import linear_algebra.matrix_exponent.rounds.Local
-import linear_algebra.matrix_exponent.diagram.Pad
-import linear_algebra.matrix_exponent.sphere.layout.Sharing
+import LinearAlgebra.MatrixExponent.Sphere.Layout.Load
+import LinearAlgebra.MatrixExponent.Rounds.Local
+import LinearAlgebra.MatrixExponent.Diagram.Pad
+import LinearAlgebra.MatrixExponent.Sphere.Layout.Sharing
 
 /-! # Placing a bit-encoded, degree-reduced network on a block host -/
 

@@ -1,9 +1,9 @@
-import hierarchy.TaggedShorterGroups
-import three_flat.ram.EffectSeedProcedure
-import three_flat.ram.PhysicalExactRun
+import Hierarchy.TaggedShorterGroups
+import ThreeFlat.RAM.EffectSeedProcedure
+import ThreeFlat.RAM.PhysicalExactRun
 import Mathlib.Tactic.FinCases
-import three_flat.ram.EffectLocation
-import hierarchy.TaggedShorterCheapCPU
+import ThreeFlat.RAM.EffectLocation
+import Hierarchy.TaggedShorterCheapCPU
 
 namespace OAI
 /-! # Sparse publication of the two endpoint masks and the common lane identifier -/

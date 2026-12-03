@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankBirthOperandBounds
-import computability.border_vnp.PackedBankInheritedScalarBounds
-import computability.border_vnp.CellPacketFieldMonotone
+import Computability.BorderVNP.PackedBankBirthOperandBounds
+import Computability.BorderVNP.PackedBankInheritedScalarBounds
+import Computability.BorderVNP.CellPacketFieldMonotone
 
 /-! # A numerical scalar bound uniform over fresh crossing-site templates -/
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.haze.Column
+import Computability.IntegerMultiplication.Haze.Column
 
 namespace OAI
 namespace Computability

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.local.GeneratorProjection
-import algebraic_geometry.hodge_conjecture.hecke_cycles.local.FamilyKernel
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.BareBy
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Local.GeneratorProjection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Local.FamilyKernel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.BareBy
 
 /-! # Bare Kernel Fin -/
 

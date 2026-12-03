@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.MultimodularTransport
+import Analysis.BoundedHochschild.MultimodularTransport
 
 namespace OAI
 

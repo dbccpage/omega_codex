@@ -1,8 +1,8 @@
-import analysis.lipschitz_hilbert.phase.SourceBalancedPrediction
-import analysis.lipschitz_hilbert.phase.SourcePathPhaseMotion
-import analysis.lipschitz_hilbert.trees.SourceSnapshotSize
-import analysis.lipschitz_hilbert.phase.DominantPredictionBlend
-import analysis.lipschitz_hilbert.trees.GraphPathBaseline
+import Analysis.LipschitzHilbert.Phase.SourceBalancedPrediction
+import Analysis.LipschitzHilbert.Phase.SourcePathPhaseMotion
+import Analysis.LipschitzHilbert.Trees.SourceSnapshotSize
+import Analysis.LipschitzHilbert.Phase.DominantPredictionBlend
+import Analysis.LipschitzHilbert.Trees.GraphPathBaseline
 
 namespace OAI
 

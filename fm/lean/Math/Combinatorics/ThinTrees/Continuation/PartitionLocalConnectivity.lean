@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.thin_trees.continuation.PartitionGeometry
-import combinatorics.thin_trees.Restriction
+import Combinatorics.ThinTrees.Continuation.PartitionGeometry
+import Combinatorics.ThinTrees.Restriction
 
 namespace OAI
 

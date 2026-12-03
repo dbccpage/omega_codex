@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumYYFactor
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumYYFactor
 
 namespace OAI
 

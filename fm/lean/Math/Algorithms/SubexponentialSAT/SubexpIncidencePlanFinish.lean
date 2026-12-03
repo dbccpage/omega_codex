@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpIncidencePlanPrimitives
-import algorithms.subexponential_sat.subexp.BlockCopyProgram
-import algorithms.subexponential_sat.ArrayPrograms
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpIncidencePlanPrimitives
+import Algorithms.SubexponentialSAT.Subexp.BlockCopyProgram
+import Algorithms.SubexponentialSAT.ArrayPrograms
 
 namespace OAI.Algorithms
 

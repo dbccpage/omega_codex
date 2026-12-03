@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.geometry.ConvexInclusion
-import topology.artin_groups.functors.GeneratorVectorComplex
-import topology.artin_groups.harmonic.ProbeActionEmbeddedHom
-import topology.artin_groups.complexes.FamilySubobjectMiddleLower
+import Topology.ArtinGroups.Geometry.ConvexInclusion
+import Topology.ArtinGroups.Functors.GeneratorVectorComplex
+import Topology.ArtinGroups.Harmonic.ProbeActionEmbeddedHom
+import Topology.ArtinGroups.Complexes.FamilySubobjectMiddleLower
 
 namespace OAI
 

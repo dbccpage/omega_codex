@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed.DualGroupDescent
-import algebraic_geometry.pel_moduli.integral_model.EtaleRelativeDimension
+import AlgebraicGeometry.PELModuli.IntegralModel.Prescribed.DualGroupDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.EtaleRelativeDimension
 
 /-! # Abelian Scheme Descent Comparison -/
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalSweepConcrete
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSweepConcrete
 
 /-! # Local work and the coefficient of recursive costs in the spectral leaf -/
 

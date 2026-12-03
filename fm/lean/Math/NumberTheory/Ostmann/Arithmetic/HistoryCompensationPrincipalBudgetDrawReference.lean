@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryCompensationBiasedKernelSumDrawReference
-import number_theory.ostmann.arithmetic.HistoryCompensationPrincipalBudgetBiased
+import NumberTheory.Ostmann.Arithmetic.HistoryCompensationBiasedKernelSumDrawReference
+import NumberTheory.Ostmann.Arithmetic.HistoryCompensationPrincipalBudgetBiased
 
 namespace OAI
 

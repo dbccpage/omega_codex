@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.grassmannian.Incidence
+import AlgebraicGeometry.HilbertScheme.Presentations.Grassmannian.Incidence
 
 /-! # Schur Cokernel -/
 

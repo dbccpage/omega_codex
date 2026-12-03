@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.ReferenceRobustPower
+import NumberTheory.DirichletL.Energy.ReferenceRobustPower
 
 namespace OAI
 

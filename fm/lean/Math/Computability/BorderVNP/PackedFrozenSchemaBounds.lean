@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenSchemaLeaves
-import computability.border_vnp.PackedFrozenSelectedMeasures
+import Computability.BorderVNP.PackedFrozenSchemaLeaves
+import Computability.BorderVNP.PackedFrozenSelectedMeasures
 
 /-! # Complete rosters and field-size bounds on the true selected tape formats
 

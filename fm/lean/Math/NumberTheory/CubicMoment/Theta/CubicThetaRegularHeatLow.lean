@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaFullGaussianRemainder
-import number_theory.cubic_moment.theta.CubicThetaFullGaussianMellin
+import NumberTheory.CubicMoment.Theta.CubicThetaFullGaussianRemainder
+import NumberTheory.CubicMoment.Theta.CubicThetaFullGaussianMellin
 
 namespace OAI
 

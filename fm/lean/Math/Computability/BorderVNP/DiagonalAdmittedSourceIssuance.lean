@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalAdmittedFrameOwnedState
-import computability.border_vnp.DiagonalFrameSourceOwnedAt
+import Computability.BorderVNP.DiagonalAdmittedFrameOwnedState
+import Computability.BorderVNP.DiagonalFrameSourceOwnedAt
 
 /-! # Ownership and the retained site evidence at a single admitted route -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.Preimages
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.CanonicalChartSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.Preimages
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.CanonicalChartSections
 
 /-! # Pullback Values -/
 

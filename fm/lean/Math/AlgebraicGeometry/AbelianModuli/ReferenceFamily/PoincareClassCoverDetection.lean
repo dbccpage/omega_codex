@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.FunctionNormalizedPicardDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.BaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FunctionNormalizedPicardDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.BaseChange
 
 /-! # Poincare Class Cover Detection -/
 

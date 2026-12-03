@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.analysis.ListMassHitMaximum
+import Computability.VertexCover.Analysis.ListMassHitMaximum
 
 namespace OAI
 

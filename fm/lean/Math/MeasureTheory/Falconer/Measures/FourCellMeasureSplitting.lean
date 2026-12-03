@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.DyadicMeasureSplitting
-import measure_theory.falconer.angular.AngularFourCellMass
+import MeasureTheory.Falconer.Measures.DyadicMeasureSplitting
+import MeasureTheory.Falconer.Angular.AngularFourCellMass
 
 namespace OAI
 

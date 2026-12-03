@@ -1,7 +1,7 @@
-import optimization.linear_programming.elimination.Augmented
-import optimization.linear_programming.recovery.Presentation
-import optimization.linear_programming.geometry.UniformCopy
-import optimization.linear_programming.geometry.UniformTable
+import Optimization.LinearProgramming.Elimination.Augmented
+import Optimization.LinearProgramming.Recovery.Presentation
+import Optimization.LinearProgramming.Geometry.UniformCopy
+import Optimization.LinearProgramming.Geometry.UniformTable
 
 /-! Write the augmented transpose of the witness equations, with coordinate zero
 normalized to one. Source matrix entries are read unchanged from their original area. -/

@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PolynomialGridValues
+import Combinatorics.Progressions.Polynomial.PolynomialGridValues
 
 namespace OAI
 

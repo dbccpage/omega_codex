@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.angular.GeneralAssembly
-import geometry.triangular_covering.Main
+import Geometry.CylinderCovering.Angular.GeneralAssembly
+import Geometry.TriangularCovering.Main
 
 namespace OAI
 

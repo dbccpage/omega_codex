@@ -1,6 +1,6 @@
-import analysis.pde.concentration.CompactLipschitz
-import analysis.pde.concentration.PatchVolume
-import analysis.pde.green.physical.JointExtension
+import Analysis.PDE.Concentration.CompactLipschitz
+import Analysis.PDE.Concentration.PatchVolume
+import Analysis.PDE.Green.Physical.JointExtension
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

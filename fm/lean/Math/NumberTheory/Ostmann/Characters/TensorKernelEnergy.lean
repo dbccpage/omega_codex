@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ResidueBlockEnergy
+import NumberTheory.Ostmann.Construction.ResidueBlockEnergy
 
 namespace OAI
 

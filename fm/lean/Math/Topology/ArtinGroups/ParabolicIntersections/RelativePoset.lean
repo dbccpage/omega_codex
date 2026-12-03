@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.CosetContainment
-import topology.artin_groups.harmonic.SignedLetter
+import Topology.ArtinGroups.ParabolicIntersections.CosetContainment
+import Topology.ArtinGroups.Harmonic.SignedLetter
 
 namespace OAI
 

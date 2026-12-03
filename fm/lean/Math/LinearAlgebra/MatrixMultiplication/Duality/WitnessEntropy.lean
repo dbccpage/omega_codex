@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.duality.Witness
-import linear_algebra.matrix_multiplication.duality.HiddenInstances
+import LinearAlgebra.MatrixMultiplication.Duality.Witness
+import LinearAlgebra.MatrixMultiplication.Duality.HiddenInstances
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.selection.SelectionProcess
+import Combinatorics.BalancedRyser.Selection.SelectionProcess
 
 namespace OAI
 

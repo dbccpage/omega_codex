@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.selection.SparseProductSharp
+import Combinatorics.SharpRamsey.Selection.SparseProductSharp
 
 namespace OAI
 

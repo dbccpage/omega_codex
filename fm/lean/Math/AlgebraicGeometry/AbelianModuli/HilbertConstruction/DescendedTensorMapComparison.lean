@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.BaseChangeComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ImmersionTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.BaseChangeComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ImmersionTransport
 
 /-! # Descended Tensor Map Comparison -/
 

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.GeometricCube
-import number_theory.totient_asymptotic.GeometricPrimeMass
+import NumberTheory.TotientAsymptotic.GeometricCube
+import NumberTheory.TotientAsymptotic.GeometricPrimeMass
 
 namespace OAI
 

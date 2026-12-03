@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.FamilyCoordinateKernel
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.PolynomialEquivalence
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.StructureProperties
-import algebraic_geometry.hilbert_scheme.presentations.local.RingPointOpenLift
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.FamilyCoordinateKernel
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.PolynomialEquivalence
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.StructureProperties
+import AlgebraicGeometry.HilbertScheme.Presentations.Local.RingPointOpenLift
 
 /-! # Parameter Kernel -/
 

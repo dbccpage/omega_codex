@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.LineConvolutionFourth
+import Analysis.LipschitzHilbert.Fourier.LineConvolutionFourth
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm
 
 namespace OAI

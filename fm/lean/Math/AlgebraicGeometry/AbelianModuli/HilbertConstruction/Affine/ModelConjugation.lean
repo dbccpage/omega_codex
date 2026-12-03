@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ImmersionTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ImmersionTransport
 
 /-! # Model Conjugation -/
 

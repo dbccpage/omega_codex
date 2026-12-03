@@ -1,4 +1,4 @@
-import computability.vpvnp.SlotOtherEnd
+import Computability.VPVNP.SlotOtherEnd
 
 /-!
 # Old positions at each packed site

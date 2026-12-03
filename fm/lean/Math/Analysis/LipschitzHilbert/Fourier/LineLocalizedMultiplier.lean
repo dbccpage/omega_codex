@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.fourier.LineDyadicSpectrum
-import analysis.lipschitz_hilbert.fourier.LineCommutatorEnergy
-import analysis.lipschitz_hilbert.fourier.LineProjectionDerivative
-import analysis.lipschitz_hilbert.estimates.LocalizedMihlinProfile
+import Analysis.LipschitzHilbert.Fourier.LineDyadicSpectrum
+import Analysis.LipschitzHilbert.Fourier.LineCommutatorEnergy
+import Analysis.LipschitzHilbert.Fourier.LineProjectionDerivative
+import Analysis.LipschitzHilbert.Estimates.LocalizedMihlinProfile
 
 namespace OAI
 

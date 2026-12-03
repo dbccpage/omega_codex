@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.approximation.SectionOpens
-import number_theory.pi_exponent.approximation.TwistSectionClearing
-import number_theory.pi_exponent.geometry.SheafSectionGluing
-import number_theory.pi_exponent.local_algebra.TwistLocalExtension
+import NumberTheory.PiExponent.Approximation.SectionOpens
+import NumberTheory.PiExponent.Approximation.TwistSectionClearing
+import NumberTheory.PiExponent.Geometry.SheafSectionGluing
+import NumberTheory.PiExponent.LocalAlgebra.TwistLocalExtension
 
 namespace OAI
 

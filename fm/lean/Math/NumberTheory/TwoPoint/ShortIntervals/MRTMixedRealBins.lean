@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTMixedScale
-import number_theory.two_point.short_intervals.MRTRealPrimeBins
+import NumberTheory.TwoPoint.ShortIntervals.MRTMixedScale
+import NumberTheory.TwoPoint.ShortIntervals.MRTRealPrimeBins
 
 namespace OAI
 

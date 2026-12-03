@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCuspExteriorMass
-import number_theory.cubic_moment.theta.CubicThetaFiniteCusps
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspExteriorMass
+import NumberTheory.CubicMoment.Theta.CubicThetaFiniteCusps
 
 namespace OAI
 

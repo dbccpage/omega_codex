@@ -1,5 +1,5 @@
-import analysis.mahler.ExactSphereFluxBridge
-import analysis.mahler.ClosedBoundaryStokes
+import Analysis.Mahler.ExactSphereFluxBridge
+import Analysis.Mahler.ClosedBoundaryStokes
 
 namespace OAI
 

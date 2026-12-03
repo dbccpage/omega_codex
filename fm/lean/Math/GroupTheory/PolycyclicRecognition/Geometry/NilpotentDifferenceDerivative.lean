@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.LieProductDifferential
+import GroupTheory.PolycyclicRecognition.Geometry.LieProductDifferential
 import Mathlib.Analysis.Calculus.FDeriv.Comp
 import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 

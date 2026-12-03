@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.SobolevConjugation
-import mathematical_physics.defocusing_nls.nonlinear.OddPowerNonlinearity
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevConjugation
+import MathematicalPhysics.DefocusingNLS.Nonlinear.OddPowerNonlinearity
 import Mathlib.Analysis.Calculus.ContDiff.Comp
 
 namespace OAI

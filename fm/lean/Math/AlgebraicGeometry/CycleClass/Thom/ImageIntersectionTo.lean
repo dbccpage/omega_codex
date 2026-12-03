@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normal.IntersectionCup
-import algebraic_geometry.cycle_class.thom.ExteriorImageCup
+import AlgebraicGeometry.CycleClass.Thom.Normal.IntersectionCup
+import AlgebraicGeometry.CycleClass.Thom.ExteriorImageCup
 
 /-! # Image Intersection To -/
 

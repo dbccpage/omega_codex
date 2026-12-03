@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideProcedurePrice
-import hierarchy.ProbeStageAddress
+import Hierarchy.TaggedWideProcedurePrice
+import Hierarchy.ProbeStageAddress
 
 namespace OAI
 /-! # Installing the two original native programs at their literal common RAM word width -/

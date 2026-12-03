@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.line_bundle.SquareTransportHom
-import algebraic_geometry.pel_moduli.integral_model.PullbackPointMorphismOver
+import AlgebraicGeometry.PELModuli.IntegralModel.LineBundle.SquareTransportHom
+import AlgebraicGeometry.PELModuli.IntegralModel.PullbackPointMorphismOver
 
 /-! # Square Transport Over -/
 

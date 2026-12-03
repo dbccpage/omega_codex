@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralHomotopyContinuity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHomotopyContinuity
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.rooted.RootedPenalty
-import combinatorics.contingency_tables.rooted.TreeMarginalEnumeration
-import combinatorics.contingency_tables.rooted.ForestBoxCardinality
-import combinatorics.contingency_tables.transport.PositiveSequenceInterpolation
+import Combinatorics.ContingencyTables.Rooted.RootedPenalty
+import Combinatorics.ContingencyTables.Rooted.TreeMarginalEnumeration
+import Combinatorics.ContingencyTables.Rooted.ForestBoxCardinality
+import Combinatorics.ContingencyTables.Transport.PositiveSequenceInterpolation
 
 namespace OAI
 

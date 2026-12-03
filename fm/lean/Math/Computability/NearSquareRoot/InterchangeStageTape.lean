@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeBankRun
-import computability.near_square_root.InterchangeStageScriptCost
+import Computability.NearSquareRoot.InterchangeBankRun
+import Computability.NearSquareRoot.InterchangeStageScriptCost
 
 /-!
 # Charged tape execution of a shared sum of swaps

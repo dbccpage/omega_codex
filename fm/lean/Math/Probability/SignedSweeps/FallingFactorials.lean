@@ -1,4 +1,4 @@
-import probability.signed_sweeps.BudgetBounds
+import Probability.SignedSweeps.BudgetBounds
 
 namespace OAI
 

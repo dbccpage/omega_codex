@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.CentralTransgressionNaturality
-import group_theory.polycyclic_recognition.finiteness.AutomorphismSecondHomologyAction
+import GroupTheory.PolycyclicRecognition.Algebra.CentralTransgressionNaturality
+import GroupTheory.PolycyclicRecognition.Finiteness.AutomorphismSecondHomologyAction
 
 namespace OAI
 

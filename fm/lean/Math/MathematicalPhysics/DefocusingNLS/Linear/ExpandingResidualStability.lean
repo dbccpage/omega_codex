@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingMildContraction
-import mathematical_physics.defocusing_nls.linear.ExpandingDerivativeBounds
-import mathematical_physics.defocusing_nls.linear.ExpandingNonlinearityTransport
-import mathematical_physics.defocusing_nls.linear.ExpandingPotentialContinuity
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingMildContraction
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingDerivativeBounds
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingNonlinearityTransport
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPotentialContinuity
 
 namespace OAI
 

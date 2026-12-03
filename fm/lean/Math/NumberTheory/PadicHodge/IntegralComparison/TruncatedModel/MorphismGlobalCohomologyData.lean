@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismGlobalRefinement
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismCommonGlobal
-import number_theory.padic_hodge.geometric_comparison.RefinedGlobal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismGlobalRefinement
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismCommonGlobal
+import NumberTheory.PadicHodge.GeometricComparison.RefinedGlobal
 
 /-! # Morphism Global Cohomology Data -/
 

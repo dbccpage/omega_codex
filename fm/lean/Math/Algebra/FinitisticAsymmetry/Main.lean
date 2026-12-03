@@ -1,9 +1,9 @@
 import Mathlib
-import algebra.finitistic.Main
-import algebra.finitistic_asymmetry.transport.DiagramMaps
-import algebra.finitistic_asymmetry.Asymmetry
-import algebra.finitistic_asymmetry.augmentation.Directed
-import algebra.finitistic_asymmetry.augmentation.SplitBasic
+import Algebra.Finitistic.Main
+import Algebra.FinitisticAsymmetry.Transport.DiagramMaps
+import Algebra.FinitisticAsymmetry.Asymmetry
+import Algebra.FinitisticAsymmetry.Augmentation.Directed
+import Algebra.FinitisticAsymmetry.Augmentation.SplitBasic
 
 namespace OAI
 

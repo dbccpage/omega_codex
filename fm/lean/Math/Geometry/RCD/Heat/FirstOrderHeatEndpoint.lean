@@ -1,7 +1,7 @@
-import geometry.rcd.heat.FirstOrderHeatCoefficientPaths
-import geometry.rcd.heat.FirstOrderHeatVelocityError
-import geometry.rcd.harmonic.FirstOrderPathVelocity
-import geometry.rcd.coordinates.FramePathNormalizedEndpoint
+import Geometry.RCD.Heat.FirstOrderHeatCoefficientPaths
+import Geometry.RCD.Heat.FirstOrderHeatVelocityError
+import Geometry.RCD.Harmonic.FirstOrderPathVelocity
+import Geometry.RCD.Coordinates.FramePathNormalizedEndpoint
 
 namespace OAI
 

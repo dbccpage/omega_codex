@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaC1EnergyNorm
-import number_theory.cubic_moment.theta.CubicThetaChartRestrictedIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaC1EnergyNorm
+import NumberTheory.CubicMoment.Theta.CubicThetaChartRestrictedIntegral
 
 namespace OAI
 

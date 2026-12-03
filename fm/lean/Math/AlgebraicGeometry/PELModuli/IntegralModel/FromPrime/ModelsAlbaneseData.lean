@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.from_prime.ModelsArithmeticSpread
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.ComponentAlbaneseExistence
-import algebraic_geometry.pel_moduli.integral_model.integral_pel.SpreadBaseChange
-import arithmetic_geometry.models.spreading_out.GenericFaithfulness
+import AlgebraicGeometry.PELModuli.IntegralModel.FromPrime.ModelsArithmeticSpread
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.ComponentAlbaneseExistence
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPEL.SpreadBaseChange
+import ArithmeticGeometry.Models.SpreadingOut.GenericFaithfulness
 
 /-! # Models Albanese Data -/
 

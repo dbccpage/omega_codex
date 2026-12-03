@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.DiagonalEnvironmentAverage
-import number_theory.ostmann.construction.SelectedDiagonalSplit
+import NumberTheory.Ostmann.Construction.DiagonalEnvironmentAverage
+import NumberTheory.Ostmann.Construction.SelectedDiagonalSplit
 
 namespace OAI
 

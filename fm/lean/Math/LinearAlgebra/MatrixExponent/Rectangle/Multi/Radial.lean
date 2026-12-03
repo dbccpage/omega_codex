@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.rectangle.multi.Count
-import linear_algebra.matrix_exponent.rectangle.profile.Pairing
-import linear_algebra.matrix_exponent.rectangle.border.Price
-import linear_algebra.matrix_exponent.rectangle.profile.Root
-import linear_algebra.tensor_spectrum.TagGrowth
+import LinearAlgebra.MatrixExponent.Rectangle.Multi.Count
+import LinearAlgebra.MatrixExponent.Rectangle.Profile.Pairing
+import LinearAlgebra.MatrixExponent.Rectangle.Border.Price
+import LinearAlgebra.MatrixExponent.Rectangle.Profile.Root
+import LinearAlgebra.TensorSpectrum.TagGrowth
 
 /-!
 # Packing independent cubes into a degree simplex

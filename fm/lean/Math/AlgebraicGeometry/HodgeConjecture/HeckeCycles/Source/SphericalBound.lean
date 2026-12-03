@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.UnramifiedBound
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.QadicIntegral
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.FactorSmoothness
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PrimeBounds
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.UnramifiedBound
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.QadicIntegral
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.FactorSmoothness
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PrimeBounds
 
 /-! # Spherical Bound -/
 

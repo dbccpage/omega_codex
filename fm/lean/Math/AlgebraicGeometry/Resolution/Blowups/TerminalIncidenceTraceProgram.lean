@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.boundary.IncidenceTrace
-import algebraic_geometry.resolution.blowups.global.UniformIncidenceTransform
-import algebraic_geometry.resolution.blowups.SupportedBoundaryCenterExtension
-import algebraic_geometry.resolution.blowups.global.PrincipalBlowup
-import algebraic_geometry.resolution.blowups.control_prefix.ComparisonOpen
+import AlgebraicGeometry.Resolution.Blowups.Boundary.IncidenceTrace
+import AlgebraicGeometry.Resolution.Blowups.Global.UniformIncidenceTransform
+import AlgebraicGeometry.Resolution.Blowups.SupportedBoundaryCenterExtension
+import AlgebraicGeometry.Resolution.Blowups.Global.PrincipalBlowup
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.ComparisonOpen
 
 /-! # Terminal Incidence Trace Program -/
 

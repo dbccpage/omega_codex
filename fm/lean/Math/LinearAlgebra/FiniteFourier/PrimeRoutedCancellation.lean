@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeRoutedPadding
+import LinearAlgebra.FiniteFourier.PrimeRoutedPadding
 
 /-! # Cancellation of off-label transfers in the routed pencil
 

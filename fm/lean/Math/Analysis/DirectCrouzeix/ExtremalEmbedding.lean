@@ -3,7 +3,7 @@ Portions of this file have been adapted from an external source.
 The source copyright header and license information are preserved below.
 -/
 
-import analysis.direct_crouzeix.NormalFamilies
+import Analysis.DirectCrouzeix.NormalFamilies
 
 namespace OAI
 

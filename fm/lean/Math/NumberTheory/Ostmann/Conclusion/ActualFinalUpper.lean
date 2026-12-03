@@ -1,5 +1,5 @@
-import number_theory.ostmann.conclusion.FinalRateAbsorption
-import number_theory.ostmann.conclusion.SelectedPermutation
+import NumberTheory.Ostmann.Conclusion.FinalRateAbsorption
+import NumberTheory.Ostmann.Conclusion.SelectedPermutation
 
 namespace OAI
 

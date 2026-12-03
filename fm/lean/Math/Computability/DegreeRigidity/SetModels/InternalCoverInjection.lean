@@ -1,5 +1,5 @@
-import computability.degree_rigidity.syntax.TermFunctionality
-import computability.degree_rigidity.set_models.InternalUniformization
+import Computability.DegreeRigidity.Syntax.TermFunctionality
+import Computability.DegreeRigidity.SetModels.InternalUniformization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.SiftedLocal
+import NumberTheory.Ostmann.Preliminaries.SiftedLocal
 
 namespace OAI
 

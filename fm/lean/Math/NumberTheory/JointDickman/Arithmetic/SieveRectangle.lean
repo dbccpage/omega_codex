@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.SieveRectangleCRT
-import number_theory.joint_dickman.arithmetic.WeightedUpperSieve
-import number_theory.joint_dickman.arithmetic.SieveRemainders
+import NumberTheory.JointDickman.Arithmetic.SieveRectangleCRT
+import NumberTheory.JointDickman.Arithmetic.WeightedUpperSieve
+import NumberTheory.JointDickman.Arithmetic.SieveRemainders
 
 namespace OAI
 

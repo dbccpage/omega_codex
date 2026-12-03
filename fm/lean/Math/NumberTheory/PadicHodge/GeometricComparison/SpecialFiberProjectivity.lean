@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.AbelianField
-import number_theory.padic_hodge.geometric_comparison.Geometry
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SpaceBaseChange
-import number_theory.padic_hodge.integral_comparison.Projectivity
+import NumberTheory.PadicHodge.GeometricComparison.AbelianField
+import NumberTheory.PadicHodge.GeometricComparison.Geometry
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SpaceBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Projectivity
 
 /-! # Special Fiber Projectivity -/
 

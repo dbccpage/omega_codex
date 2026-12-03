@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.QuadraticUnitary
-import number_theory.quaternion.arithmetic.MatrixGroup
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.QuadraticUnitary
+import NumberTheory.Quaternion.Arithmetic.MatrixGroup
 
 /-! # Point One -/
 

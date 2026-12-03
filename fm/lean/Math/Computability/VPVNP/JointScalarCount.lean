@@ -1,4 +1,4 @@
-import computability.vpvnp.JointScalarCircuit
+import Computability.VPVNP.JointScalarCircuit
 
 /-!
 # Counting the witnesses of the signed joint row checker

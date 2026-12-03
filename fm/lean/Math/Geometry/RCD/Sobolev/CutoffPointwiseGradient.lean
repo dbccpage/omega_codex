@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.CutoffProductEnergy
+import Geometry.RCD.Sobolev.CutoffProductEnergy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.ProductLieAlgebra
-import group_theory.polycyclic_recognition.algebra.DynkinInput
-import group_theory.polycyclic_recognition.geometry.NilpotentLieModel
+import GroupTheory.PolycyclicRecognition.Geometry.ProductLieAlgebra
+import GroupTheory.PolycyclicRecognition.Algebra.DynkinInput
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentLieModel
 import Mathlib.Analysis.Convex.Contractible
 
 namespace OAI

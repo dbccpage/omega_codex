@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.RestrictionSectionFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.TypeFromAffineSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.QuasicoherentFiniteTypeSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.RestrictionSectionFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.TypeFromAffineSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.QuasicoherentFiniteTypeSections
 
 /-! # Restriction Finite Type -/
 

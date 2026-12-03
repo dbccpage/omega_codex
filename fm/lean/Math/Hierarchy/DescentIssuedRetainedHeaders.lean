@@ -1,6 +1,6 @@
-import hierarchy.DescentIssuedRoleChoice
-import hierarchy.DescentRetainedMovedHeaders
-import hierarchy.DescentOperandCandidateLookup
+import Hierarchy.DescentIssuedRoleChoice
+import Hierarchy.DescentRetainedMovedHeaders
+import Hierarchy.DescentOperandCandidateLookup
 
 namespace OAI
 /-! A carried pin or local alias passes through the final candidate lookup unchanged. -/

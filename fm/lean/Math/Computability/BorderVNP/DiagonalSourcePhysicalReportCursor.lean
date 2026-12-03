@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedReportFragmentHeader
-import computability.border_vnp.DiagonalSignedReportEntry
+import Computability.BorderVNP.DiagonalSignedReportFragmentHeader
+import Computability.BorderVNP.DiagonalSignedReportEntry
 
 /-! # The physical starting cursor of a recovered signed report -/
 

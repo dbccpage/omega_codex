@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.boundary.MooreResidual
-import analysis.pde.dirichlet.NonlinearParameterJetActual
+import Analysis.PDE.Dirichlet.Rough.Boundary.MooreResidual
+import Analysis.PDE.Dirichlet.NonlinearParameterJetActual
 
 noncomputable section
 open Set

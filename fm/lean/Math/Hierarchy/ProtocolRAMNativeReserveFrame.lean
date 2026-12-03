@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMNativeReserveSink
+import Hierarchy.ProtocolRAMNativeReserveSink
 
 namespace OAI
 /-! # Preserving the original decision word through the native route reporter -/

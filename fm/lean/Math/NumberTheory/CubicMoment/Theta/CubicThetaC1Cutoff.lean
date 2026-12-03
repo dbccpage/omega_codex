@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaC1EnergyLinear
-import number_theory.cubic_moment.theta.CubicThetaFiniteEnergySum
+import NumberTheory.CubicMoment.Theta.CubicThetaC1EnergyLinear
+import NumberTheory.CubicMoment.Theta.CubicThetaFiniteEnergySum
 
 namespace OAI
 

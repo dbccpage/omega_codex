@@ -1,9 +1,9 @@
-import number_theory.dirichlet_l.moments.SecondChildPowerBudget
-import number_theory.dirichlet_l.moments.FirstAmplifiedPowerBudget
-import number_theory.dirichlet_l.moments.FirstCommonReferencePower
-import number_theory.dirichlet_l.moments.FirstMixedExceptionalDeclared
-import number_theory.dirichlet_l.moments.FirstMixedDiagonal
-import number_theory.dirichlet_l.moments.SuccessorPaidParameters
+import NumberTheory.DirichletL.Moments.SecondChildPowerBudget
+import NumberTheory.DirichletL.Moments.FirstAmplifiedPowerBudget
+import NumberTheory.DirichletL.Moments.FirstCommonReferencePower
+import NumberTheory.DirichletL.Moments.FirstMixedExceptionalDeclared
+import NumberTheory.DirichletL.Moments.FirstMixedDiagonal
+import NumberTheory.DirichletL.Moments.SuccessorPaidParameters
 
 namespace OAI
 

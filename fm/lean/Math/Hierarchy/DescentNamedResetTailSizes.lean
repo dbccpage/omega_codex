@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedResetOutput
-import hierarchy.DescentPhysicalResetTailTariff
+import Hierarchy.DescentNamedResetOutput
+import Hierarchy.DescentPhysicalResetTailTariff
 
 namespace OAI
 /-! All lane and block counts of the named reset tail are strictly positive. -/

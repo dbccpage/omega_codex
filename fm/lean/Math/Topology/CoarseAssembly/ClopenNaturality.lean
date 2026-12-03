@@ -1,4 +1,4 @@
-import topology.coarse_assembly.ClopenRestriction
+import Topology.CoarseAssembly.ClopenRestriction
 
 namespace OAI
 

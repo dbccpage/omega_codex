@@ -1,6 +1,6 @@
-import geometry.perimeter.regularity.EllipticLocalExtension
-import geometry.perimeter.regularity.EllipticFamilyEstimate
-import geometry.perimeter.regularity.EllipticSecantBounds
+import Geometry.Perimeter.Regularity.EllipticLocalExtension
+import Geometry.Perimeter.Regularity.EllipticFamilyEstimate
+import Geometry.Perimeter.Regularity.EllipticSecantBounds
 
 namespace OAI
 

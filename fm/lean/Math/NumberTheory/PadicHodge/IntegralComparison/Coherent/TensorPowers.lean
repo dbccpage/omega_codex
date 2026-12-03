@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.coherent.StructureDimension
-import number_theory.padic_hodge.integral_comparison.coherent.EulerIndex
-import algebraic_geometry.quotients.finite_descent.PicardPowersAdd
-import algebraic_geometry.abelian_moduli.hilbert_construction.ZeroTensorPowers
-import algebraic_geometry.sheaf_cohomology.projective.EndomorphismOrbitPolynomial
+import NumberTheory.PadicHodge.IntegralComparison.Coherent.StructureDimension
+import NumberTheory.PadicHodge.IntegralComparison.Coherent.EulerIndex
+import AlgebraicGeometry.Quotients.FiniteDescent.PicardPowersAdd
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ZeroTensorPowers
+import AlgebraicGeometry.SheafCohomology.Projective.EndomorphismOrbitPolynomial
 
 /-! # Tensor Powers -/
 

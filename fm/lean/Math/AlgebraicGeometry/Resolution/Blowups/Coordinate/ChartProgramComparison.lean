@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.coordinate.SubspaceChartModel
-import algebraic_geometry.resolution.blowups.coordinate.ProgramCenterPattern
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.SubspaceChartModel
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.ProgramCenterPattern
 
 /-! # Chart Program Comparison -/
 

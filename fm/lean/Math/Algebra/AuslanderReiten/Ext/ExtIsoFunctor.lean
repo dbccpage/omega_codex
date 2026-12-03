@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.ext.ExtIsoCongr
+import Algebra.AuslanderReiten.Ext.ExtIsoCongr
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
 
 namespace OAI

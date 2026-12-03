@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.CollisionPrimeCellBudget
-import number_theory.ostmann.construction.HarmonicWordPriors
+import NumberTheory.Ostmann.Supply.CollisionPrimeCellBudget
+import NumberTheory.Ostmann.Construction.HarmonicWordPriors
 
 namespace OAI
 

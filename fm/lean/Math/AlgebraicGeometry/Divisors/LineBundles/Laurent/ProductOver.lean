@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.laurent.ProductSquare
-import algebraic_geometry.divisors.line_bundles.open.ProductChart
+import AlgebraicGeometry.Divisors.LineBundles.Laurent.ProductSquare
+import AlgebraicGeometry.Divisors.LineBundles.Open.ProductChart
 
 /-! # Product Over -/
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.PositiveLineMaximal
-import analysis.lipschitz_hilbert.geometry.RectangleAuxiliary
+import Analysis.LipschitzHilbert.Fourier.PositiveLineMaximal
+import Analysis.LipschitzHilbert.Geometry.RectangleAuxiliary
 
 namespace OAI
 

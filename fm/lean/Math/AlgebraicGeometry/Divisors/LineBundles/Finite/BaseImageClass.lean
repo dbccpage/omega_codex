@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.finite.ParentGraphProjection
-import algebraic_geometry.cycle_class.thom.projection.TargetSupport
-import algebraic_geometry.cycle_class.thom.supported.Transport
+import AlgebraicGeometry.Divisors.LineBundles.Finite.ParentGraphProjection
+import AlgebraicGeometry.CycleClass.Thom.Projection.TargetSupport
+import AlgebraicGeometry.CycleClass.Thom.Supported.Transport
 
 /-! # Base Image Class -/
 

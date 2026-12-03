@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.derived.CocycleFunctor
+import AlgebraicGeometry.Comparison.Betti.Derived.CocycleFunctor
 
 /-! # Resolution Functor -/
 

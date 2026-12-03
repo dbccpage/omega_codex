@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.FramedRecovery
+import AlgebraicGeometry.AbelianScheme.CartierDuality.FramedRecovery
 
 /-! # Framed Base Change -/
 

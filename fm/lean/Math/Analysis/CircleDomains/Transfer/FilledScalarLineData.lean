@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.FilledScalarSliceDerivative
-import analysis.circle_domains.topology.SphereClusterBridge
+import Analysis.CircleDomains.Sobolev.FilledScalarSliceDerivative
+import Analysis.CircleDomains.Topology.SphereClusterBridge
 
 namespace OAI
 

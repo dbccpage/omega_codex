@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.QuadraticEnergyDyadic
-import number_theory.ostmann.quadratic_center.QuadraticEnergyEuler
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticEnergyDyadic
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticEnergyEuler
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.UnitaryCocycle
+import GroupTheory.PolycyclicRecognition.Algebra.UnitaryCocycle
 
 namespace OAI
 

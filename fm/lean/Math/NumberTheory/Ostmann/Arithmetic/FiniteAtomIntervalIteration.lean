@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.FiniteAtomIntervalStep
-import number_theory.ostmann.arithmetic.FiniteArithmeticIteration
+import NumberTheory.Ostmann.Arithmetic.FiniteAtomIntervalStep
+import NumberTheory.Ostmann.Arithmetic.FiniteArithmeticIteration
 
 namespace OAI
 

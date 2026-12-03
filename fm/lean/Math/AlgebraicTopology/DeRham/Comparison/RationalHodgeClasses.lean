@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.Projective
+import AlgebraicTopology.DeRham.Comparison.Projective
 
 /-! # Rational Hodge Classes -/
 

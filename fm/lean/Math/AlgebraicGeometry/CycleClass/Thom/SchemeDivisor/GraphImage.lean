@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.IntrinsicGraphImageRestriction
-import algebraic_geometry.cycle_class.thom.scheme_divisor.OpenImmersion
+import AlgebraicGeometry.CycleClass.Thom.IntrinsicGraphImageRestriction
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.OpenImmersion
 
 /-! # Graph Image -/
 

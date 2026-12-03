@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.CellAverageProfile
+import NumberTheory.JointDickman.Amplification.CellAverageProfile
 
 namespace OAI
 

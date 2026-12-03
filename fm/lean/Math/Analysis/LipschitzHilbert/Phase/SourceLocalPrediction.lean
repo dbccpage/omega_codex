@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.LocalSkippedPrediction
+import Analysis.LipschitzHilbert.Phase.LocalSkippedPrediction
 
 namespace OAI
 

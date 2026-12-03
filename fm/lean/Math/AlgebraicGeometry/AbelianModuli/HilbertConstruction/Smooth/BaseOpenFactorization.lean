@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.SmoothBaseOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.FactoredBaseRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.SmoothBaseOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FactoredBaseRecovery
 
 /-! # Base Open Factorization -/
 

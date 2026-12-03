@@ -1,8 +1,8 @@
 import Mathlib.Algebra.Algebra.Equiv
 import Mathlib.Algebra.MvPolynomial.Rename
 import Mathlib.Logic.Function.Basic
-import combinatorics.progressions.estimates.VectorAlgebraicMajorDecomposition
-import combinatorics.progressions.geometry.TopSupportSubstitution
+import Combinatorics.Progressions.Estimates.VectorAlgebraicMajorDecomposition
+import Combinatorics.Progressions.Geometry.TopSupportSubstitution
 
 namespace OAI
 

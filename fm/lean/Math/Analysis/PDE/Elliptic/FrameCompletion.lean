@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.RankOneFrame
+import Analysis.PDE.Elliptic.RankOneFrame
 
 noncomputable section
 namespace OAI.Analysis.PDE.Elliptic

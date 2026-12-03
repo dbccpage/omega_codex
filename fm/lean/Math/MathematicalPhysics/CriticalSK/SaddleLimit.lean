@@ -1,4 +1,4 @@
-import mathematical_physics.critical_sk.PartitionBounds
+import MathematicalPhysics.CriticalSK.PartitionBounds
 
 namespace OAI
 

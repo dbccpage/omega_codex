@@ -1,6 +1,6 @@
 import Mathlib.LinearAlgebra.Basis.Defs
-import combinatorics.progressions.nilpotent.LieBCHContinuity
-import combinatorics.progressions.polynomial.PolynomialIntegerInputs
+import Combinatorics.Progressions.Nilpotent.LieBCHContinuity
+import Combinatorics.Progressions.Polynomial.PolynomialIntegerInputs
 
 namespace OAI
 

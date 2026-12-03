@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumListMergeMatrix
-import mathematical_physics.continuum_coulomb.quantum.QuantumListMergeProperties
-import mathematical_physics.continuum_coulomb.quantum.QuantumLatticePromise
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListMergeMatrix
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListMergeProperties
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLatticePromise
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalGuardedPreparedColumn
+import Computability.BorderVNP.DiagonalGuardedPreparedColumn
 
 /-! # Guarded packets along the original preparation equality -/
 

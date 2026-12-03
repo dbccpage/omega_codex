@@ -1,4 +1,4 @@
-import three_flat.ram.TraceBucketArithmetic
+import ThreeFlat.RAM.TraceBucketArithmetic
 
 namespace OAI
 /-! # The candidate row read for an outgoing physical reservation -/

@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.TerminalSlots
-import computability.multitape_weak_eth.DescriptorProgram
+import Computability.MultitapeWeakETH.TerminalSlots
+import Computability.MultitapeWeakETH.DescriptorProgram
 
 /-! # Scanning the two terminal incidence columns on binary tapes -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.TwistingAffinePullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.IdentityAffineFamilyComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.TwistingBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.TwistingAffinePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IdentityAffineFamilyComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.TwistingBundle
 
 /-! # Closed Family Twisting -/
 

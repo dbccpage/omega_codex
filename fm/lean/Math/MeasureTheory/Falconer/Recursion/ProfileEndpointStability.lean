@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.DyadicLinearApproximation
+import MeasureTheory.Falconer.Estimates.DyadicLinearApproximation
 
 namespace OAI
 

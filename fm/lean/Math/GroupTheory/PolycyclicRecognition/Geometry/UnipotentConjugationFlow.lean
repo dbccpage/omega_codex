@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.RealNilpotentLogIntertwiner
-import group_theory.polycyclic_recognition.algebra.PolynomialInnerLogarithm
-import group_theory.polycyclic_recognition.geometry.UnipotentLieFlow
-import group_theory.polycyclic_recognition.algebra.NilpotentIntrinsicIntegration
+import GroupTheory.PolycyclicRecognition.Algebra.RealNilpotentLogIntertwiner
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialInnerLogarithm
+import GroupTheory.PolycyclicRecognition.Geometry.UnipotentLieFlow
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentIntrinsicIntegration
 
 namespace OAI
 

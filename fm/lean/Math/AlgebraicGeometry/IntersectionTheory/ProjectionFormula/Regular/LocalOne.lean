@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.principal.MaxDomain
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.MaxDomain
 import Mathlib.RingTheory.RegularLocalRing.Defs
 import Mathlib.RingTheory.KrullDimension.Zero
 

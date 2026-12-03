@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.ActiveModeledBoundaryChart
-import algebraic_geometry.resolution.blowups.modeled.LogarithmicBoundaryFiber
-import algebraic_geometry.resolution.blowups.boundary.ExtendUnitLabels
+import AlgebraicGeometry.Resolution.Blowups.ActiveModeledBoundaryChart
+import AlgebraicGeometry.Resolution.Blowups.Modeled.LogarithmicBoundaryFiber
+import AlgebraicGeometry.Resolution.Blowups.Boundary.ExtendUnitLabels
 
 /-! # Active Modeled Boundary Fiber -/
 

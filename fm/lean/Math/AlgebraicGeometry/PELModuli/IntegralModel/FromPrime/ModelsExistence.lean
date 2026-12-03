@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.PrimeModels
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.PrimeModels
 
 /-! # Models Existence -/
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSpaceAccess
-import computability.vpvnp.RAMTapeSpacePaths
+import Computability.VPVNP.RAMTapeSpaceAccess
+import Computability.VPVNP.RAMTapeSpacePaths
 
 /-!
 # Space preservation by the two-tape stack compiler

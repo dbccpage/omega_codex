@@ -1,6 +1,6 @@
-import computability.vpvnp.ShrinkHistory
-import computability.vpvnp.ShrinkStatePass
-import computability.vpvnp.StatePassHistory
+import Computability.VPVNP.ShrinkHistory
+import Computability.VPVNP.ShrinkStatePass
+import Computability.VPVNP.StatePassHistory
 
 /-!
 # History bounds for the actual dyadic shrinking pass

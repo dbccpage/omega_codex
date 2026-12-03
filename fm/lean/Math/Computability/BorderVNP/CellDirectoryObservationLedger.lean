@@ -1,6 +1,6 @@
-import computability.border_vnp.CellDirectoryMerge
-import computability.border_vnp.CellDirectoryBoxRebase
-import computability.border_vnp.DiagonalTallyCellOperands
+import Computability.BorderVNP.CellDirectoryMerge
+import Computability.BorderVNP.CellDirectoryBoxRebase
+import Computability.BorderVNP.DiagonalTallyCellOperands
 
 /-! # The observation ledger of the merged cell directory
 

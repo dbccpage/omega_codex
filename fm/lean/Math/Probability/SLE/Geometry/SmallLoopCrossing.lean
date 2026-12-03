@@ -1,4 +1,4 @@
-import probability.sle.geometry.SingleCrossingObstruction
+import Probability.SLE.Geometry.SingleCrossingObstruction
 
 namespace OAI
 

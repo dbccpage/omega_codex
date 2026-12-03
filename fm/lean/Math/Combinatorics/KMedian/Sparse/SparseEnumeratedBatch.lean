@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseMarginal
+import Combinatorics.KMedian.Sparse.SparseMarginal
 
 namespace OAI
 

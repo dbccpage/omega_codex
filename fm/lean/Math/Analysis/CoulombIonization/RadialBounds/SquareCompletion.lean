@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.Model
+import Analysis.CoulombIonization.Model
 
 namespace OAI
 

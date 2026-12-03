@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.CommonFactorBound
+import NumberTheory.DirichletL.CubicSieve.CommonFactorBound
 
 namespace OAI
 

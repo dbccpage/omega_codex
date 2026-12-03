@@ -1,5 +1,5 @@
-import hierarchy.DescentArchiveCellRead
-import hierarchy.DescentPaddedNodeCells
+import Hierarchy.DescentArchiveCellRead
+import Hierarchy.DescentPaddedNodeCells
 
 namespace OAI
 /-! # The meaning of an absent native operand slot inside the compact host rectangle -/

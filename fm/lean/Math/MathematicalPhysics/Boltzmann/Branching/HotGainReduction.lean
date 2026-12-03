@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.collision.SheetMixtures
+import MathematicalPhysics.Boltzmann.Collision.SheetMixtures
 
 namespace OAI
 

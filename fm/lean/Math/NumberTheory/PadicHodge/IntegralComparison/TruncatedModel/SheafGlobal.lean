@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.SheafGlobalData
-import number_theory.padic_hodge.integral_comparison.truncated_model.ResolutionIntrinsicHomology
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SheafGlobalData
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.ResolutionIntrinsicHomology
 
 /-! # Sheaf Global -/
 

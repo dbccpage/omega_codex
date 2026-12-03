@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.StarProjection
-import group_theory.simple_amenable.polygon_geometry.ConcurrentGeometry
-import group_theory.simple_amenable.configurations.FormalSectorProjection
-import group_theory.simple_amenable.central_covers.FormalLaws
+import GroupTheory.SimpleAmenable.CentralCovers.StarProjection
+import GroupTheory.SimpleAmenable.PolygonGeometry.ConcurrentGeometry
+import GroupTheory.SimpleAmenable.Configurations.FormalSectorProjection
+import GroupTheory.SimpleAmenable.CentralCovers.FormalLaws
 
 namespace OAI
 

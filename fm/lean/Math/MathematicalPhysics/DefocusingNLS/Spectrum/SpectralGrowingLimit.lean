@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralGrowingProjection
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarFlux
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGrowingProjection
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarFlux
 
 namespace OAI
 

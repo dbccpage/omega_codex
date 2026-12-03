@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.CharacterDepthParameters
+import NumberTheory.Ostmann.Characters.CharacterDepthParameters
 
 namespace OAI
 

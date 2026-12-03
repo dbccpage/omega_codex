@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldSmoothFamily
-import probability.invariant_ising.fields.FieldGaussianTiltMoments
+import Probability.InvariantIsing.Fields.FieldSmoothFamily
+import Probability.InvariantIsing.Fields.FieldGaussianTiltMoments
 
 namespace OAI
 

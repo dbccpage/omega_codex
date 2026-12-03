@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteProfileGeometry
-import computability.border_vnp.PackedHistoryProfileWithin
-import computability.border_vnp.FiniteEvaluatorCellsNative
+import Computability.BorderVNP.FiniteProfileGeometry
+import Computability.BorderVNP.PackedHistoryProfileWithin
+import Computability.BorderVNP.FiniteEvaluatorCellsNative
 
 /-! # Field-valued continuations after the accepted physical profile
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.functor.SingleCoefficientNaturality
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechTopClass
+import NumberTheory.PadicHodge.IntegralComparison.Functor.SingleCoefficientNaturality
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechTopClass
 import Mathlib.CategoryTheory.Abelian.FunctorCategory
 
 /-! # Single Top Naturality -/

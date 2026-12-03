@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SimultaneousRowUltralimit
-import analysis.kadison_kastler.MultiplicationCorrectionFromRows
+import Analysis.KadisonKastler.SimultaneousRowUltralimit
+import Analysis.KadisonKastler.MultiplicationCorrectionFromRows
 
 namespace OAI
 

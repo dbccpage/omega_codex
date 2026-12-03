@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.PrimeWindowError
-import number_theory.joint_dickman.counting.UnitProgressionBinShort
-import number_theory.joint_dickman.analysis.FairLaplaceFeature
+import NumberTheory.JointDickman.Arithmetic.PrimeWindowError
+import NumberTheory.JointDickman.Counting.UnitProgressionBinShort
+import NumberTheory.JointDickman.Analysis.FairLaplaceFeature
 
 namespace OAI
 

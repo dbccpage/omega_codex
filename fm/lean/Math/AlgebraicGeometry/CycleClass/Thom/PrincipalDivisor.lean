@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.PrincipalDivisorComparison
-import algebraic_geometry.cycle_class.thom.GeometricTrace
-import algebraic_geometry.divisors.line_bundles.Ord
+import AlgebraicGeometry.CycleClass.Thom.PrincipalDivisorComparison
+import AlgebraicGeometry.CycleClass.Thom.GeometricTrace
+import AlgebraicGeometry.Divisors.LineBundles.Ord
 
 /-! # Principal Divisor -/
 

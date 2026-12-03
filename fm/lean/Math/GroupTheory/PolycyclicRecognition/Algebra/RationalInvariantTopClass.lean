@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RationalOrientationConjugation
-import group_theory.polycyclic_recognition.algebra.RationalOrientationExtension
+import GroupTheory.PolycyclicRecognition.Algebra.RationalOrientationConjugation
+import GroupTheory.PolycyclicRecognition.Algebra.RationalOrientationExtension
 
 namespace OAI
 

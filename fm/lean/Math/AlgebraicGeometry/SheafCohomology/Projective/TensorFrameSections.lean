@@ -4,11 +4,11 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Chris Birkbeck
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.TensorSections
-import algebraic_geometry.sheaf_cohomology.projective.FrameSections
-import algebraic_geometry.sheaf_cohomology.projective.Evaluation
-import algebraic_geometry.sheaf_cohomology.projective.RestrictionUnit
-import algebraic_geometry.sheaf_cohomology.projective.SectionIdentities
+import AlgebraicGeometry.SheafCohomology.Projective.TensorSections
+import AlgebraicGeometry.SheafCohomology.Projective.FrameSections
+import AlgebraicGeometry.SheafCohomology.Projective.Evaluation
+import AlgebraicGeometry.SheafCohomology.Projective.RestrictionUnit
+import AlgebraicGeometry.SheafCohomology.Projective.SectionIdentities
 
 /-! # Tensor Frame Sections -/
 

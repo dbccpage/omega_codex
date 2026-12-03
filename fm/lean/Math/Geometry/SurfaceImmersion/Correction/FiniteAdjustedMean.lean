@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.AssembledZeroMean
+import Geometry.SurfaceImmersion.Correction.AssembledZeroMean
 
 namespace OAI
 

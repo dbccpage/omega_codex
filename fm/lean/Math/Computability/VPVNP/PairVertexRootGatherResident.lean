@@ -1,6 +1,6 @@
-import computability.vpvnp.PairVertexGeometryResident
-import computability.vpvnp.PairSimulationTerminalRootGatherLayout
-import computability.vpvnp.PairVertexSiteReport
+import Computability.VPVNP.PairVertexGeometryResident
+import Computability.VPVNP.PairSimulationTerminalRootGatherLayout
+import Computability.VPVNP.PairVertexSiteReport
 
 /-!
 # Private vertex state preserved by the terminal root gather

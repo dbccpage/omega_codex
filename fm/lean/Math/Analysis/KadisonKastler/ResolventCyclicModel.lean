@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ResolventContinuousCalculus
+import Analysis.KadisonKastler.ResolventContinuousCalculus
 import Mathlib.MeasureTheory.Function.ContinuousMapDense
 import Mathlib.Analysis.Normed.Operator.Extend
 

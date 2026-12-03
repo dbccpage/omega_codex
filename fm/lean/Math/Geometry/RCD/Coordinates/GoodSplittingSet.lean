@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.GramDefect
-import geometry.rcd.sobolev.WeakMaximal
-import geometry.rcd.harmonic.FirstOrderLocalization
+import Geometry.RCD.Harmonic.GramDefect
+import Geometry.RCD.Sobolev.WeakMaximal
+import Geometry.RCD.Harmonic.FirstOrderLocalization
 
 namespace OAI
 

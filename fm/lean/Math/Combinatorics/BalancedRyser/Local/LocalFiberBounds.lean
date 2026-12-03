@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.construction.Construction
-import combinatorics.balanced_ryser.incidence.AffineIncidence
-import combinatorics.balanced_ryser.probability.AcyclicProductBound
+import Combinatorics.BalancedRyser.Construction.Construction
+import Combinatorics.BalancedRyser.Incidence.AffineIncidence
+import Combinatorics.BalancedRyser.Probability.AcyclicProductBound
 
 namespace OAI
 

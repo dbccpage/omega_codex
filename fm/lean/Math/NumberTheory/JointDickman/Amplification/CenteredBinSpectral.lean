@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.amplification.BinAwaySpectral
-import number_theory.joint_dickman.amplification.BinDyadicLowFrequency
-import number_theory.joint_dickman.analysis.MellinEnergyAlgebra
-import number_theory.joint_dickman.analysis.MellinFrequencyTail
+import NumberTheory.JointDickman.Amplification.BinAwaySpectral
+import NumberTheory.JointDickman.Amplification.BinDyadicLowFrequency
+import NumberTheory.JointDickman.Analysis.MellinEnergyAlgebra
+import NumberTheory.JointDickman.Analysis.MellinFrequencyTail
 
 namespace OAI
 

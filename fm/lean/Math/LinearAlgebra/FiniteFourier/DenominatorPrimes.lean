@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.FractionFreeWires
+import LinearAlgebra.FiniteFourier.FractionFreeWires
 import Mathlib.Data.Nat.Factors
 import Mathlib.Data.Nat.PrimeFin
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalFrozenSignedTask
-import computability.border_vnp.DiagonalSignedDescriptionFits
+import Computability.BorderVNP.DiagonalFrozenSignedTask
+import Computability.BorderVNP.DiagonalSignedDescriptionFits
 
 /-! # The two word bounds of the frozen retained-site scanner -/
 

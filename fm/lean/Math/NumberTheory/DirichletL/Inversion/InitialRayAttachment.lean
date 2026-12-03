@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.inversion.InitialKernelBridge
+import NumberTheory.DirichletL.Inversion.InitialKernelBridge
 
 namespace OAI
 

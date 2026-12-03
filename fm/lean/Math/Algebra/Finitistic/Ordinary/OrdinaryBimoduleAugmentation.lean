@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryTensorBimoduleResolution
-import algebra.finitistic.ordinary.OrdinaryRestrictionHomology
+import Algebra.Finitistic.Ordinary.OrdinaryTensorBimoduleResolution
+import Algebra.Finitistic.Ordinary.OrdinaryRestrictionHomology
 
 namespace OAI
 noncomputable section

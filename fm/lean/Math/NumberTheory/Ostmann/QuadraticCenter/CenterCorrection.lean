@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.PoissonPhase
+import NumberTheory.Ostmann.QuadraticCenter.PoissonPhase
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.lattice_covering.GaussianRates
+import Geometry.LatticeCovering.GaussianRates
 
 namespace OAI
 

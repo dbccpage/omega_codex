@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundChronologicalTransitionTransport
-import set_theory.partition_principle.geometry.GroundTaskBearingInsertionFulfillment
+import SetTheory.PartitionPrinciple.Forcing.GroundChronologicalTransitionTransport
+import SetTheory.PartitionPrinciple.Geometry.GroundTaskBearingInsertionFulfillment
 
 namespace OAI
 

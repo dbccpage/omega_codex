@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.ClopenNeighborhood
-import analysis.circle_domains.topology.FiniteClopenRefinement
+import Analysis.CircleDomains.Topology.ClopenNeighborhood
+import Analysis.CircleDomains.Topology.FiniteClopenRefinement
 
 namespace OAI
 

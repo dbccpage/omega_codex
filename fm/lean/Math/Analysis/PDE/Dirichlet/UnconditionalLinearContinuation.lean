@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.UnconditionalLinear
-import analysis.pde.dirichlet.PositiveLattice
+import Analysis.PDE.Dirichlet.UnconditionalLinear
+import Analysis.PDE.Dirichlet.PositiveLattice
 
 open Set Module Filter
 open scoped Topology ContDiff Matrix.Norms.Elementwise ComplexOrder

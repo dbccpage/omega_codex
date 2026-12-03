@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.packets.OrbitalKernel
+import Analysis.CoulombRadii.Packets.OrbitalKernel
 
 namespace OAI
 

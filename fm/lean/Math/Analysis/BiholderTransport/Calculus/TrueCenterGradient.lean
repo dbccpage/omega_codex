@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.ActiveDifferentiability
-import analysis.biholder_transport.coordinates.Taylor
-import analysis.biholder_transport.cost_geometry.BranchCost2
-import analysis.biholder_transport.contact.LocalCEMS
-import analysis.biholder_transport.contact.CenterSupportFamily
+import Analysis.BiholderTransport.Coordinates.ActiveDifferentiability
+import Analysis.BiholderTransport.Coordinates.Taylor
+import Analysis.BiholderTransport.CostGeometry.BranchCost2
+import Analysis.BiholderTransport.Contact.LocalCEMS
+import Analysis.BiholderTransport.Contact.CenterSupportFamily
 
 namespace OAI
 

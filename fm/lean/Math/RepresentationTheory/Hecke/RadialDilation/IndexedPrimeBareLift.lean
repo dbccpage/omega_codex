@@ -1,6 +1,6 @@
-import representation_theory.hecke.radial_dilation.IndexedPrimeHeisenberg
-import representation_theory.hecke.radial_dilation.IndexedPrimePhaseAction
-import representation_theory.hecke.radial_dilation.FiniteSchur
+import RepresentationTheory.Hecke.RadialDilation.IndexedPrimeHeisenberg
+import RepresentationTheory.Hecke.RadialDilation.IndexedPrimePhaseAction
+import RepresentationTheory.Hecke.RadialDilation.FiniteSchur
 
 /-! # Indexed Prime Bare Lift -/
 

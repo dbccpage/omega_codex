@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrencePhase
-import number_theory.ostmann.characters.TemplateHistoryUnaryRegular
-import number_theory.ostmann.characters.TemplateInputColumns
-import number_theory.ostmann.characters.TemplatePhaseReindex
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrencePhase
+import NumberTheory.Ostmann.Characters.TemplateHistoryUnaryRegular
+import NumberTheory.Ostmann.Characters.TemplateInputColumns
+import NumberTheory.Ostmann.Characters.TemplatePhaseReindex
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pureness.comparison.MatrixCornerFunctionals
+import Analysis.Pureness.Comparison.MatrixCornerFunctionals
 
 namespace OAI
 noncomputable section

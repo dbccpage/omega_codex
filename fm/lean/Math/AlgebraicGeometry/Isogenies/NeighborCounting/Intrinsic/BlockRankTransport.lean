@@ -1,8 +1,8 @@
-import algebraic_geometry.isogenies.neighbor_counting.IntegralIntrinsicBlock
-import algebraic_geometry.pel_moduli.cm_points.RelativeBlockRank
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointsBlockHeightIso
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsBlockRepresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.BaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.IntegralIntrinsicBlock
+import AlgebraicGeometry.PELModuli.CMPoints.RelativeBlockRank
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointsBlockHeightIso
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsBlockRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.BaseChange
 
 /-! # Block Rank Transport -/
 

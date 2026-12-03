@@ -1,5 +1,5 @@
-import hierarchy.DescentIssuedDonorVisit
-import hierarchy.DescentPublicDonorPhase
+import Hierarchy.DescentIssuedDonorVisit
+import Hierarchy.DescentPublicDonorPhase
 
 namespace OAI
 /-! # Lowering the genuine installed visit to the numerical donor program -/

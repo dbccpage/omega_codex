@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.currents.ComponentMass
+import Geometry.CAT0Fillings.Currents.ComponentMass
 
 namespace OAI
 

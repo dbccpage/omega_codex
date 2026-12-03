@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.derived.ShiftCoherence
+import AlgebraicGeometry.Comparison.Betti.Derived.ShiftCoherence
 
 /-! # Functor Iso -/
 

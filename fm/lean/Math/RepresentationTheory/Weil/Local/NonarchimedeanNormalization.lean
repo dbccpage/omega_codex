@@ -1,4 +1,4 @@
-import representation_theory.weil.local.FourierTensor
+import RepresentationTheory.Weil.Local.FourierTensor
 
 /-! # Nonarchimedean Normalization -/
 

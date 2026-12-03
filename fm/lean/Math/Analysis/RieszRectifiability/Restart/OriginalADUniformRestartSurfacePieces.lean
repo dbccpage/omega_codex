@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.surfaces.OriginalADUniformSurfaceBallCharts
-import analysis.riesz_rectifiability.restart.SelectedRestartBallChartData
-import analysis.riesz_rectifiability.surfaces.RieszFromUniformSurfacePieces
+import Analysis.RieszRectifiability.Surfaces.OriginalADUniformSurfaceBallCharts
+import Analysis.RieszRectifiability.Restart.SelectedRestartBallChartData
+import Analysis.RieszRectifiability.Surfaces.RieszFromUniformSurfacePieces
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenEpochSewnRecords
-import computability.border_vnp.ShortenCombiningConcentration
+import Computability.BorderVNP.ShortenEpochSewnRecords
+import Computability.BorderVNP.ShortenCombiningConcentration
 
 /-!
 # Uniform local size of a physical combining step

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.BasicOpen
-import algebraic_geometry.foundations.scheme.ClosedProjective
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.BasicOpen
+import AlgebraicGeometry.Foundations.Scheme.ClosedProjective
 
 /-! # Projection Restriction -/
 

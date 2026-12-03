@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.MinorNativeCall
-import optimization.linear_programming.geometry.BorderServiceLive
-import optimization.linear_programming.geometry.MinorSite
+import Optimization.LinearProgramming.Geometry.MinorNativeCall
+import Optimization.LinearProgramming.Geometry.BorderServiceLive
+import Optimization.LinearProgramming.Geometry.MinorSite
 
 /-! Discharge the physical callback premise of the numerical RAM inliner using a
 sealed service, a genuine marked query edge, and the actual canonical minor request. -/

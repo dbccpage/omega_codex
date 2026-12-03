@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPurchaseSigned
-import hierarchy.ProtocolRAMPurchaseDispatch
+import Hierarchy.ProtocolRAMPurchaseSigned
+import Hierarchy.ProtocolRAMPurchaseDispatch
 
 namespace OAI
 /-! # Feeding the greedy purchase interpreter from the signed sampler scan -/

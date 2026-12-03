@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_frame.Normalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveFrame.Normalization
 import Mathlib.LinearAlgebra.Basis.SMul
 
 /-! # Normalization Transport -/

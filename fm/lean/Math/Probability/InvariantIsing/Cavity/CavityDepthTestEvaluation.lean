@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavitySpinTestEvaluation
-import probability.invariant_ising.cavity.CavityLinearNoiseDepth
+import Probability.InvariantIsing.Cavity.CavitySpinTestEvaluation
+import Probability.InvariantIsing.Cavity.CavityLinearNoiseDepth
 
 namespace OAI
 

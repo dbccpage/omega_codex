@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.MeasureClassKernel
+import Analysis.LipschitzHilbert.Fourier.MeasureClassKernel
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 namespace OAI

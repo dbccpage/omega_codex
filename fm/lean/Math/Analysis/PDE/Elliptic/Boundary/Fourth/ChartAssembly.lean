@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.fourth.IsometryRecovery
-import analysis.pde.elliptic.boundary.DoubleTangentChart
+import Analysis.PDE.Elliptic.Boundary.Fourth.IsometryRecovery
+import Analysis.PDE.Elliptic.Boundary.DoubleTangentChart
 
 noncomputable section
 open Set Filter

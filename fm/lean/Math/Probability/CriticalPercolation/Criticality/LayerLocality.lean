@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.criticality.BlockLocalization
-import probability.critical_percolation.criticality.ContractingDomains
-import probability.critical_percolation.criticality.NestedLayerBlock
-import probability.critical_percolation.criticality.UniformLocalContinuity
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.Criticality.BlockLocalization
+import Probability.CriticalPercolation.Criticality.ContractingDomains
+import Probability.CriticalPercolation.Criticality.NestedLayerBlock
+import Probability.CriticalPercolation.Criticality.UniformLocalContinuity
 
 namespace OAI
 

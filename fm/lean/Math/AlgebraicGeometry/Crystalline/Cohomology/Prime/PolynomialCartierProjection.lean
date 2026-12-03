@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.prime.MultivariableWeightProjection
+import AlgebraicGeometry.Crystalline.Cohomology.Prime.MultivariableWeightProjection
 
 /-! # Polynomial Cartier Projection -/
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.NoFixedVectorOrbit
-import number_theory.duke_prime_degree.dynamics.BlockNormalizerFiniteIndex
+import NumberTheory.DukePrimeDegree.Dynamics.NoFixedVectorOrbit
+import NumberTheory.DukePrimeDegree.Dynamics.BlockNormalizerFiniteIndex
 
 namespace OAI
 

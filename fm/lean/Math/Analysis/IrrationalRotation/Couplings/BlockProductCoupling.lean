@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.BlockProductCoupling
-import analysis.irrational_rotation.couplings.ProductCoupling
-import analysis.irrational_rotation.analysis.BlockAverageSum
-import analysis.irrational_rotation.analysis.ConsecutiveBlocks
+import Analysis.IrrationalRotation.Model.BlockProductCoupling
+import Analysis.IrrationalRotation.Couplings.ProductCoupling
+import Analysis.IrrationalRotation.Analysis.BlockAverageSum
+import Analysis.IrrationalRotation.Analysis.ConsecutiveBlocks
 import Mathlib.Analysis.PSeries
 
 namespace OAI

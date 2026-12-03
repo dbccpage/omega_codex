@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.NestedNormalEquation
-import algebraic_geometry.cycle_class.thom.normal.RetractionComparison
+import AlgebraicGeometry.CycleClass.Thom.NestedNormalEquation
+import AlgebraicGeometry.CycleClass.Thom.Normal.RetractionComparison
 
 /-! # Nested Normal Source -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.cutting.BoundaryEnumeration
+import AlgebraicGeometry.CharacterVarieties.Cutting.BoundaryEnumeration
 
 namespace OAI
 

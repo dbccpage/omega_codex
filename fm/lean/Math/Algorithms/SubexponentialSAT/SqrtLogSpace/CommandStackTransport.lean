@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log.ProgramTapeReplayFootprint
-import algorithms.subexponential_sat.sqrt_log_space.StreamResources
+import Algorithms.SubexponentialSAT.SqrtLog.ProgramTapeReplayFootprint
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StreamResources
 
 /-! All-prefix resource transport for the existing exact-time tape replay.
 The imported avoidance certificate excludes reads as well as writes, including

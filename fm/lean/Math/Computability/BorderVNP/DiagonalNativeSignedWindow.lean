@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativePhaseLimits
-import computability.border_vnp.DiagonalNativeSignedTags
+import Computability.BorderVNP.DiagonalNativePhaseLimits
+import Computability.BorderVNP.DiagonalNativeSignedTags
 
 /-! # The residual clock of the actual signed evaluator
 

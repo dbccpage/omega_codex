@@ -1,9 +1,9 @@
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.machines.MachineCopy
-import computability.unique_games.machines.MachineDrain
-import computability.unique_games.machines.MachineUnaryAddAt
-import computability.unique_games.reduction.MachineRhsLoad
-import computability.unique_games.reduction.MachineTemplateAddress
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.Machines.MachineCopy
+import Computability.UniqueGames.Machines.MachineDrain
+import Computability.UniqueGames.Machines.MachineUnaryAddAt
+import Computability.UniqueGames.Reduction.MachineRhsLoad
+import Computability.UniqueGames.Reduction.MachineTemplateAddress
 
 namespace OAI
 

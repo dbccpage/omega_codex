@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.CountableMatrixSubalgebra
-import analysis.bounded_hochschild.PathStages
+import Analysis.BoundedHochschild.CountableMatrixSubalgebra
+import Analysis.BoundedHochschild.PathStages
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine_space.FinChow
-import algebraic_geometry.divisors.line_bundles.affine_space.CycleGrading
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.FinChow
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.CycleGrading
 
 /-! # Space Chow -/
 

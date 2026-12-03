@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.tensor.ComplexWitness
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexWitness
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 namespace OAI

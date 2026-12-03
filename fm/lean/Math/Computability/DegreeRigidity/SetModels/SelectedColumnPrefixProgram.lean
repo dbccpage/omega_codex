@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.SelectedColumnArithmeticCone
-import computability.degree_rigidity.cohen_forcing.CohenColumnPrefixCone
+import Computability.DegreeRigidity.SetModels.SelectedColumnArithmeticCone
+import Computability.DegreeRigidity.CohenForcing.CohenColumnPrefixCone
 
 namespace OAI
 

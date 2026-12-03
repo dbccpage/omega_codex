@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FordPolynomialBudget
-import number_theory.totient_asymptotic.FordRawCount
+import NumberTheory.TotientAsymptotic.FordPolynomialBudget
+import NumberTheory.TotientAsymptotic.FordRawCount
 
 namespace OAI
 

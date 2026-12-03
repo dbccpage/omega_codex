@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.InteriorHolder
-import analysis.pde.dirichlet.RescalePotential
-import analysis.pde.elliptic.HessianNorm
+import Analysis.PDE.Dirichlet.InteriorHolder
+import Analysis.PDE.Dirichlet.RescalePotential
+import Analysis.PDE.Elliptic.HessianNorm
 
 open Set Metric InnerProductSpace
 open scoped Matrix ComplexOrder

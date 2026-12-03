@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.replicas.PairTimeChain
-import probability.sk_barriers.hierarchy.TimeChainAverageAlgebra
+import Probability.SKBarriers.Replicas.PairTimeChain
+import Probability.SKBarriers.Hierarchy.TimeChainAverageAlgebra
 
 namespace OAI
 

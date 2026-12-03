@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.borsuk.sphere_geometry.TraceSphere
-import geometry.borsuk.simplicial.Supports
-import geometry.borsuk.matrix_geometry.FinitePositiveBound
+import Geometry.Borsuk.SphereGeometry.TraceSphere
+import Geometry.Borsuk.Simplicial.Supports
+import Geometry.Borsuk.MatrixGeometry.FinitePositiveBound
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.Admissible
-import optimization.linear_programming.geometry.MinorKeys
-import optimization.linear_programming.geometry.CircuitFamily
+import Optimization.LinearProgramming.Geometry.Admissible
+import Optimization.LinearProgramming.Geometry.MinorKeys
+import Optimization.LinearProgramming.Geometry.CircuitFamily
 
 /-! Register all signed circuit representatives against the same canonical two-matrix
 minor assignment as the rounded pivot rows. -/

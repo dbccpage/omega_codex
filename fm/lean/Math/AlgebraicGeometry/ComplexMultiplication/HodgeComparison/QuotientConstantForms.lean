@@ -1,9 +1,9 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.QuotientTangentCoordinates
-import analysis.differential_forms.manifold.ChartEquiv
-import analysis.differential_forms.manifold.CovectorAction
-import analysis.differential_forms.manifold.PullbackLaws
-import analysis.differential_forms.manifold.NormedSpace
-import analysis.differential_forms.manifold.ManifoldDeRham
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.QuotientTangentCoordinates
+import Analysis.DifferentialForms.Manifold.ChartEquiv
+import Analysis.DifferentialForms.Manifold.CovectorAction
+import Analysis.DifferentialForms.Manifold.PullbackLaws
+import Analysis.DifferentialForms.Manifold.NormedSpace
+import Analysis.DifferentialForms.Manifold.ManifoldDeRham
 
 /-! # Quotient Constant Forms -/
 

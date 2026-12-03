@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.RiemannForm
-import algebraic_geometry.abelian_moduli.reference_family.real.PeriodBilinearExt
-import algebraic_geometry.abelian_moduli.reference_family.polarization.PeriodAdjoints
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.RiemannForm
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Real.PeriodBilinearExt
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarization.PeriodAdjoints
 
 /-! # Riemann Adjoints -/
 

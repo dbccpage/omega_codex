@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionSenderWords
-import computability.border_vnp.TransmissionImageDirectory
+import Computability.BorderVNP.TransmissionSenderWords
+import Computability.BorderVNP.TransmissionImageDirectory
 
 /-! # Physical transmission histories for the actual scheduler image -/
 

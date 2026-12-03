@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SchedulePivotSlots
-import number_theory.ostmann.construction.ScheduledTransferGraph
+import NumberTheory.Ostmann.Construction.SchedulePivotSlots
+import NumberTheory.Ostmann.Construction.ScheduledTransferGraph
 
 namespace OAI
 

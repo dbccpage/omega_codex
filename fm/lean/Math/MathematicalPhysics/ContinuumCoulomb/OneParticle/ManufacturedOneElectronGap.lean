@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.PhysicalOneElectronLower
-import mathematical_physics.continuum_coulomb.one_particle.OneElectronClosure
+import MathematicalPhysics.ContinuumCoulomb.Reduction.PhysicalOneElectronLower
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.OneElectronClosure
 
 namespace OAI
 

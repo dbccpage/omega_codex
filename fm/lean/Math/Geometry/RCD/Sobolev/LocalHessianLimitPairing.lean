@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.L1LocalLimitPairing
-import geometry.rcd.sobolev.HessianActionRepresentatives
-import geometry.rcd.sobolev.HessianActionIntegral
+import Geometry.RCD.Harmonic.L1LocalLimitPairing
+import Geometry.RCD.Sobolev.HessianActionRepresentatives
+import Geometry.RCD.Sobolev.HessianActionIntegral
 
 namespace OAI
 

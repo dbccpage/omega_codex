@@ -1,4 +1,4 @@
-import analysis.calculus.finite_extension.halfspace.Extension
+import Analysis.Calculus.FiniteExtension.Halfspace.Extension
 
 /-! Localizing the classical reflection construction before extension. -/
 

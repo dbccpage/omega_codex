@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.InverseClassShell
+import MeasureTheory.Falconer.Shells.InverseClassShell
 
 namespace OAI
 

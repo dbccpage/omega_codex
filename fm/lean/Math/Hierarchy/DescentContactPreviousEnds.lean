@@ -1,5 +1,5 @@
-import hierarchy.DescentContactReceiver
-import hierarchy.DescentIssuedReset
+import Hierarchy.DescentContactReceiver
+import Hierarchy.DescentIssuedReset
 
 namespace OAI
 /-! # Every joined contact, including an empty reservation, has the endpoints of a previous grain -/

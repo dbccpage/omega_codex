@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RegularCoreStability
-import analysis.kadison_kastler.PublishedProperInfiniteProjection
+import Analysis.KadisonKastler.RegularCoreStability
+import Analysis.KadisonKastler.PublishedProperInfiniteProjection
 
 namespace OAI
 

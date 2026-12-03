@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.CompactMetricCover
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CompactMetricCover
 import Mathlib.MeasureTheory.Function.LpSpace.ContinuousFunctions
 
 /-! # Compact Patch Fields -/

@@ -1,4 +1,4 @@
-import linear_algebra.mixed_discriminant.GreenLinear
+import LinearAlgebra.MixedDiscriminant.GreenLinear
 
 noncomputable section
 open Set Matrix _root_.MeasureTheory

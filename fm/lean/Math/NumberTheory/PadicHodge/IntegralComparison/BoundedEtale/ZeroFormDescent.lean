@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.bounded_etale.ZeroAcyclicTerms
+import NumberTheory.PadicHodge.IntegralComparison.BoundedEtale.ZeroAcyclicTerms
 
 /-! # Zero Form Descent -/
 

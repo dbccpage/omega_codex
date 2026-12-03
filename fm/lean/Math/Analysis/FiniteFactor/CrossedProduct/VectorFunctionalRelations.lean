@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.NormalFunctionalSpace
+import Analysis.FiniteFactor.CrossedProduct.NormalFunctionalSpace
 
 namespace OAI
 

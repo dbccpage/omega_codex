@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireEarnedTender
-import hierarchy.TaggedWirePacketOffsite
-import hierarchy.TaggedWirePacketPostAway
+import Hierarchy.TaggedWireEarnedTender
+import Hierarchy.TaggedWirePacketOffsite
+import Hierarchy.TaggedWirePacketPostAway
 
 namespace OAI
 /-! # The selected two-radius installation at sites outside its actual participant set -/

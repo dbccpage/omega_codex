@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.LocalizationRationalOrder
+import AlgebraicGeometry.Divisors.LineBundles.LocalizationRationalOrder
 
 /-! # Localization Point Divisor -/
 

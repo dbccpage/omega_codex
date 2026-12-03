@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.MatchingBoundary
+import MathematicalPhysics.DefocusingNLS.Certificates.MatchingBoundary
 import Mathlib.Topology.Order.IntermediateValue
 
 namespace OAI

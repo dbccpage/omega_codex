@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.AdelicLatticeRationalFrame
-import number_theory.arithmetic_groups.lattices.minkowski.IntegralAction
+import NumberTheory.Quaternion.Arithmetic.AdelicLatticeRationalFrame
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.IntegralAction
 
 /-! # Minkowski Lattice Frames -/
 

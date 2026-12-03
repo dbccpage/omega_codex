@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationMapDriver
+import Computability.VPVNP.PairSimulationMapDriver
 
 /-!
 # Register preservation across all selected row calls

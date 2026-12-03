@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.modular.ClusterTransportGeometry
+import Probability.CriticalPercolation.Modular.ClusterTransportGeometry
 
 namespace OAI
 

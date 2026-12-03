@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.SlicedProductBudget
-import combinatorics.progressions.polynomial.PolynomialPerturbationScaleLowerBound
+import Combinatorics.Progressions.Dynamics.SlicedProductBudget
+import Combinatorics.Progressions.Polynomial.PolynomialPerturbationScaleLowerBound
 
 namespace OAI
 

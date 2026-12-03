@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.InverseTwistDifferential
-import topology.artin_groups.coxeter.BraidCoreIndex
+import Topology.ArtinGroups.Complexes.InverseTwistDifferential
+import Topology.ArtinGroups.Coxeter.BraidCoreIndex
 
 namespace OAI
 

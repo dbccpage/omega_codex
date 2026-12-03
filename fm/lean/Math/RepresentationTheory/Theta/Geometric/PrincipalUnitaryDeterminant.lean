@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.LatticeDeterminantCongruence
-import algebraic_geometry.abelian_moduli.reference_family.DeterminantCongruence
-import representation_theory.theta.geometric.reference.PELEquiv
-import geometry.complex_ball.ArithmeticQuotientEquationsData
+import RepresentationTheory.Theta.Geometric.LatticeDeterminantCongruence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DeterminantCongruence
+import RepresentationTheory.Theta.Geometric.Reference.PELEquiv
+import Geometry.ComplexBall.ArithmeticQuotientEquationsData
 
 /-! # Principal Unitary Determinant -/
 

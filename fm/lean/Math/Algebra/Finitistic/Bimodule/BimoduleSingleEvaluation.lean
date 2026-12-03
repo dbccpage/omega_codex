@@ -1,5 +1,5 @@
-import algebra.finitistic.bimodule.BimoduleSingleDifferential
-import algebra.finitistic.bimodule.BimoduleDerivedFunctor
+import Algebra.Finitistic.Bimodule.BimoduleSingleDifferential
+import Algebra.Finitistic.Bimodule.BimoduleDerivedFunctor
 
 namespace OAI
 noncomputable section

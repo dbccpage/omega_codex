@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.charts.ChartUnitaryData
-import geometry.taming_compatibility.functional.NormalSymbol
+import Geometry.TamingCompatibility.Charts.ChartUnitaryData
+import Geometry.TamingCompatibility.Functional.NormalSymbol
 
 namespace OAI
 

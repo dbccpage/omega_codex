@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticPrefixBound
-import number_theory.cubic_moment.transform.MetaplecticPrefixCutoff
+import NumberTheory.CubicMoment.Transform.MetaplecticPrefixBound
+import NumberTheory.CubicMoment.Transform.MetaplecticPrefixCutoff
 
 namespace OAI
 

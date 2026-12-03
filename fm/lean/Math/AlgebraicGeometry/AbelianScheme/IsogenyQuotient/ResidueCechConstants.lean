@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.InfinitesimalCechConstants
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.ConnectedReducedConstants
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.ReducedFibers
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.InfinitesimalCechConstants
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.ConnectedReducedConstants
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.ReducedFibers
 import Mathlib.AlgebraicGeometry.Geometrically.Connected
 
 /-! # Residue Cech Constants -/

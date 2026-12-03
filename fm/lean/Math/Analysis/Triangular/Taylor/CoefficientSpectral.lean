@@ -1,6 +1,6 @@
-import analysis.triangular.construction.ActualInput
-import analysis.triangular.taylor.WaveFunction
-import analysis.triangular.taylor.VariationBound
+import Analysis.Triangular.Construction.ActualInput
+import Analysis.Triangular.Taylor.WaveFunction
+import Analysis.Triangular.Taylor.VariationBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarFrozenRealization
-import computability.border_vnp.DiagonalCalendarPublicationRoom
+import Computability.BorderVNP.DiagonalCalendarFrozenRealization
+import Computability.BorderVNP.DiagonalCalendarPublicationRoom
 
 /-! # Destinations of the real calendar's numbered native demands -/
 

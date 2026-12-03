@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.HorosphereCoordinates
+import NumberTheory.DukePrimeDegree.Geometry.HorosphereCoordinates
 
 namespace OAI
 

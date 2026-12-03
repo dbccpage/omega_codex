@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.QRChamberFiniteVolume
-import number_theory.arithmetic_groups.lattices.OperatorQRDiagonalTranslation
+import NumberTheory.ArithmeticGroups.Lattices.QRChamberFiniteVolume
+import NumberTheory.ArithmeticGroups.Lattices.OperatorQRDiagonalTranslation
 
 /-! # Region From KAN Factors -/
 

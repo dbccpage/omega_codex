@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstBlocks
-import number_theory.dirichlet_l.descent.FirstActualEnergy
+import NumberTheory.DirichletL.Descent.FirstBlocks
+import NumberTheory.DirichletL.Descent.FirstActualEnergy
 
 namespace OAI
 

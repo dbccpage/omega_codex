@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_section.Projective
-import algebraic_geometry.complex_multiplication.hodge_comparison.IntrinsicProjectiveCharts
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSection.Projective
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.IntrinsicProjectiveCharts
 
 /-! # Scheme Differentiable -/
 

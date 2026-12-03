@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.CohenRun
-import computability.degree_rigidity.effective.CodingSplitting
+import Computability.DegreeRigidity.CohenForcing.CohenRun
+import Computability.DegreeRigidity.Effective.CodingSplitting
 
 namespace OAI
 

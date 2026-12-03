@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.scheme.ClosedCycleGysin
-import algebraic_geometry.divisors.line_bundles.scheme.SupportAmbientNormalPair
-import algebraic_geometry.cycle_class.thom.scheme.OpenImmersion
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.ClosedCycleGysin
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SupportAmbientNormalPair
+import AlgebraicGeometry.CycleClass.Thom.Scheme.OpenImmersion
 
 /-! # Closed Cycle Image Immersion -/
 

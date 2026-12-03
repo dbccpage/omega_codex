@@ -1,6 +1,6 @@
-import analysis.fourier.local_smoothing.sharpness.Sphere
-import analysis.fourier.local_smoothing.sharpness.PhaseIntegral
-import analysis.fourier.local_smoothing.sharpness.RadialData
+import Analysis.Fourier.LocalSmoothing.Sharpness.Sphere
+import Analysis.Fourier.LocalSmoothing.Sharpness.PhaseIntegral
+import Analysis.Fourier.LocalSmoothing.Sharpness.RadialData
 
 open OAI.Analysis.Fourier.Wave
 

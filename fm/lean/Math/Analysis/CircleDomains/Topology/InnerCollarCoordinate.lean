@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.QuotientOrderedCollar
+import Analysis.CircleDomains.Topology.QuotientOrderedCollar
 
 namespace OAI
 

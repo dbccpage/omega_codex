@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.RootedPlainTrial
-import combinatorics.contingency_tables.rooted.RootedRestartWords
-import combinatorics.contingency_tables.transport.FiniteLawMoments
+import Combinatorics.ContingencyTables.Rooted.RootedPlainTrial
+import Combinatorics.ContingencyTables.Rooted.RootedRestartWords
+import Combinatorics.ContingencyTables.Transport.FiniteLawMoments
 
 namespace OAI
 

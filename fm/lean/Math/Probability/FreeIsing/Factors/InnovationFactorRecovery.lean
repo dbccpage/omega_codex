@@ -1,5 +1,5 @@
-import probability.free_ising.conditioning.ObservationCopyStationarity
-import probability.free_ising.martingales.InnovationMartingale
+import Probability.FreeIsing.Conditioning.ObservationCopyStationarity
+import Probability.FreeIsing.Martingales.InnovationMartingale
 
 namespace OAI
 

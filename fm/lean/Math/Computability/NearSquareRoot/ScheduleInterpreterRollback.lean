@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleInterpreterFrontier
-import computability.near_square_root.ScheduleInterpreterParallel
+import Computability.NearSquareRoot.ScheduleInterpreterFrontier
+import Computability.NearSquareRoot.ScheduleInterpreterParallel
 
 /-!
 # Timed-out attempts and physical rollback

@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.GenerationBaseChange
-import algebraic_geometry.divisors.line_bundles.FiniteBasisIteratedEquiv
-import algebraic_geometry.divisors.line_bundles.affine_source.ChowIsomorphismInverse
-import algebraic_geometry.divisors.line_bundles.symmetric.RankOneProjective
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.GenerationBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.FiniteBasisIteratedEquiv
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.ChowIsomorphismInverse
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.RankOneProjective
 
 /-! # Projective Generation Base Change -/
 

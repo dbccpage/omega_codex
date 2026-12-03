@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.SeedLogExtension
+import Geometry.NodalSets.Elliptic.SeedLogExtension
 
 namespace OAI
 

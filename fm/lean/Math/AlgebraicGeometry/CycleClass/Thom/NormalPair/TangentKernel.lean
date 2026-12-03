@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normal_pair.Differential
-import algebraic_geometry.cycle_class.thom.LinearNormalExactness
+import AlgebraicGeometry.CycleClass.Thom.NormalPair.Differential
+import AlgebraicGeometry.CycleClass.Thom.LinearNormalExactness
 
 /-! # Tangent Kernel -/
 

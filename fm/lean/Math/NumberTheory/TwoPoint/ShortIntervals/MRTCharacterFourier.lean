@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ResidueExpansion
-import number_theory.two_point.bounds.ShortSumSampling
+import NumberTheory.TwoPoint.Bounds.ResidueExpansion
+import NumberTheory.TwoPoint.Bounds.ShortSumSampling
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 namespace OAI

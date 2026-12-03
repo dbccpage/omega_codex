@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.projections.ProjectionConditionedRegions
+import Analysis.RieszRectifiability.Projections.ProjectionConditionedRegions
 
 namespace OAI
 

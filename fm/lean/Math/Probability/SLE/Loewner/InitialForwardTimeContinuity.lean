@@ -1,5 +1,5 @@
-import probability.sle.loewner.InitialInverseTimeContinuity
-import probability.sle.loewner.InitialChartIdentities
+import Probability.SLE.Loewner.InitialInverseTimeContinuity
+import Probability.SLE.Loewner.InitialChartIdentities
 
 namespace OAI
 

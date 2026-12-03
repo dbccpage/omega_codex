@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.EuclideanLawLocalizedTests
+import Geometry.RCD.Sobolev.EuclideanLawLocalizedTests
 
 namespace OAI
 

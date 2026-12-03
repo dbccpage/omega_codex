@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.fermion.WickPolynomial
+import LinearAlgebra.SpectralBooks.Fermion.WickPolynomial
 
 /-! # Scalar contractions between finite fermionic fields -/
 

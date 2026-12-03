@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.PartialIsometryOrder
-import analysis.commutator.PolarSupport
+import Analysis.Commutator.PartialIsometryOrder
+import Analysis.Commutator.PolarSupport
 
 namespace OAI
 

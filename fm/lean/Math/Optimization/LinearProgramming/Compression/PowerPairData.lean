@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.StrideCopy
+import Optimization.LinearProgramming.RAM.StrideCopy
 import Mathlib.Tactic
 
 /-! Copy compacted bases into the caller's ordinary scalar staging array, including

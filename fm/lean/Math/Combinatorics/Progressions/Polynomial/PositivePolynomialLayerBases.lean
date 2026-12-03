@@ -1,9 +1,9 @@
 import Mathlib.LinearAlgebra.StdBasis
-import combinatorics.progressions.estimates.SquarefreeStructureHeight
-import combinatorics.progressions.geometry.SupportedQuotientFamilyFaithful
-import combinatorics.progressions.linear.RankQuotientHeightBudget
-import combinatorics.progressions.nilpotent.RealifiedBCHProductEquiv
-import combinatorics.progressions.polynomial.RealPositivePolynomialEvaluation
+import Combinatorics.Progressions.Estimates.SquarefreeStructureHeight
+import Combinatorics.Progressions.Geometry.SupportedQuotientFamilyFaithful
+import Combinatorics.Progressions.Linear.RankQuotientHeightBudget
+import Combinatorics.Progressions.Nilpotent.RealifiedBCHProductEquiv
+import Combinatorics.Progressions.Polynomial.RealPositivePolynomialEvaluation
 
 namespace OAI
 

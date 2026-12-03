@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleRoundExposeBoth
-import computability.near_square_root.CommonTapes
+import Computability.NearSquareRoot.ScheduleRoundExposeBoth
+import Computability.NearSquareRoot.CommonTapes
 
 /-! # Running a physical transition table with a stationary auxiliary track
 

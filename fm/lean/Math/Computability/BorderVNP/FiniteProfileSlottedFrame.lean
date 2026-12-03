@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteProfilePublication
-import computability.border_vnp.CubeRouteEmitterInputs
+import Computability.BorderVNP.FiniteProfilePublication
+import Computability.BorderVNP.CubeRouteEmitterInputs
 
 /-! # Slotted writer operands on the true finite-field processor's prefix -/
 

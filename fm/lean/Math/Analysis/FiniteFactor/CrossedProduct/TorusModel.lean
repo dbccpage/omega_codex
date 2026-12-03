@@ -1,4 +1,4 @@
-import analysis.finite_factor.orbit_sampling.CompactTorus
+import Analysis.FiniteFactor.OrbitSampling.CompactTorus
 
 namespace OAI
 

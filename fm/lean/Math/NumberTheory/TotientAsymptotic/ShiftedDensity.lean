@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.ShiftedResidues
+import NumberTheory.TotientAsymptotic.ShiftedResidues
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.strict_means.DiagonalIndex
+import Analysis.StrictMeans.DiagonalIndex
 
 namespace OAI
 

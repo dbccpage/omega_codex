@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.CycleLocalMajorantsCoefficients
-import number_theory.ostmann.tree.QuartetFactorization
+import NumberTheory.Ostmann.Tree.CycleLocalMajorantsCoefficients
+import NumberTheory.Ostmann.Tree.QuartetFactorization
 
 namespace OAI
 

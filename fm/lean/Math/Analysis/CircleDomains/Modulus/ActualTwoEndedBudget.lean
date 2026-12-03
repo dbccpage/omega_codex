@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.LastEntryFragmentArray
-import analysis.circle_domains.modulus.TwoEndedFragmentBudget
-import analysis.circle_domains.uniformization.TwoEndedFragmentLimits
+import Analysis.CircleDomains.Selection.LastEntryFragmentArray
+import Analysis.CircleDomains.Modulus.TwoEndedFragmentBudget
+import Analysis.CircleDomains.Uniformization.TwoEndedFragmentLimits
 
 namespace OAI
 

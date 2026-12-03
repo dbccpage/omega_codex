@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.pcp.SelectedInformation
+import Computability.MinUncut.PCP.SelectedInformation
 
 namespace OAI
 

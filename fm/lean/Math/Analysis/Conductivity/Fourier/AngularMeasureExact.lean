@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sources.AngularGraph
+import Analysis.Conductivity.Sources.AngularGraph
 
 namespace OAI
 

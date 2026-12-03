@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialForcedCancellation
-import geometry.surface_immersion.geometry.PerturbedForcedSize
+import Geometry.SurfaceImmersion.Correction.PolynomialForcedCancellation
+import Geometry.SurfaceImmersion.Geometry.PerturbedForcedSize
 
 namespace OAI
 

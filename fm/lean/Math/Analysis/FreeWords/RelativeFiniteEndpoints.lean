@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.free_words.CyclicApproxNet
-import analysis.free_words.RelativeEndpointLimits
-import analysis.free_words.RelativeFiniteEndpointsDefinitions
-import analysis.free_words.ScalarFreeApprox
+import Analysis.FreeWords.CyclicApproxNet
+import Analysis.FreeWords.RelativeEndpointLimits
+import Analysis.FreeWords.RelativeFiniteEndpointsDefinitions
+import Analysis.FreeWords.ScalarFreeApprox
 
 namespace OAI
 

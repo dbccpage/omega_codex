@@ -1,6 +1,6 @@
-import optimization.linear_programming.ram.Basic
-import optimization.linear_programming.field_transfer.Execution
-import optimization.linear_programming.primal_dual.Bits
+import Optimization.LinearProgramming.RAM.Basic
+import Optimization.LinearProgramming.FieldTransfer.Execution
+import Optimization.LinearProgramming.PrimalDual.Bits
 
 /-! Bounds for fixed-length scalar RAM instruction segments over the rationals. -/
 

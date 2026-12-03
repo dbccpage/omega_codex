@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.PrimitiveCorrectionRadiusBudget
-import combinatorics.progressions.sampling.BoundedKernelGridEnumerationBudget
+import Combinatorics.Progressions.Dynamics.PrimitiveCorrectionRadiusBudget
+import Combinatorics.Progressions.Sampling.BoundedKernelGridEnumerationBudget
 
 namespace OAI
 

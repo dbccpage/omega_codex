@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.negative_twist.CechFactorRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NegativeTwist.CechFactorRestriction
 
 /-! # Cech Cofaces -/
 

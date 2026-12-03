@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpQuarticRing
-import algorithms.subexponential_sat.LiftRing
-import algorithms.subexponential_sat.StackEncoding
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpQuarticRing
+import Algorithms.SubexponentialSAT.LiftRing
+import Algorithms.SubexponentialSAT.StackEncoding
 
 namespace OAI.Algorithms
 

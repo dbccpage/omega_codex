@@ -14,9 +14,9 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.support.CohomologyFlasqueModel
-import algebraic_topology.support.CohomologyInjectiveRestrict
-import algebra.homology.Notation
+import AlgebraicTopology.Support.CohomologyFlasqueModel
+import AlgebraicTopology.Support.CohomologyInjectiveRestrict
+import Algebra.Homology.Notation
 
 /-! # Cohomology Flasque Restrict -/
 

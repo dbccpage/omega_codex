@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricFlags
-import algebraic_geometry.abelian_scheme.tate_comparison.PELKernelTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricFlags
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELKernelTransport
 
 /-! # Isogeny Quotient Fibers -/
 

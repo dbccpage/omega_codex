@@ -1,6 +1,6 @@
-import measure_theory.falconer.measures.PacketProductPower
-import measure_theory.falconer.estimates.SampledPacketRows
-import measure_theory.falconer.estimates.SampledRowCardinality
+import MeasureTheory.Falconer.Measures.PacketProductPower
+import MeasureTheory.Falconer.Estimates.SampledPacketRows
+import MeasureTheory.Falconer.Estimates.SampledRowCardinality
 
 namespace OAI
 

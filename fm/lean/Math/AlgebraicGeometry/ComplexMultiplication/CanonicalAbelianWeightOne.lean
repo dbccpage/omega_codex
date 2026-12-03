@@ -1,9 +1,9 @@
-import algebraic_geometry.complex_multiplication.ConcreteOneCovectorSplit
-import algebraic_geometry.complex_multiplication.reference.Canonical
-import algebraic_geometry.complex_multiplication.BareComparison
-import algebraic_geometry.complex_multiplication.hodge_comparison.BettiConjugation
-import algebraic_geometry.complex_multiplication.hodge_comparison.PositiveCohomologyConjugation
-import algebraic_geometry.hodge_conjecture.degree_two.Transport
+import AlgebraicGeometry.ComplexMultiplication.ConcreteOneCovectorSplit
+import AlgebraicGeometry.ComplexMultiplication.Reference.Canonical
+import AlgebraicGeometry.ComplexMultiplication.BareComparison
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.BettiConjugation
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PositiveCohomologyConjugation
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.Transport
 
 /-! # Canonical Abelian Weight One -/
 

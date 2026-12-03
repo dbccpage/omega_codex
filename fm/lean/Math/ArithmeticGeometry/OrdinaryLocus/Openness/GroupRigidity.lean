@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.Rigidity
-import arithmetic_geometry.ordinary_locus.openness.ConnectedGroupIntegral
+import ArithmeticGeometry.OrdinaryLocus.Openness.Rigidity
+import ArithmeticGeometry.OrdinaryLocus.Openness.ConnectedGroupIntegral
 
 /-! # Group Rigidity -/
 

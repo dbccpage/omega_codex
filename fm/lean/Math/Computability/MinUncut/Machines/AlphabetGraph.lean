@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.machines.AlphabetReduction
-import computability.min_uncut.pcp.UniformRestriction
+import Computability.MinUncut.Machines.AlphabetReduction
+import Computability.MinUncut.PCP.UniformRestriction
 
 namespace OAI
 

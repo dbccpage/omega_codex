@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.ControlledComaximalProducts
-import algebraic_geometry.resolution.blowups.CanonicalBoundaryTransform
-import algebraic_geometry.resolution.blowups.finite.DisjointCenterSequence
+import AlgebraicGeometry.Resolution.Blowups.ControlledComaximalProducts
+import AlgebraicGeometry.Resolution.Blowups.CanonicalBoundaryTransform
+import AlgebraicGeometry.Resolution.Blowups.Finite.DisjointCenterSequence
 
 /-! # Boundary Refinement -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.profiles.NestingBaseline
+import Geometry.CubicTorus.Profiles.NestingBaseline
 
 namespace OAI
 

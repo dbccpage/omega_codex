@@ -1,4 +1,4 @@
-import hierarchy.DescentResetMeasuredReturn
+import Hierarchy.DescentResetMeasuredReturn
 
 namespace OAI
 /-! # Exact terminal lookup clock on arbitrary earlier RAM contents -/

@@ -1,8 +1,8 @@
-import algebraic_geometry.intersection_theory.projection_formula.normalization.StalkFields
-import algebraic_geometry.intersection_theory.projection_formula.normalization.StalkFiber
-import algebraic_geometry.intersection_theory.projection_formula.PushforwardFiber
-import algebraic_geometry.intersection_theory.projection_formula.divisor.StalkIso
-import algebraic_geometry.intersection_theory.projection_formula.normalization.Height
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.StalkFields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.StalkFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PushforwardFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.StalkIso
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.Height
 
 /-! # Divisor Comparison -/
 

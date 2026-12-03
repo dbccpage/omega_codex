@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalOriginalObservedCandidateReports
+import Computability.BorderVNP.DiagonalOriginalObservedCandidateReports
 
 /-! # The report candidate on its attained original visit -/
 

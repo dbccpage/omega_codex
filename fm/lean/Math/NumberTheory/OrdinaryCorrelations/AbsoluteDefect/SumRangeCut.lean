@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.PhaseMulStar
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PhaseMulStar
 
 namespace OAI
 

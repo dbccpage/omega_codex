@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.IntegralAffineMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.RangeCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.IntegralAffineMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.RangeCriterion
 
 /-! # Affine Range Constants -/
 

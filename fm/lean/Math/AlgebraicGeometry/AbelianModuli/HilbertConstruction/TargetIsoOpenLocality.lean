@@ -1,6 +1,6 @@
-import representation_theory.hecke.NoetherianTargetPELRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.MonoidHomOpenLocality
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.IsomorphismUniqueness
+import RepresentationTheory.Hecke.NoetherianTargetPELRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MonoidHomOpenLocality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.IsomorphismUniqueness
 
 /-! # Target Iso Open Locality -/
 

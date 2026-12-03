@@ -1,6 +1,6 @@
-import analysis.pde.schauder.calculus.interior.PathData
-import analysis.normed.function.holder.C2HolderCompactLimit
-import analysis.normed.function.holder.DirichletFourthSourceHolder
+import Analysis.PDE.Schauder.Calculus.Interior.PathData
+import Analysis.Normed.Function.Holder.C2HolderCompactLimit
+import Analysis.Normed.Function.Holder.DirichletFourthSourceHolder
 
 noncomputable section
 open Set Module

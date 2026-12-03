@@ -1,5 +1,5 @@
-import algebraic_topology.products.CapCompatibility
-import algebraic_geometry.intersection_theory.projection_formula.ProperCycleLinearity
+import AlgebraicTopology.Products.CapCompatibility
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ProperCycleLinearity
 
 /-! # Definitions -/
 

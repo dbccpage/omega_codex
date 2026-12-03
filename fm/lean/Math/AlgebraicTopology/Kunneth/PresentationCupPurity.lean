@@ -1,6 +1,6 @@
-import algebraic_topology.kunneth.ProjectiveCupPurity
-import algebraic_topology.kunneth.PresentationPullbackPurity
-import algebraic_topology.kunneth.CupPullbackSingular
+import AlgebraicTopology.Kunneth.ProjectiveCupPurity
+import AlgebraicTopology.Kunneth.PresentationPullbackPurity
+import AlgebraicTopology.Kunneth.CupPullbackSingular
 
 /-! # Presentation Cup Purity -/
 

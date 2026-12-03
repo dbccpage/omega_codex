@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.LaurentConvolution
+import Analysis.IrrationalRotation.Model.LaurentConvolution
 import Mathlib
 
 namespace OAI

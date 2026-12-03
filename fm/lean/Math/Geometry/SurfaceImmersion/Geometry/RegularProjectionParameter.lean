@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.GenericProjectionParameter
-import geometry.surface_immersion.atlas.CoordinateSardThree
+import Geometry.SurfaceImmersion.Geometry.GenericProjectionParameter
+import Geometry.SurfaceImmersion.Atlas.CoordinateSardThree
 
 namespace OAI
 

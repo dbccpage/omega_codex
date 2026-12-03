@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.BoundedPatchReplacementClosure
-import linear_algebra.spectral_books.BoundedPatchReplacementMaps
+import LinearAlgebra.SpectralBooks.PortGraph.BoundedPatchReplacementClosure
+import LinearAlgebra.SpectralBooks.BoundedPatchReplacementMaps
 
 /-! # Direct replacement of a bounded patch with at most three stubs
 

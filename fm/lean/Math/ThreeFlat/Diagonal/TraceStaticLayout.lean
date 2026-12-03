@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceStaticTable
-import three_flat.diagonal.TraceUniformLayout
+import ThreeFlat.Diagonal.TraceStaticTable
+import ThreeFlat.Diagonal.TraceUniformLayout
 
 namespace OAI
 /-! # Row owners and XOR itinerary for the repeated public gate table -/

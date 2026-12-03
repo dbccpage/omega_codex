@@ -1,4 +1,4 @@
-import group_theory.kervaire.RibbonRigidity
+import GroupTheory.Kervaire.RibbonRigidity
 
 namespace OAI
 

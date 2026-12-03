@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.NoncubeReflectedIntegral
-import number_theory.cubic_moment.estimates.MellinSignedIntegration
+import NumberTheory.CubicMoment.Estimates.NoncubeReflectedIntegral
+import NumberTheory.CubicMoment.Estimates.MellinSignedIntegration
 
 namespace OAI
 

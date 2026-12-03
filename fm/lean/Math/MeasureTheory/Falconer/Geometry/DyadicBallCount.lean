@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.DyadicAncestors
+import MeasureTheory.Falconer.Estimates.DyadicAncestors
 
 namespace OAI
 

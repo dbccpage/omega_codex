@@ -1,5 +1,5 @@
-import geometry.rcd.heat.RelativeHeatMean
-import geometry.rcd.coordinates.WeightedInverse
+import Geometry.RCD.Heat.RelativeHeatMean
+import Geometry.RCD.Coordinates.WeightedInverse
 
 namespace OAI
 

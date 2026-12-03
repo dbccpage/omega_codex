@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import number_theory.ostmann.construction.OriginalAveragedTransfer
+import NumberTheory.Ostmann.Construction.OriginalAveragedTransfer
 
 namespace OAI
 

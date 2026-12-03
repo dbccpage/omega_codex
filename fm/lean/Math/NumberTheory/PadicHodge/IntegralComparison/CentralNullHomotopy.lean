@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.DualComplexHomology
+import NumberTheory.PadicHodge.IntegralComparison.DualComplexHomology
 import Mathlib.Algebra.Homology.Linear
 
 /-! # Central Null Homotopy -/

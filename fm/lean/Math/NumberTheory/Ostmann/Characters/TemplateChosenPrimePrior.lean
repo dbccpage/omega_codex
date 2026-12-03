@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.ProductPriorSplit
-import number_theory.ostmann.characters.TemplateChosenPrime
+import NumberTheory.Ostmann.Characters.ProductPriorSplit
+import NumberTheory.Ostmann.Characters.TemplateChosenPrime
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.SumMeasure
+import NumberTheory.DirichletL.Reflection.SumMeasure
 
 namespace OAI
 

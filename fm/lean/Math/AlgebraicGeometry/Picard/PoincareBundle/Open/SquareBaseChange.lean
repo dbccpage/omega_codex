@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.open.Adjunction
+import AlgebraicGeometry.Picard.PoincareBundle.Open.Adjunction
 
 /-! # Square Base Change -/
 

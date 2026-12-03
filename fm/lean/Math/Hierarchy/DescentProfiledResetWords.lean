@@ -1,7 +1,7 @@
-import hierarchy.DescentProfiledResetControls
-import hierarchy.DescentScheduledReachedRotation
-import hierarchy.DescentScheduledCutPower
-import hierarchy.DescentRegisterObservedPath
+import Hierarchy.DescentProfiledResetControls
+import Hierarchy.DescentScheduledReachedRotation
+import Hierarchy.DescentScheduledCutPower
+import Hierarchy.DescentRegisterObservedPath
 
 namespace OAI
 /-! # The selected public reset word on the original profiled program -/

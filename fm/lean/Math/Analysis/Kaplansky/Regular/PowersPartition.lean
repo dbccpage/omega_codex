@@ -1,5 +1,5 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.regular.FreeWord
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.Regular.FreeWord
 
 namespace OAI
 

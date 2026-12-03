@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.TensorMapCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.dual.TensorCoefficientNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TensorMapCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TensorCoefficientNaturality
 
 /-! # Tensor Map Coordinate Laws -/
 

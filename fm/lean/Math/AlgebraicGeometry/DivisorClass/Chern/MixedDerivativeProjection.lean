@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.manifold.OneFormProjection
-import algebraic_geometry.divisor_class.chern.open.ManifoldDolbeault
-import analysis.differential_forms.manifold.SectionCoordinates
-import algebraic_topology.de_rham.comparison.BidegreeIndependence
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.OneFormProjection
+import AlgebraicGeometry.DivisorClass.Chern.Open.ManifoldDolbeault
+import Analysis.DifferentialForms.Manifold.SectionCoordinates
+import AlgebraicTopology.DeRham.Comparison.BidegreeIndependence
 
 /-! # Mixed Derivative Projection -/
 

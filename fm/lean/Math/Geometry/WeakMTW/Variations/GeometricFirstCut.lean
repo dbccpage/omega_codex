@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.variations.FocalPole
-import geometry.weak_mtw.variations.InwardHessianBound
+import Geometry.WeakMTW.Variations.FocalPole
+import Geometry.WeakMTW.Variations.InwardHessianBound
 
 namespace OAI
 

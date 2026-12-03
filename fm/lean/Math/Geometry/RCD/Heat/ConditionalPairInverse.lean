@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.ConditionalSelfPair
-import geometry.rcd.heat.DiagonalConditionalKernel
+import Geometry.RCD.Sobolev.ConditionalSelfPair
+import Geometry.RCD.Heat.DiagonalConditionalKernel
 
 namespace OAI
 

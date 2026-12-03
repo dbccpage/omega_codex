@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.ServiceProgram
-import optimization.linear_programming.compression.ServiceInspectGather
-import optimization.linear_programming.compression.ServiceContract
-import optimization.linear_programming.compression.ServiceBranch
+import Optimization.LinearProgramming.Compression.ServiceProgram
+import Optimization.LinearProgramming.Compression.ServiceInspectGather
+import Optimization.LinearProgramming.Compression.ServiceContract
+import Optimization.LinearProgramming.Compression.ServiceBranch
 
 /-! Complete service compiler from a closed numerical RAM. The caller sees only a
 fixed init and serve ROM. Its input words, sorted generator table, numerical parameter

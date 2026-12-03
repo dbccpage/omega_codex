@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.relative_cech.Refinement
-import number_theory.padic_hodge.integral_comparison.presheaf.OrderedCover
-import number_theory.padic_hodge.integral_comparison.ordered_cech.TotalProjection
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.Refinement
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.OrderedCover
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.TotalProjection
 
 /-! # Complex Coefficient Iso -/
 

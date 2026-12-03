@@ -1,6 +1,6 @@
-import analysis.pde.concentration.cylinder.Lower
-import analysis.pde.concentration.LogLoss
-import analysis.pde.concentration.TimeTrace
+import Analysis.PDE.Concentration.Cylinder.Lower
+import Analysis.PDE.Concentration.LogLoss
+import Analysis.PDE.Concentration.TimeTrace
 
 namespace OAI.Analysis.PDE.Concentration
 

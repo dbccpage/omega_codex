@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.FiniteGapIntegration
+import Analysis.CircleDomains.Selection.FiniteGapIntegration
 
 namespace OAI
 

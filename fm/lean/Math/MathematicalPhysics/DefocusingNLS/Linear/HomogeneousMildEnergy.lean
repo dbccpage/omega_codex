@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousFreeEnergy
-import mathematical_physics.defocusing_nls.linear.HomogeneousInteractionPicture
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFreeEnergy
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousInteractionPicture
 import Mathlib.Analysis.InnerProductSpace.Calculus
 
 namespace OAI

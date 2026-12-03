@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AnisotropicSpatialCapBudget
+import Combinatorics.Progressions.Geometry.AnisotropicSpatialCapBudget
 
 namespace OAI
 

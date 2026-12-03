@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.SplitLaw
+import Combinatorics.RamseyFive.Entropy.SplitLaw
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.nilpotent_charts.CentralAxes
-import geometry.nilpotent_charts.LinearLattices
-import geometry.nilpotent_charts.Polynomials
-import geometry.nilpotent_charts.SmoothCalculus
+import Geometry.NilpotentCharts.CentralAxes
+import Geometry.NilpotentCharts.LinearLattices
+import Geometry.NilpotentCharts.Polynomials
+import Geometry.NilpotentCharts.SmoothCalculus
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.ChartMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.ChartMaps
 import Mathlib.CategoryTheory.Yoneda
 
 /-! # Chart Representability -/

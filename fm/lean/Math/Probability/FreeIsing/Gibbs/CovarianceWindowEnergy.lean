@@ -1,5 +1,5 @@
-import probability.free_ising.gibbs.CovarianceStrictEnergy
-import probability.free_ising.gibbs.CovarianceUniformEnergy
+import Probability.FreeIsing.Gibbs.CovarianceStrictEnergy
+import Probability.FreeIsing.Gibbs.CovarianceUniformEnergy
 
 namespace OAI
 

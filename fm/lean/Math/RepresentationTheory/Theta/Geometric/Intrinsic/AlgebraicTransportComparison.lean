@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.RealPeriodLinearExt
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.Maps
+import RepresentationTheory.Theta.Geometric.RealPeriodLinearExt
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.Maps
 
 /-! # Algebraic Transport Comparison -/
 

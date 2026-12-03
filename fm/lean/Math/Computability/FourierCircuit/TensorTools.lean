@@ -1,4 +1,4 @@
-import computability.fourier_circuit.LinearDAG
+import Computability.FourierCircuit.LinearDAG
 
 namespace OAI
 

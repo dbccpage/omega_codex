@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.Shells
+import MeasureTheory.Falconer.Shells.Shells
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 namespace OAI

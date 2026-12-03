@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.Lagrangian
+import Combinatorics.Sidorenko.Lagrangian
 
 namespace OAI
 

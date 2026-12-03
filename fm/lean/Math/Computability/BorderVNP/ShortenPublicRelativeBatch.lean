@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenPublicRelativeRounds
-import computability.border_vnp.ShortenPublicRelativeBank
-import computability.border_vnp.ShortenStaticRowsAccess
+import Computability.BorderVNP.ShortenPublicRelativeRounds
+import Computability.BorderVNP.ShortenPublicRelativeBank
+import Computability.BorderVNP.ShortenStaticRowsAccess
 
 /-!
 # Parallel site reconstruction on stable public row numbers

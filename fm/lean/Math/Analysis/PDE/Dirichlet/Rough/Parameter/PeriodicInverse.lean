@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.parameter.CompactDeformation
-import analysis.pde.dirichlet.rough.parameter.PeriodizationSmooth
+import Analysis.PDE.Dirichlet.Rough.Parameter.CompactDeformation
+import Analysis.PDE.Dirichlet.Rough.Parameter.PeriodizationSmooth
 
 noncomputable section
 open Set Filter Metric

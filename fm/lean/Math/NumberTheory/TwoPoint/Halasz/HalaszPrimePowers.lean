@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszHyperbolaRows
+import NumberTheory.TwoPoint.Halasz.HalaszHyperbolaRows
 import Mathlib.NumberTheory.LSeries.PrimesInAP
 
 namespace OAI

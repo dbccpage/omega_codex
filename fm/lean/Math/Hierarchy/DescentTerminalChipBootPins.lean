@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalChipBootWords
-import hierarchy.DescentTerminalChipPins
-import hierarchy.ProtocolRAMStaticSlabs
+import Hierarchy.DescentTerminalChipBootWords
+import Hierarchy.DescentTerminalChipPins
+import Hierarchy.ProtocolRAMStaticSlabs
 
 namespace OAI
 /-! # The physical suffix of four shared proposal views and six public tables -/

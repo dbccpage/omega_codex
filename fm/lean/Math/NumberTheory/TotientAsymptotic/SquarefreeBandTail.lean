@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.SquarefreeIntervalMass
+import NumberTheory.TotientAsymptotic.SquarefreeIntervalMass
 
 namespace OAI
 

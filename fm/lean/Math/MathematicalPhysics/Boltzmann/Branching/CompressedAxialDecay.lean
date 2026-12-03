@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.jets.JetSupersolutions
-import mathematical_physics.boltzmann.jets.JetProfiles
+import MathematicalPhysics.Boltzmann.Jets.JetSupersolutions
+import MathematicalPhysics.Boltzmann.Jets.JetProfiles
 
 namespace OAI
 

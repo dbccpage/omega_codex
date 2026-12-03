@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.IdealDivisorPower
-import number_theory.cubic_moment.transform.MetaplecticAuxiliary
-import number_theory.cubic_moment.estimates.ShortFactorMoments
+import NumberTheory.CubicMoment.Estimates.IdealDivisorPower
+import NumberTheory.CubicMoment.Transform.MetaplecticAuxiliary
+import NumberTheory.CubicMoment.Estimates.ShortFactorMoments
 
 namespace OAI
 

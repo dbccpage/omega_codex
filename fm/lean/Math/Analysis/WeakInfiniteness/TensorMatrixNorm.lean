@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.MatrixRepresentation
+import Analysis.WeakInfiniteness.MatrixRepresentation
 
 namespace OAI
 

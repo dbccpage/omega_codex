@@ -1,6 +1,6 @@
-import probability.invariant_ising.gaussian.GaussianColumnProductLaw
-import probability.invariant_ising.gaussian.GaussianGramResolventEquation
-import probability.invariant_ising.gaussian.HermitianGaussianQuadratic
+import Probability.InvariantIsing.Gaussian.GaussianColumnProductLaw
+import Probability.InvariantIsing.Gaussian.GaussianGramResolventEquation
+import Probability.InvariantIsing.Gaussian.HermitianGaussianQuadratic
 
 namespace OAI
 

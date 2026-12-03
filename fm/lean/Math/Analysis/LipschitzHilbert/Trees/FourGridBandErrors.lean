@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.ComplexBandAverage
-import analysis.lipschitz_hilbert.estimates.GeometricScaleWeights
+import Analysis.LipschitzHilbert.Fourier.ComplexBandAverage
+import Analysis.LipschitzHilbert.Estimates.GeometricScaleWeights
 
 namespace OAI
 

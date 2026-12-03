@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.LineHighLowSpectrum
-import analysis.lipschitz_hilbert.fourier.LineGeometricSchur
-import analysis.lipschitz_hilbert.fourier.LineAnnularSum
+import Analysis.LipschitzHilbert.Fourier.LineHighLowSpectrum
+import Analysis.LipschitzHilbert.Fourier.LineGeometricSchur
+import Analysis.LipschitzHilbert.Fourier.LineAnnularSum
 
 namespace OAI
 

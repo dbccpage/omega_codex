@@ -1,6 +1,6 @@
-import analysis.circle_domains.probability.CodeLocalBandTagNull
-import analysis.circle_domains.probability.CircleNullImage
-import analysis.circle_domains.modulus.CodeFreeIncidence
+import Analysis.CircleDomains.Probability.CodeLocalBandTagNull
+import Analysis.CircleDomains.Probability.CircleNullImage
+import Analysis.CircleDomains.Modulus.CodeFreeIncidence
 
 namespace OAI
 

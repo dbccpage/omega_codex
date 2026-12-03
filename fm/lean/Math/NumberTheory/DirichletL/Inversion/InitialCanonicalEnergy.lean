@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.CanonicalRankMoments
+import NumberTheory.DirichletL.Descent.CanonicalRankMoments
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.SummandSizePrimeBand
-import number_theory.ostmann.preliminaries.SummandTails
+import NumberTheory.Ostmann.Preliminaries.SummandSizePrimeBand
+import NumberTheory.Ostmann.Preliminaries.SummandTails
 
 namespace OAI
 

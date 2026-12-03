@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.CRTResidueAverage
-import number_theory.ostmann.arithmetic.ArithmeticLines
+import NumberTheory.Ostmann.Arithmetic.CRTResidueAverage
+import NumberTheory.Ostmann.Arithmetic.ArithmeticLines
 
 namespace OAI
 

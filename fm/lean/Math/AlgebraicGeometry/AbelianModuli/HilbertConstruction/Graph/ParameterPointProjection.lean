@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.EmbeddedGraphParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.EmbeddedGraphParameters
 
 /-! # Parameter Point Projection -/
 

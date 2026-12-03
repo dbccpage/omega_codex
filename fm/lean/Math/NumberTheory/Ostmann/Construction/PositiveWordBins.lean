@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Combinatorics.Pigeonhole
-import number_theory.ostmann.construction.FiniteProductPrior
+import NumberTheory.Ostmann.Construction.FiniteProductPrior
 
 namespace OAI
 

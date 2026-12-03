@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.projective.CechExact
-import algebraic_geometry.comparison.betti.NaturalCoproduct
-import algebraic_geometry.comparison.betti.projective_twist.Isomorphism
+import AlgebraicGeometry.Comparison.Betti.Projective.CechExact
+import AlgebraicGeometry.Comparison.Betti.NaturalCoproduct
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.Isomorphism
 import Mathlib.Algebra.Homology.HomologySequenceLemmas
 
 /-! # Module Closure -/

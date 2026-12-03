@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.ActualPatchCap
-import analysis.coulomb_ionization.variational.BoundedDensityPotential
+import Analysis.CoulombIonization.ThomasFermi.ActualPatchCap
+import Analysis.CoulombIonization.Variational.BoundedDensityPotential
 
 namespace OAI
 

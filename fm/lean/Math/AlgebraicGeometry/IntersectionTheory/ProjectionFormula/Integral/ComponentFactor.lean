@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.GenericField
-import algebraic_geometry.intersection_theory.projection_formula.component.Image
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.GenericField
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Component.Image
 
 /-! # Component Factor -/
 

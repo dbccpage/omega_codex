@@ -1,4 +1,4 @@
-import geometry.nodal_sets.hausdorff.LiteralNodalCertificate
+import Geometry.NodalSets.Hausdorff.LiteralNodalCertificate
 
 namespace OAI
 

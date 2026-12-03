@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveAuxiliaryStages
-import computability.vpvnp.LiveAuxiliaryHeaderSweep
-import computability.vpvnp.LiveHeaderProtectedCore
+import Computability.VPVNP.LiveAuxiliaryStages
+import Computability.VPVNP.LiveAuxiliaryHeaderSweep
+import Computability.VPVNP.LiveHeaderProtectedCore
 
 /-!
 # Executing the indirect cursor guard on the complete sparse header copy

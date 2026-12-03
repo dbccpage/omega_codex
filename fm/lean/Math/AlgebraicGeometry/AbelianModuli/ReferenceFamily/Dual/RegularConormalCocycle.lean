@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_affine.ConormalCocycle
-import algebraic_geometry.abelian_moduli.reference_family.dual_affine.RegularSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualAffine.ConormalCocycle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualAffine.RegularSections
 
 /-! # Regular Conormal Cocycle -/
 

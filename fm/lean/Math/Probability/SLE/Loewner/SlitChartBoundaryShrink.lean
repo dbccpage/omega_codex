@@ -1,5 +1,5 @@
-import probability.sle.loewner.SlitChartClosingPath
-import probability.sle.loewner.InverseBoundaryShrink
+import Probability.SLE.Loewner.SlitChartClosingPath
+import Probability.SLE.Loewner.InverseBoundaryShrink
 
 namespace OAI
 

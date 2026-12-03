@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.SpherePlaneContinuity
-import analysis.circle_domains.topology.QuotientLocalChart
-import analysis.circle_domains.sobolev.DustSmoothingTolerance
+import Analysis.CircleDomains.Topology.SpherePlaneContinuity
+import Analysis.CircleDomains.Topology.QuotientLocalChart
+import Analysis.CircleDomains.Sobolev.DustSmoothingTolerance
 
 namespace OAI
 

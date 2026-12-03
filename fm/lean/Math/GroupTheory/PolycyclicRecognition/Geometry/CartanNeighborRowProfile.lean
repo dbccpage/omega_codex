@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanUniformNeighborLabels
-import group_theory.polycyclic_recognition.analysis.NeighborProfileGluing
+import GroupTheory.PolycyclicRecognition.Geometry.CartanUniformNeighborLabels
+import GroupTheory.PolycyclicRecognition.Analysis.NeighborProfileGluing
 
 namespace OAI
 

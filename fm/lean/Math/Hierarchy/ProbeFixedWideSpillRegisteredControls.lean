@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedWideSpillChartSectors
-import hierarchy.ProtocolRAMDateSpillControlRoom
-import hierarchy.ProtocolRAMDateSpillSparseShape
-import hierarchy.ProbeFixedWideSpillFeedSector
+import Hierarchy.ProbeFixedWideSpillChartSectors
+import Hierarchy.ProtocolRAMDateSpillControlRoom
+import Hierarchy.ProtocolRAMDateSpillSparseShape
+import Hierarchy.ProbeFixedWideSpillFeedSector
 
 namespace OAI
 /-! # Readback of every registered spill overlap word in the original program -/

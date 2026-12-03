@@ -1,11 +1,11 @@
 import Mathlib
-import geometry.hyperbolic_groups.PictureMap
-import geometry.hyperbolic_groups.TreePathHull
-import geometry.hyperbolic_groups.TreeCentroidComponents
-import geometry.hyperbolic_groups.FiniteMassTransfer
-import geometry.hyperbolic_groups.PictureCotreeColor
-import geometry.hyperbolic_groups.PictureCotreeTree
-import geometry.hyperbolic_groups.PictureOutsideColor
+import Geometry.HyperbolicGroups.PictureMap
+import Geometry.HyperbolicGroups.TreePathHull
+import Geometry.HyperbolicGroups.TreeCentroidComponents
+import Geometry.HyperbolicGroups.FiniteMassTransfer
+import Geometry.HyperbolicGroups.PictureCotreeColor
+import Geometry.HyperbolicGroups.PictureCotreeTree
+import Geometry.HyperbolicGroups.PictureOutsideColor
 
 namespace OAI
 

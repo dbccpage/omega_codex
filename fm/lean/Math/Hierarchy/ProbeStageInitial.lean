@@ -1,6 +1,6 @@
-import hierarchy.ProbeStageRowNative
-import hierarchy.ProbePermutationRoute
-import hierarchy.ProbeStageAddress
+import Hierarchy.ProbeStageRowNative
+import Hierarchy.ProbePermutationRoute
+import Hierarchy.ProbeStageAddress
 
 namespace OAI
 /-! # Reading the input permutation and constructing the first matching -/

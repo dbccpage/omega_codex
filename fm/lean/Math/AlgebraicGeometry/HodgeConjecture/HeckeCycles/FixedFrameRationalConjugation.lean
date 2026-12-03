@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FixedFrameAuxiliaryFamily
-import algebraic_geometry.hodge_conjecture.cm_extraction.BlockFamilyMatrices
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FixedFrameAuxiliaryFamily
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.BlockFamilyMatrices
 
 /-! # Fixed Frame Rational Conjugation -/
 

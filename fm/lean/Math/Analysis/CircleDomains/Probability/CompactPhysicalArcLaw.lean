@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.CompactArcLaw
-import analysis.circle_domains.topology.MeanArcLocalization
+import Analysis.CircleDomains.Probability.CompactArcLaw
+import Analysis.CircleDomains.Topology.MeanArcLocalization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.locking.NarrowCDFTrial
+import Probability.SKBarriers.Locking.NarrowCDFTrial
 
 namespace OAI
 

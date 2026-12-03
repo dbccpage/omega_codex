@@ -1,4 +1,4 @@
-import hierarchy.ProbeArchiveRowBound
+import Hierarchy.ProbeArchiveRowBound
 
 namespace OAI
 /-! # Native core occupancy for a partial commodity bank at a feed boundary -/

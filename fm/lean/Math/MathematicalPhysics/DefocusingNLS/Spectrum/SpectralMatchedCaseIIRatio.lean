@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralMatchedCaseIIModes
-import mathematical_physics.defocusing_nls.spectrum.SpectralEscapeRatio
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralMatchedCaseIIModes
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralEscapeRatio
 
 namespace OAI
 

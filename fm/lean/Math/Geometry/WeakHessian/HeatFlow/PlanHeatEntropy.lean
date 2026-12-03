@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.transport.EntropyAction
-import geometry.weak_hessian.transport.PlanAction
-import geometry.weak_hessian.transport.IntegratedAction
+import Geometry.WeakHessian.Transport.EntropyAction
+import Geometry.WeakHessian.Transport.PlanAction
+import Geometry.WeakHessian.Transport.IntegratedAction
 
 namespace OAI
 

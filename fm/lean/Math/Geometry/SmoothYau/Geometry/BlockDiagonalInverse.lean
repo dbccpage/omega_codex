@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.CoordinateMetricFlux
+import Geometry.SmoothYau.Smoothness.CoordinateMetricFlux
 
 namespace OAI
 

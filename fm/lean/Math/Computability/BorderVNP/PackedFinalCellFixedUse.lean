@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBottomFixedReportCell
-import computability.border_vnp.PackedBottomRetainedCorePass
-import computability.border_vnp.PackedInheritedMergedOrdinal
+import Computability.BorderVNP.PackedBottomFixedReportCell
+import Computability.BorderVNP.PackedBottomRetainedCorePass
+import Computability.BorderVNP.PackedInheritedMergedOrdinal
 
 /-! # Unique compact use payload of an actual merged physical cell
 

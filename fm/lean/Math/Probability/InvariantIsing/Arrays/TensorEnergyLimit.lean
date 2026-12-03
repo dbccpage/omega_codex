@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorSpectralIdentification
-import probability.invariant_ising.spectral.SpectralArrayEnergy
+import Probability.InvariantIsing.Arrays.TensorSpectralIdentification
+import Probability.InvariantIsing.Spectral.SpectralArrayEnergy
 
 namespace OAI
 

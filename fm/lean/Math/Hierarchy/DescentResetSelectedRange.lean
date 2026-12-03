@@ -1,7 +1,7 @@
-import hierarchy.DescentResetSpanDispatch
-import hierarchy.DescentResetConvertedOld
-import hierarchy.DescentPhysicalOperandLaneSum
-import hierarchy.DescentRetainedRangeDigits
+import Hierarchy.DescentResetSpanDispatch
+import Hierarchy.DescentResetConvertedOld
+import Hierarchy.DescentPhysicalOperandLaneSum
+import Hierarchy.DescentRetainedRangeDigits
 
 namespace OAI
 /-! # The selected retained, private rotor and public range words on the shared output row -/

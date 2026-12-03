@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.LocalHeightDifference
-import analysis.circle_domains.topology.ModelCompactTransport
+import Analysis.CircleDomains.Selection.LocalHeightDifference
+import Analysis.CircleDomains.Topology.ModelCompactTransport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_construction.InitialStep
-import linear_algebra.matrix_multiplication.joint_extraction.AssignmentLoss
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.InitialStep
+import LinearAlgebra.MatrixMultiplication.JointExtraction.AssignmentLoss
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.expectation_threshold.SelectorTruncationDefinitions
+import Combinatorics.ExpectationThreshold.SelectorTruncationDefinitions
 import Mathlib.Topology.Algebra.Ring.Real
 import Mathlib.Topology.Order.Compact
 

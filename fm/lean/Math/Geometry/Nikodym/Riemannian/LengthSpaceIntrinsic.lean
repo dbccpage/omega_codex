@@ -1,6 +1,6 @@
-import geometry.riemannian.LengthSpace
-import geometry.nikodym.riemannian.MetricSpace
-import geometry.nikodym.DistanceHoles
+import Geometry.Riemannian.LengthSpace
+import Geometry.Nikodym.Riemannian.MetricSpace
+import Geometry.Nikodym.DistanceHoles
 
 noncomputable section
 open Set Bundle Manifold

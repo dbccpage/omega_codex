@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SpaceReindex
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.BaseMaps
-import algebraic_geometry.hilbert_scheme.presentations.affine.ProjectiveAmbient
-import algebraic_geometry.hilbert_scheme.presentations.projective.PointComposition
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.AmbientProjections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SpaceReindex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.BaseMaps
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.ProjectiveAmbient
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.PointComposition
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.AmbientProjections
 
 /-! # Projective Ambient -/
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.DiagonalEstimateSourceHistory
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceWindowsActual
-import number_theory.ostmann.characters.TemplateOneSidedSupportTelescopingPairWeight
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSourceHistory
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceWindowsActual
+import NumberTheory.Ostmann.Characters.TemplateOneSidedSupportTelescopingPairWeight
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPositiveOwnedReports
-import computability.border_vnp.DiagonalNativeCorePaths
-import computability.border_vnp.PackedFinalAssignedReport
+import Computability.BorderVNP.DiagonalPositiveOwnedReports
+import Computability.BorderVNP.DiagonalNativeCorePaths
+import Computability.BorderVNP.PackedFinalAssignedReport
 
 /-! # Failed genuine original guards exclude every physical report and private return -/
 

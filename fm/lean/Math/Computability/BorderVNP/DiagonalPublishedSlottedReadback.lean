@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPublishedControlReadback
-import computability.border_vnp.RoutingISASignedPrepCoupling
+import Computability.BorderVNP.DiagonalPublishedControlReadback
+import Computability.BorderVNP.RoutingISASignedPrepCoupling
 
 /-! # Recovering the native slotted writer on the returned directory -/
 

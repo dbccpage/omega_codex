@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.EtaleSplittingAt
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionScheme
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EtaleSplittingAt
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionScheme
 
 /-! # Scheme Splitting -/
 

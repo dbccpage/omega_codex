@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.triangle_removal.process.TriangleHypergraph
-import combinatorics.triangle_removal.process.TriangleThird
-import combinatorics.triangle_removal.embeddings.BirthGraph
-import combinatorics.triangle_removal.queries.RecordedCallForest
+import Combinatorics.TriangleRemoval.Process.TriangleHypergraph
+import Combinatorics.TriangleRemoval.Process.TriangleThird
+import Combinatorics.TriangleRemoval.Embeddings.BirthGraph
+import Combinatorics.TriangleRemoval.Queries.RecordedCallForest
 
 namespace OAI
 

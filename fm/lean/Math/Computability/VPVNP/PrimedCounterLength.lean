@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedCounterData
-import computability.vpvnp.PrimedCounterDispatchNative
+import Computability.VPVNP.PrimedCounterData
+import Computability.VPVNP.PrimedCounterDispatchNative
 
 /-!
 # Number of calls in a native pair-counter history

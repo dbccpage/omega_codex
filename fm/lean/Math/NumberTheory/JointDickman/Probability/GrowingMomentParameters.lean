@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.SubsquarePrimeSamples
+import NumberTheory.JointDickman.Arithmetic.SubsquarePrimeSamples
 
 namespace OAI
 

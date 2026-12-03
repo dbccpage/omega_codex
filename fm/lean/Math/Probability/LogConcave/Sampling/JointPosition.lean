@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.jet_estimates.NormalizedLaplace
-import probability.log_concave.sampling.PrimitiveField
+import Probability.LogConcave.JetEstimates.NormalizedLaplace
+import Probability.LogConcave.Sampling.PrimitiveField
 
 namespace OAI
 

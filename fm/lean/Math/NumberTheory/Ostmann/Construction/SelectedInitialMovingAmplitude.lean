@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialMovingWindow
-import number_theory.ostmann.construction.InitialMovingFrequency
+import NumberTheory.Ostmann.Construction.InitialMovingWindow
+import NumberTheory.Ostmann.Construction.InitialMovingFrequency
 
 namespace OAI
 

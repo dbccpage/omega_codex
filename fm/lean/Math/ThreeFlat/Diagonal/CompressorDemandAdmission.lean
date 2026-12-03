@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorUpperSource
-import three_flat.diagonal.CompressorCDTest
-import three_flat.diagonal.CompressorDemandPair
+import ThreeFlat.Diagonal.CompressorUpperSource
+import ThreeFlat.Diagonal.CompressorCDTest
+import ThreeFlat.Diagonal.CompressorDemandPair
 
 namespace OAI
 /-! # Reading demand rows before finite histogram admission -/

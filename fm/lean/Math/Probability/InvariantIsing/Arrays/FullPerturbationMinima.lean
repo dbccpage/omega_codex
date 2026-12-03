@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.TensorMinimumFluctuations
-import probability.invariant_ising.arrays.TensorGGMinimum
-import probability.invariant_ising.arrays.FullPerturbationVariance
+import Probability.InvariantIsing.Arrays.TensorMinimumFluctuations
+import Probability.InvariantIsing.Arrays.TensorGGMinimum
+import Probability.InvariantIsing.Arrays.FullPerturbationVariance
 
 namespace OAI
 

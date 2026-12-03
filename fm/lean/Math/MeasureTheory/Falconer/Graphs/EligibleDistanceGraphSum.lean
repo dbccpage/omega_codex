@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.RotatedGraphEligibility
-import measure_theory.falconer.graphs.ParentGraphEnergy
+import MeasureTheory.Falconer.Angular.RotatedGraphEligibility
+import MeasureTheory.Falconer.Graphs.ParentGraphEnergy
 
 namespace OAI
 

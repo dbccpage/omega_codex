@@ -1,6 +1,6 @@
-import probability.invariant_ising.core.FiniteSpinEntropy
-import probability.invariant_ising.arrays.NSpinTensorTerminalDerivative
-import probability.invariant_ising.fields.FieldSpinProduct
+import Probability.InvariantIsing.Core.FiniteSpinEntropy
+import Probability.InvariantIsing.Arrays.NSpinTensorTerminalDerivative
+import Probability.InvariantIsing.Fields.FieldSpinProduct
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.smooth.AffineCenterBlowup
+import AlgebraicGeometry.Resolution.Blowups.Smooth.AffineCenterBlowup
 
 /-! # Center Pointed Frame -/
 

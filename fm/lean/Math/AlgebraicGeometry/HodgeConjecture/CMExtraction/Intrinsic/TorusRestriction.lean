@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.MinusculeValues
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ProjectiveUniqueness
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.MinusculeValues
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ProjectiveUniqueness
 
 /-! # Torus Restriction -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.symmetric.ScalarMap
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.ScalarMap
 import Mathlib.RingTheory.Localization.Module
 
 /-! # Localized Symmetric Ext -/

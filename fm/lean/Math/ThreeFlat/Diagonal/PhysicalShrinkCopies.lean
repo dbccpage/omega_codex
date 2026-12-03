@@ -1,4 +1,4 @@
-import three_flat.diagonal.ShrinkIssuedWidth
+import ThreeFlat.Diagonal.ShrinkIssuedWidth
 
 namespace OAI
 /-! # Copy counts of the two actual old demands at a shrink motif -/

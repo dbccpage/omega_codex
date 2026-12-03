@@ -1,5 +1,5 @@
-import group_theory.thompson.BasicInterval
-import group_theory.thompson.StandardPL
+import GroupTheory.Thompson.BasicInterval
+import GroupTheory.Thompson.StandardPL
 
 namespace OAI
 

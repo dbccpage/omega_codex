@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.estimates.RoundPowerDominatedResidualRapid
+import Geometry.SmoothYau.Estimates.RoundPowerDominatedResidualRapid
 
 namespace OAI
 

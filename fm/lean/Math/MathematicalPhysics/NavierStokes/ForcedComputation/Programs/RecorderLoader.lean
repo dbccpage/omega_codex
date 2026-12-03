@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.RecorderInputEncoding
-import mathematical_physics.navier_stokes.forced_computation.programs.RecorderObservation
-import mathematical_physics.navier_stokes.forced_computation.programs.InitializedObservation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.RecorderInputEncoding
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.RecorderObservation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.InitializedObservation
 
 namespace OAI
 

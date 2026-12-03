@@ -1,5 +1,5 @@
-import hierarchy.DescentBitDescription
-import hierarchy.DescentBitHistoryTerminal
+import Hierarchy.DescentBitDescription
+import Hierarchy.DescentBitHistoryTerminal
 
 namespace OAI
 /-! # Equivalence of local and global interfaces for bit-addressed node histories -/

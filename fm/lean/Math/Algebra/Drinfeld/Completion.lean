@@ -1,4 +1,4 @@
-import algebra.drinfeld.Categories
+import Algebra.Drinfeld.Categories
 
 namespace OAI
 

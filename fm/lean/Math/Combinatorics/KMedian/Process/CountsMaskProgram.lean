@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.preparation.AssignmentCopies
-import combinatorics.k_median.process.CopyListEncoding
+import Combinatorics.KMedian.Preparation.AssignmentCopies
+import Combinatorics.KMedian.Process.CopyListEncoding
 
 namespace OAI
 

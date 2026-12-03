@@ -1,7 +1,7 @@
-import geometry.surface_immersion.geometry.UniformPreparedSphericalImmersion
-import geometry.surface_immersion.geometry.UniformInitialScale
-import geometry.surface_immersion.whitney.WhitneyStartingGeometry
-import geometry.surface_immersion.geometry.PreferredNormal
+import Geometry.SurfaceImmersion.Geometry.UniformPreparedSphericalImmersion
+import Geometry.SurfaceImmersion.Geometry.UniformInitialScale
+import Geometry.SurfaceImmersion.Whitney.WhitneyStartingGeometry
+import Geometry.SurfaceImmersion.Geometry.PreferredNormal
 
 namespace OAI
 

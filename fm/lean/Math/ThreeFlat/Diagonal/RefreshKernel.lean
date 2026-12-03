@@ -1,4 +1,4 @@
-import three_flat.diagonal.RefreshArrival
+import ThreeFlat.Diagonal.RefreshArrival
 
 namespace OAI
 /-! # The exact kernel for a complete degree-refresh step -/

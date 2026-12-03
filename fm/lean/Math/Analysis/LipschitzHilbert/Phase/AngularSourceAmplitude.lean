@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.AngularPathNormalization
+import Analysis.LipschitzHilbert.Phase.AngularPathNormalization
 
 namespace OAI
 

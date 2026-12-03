@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.SmoothingFirstMoment
+import Geometry.SurfaceImmersion.Correction.SmoothingFirstMoment
 
 namespace OAI
 

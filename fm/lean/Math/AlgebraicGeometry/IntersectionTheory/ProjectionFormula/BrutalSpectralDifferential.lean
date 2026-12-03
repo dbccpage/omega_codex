@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.BrutalConnectingMap
-import algebraic_geometry.intersection_theory.projection_formula.tensor.ConnectingHomology
-import algebraic_geometry.intersection_theory.projection_formula.tensor.SpectralConnecting
-import algebraic_geometry.intersection_theory.projection_formula.BrutalTensorSpectralSequence
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BrutalConnectingMap
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.ConnectingHomology
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.SpectralConnecting
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BrutalTensorSpectralSequence
 
 /-! # Brutal Spectral Differential -/
 

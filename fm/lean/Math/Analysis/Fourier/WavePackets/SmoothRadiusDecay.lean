@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.ShellAmplitude
-import analysis.fourier.square_function.SmoothRadiusKernel
+import Analysis.Fourier.WavePackets.ShellAmplitude
+import Analysis.Fourier.SquareFunction.SmoothRadiusKernel
 
 open OAI.Analysis.Fourier.Wave
 

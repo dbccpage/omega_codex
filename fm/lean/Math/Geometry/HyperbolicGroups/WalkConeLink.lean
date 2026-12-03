@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.ConeMappedWalk
-import geometry.hyperbolic_groups.WalkFanCorner
-import geometry.hyperbolic_groups.MacroRadialIndex
+import Geometry.HyperbolicGroups.ConeMappedWalk
+import Geometry.HyperbolicGroups.WalkFanCorner
+import Geometry.HyperbolicGroups.MacroRadialIndex
 
 namespace OAI
 

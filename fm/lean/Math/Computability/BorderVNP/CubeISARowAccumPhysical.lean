@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISARowAccumDecoder
-import computability.border_vnp.CubeISARowAccumSingleton
+import Computability.BorderVNP.CubeISARowAccumDecoder
+import Computability.BorderVNP.CubeISARowAccumSingleton
 
 /-! # Native row totals for the actual selected packet and singleton
 

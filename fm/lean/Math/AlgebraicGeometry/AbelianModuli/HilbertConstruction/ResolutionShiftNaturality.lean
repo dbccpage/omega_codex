@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ResolutionCycleMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ResolutionCycleMaps
 
 /-! # Resolution Shift Naturality -/
 

@@ -1,4 +1,4 @@
-import combinatorics.treewidth_l1.ParticleLaws
+import Combinatorics.TreewidthL1.ParticleLaws
 
 namespace OAI
 

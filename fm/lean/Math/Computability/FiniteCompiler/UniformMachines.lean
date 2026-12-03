@@ -1,4 +1,4 @@
-import computability.finite_compiler.TapeFolding
+import Computability.FiniteCompiler.TapeFolding
 
 namespace OAI
 

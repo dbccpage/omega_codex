@@ -1,8 +1,8 @@
-import number_theory.arithmetic_groups.Lattice
-import number_theory.arithmetic_groups.Period
-import number_theory.arithmetic_groups.Levels
-import number_theory.arithmetic_groups.Diagonal
-import number_theory.arithmetic_groups.Realize
+import NumberTheory.ArithmeticGroups.Lattice
+import NumberTheory.ArithmeticGroups.Period
+import NumberTheory.ArithmeticGroups.Levels
+import NumberTheory.ArithmeticGroups.Diagonal
+import NumberTheory.ArithmeticGroups.Realize
 
 /-! # Congruence Level Trace -/
 

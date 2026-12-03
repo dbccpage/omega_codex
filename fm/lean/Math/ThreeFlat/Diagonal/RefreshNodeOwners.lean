@@ -1,5 +1,5 @@
-import three_flat.ram.HeaderScanProcedure
-import three_flat.diagonal.RefreshOwnership
+import ThreeFlat.RAM.HeaderScanProcedure
+import ThreeFlat.Diagonal.RefreshOwnership
 
 namespace OAI
 /-! # Child and parent arrays for the refreshing stage's coordinate transpose -/

@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.LocalInverseConvergence
-import analysis.circle_domains.selection.RealAnchorRetention
+import Analysis.CircleDomains.Uniformization.LocalInverseConvergence
+import Analysis.CircleDomains.Selection.RealAnchorRetention
 
 namespace OAI
 

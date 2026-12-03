@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternBulkData
-import number_theory.ostmann.arithmetic.MovingSupportedOuterFactor
-import number_theory.ostmann.construction.RegularGiantMultiplier
+import NumberTheory.Ostmann.Arithmetic.MovingPatternBulkData
+import NumberTheory.Ostmann.Arithmetic.MovingSupportedOuterFactor
+import NumberTheory.Ostmann.Construction.RegularGiantMultiplier
 
 namespace OAI
 

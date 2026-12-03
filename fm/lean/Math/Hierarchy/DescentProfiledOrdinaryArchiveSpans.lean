@@ -1,5 +1,5 @@
-import hierarchy.DescentProfiledOrdinarySpans
-import hierarchy.DescentProfiledOrdinaryHeaderSources
+import Hierarchy.DescentProfiledOrdinarySpans
+import Hierarchy.DescentProfiledOrdinaryHeaderSources
 
 namespace OAI
 /-! # All three range fields on the selected ordinary date, including partial packed pages -/

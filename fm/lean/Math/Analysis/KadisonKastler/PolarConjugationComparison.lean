@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ConjugateRightAlgebra
+import Analysis.KadisonKastler.ConjugateRightAlgebra
 
 namespace OAI
 

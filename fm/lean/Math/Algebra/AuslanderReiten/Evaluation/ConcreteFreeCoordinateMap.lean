@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.evaluation.ConcreteBetaTransfer
-import algebra.auslander_reiten.ext.ExternalEvaluatedFreeCoordinate
-import algebra.auslander_reiten.homology.CoefficientComplexValues
-import algebra.auslander_reiten.tensor.ExternalTensorScalarPure
+import Algebra.AuslanderReiten.Evaluation.ConcreteBetaTransfer
+import Algebra.AuslanderReiten.Ext.ExternalEvaluatedFreeCoordinate
+import Algebra.AuslanderReiten.Homology.CoefficientComplexValues
+import Algebra.AuslanderReiten.Tensor.ExternalTensorScalarPure
 
 namespace OAI
 

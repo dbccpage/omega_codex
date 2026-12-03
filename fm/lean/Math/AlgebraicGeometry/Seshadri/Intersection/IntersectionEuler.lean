@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.FiniteSupportCohomology
-import algebraic_geometry.seshadri.sheaves.ClosedModuleExact
-import algebraic_geometry.seshadri.intersection.EulerExact
+import AlgebraicGeometry.Seshadri.Cohomology.FiniteSupportCohomology
+import AlgebraicGeometry.Seshadri.Sheaves.ClosedModuleExact
+import AlgebraicGeometry.Seshadri.Intersection.EulerExact
 
 namespace OAI
 

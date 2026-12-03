@@ -1,4 +1,4 @@
-import probability.sle.multipoint.MultipointYoung
+import Probability.SLE.Multipoint.MultipointYoung
 
 namespace OAI
 

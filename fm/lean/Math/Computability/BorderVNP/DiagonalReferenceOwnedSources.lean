@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalReferenceReaderBanks
-import computability.border_vnp.DiagonalReplayPhysicalRows
+import Computability.BorderVNP.DiagonalReferenceReaderBanks
+import Computability.BorderVNP.DiagonalReplayPhysicalRows
 
 /-! # The reference writer's reader and header on the reconstructed physical source -/
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.transform.MetaplecticCompletedPolynomial
+import NumberTheory.CubicMoment.Transform.MetaplecticCompletedPolynomial
 
 namespace OAI
 

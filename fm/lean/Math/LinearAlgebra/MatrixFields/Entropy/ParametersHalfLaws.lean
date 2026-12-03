@@ -1,6 +1,6 @@
 import Mathlib
-import linear_algebra.matrix_fields.parameters.ComplementSums
-import linear_algebra.matrix_fields.parameters.ParametersCompatibility
+import LinearAlgebra.MatrixFields.Parameters.ComplementSums
+import LinearAlgebra.MatrixFields.Parameters.ParametersCompatibility
 
 namespace OAI
 

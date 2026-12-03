@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSharedDeclarationCapacity
-import computability.border_vnp.FiniteEvaluatorCubeBudget
+import Computability.BorderVNP.DiagonalSharedDeclarationCapacity
+import Computability.BorderVNP.FiniteEvaluatorCubeBudget
 
 /-! # Admission of the true cube declaration before its native execution -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.preparation.PreparationStars
-import combinatorics.k_median.preparation.PreparationInner
+import Combinatorics.KMedian.Preparation.PreparationStars
+import Combinatorics.KMedian.Preparation.PreparationInner
 
 namespace OAI
 

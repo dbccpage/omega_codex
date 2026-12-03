@@ -1,8 +1,8 @@
-import number_theory.cubic_moment.angular.AngularStoppedCoefficient
-import number_theory.cubic_moment.angular.AngularStoppedRadialForm
-import number_theory.cubic_moment.decomposition.StoppedDivisorAnnulus
-import number_theory.cubic_moment.decomposition.StoppedRadialForm
-import number_theory.cubic_moment.estimates.DivisorPoissonRadial
+import NumberTheory.CubicMoment.Angular.AngularStoppedCoefficient
+import NumberTheory.CubicMoment.Angular.AngularStoppedRadialForm
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorAnnulus
+import NumberTheory.CubicMoment.Decomposition.StoppedRadialForm
+import NumberTheory.CubicMoment.Estimates.DivisorPoissonRadial
 
 namespace OAI
 

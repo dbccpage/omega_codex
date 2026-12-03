@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.ResidueAssembly
+import NumberTheory.ShortEgyptian.ResidueAssembly
 
 namespace OAI
 

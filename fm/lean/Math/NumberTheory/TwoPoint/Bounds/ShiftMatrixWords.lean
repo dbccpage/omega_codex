@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.MatrixClosedWords
+import NumberTheory.TwoPoint.Bounds.MatrixClosedWords
 
 namespace OAI
 

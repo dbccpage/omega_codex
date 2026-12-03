@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.marking.ClassifiedStream
-import combinatorics.ramsey_five.streams.SelectedLength
-import combinatorics.ramsey_five.marking.HighChosenRound
+import Combinatorics.RamseyFive.Marking.ClassifiedStream
+import Combinatorics.RamseyFive.Streams.SelectedLength
+import Combinatorics.RamseyFive.Marking.HighChosenRound
 
 namespace OAI
 

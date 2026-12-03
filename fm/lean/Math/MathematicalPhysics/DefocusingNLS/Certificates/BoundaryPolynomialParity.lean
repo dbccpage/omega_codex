@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.BoundaryPolynomialDegree
+import MathematicalPhysics.DefocusingNLS.Certificates.BoundaryPolynomialDegree
 
 namespace OAI
 

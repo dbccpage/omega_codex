@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.lattices.DerivationSolvableModel
+import GroupTheory.PolycyclicRecognition.Lattices.DerivationSolvableModel
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.sheaf.AnnihilatorSections
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Sheaf.AnnihilatorSections
 
 /-! # Sheaf Subobjects -/
 

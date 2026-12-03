@@ -1,6 +1,6 @@
-import probability.sle.geometry.RestartDerivativeMeasurability
-import probability.sle.geometry.CanonicalRawMean
-import probability.sle.mass.WeightedImageRandomMass
+import Probability.SLE.Geometry.RestartDerivativeMeasurability
+import Probability.SLE.Geometry.CanonicalRawMean
+import Probability.SLE.Mass.WeightedImageRandomMass
 
 namespace OAI
 

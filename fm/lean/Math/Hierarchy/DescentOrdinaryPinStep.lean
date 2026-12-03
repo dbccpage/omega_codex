@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryPinGeometry
-import hierarchy.DescentIssuedChronology
+import Hierarchy.DescentOrdinaryPinGeometry
+import Hierarchy.DescentIssuedChronology
 
 namespace OAI
 /-! # Binary coordinates of the genuine ordinary subround on original pins -/

@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.CotangentDimension
+import ArithmeticGeometry.OrdinaryLocus.Openness.CotangentDimension
 import Mathlib.RingTheory.Localization.FractionRing
 
 /-! # Function Field Differentials -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.PrimitiveTransitions
-import algebraic_geometry.complex_multiplication.hodge_comparison.PeriodDenominators
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PrimitiveTransitions
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PeriodDenominators
 
 /-! # Rational Transition Lattice -/
 

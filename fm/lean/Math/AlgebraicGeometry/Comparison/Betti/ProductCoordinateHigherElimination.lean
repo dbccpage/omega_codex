@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.coordinate.LineHigherFormElimination
-import algebraic_geometry.comparison.betti.ProductCoordinateFormReturn
-import algebraic_geometry.comparison.betti.PolydiscCoefficientElimination
+import AlgebraicGeometry.Comparison.Betti.Coordinate.LineHigherFormElimination
+import AlgebraicGeometry.Comparison.Betti.ProductCoordinateFormReturn
+import AlgebraicGeometry.Comparison.Betti.PolydiscCoefficientElimination
 
 /-! # Product Coordinate Higher Elimination -/
 

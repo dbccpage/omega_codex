@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SelfAdjointVectorWitness
-import analysis.kadison_kastler.SelfAdjointOutwardCut
+import Analysis.KadisonKastler.SelfAdjointVectorWitness
+import Analysis.KadisonKastler.SelfAdjointOutwardCut
 
 namespace OAI
 

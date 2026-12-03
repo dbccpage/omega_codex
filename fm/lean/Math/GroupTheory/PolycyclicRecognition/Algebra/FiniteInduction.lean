@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.NormalInductionExact
-import group_theory.polycyclic_recognition.analysis.FiniteIntegralRepresentations
+import GroupTheory.PolycyclicRecognition.Algebra.NormalInductionExact
+import GroupTheory.PolycyclicRecognition.Analysis.FiniteIntegralRepresentations
 import Mathlib.RepresentationTheory.Subrepresentation
 
 namespace OAI

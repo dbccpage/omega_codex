@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingPolynomialTimeBound
-import mathematical_physics.defocusing_nls.linear.ExpandingPolynomialLimit
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPolynomialTimeBound
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPolynomialLimit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.fourth.FieldBackground
-import analysis.pde.dirichlet.path.Solution
+import Analysis.PDE.Dirichlet.Fourth.FieldBackground
+import Analysis.PDE.Dirichlet.Path.Solution
 
 /-! The actual twice-tangential derivative is an admissible classical
 solution of the differentiated zero-Dirichlet equation. -/

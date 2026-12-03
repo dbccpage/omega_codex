@@ -1,4 +1,4 @@
-import hierarchy.DescentSeedLinkFields
+import Hierarchy.DescentSeedLinkFields
 
 namespace OAI
 /-! # Every paid seed coordinate is occupied -/

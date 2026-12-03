@@ -1,6 +1,6 @@
-import geometry.einstein_four.CoupledCasimir
-import geometry.einstein_four.MinusProjectionCost
-import geometry.einstein_four.RealVectorCost
+import Geometry.EinsteinFour.CoupledCasimir
+import Geometry.EinsteinFour.MinusProjectionCost
+import Geometry.EinsteinFour.RealVectorCost
 
 namespace OAI
 

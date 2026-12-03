@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldGaussianTerminal
+import Probability.InvariantIsing.Fields.FieldGaussianTerminal
 
 namespace OAI
 

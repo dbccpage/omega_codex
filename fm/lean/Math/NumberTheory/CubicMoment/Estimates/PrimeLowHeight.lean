@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeHeightDecomposition
-import number_theory.cubic_moment.estimates.LowHeightIntegral
+import NumberTheory.CubicMoment.Estimates.PrimeHeightDecomposition
+import NumberTheory.CubicMoment.Estimates.LowHeightIntegral
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.DolbeaultZeroForms
-import algebraic_geometry.divisor_class.chern.holomorphic.OpenExtension
-import geometry.complex_torus.riemann_projectivity.HolomorphicContourF
-import algebraic_topology.de_rham.comparison.LocallyConstantZeroForms
+import AlgebraicGeometry.DivisorClass.Chern.DolbeaultZeroForms
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.OpenExtension
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicContourF
+import AlgebraicTopology.DeRham.Comparison.LocallyConstantZeroForms
 
 /-! # Dolbeault Open -/
 

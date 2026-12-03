@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.immersions.ActualShearHeight
-import geometry.isometric_immersion.calculus.CoordinateJetReverseNorm
+import Geometry.IsometricImmersion.Immersions.ActualShearHeight
+import Geometry.IsometricImmersion.Calculus.CoordinateJetReverseNorm
 
 namespace OAI
 

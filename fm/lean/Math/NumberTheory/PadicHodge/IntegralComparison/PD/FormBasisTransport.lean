@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.pd.DeRhamEquivalence
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRhamEquivalence
 import Mathlib.LinearAlgebra.Basis.Defs
 
 /-! # Form Basis Transport -/

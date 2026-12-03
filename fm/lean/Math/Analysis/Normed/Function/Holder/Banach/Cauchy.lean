@@ -1,4 +1,4 @@
-import analysis.normed.function.holder.banach.Interpolation
+import Analysis.Normed.Function.Holder.Banach.Interpolation
 import Mathlib.Topology.MetricSpace.Cauchy
 
 open Set Filter Metric

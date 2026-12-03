@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.ParameterBranchesIs
-import algebraic_geometry.divisors.line_bundles.integral.ModelLift
-import algebraic_geometry.divisors.line_bundles.PositiveOrderIs
-import algebraic_geometry.divisors.line_bundles.ModelImageOf
-import algebraic_geometry.divisors.line_bundles.GenericFiberEss
+import AlgebraicGeometry.Divisors.LineBundles.ParameterBranchesIs
+import AlgebraicGeometry.Divisors.LineBundles.Integral.ModelLift
+import AlgebraicGeometry.Divisors.LineBundles.PositiveOrderIs
+import AlgebraicGeometry.Divisors.LineBundles.ModelImageOf
+import AlgebraicGeometry.Divisors.LineBundles.GenericFiberEss
 
 /-! # Zero Cover -/
 

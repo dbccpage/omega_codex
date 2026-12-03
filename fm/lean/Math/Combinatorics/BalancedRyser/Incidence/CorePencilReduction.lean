@@ -1,5 +1,5 @@
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.incidence.Stability
+import Combinatorics.BalancedRyser.Incidence.Stability
 
 namespace OAI
 

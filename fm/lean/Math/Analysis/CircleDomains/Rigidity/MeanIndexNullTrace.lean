@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.MeanIndexArcPayment
-import analysis.circle_domains.probability.ArcNullImage
+import Analysis.CircleDomains.Modulus.MeanIndexArcPayment
+import Analysis.CircleDomains.Probability.ArcNullImage
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.Has
+import AlgebraicGeometry.HilbertScheme.Presentations.Has
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import Mathlib.AlgebraicGeometry.Geometrically.Connected

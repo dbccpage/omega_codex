@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.SelfAdjointPolarTest
+import Analysis.KadisonKastler.SelfAdjointPolarTest
 
 namespace OAI
 

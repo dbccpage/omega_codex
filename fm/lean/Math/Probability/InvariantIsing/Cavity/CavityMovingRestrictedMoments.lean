@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityMovingReweighting
-import probability.invariant_ising.cavity.CavityExtraReplicaPrefix
+import Probability.InvariantIsing.Cavity.CavityMovingReweighting
+import Probability.InvariantIsing.Cavity.CavityExtraReplicaPrefix
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorSliceSchedule
-import computability.vpvnp.CompressorTermRecord
-import computability.vpvnp.ShrinkLayout
+import Computability.VPVNP.CompressorSliceSchedule
+import Computability.VPVNP.CompressorTermRecord
+import Computability.VPVNP.ShrinkLayout
 
 /-!
 # Width arrays for shrinking-step kernel slices

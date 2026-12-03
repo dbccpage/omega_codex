@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.LocalizationQuotientParameters
-import number_theory.pi_exponent.local_algebra.TriangularLocalParameters
+import NumberTheory.PiExponent.LocalAlgebra.LocalizationQuotientParameters
+import NumberTheory.PiExponent.LocalAlgebra.TriangularLocalParameters
 
 namespace OAI
 

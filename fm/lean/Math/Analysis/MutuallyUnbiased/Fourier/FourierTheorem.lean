@@ -1,6 +1,6 @@
-import analysis.mutually_unbiased.pair_targets.Main
-import analysis.mutually_unbiased.pair_moments.PairInterpretation
-import analysis.mutually_unbiased.fourier.FourierEndpoint
+import Analysis.MutuallyUnbiased.PairTargets.Main
+import Analysis.MutuallyUnbiased.PairMoments.PairInterpretation
+import Analysis.MutuallyUnbiased.Fourier.FourierEndpoint
 
 namespace OAI
 

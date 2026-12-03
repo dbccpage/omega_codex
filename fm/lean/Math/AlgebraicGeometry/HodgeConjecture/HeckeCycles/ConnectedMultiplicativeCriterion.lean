@@ -1,9 +1,9 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CharacterBasisCriterion
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CharacterCoordinates
-import algebraic_geometry.hodge_conjecture.hecke_cycles.NeutralCharacters
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.GroupRank
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TorsionCoordinateMaps
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryBlocks
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CharacterBasisCriterion
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CharacterCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.NeutralCharacters
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.GroupRank
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TorsionCoordinateMaps
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryBlocks
 
 /-! # Connected Multiplicative Criterion -/
 

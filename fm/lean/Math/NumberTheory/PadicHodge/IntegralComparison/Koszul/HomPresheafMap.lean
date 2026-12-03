@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.koszul.HomCoefficientComplex
-import number_theory.padic_hodge.integral_comparison.koszul_partial.CanonicalMap
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechForgetNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.HomCoefficientComplex
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPartial.CanonicalMap
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechForgetNaturality
 
 /-! # Hom Presheaf Map -/
 

@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.PartitionDeletionBounds
-import combinatorics.hadwiger_counterexample.RefinedPinImages
+import Combinatorics.HadwigerCounterexample.PartitionDeletionBounds
+import Combinatorics.HadwigerCounterexample.RefinedPinImages
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedBirthRaw
-import computability.border_vnp.PackedBankInstall
+import Computability.BorderVNP.PackedInheritedBirthRaw
+import Computability.BorderVNP.PackedBankInstall
 
 /-! # Shared word circuit for intrinsic work prefixes
 

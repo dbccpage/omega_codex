@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalBSquareReferenceBasic
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalCollisionErrorAmplitude
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceSourceBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalBSquareReferenceBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalCollisionErrorAmplitude
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceSourceBounds
 
 namespace OAI
 

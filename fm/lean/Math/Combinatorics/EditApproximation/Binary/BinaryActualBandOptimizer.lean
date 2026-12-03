@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryBandEnvelope
-import combinatorics.edit_approximation.binary.BinaryPreparedOptimizer
+import Combinatorics.EditApproximation.Binary.BinaryBandEnvelope
+import Combinatorics.EditApproximation.Binary.BinaryPreparedOptimizer
 
 namespace OAI
 

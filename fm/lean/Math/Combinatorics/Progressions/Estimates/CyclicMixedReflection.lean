@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AnchoredReflectedFamily
-import combinatorics.progressions.fourier.QuadraticFrequencyCoordinates
+import Combinatorics.Progressions.Estimates.AnchoredReflectedFamily
+import Combinatorics.Progressions.Fourier.QuadraticFrequencyCoordinates
 
 namespace OAI
 

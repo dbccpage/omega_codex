@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical.ProjectiveSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.IsoCoefficientSectionBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Canonical.ProjectiveSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IsoCoefficientSectionBasis
 
 /-! # Presentation Source Transport -/
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularChart
+import MeasureTheory.Falconer.Angular.AngularChart
 
 namespace OAI
 

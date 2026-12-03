@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalPreparedInputBounds
-import combinatorics.edit_approximation.refinement.ComputedParameterRegisters
-import combinatorics.edit_approximation.refinement.ComputedNumericalParameters
+import Combinatorics.EditApproximation.Refinement.PhysicalPreparedInputBounds
+import Combinatorics.EditApproximation.Refinement.ComputedParameterRegisters
+import Combinatorics.EditApproximation.Refinement.ComputedNumericalParameters
 
 namespace OAI
 

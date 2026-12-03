@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ZeroSumCoordinateProjection
-import algebraic_geometry.abelian_moduli.hilbert_construction.DeterminantBlockDegrees
-import algebraic_geometry.abelian_moduli.hilbert_construction.SparseDeterminantSeparation
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.DimensionalPositiveInterior
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ZeroSumCoordinateProjection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DeterminantBlockDegrees
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SparseDeterminantSeparation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.DimensionalPositiveInterior
 
 /-! # Centered Determinant Weights -/
 

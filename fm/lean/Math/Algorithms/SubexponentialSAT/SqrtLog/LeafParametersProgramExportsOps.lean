@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafParametersProgramSerializationUnary
-import algorithms.subexponential_sat.SubexpScanPrimitives
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafParametersProgramSerializationUnary
+import Algorithms.SubexponentialSAT.SubexpScanPrimitives
 
 namespace OAI.Algorithms
 

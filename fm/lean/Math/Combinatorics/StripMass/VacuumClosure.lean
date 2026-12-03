@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.VacuumDegree
+import Combinatorics.StripMass.VacuumDegree
 
 namespace OAI
 

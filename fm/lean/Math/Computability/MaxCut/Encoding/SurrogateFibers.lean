@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.encoding.DimensionSelection
-import computability.max_cut.encoding.PositiveMultiplier
-import computability.max_cut.games.SplitMaps
+import Computability.MaxCut.Encoding.DimensionSelection
+import Computability.MaxCut.Encoding.PositiveMultiplier
+import Computability.MaxCut.Games.SplitMaps
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.StokesF
-import algebraic_topology.de_rham.comparison.CubicalDegenerateQ
-import algebraic_topology.de_rham.comparison.CubicalDegeneracies
+import AlgebraicTopology.DeRham.Comparison.StokesF
+import AlgebraicTopology.DeRham.Comparison.CubicalDegenerateQ
+import AlgebraicTopology.DeRham.Comparison.CubicalDegeneracies
 import Mathlib.LinearAlgebra.Finsupp.Defs
 import Mathlib.Analysis.Convex.Basic
 

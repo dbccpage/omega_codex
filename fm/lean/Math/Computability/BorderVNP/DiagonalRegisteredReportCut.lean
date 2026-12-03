@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalAdmittedReportCut
-import computability.border_vnp.DiagonalRoutedReportCutDecoder
+import Computability.BorderVNP.DiagonalAdmittedReportCut
+import Computability.BorderVNP.DiagonalRoutedReportCutDecoder
 
 /-! # Report inputs on the registered family of physical decoder routes -/
 

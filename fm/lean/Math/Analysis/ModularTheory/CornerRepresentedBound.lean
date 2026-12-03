@@ -1,5 +1,5 @@
-import analysis.modular_theory.CornerProductNorm
-import analysis.operator_algebra.TracialRepresentedBound
+import Analysis.ModularTheory.CornerProductNorm
+import Analysis.OperatorAlgebra.TracialRepresentedBound
 
 namespace OAI
 

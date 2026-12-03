@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.DiskRayCrosscut
-import analysis.circle_domains.topology.BoundaryClosingArc
-import analysis.circle_domains.sobolev.SmoothJordanNeighborhoods
+import Analysis.CircleDomains.Topology.DiskRayCrosscut
+import Analysis.CircleDomains.Topology.BoundaryClosingArc
+import Analysis.CircleDomains.Sobolev.SmoothJordanNeighborhoods
 
 namespace OAI
 

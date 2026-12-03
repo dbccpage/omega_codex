@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedSampledParentNumbers
-import hierarchy.DescentDatedSortedOperandAdapter
-import hierarchy.DescentDatedSampledBirthSocketCore
-import hierarchy.DescentDatedPhysicalWalkValue
+import Hierarchy.DescentDatedSampledParentNumbers
+import Hierarchy.DescentDatedSortedOperandAdapter
+import Hierarchy.DescentDatedSampledBirthSocketCore
+import Hierarchy.DescentDatedPhysicalWalkValue
 
 namespace OAI
 /-! # The original newborn operand selects its actual matched anchor after W ordinal conversion -/

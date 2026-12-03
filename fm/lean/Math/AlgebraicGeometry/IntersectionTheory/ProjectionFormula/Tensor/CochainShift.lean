@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.tensor.Cochain
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.Cochain
 import Mathlib.Algebra.Homology.HomotopyCategory.HomComplexShift
 
 /-! # Cochain Shift -/

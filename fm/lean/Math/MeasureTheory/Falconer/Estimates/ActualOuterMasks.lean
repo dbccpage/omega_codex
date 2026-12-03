@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.DescriptorMasks
-import measure_theory.falconer.estimates.Assembly
+import MeasureTheory.Falconer.Recursion.DescriptorMasks
+import MeasureTheory.Falconer.Estimates.Assembly
 
 namespace OAI
 

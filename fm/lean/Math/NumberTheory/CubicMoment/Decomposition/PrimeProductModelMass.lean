@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.PrimeProductSharpMoments
+import NumberTheory.CubicMoment.Decomposition.PrimeProductSharpMoments
 
 namespace OAI
 

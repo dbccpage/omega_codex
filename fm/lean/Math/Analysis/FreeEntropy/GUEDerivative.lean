@@ -1,4 +1,4 @@
-import analysis.free_entropy.GUEOperatorTail
+import Analysis.FreeEntropy.GUEOperatorTail
 
 namespace OAI
 

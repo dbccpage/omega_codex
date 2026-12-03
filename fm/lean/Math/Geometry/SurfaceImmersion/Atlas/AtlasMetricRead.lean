@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.MetricChartReconstruction
-import geometry.surface_immersion.atlas.AtlasFiniteCancellation
+import Geometry.SurfaceImmersion.Atlas.MetricChartReconstruction
+import Geometry.SurfaceImmersion.Atlas.AtlasFiniteCancellation
 
 namespace OAI
 

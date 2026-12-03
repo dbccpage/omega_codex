@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.projective.IntrinsicTopForms
-import number_theory.padic_hodge.integral_comparison.projective.OrientedDifferentials
-import number_theory.padic_hodge.integral_comparison.affine_open.DifferentialBasis
-import algebraic_geometry.sheaf_cohomology.projective.NegativeTwistMaps
+import NumberTheory.PadicHodge.IntegralComparison.Projective.IntrinsicTopForms
+import NumberTheory.PadicHodge.IntegralComparison.Projective.OrientedDifferentials
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.DifferentialBasis
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeTwistMaps
 
 /-! # Intrinsic Overlap -/
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.BranchFieldEmbedding
-import computability.border_vnp.BranchCurveParameterCoefficients
-import computability.border_vnp.BranchCurveModel
-import computability.border_vnp.BranchCurveBoxRatio
+import Computability.BorderVNP.BranchFieldEmbedding
+import Computability.BorderVNP.BranchCurveParameterCoefficients
+import Computability.BorderVNP.BranchCurveModel
+import Computability.BorderVNP.BranchCurveBoxRatio
 
 /-!
 # The affine equations on the constructed function field

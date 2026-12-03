@@ -1,4 +1,4 @@
-import combinatorics.second_neighborhood.MatrixMaps
+import Combinatorics.SecondNeighborhood.MatrixMaps
 
 namespace OAI
 

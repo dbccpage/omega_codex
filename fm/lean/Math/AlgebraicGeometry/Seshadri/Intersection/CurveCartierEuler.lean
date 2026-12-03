@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.FiniteIntersection
-import algebraic_geometry.seshadri.cohomology.ProjectiveCurveCohomology
-import algebraic_geometry.seshadri.intersection.IntersectionEuler
+import AlgebraicGeometry.Seshadri.Intersection.FiniteIntersection
+import AlgebraicGeometry.Seshadri.Cohomology.ProjectiveCurveCohomology
+import AlgebraicGeometry.Seshadri.Intersection.IntersectionEuler
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer_completion.estimates.TreeCenter
-import measure_theory.falconer_completion.graphs.GraphPerp
+import MeasureTheory.Falconer.Model
+import MeasureTheory.FalconerCompletion.Estimates.TreeCenter
+import MeasureTheory.FalconerCompletion.Graphs.GraphPerp
 
 namespace OAI
 

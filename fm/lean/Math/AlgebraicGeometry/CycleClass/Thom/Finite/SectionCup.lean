@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.finite.CycleSectionClass
-import algebraic_geometry.cycle_class.thom.EvenIntersectionAssociativity
-import algebraic_geometry.cycle_class.thom.BaseSectionChange
+import AlgebraicGeometry.CycleClass.Thom.Finite.CycleSectionClass
+import AlgebraicGeometry.CycleClass.Thom.EvenIntersectionAssociativity
+import AlgebraicGeometry.CycleClass.Thom.BaseSectionChange
 
 /-! # Section Cup -/
 

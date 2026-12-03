@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRetainedSupport
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingSelectionRelabel
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingSupportRelabel
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRetainedSupport
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingSelectionRelabel
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingSupportRelabel
 
 namespace OAI
 

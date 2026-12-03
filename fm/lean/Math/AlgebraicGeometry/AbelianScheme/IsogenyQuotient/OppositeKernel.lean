@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.BlockGroups
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Annihilator
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.Product
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.BlockGroups
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Annihilator
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.Product
 
 /-! # Opposite Kernel -/
 

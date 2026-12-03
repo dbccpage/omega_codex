@@ -1,7 +1,7 @@
-import analysis.planar_endpoint.information.DeterminationLimits
-import analysis.planar_endpoint.information.MixedLaws
-import analysis.planar_endpoint.information.MixedLimits
-import analysis.planar_endpoint.information.Sampling
+import Analysis.PlanarEndpoint.Information.DeterminationLimits
+import Analysis.PlanarEndpoint.Information.MixedLaws
+import Analysis.PlanarEndpoint.Information.MixedLimits
+import Analysis.PlanarEndpoint.Information.Sampling
 
 namespace OAI
 

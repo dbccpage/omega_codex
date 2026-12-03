@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.ModuleSharpPolynomial
+import RepresentationTheory.VertexAlgebra.ModuleSharpPolynomial
 
 namespace OAI
 

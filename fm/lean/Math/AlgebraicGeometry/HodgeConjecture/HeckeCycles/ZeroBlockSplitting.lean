@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TrivialGroupIso
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryBlocks
-import algebraic_geometry.pel_moduli.cm_points.BlocksProjectors
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TrivialGroupIso
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryBlocks
+import AlgebraicGeometry.PELModuli.CMPoints.BlocksProjectors
 
 /-! # Zero Block Splitting -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.etale.LocalCoordinates
-import algebraic_geometry.resolution.blowups.etale.FiniteNeighborhood
-import algebraic_geometry.resolution.blowups.smooth.TransformedCoordinateHypersurface
+import AlgebraicGeometry.Resolution.Blowups.Etale.LocalCoordinates
+import AlgebraicGeometry.Resolution.Blowups.Etale.FiniteNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.Smooth.TransformedCoordinateHypersurface
 import Mathlib.RingTheory.Nullstellensatz
 
 /-! # Local Truncation -/

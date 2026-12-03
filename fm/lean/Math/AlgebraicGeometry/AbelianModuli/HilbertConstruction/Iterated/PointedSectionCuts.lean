@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointedSectionComponentCuts
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReducedClosedSubschemes
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.ZeroDimensionalFinite
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointedSectionComponentCuts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReducedClosedSubschemes
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.ZeroDimensionalFinite
 
 /-! # Pointed Section Cuts -/
 

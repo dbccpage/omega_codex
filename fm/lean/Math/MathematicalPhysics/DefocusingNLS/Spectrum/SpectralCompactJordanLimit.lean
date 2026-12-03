@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCompactChainLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCompactChainLimit
 
 namespace OAI
 

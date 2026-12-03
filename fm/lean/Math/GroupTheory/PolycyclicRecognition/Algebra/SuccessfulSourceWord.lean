@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.SourceBundleBlockPaths
-import group_theory.polycyclic_recognition.algebra.GoodFiniteWordVertices
+import GroupTheory.PolycyclicRecognition.Analysis.SourceBundleBlockPaths
+import GroupTheory.PolycyclicRecognition.Algebra.GoodFiniteWordVertices
 
 namespace OAI
 

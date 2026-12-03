@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.SmoothGiantMassEstimate
+import NumberTheory.Ostmann.Construction.SmoothGiantMassEstimate
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.dimension_functions.ContinuousDimensionIntegral
-import analysis.jiang_su.dimension_functions.FiniteSpectralIntegralBounds
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.DimensionFunctions.ContinuousDimensionIntegral
+import Analysis.JiangSu.DimensionFunctions.FiniteSpectralIntegralBounds
 
 namespace OAI
 

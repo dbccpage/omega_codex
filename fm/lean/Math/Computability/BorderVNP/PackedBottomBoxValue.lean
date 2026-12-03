@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedBottomBoxInterpreter
-import computability.border_vnp.PackedBottomBankLanes
-import computability.border_vnp.PackedInheritedFieldWeight
-import computability.border_vnp.PackedInheritedStaging
+import Computability.BorderVNP.PackedBottomBoxInterpreter
+import Computability.BorderVNP.PackedBottomBankLanes
+import Computability.BorderVNP.PackedInheritedFieldWeight
+import Computability.BorderVNP.PackedInheritedStaging
 
 /-! # Summing the checked private guesses of a repeated original box
 

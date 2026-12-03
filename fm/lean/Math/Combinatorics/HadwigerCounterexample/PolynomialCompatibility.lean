@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.FourPhaseBits
+import Combinatorics.HadwigerCounterexample.FourPhaseBits
 
 namespace OAI
 

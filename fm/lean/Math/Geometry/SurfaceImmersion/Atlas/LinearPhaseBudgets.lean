@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.LinearPhaseMeanGeometry
-import geometry.surface_immersion.correction.CompactMeanBudgets
+import Geometry.SurfaceImmersion.Correction.LinearPhaseMeanGeometry
+import Geometry.SurfaceImmersion.Correction.CompactMeanBudgets
 
 namespace OAI
 

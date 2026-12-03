@@ -1,5 +1,5 @@
-import analysis.mahler.HolomorphicRegularity
-import analysis.mahler.MassTarget
+import Analysis.Mahler.HolomorphicRegularity
+import Analysis.Mahler.MassTarget
 
 namespace OAI
 open Complex Matrix

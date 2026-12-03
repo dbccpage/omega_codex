@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarHeaderBoot
-import computability.border_vnp.DiagonalCalendarTaskRoom
-import computability.border_vnp.DiagonalCalendarBootChecks
-import computability.border_vnp.DiagonalDeployedPublishedSourceBanks
+import Computability.BorderVNP.DiagonalCalendarHeaderBoot
+import Computability.BorderVNP.DiagonalCalendarTaskRoom
+import Computability.BorderVNP.DiagonalCalendarBootChecks
+import Computability.BorderVNP.DiagonalDeployedPublishedSourceBanks
 
 /-! # The published reader input on the actual calendar boot and supported prefix -/
 

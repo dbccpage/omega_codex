@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.encoding.EntryIndex
-import combinatorics.k_median_recovery.geometry.RoundingPrecision
+import Combinatorics.KMedianRecovery.Encoding.EntryIndex
+import Combinatorics.KMedianRecovery.Geometry.RoundingPrecision
 
 namespace OAI
 

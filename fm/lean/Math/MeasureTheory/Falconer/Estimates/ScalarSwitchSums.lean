@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarPartialSums
+import MeasureTheory.Falconer.Estimates.ScalarPartialSums
 import Mathlib.Algebra.Group.Pointwise.Finset.BigOperators
 
 namespace OAI

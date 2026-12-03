@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedWorkPortPath
+import Computability.BorderVNP.PackedInheritedWorkPortPath
 
 /-! # Grouped port pointers on the actual parallel source, before shortening -/
 

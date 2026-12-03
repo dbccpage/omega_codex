@@ -9,7 +9,7 @@ import Mathlib.Tactic.Abel
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
 import Std
-import computability.unique_games.analysis.FiberEnergyLemmas
+import Computability.UniqueGames.Analysis.FiberEnergyLemmas
 
 namespace OAI
 

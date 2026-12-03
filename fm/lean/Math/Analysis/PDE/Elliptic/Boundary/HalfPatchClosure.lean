@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.HalfPatch
+import Analysis.PDE.Elliptic.Boundary.HalfPatch
 
 /-! The full closed half-ball, including its spherical edge, is the
 closure of the positive open half-ball. -/

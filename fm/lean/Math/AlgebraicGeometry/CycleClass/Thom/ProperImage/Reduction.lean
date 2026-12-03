@@ -1,7 +1,7 @@
-import algebraic_topology.de_rham.comparison.GeometricCycleClass
-import algebraic_topology.duality.poincare.Manifold
-import algebraic_topology.cohomology.singular.EvaluationNaturality
-import algebraic_topology.products.CupCohomologyAlgebra
+import AlgebraicTopology.DeRham.Comparison.GeometricCycleClass
+import AlgebraicTopology.Duality.Poincare.Manifold
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
+import AlgebraicTopology.Products.CupCohomologyAlgebra
 import Mathlib.AlgebraicGeometry.ResidueField
 import Mathlib.AlgebraicGeometry.Birational.Birational
 

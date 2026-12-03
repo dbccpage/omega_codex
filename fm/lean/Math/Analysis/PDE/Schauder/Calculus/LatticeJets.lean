@@ -1,5 +1,5 @@
-import analysis.normed.function.holder.boundary.gradient.Lift
-import analysis.normed.function.holder.C2HolderOperator
+import Analysis.Normed.Function.Holder.Boundary.Gradient.Lift
+import Analysis.Normed.Function.Holder.C2HolderOperator
 
 open Set Module
 open scoped ContDiff

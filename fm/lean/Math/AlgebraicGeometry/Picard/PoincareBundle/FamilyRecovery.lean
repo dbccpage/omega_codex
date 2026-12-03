@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.product.Map
-import algebraic_geometry.picard.poincare_bundle.DualMaps
-import algebraic_geometry.picard.poincare_bundle.FirstBiextensionFactor
+import AlgebraicGeometry.Picard.PoincareBundle.Product.Map
+import AlgebraicGeometry.Picard.PoincareBundle.DualMaps
+import AlgebraicGeometry.Picard.PoincareBundle.FirstBiextensionFactor
 
 /-! # Family Recovery -/
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.MultiplicativeExtraction
+import NumberTheory.TwoPoint.Bounds.MultiplicativeExtraction
 import Mathlib.NumberTheory.SmoothNumbers
 import Mathlib.Data.Nat.GCD.BigOperators
 import Mathlib.Data.List.Prime

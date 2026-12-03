@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarDerivativeBounds
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarPeriodicProperties
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarDerivativeBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarPeriodicProperties
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 namespace OAI

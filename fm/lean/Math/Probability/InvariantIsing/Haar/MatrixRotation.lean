@@ -1,6 +1,6 @@
-import probability.invariant_ising.haar.Rotation
-import probability.invariant_ising.haar.HaarDerivative
-import probability.invariant_ising.haar.PublishedInputs
+import Probability.InvariantIsing.Haar.Rotation
+import Probability.InvariantIsing.Haar.HaarDerivative
+import Probability.InvariantIsing.Haar.PublishedInputs
 
 namespace OAI
 

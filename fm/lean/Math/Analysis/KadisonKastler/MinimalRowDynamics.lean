@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.MinimalRowFamily
+import Analysis.KadisonKastler.MinimalRowFamily
 
 namespace OAI
 

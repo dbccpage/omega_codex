@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.CharacterLogDerivativeLocal
+import NumberTheory.Ostmann.Characters.CharacterLogDerivativeLocal
 
 namespace OAI
 

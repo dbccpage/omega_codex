@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedFlowHeader
-import hierarchy.DescentPackedRectanglePublication
-import hierarchy.DescentIssuedCanonicalReset
+import Hierarchy.DescentPackedFlowHeader
+import Hierarchy.DescentPackedRectanglePublication
+import Hierarchy.DescentIssuedCanonicalReset
 
 namespace OAI
 /-! # Packed original reset inputs on the genuine numbered sites, levels and contacts -/

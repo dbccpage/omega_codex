@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic_reference.TestFieldMarking
-import algebraic_geometry.abelian_moduli.reference_family.family.IsoLabels
-import representation_theory.theta.geometric.relative.FieldEquiv
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicReference.TestFieldMarking
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.IsoLabels
+import RepresentationTheory.Theta.Geometric.Relative.FieldEquiv
 
 /-! # Transported Marking -/
 

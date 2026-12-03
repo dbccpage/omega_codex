@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.FrobeniusComplexStage
+import RingTheory.Multiplicity.FrobeniusComplexStage
 
 namespace OAI
 

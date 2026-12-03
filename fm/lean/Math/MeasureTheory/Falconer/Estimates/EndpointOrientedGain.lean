@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.EndpointSubprobability
-import measure_theory.falconer.estimates.RotatedTubeData
-import measure_theory.falconer.slicing.PlanarSliceGeometry
+import MeasureTheory.Falconer.Estimates.EndpointSubprobability
+import MeasureTheory.Falconer.Estimates.RotatedTubeData
+import MeasureTheory.Falconer.Slicing.PlanarSliceGeometry
 
 namespace OAI
 

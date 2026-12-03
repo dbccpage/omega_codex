@@ -1,5 +1,5 @@
-import hierarchy.DescentGLRuntime
-import hierarchy.DescentSelectedMixing
+import Hierarchy.DescentGLRuntime
+import Hierarchy.DescentSelectedMixing
 
 namespace OAI
 /-! # Chronological native row recording and publication of the invertible mixing map -/

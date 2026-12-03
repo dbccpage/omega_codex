@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.OneBounded
-import number_theory.ordinary_correlations.absolute_defect.OneOrZero
-import number_theory.ordinary_correlations.absolute_defect.MeanC
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.OneBounded
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.OneOrZero
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.MeanC
 
 namespace OAI
 

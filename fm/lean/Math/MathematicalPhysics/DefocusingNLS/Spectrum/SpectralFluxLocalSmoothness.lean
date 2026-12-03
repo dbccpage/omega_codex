@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFluxSmoothness
-import mathematical_physics.defocusing_nls.profile.RadialFreeCoefficientSmoothness
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFluxSmoothness
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeCoefficientSmoothness
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_potential.ABPIntegralBound
-import geometry.prescribed_potential.CoordinateBalls
-import geometry.prescribed_potential.CoordinateEllipticity
-import geometry.prescribed_potential.CoordinateExtension
-import geometry.prescribed_potential.CoordinateInnerCover
+import Geometry.PrescribedPotential.ABPIntegralBound
+import Geometry.PrescribedPotential.CoordinateBalls
+import Geometry.PrescribedPotential.CoordinateEllipticity
+import Geometry.PrescribedPotential.CoordinateExtension
+import Geometry.PrescribedPotential.CoordinateInnerCover
 
 namespace OAI
 

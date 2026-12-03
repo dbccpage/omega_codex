@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.RestrictionScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RestrictionScalars
 
 /-! # Frame Restriction -/
 

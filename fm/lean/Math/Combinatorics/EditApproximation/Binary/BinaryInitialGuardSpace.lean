@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryNormalizationSpace
-import combinatorics.edit_approximation.binary.BinaryInitialReads
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryNormalizationSpace
+import Combinatorics.EditApproximation.Binary.BinaryInitialReads
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

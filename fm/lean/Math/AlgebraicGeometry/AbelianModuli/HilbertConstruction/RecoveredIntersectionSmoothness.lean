@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReferenceIntersectionFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.base.ChangedOpenChartSmooth
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReferenceIntersectionFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Base.ChangedOpenChartSmooth
 
 /-! # Recovered Intersection Smoothness -/
 

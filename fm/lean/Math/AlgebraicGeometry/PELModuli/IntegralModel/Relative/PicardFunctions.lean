@@ -1,7 +1,7 @@
-import algebraic_geometry.quotients.finite_descent.RelativeFunctionsIs
-import algebraic_geometry.quotients.finite_descent.FlatBase
-import algebraic_geometry.pel_moduli.integral_model.picard.ProductOpenCover
-import algebraic_geometry.isogenies.neighbor_counting.PoincareNormalization
+import AlgebraicGeometry.Quotients.FiniteDescent.RelativeFunctionsIs
+import AlgebraicGeometry.Quotients.FiniteDescent.FlatBase
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.ProductOpenCover
+import AlgebraicGeometry.Isogenies.NeighborCounting.PoincareNormalization
 
 /-! # Picard Functions -/
 

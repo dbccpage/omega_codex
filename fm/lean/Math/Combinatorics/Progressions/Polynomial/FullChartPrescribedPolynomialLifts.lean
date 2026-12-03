@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.InhomogeneousFullChartLift
-import combinatorics.progressions.sampling.RationalHomogeneousSymbolPullbackGrid
+import Combinatorics.Progressions.Geometry.InhomogeneousFullChartLift
+import Combinatorics.Progressions.Sampling.RationalHomogeneousSymbolPullbackGrid
 
 namespace OAI
 

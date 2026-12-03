@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicBlockCompletion
-import representation_theory.theta.kernel.IntrinsicHodgeSplit
+import RepresentationTheory.Theta.Kernel.IntrinsicBlockCompletion
+import RepresentationTheory.Theta.Kernel.IntrinsicHodgeSplit
 
 /-! # Intrinsic Split Tensor -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import set_theory.partition_consistency.forcing.ProductNames
-import set_theory.partition_consistency.forcing.SupportFilter
+import SetTheory.PartitionConsistency.Forcing.ProductNames
+import SetTheory.PartitionConsistency.Forcing.SupportFilter
 
 namespace OAI
 

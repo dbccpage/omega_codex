@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.DensityIntegralAlternative
-import number_theory.ostmann.zero_density.DensityBalanceParameters
+import NumberTheory.Ostmann.ZeroDensity.DensityIntegralAlternative
+import NumberTheory.Ostmann.ZeroDensity.DensityBalanceParameters
 
 namespace OAI
 

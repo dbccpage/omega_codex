@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.ProperCycleLinearity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ProperCycleLinearity
 
 /-! # Degree Cast -/
 

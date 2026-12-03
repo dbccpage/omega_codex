@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateOneSidedPhaseSurvivingSplitDefs
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseSurvivingSplitDefs
 
 namespace OAI
 

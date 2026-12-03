@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.PairFibreEnumeration
+import NumberTheory.Jacobsthal.Partitions.PairFibreEnumeration
 
 namespace OAI
 

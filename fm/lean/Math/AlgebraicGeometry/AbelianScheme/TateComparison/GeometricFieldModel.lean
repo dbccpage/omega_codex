@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.CountableResidueFields
+import AlgebraicGeometry.AbelianScheme.TateComparison.CountableResidueFields
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.Algebra.CharZero.AddMonoidHom
 

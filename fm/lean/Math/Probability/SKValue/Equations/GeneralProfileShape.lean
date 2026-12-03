@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_value.equations.CoupledDensity
-import probability.sk_value.equations.TestPatch
-import probability.sk_value.evolution.DensityPairing
+import Probability.SKValue.Equations.CoupledDensity
+import Probability.SKValue.Equations.TestPatch
+import Probability.SKValue.Evolution.DensityPairing
 
 namespace OAI
 

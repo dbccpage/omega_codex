@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.affine.SchemeGraph
-import algebraic_geometry.cycle_class.thom.closed.GraphEmbedding
-import algebraic_geometry.cycle_class.thom.proper.GraphLocalBound
-import algebraic_geometry.cycle_class.thom.GraphBaseRestriction
+import AlgebraicGeometry.CycleClass.Thom.Affine.SchemeGraph
+import AlgebraicGeometry.CycleClass.Thom.Closed.GraphEmbedding
+import AlgebraicGeometry.CycleClass.Thom.Proper.GraphLocalBound
+import AlgebraicGeometry.CycleClass.Thom.GraphBaseRestriction
 import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
 
 /-! # Scheme Graph Analytic -/

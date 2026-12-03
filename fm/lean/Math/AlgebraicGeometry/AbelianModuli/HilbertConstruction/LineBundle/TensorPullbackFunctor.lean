@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.TensorModulePullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.MonoidalTensorRightNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.TensorEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.TensorModulePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.MonoidalTensorRightNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.TensorEquivalence
 
 /-! # Tensor Pullback Functor -/
 

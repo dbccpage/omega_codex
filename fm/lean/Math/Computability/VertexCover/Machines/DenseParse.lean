@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.reduction.DenseEncodingBound
-import computability.vertex_cover.machines.ParseClause
-import computability.vertex_cover.machines.ListIndex
+import Computability.VertexCover.Reduction.DenseEncodingBound
+import Computability.VertexCover.Machines.ParseClause
+import Computability.VertexCover.Machines.ListIndex
 
 namespace OAI
 

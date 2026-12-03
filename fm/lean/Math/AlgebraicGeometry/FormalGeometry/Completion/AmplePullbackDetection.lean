@@ -1,7 +1,7 @@
-import algebraic_geometry.formal_geometry.completion.proper.GlobalFunctions
-import algebraic_geometry.quotients.finite_descent.TorsionLine
-import algebraic_geometry.quotients.finite_descent.TensorPullback
-import algebraic_geometry.quotients.finite_descent.SectionBase
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.GlobalFunctions
+import AlgebraicGeometry.Quotients.FiniteDescent.TorsionLine
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorPullback
+import AlgebraicGeometry.Quotients.FiniteDescent.SectionBase
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 import Mathlib.AlgebraicGeometry.Geometrically.Integral
 

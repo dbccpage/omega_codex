@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.DyadicCommonHeightEquation
-import analysis.riesz_rectifiability.rigidity.CommonHeightFractionalEquation
+import Analysis.RieszRectifiability.Kernel.DyadicCommonHeightEquation
+import Analysis.RieszRectifiability.Rigidity.CommonHeightFractionalEquation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.BoundedProduct
+import Computability.NearSquareRoot.BoundedProduct
 
 /-! # Compiling stream operations in the scope of a recursive Walsh call
 

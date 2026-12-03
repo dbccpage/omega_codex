@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.primes.GuardedHardPrimeSets
+import NumberTheory.Jacobsthal.Primes.GuardedHardPrimeSets
 
 namespace OAI
 

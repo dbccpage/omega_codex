@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.GeneratedParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.UniversalFinitePresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.FinitePersistence
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.GeneratedParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.UniversalFinitePresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.FinitePersistence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationBaseChange
 
 /-! # Generated Family -/
 

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CoordinateViolationCount
-import number_theory.totient_asymptotic.CoordinateErrorBudget
+import NumberTheory.TotientAsymptotic.CoordinateViolationCount
+import NumberTheory.TotientAsymptotic.CoordinateErrorBudget
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticNormalizedGauss
-import number_theory.ostmann.quadratic.QuadraticCorrectionWeights
+import NumberTheory.Ostmann.Quadratic.QuadraticNormalizedGauss
+import NumberTheory.Ostmann.Quadratic.QuadraticCorrectionWeights
 
 namespace OAI
 

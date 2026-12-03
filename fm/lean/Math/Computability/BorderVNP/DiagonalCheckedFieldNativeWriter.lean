@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarNativeWriterOnOriginal
+import Computability.BorderVNP.DiagonalCalendarNativeWriterOnOriginal
 
 /-! # The original native writer on its checked calendar fields -/
 

@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumListScheduleProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumRouteProgram
-import computability.quantum_factoring.BitStackListIndex
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListScheduleProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRouteProgram
+import Computability.QuantumFactoring.BitStackListIndex
 
 namespace OAI
 

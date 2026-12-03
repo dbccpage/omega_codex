@@ -1,6 +1,6 @@
-import three_flat.ram.HistoryFactors
-import three_flat.ram.ExpressionContraction
-import three_flat.BlankNetwork
+import ThreeFlat.RAM.HistoryFactors
+import ThreeFlat.RAM.ExpressionContraction
+import ThreeFlat.BlankNetwork
 
 namespace OAI
 /-! # Native contraction of the selected compact history factors -/

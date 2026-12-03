@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.homology.CochainCycleClass
+import Algebra.AuslanderReiten.Homology.CochainCycleClass
 
 namespace OAI
 

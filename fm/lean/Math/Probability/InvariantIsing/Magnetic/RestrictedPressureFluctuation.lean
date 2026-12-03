@@ -1,5 +1,5 @@
-import probability.invariant_ising.haar.HaarVariance
-import probability.invariant_ising.magnetic.RestrictedPressure
+import Probability.InvariantIsing.Haar.HaarVariance
+import Probability.InvariantIsing.Magnetic.RestrictedPressure
 
 namespace OAI
 

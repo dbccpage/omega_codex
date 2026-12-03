@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.NormalizedPacketProfiles
+import Analysis.LipschitzHilbert.Packets.NormalizedPacketProfiles
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 namespace OAI

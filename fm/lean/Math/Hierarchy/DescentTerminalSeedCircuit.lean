@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedScalarSelectors
-import hierarchy.DescentTerminalLocalFactors
-import hierarchy.TaggedRadixPins
+import Hierarchy.DescentSeedScalarSelectors
+import Hierarchy.DescentTerminalLocalFactors
+import Hierarchy.TaggedRadixPins
 
 namespace OAI
 /-! # The actual radix circuit for the original seed and its gate count -/

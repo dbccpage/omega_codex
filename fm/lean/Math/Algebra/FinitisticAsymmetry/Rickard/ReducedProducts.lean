@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finitistic_asymmetry.rickard.InjectiveSums
+import Algebra.FinitisticAsymmetry.Rickard.InjectiveSums
 
 namespace OAI
 

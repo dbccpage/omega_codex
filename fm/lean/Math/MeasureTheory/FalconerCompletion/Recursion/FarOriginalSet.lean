@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.estimates.EuclideanSourceComparableFarRapid
+import MeasureTheory.FalconerCompletion.Estimates.EuclideanSourceComparableFarRapid
 
 namespace OAI
 

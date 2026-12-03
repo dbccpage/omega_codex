@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.LocalizedRealStage
-import analysis.circle_domains.transfer.RealMarkedModels
-import analysis.circle_domains.selection.RealSequenceRetention
+import Analysis.CircleDomains.Selection.LocalizedRealStage
+import Analysis.CircleDomains.Transfer.RealMarkedModels
+import Analysis.CircleDomains.Selection.RealSequenceRetention
 
 namespace OAI
 

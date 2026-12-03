@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryGiantGridCellBoundsMonotone
-import number_theory.ostmann.arithmetic.HistoryGiantGridCellBoundsNormalization
-import number_theory.ostmann.arithmetic.HistoryGiantReplacementErrorBasic
-import number_theory.ostmann.arithmetic.PrimeCellActualErrorBudgetMass
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantGridCellBoundsMonotone
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantGridCellBoundsNormalization
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReplacementErrorBasic
+import NumberTheory.Ostmann.Arithmetic.PrimeCellActualErrorBudgetMass
 
 namespace OAI
 

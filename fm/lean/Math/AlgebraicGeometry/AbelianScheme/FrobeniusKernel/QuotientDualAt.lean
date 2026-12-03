@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientDualLinearization
-import algebraic_geometry.abelian_scheme.frobenius_kernel.HomogeneousClassDescent
-import algebraic_geometry.pel_moduli.integral_model.picard.Inv
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientDualLinearization
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.HomogeneousClassDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.Inv
 
 /-! # Quotient Dual At -/
 

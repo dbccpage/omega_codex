@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedUniformMarket
-import hierarchy.ProbeFixedUniformPost
-import hierarchy.ProbeFixedUniformCommit
-import hierarchy.ProtocolRAMCalendarUniformControl
+import Hierarchy.ProbeFixedUniformMarket
+import Hierarchy.ProbeFixedUniformPost
+import Hierarchy.ProbeFixedUniformCommit
+import Hierarchy.ProtocolRAMCalendarUniformControl
 
 namespace OAI
 /-! # Uniform bytecode and running time of the paid wide calendar -/

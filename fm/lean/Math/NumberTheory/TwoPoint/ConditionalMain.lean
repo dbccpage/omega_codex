@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ConditionalLiouville
-import number_theory.two_point.bounds.ConditionalElliott
+import NumberTheory.TwoPoint.Bounds.ConditionalLiouville
+import NumberTheory.TwoPoint.Bounds.ConditionalElliott
 
 namespace OAI
 

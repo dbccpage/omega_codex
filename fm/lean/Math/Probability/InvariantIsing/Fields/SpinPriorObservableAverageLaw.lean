@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.SpinPriorReplicaAverage
-import probability.invariant_ising.fields.SpinPriorTemperatureDerivative
-import probability.invariant_ising.spectral.SpectralDiagonalCenters
+import Probability.InvariantIsing.Fields.SpinPriorReplicaAverage
+import Probability.InvariantIsing.Fields.SpinPriorTemperatureDerivative
+import Probability.InvariantIsing.Spectral.SpectralDiagonalCenters
 
 namespace OAI
 

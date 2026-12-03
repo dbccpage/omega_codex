@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsTermLayout
-import computability.vpvnp.CompressorRecordsSelectedFinish
+import Computability.VPVNP.CompressorRecordsTermLayout
+import Computability.VPVNP.CompressorRecordsSelectedFinish
 
 /-!
 # Shrinking geometry after an admitted native term stream

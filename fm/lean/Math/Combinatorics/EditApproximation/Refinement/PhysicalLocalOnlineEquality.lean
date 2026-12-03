@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.LocalOnlineProgram
+import Combinatorics.EditApproximation.Geometry.LocalOnlineProgram
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.GridSelector
-import hierarchy.GridReceiverHeader
+import Hierarchy.GridSelector
+import Hierarchy.GridReceiverHeader
 
 namespace OAI
 /-! # The exact shared-wire offset in the receiving machine's public tape -/

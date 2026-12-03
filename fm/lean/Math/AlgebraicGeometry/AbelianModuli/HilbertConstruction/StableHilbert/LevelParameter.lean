@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.ClassifyingMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.ChartQuasiProjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert_level.LevelPullbackGeometry
-import algebraic_geometry.abelian_moduli.hilbert_construction.PrescribedLevelAmbientParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.ClassifyingMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.ChartQuasiProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.HilbertLevel.LevelPullbackGeometry
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PrescribedLevelAmbientParameter
 
 /-! # Level Parameter -/
 

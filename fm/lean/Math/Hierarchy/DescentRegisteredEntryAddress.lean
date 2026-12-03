@@ -1,8 +1,8 @@
-import hierarchy.DescentOrdinaryClipAddressRate
-import hierarchy.DescentOrdinaryPriorRetileRate
-import hierarchy.DescentDatedRoleControlRate
-import hierarchy.DescentOrdinaryDatedEntry
-import hierarchy.DescentOperandSourceAddressPieces
+import Hierarchy.DescentOrdinaryClipAddressRate
+import Hierarchy.DescentOrdinaryPriorRetileRate
+import Hierarchy.DescentDatedRoleControlRate
+import Hierarchy.DescentOrdinaryDatedEntry
+import Hierarchy.DescentOperandSourceAddressPieces
 
 namespace OAI
 /-! The populated clip, both retiles, acquired chip and census have an address bound

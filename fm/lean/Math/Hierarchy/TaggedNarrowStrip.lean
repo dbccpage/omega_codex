@@ -1,5 +1,5 @@
-import hierarchy.TaggedSliceFeasible
-import hierarchy.TaggedNarrowAllowance
+import Hierarchy.TaggedSliceFeasible
+import Hierarchy.TaggedNarrowAllowance
 
 namespace OAI
 /-! # The base strip of the induction on address length -/

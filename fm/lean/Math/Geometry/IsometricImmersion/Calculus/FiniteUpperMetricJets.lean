@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.flows.FiniteMetricChosenFlow
-import geometry.isometric_immersion.caps.UpperCapMetricJets
-import geometry.isometric_immersion.caps.OpenCapFlowUniqueness
+import Geometry.IsometricImmersion.Flows.FiniteMetricChosenFlow
+import Geometry.IsometricImmersion.Caps.UpperCapMetricJets
+import Geometry.IsometricImmersion.Caps.OpenCapFlowUniqueness
 
 namespace OAI
 

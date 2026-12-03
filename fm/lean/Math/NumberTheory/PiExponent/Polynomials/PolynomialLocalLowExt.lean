@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.RegularSequenceLowExt
-import number_theory.pi_exponent.polynomials.PolynomialLocalRegularParameters
+import NumberTheory.PiExponent.LocalAlgebra.RegularSequenceLowExt
+import NumberTheory.PiExponent.Polynomials.PolynomialLocalRegularParameters
 
 namespace OAI
 

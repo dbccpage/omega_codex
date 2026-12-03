@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedExteriorPublication
-import hierarchy.DescentEarlyRotationReel
-import hierarchy.DescentExteriorRelocatedContents
+import Hierarchy.DescentNamedExteriorPublication
+import Hierarchy.DescentEarlyRotationReel
+import Hierarchy.DescentExteriorRelocatedContents
 
 namespace OAI
 /-! # Early native matrix at the authentic terminal cohort input -/

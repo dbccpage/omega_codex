@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaSecondContinuity
-import number_theory.cubic_moment.theta.CubicThetaAxisLineDerivative
-import number_theory.cubic_moment.theta.CubicThetaArithmeticEquation
-import number_theory.cubic_moment.theta.CubicThetaArithmeticEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaSecondContinuity
+import NumberTheory.CubicMoment.Theta.CubicThetaAxisLineDerivative
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticEquation
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticEnergy
 
 namespace OAI
 

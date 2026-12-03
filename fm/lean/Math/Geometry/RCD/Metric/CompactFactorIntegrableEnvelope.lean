@@ -1,7 +1,7 @@
-import geometry.rcd.metric.CompactFactorTimeTail
-import geometry.rcd.heat.GaussianValueIntegrable
-import geometry.rcd.metric.CompactFactorNonnegativeL2
-import geometry.rcd.coordinates.KernelHeatBoundedRegularity
+import Geometry.RCD.Metric.CompactFactorTimeTail
+import Geometry.RCD.Heat.GaussianValueIntegrable
+import Geometry.RCD.Metric.CompactFactorNonnegativeL2
+import Geometry.RCD.Coordinates.KernelHeatBoundedRegularity
 
 namespace OAI
 

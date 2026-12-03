@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteScalarRobin
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteValueAbsorption
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteScalarRobin
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteValueAbsorption
 
 namespace OAI
 

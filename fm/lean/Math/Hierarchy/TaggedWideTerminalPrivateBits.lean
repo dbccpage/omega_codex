@@ -1,6 +1,6 @@
-import hierarchy.TaggedWidePrivateBits
-import hierarchy.TaggedWideWindowMask
-import hierarchy.ProtocolRAMEmit
+import Hierarchy.TaggedWidePrivateBits
+import Hierarchy.TaggedWideWindowMask
+import Hierarchy.ProtocolRAMEmit
 
 namespace OAI
 /-! # The final reporter's physical width at each retained private data pair -/

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.walls.LocalizedMatchedSeam
-import analysis.conductivity.geometry.CutSlopeGradient
+import Analysis.Conductivity.Walls.LocalizedMatchedSeam
+import Analysis.Conductivity.Geometry.CutSlopeGradient
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.RelativeFrameGluing
-import algebraic_geometry.quotients.finite_descent.OpenFrame
+import ArithmeticGeometry.OrdinaryLocus.Openness.RelativeFrameGluing
+import AlgebraicGeometry.Quotients.FiniteDescent.OpenFrame
 import Mathlib.Topology.Irreducible
 
 /-! # Affine Triviality Propagation -/

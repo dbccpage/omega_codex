@@ -1,4 +1,4 @@
-import probability.localization.FirstHeavy
+import Probability.Localization.FirstHeavy
 
 namespace OAI
 

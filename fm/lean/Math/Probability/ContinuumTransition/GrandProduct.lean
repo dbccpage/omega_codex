@@ -1,4 +1,4 @@
-import probability.continuum_transition.GrandOn
+import Probability.ContinuumTransition.GrandOn
 
 namespace OAI
 

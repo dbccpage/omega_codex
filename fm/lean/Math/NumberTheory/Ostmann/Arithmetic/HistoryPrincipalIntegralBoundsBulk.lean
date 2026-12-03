@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkPriorGridMass
-import number_theory.ostmann.arithmetic.HistoryPrincipalIntegralBoundsBasic
-import number_theory.ostmann.construction.RepeatedPriorBoundsBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPriorGridMass
+import NumberTheory.Ostmann.Arithmetic.HistoryPrincipalIntegralBoundsBasic
+import NumberTheory.Ostmann.Construction.RepeatedPriorBoundsBasic
 
 namespace OAI
 

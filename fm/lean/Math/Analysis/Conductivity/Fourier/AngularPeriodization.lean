@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.CompactPhysicalCorrections
-import analysis.conductivity.walls.ParametricWallTensors
+import Analysis.Conductivity.Variational.CompactPhysicalCorrections
+import Analysis.Conductivity.Walls.ParametricWallTensors
 
 namespace OAI
 

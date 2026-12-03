@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.BoundaryTrace
-import analysis.circle_domains.selection.ShrinkingJumpTolls
+import Analysis.CircleDomains.Rigidity.BoundaryTrace
+import Analysis.CircleDomains.Selection.ShrinkingJumpTolls
 
 namespace OAI
 

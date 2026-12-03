@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.PolynomialPositivity
+import AlgebraicGeometry.FormalGeometry.Completion.PolynomialPositivity
 import Mathlib.Algebra.Polynomial.Taylor
 
 /-! # Polynomial Comparison -/

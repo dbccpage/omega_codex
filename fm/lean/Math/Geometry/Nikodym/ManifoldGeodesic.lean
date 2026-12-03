@@ -1,5 +1,5 @@
-import geometry.nikodym.ManifoldPatch
-import geometry.nikodym.chart.GeodesicSegment
+import Geometry.Nikodym.ManifoldPatch
+import Geometry.Nikodym.Chart.GeodesicSegment
 
 open OAI.Analysis.Fourier.Wave
 

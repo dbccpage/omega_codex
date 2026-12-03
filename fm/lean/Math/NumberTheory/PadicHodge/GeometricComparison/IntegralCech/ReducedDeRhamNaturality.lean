@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.integral.QuotientCechRefinement
-import number_theory.padic_hodge.geometric_comparison.integral_cech.RefinementNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Integral.QuotientCechRefinement
+import NumberTheory.PadicHodge.GeometricComparison.IntegralCech.RefinementNaturality
 
 /-! # Reduced De Rham Naturality -/
 

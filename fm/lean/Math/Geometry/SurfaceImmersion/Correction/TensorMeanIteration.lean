@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.TensorMeanCoordinates
-import geometry.surface_immersion.correction.FixedMeanSubstitution
+import Geometry.SurfaceImmersion.Correction.TensorMeanCoordinates
+import Geometry.SurfaceImmersion.Correction.FixedMeanSubstitution
 
 namespace OAI
 

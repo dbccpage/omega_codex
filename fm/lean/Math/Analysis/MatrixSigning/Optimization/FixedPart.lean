@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.potential.Potential
-import analysis.matrix_signing.optimization.RootTolerance
-import analysis.matrix_signing.optimization.Lookup
+import Analysis.MatrixSigning.Potential.Potential
+import Analysis.MatrixSigning.Optimization.RootTolerance
+import Analysis.MatrixSigning.Optimization.Lookup
 
 namespace OAI
 

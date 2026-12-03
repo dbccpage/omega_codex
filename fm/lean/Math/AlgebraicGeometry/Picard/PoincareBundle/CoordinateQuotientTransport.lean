@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.CoordinateKernelTransport
-import algebraic_geometry.picard.poincare_bundle.kernel.DifferenceProduct
-import algebraic_geometry.picard.poincare_bundle.biextension.QuotientCommutation
+import AlgebraicGeometry.Picard.PoincareBundle.CoordinateKernelTransport
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.DifferenceProduct
+import AlgebraicGeometry.Picard.PoincareBundle.Biextension.QuotientCommutation
 
 /-! # Coordinate Quotient Transport -/
 

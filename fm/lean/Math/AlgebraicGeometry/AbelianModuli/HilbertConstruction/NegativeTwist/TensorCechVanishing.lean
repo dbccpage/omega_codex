@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.TwistedCech
-import algebraic_geometry.abelian_moduli.hilbert_construction.positive_twist.CechVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_twisting.Shift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.TwistedCech
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PositiveTwist.CechVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveTwisting.Shift
 
 /-! # Tensor Cech Vanishing -/
 

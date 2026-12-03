@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.finitistic.encoding.DirectedBound
-import algebra.finitistic_asymmetry.Model
+import Algebra.Finitistic.Encoding.DirectedBound
+import Algebra.FinitisticAsymmetry.Model
 
 namespace OAI
 

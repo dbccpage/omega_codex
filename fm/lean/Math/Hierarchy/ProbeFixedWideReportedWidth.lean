@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedWideTerminalStockCap
-import hierarchy.ProbeFixedWidePaidTotal
-import hierarchy.ProbeFixedWidePrefixReceipt
-import hierarchy.ProbeFinalCongestion
+import Hierarchy.ProbeFixedWideTerminalStockCap
+import Hierarchy.ProbeFixedWidePaidTotal
+import Hierarchy.ProbeFixedWidePrefixReceipt
+import Hierarchy.ProbeFinalCongestion
 
 namespace OAI
 /-! # Native terminal width at every original edge, after all writes -/

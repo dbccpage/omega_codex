@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideReplayArchive
-import hierarchy.ProtocolRAMCalendarPrefixDebits
+import Hierarchy.ProbeFixedWideReplayArchive
+import Hierarchy.ProtocolRAMCalendarPrefixDebits
 
 namespace OAI
 /-! # The true finite paid, reserve and retained-role banks fit their replay prefix -/

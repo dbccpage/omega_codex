@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.DualCoordinateConormalBasis
-import algebraic_geometry.resolution.blowups.smooth.ExtendedQuotient
+import NumberTheory.PadicHodge.IntegralComparison.DualCoordinateConormalBasis
+import AlgebraicGeometry.Resolution.Blowups.Smooth.ExtendedQuotient
 import Mathlib.RingTheory.Etale.Kaehler
 
 /-! # Conormal Rank -/

@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.NormPhase
-import number_theory.ordinary_correlations.absolute_defect.BoxAddWidth
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.NormPhase
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.BoxAddWidth
 
 namespace OAI
 

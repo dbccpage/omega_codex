@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ConductorNeighborhoods
-import number_theory.cubic_moment.estimates.AllShortMoments
+import NumberTheory.CubicMoment.Estimates.ConductorNeighborhoods
+import NumberTheory.CubicMoment.Estimates.AllShortMoments
 
 namespace OAI
 

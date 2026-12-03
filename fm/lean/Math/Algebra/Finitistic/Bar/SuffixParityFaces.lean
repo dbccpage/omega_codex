@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.InflatedParityFaces
+import Algebra.Finitistic.Bar.InflatedParityFaces
 
 namespace OAI
 open CategoryTheory TensorProduct TrivSqZeroExt

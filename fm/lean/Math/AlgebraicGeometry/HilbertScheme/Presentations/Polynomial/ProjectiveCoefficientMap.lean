@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.CoefficientMap
-import algebraic_geometry.hilbert_scheme.presentations.projective.QuotientStructure
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.CoefficientMap
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.QuotientStructure
 
 /-! # Projective Coefficient Map -/
 

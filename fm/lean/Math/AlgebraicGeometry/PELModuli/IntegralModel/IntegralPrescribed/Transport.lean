@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.QuotientFibers
-import algebraic_geometry.pel_moduli.integral_model.polarized.IsoRigidity
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.QuotientFibers
+import AlgebraicGeometry.PELModuli.IntegralModel.Polarized.IsoRigidity
 
 /-! # Transport -/
 

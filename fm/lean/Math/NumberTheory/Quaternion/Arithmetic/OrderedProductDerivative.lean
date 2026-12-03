@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.SpanLocal
+import NumberTheory.Quaternion.Arithmetic.SpanLocal
 
 /-! # Ordered Product Derivative -/
 

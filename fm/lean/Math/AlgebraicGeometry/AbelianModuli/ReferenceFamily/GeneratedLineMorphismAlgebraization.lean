@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.GeneratedHolomorphicMorphismValues
-import algebraic_geometry.abelian_moduli.reference_family.holomorphic.LineMorphismCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.GeneratedHolomorphicMorphismValues
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Holomorphic.LineMorphismCoefficients
 
 /-! # Generated Line Morphism Algebraization -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentReached
-import hierarchy.DescentHostRosterOrder
+import Hierarchy.DescentReached
+import Hierarchy.DescentHostRosterOrder
 
 namespace OAI
 /-! # The padded rank-ordered neighbor table of any reached venue -/

@@ -1,4 +1,4 @@
-import computability.vpvnp.TensorPowerCNF
+import Computability.VPVNP.TensorPowerCNF
 
 /-! # An exact-one incidence matrix for tensor powers
 

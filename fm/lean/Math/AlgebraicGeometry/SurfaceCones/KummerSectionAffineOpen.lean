@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.KummerShiftedDiagonalNormalization
+import AlgebraicGeometry.SurfaceCones.KummerShiftedDiagonalNormalization
 
 namespace OAI
 

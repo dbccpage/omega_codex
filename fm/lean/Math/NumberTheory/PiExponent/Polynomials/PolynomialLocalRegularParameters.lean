@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.local_algebra.CoordinateBasisSplitting
-import number_theory.pi_exponent.local_algebra.TriangularLocalParametersTransport
-import number_theory.pi_exponent.polynomials.PolynomialMaximalHeight
+import NumberTheory.PiExponent.LocalAlgebra.CoordinateBasisSplitting
+import NumberTheory.PiExponent.LocalAlgebra.TriangularLocalParametersTransport
+import NumberTheory.PiExponent.Polynomials.PolynomialMaximalHeight
 
 namespace OAI
 

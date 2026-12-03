@@ -1,4 +1,4 @@
-import analysis.nodal_length.RieszMeasure
+import Analysis.NodalLength.RieszMeasure
 
 namespace OAI
 

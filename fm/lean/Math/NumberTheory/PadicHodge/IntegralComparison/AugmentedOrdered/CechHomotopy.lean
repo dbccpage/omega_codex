@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechFunctor
-import algebraic_geometry.crystalline.cohomology.module.TotalHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechFunctor
+import AlgebraicGeometry.Crystalline.Cohomology.Module.TotalHomotopy
 
 /-! # Cech Homotopy -/
 

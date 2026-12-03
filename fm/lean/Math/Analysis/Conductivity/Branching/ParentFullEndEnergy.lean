@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.FullEndClosedEnergy
+import Analysis.Conductivity.Variational.FullEndClosedEnergy
 
 namespace OAI
 

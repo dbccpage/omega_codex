@@ -1,5 +1,5 @@
-import representation_theory.restricted_tilting.TensorAssociatedIso
-import representation_theory.restricted_tilting.TensorFormalComparison
+import RepresentationTheory.RestrictedTilting.TensorAssociatedIso
+import RepresentationTheory.RestrictedTilting.TensorFormalComparison
 
 namespace OAI
 

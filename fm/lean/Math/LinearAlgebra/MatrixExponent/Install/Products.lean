@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.install.Weight
-import linear_algebra.matrix_exponent.Network
-import linear_algebra.matrix_exponent.radix.WideTag
-import linear_algebra.matrix_exponent.lookup.Defs
-import linear_algebra.matrix_exponent.tagged.Array
-import linear_algebra.matrix_exponent.network.Dense
-import linear_algebra.matrix_exponent.tagged.SortBack
+import LinearAlgebra.MatrixExponent.Install.Weight
+import LinearAlgebra.MatrixExponent.Network
+import LinearAlgebra.MatrixExponent.Radix.WideTag
+import LinearAlgebra.MatrixExponent.Lookup.Defs
+import LinearAlgebra.MatrixExponent.Tagged.Array
+import LinearAlgebra.MatrixExponent.Network.Dense
+import LinearAlgebra.MatrixExponent.Tagged.SortBack
 
 section
 /-! # Products of local weights on named bit indices -/

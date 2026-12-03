@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.DyadicSmoothCutoff
+import Analysis.LipschitzHilbert.Fourier.DyadicSmoothCutoff
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

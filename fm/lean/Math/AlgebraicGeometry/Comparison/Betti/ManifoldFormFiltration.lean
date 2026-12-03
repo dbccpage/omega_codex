@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.Projectors
+import Analysis.HodgeTheory.Decomposition.Projectors
 
 /-! # Manifold Form Filtration -/
 

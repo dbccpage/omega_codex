@@ -1,4 +1,4 @@
-import analysis.henon_emden.AngularPressure
+import Analysis.HenonEmden.AngularPressure
 
 namespace OAI
 

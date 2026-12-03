@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.semilattice.MeetRestriction
-import number_theory.padic_hodge.geometric_comparison.semilattice.CechAugmentation
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.MeetRestriction
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.CechAugmentation
 
 /-! # Local Cone -/
 

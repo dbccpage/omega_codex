@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
-import number_theory.ostmann.characters.CharacterRoundedEndpoint
+import NumberTheory.Ostmann.Characters.CharacterRoundedEndpoint
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.numerics.CenteringStateQuadratureBudget
-import probability.log_concave.dynamics.ObservableIntegralMeasurable
+import Probability.LogConcave.Numerics.CenteringStateQuadratureBudget
+import Probability.LogConcave.Dynamics.ObservableIntegralMeasurable
 
 namespace OAI
 

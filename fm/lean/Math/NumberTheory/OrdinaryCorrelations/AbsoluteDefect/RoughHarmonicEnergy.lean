@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.RoughMellinEnergy
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.RoughMellinEnergy
 
 namespace OAI
 

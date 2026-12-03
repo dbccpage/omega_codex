@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.ShrinkHiddenRecipe
-import computability.multitape_weak_eth.ChildPackets
+import Computability.MultitapeWeakETH.ShrinkHiddenRecipe
+import Computability.MultitapeWeakETH.ChildPackets
 
 /-! # Reading the ordered hidden fields of one shrinking site on bit tapes -/
 

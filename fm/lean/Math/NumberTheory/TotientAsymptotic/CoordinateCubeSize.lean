@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CoordinateCube
-import number_theory.totient_asymptotic.UnbandedCubeCost
+import NumberTheory.TotientAsymptotic.CoordinateCube
+import NumberTheory.TotientAsymptotic.UnbandedCubeCost
 
 namespace OAI
 

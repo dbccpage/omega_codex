@@ -1,13 +1,13 @@
-import linear_algebra.matrix_exponent.prices.Fields
-import linear_algebra.matrix_exponent.prices.Space
-import linear_algebra.matrix_exponent.prices.Finite
+import LinearAlgebra.MatrixExponent.Prices.Fields
+import LinearAlgebra.MatrixExponent.Prices.Space
+import LinearAlgebra.MatrixExponent.Prices.Finite
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Data.Fin.VecNotation
-import linear_algebra.matrix_exponent.prices.motion.ScaleSlope
-import linear_algebra.matrix_exponent.routing.GeometryComparison
-import linear_algebra.matrix_exponent.routing.GeometryPrices
-import linear_algebra.matrix_exponent.prices.MovingForms
-import linear_algebra.matrix_exponent.prices.WireRecovery
+import LinearAlgebra.MatrixExponent.Prices.Motion.ScaleSlope
+import LinearAlgebra.MatrixExponent.Routing.GeometryComparison
+import LinearAlgebra.MatrixExponent.Routing.GeometryPrices
+import LinearAlgebra.MatrixExponent.Prices.MovingForms
+import LinearAlgebra.MatrixExponent.Prices.WireRecovery
 
 /-!
 # Compatible ordinary prices

@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.ScaledCoefficients
+import Analysis.LienardCycles.ScaledCoefficients
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.CellModule
-import algebra.group_ring.ContiguousSplit
+import Algebra.GroupRing.CellModule
+import Algebra.GroupRing.ContiguousSplit
 
 namespace OAI
 

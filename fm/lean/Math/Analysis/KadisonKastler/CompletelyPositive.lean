@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CompletelyBounded
-import analysis.kadison_kastler.RectangularCorner
+import Analysis.KadisonKastler.CompletelyBounded
+import Analysis.KadisonKastler.RectangularCorner
 import Mathlib.Analysis.CStarAlgebra.CompletelyPositiveMap
 import Mathlib.Analysis.CStarAlgebra.PositiveLinearMap
 import Mathlib.Data.Matrix.Composition

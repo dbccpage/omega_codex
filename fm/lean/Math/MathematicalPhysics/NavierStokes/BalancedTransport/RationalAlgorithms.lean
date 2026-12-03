@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.balanced_transport.EffectiveArithmetic
+import MathematicalPhysics.NavierStokes.BalancedTransport.EffectiveArithmetic
 
 namespace OAI
 

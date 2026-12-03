@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PELIsogenies
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELIsogenies
 import Mathlib.Algebra.Module.ZMod
 import Mathlib.NumberTheory.Padics.RingHoms
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.LocalizedStationaryExpansion
+import MeasureTheory.Falconer.Angular.LocalizedStationaryExpansion
 import Mathlib.Analysis.Complex.RealDeriv
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 

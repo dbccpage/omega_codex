@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.ServiceSimulation
+import Optimization.LinearProgramming.Compression.ServiceSimulation
 
 /-! Lift a one-call representation of the generator set on the fixed RAM to every
 public response stream, preserving one representation across restarts and answers. -/

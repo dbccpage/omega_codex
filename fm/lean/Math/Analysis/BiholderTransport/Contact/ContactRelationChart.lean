@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.contact.GlobalSupport
-import analysis.biholder_transport.duality.RiemannianTransport
-import analysis.biholder_transport.volume.EuclideanVolumeFactorNe
+import Analysis.BiholderTransport.Contact.GlobalSupport
+import Analysis.BiholderTransport.Duality.RiemannianTransport
+import Analysis.BiholderTransport.Volume.EuclideanVolumeFactorNe
 
 namespace OAI
 

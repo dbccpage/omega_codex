@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.algebras.TrivialExtensionRadical
-import algebra.auslander_reiten.modules.CoinducedBimodule
-import algebra.auslander_reiten.modules.InductionBimodule
+import Algebra.AuslanderReiten.Algebras.TrivialExtensionRadical
+import Algebra.AuslanderReiten.Modules.CoinducedBimodule
+import Algebra.AuslanderReiten.Modules.InductionBimodule
 
 namespace OAI
 

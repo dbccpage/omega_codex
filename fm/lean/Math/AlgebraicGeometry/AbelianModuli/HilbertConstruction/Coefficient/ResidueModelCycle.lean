@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.CoefficientUnitExactness
-import algebraic_geometry.quotients.finite_descent.CechModelSections
-import algebraic_geometry.quotients.finite_descent.ModelOneTensor
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.CoefficientUnitExactness
+import AlgebraicGeometry.Quotients.FiniteDescent.CechModelSections
+import AlgebraicGeometry.Quotients.FiniteDescent.ModelOneTensor
 
 /-! # Residue Model Cycle -/
 

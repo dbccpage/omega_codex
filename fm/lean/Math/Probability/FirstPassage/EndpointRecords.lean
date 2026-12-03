@@ -1,5 +1,5 @@
-import probability.first_passage.EndpointLimit
-import probability.first_passage.ActualTimeConstant
+import Probability.FirstPassage.EndpointLimit
+import Probability.FirstPassage.ActualTimeConstant
 
 namespace OAI
 

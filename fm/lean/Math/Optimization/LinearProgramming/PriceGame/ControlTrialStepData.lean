@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.ControlTrialStepWire
-import optimization.linear_programming.price_game.ControlAssemblyWire
-import optimization.linear_programming.price_game.ControlScanMachine
-import computability.quantum_factoring.BitStackFold
+import Optimization.LinearProgramming.PriceGame.ControlTrialStepWire
+import Optimization.LinearProgramming.PriceGame.ControlAssemblyWire
+import Optimization.LinearProgramming.PriceGame.ControlScanMachine
+import Computability.QuantumFactoring.BitStackFold
 
 /-! Numeric packet operations used independently of the adaptive control logic. -/
 namespace OAI

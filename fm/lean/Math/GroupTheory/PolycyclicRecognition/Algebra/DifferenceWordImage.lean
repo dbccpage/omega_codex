@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.DifferenceAmplitudeWord
+import GroupTheory.PolycyclicRecognition.Algebra.DifferenceAmplitudeWord
 
 namespace OAI
 

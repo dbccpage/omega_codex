@@ -1,6 +1,6 @@
-import hierarchy.DescentProfiledOfferInvoice
-import hierarchy.DescentRegisteredOrdinaryBill
-import hierarchy.DescentProfiledReturnCharge
+import Hierarchy.DescentProfiledOfferInvoice
+import Hierarchy.DescentRegisteredOrdinaryBill
+import Hierarchy.DescentProfiledReturnCharge
 
 namespace OAI
 /-! # The eight charges in the code addressed by the original public register -/

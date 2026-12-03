@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.MatrixModuleAction
+import Combinatorics.Progressions.Linear.MatrixModuleAction
 
 namespace OAI
 

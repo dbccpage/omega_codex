@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.LocalizedModuleLength
+import AlgebraicGeometry.CycleClass.Thom.LocalizedModuleLength
 import Mathlib.Algebra.Module.LocalizedModule.Submodule
 import Mathlib.RingTheory.Localization.AtPrime.Basic
 import Mathlib.RingTheory.SimpleModule.Basic

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.TerminalBoundaryLimits
-import analysis.circle_domains.rigidity.PhysicalMaskedBranches
+import Analysis.CircleDomains.Topology.TerminalBoundaryLimits
+import Analysis.CircleDomains.Rigidity.PhysicalMaskedBranches
 
 namespace OAI
 

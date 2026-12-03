@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTerminalQuietPrefix
-import computability.vpvnp.PairTerminalSharedBits
-import computability.vpvnp.PairTraversalControllerMemory
+import Computability.VPVNP.PairTerminalQuietPrefix
+import Computability.VPVNP.PairTerminalSharedBits
+import Computability.VPVNP.PairTraversalControllerMemory
 
 /-!
 # Three forced terminal phases on an actual compressed branch

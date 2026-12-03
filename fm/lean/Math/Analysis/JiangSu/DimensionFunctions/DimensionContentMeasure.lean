@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.dimension_functions.DimensionContent
-import analysis.jiang_su.c_star_algebras.ContinuousOrthogonalSeparation
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.DimensionFunctions.DimensionContent
+import Analysis.JiangSu.CStarAlgebras.ContinuousOrthogonalSeparation
 
 namespace OAI
 

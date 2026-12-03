@@ -1,6 +1,6 @@
-import probability.free_ising.ising.CopyPathWeightNaturality
-import probability.free_ising.ising.CopyWeightedPathCut
-import probability.free_ising.ising.RootWeightedCut
+import Probability.FreeIsing.Ising.CopyPathWeightNaturality
+import Probability.FreeIsing.Ising.CopyWeightedPathCut
+import Probability.FreeIsing.Ising.RootWeightedCut
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.HistoryContraction
-import three_flat.diagonal.LaneCursorNetwork
+import ThreeFlat.Diagonal.HistoryContraction
+import ThreeFlat.Diagonal.LaneCursorNetwork
 
 namespace OAI
 /-! # Paired-input cursor rows as a network of local scalar factors -/

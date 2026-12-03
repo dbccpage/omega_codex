@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Integral.Pi
-import geometry.nodal_sets.elliptic.RealCubeAverage
+import Geometry.NodalSets.Elliptic.RealCubeAverage
 
 namespace OAI
 

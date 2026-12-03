@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.PlanarSliceGeometry
-import measure_theory.falconer.slicing.SliceTubeGeometry
+import MeasureTheory.Falconer.Slicing.PlanarSliceGeometry
+import MeasureTheory.Falconer.Slicing.SliceTubeGeometry
 
 namespace OAI
 

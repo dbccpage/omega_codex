@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.GramSourceDivisors
+import NumberTheory.DirichletL.Detector.GramSourceDivisors
 
 namespace OAI
 

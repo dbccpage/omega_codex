@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.CMAbelianVariety
+import AlgebraicGeometry.ComplexMultiplication.CMAbelianVariety
 
 /-! # Rigidity -/
 

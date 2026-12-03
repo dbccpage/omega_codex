@@ -1,4 +1,4 @@
-import analysis.pde.concentration.packet.LocalEnergy
+import Analysis.PDE.Concentration.Packet.LocalEnergy
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

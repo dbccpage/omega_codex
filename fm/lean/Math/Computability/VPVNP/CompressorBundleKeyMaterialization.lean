@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorSlotOwnerRuns
+import Computability.VPVNP.CompressorSlotOwnerRuns
 
 /-!
 # Gathering classifier keys for the arcs of one bundle

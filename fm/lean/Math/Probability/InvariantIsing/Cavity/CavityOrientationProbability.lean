@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityProbabilityCovariance
-import probability.invariant_ising.cavity.CavityOrientationOverlap
-import probability.invariant_ising.cavity.CavityTensorProbabilityLaw
+import Probability.InvariantIsing.Cavity.CavityProbabilityCovariance
+import Probability.InvariantIsing.Cavity.CavityOrientationOverlap
+import Probability.InvariantIsing.Cavity.CavityTensorProbabilityLaw
 
 namespace OAI
 

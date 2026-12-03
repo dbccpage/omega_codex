@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.approximation.CapMildLimit
-import mathematical_physics.boltzmann.approximation.MildCurveContinuity
-import mathematical_physics.boltzmann.compactness.EntropyIntegralBalance
-import mathematical_physics.boltzmann.compactness.RenormalizedIntegrability
-import mathematical_physics.boltzmann.jets.TorusTransport
+import MathematicalPhysics.Boltzmann.Approximation.CapMildLimit
+import MathematicalPhysics.Boltzmann.Approximation.MildCurveContinuity
+import MathematicalPhysics.Boltzmann.Compactness.EntropyIntegralBalance
+import MathematicalPhysics.Boltzmann.Compactness.RenormalizedIntegrability
+import MathematicalPhysics.Boltzmann.Jets.TorusTransport
 import Mathlib.Topology.Order.Lattice
 
 namespace OAI

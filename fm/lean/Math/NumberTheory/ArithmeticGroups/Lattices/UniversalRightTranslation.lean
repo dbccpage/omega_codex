@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.PolynomialFunctionalExtension
-import number_theory.arithmetic_groups.lattices.PolynomialAction
+import NumberTheory.ArithmeticGroups.Lattices.PolynomialFunctionalExtension
+import NumberTheory.ArithmeticGroups.Lattices.PolynomialAction
 
 /-! # Universal Right Translation -/
 

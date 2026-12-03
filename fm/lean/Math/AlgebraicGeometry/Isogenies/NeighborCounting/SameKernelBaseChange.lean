@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.QuotientComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.BaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.QuotientComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.BaseChange
 
 /-! # Same Kernel Base Change -/
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.MeasurableLinearInverse
+import Analysis.CircleDomains.Probability.MeasurableLinearInverse
 
 namespace OAI
 

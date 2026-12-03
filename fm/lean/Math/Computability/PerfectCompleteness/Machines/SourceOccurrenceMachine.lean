@@ -1,7 +1,7 @@
-import computability.perfect_completeness.machines.BinaryHeaderMachine
-import computability.perfect_completeness.machines.SourceOccurrenceLoopMachine
-import computability.unique_games.machines.MachineFiniteAlphabet
-import computability.unique_games.pcp.SourceMachine
+import Computability.PerfectCompleteness.Machines.BinaryHeaderMachine
+import Computability.PerfectCompleteness.Machines.SourceOccurrenceLoopMachine
+import Computability.UniqueGames.Machines.MachineFiniteAlphabet
+import Computability.UniqueGames.PCP.SourceMachine
 
 namespace OAI
 

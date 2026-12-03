@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.cones.TwoConeBoundaryIdentification
-import algebra.auslander_reiten.modules.FiniteModuleEvaluation
-import algebra.auslander_reiten.tensor.EnvelopingProducts
-import algebra.auslander_reiten.cones.TwoTriangleFiltration
+import Algebra.AuslanderReiten.Cones.TwoConeBoundaryIdentification
+import Algebra.AuslanderReiten.Modules.FiniteModuleEvaluation
+import Algebra.AuslanderReiten.Tensor.EnvelopingProducts
+import Algebra.AuslanderReiten.Cones.TwoTriangleFiltration
 
 namespace OAI
 

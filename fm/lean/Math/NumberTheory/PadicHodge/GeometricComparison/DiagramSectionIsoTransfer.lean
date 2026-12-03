@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.FixedDiagramInverse
+import NumberTheory.PadicHodge.GeometricComparison.FixedDiagramInverse
 
 /-! # Diagram Section Iso Transfer -/
 

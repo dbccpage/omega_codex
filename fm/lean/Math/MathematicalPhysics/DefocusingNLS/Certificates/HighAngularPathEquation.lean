@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.HighAngularContour
-import mathematical_physics.defocusing_nls.profile.SlowGaugedEquation
+import MathematicalPhysics.DefocusingNLS.Certificates.HighAngularContour
+import MathematicalPhysics.DefocusingNLS.Profile.SlowGaugedEquation
 
 namespace OAI
 

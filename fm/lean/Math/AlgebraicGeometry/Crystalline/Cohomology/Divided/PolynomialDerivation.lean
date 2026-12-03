@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.divided.PolynomialPowers
+import AlgebraicGeometry.Crystalline.Cohomology.Divided.PolynomialPowers
 import Mathlib.RingTheory.Derivation.Basic
 
 /-! # Polynomial Derivation -/

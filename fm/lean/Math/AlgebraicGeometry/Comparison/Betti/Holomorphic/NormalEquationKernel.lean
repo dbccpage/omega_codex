@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.AdaptedHolomorphicGermSlice
-import algebraic_geometry.cycles.functoriality.AnalyticInverse
+import AlgebraicGeometry.Comparison.Betti.AdaptedHolomorphicGermSlice
+import AlgebraicGeometry.Cycles.Functoriality.AnalyticInverse
 
 /-! # Normal Equation Kernel -/
 

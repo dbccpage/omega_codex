@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTControlledReservePrepare
-import computability.near_square_root.PhysicalWalshParamLiterals
-import computability.near_square_root.ScheduleRegisterSelectLink
+import Computability.NearSquareRoot.CRTControlledReservePrepare
+import Computability.NearSquareRoot.PhysicalWalshParamLiterals
+import Computability.NearSquareRoot.ScheduleRegisterSelectLink
 
 /-! # Specializing the two reserve widths from the runtime position table -/
 

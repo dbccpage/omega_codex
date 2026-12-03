@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.IntegerPropagation
-import combinatorics.matching_count.complexity.TreeChoiceCosts
+import Combinatorics.ContingencyTables.Transport.IntegerPropagation
+import Combinatorics.MatchingCount.Complexity.TreeChoiceCosts
 
 namespace OAI
 

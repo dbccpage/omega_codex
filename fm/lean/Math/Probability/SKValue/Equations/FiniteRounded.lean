@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.equations.MemLpLinearCombination
-import probability.sk_value.gaussian.CoordinateDependsBefore
+import Probability.SKValue.Equations.MemLpLinearCombination
+import Probability.SKValue.Gaussian.CoordinateDependsBefore
 
 namespace OAI
 

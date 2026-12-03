@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.EvenIntersectionAssociativity
+import AlgebraicGeometry.CycleClass.Thom.EvenIntersectionAssociativity
 
 /-! # Cup Degrees -/
 

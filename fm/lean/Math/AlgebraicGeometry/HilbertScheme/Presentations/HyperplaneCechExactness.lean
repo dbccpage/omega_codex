@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.HyperplaneScalarAlgebra
-import algebraic_geometry.hilbert_scheme.presentations.EmbeddedCechExactness
-import algebraic_geometry.hilbert_scheme.presentations.cech.ModuleIsomorphism
+import AlgebraicGeometry.HilbertScheme.Presentations.HyperplaneScalarAlgebra
+import AlgebraicGeometry.HilbertScheme.Presentations.EmbeddedCechExactness
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.ModuleIsomorphism
 import Mathlib.Order.Fin.Basic
 
 /-! # Hyperplane Cech Exactness -/

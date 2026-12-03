@@ -1,7 +1,7 @@
-import computability.degree_rigidity.effective.LocalInputs
-import computability.degree_rigidity.cohen_forcing.EffectiveForcing
-import computability.degree_rigidity.effective.FiniteInjuryLimits
-import computability.degree_rigidity.effective.FiniteInjurySchedule
+import Computability.DegreeRigidity.Effective.LocalInputs
+import Computability.DegreeRigidity.CohenForcing.EffectiveForcing
+import Computability.DegreeRigidity.Effective.FiniteInjuryLimits
+import Computability.DegreeRigidity.Effective.FiniteInjurySchedule
 
 namespace OAI
 

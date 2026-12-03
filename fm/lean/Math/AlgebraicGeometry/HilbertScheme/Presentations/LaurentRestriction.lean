@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.LaurentBasis
+import AlgebraicGeometry.HilbertScheme.Presentations.LaurentBasis
 
 /-! # Laurent Restriction -/
 

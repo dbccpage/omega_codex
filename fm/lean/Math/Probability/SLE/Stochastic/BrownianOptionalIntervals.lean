@@ -1,4 +1,4 @@
-import probability.sle.stochastic.BrownianOptionalInequality
+import Probability.SLE.Stochastic.BrownianOptionalInequality
 
 namespace OAI
 

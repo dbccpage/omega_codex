@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.SignedRightJacobiCharacter
-import number_theory.ostmann.quadratic_center.RightJacobiNonsquare
+import NumberTheory.Ostmann.Arithmetic.SignedRightJacobiCharacter
+import NumberTheory.Ostmann.QuadraticCenter.RightJacobiNonsquare
 
 namespace OAI
 

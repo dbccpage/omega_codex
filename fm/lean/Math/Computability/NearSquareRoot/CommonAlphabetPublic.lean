@@ -1,6 +1,6 @@
-import computability.near_square_root.CommonAlphabetExpandRun
-import computability.near_square_root.CommonAlphabet
-import computability.near_square_root.ScheduleInterpreterCommonBlank
+import Computability.NearSquareRoot.CommonAlphabetExpandRun
+import Computability.NearSquareRoot.CommonAlphabet
+import Computability.NearSquareRoot.ScheduleInterpreterCommonBlank
 
 /-! # A common alphabet with literal input bits, separator, and blank -/
 

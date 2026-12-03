@@ -1,6 +1,6 @@
-import analysis.fourier.radial.Summation
-import analysis.fourier.bochner_riesz.Kernel
-import analysis.fourier.bochner_riesz.RadialPartition
+import Analysis.Fourier.Radial.Summation
+import Analysis.Fourier.BochnerRiesz.Kernel
+import Analysis.Fourier.BochnerRiesz.RadialPartition
 
 /-! Exact rescaling and uniform Fourier estimates for the smooth pieces of
 an endpoint power. The amplitude may be any smooth function; compact support

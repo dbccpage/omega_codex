@@ -1,4 +1,4 @@
-import probability.projection_moments.Asymptotics
+import Probability.ProjectionMoments.Asymptotics
 
 namespace OAI
 

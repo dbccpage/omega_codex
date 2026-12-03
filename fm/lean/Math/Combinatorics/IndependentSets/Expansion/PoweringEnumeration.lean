@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PoweringLabels
+import Combinatorics.IndependentSets.Expansion.PoweringLabels
 
 namespace OAI
 

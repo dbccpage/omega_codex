@@ -1,5 +1,5 @@
-import probability.first_passage.EndpointTail
-import probability.first_passage.EndpointGeometry
+import Probability.FirstPassage.EndpointTail
+import Probability.FirstPassage.EndpointGeometry
 
 namespace OAI
 

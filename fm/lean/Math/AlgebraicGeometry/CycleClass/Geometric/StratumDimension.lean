@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.IntegralSmoothStratification
-import algebraic_geometry.foundations.scheme.SupportDimensionDrop
+import AlgebraicGeometry.CycleClass.Geometric.IntegralSmoothStratification
+import AlgebraicGeometry.Foundations.Scheme.SupportDimensionDrop
 
 /-! # Stratum Dimension -/
 

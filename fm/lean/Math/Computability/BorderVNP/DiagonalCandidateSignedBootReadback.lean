@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSourceLookupWords
-import computability.border_vnp.DiagonalSignedCandidateSiteSelection
-import computability.border_vnp.DiagonalTallySignedHeaderWriters
-import computability.border_vnp.DiagonalTallySignedHeaderRoom
+import Computability.BorderVNP.DiagonalSourceLookupWords
+import Computability.BorderVNP.DiagonalSignedCandidateSiteSelection
+import Computability.BorderVNP.DiagonalTallySignedHeaderWriters
+import Computability.BorderVNP.DiagonalTallySignedHeaderRoom
 
 /-! # The signed lookup and actual copied subtotal at the declared candidate writer -/
 

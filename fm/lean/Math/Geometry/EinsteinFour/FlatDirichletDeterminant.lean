@@ -1,5 +1,5 @@
-import geometry.einstein_four.FlatDirichletNormalizer
-import geometry.einstein_four.JacobiSchemeMatrix
+import Geometry.EinsteinFour.FlatDirichletNormalizer
+import Geometry.EinsteinFour.JacobiSchemeMatrix
 
 namespace OAI
 

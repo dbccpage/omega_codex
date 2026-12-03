@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme_cycle.RegularOpenThom
-import algebraic_geometry.cycle_class.thom.finite.Projection
+import AlgebraicGeometry.Divisors.LineBundles.SchemeCycle.RegularOpenThom
+import AlgebraicGeometry.CycleClass.Thom.Finite.Projection
 
 /-! # Graph Regular Projection -/
 

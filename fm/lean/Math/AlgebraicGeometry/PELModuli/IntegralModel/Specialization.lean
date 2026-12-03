@@ -3,7 +3,7 @@ import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 import Mathlib.AlgebraicGeometry.Pullbacks
 import Mathlib.CategoryTheory.Comma.Over.Pullback
-import algebraic_geometry.pel_moduli.integral_model.Albanese
+import AlgebraicGeometry.PELModuli.IntegralModel.Albanese
 import Lean.Util.CollectAxioms
 
 /-! # Specialization -/

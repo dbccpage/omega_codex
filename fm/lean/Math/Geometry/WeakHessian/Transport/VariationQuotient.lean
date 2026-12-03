@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.SubConst
-import geometry.weak_hessian.transport.IntegrableEvalBounded
+import Geometry.WeakHessian.LocalBounds.SubConst
+import Geometry.WeakHessian.Transport.IntegrableEvalBounded
 
 namespace OAI
 

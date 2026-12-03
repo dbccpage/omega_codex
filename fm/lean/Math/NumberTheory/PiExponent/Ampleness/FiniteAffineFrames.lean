@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.geometry.LineBundleProduct
+import NumberTheory.PiExponent.Geometry.LineBundleProduct
 
 namespace OAI
 

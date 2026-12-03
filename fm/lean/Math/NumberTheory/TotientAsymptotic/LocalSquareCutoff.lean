@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.LocalSquareCount
+import NumberTheory.TotientAsymptotic.LocalSquareCount
 import Mathlib.Analysis.Asymptotics.SpecificAsymptotics
 
 namespace OAI

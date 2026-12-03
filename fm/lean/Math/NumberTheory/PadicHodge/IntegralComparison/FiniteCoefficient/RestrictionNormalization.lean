@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite.FlatCoefficientSections
-import number_theory.padic_hodge.integral_comparison.affine_principal.CoefficientMaps
+import NumberTheory.PadicHodge.IntegralComparison.Finite.FlatCoefficientSections
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.CoefficientMaps
 
 /-! # Restriction Normalization -/
 

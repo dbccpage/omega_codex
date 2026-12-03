@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpQuarticPreparation
-import algorithms.subexponential_sat.SubexpQuarticCleanup
-import algorithms.subexponential_sat.SubexpQuarticStorageBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpQuarticPreparation
+import Algorithms.SubexponentialSAT.SubexpQuarticCleanup
+import Algorithms.SubexponentialSAT.SubexpQuarticStorageBounds
 
 namespace OAI.Algorithms
 

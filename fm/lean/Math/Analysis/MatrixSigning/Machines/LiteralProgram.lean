@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.machines.BisectionCommands
+import Analysis.MatrixSigning.Machines.BisectionCommands
 
 namespace OAI
 

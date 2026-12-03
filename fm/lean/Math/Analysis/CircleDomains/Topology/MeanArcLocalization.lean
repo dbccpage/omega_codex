@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.SimpleArcPhysicalLocalization
+import Analysis.CircleDomains.Topology.SimpleArcPhysicalLocalization
 
 namespace OAI
 

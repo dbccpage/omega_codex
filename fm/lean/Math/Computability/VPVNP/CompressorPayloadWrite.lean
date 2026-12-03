@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorChoiceRAM
-import computability.vpvnp.PrimedInputRAMFlowComplete
+import Computability.VPVNP.CompressorChoiceRAM
+import Computability.VPVNP.PrimedInputRAMFlowComplete
 
 /-!
 # Writing the selected motif payload to descriptor memory

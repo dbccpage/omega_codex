@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.ChartEndomorphismDerivative
-import arithmetic_geometry.descent.cm_variety.MultiplicationDerivative
-import arithmetic_geometry.descent.cm_variety.ParametricInverse
+import ArithmeticGeometry.Descent.CMVariety.ChartEndomorphismDerivative
+import ArithmeticGeometry.Descent.CMVariety.MultiplicationDerivative
+import ArithmeticGeometry.Descent.CMVariety.ParametricInverse
 
 /-! # Family Logarithm -/
 

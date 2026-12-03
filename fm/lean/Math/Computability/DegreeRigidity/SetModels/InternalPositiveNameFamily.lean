@@ -1,6 +1,6 @@
-import computability.degree_rigidity.set_models.InternalNaturalCheckSequence
-import computability.degree_rigidity.set_models.InternalSubsetSequence
-import computability.degree_rigidity.syntax.AtomicDefinability
+import Computability.DegreeRigidity.SetModels.InternalNaturalCheckSequence
+import Computability.DegreeRigidity.SetModels.InternalSubsetSequence
+import Computability.DegreeRigidity.Syntax.AtomicDefinability
 
 namespace OAI
 

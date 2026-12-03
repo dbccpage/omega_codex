@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenEnrichedNamedProgram
+import Computability.BorderVNP.ShortenEnrichedNamedProgram
 
 /-! # Stage-wide seed numbering in the work circuit's physical rectangle
 

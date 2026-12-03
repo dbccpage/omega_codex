@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded.ResolutionCongr
-import number_theory.padic_hodge.integral_comparison.bounded.GeometricOpenSections
-import number_theory.padic_hodge.integral_comparison.bounded.ChartEvaluationCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.ResolutionCongr
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.GeometricOpenSections
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.ChartEvaluationCoordinates
 
 /-! # Geometric Sections Congr -/
 

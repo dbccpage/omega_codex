@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.CoordinateBilinear
-import geometry.rcd.metric.LocalSignedMeasureOrder
+import Geometry.RCD.Coordinates.CoordinateBilinear
+import Geometry.RCD.Metric.LocalSignedMeasureOrder
 
 namespace OAI
 

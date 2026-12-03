@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.PolynomialSpectralFunctions
-import number_theory.arithmetic_groups.lattices.JordanScaling
+import NumberTheory.ArithmeticGroups.Lattices.PolynomialSpectralFunctions
+import NumberTheory.ArithmeticGroups.Lattices.JordanScaling
 
 /-! # Additive Spectral Scaling -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.marking.ReciprocalBands
+import Combinatorics.RamseyFive.Marking.ReciprocalBands
 
 namespace OAI
 

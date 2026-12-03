@@ -1,4 +1,4 @@
-import computability.witnessed_choice.FormTransfer
+import Computability.WitnessedChoice.FormTransfer
 
 namespace OAI
 

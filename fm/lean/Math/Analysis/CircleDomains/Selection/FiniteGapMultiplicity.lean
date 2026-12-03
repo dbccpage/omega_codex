@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.FiniteLineGaps
+import Analysis.CircleDomains.Selection.FiniteLineGaps
 import Mathlib.Data.Finset.Card
 
 namespace OAI

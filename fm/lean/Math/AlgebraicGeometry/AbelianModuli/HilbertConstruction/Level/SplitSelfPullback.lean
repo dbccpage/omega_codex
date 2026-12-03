@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.KernelTorsor
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant_scheme.Product
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.KernelTorsor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConstantScheme.Product
 
 /-! # Split Self Pullback -/
 

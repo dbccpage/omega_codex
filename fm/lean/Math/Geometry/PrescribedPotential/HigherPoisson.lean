@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.BoundedPoisson
-import geometry.prescribed_potential.HigherResolvent
-import geometry.prescribed_potential.PatchCutoffs
+import Geometry.PrescribedPotential.BoundedPoisson
+import Geometry.PrescribedPotential.HigherResolvent
+import Geometry.PrescribedPotential.PatchCutoffs
 
 namespace OAI
 

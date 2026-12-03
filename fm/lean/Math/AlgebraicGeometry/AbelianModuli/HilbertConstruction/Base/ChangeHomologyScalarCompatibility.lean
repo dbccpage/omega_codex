@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.base.ChangeTensorHomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.TensorScalarLinearity
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cech.HomologyScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Base.ChangeTensorHomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.TensorScalarLinearity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCech.HomologyScalars
 
 /-! # Change Homology Scalar Compatibility -/
 

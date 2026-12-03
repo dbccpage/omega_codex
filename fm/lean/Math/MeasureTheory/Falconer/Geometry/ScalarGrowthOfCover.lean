@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ScalarNonporousCover
+import MeasureTheory.Falconer.Geometry.ScalarNonporousCover
 
 namespace OAI
 

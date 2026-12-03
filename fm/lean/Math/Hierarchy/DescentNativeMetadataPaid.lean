@@ -1,5 +1,5 @@
-import hierarchy.DescentVenueMetadataPaidField
-import hierarchy.DescentStageVenuePaidPages
+import Hierarchy.DescentVenueMetadataPaidField
+import Hierarchy.DescentStageVenuePaidPages
 
 namespace OAI
 /-! # Reading the funded metadata prefix at its actual predecessor pitch -/

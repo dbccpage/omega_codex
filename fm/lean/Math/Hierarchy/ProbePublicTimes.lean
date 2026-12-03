@@ -1,5 +1,5 @@
-import hierarchy.ProbeOuterRates
-import hierarchy.ProbeParameters
+import Hierarchy.ProbeOuterRates
+import Hierarchy.ProbeParameters
 
 namespace OAI
 /-! # The paper's dyadic cutoff and rational scheduled prices -/

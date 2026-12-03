@@ -1,4 +1,4 @@
-import probability.sat_variance.InsertionVariance
+import Probability.SATVariance.InsertionVariance
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ConstituentInitialAmplitude
-import number_theory.ostmann.characters.NormalizedFourierProfile
-import number_theory.ostmann.construction.PositiveFourierCutoff
+import NumberTheory.Ostmann.Construction.ConstituentInitialAmplitude
+import NumberTheory.Ostmann.Characters.NormalizedFourierProfile
+import NumberTheory.Ostmann.Construction.PositiveFourierCutoff
 
 namespace OAI
 

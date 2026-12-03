@@ -1,5 +1,5 @@
-import optimization.linear_programming.normal_subspace.Spec
-import optimization.linear_programming.geometry.GramEntries
+import Optimization.LinearProgramming.NormalSubspace.Spec
+import Optimization.LinearProgramming.Geometry.GramEntries
 
 /-! The scalar length of the ordinary complementary matrix pair, before the marked call starts. -/
 namespace OAI

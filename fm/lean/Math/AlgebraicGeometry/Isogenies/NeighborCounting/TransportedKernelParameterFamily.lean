@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.TransportedKernelAmbientInclusion
-import algebraic_geometry.isogenies.neighbor_counting.parameter.SubgroupComparisons
-import algebraic_geometry.isogenies.neighbor_counting.kernel.IsoTransport
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SupportedIntrinsicSubgroup
+import AlgebraicGeometry.Isogenies.NeighborCounting.TransportedKernelAmbientInclusion
+import AlgebraicGeometry.Isogenies.NeighborCounting.Parameter.SubgroupComparisons
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.IsoTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SupportedIntrinsicSubgroup
 
 /-! # Transported Kernel Parameter Family -/
 

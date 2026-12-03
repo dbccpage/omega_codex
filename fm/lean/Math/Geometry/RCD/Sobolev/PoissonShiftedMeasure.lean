@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.LocalPoissonDimensionalDensity
-import geometry.rcd.sobolev.PoissonSecondOrderData
+import Geometry.RCD.Sobolev.LocalPoissonDimensionalDensity
+import Geometry.RCD.Sobolev.PoissonSecondOrderData
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.CayleyWordMaps
-import group_theory.polycyclic_recognition.algebra.GromovInput
+import GroupTheory.PolycyclicRecognition.Algebra.CayleyWordMaps
+import GroupTheory.PolycyclicRecognition.Algebra.GromovInput
 
 namespace OAI
 

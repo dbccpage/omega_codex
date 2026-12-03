@@ -1,4 +1,4 @@
-import algebra.finitistic.rectification.VertexColumnModels
+import Algebra.Finitistic.Rectification.VertexColumnModels
 
 namespace OAI
 noncomputable section

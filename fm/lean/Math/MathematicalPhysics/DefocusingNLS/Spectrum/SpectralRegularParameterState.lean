@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRegularParameterDerivative
-import mathematical_physics.defocusing_nls.spectrum.SpectralRegularState
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRegularParameterDerivative
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRegularState
 
 namespace OAI
 

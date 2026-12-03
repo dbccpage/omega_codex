@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.punctured.GradedClass
-import algebraic_geometry.divisors.line_bundles.open.ExtensionClass
-import algebraic_geometry.divisors.line_bundles.graph.DeformationDimensions
+import AlgebraicGeometry.Divisors.LineBundles.Punctured.GradedClass
+import AlgebraicGeometry.Divisors.LineBundles.Open.ExtensionClass
+import AlgebraicGeometry.Divisors.LineBundles.Graph.DeformationDimensions
 
 /-! # Closure Class Restriction -/
 

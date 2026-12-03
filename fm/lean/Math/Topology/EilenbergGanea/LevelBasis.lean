@@ -1,6 +1,6 @@
-import algebraic_topology.cubical.HeightChains
-import topology.eilenberg_ganea.IntegralModules
-import topology.eilenberg_ganea.LevelTransport
+import AlgebraicTopology.Cubical.HeightChains
+import Topology.EilenbergGanea.IntegralModules
+import Topology.EilenbergGanea.LevelTransport
 
 namespace OAI
 

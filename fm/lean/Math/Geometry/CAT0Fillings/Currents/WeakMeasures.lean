@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.currents.DenseTests
-import geometry.cat0_fillings.currents.CanonicalMass
+import Geometry.CAT0Fillings.Currents.DenseTests
+import Geometry.CAT0Fillings.Currents.CanonicalMass
 
 namespace OAI
 

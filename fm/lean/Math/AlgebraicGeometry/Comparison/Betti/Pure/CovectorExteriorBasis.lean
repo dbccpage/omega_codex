@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.pure.CovectorExteriorEquiv
-import algebraic_geometry.comparison.betti.exterior.DualPairing
-import algebraic_geometry.comparison.betti.pure.OneCovectorDual
-import algebraic_geometry.comparison.betti.IteratedCovectorDeterminant
+import AlgebraicGeometry.Comparison.Betti.Pure.CovectorExteriorEquiv
+import AlgebraicGeometry.Comparison.Betti.Exterior.DualPairing
+import AlgebraicGeometry.Comparison.Betti.Pure.OneCovectorDual
+import AlgebraicGeometry.Comparison.Betti.IteratedCovectorDeterminant
 
 /-! # Covector Exterior Basis -/
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.RecursiveTestHistory
-import analysis.circle_domains.probability.SummableRecursiveBudget
+import Analysis.CircleDomains.Selection.RecursiveTestHistory
+import Analysis.CircleDomains.Probability.SummableRecursiveBudget
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.renewal.FlaggedOccupationBound
+import NumberTheory.Jacobsthal.Renewal.FlaggedOccupationBound
 
 namespace OAI
 

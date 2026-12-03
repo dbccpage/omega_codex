@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.SelectedSymbolRestriction
-import number_theory.padic_hodge.integral_comparison.truncated_model.OrdinaryFractionRestriction
-import number_theory.padic_hodge.integral_comparison.OrdinaryFormScalars
+import NumberTheory.PadicHodge.IntegralComparison.Principal.SelectedSymbolRestriction
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.OrdinaryFractionRestriction
+import NumberTheory.PadicHodge.IntegralComparison.OrdinaryFormScalars
 
 /-! # Selected Fraction Restriction -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.residue.Matrix
-import algebraic_geometry.abelian_moduli.hilbert_construction.BasisSplitCoordinate
-import algebraic_geometry.abelian_moduli.hilbert_construction.linear.MapBlocks
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Residue.Matrix
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BasisSplitCoordinate
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Linear.MapBlocks
 
 /-! # Gaussian Step -/
 

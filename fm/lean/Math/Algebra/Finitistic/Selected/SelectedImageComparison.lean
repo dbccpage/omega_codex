@@ -1,5 +1,5 @@
-import algebra.finitistic.localization.SourceCornerEvaluation
-import algebra.finitistic.selection.SelectionIteration
+import Algebra.Finitistic.Localization.SourceCornerEvaluation
+import Algebra.Finitistic.Selection.SelectionIteration
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.PairCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.PairCompatibility
 
 /-! # All Pair Compatibility -/
 

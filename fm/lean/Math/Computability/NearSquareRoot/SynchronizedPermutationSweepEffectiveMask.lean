@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationSweepEffectiveNative
-import computability.near_square_root.SynchronizedPermutationSweepMask
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffectiveNative
+import Computability.NearSquareRoot.SynchronizedPermutationSweepMask
 
 /-! # Running grouped candidate-specific mask commands on native record arrays -/
 

@@ -1,9 +1,9 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.CalibratedAway
-import algebraic_geometry.hodge_conjecture.cm_extraction.RationalTest
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.NonzeroTest
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ProjectiveAway
-import algebraic_geometry.hodge_conjecture.cm_extraction.DenseAwayFixed
-import algebraic_geometry.hodge_conjecture.cm_extraction.Commutators
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.CalibratedAway
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.RationalTest
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.NonzeroTest
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ProjectiveAway
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.DenseAwayFixed
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Commutators
 
 /-! # Away Fixed -/
 

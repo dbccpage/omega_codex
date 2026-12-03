@@ -1,11 +1,11 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpProgramTables
-import algorithms.subexponential_sat.SubexpSelectedConversions
-import algorithms.subexponential_sat.SubexpTableExecution
-import algorithms.subexponential_sat.SubexpRepresentedBuilder
-import algorithms.subexponential_sat.PackedSAT
-import algorithms.subexponential_sat.SubexpDigitGrid
-import algorithms.subexponential_sat.subexp.ConstructivePacking
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpProgramTables
+import Algorithms.SubexponentialSAT.SubexpSelectedConversions
+import Algorithms.SubexponentialSAT.SubexpTableExecution
+import Algorithms.SubexponentialSAT.SubexpRepresentedBuilder
+import Algorithms.SubexponentialSAT.PackedSAT
+import Algorithms.SubexponentialSAT.SubexpDigitGrid
+import Algorithms.SubexponentialSAT.Subexp.ConstructivePacking
 
 namespace OAI.Algorithms
 

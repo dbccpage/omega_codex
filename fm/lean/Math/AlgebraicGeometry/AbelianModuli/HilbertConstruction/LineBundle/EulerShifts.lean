@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.LineBundleEuler
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Classes
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.LineBundleEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Classes
 import Mathlib.Algebra.Group.Hom.End
 
 /-! # Euler Shifts -/

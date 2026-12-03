@@ -1,14 +1,14 @@
 import Mathlib.Tactic.DeriveFintype
 import Mathlib.Tactic.FinCases
-import computability.unique_games.machines.GraphCounterFinish
-import computability.unique_games.machines.GraphCounterModel
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.machines.MachineControlLemmas
-import computability.unique_games.machines.MachineCopy
-import computability.unique_games.machines.MachineSubroutineLemmas
-import computability.unique_games.pcp.InputLemmas
-import computability.unique_games.reduction.MachineSubstitution
-import computability.unique_games.reduction.MachineTransfer
+import Computability.UniqueGames.Machines.GraphCounterFinish
+import Computability.UniqueGames.Machines.GraphCounterModel
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.Machines.MachineControlLemmas
+import Computability.UniqueGames.Machines.MachineCopy
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
+import Computability.UniqueGames.PCP.InputLemmas
+import Computability.UniqueGames.Reduction.MachineSubstitution
+import Computability.UniqueGames.Reduction.MachineTransfer
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.regularity.EnergyBump
+import Analysis.VlasovMaxwell.Regularity.EnergyBump
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.trajectories.Trajectory
-import probability.binary_sweep.trajectories.SharingProbability
+import Probability.BinarySweep.Trajectories.Trajectory
+import Probability.BinarySweep.Trajectories.SharingProbability
 
 namespace OAI
 

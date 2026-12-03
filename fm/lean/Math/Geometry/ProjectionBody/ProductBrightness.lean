@@ -1,6 +1,6 @@
-import geometry.projection_body.ProductFacetProjection
-import geometry.projection_body.SimplexBrightness
-import geometry.projection_body.ProductVolumes
+import Geometry.ProjectionBody.ProductFacetProjection
+import Geometry.ProjectionBody.SimplexBrightness
+import Geometry.ProjectionBody.ProductVolumes
 
 namespace OAI
 

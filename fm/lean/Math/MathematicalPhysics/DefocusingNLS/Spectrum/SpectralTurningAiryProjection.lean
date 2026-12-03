@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningProjectionLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningAiryState
-import mathematical_physics.defocusing_nls.spectrum.SpectralAiryGrowingMargin
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningProjectionLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningAiryState
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralAiryGrowingMargin
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.affine.ModuleHomology
-import number_theory.padic_hodge.integral_comparison.HomologyPreservationCompose
-import algebraic_geometry.sheaf_cohomology.cech.SchemeModuleBaseBasic
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ModuleHomology
+import NumberTheory.PadicHodge.IntegralComparison.HomologyPreservationCompose
+import AlgebraicGeometry.SheafCohomology.Cech.SchemeModuleBaseBasic
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 
 /-! # Affine Homology -/

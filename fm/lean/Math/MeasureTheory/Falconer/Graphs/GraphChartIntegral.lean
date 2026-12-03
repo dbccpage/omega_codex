@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.GraphCartesianSubstitution
+import MeasureTheory.Falconer.Graphs.GraphCartesianSubstitution
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.vlasov_maxwell.local_pde.PicardBounds
-import analysis.vlasov_maxwell.retarded.PicardKernel
-import analysis.vlasov_maxwell.local_pde.PicardBoundary
+import Analysis.VlasovMaxwell.LocalPDE.PicardBounds
+import Analysis.VlasovMaxwell.Retarded.PicardKernel
+import Analysis.VlasovMaxwell.LocalPDE.PicardBoundary
 
 namespace OAI
 

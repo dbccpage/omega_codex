@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.MellinMomentPowers
+import NumberTheory.CubicMoment.Estimates.MellinMomentPowers
 
 namespace OAI
 

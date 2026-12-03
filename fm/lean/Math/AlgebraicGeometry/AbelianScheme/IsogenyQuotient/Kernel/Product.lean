@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SubgroupFunctor
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SubgroupFunctor
 
 /-! # Product -/
 

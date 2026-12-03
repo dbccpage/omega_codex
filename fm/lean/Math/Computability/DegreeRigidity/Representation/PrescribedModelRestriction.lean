@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.GlobalJumpRestriction
-import computability.degree_rigidity.representation.GenericDescentDefinition
+import Computability.DegreeRigidity.Representation.GlobalJumpRestriction
+import Computability.DegreeRigidity.Representation.GenericDescentDefinition
 
 namespace OAI
 

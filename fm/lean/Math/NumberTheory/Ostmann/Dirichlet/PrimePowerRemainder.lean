@@ -1,4 +1,4 @@
-import number_theory.ostmann.dirichlet.LogDerivativeRight
+import NumberTheory.Ostmann.Dirichlet.LogDerivativeRight
 import PrimeNumberTheoremAnd.Erdos970.MertensClassical
 
 namespace OAI

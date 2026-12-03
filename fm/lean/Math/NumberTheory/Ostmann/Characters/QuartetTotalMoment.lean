@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.RatioParseval
-import number_theory.ostmann.characters.FieldPairMoment
-import number_theory.ostmann.characters.QuartetOrientations
+import NumberTheory.Ostmann.Characters.RatioParseval
+import NumberTheory.Ostmann.Characters.FieldPairMoment
+import NumberTheory.Ostmann.Characters.QuartetOrientations
 
 namespace OAI
 

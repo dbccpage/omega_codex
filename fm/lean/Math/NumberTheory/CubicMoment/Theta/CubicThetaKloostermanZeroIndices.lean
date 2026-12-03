@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeKloostermanInflation
-import number_theory.cubic_moment.theta.CubicThetaPrimeLocalCases
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeKloostermanInflation
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeLocalCases
 
 namespace OAI
 

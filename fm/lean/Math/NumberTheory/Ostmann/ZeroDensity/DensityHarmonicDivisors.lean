@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityDivisorMoment
+import NumberTheory.Ostmann.ZeroDensity.DensityDivisorMoment
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.ControlledPrism
-import group_theory.polycyclic_recognition.finiteness.ControlledCochainMap
-import group_theory.polycyclic_recognition.analysis.TupleChainPrism
+import GroupTheory.PolycyclicRecognition.Algebra.ControlledPrism
+import GroupTheory.PolycyclicRecognition.Finiteness.ControlledCochainMap
+import GroupTheory.PolycyclicRecognition.Analysis.TupleChainPrism
 
 namespace OAI
 

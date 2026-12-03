@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.PreparedPerturbativeSeedPowerBudget
-import combinatorics.progressions.estimates.NormalizedTupleParameterBounds
-import combinatorics.progressions.sampling.JointMeasureProductiveNarrowSampler
+import Combinatorics.Progressions.Dynamics.PreparedPerturbativeSeedPowerBudget
+import Combinatorics.Progressions.Estimates.NormalizedTupleParameterBounds
+import Combinatorics.Progressions.Sampling.JointMeasureProductiveNarrowSampler
 
 namespace OAI
 

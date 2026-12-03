@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.CovariantCurvature
-import algebraic_geometry.divisor_class.chern.holomorphic.SupportedForms
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CovariantCurvature
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.SupportedForms
 
 /-! # Covariant Locality -/
 

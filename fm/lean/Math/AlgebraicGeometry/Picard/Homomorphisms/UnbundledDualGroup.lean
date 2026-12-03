@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.UnbundledDualData
-import algebraic_geometry.picard.homomorphisms.CanonicalDualGroup
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualData
+import AlgebraicGeometry.Picard.Homomorphisms.CanonicalDualGroup
 
 /-! # Unbundled Dual Group -/
 

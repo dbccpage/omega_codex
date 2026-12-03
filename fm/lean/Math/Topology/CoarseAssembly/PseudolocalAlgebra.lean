@@ -1,4 +1,4 @@
-import topology.coarse_assembly.LocallyCompactAlgebra
+import Topology.CoarseAssembly.LocallyCompactAlgebra
 import Mathlib.Tactic.NoncommRing
 
 namespace OAI

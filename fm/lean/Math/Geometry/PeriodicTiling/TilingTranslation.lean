@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.TilingBasic
+import Geometry.PeriodicTiling.TilingBasic
 import Mathlib.Tactic.Abel
 
 namespace OAI

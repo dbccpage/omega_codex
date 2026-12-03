@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.WalkCycle
+import Combinatorics.Ramsey.CycleClique.Construction.WalkCycle
 import Mathlib.Data.List.Chain
 import Mathlib.Data.List.Flatten
 import Mathlib.Data.List.Nodup

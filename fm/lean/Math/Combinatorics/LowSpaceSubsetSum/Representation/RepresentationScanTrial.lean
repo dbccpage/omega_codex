@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationScanBound
-import combinatorics.low_space_subset_sum.representation.RepresentationScheduleTrial
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationScanBound
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationScheduleTrial
 
 namespace OAI
 

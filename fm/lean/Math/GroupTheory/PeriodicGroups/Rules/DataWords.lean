@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.rules.GeometricRelations
+import GroupTheory.PeriodicGroups.Rules.GeometricRelations
 
 namespace OAI
 

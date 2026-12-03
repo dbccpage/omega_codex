@@ -1,9 +1,9 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.GridFormalPatching
-import group_theory.simple_amenable.central_covers.FormalGridPieces
-import group_theory.simple_amenable.central_covers.LocalArrangementAssignments
-import group_theory.simple_amenable.polygon_geometry.ClosedSquareGerms
-import group_theory.simple_amenable.central_covers.TemplateActualRelators
+import GroupTheory.SimpleAmenable.CentralCovers.GridFormalPatching
+import GroupTheory.SimpleAmenable.CentralCovers.FormalGridPieces
+import GroupTheory.SimpleAmenable.CentralCovers.LocalArrangementAssignments
+import GroupTheory.SimpleAmenable.PolygonGeometry.ClosedSquareGerms
+import GroupTheory.SimpleAmenable.CentralCovers.TemplateActualRelators
 
 namespace OAI
 

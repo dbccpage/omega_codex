@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.PointFiberConcentration
+import Analysis.CircleDomains.Selection.PointFiberConcentration
 
 namespace OAI
 

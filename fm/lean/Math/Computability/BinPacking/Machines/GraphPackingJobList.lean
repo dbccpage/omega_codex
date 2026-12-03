@@ -1,4 +1,4 @@
-import computability.bin_packing.arithmetic.GraphPackingRegisters
+import Computability.BinPacking.Arithmetic.GraphPackingRegisters
 
 namespace OAI
 

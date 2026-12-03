@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.thin_trees.continuation.Margin
+import Combinatorics.ThinTrees.Continuation.Margin
 
 namespace OAI
 

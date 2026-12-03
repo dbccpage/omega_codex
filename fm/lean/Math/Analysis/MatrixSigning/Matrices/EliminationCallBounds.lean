@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.matrices.DenseElimination
-import analysis.matrix_signing.matrices.PivotHistory
-import analysis.matrix_signing.matrices.PivotHistoryBounds
+import Analysis.MatrixSigning.Matrices.DenseElimination
+import Analysis.MatrixSigning.Matrices.PivotHistory
+import Analysis.MatrixSigning.Matrices.PivotHistoryBounds
 
 namespace OAI
 

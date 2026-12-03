@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.Enhancement
-import arithmetic_geometry.descent.cm_variety.StandardModuli
-import algebraic_geometry.pel_moduli.integral_model.pel.ClassifyingBaseChange
+import AlgebraicGeometry.PELModuli.CMPoints.Enhancement
+import ArithmeticGeometry.Descent.CMVariety.StandardModuli
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.ClassifyingBaseChange
 
 /-! # Fine -/
 

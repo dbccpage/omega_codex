@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.RoundReflectionMeasure
+import Analysis.CircleDomains.Reflection.RoundReflectionMeasure
 import Mathlib.MeasureTheory.Function.L2Space
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedBlockBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalBlockComponents
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedBlockBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalBlockComponents
 
 /-! # Prescribed Chosen Base Change -/
 

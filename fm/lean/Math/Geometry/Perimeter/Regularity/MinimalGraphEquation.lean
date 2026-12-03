@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.GraphFluxWeight
+import Geometry.Perimeter.Regularity.GraphFluxWeight
 
 namespace OAI
 

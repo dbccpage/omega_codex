@@ -1,6 +1,6 @@
-import analysis.pde.schauder.calculus.schauder.BanachInverse
-import analysis.pde.schauder.calculus.schauder.HolderPullback
-import analysis.normed.function.holder.C2HolderOperator
+import Analysis.PDE.Schauder.Calculus.Schauder.BanachInverse
+import Analysis.PDE.Schauder.Calculus.Schauder.HolderPullback
+import Analysis.Normed.Function.Holder.C2HolderOperator
 
 /-! A supported Hölder coefficient field acts on the actual Hessian. -/
 

@@ -1,6 +1,6 @@
-import analysis.pde.elliptic.CompactOperators
-import analysis.pde.elliptic.SignedFrame
-import analysis.pde.elliptic.FrameCompletion
+import Analysis.PDE.Elliptic.CompactOperators
+import Analysis.PDE.Elliptic.SignedFrame
+import Analysis.PDE.Elliptic.FrameCompletion
 
 open InnerProductSpace
 noncomputable section

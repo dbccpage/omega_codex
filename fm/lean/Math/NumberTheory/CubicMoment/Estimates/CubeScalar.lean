@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CubePairAsymptotic
-import number_theory.cubic_moment.estimates.PrincipalContribution
+import NumberTheory.CubicMoment.Estimates.CubePairAsymptotic
+import NumberTheory.CubicMoment.Estimates.PrincipalContribution
 
 namespace OAI
 

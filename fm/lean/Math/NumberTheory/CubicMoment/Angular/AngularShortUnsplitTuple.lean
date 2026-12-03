@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularShortTuplePartition
-import number_theory.cubic_moment.estimates.PartitionMoment
+import NumberTheory.CubicMoment.Angular.AngularShortTuplePartition
+import NumberTheory.CubicMoment.Estimates.PartitionMoment
 
 namespace OAI
 

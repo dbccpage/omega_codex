@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireStripAdmission
-import hierarchy.TaggedWireReplayAdmission
+import Hierarchy.TaggedWireStripAdmission
+import Hierarchy.TaggedWireReplayAdmission
 
 namespace OAI
 /-! # Chronological admission on the executable calendar for every original input -/

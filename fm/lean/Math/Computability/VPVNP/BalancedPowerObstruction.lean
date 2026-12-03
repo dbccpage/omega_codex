@@ -1,6 +1,6 @@
-import computability.vpvnp.BalancedWireLayout
-import computability.vpvnp.BalancedGrowth
-import computability.vpvnp.PlacedTensor
+import Computability.VPVNP.BalancedWireLayout
+import Computability.VPVNP.BalancedGrowth
+import Computability.VPVNP.PlacedTensor
 
 /-!
 # Tensor powers and the balanced-cut obstruction

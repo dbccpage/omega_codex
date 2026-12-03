@@ -1,7 +1,7 @@
-import probability.free_ising.cavity.BinaryMixture
-import probability.free_ising.cavity.Homeomorph
-import probability.free_ising.estimates.ChainMarginals
-import probability.free_ising.trees.CoordinateResponse
+import Probability.FreeIsing.Cavity.BinaryMixture
+import Probability.FreeIsing.Cavity.Homeomorph
+import Probability.FreeIsing.Estimates.ChainMarginals
+import Probability.FreeIsing.Trees.CoordinateResponse
 
 namespace OAI
 

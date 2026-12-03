@@ -1,5 +1,5 @@
-import hierarchy.DescentGoodBaseMatrix
-import hierarchy.ProtocolStackContraction
+import Hierarchy.DescentGoodBaseMatrix
+import Hierarchy.ProtocolStackContraction
 
 namespace OAI
 /-! # Scalar lookup records for all powered slices of a selected reset -/

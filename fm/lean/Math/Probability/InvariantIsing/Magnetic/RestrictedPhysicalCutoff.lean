@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFullCutoff
-import probability.invariant_ising.magnetic.RestrictedDisorderTest
+import Probability.InvariantIsing.Cavity.CavityFullCutoff
+import Probability.InvariantIsing.Magnetic.RestrictedDisorderTest
 
 namespace OAI
 

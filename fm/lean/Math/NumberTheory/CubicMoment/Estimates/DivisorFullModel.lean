@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.DivisorModelAsymptotic
-import number_theory.cubic_moment.estimates.CommonOuterLogSaving
+import NumberTheory.CubicMoment.Estimates.DivisorModelAsymptotic
+import NumberTheory.CubicMoment.Estimates.CommonOuterLogSaving
 
 namespace OAI
 

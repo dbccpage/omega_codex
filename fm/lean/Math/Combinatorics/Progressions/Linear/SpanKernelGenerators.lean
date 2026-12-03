@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.LinearMapCoordinateHeight
+import Combinatorics.Progressions.Geometry.LinearMapCoordinateHeight
 
 namespace OAI
 

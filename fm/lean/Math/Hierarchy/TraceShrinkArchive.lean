@@ -1,8 +1,8 @@
-import hierarchy.TraceShrinkOwnerRead
-import hierarchy.TraceShrinkRoom
-import three_flat.diagonal.PhysicalShrinkOutputData
-import three_flat.diagonal.ShrinkArchiveStep
-import three_flat.diagonal.ShrinkLayerRows
+import Hierarchy.TraceShrinkOwnerRead
+import Hierarchy.TraceShrinkRoom
+import ThreeFlat.Diagonal.PhysicalShrinkOutputData
+import ThreeFlat.Diagonal.ShrinkArchiveStep
+import ThreeFlat.Diagonal.ShrinkLayerRows
 
 namespace OAI
 /-! # Native owner, child, wire-width and charge rows retained by a shrinking stage -/

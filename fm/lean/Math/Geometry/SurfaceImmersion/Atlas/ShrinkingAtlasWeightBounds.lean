@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.ShrinkingWeightBounds
-import geometry.surface_immersion.geometry.VectorPlaneRestore
+import Geometry.SurfaceImmersion.Atlas.ShrinkingWeightBounds
+import Geometry.SurfaceImmersion.Geometry.VectorPlaneRestore
 
 namespace OAI
 

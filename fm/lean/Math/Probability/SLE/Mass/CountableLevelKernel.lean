@@ -1,6 +1,6 @@
-import probability.sle.mass.LevelRadonKernel
-import probability.sle.mass.LevelRadonPairings
-import probability.sle.mass.LevelRadonMean
+import Probability.SLE.Mass.LevelRadonKernel
+import Probability.SLE.Mass.LevelRadonPairings
+import Probability.SLE.Mass.LevelRadonMean
 
 namespace OAI
 

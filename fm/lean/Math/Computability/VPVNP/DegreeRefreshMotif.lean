@@ -1,5 +1,5 @@
-import computability.vpvnp.DegreeRefresh
-import computability.vpvnp.DegreeRefreshKernel
+import Computability.VPVNP.DegreeRefresh
+import Computability.VPVNP.DegreeRefreshKernel
 
 /-!
 # The internal demand tensor of a degree refresh

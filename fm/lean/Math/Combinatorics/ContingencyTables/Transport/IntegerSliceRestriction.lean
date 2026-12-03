@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.IntegerSliceReindex
+import Combinatorics.ContingencyTables.Transport.IntegerSliceReindex
 
 namespace OAI
 

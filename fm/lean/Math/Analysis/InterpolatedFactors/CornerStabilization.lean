@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.Positive
+import Analysis.InterpolatedFactors.Positive
 
 namespace OAI
 

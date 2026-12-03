@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.CubeGeometry
-import mathematical_physics.continuum_coulomb.one_particle.CoulombInverseFifth
-import mathematical_physics.continuum_coulomb.one_particle.CoulombFarCell
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CubeGeometry
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombInverseFifth
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombFarCell
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedSampledCableCatalog
-import hierarchy.DescentDatedReturnedOldSocket
-import hierarchy.DescentDatedReturnedBirthSocket
-import hierarchy.DescentIssuedOperandKey
+import Hierarchy.DescentDatedSampledCableCatalog
+import Hierarchy.DescentDatedReturnedOldSocket
+import Hierarchy.DescentDatedReturnedBirthSocket
+import Hierarchy.DescentIssuedOperandKey
 
 namespace OAI
 /-! # Returned operands on the actual elected cable and sorted donor path -/

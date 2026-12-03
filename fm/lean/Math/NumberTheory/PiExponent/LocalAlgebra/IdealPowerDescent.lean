@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.GlobalClosedAnnihilatedDescent
-import number_theory.pi_exponent.approximation.ModulePullbackCoherent
-import number_theory.pi_exponent.local_algebra.IdealPowerRestriction
+import NumberTheory.PiExponent.Approximation.GlobalClosedAnnihilatedDescent
+import NumberTheory.PiExponent.Approximation.ModulePullbackCoherent
+import NumberTheory.PiExponent.LocalAlgebra.IdealPowerRestriction
 
 namespace OAI
 

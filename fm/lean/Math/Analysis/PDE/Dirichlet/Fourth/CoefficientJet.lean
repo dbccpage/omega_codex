@@ -1,6 +1,6 @@
-import analysis.normed.function.holder.DirichletFourthSourceHolder
-import analysis.pde.dirichlet.fourth.FieldEquation
-import analysis.pde.dirichlet.C2HolderQuaternion
+import Analysis.Normed.Function.Holder.DirichletFourthSourceHolder
+import Analysis.PDE.Dirichlet.Fourth.FieldEquation
+import Analysis.PDE.Dirichlet.C2HolderQuaternion
 
 /-! The actual Moore cofactor and its spatial derivative as smooth functions
 of the second and third jets, with uniform Hölder bounds on bounded jet sets. -/

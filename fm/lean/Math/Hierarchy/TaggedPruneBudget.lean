@@ -1,4 +1,4 @@
-import hierarchy.ProbeBudget
+import Hierarchy.ProbeBudget
 
 namespace OAI
 /-! # Accounting for the retained and discarded routing selectors -/

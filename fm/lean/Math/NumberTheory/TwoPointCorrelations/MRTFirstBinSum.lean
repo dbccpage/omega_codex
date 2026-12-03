@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.MRTBinMomentSum
-import number_theory.two_point_correlations.MRTResolution
+import NumberTheory.TwoPointCorrelations.MRTBinMomentSum
+import NumberTheory.TwoPointCorrelations.MRTResolution
 
 namespace OAI
 

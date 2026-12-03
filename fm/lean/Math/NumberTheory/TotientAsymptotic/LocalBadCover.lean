@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.LocalBadCandidates
-import number_theory.totient_asymptotic.PrimeSuffixMass
-import number_theory.totient_asymptotic.CandidateHeadSeparation
+import NumberTheory.TotientAsymptotic.LocalBadCandidates
+import NumberTheory.TotientAsymptotic.PrimeSuffixMass
+import NumberTheory.TotientAsymptotic.CandidateHeadSeparation
 
 namespace OAI
 

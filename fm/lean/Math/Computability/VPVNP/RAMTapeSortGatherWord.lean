@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeRoutinePorts
-import computability.vpvnp.StructuredStackLoop
+import Computability.VPVNP.RAMTapeRoutinePorts
+import Computability.VPVNP.StructuredStackLoop
 
 /-! # Moving one word of a sort block onto a reverse buffer
 

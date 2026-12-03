@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryGeometryExecute
+import Computability.BorderVNP.PackedHistoryGeometryExecute
 
 /-! # The copied profile, its physical row outputs and all five scratch regions
 

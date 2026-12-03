@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.PrimitiveUnitRows
+import Combinatorics.Chromatic.Shuffle.PrimitiveUnitRows
 
 namespace OAI
 

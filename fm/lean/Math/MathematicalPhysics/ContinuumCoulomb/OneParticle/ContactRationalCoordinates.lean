@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.ContactHeightBisection
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactHeightBisection
 
 namespace OAI
 

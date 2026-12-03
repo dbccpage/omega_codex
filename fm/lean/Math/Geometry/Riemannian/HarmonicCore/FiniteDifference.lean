@@ -1,5 +1,5 @@
-import geometry.riemannian.harmonic_core.Translation
-import geometry.riemannian.harmonic_core.Caccioppoli
+import Geometry.Riemannian.HarmonicCore.Translation
+import Geometry.Riemannian.HarmonicCore.Caccioppoli
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.coulomb_transport.Model
-import analysis.coulomb_transport.LocalImplicit
-import analysis.coulomb_transport.HessianCLM
+import Analysis.CoulombTransport.Model
+import Analysis.CoulombTransport.LocalImplicit
+import Analysis.CoulombTransport.HessianCLM
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.RowOperatorFactorization
-import analysis.kadison_kastler.RowEnergyBounds
-import analysis.kadison_kastler.HilbertRows
+import Analysis.KadisonKastler.RowOperatorFactorization
+import Analysis.KadisonKastler.RowEnergyBounds
+import Analysis.KadisonKastler.HilbertRows
 
 namespace OAI
 

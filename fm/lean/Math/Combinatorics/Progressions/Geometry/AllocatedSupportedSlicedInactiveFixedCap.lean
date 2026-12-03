@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.AllocatedSupportedSlicedInactiveSpectrum
-import combinatorics.progressions.lattices.IntegerGridPointCap
+import Combinatorics.Progressions.Fourier.AllocatedSupportedSlicedInactiveSpectrum
+import Combinatorics.Progressions.Lattices.IntegerGridPointCap
 
 namespace OAI
 

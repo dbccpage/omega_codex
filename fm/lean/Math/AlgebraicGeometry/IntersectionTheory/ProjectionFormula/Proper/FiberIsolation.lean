@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.closed.FiberIsolation
-import algebraic_geometry.intersection_theory.projection_formula.proper.SupportMinimal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.FiberIsolation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Proper.SupportMinimal
 
 /-! # Fiber Isolation -/
 

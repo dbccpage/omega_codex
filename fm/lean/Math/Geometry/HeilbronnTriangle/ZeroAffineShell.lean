@@ -1,9 +1,9 @@
-import geometry.heilbronn_triangle.PairingMoment
-import geometry.heilbronn_triangle.PrimitiveNormal
-import geometry.heilbronn_triangle.LatticePacking
-import geometry.heilbronn_triangle.IntegralPlaneLattice
-import geometry.heilbronn_triangle.AffineShellCount
-import geometry.heilbronn_triangle.ExactPlaneCovolume
+import Geometry.HeilbronnTriangle.PairingMoment
+import Geometry.HeilbronnTriangle.PrimitiveNormal
+import Geometry.HeilbronnTriangle.LatticePacking
+import Geometry.HeilbronnTriangle.IntegralPlaneLattice
+import Geometry.HeilbronnTriangle.AffineShellCount
+import Geometry.HeilbronnTriangle.ExactPlaneCovolume
 
 namespace OAI
 

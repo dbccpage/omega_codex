@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.HighWeightScaleBudget
+import NumberTheory.Ostmann.QuadraticCenter.HighWeightScaleBudget
 
 namespace OAI
 

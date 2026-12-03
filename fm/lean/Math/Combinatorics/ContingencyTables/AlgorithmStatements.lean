@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.Model
-import combinatorics.matching_count.Model
+import Combinatorics.ContingencyTables.Model
+import Combinatorics.MatchingCount.Model
 
 namespace OAI
 

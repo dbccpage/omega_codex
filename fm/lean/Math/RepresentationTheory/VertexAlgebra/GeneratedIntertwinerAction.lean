@@ -1,5 +1,5 @@
-import representation_theory.vertex_algebra.Foundations
-import representation_theory.vertex_algebra.BoundedIntertwinerNormal
+import RepresentationTheory.VertexAlgebra.Foundations
+import RepresentationTheory.VertexAlgebra.BoundedIntertwinerNormal
 
 namespace OAI
 

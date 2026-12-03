@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.AwayPELVector
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ActiveResidualProjection
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.PhaseBasis
-import algebraic_geometry.hodge_conjecture.cm_extraction.SymplecticConjugateVector
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.AwayPELVector
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ActiveResidualProjection
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.PhaseBasis
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SymplecticConjugateVector
 
 /-! # Away PEL At Prime -/
 

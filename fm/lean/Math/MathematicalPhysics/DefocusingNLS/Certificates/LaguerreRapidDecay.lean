@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.LaguerreIteratedSlowGrowth
-import mathematical_physics.defocusing_nls.profile.SlowLaguerreTail
+import MathematicalPhysics.DefocusingNLS.Certificates.LaguerreIteratedSlowGrowth
+import MathematicalPhysics.DefocusingNLS.Profile.SlowLaguerreTail
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentSharedLeafLookup
-import hierarchy.DescentDatedImage
+import Hierarchy.DescentSharedLeafLookup
+import Hierarchy.DescentDatedImage
 
 namespace OAI
 /-! # A shared literal broadcast of scalar ranks to live and padded replica lanes -/

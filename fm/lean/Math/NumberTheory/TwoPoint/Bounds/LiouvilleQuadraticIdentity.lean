@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.SymmetricEdgeTesting
-import number_theory.two_point.walks.BlockEndpointSum
+import NumberTheory.TwoPoint.Bounds.SymmetricEdgeTesting
+import NumberTheory.TwoPoint.Walks.BlockEndpointSum
 
 namespace OAI
 

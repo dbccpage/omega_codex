@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.BulkPiIntegral
+import NumberTheory.Ostmann.Arithmetic.BulkPiIntegral
 
 namespace OAI
 

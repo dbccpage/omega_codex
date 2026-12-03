@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Congruence
+import Analysis.PDE.Schauder.Calculus.Schauder.Congruence
 
 /-! Hölder fields under arbitrary affine coordinate changes. -/
 

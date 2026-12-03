@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.queries.QueryDependencyExpansion
+import Combinatorics.EditApproximation.Queries.QueryDependencyExpansion
 
 namespace OAI
 

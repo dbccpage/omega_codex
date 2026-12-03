@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.partial_permutation.DegreeTransfer
+import RepresentationTheory.PartialPermutation.DegreeTransfer
 
 namespace OAI
 

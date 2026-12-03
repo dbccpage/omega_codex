@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyRAMTotals
-import computability.border_vnp.DiagonalEvaluator
+import Computability.BorderVNP.DiagonalTallyRAMTotals
+import Computability.BorderVNP.DiagonalEvaluator
 
 /-! # Natural exponents in the global tally array
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.geometry.ClosedBranchDomain
+import Analysis.VlasovMaxwell.Geometry.ClosedBranchDomain
 
 namespace OAI
 

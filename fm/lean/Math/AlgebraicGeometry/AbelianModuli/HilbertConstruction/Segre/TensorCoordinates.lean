@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.ChartProductAlgebra
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.ChartProductAlgebra
 
 /-! # Tensor Coordinates -/
 

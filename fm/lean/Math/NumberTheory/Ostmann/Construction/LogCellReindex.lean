@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.ostmann.construction.LogCellDefs
+import NumberTheory.Ostmann.Construction.LogCellDefs
 
 namespace OAI
 

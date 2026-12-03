@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.linear_groups.LocalProjectiveAction
+import Probability.CriticalPercolation.LinearGroups.LocalProjectiveAction
 
 namespace OAI
 

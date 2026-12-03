@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NativeCentralSeed
-import combinatorics.progressions.nilpotent.NativeNilsequenceExpansion
+import Combinatorics.Progressions.Estimates.NativeCentralSeed
+import Combinatorics.Progressions.Nilpotent.NativeNilsequenceExpansion
 
 namespace OAI
 

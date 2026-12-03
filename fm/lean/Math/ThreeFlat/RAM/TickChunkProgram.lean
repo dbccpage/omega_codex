@@ -1,6 +1,6 @@
-import three_flat.ram.TickChunkPredicate
-import three_flat.ram.TickChunkRule
-import three_flat.ram.TickRequestStream
+import ThreeFlat.RAM.TickChunkPredicate
+import ThreeFlat.RAM.TickChunkRule
+import ThreeFlat.RAM.TickRequestStream
 
 namespace OAI
 /-! # The program and native cost of checking a physical external chunk -/

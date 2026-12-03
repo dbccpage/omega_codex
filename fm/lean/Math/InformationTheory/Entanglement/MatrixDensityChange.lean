@@ -1,5 +1,5 @@
-import information_theory.entanglement.DensityChange
-import information_theory.entanglement.MatrixFamilyDensity
+import InformationTheory.Entanglement.DensityChange
+import InformationTheory.Entanglement.MatrixFamilyDensity
 
 namespace OAI
 

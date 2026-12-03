@@ -1,5 +1,5 @@
-import combinatorics.progressions.nilpotent.MajorTranslationRationalLiftNiltest
-import combinatorics.progressions.polynomial.LowTaggedPolynomialCoordinates
+import Combinatorics.Progressions.Nilpotent.MajorTranslationRationalLiftNiltest
+import Combinatorics.Progressions.Polynomial.LowTaggedPolynomialCoordinates
 
 namespace OAI
 

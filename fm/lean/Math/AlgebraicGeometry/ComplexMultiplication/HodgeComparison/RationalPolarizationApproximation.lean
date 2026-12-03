@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.BilinearRational
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.BilinearRational
 
 /-! # Rational Polarization Approximation -/
 

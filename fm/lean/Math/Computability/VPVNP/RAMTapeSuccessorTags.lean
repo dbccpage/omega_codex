@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeStacks
-import computability.vpvnp.RAMTapeWord
+import Computability.VPVNP.RAMTapeStacks
+import Computability.VPVNP.RAMTapeWord
 import Mathlib.Data.Fintype.Sum
 import Mathlib.Tactic.DeriveFintype
 

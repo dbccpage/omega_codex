@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceAddressRecord
+import ThreeFlat.Diagonal.TraceAddressRecord
 
 namespace OAI
 /-! # Physical records for the static trace controls

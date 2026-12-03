@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.cech.ConcentratedCohomology
-import number_theory.padic_hodge.integral_comparison.cech.ConcentrationNaturality
-import number_theory.padic_hodge.integral_comparison.ordered_cech.SingleNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ConcentratedCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ConcentrationNaturality
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.SingleNaturality
 
 /-! # Concentrated Naturality -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.DecomposableOperator
+import Analysis.Commutator.DecomposableOperator
 
 namespace OAI
 

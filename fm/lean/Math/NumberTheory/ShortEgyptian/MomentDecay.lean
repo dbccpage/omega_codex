@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.DivisorMoments
+import NumberTheory.ShortEgyptian.DivisorMoments
 
 namespace OAI
 

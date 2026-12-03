@@ -1,6 +1,6 @@
-import hierarchy.DescentMatcherChargeFactor
-import hierarchy.DescentMatcherCompleteTariff
-import hierarchy.DescentPrivateDonorUniform
+import Hierarchy.DescentMatcherChargeFactor
+import Hierarchy.DescentMatcherCompleteTariff
+import Hierarchy.DescentPrivateDonorUniform
 
 namespace OAI
 /-! # A common schedule exponent for the chosen matcher and count publication -/

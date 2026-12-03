@@ -1,6 +1,6 @@
-import geometry.perimeter.regularity.ActualFiberMoments
-import geometry.perimeter.regularity.ActualFiberZerothMoment
-import geometry.perimeter.regularity.QuadraticMoment
+import Geometry.Perimeter.Regularity.ActualFiberMoments
+import Geometry.Perimeter.Regularity.ActualFiberZerothMoment
+import Geometry.Perimeter.Regularity.QuadraticMoment
 
 namespace OAI
 

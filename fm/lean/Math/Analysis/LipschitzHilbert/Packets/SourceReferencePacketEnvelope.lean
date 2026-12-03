@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceShearedEnvelopeEnergy
-import analysis.lipschitz_hilbert.trees.SourceLatticeScaleEnergy
-import analysis.lipschitz_hilbert.estimates.ShearedEnvelope
+import Analysis.LipschitzHilbert.Trees.SourceShearedEnvelopeEnergy
+import Analysis.LipschitzHilbert.Trees.SourceLatticeScaleEnergy
+import Analysis.LipschitzHilbert.Estimates.ShearedEnvelope
 
 namespace OAI
 

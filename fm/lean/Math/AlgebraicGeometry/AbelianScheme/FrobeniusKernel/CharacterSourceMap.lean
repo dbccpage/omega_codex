@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterTranslations
-import algebraic_geometry.picard.poincare_bundle.kernel.Splitting
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterTranslations
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Splitting
 
 /-! # Character Source Map -/
 

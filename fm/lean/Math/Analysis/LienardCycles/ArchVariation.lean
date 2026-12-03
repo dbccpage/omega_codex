@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.PolynomialModel
+import Analysis.LienardCycles.PolynomialModel
 
 namespace OAI
 

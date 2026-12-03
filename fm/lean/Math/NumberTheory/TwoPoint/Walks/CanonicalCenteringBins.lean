@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.CanonicalPartialCentering
-import number_theory.two_point.bounds.PaddingBinCount
+import NumberTheory.TwoPoint.Walks.CanonicalPartialCentering
+import NumberTheory.TwoPoint.Bounds.PaddingBinCount
 
 namespace OAI
 

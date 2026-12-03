@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.ShortReflectedEnergy
-import number_theory.dirichlet_l.reflection.CubeCompletedEnergyUniformDegree
+import NumberTheory.DirichletL.Descent.ShortReflectedEnergy
+import NumberTheory.DirichletL.Reflection.CubeCompletedEnergyUniformDegree
 
 namespace OAI
 noncomputable section

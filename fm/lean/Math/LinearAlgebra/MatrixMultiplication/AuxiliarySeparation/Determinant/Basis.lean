@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.determinant.Kernel
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Determinant.Kernel
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 
 namespace OAI

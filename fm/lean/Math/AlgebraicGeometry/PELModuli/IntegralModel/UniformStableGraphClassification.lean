@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.UniformStableGraph
-import algebraic_geometry.abelian_moduli.reference_family.pure.NoetherianCoverClassification
-import algebraic_geometry.pel_moduli.integral_model.FromUnitGraphFactory
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.LocallyNoetherianCoverage
+import AlgebraicGeometry.PELModuli.IntegralModel.UniformStableGraph
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.NoetherianCoverClassification
+import AlgebraicGeometry.PELModuli.IntegralModel.FromUnitGraphFactory
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.LocallyNoetherianCoverage
 
 /-! # Uniform Stable Graph Classification -/
 

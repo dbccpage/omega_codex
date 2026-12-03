@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneScalarGlobal
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneTailBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneScalarGlobal
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneTailBounds
 
 namespace OAI
 

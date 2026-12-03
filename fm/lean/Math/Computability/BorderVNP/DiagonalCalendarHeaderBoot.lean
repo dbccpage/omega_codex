@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarFrozenBoots
-import computability.border_vnp.DiagonalPositiveExteriorHeader
+import Computability.BorderVNP.DiagonalCalendarFrozenBoots
+import Computability.BorderVNP.DiagonalPositiveExteriorHeader
 
 /-! # The calendar bootstrap on a supplied positive header and live pin -/
 

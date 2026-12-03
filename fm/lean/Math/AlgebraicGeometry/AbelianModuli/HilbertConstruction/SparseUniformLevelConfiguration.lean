@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.HyperplaneSparsity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.HyperplaneSparsity
 
 /-! # Sparse Uniform Level Configuration -/
 

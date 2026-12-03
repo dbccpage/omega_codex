@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.finite.AffineGeometricRefinement
-import algebraic_geometry.crystalline.cohomology.affine.MorphismPairProducts
-import number_theory.padic_hodge.integral_comparison.truncated_model.CechSliceResolution
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.AffineGeometricRefinement
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.MorphismPairProducts
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.CechSliceResolution
 
 /-! # Morphism Cover -/
 

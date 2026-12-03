@@ -1,6 +1,6 @@
-import computability.vpvnp.PairRefreshVertexPrefix
-import computability.vpvnp.PairShrinkRoleChildReads
-import computability.vpvnp.PairVertexLevelReads
+import Computability.VPVNP.PairRefreshVertexPrefix
+import Computability.VPVNP.PairShrinkRoleChildReads
+import Computability.VPVNP.PairVertexLevelReads
 
 /-!
 # External read footprint of the refresh locator and singleton child reader

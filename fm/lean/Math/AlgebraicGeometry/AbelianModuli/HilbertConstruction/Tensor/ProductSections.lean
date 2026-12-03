@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.PullbackUnits
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.Sections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.PullbackUnits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.Sections
 
 /-! # Product Sections -/
 

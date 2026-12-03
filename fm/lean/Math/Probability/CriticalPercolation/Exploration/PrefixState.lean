@@ -1,10 +1,10 @@
 import Mathlib
-import probability.critical_percolation.exploration.Initial
-import probability.critical_percolation.exploration.ReachableMemPhaseClosed
-import probability.critical_percolation.exploration.ListScore
-import probability.critical_percolation.exploration.ScoreCongrSupport
-import probability.critical_percolation.graph_geometry.Connects
-import probability.critical_percolation.graph_geometry.OpenGraphInsert
+import Probability.CriticalPercolation.Exploration.Initial
+import Probability.CriticalPercolation.Exploration.ReachableMemPhaseClosed
+import Probability.CriticalPercolation.Exploration.ListScore
+import Probability.CriticalPercolation.Exploration.ScoreCongrSupport
+import Probability.CriticalPercolation.GraphGeometry.Connects
+import Probability.CriticalPercolation.GraphGeometry.OpenGraphInsert
 
 namespace OAI
 

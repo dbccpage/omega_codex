@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.BoundedGraphCore
-import geometry.weak_hessian.heat_flow.VariableDissipationGenerator
+import Geometry.WeakHessian.LocalBounds.BoundedGraphCore
+import Geometry.WeakHessian.HeatFlow.VariableDissipationGenerator
 
 namespace OAI
 

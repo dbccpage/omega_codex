@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.geometric.FiberMap
-import number_theory.padic_hodge.integral_comparison.etale.DegreeZeroPullbackIntertwining
-import number_theory.padic_hodge.integral_comparison.etale.ConnectedFiberDegreeZero
-import number_theory.padic_hodge.integral_comparison.smooth_proper.EtaleDegreeZero
+import NumberTheory.PadicHodge.IntegralComparison.Geometric.FiberMap
+import NumberTheory.PadicHodge.IntegralComparison.Etale.DegreeZeroPullbackIntertwining
+import NumberTheory.PadicHodge.IntegralComparison.Etale.ConnectedFiberDegreeZero
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.EtaleDegreeZero
 
 /-! # Fiber Etale Degree Zero -/
 

@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.thermal.GridFreq
+import Analysis.FourierLLogL.Thermal.GridFreq
 
 /-! # Asymptotic scales for the dyadic bound -/
 open Function Set Filter

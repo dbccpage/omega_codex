@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.ActualCovectorFit
-import geometry.rcd.coordinates.DyadicRadialFits
+import Geometry.RCD.Coordinates.ActualCovectorFit
+import Geometry.RCD.Coordinates.DyadicRadialFits
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMScan
+import Hierarchy.ProtocolRAMScan
 
 namespace OAI
 /-! # Sequential execution of the advised protocol passes -/

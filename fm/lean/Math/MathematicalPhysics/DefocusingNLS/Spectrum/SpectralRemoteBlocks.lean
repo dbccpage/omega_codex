@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousSpectralLocalizationRemote
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteReductionStep
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSpectralLocalizationRemote
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteReductionStep
 import Mathlib.Data.Matrix.Basic
 
 namespace OAI

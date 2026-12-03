@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.PathComplex
+import RingTheory.BassTrace.PathComplex
 
 namespace OAI
 

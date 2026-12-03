@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.BoundaryInjective
+import Analysis.SymmetricDomains.BoundaryInjective
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.spin_glass.SpinParameterRegular
-import probability.sk_barriers.scalar.PrefixAlgebra
-import probability.sk_barriers.hierarchy.HierarchyParameterDerivative
-import probability.sk_barriers.scalar.PathExponentialAverage
+import Probability.SKBarriers.SpinGlass.SpinParameterRegular
+import Probability.SKBarriers.Scalar.PrefixAlgebra
+import Probability.SKBarriers.Hierarchy.HierarchyParameterDerivative
+import Probability.SKBarriers.Scalar.PathExponentialAverage
 
 namespace OAI
 

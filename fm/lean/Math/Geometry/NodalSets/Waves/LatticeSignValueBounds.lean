@@ -1,6 +1,6 @@
-import geometry.nodal_sets.coefficients.TwoPointCoefficientEnergy
-import geometry.nodal_sets.elliptic.SignScaleSeed
-import geometry.nodal_sets.waves.LatticeTwoPointCovariance
+import Geometry.NodalSets.Coefficients.TwoPointCoefficientEnergy
+import Geometry.NodalSets.Elliptic.SignScaleSeed
+import Geometry.NodalSets.Waves.LatticeTwoPointCovariance
 
 namespace OAI
 

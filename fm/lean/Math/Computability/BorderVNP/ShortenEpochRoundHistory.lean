@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenPhysicalTree
-import computability.border_vnp.ShortenAdaptiveFlatten
-import computability.border_vnp.ShortenEpochRoundPlacedFinish
+import Computability.BorderVNP.ShortenPhysicalTree
+import Computability.BorderVNP.ShortenAdaptiveFlatten
+import Computability.BorderVNP.ShortenEpochRoundPlacedFinish
 
 /-!
 # The actual physical output at a public histogram

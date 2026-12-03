@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.thin_trees.metric.ShellCharging
-import combinatorics.thin_trees.normalization.Realization
+import Combinatorics.ThinTrees.Metric.ShellCharging
+import Combinatorics.ThinTrees.Normalization.Realization
 
 namespace OAI
 

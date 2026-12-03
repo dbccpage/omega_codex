@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.bounded_hochschild.PathStages
+import Analysis.BoundedHochschild.PathStages
 
 namespace OAI
 

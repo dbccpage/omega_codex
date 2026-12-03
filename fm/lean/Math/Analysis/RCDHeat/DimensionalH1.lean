@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.rcd_heat.BidirectionalPotential
-import analysis.rcd_heat.RestrictedDensity
+import Analysis.RCDHeat.BidirectionalPotential
+import Analysis.RCDHeat.RestrictedDensity
 
 namespace OAI
 

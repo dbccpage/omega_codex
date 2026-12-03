@@ -1,4 +1,4 @@
-import geometry.complex_bundle.Avoidance
+import Geometry.ComplexBundle.Avoidance
 import Mathlib.LinearAlgebra.Dimension.RankNullity
 
 namespace OAI

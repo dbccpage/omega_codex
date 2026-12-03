@@ -1,5 +1,5 @@
-import geometry.projection_volume.ProductFacetAreas
-import geometry.projection_volume.ProjectionJacobian
+import Geometry.ProjectionVolume.ProductFacetAreas
+import Geometry.ProjectionVolume.ProjectionJacobian
 
 namespace OAI
 

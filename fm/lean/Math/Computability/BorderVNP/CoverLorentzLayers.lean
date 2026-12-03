@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverLorentzArithmetic
+import Computability.BorderVNP.CoverLorentzArithmetic
 
 /-!
 # Leading residues in the quaternion congruence tower

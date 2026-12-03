@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConditionalMain
-import number_theory.ostmann.FiniteSummands
+import NumberTheory.Ostmann.Construction.ConditionalMain
+import NumberTheory.Ostmann.FiniteSummands
 
 namespace OAI
 

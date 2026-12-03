@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.ChainEdges
+import Combinatorics.ThinTrees.ChainEdges
 
 namespace OAI
 

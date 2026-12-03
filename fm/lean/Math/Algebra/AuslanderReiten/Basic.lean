@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.Parameters
-import algebra.auslander_reiten.base_change.ScalarExtension
+import Algebra.AuslanderReiten.Parameters
+import Algebra.AuslanderReiten.BaseChange.ScalarExtension
 import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
 import Mathlib.Algebra.Homology.HomotopyCategory.HomComplex
 import Mathlib.LinearAlgebra.FiniteDimensional.Defs

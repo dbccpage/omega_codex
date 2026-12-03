@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.sampling.SamplingRate
-import combinatorics.k_median_recovery.sampling.InverseCDF
+import Combinatorics.KMedianRecovery.Sampling.SamplingRate
+import Combinatorics.KMedianRecovery.Sampling.InverseCDF
 
 namespace OAI
 

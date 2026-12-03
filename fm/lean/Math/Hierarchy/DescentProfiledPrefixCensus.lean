@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedBranchMachine
-import hierarchy.DescentSnapshotCutGrain
-import hierarchy.DescentPackedCensusInvoice
+import Hierarchy.DescentNamedBranchMachine
+import Hierarchy.DescentSnapshotCutGrain
+import Hierarchy.DescentPackedCensusInvoice
 
 namespace OAI
 /-! # Precision of the funded count at every actual cut of the normalized trace -/

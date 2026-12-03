@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.TautologicalFrameClassification
+import AlgebraicGeometry.FormalGeometry.Completion.TautologicalFrameClassification
 
 /-! # Classified Frame Pullback -/
 

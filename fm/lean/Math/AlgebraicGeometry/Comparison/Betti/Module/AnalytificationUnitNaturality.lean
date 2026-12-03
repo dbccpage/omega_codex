@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.module.AnalytificationAdditiveUnit
+import AlgebraicGeometry.Comparison.Betti.Module.AnalytificationAdditiveUnit
 
 /-! # Analytification Unit Naturality -/
 

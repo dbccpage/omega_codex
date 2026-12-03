@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ProjectiveSectionKernelOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.KernelFieldCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.PulledSectionCompletenessCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.CechTensorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ProjectiveSectionKernelOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.KernelFieldCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PulledSectionCompletenessCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.CechTensorComparison
 
 /-! # Model Section Completeness Open -/
 

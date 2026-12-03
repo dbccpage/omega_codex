@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.relative.CartierBaseChangeIdeal
-import algebraic_geometry.divisors.line_bundles.cartier.IdealRestrictionBaseChange
-import algebraic_geometry.divisors.line_bundles.relative.CartierFiberChowPower
-import algebraic_geometry.divisors.line_bundles.affine_source.ChowDegreeCongr
-import algebraic_geometry.divisors.line_bundles.conormal.CompactificationNoetherian
+import AlgebraicGeometry.Divisors.LineBundles.Relative.CartierBaseChangeIdeal
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.IdealRestrictionBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.Relative.CartierFiberChowPower
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.ChowDegreeCongr
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.CompactificationNoetherian
 
 /-! # Cartier Degree Base Change -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenPhysicalTree
+import Computability.BorderVNP.ShortenPhysicalTree
 
 /-!
 # Direct physical storage of every prepared histogram

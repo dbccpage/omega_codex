@@ -1,6 +1,6 @@
-import computability.border_vnp.CellSparseExteriorProducedCharge
-import computability.border_vnp.CellSparseExteriorSignedScales
-import computability.border_vnp.RoutingISAScheduleClockSparseCalls
+import Computability.BorderVNP.CellSparseExteriorProducedCharge
+import Computability.BorderVNP.CellSparseExteriorSignedScales
+import Computability.BorderVNP.RoutingISAScheduleClockSparseCalls
 
 /-! # The signed cell clock on the native sparse call and report programs -/
 

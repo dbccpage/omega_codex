@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.GappedSeparation
-import mathematical_physics.navier_stokes.forced_computation.programs.InstructionRectangles
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.GappedSeparation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.InstructionRectangles
 
 namespace OAI
 

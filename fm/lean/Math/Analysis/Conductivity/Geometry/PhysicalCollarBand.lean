@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.branching.CollarMeasureTransport
-import analysis.conductivity.fourier.CollarAngularInverse
-import analysis.conductivity.flux.CollarCartesianDifferential
+import Analysis.Conductivity.Branching.CollarMeasureTransport
+import Analysis.Conductivity.Fourier.CollarAngularInverse
+import Analysis.Conductivity.Flux.CollarCartesianDifferential
 
 namespace OAI
 

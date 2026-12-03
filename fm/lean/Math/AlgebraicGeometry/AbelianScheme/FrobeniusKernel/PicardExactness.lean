@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardSheafLimit
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardSheafLimit
 import Mathlib.CategoryTheory.Limits.Types.Equalizers
 
 /-! # Picard Exactness -/

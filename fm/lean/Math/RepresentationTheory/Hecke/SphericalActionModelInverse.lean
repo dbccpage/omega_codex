@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.QuotientRadial
-import algebraic_geometry.hodge_conjecture.cm_extraction.DualRadial
-import algebra.modules.ElementaryDivisors
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.QuotientRadial
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.DualRadial
+import Algebra.Modules.ElementaryDivisors
 import Lean.Util.CollectAxioms
 
 /-! # Spherical Action Model Inverse -/

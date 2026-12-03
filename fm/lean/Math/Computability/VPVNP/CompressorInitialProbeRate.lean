@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorInitialScriptPackets
-import computability.vpvnp.CompressorIntervalCost
+import Computability.VPVNP.CompressorInitialScriptPackets
+import Computability.VPVNP.CompressorIntervalCost
 
 /-!
 # Initial source and framed descriptor probe costs

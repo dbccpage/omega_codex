@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.BernoulliComparison
+import NumberTheory.JointDickman.Probability.BernoulliComparison
 
 namespace OAI
 

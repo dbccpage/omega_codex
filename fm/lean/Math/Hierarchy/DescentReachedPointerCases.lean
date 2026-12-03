@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryNativePrivateKeys
-import hierarchy.DescentReachedSourceOperand
-import hierarchy.DescentOrdinaryIssuedPointers
+import Hierarchy.DescentOrdinaryNativePrivateKeys
+import Hierarchy.DescentReachedSourceOperand
+import Hierarchy.DescentOrdinaryIssuedPointers
 
 namespace OAI
 /-! Exhaustive classification of the native ordinary operand job at every actual reached scalar. -/

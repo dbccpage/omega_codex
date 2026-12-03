@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.SmallInteger
-import number_theory.padic_hodge.integral_comparison.FlatCoefficientSheaves
+import AlgebraicGeometry.Crystalline.Cohomology.SmallInteger
+import NumberTheory.PadicHodge.IntegralComparison.FlatCoefficientSheaves
 import Mathlib.RingTheory.Flat.TorsionFree
 import Mathlib.RingTheory.Flat.Stability
 

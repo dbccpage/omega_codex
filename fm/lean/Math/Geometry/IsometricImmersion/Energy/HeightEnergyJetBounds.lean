@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.calculus.HessianJetBounds
-import geometry.isometric_immersion.immersions.HeightCoefficientRegularity
-import geometry.isometric_immersion.coordinates.CoordinateFirstBounds
+import Geometry.IsometricImmersion.Calculus.HessianJetBounds
+import Geometry.IsometricImmersion.Immersions.HeightCoefficientRegularity
+import Geometry.IsometricImmersion.Coordinates.CoordinateFirstBounds
 
 namespace OAI
 

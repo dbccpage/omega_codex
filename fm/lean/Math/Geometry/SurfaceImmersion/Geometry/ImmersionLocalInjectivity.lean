@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.ChartGermImmersion
-import geometry.surface_immersion.correction.CompactSmoothCutoffs
+import Geometry.SurfaceImmersion.Atlas.ChartGermImmersion
+import Geometry.SurfaceImmersion.Correction.CompactSmoothCutoffs
 
 namespace OAI
 

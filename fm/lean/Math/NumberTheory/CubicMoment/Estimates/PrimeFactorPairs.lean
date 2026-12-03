@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.RoughMoebius
-import number_theory.cubic_moment.estimates.SelectedPrimeCanonical
+import NumberTheory.CubicMoment.Estimates.RoughMoebius
+import NumberTheory.CubicMoment.Estimates.SelectedPrimeCanonical
 
 namespace OAI
 

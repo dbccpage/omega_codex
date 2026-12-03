@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.periodic.ScalingOf
+import AlgebraicGeometry.Divisors.LineBundles.Periodic.ScalingOf
 import Mathlib.Tactic.Module
 
 /-! # Equation Periodic Complex -/

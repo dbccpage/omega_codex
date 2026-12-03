@@ -1,16 +1,16 @@
-import analysis.mutually_unbiased.certificate.GramPolynomial
-import analysis.mutually_unbiased.gram_functions.Block3
-import analysis.mutually_unbiased.gram_keys.Block0
-import analysis.mutually_unbiased.gram_keys.Block1
-import analysis.mutually_unbiased.gram_keys.Block5
-import analysis.mutually_unbiased.gram_keys.Block6
-import analysis.mutually_unbiased.gram_keys.Block7
-import analysis.mutually_unbiased.gram_keys.Block8
-import analysis.mutually_unbiased.gram_keys.Block9
-import analysis.mutually_unbiased.gram_keys.Block15
-import analysis.mutually_unbiased.gram_keys.Block16
-import analysis.mutually_unbiased.gram_keys.Block17
-import analysis.mutually_unbiased.gram_keys.Block18
+import Analysis.MutuallyUnbiased.Certificate.GramPolynomial
+import Analysis.MutuallyUnbiased.GramFunctions.Block3
+import Analysis.MutuallyUnbiased.GramKeys.Block0
+import Analysis.MutuallyUnbiased.GramKeys.Block1
+import Analysis.MutuallyUnbiased.GramKeys.Block5
+import Analysis.MutuallyUnbiased.GramKeys.Block6
+import Analysis.MutuallyUnbiased.GramKeys.Block7
+import Analysis.MutuallyUnbiased.GramKeys.Block8
+import Analysis.MutuallyUnbiased.GramKeys.Block9
+import Analysis.MutuallyUnbiased.GramKeys.Block15
+import Analysis.MutuallyUnbiased.GramKeys.Block16
+import Analysis.MutuallyUnbiased.GramKeys.Block17
+import Analysis.MutuallyUnbiased.GramKeys.Block18
 
 namespace OAI
 

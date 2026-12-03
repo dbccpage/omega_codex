@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.CoconePlacement
-import topology.artin_groups.quivers.TestIndex
+import Topology.ArtinGroups.Complexes.CoconePlacement
+import Topology.ArtinGroups.Quivers.TestIndex
 
 namespace OAI
 

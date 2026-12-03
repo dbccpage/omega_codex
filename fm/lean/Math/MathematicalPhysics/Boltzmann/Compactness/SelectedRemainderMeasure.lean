@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.compactness.SelectedNonaxialLimit
-import mathematical_physics.boltzmann.branching.RescaledColdMajorant
+import MathematicalPhysics.Boltzmann.Compactness.SelectedNonaxialLimit
+import MathematicalPhysics.Boltzmann.Branching.RescaledColdMajorant
 
 namespace OAI
 

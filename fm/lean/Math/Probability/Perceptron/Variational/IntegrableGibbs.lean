@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.StableLaplaceConstant
+import Probability.Perceptron.Variational.StableLaplaceConstant
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.normed.function.sobolev.CompactEmbedding
-import analysis.pde.weak.SobolevWeakTransport
+import Analysis.Normed.Function.Sobolev.CompactEmbedding
+import Analysis.PDE.Weak.SobolevWeakTransport
 
 open OAI.Analysis.Fourier.Wave
 

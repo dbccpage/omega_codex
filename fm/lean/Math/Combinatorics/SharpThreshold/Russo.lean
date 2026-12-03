@@ -1,5 +1,5 @@
-import combinatorics.sharp_threshold.Model
-import combinatorics.sharp_threshold.RussoReindex
+import Combinatorics.SharpThreshold.Model
+import Combinatorics.SharpThreshold.RussoReindex
 
 namespace OAI
 

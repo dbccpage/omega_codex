@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.ReservedLabels
+import Combinatorics.HadwigerCounterexample.ReservedLabels
 
 namespace OAI
 

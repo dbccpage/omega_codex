@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityRotationVectors
-import probability.invariant_ising.cavity.CavityHaarSpinNumerator
+import Probability.InvariantIsing.Cavity.CavityRotationVectors
+import Probability.InvariantIsing.Cavity.CavityHaarSpinNumerator
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.taylor.TaylorCoefficientBounds
-import geometry.isometric_immersion.taylor.FiniteTaylorComparison
+import Geometry.IsometricImmersion.Taylor.TaylorCoefficientBounds
+import Geometry.IsometricImmersion.Taylor.FiniteTaylorComparison
 import Mathlib.Data.Nat.Choose.Sum
 
 namespace OAI

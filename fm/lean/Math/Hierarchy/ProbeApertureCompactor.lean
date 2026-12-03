@@ -1,6 +1,6 @@
-import hierarchy.ProbeApertureMask
-import hierarchy.ProbeHistogramNative
-import three_flat.diagonal.MotifCompactionOrder
+import Hierarchy.ProbeApertureMask
+import Hierarchy.ProbeHistogramNative
+import ThreeFlat.Diagonal.MotifCompactionOrder
 
 namespace OAI
 /-! # A fixed trivalent circuit packs original role slots into the signed site's chord aperture -/

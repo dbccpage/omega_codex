@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.MixedResolutionShort
-import number_theory.padic_hodge.integral_comparison.contravariant.ExactFunctorComplex
-import number_theory.padic_hodge.integral_comparison.contravariant.ResolutionZero
-import number_theory.padic_hodge.integral_comparison.contravariant.ResolutionCohomology
-import number_theory.padic_hodge.integral_comparison.cochain.HomologyTripleNaturality
+import NumberTheory.PadicHodge.IntegralComparison.MixedResolutionShort
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.ExactFunctorComplex
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.ResolutionZero
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.ResolutionCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Cochain.HomologyTripleNaturality
 
 /-! # Mixed Resolution Cohomology -/
 

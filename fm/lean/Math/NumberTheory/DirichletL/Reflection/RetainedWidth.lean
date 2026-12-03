@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.FamilyTail
-import number_theory.dirichlet_l.reflection.UpperThreshold
+import NumberTheory.DirichletL.Reflection.FamilyTail
+import NumberTheory.DirichletL.Reflection.UpperThreshold
 
 namespace OAI
 

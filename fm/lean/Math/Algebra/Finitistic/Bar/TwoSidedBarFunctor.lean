@@ -1,5 +1,5 @@
-import algebra.finitistic.bimodule.BimoduleComparison
-import algebra.finitistic.bar.BarFunctor
+import Algebra.Finitistic.Bimodule.BimoduleComparison
+import Algebra.Finitistic.Bar.BarFunctor
 
 namespace OAI
 open CategoryTheory TensorProduct

@@ -1,6 +1,6 @@
-import three_flat.diagonal.ShrinkDescriptorContext
-import three_flat.diagonal.CompressorHalfFits
-import three_flat.diagonal.CompressorPhysicalWidthRow
+import ThreeFlat.Diagonal.ShrinkDescriptorContext
+import ThreeFlat.Diagonal.CompressorHalfFits
+import ThreeFlat.Diagonal.CompressorPhysicalWidthRow
 
 namespace OAI
 /-! # Physical values of the retained outgoing and incoming half-port rows -/

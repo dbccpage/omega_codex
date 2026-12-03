@@ -1,6 +1,6 @@
-import probability.diluted_spin.ClippedModelFacts
-import probability.diluted_spin.FinitePoissonSplit
-import probability.diluted_spin.InsertionStability
+import Probability.DilutedSpin.ClippedModelFacts
+import Probability.DilutedSpin.FinitePoissonSplit
+import Probability.DilutedSpin.InsertionStability
 
 namespace OAI
 

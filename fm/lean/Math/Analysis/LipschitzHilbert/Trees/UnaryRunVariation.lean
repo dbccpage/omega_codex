@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.UnaryRunCharging
-import analysis.lipschitz_hilbert.estimates.DisjointIntervalVariation
+import Analysis.LipschitzHilbert.Trees.UnaryRunCharging
+import Analysis.LipschitzHilbert.Estimates.DisjointIntervalVariation
 
 namespace OAI
 

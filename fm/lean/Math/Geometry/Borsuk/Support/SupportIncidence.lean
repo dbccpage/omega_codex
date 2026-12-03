@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.support.Purity
-import geometry.borsuk.local_parity.NoFreeRidge
+import Geometry.Borsuk.Support.Purity
+import Geometry.Borsuk.LocalParity.NoFreeRidge
 
 namespace OAI
 

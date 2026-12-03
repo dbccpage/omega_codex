@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.line_bundle.NormalizedRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.LineBundle.NormalizedRestriction
 
 /-! # Square Iso Frames -/
 

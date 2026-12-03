@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.TensorSemiring
+import LinearAlgebra.SpectralBooks.TensorSemiring
 
 /-! # Common-label diagonals in a fixed space of sites
 

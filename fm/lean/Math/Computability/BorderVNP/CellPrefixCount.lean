@@ -1,4 +1,4 @@
-import computability.border_vnp.CellSparseChecks
+import Computability.BorderVNP.CellSparseChecks
 
 /-!
 # Unique prefix counts in the cell's Boolean witness bank

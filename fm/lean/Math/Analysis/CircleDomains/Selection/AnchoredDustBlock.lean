@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.AnchoredJunctionChain
-import analysis.circle_domains.selection.AnchorTailAttachment
-import analysis.circle_domains.selection.SingleDustJunction
+import Analysis.CircleDomains.Selection.AnchoredJunctionChain
+import Analysis.CircleDomains.Selection.AnchorTailAttachment
+import Analysis.CircleDomains.Selection.SingleDustJunction
 
 namespace OAI
 

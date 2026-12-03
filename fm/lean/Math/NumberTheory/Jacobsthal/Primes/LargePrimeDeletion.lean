@@ -3,8 +3,8 @@ import Mathlib.Data.Int.CardIntervalMod
 import Mathlib.Data.Nat.Prime.Int
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import number_theory.jacobsthal.conclusions.Targets
-import number_theory.jacobsthal.sieve.AlignedPrimeCongruence
+import NumberTheory.Jacobsthal.Conclusions.Targets
+import NumberTheory.Jacobsthal.Sieve.AlignedPrimeCongruence
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.Lagrangians
-import representation_theory.hecke.radial_dilation.SymplecticBasis
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Lagrangians
+import RepresentationTheory.Hecke.RadialDilation.SymplecticBasis
 
 /-! # Symplectic -/
 

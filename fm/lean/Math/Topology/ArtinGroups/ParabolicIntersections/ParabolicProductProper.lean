@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.CoxeterChainMinimum
-import topology.artin_groups.parabolic_intersections.CoxeterProjectionSupport
-import topology.artin_groups.parabolic_intersections.NoncommutingGraph
+import Topology.ArtinGroups.ParabolicIntersections.CoxeterChainMinimum
+import Topology.ArtinGroups.ParabolicIntersections.CoxeterProjectionSupport
+import Topology.ArtinGroups.ParabolicIntersections.NoncommutingGraph
 
 namespace OAI
 

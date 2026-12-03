@@ -1,4 +1,4 @@
-import analysis.pureness.stabilization.Cuts
+import Analysis.Pureness.Stabilization.Cuts
 import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Order
 import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Isometric
 

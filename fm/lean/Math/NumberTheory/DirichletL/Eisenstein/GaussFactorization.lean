@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.WhittakerContinuation
+import NumberTheory.DirichletL.Eisenstein.WhittakerContinuation
 
 namespace OAI
 

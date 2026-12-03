@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.RetainedCircleModel
-import analysis.circle_domains.selection.RealSequenceRetention
-import analysis.circle_domains.transfer.TransportedRealLocalization
+import Analysis.CircleDomains.Topology.RetainedCircleModel
+import Analysis.CircleDomains.Selection.RealSequenceRetention
+import Analysis.CircleDomains.Transfer.TransportedRealLocalization
 
 namespace OAI
 

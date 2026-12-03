@@ -1,8 +1,8 @@
-import computability.near_square_root.InterchangeAddress
-import computability.near_square_root.InterchangeSignMachine
-import computability.near_square_root.InterchangeSpectralHeaders
-import computability.near_square_root.InterchangeSpectralTile
-import computability.near_square_root.InterchangeSpectralStep
+import Computability.NearSquareRoot.InterchangeAddress
+import Computability.NearSquareRoot.InterchangeSignMachine
+import Computability.NearSquareRoot.InterchangeSpectralHeaders
+import Computability.NearSquareRoot.InterchangeSpectralTile
+import Computability.NearSquareRoot.InterchangeSpectralStep
 
 /-!
 # Address comparison masks in the physical interchange layout

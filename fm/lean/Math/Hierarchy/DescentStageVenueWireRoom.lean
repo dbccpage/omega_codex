@@ -1,5 +1,5 @@
-import hierarchy.DescentVenueSlabPhase
-import hierarchy.DescentStageVenueChange
+import Hierarchy.DescentVenueSlabPhase
+import Hierarchy.DescentStageVenueChange
 
 namespace OAI
 /-! # Unconditional wire-bank sizes in the public successor venue -/

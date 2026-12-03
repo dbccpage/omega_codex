@@ -1,7 +1,7 @@
-import hierarchy.ProbePayloadWords
-import hierarchy.ProbePhysicalTrigger
-import hierarchy.ProtocolRAMCalendarPriced
-import hierarchy.ProtocolRAMCalendarStripChart
+import Hierarchy.ProbePayloadWords
+import Hierarchy.ProbePhysicalTrigger
+import Hierarchy.ProtocolRAMCalendarPriced
+import Hierarchy.ProtocolRAMCalendarStripChart
 
 namespace OAI
 /-! # The installed outer gate reads the scores of the original payload strips -/

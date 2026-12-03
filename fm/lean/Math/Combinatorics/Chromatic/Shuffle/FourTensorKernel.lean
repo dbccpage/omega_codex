@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.ShuffleProjection
-import combinatorics.chromatic.shuffle.FourColumns
-import combinatorics.chromatic.shuffle.FourKernelCancellation
+import Combinatorics.Chromatic.Shuffle.ShuffleProjection
+import Combinatorics.Chromatic.Shuffle.FourColumns
+import Combinatorics.Chromatic.Shuffle.FourKernelCancellation
 
 namespace OAI
 

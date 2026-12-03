@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.FramedPullback
-import number_theory.pi_exponent.geometry.ProjectiveO1Sections
-import number_theory.pi_exponent.geometry.WeightedProjectiveStructure
+import NumberTheory.PiExponent.Approximation.FramedPullback
+import NumberTheory.PiExponent.Geometry.ProjectiveO1Sections
+import NumberTheory.PiExponent.Geometry.WeightedProjectiveStructure
 
 namespace OAI
 

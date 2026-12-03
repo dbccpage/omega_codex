@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.recovery.PermutationIndicatorMoments
+import LinearAlgebra.MatrixMultiplication.Recovery.PermutationIndicatorMoments
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring

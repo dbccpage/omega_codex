@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PreparedFiniteForwardPrescribedDegreeProductiveSource
+import Combinatorics.Progressions.Polynomial.PreparedFiniteForwardPrescribedDegreeProductiveSource
 
 namespace OAI
 

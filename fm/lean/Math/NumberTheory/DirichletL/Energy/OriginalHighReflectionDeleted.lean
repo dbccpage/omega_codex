@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.energy.OriginalHighReflectionGeometry
-import number_theory.dirichlet_l.energy.ReferenceLowReflectionError
-import number_theory.dirichlet_l.energy.ReferenceLowDirect
+import NumberTheory.DirichletL.Energy.OriginalHighReflectionGeometry
+import NumberTheory.DirichletL.Energy.ReferenceLowReflectionError
+import NumberTheory.DirichletL.Energy.ReferenceLowDirect
 
 namespace OAI
 

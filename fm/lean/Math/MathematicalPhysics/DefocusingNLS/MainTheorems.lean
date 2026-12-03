@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.RectangleRouche
-import mathematical_physics.defocusing_nls.nonlinear.GaussianCounterexample
+import MathematicalPhysics.DefocusingNLS.Certificates.RectangleRouche
+import MathematicalPhysics.DefocusingNLS.Nonlinear.GaussianCounterexample
 
 namespace OAI
 

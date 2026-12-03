@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.StructuredCutoffConsistency
-import number_theory.cubic_moment.estimates.SmoothNormPartition
+import NumberTheory.CubicMoment.Estimates.StructuredCutoffConsistency
+import NumberTheory.CubicMoment.Estimates.SmoothNormPartition
 
 namespace OAI
 

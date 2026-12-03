@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.entropy.PredecessorEntropyLimit
-import number_theory.duke_prime_degree.entropy.PredecessorInformation
-import number_theory.duke_prime_degree.entropy.BilateralFiniteCodes
+import NumberTheory.DukePrimeDegree.Entropy.PredecessorEntropyLimit
+import NumberTheory.DukePrimeDegree.Entropy.PredecessorInformation
+import NumberTheory.DukePrimeDegree.Entropy.BilateralFiniteCodes
 
 namespace OAI
 

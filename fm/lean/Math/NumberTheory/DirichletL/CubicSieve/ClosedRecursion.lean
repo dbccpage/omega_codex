@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.cubic_sieve.ReopeningBounds
-import number_theory.dirichlet_l.cubic_sieve.CutoffOrders
+import NumberTheory.DirichletL.CubicSieve.ReopeningBounds
+import NumberTheory.DirichletL.CubicSieve.CutoffOrders
 
 namespace OAI
 

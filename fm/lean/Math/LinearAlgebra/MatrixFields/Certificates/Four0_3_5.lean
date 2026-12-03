@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.certificates.SplitB5_1_2
+import LinearAlgebra.MatrixFields.Certificates.SplitB5_1_2
 
 namespace OAI
 

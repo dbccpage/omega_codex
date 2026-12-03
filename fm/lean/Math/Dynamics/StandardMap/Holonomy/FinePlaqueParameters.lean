@@ -1,5 +1,5 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.holonomy.ConeIntervalDistortion
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Holonomy.ConeIntervalDistortion
 
 namespace OAI
 

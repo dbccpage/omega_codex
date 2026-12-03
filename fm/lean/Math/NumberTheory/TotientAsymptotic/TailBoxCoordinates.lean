@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.TailBoxAggregation
+import NumberTheory.TotientAsymptotic.TailBoxAggregation
 
 namespace OAI
 

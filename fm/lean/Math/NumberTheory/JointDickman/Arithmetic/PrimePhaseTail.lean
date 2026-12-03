@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimePhaseDivergence
+import NumberTheory.JointDickman.Arithmetic.PrimePhaseDivergence
 
 namespace OAI
 

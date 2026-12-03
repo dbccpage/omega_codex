@@ -1,8 +1,8 @@
 import Mathlib
-import probability.unimodular_percolation.Main
-import probability.unimodular_percolation.criticality.ClusterCount
-import probability.unimodular_percolation.encounter.Surgery
-import probability.unimodular_percolation.encounter.ZeroIntensity
+import Probability.UnimodularPercolation.Main
+import Probability.UnimodularPercolation.Criticality.ClusterCount
+import Probability.UnimodularPercolation.Encounter.Surgery
+import Probability.UnimodularPercolation.Encounter.ZeroIntensity
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.planar_graphs.CutOrder
-import geometry.cannon.circle_packing.SectorRingData
-import geometry.cannon.plane_topology.InteriorRadiusControl
+import Geometry.Cannon.PlanarGraphs.CutOrder
+import Geometry.Cannon.CirclePacking.SectorRingData
+import Geometry.Cannon.PlaneTopology.InteriorRadiusControl
 
 namespace OAI
 

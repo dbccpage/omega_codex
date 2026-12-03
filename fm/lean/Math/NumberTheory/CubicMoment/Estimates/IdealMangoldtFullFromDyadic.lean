@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.IdealMangoldtPrefix
-import number_theory.cubic_moment.estimates.PrimeDyadicScales
-import number_theory.cubic_moment.estimates.PrimeDyadicMajorant
+import NumberTheory.CubicMoment.Estimates.IdealMangoldtPrefix
+import NumberTheory.CubicMoment.Estimates.PrimeDyadicScales
+import NumberTheory.CubicMoment.Estimates.PrimeDyadicMajorant
 
 namespace OAI
 

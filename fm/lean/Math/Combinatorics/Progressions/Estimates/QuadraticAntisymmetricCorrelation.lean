@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.NativeCoordinatePairs
+import Combinatorics.Progressions.Geometry.NativeCoordinatePairs
 
 namespace OAI
 

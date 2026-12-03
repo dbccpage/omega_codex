@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
-import combinatorics.progressions.probability.SelectedDensityNormalization
+import Combinatorics.Progressions.Probability.SelectedDensityNormalization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.SecondSixthReduction
+import NumberTheory.DirichletL.Moments.SecondSixthReduction
 
 namespace OAI
 

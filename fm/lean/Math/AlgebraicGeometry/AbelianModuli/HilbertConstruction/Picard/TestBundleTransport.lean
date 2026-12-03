@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.TestFamilyPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.TestBaseSieve
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.TestFamilyPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.TestBaseSieve
 
 /-! # Test Bundle Transport -/
 

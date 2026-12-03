@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.triangular.TriangularModule
-import algebra.auslander_reiten.tensor.BalancedTensorFunctor
+import Algebra.AuslanderReiten.Triangular.TriangularModule
+import Algebra.AuslanderReiten.Tensor.BalancedTensorFunctor
 
 namespace OAI
 

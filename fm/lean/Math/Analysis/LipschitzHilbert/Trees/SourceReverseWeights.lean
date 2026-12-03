@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.IntGeometricSum
+import Analysis.LipschitzHilbert.Estimates.IntGeometricSum
 
 namespace OAI
 

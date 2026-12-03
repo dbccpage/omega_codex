@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.cohomology.Intrinsic
-import number_theory.padic_hodge.geometric_comparison.EquivalentFiberNaturality
-import number_theory.padic_hodge.geometric_comparison.cohomology.DeRhamAdapter
-import number_theory.padic_hodge.geometric_comparison.HeckeScalar
+import NumberTheory.PadicHodge.GeometricComparison.Cohomology.Intrinsic
+import NumberTheory.PadicHodge.GeometricComparison.EquivalentFiberNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Cohomology.DeRhamAdapter
+import NumberTheory.PadicHodge.GeometricComparison.HeckeScalar
 
 /-! # Fraction Naturality -/
 

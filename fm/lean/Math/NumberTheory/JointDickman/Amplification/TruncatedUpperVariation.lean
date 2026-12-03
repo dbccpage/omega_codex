@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.TruncatedCoefficientVariation
+import NumberTheory.JointDickman.Counting.TruncatedCoefficientVariation
 
 namespace OAI
 

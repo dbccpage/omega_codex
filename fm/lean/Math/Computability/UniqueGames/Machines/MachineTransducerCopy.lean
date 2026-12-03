@@ -1,5 +1,5 @@
-import computability.unique_games.machines.MachineCopy
-import computability.unique_games.reduction.MachineTransducer
+import Computability.UniqueGames.Machines.MachineCopy
+import Computability.UniqueGames.Reduction.MachineTransducer
 
 namespace OAI
 

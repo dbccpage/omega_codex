@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.evolution.ColeHopfPDE
+import Probability.SKValue.Evolution.ColeHopfPDE
 
 namespace OAI
 

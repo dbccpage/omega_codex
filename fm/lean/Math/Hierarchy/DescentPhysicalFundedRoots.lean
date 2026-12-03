@@ -1,4 +1,4 @@
-import hierarchy.DescentRecordedRootSnapshot
+import Hierarchy.DescentRecordedRootSnapshot
 
 namespace OAI
 /-! # Retained exceptional operands from the original reset root run -/

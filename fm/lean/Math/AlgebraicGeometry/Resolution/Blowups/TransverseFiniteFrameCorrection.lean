@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.JacobianDerivationFrame
-import algebraic_geometry.resolution.blowups.AdaptedEtaleFrame
+import AlgebraicGeometry.Resolution.Blowups.JacobianDerivationFrame
+import AlgebraicGeometry.Resolution.Blowups.AdaptedEtaleFrame
 
 /-! # Transverse Finite Frame Correction -/
 

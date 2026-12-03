@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.OrbitTopology
-import number_theory.quaternion.arithmetic.CompactRestrictedBoxes
-import number_theory.quaternion.arithmetic.IntegralCompact
+import NumberTheory.Quaternion.Arithmetic.OrbitTopology
+import NumberTheory.Quaternion.Arithmetic.CompactRestrictedBoxes
+import NumberTheory.Quaternion.Arithmetic.IntegralCompact
 
 /-! # Finite Orbit Compact -/
 

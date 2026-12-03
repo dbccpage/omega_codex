@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalDeployedOriginalPacket
-import computability.border_vnp.PackedGridSeedNativeNames
+import Computability.BorderVNP.DiagonalDeployedOriginalPacket
+import Computability.BorderVNP.PackedGridSeedNativeNames
 
 /-! # The complete original report at its routed and published addresses -/
 

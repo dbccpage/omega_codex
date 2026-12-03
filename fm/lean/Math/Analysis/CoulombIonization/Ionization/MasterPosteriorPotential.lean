@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.ionization.MasterJointPosterior
-import analysis.coulomb_ionization.variational.MasterKernelFubini
+import Analysis.CoulombIonization.Ionization.MasterJointPosterior
+import Analysis.CoulombIonization.Variational.MasterKernelFubini
 
 namespace OAI
 

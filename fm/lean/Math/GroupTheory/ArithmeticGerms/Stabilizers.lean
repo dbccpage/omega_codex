@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.arithmetic_germs.Basic
+import GroupTheory.ArithmeticGerms.Basic
 
 namespace OAI
 

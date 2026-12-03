@@ -1,5 +1,5 @@
-import three_flat.ram.ProgramBits
-import three_flat.ram.Weighted
+import ThreeFlat.RAM.ProgramBits
+import ThreeFlat.RAM.Weighted
 
 namespace OAI
 /-! # Weighted execution of the program stored in its own input -/

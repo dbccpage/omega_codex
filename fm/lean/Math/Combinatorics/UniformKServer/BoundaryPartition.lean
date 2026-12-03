@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.EpochPartition
+import Combinatorics.UniformKServer.EpochPartition
 
 namespace OAI
 

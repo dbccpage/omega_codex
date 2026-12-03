@@ -1,4 +1,4 @@
-import probability.continuum_transition.BoxTiling
+import Probability.ContinuumTransition.BoxTiling
 
 namespace OAI
 

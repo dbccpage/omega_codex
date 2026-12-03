@@ -1,6 +1,6 @@
-import number_theory.two_point.walks.RetainedBlockIdentity
-import number_theory.two_point.bounds.GraphTesting
-import number_theory.two_point.bounds.ProjectedGraphTesting
+import NumberTheory.TwoPoint.Walks.RetainedBlockIdentity
+import NumberTheory.TwoPoint.Bounds.GraphTesting
+import NumberTheory.TwoPoint.Bounds.ProjectedGraphTesting
 
 namespace OAI
 

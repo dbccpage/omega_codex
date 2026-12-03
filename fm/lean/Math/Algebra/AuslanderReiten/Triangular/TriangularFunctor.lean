@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.triangular.TriangularInduction
-import algebra.auslander_reiten.tensor.BalancedTensorPi
+import Algebra.AuslanderReiten.Triangular.TriangularInduction
+import Algebra.AuslanderReiten.Tensor.BalancedTensorPi
 
 namespace OAI
 

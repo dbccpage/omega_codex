@@ -1,4 +1,4 @@
-import hierarchy.CatalystSubstitutionNetwork
+import Hierarchy.CatalystSubstitutionNetwork
 
 namespace OAI
 /-! # Native table product at shared exposed pins

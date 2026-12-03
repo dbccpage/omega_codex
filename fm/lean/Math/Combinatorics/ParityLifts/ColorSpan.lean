@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.Interpolation
+import Combinatorics.ParityLifts.Interpolation
 
 namespace OAI
 

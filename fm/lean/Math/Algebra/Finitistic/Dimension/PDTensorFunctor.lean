@@ -1,4 +1,4 @@
-import algebra.finitistic.dimension.PDBalancedRight
+import Algebra.Finitistic.Dimension.PDBalancedRight
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 namespace OAI

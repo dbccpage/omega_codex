@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.ServiceSlotPair
-import optimization.linear_programming.compression.ServiceSlotLex
-import optimization.linear_programming.compression.ServiceSlotCursor
+import Optimization.LinearProgramming.Compression.ServiceSlotPair
+import Optimization.LinearProgramming.Compression.ServiceSlotLex
+import Optimization.LinearProgramming.Compression.ServiceSlotCursor
 
 /-! Physical comparison of two words, with an existing suffix result in address register 23. -/
 namespace OAI

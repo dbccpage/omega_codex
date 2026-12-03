@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.graph_geometry.IsolateThree
-import probability.critical_percolation.product_measure.ProbDisjoint
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.GraphGeometry.IsolateThree
+import Probability.CriticalPercolation.ProductMeasure.ProbDisjoint
 
 namespace OAI
 

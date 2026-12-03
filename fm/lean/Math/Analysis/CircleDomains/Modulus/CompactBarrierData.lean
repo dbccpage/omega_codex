@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.CompactBarrierProjection
-import analysis.circle_domains.topology.AnchoredCurveImages
-import analysis.circle_domains.sobolev.PhysicalRoundIntegrals
+import Analysis.CircleDomains.Modulus.CompactBarrierProjection
+import Analysis.CircleDomains.Topology.AnchoredCurveImages
+import Analysis.CircleDomains.Sobolev.PhysicalRoundIntegrals
 
 namespace OAI
 

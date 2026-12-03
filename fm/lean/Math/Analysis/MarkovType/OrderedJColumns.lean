@@ -1,6 +1,6 @@
-import analysis.markov_type.AlternatingNorm
-import analysis.markov_type.SubdivisionOperators
-import analysis.markov_type.JConvexityBasic
+import Analysis.MarkovType.AlternatingNorm
+import Analysis.MarkovType.SubdivisionOperators
+import Analysis.MarkovType.JConvexityBasic
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring

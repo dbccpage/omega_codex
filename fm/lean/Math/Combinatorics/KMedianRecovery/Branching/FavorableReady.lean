@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.branching.CopyComparison
+import Combinatorics.KMedianRecovery.Branching.CopyComparison
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.geometry.ActualFiniteBoundaryExtension
+import Probability.SLE.Geometry.ActualFiniteBoundaryExtension
 import Mathlib.Analysis.Complex.Schwarz
 
 namespace OAI

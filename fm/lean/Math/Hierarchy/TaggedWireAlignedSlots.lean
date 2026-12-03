@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireSocketCoordinates
-import hierarchy.TaggedWireTerminalScale
-import hierarchy.ProtocolRAMCatalogueSlotScan
+import Hierarchy.TaggedWireSocketCoordinates
+import Hierarchy.TaggedWireTerminalScale
+import Hierarchy.ProtocolRAMCatalogueSlotScan
 
 namespace OAI
 /-! # The terminal seven-word group and the two fixed physical role operands -/

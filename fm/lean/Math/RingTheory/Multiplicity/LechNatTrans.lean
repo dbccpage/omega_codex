@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.KoszulHomologyMap
+import RingTheory.Multiplicity.KoszulHomologyMap
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.CountableUniversalCharts
-import representation_theory.theta.geometric.CountableReferenceIsoCharts
-import representation_theory.theta.geometric.reference_universal.FiberIso
-import representation_theory.theta.geometric.FixedFamilyBaseCoordinates
+import RepresentationTheory.Theta.Geometric.CountableUniversalCharts
+import RepresentationTheory.Theta.Geometric.CountableReferenceIsoCharts
+import RepresentationTheory.Theta.Geometric.ReferenceUniversal.FiberIso
+import RepresentationTheory.Theta.Geometric.FixedFamilyBaseCoordinates
 
 /-! # Countable Universal Reference Images -/
 

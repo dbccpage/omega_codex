@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.InjectionKernel
+import Dynamics.ConditionalShuffle.InjectionKernel
 
 namespace OAI
 

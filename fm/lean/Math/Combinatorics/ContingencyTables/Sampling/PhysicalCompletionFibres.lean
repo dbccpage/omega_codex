@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.FirstPaperPhysicalMarginal
-import combinatorics.contingency_tables.sampling.RepairFibres
+import Combinatorics.ContingencyTables.Sampling.FirstPaperPhysicalMarginal
+import Combinatorics.ContingencyTables.Sampling.RepairFibres
 
 namespace OAI
 

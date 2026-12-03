@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeWeightVariation
+import NumberTheory.CubicMoment.Estimates.PrimeWeightVariation
 
 namespace OAI
 

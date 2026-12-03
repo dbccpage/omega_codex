@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.coarse.CoarseInitialBinary
+import Combinatorics.EditApproximation.Coarse.CoarseInitialBinary
 
 namespace OAI
 

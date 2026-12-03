@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMEndpointPrefix
-import hierarchy.ProtocolRAMPortRanks
+import Hierarchy.ProtocolRAMEndpointPrefix
+import Hierarchy.ProtocolRAMPortRanks
 
 namespace OAI
 /-! # Prefixing a sparse physical edge tape without renumbering its inputs -/

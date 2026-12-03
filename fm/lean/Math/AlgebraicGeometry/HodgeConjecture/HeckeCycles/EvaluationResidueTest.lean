@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EvaluationBaseSquare
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PrimeFieldPoints
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EvaluationBaseSquare
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PrimeFieldPoints
 
 /-! # Evaluation Residue Test -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.bertini.CountableSpecialization
+import AlgebraicGeometry.Seshadri.Bertini.CountableSpecialization
 
 namespace OAI
 

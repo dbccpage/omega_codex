@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.from_prime.ReducedFineFiniteType
-import algebraic_geometry.pel_moduli.integral_model.projective.Partition
-import algebraic_geometry.pel_moduli.integral_model.projective.PartitionAffine
-import algebraic_geometry.pel_moduli.integral_model.projective.PartitionPresentation
+import AlgebraicGeometry.PELModuli.IntegralModel.FromPrime.ReducedFineFiniteType
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.Partition
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.PartitionAffine
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.PartitionPresentation
 
 /-! # Models Reduced Projective -/
 

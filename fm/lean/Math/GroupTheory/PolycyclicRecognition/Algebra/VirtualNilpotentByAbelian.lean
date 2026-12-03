@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.CentralLayerUnipotence
-import group_theory.polycyclic_recognition.algebra.CentralLayersWordProjection
-import group_theory.polycyclic_recognition.algebra.VirtuallyUnipotentCommutatorAction
+import GroupTheory.PolycyclicRecognition.Algebra.CentralLayerUnipotence
+import GroupTheory.PolycyclicRecognition.Algebra.CentralLayersWordProjection
+import GroupTheory.PolycyclicRecognition.Algebra.VirtuallyUnipotentCommutatorAction
 import Mathlib.Algebra.Group.Subgroup.Pointwise
 
 namespace OAI

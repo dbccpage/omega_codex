@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.ModelFrameSupportedComparison
-import number_theory.padic_hodge.integral_comparison.truncated_model.Supported
-import number_theory.padic_hodge.integral_comparison.bounded_supported.CechHomology
-import number_theory.padic_hodge.integral_comparison.truncated_model.SupportedRows
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.ModelFrameSupportedComparison
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.Supported
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSupported.CechHomology
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SupportedRows
 
 /-! # Supported Homotopy -/
 

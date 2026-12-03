@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.VectorAntiholomorphicDerivative
+import AlgebraicGeometry.Comparison.Betti.VectorAntiholomorphicDerivative
 import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 
 /-! # Antiholomorphic Derivative Commutation -/

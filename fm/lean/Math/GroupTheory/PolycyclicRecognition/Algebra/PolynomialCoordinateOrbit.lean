@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CoordinateOrbitRepresentation
+import GroupTheory.PolycyclicRecognition.Algebra.CoordinateOrbitRepresentation
 import Mathlib.Algebra.MvPolynomial.Eval
 
 namespace OAI

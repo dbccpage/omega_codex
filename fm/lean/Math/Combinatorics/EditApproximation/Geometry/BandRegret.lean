@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.ActionVectors
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.ActionVectors
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

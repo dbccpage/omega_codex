@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.RestrictionSectionFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RestrictionSectionFiniteness
 
 /-! # Restriction Section Freeness -/
 

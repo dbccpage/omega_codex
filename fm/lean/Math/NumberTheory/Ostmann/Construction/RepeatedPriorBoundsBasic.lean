@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.InitialEtaPrior
-import number_theory.ostmann.construction.InitialSourceChoice
-import number_theory.ostmann.construction.SourceRangeSeparationScales
+import NumberTheory.Ostmann.Construction.InitialEtaPrior
+import NumberTheory.Ostmann.Construction.InitialSourceChoice
+import NumberTheory.Ostmann.Construction.SourceRangeSeparationScales
 
 namespace OAI
 

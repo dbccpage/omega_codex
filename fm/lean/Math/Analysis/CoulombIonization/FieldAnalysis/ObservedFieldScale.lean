@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.AnnularCutExcess
-import analysis.coulomb_ionization.field_analysis.InnerCapStatistic
-import analysis.coulomb_ionization.radial_bounds.CoulombTailNumerics
+import Analysis.CoulombIonization.RadialBounds.AnnularCutExcess
+import Analysis.CoulombIonization.FieldAnalysis.InnerCapStatistic
+import Analysis.CoulombIonization.RadialBounds.CoulombTailNumerics
 
 namespace OAI
 

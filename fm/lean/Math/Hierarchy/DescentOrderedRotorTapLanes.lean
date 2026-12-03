@@ -1,9 +1,9 @@
-import hierarchy.DescentLaneGates
-import hierarchy.DescentOrderedRotorTapRefs
-import hierarchy.DescentOrderedGoodRouter
-import hierarchy.DescentOrderedRotorDigits
-import hierarchy.DescentCanonicalScalars
-import hierarchy.DescentRotorRootRefs
+import Hierarchy.DescentLaneGates
+import Hierarchy.DescentOrderedRotorTapRefs
+import Hierarchy.DescentOrderedGoodRouter
+import Hierarchy.DescentOrderedRotorDigits
+import Hierarchy.DescentCanonicalScalars
+import Hierarchy.DescentRotorRootRefs
 
 namespace OAI
 /-! # Uniform, affine source lanes at every installed ordered rotor tap -/

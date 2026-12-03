@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.SplitDecoderPolynomial
-import computability.quantum_factoring.DescendingFilterEmission
+import Computability.QuantumFactoring.SplitDecoderPolynomial
+import Computability.QuantumFactoring.DescendingFilterEmission
 
 namespace OAI
 

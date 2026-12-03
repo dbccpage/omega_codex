@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.EtaleKernelType
-import algebraic_geometry.abelian_moduli.hilbert_construction.Isogenies
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.PresentationCancellation
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.DegreeLoci
-import algebraic_geometry.picard.poincare_bundle.kernel.Degree
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.EtaleKernelType
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogenies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.PresentationCancellation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.DegreeLoci
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Degree
 
 /-! # Type Kernel -/
 

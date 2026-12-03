@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.RegularSetAlternative
-import measure_theory.falconer.estimates.UniformPacketBounds
+import MeasureTheory.Falconer.Estimates.RegularSetAlternative
+import MeasureTheory.Falconer.Estimates.UniformPacketBounds
 
 namespace OAI
 

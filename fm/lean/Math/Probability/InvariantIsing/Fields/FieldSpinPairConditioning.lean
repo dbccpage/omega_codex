@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldPublishedEvaluation
-import probability.invariant_ising.arrays.NSpinTensorPairConditioning
+import Probability.InvariantIsing.Fields.FieldPublishedEvaluation
+import Probability.InvariantIsing.Arrays.NSpinTensorPairConditioning
 
 namespace OAI
 

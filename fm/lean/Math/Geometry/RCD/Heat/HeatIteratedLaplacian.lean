@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatGeneratorSecondDerivative
-import geometry.rcd.heat.KernelHeatSpatialSource
+import Geometry.RCD.Heat.HeatGeneratorSecondDerivative
+import Geometry.RCD.Heat.KernelHeatSpatialSource
 
 namespace OAI
 

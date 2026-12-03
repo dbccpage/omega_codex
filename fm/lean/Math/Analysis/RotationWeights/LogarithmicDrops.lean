@@ -1,4 +1,4 @@
-import analysis.rotation_weights.ContinuousWeight
+import Analysis.RotationWeights.ContinuousWeight
 
 namespace OAI
 

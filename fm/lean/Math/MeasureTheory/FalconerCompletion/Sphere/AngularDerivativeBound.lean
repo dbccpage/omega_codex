@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.angular.OrderedAngularAssignmentsSublist
+import MeasureTheory.FalconerCompletion.Angular.OrderedAngularAssignmentsSublist
 
 namespace OAI
 

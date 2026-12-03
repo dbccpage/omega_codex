@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousClassicalGreen
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicTestSupport
-import mathematical_physics.defocusing_nls.linear.HomogeneousPolarL2
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousClassicalGreen
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicTestSupport
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPolarL2
 
 namespace OAI
 

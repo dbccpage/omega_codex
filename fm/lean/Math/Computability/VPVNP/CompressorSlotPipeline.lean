@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorSlotNetwork
-import computability.vpvnp.CompressorSlotOwnerRuns
-import computability.vpvnp.CompressorSlotFrames
+import Computability.VPVNP.CompressorSlotNetwork
+import Computability.VPVNP.CompressorSlotOwnerRuns
+import Computability.VPVNP.CompressorSlotFrames
 
 /-!
 # The four physical passes that construct the next slot matching

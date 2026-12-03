@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.BoundaryIndexPairing
+import Analysis.CircleDomains.Topology.BoundaryIndexPairing
 import Mathlib.Topology.Order.MonotoneContinuity
 
 namespace OAI

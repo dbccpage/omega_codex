@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.fredholm.TranslationContinuity
+import Geometry.BallPacking.Fredholm.TranslationContinuity
 
 namespace OAI
 

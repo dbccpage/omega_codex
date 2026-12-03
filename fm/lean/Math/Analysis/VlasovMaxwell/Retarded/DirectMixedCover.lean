@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.UnselectedCover
-import analysis.vlasov_maxwell.retarded.DirectSmallAbsolute
+import Analysis.VlasovMaxwell.Population.UnselectedCover
+import Analysis.VlasovMaxwell.Retarded.DirectSmallAbsolute
 
 namespace OAI
 

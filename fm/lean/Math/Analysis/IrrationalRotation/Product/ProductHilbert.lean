@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.Product
-import analysis.irrational_rotation.operators.HilbertModelSize
+import Analysis.IrrationalRotation.Model.Product
+import Analysis.IrrationalRotation.Operators.HilbertModelSize
 
 namespace OAI
 

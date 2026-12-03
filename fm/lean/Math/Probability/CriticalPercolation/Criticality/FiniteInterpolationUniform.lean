@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.criticality.FiniteInterpolation
-import probability.critical_percolation.criticality.InterpolationUniform
+import Probability.CriticalPercolation.Criticality.FiniteInterpolation
+import Probability.CriticalPercolation.Criticality.InterpolationUniform
 
 namespace OAI
 

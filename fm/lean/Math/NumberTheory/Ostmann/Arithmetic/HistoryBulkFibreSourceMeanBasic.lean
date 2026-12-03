@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkPriorReplacementSelected
-import number_theory.ostmann.arithmetic.HistoryBulkSourceDisintegrationSelectedDefs
-import number_theory.ostmann.characters.TemplateFrequencyConstraint
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPriorReplacementSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSourceDisintegrationSelectedDefs
+import NumberTheory.Ostmann.Characters.TemplateFrequencyConstraint
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.ClosedPrediction
-import probability.sk_gap.matrix.RecipeTraceBudget
+import Probability.SKGap.Localization.ClosedPrediction
+import Probability.SKGap.Matrix.RecipeTraceBudget
 
 namespace OAI
 

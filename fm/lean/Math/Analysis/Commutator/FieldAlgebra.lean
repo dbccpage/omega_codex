@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.AddField
-import analysis.commutator.ScalarField
-import analysis.commutator.StarField
+import Analysis.Commutator.AddField
+import Analysis.Commutator.ScalarField
+import Analysis.Commutator.StarField
 
 namespace OAI
 

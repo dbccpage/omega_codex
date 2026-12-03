@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.NaturalCup
+import Combinatorics.PolynomialVacuum.Algebra.NaturalCup
 
 namespace OAI
 

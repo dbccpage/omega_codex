@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.LatticeDescendantGeometry
+import Analysis.RieszRectifiability.Nets.LatticeDescendantGeometry
 
 namespace OAI
 

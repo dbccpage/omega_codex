@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.BVPlanarEssentialBoundary
+import Geometry.CubicTorus.Regularity.BVPlanarEssentialBoundary
 
 namespace OAI
 

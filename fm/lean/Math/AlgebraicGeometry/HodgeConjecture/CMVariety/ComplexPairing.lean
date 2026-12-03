@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_variety.ExteriorCohomologyComplexCup
-import geometry.complex_torus.riemann_projectivity.RationalLoops
-import algebraic_topology.duality.poincare.MixedCapHomology
-import algebraic_topology.products.CapCompatibility
+import AlgebraicGeometry.AbelianVariety.ExteriorCohomologyComplexCup
+import Geometry.ComplexTorus.RiemannProjectivity.RationalLoops
+import AlgebraicTopology.Duality.Poincare.MixedCapHomology
+import AlgebraicTopology.Products.CapCompatibility
 import Mathlib.RingTheory.Flat.Basic
 
 /-! # Complex Pairing -/

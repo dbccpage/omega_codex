@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_ratio.matrices.GaussianAffineGaussianSup
-import probability.sk_ratio.matrices.GaussianProductUpperTailLipschitz
-import probability.sk_ratio.quantization.BinGaussian
+import Probability.SKRatio.Matrices.GaussianAffineGaussianSup
+import Probability.SKRatio.Matrices.GaussianProductUpperTailLipschitz
+import Probability.SKRatio.Quantization.BinGaussian
 
 namespace OAI
 

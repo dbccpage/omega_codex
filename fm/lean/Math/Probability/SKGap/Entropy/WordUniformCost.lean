@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.matrix.WordExpectedRecursion
+import Probability.SKGap.Matrix.WordExpectedRecursion
 
 namespace OAI
 

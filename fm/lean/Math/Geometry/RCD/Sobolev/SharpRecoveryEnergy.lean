@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.SharpTestRecoverySequence
-import geometry.rcd.sobolev.SmoothGradientTest
-import geometry.rcd.metric.SupportedRecoverySlope
+import Geometry.RCD.Sobolev.SharpTestRecoverySequence
+import Geometry.RCD.Sobolev.SmoothGradientTest
+import Geometry.RCD.Metric.SupportedRecoverySlope
 
 namespace OAI
 

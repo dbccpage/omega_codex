@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularKummerAlgebra
-import number_theory.cubic_moment.angular.AngularLongPrimeSW
-import number_theory.cubic_moment.decomposition.DistinguishedPrimeVariation
+import NumberTheory.CubicMoment.Angular.AngularKummerAlgebra
+import NumberTheory.CubicMoment.Angular.AngularLongPrimeSW
+import NumberTheory.CubicMoment.Decomposition.DistinguishedPrimeVariation
 
 namespace OAI
 

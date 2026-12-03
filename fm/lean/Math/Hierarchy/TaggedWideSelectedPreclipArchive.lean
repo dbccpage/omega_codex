@@ -1,9 +1,9 @@
-import hierarchy.TaggedWideFundedSelectedReturn
-import hierarchy.WidthSelectedSpillRegisters
-import hierarchy.TaggedWideFundedIndexedReplay
-import hierarchy.TaggedWireFundedPreclipWidth
-import hierarchy.TaggedWideBranchRoleHeight
-import hierarchy.ProbeFixedWideSpillFieldRoom
+import Hierarchy.TaggedWideFundedSelectedReturn
+import Hierarchy.WidthSelectedSpillRegisters
+import Hierarchy.TaggedWideFundedIndexedReplay
+import Hierarchy.TaggedWireFundedPreclipWidth
+import Hierarchy.TaggedWideBranchRoleHeight
+import Hierarchy.ProbeFixedWideSpillFieldRoom
 
 namespace OAI
 /-! # Native input and output memories for the actual selected preclip chart -/

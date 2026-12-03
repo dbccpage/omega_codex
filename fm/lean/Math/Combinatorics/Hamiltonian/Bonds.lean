@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.FlowCircuits
+import Combinatorics.Hamiltonian.FlowCircuits
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.rank_matching.Basic
+import LinearAlgebra.RankMatching.Basic
 
 namespace OAI
 

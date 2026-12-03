@@ -1,5 +1,5 @@
-import representation_theory.theta.PoissonAutomorphyFiniteFourier
-import representation_theory.theta.RealPoisson
+import RepresentationTheory.Theta.PoissonAutomorphyFiniteFourier
+import RepresentationTheory.Theta.RealPoisson
 
 /-! # Coset Poisson -/
 

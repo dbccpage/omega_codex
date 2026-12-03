@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMStageVerifyNodup
-import computability.near_square_root.InterchangeROMStageVerifyImage
+import Computability.NearSquareRoot.InterchangeROMStageVerifyNodup
+import Computability.NearSquareRoot.InterchangeROMStageVerifyImage
 
 /-! # Physical ordinal of every native rectangle register -/
 

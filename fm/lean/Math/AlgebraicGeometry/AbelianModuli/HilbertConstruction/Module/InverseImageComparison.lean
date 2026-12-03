@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.SheafInverseImage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.SheafInverseImage
 import Mathlib.AlgebraicGeometry.Modules.Sheaf
 
 /-! # Inverse Image Comparison -/

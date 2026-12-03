@@ -1,5 +1,5 @@
-import analysis.pureness.cuntz.FiniteCuntzStates
-import analysis.pureness.divisibility.FiniteCutComparison
+import Analysis.Pureness.Cuntz.FiniteCuntzStates
+import Analysis.Pureness.Divisibility.FiniteCutComparison
 
 namespace OAI
 noncomputable section

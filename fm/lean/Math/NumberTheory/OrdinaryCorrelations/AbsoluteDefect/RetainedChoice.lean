@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.SumDvdDilateComplex
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SumDvdDilateComplex
 
 namespace OAI
 

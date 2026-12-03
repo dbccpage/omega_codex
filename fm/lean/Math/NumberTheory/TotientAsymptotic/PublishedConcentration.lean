@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.FordSimplexEmbedding
+import NumberTheory.TotientAsymptotic.FordSimplexEmbedding
 
 namespace OAI
 

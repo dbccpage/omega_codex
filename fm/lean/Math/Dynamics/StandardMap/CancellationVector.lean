@@ -1,4 +1,4 @@
-import dynamics.standard_map.CancellationScalar
+import Dynamics.StandardMap.CancellationScalar
 
 namespace OAI
 

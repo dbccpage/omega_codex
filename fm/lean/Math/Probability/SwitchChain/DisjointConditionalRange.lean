@@ -1,4 +1,4 @@
-import probability.switch_chain.PairEqualityCell
+import Probability.SwitchChain.PairEqualityCell
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.quivers.Reduction
-import topology.artin_groups.cancellation.BlockPivot
+import Topology.ArtinGroups.Quivers.Reduction
+import Topology.ArtinGroups.Cancellation.BlockPivot
 
 namespace OAI
 

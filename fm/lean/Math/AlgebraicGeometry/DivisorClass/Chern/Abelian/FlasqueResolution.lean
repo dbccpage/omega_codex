@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.abelian.FlasqueComparison
-import algebraic_geometry.divisor_class.chern.sheaf.ResolutionHomology
-import algebraic_geometry.hodge_conjecture.degree_two.ResolutionHomotopy
+import AlgebraicGeometry.DivisorClass.Chern.Abelian.FlasqueComparison
+import AlgebraicGeometry.DivisorClass.Chern.Sheaf.ResolutionHomology
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ResolutionHomotopy
 
 /-! # Flasque Resolution -/
 

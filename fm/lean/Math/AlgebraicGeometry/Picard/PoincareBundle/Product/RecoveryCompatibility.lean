@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.product.SquareTransport
-import algebraic_geometry.picard.poincare_bundle.bilinear.RecoveryCompatibility
-import algebraic_geometry.picard.poincare_bundle.bilinear.DescentRecovery
+import AlgebraicGeometry.Picard.PoincareBundle.Product.SquareTransport
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.RecoveryCompatibility
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.DescentRecovery
 
 /-! # Recovery Compatibility -/
 

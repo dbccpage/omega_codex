@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.FieldMeasures
-import representation_theory.theta.adelic.FieldCayleyPhase
+import RepresentationTheory.Theta.Adelic.FieldMeasures
+import RepresentationTheory.Theta.Adelic.FieldCayleyPhase
 
 /-! # Field Weak Normalization -/
 

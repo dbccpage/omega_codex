@@ -1,4 +1,4 @@
-import computability.mean_payoff.Driver
+import Computability.MeanPayoff.Driver
 
 namespace OAI
 

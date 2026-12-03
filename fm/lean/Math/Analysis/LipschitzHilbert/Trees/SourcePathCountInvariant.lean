@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceStoppedAmplitude
+import Analysis.LipschitzHilbert.Trees.SourceStoppedAmplitude
 
 namespace OAI
 

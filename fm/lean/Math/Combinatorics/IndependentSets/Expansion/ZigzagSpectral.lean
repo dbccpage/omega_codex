@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.Finite
+import Combinatorics.IndependentSets.Expansion.Finite
 
 namespace OAI
 

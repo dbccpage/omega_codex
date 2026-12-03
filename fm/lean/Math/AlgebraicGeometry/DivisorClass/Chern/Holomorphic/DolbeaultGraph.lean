@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.FormCompletion
-import algebraic_geometry.divisor_class.chern.holomorphic_line.DolbeaultZero
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.FormCompletion
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.DolbeaultZero
 import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.PiProd
 
 /-! # Dolbeault Graph -/

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.heat.Entropic
+import Probability.SphericalField.Heat.Entropic
 
 namespace OAI
 

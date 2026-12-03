@@ -1,8 +1,8 @@
-import number_theory.dirichlet_l.reflection.LowFrozenEnergy
-import number_theory.dirichlet_l.reflection.CompletedCanonicalEnergy
-import number_theory.dirichlet_l.reflection.PunctureAbsorption
-import number_theory.dirichlet_l.reflection.CompletedFiberSource
-import number_theory.dirichlet_l.reflection.CanonicalCellArithmetic
+import NumberTheory.DirichletL.Reflection.LowFrozenEnergy
+import NumberTheory.DirichletL.Reflection.CompletedCanonicalEnergy
+import NumberTheory.DirichletL.Reflection.PunctureAbsorption
+import NumberTheory.DirichletL.Reflection.CompletedFiberSource
+import NumberTheory.DirichletL.Reflection.CanonicalCellArithmetic
 
 namespace OAI
 

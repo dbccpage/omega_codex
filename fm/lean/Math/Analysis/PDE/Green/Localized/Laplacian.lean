@@ -1,4 +1,4 @@
-import analysis.pde.green.localized.Pencil
+import Analysis.PDE.Green.Localized.Pencil
 
 /-! The weak determinant-energy identity with all boundary hypotheses
 localized to the test and spatial positivity only where its Laplacian is active. -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.ProjectionCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.PushforwardSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CechIntersections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.ProjectionCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.PushforwardSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CechIntersections
 
 /-! # Pushforward Factors -/
 

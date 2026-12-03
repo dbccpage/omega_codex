@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.DivisorCharacterMass
-import number_theory.cubic_moment.estimates.UniformNormHeight
+import NumberTheory.CubicMoment.Estimates.DivisorCharacterMass
+import NumberTheory.CubicMoment.Estimates.UniformNormHeight
 
 namespace OAI
 

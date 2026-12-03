@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.probability.AdaptiveLaw
-import combinatorics.matching_count.sampling.RankOrder
+import Combinatorics.MatchingCount.Probability.AdaptiveLaw
+import Combinatorics.MatchingCount.Sampling.RankOrder
 
 namespace OAI
 

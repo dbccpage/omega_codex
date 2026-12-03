@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.SelectedTypePressure
-import probability.invariant_ising.spectral.CompactPartitionPressure
+import Probability.InvariantIsing.Spectral.SelectedTypePressure
+import Probability.InvariantIsing.Spectral.CompactPartitionPressure
 
 namespace OAI
 

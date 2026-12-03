@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.cubic_gram.ResidueCharacters
-import number_theory.cubic_gram.LatticePoisson
+import NumberTheory.CubicGram.ResidueCharacters
+import NumberTheory.CubicGram.LatticePoisson
 
 namespace OAI
 

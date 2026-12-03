@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PolynomialPatchTaggedBufferedScore
+import Combinatorics.Progressions.Polynomial.PolynomialPatchTaggedBufferedScore
 
 namespace OAI
 

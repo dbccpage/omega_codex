@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.UnitDirectionCharts
-import analysis.lipschitz_hilbert.estimates.ProductSlopePrincipalValue
+import Analysis.LipschitzHilbert.Geometry.UnitDirectionCharts
+import Analysis.LipschitzHilbert.Estimates.ProductSlopePrincipalValue
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 
 namespace OAI

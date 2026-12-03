@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.PositiveLineOn
-import algebraic_geometry.abelian_moduli.reference_family.PicardSquareComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.BaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PositiveLineOn
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PicardSquareComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.BaseChange
 
 /-! # Positive Line Formula Transport -/
 

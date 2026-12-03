@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideCalendarDateWords
-import hierarchy.TaggedWireFundedPreclipWidth
-import hierarchy.TaggedWideCarriedCast
-import hierarchy.TaggedWirePacketNeighborMetadata
+import Hierarchy.TaggedWideCalendarDateWords
+import Hierarchy.TaggedWireFundedPreclipWidth
+import Hierarchy.TaggedWideCarriedCast
+import Hierarchy.TaggedWirePacketNeighborMetadata
 
 namespace OAI
 /-! # The physical signed-output and spill-input words of a chosen preclip state -/

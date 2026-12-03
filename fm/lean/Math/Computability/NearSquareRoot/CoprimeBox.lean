@@ -1,7 +1,7 @@
-import computability.near_square_root.BoxScale
-import computability.near_square_root.BoxShape
-import computability.near_square_root.BoxDensity
-import number_theory.jacobsthal.conclusions.QuadraticBound
+import Computability.NearSquareRoot.BoxScale
+import Computability.NearSquareRoot.BoxShape
+import Computability.NearSquareRoot.BoxDensity
+import NumberTheory.Jacobsthal.Conclusions.QuadraticBound
 
 /-!
 # Deterministic construction of the coprime axes

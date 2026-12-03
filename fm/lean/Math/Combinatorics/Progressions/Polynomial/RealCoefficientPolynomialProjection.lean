@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.RealFirstCoefficientBasis
+import Combinatorics.Progressions.Linear.RealFirstCoefficientBasis
 
 namespace OAI
 

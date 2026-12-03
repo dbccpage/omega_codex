@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.path_bounds.LatticeExponentialSum
-import analysis.hard_sphere.conditioning.WeightedUnitPairCount
+import Analysis.HardSphere.PathBounds.LatticeExponentialSum
+import Analysis.HardSphere.Conditioning.WeightedUnitPairCount
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.BaseChangeIsoProjections
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.BaseFunctoriality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.BaseChangeIsoProjections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.BaseFunctoriality
 
 /-! # Embedding Pullback Composition -/
 

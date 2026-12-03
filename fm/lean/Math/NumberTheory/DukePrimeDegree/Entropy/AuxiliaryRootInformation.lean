@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.entropy.AuxiliaryKernelEntropy
-import number_theory.duke_prime_degree.entropy.GlobalFutureKernelConstancy
-import number_theory.duke_prime_degree.entropy.RootPredecessorInformation
+import NumberTheory.DukePrimeDegree.Entropy.AuxiliaryKernelEntropy
+import NumberTheory.DukePrimeDegree.Entropy.GlobalFutureKernelConstancy
+import NumberTheory.DukePrimeDegree.Entropy.RootPredecessorInformation
 
 namespace OAI
 

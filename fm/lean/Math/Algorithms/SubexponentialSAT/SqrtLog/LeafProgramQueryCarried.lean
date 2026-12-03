@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryReference
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryBranches
-import algorithms.subexponential_sat.sqrt_log.LeafProgramCountPrepare
-import algorithms.subexponential_sat.sqrt_log.LeafBranchProgramWideReplay
-import algorithms.subexponential_sat.sqrt_log.LeafProgramOuterCarriedMono
-import algorithms.subexponential_sat.sqrt_log.ProgramTapeReplayMacros
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryReference
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryBranches
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramCountPrepare
+import Algorithms.SubexponentialSAT.SqrtLog.LeafBranchProgramWideReplay
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramOuterCarriedMono
+import Algorithms.SubexponentialSAT.SqrtLog.ProgramTapeReplayMacros
 
 namespace OAI.Algorithms
 

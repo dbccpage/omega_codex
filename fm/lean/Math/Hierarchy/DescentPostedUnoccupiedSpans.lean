@@ -1,7 +1,7 @@
-import hierarchy.DescentPostedRetainedSpans
-import hierarchy.DescentNamedRangePanelInactive
-import hierarchy.DescentNamedRangePanelPrimaryEmpty
-import hierarchy.DescentPublicRowsOfOrigins
+import Hierarchy.DescentPostedRetainedSpans
+import Hierarchy.DescentNamedRangePanelInactive
+import Hierarchy.DescentNamedRangePanelPrimaryEmpty
+import Hierarchy.DescentPublicRowsOfOrigins
 
 namespace OAI
 /-! # The original range writer on empty host and node coordinates -/

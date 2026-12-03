@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedBoxLayout
-import computability.near_square_root.SynchronizedBlockFourier
-import computability.near_square_root.CoprimeBox
+import Computability.NearSquareRoot.SynchronizedBoxLayout
+import Computability.NearSquareRoot.SynchronizedBlockFourier
+import Computability.NearSquareRoot.CoprimeBox
 
 /-! # Synchronized short transforms on the actual integer multiplication box
 

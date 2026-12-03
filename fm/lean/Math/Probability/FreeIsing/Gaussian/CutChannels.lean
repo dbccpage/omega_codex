@@ -1,6 +1,6 @@
-import probability.free_ising.posterior.SelectedPosteriorChannels
-import probability.free_ising.trees.CutContinuationChannels
-import probability.free_ising.trees.SelectedPathSegmentAttenuation
+import Probability.FreeIsing.Posterior.SelectedPosteriorChannels
+import Probability.FreeIsing.Trees.CutContinuationChannels
+import Probability.FreeIsing.Trees.SelectedPathSegmentAttenuation
 
 namespace OAI
 

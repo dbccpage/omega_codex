@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.hermite.L2
+import Geometry.Convex.GeneralMahler.Hermite.L2
 
 namespace OAI
 /-! Hermite coefficient recurrence for functions with suitable local

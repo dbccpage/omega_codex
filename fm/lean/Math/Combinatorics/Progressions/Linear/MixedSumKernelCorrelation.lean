@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.MixedAnchorExpansion
-import combinatorics.progressions.geometry.MixedAntisymmetricBox
+import Combinatorics.Progressions.Estimates.MixedAnchorExpansion
+import Combinatorics.Progressions.Geometry.MixedAntisymmetricBox
 
 namespace OAI
 

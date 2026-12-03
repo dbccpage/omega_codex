@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul_point.SupportedLift
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPoint.SupportedLift
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechHomotopy
 
 /-! # Supported Transfer -/
 

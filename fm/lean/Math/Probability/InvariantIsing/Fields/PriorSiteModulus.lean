@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorSiteMean
-import probability.invariant_ising.fields.PriorTensorMinimum
+import Probability.InvariantIsing.Arrays.TensorSiteMean
+import Probability.InvariantIsing.Fields.PriorTensorMinimum
 
 namespace OAI
 

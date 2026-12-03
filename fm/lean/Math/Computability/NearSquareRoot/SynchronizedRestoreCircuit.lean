@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedRestoration
-import computability.near_square_root.SynchronizedComplement
-import computability.near_square_root.SynchronizedCirculant
+import Computability.NearSquareRoot.SynchronizedRestoration
+import Computability.NearSquareRoot.SynchronizedComplement
+import Computability.NearSquareRoot.SynchronizedCirculant
 
 /-! # Exact restored circuit from a compressed short transform
 

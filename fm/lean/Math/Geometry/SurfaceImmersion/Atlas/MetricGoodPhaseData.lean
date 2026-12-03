@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.MetricGoodSmoothingAtlas
-import geometry.surface_immersion.atlas.GoodQuadraticAtlasPhases
+import Geometry.SurfaceImmersion.Correction.MetricGoodSmoothingAtlas
+import Geometry.SurfaceImmersion.Atlas.GoodQuadraticAtlasPhases
 
 namespace OAI
 

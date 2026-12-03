@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.calculus.SpectralLower
+import Probability.SKRatio.Calculus.SpectralLower
 
 namespace OAI
 

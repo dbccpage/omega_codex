@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideFundedSelectedReturn
+import Hierarchy.TaggedWideFundedSelectedReturn
 
 namespace OAI
 /-! # The five terminal shelf words after the selected funded return -/

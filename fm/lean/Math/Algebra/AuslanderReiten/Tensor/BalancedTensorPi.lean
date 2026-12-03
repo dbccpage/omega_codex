@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.tensor.BalancedTensorFunctor
+import Algebra.AuslanderReiten.Tensor.BalancedTensorFunctor
 import Mathlib.LinearAlgebra.Pi
 
 namespace OAI

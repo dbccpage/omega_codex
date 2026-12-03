@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingNormalizedMaskedEnergy
-import number_theory.ostmann.arithmetic.MovingWeightedEnergyPartition
-import number_theory.ostmann.arithmetic.MovingAmplitudeMaskedEnergy
+import NumberTheory.Ostmann.Arithmetic.MovingNormalizedMaskedEnergy
+import NumberTheory.Ostmann.Arithmetic.MovingWeightedEnergyPartition
+import NumberTheory.Ostmann.Arithmetic.MovingAmplitudeMaskedEnergy
 
 namespace OAI
 

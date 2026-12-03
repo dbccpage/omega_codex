@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.AmbientSymbols
-import measure_theory.falconer.angular.CapNet
+import MeasureTheory.Falconer.Fourier.AmbientSymbols
+import MeasureTheory.Falconer.Angular.CapNet
 
 namespace OAI
 

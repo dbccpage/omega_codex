@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.queries.QueryDataBuffers
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryDataBuffers
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -3,9 +3,9 @@ import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import computability.unique_games.analysis.MatrixCharactersLemmas
-import computability.unique_games.analysis.MatrixRestrictions
-import computability.unique_games.analysis.MatrixSubspaceCount
+import Computability.UniqueGames.Analysis.MatrixCharactersLemmas
+import Computability.UniqueGames.Analysis.MatrixRestrictions
+import Computability.UniqueGames.Analysis.MatrixSubspaceCount
 
 namespace OAI
 

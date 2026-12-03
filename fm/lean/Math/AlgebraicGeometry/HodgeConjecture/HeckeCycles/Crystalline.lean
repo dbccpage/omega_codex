@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CrystallineGroupLaw
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CrystallineEndAction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.Specialization
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CrystallineGroupLaw
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CrystallineEndAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.Specialization
 
 /-! # Crystalline -/
 

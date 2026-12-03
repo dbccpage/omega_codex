@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.HeisenbergShiftAxis
+import Analysis.SymmetricDomains.HeisenbergShiftAxis
 
 namespace OAI
 

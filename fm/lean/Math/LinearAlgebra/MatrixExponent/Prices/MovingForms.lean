@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.prices.Space
-import linear_algebra.matrix_exponent.sphere.private.Preparation
-import linear_algebra.matrix_exponent.prices.WireRecovery
+import LinearAlgebra.MatrixExponent.Prices.Space
+import LinearAlgebra.MatrixExponent.Sphere.Private.Preparation
+import LinearAlgebra.MatrixExponent.Prices.WireRecovery
 import Mathlib.Algebra.BigOperators.Field
-import linear_algebra.matrix_exponent.prices.Sync
-import linear_algebra.matrix_exponent.routing.GeometryJets
+import LinearAlgebra.MatrixExponent.Prices.Sync
+import LinearAlgebra.MatrixExponent.Routing.GeometryJets
 
 /-!
 # A center for prescribed widths

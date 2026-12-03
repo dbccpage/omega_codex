@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.FinalPolynomialResources
-import computability.quantum_factoring.FinalUniformity
+import Computability.QuantumFactoring.FinalPolynomialResources
+import Computability.QuantumFactoring.FinalUniformity
 
 namespace OAI
 

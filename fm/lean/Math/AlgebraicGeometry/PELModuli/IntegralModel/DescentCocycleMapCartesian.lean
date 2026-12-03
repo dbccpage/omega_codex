@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.DescentCocycleMap
+import AlgebraicGeometry.PELModuli.IntegralModel.DescentCocycleMap
 
 /-! # Descent Cocycle Map Cartesian -/
 

@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.taming_compatibility.currents.GeometricSeparatingProbability
-import geometry.taming_compatibility.differential_forms.SmoothingKernel
-import geometry.taming_compatibility.hodge.HodgeSmoothingCover
-import geometry.taming_compatibility.hodge.HodgeGlobalEvaluation
+import Geometry.TamingCompatibility.Currents.GeometricSeparatingProbability
+import Geometry.TamingCompatibility.DifferentialForms.SmoothingKernel
+import Geometry.TamingCompatibility.Hodge.HodgeSmoothingCover
+import Geometry.TamingCompatibility.Hodge.HodgeGlobalEvaluation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeBQuestCore
-import computability.near_square_root.ScheduleRegisterLoomSeries
+import Computability.NearSquareRoot.InterchangeBQuestCore
+import Computability.NearSquareRoot.ScheduleRegisterLoomSeries
 
 /-! # Compiling the numbered source rows of an interchange route -/
 

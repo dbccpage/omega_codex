@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.DistinctAdaptiveNormalized
-import number_theory.ostmann.quadratic_center.DistinctSigns
+import NumberTheory.Ostmann.QuadraticCenter.DistinctAdaptiveNormalized
+import NumberTheory.Ostmann.QuadraticCenter.DistinctSigns
 
 namespace OAI
 

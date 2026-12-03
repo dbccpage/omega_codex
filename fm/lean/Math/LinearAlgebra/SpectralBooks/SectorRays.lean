@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.Comparison
-import linear_algebra.spectral_books.Sector
-import linear_algebra.spectral_books.SectorSeminorm
-import linear_algebra.spectral_books.SectorQuadratic
+import LinearAlgebra.SpectralBooks.Comparison
+import LinearAlgebra.SpectralBooks.Sector
+import LinearAlgebra.SpectralBooks.SectorSeminorm
+import LinearAlgebra.SpectralBooks.SectorQuadratic
 
 /-! # Euclidean sectors spanned by rays of linear separation -/
 

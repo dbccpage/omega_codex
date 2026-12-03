@@ -1,8 +1,8 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.RipsUniformHomotopy
-import topology.coarse_assembly.RipsUnitaryFamily
-import topology.coarse_assembly.RipsDirectSumBoundary
-import topology.coarse_assembly.RipsBoundaryDegeneracy
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.RipsUniformHomotopy
+import Topology.CoarseAssembly.RipsUnitaryFamily
+import Topology.CoarseAssembly.RipsDirectSumBoundary
+import Topology.CoarseAssembly.RipsBoundaryDegeneracy
 
 namespace OAI
 

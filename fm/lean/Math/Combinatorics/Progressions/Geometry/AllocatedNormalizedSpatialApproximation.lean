@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedFixedPositiveComparison
-import combinatorics.progressions.estimates.AllocatedTrimmedNormalization
+import Combinatorics.Progressions.Estimates.AllocatedFixedPositiveComparison
+import Combinatorics.Progressions.Estimates.AllocatedTrimmedNormalization
 
 namespace OAI
 

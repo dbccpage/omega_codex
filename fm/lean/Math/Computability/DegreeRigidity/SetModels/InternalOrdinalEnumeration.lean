@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.ChoiceTraceExtension
+import Computability.DegreeRigidity.SetModels.ChoiceTraceExtension
 
 namespace OAI
 

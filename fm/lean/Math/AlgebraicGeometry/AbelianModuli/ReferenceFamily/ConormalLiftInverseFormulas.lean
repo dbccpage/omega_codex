@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.GroupCoefficientConormal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.GroupCoefficientConormal
 
 /-! # Conormal Lift Inverse Formulas -/
 

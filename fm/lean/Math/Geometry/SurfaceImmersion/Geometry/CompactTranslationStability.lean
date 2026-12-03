@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.RegularZeroStability
+import Geometry.SurfaceImmersion.Geometry.RegularZeroStability
 
 namespace OAI
 

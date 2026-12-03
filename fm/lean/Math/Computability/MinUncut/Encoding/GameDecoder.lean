@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.pcp.FourierResponse
+import Computability.MinUncut.PCP.FourierResponse
 
 namespace OAI
 

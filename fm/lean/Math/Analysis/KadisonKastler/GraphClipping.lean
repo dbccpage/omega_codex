@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.SpectralClipStar
-import analysis.kadison_kastler.GraphOrbitSelection
-import analysis.kadison_kastler.FourthMomentClipping
-import analysis.kadison_kastler.RecoveryJointLaw
+import Analysis.KadisonKastler.SpectralClipStar
+import Analysis.KadisonKastler.GraphOrbitSelection
+import Analysis.KadisonKastler.FourthMomentClipping
+import Analysis.KadisonKastler.RecoveryJointLaw
 
 namespace OAI
 

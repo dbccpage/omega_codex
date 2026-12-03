@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coherent.Annihilator
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coherent.Annihilator
 import Mathlib.AlgebraicGeometry.Noetherian
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiCompact
 

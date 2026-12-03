@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanPolarSourceVolumes
-import group_theory.polycyclic_recognition.geometry.CartanTiledSourceCell
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPolarSourceVolumes
+import GroupTheory.PolycyclicRecognition.Geometry.CartanTiledSourceCell
 
 namespace OAI
 

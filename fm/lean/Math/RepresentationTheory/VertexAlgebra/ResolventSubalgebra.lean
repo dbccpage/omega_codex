@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.SelfAdjointResolvent
+import RepresentationTheory.VertexAlgebra.SelfAdjointResolvent
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RegularCommutantPackets
+import Analysis.KadisonKastler.RegularCommutantPackets
 
 namespace OAI
 

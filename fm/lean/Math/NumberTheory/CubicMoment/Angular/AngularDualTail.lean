@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularGamma
-import number_theory.cubic_moment.estimates.DualTailTruncation
+import NumberTheory.CubicMoment.Angular.AngularGamma
+import NumberTheory.CubicMoment.Estimates.DualTailTruncation
 
 namespace OAI
 

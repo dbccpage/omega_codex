@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.WeightedDivergenceInvariance
+import Geometry.NodalSets.Elliptic.WeightedDivergenceInvariance
 
 namespace OAI
 

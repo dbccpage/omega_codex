@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalStage
-import three_flat.diagonal.RefreshTableStep
+import ThreeFlat.Diagonal.PhysicalStage
+import ThreeFlat.Diagonal.RefreshTableStep
 
 namespace OAI
 /-! # A full expander refresh as an adaptive transition on the numbered physical graph -/

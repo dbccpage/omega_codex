@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingDuhamel
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingDuhamel
 import Mathlib.Topology.Order.ProjIcc
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 

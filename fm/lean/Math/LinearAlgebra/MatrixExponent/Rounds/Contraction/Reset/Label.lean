@@ -1,14 +1,14 @@
-import linear_algebra.matrix_exponent.rounds.contraction.beat.Fanout
-import linear_algebra.matrix_exponent.assembly.attachment.ShortNet
-import linear_algebra.matrix_exponent.assembly.attachment.Apply
-import linear_algebra.matrix_exponent.rounds.contraction.Access
-import linear_algebra.matrix_exponent.batch_descent.restore.Elect
-import linear_algebra.matrix_exponent.assembly.template.Sweep
-import linear_algebra.matrix_exponent.assembly.attachment.Factor
-import linear_algebra.matrix_exponent.assembly.reset.child.Follow
-import linear_algebra.matrix_exponent.assembly.reset.attachment.WriteNet
-import linear_algebra.matrix_exponent.assembly.reset.ports.Correspondence
-import linear_algebra.matrix_exponent.assembly.history.FaceNames
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Beat.Fanout
+import LinearAlgebra.MatrixExponent.Assembly.Attachment.ShortNet
+import LinearAlgebra.MatrixExponent.Assembly.Attachment.Apply
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
+import LinearAlgebra.MatrixExponent.BatchDescent.Restore.Elect
+import LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
+import LinearAlgebra.MatrixExponent.Assembly.Attachment.Factor
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Follow
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Attachment.WriteNet
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Ports.Correspondence
+import LinearAlgebra.MatrixExponent.Assembly.History.FaceNames
 
 /-! # Record and payload widths after reattachment -/
 

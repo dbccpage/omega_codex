@@ -1,4 +1,4 @@
-import group_theory.hyperbolic.Ribbons
+import GroupTheory.Hyperbolic.Ribbons
 
 namespace OAI
 

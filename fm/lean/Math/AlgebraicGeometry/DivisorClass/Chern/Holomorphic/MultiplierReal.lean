@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.Multiplier
-import algebraic_geometry.divisor_class.chern.holomorphic_smooth.MultiplierIdentities
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.Multiplier
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSmooth.MultiplierIdentities
 
 /-! # Multiplier Real -/
 

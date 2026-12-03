@@ -1,5 +1,5 @@
-import computability.degree_rigidity.computability.ArithmeticRelations
-import computability.degree_rigidity.ordinal_codes.NumericalIdeal
+import Computability.DegreeRigidity.Computability.ArithmeticRelations
+import Computability.DegreeRigidity.OrdinalCodes.NumericalIdeal
 
 namespace OAI
 

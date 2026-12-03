@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPublicSegmentFrame
-import computability.border_vnp.ShortenPreparedLabels
+import Computability.BorderVNP.ShortenPublicSegmentFrame
+import Computability.BorderVNP.ShortenPreparedLabels
 
 /-!
 # Jointly realized geometric labels for the public segment reader

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.LinearFiltrationBilinear
+import Combinatorics.Chromatic.Walls.LinearFiltrationBilinear
 
 namespace OAI
 

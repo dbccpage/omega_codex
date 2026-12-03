@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.GroundPrincipalNiceSupportCodes
+import SetTheory.PartitionPrinciple.Definability.GroundPrincipalNiceSupportCodes
 
 namespace OAI
 

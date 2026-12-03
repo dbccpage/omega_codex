@@ -1,6 +1,6 @@
 import Mathlib.Algebra.MvPolynomial.Funext
 import Mathlib.LinearAlgebra.Basis.VectorSpace
-import combinatorics.progressions.linear.WeightedLinearBaseProjection
+import Combinatorics.Progressions.Linear.WeightedLinearBaseProjection
 
 namespace OAI
 

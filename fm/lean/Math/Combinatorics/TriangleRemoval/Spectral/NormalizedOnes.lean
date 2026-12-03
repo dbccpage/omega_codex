@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.process.UnitLineRemainder
-import combinatorics.triangle_removal.process.EigenProjector
-import combinatorics.triangle_removal.process.EigenvalueAbsRowsum
+import Combinatorics.TriangleRemoval.Process.UnitLineRemainder
+import Combinatorics.TriangleRemoval.Process.EigenProjector
+import Combinatorics.TriangleRemoval.Process.EigenvalueAbsRowsum
 
 namespace OAI
 

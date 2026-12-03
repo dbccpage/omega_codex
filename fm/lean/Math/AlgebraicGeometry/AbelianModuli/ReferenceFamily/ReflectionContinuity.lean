@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.ReflectionOrbit
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReflectionOrbit
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 /-! # Reflection Continuity -/

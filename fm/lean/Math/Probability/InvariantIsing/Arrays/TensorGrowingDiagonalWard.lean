@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.TensorDiagonalWardLimit
+import Probability.InvariantIsing.Arrays.TensorDiagonalWardLimit
 
 namespace OAI
 

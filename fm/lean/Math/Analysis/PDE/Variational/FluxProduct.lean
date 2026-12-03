@@ -1,5 +1,5 @@
-import analysis.pde.variational.H1Divergence
-import analysis.pde.weak.elliptic.Cutoff
+import Analysis.PDE.Variational.H1Divergence
+import Analysis.PDE.Weak.Elliptic.Cutoff
 
 open Set _root_.MeasureTheory InnerProductSpace Filter
 open scoped ContDiff

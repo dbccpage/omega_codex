@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.ModuleTraceHomology
-import number_theory.padic_hodge.integral_comparison.ordered_cech.Reindex
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.ModuleTraceHomology
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.Reindex
 
 /-! # Module Ordered Pushforward -/
 

@@ -1,4 +1,4 @@
-import probability.fk_maps.CoreCompression
+import Probability.FKMaps.CoreCompression
 
 namespace OAI
 

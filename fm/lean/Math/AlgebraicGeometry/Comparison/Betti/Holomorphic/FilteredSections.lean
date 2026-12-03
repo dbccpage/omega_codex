@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.filtered.SmoothComplex
-import algebraic_geometry.comparison.betti.holomorphic.LocalDescent
+import AlgebraicGeometry.Comparison.Betti.Filtered.SmoothComplex
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.LocalDescent
 
 /-! # Filtered Sections -/
 

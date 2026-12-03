@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.SourceMap
-import algebraic_geometry.formal_geometry.completion.FppfPairLift
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.SourceMap
+import AlgebraicGeometry.FormalGeometry.Completion.FppfPairLift
 
 /-! # Source Local Surjectivity -/
 

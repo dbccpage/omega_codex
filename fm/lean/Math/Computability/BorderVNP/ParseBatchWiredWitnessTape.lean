@@ -1,4 +1,4 @@
-import computability.border_vnp.ParseBatchWiredWitnessValue
+import Computability.BorderVNP.ParseBatchWiredWitnessValue
 
 /-! # A named routed witness chosen before the private tape literals -/
 

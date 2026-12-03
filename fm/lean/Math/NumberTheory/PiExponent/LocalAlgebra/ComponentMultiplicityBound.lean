@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.HilbertMultiplicityFiltration
-import number_theory.pi_exponent.polynomials.HomogeneousComponentLength
+import NumberTheory.PiExponent.LocalAlgebra.HilbertMultiplicityFiltration
+import NumberTheory.PiExponent.Polynomials.HomogeneousComponentLength
 
 namespace OAI
 

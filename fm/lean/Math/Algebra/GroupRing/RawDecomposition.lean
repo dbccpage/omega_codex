@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.ChainUsage
+import Algebra.GroupRing.ChainUsage
 
 namespace OAI
 

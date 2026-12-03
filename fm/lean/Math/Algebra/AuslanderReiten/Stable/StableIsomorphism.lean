@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.stable.StableHomEquiv
-import algebra.auslander_reiten.modules.SplitModules
+import Algebra.AuslanderReiten.Stable.StableHomEquiv
+import Algebra.AuslanderReiten.Modules.SplitModules
 import Mathlib.LinearAlgebra.Isomorphisms
 import Mathlib.Algebra.Exact.Basic
 

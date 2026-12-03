@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.realization.StencilRealization
+import Analysis.MatrixSigning.Realization.StencilRealization
 
 namespace OAI
 

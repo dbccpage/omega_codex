@@ -1,4 +1,4 @@
-import geometry.polar_products.HamiltonianGrowth
+import Geometry.PolarProducts.HamiltonianGrowth
 
 namespace OAI
 

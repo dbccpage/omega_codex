@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeLogSlack
+import Computability.NearSquareRoot.InterchangeLogSlack
 import Mathlib.Tactic.GCongr
 import Mathlib.Tactic.Ring
 

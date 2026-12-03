@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.CommonPairedSource
+import NumberTheory.DirichletL.Moments.CommonPairedSource
 
 namespace OAI
 

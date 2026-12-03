@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.pressure.SphericalPatternDirection
+import Probability.Perceptron.Pressure.SphericalPatternDirection
 
 namespace OAI
 

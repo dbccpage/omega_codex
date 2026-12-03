@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.tensor.ColumnHomology
-import algebraic_geometry.intersection_theory.projection_formula.BrutalSpectralDifferential
-import algebraic_geometry.intersection_theory.projection_formula.BrutalConnectingModuleMap
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.ColumnHomology
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BrutalSpectralDifferential
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BrutalConnectingModuleMap
 
 /-! # Second Page -/
 

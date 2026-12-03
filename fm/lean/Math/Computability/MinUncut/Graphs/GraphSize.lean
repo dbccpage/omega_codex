@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.estimates.OutputSize
-import computability.min_uncut.graphs.DemandOrder
-import computability.min_uncut.machines.AlphabetSize
+import Computability.MinUncut.Estimates.OutputSize
+import Computability.MinUncut.Graphs.DemandOrder
+import Computability.MinUncut.Machines.AlphabetSize
 
 namespace OAI
 

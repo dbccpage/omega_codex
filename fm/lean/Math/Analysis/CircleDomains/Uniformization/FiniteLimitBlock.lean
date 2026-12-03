@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.AnchoredDustBlock
+import Analysis.CircleDomains.Selection.AnchoredDustBlock
 
 namespace OAI
 

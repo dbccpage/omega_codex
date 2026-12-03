@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveCutoffScalesAlgebra
-import number_theory.ostmann.QuadraticSieveCutoffScalesChoice
+import NumberTheory.Ostmann.QuadraticSieveCutoffScalesAlgebra
+import NumberTheory.Ostmann.QuadraticSieveCutoffScalesChoice
 
 namespace OAI
 

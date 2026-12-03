@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CyclicSquareIndex
+import GroupTheory.PolycyclicRecognition.Algebra.CyclicSquareIndex
 
 namespace OAI
 

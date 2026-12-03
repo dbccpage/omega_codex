@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.DivisorGramCube
-import number_theory.ostmann.quadratic_center.DivisorGramFactors
+import NumberTheory.Ostmann.QuadraticCenter.DivisorGramCube
+import NumberTheory.Ostmann.QuadraticCenter.DivisorGramFactors
 
 namespace OAI
 

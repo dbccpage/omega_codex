@@ -1,4 +1,4 @@
-import analysis.circle_domains.transfer.ScalarHoleFillings
+import Analysis.CircleDomains.Transfer.ScalarHoleFillings
 
 namespace OAI
 

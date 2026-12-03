@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularScaleFirstStoppedTransport
-import number_theory.cubic_moment.estimates.SparseLowKernel
+import NumberTheory.CubicMoment.Angular.AngularScaleFirstStoppedTransport
+import NumberTheory.CubicMoment.Estimates.SparseLowKernel
 
 namespace OAI
 

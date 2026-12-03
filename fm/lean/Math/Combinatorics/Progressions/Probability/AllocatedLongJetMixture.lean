@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.AllocatedIntegerKernelComparison
-import combinatorics.progressions.sampling.JointFrozenSamplerLaw
+import Combinatorics.Progressions.Lattices.AllocatedIntegerKernelComparison
+import Combinatorics.Progressions.Sampling.JointFrozenSamplerLaw
 
 namespace OAI
 

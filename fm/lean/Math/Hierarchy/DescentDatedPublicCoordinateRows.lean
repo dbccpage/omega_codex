@@ -1,6 +1,6 @@
-import hierarchy.DescentPublicOperandCoordinateFrame
-import hierarchy.DescentStemPostedBasis
-import hierarchy.DescentPhysicalMixedCapture
+import Hierarchy.DescentPublicOperandCoordinateFrame
+import Hierarchy.DescentStemPostedBasis
+import Hierarchy.DescentPhysicalMixedCapture
 
 namespace OAI
 /-! Paid auxiliary and coordinate inputs of the native public reset operand lookup. -/

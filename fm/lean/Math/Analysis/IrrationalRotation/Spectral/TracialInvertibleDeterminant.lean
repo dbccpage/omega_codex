@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.spectral.InvertibleDeterminant
+import Analysis.IrrationalRotation.Spectral.InvertibleDeterminant
 
 namespace OAI
 

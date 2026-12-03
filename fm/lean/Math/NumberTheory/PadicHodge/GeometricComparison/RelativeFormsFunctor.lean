@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.forms.CoordinateLinearity
+import NumberTheory.PadicHodge.GeometricComparison.Forms.CoordinateLinearity
 
 /-! # Relative Forms Functor -/
 

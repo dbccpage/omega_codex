@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.procedure.Fisher
-import analysis.fourier_l_log_l.edges.Fringe
+import Analysis.FourierLLogL.Procedure.Fisher
+import Analysis.FourierLLogL.Edges.Fringe
 
 /-! # Complete spatial wires reading every bit to leaf -/
 open Function Set Filter

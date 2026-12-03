@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.FieldTables
-import computability.vpvnp.WireTensor
+import Computability.MultitapeWeakETH.FieldTables
+import Computability.VPVNP.WireTensor
 
 /-! # Grouping network vertices at tensor parties -/
 

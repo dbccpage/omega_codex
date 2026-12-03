@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.integral_model.AmplePowerVanishing
-import algebraic_geometry.quotients.finite_descent.LineBundleFree
-import algebraic_geometry.quotients.finite_descent.TensorPower
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleTensorCoherent
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.FiniteMorphism
+import AlgebraicGeometry.PELModuli.IntegralModel.AmplePowerVanishing
+import AlgebraicGeometry.Quotients.FiniteDescent.LineBundleFree
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorPower
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleTensorCoherent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.FiniteMorphism
 
 /-! # Ample All Vanishing -/
 

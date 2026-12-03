@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.AnalyticDirectionalDerivationFun
+import Analysis.SymmetricDomains.AnalyticDirectionalDerivationFun
 
 namespace OAI
 

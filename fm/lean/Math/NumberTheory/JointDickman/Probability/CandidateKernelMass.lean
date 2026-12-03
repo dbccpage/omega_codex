@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.CandidateRootKernel
+import NumberTheory.JointDickman.Probability.CandidateRootKernel
 
 namespace OAI
 

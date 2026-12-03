@@ -1,6 +1,6 @@
-import analysis.pde.concentration.input.Solution
-import analysis.pde.concentration.WeightedInput
-import analysis.pde.concentration.packet.Coordinates
+import Analysis.PDE.Concentration.Input.Solution
+import Analysis.PDE.Concentration.WeightedInput
+import Analysis.PDE.Concentration.Packet.Coordinates
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

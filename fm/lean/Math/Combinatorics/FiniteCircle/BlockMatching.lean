@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.BinaryDistortion
+import Combinatorics.FiniteCircle.BinaryDistortion
 
 namespace OAI
 

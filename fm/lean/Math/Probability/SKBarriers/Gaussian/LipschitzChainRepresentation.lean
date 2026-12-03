@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFPartitionRepresentation
-import probability.sk_barriers.gaussian.LipschitzObservable
+import Probability.SKBarriers.Parisi.CDFPartitionRepresentation
+import Probability.SKBarriers.Gaussian.LipschitzObservable
 
 namespace OAI
 

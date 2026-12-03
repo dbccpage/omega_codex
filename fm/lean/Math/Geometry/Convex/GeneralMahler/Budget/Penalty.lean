@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.budget.Tbound
+import Geometry.Convex.GeneralMahler.Budget.Tbound
 
 namespace OAI
 /-! Constant-layer penalty and commutator remainder accounting. -/

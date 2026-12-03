@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.EigenOrder
+import Analysis.BiholderTransport.LinearAlgebra.EigenOrder
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FirstSectorTransform
-import number_theory.dirichlet_l.moments.SecondSourcePoisson
-import number_theory.dirichlet_l.moments.SecondScaled
+import NumberTheory.DirichletL.Moments.FirstSectorTransform
+import NumberTheory.DirichletL.Moments.SecondSourcePoisson
+import NumberTheory.DirichletL.Moments.SecondScaled
 
 namespace OAI
 

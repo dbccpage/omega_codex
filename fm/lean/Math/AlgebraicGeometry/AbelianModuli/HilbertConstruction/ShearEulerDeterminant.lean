@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polynomial.IntegerMultiples
-import algebraic_geometry.abelian_moduli.hilbert_construction.ShearEulerIdentity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polynomial.IntegerMultiples
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ShearEulerIdentity
 
 /-! # Shear Euler Determinant -/
 

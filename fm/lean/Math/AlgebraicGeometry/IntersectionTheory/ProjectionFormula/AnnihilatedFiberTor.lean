@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.regular.ParameterTorReduction
-import algebraic_geometry.intersection_theory.projection_formula.EndpointTorComparison
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Regular.ParameterTorReduction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.EndpointTorComparison
 
 /-! # Annihilated Fiber Tor -/
 

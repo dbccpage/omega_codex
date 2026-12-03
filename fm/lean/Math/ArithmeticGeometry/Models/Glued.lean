@@ -1,6 +1,6 @@
-import arithmetic_geometry.models.OpenImmersionStages
-import arithmetic_geometry.models.Isomorphisms
-import arithmetic_geometry.models.GluingFiniteness
+import ArithmeticGeometry.Models.OpenImmersionStages
+import ArithmeticGeometry.Models.Isomorphisms
+import ArithmeticGeometry.Models.GluingFiniteness
 
 /-! # Glued -/
 

@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCalendarCatalystArchive
-import hierarchy.ProtocolRAMPurchaseFrozenCount
-import hierarchy.ProtocolRAMCalendarLinearRoom
+import Hierarchy.ProtocolRAMCalendarCatalystArchive
+import Hierarchy.ProtocolRAMPurchaseFrozenCount
+import Hierarchy.ProtocolRAMCalendarLinearRoom
 
 namespace OAI
 /-! # Space and time of the paid reserve archive at the physical market size -/

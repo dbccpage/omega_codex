@@ -1,4 +1,4 @@
-import mathematical_physics.critical_sk.EntropyBounds
+import MathematicalPhysics.CriticalSK.EntropyBounds
 
 namespace OAI
 

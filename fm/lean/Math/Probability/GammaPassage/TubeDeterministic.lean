@@ -1,5 +1,5 @@
-import probability.gamma_passage.Waypoints
-import probability.gamma_passage.FiniteWaypoints
+import Probability.GammaPassage.Waypoints
+import Probability.GammaPassage.FiniteWaypoints
 
 namespace OAI
 

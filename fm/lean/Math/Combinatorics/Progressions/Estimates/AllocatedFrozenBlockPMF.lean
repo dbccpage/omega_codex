@@ -1,5 +1,5 @@
-import combinatorics.progressions.probability.AllocatedFrozenJetDensity
-import combinatorics.progressions.sampling.AllocatedWeightedGridMixture
+import Combinatorics.Progressions.Probability.AllocatedFrozenJetDensity
+import Combinatorics.Progressions.Sampling.AllocatedWeightedGridMixture
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.NamedPackets
-import computability.multitape_weak_eth.PlacedPackets
-import computability.vpvnp.PairShrinkRoleMapWitness
+import Computability.MultitapeWeakETH.NamedPackets
+import Computability.MultitapeWeakETH.PlacedPackets
+import Computability.VPVNP.PairShrinkRoleMapWitness
 
 /-! # The private memory containing a placement fiber's independent child packets -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairProduct
-import algebraic_geometry.pel_moduli.integral_model.cartesian.GroupCoverZero
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairProduct
+import AlgebraicGeometry.PELModuli.IntegralModel.Cartesian.GroupCoverZero
 
 /-! # Pair Zero -/
 

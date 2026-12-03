@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.HarnackScaling
-import analysis.pde.elliptic.Quadratic
+import Analysis.PDE.Elliptic.HarnackScaling
+import Analysis.PDE.Elliptic.Quadratic
 
 open Set BoxIntegral _root_.MeasureTheory
 open scoped ENNReal

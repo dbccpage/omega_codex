@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.OpenSupportUnitCone
-import algebraic_geometry.complex_multiplication.CanonicalKernelConeHomology
-import algebraic_topology.support.SectionRestrictionConeNaturality
-import algebra.homology.MappingConeMapNaturality
+import AlgebraicGeometry.ComplexMultiplication.OpenSupportUnitCone
+import AlgebraicGeometry.ComplexMultiplication.CanonicalKernelConeHomology
+import AlgebraicTopology.Support.SectionRestrictionConeNaturality
+import Algebra.Homology.MappingConeMapNaturality
 
 /-! # Open Support Cone Comparison -/
 

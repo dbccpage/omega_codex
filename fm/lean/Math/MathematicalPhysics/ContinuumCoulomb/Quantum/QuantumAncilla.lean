@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumEvolution
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumEvolution
 
 namespace OAI
 

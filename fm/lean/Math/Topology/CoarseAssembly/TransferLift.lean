@@ -1,5 +1,5 @@
-import topology.coarse_assembly.SpatialBlocks
-import topology.coarse_assembly.RoeRows
+import Topology.CoarseAssembly.SpatialBlocks
+import Topology.CoarseAssembly.RoeRows
 
 namespace OAI
 

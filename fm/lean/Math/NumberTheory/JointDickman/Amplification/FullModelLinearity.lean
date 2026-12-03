@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.GeometricPeriodLaw
+import NumberTheory.JointDickman.Amplification.GeometricPeriodLaw
 
 namespace OAI
 

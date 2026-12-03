@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.LocalL2Restriction
-import geometry.rcd.harmonic.HomogeneousAffineImprovement
+import Geometry.RCD.Harmonic.LocalL2Restriction
+import Geometry.RCD.Harmonic.HomogeneousAffineImprovement
 
 namespace OAI
 

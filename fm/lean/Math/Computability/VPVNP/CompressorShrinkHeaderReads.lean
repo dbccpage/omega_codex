@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorBlockProgram
-import computability.vpvnp.CompressorSourceCalendarEntry
+import Computability.VPVNP.CompressorBlockProgram
+import Computability.VPVNP.CompressorSourceCalendarEntry
 
 /-!
 # Published level fields read by the shrinking calendar recipes

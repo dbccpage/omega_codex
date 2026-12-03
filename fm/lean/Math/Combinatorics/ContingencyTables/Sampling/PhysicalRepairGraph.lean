@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.SmallRepairWords
-import combinatorics.contingency_tables.transport.RawSmallChoiceProperties
-import combinatorics.contingency_tables.transport.FiniteSymmetricEnergy
+import Combinatorics.ContingencyTables.Sampling.SmallRepairWords
+import Combinatorics.ContingencyTables.Transport.RawSmallChoiceProperties
+import Combinatorics.ContingencyTables.Transport.FiniteSymmetricEnergy
 
 namespace OAI
 

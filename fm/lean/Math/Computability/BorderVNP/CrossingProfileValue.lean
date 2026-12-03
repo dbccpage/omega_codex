@@ -1,4 +1,4 @@
-import computability.border_vnp.CrossingProfileNetwork
+import Computability.BorderVNP.CrossingProfileNetwork
 
 /-!
 # Local tables and contraction of the physical histogram network

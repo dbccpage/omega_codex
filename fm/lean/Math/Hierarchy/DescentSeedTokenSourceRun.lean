@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedTokenSourceProgram
-import hierarchy.DescentSeedPackedHeaderNumbers
+import Hierarchy.DescentSeedTokenSourceProgram
+import Hierarchy.DescentSeedPackedHeaderNumbers
 
 namespace OAI
 /-! # Running the packed primitive-role source on the original memory -/

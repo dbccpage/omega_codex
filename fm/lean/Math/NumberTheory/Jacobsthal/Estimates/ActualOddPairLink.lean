@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.renewal.OddPairCycleGrouping
+import NumberTheory.Jacobsthal.Renewal.OddPairCycleGrouping
 
 namespace OAI
 

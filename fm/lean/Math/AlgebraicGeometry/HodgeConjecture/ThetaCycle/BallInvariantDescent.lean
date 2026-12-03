@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallLineAction
-import algebraic_geometry.hodge_conjecture.theta_cycle.CoverLocalM
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallFormDescent
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallLineAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CoverLocalM
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallFormDescent
 
 /-! # Ball Invariant Descent -/
 

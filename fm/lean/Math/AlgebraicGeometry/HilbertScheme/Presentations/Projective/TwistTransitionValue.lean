@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.ProjectiveRatio
-import algebraic_geometry.hilbert_scheme.presentations.UnitSectionTransport
-import algebraic_geometry.sheaf_cohomology.projective.IntegerTwistTransitions
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.ProjectiveRatio
+import AlgebraicGeometry.HilbertScheme.Presentations.UnitSectionTransport
+import AlgebraicGeometry.SheafCohomology.Projective.IntegerTwistTransitions
 
 /-! # Twist Transition Value -/
 

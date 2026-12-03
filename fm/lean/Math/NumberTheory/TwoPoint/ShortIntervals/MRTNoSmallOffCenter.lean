@@ -1,6 +1,6 @@
-import number_theory.two_point.short_intervals.MRTNoSmallEnergy
-import number_theory.two_point.short_intervals.MRTMaximalBand
-import number_theory.two_point.halasz.HalaszExtraCofactor
+import NumberTheory.TwoPoint.ShortIntervals.MRTNoSmallEnergy
+import NumberTheory.TwoPoint.ShortIntervals.MRTMaximalBand
+import NumberTheory.TwoPoint.Halasz.HalaszExtraCofactor
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetOppositeGrain
-import hierarchy.DescentResetReciprocalPeer
+import Hierarchy.DescentResetOppositeGrain
+import Hierarchy.DescentResetReciprocalPeer
 
 namespace OAI
 /-! # Returning a signed target's payload to the true original source -/

@@ -1,5 +1,5 @@
-import analysis.modular_theory.TraceConjugation
-import analysis.operator_algebra.AntiunitaryCPConjugation
+import Analysis.ModularTheory.TraceConjugation
+import Analysis.OperatorAlgebra.AntiunitaryCPConjugation
 
 namespace OAI
 

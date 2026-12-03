@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.branching.CentralJoinCover
+import Analysis.Conductivity.Branching.CentralJoinCover
 
 namespace OAI
 

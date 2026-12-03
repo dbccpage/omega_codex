@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.UniformIndex
+import Optimization.LinearProgramming.Compression.UniformIndex
 
 /-! Uniform source-cell, transpose, and cofactor-copy callbacks for the Gram matrix
 RAM. Data register 6 receives the output. The two dimension/position registers 30

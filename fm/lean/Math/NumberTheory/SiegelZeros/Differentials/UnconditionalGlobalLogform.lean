@@ -2,15 +2,15 @@ import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.Tactic.Choose
 import Mathlib.Tactic.Ring
-import number_theory.siegel_zeros.determinants.NormalDirectionSelection
-import number_theory.siegel_zeros.determinants.NormalSurjectivity
-import number_theory.siegel_zeros.local_algebra.DVRLocalCoordinates
-import number_theory.siegel_zeros.local_algebra.GenericResidueFunctionField
-import number_theory.siegel_zeros.local_algebra.GlobalStalkExtension
-import number_theory.siegel_zeros.local_algebra.ResidueIndependence
-import number_theory.siegel_zeros.local_algebra.ResidueMap
-import number_theory.siegel_zeros.selection.CoordinateConstancy
-import number_theory.siegel_zeros.structure.DvrFractions
+import NumberTheory.SiegelZeros.Determinants.NormalDirectionSelection
+import NumberTheory.SiegelZeros.Determinants.NormalSurjectivity
+import NumberTheory.SiegelZeros.LocalAlgebra.DVRLocalCoordinates
+import NumberTheory.SiegelZeros.LocalAlgebra.GenericResidueFunctionField
+import NumberTheory.SiegelZeros.LocalAlgebra.GlobalStalkExtension
+import NumberTheory.SiegelZeros.LocalAlgebra.ResidueIndependence
+import NumberTheory.SiegelZeros.LocalAlgebra.ResidueMap
+import NumberTheory.SiegelZeros.Selection.CoordinateConstancy
+import NumberTheory.SiegelZeros.Structure.DvrFractions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialPhaseConvergence
-import mathematical_physics.defocusing_nls.profile.RadialPolarJet
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPhaseConvergence
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPolarJet
 import Mathlib.Topology.UniformSpace.UniformConvergenceTopology
 
 namespace OAI

@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.AllocatedExternalCandidateCommonKeepPositiveKernelPreparation
+import Combinatorics.Progressions.Linear.AllocatedExternalCandidateCommonKeepPositiveKernelPreparation
 
 namespace OAI
 

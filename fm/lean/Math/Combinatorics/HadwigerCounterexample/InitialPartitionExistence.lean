@@ -1,6 +1,6 @@
-import combinatorics.hadwiger_counterexample.PredictionDichotomy
-import combinatorics.hadwiger_counterexample.FrameIntersectionBounds
-import combinatorics.hadwiger_counterexample.TerminalCut
+import Combinatorics.HadwigerCounterexample.PredictionDichotomy
+import Combinatorics.HadwigerCounterexample.FrameIntersectionBounds
+import Combinatorics.HadwigerCounterexample.TerminalCut
 
 namespace OAI
 

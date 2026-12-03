@@ -1,5 +1,5 @@
-import three_flat.routing.SpillBankAssembly
-import three_flat.routing.SpillGreedySpec
+import ThreeFlat.Routing.SpillBankAssembly
+import ThreeFlat.Routing.SpillGreedySpec
 
 namespace OAI
 /-! # Semantics of the two-pass bank selector

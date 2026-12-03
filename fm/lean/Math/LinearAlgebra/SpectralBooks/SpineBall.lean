@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.SpineNet
-import linear_algebra.spectral_books.SpineConditioning
+import LinearAlgebra.SpectralBooks.SpineNet
+import LinearAlgebra.SpectralBooks.SpineConditioning
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Probability.Distributions.Gaussian.Multivariate
 import Mathlib.Tactic.Linarith

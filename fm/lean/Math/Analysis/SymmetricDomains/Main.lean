@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.DivisibleHermitianModel
-import analysis.symmetric_domains.HermitianModelSymmetric
+import Analysis.SymmetricDomains.DivisibleHermitianModel
+import Analysis.SymmetricDomains.HermitianModelSymmetric
 
 namespace OAI
 

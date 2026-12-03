@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.rough.boundary.MooreBootstrap
+import Analysis.PDE.Dirichlet.Rough.Boundary.MooreBootstrap
 
 noncomputable section
 open Set Filter Metric

@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.reduction.SourceGraphIndex
-import mathematical_physics.continuum_coulomb.programs.SourceNuclearProgram
-import mathematical_physics.continuum_coulomb.one_particle.PrefactorSourceCalibration
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceGraphIndex
+import MathematicalPhysics.ContinuumCoulomb.Programs.SourceNuclearProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PrefactorSourceCalibration
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.ExcessContextProfiles
-import combinatorics.contingency_tables.transport.IntegerSliceReindex
+import Combinatorics.ContingencyTables.Transport.ExcessContextProfiles
+import Combinatorics.ContingencyTables.Transport.IntegerSliceReindex
 
 namespace OAI
 

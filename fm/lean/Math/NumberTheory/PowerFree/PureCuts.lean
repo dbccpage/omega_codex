@@ -1,4 +1,4 @@
-import number_theory.power_free.GenericCuts
+import NumberTheory.PowerFree.GenericCuts
 
 namespace OAI
 

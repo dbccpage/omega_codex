@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.IdeleClassInjection
+import RepresentationTheory.Theta.Adelic.IdeleClassInjection
 
 /-! # Base Local Idele -/
 

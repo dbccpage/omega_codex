@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialEigenpairGauge
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialEigenpairGauge
 
 namespace OAI
 

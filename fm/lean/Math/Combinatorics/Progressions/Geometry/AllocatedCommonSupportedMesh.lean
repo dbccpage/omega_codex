@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedGenuineCoverFromRaw
+import Combinatorics.Progressions.Estimates.AllocatedGenuineCoverFromRaw
 
 namespace OAI
 

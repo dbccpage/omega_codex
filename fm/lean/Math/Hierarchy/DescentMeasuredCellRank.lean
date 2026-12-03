@@ -1,4 +1,4 @@
-import hierarchy.DescentRosterMeasured
+import Hierarchy.DescentRosterMeasured
 
 namespace OAI
 /-! # The occupied-cell numbers read at the genuine padded winning rows -/

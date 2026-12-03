@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.cech.RefinementProductCoordinates
-import number_theory.padic_hodge.integral_comparison.cech.RefinementFamilyEquality
-import number_theory.padic_hodge.integral_comparison.cech.CoverRefinementQuasiIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CoverCechAcyclicity
+import NumberTheory.PadicHodge.IntegralComparison.Cech.RefinementProductCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Cech.RefinementFamilyEquality
+import NumberTheory.PadicHodge.IntegralComparison.Cech.CoverRefinementQuasiIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CoverCechAcyclicity
 
 /-! # Cover Refinement Quasi Iso -/
 

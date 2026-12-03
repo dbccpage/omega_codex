@@ -1,6 +1,6 @@
-import hierarchy.DescentTreePrefixIntervals
-import hierarchy.DescentRosterOrder
-import hierarchy.ProtocolRAMScan
+import Hierarchy.DescentTreePrefixIntervals
+import Hierarchy.DescentRosterOrder
+import Hierarchy.ProtocolRAMScan
 
 namespace OAI
 /-! # The common height-indexed fallback shape and its complete physical cable slots -/

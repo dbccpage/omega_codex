@@ -1,6 +1,6 @@
-import computability.vpvnp.AdviceCircuitCompiler
-import computability.vpvnp.UniversalCountStackBounds
-import computability.vpvnp.VerifierMachine
+import Computability.VPVNP.AdviceCircuitCompiler
+import Computability.VPVNP.UniversalCountStackBounds
+import Computability.VPVNP.VerifierMachine
 
 /-!
 # The circuit advice for the integer coefficient of the paired family

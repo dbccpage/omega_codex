@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaConstantSummability
-import number_theory.cubic_moment.theta.CubicThetaZeroFourier
+import NumberTheory.CubicMoment.Theta.CubicThetaConstantSummability
+import NumberTheory.CubicMoment.Theta.CubicThetaZeroFourier
 
 namespace OAI
 

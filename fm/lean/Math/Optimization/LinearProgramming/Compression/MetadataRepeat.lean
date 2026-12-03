@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.MetadataPacket
+import Optimization.LinearProgramming.Compression.MetadataPacket
 
 /-! Emit the repeated pair used by the unary metadata codec and the little-endian
 power-of-two field of the LP's price-game epoch. -/

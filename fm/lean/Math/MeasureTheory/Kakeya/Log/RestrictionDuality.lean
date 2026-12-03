@@ -1,7 +1,7 @@
-import analysis.fourier.bochner_riesz.DualBound
-import analysis.fourier.bochner_riesz.AnnularKernel
-import analysis.fourier.bochner_riesz.CompactInput
-import analysis.fourier.restriction.ConvolutionExpansion
+import Analysis.Fourier.BochnerRiesz.DualBound
+import Analysis.Fourier.BochnerRiesz.AnnularKernel
+import Analysis.Fourier.BochnerRiesz.CompactInput
+import Analysis.Fourier.Restriction.ConvolutionExpansion
 
 open OAI.Analysis.Fourier.Wave
 

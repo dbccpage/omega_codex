@@ -1,8 +1,8 @@
 import Mathlib
-import probability.three_state_clauses.RegularStatistics
-import probability.three_state_clauses.OffspringLaws
-import probability.three_state_clauses.PoissonMoments
-import probability.three_state_clauses.CountableStatistics
+import Probability.ThreeStateClauses.RegularStatistics
+import Probability.ThreeStateClauses.OffspringLaws
+import Probability.ThreeStateClauses.PoissonMoments
+import Probability.ThreeStateClauses.CountableStatistics
 
 namespace OAI
 

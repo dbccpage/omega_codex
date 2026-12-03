@@ -1,7 +1,7 @@
-import analysis.circle_domains.rigidity.MaskAtlasGeometricAssembly
-import analysis.circle_domains.rigidity.MaskAtlasGeometricCompletion
-import analysis.circle_domains.transfer.RetainedTerminalGeometry
-import analysis.circle_domains.rigidity.MaskedGridPreparation
+import Analysis.CircleDomains.Rigidity.MaskAtlasGeometricAssembly
+import Analysis.CircleDomains.Rigidity.MaskAtlasGeometricCompletion
+import Analysis.CircleDomains.Transfer.RetainedTerminalGeometry
+import Analysis.CircleDomains.Rigidity.MaskedGridPreparation
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.IntrinsicRankAnnihilation
-import algebraic_geometry.abelian_scheme.cartier_duality.TorsionSheaves
-import algebraic_geometry.picard.homomorphisms.GroupDescent
-import algebraic_geometry.picard.poincare_bundle.CoprimeKernels
-import algebraic_geometry.picard.poincare_bundle.kernel.Splitting
+import AlgebraicGeometry.AbelianScheme.CartierDuality.IntrinsicRankAnnihilation
+import AlgebraicGeometry.AbelianScheme.CartierDuality.TorsionSheaves
+import AlgebraicGeometry.Picard.Homomorphisms.GroupDescent
+import AlgebraicGeometry.Picard.PoincareBundle.CoprimeKernels
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Splitting
 
 /-! # Coprime Torsion Is -/
 

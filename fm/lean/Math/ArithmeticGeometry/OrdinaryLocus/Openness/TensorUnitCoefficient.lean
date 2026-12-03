@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.TensorSectionRestriction
-import algebraic_geometry.sheaf_cohomology.projective.PositivePowerChartGenerator
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.Gluing
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorSectionRestriction
+import AlgebraicGeometry.SheafCohomology.Projective.PositivePowerChartGenerator
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.Gluing
 
 /-! # Tensor Unit Coefficient -/
 

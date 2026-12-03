@@ -1,4 +1,4 @@
-import analysis.forest_space.FullDual
+import Analysis.ForestSpace.FullDual
 
 namespace OAI
 

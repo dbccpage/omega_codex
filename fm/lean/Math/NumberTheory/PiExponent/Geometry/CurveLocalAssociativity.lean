@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.cohomology.EulerSupportDimension
-import number_theory.pi_exponent.geometry.SectionZeroStalk
-import number_theory.pi_exponent.local_algebra.LocalIntersectionMinimalSum
+import NumberTheory.PiExponent.Cohomology.EulerSupportDimension
+import NumberTheory.PiExponent.Geometry.SectionZeroStalk
+import NumberTheory.PiExponent.LocalAlgebra.LocalIntersectionMinimalSum
 
 namespace OAI
 

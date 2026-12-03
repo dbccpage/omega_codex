@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.Simple
-import combinatorics.independent_sets.pcp.RoundTableGap
-import combinatorics.independent_sets.reduction.FrameNonempty
+import Combinatorics.IndependentSets.Reduction.Simple
+import Combinatorics.IndependentSets.PCP.RoundTableGap
+import Combinatorics.IndependentSets.Reduction.FrameNonempty
 
 namespace OAI
 

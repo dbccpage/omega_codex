@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.ComplexSlotAdditivity
-import geometry.surface_immersion.geometry.ComplexFirstVariation
+import Geometry.SurfaceImmersion.Geometry.ComplexSlotAdditivity
+import Geometry.SurfaceImmersion.Geometry.ComplexFirstVariation
 
 namespace OAI
 

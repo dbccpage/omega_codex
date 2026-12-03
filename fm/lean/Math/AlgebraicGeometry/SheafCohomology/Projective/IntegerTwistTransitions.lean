@@ -4,8 +4,8 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: AINTLIB ModularCurves project
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.TwistFrameRestriction
-import algebraic_geometry.sheaf_cohomology.projective.OverlapTopUnit
+import AlgebraicGeometry.SheafCohomology.Projective.TwistFrameRestriction
+import AlgebraicGeometry.SheafCohomology.Projective.OverlapTopUnit
 
 /-! # Integer Twist Transitions -/
 

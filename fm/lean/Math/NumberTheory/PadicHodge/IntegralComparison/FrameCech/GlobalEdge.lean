@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.frame_cech.SourceComponent
-import number_theory.padic_hodge.integral_comparison.frame_cech.IntrinsicTotalCoordinates
-import number_theory.padic_hodge.integral_comparison.sheaf.PresheafSectionComplex
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.SourceComponent
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.IntrinsicTotalCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.PresheafSectionComplex
 
 /-! # Global Edge -/
 

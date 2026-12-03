@@ -1,4 +1,4 @@
-import probability.sle.gauge.SerpentineExperimentGeometry
+import Probability.SLE.Gauge.SerpentineExperimentGeometry
 
 namespace OAI
 

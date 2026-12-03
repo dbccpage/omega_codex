@@ -1,4 +1,4 @@
-import analysis.group_determinants.LogSeries
+import Analysis.GroupDeterminants.LogSeries
 
 namespace OAI
 

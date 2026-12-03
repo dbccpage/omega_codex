@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismTargetConeCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.GlobalTypedGeometricHomology
-import number_theory.padic_hodge.integral_comparison.cech.TotalTypedGlobalEdge
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismTargetConeCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.GlobalTypedGeometricHomology
+import NumberTheory.PadicHodge.IntegralComparison.Cech.TotalTypedGlobalEdge
 
 /-! # Morphism Target Edge Coordinates -/
 

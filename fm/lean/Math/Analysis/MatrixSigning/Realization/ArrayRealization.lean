@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.realization.ScalarRealization
-import analysis.matrix_signing.realization.NaturalRealization
+import Analysis.MatrixSigning.Realization.ScalarRealization
+import Analysis.MatrixSigning.Realization.NaturalRealization
 
 namespace OAI
 

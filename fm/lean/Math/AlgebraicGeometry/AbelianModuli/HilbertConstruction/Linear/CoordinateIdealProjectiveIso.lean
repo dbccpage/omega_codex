@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.linear.CoordinateIdeals
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SaturationBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.GradedProjectiveIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Linear.CoordinateIdeals
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SaturationBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GradedProjectiveIsomorphism
 
 /-! # Coordinate Ideal Projective Iso -/
 

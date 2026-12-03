@@ -1,7 +1,7 @@
-import analysis.circle_domains.uniformization.ConformalFiniteEmbedding
-import analysis.circle_domains.topology.JordanDiskImages
-import analysis.circle_domains.uniformization.FiniteCompletionUniformization
-import analysis.circle_domains.topology.PlanarSchoenfliesProof
+import Analysis.CircleDomains.Uniformization.ConformalFiniteEmbedding
+import Analysis.CircleDomains.Topology.JordanDiskImages
+import Analysis.CircleDomains.Uniformization.FiniteCompletionUniformization
+import Analysis.CircleDomains.Topology.PlanarSchoenfliesProof
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.fillings.WeightedCone
+import Geometry.CAT0Fillings.Fillings.WeightedCone
 
 namespace OAI
 

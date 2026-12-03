@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedPrepReportAllocation
-import computability.border_vnp.CellTeamOccurrenceClock
+import Computability.BorderVNP.RoutingISASignedPrepReportAllocation
+import Computability.BorderVNP.CellTeamOccurrenceClock
 
 /-! # The clock of an arbitrary native report choice
 

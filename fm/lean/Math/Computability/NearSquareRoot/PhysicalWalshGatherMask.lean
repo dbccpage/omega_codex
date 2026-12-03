@@ -1,8 +1,8 @@
-import computability.near_square_root.PhysicalWalshGatherPermutation
-import computability.near_square_root.PhysicalWalshGatherProgram
-import computability.near_square_root.BoundedProgram
-import computability.integer_multiplication.code.Filter
-import computability.integer_multiplication.strip.Header
+import Computability.NearSquareRoot.PhysicalWalshGatherPermutation
+import Computability.NearSquareRoot.PhysicalWalshGatherProgram
+import Computability.NearSquareRoot.BoundedProgram
+import Computability.IntegerMultiplication.Code.Filter
+import Computability.IntegerMultiplication.Strip.Header
 
 /-! # Generating both position tables for a selected-bit mask
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.holomorphic.ModulePushforwardSquare
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.ModulePushforwardSquare
 
 /-! # Pushforward -/
 

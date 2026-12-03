@@ -1,6 +1,6 @@
-import probability.sle.loewner.RawInverseHolomorphic
-import probability.sle.loewner.TargetForwardAnalytic
-import probability.sle.loewner.SmoothRawTrace
+import Probability.SLE.Loewner.RawInverseHolomorphic
+import Probability.SLE.Loewner.TargetForwardAnalytic
+import Probability.SLE.Loewner.SmoothRawTrace
 
 namespace OAI
 

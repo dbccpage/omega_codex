@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.TensorPerturbationOperator
+import Geometry.SurfaceImmersion.Geometry.TensorPerturbationOperator
 
 namespace OAI
 

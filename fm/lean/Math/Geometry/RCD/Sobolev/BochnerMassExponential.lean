@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.RadialCutoffNorm
-import geometry.rcd.metric.GlobalVolumeGrowth
+import Geometry.RCD.Sobolev.RadialCutoffNorm
+import Geometry.RCD.Metric.GlobalVolumeGrowth
 
 namespace OAI
 

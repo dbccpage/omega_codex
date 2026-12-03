@@ -1,9 +1,9 @@
 import Mathlib.Data.Fintype.Prod
 import Mathlib.Logic.Equiv.Fintype
 import Mathlib.Logic.Equiv.Sum
-import computability.perfect_completeness.algebra.MatrixInverseConstantsLemmas
-import computability.perfect_completeness.machines.FixedUnaryRepresentationMachine
-import computability.unique_games.machines.MachineCloudPadding
+import Computability.PerfectCompleteness.Algebra.MatrixInverseConstantsLemmas
+import Computability.PerfectCompleteness.Machines.FixedUnaryRepresentationMachine
+import Computability.UniqueGames.Machines.MachineCloudPadding
 
 namespace OAI
 

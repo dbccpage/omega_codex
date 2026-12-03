@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.estimates.SamplerAssembly
-import computability.min_uncut.games.Actual
+import Computability.MinUncut.Estimates.SamplerAssembly
+import Computability.MinUncut.Games.Actual
 
 namespace OAI
 

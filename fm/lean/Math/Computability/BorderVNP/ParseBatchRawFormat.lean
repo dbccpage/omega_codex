@@ -1,6 +1,6 @@
-import computability.border_vnp.ParseBatchRawWord
-import computability.border_vnp.ParseBatchFormatCircuit
-import computability.border_vnp.ParseBatchExprSubstitution
+import Computability.BorderVNP.ParseBatchRawWord
+import Computability.BorderVNP.ParseBatchFormatCircuit
+import Computability.BorderVNP.ParseBatchExprSubstitution
 
 /-! # Field checks on the physical parse-record input pins -/
 

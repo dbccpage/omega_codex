@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverGridWindow
-import hierarchy.TraceReceiverRootBounds
+import Hierarchy.TraceReceiverGridWindow
+import Hierarchy.TraceReceiverRootBounds
 
 namespace OAI
 /-! # Forward control and fixed input banks of the selected terminal root loop -/

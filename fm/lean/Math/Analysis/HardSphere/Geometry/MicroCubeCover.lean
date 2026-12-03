@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.form_domain.HilbertJet
-import analysis.hard_sphere.geometry.LiftedBadComponent
+import Analysis.HardSphere.FormDomain.HilbertJet
+import Analysis.HardSphere.Geometry.LiftedBadComponent
 
 namespace OAI
 

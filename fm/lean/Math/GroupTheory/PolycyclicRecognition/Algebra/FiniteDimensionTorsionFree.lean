@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.FiniteDimensionCohomology
-import group_theory.polycyclic_recognition.finiteness.PolycyclicDualityComparison
+import GroupTheory.PolycyclicRecognition.Finiteness.FiniteDimensionCohomology
+import GroupTheory.PolycyclicRecognition.Finiteness.PolycyclicDualityComparison
 
 namespace OAI
 

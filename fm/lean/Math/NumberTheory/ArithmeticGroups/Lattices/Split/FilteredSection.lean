@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.split.FilteredProjection
-import number_theory.arithmetic_groups.lattices.KillingSplit
+import NumberTheory.ArithmeticGroups.Lattices.Split.FilteredProjection
+import NumberTheory.ArithmeticGroups.Lattices.KillingSplit
 
 /-! # Filtered Section -/
 

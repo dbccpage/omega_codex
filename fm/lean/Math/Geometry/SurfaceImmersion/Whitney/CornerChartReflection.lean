@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.RegularPathCornerChart
+import Geometry.SurfaceImmersion.Whitney.RegularPathCornerChart
 
 namespace OAI
 

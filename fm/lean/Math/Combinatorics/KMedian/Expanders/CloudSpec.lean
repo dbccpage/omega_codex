@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.expanders.CloudOrder
-import combinatorics.k_median.expanders.CloudPrograms
+import Combinatorics.KMedian.Expanders.CloudOrder
+import Combinatorics.KMedian.Expanders.CloudPrograms
 
 namespace OAI
 

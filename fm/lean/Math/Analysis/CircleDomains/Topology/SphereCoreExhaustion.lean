@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.ConnectedCoreExhaustion
-import analysis.circle_domains.modulus.NormalizedLimitEquivalence
+import Analysis.CircleDomains.Topology.ConnectedCoreExhaustion
+import Analysis.CircleDomains.Modulus.NormalizedLimitEquivalence
 
 namespace OAI
 

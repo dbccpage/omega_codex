@@ -1,4 +1,4 @@
-import hierarchy.GridThrough
+import Hierarchy.GridThrough
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

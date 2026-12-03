@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.ExteriorPair
-import analysis.hodge_theory.decomposition.Contraction
-import analysis.hodge_theory.decomposition.MetricCoefficients
+import Analysis.HodgeTheory.Decomposition.ExteriorPair
+import Analysis.HodgeTheory.Decomposition.Contraction
+import Analysis.HodgeTheory.Decomposition.MetricCoefficients
 
 /-! # Bilinear Form Metric -/
 

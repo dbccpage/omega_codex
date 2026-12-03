@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.algorithms.IntegralDispatchGuarantee
+import Combinatorics.KMedianRecovery.Algorithms.IntegralDispatchGuarantee
 
 namespace OAI
 

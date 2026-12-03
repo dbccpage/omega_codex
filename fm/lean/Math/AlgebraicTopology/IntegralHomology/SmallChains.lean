@@ -1,4 +1,4 @@
-import algebraic_topology.integral_homology.Relative
+import AlgebraicTopology.IntegralHomology.Relative
 import Mathlib.AlgebraicTopology.SimplicialSet.SubcomplexColimits
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.CategoryTheory.Abelian.CommSq

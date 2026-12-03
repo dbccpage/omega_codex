@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.NormalizedCellDomination
+import GroupTheory.PolycyclicRecognition.Analysis.NormalizedCellDomination
 import Mathlib.MeasureTheory.Measure.Prod
 
 namespace OAI

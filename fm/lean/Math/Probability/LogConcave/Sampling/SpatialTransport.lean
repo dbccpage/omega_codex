@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.sampling.TerminalBackward
+import Probability.LogConcave.Sampling.TerminalBackward
 
 namespace OAI
 

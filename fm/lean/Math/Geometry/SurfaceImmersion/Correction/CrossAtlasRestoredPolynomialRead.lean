@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.CrossAtlasPolynomialRead
-import geometry.surface_immersion.geometry.TensorExpressionLinearMap
-import geometry.surface_immersion.atlas.CrossAtlasTensorTransition
+import Geometry.SurfaceImmersion.Correction.CrossAtlasPolynomialRead
+import Geometry.SurfaceImmersion.Geometry.TensorExpressionLinearMap
+import Geometry.SurfaceImmersion.Atlas.CrossAtlasTensorTransition
 
 namespace OAI
 

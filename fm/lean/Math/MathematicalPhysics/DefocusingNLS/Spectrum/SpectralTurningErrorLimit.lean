@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningScaleLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningScaleLimit
 import Mathlib.Analysis.Real.Sqrt
 
 namespace OAI

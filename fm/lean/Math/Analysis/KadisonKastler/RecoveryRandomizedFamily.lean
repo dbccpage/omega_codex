@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.RecoveryRowAverages
-import analysis.kadison_kastler.RecoveryFamilyNormalization
-import analysis.kadison_kastler.RandomizedHaarLift
+import Analysis.KadisonKastler.RecoveryRowAverages
+import Analysis.KadisonKastler.RecoveryFamilyNormalization
+import Analysis.KadisonKastler.RandomizedHaarLift
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.AxisZeros
+import Analysis.LienardCycles.AxisZeros
 
 namespace OAI
 

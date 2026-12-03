@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.veronese.SchemeMorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Veronese.SchemeMorphism
 
 /-! # Affine Chart Naturality -/
 

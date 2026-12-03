@@ -1,4 +1,4 @@
-import analysis.littlewood.Cutoff
+import Analysis.Littlewood.Cutoff
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.forms.BaseRingMap
+import NumberTheory.PadicHodge.GeometricComparison.Forms.BaseRingMap
 import Mathlib.LinearAlgebra.TensorProduct.Tower
 
 /-! # Scalar Map -/

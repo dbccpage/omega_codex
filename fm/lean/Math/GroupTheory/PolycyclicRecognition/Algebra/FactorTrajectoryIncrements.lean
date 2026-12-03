@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.FactorQuotientIncrementBounds
-import group_theory.polycyclic_recognition.geometry.BoundaryFromLogProducts
+import GroupTheory.PolycyclicRecognition.Algebra.FactorQuotientIncrementBounds
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryFromLogProducts
 
 namespace OAI
 

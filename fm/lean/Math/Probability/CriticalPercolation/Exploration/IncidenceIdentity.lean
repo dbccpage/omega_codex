@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.product_measure.QueryMartingale
-import probability.critical_percolation.exploration.IncidenceSearch
+import Probability.CriticalPercolation.ProductMeasure.QueryMartingale
+import Probability.CriticalPercolation.Exploration.IncidenceSearch
 
 namespace OAI
 

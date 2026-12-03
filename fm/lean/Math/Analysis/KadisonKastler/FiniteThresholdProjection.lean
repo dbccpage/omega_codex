@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.JointProjectionEnergy
-import analysis.kadison_kastler.ThresholdCutIntegral
+import Analysis.KadisonKastler.JointProjectionEnergy
+import Analysis.KadisonKastler.ThresholdCutIntegral
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.NumberTheory.DiophantineApproximation.Basic
 import Mathlib.Data.Int.GCD
-import number_theory.ostmann.preliminaries.PhaseDistance
+import NumberTheory.Ostmann.Preliminaries.PhaseDistance
 
 namespace OAI
 

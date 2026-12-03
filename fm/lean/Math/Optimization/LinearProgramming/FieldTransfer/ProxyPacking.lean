@@ -1,6 +1,6 @@
-import optimization.linear_programming.field_transfer.ProxyPackingRun
-import optimization.linear_programming.compression.ProxyPrepared
-import optimization.linear_programming.compression.MinorProxyCacheLayout
+import Optimization.LinearProgramming.FieldTransfer.ProxyPackingRun
+import Optimization.LinearProgramming.Compression.ProxyPrepared
+import Optimization.LinearProgramming.Compression.MinorProxyCacheLayout
 
 /-! Interpret the signed operand stream in the stable minor cache and the rational proxy comparator. -/
 

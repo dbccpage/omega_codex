@@ -1,5 +1,5 @@
-import hierarchy.GridThrough
-import hierarchy.GridLensWiring
+import Hierarchy.GridThrough
+import Hierarchy.GridLensWiring
 
 namespace OAI
 /-! # Contracting the joined ports of a fully occupied grid

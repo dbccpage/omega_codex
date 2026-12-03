@@ -1,5 +1,5 @@
-import combinatorics.ryser.incidence.DenseNeighborhood
-import combinatorics.ryser.incidence.WalkTrimming
+import Combinatorics.Ryser.Incidence.DenseNeighborhood
+import Combinatorics.Ryser.Incidence.WalkTrimming
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity

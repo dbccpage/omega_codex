@@ -1,4 +1,4 @@
-import computability.wl_identification.RingMembership
+import Computability.WLIdentification.RingMembership
 
 namespace OAI
 

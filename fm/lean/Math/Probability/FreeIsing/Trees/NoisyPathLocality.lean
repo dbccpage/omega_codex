@@ -1,5 +1,5 @@
-import probability.free_ising.trees.NoisyConeSeparation
-import probability.free_ising.trees.PathSideLocality
+import Probability.FreeIsing.Trees.NoisyConeSeparation
+import Probability.FreeIsing.Trees.PathSideLocality
 
 namespace OAI
 

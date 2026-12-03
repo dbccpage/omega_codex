@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.MatrixSpecialRankTwo
-import geometry.heilbronn_triangle.PrimePowerData
+import Geometry.HeilbronnTriangle.MatrixSpecialRankTwo
+import Geometry.HeilbronnTriangle.PrimePowerData
 
 namespace OAI
 

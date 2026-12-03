@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ReducingFactorEquiv
+import Analysis.KadisonKastler.ReducingFactorEquiv
 
 namespace OAI
 

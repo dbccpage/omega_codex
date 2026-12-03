@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenEpochMotionEnergy
-import computability.border_vnp.ShortenEpochRoundCatalog
+import Computability.BorderVNP.ShortenEpochMotionEnergy
+import Computability.BorderVNP.ShortenEpochRoundCatalog
 
 /-!
 # Terminal incidence for every candidate motion

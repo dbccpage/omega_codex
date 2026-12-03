@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.sheaf.CechFunctor
-import algebraic_geometry.sheaf_cohomology.cech.UpNatHorizontalEdge
+import AlgebraicGeometry.Comparison.Betti.Sheaf.CechFunctor
+import AlgebraicGeometry.SheafCohomology.Cech.UpNatHorizontalEdge
 
 /-! # Cech Augmentation -/
 

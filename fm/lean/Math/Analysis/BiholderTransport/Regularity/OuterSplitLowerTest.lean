@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.contact.CenterSupport
-import analysis.biholder_transport.calculus.ScalarInverseJet
+import Analysis.BiholderTransport.Contact.CenterSupport
+import Analysis.BiholderTransport.Calculus.ScalarInverseJet
 
 namespace OAI
 

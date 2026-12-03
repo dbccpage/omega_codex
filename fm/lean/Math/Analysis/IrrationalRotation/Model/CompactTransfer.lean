@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
-import analysis.irrational_rotation.model.UnrestrictedDiagonal
+import Analysis.IrrationalRotation.Model.UnrestrictedDiagonal
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 import Mathlib.MeasureTheory.Measure.Map
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticSlabBoundary
+import Probability.InvariantIsing.Magnetic.MagneticSlabBoundary
 
 namespace OAI
 

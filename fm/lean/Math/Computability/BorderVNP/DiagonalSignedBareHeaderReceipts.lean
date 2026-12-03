@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalDeployedSharedHeaderBoot
-import computability.border_vnp.CubeScatterTransmissionRecovery
+import Computability.BorderVNP.DiagonalDeployedSharedHeaderBoot
+import Computability.BorderVNP.CubeScatterTransmissionRecovery
 
 /-! # The actual header-copy subtraces of the deployed signed reader -/
 

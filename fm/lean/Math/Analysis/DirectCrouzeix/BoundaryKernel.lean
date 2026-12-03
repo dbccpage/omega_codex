@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.FaberPolynomials
+import Analysis.DirectCrouzeix.FaberPolynomials
 
 namespace OAI
 

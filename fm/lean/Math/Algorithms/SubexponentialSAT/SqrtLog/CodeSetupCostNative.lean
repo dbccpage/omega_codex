@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.CodeSetupCostPolynomial
-import algorithms.subexponential_sat.sqrt_log.CodeSearchProgramNative
-import algorithms.subexponential_sat.sqrt_log.SparseCodeBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.CodeSetupCostPolynomial
+import Algorithms.SubexponentialSAT.SqrtLog.CodeSearchProgramNative
+import Algorithms.SubexponentialSAT.SqrtLog.SparseCodeBounds
 
 namespace OAI.Algorithms
 

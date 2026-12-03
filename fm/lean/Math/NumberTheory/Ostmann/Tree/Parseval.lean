@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.FiniteParseval
-import number_theory.ostmann.tree.Fourier
+import NumberTheory.Ostmann.Supply.FiniteParseval
+import NumberTheory.Ostmann.Tree.Fourier
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianBadTripleMass
-import measure_theory.falconer.radial.EndpointRadialLosses
+import MeasureTheory.Falconer.Slicing.GaussianBadTripleMass
+import MeasureTheory.Falconer.Radial.EndpointRadialLosses
 
 namespace OAI
 

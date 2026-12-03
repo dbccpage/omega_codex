@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.limit_theory.UniformGroundStateCountControl
-import analysis.coulomb_radii.variational.RetainedAnalyticSequence
+import Analysis.CoulombRadii.LimitTheory.UniformGroundStateCountControl
+import Analysis.CoulombRadii.Variational.RetainedAnalyticSequence
 
 namespace OAI
 

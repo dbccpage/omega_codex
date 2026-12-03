@@ -1,5 +1,5 @@
-import computability.perfect_completeness.construction.NodeEmbedding
-import computability.perfect_completeness.decoding.DecoderSourcePullback
+import Computability.PerfectCompleteness.Construction.NodeEmbedding
+import Computability.PerfectCompleteness.Decoding.DecoderSourcePullback
 
 namespace OAI
 

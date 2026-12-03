@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.FourierSlice
+import MeasureTheory.Falconer.Fourier.FourierSlice
 import Mathlib.Analysis.SpecialFunctions.PolarCoord
 
 namespace OAI

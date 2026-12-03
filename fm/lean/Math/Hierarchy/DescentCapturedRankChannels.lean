@@ -1,4 +1,4 @@
-import hierarchy.DescentPhysicalMixedCapture
+import Hierarchy.DescentPhysicalMixedCapture
 
 namespace OAI
 /-! The original scalar directory and raw operand page at each real compact receiver. -/

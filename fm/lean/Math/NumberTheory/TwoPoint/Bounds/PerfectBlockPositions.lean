@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PerfectBlockPartition
-import number_theory.two_point.walks.IndexedRuns
+import NumberTheory.TwoPoint.Bounds.PerfectBlockPartition
+import NumberTheory.TwoPoint.Walks.IndexedRuns
 
 namespace OAI
 

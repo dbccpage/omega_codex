@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.realizations.CellUnion
-import topology.artin_groups.realizations.ModelFaceHomeomorph
+import Topology.ArtinGroups.Realizations.CellUnion
+import Topology.ArtinGroups.Realizations.ModelFaceHomeomorph
 
 namespace OAI
 

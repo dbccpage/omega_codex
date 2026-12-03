@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.RetainedEndpointGeometry
-import measure_theory.falconer.incidence.TruncatedBlockCover
+import MeasureTheory.Falconer.Geometry.RetainedEndpointGeometry
+import MeasureTheory.Falconer.Incidence.TruncatedBlockCover
 
 namespace OAI
 

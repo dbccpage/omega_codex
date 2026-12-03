@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.packets.PacketVectorDerivative
-import analysis.lipschitz_hilbert.estimates.DyadicLongScales
-import analysis.lipschitz_hilbert.estimates.LongScaleVariation
-import analysis.lipschitz_hilbert.packets.HilbertPacketSums
+import Analysis.LipschitzHilbert.Packets.PacketVectorDerivative
+import Analysis.LipschitzHilbert.Estimates.DyadicLongScales
+import Analysis.LipschitzHilbert.Estimates.LongScaleVariation
+import Analysis.LipschitzHilbert.Packets.HilbertPacketSums
 
 namespace OAI
 

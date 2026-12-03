@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.partitions.SortedLabelRepetition
-import number_theory.jacobsthal.paths.RepeatedWordData
+import NumberTheory.Jacobsthal.Partitions.SortedLabelRepetition
+import NumberTheory.Jacobsthal.Paths.RepeatedWordData
 
 namespace OAI
 

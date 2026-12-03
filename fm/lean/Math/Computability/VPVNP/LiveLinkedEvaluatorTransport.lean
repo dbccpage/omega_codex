@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveLinkedEvaluatorGeometry
+import Computability.VPVNP.LiveLinkedEvaluatorGeometry
 
 /-!
 # Preservation of the outgoing physical cut during incoming preparation

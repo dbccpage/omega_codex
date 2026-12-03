@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalNumberedEnrichedTape
-import computability.border_vnp.DiagonalNativeMeanPaths
-import computability.border_vnp.PackedBottomWiredSite
-import computability.border_vnp.DiagonalPinnedGuards
+import Computability.BorderVNP.DiagonalNumberedEnrichedTape
+import Computability.BorderVNP.DiagonalNativeMeanPaths
+import Computability.BorderVNP.PackedBottomWiredSite
+import Computability.BorderVNP.DiagonalPinnedGuards
 
 /-! # Original verifier choices on a fixed accepted public history
 

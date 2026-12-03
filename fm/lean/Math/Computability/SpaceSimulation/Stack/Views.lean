@@ -1,4 +1,4 @@
-import computability.space_simulation.StackMachine
+import Computability.SpaceSimulation.StackMachine
 
 namespace OAI
 

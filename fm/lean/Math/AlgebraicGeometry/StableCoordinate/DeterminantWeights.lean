@@ -1,6 +1,6 @@
-import algebraic_geometry.stable_coordinate.DeterminantRing
-import algebraic_geometry.stable_coordinate.ObstructionDefinitions
-import algebraic_geometry.stable_coordinate.HomogeneousQuotientWeight
+import AlgebraicGeometry.StableCoordinate.DeterminantRing
+import AlgebraicGeometry.StableCoordinate.ObstructionDefinitions
+import AlgebraicGeometry.StableCoordinate.HomogeneousQuotientWeight
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.free_ising.energy.CompensatedSquareEnergy
-import probability.free_ising.estimates.MessageFunction
-import probability.free_ising.estimates.ThresholdArithmetic
+import Probability.FreeIsing.Energy.CompensatedSquareEnergy
+import Probability.FreeIsing.Estimates.MessageFunction
+import Probability.FreeIsing.Estimates.ThresholdArithmetic
 
 namespace OAI
 

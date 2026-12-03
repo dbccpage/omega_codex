@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedInheritedBirthRawFrame
-import computability.border_vnp.ShortenStaticRowHoles
-import computability.border_vnp.ShortenPublicEndpoint
+import Computability.BorderVNP.PackedInheritedBirthRawFrame
+import Computability.BorderVNP.ShortenStaticRowHoles
+import Computability.BorderVNP.ShortenPublicEndpoint
 
 /-! # Batch lookup of matched block counts at immutable hook destinations
 

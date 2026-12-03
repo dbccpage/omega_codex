@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeRootWeylInvolution
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeRootWeylInvolution
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.weil.local.GaussianNonarchimedean
-import representation_theory.weil.local.GeneralGaussianMagnitude
+import RepresentationTheory.Weil.Local.GaussianNonarchimedean
+import RepresentationTheory.Weil.Local.GeneralGaussianMagnitude
 
 /-! # General Gaussian Cutoff -/
 

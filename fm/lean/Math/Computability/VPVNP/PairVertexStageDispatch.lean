@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationInlineLiteral
-import computability.vpvnp.PairSimulationRouteRange
-import computability.vpvnp.PairNodeChildLoop
+import Computability.VPVNP.PairSimulationInlineLiteral
+import Computability.VPVNP.PairSimulationRouteRange
+import Computability.VPVNP.PairNodeChildLoop
 import Mathlib.Logic.Equiv.Fin.Basic
 
 /-!

@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.AdicLifting
+import Combinatorics.EuclideanRamsey.AdicLifting
 
 namespace OAI
 

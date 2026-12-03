@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalIssuedPostCharges
+import Computability.BorderVNP.DiagonalIssuedPostCharges
 
 /-! # The three measured families on the same issued route -/
 

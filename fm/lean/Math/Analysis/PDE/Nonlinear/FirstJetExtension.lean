@@ -1,5 +1,5 @@
-import analysis.pde.nonlinear.CutoffHolder
-import analysis.pde.dirichlet.ComparisonLocal
+import Analysis.PDE.Nonlinear.CutoffHolder
+import Analysis.PDE.Dirichlet.ComparisonLocal
 
 /-! A local C¹,α field extends to a compact C¹ field with its true Hölder derivative. -/
 

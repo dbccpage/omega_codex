@@ -1,6 +1,6 @@
-import analysis.coulomb_transport.StationaryMap
-import analysis.coulomb_transport.CoulombCoercivity
-import analysis.coulomb_transport.StateDual
+import Analysis.CoulombTransport.StationaryMap
+import Analysis.CoulombTransport.CoulombCoercivity
+import Analysis.CoulombTransport.StateDual
 
 namespace OAI
 
